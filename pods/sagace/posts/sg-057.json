@@ -25,7 +25,8 @@
   "fi": "10/10 taidot, jotka opit 24 tunnissa",
   "lt": "10/10 įgūdžiai, kuriuos išmoksi per 24 valandas",
   "nl": "10/10 vaardigheden die je in 24 uur kunt leren",
-  "da": "10/10-færdigheder, man lærer på 24 timer"
+  "da": "10/10-færdigheder, man lærer på 24 timer",
+  "et": "10/10 oskused, mida õpid 24 tunniga"
  },
  "legendes": {
   "fr": "Compétences 10/10 qui s'apprennent en 24 heures #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -50,7 +51,8 @@
   "fi": "10/10 taidot, jotka opit 24 tunnissa #opitiktokissa #itsensäkehittäminen #taidot",
   "lt": "10/10 įgūdžiai, kuriuos išmoksi per 24 valandas #mokykistiktoke #saviugda #įgūdžiai",
   "nl": "10/10 vaardigheden die je in 24 uur kunt leren #leerioptiktok #persoonlijkegroei #vaardigheden",
-  "da": "10/10-færdigheder, man lærer på 24 timer #lærpåtiktok #selvudvikling #færdigheder"
+  "da": "10/10-færdigheder, man lærer på 24 timer #lærpåtiktok #selvudvikling #færdigheder",
+  "et": "10/10 oskused, mida õpid 24 tunniga #õpitiktokis #eneseareng #oskused"
  },
  "musique": {
   "titre": "sonido original - Lexn🧛🏽",
@@ -549,6 +551,28 @@
      },
      {
       "t": "TIMER",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "et": {
+    "lignes": [
+     {
+      "t": "OSKUSED,",
+      "cap": 122
+     },
+     {
+      "t": "MIDA ÕPID",
+      "couleur": "brun",
+      "cap": 200
+     },
+     {
+      "t": "24",
+      "cap": 150
+     },
+     {
+      "t": "TUNNIGA",
       "couleur": "brun",
       "cap": 198
      }
@@ -1085,6 +1109,29 @@
     "sous": [
      "2 timer at lære"
     ]
+   },
+   "et": {
+    "titre": [
+     "MÄNGI",
+     [
+      {
+       "t": "KITARRI",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "TO_k-0zQFSI",
+     "titre": "Kitarritund algajatele. Esimesed akordid. Nelja akordi laul.",
+     "chaine": "Taavi-Hans Kõlar",
+     "vues": "28 tuh vaatamist",
+     "date": "6 aasta eest",
+     "duree": "7:27",
+     "avatar": "https://yt3.ggpht.com/zZ2SKaqBB54DIxv49p7R6-V1wh4sbhhy6nB8RJqP1wZOU9zfwsh0merDdZOKmJX7iK5MY9wnFPo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 tundi õppida"
+    ]
    }
   },
   {
@@ -1617,6 +1664,29 @@
     "sous": [
      "30 min at lære"
     ]
+   },
+   "et": {
+    "titre": [
+     "KÜPSETA",
+     [
+      {
+       "t": "VAHVLEID",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "QetfI6qle_E",
+     "titre": "Vahvlid krõbedad 04,08,2017",
+     "chaine": "Arvo Kassin",
+     "vues": "2,2 tuh vaatamist",
+     "date": "9 aasta eest",
+     "duree": "13:39",
+     "avatar": "https://yt3.ggpht.com/V0XwcPcTbdrmZLZUjB9XcqC9rg7L3JyuktILRMIzCExZEHsiSygfYQ8Fgt4DeYcgF5yYsfUljLo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min õppida"
+    ]
    }
   },
   {
@@ -2103,6 +2173,27 @@
     },
     "sous": [
      "5 min om dagen"
+    ]
+   },
+   "et": {
+    "titre": [
+     "JÄÄ",
+     [
+      {
+       "t": "UUDISHIMULIKUKS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "see, mida avan",
+      "kerimise asemel."
+     ]
+    },
+    "sous": [
+     "5 min päevas"
     ]
    }
   },
@@ -2636,6 +2727,29 @@
     "sous": [
      "1 time at lære"
     ]
+   },
+   "et": {
+    "titre": [
+     "JOONISTA",
+     [
+      {
+       "t": "PERSPEKTIIVIS",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cD7zyphFlbc",
+     "titre": "Kuidas joonistada perspektiivi. Nr 1.",
+     "chaine": "Kamille Saabre",
+     "vues": "10 tuh vaatamist",
+     "date": "6 aasta eest",
+     "duree": "9:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n8gSyodvaskaf4wEKGGSsQ2yx7UIq96UzfKCfBOfydJCaA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tund õppida"
+    ]
    }
   },
   {
@@ -3168,6 +3282,29 @@
     "sous": [
      "1 time at lære"
     ]
+   },
+   "et": {
+    "titre": [
+     "VALMISTA",
+     [
+      {
+       "t": "SUSHIT",
+       "couleur": "#2e9e5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "OoBjF4AGods",
+     "titre": "Sushi valmistamine",
+     "chaine": "Erik Orgu",
+     "vues": "18 tuh vaatamist",
+     "date": "11 aasta eest",
+     "duree": "17:03",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lKy8RylCuNp7RBVBQblEKld1E16zXkhg2A7pqjLd4iG5I=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tund õppida"
+    ]
    }
   },
   {
@@ -3699,6 +3836,29 @@
     },
     "sous": [
      "30 min at lære"
+    ]
+   },
+   "et": {
+    "titre": [
+     "TEE",
+     [
+      {
+       "t": "TIRAMISU",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "iqyK2IYLVhs",
+     "titre": "Tiramisu (retsept)",
+     "chaine": "Miele Eesti",
+     "vues": "3 tuh vaatamist",
+     "date": "4 aasta eest",
+     "duree": "3:44",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m9Hjr_0uAyIToZeO9CCaAH4CD3cG-1OmzAGL9IXkrWnA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min õppida"
     ]
    }
   }

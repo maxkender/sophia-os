@@ -1,0 +1,580 @@
+{
+ "id": "nh-041",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@jeniiii0214/photo/7693269166291176717",
+  "vues": 15400,
+  "publie_le": "2026-10-05",
+  "accroche": "5 habits to become smart again (neuroscience approved)"
+ },
+ "titre": {
+  "en": "5 habits to become smart again (neuroscience approved)",
+  "hu": "5 szokás, hogy újra okos legyél (az idegtudomány szerint)",
+  "sr": "5 navika da ponovo postaneš pametan (potvrđeno neuronaukom)",
+  "it": "5 abitudini per tornare intelligente (validato dalla scienza)",
+  "ro": "5 obiceiuri ca să devii iar deștept (aprobat de neuroștiință)",
+  "pt-BR": "5 hábitos pra ficar inteligente de novo (aprovado pela neurociência)",
+  "tr": "yeniden zeki olmak için 5 alışkanlık (nörobilim onaylı)"
+ },
+ "legendes": {
+  "en": "small habits, sharper brain. save this.\n\n#selfimprovement #screentime #dopamine #discipline #lockedin",
+  "hu": "apró szokások, élesebb agy. mentsd el.\n\n#önfejlesztés #képernyőidő #dopamin #fegyelem #fókusz",
+  "sr": "male navike, oštriji mozak. sačuvaj ovo.\n\n#samorazvoj #vremeekrana #dopamin #disciplina #fokus",
+  "it": "piccole abitudini, cervello più sveglio. salvalo.\n\n#crescitapersonale #tempodischermo #dopamina #disciplina #focus",
+  "ro": "obiceiuri mici, minte mai ageră. salvează asta.\n\n#dezvoltarepersonala #timpecran #dopamina #disciplina #focus",
+  "pt-BR": "hábitos pequenos, cérebro mais afiado. salva isso.\n\n#autodesenvolvimento #tempodetela #dopamina #disciplina #foco",
+  "tr": "küçük alışkanlıklar, daha keskin bir beyin. bunu kaydet.\n\n#kişiselgelişim #ekransüresi #dopamin #disiplin #odak"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/@jeniiii0214/photo/7693269166291176717"
+ },
+ "images": {
+  "images/source/7693269166291176717/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7693269166291176717",
+   "slide": 1
+  },
+  "images/source/7693269166291176717/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7693269166291176717",
+   "slide": 2
+  },
+  "images/source/7693269166291176717/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7693269166291176717",
+   "slide": 3
+  },
+  "images/source/7693269166291176717/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7693269166291176717",
+   "slide": 4
+  },
+  "images/source/7693269166291176717/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7693269166291176717",
+   "slide": 5
+  },
+  "images/source/7693269166291176717/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7693269166291176717",
+   "slide": 6
+  },
+  "images/banque/tableau-homme-plume.jpg": {
+   "source": "banque",
+   "banque": "3a0ad047-c470-49b2-9208-11c1d0171e90"
+  },
+  "images/banque/main-ecrit-carnet.jpg": {
+   "source": "banque",
+   "banque": "045f1f7b-5048-46a6-acea-687e59742792"
+  },
+  "images/banque/homme-casque-haut.jpg": {
+   "source": "banque",
+   "banque": "7e9f4557-7ae9-42c6-9d1a-dc81b21fe993"
+  },
+  "images/banque/tableau-vieil-homme-livre.jpg": {
+   "source": "banque",
+   "banque": "0bd5dc51-55d6-4328-8dfe-0ac180066e48"
+  },
+  "images/banque/homme-cafe-contrejour.jpg": {
+   "source": "banque",
+   "banque": "90fb2acb-110e-4f81-a5c2-2649f706583f"
+  }
+ },
+ "notes": "Remake d'un post prouvé de la liste : @jeniiii0214, « 5 habits to become smart again » (15,4 k vues, 05/10). SANS IA : ses 6 slides au pixel près, ses textes réécrits (titres à gauche, mots soulignés gardés) dans les 7 langues. Label genre homme : ses photos de femmes remplacées par la banque, recadrées : couverture (un homme qui lit, un tableau), slide 2 (un vieil homme qui lit, un tableau), slide 3 (un homme au casque), slide 4 (une main qui écrit), slide 6 (un homme et son café à contre-jour). Sa slide 5 (Brainmaxx, capture et nom) devient la slide Sophia : logo et nom, phrase vraie (une leçon courte, écrite par des profs, un quiz après chaque leçon, 10 minutes par jour). Sa musique n'est pas relevée : le lien de son post.",
+ "slides": [
+  {
+   "image": "images/source/7693269166291176717/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      70,
+      236,
+      960,
+      180
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      92,
+      422,
+      746,
+      584
+     ],
+     "src": "images/banque/tableau-homme-plume.jpg"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "taille": 38,
+     "box": [
+      340,
+      1026,
+      500,
+      74
+     ]
+    }
+   ],
+   "en": {
+    "t": "5 habits to become\n_smart again_",
+    "p": "(neuroscience approved)"
+   },
+   "hu": {
+    "t": "5 szokás, hogy\n_újra okos legyél_",
+    "p": "(az idegtudomány szerint)"
+   },
+   "sr": {
+    "t": "5 navika da\n_ponovo postaneš pametan_",
+    "p": "(potvrđeno neuronaukom)"
+   },
+   "it": {
+    "t": "5 abitudini per tornare\n_intelligente_",
+    "p": "(validato dalla scienza)"
+   },
+   "ro": {
+    "t": "5 obiceiuri ca să devii\n_iar deștept_",
+    "p": "(aprobat de neuroștiință)"
+   },
+   "pt-BR": {
+    "t": "5 hábitos pra ficar\n_inteligente de novo_",
+    "p": "(aprovado pela neurociência)"
+   },
+   "tr": {
+    "t": "_yeniden zeki olmak_ için\n5 alışkanlık",
+    "p": "(nörobilim onaylı)"
+   }
+  },
+  {
+   "image": "images/source/7693269166291176717/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      436,
+      320
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      470,
+      488,
+      572,
+      470
+     ],
+     "src": "images/banque/tableau-vieil-homme-livre.jpg"
+    }
+   ],
+   "en": {
+    "t": "1. read _20 pages_ a day",
+    "s": "not summaries, not a podcast about the book. the actual pages",
+    "c": "reading is one of the few things left that makes your brain _hold one idea_ for longer than a minute"
+   },
+   "hu": {
+    "t": "1. olvass _napi 20 oldalt_",
+    "s": "nem összefoglalót, nem podcastot a könyvről. a valódi oldalakat",
+    "c": "az olvasás az egyik utolsó dolog, amitől az agyad egy percnél tovább _megtart egy gondolatot_"
+   },
+   "sr": {
+    "t": "1. čitaj _20 strana_ dnevno",
+    "s": "ne sažetke, ne podkast o knjizi. prave strane",
+    "c": "čitanje je jedna od retkih preostalih stvari zbog kojih mozak _zadrži jednu ideju_ duže od minuta"
+   },
+   "it": {
+    "t": "1. leggi _20 pagine_ al giorno",
+    "s": "non riassunti, non un podcast sul libro. le pagine vere",
+    "c": "leggere è una delle poche cose rimaste che fanno _tenere un'idea_ al cervello per più di un minuto"
+   },
+   "ro": {
+    "t": "1. citește _20 de pagini_ pe zi",
+    "s": "nu rezumate, nu un podcast despre carte. paginile adevărate",
+    "c": "cititul e unul dintre puținele lucruri rămase care îți fac creierul _să țină o idee_ mai mult de un minut"
+   },
+   "pt-BR": {
+    "t": "1. leia _20 páginas_ por dia",
+    "s": "não resumos, não um podcast sobre o livro. as páginas de verdade",
+    "c": "ler é uma das poucas coisas que ainda fazem seu cérebro _segurar uma ideia_ por mais de um minuto"
+   },
+   "tr": {
+    "t": "1. günde _20 sayfa_ oku",
+    "s": "özet değil, kitap hakkında podcast değil. gerçek sayfalar",
+    "c": "okumak, beynini bir dakikadan uzun süre _tek bir fikre tutunduran_ az sayıdaki şeyden biri"
+   }
+  },
+  {
+   "image": "images/source/7693269166291176717/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      170
+     ],
+     "vertical": "haut"
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      412,
+      1030,
+      120
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      38,
+      560,
+      452,
+      626
+     ],
+     "src": "images/banque/homme-casque-haut.jpg"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      500,
+      560,
+      540,
+      260
+     ]
+    }
+   ],
+   "en": {
+    "t": "2. try for _10 minutes_ before you\ngoogle it",
+    "s": "the struggle is the part where you actually learn. if the answer comes in 3 seconds, so does _the forgetting_",
+    "c": "your brain gets smarter from the effort, _not the answer_"
+   },
+   "hu": {
+    "t": "2. próbálkozz _10 percig_, mielőtt rákeresel",
+    "s": "a küszködés az a rész, ahol tényleg tanulsz. ha a válasz 3 másodperc alatt jön, _a felejtés_ is",
+    "c": "az agyad az erőfeszítéstől lesz okosabb, _nem a választól_"
+   },
+   "sr": {
+    "t": "2. pokušaj _10 minuta_ pre nego što proguglaš",
+    "s": "muka je deo u kom zaista učiš. ako odgovor stigne za 3 sekunde, isto tako brzo stiže i _zaboravljanje_",
+    "c": "mozak postaje pametniji od truda, _ne od odgovora_"
+   },
+   "it": {
+    "t": "2. prova per _10 minuti_ prima di cercarlo",
+    "s": "la fatica è la parte in cui impari davvero. se la risposta arriva in 3 secondi, arriva così anche _la dimenticanza_",
+    "c": "il cervello diventa più intelligente con lo sforzo, _non con la risposta_"
+   },
+   "ro": {
+    "t": "2. încearcă _10 minute_ înainte să cauți pe google",
+    "s": "chinul e partea în care chiar înveți. dacă răspunsul vine în 3 secunde, la fel vine și _uitarea_",
+    "c": "creierul devine mai deștept din efort, _nu din răspuns_"
+   },
+   "pt-BR": {
+    "t": "2. tente por _10 minutos_ antes de pesquisar",
+    "s": "o esforço é a parte em que você aprende de verdade. se a resposta vem em 3 segundos, _o esquecimento_ também vem",
+    "c": "seu cérebro fica mais inteligente com o esforço, _não com a resposta_"
+   },
+   "tr": {
+    "t": "2. aramadan önce _10 dakika_ dene",
+    "s": "zorlanmak, gerçekten öğrendiğin kısımdır. cevap 3 saniyede gelirse _unutmak_ da öyle gelir",
+    "c": "beynin çabayla akıllanır, _cevapla değil_"
+   }
+  },
+  {
+   "image": "images/source/7693269166291176717/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      436,
+      320
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      470,
+      488,
+      566,
+      590
+     ],
+     "src": "images/banque/main-ecrit-carnet.jpg"
+    }
+   ],
+   "en": {
+    "t": "3. explain things _in your own words_",
+    "s": "after a video or a chapter, write 3 lines about it without looking",
+    "c": "if you can't explain it, you _didn't learn it_. you just watched it"
+   },
+   "hu": {
+    "t": "3. magyarázd el _a saját szavaiddal_",
+    "s": "egy videó vagy egy fejezet után írj róla 3 sort anélkül, hogy visszanéznél",
+    "c": "ha nem tudod elmagyarázni, _nem tanultad meg_. csak megnézted"
+   },
+   "sr": {
+    "t": "3. objasni stvari _svojim rečima_",
+    "s": "posle videa ili poglavlja napiši 3 reda o tome bez gledanja",
+    "c": "ako ne možeš da objasniš, _nisi naučio_. samo si odgledao"
+   },
+   "it": {
+    "t": "3. spiega le cose _con parole tue_",
+    "s": "dopo un video o un capitolo, scrivi 3 righe senza guardare",
+    "c": "se non sai spiegarlo, _non l'hai imparato_. l'hai solo guardato"
+   },
+   "ro": {
+    "t": "3. explică lucrurile _cu cuvintele tale_",
+    "s": "după un video sau un capitol, scrie 3 rânduri despre el fără să te uiți",
+    "c": "dacă nu poți explica, _n-ai învățat_. doar te-ai uitat"
+   },
+   "pt-BR": {
+    "t": "3. explique as coisas _com suas palavras_",
+    "s": "depois de um vídeo ou de um capítulo, escreva 3 linhas sobre ele sem olhar",
+    "c": "se você não consegue explicar, _não aprendeu_. só assistiu"
+   },
+   "tr": {
+    "t": "3. her şeyi _kendi kelimelerinle_ anlat",
+    "s": "bir videodan ya da bir bölümden sonra, bakmadan onun hakkında 3 satır yaz",
+    "c": "anlatamıyorsan _öğrenmemişsindir_. sadece izlemişsindir"
+   }
+  },
+  {
+   "image": "images/source/7693269166291176717/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      170
+     ],
+     "vertical": "haut"
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      412,
+      1030,
+      190
+     ]
+    },
+    {
+     "id": "s2",
+     "type": "sophia",
+     "box": [
+      38,
+      608,
+      476,
+      626
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      520,
+      608,
+      520,
+      600
+     ]
+    }
+   ],
+   "en": {
+    "t": "4. protect your brain from _short form\ncontent_",
+    "s": "every short clip trains your brain to expect a new hit in seconds, which is why anything slow starts to feel _impossible_",
+    "c": "i swapped part of my scroll for one short lesson a day on the Sophia app: written by teachers, with a quiz after each one\n\nten minutes, and my head feels _sharper than it has in years_"
+   },
+   "hu": {
+    "t": "4. védd az agyad a _rövid videóktól_",
+    "s": "minden rövid videó arra szoktatja az agyad, hogy másodpercek alatt új löketet várjon, ezért minden lassú dolog _lehetetlennek_ tűnik",
+    "c": "a görgetésem egy részét lecseréltem napi egy rövid leckére a Sophia alkalmazásban: tanárok írják, mindegyik után egy kvíz\n\ntíz perc, és _évek óta nem volt ilyen tiszta_ a fejem"
+   },
+   "sr": {
+    "t": "4. zaštiti mozak od _kratkih videa_",
+    "s": "svaki kratki video uči mozak da za par sekundi očekuje novu dozu, zato sve sporo počinje da deluje _nemoguće_",
+    "c": "deo skrolovanja zamenio sam jednom kratkom lekcijom dnevno u aplikaciji Sophia: pišu ih profesori, sa kvizom posle svake\n\ndeset minuta, i glava mi je _bistrija nego godinama_"
+   },
+   "it": {
+    "t": "4. proteggi il cervello dai _video brevi_",
+    "s": "ogni video breve abitua il cervello ad aspettarsi una nuova dose in pochi secondi, ed è per questo che tutto ciò che è lento inizia a sembrare _impossibile_",
+    "c": "ho sostituito un po' di scroll con una lezione breve al giorno sull'app Sophia: scritte da professori, con un quiz dopo ognuna\n\ndieci minuti, e ho la testa _più lucida che da anni_"
+   },
+   "ro": {
+    "t": "4. protejează-ți creierul de _videoclipurile scurte_",
+    "s": "fiecare clip scurt îți antrenează creierul să aștepte o nouă doză în câteva secunde, de aceea orice lucru lent începe să pară _imposibil_",
+    "c": "am înlocuit o parte din scroll cu o lecție scurtă pe zi în aplicația Sophia: scrise de profesori, cu un quiz după fiecare\n\nzece minute, și am mintea _mai limpede ca în ultimii ani_"
+   },
+   "pt-BR": {
+    "t": "4. proteja seu cérebro de _vídeos curtos_",
+    "s": "cada vídeo curto treina seu cérebro a esperar uma nova dose em segundos, por isso tudo que é lento começa a parecer _impossível_",
+    "c": "troquei parte do meu scroll por uma lição curta por dia no app Sophia: escritas por professores, com um quiz depois de cada uma\n\ndez minutos, e minha cabeça está _mais afiada do que em anos_"
+   },
+   "tr": {
+    "t": "4. beynini _kısa videolardan_ koru",
+    "s": "her kısa video beynini saniyeler içinde yeni bir doz beklemeye alıştırır, bu yüzden yavaş olan her şey _imkânsız_ gelmeye başlar",
+    "c": "kaydırmamın bir kısmını Sophia uygulamasında günde bir kısa dersle değiştirdim: öğretmenlerin yazdığı dersler, her birinin ardından bir test\n\non dakika ve kafam _yıllardır olmadığı kadar net_"
+   }
+  },
+  {
+   "image": "images/source/7693269166291176717/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      540,
+      320
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      596,
+      488,
+      440,
+      626
+     ],
+     "src": "images/banque/homme-cafe-contrejour.jpg"
+    }
+   ],
+   "en": {
+    "t": "5. talk with _no phone on the table_",
+    "s": "even face down, just having it there makes conversations _feel shallower_",
+    "c": "real conversations make you think on the spot. that's a skill, and _you lose it_ if you never use it"
+   },
+   "hu": {
+    "t": "5. beszélgess _telefon nélkül az asztalon_",
+    "s": "még képernyővel lefelé is, már attól, hogy ott van, _felszínesebbek_ a beszélgetések",
+    "c": "a valódi beszélgetések rögtönzött gondolkodásra késztetnek. ez készség, és _elveszíted_, ha sosem használod"
+   },
+   "sr": {
+    "t": "5. pričaj _bez telefona na stolu_",
+    "s": "čak i okrenut naopako, samo to što je tu čini razgovore _plićim_",
+    "c": "pravi razgovori te teraju da misliš u hodu. to je veština, i _izgubićeš je_ ako je nikad ne koristiš"
+   },
+   "it": {
+    "t": "5. parla _senza telefono sul tavolo_",
+    "s": "anche a faccia in giù, il solo fatto che sia lì rende le conversazioni _più superficiali_",
+    "c": "le conversazioni vere ti fanno pensare sul momento. è un'abilità, e _la perdi_ se non la usi mai"
+   },
+   "ro": {
+    "t": "5. vorbește _fără telefon pe masă_",
+    "s": "chiar și cu ecranul în jos, simplul fapt că e acolo face conversațiile _mai superficiale_",
+    "c": "conversațiile reale te fac să gândești pe loc. e o abilitate, și _o pierzi_ dacă n-o folosești niciodată"
+   },
+   "pt-BR": {
+    "t": "5. converse _sem celular na mesa_",
+    "s": "mesmo virado pra baixo, só de ele estar ali as conversas ficam _mais rasas_",
+    "c": "conversas de verdade te fazem pensar na hora. isso é uma habilidade, e _você perde_ se nunca usa"
+   },
+   "tr": {
+    "t": "5. _masada telefon olmadan_ konuş",
+    "s": "ekranı ters çevrilmiş olsa bile, sadece orada durması sohbetleri _yüzeyselleştirir_",
+    "c": "gerçek sohbetler anında düşünmeni sağlar. bu bir beceridir ve hiç kullanmazsan _onu kaybedersin_"
+   }
+  }
+ ]
+}

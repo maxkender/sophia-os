@@ -1,0 +1,305 @@
+{
+ "post_id": "7715183600538275080",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 140,
+      "y": 120,
+      "l": 232,
+      "h": 232,
+      "source": "sources/os_00bde499.jpg"
+     },
+     {
+      "t": "image",
+      "x": 419,
+      "y": 120,
+      "l": 232,
+      "h": 232,
+      "source": "sources/os_33bc5688.jpg"
+     },
+     {
+      "t": "image",
+      "x": 707,
+      "y": 120,
+      "l": 232,
+      "h": 232,
+      "source": "sources/os_11aafc4a.jpg"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 415,
+      "l": 960,
+      "taille": 62,
+      "texte": "10/10 modi per diventare assurdamente bravo in fisica",
+      "align": "centre",
+      "interligne": 1.18
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 600,
+      "l": 960,
+      "taille": 28,
+      "texte": "(salvalo)",
+      "align": "centre"
+     },
+     {
+      "t": "image",
+      "x": 258,
+      "y": 722,
+      "l": 562,
+      "h": 628,
+      "source": "sources/os_598805a2.jpg"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Understand concepts",
+      "before formulas"
+     ],
+     "texte": "Capisci i concetti prima delle formule"
+    },
+    "T2": {
+     "en": [
+      "Let's use the formula for",
+      "force (f = ma) as an",
+      "example.  Don't just",
+      "memorize what mass and",
+      "acceleration mean. Say a",
+      "paper pellet and an SUV",
+      "both hit you at 30 mph.",
+      "One gives you a bruise; the",
+      "other gives you a very",
+      "expensive hospital visit,",
+      "because the SUV has",
+      "vastly more mass, so it"
+     ],
+     "texte": "Prendiamo la formula della forza (f = ma). Non imparare a memoria solo cosa vogliono dire massa e accelerazione. Una pallina di carta e un SUV ti colpiscono a 50 km/h: una ti lascia un livido, l'altro ti manda in ospedale, perché il SUV ha [[molta più massa]] e quindi esercita molta più forza su di te."
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_2b3d4c4b.jpg",
+      "boite": [
+       0,
+       0,
+       2048,
+       2048
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Learn to derive equations"
+     ],
+     "texte": "Impara a ricavare le equazioni"
+    },
+    "T2": {
+     "en": [
+      "Formulas aren't random",
+      "letters. Find out where",
+      "they come from and how",
+      "they connect to other",
+      "principles. Once you can",
+      "derive an equation, you",
+      "don't need to memorise it.",
+      "A cool and easy way to",
+      "start is with the",
+      "dimensional analysis table."
+     ],
+     "texte": "Le formule non sono lettere a caso. Scopri da dove vengono e come si collegano ad altri principi. Quando sai ricavare un'equazione, [[non devi più impararla a memoria.]] Un modo facile per iniziare è la tabella dell'analisi dimensionale."
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_380e8f85.jpg",
+      "boite": [
+       0,
+       0,
+       2656,
+       1600
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 180,
+      "l": 960,
+      "taille": 62,
+      "texte": "Impara la storia dietro",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 380,
+      "l": 520,
+      "taille": 29,
+      "texte": "La fisica diventa più facile quando sai da dove viene: chi ha scoperto cosa, e perché ha cambiato tutto."
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 640,
+      "l": 520,
+      "taille": 29,
+      "texte": "Imparo una cosa al giorno in 5 minuti sull'[[app Sophia]]: storia, scienza, filosofia. Oggi: perché la porpora era il colore dei re."
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 900,
+      "l": 520,
+      "taille": 29,
+      "texte": "Non è un libro di testo, è il contesto che fa restare in testa il resto."
+     },
+     {
+      "t": "image",
+      "x": 630,
+      "y": 420,
+      "l": 370,
+      "h": 710,
+      "source": "assets/sophia/it/accueil.jpg"
+     },
+     {
+      "t": "image",
+      "x": 640,
+      "y": 1160,
+      "l": 350,
+      "h": 140,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Experiment whenever",
+      "you can"
+     ],
+     "texte": "Fai esperimenti quando puoi"
+    },
+    "T2": {
+     "en": [
+      "Build a simple circuit, drop different things off a table,",
+      "play with magnets and annoy whoever you live with.",
+      "Watching a principle happen in front of you makes it a",
+      "whole lot easier to understand than reading about it.",
+      "My first one was applying the method Eratosthenes",
+      "used to calculate Earth's circumference. It didn't work"
+     ],
+     "texte": "Costruisci un circuito semplice, fai cadere cose dal tavolo, gioca con le calamite e fai impazzire i coinquilini. Vedere un principio succedere davanti a te è [[molto più facile da capire]] che leggerlo. Il mio primo è stato il metodo di Eratostene per misurare la circonferenza della Terra. Non ha funzionato, ma ricordo ancora come ha fatto."
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_20924fa6.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Keep an error log"
+     ],
+     "texte": "Tieni un registro degli errori"
+    },
+    "T2": {
+     "en": [
+      "Every time you get a question wrong, write down what",
+      "went wrong and why. Was it the concept, a maths",
+      "mistake or a bad assumption? Review the list regularly"
+     ],
+     "texte": "Ogni volta che sbagli una domanda, scrivi cosa è andato storto e perché: il concetto, un errore di calcolo o un'ipotesi sbagliata? Rileggi spesso la lista e [[non farai lo stesso errore due volte.]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_04454a82.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  },
+  "7": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Draw what's happening"
+     ],
+     "texte": "Disegna quello che succede"
+    },
+    "T2": {
+     "en": [
+      "Sketch the forces, draw the",
+      "diagram, plot the graph and",
+      "picture how things move.",
+      "It's much easier to see",
+      "what's going on than to",
+      "stare at equations and",
+      "hope."
+     ],
+     "texte": "Abbozza le forze, disegna lo schema, traccia il grafico e immagina come si muovono le cose. È [[molto più facile]] vedere cosa succede che fissare le equazioni sperando."
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_7ee43c19.jpg",
+      "boite": [
+       0,
+       0,
+       1888,
+       2208
+      ]
+     }
+    }
+   }
+  }
+ }
+}

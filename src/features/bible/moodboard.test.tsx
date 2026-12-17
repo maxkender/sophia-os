@@ -11,6 +11,7 @@ import type { DonneesSources, SourceBible } from "./sources";
 const api = vi.hoisted(() => ({
   lireComptes: vi.fn(), lireCartes: vi.fn(), lireApplications: vi.fn(async () => []), changerEtape: vi.fn(), lancerBatch: vi.fn(), validerCarte: vi.fn(), changerCarte: vi.fn(),
   validerPodz: vi.fn(), marquerPodz: vi.fn(), rattacherCarte: vi.fn(), detacherCarte: vi.fn(), fusionnerCartes: vi.fn(), modifierCarte: vi.fn(), carteDuLabel: vi.fn(), creerCarte: vi.fn(),
+  creerBlocPodzACreer: vi.fn(),
   modifierCompte: vi.fn(), mettreCorbeille: vi.fn(), restaurerCompte: vi.fn(), supprimerDefinitivement: vi.fn(), ajouterComptes: vi.fn(), rafraichirMiniatures: vi.fn(),
 }));
 vi.mock("./moodboard", async (orig) => ({ ...(await orig<typeof import("./moodboard")>()), ...api }));
@@ -49,7 +50,9 @@ vi.mock("@/pages/admin/AdminLabelPage", () => ({ FicheLabel: ({ id }: { id: stri
 const moteur = vi.hoisted(() => ({ listerReserveLabels: vi.fn(async (): Promise<unknown[]> => []) }));
 vi.mock("@/features/moteur/api", async (orig) => ({ ...(await orig<typeof import("@/features/moteur/api")>()), ...moteur }));
 
-import { appsDe, compterEtapes, declarerApplications, handlesDuTexte, ranger, REMARQUE_UGC, SECTIONS, vuesCourtes } from "./moodboard";
+import {
+  appsDe, blocPodzACreer, compterEtapes, declarerApplications, estPodzACreer, handlesDuTexte, ranger, REMARQUE_UGC, SECTIONS, TITRE_PODZ_A_CREER, vuesCourtes,
+} from "./moodboard";
 import { DialogueAjout } from "./DialoguesBible";
 import { PageBible } from "./PageBible";
 import { REGLES_DEFAUT } from "./sources";
@@ -136,6 +139,26 @@ describe("rangement du moodboard", () => {
     });
   });
 
+  it("16/12 : « Label podz à créer » se voit, même vide, dans une app qui a des comptes à importer ; pas dans une app vide, ni en recherche, ni hors d'« À importer »", () => {
+    const podz = (section: string, id: string) => carte({ id, nom: `label_podz_a_creer_${section}`, titre: TITRE_PODZ_A_CREER, section, badge: "idee", ordre: 0 });
+    const cartes = [...CARTES, podz("sophia", "kp1"), podz("calyra", "kp2")];
+    const comptes = [compte({ id: "c3", handle: "chiara", label_propose_id: "k3" })];
+    const g = ranger(comptes, cartes, { etape: "a_importer", recherche: "", section: "" });
+    expect(g.map((x) => x.section)).toEqual(["sophia"]);
+    expect(g[0]!.cartes.map((c) => [c.carte?.nom, c.comptes.length])).toEqual([["label_podz_a_creer_sophia", 0], ["smart_girl", 1]]);
+    expect(g[0]!.total).toBe(1);
+    expect(ranger(comptes, cartes, { etape: "a_importer", recherche: "chia", section: "" })[0]!.cartes.map((c) => c.carte?.nom)).toEqual(["smart_girl"]);
+    const batch = [compte({ id: "c3", handle: "chiara", label_propose_id: "k3", etape: "prochain_batch" })];
+    expect(ranger(batch, cartes, { etape: "prochain_batch", recherche: "", section: "" })[0]!.cartes.map((c) => c.carte?.nom)).toEqual(["smart_girl"]);
+    // Un compte envoyé dedans : le bloc compte comme les autres.
+    const avec = ranger([...comptes, compte({ id: "c8", handle: "a.podzer", label_propose_id: "kp2" })], cartes, { etape: "a_importer", recherche: "", section: "" });
+    expect(avec.map((x) => [x.section, x.total])).toEqual([["sophia", 1], ["calyra", 1]]);
+    expect(blocPodzACreer(cartes, "calyra")?.id).toBe("kp2");
+    expect(blocPodzACreer(cartes, "artura")).toBeNull();
+    expect(estPodzACreer(cartes.find((c) => c.id === "kp1"))).toBe(true);
+    expect(estPodzACreer(CARTES[0])).toBe(false);
+  });
+
   it("lit un collage de liens (profils, posts, @handle, liens courts)", () => {
     expect(handlesDuTexte("https://www.tiktok.com/@Arunnersmind\n@sally.htg https://www.tiktok.com/@sally.htg/video/1 https://vm.tiktok.com/ZNabc/ bonjour")).toEqual({
       handles: ["arunnersmind", "sally.htg"], courts: ["https://vm.tiktok.com/ZNabc/"], ignores: ["bonjour"],
@@ -155,6 +178,44 @@ describe("page Bible", () => {
     src.lireSources.mockResolvedValue(donnees());
     prop.lirePropositions.mockResolvedValue([]);
     modeles.lireModelesPodz.mockResolvedValue([]);
+  });
+
+  it("16/12 : « Label podz à créer » dans À importer (vide : une phrase) ; « Podz à créer » d'une proposition l'y envoie, dans l'app choisie (bloc créé s'il manque)", async () => {
+    const podzSophia = carte({ id: "kp1", nom: "label_podz_a_creer_sophia", titre: TITRE_PODZ_A_CREER, section: "sophia", badge: "idee", ordre: 0 });
+    api.lireComptes.mockResolvedValue([compte({ id: "c3", handle: "chiara", label_propose_id: "k3" })]);
+    api.lireCartes.mockResolvedValue([...CARTES, podzSophia]);
+    api.creerBlocPodzACreer.mockResolvedValue(carte({ id: "kp2", nom: "label_podz_a_creer_calyra", titre: TITRE_PODZ_A_CREER, section: "calyra", badge: "idee", ordre: 0 }));
+    prop.lirePropositions.mockResolvedValue([
+      proposition({}),
+      proposition({ id: "p2", handle: "pour.smart", sorte: "label", labelId: "L1", labelNom: "smart_girl" }),
+    ]);
+    prop.passerDansLaBible.mockResolvedValue({ bibleId: "b1", handle: "x", deja: false, miniatures: "ok" });
+    rendre();
+
+    fireEvent.click(await screen.findByRole("tab", { name: /À importer/ }));
+    expect(await screen.findByText(TITRE_PODZ_A_CREER)).toBeInTheDocument();
+    expect(screen.getByText("Vide pour l'instant : « Podz à créer » sur une proposition y envoie le compte.")).toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole("tab", { name: /Propositions/ }));
+    const tuile = (h: string) => document.querySelector<HTMLElement>(`[data-proposition="${h}"]`)!;
+    await waitFor(() => expect(tuile("encantre")).not.toBeNull());
+
+    // Un concept nouveau : on choisit l'app ; Calyra n'a pas encore de bloc, il est créé.
+    fireEvent.click(within(tuile("encantre")).getByRole("button", { name: "Podz à créer" }));
+    const menu = within(tuile("encantre")).getByRole("menu");
+    expect(within(menu).getAllByRole("menuitem").map((m) => m.textContent)).toEqual(SECTIONS.filter((x) => x.applicationId).map((x) => x.libelle));
+    fireEvent.click(within(menu).getByRole("menuitem", { name: "Calyra" }));
+    await waitFor(() => expect(prop.passerDansLaBible).toHaveBeenCalledWith("p1", "a_importer", expect.objectContaining({ id: "kp2" })));
+    expect(api.creerBlocPodzACreer).toHaveBeenCalledWith("calyra");
+    expect(await screen.findByTestId("info")).toHaveTextContent("@encantre est dans « À importer », Calyra → Label podz à créer.");
+
+    // Une carte de label : son app d'abord, et son bloc existe déjà.
+    fireEvent.click(within(tuile("pour.smart")).getByRole("button", { name: "Podz à créer" }));
+    const items = within(within(tuile("pour.smart")).getByRole("menu")).getAllByRole("menuitem");
+    expect(items[0]).toHaveTextContent("Sophia (son app)");
+    fireEvent.click(items[0]!);
+    await waitFor(() => expect(prop.passerDansLaBible).toHaveBeenCalledWith("p2", "a_importer", expect.objectContaining({ id: "kp1" })));
+    expect(api.creerBlocPodzACreer).toHaveBeenCalledTimes(1);
   });
 
   it("« Propositions » : les cartes d'un sujet de recherche sont dans le cadre de ce sujet, les recherches libres dessous", async () => {

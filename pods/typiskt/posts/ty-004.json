@@ -1,0 +1,482 @@
+{
+ "id": "ty-004",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@typisktadhd/photo/7499773955021032726",
+  "vues": 301700,
+  "publie_le": "2025-05-02",
+  "accroche": "5 saker alla med ADHD hatar"
+ },
+ "titre": {
+  "sv": "5 saker alla med ADHD hatar",
+  "en": "5 things every ADHD brain hates",
+  "hu": "5 dolog, amit ADHD agyad utál",
+  "tr": "5 şey: her DEHB beyni sevmez",
+  "sr": "5 stvari koje svi sa ADHD mrze",
+  "it": "5 cose che chi ha ADHD odia",
+  "pt-BR": "5 coisas que o TDAH odeia"
+ },
+ "legendes": {
+  "sv": "Hatar du också dessa grejer? 🤔🤬 #adhd #adhdcheck #adhdsvenska #fyp",
+  "en": "Do you hate these things too? 🤔🤬 #adhd #adhdcheck #adhdtiktok #fyp",
+  "hu": "Te is utálod ezeket? 🤔🤬 #adhd #adhdcheck #fyp #magyar",
+  "tr": "Sen de bunlardan nefret ediyor musun? 🤔🤬 #dehb #adhd #keşfet #fyp",
+  "sr": "Da li i ti mrziš ove stvari? 🤔🤬 #adhd #adhdcheck #fyp #srbija",
+  "it": "Anche tu odi queste cose? 🤔🤬 #adhd #adhdcheck #perte #fyp",
+  "pt-BR": "Você também odeia essas coisas? 🤔🤬 #tdah #adhd #fyp #paravoce"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7287581415615597344"
+ },
+ "notes": "Son post du 02/05/2025 (302 k) : couverture en trois blocs (son titre, son « ADHD » manuscrit gardé en sv, en, hu, sr, it ; « DEHB » et « TDAH » en Fredoka penchée en tr et pt-BR ; « Hatar » dessous), 5 points. Sa dernière slide vend son e-book (« Köp nu! », « Länk i bio », @Typisktadhd, la couverture du livre tenue par des mains) : elle devient la slide Artura, à la même place, sur sa slide bleue « Om du vill veta mer » de 7490121166485589270 (slide 7, celle du pilote ty-001) : rien de son e-book ne reste.",
+ "images": {
+  "images/source/7499773955021032726/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7499773955021032726",
+   "slide": 1
+  },
+  "images/source/7499773955021032726/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7499773955021032726",
+   "slide": 2
+  },
+  "images/source/7499773955021032726/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7499773955021032726",
+   "slide": 3
+  },
+  "images/source/7499773955021032726/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7499773955021032726",
+   "slide": 4
+  },
+  "images/source/7499773955021032726/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7499773955021032726",
+   "slide": 5
+  },
+  "images/source/7499773955021032726/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7499773955021032726",
+   "slide": 6
+  },
+  "images/source/7490121166485589270/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7490121166485589270",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7499773955021032726/1.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 138,
+     "pas": 196,
+     "couleur": "#010104",
+     "cx": 541,
+     "largeur": 1010,
+     "base": 183,
+     "ancre": "bas",
+     "min": 40,
+     "max": 225,
+     "zone": [
+      30,
+      70,
+      1030,
+      125
+     ]
+    },
+    {
+     "id": "m",
+     "taille": 160,
+     "pas": 160,
+     "couleur": "#000001",
+     "cx": 540,
+     "largeur": 980,
+     "base": 415,
+     "ancre": "haut",
+     "min": 260,
+     "max": 455,
+     "zone": [
+      335,
+      265,
+      420,
+      165
+     ],
+     "police": "main",
+     "garder": "ADHD"
+    },
+    {
+     "id": "b",
+     "taille": 138,
+     "pas": 196,
+     "couleur": "#020104",
+     "cx": 536,
+     "largeur": 700,
+     "base": 615,
+     "ancre": "haut",
+     "min": 480,
+     "max": 665,
+     "zone": [
+      290,
+      505,
+      500,
+      125
+     ]
+    }
+   ],
+   "sv": {
+    "t": "5 saker alla med",
+    "m": "ADHD",
+    "b": "Hatar"
+   },
+   "en": {
+    "t": "5 things every",
+    "m": "ADHD",
+    "b": "brain hates"
+   },
+   "hu": {
+    "t": "5 dolog, amit",
+    "m": "ADHD",
+    "b": "agyad utál"
+   },
+   "tr": {
+    "t": "5 şey: her",
+    "m": "DEHB",
+    "b": "beyni sevmez"
+   },
+   "sr": {
+    "t": "5 stvari koje svi sa",
+    "m": "ADHD",
+    "b": "mrze"
+   },
+   "it": {
+    "t": "5 cose che chi ha",
+    "m": "ADHD",
+    "b": "odia"
+   },
+   "pt-BR": {
+    "t": "5 coisas que o",
+    "m": "TDAH",
+    "b": "odeia"
+   }
+  },
+  {
+   "image": "images/source/7499773955021032726/2.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 103,
+     "couleur": "#fefcf6",
+     "cx": 540,
+     "largeur": 980,
+     "base": 321,
+     "ancre": "haut",
+     "min": 150,
+     "max": 688,
+     "zone": [
+      40,
+      255,
+      1000,
+      284
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Personer som går långsamt, det känns som att det kokar inombords."
+   },
+   "en": {
+    "t": "People who walk slowly, it feels like you're boiling inside."
+   },
+   "hu": {
+    "t": "Akik lassan sétálnak, olyan, mintha belül forrnál."
+   },
+   "tr": {
+    "t": "Yavaş yürüyen insanlar, içten içe kaynıyormuşsun gibi hissettirir."
+   },
+   "sr": {
+    "t": "Ljudi koji sporo hodaju, kao da ključaš iznutra."
+   },
+   "it": {
+    "t": "Le persone che camminano piano, ti senti ribollire dentro."
+   },
+   "pt-BR": {
+    "t": "Pessoas que andam devagar, parece que você está fervendo por dentro."
+   }
+  },
+  {
+   "image": "images/source/7499773955021032726/3.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 102,
+     "couleur": "#fefcf6",
+     "cx": 545,
+     "largeur": 968,
+     "base": 303,
+     "ancre": "haut",
+     "min": 150,
+     "max": 675,
+     "zone": [
+      40,
+      237,
+      1000,
+      384
+     ]
+    }
+   ],
+   "sv": {
+    "t": "När folk ändrar planer i sista sekunden och det känns som att hela dagen är förstörd."
+   },
+   "en": {
+    "t": "When people change plans at the last second and it feels like the whole day is ruined."
+   },
+   "hu": {
+    "t": "Amikor valaki az utolsó pillanatban változtat a terveken, és úgy érzed, az egész nap tönkrement."
+   },
+   "tr": {
+    "t": "İnsanlar son saniyede planları değiştirdiğinde ve bütün gün mahvolmuş gibi geldiğinde."
+   },
+   "sr": {
+    "t": "Kad ljudi promene planove u poslednjoj sekundi i čini ti se da je ceo dan upropašćen."
+   },
+   "it": {
+    "t": "Quando la gente cambia programma all'ultimo secondo e ti sembra che la giornata sia rovinata."
+   },
+   "pt-BR": {
+    "t": "Quando mudam os planos no último segundo e parece que o dia inteiro foi arruinado."
+   }
+  },
+  {
+   "image": "images/source/7499773955021032726/4.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 101,
+     "couleur": "#fefcf6",
+     "cx": 540,
+     "largeur": 980,
+     "base": 316,
+     "ancre": "haut",
+     "min": 150,
+     "max": 600,
+     "zone": [
+      40,
+      250,
+      1000,
+      297
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Att behöva sitta stilla för länge, det känns som att man bara måste röra på sig."
+   },
+   "en": {
+    "t": "Having to sit still for too long, it feels like you just have to move."
+   },
+   "hu": {
+    "t": "Ha túl sokáig kell egy helyben ülni, úgy érzed, muszáj megmozdulnod."
+   },
+   "tr": {
+    "t": "Çok uzun süre kıpırdamadan oturmak, sanki hemen hareket etmen gerekiyormuş gibi."
+   },
+   "sr": {
+    "t": "Kad moraš predugo da sediš mirno, osećaš da moraš da se pomeriš."
+   },
+   "it": {
+    "t": "Dover stare fermi troppo a lungo, senti che devi assolutamente muoverti."
+   },
+   "pt-BR": {
+    "t": "Ter que ficar parado por muito tempo, parece que você precisa se mexer."
+   }
+  },
+  {
+   "image": "images/source/7499773955021032726/5.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 104,
+     "couleur": "#fefcf6",
+     "cx": 540,
+     "largeur": 980,
+     "base": 314,
+     "ancre": "haut",
+     "min": 150,
+     "max": 564,
+     "zone": [
+      40,
+      248,
+      1000,
+      197
+     ]
+    }
+   ],
+   "sv": {
+    "t": "När man måste göra tråkiga uppgifter."
+   },
+   "en": {
+    "t": "When you have to do boring tasks."
+   },
+   "hu": {
+    "t": "Amikor unalmas feladatokat kell elvégezni."
+   },
+   "tr": {
+    "t": "Sıkıcı işler yapmak zorunda kaldığında."
+   },
+   "sr": {
+    "t": "Kad moraš da radiš dosadne zadatke."
+   },
+   "it": {
+    "t": "Quando devi fare compiti noiosi."
+   },
+   "pt-BR": {
+    "t": "Quando você precisa fazer tarefas chatas."
+   }
+  },
+  {
+   "image": "images/source/7499773955021032726/6.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 102,
+     "couleur": "#fefcf6",
+     "cx": 540,
+     "largeur": 1040,
+     "base": 318,
+     "ancre": "haut",
+     "min": 150,
+     "max": 636,
+     "zone": [
+      20,
+      252,
+      1040,
+      300
+     ]
+    }
+   ],
+   "sv": {
+    "t": "När någon tror att du är lat – fast du kämpat med att komma igång i flera timmar."
+   },
+   "en": {
+    "t": "When someone thinks you're lazy – even though you've been struggling to get started for hours."
+   },
+   "hu": {
+    "t": "Amikor valaki azt hiszi, lusta vagy – pedig órák óta küzdesz, hogy nekikezdj."
+   },
+   "tr": {
+    "t": "Biri seni tembel sandığında – oysa saatlerdir başlamak için uğraşıyorsun."
+   },
+   "sr": {
+    "t": "Kad neko misli da ti se ne radi – a ti se satima boriš da počneš."
+   },
+   "it": {
+    "t": "Quando pensano che tu non abbia voglia di fare niente – e invece lotti da ore per iniziare."
+   },
+   "pt-BR": {
+    "t": "Quando alguém acha que é preguiça – mas você está há horas lutando para começar."
+   }
+  },
+  {
+   "image": "images/source/7490121166485589270/7.jpg",
+   "app": true,
+   "effacer": [
+    [
+     300,
+     676,
+     540,
+     84
+    ],
+    [
+     118,
+     798,
+     190,
+     84
+    ]
+   ],
+   "logo": {
+    "x": 96,
+    "y": 880,
+    "taille": 210
+   },
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 109,
+     "pas": 130,
+     "couleur": "#f8fdfe",
+     "cx": 555,
+     "largeur": 1000,
+     "base": 263,
+     "ancre": "haut",
+     "min": 100,
+     "max": 330,
+     "souligne": [
+      4,
+      10
+     ],
+     "zone": [
+      50,
+      168,
+      1010,
+      118
+     ]
+    },
+    {
+     "id": "x",
+     "taille": 76,
+     "pas": 105,
+     "couleur": "#f8fdfe",
+     "accent": "#3db3fe",
+     "cx": 551,
+     "largeur": 940,
+     "base": 412,
+     "ancre": "haut",
+     "min": 330,
+     "max": 800,
+     "zone": [
+      60,
+      340,
+      980,
+      300
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Det som hjälpte mig",
+    "x": "Att lära mig om *konst* hjälpte\nmig att minska min *ångest*.\nJag använder appen *Artura*:\nvarje dag en målning\noch dess historia."
+   },
+   "en": {
+    "t": "What helped me",
+    "x": "Learning about *art* helped me reduce my *anxiety*. I use the *Artura* app: one painting and its story a day."
+   },
+   "hu": {
+    "t": "Ami nekem segített",
+    "x": "A *művészetről* tanulni segített\ncsökkenteni a *szorongásomat*.\nAz *Artura* appot használom:\nminden nap egy festmény\nés a története."
+   },
+   "tr": {
+    "t": "Bana iyi gelen şey",
+    "x": "*Sanat* hakkında öğrenmek *kaygımı* azaltmama yardımcı oldu. *Artura* uygulamasını kullanıyorum: her gün bir tablo ve hikâyesi."
+   },
+   "sr": {
+    "t": "Šta mi je pomoglo",
+    "x": "Učenje o *umetnosti* mi je pomoglo da smanjim *anksioznost*. Koristim aplikaciju *Artura*: jedna slika i njena priča svaki dan."
+   },
+   "it": {
+    "t": "Cosa mi ha aiutato",
+    "x": "Imparare a conoscere l'*arte*\nmi ha aiutato a ridurre\nla mia *ansia*. Uso l'app *Artura*:\nogni giorno un dipinto\ne la sua storia."
+   },
+   "pt-BR": {
+    "t": "O que me ajudou",
+    "x": "Aprender sobre *arte* me ajudou a diminuir minha *ansiedade*. Uso o app *Artura*: uma pintura e a história dela por dia."
+   }
+  }
+ ]
+}

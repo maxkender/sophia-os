@@ -45,10 +45,10 @@ export const THEME_ATTENDU: Readonly<Record<string, { theme: ThemeMots; suffixe:
 /**
  * Quelques @ comme le moteur en tire (persona_handle.ts, 08/12) : les mêmes
  * pour tous les thèmes, puisque le thème ne touche plus le @. Une base parmi
- * huit sortes, des déformations, parfois un séparateur, un nombre une fois sur
- * deux.
+ * huit sortes, des déformations, parfois un séparateur. Depuis le 16/12, au
+ * moins 10 caractères, et 2 à 4 chiffres à la fin sous 13 caractères.
  */
-export const EXEMPLES_HANDLES: readonly string[] = ["lenaaa", "magda.k", "zeyla04", "kiki_mrtn", "its.julia7", "slowmornings"];
+export const EXEMPLES_HANDLES: readonly string[] = ["lenaaa.k482", "magda.kwiat27", "zeyla.mrtn04", "kiki_mrtn318", "its.julia_m75", "slowmornings.lu"];
 
 /**
  * L'identité que le nom d'un label donne à ses comptes, et si elle colle à

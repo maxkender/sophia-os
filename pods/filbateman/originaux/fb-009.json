@@ -1,0 +1,362 @@
+{
+  "source_id": "fb-009",
+  "compte": "filbateman",
+  "source": {
+    "url": "https://www.tiktok.com/@filbateman/photo/7712944565153582369",
+    "vues": 41300,
+    "publie_le": "2026-11-27",
+    "accroche": "Day 25 Lock-in maxxing"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@filbateman/photo/7712944565153582369",
+  "titre": "Day 25 #lockin #productivity #studentlife #finance #selfimprovement",
+  "langue_source": "en",
+  "musique_titre": "originalljud",
+  "musique_url": "https://www.tiktok.com/music/originalljud-7679789533692431126",
+  "inspirations": [],
+  "notes": "Son Day 25 (41,3 k, 27/11, 8 slides), en MODE TEXTE. Ses photos recadrées en 9:16, son texte jaune effacé (masque jaune). Sa couverture (Matthew McConaughey) et sa fin (un acteur en costume) reprises (célébrités permises). Floutés : la pomme du laptop (cours de droit), le logo d une basket (marche). Sa slide comptabilité : l effacement de son texte abîmait les touches du clavier, donc sur l image propre une photo de la banque (0715c5b7, le titre d un manuel flouté) ; la référence garde sa slide. Ne sont pas reprises : sa partie chess.com dans la bibliothèque et sa capture Zetamac. Slide 4, juste après la gym : la slide Calyra (slide_app), une activité de sa journée, sur une assiette steak, pommes de terre et haricots verts de la banque (17cdd9d1), SANS logo ni capture ; « Tracked my macros! » est réécrit par l OS dans chaque langue avec l angle actif du label.",
+  "images": {
+    "images/source/7712944565153582369/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7712944565153582369",
+      "slide": 1
+    },
+    "images/source/7712944565153582369/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7712944565153582369",
+      "slide": 2
+    },
+    "images/source/7712944565153582369/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7712944565153582369",
+      "slide": 3
+    },
+    "images/source/7712944565153582369/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7712944565153582369",
+      "slide": 4
+    },
+    "images/source/7712944565153582369/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7712944565153582369",
+      "slide": 7
+    },
+    "images/source/7712944565153582369/8.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7712944565153582369",
+      "slide": 8
+    },
+    "images/banque/assiette-steak-haricots.jpg": {
+      "source": "banque",
+      "banque": "17cdd9d1-3ec8-4cf5-92cd-747414308e25"
+    },
+    "images/banque/bureau-deux-laptops-lampe.jpg": {
+      "source": "banque",
+      "banque": "0715c5b7-b7fd-4617-ad87-6228ef27e8ca"
+    }
+  },
+  "slides": [
+    {
+      "position": 1,
+      "image": "images/source/7712944565153582369/1.jpg",
+      "zones": [
+        {
+          "id": "jour",
+          "type": "masque",
+          "box": [
+            120,
+            590,
+            270,
+            90
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "titre",
+          "type": "masque",
+          "box": [
+            0,
+            660,
+            1080,
+            170
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "sous-titre",
+          "type": "masque",
+          "box": [
+            120,
+            855,
+            830,
+            75
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "jour-semaine",
+          "type": "masque",
+          "box": [
+            0,
+            1505,
+            580,
+            95
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "Day 25\nLock-in maxxing\nAs a 19 yo uni student targeting finance\nDay after a partial ( lazy )",
+      "legende_banque": "an actor with curly hair in a white shirt drinking from a glass by a kitchen window, looking at the camera",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-009/1.jpg",
+      "media_id": "3c0e45ad-a656-495b-b1a4-2d71d7d52d35"
+    },
+    {
+      "position": 2,
+      "image": "images/source/7712944565153582369/2.jpg",
+      "zones": [
+        {
+          "id": "texte",
+          "type": "masque",
+          "box": [
+            40,
+            1010,
+            1000,
+            95
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "duree",
+          "type": "masque",
+          "box": [
+            400,
+            1100,
+            290,
+            85
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "pomme",
+          "type": "flou",
+          "box": [
+            530,
+            1030,
+            180,
+            190
+          ],
+          "doux": 12
+        }
+      ],
+      "texte_overlay": "Reviewed law lecture I missed\n+ 30 mins",
+      "legende_banque": "a closed dark blue laptop on a wooden table with white wired earphones",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-009/2.jpg",
+      "media_id": "436e80b9-f889-44ed-9f6f-1c648de6bb23"
+    },
+    {
+      "position": 3,
+      "image": "images/source/7712944565153582369/3.jpg",
+      "zones": [
+        {
+          "id": "gym",
+          "type": "masque",
+          "box": [
+            400,
+            450,
+            300,
+            125
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "seance",
+          "type": "masque",
+          "box": [
+            270,
+            690,
+            600,
+            105
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "duree",
+          "type": "masque",
+          "box": [
+            430,
+            785,
+            220,
+            75
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "Gym\nChest and back\n+ 1 hrs",
+      "legende_banque": "a squat rack and a loaded barbell on a beige gym floor, seen from above",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-009/3.jpg",
+      "media_id": "7de10c3d-a0c2-4a74-86b8-34a84b6ae943"
+    },
+    {
+      "position": 4,
+      "image": "images/banque/assiette-steak-haricots.jpg",
+      "zones": [],
+      "slide_app": true,
+      "texte_overlay": "Tracked my macros!",
+      "legende_banque": "a white plate with sliced steak, roasted potatoes and green beans on a white background",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-009/4.jpg",
+      "media_id": "8d65eb2c-ed52-48a9-bfca-b320798fd9e5"
+    },
+    {
+      "position": 5,
+      "image": "images/source/7712944565153582369/4.jpg",
+      "zones": [
+        {
+          "id": "titre",
+          "type": "masque",
+          "box": [
+            270,
+            630,
+            520,
+            100
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "pas",
+          "type": "masque",
+          "box": [
+            350,
+            700,
+            380,
+            170
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "basket",
+          "type": "flou",
+          "box": [
+            575,
+            1290,
+            140,
+            90
+          ],
+          "doux": 6
+        }
+      ],
+      "texte_overlay": "Short walk\n+ 2 k steps",
+      "legende_banque": "looking down at white sneakers and black trousers on a wet asphalt path by a brick border",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-009/5.jpg",
+      "media_id": "88c80c28-3f0b-43e5-9c90-0e13868713c9"
+    },
+    {
+      "position": 6,
+      "image": "images/source/7712944565153582369/7.jpg",
+      "zones": [
+        {
+          "id": "photo",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            1080,
+            1920
+          ],
+          "src": "images/banque/bureau-deux-laptops-lampe.jpg",
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "manuel",
+          "type": "flou",
+          "box": [
+            0,
+            1390,
+            600,
+            530
+          ],
+          "doux": 14,
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "Accounting\nNotes on equity and its changes\n+ weekend to-do list\n+ 1.5 hrs",
+      "legende_banque": "two laptops and loose sheets of notes on a desk lit by a small lamp at night",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-009/6.jpg",
+      "media_id": "de4a5547-1780-4079-a9ce-c4f6283f06c0"
+    },
+    {
+      "position": 7,
+      "image": "images/source/7712944565153582369/8.jpg",
+      "zones": [
+        {
+          "id": "texte",
+          "type": "masque",
+          "box": [
+            0,
+            450,
+            1080,
+            220
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "fin",
+          "type": "masque",
+          "box": [
+            200,
+            1120,
+            880,
+            120
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "I didn't do much today, I was still tired from yesterday partial\nSee y'all tomorrow!",
+      "legende_banque": "an actor in a dark suit sitting in a leather lounge chair looking at his phone, city lights through the window at night",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-009/7.jpg",
+      "media_id": "9f41ef81-131b-4c2a-aeae-92a6f3ddd5dd"
+    }
+  ]
+}

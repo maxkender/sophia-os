@@ -96,6 +96,10 @@ Regarde **toujours** la planche, puis **chaque slide en taille réelle** avec l'
 - (16/12) **Gabarit « piste »** (ses « things i track that sound boring but quietly changed my life ») : `type: "piste"` (une photo en bandeau 1080 × 720, titre numéroté « 1. … » en TikTok Sans SemiBold, paragraphes courts), couverture `mise: "piste"` (une grande photo, titre en trois lignes au plus, petite ligne grise), slide Sophia `mise: "piste"` (son logo à la place de la photo, aucune photo). Ses captures d'appli sur chaque slide n'existent pas chez nous. Police `polices/TikTokSans-SemiBold.ttf` (OFL).
 - (16/12) **La musique vient du relevé du post refait**, jamais d'une spec copiée : pt-082 était parti avec la musique de pt-077, corrigée puis redéposée. Lis `musique` dans `donnees/veille/<date>.json` avant de livrer.
 - (16/12) **Photo de salle de cinéma ou d'écran** : vérifie ce qui passe à l'écran (un visage, une scène de film = refusé).
+- (17/12) **Marques sur les photos** : un casque (Sony) et une tablette (logo Apple) ont dû être remplacés sur la couverture de pt-086 : regarde les logos sur les objets, pas seulement les textes.
+- (17/12) **Filtre des concurrentes, encore** : le suédois « bokhandel » contient « khan » ; « bokaffär » passe.
+- (17/12) **Couverture en collage avec petite ligne grise** : `couverture` dessine maintenant `sous` sous le titre (26 px, gris), comme sa « from the alarm to the last page ». Listes de 50 à couverture en collage : `couv.photos` placées comme pour un élément, `cases: true`.
+- (17/12) Ses posts @polytay dont la légende cite une concurrente (« @mochivia.app ») se refont quand même, sans jamais la citer.
 - (13/12) **Des posts précis** : `npm run veille -- --urls https://www.tiktok.com/@x/photo/1,https://… --jours 400` relève seulement ces posts (quand un post de la boîte n'est pas dans la veille par comptes).
 - (12/12) Le retour à la ligne coupe aussi sur l'espace insécable : un « » français peut finir seul sur sa ligne (« … créative / » »). Regarde la planche fr et reformule le point. Les bouquets de fleuriste et les livres posés à l'envers portent souvent une étiquette ou un titre lisible : écarte-les.
 

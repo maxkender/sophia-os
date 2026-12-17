@@ -1,0 +1,550 @@
+{
+ "id": "at-070",
+ "style": "objets",
+ "source": {
+  "url": "https://www.tiktok.com/@katrina.run/photo/7718985503923539213",
+  "vues": 14200,
+  "publie_le": "2026-12-14",
+  "accroche": "your first long run / do & don’ts"
+ },
+ "titre": {
+  "en": "your first long run do and don’ts",
+  "fr": "ta première sortie longue : les do & don’ts",
+  "de": "dein erster langer lauf: die do & don’ts",
+  "it": "il tuo primo lungo: i do & don’ts",
+  "es-419": "tu primera salida larga: los do & don’ts",
+  "hu": "az első hosszú futásod: a do & don’ts",
+  "ro": "prima ta tură lungă: do & don’ts",
+  "tr": "ilk uzun koşun: do & don’ts",
+  "el": "το πρώτο σου μεγάλο τρέξιμο: τα do & don’ts"
+ },
+ "legendes": {
+  "en": "#running #runnergirl #runtok #longrun #runningtips",
+  "fr": "#courseapied #running #sortielongue #girlswhorun #conseil",
+  "de": "#laufen #running #langerlauf #girlswhorun #lauftipps",
+  "it": "#corsa #running #lungo #girlswhorun #consiglirunning",
+  "es-419": "#correr #running #fondo #girlswhorun #tipsderunning",
+  "hu": "#futás #running #hosszúfutás #girlswhorun #futótippek",
+  "ro": "#alergare #running #turalunga #girlswhorun #sfaturi",
+  "tr": "#koşu #running #uzunkoşu #girlswhorun #koşuipuçları",
+  "el": "#τρέξιμο #running #μεγάλοτρέξιμο #girlswhorun #runningtips"
+ },
+ "musique": {
+  "titre": "Run Boy Run - Instrumental",
+  "url": "https://www.tiktok.com/music/run-boy-run-instrumental-6929219807355078657"
+ },
+ "notes": "Remake de « your first long run do & don’ts » (@katrina.run, 14,2 k, 14/12), 2e de la liste du 17/12, slides relevées avec Apify : ses 6 « do » et 6 « don’t » (eau au-delà de 45 min, gel à 45 min, anti-frottement, 1 min plus lent, téléphone et clés à la ceinture, lait chocolaté dans l'heure ; baskets neuves, départ trop vite, gros repas 1 h avant, vin la veille, chaussettes et sweat en coton) regroupés en 4 moments do & don'ts, sa page Pacewell retirée, aucune marque (les siennes : Salomon, Maurten, Nike, Garmin, FlipBelt). Carte Calyra au milieu des « Do » de « après » (slide 4), à côté de son lait chocolaté ; « l'équipement » ferme le post. Pas d'angle de placement (relevé du 17/12).",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-profil-1.png",
+   "en": {
+    "titre": "your first long run\ndo and don’ts"
+   },
+   "fr": {
+    "titre": "ta première sortie longue :\nles do & don’ts"
+   },
+   "de": {
+    "titre": "dein erster langer lauf:\ndie do & don’ts"
+   },
+   "it": {
+    "titre": "il tuo primo lungo:\ni do & don’ts"
+   },
+   "es-419": {
+    "titre": "tu primera salida larga:\nlos do & don’ts"
+   },
+   "hu": {
+    "titre": "az első hosszú futásod:\na do & don’ts"
+   },
+   "ro": {
+    "titre": "prima ta tură lungă:\ndo & don’ts"
+   },
+   "tr": {
+    "titre": "ilk uzun koşun:\ndo & don’ts"
+   },
+   "el": {
+    "titre": "το πρώτο σου μεγάλο τρέξιμο:\nτα do & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/pates.png",
+    "images/objets/verre-eau.png",
+    "images/objets/masque.png"
+   ],
+   "dont": [
+    "images/objets/vin.png",
+    "images/objets/burger.png"
+   ],
+   "en": {
+    "titre": "the day before",
+    "do": [
+     "carbs at\ndinner",
+     "water during\nthe day",
+     "a good\nnight’s sleep"
+    ],
+    "dont": [
+     "wine the\nnight before",
+     "a big meal\n1 h before"
+    ]
+   },
+   "fr": {
+    "titre": "la veille",
+    "do": [
+     "des glucides\nau dîner",
+     "de l’eau dans\nla journée",
+     "une bonne\nnuit"
+    ],
+    "dont": [
+     "du vin\nla veille",
+     "un gros repas\n1 h avant"
+    ]
+   },
+   "de": {
+    "titre": "der tag davor",
+    "do": [
+     "carbs zum\nabendessen",
+     "wasser über\nden tag",
+     "eine gute\nnacht"
+    ],
+    "dont": [
+     "wein am\nabend davor",
+     "großes essen\n1 std vorher"
+    ]
+   },
+   "it": {
+    "titre": "il giorno prima",
+    "do": [
+     "carboidrati\na cena",
+     "acqua durante\nla giornata",
+     "una bella\ndormita"
+    ],
+    "dont": [
+     "vino la\nsera prima",
+     "pasto grosso\n1 h prima"
+    ]
+   },
+   "es-419": {
+    "titre": "el día antes",
+    "do": [
+     "carbos en\nla cena",
+     "agua durante\nel día",
+     "dormir\nbien"
+    ],
+    "dont": [
+     "vino la\nnoche antes",
+     "comida grande\n1 h antes"
+    ]
+   },
+   "hu": {
+    "titre": "előző nap",
+    "do": [
+     "szénhidrát\nvacsorára",
+     "víz napközben",
+     "egy jó\néjszaka"
+    ],
+    "dont": [
+     "bor előző\neste",
+     "nagy étel 1\nórával előtte"
+    ]
+   },
+   "ro": {
+    "titre": "ziua dinainte",
+    "do": [
+     "carbo\nla cină",
+     "apă în\ntimpul zilei",
+     "un somn\nbun"
+    ],
+    "dont": [
+     "vin cu o\nseară înainte",
+     "masă mare\ncu 1 h înainte"
+    ]
+   },
+   "tr": {
+    "titre": "önceki gün",
+    "do": [
+     "akşam\nkarbonhidrat",
+     "gün içinde\nsu",
+     "iyi bir\nuyku"
+    ],
+    "dont": [
+     "önceki akşam\nşarap",
+     "1 saat önce\nbüyük öğün"
+    ]
+   },
+   "el": {
+    "titre": "την προηγούμενη",
+    "do": [
+     "υδατάνθρακες\nστο βραδινό",
+     "νερό μέσα\nστη μέρα",
+     "ένας καλός\nύπνος"
+    ],
+    "dont": [
+     "κρασί το\nβράδυ πριν",
+     "μεγάλο γεύμα\n1 ώρα πριν"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/montre.png",
+    "images/objets/gourde.png",
+    "images/objets/gel.png"
+   ],
+   "dont": [
+    "images/objets/chrono.png",
+    "images/objets/cone.png"
+   ],
+   "en": {
+    "titre": "the run",
+    "do": [
+     "1 min slower\nthan usual",
+     "water if it’s\nover 45 min",
+     "a gel at\n45 min"
+    ],
+    "dont": [
+     "a fast\nfirst km",
+     "stopping dead\nat the end"
+    ]
+   },
+   "fr": {
+    "titre": "la sortie",
+    "do": [
+     "1 min plus\nlent que d’hab",
+     "de l’eau\nsi + de 45 min",
+     "un gel\nà 45 min"
+    ],
+    "dont": [
+     "un 1er km\ntrop rapide",
+     "t’arrêter net\nà la fin"
+    ]
+   },
+   "de": {
+    "titre": "der lauf",
+    "do": [
+     "1 min\nlangsamer",
+     "wasser ab\n45 min",
+     "ein gel\nnach 45 min"
+    ],
+    "dont": [
+     "ein schneller\nerster km",
+     "am ende\nabrupt stoppen"
+    ]
+   },
+   "it": {
+    "titre": "la corsa",
+    "do": [
+     "1 min più\nlenta",
+     "acqua oltre\ni 45 min",
+     "un gel\na 45 min"
+    ],
+    "dont": [
+     "un primo km\nveloce",
+     "fermarti\ndi colpo"
+    ]
+   },
+   "es-419": {
+    "titre": "la salida",
+    "do": [
+     "1 min más\nlento",
+     "agua si pasa\nde 45 min",
+     "un gel\na los 45 min"
+    ],
+    "dont": [
+     "un primer km\nrápido",
+     "frenar en seco\nal final"
+    ]
+   },
+   "hu": {
+    "titre": "a futás",
+    "do": [
+     "1 perccel\nlassabban",
+     "víz 45 perc\nfelett",
+     "zselé\n45 percnél"
+    ],
+    "dont": [
+     "gyors\nelső km",
+     "hirtelen\nmegállni"
+    ]
+   },
+   "ro": {
+    "titre": "tura",
+    "do": [
+     "cu 1 min\nmai încet",
+     "apă peste\n45 min",
+     "un gel\nla 45 min"
+    ],
+    "dont": [
+     "un prim km\nrapid",
+     "să te oprești\nbrusc"
+    ]
+   },
+   "tr": {
+    "titre": "koşu",
+    "do": [
+     "normalden\n1 dk yavaş",
+     "45 dk’yı\naşarsa su",
+     "45. dakikada\njel"
+    ],
+    "dont": [
+     "hızlı bir\nilk km",
+     "sonunda aniden\ndurmak"
+    ]
+   },
+   "el": {
+    "titre": "το τρέξιμο",
+    "do": [
+     "1 λεπτό\nπιο αργά",
+     "νερό αν πάει\nπάνω από 45′",
+     "τζελ\nστα 45′"
+    ],
+    "dont": [
+     "γρήγορο\nπρώτο χλμ",
+     "απότομο\nσταμάτημα"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/lait-chocolat.png",
+    "calyra",
+    "images/objets/bol-riz-poulet.png"
+   ],
+   "dont": [
+    "images/objets/assiette-vide.png",
+    "images/objets/canette.png"
+   ],
+   "en": {
+    "titre": "after",
+    "do": [
+     "chocolate milk\nwithin 1 h",
+     "your macros in\nthe calyra app",
+     "a real meal\nlater"
+    ],
+    "dont": [
+     "skipping\nthe meal",
+     "energy drinks\ninstead"
+    ]
+   },
+   "fr": {
+    "titre": "après",
+    "do": [
+     "du lait choco\ndans l’heure",
+     "tes macros via\nl’appli calyra",
+     "un vrai repas\nensuite"
+    ],
+    "dont": [
+     "sauter\nle repas",
+     "une boisson\nénergisante"
+    ]
+   },
+   "de": {
+    "titre": "danach",
+    "do": [
+     "kakao in\nder 1. stunde",
+     "makros in der\ncalyra-app",
+     "später richtig\nessen"
+    ],
+    "dont": [
+     "das essen\nauslassen",
+     "energydrinks\nstattdessen"
+    ]
+   },
+   "it": {
+    "titre": "dopo",
+    "do": [
+     "latte e cacao\nentro 1 h",
+     "i tuoi macro\nnell’app calyra",
+     "un vero pasto\npiù tardi"
+    ],
+    "dont": [
+     "saltare\nil pasto",
+     "energy drink\nal suo posto"
+    ]
+   },
+   "es-419": {
+    "titre": "después",
+    "do": [
+     "leche con\ncacao en 1 h",
+     "tus macros en\nla app calyra",
+     "una comida\nreal después"
+    ],
+    "dont": [
+     "saltarte\nla comida",
+     "bebida\nenergética"
+    ]
+   },
+   "hu": {
+    "titre": "utána",
+    "do": [
+     "kakaó\negy órán belül",
+     "makrók a\ncalyra\nalkalmazásban",
+     "később rendes\nétel"
+    ],
+    "dont": [
+     "kihagyni\naz evést",
+     "energiaital\nhelyette"
+    ]
+   },
+   "ro": {
+    "titre": "după",
+    "do": [
+     "lapte cu cacao\nîntr-o oră",
+     "macro-urile în\naplicația\ncalyra",
+     "o masă\nadevărată"
+    ],
+    "dont": [
+     "să sari\npeste masă",
+     "energizante\nîn loc"
+    ]
+   },
+   "tr": {
+    "titre": "sonra",
+    "do": [
+     "1 saat içinde\nkakaolu süt",
+     "makrolar\ncalyra\nuygulamasında",
+     "sonra gerçek\nbir öğün"
+    ],
+    "dont": [
+     "öğünü\natlamak",
+     "yerine enerji\niçeceği"
+    ]
+   },
+   "el": {
+    "titre": "μετά",
+    "do": [
+     "σοκολατούχο\nμέσα σε 1 ώρα",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "κανονικό\nγεύμα μετά"
+    ],
+    "dont": [
+     "να μην\nτρως",
+     "ενεργειακό\nποτό αντί"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/baume.png",
+    "images/objets/telephone.png",
+    "images/objets/chaussettes.png"
+   ],
+   "dont": [
+    "images/objets/boite-chaussures.png",
+    "images/objets/tshirt-coton.png"
+   ],
+   "en": {
+    "titre": "the gear",
+    "do": [
+     "anti-chafe\neverywhere",
+     "phone + keys\nin a belt",
+     "running\nsocks"
+    ],
+    "dont": [
+     "brand-new\nshoes",
+     "a cotton\nhoodie"
+    ]
+   },
+   "fr": {
+    "titre": "l’équipement",
+    "do": [
+     "du baume\npartout",
+     "tél et clés\nà la taille",
+     "chaussettes\nde running"
+    ],
+    "dont": [
+     "des baskets\nneuves",
+     "un sweat\nen coton"
+    ]
+   },
+   "de": {
+    "titre": "die ausrüstung",
+    "do": [
+     "anti-scheuer\nüberall",
+     "gürteltasche\nfürs handy",
+     "laufsocken"
+    ],
+    "dont": [
+     "brandneue\nschuhe",
+     "ein baumwoll-\nhoodie"
+    ]
+   },
+   "it": {
+    "titre": "l’attrezzatura",
+    "do": [
+     "crema anti\nsfregamento",
+     "telefono e\nchiavi in vita",
+     "calze da\nrunning"
+    ],
+    "dont": [
+     "scarpe\nnuove",
+     "una felpa\nin cotone"
+    ]
+   },
+   "es-419": {
+    "titre": "el equipo",
+    "do": [
+     "antirrozaduras\nen todo",
+     "cangurera\npara el cel",
+     "calcetines\nde correr"
+    ],
+    "dont": [
+     "tenis\nnuevos",
+     "una sudadera\nde algodón"
+    ]
+   },
+   "hu": {
+    "titre": "a felszerelés",
+    "do": [
+     "dörzsölés\nelleni krém",
+     "telefon, kulcs\nderékon",
+     "futózokni"
+    ],
+    "dont": [
+     "vadonatúj\ncipő",
+     "pamut\npulóver"
+    ]
+   },
+   "ro": {
+    "titre": "echipamentul",
+    "do": [
+     "anti-frecare\npeste tot",
+     "telefon + chei\nla brâu",
+     "șosete de\nalergare"
+    ],
+    "dont": [
+     "pantofi\nnoi",
+     "un hanorac\ndin bumbac"
+    ]
+   },
+   "tr": {
+    "titre": "ekipman",
+    "do": [
+     "her yere\nsürtünme kremi",
+     "telefon ve\nanahtar belde",
+     "koşu\nçorabı"
+    ],
+    "dont": [
+     "yepyeni\nayakkabı",
+     "pamuklu\nkapüşonlu"
+    ]
+   },
+   "el": {
+    "titre": "ο εξοπλισμός",
+    "do": [
+     "κατά του\nτριψίματος",
+     "τσαντάκι\nμέσης",
+     "κάλτσες\nτρεξίματος"
+    ],
+    "dont": [
+     "ολοκαίνουργια\nπαπούτσια",
+     "βαμβακερό\nφούτερ"
+    ]
+   }
+  }
+ ]
+}

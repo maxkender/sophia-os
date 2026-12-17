@@ -1,0 +1,603 @@
+{
+ "id": "bm-042",
+ "source": {
+  "url": "https://www.tiktok.com/@evofaceprime/photo/7719550983163989268",
+  "vues": 34100,
+  "publie_le": "2026-12-15",
+  "accroche": "Protein tier list"
+ },
+ "titre": {
+  "en": "protein tierlist for optimal health",
+  "it": "tierlist proteine per la salute",
+  "hu": "fehérje tierlist az egészségért",
+  "sr": "tierlista proteina za zdravlje",
+  "ro": "tierlist proteine pentru sănătate",
+  "de": "protein tierlist für deine gesundheit",
+  "tr": "sağlık için protein tier listesi"
+ },
+ "legendes": {
+  "en": "where does your protein come from? 🥚 #protein #nutrition #health #gym #fitness",
+  "it": "da dove prendi le tue proteine? 🥚 #proteine #nutrizione #salute #palestra #fitness",
+  "hu": "honnan szerzed a fehérjét? 🥚 #fehérje #táplálkozás #egészség #edzés #fitness",
+  "sr": "odakle dobijaš proteine? 🥚 #proteini #ishrana #zdravlje #teretana #fitness",
+  "ro": "de unde îți iei proteinele? 🥚 #proteine #nutritie #sănătate #sala #fitness",
+  "de": "woher kommt dein eiweiß? 🥚 #eiweiß #ernährung #gesundheit #gym #fitness",
+  "tr": "proteinini nereden alıyorsun? 🥚 #protein #beslenme #sağlık #spor #fitness"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "notes": "Remake du 17/12 (pods/ROUTINE.md, précisions du 14/12 : la boîte dans l'ordre) du post prouvé de @evofaceprime 7719550983163989268 (34,1 k vues, 15/12, « Protein tier list »), 1er de la boîte, refait au gabarit exact de @thebiomechanic, un aliment par slide. La poudre et les barres protéinées du modèle ne sont pas reprises (rien qui ressemble à un complément). Sources : F charcuterie — CIRC/OMS, Lancet Oncol 2015 (+18 % de risque de cancer colorectal par 50 g/j) ; D beurre de cacahuète — USDA FoodData Central (2 c. à s., ~7 g de protéines, ~190 kcal) ; C fromage à pâte dure — USDA (30 g, ~7 g, ~120 kcal) ; B lait — USDA (~8 g par verre) et Hartman et al., Am J Clin Nutr 2007 (12 semaines, lait > soja ou glucides après musculation) ; B fromage blanc type cottage — USDA (~11 g/100 g, caséine) et Res et al., Med Sci Sports Exerc 2012 (caséine avant le sommeil) ; A sardines — USDA (>20 g par petite boîte, oméga-3) ; A Calyra protéines à chaque repas — Areta et al., J Physiol 2013 (4 × 20 g toutes les 3 h > 2 × 40 g ou 8 × 10 g), chiffres estimés par l'app ; S œufs — USDA (~6 g par œuf) et van Vliet et al., Am J Clin Nutr 2017 (œufs entiers > blancs après musculation).",
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/dejeuner.jpg",
+   "en": {
+    "lignes": [
+     "Protein Tierlist",
+     "For *Optimal* Health"
+    ],
+    "note": "(Science based)"
+   },
+   "it": {
+    "lignes": [
+     "Tierlist Proteine",
+     "Salute *Ottimale*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "Fehérje Tierlist",
+     "*Optimális* Egészség"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "Tierlista Proteina",
+     "*Optimalno* Zdravlje"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Proteine",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Protein Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Protein Tierlist",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/pr-charcuterie.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Processed Meat",
+    "paragraphes": [
+     "The WHO's cancer agency found that every 50 g of processed meat a day, about one hot dog, raises bowel cancer risk by around 18 %.",
+     "Get your protein from fresh meat, fish, eggs or beans instead."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Carni Lavorate",
+    "paragraphes": [
+     "L'agenzia dell'OMS per il cancro ha visto che ogni 50 g di carne lavorata al giorno, più o meno un hot dog, alza di circa il 18 % il rischio di tumore all'intestino.",
+     "Prendi le proteine da carne fresca, pesce, uova o legumi."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Feldolgozott Hús",
+    "paragraphes": [
+     "A WHO rákkutató ügynöksége szerint napi minden 50 g feldolgozott hús, nagyjából egy hot dog, kb. 18 %-kal növeli a bélrák kockázatát.",
+     "A fehérjét inkább friss húsból, halból, tojásból vagy babból szerezd."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Prerađeno Meso",
+    "paragraphes": [
+     "Agencija SZO za rak utvrdila je da svakih 50 g prerađenog mesa dnevno, otprilike jedna viršla, povećava rizik od raka creva za oko 18 %.",
+     "Proteine radije uzimaj iz svežeg mesa, ribe, jaja ili pasulja."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Carne Procesată",
+    "paragraphes": [
+     "Agenția OMS pentru cancer a arătat că fiecare 50 g de carne procesată pe zi, cam un hot dog, crește riscul de cancer de colon cu aproximativ 18 %.",
+     "Ia-ți proteinele din carne proaspătă, pește, ouă sau leguminoase."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Verarbeitetes Fleisch",
+    "paragraphes": [
+     "Die Krebsagentur der WHO fand, dass jede 50 g verarbeitetes Fleisch pro Tag, etwa ein Hotdog, das Darmkrebsrisiko um rund 18 % erhöhen.",
+     "Hol dir dein Eiweiß lieber aus frischem Fleisch, Fisch, Eiern oder Bohnen."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "İşlenmiş Et",
+    "paragraphes": [
+     "DSÖ'nün kanser ajansı, günde her 50 g işlenmiş etin, yaklaşık bir sosisli kadar, bağırsak kanseri riskini %18 civarında artırdığını buldu.",
+     "Proteinini taze et, balık, yumurta ya da baklagillerden al."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/pr-cacahuete.jpg",
+   "cadrage": {
+    "y": 0.0
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Peanut Butter",
+    "paragraphes": [
+     "Two tablespoons give about 7 g of protein for close to 200 calories.",
+     "A great food, but it's mostly fat: count it as a fat, not as your protein."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Burro di Arachidi",
+    "paragraphes": [
+     "Due cucchiai danno circa 7 g di proteine per quasi 200 calorie.",
+     "Ottimo cibo, ma è soprattutto grasso: contalo come grasso, non come la tua proteina."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Mogyoróvaj",
+    "paragraphes": [
+     "Két evőkanál kb. 7 g fehérjét ad majdnem 200 kalóriáért.",
+     "Remek étel, de főleg zsír: zsírként számold, ne fehérjeforrásként."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Puter od Kikirikija",
+    "paragraphes": [
+     "Dve kašike daju oko 7 g proteina za skoro 200 kalorija.",
+     "Odlična hrana, ali je uglavnom mast: računaj ga kao mast, ne kao izvor proteina."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Unt de Arahide",
+    "paragraphes": [
+     "Două linguri dau cam 7 g de proteine pentru aproape 200 de calorii.",
+     "Un aliment bun, dar e mai ales grăsime: socotește-l grăsime, nu sursa ta de proteine."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Erdnussbutter",
+    "paragraphes": [
+     "Zwei Esslöffel liefern etwa 7 g Eiweiß für fast 200 Kalorien.",
+     "Ein tolles Lebensmittel, aber vor allem Fett: zähl es als Fett, nicht als Eiweißquelle."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Fıstık Ezmesi",
+    "paragraphes": [
+     "İki yemek kaşığı, 200 kaloriye yakın karşılığında yaklaşık 7 g protein verir.",
+     "Harika bir yiyecek ama çoğu yağ: onu protein kaynağı değil, yağ olarak say."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/pr-fromage.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Cheese",
+    "paragraphes": [
+     "30 g of hard cheese gives about 7 g of protein for around 120 calories, plus a good amount of salt.",
+     "Real protein, but easy to overeat: a slice, not the block."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Formaggio",
+    "paragraphes": [
+     "30 g di formaggio stagionato danno circa 7 g di proteine per circa 120 calorie, e parecchio sale.",
+     "Proteine vere, ma è facile esagerare: una fetta, non il panetto."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Sajt",
+    "paragraphes": [
+     "30 g kemény sajt kb. 7 g fehérjét ad nagyjából 120 kalóriáért, és jó adag sót is.",
+     "Valódi fehérje, de könnyű túlenni: egy szelet, ne az egész tömb."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Sir",
+    "paragraphes": [
+     "30 g tvrdog sira daje oko 7 g proteina za oko 120 kalorija, uz dosta soli.",
+     "Pravi proteini, ali lako je preterati: jedna kriška, ne ceo komad."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Brânză",
+    "paragraphes": [
+     "30 g de brânză maturată dau cam 7 g de proteine pentru circa 120 de calorii, plus destulă sare.",
+     "Proteine adevărate, dar e ușor să mănânci prea mult: o felie, nu tot calupul."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Käse",
+    "paragraphes": [
+     "30 g Hartkäse liefern etwa 7 g Eiweiß für rund 120 Kalorien, dazu ordentlich Salz.",
+     "Echtes Eiweiß, aber man isst schnell zu viel: eine Scheibe, nicht der ganze Block."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Peynir",
+    "paragraphes": [
+     "30 g kaşar peyniri yaklaşık 120 kaloriye 7 g kadar protein verir, üstüne epey tuz da.",
+     "Gerçek protein ama fazlasını yemek kolay: bir dilim, bütün kalıp değil."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/pr-lait.jpg",
+   "cadrage": {
+    "y": 1.0
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Milk",
+    "paragraphes": [
+     "A glass gives about 8 g of protein. In a 12-week study, young men who drank milk after lifting gained more muscle than those who drank a soy or sugar drink.",
+     "Cheap, easy, and it works."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Latte",
+    "paragraphes": [
+     "Un bicchiere dà circa 8 g di proteine. In uno studio di 12 settimane, i ragazzi che bevevano latte dopo i pesi hanno messo più muscolo di chi beveva una bevanda di soia o zuccherata.",
+     "Economico, facile, e funziona."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Tej",
+    "paragraphes": [
+     "Egy pohár kb. 8 g fehérjét ad. Egy 12 hetes vizsgálatban azok a fiatal férfiak, akik edzés után tejet ittak, több izmot építettek, mint akik szója- vagy cukros italt ittak.",
+     "Olcsó, egyszerű, és működik."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Mleko",
+    "paragraphes": [
+     "Čaša daje oko 8 g proteina. U studiji od 12 nedelja, mladići koji su posle tegova pili mleko dobili su više mišića od onih koji su pili napitak od soje ili šećerni napitak.",
+     "Jeftino, lako, i radi."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Lapte",
+    "paragraphes": [
+     "Un pahar dă cam 8 g de proteine. Într-un studiu de 12 săptămâni, tinerii care beau lapte după sală au pus mai mult mușchi decât cei care beau o băutură de soia sau una cu zahăr.",
+     "Ieftin, simplu și funcționează."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Milch",
+    "paragraphes": [
+     "Ein Glas liefert etwa 8 g Eiweiß. In einer 12-wöchigen Studie bauten junge Männer, die nach dem Training Milch tranken, mehr Muskeln auf als mit einem Soja- oder Zuckergetränk.",
+     "Günstig, einfach, und es wirkt."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Süt",
+    "paragraphes": [
+     "Bir bardak yaklaşık 8 g protein verir. 12 haftalık bir çalışmada ağırlık sonrası süt içen genç erkekler, soya ya da şekerli içecek içenlerden daha fazla kas kazandı.",
+     "Ucuz, kolay ve işe yarıyor."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/pr-cottage.jpg",
+   "cadrage": {
+    "y": 0.0
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Cottage Cheese",
+    "paragraphes": [
+     "100 g give about 11 g of protein, mostly casein, which your body digests slowly.",
+     "A bowl in the evening keeps protein coming through the night."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Fiocchi di Latte",
+    "paragraphes": [
+     "100 g danno circa 11 g di proteine, soprattutto caseina, che il corpo digerisce lentamente.",
+     "Una ciotola la sera continua a darti proteine durante la notte."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Túró",
+    "paragraphes": [
+     "100 g kb. 11 g fehérjét ad, főleg kazeint, amit a szervezet lassan emészt meg.",
+     "Egy tál este egész éjjel adagolja a fehérjét."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Mladi Sir",
+    "paragraphes": [
+     "100 g daje oko 11 g proteina, uglavnom kazeina, koji telo sporo vari.",
+     "Činija uveče daje ti proteine tokom cele noći."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Brânză de Vaci",
+    "paragraphes": [
+     "100 g dau cam 11 g de proteine, mai ales cazeină, pe care corpul o digeră încet.",
+     "Un bol seara îți dă proteine toată noaptea."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Hüttenkäse",
+    "paragraphes": [
+     "100 g liefern etwa 11 g Eiweiß, vor allem Kasein, das der Körper langsam verdaut.",
+     "Eine Schüssel am Abend versorgt dich die ganze Nacht mit Eiweiß."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Lor Peyniri",
+    "paragraphes": [
+     "100 g yaklaşık 11 g protein verir, çoğu vücudun yavaş sindirdiği kazeindir.",
+     "Akşam bir kase, gece boyunca protein almanı sağlar."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/pr-sardines.jpg",
+   "cadrage": {
+    "y": 0.8
+   },
+   "en": {
+    "tier": "A",
+    "nom": "Sardines",
+    "paragraphes": [
+     "A small tin gives over 20 g of protein, plus omega-3 fats most diets lack.",
+     "Tiny fish, cheap, and you eat the soft bones for calcium too."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Sardine",
+    "paragraphes": [
+     "Una scatoletta dà più di 20 g di proteine, più grassi omega-3 che mancano in quasi tutte le diete.",
+     "Pesce piccolo, economico, e mangi anche le lische morbide che danno calcio."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Szardínia",
+    "paragraphes": [
+     "Egy kis konzerv több mint 20 g fehérjét ad, plusz omega-3 zsírokat, amelyek a legtöbb étrendből hiányoznak.",
+     "Kis hal, olcsó, és a puha szálkáival kalciumot is eszel."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Sardine",
+    "paragraphes": [
+     "Mala konzerva daje preko 20 g proteina, plus omega-3 masti koje nedostaju u većini ishrana.",
+     "Mala riba, jeftina, a jedeš i meke kosti koje daju kalcijum."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Sardine",
+    "paragraphes": [
+     "O conservă mică dă peste 20 g de proteine, plus grăsimi omega-3 care lipsesc din majoritatea dietelor.",
+     "Pește mic, ieftin, și mănânci și oasele moi, care dau calciu."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Sardinen",
+    "paragraphes": [
+     "Eine kleine Büchse liefert über 20 g Eiweiß, dazu Omega-3-Fette, die den meisten fehlen.",
+     "Kleiner Fisch, günstig, und die weichen Gräten liefern noch Kalzium."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Sardalya",
+    "paragraphes": [
+     "Küçük bir konserve 20 g'dan fazla protein verir, üstelik çoğu beslenmede eksik olan omega-3 yağlarını da.",
+     "Küçük balık, ucuz, yumuşak kılçıklarıyla kalsiyum da alırsın."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/pr-repas.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "format": "carre",
+   "en": {
+    "tier": "A",
+    "nom": "Protein In Every Meal",
+    "paragraphes": [
+     "In a study, 20 g of protein every 3 hours built more muscle protein than the same amount eaten in 2 big meals or 8 small snacks.",
+     "I snap each meal with the Calyra app: it estimates around 25 g of protein for chicken and rice, so I see if every meal counts."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Proteine in Ogni Pasto",
+    "paragraphes": [
+     "In uno studio, 20 g di proteine ogni 3 ore hanno costruito più proteine muscolari della stessa quantità presa in 2 pasti grandi o in 8 piccoli spuntini.",
+     "Fotografo ogni pasto con l'app Calyra: stima circa 25 g di proteine per pollo e riso, così vedo se ogni pasto conta."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Fehérje Minden Étkezésben",
+    "paragraphes": [
+     "Egy vizsgálatban 3 óránként 20 g fehérje több izomfehérjét épített, mint ugyanannyi 2 nagy étkezésben vagy 8 kis nassolásban.",
+     "Minden étkezést lefotózok a Calyra alkalmazással: a csirkére és a rizsre kb. 25 g fehérjét becsül, így látom, hogy minden étkezés számít-e."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Proteini u Svakom Obroku",
+    "paragraphes": [
+     "U jednoj studiji, 20 g proteina na svaka 3 sata izgradilo je više mišićnih proteina nego ista količina u 2 velika obroka ili 8 malih užina.",
+     "Slikam svaki obrok aplikacijom Calyra: za piletinu i pirinač proceni oko 25 g proteina, pa vidim da li se svaki obrok računa."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Proteine la Fiecare Masă",
+    "paragraphes": [
+     "Într-un studiu, 20 g de proteine la fiecare 3 ore au construit mai multă proteină musculară decât aceeași cantitate în 2 mese mari sau în 8 gustări mici.",
+     "Îmi fotografiez fiecare masă cu aplicația Calyra: estimează cam 25 g de proteine pentru pui cu orez, așa văd dacă fiecare masă contează."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Eiweiß in Jeder Mahlzeit",
+    "paragraphes": [
+     "In einer Studie baute 20 g Eiweiß alle 3 Stunden mehr Muskeleiweiß auf als dieselbe Menge in 2 großen Mahlzeiten oder 8 kleinen Snacks.",
+     "Ich fotografiere jede Mahlzeit mit der Calyra-App: Sie schätzt etwa 25 g Eiweiß für Hähnchen mit Reis, so sehe ich, ob jede Mahlzeit zählt."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Her Öğünde Protein",
+    "paragraphes": [
+     "Bir çalışmada 3 saatte bir alınan 20 g protein, aynı miktarın 2 büyük öğünde ya da 8 küçük atıştırmalıkta alınmasından daha fazla kas proteini oluşturdu.",
+     "Her öğünümü Calyra uygulamasıyla fotoğraflarım: tavuk ve pilav için yaklaşık 25 g protein tahmin eder, böylece her öğünün işe yarayıp yaramadığını görürüm."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/pr-oeufs.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "S",
+    "nom": "Eggs",
+    "paragraphes": [
+     "One egg gives about 6 g of top-quality protein. After lifting, whole eggs built more muscle protein than egg whites with the same protein.",
+     "Keep the yolk."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Uova",
+    "paragraphes": [
+     "Un uovo dà circa 6 g di proteine di altissima qualità. Dopo i pesi, le uova intere hanno costruito più proteine muscolari degli albumi con le stesse proteine.",
+     "Tieni il tuorlo."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Tojás",
+    "paragraphes": [
+     "Egy tojás kb. 6 g kiváló minőségű fehérjét ad. Edzés után az egész tojás több izomfehérjét épített, mint az ugyanannyi fehérjét adó tojásfehérje.",
+     "Tartsd meg a sárgáját."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Jaja",
+    "paragraphes": [
+     "Jedno jaje daje oko 6 g vrhunskih proteina. Posle tegova, cela jaja su izgradila više mišićnih proteina od belanaca sa istom količinom proteina.",
+     "Zadrži žumance."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Ouă",
+    "paragraphes": [
+     "Un ou dă cam 6 g de proteine de cea mai bună calitate. După sală, ouăle întregi au construit mai multă proteină musculară decât albușurile cu aceleași proteine.",
+     "Păstrează gălbenușul."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Eier",
+    "paragraphes": [
+     "Ein Ei liefert etwa 6 g hochwertiges Eiweiß. Nach dem Training bauten ganze Eier mehr Muskeleiweiß auf als Eiklar mit gleich viel Eiweiß.",
+     "Behalte das Eigelb."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Yumurta",
+    "paragraphes": [
+     "Bir yumurta yaklaşık 6 g yüksek kaliteli protein verir. Ağırlık sonrası bütün yumurta, aynı proteini veren yumurta akından daha fazla kas proteini oluşturdu.",
+     "Sarısını atma."
+    ]
+   }
+  }
+ ],
+ "banque": {
+  "images/banque/pr-charcuterie.jpg": "d7a00939-578c-43f5-b4d5-a9653babf19b",
+  "images/banque/pr-cacahuete.jpg": "d6a0d4c7-a83e-402b-a3d6-8c4a02972421",
+  "images/banque/pr-fromage.jpg": "e7658adb-ad68-4392-ba89-2a13f9f8b9a2",
+  "images/banque/pr-lait.jpg": "cc2fedcf-dd3d-4ff4-b913-d49da24c66be",
+  "images/banque/pr-cottage.jpg": "c76fcee0-2b66-4732-b8b8-ea9abca64ac7",
+  "images/banque/pr-sardines.jpg": "a42fb906-8372-417b-a44a-6fe882e8a777",
+  "images/banque/pr-repas.jpg": "41800364-e997-4fd9-bf60-6ed8f9cea40e",
+  "images/banque/pr-oeufs.jpg": "48585568-d024-47ff-b3e9-242ddc314386"
+ }
+}

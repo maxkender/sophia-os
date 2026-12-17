@@ -60,7 +60,7 @@ CALYRA_PHRASE = {
     "hu": "a Calyra alkalmazással követem a fehérjét: lefotózom a tányérom, és megbecsüli a kalóriát és a makrókat",
     "tr": "proteinimi Calyra uygulamasıyla takip ediyorum: tabağımın fotoğrafını çekiyorum, kaloriyi ve makroları tahmin ediyor",
     "sr": "pratim proteine uz aplikaciju Calyra: slikam tanjir, a ona proceni kalorije i makroe",
-    "it": "tengo d’occhio le proteine con l’app Calyra: faccio una foto al piatto e lei stima calorie e\u00a0macro",
+    "it": "tengo d’occhio le proteine con l’app Calyra: fotografo il piatto e lei stima calorie e\u00a0macro",
     "pt-BR": "eu acompanho minha proteína com o app Calyra: tiro uma foto do prato e ele estima as calorias e os macros",
     "pl": "śledzę białko w aplikacji Calyra: robię zdjęcie talerza, a ona szacuje kalorie i makro",
 }

@@ -34,7 +34,7 @@
   "titre": "#050404",
   "sous": "#050404"
  },
- "notes": "Preuve : « ideas for your author journal » (639,9 k vues, publié le 23/10), en tête des posts prouvés de la boîte du 17/12. Son fond blanc (#FAFAFA), titres noirs en haut, ses images dessous (aucun texte sur ses images). Remake SANS IA de ses 13 slides, ses titres effacés et réécrits à ses tailles (superposées). Floutés discrètement : le nom de l'écrivain dans son extrait d'interview (4), les photos de personnes de ses fiches de personnage (9), le @ d'un compte sur un moodboard (11), le pseudo et l'avatar de son post d'un autre réseau, l'en-tête de l'appli de notes et une ligne citant une marque (12), le crédit d'un site (13). Slide d'appli en 7 : Sophia sur SON carnet de tarot (slide 5), « learn about the writers you love » ; Artura sur « The Oxbow » de Thomas Cole (1836, The Met 10497), « use paintings as writing prompts ». Traduit à la main.",
+ "notes": "Preuve : « ideas for your author journal » (639,9 k vues, publié le 23/10), en tête des posts prouvés de la boîte du 17/12. Son fond blanc (#FAFAFA), titres noirs en haut, ses images dessous (aucun texte sur ses images). Remake SANS IA de 11 de ses 13 slides (le guichet prend 12 slides au plus : sans sa 9, fiches de personnage aux photos de personnes, ni sa 12, post d'un autre réseau et capture d'une appli de notes), ses titres effacés et réécrits à ses tailles (superposées). Floutés discrètement : le nom de l'écrivain dans son extrait d'interview (4), le @ d'un compte sur un moodboard (11), le crédit d'un site (13). Slide d'appli en 7 : Sophia sur SON carnet de tarot (slide 5), « learn about the writers you love » ; Artura sur « The Oxbow » de Thomas Cole (1836, The Met 10497), « use paintings as writing prompts ». Traduit à la main.",
  "images": {
   "images/source/7699820016023375106/1.jpg": {
    "source": "sa slide",
@@ -76,11 +76,6 @@
    "url": "https://www.tiktok.com/@corpseprize/photo/7699820016023375106",
    "slide": 8
   },
-  "images/source/7699820016023375106/9.jpg": {
-   "source": "sa slide",
-   "url": "https://www.tiktok.com/@corpseprize/photo/7699820016023375106",
-   "slide": 9
-  },
   "images/source/7699820016023375106/10.jpg": {
    "source": "sa slide",
    "url": "https://www.tiktok.com/@corpseprize/photo/7699820016023375106",
@@ -90,11 +85,6 @@
    "source": "sa slide",
    "url": "https://www.tiktok.com/@corpseprize/photo/7699820016023375106",
    "slide": 11
-  },
-  "images/source/7699820016023375106/12.jpg": {
-   "source": "sa slide",
-   "url": "https://www.tiktok.com/@corpseprize/photo/7699820016023375106",
-   "slide": 12
   },
   "images/source/7699820016023375106/13.jpg": {
    "source": "sa slide",
@@ -607,69 +597,6 @@
    }
   },
   {
-   "image": "images/source/7699820016023375106/9.jpg",
-   "efface": [
-    [
-     20,
-     135,
-     1050,
-     310
-    ]
-   ],
-   "obstacles": [],
-   "bloc": {
-    "x": 34.4,
-    "base": 222,
-    "titre": 102.3,
-    "pas": 99,
-    "bas": 505,
-    "min": 0.55
-   },
-   "en": {
-    "titre": "print out character\nprofile templates and\nfill them out"
-   },
-   "retouches": [
-    {
-     "type": "flou",
-     "box": [
-      35,
-      535,
-      178,
-      145
-     ],
-     "rayon": 7
-    },
-    {
-     "type": "flou",
-     "box": [
-      35,
-      800,
-      178,
-      380
-     ],
-     "rayon": 7
-    }
-   ],
-   "hu": {
-    "titre": "nyomtass ki karakterlap-sablonokat, és töltsd ki őket"
-   },
-   "sr": {
-    "titre": "odštampaj i popuni šablone profila likova"
-   },
-   "it": {
-    "titre": "stampa le schede dei personaggi e compilale"
-   },
-   "pt-BR": {
-    "titre": "imprima fichas de personagem e preencha"
-   },
-   "ro": {
-    "titre": "printează fișe de personaj și completează-le"
-   },
-   "tr": {
-    "titre": "karakter profili şablonları yazdır ve doldur"
-   }
-  },
-  {
    "image": "images/source/7699820016023375106/10.jpg",
    "efface": [
     [
@@ -761,79 +688,6 @@
    },
    "tr": {
     "titre": "moodboardlar (proje, karakterler, sahneler, mekânlar vb. için)"
-   }
-  },
-  {
-   "image": "images/source/7699820016023375106/12.jpg",
-   "efface": [
-    [
-     20,
-     60,
-     1050,
-     225
-    ]
-   ],
-   "obstacles": [],
-   "bloc": {
-    "x": 41.4,
-    "base": 150,
-    "titre": 102.1,
-    "pas": 99,
-    "bas": 305,
-    "min": 0.55
-   },
-   "en": {
-    "titre": "your writing motivation\nand goals"
-   },
-   "retouches": [
-    {
-     "type": "flou",
-     "box": [
-      45,
-      322,
-      260,
-      44
-     ],
-     "rayon": 5
-    },
-    {
-     "type": "flou",
-     "box": [
-      600,
-      718,
-      400,
-      98
-     ],
-     "rayon": 6
-    },
-    {
-     "type": "flou",
-     "box": [
-      640,
-      1040,
-      360,
-      32
-     ],
-     "rayon": 5
-    }
-   ],
-   "hu": {
-    "titre": "az írási motivációd és céljaid"
-   },
-   "sr": {
-    "titre": "tvoja motivacija za pisanje i ciljevi"
-   },
-   "it": {
-    "titre": "la tua motivazione e i tuoi obiettivi di scrittura"
-   },
-   "pt-BR": {
-    "titre": "sua motivação pra escrever e suas metas"
-   },
-   "ro": {
-    "titre": "motivația ta de a scrie și obiectivele tale"
-   },
-   "tr": {
-    "titre": "yazma motivasyonun ve hedeflerin"
    }
   },
   {

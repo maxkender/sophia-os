@@ -9,7 +9,19 @@
   "tr": "beynini yeniden kuran 5 felsefi fikir",
   "sv": "5 filosofiska idéer som programmerar om din hjärna",
   "nl": "5 filosofische ideeën die je brein herbedraden",
-  "hu": "5 filozófiai gondolat, ami átírja az agyad"
+  "hu": "5 filozófiai gondolat, ami átírja az agyad",
+  "bg": "5 философски идеи, които пренареждат мозъка",
+  "cs": "5 filozofických myšlenek, které ti fakt přeprogramují mozek",
+  "el": "5 φιλοσοφικές ιδέες που σου ξαναστήνουν το μυαλό",
+  "es-419": "5 ideas filosóficas que te reprograman el cerebro",
+  "fi": "5 filosofista ideaa, jotka johdottavat aivot uusiksi",
+  "fr": "5 idées philo qui reprogramment ton cerveau",
+  "hr": "5 filozofskih ideja koje ti stvarno preslože mozak",
+  "lt": "5 filosofijos idėjos, kurios tikrai perjungia smegenis",
+  "lv": "5 filozofijas idejas, kas tiešām pārprogrammē smadzenes",
+  "pl": "5 idei filozoficznych, które naprawdę przestawiają mózg",
+  "sk": "5 filozofických myšlienok, ktoré ti fakt preprogramujú mozog",
+  "sr": "5 filozofskih ideja koje ti stvarno preslože mozak"
  },
  "legendes": {
   "en": "#philosophy #niche #smarttok #lockedin",
@@ -19,7 +31,19 @@
   "tr": "#felsefe #düşünce #bilgi #öğrenmek",
   "sv": "#filosofi #tänkande #kunskap #lärande",
   "nl": "#filosofie #denken #kennis #leren",
-  "hu": "#filozófia #gondolkodás #tudás #tanulás"
+  "hu": "#filozófia #gondolkodás #tudás #tanulás",
+  "bg": "#философия #ниша #мислене #знание",
+  "cs": "#filozofie #nika #smarttok #lockedin",
+  "el": "#φιλοσοφία #niche #σκέψη #γνώση",
+  "es-419": "#filosofía #nicho #smarttok #lockedin",
+  "fi": "#filosofia #niche #smarttok #lockedin",
+  "fr": "#philosophie #niche #smarttok #lockedin",
+  "hr": "#filozofija #niša #smarttok #lockedin",
+  "lt": "#filosofija #niša #smarttok #lockedin",
+  "lv": "#filozofija #niša #smarttok #lockedin",
+  "pl": "#filozofia #nisza #smarttok #lockedin",
+  "sk": "#filozofia #nika #smarttok #lockedin",
+  "sr": "#filozofija #niša #smarttok #lockedin"
  },
  "musique": {
   "titre": "оригинальный звук - butazer",
@@ -68,6 +92,66 @@
     "titre": "5 filozófiai gondolat, ami átírja az agyad",
     "image": "images/cerveau-14.jpg",
     "legende": "(lassan olvasd)"
+   },
+   "bg": {
+    "titre": "5 философски идеи, които пренареждат мозъка",
+    "image": "images/cerveau-39.jpg",
+    "legende": "(чети бавно)"
+   },
+   "cs": {
+    "titre": "5 filozofických myšlenek, které ti fakt přeprogramují mozek",
+    "image": "images/cerveau-40.jpg",
+    "legende": "(čti pomalu)"
+   },
+   "el": {
+    "titre": "5 φιλοσοφικές ιδέες που σου ξαναστήνουν το μυαλό",
+    "image": "images/cerveau-41.jpg",
+    "legende": "(διάβασε αργά)"
+   },
+   "es-419": {
+    "titre": "5 ideas filosóficas que te reprograman el cerebro",
+    "image": "images/cerveau-42.jpg",
+    "legende": "(léelo despacio)"
+   },
+   "fi": {
+    "titre": "5 filosofista ideaa, jotka johdottavat aivot uusiksi",
+    "image": "images/cerveau-43.jpg",
+    "legende": "(lue hitaasti)"
+   },
+   "fr": {
+    "titre": "5 idées philo qui reprogramment ton cerveau",
+    "image": "images/cerveau-44.jpg",
+    "legende": "(lis lentement)"
+   },
+   "hr": {
+    "titre": "5 filozofskih ideja koje ti stvarno preslože mozak",
+    "image": "images/cerveau-01.jpg",
+    "legende": "(čitaj polako)"
+   },
+   "lt": {
+    "titre": "5 filosofijos idėjos, kurios tikrai perjungia smegenis",
+    "image": "images/cerveau-03.jpg",
+    "legende": "(skaityk lėtai)"
+   },
+   "lv": {
+    "titre": "5 filozofijas idejas, kas tiešām pārprogrammē smadzenes",
+    "image": "images/cerveau-04.jpg",
+    "legende": "(lasi lēnām)"
+   },
+   "pl": {
+    "titre": "5 idei filozoficznych, które naprawdę przestawiają mózg",
+    "image": "images/cerveau-05.jpg",
+    "legende": "(czytaj powoli)"
+   },
+   "sk": {
+    "titre": "5 filozofických myšlienok, ktoré ti fakt preprogramujú mozog",
+    "image": "images/cerveau-06.jpg",
+    "legende": "(čítaj pomaly)"
+   },
+   "sr": {
+    "titre": "5 filozofskih ideja koje ti stvarno preslože mozak",
+    "image": "images/cerveau-07.jpg",
+    "legende": "(čitaj polako)"
    }
   },
   {
@@ -111,6 +195,66 @@
     "titre": "Thészeusz hajója",
     "texte": "cseréld ki egy hajó minden deszkáját, egyenként. még mindig ugyanaz a hajó? plutarkhosz majdnem 2000 éve írt róla. most kérdezd meg magadról",
     "image": "images/port-voilier.jpg"
+   },
+   "bg": {
+    "titre": "Корабът на Тезей",
+    "texte": "сменяш всяка дъска на кораба, една по една. същият кораб ли е още? плутарх пише за това преди почти 2000 години. сега попитай същото за себе си",
+    "image": "images/port-voilier.jpg"
+   },
+   "cs": {
+    "titre": "Théseova loď",
+    "texte": "vyměň na lodi každé prkno, jedno po druhém. je to pořád ta samá loď? plútarchos o tom psal skoro před 2000 lety. teď se zeptej na totéž u sebe",
+    "image": "images/port-voilier.jpg"
+   },
+   "el": {
+    "titre": "Το πλοίο του Θησέα",
+    "texte": "αλλάζεις κάθε σανίδα ενός πλοίου, μία μία. είναι ακόμα το ίδιο πλοίο; ο πλούταρχος έγραψε γι' αυτό πριν από σχεδόν 2.000 χρόνια. τώρα ρώτα το ίδιο για τον εαυτό σου",
+    "image": "images/port-voilier.jpg"
+   },
+   "es-419": {
+    "titre": "El barco de Teseo",
+    "texte": "cambias cada tabla de un barco, una por una. ¿sigue siendo el mismo barco? plutarco escribió sobre esto hace casi 2.000 años. ahora pregúntatelo sobre ti",
+    "image": "images/port-voilier.jpg"
+   },
+   "fi": {
+    "titre": "Theseuksen laiva",
+    "texte": "vaihda laivan jokainen lankku yksi kerrallaan. onko se yhä sama laiva? plutarkhos kirjoitti tästä lähes 2 000 vuotta sitten. kysy nyt samaa itsestäsi",
+    "image": "images/port-voilier.jpg"
+   },
+   "fr": {
+    "titre": "Le bateau de Thésée",
+    "texte": "remplace chaque planche d'un bateau, une par une. est-ce encore le même bateau ? plutarque en parlait il y a presque 2 000 ans. maintenant, pose la question pour toi",
+    "image": "images/port-voilier.jpg"
+   },
+   "hr": {
+    "titre": "Tezejev brod",
+    "texte": "zamijeni svaku dasku na brodu, jednu po jednu. je li to i dalje isti brod? plutarh je o tome pisao prije gotovo 2000 godina. sad to pitaj za sebe",
+    "image": "images/port-voilier.jpg"
+   },
+   "lt": {
+    "titre": "Tesėjo laivas",
+    "texte": "pakeisk kiekvieną laivo lentą, vieną po kitos. ar tai vis dar tas pats laivas? plutarchas apie tai rašė beveik prieš 2000 metų. dabar paklausk to paties apie save",
+    "image": "images/port-voilier.jpg"
+   },
+   "lv": {
+    "titre": "Tēseja kuģis",
+    "texte": "nomaini katru kuģa dēli, vienu pēc otra. vai tas joprojām ir tas pats kuģis? plūtarhs par to rakstīja gandrīz pirms 2000 gadiem. tagad pajautā to pašu par sevi",
+    "image": "images/port-voilier.jpg"
+   },
+   "pl": {
+    "titre": "Statek Tezeusza",
+    "texte": "wymień każdą deskę statku, jedną po drugiej. czy to wciąż ten sam statek? plutarch pisał o tym prawie 2000 lat temu. teraz zapytaj o to samo siebie",
+    "image": "images/port-voilier.jpg"
+   },
+   "sk": {
+    "titre": "Théseova loď",
+    "texte": "vymeň na lodi každú dosku, jednu po druhej. je to stále tá istá loď? plutarchos o tom písal takmer pred 2000 rokmi. teraz sa spýtaj na to isté u seba",
+    "image": "images/port-voilier.jpg"
+   },
+   "sr": {
+    "titre": "Tezejev brod",
+    "texte": "zameni svaku dasku na brodu, jednu po jednu. da li je to i dalje isti brod? plutarh je o tome pisao pre skoro 2000 godina. sad to pitaj za sebe",
+    "image": "images/port-voilier.jpg"
    }
   },
   {
@@ -153,6 +297,66 @@
    "hu": {
     "titre": "A kontroll kettőssége",
     "texte": "epiktétosz, egykori rabszolga, aki sztoikus tanító lett: néhány dolog rajtad múlik, a legtöbb nem. csak az elsőre fordítsd az energiád",
+    "image": "images/philosophe-manet-2.jpg"
+   },
+   "bg": {
+    "titre": "Дихотомията на контрола",
+    "texte": "епиктет, бивш роб, станал стоически учител: някои неща зависят от теб, повечето не. харчи енергията си само за първите",
+    "image": "images/philosophe-manet-2.jpg"
+   },
+   "cs": {
+    "titre": "Dichotomie kontroly",
+    "texte": "epiktétos, bývalý otrok, který se stal stoickým učitelem: některé věci jsou na tobě, většina ne. energii dávej jen do těch prvních",
+    "image": "images/philosophe-manet-2.jpg"
+   },
+   "el": {
+    "titre": "Η διχοτομία του ελέγχου",
+    "texte": "ο επίκτητος, πρώην δούλος που έγινε στωικός δάσκαλος: κάποια πράγματα εξαρτώνται από σένα, τα περισσότερα όχι. ξόδευε ενέργεια μόνο στα πρώτα",
+    "image": "images/philosophe-manet-2.jpg"
+   },
+   "es-419": {
+    "titre": "La dicotomía del control",
+    "texte": "epicteto, un exesclavo que se volvió maestro estoico: algunas cosas dependen de ti, la mayoría no. gasta tu energía solo en las primeras",
+    "image": "images/philosophe-manet-2.jpg"
+   },
+   "fi": {
+    "titre": "Kontrollin kahtiajako",
+    "texte": "epiktetos, entinen orja, josta tuli stoalainen opettaja: jotkin asiat ovat sinun vallassasi, useimmat eivät. käytä energiasi vain niihin ensimmäisiin",
+    "image": "images/philosophe-manet-2.jpg"
+   },
+   "fr": {
+    "titre": "La dichotomie du contrôle",
+    "texte": "épictète, ancien esclave devenu maître stoïcien : certaines choses dépendent de toi, la plupart non. ne dépense ton énergie que sur les premières",
+    "image": "images/philosophe-manet-2.jpg"
+   },
+   "hr": {
+    "titre": "Dihotomija kontrole",
+    "texte": "epiktet, bivši rob koji je postao stoički učitelj: neke stvari ovise o tebi, većina ne. energiju troši samo na one prve",
+    "image": "images/philosophe-manet-2.jpg"
+   },
+   "lt": {
+    "titre": "Kontrolės dichotomija",
+    "texte": "epiktetas, buvęs vergas, tapęs stoikų mokytoju: kai kas priklauso nuo tavęs, dauguma ne. eikvok energiją tik pirmiesiems",
+    "image": "images/philosophe-manet-2.jpg"
+   },
+   "lv": {
+    "titre": "Kontroles dihotomija",
+    "texte": "epiktēts, bijušais vergs, kurš kļuva par stoiķu skolotāju: dažas lietas ir tavā varā, vairums nav. tērē enerģiju tikai pirmajām",
+    "image": "images/philosophe-manet-2.jpg"
+   },
+   "pl": {
+    "titre": "Dychotomia kontroli",
+    "texte": "epiktet, były niewolnik, który został nauczycielem stoików: niektóre rzeczy zależą od ciebie, większość nie. energię wydawaj tylko na te pierwsze",
+    "image": "images/philosophe-manet-2.jpg"
+   },
+   "sk": {
+    "titre": "Dichotómia kontroly",
+    "texte": "epiktétos, bývalý otrok, ktorý sa stal stoickým učiteľom: niektoré veci sú na tebe, väčšina nie. energiu dávaj len do tých prvých",
+    "image": "images/philosophe-manet-2.jpg"
+   },
+   "sr": {
+    "titre": "Dihotomija kontrole",
+    "texte": "epiktet, bivši rob koji je postao stoički učitelj: neke stvari zavise od tebe, većina ne. energiju troši samo na one prve",
     "image": "images/philosophe-manet-2.jpg"
    }
   },
@@ -198,6 +402,66 @@
     "titre": "Napi egy lecke a Sophián",
     "texte": "amit görgetés helyett megnyitok: egy lecke, egy kvíz, kész. a filozófia is a témái között van",
     "telephone": "quiz"
+   },
+   "bg": {
+    "titre": "Един урок на ден в Sophia",
+    "texte": "това отварям вместо да скролвам: един урок, един куиз, готово. философията е една от темите",
+    "telephone": "quiz"
+   },
+   "cs": {
+    "titre": "Jedna lekce denně v Sophii",
+    "texte": "co otevírám místo scrollování: jedna lekce, jeden kvíz, hotovo. filozofie je jedno z jejích témat",
+    "telephone": "quiz"
+   },
+   "el": {
+    "titre": "Ένα μάθημα τη μέρα στη Sophia",
+    "texte": "αυτό ανοίγω αντί για scroll: ένα μάθημα, ένα κουίζ, τέλος. η φιλοσοφία είναι ένα από τα θέματά της",
+    "telephone": "quiz"
+   },
+   "es-419": {
+    "titre": "Una lección al día en Sophia",
+    "texte": "lo que abro en vez de scrollear: una lección, un quiz, listo. la filosofía es uno de sus temas",
+    "telephone": "quiz"
+   },
+   "fi": {
+    "titre": "Yksi oppitunti päivässä Sophiassa",
+    "texte": "tämän avaan scrollaamisen sijaan: yksi oppitunti, yksi visa, valmis. filosofia on yksi sen aiheista",
+    "telephone": "quiz"
+   },
+   "fr": {
+    "titre": "Une leçon par jour sur Sophia",
+    "texte": "ce que j'ouvre au lieu de scroller : une leçon, un quiz, fini. la philosophie fait partie de ses sujets",
+    "telephone": "quiz"
+   },
+   "hr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "ovo otvaram umjesto skrolanja: jedna lekcija, jedan kviz, gotovo. filozofija je jedna od tema",
+    "telephone": "quiz"
+   },
+   "lt": {
+    "titre": "Viena pamoka per dieną su Sophia",
+    "texte": "tai atsidarau vietoj naršymo: viena pamoka, viena viktorina, ir viskas. filosofija yra viena iš jos temų",
+    "telephone": "quiz"
+   },
+   "lv": {
+    "titre": "Viena nodarbība dienā ar Sophia",
+    "texte": "to atveru skrollēšanas vietā: viena nodarbība, viens tests, gatavs. filozofija ir viena no tās tēmām",
+    "telephone": "quiz"
+   },
+   "pl": {
+    "titre": "Jedna lekcja dziennie w Sophii",
+    "texte": "to otwieram zamiast scrollować: jedna lekcja, jeden quiz, koniec. filozofia to jeden z jej tematów",
+    "telephone": "quiz"
+   },
+   "sk": {
+    "titre": "Jedna lekcia denne v Sophii",
+    "texte": "čo otváram namiesto scrollovania: jedna lekcia, jeden kvíz, hotovo. filozofia je jedna z jej tém",
+    "telephone": "quiz"
+   },
+   "sr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "ovo otvaram umesto skrolovanja: jedna lekcija, jedan kviz, gotovo. filozofija je jedna od tema",
+    "telephone": "quiz"
    }
   },
   {
@@ -241,6 +505,66 @@
     "titre": "A tudatlanság fátyla",
     "texte": "john rawls, 1971: tervezz igazságos társadalmat úgy, hogy nem tudod, ki leszel benne. gazdag vagy szegény, egészséges vagy beteg. milyen szabályokat választanál?",
     "image": "images/brume-vernet.jpg"
+   },
+   "bg": {
+    "titre": "Воалът на незнанието",
+    "texte": "джон ролс, 1971: проектирай справедливо общество, без да знаеш кой ще бъдеш в него. богат или беден, здрав или болен. какви правила би избрал?",
+    "image": "images/brume-vernet.jpg"
+   },
+   "cs": {
+    "titre": "Závoj nevědomosti",
+    "texte": "john rawls, 1971: navrhni spravedlivou společnost, aniž víš, kým v ní budeš. bohatý nebo chudý, zdravý nebo nemocný. jaká pravidla bys zvolil?",
+    "image": "images/brume-vernet.jpg"
+   },
+   "el": {
+    "titre": "Το πέπλο της άγνοιας",
+    "texte": "τζον ρολς, 1971: σχεδίασε μια δίκαιη κοινωνία χωρίς να ξέρεις ποιος θα είσαι μέσα της. πλούσιος ή φτωχός, υγιής ή άρρωστος. ποιους κανόνες θα διάλεγες;",
+    "image": "images/brume-vernet.jpg"
+   },
+   "es-419": {
+    "titre": "El velo de la ignorancia",
+    "texte": "john rawls, 1971: diseña una sociedad justa sin saber quién vas a ser en ella. rico o pobre, sano o enfermo. ¿qué reglas elegirías?",
+    "image": "images/brume-vernet.jpg"
+   },
+   "fi": {
+    "titre": "Tietämättömyyden verho",
+    "texte": "john rawls, 1971: suunnittele reilu yhteiskunta tietämättä, kuka olet siinä. rikas vai köyhä, terve vai sairas. mitkä säännöt valitsisit?",
+    "image": "images/brume-vernet.jpg"
+   },
+   "fr": {
+    "titre": "Le voile d'ignorance",
+    "texte": "john rawls, 1971 : conçois une société juste sans savoir qui tu y seras. riche ou pauvre, en bonne santé ou malade. quelles règles choisirais-tu ?",
+    "image": "images/brume-vernet.jpg"
+   },
+   "hr": {
+    "titre": "Veo neznanja",
+    "texte": "john rawls, 1971: osmisli pravedno društvo ne znajući tko ćeš u njemu biti. bogat ili siromašan, zdrav ili bolestan. koja bi pravila izabrao?",
+    "image": "images/brume-vernet.jpg"
+   },
+   "lt": {
+    "titre": "Nežinojimo šydas",
+    "texte": "johnas rawlsas, 1971: sukurk teisingą visuomenę nežinodamas, kas joje būsi. turtingas ar vargšas, sveikas ar sergantis. kokias taisykles pasirinktum?",
+    "image": "images/brume-vernet.jpg"
+   },
+   "lv": {
+    "titre": "Nezināšanas plīvurs",
+    "texte": "džons rolss, 1971: izveido taisnīgu sabiedrību, nezinot, kas tu tajā būsi. bagāts vai nabags, vesels vai slims. kādus noteikumus tu izvēlētos?",
+    "image": "images/brume-vernet.jpg"
+   },
+   "pl": {
+    "titre": "Zasłona niewiedzy",
+    "texte": "john rawls, 1971: zaprojektuj sprawiedliwe społeczeństwo, nie wiedząc, kim w nim będziesz. bogaty czy biedny, zdrowy czy chory. jakie zasady byś wybrał?",
+    "image": "images/brume-vernet.jpg"
+   },
+   "sk": {
+    "titre": "Závoj nevedomosti",
+    "texte": "john rawls, 1971: navrhni spravodlivú spoločnosť bez toho, aby si vedel, kým v nej budeš. bohatý či chudobný, zdravý či chorý. aké pravidlá by si zvolil?",
+    "image": "images/brume-vernet.jpg"
+   },
+   "sr": {
+    "titre": "Veo neznanja",
+    "texte": "džon rols, 1971: osmisli pravedno društvo ne znajući ko ćeš u njemu biti. bogat ili siromašan, zdrav ili bolestan. koja bi pravila izabrao?",
+    "image": "images/brume-vernet.jpg"
    }
   },
   {
@@ -283,6 +607,66 @@
    "hu": {
     "titre": "Az örök visszatérés",
     "texte": "nietzsche: képzeld el, hogy újra leéled az életed, pontosan ugyanígy, örökké. ez a gondolat összetörne vagy boldoggá tenne? a válasz sokat elárul",
+    "image": "images/montagne-courbet.jpg"
+   },
+   "bg": {
+    "titre": "Вечното завръщане",
+    "texte": "ницше: представи си, че живееш живота си отново, точно същия, вечно. тази мисъл ще те смаже или ще те зарадва? отговорът казва много",
+    "image": "images/montagne-courbet.jpg"
+   },
+   "cs": {
+    "titre": "Věčný návrat",
+    "texte": "nietzsche: představ si, že žiješ svůj život znovu, úplně stejně, navždy. rozdrtí tě ta myšlenka, nebo potěší? odpověď prozradí hodně",
+    "image": "images/montagne-courbet.jpg"
+   },
+   "el": {
+    "titre": "Η αιώνια επιστροφή",
+    "texte": "νίτσε: φαντάσου να ζεις τη ζωή σου ξανά, ακριβώς ίδια, για πάντα. αυτή η σκέψη θα σε συνέτριβε ή θα σε χαροποιούσε; η απάντηση λέει πολλά",
+    "image": "images/montagne-courbet.jpg"
+   },
+   "es-419": {
+    "titre": "El eterno retorno",
+    "texte": "nietzsche: imagina vivir tu vida otra vez, exactamente igual, para siempre. ¿esa idea te aplastaría o te haría feliz? la respuesta dice mucho",
+    "image": "images/montagne-courbet.jpg"
+   },
+   "fi": {
+    "titre": "Ikuinen paluu",
+    "texte": "nietzsche: kuvittele eläväsi elämäsi uudelleen, täsmälleen samana, ikuisesti. musertaisiko ajatus sinut vai ilahduttaisiko? vastaus kertoo paljon",
+    "image": "images/montagne-courbet.jpg"
+   },
+   "fr": {
+    "titre": "L'éternel retour",
+    "texte": "nietzsche : imagine revivre ta vie, exactement pareille, à l'infini. cette pensée t'écraserait ou te rendrait heureux ? la réponse en dit long",
+    "image": "images/montagne-courbet.jpg"
+   },
+   "hr": {
+    "titre": "Vječno vraćanje",
+    "texte": "nietzsche: zamisli da živiš svoj život ponovno, potpuno isto, zauvijek. bi li te ta misao slomila ili usrećila? odgovor puno govori",
+    "image": "images/montagne-courbet.jpg"
+   },
+   "lt": {
+    "titre": "Amžinasis sugrįžimas",
+    "texte": "nietzsche: įsivaizduok, kad gyveni savo gyvenimą iš naujo, lygiai tokį patį, amžinai. ar ši mintis tave sugniuždytų, ar pradžiugintų? atsakymas daug pasako",
+    "image": "images/montagne-courbet.jpg"
+   },
+   "lv": {
+    "titre": "Mūžīgā atgriešanās",
+    "texte": "nīče: iedomājies, ka nodzīvo savu dzīvi vēlreiz, tieši tādu pašu, mūžīgi. vai šī doma tevi sagrautu vai iepriecinātu? atbilde daudz pasaka",
+    "image": "images/montagne-courbet.jpg"
+   },
+   "pl": {
+    "titre": "Wieczny powrót",
+    "texte": "nietzsche: wyobraź sobie, że przeżywasz swoje życie jeszcze raz, dokładnie tak samo, w nieskończoność. ta myśl by cię zmiażdżyła czy ucieszyła? odpowiedź dużo mówi",
+    "image": "images/montagne-courbet.jpg"
+   },
+   "sk": {
+    "titre": "Večný návrat",
+    "texte": "nietzsche: predstav si, že žiješ svoj život znova, úplne rovnako, navždy. rozdrví ťa tá myšlienka, alebo poteší? odpoveď prezradí veľa",
+    "image": "images/montagne-courbet.jpg"
+   },
+   "sr": {
+    "titre": "Večno vraćanje",
+    "texte": "niče: zamisli da živiš svoj život ponovo, potpuno isto, zauvek. da li bi te ta misao slomila ili usrećila? odgovor mnogo govori",
     "image": "images/montagne-courbet.jpg"
    }
   }

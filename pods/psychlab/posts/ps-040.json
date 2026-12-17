@@ -1,0 +1,489 @@
+{
+ "id": "ps-040",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@helidoe/photo/7610010702991887638",
+  "vues": 34100,
+  "publie_le": "2026-02-23",
+  "accroche": "solo date ideas"
+ },
+ "titre": {
+  "en": "solo date ideas",
+  "hu": "ötletek egy randira magaddal",
+  "sr": "ideje za izlazak sa samim sobom",
+  "it": "idee per un appuntamento con te stessa",
+  "ro": "idei de întâlniri cu tine însăți",
+  "pt-BR": "ideias de encontro consigo mesma",
+  "tr": "kendinle buluşma fikirleri"
+ },
+ "legendes": {
+  "en": "which one would you do first?\n\n#solodateideas #dateyourself #slowliving",
+  "hu": "melyiket csinálnád először?\n\n#randimagaddal #énidő #lassúélet",
+  "sr": "šta bi prvo uradila?\n\n#izlazaksasobom #vremezasebe #sporiživot",
+  "it": "quale faresti per primo?\n\n#appuntamentoconme #tempoperme #slowliving",
+  "ro": "pe care l-ai face primul?\n\n#intalnirecutine #timppentrutine #slowliving",
+  "pt-BR": "qual você faria primeiro?\n\n#encontrocomigo #tempoparamim #slowliving",
+  "tr": "ilk hangisini yapardın?\n\n#kendinlebuluşma #kendinezaman #yavaşyaşam"
+ },
+ "musique": {
+  "titre": "Youll be mine tonight (sa musique)",
+  "url": "https://www.tiktok.com/music/youll-be-mine-tonight-7643601785395579662"
+ },
+ "images": {
+  "images/source/7570296051882593558/1.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 1
+  },
+  "images/fond/couverture-oct8.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 1
+  },
+  "images/source/7570296051882593558/2.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 2
+  },
+  "images/fond/pluie.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 2
+  },
+  "images/source/7558113111946038551/3.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 3
+  },
+  "images/fond/baroque.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  },
+  "images/source/7556716656752397590/3.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 3
+  },
+  "images/fond/livres.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 2
+  },
+  "images/source/7560793699752348950/2.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 2
+  },
+  "images/source/7556716656752397590/5.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 5
+  },
+  "images/source/7558113111946038551/4.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 4
+  }
+ },
+ "notes": "Remake d'un post prouvé de @helidoe (second compte modèle du label) : « solo date ideas » (34,1 k vues, 23/2/2026). Son accroche, sa structure (une idée par slide, une phrase en minuscules) et son nombre de slides ; SANS IA. Ses photos (une par slide, son texte dessus, des marques et des visages) ne se nettoient pas sans IA : chaque idée est posée sur les fonds propres du podz (ses slides de @psychlab0, son texte effacé par `npm run fond`), une photo par slide comme chez elle. Ses six idées ; « visit a historical landmark » devient la slide Sophia (apprendre l'histoire d'un lieu, puis y aller), à sa place, 4e sur 7. Sa couverture du 8/11, sa rue sous la pluie (enseignes floutées), son salon baroque, ses vieux livres du 2/10 et du 13/10. Aucune autre appli ni marque citée, aucun chiffre en Cormorant, aucune célébrité.",
+ "slides": [
+  {
+   "image": "images/source/7570296051882593558/1.jpg",
+   "fond": "images/fond/couverture-oct8.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      150,
+      925,
+      790,
+      180
+     ]
+    },
+    {
+     "id": "marque",
+     "type": "flou",
+     "box": [
+      995,
+      95,
+      85,
+      115
+     ]
+    },
+    {
+     "id": "enseigne",
+     "type": "flou",
+     "box": [
+      855,
+      115,
+      70,
+      60
+     ]
+    },
+    {
+     "id": "eleves",
+     "type": "flou",
+     "box": [
+      120,
+      1810,
+      200,
+      110
+     ]
+    }
+   ],
+   "en": {
+    "c": "solo\ndate ideas"
+   },
+   "hu": {
+    "c": "ötletek\negy randira magaddal"
+   },
+   "sr": {
+    "c": "ideje za\nizlazak sa samim sobom"
+   },
+   "it": {
+    "c": "idee per un appuntamento\ncon te stessa"
+   },
+   "ro": {
+    "c": "idei de întâlniri\ncu tine însăți"
+   },
+   "pt-BR": {
+    "c": "ideias de encontro\nconsigo mesma"
+   },
+   "tr": {
+    "c": "kendinle\nbuluşma fikirleri"
+   }
+  },
+  {
+   "image": "images/source/7570296051882593558/2.jpg",
+   "fond": "images/fond/pluie.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      680,
+      880,
+      700
+     ]
+    },
+    {
+     "id": "coca",
+     "type": "flou",
+     "box": [
+      880,
+      700,
+      200,
+      120
+     ]
+    },
+    {
+     "id": "enseigne2",
+     "type": "flou",
+     "box": [
+      600,
+      660,
+      150,
+      120
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      690,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "go to a café and people-watch while listening to music"
+   },
+   "hu": {
+    "d": "ülj be egy kávézóba, és figyeld az embereket, miközben zenét hallgatsz"
+   },
+   "sr": {
+    "d": "idi u kafić i posmatraj ljude dok slušaš muziku"
+   },
+   "it": {
+    "d": "vai in un caffè e guarda la gente passare mentre ascolti musica"
+   },
+   "ro": {
+    "d": "du-te la o cafenea și privește oamenii în timp ce asculți muzică"
+   },
+   "pt-BR": {
+    "d": "vá a um café e observe as pessoas enquanto ouve música"
+   },
+   "tr": {
+    "d": "bir kafeye git, müzik dinlerken gelip geçenleri izle"
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/3.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "visit an art gallery or a museum and find your new favourite artist"
+   },
+   "hu": {
+    "d": "menj el egy galériába vagy múzeumba, és találd meg az új kedvenc művészedet"
+   },
+   "sr": {
+    "d": "poseti galeriju ili muzej i pronađi novog omiljenog umetnika"
+   },
+   "it": {
+    "d": "visita una galleria o un museo e trova il tuo nuovo artista preferito"
+   },
+   "ro": {
+    "d": "vizitează o galerie sau un muzeu și găsește-ți noul artist preferat"
+   },
+   "pt-BR": {
+    "d": "visite uma galeria ou um museu e encontre seu novo artista favorito"
+   },
+   "tr": {
+    "d": "bir galeriyi ya da müzeyi gez ve yeni favori sanatçını bul"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/3.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      455,
+      525,
+      170,
+      170
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "learn the story of a landmark, then go and see it",
+    "d": "With the Sophia app: short lessons written by teachers (history, philosophy, literature), with a quiz after each one. Ten minutes a day."
+   },
+   "hu": {
+    "t": "ismerd meg egy nevezetesség történetét, aztán menj el megnézni",
+    "d": "A Sophia alkalmazással: tanárok által írt rövid leckék (történelem, filozófia, irodalom), mindegyik után egy kvízzel. Napi tíz perc."
+   },
+   "sr": {
+    "t": "nauči priču o nekoj znamenitosti, pa je obiđi",
+    "d": "Uz aplikaciju Sophia: kratke lekcije koje su napisali nastavnici (istorija, filozofija, književnost), sa kvizom posle svake. Deset minuta dnevno."
+   },
+   "it": {
+    "t": "impara la storia di un monumento, poi vai a vederlo",
+    "d": "Con l'app Sophia: brevi lezioni scritte da insegnanti (storia, filosofia, letteratura), con un quiz dopo ognuna. Dieci minuti al giorno."
+   },
+   "ro": {
+    "t": "învață povestea unui monument, apoi du-te să-l vezi",
+    "d": "Cu aplicația Sophia: lecții scurte scrise de profesori (istorie, filozofie, literatură), cu un test scurt după fiecare. Zece minute pe zi."
+   },
+   "pt-BR": {
+    "t": "aprenda a história de um monumento e depois vá conhecê-lo",
+    "d": "Com o app Sophia: aulas curtas escritas por professores (história, filosofia, literatura), com um quiz depois de cada uma. Dez minutos por dia."
+   },
+   "tr": {
+    "t": "bir tarihi yerin hikâyesini öğren, sonra gidip gör",
+    "d": "Sophia uygulamasıyla: öğretmenlerin yazdığı kısa dersler (tarih, felsefe, edebiyat) ve her birinin ardından kısa bir test. Günde on dakika."
+   }
+  },
+  {
+   "image": "images/source/7560793699752348950/2.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      520,
+      880,
+      720
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      560,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "see a horror film at the cinema"
+   },
+   "hu": {
+    "d": "nézz meg egy horrorfilmet moziban"
+   },
+   "sr": {
+    "d": "pogledaj horor film u bioskopu"
+   },
+   "it": {
+    "d": "guarda un film horror al cinema"
+   },
+   "ro": {
+    "d": "vezi un film de groază la cinema"
+   },
+   "pt-BR": {
+    "d": "assista a um filme de terror no cinema"
+   },
+   "tr": {
+    "d": "sinemada bir korku filmi izle"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/5.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "spend hours in an old bookshop and ask the owner for recommendations"
+   },
+   "hu": {
+    "d": "tölts órákat egy régi könyvesboltban, és kérj ajánlást a tulajdonostól"
+   },
+   "sr": {
+    "d": "provedi sate u staroj knjižari i pitaj vlasnika za preporuke"
+   },
+   "it": {
+    "d": "passa ore in una vecchia libreria e chiedi consigli al proprietario"
+   },
+   "ro": {
+    "d": "petrece ore într-un anticariat și cere-i proprietarului recomandări"
+   },
+   "pt-BR": {
+    "d": "passe horas numa livraria antiga e peça indicações ao dono"
+   },
+   "tr": {
+    "d": "eski bir kitapçıda saatler geçir ve sahibinden öneri iste"
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/4.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "dress up and go to the opera or the ballet"
+   },
+   "hu": {
+    "d": "öltözz ki, és menj el operába vagy balettre"
+   },
+   "sr": {
+    "d": "obuci se svečano i idi u operu ili na balet"
+   },
+   "it": {
+    "d": "vestiti elegante e vai all'opera o a un balletto"
+   },
+   "ro": {
+    "d": "îmbracă-te elegant și du-te la operă sau la balet"
+   },
+   "pt-BR": {
+    "d": "se arrume e vá à ópera ou ao balé"
+   },
+   "tr": {
+    "d": "şık giyin ve operaya ya da bale gösterisine git"
+   }
+  }
+ ]
+}

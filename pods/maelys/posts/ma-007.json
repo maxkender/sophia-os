@@ -14,7 +14,12 @@
     "sr": "tvoje telo ti govori da si anksiozna, a ti to ni ne znaš",
     "it": "il tuo corpo ti dice che sei ansiosa e tu non lo sai nemmeno",
     "pt-BR": "seu corpo tá te dizendo que você é ansiosa e você nem sabe",
-    "ro": "corpul tău îți spune că ești anxioasă și nici nu știi"
+    "ro": "corpul tău îți spune că ești anxioasă și nici nu știi",
+    "de": "dein körper sagt dir, dass du angst hast, und du weißt es nicht mal",
+    "el": "το σώμα σου σου λέει ότι έχεις άγχος και δεν το ξέρεις καν",
+    "es-419": "tu cuerpo te dice que estás ansiosa y ni lo sabes",
+    "sk": "tvoje telo ti hovorí, že máš úzkosť, a ty o tom ani nevieš",
+    "tr": "vücudun sana kaygılı olduğunu söylüyor ve sen farkında bile değilsin"
   },
   "legendes": {
     "fr": "courage <3\n\n#santementale #anxiete #pourtoi",
@@ -23,7 +28,12 @@
     "sr": "drži se <3\n\n#mentalnozdravlje #anksioznost #fyp",
     "it": "forza <3\n\n#salutementale #ansia #perte",
     "pt-BR": "força <3\n\n#saudemental #ansiedade #fyp",
-    "ro": "curaj <3\n\n#sanatatemintala #anxietate #fyp"
+    "ro": "curaj <3\n\n#sanatatemintala #anxietate #fyp",
+    "de": "kopf hoch <3\n\n#mentalegesundheit #angst #fyp",
+    "el": "κουράγιο <3\n\n#ψυχικήυγεία #άγχος #fyp",
+    "es-419": "ánimo <3\n\n#saludmental #ansiedad #parati",
+    "sk": "drž sa <3\n\n#dusevnezdravie #uzkost #fyp",
+    "tr": "güçlü kal <3\n\n#ruhsağlığı #kaygı #keşfet"
   },
   "musique": {
     "titre": "original sound - darkbouquets_",
@@ -134,6 +144,26 @@
       "ro": {
         "t": "corpul tău îți spune\ncă ești _anxioasă_ și\nnici nu știi",
         "s": "pentru cele care au\ndureri peste tot\nfără motiv"
+      },
+      "de": {
+        "t": "dein körper sagt dir,\ndass du _ängstlich_ bist, und\ndu weißt es nicht mal",
+        "s": "für alle, denen alles\nohne grund\nweh tut"
+      },
+      "el": {
+        "t": "το σώμα σου σου λέει ότι\nείσαι _αγχωμένη_ και\nδεν το ξέρεις καν",
+        "s": "για όσες πονάνε\nπαντού χωρίς\nλόγο"
+      },
+      "es-419": {
+        "t": "tu cuerpo te dice que\nestás _ansiosa_ y ni\nlo sabes",
+        "s": "para las que les duele\ntodo sin\nrazón"
+      },
+      "sk": {
+        "t": "tvoje telo ti hovorí,\nže si _úzkostná_, a ty\no tom ani nevieš",
+        "s": "pre tie, ktoré všetko\nbolí bez\ndôvodu"
+      },
+      "tr": {
+        "t": "vücudun sana _kaygılı_\nolduğunu söylüyor ve\nsen farkında bile değilsin",
+        "s": "sebepsiz yere her\nyeri ağrıyanlar\niçin"
       }
     },
     {
@@ -178,6 +208,26 @@
       "ro": {
         "t": "1.să-ți fie prea cald sau\nprea frig",
         "c": "ba ți-e frig, ba ți-e cald, _fără să înțelegi de ce_."
+      },
+      "de": {
+        "t": "1.zu warm oder zu\nkalt haben",
+        "c": "mal ist dir kalt, mal ist dir warm, _ohne dass du verstehst, warum_."
+      },
+      "el": {
+        "t": "1.να ζεσταίνεσαι ή να κρυώνεις υπερβολικά",
+        "c": "μια κρυώνεις, μια ζεσταίνεσαι, _χωρίς να καταλαβαίνεις γιατί_."
+      },
+      "es-419": {
+        "t": "1.tener demasiado calor o demasiado frío",
+        "c": "a ratos tienes frío, a ratos calor, _sin entender_\n_por qué_."
+      },
+      "sk": {
+        "t": "1.byť ti príliš teplo alebo príliš zima",
+        "c": "raz ti je zima, raz teplo, _a nechápeš prečo_."
+      },
+      "tr": {
+        "t": "1.çok sıcaklamak ya da\nçok üşümek",
+        "c": "bir üşüyorsun bir sıcaklıyorsun,\n_nedenini anlamadan_."
       }
     },
     {
@@ -222,6 +272,26 @@
       "ro": {
         "t": "2.inima care o ia razna",
         "c": "stai liniștită în pat și inima îți bate _de parcă ai_\n_fi alergat_."
+      },
+      "de": {
+        "t": "2.herzrasen",
+        "c": "du liegst auf deinem bett und dein herz schlägt, _als wärst du gerannt_."
+      },
+      "el": {
+        "t": "2.η καρδιά που\nχτυπάει δυνατά",
+        "c": "είσαι ξαπλωμένη στο κρεβάτι και η καρδιά σου χτυπάει _σαν να έτρεχες_."
+      },
+      "es-419": {
+        "t": "2.el corazón que se acelera",
+        "c": "estás acostada en tu cama y tu corazón late _como si hubieras corrido_."
+      },
+      "sk": {
+        "t": "2.búšenie srdca",
+        "c": "ležíš na posteli a srdce ti bije, _akoby si bežala_."
+      },
+      "tr": {
+        "t": "2.hızlanan kalp",
+        "c": "yatağında uzanıyorsun ve kalbin _koşmuşsun_\n_gibi_ atıyor."
       }
     },
     {
@@ -266,6 +336,26 @@
       "ro": {
         "t": "3.un nod în stomac sau\nîn gât",
         "c": "chestia aia care rămâne blocată _și nu mai pleacă_, chiar și când totul e bine."
+      },
+      "de": {
+        "t": "3.ein kloß im bauch oder\nim hals",
+        "c": "dieses ding, das feststeckt _und nicht weggeht_, selbst wenn alles gut ist."
+      },
+      "el": {
+        "t": "3.ένας κόμπος στο στομάχι ή στον λαιμό",
+        "c": "αυτό το πράγμα που μένει κολλημένο _και δεν φεύγει_, ακόμα κι όταν όλα πάνε καλά."
+      },
+      "es-419": {
+        "t": "3.un nudo en el estómago o en la garganta",
+        "c": "esa cosa que se queda atorada _y no se va_, aunque todo esté bien."
+      },
+      "sk": {
+        "t": "3.hrča v bruchu alebo\nv hrdle",
+        "c": "tá vec, ktorá zostane zaseknutá _a neodchádza_, aj keď je všetko v poriadku."
+      },
+      "tr": {
+        "t": "3.midede ya da boğazda\nbir düğüm",
+        "c": "o takılıp kalan _ve geçmeyen_ şey, her şey yolundayken bile."
       }
     },
     {
@@ -310,6 +400,26 @@
       "ro": {
         "t": "4.umerii și ceafa încordate",
         "c": "uită-te acum la umerii tăi. _sunt lipiți de_\n_urechi_, nu?"
+      },
+      "de": {
+        "t": "4.verspannte schultern\nund nacken",
+        "c": "schau mal jetzt auf deine schultern. _sie kleben an deinen ohren_, oder?"
+      },
+      "el": {
+        "t": "4.σφιγμένοι ώμοι\nκαι αυχένας",
+        "c": "κοίτα τους ώμους σου τώρα. _είναι κολλημένοι στα αυτιά σου_, σωστά;"
+      },
+      "es-419": {
+        "t": "4.los hombros y el\ncuello tensos",
+        "c": "mira tus hombros ahorita. _están pegados a tus orejas_, ¿no?"
+      },
+      "sk": {
+        "t": "4.stuhnuté ramená a krk",
+        "c": "pozri sa teraz na svoje ramená. _sú prilepené k ušiam_, nie?"
+      },
+      "tr": {
+        "t": "4.gergin omuzlar ve ense",
+        "c": "şu an omuzlarına bak. _kulaklarına yapışmışlar_, değil mi?"
       }
     },
     {
@@ -354,6 +464,26 @@
       "ro": {
         "t": "5.pieptul care se strânge",
         "c": "nu mai reușești să tragi aer cum trebuie, _se blochează la jumătate_."
+      },
+      "de": {
+        "t": "5.die enge in der brust",
+        "c": "du schaffst keinen richtigen atemzug mehr, _es stockt auf halbem weg_."
+      },
+      "el": {
+        "t": "5.το στήθος που σφίγγεται",
+        "c": "δεν μπορείς πια να πάρεις μια κανονική ανάσα, _κόβεται στη μέση_."
+      },
+      "es-419": {
+        "t": "5.el pecho que se aprieta",
+        "c": "ya no logras respirar profundo, _se queda a_\n_la mitad_."
+      },
+      "sk": {
+        "t": "5.zvieranie na hrudi",
+        "c": "už sa nevieš poriadne nadýchnuť, _zasekne sa to v polovici_."
+      },
+      "tr": {
+        "t": "5.sıkışan göğüs",
+        "c": "artık derin bir nefes alamıyorsun, _yarıda takılıyor_."
       }
     },
     {
@@ -404,6 +534,26 @@
       "ro": {
         "t": "6.gândurile neliniștitoare",
         "c": "de multe ori ele îți pun corpul în modul anxietate.\n\neu, ca să scot gândurile astea din mine, folosesc aplicația Artura: a fost creată ca să reducă anxietatea prin învățarea artei, câte un tablou pe rând. și la mine a funcționat."
+      },
+      "de": {
+        "t": "6.angstgedanken",
+        "c": "oft sind sie es, die deinen körper in den angstmodus versetzen.\n\nich nutze, um diese gedanken loszuwerden, die app Artura: sie wurde entwickelt, um angst durch das kennenlernen von kunst zu reduzieren, ein gemälde nach dem anderen. und bei mir\nhat’s funktioniert."
+      },
+      "el": {
+        "t": "6.οι αγχωτικές σκέψεις",
+        "c": "συχνά αυτές βάζουν το σώμα σου σε\nλειτουργία άγχους.\n\nεγώ, για να ξεφορτώνομαι αυτές τις σκέψεις, χρησιμοποιώ την εφαρμογή Artura: δημιουργήθηκε για να μειώνει το άγχος μαθαίνοντας για την τέχνη, έναν πίνακα τη φορά. και σε μένα έπιασε."
+      },
+      "es-419": {
+        "t": "6.los\npensamientos angustiantes",
+        "c": "muchas veces son ellos los que ponen tu cuerpo en modo ansiedad.\n\nyo, para soltar esos pensamientos, uso la app Artura: fue creada para reducir la ansiedad aprendiendo sobre arte, una pintura a la vez. y a mí me funcionó."
+      },
+      "sk": {
+        "t": "6.úzkostné myšlienky",
+        "c": "často práve ony prepnú tvoje telo do\nrežimu úzkosti.\n\nja, aby som sa tých myšlienok zbavila, používam aplikáciu Artura: vznikla na to, aby znižovala úzkosť cez učenie o umení, jeden obraz po druhom. a u mňa to zabralo."
+      },
+      "tr": {
+        "t": "6.kaygılı düşünceler",
+        "c": "vücudunu kaygı moduna sokan çoğu\nzaman onlar.\n\nben bu düşüncelerden kurtulmak için Artura uygulamasını kullanıyorum: sanatı öğrenerek kaygıyı azaltmak için yaratıldı, her seferinde bir tablo. ve bende işe yaradı."
       }
     },
     {
@@ -448,6 +598,26 @@
       "ro": {
         "t": "7.maxilarul încleștat",
         "c": "strângi din dinți toată ziua _fără să-ți dai seama_, și seara te doare capul."
+      },
+      "de": {
+        "t": "7.der verkrampfte kiefer",
+        "c": "du beißt den ganzen tag die zähne zusammen, _ohne es zu merken_, und abends hast\ndu kopfweh."
+      },
+      "el": {
+        "t": "7.το σφιγμένο σαγόνι",
+        "c": "σφίγγεις τα δόντια όλη μέρα _χωρίς να το καταλαβαίνεις_, και το βράδυ πονάει το\nκεφάλι σου."
+      },
+      "es-419": {
+        "t": "7.la mandíbula tensa",
+        "c": "aprietas los dientes todo el día _sin darte cuenta_, y en la noche te duele la cabeza."
+      },
+      "sk": {
+        "t": "7.zaťatá čeľusť",
+        "c": "celý deň zatínaš zuby, _ani si to nevšimneš_, a večer ťa bolí hlava."
+      },
+      "tr": {
+        "t": "7.kasılmış çene",
+        "c": "bütün gün _farkında olmadan_ dişlerini sıkıyorsun ve akşam başın ağrıyor."
       }
     },
     {
@@ -492,6 +662,26 @@
       "ro": {
         "t": "8.durerile de burtă",
         "c": "burta ți se strânge _înainte de fiecare lucru important_, și uneori chiar fără motiv."
+      },
+      "de": {
+        "t": "8.bauchschmerzen",
+        "c": "dein bauch verkrampft sich _vor jeder wichtigen sache_, und manchmal sogar ohne grund."
+      },
+      "el": {
+        "t": "8.πόνοι στην κοιλιά",
+        "c": "η κοιλιά σου σφίγγεται _πριν από κάθε σημαντικό πράγμα_, και καμιά φορά χωρίς λόγο."
+      },
+      "es-419": {
+        "t": "8.los dolores de estómago",
+        "c": "tu estómago se retuerce _antes de cada cosa importante_, y a veces hasta sin razón."
+      },
+      "sk": {
+        "t": "8.bolesti brucha",
+        "c": "brucho sa ti stiahne _pred každou dôležitou vecou_, a niekedy aj bez dôvodu."
+      },
+      "tr": {
+        "t": "8.karın ağrıları",
+        "c": "miden _her önemli şeyden önce_ kasılıyor, bazen sebepsiz bile."
       }
     },
     {
@@ -536,6 +726,21 @@
       },
       "ro": {
         "c": "salvează ca să recitești\nși dă follow <3"
+      },
+      "de": {
+        "c": "speichern zum nochmal lesen\nund folgen <3"
+      },
+      "el": {
+        "c": "αποθήκευσε για να το ξαναδιαβάσεις\nκαι κάνε follow <3"
+      },
+      "es-419": {
+        "c": "guárdalo para releerlo\ny sígueme <3"
+      },
+      "sk": {
+        "c": "ulož si to na neskôr\na sleduj ma <3"
+      },
+      "tr": {
+        "c": "tekrar okumak için kaydet\nve takip et <3"
       }
     }
   ]

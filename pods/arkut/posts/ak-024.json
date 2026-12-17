@@ -1,0 +1,203 @@
+{
+  "id": "ak-024",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@arkutstudios/photo/7704085162212019469",
+    "vues": 124200,
+    "publie_le": "2026-11-03",
+    "accroche": "know ur worth"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@arkutstudios/photo/7704085162212019469",
+  "titre": {
+    "en": "know ur worth",
+    "sr": "znaj svoju vrednost",
+    "hu": "tudd, mennyit érsz",
+    "it": "conosci il tuo valore",
+    "pt-BR": "saiba o seu valor",
+    "ro": "știi-ți valoarea",
+    "el": "να ξέρεις την αξία σου"
+  },
+  "legendes": {
+    "en": "#niche #targetaudience #moodboard #ferrari #lifestyle",
+    "sr": "#niche #targetaudience #moodboard #ferrari #lifestyle",
+    "hu": "#niche #targetaudience #moodboard #ferrari #lifestyle",
+    "it": "#niche #targetaudience #moodboard #ferrari #lifestyle",
+    "pt-BR": "#niche #targetaudience #moodboard #ferrari #lifestyle",
+    "ro": "#niche #targetaudience #moodboard #ferrari #lifestyle",
+    "el": "#niche #targetaudience #moodboard #ferrari #lifestyle"
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7236347269443095322"
+  },
+  "images": {
+    "images/source/7704085162212019469/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7704085162212019469",
+      "slide": 1
+    },
+    "images/source/7704085162212019469/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7704085162212019469",
+      "slide": 2
+    },
+    "images/source/7704085162212019469/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7704085162212019469",
+      "slide": 3
+    },
+    "images/source/7704085162212019469/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7704085162212019469",
+      "slide": 4
+    },
+    "images/source/7704085162212019469/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7704085162212019469",
+      "slide": 5
+    },
+    "images/source/7704085162212019469/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7704085162212019469",
+      "slide": 6
+    },
+    "images/source/7704085162212019469/7.jpg": {
+      "source": "sa slide 7",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7704085162212019469",
+      "slide": 7
+    },
+    "images/tableaux/courbet-calm-sea.jpg": {
+      "source": "The Calm Sea, Gustave Courbet (1869), The Met, domaine public",
+      "met": "https://www.metmuseum.org/art/collection/search/436005"
+    }
+  },
+  "notes": "Remake de son post à 124 k vues (03/11), ses 7 slides au pixel près. Son sous-titre de Will Hunting (slide 1, célébrités permises) retiré sans IA (npm run fond) et réécrit. Sa carte sur mur bleu (slide 5, capitales à empattements justifiées en bloc) : son texte retiré par recopie de motifs du mur (méthode « texture ») et réécrit en Liberation Serif Bold, justifié en bloc, un peu usé comme le sien. Sa slide 3 (la planche de surf à la marque) devient la slide Artura : « The Calm Sea » de Courbet (le Met, domaine public) avec « Know your worth, then know your Courbet: learning on Artura. ».",
+  "slides": [
+    {
+      "image": "images/source/7704085162212019469/1.jpg",
+      "effacer": {
+        "zone": [
+          260,
+          1190,
+          690,
+          120
+        ],
+        "seuil": 205,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "sous-titre",
+        "taille": 37,
+        "y": 1289,
+        "textes": {
+          "en": "Most people never get to see\nhow brilliant they can be.",
+          "sr": "Većina ljudi nikad ne vidi\nkoliko briljantni mogu biti.",
+          "hu": "A legtöbben sosem látják,\nmilyen zseniálisak lehetnének.",
+          "it": "La maggior parte della gente non vede mai\nquanto potrebbe essere brillante.",
+          "pt-BR": "A maioria das pessoas nunca chega a ver\no quanto pode ser brilhante.",
+          "ro": "Majoritatea oamenilor nu ajung să vadă\ncât de străluciți pot fi.",
+          "el": "Οι περισσότεροι δεν βλέπουν ποτέ\nπόσο λαμπροί μπορούν να γίνουν."
+        }
+      },
+      "fond": "images/fond/7704085162212019469/1.jpg"
+    },
+    {
+      "image": "images/source/7704085162212019469/2.jpg"
+    },
+    {
+      "image": "images/source/7704085162212019469/3.jpg",
+      "artura": true,
+      "tableau": {
+        "src": "images/tableaux/courbet-calm-sea.jpg",
+        "cadre": [
+          0.5,
+          0.5,
+          0.88
+        ]
+      },
+      "texte": {
+        "style": "sous-titre",
+        "textes": {
+          "en": "Know your worth, then know your Courbet: learning on Artura.",
+          "sr": "Znaj svoju vrednost, pa upoznaj Kurbea: učim na Arturi.",
+          "hu": "Tudd, mennyit érsz, aztán ismerd meg Courbet-t: az Arturán tanulok.",
+          "it": "Conosci il tuo valore, poi conosci Courbet: imparo su Artura.",
+          "pt-BR": "Saiba o seu valor, depois conheça Courbet: aprendendo no Artura.",
+          "ro": "Știi-ți valoarea, apoi cunoaște-l pe Courbet: învăț pe Artura.",
+          "el": "Μάθε την αξία σου, μετά τον Κουρμπέ: μαθαίνω στο Artura."
+        }
+      }
+    },
+    {
+      "image": "images/source/7704085162212019469/4.jpg"
+    },
+    {
+      "image": "images/source/7704085162212019469/5.jpg",
+      "effacer": [
+        {
+          "zone": [
+            225,
+            720,
+            640,
+            420
+          ],
+          "seuil": 150,
+          "dilate": 6,
+          "methode": "texture"
+        },
+        {
+          "zone": [
+            700,
+            1125,
+            60,
+            50
+          ],
+          "seuil": 150,
+          "dilate": 6,
+          "methode": "texture"
+        },
+        {
+          "zone": [
+            260,
+            1130,
+            40,
+            30
+          ],
+          "seuil": 120,
+          "dilate": 5,
+          "methode": "texture"
+        }
+      ],
+      "texte": {
+        "style": "libre",
+        "police": "SerifGras",
+        "couleur": "#eceef0",
+        "x": 242,
+        "taille": 86,
+        "largeur": 597,
+        "interligne": 1.0,
+        "alignement": "justifie",
+        "justifierTout": true,
+        "capitales": true,
+        "usure": 0.25,
+        "textes": {
+          "en": "Everything\nyou want\nis on the\nother side\nof fear",
+          "sr": "Sve što želiš je na drugoj strani straha",
+          "hu": "Amit akarsz,\na félelmen\ntúl van",
+          "it": "Tutto ciò che vuoi è dall'altra parte della paura",
+          "pt-BR": "Tudo o que você quer está do outro lado do medo",
+          "ro": "Tot ce îți dorești e de partea cealaltă a fricii",
+          "el": "Ό,τι θέλεις είναι στην άλλη πλευρά του φόβου"
+        }
+      },
+      "fond": "images/fond/7704085162212019469/5.jpg"
+    },
+    {
+      "image": "images/source/7704085162212019469/6.jpg"
+    },
+    {
+      "image": "images/source/7704085162212019469/7.jpg"
+    }
+  ]
+}

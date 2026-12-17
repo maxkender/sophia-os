@@ -1,0 +1,529 @@
+{
+ "id": "as-020",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ascentialism/photo/7701567488231755021",
+  "vues": 3000,
+  "publie_le": "2026-10-28",
+  "accroche": "Solomon's Paradox: Advise Yourself Like a Friend"
+ },
+ "titre": {
+  "en": "Solomon’s Paradox: Advise Yourself Like a Friend",
+  "hu": "Salamon paradoxona: adj tanácsot magadnak, mint egy barátnak",
+  "sr": "Solomonov paradoks: savetuj sebe kao prijatelja",
+  "it": "Il paradosso di Salomone: consigliati come un amico",
+  "pt-BR": "O paradoxo de Salomão: aconselhe-se como a um amigo",
+  "el": "Το παράδοξο του Σολομώντα: συμβούλεψε τον εαυτό σου σαν φίλο",
+  "ro": "Paradoxul lui Solomon: sfătuiește-te ca pe un prieten"
+ },
+ "legendes": {
+  "en": "#polymath #darkacademia #selfimprovement #philosophy #rabbithole",
+  "hu": "#polihisztor #darkacademia #önfejlesztés #filozófia #nyúlüreg",
+  "sr": "#polimata #darkacademia #samorazvoj #filozofija #zečjarupa",
+  "it": "#polimata #darkacademia #crescitapersonale #filosofia #rabbithole",
+  "pt-BR": "#polímata #darkacademia #autodesenvolvimento #filosofia #tocadocoelho",
+  "el": "#πολυμάθεια #darkacademia #αυτοβελτίωση #φιλοσοφία #rabbithole",
+  "ro": "#polimat #darkacademia #dezvoltarepersonala #filozofie #rabbithole"
+ },
+ "musique": {
+  "titre": "Cathedral of Mist",
+  "url": "https://www.tiktok.com/music/cathedral-of-mist-7677357056508217354"
+ },
+ "notes": "Remake de « Solomon's Paradox: Advise Yourself Like a Friend » (3 k vues, récent), 6 slides : sa couverture (photo, titre blanc Instrument Serif 150 px, effacé par npm run fond ligne par ligne), puis 5 pages sur son fond noir au gabarit essai (as-014) : titre Instrument Serif 68,6 px justifié au-dessus de son ornement rouge gardé à sa place, texte Crimson Text 34,8 px justifié. Les noms des chercheurs (Grossmann, Kross) et l’exemple « Alex » gardés. La slide d’appli s’ajoute en 5e (après « Talk to yourself by name »), sur le fond noir de la slide 5 de « Rabbit Holes For Curious Minds » (tout son texte effacé), son ornement repris de sa slide 2, SANS LOGO : Sophia « Borrow other minds », Artura « Step back like a painter ».",
+ "images": {
+  "images/source/7701567488231755021/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7701567488231755021",
+   "slide": 1
+  },
+  "images/source/7701567488231755021/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7701567488231755021",
+   "slide": 2
+  },
+  "images/source/7701567488231755021/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7701567488231755021",
+   "slide": 3
+  },
+  "images/source/7701567488231755021/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7701567488231755021",
+   "slide": 4
+  },
+  "images/source/7701567488231755021/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7701567488231755021",
+   "slide": 5
+  },
+  "images/source/7701567488231755021/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7701567488231755021",
+   "slide": 6
+  },
+  "images/source/7656205211509329183/5.jpg": {
+   "source": "sa slide (fond noir de son post « Rabbit Holes For Curious Minds », 20,1 k vues ; tout son texte effacé)",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7656205211509329183",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7701567488231755021/1.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      200,
+      362,
+      540,
+      145
+     ],
+     [
+      200,
+      506,
+      470,
+      145
+     ],
+     [
+      200,
+      650,
+      350,
+      145
+     ],
+     [
+      200,
+      794,
+      445,
+      145
+     ],
+     [
+      200,
+      938,
+      680,
+      145
+     ]
+    ],
+    "seuil": 110,
+    "dilate": 3,
+    "local": true
+   },
+   "bloc": {
+    "x": 213,
+    "y": 370,
+    "largeur": 840,
+    "taille": 150,
+    "tailleTitre": 150,
+    "pas": 0.96,
+    "pasTitre": 0.96,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(250,248,244)",
+    "couleurTitre": "rgb(250,248,244)",
+    "ajuste": true,
+    "ombre": true,
+    "motSeul": true
+   },
+   "en": "## Solomon’s\nParadox:\nAdvise\nYourself\nLike a Friend",
+   "hu": "## Salamon\nparadoxona:\nadj tanácsot\nmagadnak, mint\negy barátnak",
+   "sr": "## Solomonov\nparadoks:\nsavetuj\nsebe kao\nprijatelja",
+   "it": "## Il paradosso\ndi Salomone:\nconsigliati\ncome un\namico",
+   "pt-BR": "## O paradoxo\nde Salomão:\naconselhe-se\ncomo a um\namigo",
+   "el": "## Το παράδοξο\nτου Σολομώντα:\nσυμβούλεψε\nτον εαυτό σου\nσαν φίλο",
+   "ro": "## Paradoxul\nlui Solomon:\nsfătuiește-te\nca pe un\nprieten",
+   "fond": "images/fond/7701567488231755021/1.jpg"
+  },
+  {
+   "image": "images/source/7701567488231755021/2.jpg",
+   "efface": [
+    [
+     220,
+     330,
+     650,
+     249
+    ],
+    [
+     220,
+     627,
+     650,
+     301
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 330,
+    "bas": 545,
+    "largeur": 619,
+    "taille": 68.6,
+    "tailleTitre": 68.6,
+    "pas": 1.312,
+    "pasTitre": 1.312,
+    "para": 0,
+    "ancre": "bas",
+    "couleur": "rgb(242,242,243)",
+    "couleurTitre": "rgb(242,242,243)",
+    "police": "livre",
+    "titrePolice": "serif",
+    "justifie": true,
+    "justifieMax": 1.0,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "bloc2": {
+    "x": 232,
+    "y": 666,
+    "largeur": 615,
+    "taille": 34.8,
+    "tailleTitre": 34.8,
+    "pas": 1.149,
+    "pasTitre": 1.149,
+    "para": 40,
+    "ancre": "haut",
+    "couleur": "rgb(217,217,217)",
+    "couleurTitre": "rgb(217,217,217)",
+    "police": "livre",
+    "justifie": true,
+    "justifieMax": 3,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "## Solomon’s Paradox\n===\nKing Solomon was famous for his wisdom, yet he made a mess of his own life. In 2014, psychologists Igor Grossmann and Ethan Kross showed the same pattern in ordinary people: we reason more wisely about a friend’s problems than about our own.",
+   "hu": "## Salamon paradoxona\n===\nSalamon király a bölcsességéről volt híres, a saját életét mégis összekuszálta. 2014-ben Igor Grossmann és Ethan Kross pszichológusok ugyanezt a mintát mutatták ki hétköznapi embereknél: egy barátunk gondjairól bölcsebben gondolkodunk, mint a sajátjainkról.",
+   "sr": "## Solomonov paradoks\n===\nCar Solomon je bio čuven po mudrosti, a ipak je zabrljao sopstveni život. Psiholozi Igor Grosman i Itan Kros su 2014. pokazali isti obrazac kod običnih ljudi: o prijateljevim problemima rasuđujemo mudrije nego o svojim.",
+   "it": "## Il paradosso di Salomone\n===\nRe Salomone era famoso per la sua saggezza, eppure combinò un disastro nella propria vita. Nel 2014 gli psicologi Igor Grossmann ed Ethan Kross hanno mostrato lo stesso schema nelle persone comuni: ragioniamo con più saggezza sui problemi di un amico che sui nostri.",
+   "pt-BR": "## O paradoxo de Salomão\n===\nO rei Salomão era famoso pela sabedoria, mas bagunçou a própria vida. Em 2014, os psicólogos Igor Grossmann e Ethan Kross mostraram o mesmo padrão em pessoas comuns: raciocinamos com mais sabedoria sobre os problemas de um amigo do que sobre os nossos.",
+   "el": "## Το παράδοξο του Σολομώντα\n===\nΟ βασιλιάς Σολομών ήταν διάσημος για τη σοφία του, κι όμως έκανε χάλια τη δική του ζωή. Το 2014 οι ψυχολόγοι Ίγκορ Γκρόσμαν και Ίθαν Κρος έδειξαν το ίδιο μοτίβο σε απλούς ανθρώπους: σκεφτόμαστε πιο σοφά για τα προβλήματα ενός φίλου παρά για τα δικά μας.",
+   "ro": "## Paradoxul lui Solomon\n===\nRegele Solomon era faimos pentru înțelepciunea lui, și totuși și-a încurcat propria viață. În 2014, psihologii Igor Grossmann și Ethan Kross au arătat același tipar la oameni obișnuiți: judecăm mai înțelept problemele unui prieten decât pe ale noastre."
+  },
+  {
+   "image": "images/source/7701567488231755021/3.jpg",
+   "efface": [
+    [
+     220,
+     330,
+     650,
+     339
+    ],
+    [
+     220,
+     717,
+     650,
+     333
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 330,
+    "bas": 635,
+    "largeur": 619,
+    "taille": 68.6,
+    "tailleTitre": 68.6,
+    "pas": 1.312,
+    "pasTitre": 1.312,
+    "para": 0,
+    "ancre": "bas",
+    "couleur": "rgb(242,242,243)",
+    "couleurTitre": "rgb(242,242,243)",
+    "police": "livre",
+    "titrePolice": "serif",
+    "justifie": true,
+    "justifieMax": 1.0,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "bloc2": {
+    "x": 232,
+    "y": 756,
+    "largeur": 615,
+    "taille": 34.8,
+    "tailleTitre": 34.8,
+    "pas": 1.149,
+    "pasTitre": 1.149,
+    "para": 40,
+    "ancre": "haut",
+    "couleur": "rgb(217,217,217)",
+    "couleurTitre": "rgb(217,217,217)",
+    "police": "livre",
+    "justifie": true,
+    "justifieMax": 3,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "## You’re too close to see clearly\n===\nWhen the problem is yours, emotion narrows your focus. You get stuck replaying the details and lose sight of the big picture. With a friend’s problem, you can step back, weigh other viewpoints, and admit what you don’t know. That distance is what wisdom needs.",
+   "hu": "## Túl közel vagy, hogy tisztán láss\n===\nHa a te problémádról van szó, az érzelmek beszűkítik a figyelmed. Újra és újra a részleteket pörgeted, és elveszíted a nagy képet. Egy barátod gondjánál hátra tudsz lépni, mérlegelsz más nézőpontokat, és beismered, amit nem tudsz. Ez a távolság kell a bölcsességhez.",
+   "sr": "## Preblizu si da bi jasno video\n===\nKad je problem tvoj, emocije ti sužavaju pažnju. Zaglaviš se vrteći detalje i izgubiš širu sliku. Kod prijateljevog problema možeš da se odmakneš, odmeriš druge poglede i priznaš ono što ne znaš. Upravo ta distanca treba mudrosti.",
+   "it": "## Sei troppo vicino per vedere chiaro\n===\nQuando il problema è tuo, l’emozione restringe lo sguardo. Resti bloccato a rivivere i dettagli e perdi di vista il quadro generale. Con il problema di un amico puoi fare un passo indietro, soppesare altri punti di vista e ammettere ciò che non sai. È quella distanza che serve alla saggezza.",
+   "pt-BR": "## Você está perto demais para ver\n===\nQuando o problema é seu, a emoção estreita o foco. Você fica preso repassando os detalhes e perde a visão do todo. Com o problema de um amigo, você consegue dar um passo atrás, pesar outros pontos de vista e admitir o que não sabe. É dessa distância que a sabedoria precisa.",
+   "el": "## Είσαι πολύ κοντά για να δεις καθαρά\n===\nΌταν το πρόβλημα είναι δικό σου, το συναίσθημα στενεύει την προσοχή σου. Κολλάς να ξαναπαίζεις τις λεπτομέρειες και χάνεις τη μεγάλη εικόνα. Στο πρόβλημα ενός φίλου μπορείς να κάνεις ένα βήμα πίσω, να ζυγίσεις άλλες οπτικές και να παραδεχτείς ό,τι δεν ξέρεις. Αυτή την απόσταση χρειάζεται η σοφία.",
+   "ro": "## Ești prea aproape ca să vezi limpede\n===\nCând problema e a ta, emoția îți îngustează atenția. Te blochezi derulând detaliile și pierzi din vedere imaginea de ansamblu. La problema unui prieten poți să faci un pas înapoi, să cântărești alte puncte de vedere și să recunoști ce nu știi. De distanța asta are nevoie înțelepciunea."
+  },
+  {
+   "image": "images/source/7701567488231755021/4.jpg",
+   "efface": [
+    [
+     220,
+     330,
+     650,
+     249
+    ],
+    [
+     220,
+     627,
+     650,
+     341
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 330,
+    "bas": 545,
+    "largeur": 619,
+    "taille": 68.6,
+    "tailleTitre": 68.6,
+    "pas": 1.312,
+    "pasTitre": 1.312,
+    "para": 0,
+    "ancre": "bas",
+    "couleur": "rgb(242,242,243)",
+    "couleurTitre": "rgb(242,242,243)",
+    "police": "livre",
+    "titrePolice": "serif",
+    "justifie": true,
+    "justifieMax": 1.0,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "bloc2": {
+    "x": 232,
+    "y": 666,
+    "largeur": 615,
+    "taille": 34.8,
+    "tailleTitre": 34.8,
+    "pas": 1.149,
+    "pasTitre": 1.149,
+    "para": 40,
+    "ancre": "haut",
+    "couleur": "rgb(217,217,217)",
+    "couleurTitre": "rgb(217,217,217)",
+    "police": "livre",
+    "justifie": true,
+    "justifieMax": 3,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "## Talk to yourself by name\n===\nInstead of “Why am I so nervous?”, ask “Why is Alex so nervous?” Kross’s research found that this kind of distanced self-talk lowers anxiety and helps people perform better under stress. Switching from “I” to your own name puts you on the outside looking in.",
+   "hu": "## Beszélj magadhoz a neveden\n===\nAhelyett, hogy „Miért vagyok ilyen ideges?”, kérdezd: „Miért ideges ennyire Alex?” Kross kutatása szerint ez a távolságtartó belső beszéd csökkenti a szorongást, és segít jobban teljesíteni stressz alatt. Ha az „én” helyett a saját nevedet mondod, kívülről látod magad.",
+   "sr": "## Pričaj sa sobom po imenu\n===\nUmesto „Zašto sam tako nervozan?”, pitaj „Zašto je Aleks tako nervozan?” Krosovo istraživanje je pokazalo da ovakav udaljen unutrašnji govor smanjuje anksioznost i pomaže ljudima da bolje rade pod stresom. Kad umesto „ja” kažeš svoje ime, gledaš sebe spolja.",
+   "it": "## Parla a te stesso per nome\n===\nInvece di “Perché sono così nervoso?”, chiedi “Perché Alex è così nervoso?” Le ricerche di Kross hanno scoperto che questo dialogo interiore a distanza riduce l’ansia e aiuta a rendere meglio sotto stress. Passare da “io” al tuo nome ti mette all’esterno a guardare dentro.",
+   "pt-BR": "## Fale consigo pelo nome\n===\nEm vez de “Por que estou tão nervoso?”, pergunte “Por que o Alex está tão nervoso?” A pesquisa de Kross descobriu que esse tipo de conversa interna à distância reduz a ansiedade e ajuda as pessoas a render melhor sob estresse. Trocar o “eu” pelo seu nome coloca você do lado de fora, olhando para dentro.",
+   "el": "## Μίλα στον εαυτό σου με το όνομά σου\n===\nΑντί για «Γιατί είμαι τόσο αγχωμένος;», ρώτα «Γιατί είναι ο Άλεξ τόσο αγχωμένος;» Η έρευνα του Κρος βρήκε ότι αυτός ο αποστασιοποιημένος εσωτερικός λόγος μειώνει το άγχος και βοηθά τους ανθρώπους να αποδίδουν καλύτερα υπό πίεση. Αν αντί για «εγώ» πεις το όνομά σου, βλέπεις τον εαυτό σου απ’ έξω.",
+   "ro": "## Vorbește-ți pe nume\n===\nÎn loc de „De ce sunt atât de agitat?”, întreabă „De ce e Alex atât de agitat?” Cercetarea lui Kross a arătat că acest fel de dialog interior de la distanță scade anxietatea și îi ajută pe oameni să se descurce mai bine sub stres. Când treci de la „eu” la numele tău, te privești din afară."
+  },
+  {
+   "image": "images/source/7656205211509329183/5.jpg",
+   "efface": [
+    [
+     150,
+     330,
+     800,
+     800
+    ]
+   ],
+   "incruste": [
+    {
+     "image": "images/source/7701567488231755021/2.jpg",
+     "zone": [
+      222,
+      580,
+      165,
+      40
+     ],
+     "vers": [
+      222,
+      580
+     ],
+     "mode": "ecart"
+    }
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 340,
+    "bas": 545,
+    "largeur": 619,
+    "taille": 68.6,
+    "tailleTitre": 68.6,
+    "pas": 1.312,
+    "pasTitre": 1.312,
+    "para": 0,
+    "ancre": "bas",
+    "couleur": "rgb(242,242,243)",
+    "couleurTitre": "rgb(242,242,243)",
+    "police": "livre",
+    "titrePolice": "serif",
+    "justifie": true,
+    "justifieMax": 1.0,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "bloc2": {
+    "x": 232,
+    "y": 666,
+    "largeur": 615,
+    "taille": 34.8,
+    "tailleTitre": 34.8,
+    "pas": 1.149,
+    "pasTitre": 1.149,
+    "para": 40,
+    "ancre": "haut",
+    "couleur": "rgb(217,217,217)",
+    "couleurTitre": "rgb(217,217,217)",
+    "police": "livre",
+    "justifie": true,
+    "justifieMax": 3,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "app": true,
+   "artura": {
+    "en": "## Step back like a painter\n===\nPainters step away from the canvas to judge it. Looking at art trains the same habit. I use the Artura app: one masterpiece a day and the story behind it, in a few minutes.",
+    "hu": "## Lépj hátra, mint egy festő\n===\nA festők hátralépnek a vászontól, hogy megítéljék. A művészet nézése ugyanezt a szokást edzi. Én az Artura appot használom: napi egy remekmű és a mögötte álló történet, pár perc alatt.",
+    "sr": "## Odmakni se kao slikar\n===\nSlikari se odmaknu od platna da bi ga procenili. Gledanje umetnosti vežba istu naviku. Ja koristim aplikaciju Artura: jedno remek-delo dnevno i priču iza njega, za par minuta.",
+    "it": "## Fai un passo indietro come un pittore\n===\nI pittori si allontanano dalla tela per giudicarla. Guardare l’arte allena la stessa abitudine. Io uso l’app Artura: un capolavoro al giorno e la storia che c’è dietro, in pochi minuti.",
+    "pt-BR": "## Afaste-se como um pintor\n===\nPintores se afastam da tela para julgá-la. Olhar arte treina o mesmo hábito. Eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos.",
+    "el": "## Κάνε πίσω σαν ζωγράφος\n===\nΟι ζωγράφοι απομακρύνονται από τον καμβά για να τον κρίνουν. Το να κοιτάς τέχνη γυμνάζει την ίδια συνήθεια. Χρησιμοποιώ την εφαρμογή Artura: ένα αριστούργημα την ημέρα και την ιστορία πίσω του, σε λίγα λεπτά.",
+    "ro": "## Fă un pas înapoi ca un pictor\n===\nPictorii se îndepărtează de pânză ca s-o judece. Privitul artei antrenează același obicei. Eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute."
+   },
+   "en": "## Borrow other minds\n===\nDistance also comes from knowledge: the more fields you know, the more angles you can see a problem from. I use the Sophia app: short lessons written by teachers, a quiz after each one, ten minutes a day.",
+   "hu": "## Kölcsönözz más nézőpontokat\n===\nA távolság a tudásból is jön: minél több területet ismersz, annál több szögből látsz egy problémát. Én a Sophia appot használom: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc.",
+   "sr": "## Pozajmi tuđe poglede\n===\nDistanca dolazi i iz znanja: što više oblasti poznaješ, iz više uglova vidiš problem. Ja koristim aplikaciju Sophia: kratke lekcije koje pišu profesori, kviz posle svake, deset minuta dnevno.",
+   "it": "## Prendi in prestito altre menti\n===\nLa distanza viene anche dalla conoscenza: più campi conosci, più angolazioni hai per guardare un problema. Io uso l’app Sophia: brevi lezioni scritte da professori, un quiz dopo ognuna, dieci minuti al giorno.",
+   "pt-BR": "## Pegue emprestados outros olhares\n===\nA distância também vem do conhecimento: quanto mais áreas você conhece, mais ângulos tem para ver um problema. Eu uso o app Sophia: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia.",
+   "el": "## Δανείσου άλλες ματιές\n===\nΗ απόσταση έρχεται και από τη γνώση: όσο περισσότερα πεδία ξέρεις, τόσο περισσότερες γωνίες βλέπεις σε ένα πρόβλημα. Χρησιμοποιώ την εφαρμογή Sophia: σύντομα μαθήματα γραμμένα από καθηγητές, ένα κουίζ μετά από καθένα, δέκα λεπτά την ημέρα.",
+   "ro": "## Împrumută alte priviri\n===\nDistanța vine și din cunoaștere: cu cât știi mai multe domenii, cu atât vezi o problemă din mai multe unghiuri. Eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi."
+  },
+  {
+   "image": "images/source/7701567488231755021/5.jpg",
+   "efface": [
+    [
+     220,
+     330,
+     650,
+     340
+    ],
+    [
+     220,
+     718,
+     650,
+     256
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 330,
+    "bas": 635,
+    "largeur": 619,
+    "taille": 68.6,
+    "tailleTitre": 68.6,
+    "pas": 1.312,
+    "pasTitre": 1.312,
+    "para": 0,
+    "ancre": "bas",
+    "couleur": "rgb(242,242,243)",
+    "couleurTitre": "rgb(242,242,243)",
+    "police": "livre",
+    "titrePolice": "serif",
+    "justifie": true,
+    "justifieMax": 1.0,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "bloc2": {
+    "x": 232,
+    "y": 756,
+    "largeur": 615,
+    "taille": 34.8,
+    "tailleTitre": 34.8,
+    "pas": 1.149,
+    "pasTitre": 1.149,
+    "para": 40,
+    "ancre": "haut",
+    "couleur": "rgb(217,217,217)",
+    "couleurTitre": "rgb(217,217,217)",
+    "police": "livre",
+    "justifie": true,
+    "justifieMax": 3,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "## Ask, “What would I tell a friend?”\n===\nPicture a close friend bringing you the exact same situation. You’d probably be calmer, kinder, and more decisive with them than you are with yourself. Write that advice down, then take it.",
+   "hu": "## Kérdezd: „Mit mondanék egy barátomnak?”\n===\nKépzeld el, hogy egy közeli barátod pontosan ugyanezzel a helyzettel jön hozzád. Vele valószínűleg nyugodtabb, kedvesebb és határozottabb lennél, mint magaddal. Írd le azt a tanácsot, aztán fogadd meg.",
+   "sr": "## Pitaj: „Šta bih rekao prijatelju?”\n===\nZamisli da ti blizak prijatelj donese potpuno istu situaciju. Prema njemu bi verovatno bio smireniji, blaži i odlučniji nego prema sebi. Zapiši taj savet, pa ga poslušaj.",
+   "it": "## Chiediti: “Cosa direi a un amico?”\n===\nImmagina un caro amico che ti porta esattamente la stessa situazione. Con lui saresti probabilmente più calmo, più gentile e più deciso che con te stesso. Scrivi quel consiglio, poi seguilo.",
+   "pt-BR": "## Pergunte: “O que eu diria a um amigo?”\n===\nImagine um amigo próximo trazendo exatamente a mesma situação. Com ele, você provavelmente seria mais calmo, mais gentil e mais decidido do que é consigo mesmo. Escreva esse conselho e siga-o.",
+   "el": "## Ρώτα: «Τι θα έλεγα σε έναν φίλο;»\n===\nΦαντάσου έναν κοντινό φίλο να σου φέρνει ακριβώς την ίδια κατάσταση. Μαζί του θα ήσουν πιθανότατα πιο ήρεμος, πιο καλός και πιο αποφασιστικός απ’ ό,τι με τον εαυτό σου. Γράψε αυτή τη συμβουλή και ακολούθησέ την.",
+   "ro": "## Întreabă: „Ce i-aș spune unui prieten?”\n===\nImaginează-ți un prieten apropiat venind la tine cu exact aceeași situație. Cu el ai fi probabil mai calm, mai blând și mai hotărât decât ești cu tine. Scrie sfatul acela, apoi urmează-l."
+  },
+  {
+   "image": "images/source/7701567488231755021/6.jpg",
+   "efface": [
+    [
+     220,
+     330,
+     650,
+     250
+    ],
+    [
+     220,
+     628,
+     650,
+     260
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 330,
+    "bas": 545,
+    "largeur": 619,
+    "taille": 68.6,
+    "tailleTitre": 68.6,
+    "pas": 1.312,
+    "pasTitre": 1.312,
+    "para": 0,
+    "ancre": "bas",
+    "couleur": "rgb(242,242,243)",
+    "couleurTitre": "rgb(242,242,243)",
+    "police": "livre",
+    "titrePolice": "serif",
+    "justifie": true,
+    "justifieMax": 1.0,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "bloc2": {
+    "x": 232,
+    "y": 666,
+    "largeur": 615,
+    "taille": 35.5,
+    "tailleTitre": 35.5,
+    "pas": 1.126,
+    "pasTitre": 1.149,
+    "para": 40,
+    "ancre": "haut",
+    "couleur": "rgb(217,217,217)",
+    "couleurTitre": "rgb(217,217,217)",
+    "police": "livre",
+    "justifie": true,
+    "justifieMax": 3,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "## Zoom out in time\n===\nAsk, “How will Alex feel about this in a year? In ten?” Distance in time works like distance in perspective. It shrinks today’s panic down to its real size and makes the next step clearer.",
+   "hu": "## Nézd távolabbról az időben\n===\nKérdezd: „Mit fog érezni Alex ezzel kapcsolatban egy év múlva? Tíz év múlva?” Az időbeli távolság úgy működik, mint a nézőpontbeli. A mai pánikot a valódi méretére zsugorítja, és tisztábbá teszi a következő lépést.",
+   "sr": "## Odmakni se u vremenu\n===\nPitaj: „Kako će se Aleks osećati zbog ovoga za godinu dana? Za deset?” Udaljenost u vremenu deluje kao udaljenost u pogledu. Današnju paniku svodi na pravu meru i čini sledeći korak jasnijim.",
+   "it": "## Allarga lo sguardo nel tempo\n===\nChiedi: “Come si sentirà Alex per questo tra un anno? Tra dieci?” La distanza nel tempo funziona come la distanza di prospettiva. Riduce il panico di oggi alla sua vera misura e rende più chiaro il passo successivo.",
+   "pt-BR": "## Afaste-se no tempo\n===\nPergunte: “Como o Alex vai se sentir sobre isso daqui a um ano? Daqui a dez?” A distância no tempo funciona como a distância de perspectiva. Ela reduz o pânico de hoje ao tamanho real e deixa o próximo passo mais claro.",
+   "el": "## Κάνε ζουμ άουτ στον χρόνο\n===\nΡώτα: «Πώς θα νιώθει ο Άλεξ γι’ αυτό σε έναν χρόνο; Σε δέκα;» Η απόσταση στον χρόνο λειτουργεί όπως η απόσταση στην οπτική. Μικραίνει τον σημερινό πανικό στο πραγματικό του μέγεθος και κάνει πιο καθαρό το επόμενο βήμα.",
+   "ro": "## Privește de mai departe în timp\n===\nÎntreabă: „Ce va simți Alex despre asta peste un an? Peste zece?” Distanța în timp funcționează ca distanța de perspectivă. Micșorează panica de azi la mărimea ei reală și face pasul următor mai limpede."
+  }
+ ]
+}

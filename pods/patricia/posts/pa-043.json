@@ -1,0 +1,1960 @@
+{
+ "id": "pa-043",
+ "format": "remake",
+ "qualite": 80,
+ "source": {
+  "url": "https://www.tiktok.com/@gymbratzzzz/photo/7702234848693325069",
+  "vues": 31900,
+  "publie_le": "2026-10-29",
+  "accroche": "Every part of your ABS matters"
+ },
+ "titre": {
+  "fr": "Chaque partie de tes ABDOS compte",
+  "en": "Every part of your ABS matters",
+  "hu": "A HASAD minden része számít",
+  "sr": "Svaki deo tvojih TRBUŠNJAKA je važan",
+  "it": "Ogni parte dei tuoi ADDOMINALI conta",
+  "ro": "Fiecare parte a ABDOMENULUI contează",
+  "pt-BR": "Cada parte do seu ABDÔMEN importa"
+ },
+ "legendes": {
+  "fr": "enregistre pour ta prochaine séance abdos\n\n#abdos #gainage #muscu #gymgirl #pourtoi",
+  "en": "save for your next ab day\n\n#absworkout #abdomen #gymtok #gymgirl #girlswholift",
+  "hu": "mentsd el a következő hasedzésedre\n\n#hasizom #hasedzés #edzőterem #gymgirl #fyp",
+  "sr": "sačuvaj za sledeći trening stomaka\n\n#trbušnjaci #trening #teretana #gymgirl #fyp",
+  "it": "salvalo per il prossimo allenamento addominali\n\n#addominali #core #palestra #gymgirl #perte",
+  "ro": "salvează-l pentru următorul antrenament de abdomen\n\n#abdomen #abdominale #sala #gymgirl #pentrutine",
+  "pt-BR": "salva pro seu próximo treino de abdômen\n\n#abdomen #abdominal #academia #gymgirl #fyp"
+ },
+ "musique": {
+  "titre": "Amnesia X No Hands",
+  "url": "https://www.tiktok.com/music/amnesia-x-no-hands-7620616287584045838"
+ },
+ "notes": "Remake de @gymbratzzzz (compte modèle) : « Every part of your ABS matters » (32 k vues, 3,1 % d’enregistrements, 29/10/2026). SANS IA : ses 6 premières slides au pixel près ; ses textes sur photo retirés par retouche FSR (npm run fond), ses légendes et ses étiquettes sur noir effacées (`uni`) et réécrites dans les 7 langues : TikTok Sans comme le texte de TikTok, Albert Sans et Inter (OFL) pour ses grilles ; ses onglets noirs et ses étiquettes blanches à bord beige redessinés à la largeur du texte (`pastille`, `pastille_bord`) ; ses illustrations gardées. Sa 7e slide (la pub d’une autre appli) n’est pas reprise. Page Calyra ajoutée en 4e, au milieu, sur fond noir comme ses grilles : assez de protéines, et l’appli Calyra estime les calories et les macros d’une photo de l’assiette ; la vraie capture, libellés traduits.",
+ "images": {
+  "images/source/7702234848693325069/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7702234848693325069",
+   "slide": 1
+  },
+  "images/source/7702234848693325069/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7702234848693325069",
+   "slide": 2
+  },
+  "images/source/7702234848693325069/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7702234848693325069",
+   "slide": 3
+  },
+  "images/source/7702234848693325069/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7702234848693325069",
+   "slide": 4
+  },
+  "images/source/7702234848693325069/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7702234848693325069",
+   "slide": 5
+  },
+  "images/source/7702234848693325069/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7702234848693325069",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7702234848693325069/1.jpg",
+   "retouche": "images/retouche/7702234848693325069/1.jpg",
+   "effacer": [
+    {
+     "zone": [
+      76,
+      414,
+      932,
+      80
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      130,
+      560,
+      630,
+      122
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      456,
+      842,
+      84,
+      42
+     ],
+     "seuil": 215,
+     "dilate": 5
+    },
+    {
+     "zone": [
+      668,
+      897,
+      96,
+      42
+     ],
+     "seuil": 215,
+     "dilate": 5
+    },
+    {
+     "zone": [
+      678,
+      1092,
+      74,
+      38
+     ],
+     "seuil": 215,
+     "dilate": 5
+    },
+    {
+     "zone": [
+      452,
+      1116,
+      98,
+      38
+     ],
+     "seuil": 215,
+     "dilate": 5
+    }
+   ],
+   "zones": [
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      50,
+      408,
+      980,
+      90
+     ],
+     "taille": 64,
+     "pas": 1.2
+    },
+    {
+     "id": "s",
+     "type": "couverture",
+     "box": [
+      138,
+      555,
+      860,
+      130
+     ],
+     "taille": 50,
+     "pas": 1.28,
+     "align": "gauche"
+    },
+    {
+     "id": "d",
+     "type": "couverture",
+     "box": [
+      400,
+      840,
+      200,
+      44
+     ],
+     "taille": 32
+    },
+    {
+     "id": "u",
+     "type": "couverture",
+     "box": [
+      640,
+      896,
+      240,
+      44
+     ],
+     "taille": 32
+    },
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      620,
+      1090,
+      190,
+      40
+     ],
+     "taille": 30
+    },
+    {
+     "id": "o",
+     "type": "couverture",
+     "box": [
+      400,
+      1113,
+      200,
+      40
+     ],
+     "taille": 30
+    }
+   ],
+   "fr": {
+    "q": "Chaque partie de tes ABDOS compte",
+    "s": "– entraîne-les zone par zone\npour une sangle dessinée",
+    "d": "Profonds",
+    "u": "Haut",
+    "c": "Côtés",
+    "o": "Bas"
+   },
+   "en": {
+    "q": "Every part of your ABS matters",
+    "s": "– train them zone by zone\nfor a defined core",
+    "d": "Deep",
+    "u": "Upper",
+    "c": "Side",
+    "o": "Lower"
+   },
+   "hu": {
+    "q": "A HASAD minden része számít",
+    "s": "– edzd zónáról zónára\na kidolgozott törzsért",
+    "d": "Mély",
+    "u": "Felső",
+    "c": "Oldal",
+    "o": "Alsó"
+   },
+   "sr": {
+    "q": "Svaki deo tvojih TRBUŠNJAKA je važan",
+    "s": "– treniraj ih zonu po zonu\nza definisan trup",
+    "d": "Duboki",
+    "u": "Gornji",
+    "c": "Bočni",
+    "o": "Donji"
+   },
+   "it": {
+    "q": "Ogni parte dei tuoi ADDOMINALI conta",
+    "s": "– allenali zona per zona\nper un core definito",
+    "d": "Profondi",
+    "u": "Alti",
+    "c": "Laterali",
+    "o": "Bassi"
+   },
+   "ro": {
+    "q": "Fiecare parte a ABDOMENULUI contează",
+    "s": "– antrenează-l zonă cu zonă\npentru un trunchi definit",
+    "d": "Profund",
+    "u": "Superior",
+    "c": "Lateral",
+    "o": "Inferior"
+   },
+   "pt-BR": {
+    "q": "Cada parte do seu ABDÔMEN importa",
+    "s": "– treine zona por zona\npara um core definido",
+    "d": "Profundo",
+    "u": "Superior",
+    "c": "Lateral",
+    "o": "Inferior"
+   }
+  },
+  {
+   "image": "images/source/7702234848693325069/2.jpg",
+   "retouche": "images/retouche/7702234848693325069/2.jpg",
+   "effacer": [
+    {
+     "zone": [
+      130,
+      376,
+      820,
+      242
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      200,
+      1004,
+      302,
+      94
+     ],
+     "seuil": 225,
+     "dilate": 7,
+     "contour": true
+    },
+    {
+     "zone": [
+      566,
+      1004,
+      306,
+      82
+     ],
+     "seuil": 225,
+     "dilate": 7,
+     "contour": true
+    },
+    {
+     "zone": [
+      212,
+      1488,
+      294,
+      90
+     ],
+     "seuil": 225,
+     "dilate": 7,
+     "contour": true
+    },
+    {
+     "zone": [
+      572,
+      1488,
+      254,
+      86
+     ],
+     "seuil": 225,
+     "dilate": 7,
+     "contour": true
+    }
+   ],
+   "zones": [
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      90,
+      372,
+      900,
+      250
+     ],
+     "taille": 60,
+     "pas": 1.3
+    },
+    {
+     "id": "a",
+     "type": "texte",
+     "box": [
+      180,
+      1012,
+      350,
+      80
+     ],
+     "taille": 60,
+     "police": "fort",
+     "espace": -0.01,
+     "contour": true,
+     "contour_epais": 0.3,
+     "couleur": "#FFFFFF",
+     "efface": "aucun"
+    },
+    {
+     "id": "b",
+     "type": "texte",
+     "box": [
+      545,
+      1012,
+      355,
+      80
+     ],
+     "taille": 60,
+     "police": "fort",
+     "espace": -0.01,
+     "contour": true,
+     "contour_epais": 0.3,
+     "couleur": "#FFFFFF",
+     "efface": "aucun"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      185,
+      1494,
+      350,
+      80
+     ],
+     "taille": 60,
+     "police": "fort",
+     "espace": -0.01,
+     "contour": true,
+     "contour_epais": 0.3,
+     "couleur": "#FFFFFF",
+     "efface": "aucun"
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      548,
+      1494,
+      310,
+      80
+     ],
+     "taille": 60,
+     "police": "fort",
+     "espace": -0.01,
+     "contour": true,
+     "contour_epais": 0.3,
+     "couleur": "#FFFFFF",
+     "efface": "aucun"
+    }
+   ],
+   "fr": {
+    "q": "Pour avoir une sangle solide,\ntu dois entraîner les 4 parties\nde tes abdos",
+    "a": "Abdos hauts",
+    "b": "Abdos bas",
+    "c": "Obliques",
+    "d": "Profonds"
+   },
+   "en": {
+    "q": "To have a strong core,\nyou need to train all 4 parts\nof your abs",
+    "a": "Upper abs",
+    "b": "Lower abs",
+    "c": "Obliques",
+    "d": "Deep"
+   },
+   "hu": {
+    "q": "Az erős törzshöz\na hasad mind a 4 részét\nedzened kell",
+    "a": "Felső has",
+    "b": "Alsó has",
+    "c": "Ferdék",
+    "d": "Mély"
+   },
+   "sr": {
+    "q": "Za jak trup moraš\nda treniraš sva 4 dela\ntrbušnjaka",
+    "a": "Gornji",
+    "b": "Donji",
+    "c": "Kosi",
+    "d": "Duboki"
+   },
+   "it": {
+    "q": "Per avere un core forte,\ndevi allenare tutte e 4 le parti\ndei tuoi addominali",
+    "a": "Alti",
+    "b": "Bassi",
+    "c": "Obliqui",
+    "d": "Profondi"
+   },
+   "ro": {
+    "q": "Ca să ai un trunchi puternic,\ntrebuie să antrenezi toate cele 4\npărți ale abdomenului",
+    "a": "Superior",
+    "b": "Inferior",
+    "c": "Oblici",
+    "d": "Profund"
+   },
+   "pt-BR": {
+    "q": "Pra ter um core forte,\nvocê precisa treinar as 4 partes\ndo seu abdômen",
+    "a": "Superior",
+    "b": "Inferior",
+    "c": "Oblíquos",
+    "d": "Profundo"
+   }
+  },
+  {
+   "image": "images/source/7702234848693325069/3.jpg",
+   "zones": [
+    {
+     "id": "m",
+     "type": "masque",
+     "box": [
+      342,
+      910,
+      395,
+      106
+     ],
+     "efface": "uni"
+    },
+    {
+     "id": "x0",
+     "type": "masque",
+     "box": [
+      41,
+      840,
+      316,
+      46
+     ],
+     "efface": "uni"
+    },
+    {
+     "id": "h0",
+     "type": "texte",
+     "box": [
+      48,
+      789,
+      470,
+      56
+     ],
+     "taille": 39.3,
+     "police": "albert",
+     "espace": 0,
+     "pas": 1.1,
+     "couleur": "#FFFFFF",
+     "align": "gauche",
+     "efface": "aucun",
+     "pastille": "#000000",
+     "pastille_marge": [
+      16,
+      10
+     ],
+     "pastille_rayon": 16,
+     "pastille_min": 314
+    },
+    {
+     "id": "l0",
+     "type": "texte",
+     "box": [
+      47,
+      843,
+      500,
+      40
+     ],
+     "taille": 35.9,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.1,
+     "couleur": "#FFFFFF",
+     "align": "gauche",
+     "efface": "aucun"
+    },
+    {
+     "id": "x1",
+     "type": "masque",
+     "box": [
+      705,
+      838,
+      343,
+      42
+     ],
+     "efface": "uni"
+    },
+    {
+     "id": "h1",
+     "type": "texte",
+     "box": [
+      561,
+      789,
+      470,
+      56
+     ],
+     "taille": 36.3,
+     "police": "albert",
+     "espace": 0,
+     "pas": 1.1,
+     "couleur": "#FFFFFF",
+     "align": "droite",
+     "efface": "aucun",
+     "pastille": "#000000",
+     "pastille_marge": [
+      16,
+      10
+     ],
+     "pastille_rayon": 16,
+     "pastille_min": 310
+    },
+    {
+     "id": "l1",
+     "type": "texte",
+     "box": [
+      542,
+      841,
+      500,
+      40
+     ],
+     "taille": 32.5,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.1,
+     "couleur": "#FFFFFF",
+     "align": "droite",
+     "efface": "aucun"
+    },
+    {
+     "id": "x2",
+     "type": "masque",
+     "box": [
+      42,
+      1652,
+      301,
+      37
+     ],
+     "efface": "uni"
+    },
+    {
+     "id": "h2",
+     "type": "texte",
+     "box": [
+      48,
+      1601,
+      470,
+      56
+     ],
+     "taille": 39.7,
+     "police": "albert",
+     "espace": 0,
+     "pas": 1.1,
+     "couleur": "#FFFFFF",
+     "align": "gauche",
+     "efface": "aucun",
+     "pastille": "#000000",
+     "pastille_marge": [
+      16,
+      10
+     ],
+     "pastille_rayon": 16,
+     "pastille_min": 285
+    },
+    {
+     "id": "l2",
+     "type": "texte",
+     "box": [
+      48,
+      1655,
+      500,
+      40
+     ],
+     "taille": 35.8,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.1,
+     "couleur": "#FFFFFF",
+     "align": "gauche",
+     "efface": "aucun"
+    },
+    {
+     "id": "x3",
+     "type": "masque",
+     "box": [
+      704,
+      1655,
+      321,
+      45
+     ],
+     "efface": "uni"
+    },
+    {
+     "id": "h3",
+     "type": "texte",
+     "box": [
+      556,
+      1603,
+      470,
+      56
+     ],
+     "taille": 38.2,
+     "police": "albert",
+     "espace": 0,
+     "pas": 1.1,
+     "couleur": "#FFFFFF",
+     "align": "droite",
+     "efface": "aucun",
+     "pastille": "#000000",
+     "pastille_marge": [
+      16,
+      10
+     ],
+     "pastille_rayon": 16,
+     "pastille_min": 314
+    },
+    {
+     "id": "l3",
+     "type": "texte",
+     "box": [
+      519,
+      1658,
+      500,
+      40
+     ],
+     "taille": 35.5,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.1,
+     "couleur": "#FFFFFF",
+     "align": "droite",
+     "efface": "aucun"
+    },
+    {
+     "id": "p",
+     "type": "titre",
+     "box": [
+      140,
+      924,
+      800,
+      84
+     ],
+     "taille": 61,
+     "police": "inter_demi",
+     "espace": 0,
+     "couleur": "#111111",
+     "efface": "aucun",
+     "pastille": "#FFFFFF",
+     "pastille_marge": [
+      30,
+      20
+     ],
+     "pastille_rayon": 14,
+     "pastille_bord": [
+      "#A58458",
+      5,
+      1
+     ]
+    }
+   ],
+   "fr": {
+    "p": "ABDOS DU HAUT",
+    "h0": "Crunchs déclinés",
+    "l0": "- cible le haut des abdos",
+    "h1": "Relevés de jambes suspendu",
+    "l1": "- vise le haut des abdos",
+    "h2": "Crunchs à la poulie",
+    "l2": "- tension constante",
+    "h3": "Crunchs inversés",
+    "l3": "- isole le haut des abdos"
+   },
+   "en": {
+    "p": "UPPER ABS",
+    "h0": "Decline crunches",
+    "l0": "- targets upper abs",
+    "h1": "Hanging leg raises",
+    "l1": "- focuses on upper abs",
+    "h2": "Cable crunches",
+    "l2": "- constant tension",
+    "h3": "Reverse crunches",
+    "l3": "- isolates upper abs"
+   },
+   "hu": {
+    "p": "FELSŐ HAS",
+    "h0": "Döntött hasprés",
+    "l0": "- a felső hasat célozza",
+    "h1": "Függő lábemelés",
+    "l1": "- a felső hasra fókuszál",
+    "h2": "Kábeles hasprés",
+    "l2": "- folyamatos feszülés",
+    "h3": "Fordított hasprés",
+    "l3": "- a felső hasat izolálja"
+   },
+   "sr": {
+    "p": "GORNJI TRBUH",
+    "h0": "Kranč na kosoj klupi",
+    "l0": "- cilja gornji trbuh",
+    "h1": "Podizanje nogu u visu",
+    "l1": "- fokus na gornjem trbuhu",
+    "h2": "Kranč na sajli",
+    "l2": "- stalna tenzija",
+    "h3": "Obrnuti kranč",
+    "l3": "- izoluje gornji trbuh"
+   },
+   "it": {
+    "p": "ADDOME ALTO",
+    "h0": "Crunch in declino",
+    "l0": "- lavora gli addominali alti",
+    "h1": "Leg raise alla sbarra",
+    "l1": "- punta agli addominali alti",
+    "h2": "Crunch al cavo",
+    "l2": "- tensione costante",
+    "h3": "Crunch inverso",
+    "l3": "- isola gli addominali alti"
+   },
+   "ro": {
+    "p": "ABDOMEN SUPERIOR",
+    "h0": "Abdomene declinate",
+    "l0": "- țintesc abdomenul superior",
+    "h1": "Ridicări de picioare atârnat",
+    "l1": "- pe abdomenul superior",
+    "h2": "Crunch la cablu",
+    "l2": "- tensiune constantă",
+    "h3": "Crunch inversat",
+    "l3": "- izolează abdomenul superior"
+   },
+   "pt-BR": {
+    "p": "ABDÔMEN SUPERIOR",
+    "h0": "Abdominal declinado",
+    "l0": "- foca no abdômen superior",
+    "h1": "Elevação de pernas suspensa",
+    "l1": "- foco no abdômen superior",
+    "h2": "Abdominal na polia",
+    "l2": "- tensão constante",
+    "h3": "Abdominal reverso",
+    "l3": "- isola o abdômen superior"
+   }
+  },
+  {
+   "fond": "#000000",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      250,
+      960,
+      150
+     ],
+     "taille": 70,
+     "couleur": "#FFFFFF"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      110,
+      410,
+      860,
+      230
+     ],
+     "taille": 44,
+     "couleur": "#FFFFFF"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      260,
+      690,
+      560,
+      1090
+     ]
+    }
+   ],
+   "fr": {
+    "t": "Et pour qu’ils poussent : assez de protéines",
+    "c": "je prends mon assiette en photo dans l’appli Calyra, elle estime les calories et les macros",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Voir tout",
+     "calcium": "Calcium"
+    }
+   },
+   "en": {
+    "t": "And to make them grow: enough protein",
+    "c": "I snap my plate in the Calyra app and it estimates the calories and macros",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "És hogy nőjenek: elég fehérje",
+    "c": "lefotózom a tányérom a Calyra alkalmazásban, és megbecsüli a kalóriákat és a makrókat",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "A da bi rasli: dovoljno proteina",
+    "c": "slikam tanjir u aplikaciji Calyra i ona proceni kalorije i makroe",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "E per farli crescere: abbastanza proteine",
+    "c": "fotografo il piatto con l’app Calyra e lei stima calorie e macro",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t": "Iar ca să crească: destule proteine",
+    "c": "îmi fotografiez farfuria în aplicația Calyra și ea estimează caloriile și macro-urile",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t": "E pra eles crescerem: proteína suficiente",
+    "c": "tiro foto do prato no app Calyra e ele estima as calorias e os macros",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  },
+  {
+   "image": "images/source/7702234848693325069/4.jpg",
+   "zones": [
+    {
+     "id": "m",
+     "type": "masque",
+     "box": [
+      337,
+      892,
+      405,
+      107
+     ],
+     "efface": "uni"
+    },
+    {
+     "id": "x0",
+     "type": "masque",
+     "box": [
+      27,
+      822,
+      320,
+      47
+     ],
+     "efface": "uni"
+    },
+    {
+     "id": "h0",
+     "type": "texte",
+     "box": [
+      32,
+      772,
+      470,
+      56
+     ],
+     "taille": 40.6,
+     "police": "albert",
+     "espace": 0,
+     "pas": 1.1,
+     "couleur": "#FFFFFF",
+     "align": "gauche",
+     "efface": "aucun",
+     "pastille": "#000000",
+     "pastille_marge": [
+      16,
+      10
+     ],
+     "pastille_rayon": 16,
+     "pastille_min": 191
+    },
+    {
+     "id": "l0",
+     "type": "texte",
+     "box": [
+      33,
+      825,
+      500,
+      40
+     ],
+     "taille": 37.2,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.1,
+     "couleur": "#FFFFFF",
+     "align": "gauche",
+     "efface": "aucun"
+    },
+    {
+     "id": "x1",
+     "type": "masque",
+     "box": [
+      708,
+      822,
+      350,
+      39
+     ],
+     "efface": "uni"
+    },
+    {
+     "id": "h1",
+     "type": "texte",
+     "box": [
+      582,
+      773,
+      470,
+      56
+     ],
+     "taille": 37.4,
+     "police": "albert",
+     "espace": 0,
+     "pas": 1.1,
+     "couleur": "#FFFFFF",
+     "align": "droite",
+     "efface": "aucun",
+     "pastille": "#000000",
+     "pastille_marge": [
+      16,
+      10
+     ],
+     "pastille_rayon": 16,
+     "pastille_min": 308
+    },
+    {
+     "id": "l1",
+     "type": "texte",
+     "box": [
+      552,
+      825,
+      500,
+      40
+     ],
+     "taille": 33.8,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.1,
+     "couleur": "#FFFFFF",
+     "align": "droite",
+     "efface": "aucun"
+    },
+    {
+     "id": "x2",
+     "type": "masque",
+     "box": [
+      32,
+      1649,
+      314,
+      47
+     ],
+     "efface": "uni"
+    },
+    {
+     "id": "h2",
+     "type": "texte",
+     "box": [
+      38,
+      1598,
+      470,
+      56
+     ],
+     "taille": 40.1,
+     "police": "albert",
+     "espace": 0,
+     "pas": 1.1,
+     "couleur": "#FFFFFF",
+     "align": "gauche",
+     "efface": "aucun",
+     "pastille": "#000000",
+     "pastille_marge": [
+      16,
+      10
+     ],
+     "pastille_rayon": 16,
+     "pastille_min": 376
+    },
+    {
+     "id": "l2",
+     "type": "texte",
+     "box": [
+      38,
+      1652,
+      500,
+      40
+     ],
+     "taille": 36.5,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.1,
+     "couleur": "#FFFFFF",
+     "align": "gauche",
+     "efface": "aucun"
+    },
+    {
+     "id": "x3",
+     "type": "masque",
+     "box": [
+      629,
+      1652,
+      434,
+      36
+     ],
+     "efface": "uni"
+    },
+    {
+     "id": "h3",
+     "type": "texte",
+     "box": [
+      468,
+      1603,
+      470,
+      56
+     ],
+     "taille": 37.3,
+     "police": "albert",
+     "espace": 0,
+     "pas": 1.1,
+     "couleur": "#FFFFFF",
+     "align": "droite",
+     "efface": "aucun",
+     "pastille": "#000000",
+     "pastille_marge": [
+      16,
+      10
+     ],
+     "pastille_rayon": 16,
+     "pastille_min": 268
+    },
+    {
+     "id": "l3",
+     "type": "texte",
+     "box": [
+      557,
+      1655,
+      500,
+      40
+     ],
+     "taille": 30.3,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.1,
+     "couleur": "#FFFFFF",
+     "align": "droite",
+     "efface": "aucun"
+    },
+    {
+     "id": "p",
+     "type": "titre",
+     "box": [
+      140,
+      904,
+      800,
+      84
+     ],
+     "taille": 61,
+     "police": "inter_demi",
+     "espace": 0,
+     "couleur": "#111111",
+     "efface": "aucun",
+     "pastille": "#FFFFFF",
+     "pastille_marge": [
+      30,
+      20
+     ],
+     "pastille_rayon": 14,
+     "pastille_bord": [
+      "#A58458",
+      2,
+      7
+     ]
+    }
+   ],
+   "fr": {
+    "p": "ABDOS DU BAS",
+    "h0": "Relevés de jambes",
+    "l0": "- cible le bas des abdos",
+    "h1": "Crunchs inversés",
+    "l1": "- vise le bas des abdos",
+    "h2": "Relevés de genoux suspendu",
+    "l2": "- cible le bas des abdos",
+    "h3": "Crunchs à la poulie",
+    "l3": "- tension constante sur le bas"
+   },
+   "en": {
+    "p": "LOWER ABS",
+    "h0": "Leg raises",
+    "l0": "- targets lower abs",
+    "h1": "Reverse crunches",
+    "l1": "- focuses on lower abs",
+    "h2": "Hanging knee raises",
+    "l2": "- targets lower abs",
+    "h3": "Cable crunches",
+    "l3": "- constant tension on lower abs"
+   },
+   "hu": {
+    "p": "ALSÓ HAS",
+    "h0": "Lábemelés",
+    "l0": "- az alsó hasat célozza",
+    "h1": "Fordított hasprés",
+    "l1": "- az alsó hasra fókuszál",
+    "h2": "Függő térdemelés",
+    "l2": "- az alsó hasat célozza",
+    "h3": "Kábeles hasprés",
+    "l3": "- állandó feszülés az alsó hason"
+   },
+   "sr": {
+    "p": "DONJI TRBUH",
+    "h0": "Podizanje nogu",
+    "l0": "- cilja donji trbuh",
+    "h1": "Obrnuti kranč",
+    "l1": "- fokus na donjem trbuhu",
+    "h2": "Podizanje kolena u visu",
+    "l2": "- cilja donji trbuh",
+    "h3": "Kranč na sajli",
+    "l3": "- stalna tenzija na donjem trbuhu"
+   },
+   "it": {
+    "p": "ADDOME BASSO",
+    "h0": "Leg raise",
+    "l0": "- lavora gli addominali bassi",
+    "h1": "Crunch inverso",
+    "l1": "- punta agli addominali bassi",
+    "h2": "Knee raise alla sbarra",
+    "l2": "- lavora gli addominali bassi",
+    "h3": "Crunch al cavo",
+    "l3": "- tensione costante in basso"
+   },
+   "ro": {
+    "p": "ABDOMEN INFERIOR",
+    "h0": "Ridicări de picioare",
+    "l0": "- țintesc abdomenul inferior",
+    "h1": "Crunch inversat",
+    "l1": "- pe abdomenul inferior",
+    "h2": "Ridicări de genunchi atârnat",
+    "l2": "- țintesc abdomenul inferior",
+    "h3": "Crunch la cablu",
+    "l3": "- tensiune pe abdomenul inferior"
+   },
+   "pt-BR": {
+    "p": "ABDÔMEN INFERIOR",
+    "h0": "Elevação de pernas",
+    "l0": "- foca no abdômen inferior",
+    "h1": "Abdominal reverso",
+    "l1": "- foco no abdômen inferior",
+    "h2": "Elevação de joelhos suspensa",
+    "l2": "- foca no abdômen inferior",
+    "h3": "Abdominal na polia",
+    "l3": "- tensão constante no abdômen"
+   }
+  },
+  {
+   "image": "images/source/7702234848693325069/5.jpg",
+   "zones": [
+    {
+     "id": "m",
+     "type": "masque",
+     "box": [
+      358,
+      904,
+      363,
+      109
+     ],
+     "efface": "uni"
+    },
+    {
+     "id": "x0",
+     "type": "masque",
+     "box": [
+      42,
+      852,
+      270,
+      41
+     ],
+     "efface": "uni"
+    },
+    {
+     "id": "h0",
+     "type": "texte",
+     "box": [
+      48,
+      807,
+      470,
+      56
+     ],
+     "taille": 33.6,
+     "police": "albert",
+     "espace": 0,
+     "pas": 1.1,
+     "couleur": "#FFFFFF",
+     "align": "gauche",
+     "efface": "aucun",
+     "pastille": "#000000",
+     "pastille_marge": [
+      16,
+      10
+     ],
+     "pastille_rayon": 16,
+     "pastille_min": 330
+    },
+    {
+     "id": "l0",
+     "type": "texte",
+     "box": [
+      48,
+      855,
+      500,
+      40
+     ],
+     "taille": 33.1,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.1,
+     "couleur": "#FFFFFF",
+     "align": "gauche",
+     "efface": "aucun"
+    },
+    {
+     "id": "x1",
+     "type": "masque",
+     "box": [
+      699,
+      850,
+      352,
+      41
+     ],
+     "efface": "uni"
+    },
+    {
+     "id": "h1",
+     "type": "texte",
+     "box": [
+      429,
+      804,
+      470,
+      56
+     ],
+     "taille": 33.3,
+     "police": "albert",
+     "espace": 0,
+     "pas": 1.1,
+     "couleur": "#FFFFFF",
+     "align": "droite",
+     "efface": "aucun",
+     "pastille": "#000000",
+     "pastille_marge": [
+      16,
+      10
+     ],
+     "pastille_rayon": 16,
+     "pastille_min": 177
+    },
+    {
+     "id": "l1",
+     "type": "texte",
+     "box": [
+      545,
+      853,
+      500,
+      40
+     ],
+     "taille": 31.6,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.1,
+     "couleur": "#FFFFFF",
+     "align": "droite",
+     "efface": "aucun"
+    },
+    {
+     "id": "x2",
+     "type": "masque",
+     "box": [
+      42,
+      1650,
+      266,
+      39
+     ],
+     "efface": "uni"
+    },
+    {
+     "id": "h2",
+     "type": "texte",
+     "box": [
+      51,
+      1604,
+      470,
+      56
+     ],
+     "taille": 34.5,
+     "police": "albert",
+     "espace": 0,
+     "pas": 1.1,
+     "couleur": "#FFFFFF",
+     "align": "gauche",
+     "efface": "aucun",
+     "pastille": "#000000",
+     "pastille_marge": [
+      16,
+      10
+     ],
+     "pastille_rayon": 16,
+     "pastille_min": 228
+    },
+    {
+     "id": "l2",
+     "type": "texte",
+     "box": [
+      48,
+      1653,
+      500,
+      40
+     ],
+     "taille": 32.6,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.1,
+     "couleur": "#FFFFFF",
+     "align": "gauche",
+     "efface": "aucun"
+    },
+    {
+     "id": "x3",
+     "type": "masque",
+     "box": [
+      666,
+      1651,
+      276,
+      41
+     ],
+     "efface": "uni"
+    },
+    {
+     "id": "h3",
+     "type": "texte",
+     "box": [
+      470,
+      1606,
+      470,
+      56
+     ],
+     "taille": 31.3,
+     "police": "albert",
+     "espace": 0,
+     "pas": 1.1,
+     "couleur": "#FFFFFF",
+     "align": "droite",
+     "efface": "aucun",
+     "pastille": "#000000",
+     "pastille_marge": [
+      16,
+      10
+     ],
+     "pastille_rayon": 16,
+     "pastille_min": 250
+    },
+    {
+     "id": "l3",
+     "type": "texte",
+     "box": [
+      436,
+      1654,
+      500,
+      40
+     ],
+     "taille": 32.9,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.1,
+     "couleur": "#FFFFFF",
+     "align": "droite",
+     "efface": "aucun"
+    },
+    {
+     "id": "p",
+     "type": "titre",
+     "box": [
+      140,
+      918,
+      800,
+      84
+     ],
+     "taille": 61,
+     "police": "inter_demi",
+     "espace": 0,
+     "couleur": "#111111",
+     "efface": "aucun",
+     "pastille": "#FFFFFF",
+     "pastille_marge": [
+      30,
+      20
+     ],
+     "pastille_rayon": 14,
+     "pastille_bord": [
+      "#A58458",
+      3,
+      9
+     ]
+    }
+   ],
+   "fr": {
+    "p": "OBLIQUES",
+    "h0": "Woodchoppers à la poulie",
+    "l0": "- cible les obliques",
+    "h1": "Gainage latéral",
+    "l1": "- renforce les obliques",
+    "h2": "Russian twists",
+    "l2": "- cible les obliques",
+    "h3": "Flexions latérales poulie",
+    "l3": "- isole les obliques"
+   },
+   "en": {
+    "p": "OBLIQUES",
+    "h0": "Cable woodchoppers",
+    "l0": "- targets obliques",
+    "h1": "Side planks",
+    "l1": "- builds oblique strength",
+    "h2": "Russian twists",
+    "l2": "- targets obliques",
+    "h3": "Cable side bends",
+    "l3": "- isolates obliques"
+   },
+   "hu": {
+    "p": "FERDE HASIZMOK",
+    "h0": "Kábeles favágó",
+    "l0": "- a ferdéket célozza",
+    "h1": "Oldalplank",
+    "l1": "- erősíti a ferdéket",
+    "h2": "Orosz csavarás",
+    "l2": "- a ferdéket célozza",
+    "h3": "Kábeles oldalhajlítás",
+    "l3": "- a ferdéket izolálja"
+   },
+   "sr": {
+    "p": "KOSI MIŠIĆI",
+    "h0": "Drvoseča na sajli",
+    "l0": "- cilja kose mišiće",
+    "h1": "Bočni plank",
+    "l1": "- jača kose mišiće",
+    "h2": "Ruski twist",
+    "l2": "- cilja kose mišiće",
+    "h3": "Bočni pregib na sajli",
+    "l3": "- izoluje kose mišiće"
+   },
+   "it": {
+    "p": "OBLIQUI",
+    "h0": "Woodchopper al cavo",
+    "l0": "- lavora gli obliqui",
+    "h1": "Plank laterale",
+    "l1": "- rinforza gli obliqui",
+    "h2": "Russian twist",
+    "l2": "- lavora gli obliqui",
+    "h3": "Piegamenti laterali al cavo",
+    "l3": "- isola gli obliqui"
+   },
+   "ro": {
+    "p": "OBLICI",
+    "h0": "Woodchopper la cablu",
+    "l0": "- țintește oblicii",
+    "h1": "Planșă laterală",
+    "l1": "- întărește oblicii",
+    "h2": "Russian twist",
+    "l2": "- țintește oblicii",
+    "h3": "Înclinări laterale la cablu",
+    "l3": "- izolează oblicii"
+   },
+   "pt-BR": {
+    "p": "OBLÍQUOS",
+    "h0": "Lenhador na polia",
+    "l0": "- trabalha os oblíquos",
+    "h1": "Prancha lateral",
+    "l1": "- fortalece os oblíquos",
+    "h2": "Russian twist",
+    "l2": "- trabalha os oblíquos",
+    "h3": "Flexão lateral na polia",
+    "l3": "- isola os oblíquos"
+   }
+  },
+  {
+   "image": "images/source/7702234848693325069/6.jpg",
+   "zones": [
+    {
+     "id": "m",
+     "type": "masque",
+     "box": [
+      352,
+      904,
+      375,
+      106
+     ],
+     "efface": "uni"
+    },
+    {
+     "id": "x0",
+     "type": "masque",
+     "box": [
+      41,
+      836,
+      321,
+      38
+     ],
+     "efface": "uni"
+    },
+    {
+     "id": "h0",
+     "type": "texte",
+     "box": [
+      46,
+      791,
+      470,
+      56
+     ],
+     "taille": 34.5,
+     "police": "albert",
+     "espace": 0,
+     "pas": 1.1,
+     "couleur": "#FFFFFF",
+     "align": "gauche",
+     "efface": "aucun",
+     "pastille": "#000000",
+     "pastille_marge": [
+      16,
+      10
+     ],
+     "pastille_rayon": 16,
+     "pastille_min": 88
+    },
+    {
+     "id": "l0",
+     "type": "texte",
+     "box": [
+      47,
+      839,
+      338,
+      40
+     ],
+     "taille": 33.0,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.1,
+     "couleur": "#FFFFFF",
+     "align": "gauche",
+     "efface": "aucun"
+    },
+    {
+     "id": "x1",
+     "type": "masque",
+     "box": [
+      705,
+      840,
+      355,
+      36
+     ],
+     "efface": "uni"
+    },
+    {
+     "id": "h1",
+     "type": "texte",
+     "box": [
+      412,
+      792,
+      470,
+      56
+     ],
+     "taille": 31.6,
+     "police": "albert",
+     "espace": 0,
+     "pas": 1.1,
+     "couleur": "#FFFFFF",
+     "align": "droite",
+     "efface": "aucun",
+     "pastille": "#000000",
+     "pastille_marge": [
+      16,
+      10
+     ],
+     "pastille_rayon": 16,
+     "pastille_min": 156
+    },
+    {
+     "id": "l1",
+     "type": "texte",
+     "box": [
+      702,
+      843,
+      352,
+      40
+     ],
+     "taille": 26.2,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.1,
+     "couleur": "#FFFFFF",
+     "align": "droite",
+     "efface": "aucun"
+    },
+    {
+     "id": "x2",
+     "type": "masque",
+     "box": [
+      41,
+      1534,
+      297,
+      40
+     ],
+     "efface": "uni"
+    },
+    {
+     "id": "h2",
+     "type": "texte",
+     "box": [
+      48,
+      1487,
+      470,
+      56
+     ],
+     "taille": 33.7,
+     "police": "albert",
+     "espace": 0,
+     "pas": 1.1,
+     "couleur": "#FFFFFF",
+     "align": "gauche",
+     "efface": "aucun",
+     "pastille": "#000000",
+     "pastille_marge": [
+      16,
+      10
+     ],
+     "pastille_rayon": 16,
+     "pastille_min": 271
+    },
+    {
+     "id": "l2",
+     "type": "texte",
+     "box": [
+      47,
+      1537,
+      500,
+      40
+     ],
+     "taille": 32.4,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.1,
+     "couleur": "#FFFFFF",
+     "align": "gauche",
+     "efface": "aucun"
+    },
+    {
+     "id": "x3",
+     "type": "masque",
+     "box": [
+      649,
+      1536,
+      396,
+      42
+     ],
+     "efface": "uni"
+    },
+    {
+     "id": "h3",
+     "type": "texte",
+     "box": [
+      489,
+      1488,
+      470,
+      56
+     ],
+     "taille": 31.5,
+     "police": "albert",
+     "espace": 0,
+     "pas": 1.1,
+     "couleur": "#FFFFFF",
+     "align": "droite",
+     "efface": "aucun",
+     "pastille": "#000000",
+     "pastille_marge": [
+      16,
+      10
+     ],
+     "pastille_rayon": 16,
+     "pastille_min": 298
+    },
+    {
+     "id": "l3",
+     "type": "texte",
+     "box": [
+      539,
+      1539,
+      500,
+      40
+     ],
+     "taille": 32.1,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.1,
+     "couleur": "#FFFFFF",
+     "align": "droite",
+     "efface": "aucun"
+    },
+    {
+     "id": "p",
+     "type": "titre",
+     "box": [
+      140,
+      916,
+      800,
+      84
+     ],
+     "taille": 61,
+     "police": "inter_demi",
+     "espace": 0,
+     "couleur": "#111111",
+     "efface": "aucun",
+     "pastille": "#FFFFFF",
+     "pastille_marge": [
+      30,
+      20
+     ],
+     "pastille_rayon": 14,
+     "pastille_bord": [
+      "#A58458",
+      1,
+      7
+     ]
+    }
+   ],
+   "fr": {
+    "p": "ABDOS PROFONDS",
+    "h0": "Gainage",
+    "l0": "- active la sangle profonde",
+    "h1": "Dead bugs",
+    "l1": "- abdos profonds, stabilité",
+    "h2": "Hollow body hold",
+    "l2": "- engage les abdos profonds",
+    "h3": "Roll-out sur swiss ball",
+    "l3": "- renforce la sangle profonde"
+   },
+   "en": {
+    "p": "DEEP ABS",
+    "h0": "Plank",
+    "l0": "- activates deep core",
+    "h1": "Dead bugs",
+    "l1": "- trains deep abs and stability",
+    "h2": "Hollow body hold",
+    "l2": "- engages deep abs",
+    "h3": "Stability ball rollouts",
+    "l3": "- builds deep core strength"
+   },
+   "hu": {
+    "p": "MÉLY HASIZMOK",
+    "h0": "Plank",
+    "l0": "- aktiválja a mély törzset",
+    "h1": "Dead bug",
+    "l1": "- mély has és stabilitás",
+    "h2": "Hollow body tartás",
+    "l2": "- a mély hasizmokat dolgoztatja",
+    "h3": "Fitball roll-out",
+    "l3": "- erősíti a mély törzset"
+   },
+   "sr": {
+    "p": "DUBOKI MIŠIĆI",
+    "h0": "Plank",
+    "l0": "- aktivira duboki trup",
+    "h1": "Dead bug",
+    "l1": "- duboki trup i stabilnost",
+    "h2": "Hollow body držanje",
+    "l2": "- angažuje duboke trbušnjake",
+    "h3": "Rollout na pilates lopti",
+    "l3": "- jača duboki trup"
+   },
+   "it": {
+    "p": "ADDOME PROFONDO",
+    "h0": "Plank",
+    "l0": "- attiva il core profondo",
+    "h1": "Dead bug",
+    "l1": "- addome profondo e stabilità",
+    "h2": "Hollow body hold",
+    "l2": "- attiva gli addominali profondi",
+    "h3": "Rollout con fitball",
+    "l3": "- rinforza il core profondo"
+   },
+   "ro": {
+    "p": "ABDOMEN PROFUND",
+    "h0": "Planșă",
+    "l0": "- activează trunchiul profund",
+    "h1": "Dead bug",
+    "l1": "- trunchi profund, stabilitate",
+    "h2": "Hollow body hold",
+    "l2": "- implică abdomenul profund",
+    "h3": "Rollout pe minge",
+    "l3": "- întărește trunchiul profund"
+   },
+   "pt-BR": {
+    "p": "ABDÔMEN PROFUNDO",
+    "h0": "Prancha",
+    "l0": "- ativa o core profundo",
+    "h1": "Dead bug",
+    "l1": "- core profundo e estabilidade",
+    "h2": "Hollow body hold",
+    "l2": "- ativa o abdômen profundo",
+    "h3": "Rollout na bola suíça",
+    "l3": "- fortalece o core profundo"
+   }
+  }
+ ]
+}

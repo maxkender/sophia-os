@@ -15,7 +15,11 @@
     "it": "i sintomi strani dell'ansia che nessuno ti spiega",
     "pt-BR": "os sintomas estranhos da ansiedade que ninguém te explica",
     "ro": "simptomele ciudate ale anxietății pe care nimeni nu ți le explică",
-    "tr": "kimsenin sana anlatmadığı garip kaygı belirtileri"
+    "tr": "kimsenin sana anlatmadığı garip kaygı belirtileri",
+    "de": "die seltsamen angstsymptome, die dir niemand erklärt",
+    "el": "τα περίεργα συμπτώματα του άγχους που κανείς δεν σου εξηγεί",
+    "es-419": "los síntomas raros de la ansiedad que nadie te explica",
+    "sk": "zvláštne príznaky úzkosti, ktoré ti nikto nevysvetlí"
   },
   "legendes": {
     "fr": "t'es pas folle, c'est ton anxiété <3\n\n#santementale #anxiete #pourtoi",
@@ -25,7 +29,11 @@
     "it": "non sei pazza, è la tua ansia <3\n\n#salutementale #ansia #perte",
     "pt-BR": "você não está louca, é a sua ansiedade <3\n\n#saudemental #ansiedade #fyp",
     "ro": "nu ești nebună, e anxietatea ta <3\n\n#sanatatemintala #anxietate #fyp",
-    "tr": "deli değilsin, bu senin kaygın <3\n\n#ruhsağlığı #kaygı #keşfet"
+    "tr": "deli değilsin, bu senin kaygın <3\n\n#ruhsağlığı #kaygı #keşfet",
+    "de": "du bist nicht verrückt, das ist deine angst <3\n\n#mentalegesundheit #angst #fyp",
+    "el": "δεν είσαι τρελή, είναι το άγχος σου <3\n\n#ψυχικήυγεία #άγχος #fyp",
+    "es-419": "no estás loca, es tu ansiedad <3\n\n#saludmental #ansiedad #parati",
+    "sk": "nie si blázon, to je tvoja úzkosť <3\n\n#dusevnezdravie #uzkost #fyp"
   },
   "musique": {
     "titre": "original sound - susi",
@@ -114,7 +122,7 @@
         }
       ],
       "fr": {
-        "t": "les symptômes bizarres de l'anxiété que personne ne t'explique",
+        "t": "les symptômes bizarres de l'anxiété que personne\nne t'explique",
         "s": "par une fille qui en a vécu plus d'un"
       },
       "en": {
@@ -144,6 +152,22 @@
       "tr": {
         "t": "kimsenin sana anlatmadığı garip kaygı belirtileri",
         "s": "birden fazlasını yaşamış bir kızdan"
+      },
+      "de": {
+        "t": "die seltsamen angstsymptome, die dir niemand erklärt",
+        "s": "von einem mädchen, das mehr als eins davon erlebt hat"
+      },
+      "el": {
+        "t": "τα περίεργα συμπτώματα του άγχους που κανείς δεν σου εξηγεί",
+        "s": "από ένα κορίτσι που έχει ζήσει πάνω\nαπό ένα"
+      },
+      "es-419": {
+        "t": "los síntomas raros de la ansiedad que nadie\nte explica",
+        "s": "de una chica que ha vivido más de uno"
+      },
+      "sk": {
+        "t": "zvláštne príznaky úzkosti, ktoré ti nikto nevysvetlí",
+        "s": "od dievčaťa, ktoré ich zažilo viac"
       }
     },
     {
@@ -192,6 +216,22 @@
       "tr": {
         "t": "1.durmadan esnemek",
         "c": "yorgun olmadan esniyorsun: vücudun sen fark etmeden _hava arıyor_."
+      },
+      "de": {
+        "t": "1.ständiges gähnen",
+        "c": "du gähnst, ohne müde zu sein: dein körper _sucht nach luft_, ohne dass du es merkst."
+      },
+      "el": {
+        "t": "1.συνεχόμενα χασμουρητά",
+        "c": "χασμουριέσαι χωρίς να είσαι κουρασμένη: το σώμα σου _ψάχνει αέρα_ χωρίς να το ξέρεις."
+      },
+      "es-419": {
+        "t": "1.los bostezos seguidos",
+        "c": "bostezas sin estar cansada: tu cuerpo _busca aire_ sin que lo sepas."
+      },
+      "sk": {
+        "t": "1.ustavičné zívanie",
+        "c": "zívaš, aj keď nie si unavená: tvoje telo _hľadá vzduch_ bez toho, aby si o tom vedela."
       }
     },
     {
@@ -240,6 +280,22 @@
       "tr": {
         "t": "2.irkilmeler",
         "c": "çarpan bir kapı, seslenilen adın ve kalbin _bir anda hızlanıyor_."
+      },
+      "de": {
+        "t": "2.schreckhaftigkeit",
+        "c": "eine tür knallt, jemand ruft deinen namen, und dein herz _rast sofort los_."
+      },
+      "el": {
+        "t": "2.τα τινάγματα",
+        "c": "μια πόρτα που χτυπάει, κάποιος φωνάζει το όνομά σου, και η καρδιά σου _παίρνει φωτιά_."
+      },
+      "es-419": {
+        "t": "2.los sobresaltos",
+        "c": "una puerta que se azota, alguien grita tu nombre, y tu corazón _se acelera de golpe_."
+      },
+      "sk": {
+        "t": "2.zľaknutie",
+        "c": "buchnú dvere, niekto zakričí tvoje meno a tvoje srdce _sa hneď rozbúši_."
       }
     },
     {
@@ -288,6 +344,22 @@
       "tr": {
         "t": "3.uyanınca yorgunluk",
         "c": "sekiz saat uyuyup _zaten bitkin_ kalkıyorsun, sanki bütün gece koşmuşsun gibi."
+      },
+      "de": {
+        "t": "3.müde beim aufwachen",
+        "c": "du schläfst acht stunden und stehst _schon erschöpft_ auf, als wärst du die ganze\nnacht gerannt."
+      },
+      "el": {
+        "t": "3.η κούραση όταν ξυπνάς",
+        "c": "κοιμάσαι οχτώ ώρες και σηκώνεσαι _ήδη εξαντλημένη_, σαν να έτρεχες όλη νύχτα."
+      },
+      "es-419": {
+        "t": "3.el cansancio al despertar",
+        "c": "duermes ocho horas y te levantas _ya agotada_, como si hubieras corrido toda la noche."
+      },
+      "sk": {
+        "t": "3.únava po prebudení",
+        "c": "spíš osem hodín a vstávaš _už vyčerpaná_, akoby si celú noc behala."
       }
     },
     {
@@ -342,6 +414,22 @@
       "tr": {
         "t": "4.seni durmadan kaygılandıran düşünceler",
         "c": "aynı endişe gün boyu geri geliyor, _her şey yolundayken bile_.\n\nkafamı boşaltmak için Artura uygulamasını kullanıyorum: sanatı öğrenerek kaygıyı azaltmak için yaratıldı, her seferinde bir tablo. ve bende\nişe yaradı."
+      },
+      "de": {
+        "t": "4.gedanken, die dir ständig angst machen",
+        "c": "dieselbe sorge kommt den ganzen tag zurück, _selbst wenn alles gut ist_.\n\nich nutze, um meinen kopf freizukriegen, die app Artura: sie wurde entwickelt, um angst durch das kennenlernen von kunst zu reduzieren, ein gemälde nach dem anderen. und bei mir\nhat’s funktioniert."
+      },
+      "el": {
+        "t": "4.σκέψεις που σε\nαγχώνουν συνέχεια",
+        "c": "η ίδια ανησυχία γυρίζει όλη μέρα, _ακόμα κι όταν όλα πάνε καλά_.\n\nγια να αδειάζω το μυαλό μου, χρησιμοποιώ την εφαρμογή Artura: δημιουργήθηκε για να μειώνει το άγχος μαθαίνοντας για την τέχνη, έναν πίνακα τη φορά. και σε μένα έπιασε."
+      },
+      "es-419": {
+        "t": "4.los pensamientos que te angustian sin parar",
+        "c": "la misma preocupación vuelve todo el día, _aunque todo esté bien_.\n\npara vaciar mi cabeza, uso la app Artura: fue creada para reducir la ansiedad aprendiendo sobre arte, una pintura a la vez. y a mí\nme funcionó."
+      },
+      "sk": {
+        "t": "4.myšlienky, ktoré ťa\nstále trápia",
+        "c": "tá istá starosť sa vracia celý deň, _aj keď je všetko v poriadku_.\n\naby som si vyčistila hlavu, používam aplikáciu Artura: vznikla na to, aby znižovala úzkosť cez učenie o umení, jeden obraz po druhom. a u mňa to zabralo."
       }
     },
     {
@@ -390,6 +478,22 @@
       "tr": {
         "t": "5.unutkanlıklar",
         "c": "bir kelimeyi, bir ismi, ne diyeceğini unutuyorsun. kafan _endişelenmekle fazla meşgul_."
+      },
+      "de": {
+        "t": "5.blackouts",
+        "c": "du vergisst ein wort, einen namen, was du sagen wolltest. dein kopf ist _zu beschäftigt mit sorgen_."
+      },
+      "el": {
+        "t": "5.τα κενά μνήμης",
+        "c": "ξεχνάς μια λέξη, ένα όνομα, αυτό που ήθελες να πεις. το μυαλό σου είναι _πολύ απασχολημένο με την ανησυχία_."
+      },
+      "es-419": {
+        "t": "5.los lapsus de memoria",
+        "c": "olvidas una palabra, un nombre, lo que ibas a decir. tu cabeza está _demasiado_\n_ocupada preocupándose_."
+      },
+      "sk": {
+        "t": "5.výpadky pamäti",
+        "c": "zabudneš slovo, meno, čo si chcela povedať. tvoja hlava je _príliš zaneprázdnená obavami_."
       }
     },
     {
@@ -438,6 +542,22 @@
       "tr": {
         "t": "6.dayanılmaz sesler",
         "c": "müzik, ağzını şapırdatanlar, televizyon: her şey _birden çok yüksek_."
+      },
+      "de": {
+        "t": "6.unerträgliche geräusche",
+        "c": "musik, leute, die kauen, der fernseher: alles ist _plötzlich zu laut_."
+      },
+      "el": {
+        "t": "6.οι αφόρητοι θόρυβοι",
+        "c": "η μουσική, όσοι μασάνε, η τηλεόραση: όλα είναι _ξαφνικά πολύ δυνατά_."
+      },
+      "es-419": {
+        "t": "6.los ruidos insoportables",
+        "c": "la música, la gente masticando, la tele: todo está _demasiado fuerte de repente_."
+      },
+      "sk": {
+        "t": "6.neznesiteľné zvuky",
+        "c": "hudba, ľudia, čo mľaskajú, telka: všetko je _zrazu príliš hlasné_."
       }
     },
     {
@@ -486,6 +606,22 @@
       "tr": {
         "t": "7.soğuk eller",
         "c": "sıcak bir yerde bile ellerin buz gibi: vücudun _kanı en önemli yerlere saklıyor_."
+      },
+      "de": {
+        "t": "7.kalte hände",
+        "c": "selbst im warmen sind deine hände eiskalt: dein körper _spart das blut fürs wesentliche_."
+      },
+      "el": {
+        "t": "7.τα κρύα χέρια",
+        "c": "ακόμα και στη ζέστη, τα χέρια σου είναι παγωμένα: το σώμα σου _κρατάει το αίμα για_\n_τα βασικά_."
+      },
+      "es-419": {
+        "t": "7.las manos frías",
+        "c": "aunque haga calor, tus manos están heladas: tu cuerpo _guarda la sangre para lo esencial_."
+      },
+      "sk": {
+        "t": "7.studené ruky",
+        "c": "aj v teple máš ľadové ruky: tvoje telo _šetrí krv na to podstatné_."
       }
     },
     {
@@ -534,6 +670,22 @@
       "tr": {
         "t": "8.tutulmuş ense",
         "c": "omuzlardan şakaklara her şey gergin ve çoğu zaman _baş ağrısıyla_ bitiyor."
+      },
+      "de": {
+        "t": "8.ein steifer nacken",
+        "c": "von den schultern bis zu den schläfen ist alles verspannt, und oft endet es _mit kopfweh_."
+      },
+      "el": {
+        "t": "8.ο πιασμένος αυχένας",
+        "c": "από τους ώμους ως τους κροτάφους όλα είναι σφιγμένα, και συχνά καταλήγει _σε πονοκέφαλο_."
+      },
+      "es-419": {
+        "t": "8.el cuello tieso",
+        "c": "de los hombros a las sienes todo está tenso, y muchas veces termina _en dolor de cabeza_."
+      },
+      "sk": {
+        "t": "8.stuhnutý krk",
+        "c": "od ramien po spánky je všetko napäté a často to skončí _bolesťou hlavy_."
       }
     },
     {
@@ -582,6 +734,22 @@
       "tr": {
         "t": "9.kesilen iştah",
         "c": "farkında olmadan öğün atlıyorsun, _miden_\n_düğüm düğüm_."
+      },
+      "de": {
+        "t": "9.kein appetit",
+        "c": "du lässt mahlzeiten aus, ohne es zu merken, _dein magen ist wie zugeschnürt_."
+      },
+      "el": {
+        "t": "9.η όρεξη που κόβεται",
+        "c": "χάνεις γεύματα χωρίς να το καταλάβεις, _το στομάχι σου είναι κόμπος_."
+      },
+      "es-419": {
+        "t": "9.el apetito cortado",
+        "c": "te saltas comidas sin darte cuenta, _tienes el estómago hecho nudo_."
+      },
+      "sk": {
+        "t": "9.stratená chuť do jedla",
+        "c": "vynechávaš jedlá a ani si to nevšimneš, _žalúdok máš stiahnutý_."
       }
     },
     {
@@ -629,6 +797,18 @@
       },
       "tr": {
         "c": "deli değilsin, bu senin kaygın\nkaydet ve takip et <3"
+      },
+      "de": {
+        "c": "du bist nicht verrückt, das ist\ndeine angst\nspeichern und folgen <3"
+      },
+      "el": {
+        "c": "δεν είσαι τρελή, είναι το άγχος σου\nαποθήκευσε και κάνε follow <3"
+      },
+      "es-419": {
+        "c": "no estás loca, es tu ansiedad\nguarda y sígueme <3"
+      },
+      "sk": {
+        "c": "nie si blázon, to je tvoja úzkosť\nulož si to a sleduj ma <3"
       }
     }
   ]

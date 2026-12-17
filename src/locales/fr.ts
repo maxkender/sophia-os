@@ -7237,6 +7237,14 @@ export const fr = {
           "Fantôme depuis le mercredi {{date}} : n'a jamais reçu de post (warm-up pas fini). Mis de côté (plus de posts, hors des pods et des stats), contrat ouvert : il revient si son dossier est prêt ou son départ reporté, sinon le Kill du samedi décide.",
       },
     },
+    fantomesPosteur: {
+      titre: "Ton compte {{handle}} est en pause",
+      texte: "Rien n'a été publié sur ce compte depuis ton démarrage, alors on l'a mis en pause. Toujours partant ? Appuie sur le bouton pour le remettre en route.",
+      bouton: "Je suis là, désolé, je peux commencer",
+      revenu: "Bon retour ! Ton compte est de nouveau actif : tes posts apparaîtront ici.",
+      coupe: "Ce compte a été arrêté samedi et ne peut pas revenir. Écris-nous dans Help.",
+      erreur: "Ça n'a pas marché. Réessaie, ou écris-nous dans Help.",
+    },
     etapes: {
       legende: "Étapes : Account not created → Not warming up → Warming up → Ready → Posting · week N (Inactive : plus de 4 jours sans post) → Fantôme (mis de côté le mercredi, rien publié) → Stopped / Dormant",
       filtre: "Étapes",

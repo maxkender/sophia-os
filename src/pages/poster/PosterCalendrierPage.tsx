@@ -39,6 +39,7 @@ import { BoutonAbsence } from "@/features/absences/BoutonAbsence";
 import { DemandeHandle } from "@/features/onboarding/DemandeHandle";
 import { IdentiteACopier } from "@/features/onboarding/IdentiteACopier";
 import { StartWarmupHandle } from "@/features/onboarding/StartWarmupHandle";
+import { CartesFantomesPosteur } from "@/features/fantomes/CarteFantomePosteur";
 import { lireMaPremiereSemaine } from "@/features/onboarding/cinqEtapesApi";
 import { BandeauCohorteRuul, FriseCohorteRuul } from "@/features/onboarding/CohorteRuulCalendrier";
 import { ajouterJours, formaterJour, partiesParis, premierPaiementRuul } from "@/features/onboarding/datesRuul";
@@ -441,6 +442,8 @@ export function PosterCalendrierPage() {
 
       {/* Compte recréé (0368) : quoi faire, en haut de son espace. */}
       <BandeauRecreation actif={Boolean(user?.id)} />
+      {/* 1136 (Adrien, 17/12) : un compte fantôme dont le warm-up était lancé : « I'm here, sorry, I can start ». */}
+      <CartesFantomesPosteur comptes={comptes} />
 
       {/* 21/11 (Max) : posteur RUUL pas prêt : le bloc « Get paid » tout en haut (impossible à fermer). */}
       <BlocGetPaid />

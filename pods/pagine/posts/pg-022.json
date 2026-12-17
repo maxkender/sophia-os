@@ -1,380 +1,457 @@
 {
- "id": "pg-022",
- "format": "remake",
- "source": {
-  "url": "https://www.tiktok.com/@pagine.disciplina/photo/7701731598177209633",
-  "vues": 232200,
-  "publie_le": "2026-10-28",
-  "accroche": "Per i prossimi 100 giorni, mantieni queste 7 abitudini senza barare, e a febbraio 2027 nessuno ti riconoscerà più:"
- },
- "titre": {
-  "it": "100 giorni, 7 abitudini, irriconoscibile a marzo",
-  "en": "100 days, 7 habits, unrecognizable by March",
-  "hu": "100 nap, 7 szokás, márciusra felismerhetetlen",
-  "sr": "100 dana, 7 navika, neprepoznatljiva u martu",
-  "pt-BR": "100 dias, 7 hábitos, irreconhecível em março",
-  "ro": "100 de zile, 7 obiceiuri, de nerecunoscut în martie",
-  "tr": "100 gün, 7 alışkanlık, martta tanınmaz hâlde"
- },
- "legendes": {
-  "it": "100 giorni, 7 abitudini, irriconoscibile a marzo 📖 quale non riusciresti mai a tenere? #disciplina #abitudini #crescitapersonale #motivazione",
-  "en": "100 days, 7 habits, unrecognizable by March 📖 which one could you never stick to? #discipline #habits #selfgrowth #motivation",
-  "hu": "100 nap, 7 szokás, márciusra felismerhetetlen 📖 melyiket nem tudnád tartani? #fegyelem #szokások #önfejlesztés #motiváció",
-  "sr": "100 dana, 7 navika, neprepoznatljiva u martu 📖 koje se nikad ne bi držala? #disciplina #navike #ličnirazvoj #motivacija",
-  "pt-BR": "100 dias, 7 hábitos, irreconhecível em março 📖 qual você nunca conseguiria manter? #disciplina #hábitos #crescimentopessoal #motivação",
-  "ro": "100 de zile, 7 obiceiuri, de nerecunoscut în martie 📖 pe care n-ai reuși niciodată să-l ții? #disciplina #obiceiuri #dezvoltarepersonala #motivatie",
-  "tr": "100 gün, 7 alışkanlık, martta tanınmaz hâlde 📖 hangisini asla sürdüremezdin? #disiplin #alışkanlıklar #kişiselgelişim #motivasyon"
- },
- "musique": {
-  "titre": "původní zvuk",
-  "url": "https://www.tiktok.com/music/pu-vodni-zvuk-7654987775238621974"
- },
- "notes": "Remake du 10/12 (Posts prouvés à refaire, 4e : 232 k). SES 9 pages au pixel près (veille du 10/12), son texte effacé et réécrit à ses tailles (titres 56,4 px, texte 47,1 px, interligne 1,39, ses puces décalées comme les siennes ; couverture 61,3 px ; fin 45,3 px). Jamais de conseil de santé (Adrien, 09/12 : on refait tout, sans sauter) : « zero caffè » (le calo delle 16, il sonno, l’ansia) devient « zero serie TV » ; « 100 squat al giorno » (le gambe) devient « 100 pagine a settimana » ; « 30 vegetali diversi » (digestione e pelle) devient « 30 parole nuove a settimana » ; « il tuo conto e la tua pancia » devient « il tuo conto » ; « a divertirti gratis » devient « senza spendere » ; « Post-it » (marque) devient « foglietti ». « A febbraio 2027 » devient « a marzo 2027 » (100 jours à partir du 10/12). Sa page 2 (BedOut, son icône) devient la page Sophia : la phrase vraie, sans logo ni capture (Adrien, 02/12). Sa fin (220 px de haut) prend le grain de sa page 8 (`papier`). Son #bedout est retiré de la légende.",
- "images": {
-  "images/source/7701731598177209633/1.jpg": {
-   "source": "sa slide",
-   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7701731598177209633",
-   "slide": 1
+  "id": "pg-022",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@pagine.disciplina/photo/7701731598177209633",
+    "vues": 232200,
+    "publie_le": "2026-10-28",
+    "accroche": "Per i prossimi 100 giorni, mantieni queste 7 abitudini senza barare, e a febbraio 2027 nessuno ti riconoscerà più:"
   },
-  "images/source/7701731598177209633/2.jpg": {
-   "source": "sa slide",
-   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7701731598177209633",
-   "slide": 2
+  "titre": {
+    "it": "100 giorni, 7 abitudini, irriconoscibile a marzo",
+    "en": "100 days, 7 habits, unrecognizable by March",
+    "hu": "100 nap, 7 szokás, márciusra felismerhetetlen",
+    "sr": "100 dana, 7 navika, neprepoznatljiva u martu",
+    "pt-BR": "100 dias, 7 hábitos, irreconhecível em março",
+    "ro": "100 de zile, 7 obiceiuri, de nerecunoscut în martie",
+    "tr": "100 gün, 7 alışkanlık, martta tanınmaz hâlde",
+    "pl": "100 dni, 7 nawyków, nie do poznania w marcu",
+    "el": "100 μέρες, 7 συνήθειες, αγνώριστη τον Μάρτιο",
+    "fr": "100 jours, 7 habitudes, méconnaissable en mars",
+    "sk": "100 dní, 7 návykov, v marci ťa nespoznajú",
+    "de": "100 Tage, 7 Gewohnheiten, im März nicht wiederzuerkennen",
+    "cs": "100 dní, 7 návyků, v březnu tě nepoznají",
+    "lt": "100 dienų, 7 įpročiai, kovą tavęs nepažins"
   },
-  "images/source/7701731598177209633/3.jpg": {
-   "source": "sa slide",
-   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7701731598177209633",
-   "slide": 3
+  "legendes": {
+    "it": "100 giorni, 7 abitudini, irriconoscibile a marzo 📖 quale non riusciresti mai a tenere? #disciplina #abitudini #crescitapersonale #motivazione",
+    "en": "100 days, 7 habits, unrecognizable by March 📖 which one could you never stick to? #discipline #habits #selfgrowth #motivation",
+    "hu": "100 nap, 7 szokás, márciusra felismerhetetlen 📖 melyiket nem tudnád tartani? #fegyelem #szokások #önfejlesztés #motiváció",
+    "sr": "100 dana, 7 navika, neprepoznatljiva u martu 📖 koje se nikad ne bi držala? #disciplina #navike #ličnirazvoj #motivacija",
+    "pt-BR": "100 dias, 7 hábitos, irreconhecível em março 📖 qual você nunca conseguiria manter? #disciplina #hábitos #crescimentopessoal #motivação",
+    "ro": "100 de zile, 7 obiceiuri, de nerecunoscut în martie 📖 pe care n-ai reuși niciodată să-l ții? #disciplina #obiceiuri #dezvoltarepersonala #motivatie",
+    "tr": "100 gün, 7 alışkanlık, martta tanınmaz hâlde 📖 hangisini asla sürdüremezdin? #disiplin #alışkanlıklar #kişiselgelişim #motivasyon",
+    "pl": "100 dni, 7 nawyków, nie do poznania w marcu 📖 którego nie dałabyś rady utrzymać? #dyscyplina #nawyki #rozwójosobisty #motywacja",
+    "el": "100 μέρες, 7 συνήθειες, αγνώριστη τον Μάρτιο 📖 ποια δεν θα μπορούσες ποτέ να κρατήσεις; #πειθαρχία #συνήθειες #προσωπικήανάπτυξη #κίνητρο",
+    "fr": "100 jours, 7 habitudes, méconnaissable en mars 📖 laquelle tu ne pourrais jamais tenir ? #discipline #habitudes #developpementpersonnel #motivation",
+    "sk": "100 dní, 7 návykov, v marci ťa nespoznajú 📖 ktorý by si nikdy nevydržala? #disciplína #návyky #osobnýrast #motivácia",
+    "de": "100 Tage, 7 Gewohnheiten, im März nicht wiederzuerkennen 📖 welche würdest du nie durchhalten? #disziplin #gewohnheiten #persönlichkeitsentwicklung #motivation",
+    "cs": "100 dní, 7 návyků, v březnu tě nepoznají 📖 který bys nikdy nevydržela? #disciplína #návyky #osobnírozvoj #motivace",
+    "lt": "100 dienų, 7 įpročiai, kovą tavęs nepažins 📖 kurio niekada neišlaikytum? #disciplina #įpročiai #asmeninisaugimas #motyvacija"
   },
-  "images/source/7701731598177209633/4.jpg": {
-   "source": "sa slide",
-   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7701731598177209633",
-   "slide": 4
+  "musique": {
+    "titre": "původní zvuk",
+    "url": "https://www.tiktok.com/music/pu-vodni-zvuk-7654987775238621974"
   },
-  "images/source/7701731598177209633/5.jpg": {
-   "source": "sa slide",
-   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7701731598177209633",
-   "slide": 5
+  "notes": "Remake du 10/12 (Posts prouvés à refaire, 4e : 232 k). SES 9 pages au pixel près (veille du 10/12), son texte effacé et réécrit à ses tailles (titres 56,4 px, texte 47,1 px, interligne 1,39, ses puces décalées comme les siennes ; couverture 61,3 px ; fin 45,3 px). Jamais de conseil de santé (Adrien, 09/12 : on refait tout, sans sauter) : « zero caffè » (le calo delle 16, il sonno, l’ansia) devient « zero serie TV » ; « 100 squat al giorno » (le gambe) devient « 100 pagine a settimana » ; « 30 vegetali diversi » (digestione e pelle) devient « 30 parole nuove a settimana » ; « il tuo conto e la tua pancia » devient « il tuo conto » ; « a divertirti gratis » devient « senza spendere » ; « Post-it » (marque) devient « foglietti ». « A febbraio 2027 » devient « a marzo 2027 » (100 jours à partir du 10/12). Sa page 2 (BedOut, son icône) devient la page Sophia : la phrase vraie, sans logo ni capture (Adrien, 02/12). Sa fin (220 px de haut) prend le grain de sa page 8 (`papier`). Son #bedout est retiré de la légende.",
+  "images": {
+    "images/source/7701731598177209633/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7701731598177209633",
+      "slide": 1
+    },
+    "images/source/7701731598177209633/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7701731598177209633",
+      "slide": 2
+    },
+    "images/source/7701731598177209633/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7701731598177209633",
+      "slide": 3
+    },
+    "images/source/7701731598177209633/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7701731598177209633",
+      "slide": 4
+    },
+    "images/source/7701731598177209633/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7701731598177209633",
+      "slide": 5
+    },
+    "images/source/7701731598177209633/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7701731598177209633",
+      "slide": 6
+    },
+    "images/source/7701731598177209633/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7701731598177209633",
+      "slide": 7
+    },
+    "images/source/7701731598177209633/8.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7701731598177209633",
+      "slide": 8
+    },
+    "images/source/7701731598177209633/9.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7701731598177209633",
+      "slide": 9
+    }
   },
-  "images/source/7701731598177209633/6.jpg": {
-   "source": "sa slide",
-   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7701731598177209633",
-   "slide": 6
-  },
-  "images/source/7701731598177209633/7.jpg": {
-   "source": "sa slide",
-   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7701731598177209633",
-   "slide": 7
-  },
-  "images/source/7701731598177209633/8.jpg": {
-   "source": "sa slide",
-   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7701731598177209633",
-   "slide": 8
-  },
-  "images/source/7701731598177209633/9.jpg": {
-   "source": "sa slide",
-   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7701731598177209633",
-   "slide": 9
-  }
- },
- "slides": [
-  {
-   "image": "images/source/7701731598177209633/1.jpg",
-   "efface": [
-    [
-     91,
-     542,
-     720,
-     342
-    ]
-   ],
-   "bloc": {
-    "x": 109,
-    "y": 560,
-    "bas": 866,
-    "largeur": 708,
-    "taille": 61.3,
-    "pas": 1.03,
-    "para": 0,
-    "ancre": "centre",
-    "limite": 1114
-   },
-   "it": "Per i **prossimi 100 giorni**,\nmantieni queste 7 abitudini\nsenza barare, e **a marzo\n2027** nessuno ti\nriconoscerà più:",
-   "en": "For the **next 100 days**, keep these 7 habits without cheating, and **by March 2027** nobody will recognize you:",
-   "hu": "A **következő 100 napban** tartsd meg ezt a 7 szokást csalás nélkül, és **2027 márciusára** senki sem fog felismerni:",
-   "sr": "Narednih **100 dana** drži se ovih 7 navika bez varanja, i **u martu 2027.** niko te neće prepoznati:",
-   "pt-BR": "Nos **próximos 100 dias**, mantenha estes 7 hábitos sem trapacear, e **em março de 2027** ninguém vai te reconhecer:",
-   "ro": "În **următoarele 100 de zile**, ține aceste 7 obiceiuri fără să trișezi, și **în martie 2027** nu te va mai recunoaște nimeni:",
-   "tr": "**Önümüzdeki 100 gün** bu 7 alışkanlığı hile yapmadan sürdür, **Mart 2027’de** kimse seni tanımayacak:"
-  },
-  {
-   "image": "images/source/7701731598177209633/2.jpg",
-   "efface": [
-    [
-     102,
-     102,
-     940,
-     960
-    ]
-   ],
-   "bloc": {
-    "x": 120,
-    "y": 120,
-    "bas": 961,
-    "largeur": 880,
-    "taille": 47.1,
-    "tailleTitre": 56.4,
-    "pas": 1.39,
-    "pasTitre": 1.135,
-    "para": 34.5,
-    "ancre": "haut",
-    "limite": 1142,
-    "decalagePuce": 0.36,
-    "retraitPuce": 1.4,
-    "ecartPuce": 4
-   },
-   "sophia": {},
-   "it": "## **1. Alzati prima delle 6, anche\nnel weekend:**\n\nLa mattina nessuno ti disturba. Perfetto per:\n• Muoverti\n• I tuoi progetti\n• Una colazione con calma\n\nLa cosa più difficile è non riaddormentarsi. I primi dieci minuti li passo a imparare qualcosa con l’app Sophia: dieci minuti al giorno, brevi lezioni scritte da professori, e un quiz dopo ognuna.",
-   "en": "## **1. Get up before 6, even on weekends:**\n\nNobody bothers you in the morning. Perfect for:\n• Moving\n• Your projects\n• A slow breakfast\n\nThe hardest part is not going back to sleep. I spend the first ten minutes learning something with the Sophia app: ten minutes a day, short lessons written by teachers, and a quiz after each one.",
-   "hu": "## **1. Kelj 6 előtt, hétvégén is:**\n\nReggel senki nem zavar. Tökéletes arra, hogy:\n• Mozogj\n• A saját terveiddel foglalkozz\n• Nyugodtan reggelizz\n\nA legnehezebb nem visszaaludni. Én az első tíz percben tanulok valamit a Sophia alkalmazással: napi tíz perc, tanárok által írt rövid leckék, és mindegyik után egy kvíz.",
-   "sr": "## **1. Ustaj pre 6, čak i vikendom:**\n\nUjutru te niko ne uznemirava. Savršeno za:\n• Kretanje\n• Tvoje projekte\n• Doručak na miru\n\nNajteže je ne zaspati ponovo. Ja prvih deset minuta učim nešto novo sa aplikacijom Sophia: deset minuta dnevno, kratke lekcije koje pišu profesori, i kviz posle svake.",
-   "pt-BR": "## **1. Acorde antes das 6, até no fim de semana:**\n\nDe manhã ninguém te incomoda. Perfeito para:\n• Se mexer\n• Seus projetos\n• Um café da manhã com calma\n\nO mais difícil é não voltar a dormir. Eu passo os primeiros dez minutos aprendendo algo com o app Sophia: dez minutos por dia, aulas curtas escritas por professores, e um quiz depois de cada uma.",
-   "ro": "## **1. Trezește-te înainte de 6, chiar și în weekend:**\n\nDimineața nu te deranjează nimeni. Perfect pentru:\n• Mișcare\n• Proiectele tale\n• Un mic dejun în liniște\n\nCel mai greu e să nu adormi la loc. Eu primele zece minute le petrec învățând ceva cu aplicația Sophia: zece minute pe zi, lecții scurte scrise de profesori, și un quiz după fiecare.",
-   "tr": "## **1. Hafta sonu bile 6’dan önce kalk:**\n\nSabahları kimse seni rahatsız etmez. Şunlar için mükemmel:\n• Hareket etmek\n• Kendi projelerin\n• Sakin bir kahvaltı\n\nEn zoru tekrar uyumamak. Ben ilk on dakikayı Sophia uygulamasıyla bir şey öğrenerek geçiriyorum: günde on dakika, öğretmenlerin yazdığı kısa dersler ve her birinin ardından bir test."
-  },
-  {
-   "image": "images/source/7701731598177209633/3.jpg",
-   "efface": [
-    [
-     123,
-     275,
-     916,
-     810
-    ]
-   ],
-   "bloc": {
-    "x": 141,
-    "y": 293,
-    "bas": 1067,
-    "largeur": 880,
-    "taille": 47.1,
-    "tailleTitre": 56.4,
-    "pas": 1.39,
-    "pasTitre": 1.135,
-    "para": 34.5,
-    "ancre": "haut",
-    "limite": 1122,
-    "decalagePuce": 0.36,
-    "retraitPuce": 1.4,
-    "ecartPuce": 4
-   },
-   "it": "## **2. Telefono in bianco e nero per\n100 giorni:**\n\nSembra una sciocchezza, ma senza colori le\napp annoiano subito.\n\nCosa cambia:\n• Scrolli la metà\n• Molli il telefono prima\n• Finalmente alzi la testa\n\nCi vogliono 30 secondi nelle impostazioni\ndi accessibilità.",
-   "en": "## **2. Black-and-white phone for 100 days:**\n\nIt sounds silly, but without color, apps get boring fast.\n\nWhat changes:\n• You scroll half as much\n• You put the phone down sooner\n• You finally look up\n\nIt takes 30 seconds in your accessibility settings.",
-   "hu": "## **2. Fekete-fehér telefon 100 napig:**\n\nButaságnak tűnik, de színek nélkül az appok hamar unalmasak lesznek.\n\nMi változik:\n• Feleannyit görgetsz\n• Hamarabb leteszed a telefont\n• Végre felnézel\n\n30 másodperc a kisegítő lehetőségek beállításaiban.",
-   "sr": "## **2. Crno-beli telefon 100 dana:**\n\nDeluje glupo, ali bez boja aplikacije brzo dosade.\n\nŠta se menja:\n• Skroluješ upola manje\n• Ranije ostaviš telefon\n• Konačno podigneš glavu\n\nTreba ti 30 sekundi u podešavanjima pristupačnosti.",
-   "pt-BR": "## **2. Celular em preto e branco por 100 dias:**\n\nParece bobagem, mas sem cores os apps cansam rápido.\n\nO que muda:\n• Você rola a metade\n• Larga o celular antes\n• Finalmente levanta a cabeça\n\nLeva 30 segundos nas configurações de acessibilidade.",
-   "ro": "## **2. Telefon alb-negru timp de 100 de zile:**\n\nPare o prostie, dar fără culori aplicațiile te plictisesc repede.\n\nCe se schimbă:\n• Dai scroll de două ori mai puțin\n• Lași telefonul mai devreme\n• Ridici în sfârșit capul\n\nDurează 30 de secunde în setările de accesibilitate.",
-   "tr": "## **2. 100 gün siyah-beyaz telefon:**\n\nSaçma görünüyor ama renkler olmadan uygulamalar çabucak sıkıcı hâle geliyor.\n\nNe değişir:\n• Yarı yarıya daha az kaydırırsın\n• Telefonu daha erken bırakırsın\n• Sonunda başını kaldırırsın\n\nErişilebilirlik ayarlarında 30 saniyeni alır."
-  },
-  {
-   "image": "images/source/7701731598177209633/4.jpg",
-   "efface": [
-    [
-     121,
-     297,
-     916,
-     716
-    ]
-   ],
-   "bloc": {
-    "x": 139,
-    "y": 315,
-    "bas": 995,
-    "largeur": 880,
-    "taille": 47.1,
-    "tailleTitre": 56.4,
-    "pas": 1.39,
-    "pasTitre": 1.135,
-    "para": 34.5,
-    "ancre": "haut",
-    "limite": 1106,
-    "decalagePuce": 0.36,
-    "retraitPuce": 1.4,
-    "ecartPuce": 4
-   },
-   "it": "## **3. Zero serie TV per 100 giorni:**\n\nSì, anche il venerdì sera. La prima\nsettimana è dura, poi:\n• Ti avanzano due ore ogni sera\n• Niente maratone fino alle 2\n• Leggi di più\n• Esci di più\n\nSostituiscile con un libro o una\npasseggiata.",
-   "en": "## **3. No TV shows for 100 days:**\n\nYes, even on Friday nights. The first week is hard, then:\n• You gain two hours every evening\n• No more binges until 2 a.m.\n• You read more\n• You go out more\n\nReplace them with a book or a walk.",
-   "hu": "## **3. Semmi sorozat 100 napig:**\n\nIgen, péntek este is. Az első hét nehéz, aztán:\n• Minden este marad két órád\n• Nincs több hajnali 2-ig tartó maraton\n• Többet olvasol\n• Többet jársz el\n\nCseréld le őket egy könyvre vagy egy sétára.",
-   "sr": "## **3. Nula serija 100 dana:**\n\nDa, čak i petkom uveče. Prva nedelja je teška, a onda:\n• Ostaju ti dva sata svake večeri\n• Nema više maratona do 2\n• Čitaš više\n• Više izlaziš\n\nZameni ih knjigom ili šetnjom.",
-   "pt-BR": "## **3. Zero séries por 100 dias:**\n\nSim, até na sexta à noite. A primeira semana é difícil, depois:\n• Sobram duas horas toda noite\n• Nada de maratona até as 2\n• Você lê mais\n• Você sai mais\n\nTroque por um livro ou uma caminhada.",
-   "ro": "## **3. Zero seriale timp de 100 de zile:**\n\nDa, chiar și vineri seara. Prima săptămână e grea, apoi:\n• Îți rămân două ore în fiecare seară\n• Gata cu maratoanele până la 2\n• Citești mai mult\n• Ieși mai mult\n\nÎnlocuiește-le cu o carte sau o plimbare.",
-   "tr": "## **3. 100 gün sıfır dizi:**\n\nEvet, cuma akşamları bile. İlk hafta zor, sonra:\n• Her akşam iki saatin kalır\n• Gece 2’ye kadar dizi maratonu yok\n• Daha çok okursun\n• Daha çok dışarı çıkarsın\n\nYerine bir kitap ya da bir yürüyüş koy."
-  },
-  {
-   "image": "images/source/7701731598177209633/5.jpg",
-   "efface": [
-    [
-     121,
-     259,
-     916,
-     760
-    ]
-   ],
-   "bloc": {
-    "x": 139,
-    "y": 277,
-    "bas": 1001,
-    "largeur": 880,
-    "taille": 47.1,
-    "tailleTitre": 56.4,
-    "pas": 1.39,
-    "pasTitre": 1.135,
-    "para": 34.5,
-    "ancre": "haut",
-    "limite": 1126,
-    "decalagePuce": 0.36,
-    "retraitPuce": 1.4,
-    "ecartPuce": 4
-   },
-   "it": "## **4. 100 pagine a settimana:**\n\nNiente abbonamenti, niente libreria.\n\nCome farle stare nella settimana:\n• 25 il lunedì\n• 25 il mercoledì\n• 25 il venerdì\n• 25 la domenica\n\nTra 100 giorni avrai letto più\ndi 5 libri.",
-   "en": "## **4. 100 pages a week:**\n\nNo subscriptions, no bookstore.\n\nHow to fit them into your week:\n• 25 on Monday\n• 25 on Wednesday\n• 25 on Friday\n• 25 on Sunday\n\nIn 100 days you’ll have read more than 5 books.",
-   "hu": "## **4. Heti 100 oldal:**\n\nSemmi előfizetés, semmi könyvesbolt.\n\nÍgy fér bele a hétbe:\n• 25 hétfőn\n• 25 szerdán\n• 25 pénteken\n• 25 vasárnap\n\n100 nap múlva több mint 5 könyvet fogsz elolvasni.",
-   "sr": "## **4. 100 strana nedeljno:**\n\nBez pretplata, bez knjižare.\n\nKako da ih uklopiš u nedelju:\n• 25 u ponedeljak\n• 25 u sredu\n• 25 u petak\n• 25 u nedelju\n\nZa 100 dana pročitaćeš više od 5 knjiga.",
-   "pt-BR": "## **4. 100 páginas por semana:**\n\nSem assinatura, sem livraria.\n\nComo encaixar na semana:\n• 25 na segunda\n• 25 na quarta\n• 25 na sexta\n• 25 no domingo\n\nEm 100 dias você vai ter lido mais de 5 livros.",
-   "ro": "## **4. 100 de pagini pe săptămână:**\n\nFără abonamente, fără librărie.\n\nCum le încadrezi în săptămână:\n• 25 luni\n• 25 miercuri\n• 25 vineri\n• 25 duminică\n\nÎn 100 de zile vei fi citit peste 5 cărți.",
-   "tr": "## **4. Haftada 100 sayfa:**\n\nAbonelik yok, kitapçı yok.\n\nHaftana nasıl sığdırırsın:\n• Pazartesi 25\n• Çarşamba 25\n• Cuma 25\n• Pazar 25\n\n100 gün sonra 5 kitaptan fazlasını okumuş olacaksın."
-  },
-  {
-   "image": "images/source/7701731598177209633/6.jpg",
-   "efface": [
-    [
-     113,
-     211,
-     916,
-     758
-    ]
-   ],
-   "bloc": {
-    "x": 131,
-    "y": 229,
-    "bas": 951,
-    "largeur": 880,
-    "taille": 47.1,
-    "tailleTitre": 56.4,
-    "pas": 1.39,
-    "pasTitre": 1.135,
-    "para": 34.5,
-    "ancre": "haut",
-    "limite": 1154,
-    "decalagePuce": 0.36,
-    "retraitPuce": 1.4,
-    "ecartPuce": 4
-   },
-   "it": "## **5. Zero cibo a domicilio per\n100 giorni:**\n\nCucini tutto tu, anche la domenica sera.\n\nIdee facili:\n• Pasta con le verdure\n• Una frittata\n• Ciotola di riso con uovo e avocado\n• Una pentola di minestra per 3 giorni\n\nIl tuo conto ti ringrazierà.",
-   "en": "## **5. No food delivery for 100 days:**\n\nYou cook everything yourself, even on Sunday nights.\n\nEasy ideas:\n• Pasta with vegetables\n• An omelet\n• A rice bowl with egg and avocado\n• A pot of soup for 3 days\n\nYour bank account will thank you.",
-   "hu": "## **5. Semmi ételrendelés 100 napig:**\n\nMindent te főzöl, vasárnap este is.\n\nEgyszerű ötletek:\n• Zöldséges tészta\n• Egy omlett\n• Rizses tál tojással és avokádóval\n• Egy fazék leves 3 napra\n\nA bankszámlád hálás lesz.",
-   "sr": "## **5. Nula dostave hrane 100 dana:**\n\nSve kuvaš sama, čak i nedeljom uveče.\n\nLake ideje:\n• Pasta sa povrćem\n• Omlet\n• Činija pirinča sa jajetom i avokadom\n• Lonac supe za 3 dana\n\nTvoj račun će ti biti zahvalan.",
-   "pt-BR": "## **5. Zero delivery por 100 dias:**\n\nVocê cozinha tudo, até no domingo à noite.\n\nIdeias fáceis:\n• Macarrão com legumes\n• Uma omelete\n• Tigela de arroz com ovo e abacate\n• Uma panela de sopa para 3 dias\n\nSua conta bancária agradece.",
-   "ro": "## **5. Zero mâncare la domiciliu timp de 100 de zile:**\n\nGătești totul tu, chiar și duminică seara.\n\nIdei simple:\n• Paste cu legume\n• O omletă\n• Un bol de orez cu ou și avocado\n• O oală de supă pentru 3 zile\n\nContul tău îți va mulțumi.",
-   "tr": "## **5. 100 gün sıfır yemek siparişi:**\n\nHer şeyi sen pişirirsin, pazar akşamı bile.\n\nKolay fikirler:\n• Sebzeli makarna\n• Bir omlet\n• Yumurtalı ve avokadolu pilav kâsesi\n• 3 günlük bir tencere çorba\n\nBanka hesabın sana teşekkür edecek."
-  },
-  {
-   "image": "images/source/7701731598177209633/7.jpg",
-   "efface": [
-    [
-     78,
-     357,
-     916,
-     754
-    ]
-   ],
-   "bloc": {
-    "x": 96,
-    "y": 375,
-    "bas": 1093,
-    "largeur": 880,
-    "taille": 47.1,
-    "tailleTitre": 56.4,
-    "pas": 1.39,
-    "pasTitre": 1.135,
-    "para": 34.5,
-    "ancre": "haut",
-    "limite": 1094,
-    "decalagePuce": 0.36,
-    "retraitPuce": 1.4,
-    "ecartPuce": 4
-   },
-   "it": "## **6. Un giorno a settimana senza\nspendere un euro:**\n\nNiente snack, niente aperitivo,\nniente di niente.\n\nTi insegna:\n• Di cosa hai davvero bisogno\n• A divertirti senza spendere\n• Dove finiscono i tuoi soldi\n\nScegli il giorno il lunedì e rispettalo.",
-   "en": "## **6. One day a week without spending a cent:**\n\nNo snacks, no drinks, nothing at all.\n\nIt teaches you:\n• What you really need\n• How to have fun without spending\n• Where your money goes\n\nPick the day on Monday and stick to it.",
-   "hu": "## **6. Heti egy nap egy fillér költés nélkül:**\n\nSemmi nasi, semmi ital, semmi az égvilágon.\n\nMegtanít:\n• Mire van igazán szükséged\n• Hogyan szórakozz költés nélkül\n• Hová megy el a pénzed\n\nHétfőn válaszd ki a napot, és tartsd be.",
-   "sr": "## **6. Jedan dan nedeljno bez potrošenog dinara:**\n\nBez grickalica, bez pića, bez ičega.\n\nUči te:\n• Šta ti zaista treba\n• Kako da se zabaviš bez trošenja\n• Gde ti odlazi novac\n\nIzaberi dan u ponedeljak i drži ga se.",
-   "pt-BR": "## **6. Um dia por semana sem gastar um real:**\n\nNada de lanchinho, nada de happy hour, nada de nada.\n\nTe ensina:\n• Do que você realmente precisa\n• A se divertir sem gastar\n• Para onde vai o seu dinheiro\n\nEscolha o dia na segunda e respeite.",
-   "ro": "## **6. O zi pe săptămână fără să cheltui niciun leu:**\n\nFără gustări, fără ieșit la un pahar, fără nimic.\n\nTe învață:\n• De ce ai nevoie cu adevărat\n• Să te distrezi fără să cheltui\n• Unde se duc banii tăi\n\nAlege ziua luni și respect-o.",
-   "tr": "## **6. Haftada bir gün tek kuruş harcamadan:**\n\nAtıştırmalık yok, içki yok, hiçbir şey yok.\n\nSana öğrettikleri:\n• Gerçekten neye ihtiyacın olduğunu\n• Para harcamadan eğlenmeyi\n• Paranın nereye gittiğini\n\nGünü pazartesi seç ve ona uy."
-  },
-  {
-   "image": "images/source/7701731598177209633/8.jpg",
-   "efface": [
-    [
-     191,
-     296,
-     867,
-     819
-    ]
-   ],
-   "bloc": {
-    "x": 209,
-    "y": 314,
-    "bas": 1097,
-    "largeur": 831,
-    "taille": 47.1,
-    "tailleTitre": 56.4,
-    "pas": 1.39,
-    "pasTitre": 1.135,
-    "para": 34.5,
-    "ancre": "haut",
-    "limite": 1098,
-    "decalagePuce": 0.36,
-    "retraitPuce": 1.4,
-    "ecartPuce": 4
-   },
-   "it": "## **7. Impara 30 parole nuove a\nsettimana:**\n\nUna lingua, un mestiere, un hobby,\ntutto conta.\n\nCome arrivarci:\n• Un quaderno sempre in borsa\n• Foglietti sullo specchio\n• Tre parole al giorno, ad alta voce\n\nIl modo in cui parli cambia in\npoche settimane.",
-   "en": "## **7. Learn 30 new words a week:**\n\nA language, a trade, a hobby, everything counts.\n\nHow to get there:\n• A notebook always in your bag\n• Notes on the mirror\n• Three words a day, out loud\n\nThe way you speak changes in a few weeks.",
-   "hu": "## **7. Tanulj meg heti 30 új szót:**\n\nEgy nyelv, egy szakma, egy hobbi, minden számít.\n\nHogyan:\n• Egy füzet mindig a táskádban\n• Cetlik a tükrön\n• Napi három szó, hangosan\n\nNéhány hét alatt megváltozik, ahogy beszélsz.",
-   "sr": "## **7. Nauči 30 novih reči nedeljno:**\n\nJezik, zanat, hobi, sve se računa.\n\nKako da stigneš do toga:\n• Sveska uvek u torbi\n• Ceduljice na ogledalu\n• Tri reči dnevno, naglas\n\nNačin na koji govoriš menja se za nekoliko nedelja.",
-   "pt-BR": "## **7. Aprenda 30 palavras novas por semana:**\n\nUma língua, uma profissão, um hobby, tudo conta.\n\nComo chegar lá:\n• Um caderno sempre na bolsa\n• Bilhetes no espelho\n• Três palavras por dia, em voz alta\n\nO jeito que você fala muda em poucas semanas.",
-   "ro": "## **7. Învață 30 de cuvinte noi pe săptămână:**\n\nO limbă, o meserie, un hobby, totul contează.\n\nCum ajungi acolo:\n• Un caiet mereu în geantă\n• Bilețele pe oglindă\n• Trei cuvinte pe zi, cu voce tare\n\nFelul în care vorbești se schimbă în câteva săptămâni.",
-   "tr": "## **7. Haftada 30 yeni kelime öğren:**\n\nBir dil, bir meslek, bir hobi, hepsi sayılır.\n\nNasıl yapılır:\n• Çantanda hep bir defter\n• Aynada küçük notlar\n• Günde üç kelime, sesli\n\nKonuşma şeklin birkaç haftada değişir."
-  },
-  {
-   "image": "images/source/7701731598177209633/9.jpg",
-   "papier": "images/source/7701731598177209633/8.jpg",
-   "efface": [
-    [
-     69,
-     31,
-     950,
-     129
-    ]
-   ],
-   "bloc": {
-    "x": 87,
-    "y": 49,
-    "bas": 142,
-    "largeur": 920,
-    "taille": 45.3,
-    "pas": 1.17,
-    "para": 0,
-    "ancre": "centre",
-    "limite": 214
-   },
-   "it": "Tra 100 giorni sarai un’altra persona, oppure la\nstessa con 100 scuse in più.",
-   "en": "In 100 days you’ll be a different person, or the same one with 100 more excuses.",
-   "hu": "100 nap múlva más ember leszel, vagy ugyanaz, 100 kifogással többel.",
-   "sr": "Za 100 dana bićeš druga osoba, ili ista, sa 100 izgovora više.",
-   "pt-BR": "Em 100 dias você vai ser outra pessoa, ou a mesma com 100 desculpas a mais.",
-   "ro": "În 100 de zile vei fi altă persoană, sau aceeași cu 100 de scuze în plus.",
-   "tr": "100 gün sonra ya başka biri olacaksın ya da 100 bahanesi daha olan aynı kişi."
-  }
- ]
+  "slides": [
+    {
+      "image": "images/source/7701731598177209633/1.jpg",
+      "efface": [
+        [
+          91,
+          542,
+          720,
+          342
+        ]
+      ],
+      "bloc": {
+        "x": 109,
+        "y": 560,
+        "bas": 866,
+        "largeur": 708,
+        "taille": 61.3,
+        "pas": 1.03,
+        "para": 0,
+        "ancre": "centre",
+        "limite": 1114
+      },
+      "it": "Per i **prossimi 100 giorni**,\nmantieni queste 7 abitudini\nsenza barare, e **a marzo\n2027** nessuno ti\nriconoscerà più:",
+      "en": "For the **next 100 days**, keep these 7 habits without cheating, and **by March 2027** nobody will recognize you:",
+      "hu": "A **következő 100 napban** tartsd meg ezt a 7 szokást csalás nélkül, és **2027 márciusára** senki sem fog felismerni:",
+      "sr": "Narednih **100 dana** drži se ovih 7 navika bez varanja, i **u martu 2027.** niko te neće prepoznati:",
+      "pt-BR": "Nos **próximos 100 dias**, mantenha estes 7 hábitos sem trapacear, e **em março de 2027** ninguém vai te reconhecer:",
+      "ro": "În **următoarele 100 de zile**, ține aceste 7 obiceiuri fără să trișezi, și **în martie 2027** nu te va mai recunoaște nimeni:",
+      "tr": "**Önümüzdeki 100 gün** bu 7 alışkanlığı hile yapmadan sürdür, **Mart 2027’de** kimse seni tanımayacak:",
+      "pl": "Przez **najbliższe 100 dni** trzymaj się tych 7 nawyków bez oszukiwania, a **w marcu 2027** nikt cię nie pozna:",
+      "el": "Για τις **επόμενες 100 μέρες**, κράτα αυτές τις 7 συνήθειες χωρίς να κλέβεις, και **τον Μάρτιο του 2027** κανείς δεν θα σε αναγνωρίζει:",
+      "fr": "Pendant **les 100 prochains jours**, garde ces 7 habitudes sans tricher, et **en mars 2027** plus personne ne te reconnaîtra :",
+      "sk": "Počas **najbližších 100 dní** dodržuj týchto 7 návykov bez podvádzania a **v marci 2027** ťa už nikto nespozná:",
+      "de": "Halte **in den nächsten 100 Tagen** diese 7 Gewohnheiten durch, ohne zu schummeln, und **im März 2027** erkennt dich niemand mehr wieder:",
+      "cs": "Během **příštích 100 dní** dodržuj těchto 7 návyků bez podvádění a **v březnu 2027** tě už nikdo nepozná:",
+      "lt": "**Ateinančias 100 dienų** laikykis šių 7 įpročių neapgaudinėdama, ir **2027 m. kovą** tavęs niekas nebepažins:"
+    },
+    {
+      "image": "images/source/7701731598177209633/2.jpg",
+      "efface": [
+        [
+          102,
+          102,
+          940,
+          960
+        ]
+      ],
+      "bloc": {
+        "x": 120,
+        "y": 120,
+        "bas": 961,
+        "largeur": 880,
+        "taille": 47.1,
+        "tailleTitre": 56.4,
+        "pas": 1.39,
+        "pasTitre": 1.135,
+        "para": 34.5,
+        "ancre": "haut",
+        "limite": 1142,
+        "decalagePuce": 0.36,
+        "retraitPuce": 1.4,
+        "ecartPuce": 4
+      },
+      "sophia": {},
+      "it": "## **1. Alzati prima delle 6, anche\nnel weekend:**\n\nLa mattina nessuno ti disturba. Perfetto per:\n• Muoverti\n• I tuoi progetti\n• Una colazione con calma\n\nLa cosa più difficile è non riaddormentarsi. I primi dieci minuti li passo a imparare qualcosa con l’app Sophia: dieci minuti al giorno, brevi lezioni scritte da professori, e un quiz dopo ognuna.",
+      "en": "## **1. Get up before 6, even on weekends:**\n\nNobody bothers you in the morning. Perfect for:\n• Moving\n• Your projects\n• A slow breakfast\n\nThe hardest part is not going back to sleep. I spend the first ten minutes learning something with the Sophia app: ten minutes a day, short lessons written by teachers, and a quiz after each one.",
+      "hu": "## **1. Kelj 6 előtt, hétvégén is:**\n\nReggel senki nem zavar. Tökéletes arra, hogy:\n• Mozogj\n• A saját terveiddel foglalkozz\n• Nyugodtan reggelizz\n\nA legnehezebb nem visszaaludni. Én az első tíz percben tanulok valamit a Sophia alkalmazással: napi tíz perc, tanárok által írt rövid leckék, és mindegyik után egy kvíz.",
+      "sr": "## **1. Ustaj pre 6, čak i vikendom:**\n\nUjutru te niko ne uznemirava. Savršeno za:\n• Kretanje\n• Tvoje projekte\n• Doručak na miru\n\nNajteže je ne zaspati ponovo. Ja prvih deset minuta učim nešto novo sa aplikacijom Sophia: deset minuta dnevno, kratke lekcije koje pišu profesori, i kviz posle svake.",
+      "pt-BR": "## **1. Acorde antes das 6, até no fim de semana:**\n\nDe manhã ninguém te incomoda. Perfeito para:\n• Se mexer\n• Seus projetos\n• Um café da manhã com calma\n\nO mais difícil é não voltar a dormir. Eu passo os primeiros dez minutos aprendendo algo com o app Sophia: dez minutos por dia, aulas curtas escritas por professores, e um quiz depois de cada uma.",
+      "ro": "## **1. Trezește-te înainte de 6, chiar și în weekend:**\n\nDimineața nu te deranjează nimeni. Perfect pentru:\n• Mișcare\n• Proiectele tale\n• Un mic dejun în liniște\n\nCel mai greu e să nu adormi la loc. Eu primele zece minute le petrec învățând ceva cu aplicația Sophia: zece minute pe zi, lecții scurte scrise de profesori, și un quiz după fiecare.",
+      "tr": "## **1. Hafta sonu bile 6’dan önce kalk:**\n\nSabahları kimse seni rahatsız etmez. Şunlar için mükemmel:\n• Hareket etmek\n• Kendi projelerin\n• Sakin bir kahvaltı\n\nEn zoru tekrar uyumamak. Ben ilk on dakikayı Sophia uygulamasıyla bir şey öğrenerek geçiriyorum: günde on dakika, öğretmenlerin yazdığı kısa dersler ve her birinin ardından bir test.",
+      "pl": "## **1. Wstawaj przed 6, nawet w weekend:**\n\nRano nikt ci nie przeszkadza. Idealnie na:\n• Ruch\n• Twoje projekty\n• Spokojne śniadanie\n\nNajtrudniej jest nie zasnąć z powrotem. Pierwsze dziesięć minut uczę się czegoś w aplikacji Sophia: dziesięć minut dziennie, krótkie lekcje pisane przez nauczycieli i quiz po każdej.",
+      "el": "## **1. Σήκω πριν τις 6, ακόμα και το Σαββατοκύριακο:**\n\nΤο πρωί κανείς δεν σε ενοχλεί. Τέλειο για:\n• Κίνηση\n• Τα σχέδιά σου\n• Ένα πρωινό με την ησυχία σου\n\nΤο πιο δύσκολο είναι να μην ξανακοιμηθείς. Τα πρώτα δέκα λεπτά μαθαίνω κάτι με την εφαρμογή Sophia: δέκα λεπτά την ημέρα, σύντομα μαθήματα γραμμένα από καθηγητές και ένα κουίζ μετά από το καθένα.",
+      "fr": "## **1. Lève-toi avant 6 h, même le week-end :**\n\nLe matin, personne ne te dérange. Parfait pour :\n• Bouger\n• Tes projets\n• Un petit-déjeuner tranquille\n\nLe plus dur, c’est de ne pas se rendormir. Les dix premières minutes, j’apprends quelque chose avec l’appli Sophia : dix minutes par jour, de courtes leçons écrites par des profs, et un quiz après chacune.",
+      "sk": "## **1. Vstávaj pred 6:00, aj cez víkend:**\n\nRáno ťa nikto neruší. Ideálne na:\n• Pohyb\n• Tvoje projekty\n• Pokojné raňajky\n\nNajťažšie je znova nezaspať. Prvých desať minút sa niečo učím v aplikácii Sophia: desať minút denne, krátke lekcie písané učiteľmi a po každej kvíz.",
+      "de": "## **1. Steh vor 6 Uhr auf, auch am Wochenende:**\n\nMorgens stört dich niemand. Perfekt für:\n• Bewegung\n• Deine Projekte\n• Ein entspanntes Frühstück\n\nDas Schwerste ist, nicht wieder einzuschlafen. In den ersten zehn Minuten lerne ich etwas mit der App Sophia: zehn Minuten am Tag, kurze Lektionen von Lehrkräften und ein Quiz nach jeder.",
+      "cs": "## **1. Vstávej před 6:00, i o víkendu:**\n\nRáno tě nikdo neruší. Ideální na:\n• Pohyb\n• Tvoje projekty\n• Klidnou snídani\n\nNejtěžší je znovu neusnout. Prvních deset minut se něco učím v aplikaci Sophia: deset minut denně, krátké lekce psané učiteli a po každé kvíz.",
+      "lt": "## **1. Kelkis prieš 6, net savaitgaliais:**\n\nRyte niekas netrukdo. Puikiai tinka:\n• Judėti\n• Tavo projektams\n• Ramiems pusryčiams\n\nSunkiausia neužmigti iš naujo. Pirmas dešimt minučių ko nors mokausi su programėle Sophia: dešimt minučių per dieną, mokytojų parašytos trumpos pamokos ir viktorina po kiekvienos."
+    },
+    {
+      "image": "images/source/7701731598177209633/3.jpg",
+      "efface": [
+        [
+          123,
+          275,
+          916,
+          810
+        ]
+      ],
+      "bloc": {
+        "x": 141,
+        "y": 293,
+        "bas": 1067,
+        "largeur": 880,
+        "taille": 47.1,
+        "tailleTitre": 56.4,
+        "pas": 1.39,
+        "pasTitre": 1.135,
+        "para": 34.5,
+        "ancre": "haut",
+        "limite": 1122,
+        "decalagePuce": 0.36,
+        "retraitPuce": 1.4,
+        "ecartPuce": 4
+      },
+      "it": "## **2. Telefono in bianco e nero per\n100 giorni:**\n\nSembra una sciocchezza, ma senza colori le\napp annoiano subito.\n\nCosa cambia:\n• Scrolli la metà\n• Molli il telefono prima\n• Finalmente alzi la testa\n\nCi vogliono 30 secondi nelle impostazioni\ndi accessibilità.",
+      "en": "## **2. Black-and-white phone for 100 days:**\n\nIt sounds silly, but without color, apps get boring fast.\n\nWhat changes:\n• You scroll half as much\n• You put the phone down sooner\n• You finally look up\n\nIt takes 30 seconds in your accessibility settings.",
+      "hu": "## **2. Fekete-fehér telefon 100 napig:**\n\nButaságnak tűnik, de színek nélkül az appok hamar unalmasak lesznek.\n\nMi változik:\n• Feleannyit görgetsz\n• Hamarabb leteszed a telefont\n• Végre felnézel\n\n30 másodperc a kisegítő lehetőségek beállításaiban.",
+      "sr": "## **2. Crno-beli telefon 100 dana:**\n\nDeluje glupo, ali bez boja aplikacije brzo dosade.\n\nŠta se menja:\n• Skroluješ upola manje\n• Ranije ostaviš telefon\n• Konačno podigneš glavu\n\nTreba ti 30 sekundi u podešavanjima pristupačnosti.",
+      "pt-BR": "## **2. Celular em preto e branco por 100 dias:**\n\nParece bobagem, mas sem cores os apps cansam rápido.\n\nO que muda:\n• Você rola a metade\n• Larga o celular antes\n• Finalmente levanta a cabeça\n\nLeva 30 segundos nas configurações de acessibilidade.",
+      "ro": "## **2. Telefon alb-negru timp de 100 de zile:**\n\nPare o prostie, dar fără culori aplicațiile te plictisesc repede.\n\nCe se schimbă:\n• Dai scroll de două ori mai puțin\n• Lași telefonul mai devreme\n• Ridici în sfârșit capul\n\nDurează 30 de secunde în setările de accesibilitate.",
+      "tr": "## **2. 100 gün siyah-beyaz telefon:**\n\nSaçma görünüyor ama renkler olmadan uygulamalar çabucak sıkıcı hâle geliyor.\n\nNe değişir:\n• Yarı yarıya daha az kaydırırsın\n• Telefonu daha erken bırakırsın\n• Sonunda başını kaldırırsın\n\nErişilebilirlik ayarlarında 30 saniyeni alır.",
+      "pl": "## **2. Czarno-biały telefon przez 100 dni:**\n\nBrzmi głupio, ale bez kolorów aplikacje szybko nudzą.\n\nCo się zmienia:\n• Scrollujesz o połowę mniej\n• Szybciej odkładasz telefon\n• W końcu podnosisz głowę\n\nTo 30 sekund w ustawieniach dostępności.",
+      "el": "## **2. Ασπρόμαυρο κινητό για 100 μέρες:**\n\nΑκούγεται χαζό, αλλά χωρίς χρώματα οι εφαρμογές βαριούν γρήγορα.\n\nΤι αλλάζει:\n• Σκρολάρεις τα μισά\n• Αφήνεις το κινητό νωρίτερα\n• Επιτέλους σηκώνεις το κεφάλι\n\nΘέλει 30 δευτερόλεπτα στις ρυθμίσεις προσβασιμότητας.",
+      "fr": "## **2. Téléphone en noir et blanc pendant 100 jours :**\n\nÇa a l’air bête, mais sans couleurs les applis ennuient vite.\n\nCe qui change :\n• Tu scrolles moitié moins\n• Tu lâches ton téléphone plus tôt\n• Tu lèves enfin la tête\n\nÇa prend 30 secondes dans les réglages d’accessibilité.",
+      "sk": "## **2. Čiernobiely telefón na 100 dní:**\n\nZnie to hlúpo, ale bez farieb ťa aplikácie rýchlo omrzia.\n\nČo sa zmení:\n• Scrolluješ o polovicu menej\n• Telefón odložíš skôr\n• Konečne zdvihneš hlavu\n\nTrvá to 30 sekúnd v nastaveniach prístupnosti.",
+      "de": "## **2. Handy 100 Tage in Schwarz-Weiß:**\n\nKlingt albern, aber ohne Farben werden Apps schnell langweilig.\n\nWas sich ändert:\n• Du scrollst nur halb so viel\n• Du legst das Handy früher weg\n• Du schaust endlich auf\n\nDas dauert 30 Sekunden in den Bedienungshilfen.",
+      "cs": "## **2. Černobílý telefon na 100 dní:**\n\nZní to hloupě, ale bez barev tě aplikace rychle omrzí.\n\nCo se změní:\n• Scrolluješ o polovinu méně\n• Telefon odložíš dřív\n• Konečně zvedneš hlavu\n\nZabere to 30 sekund v nastavení přístupnosti.",
+      "lt": "## **2. Nespalvotas telefonas 100 dienų:**\n\nSkamba kvailai, bet be spalvų programėlės greitai nusibosta.\n\nKas pasikeičia:\n• Naršai perpus mažiau\n• Telefoną padedi anksčiau\n• Pagaliau pakeli galvą\n\nTai užtrunka 30 sekundžių pritaikymo neįgaliesiems nustatymuose."
+    },
+    {
+      "image": "images/source/7701731598177209633/4.jpg",
+      "efface": [
+        [
+          121,
+          297,
+          916,
+          716
+        ]
+      ],
+      "bloc": {
+        "x": 139,
+        "y": 315,
+        "bas": 995,
+        "largeur": 880,
+        "taille": 47.1,
+        "tailleTitre": 56.4,
+        "pas": 1.39,
+        "pasTitre": 1.135,
+        "para": 34.5,
+        "ancre": "haut",
+        "limite": 1106,
+        "decalagePuce": 0.36,
+        "retraitPuce": 1.4,
+        "ecartPuce": 4
+      },
+      "it": "## **3. Zero serie TV per 100 giorni:**\n\nSì, anche il venerdì sera. La prima\nsettimana è dura, poi:\n• Ti avanzano due ore ogni sera\n• Niente maratone fino alle 2\n• Leggi di più\n• Esci di più\n\nSostituiscile con un libro o una\npasseggiata.",
+      "en": "## **3. No TV shows for 100 days:**\n\nYes, even on Friday nights. The first week is hard, then:\n• You gain two hours every evening\n• No more binges until 2 a.m.\n• You read more\n• You go out more\n\nReplace them with a book or a walk.",
+      "hu": "## **3. Semmi sorozat 100 napig:**\n\nIgen, péntek este is. Az első hét nehéz, aztán:\n• Minden este marad két órád\n• Nincs több hajnali 2-ig tartó maraton\n• Többet olvasol\n• Többet jársz el\n\nCseréld le őket egy könyvre vagy egy sétára.",
+      "sr": "## **3. Nula serija 100 dana:**\n\nDa, čak i petkom uveče. Prva nedelja je teška, a onda:\n• Ostaju ti dva sata svake večeri\n• Nema više maratona do 2\n• Čitaš više\n• Više izlaziš\n\nZameni ih knjigom ili šetnjom.",
+      "pt-BR": "## **3. Zero séries por 100 dias:**\n\nSim, até na sexta à noite. A primeira semana é difícil, depois:\n• Sobram duas horas toda noite\n• Nada de maratona até as 2\n• Você lê mais\n• Você sai mais\n\nTroque por um livro ou uma caminhada.",
+      "ro": "## **3. Zero seriale timp de 100 de zile:**\n\nDa, chiar și vineri seara. Prima săptămână e grea, apoi:\n• Îți rămân două ore în fiecare seară\n• Gata cu maratoanele până la 2\n• Citești mai mult\n• Ieși mai mult\n\nÎnlocuiește-le cu o carte sau o plimbare.",
+      "tr": "## **3. 100 gün sıfır dizi:**\n\nEvet, cuma akşamları bile. İlk hafta zor, sonra:\n• Her akşam iki saatin kalır\n• Gece 2’ye kadar dizi maratonu yok\n• Daha çok okursun\n• Daha çok dışarı çıkarsın\n\nYerine bir kitap ya da bir yürüyüş koy.",
+      "pl": "## **3. Zero seriali przez 100 dni:**\n\nTak, nawet w piątek wieczorem. Pierwszy tydzień jest ciężki, a potem:\n• Zostają ci dwie godziny co wieczór\n• Koniec maratonów do 2 w nocy\n• Czytasz więcej\n• Częściej wychodzisz\n\nZastąp je książką albo spacerem.",
+      "el": "## **3. Καμία σειρά για 100 μέρες:**\n\nΝαι, ακόμα και την Παρασκευή το βράδυ. Η πρώτη εβδομάδα είναι δύσκολη, μετά:\n• Σου περισσεύουν δύο ώρες κάθε βράδυ\n• Τέλος οι μαραθώνιοι ως τις 2\n• Διαβάζεις περισσότερο\n• Βγαίνεις περισσότερο\n\nΑντικατάστησέ τες με ένα βιβλίο ή μια βόλτα.",
+      "fr": "## **3. Zéro série pendant 100 jours :**\n\nOui, même le vendredi soir. La première semaine est dure, puis :\n• Tu gagnes deux heures chaque soir\n• Fini les marathons jusqu’à 2 h\n• Tu lis plus\n• Tu sors plus\n\nRemplace-les par un livre ou une balade.",
+      "sk": "## **3. Žiadne seriály 100 dní:**\n\nÁno, aj v piatok večer. Prvý týždeň je ťažký, potom:\n• Každý večer ti ostanú dve hodiny\n• Koniec maratónov do 2:00\n• Čítaš viac\n• Viac chodíš von\n\nNahraď ich knihou alebo prechádzkou.",
+      "de": "## **3. 100 Tage keine Serien:**\n\nJa, auch nicht am Freitagabend. Die erste Woche ist hart, dann:\n• Du hast jeden Abend zwei Stunden mehr\n• Keine Marathons mehr bis 2 Uhr\n• Du liest mehr\n• Du gehst öfter raus\n\nErsetze sie durch ein Buch oder einen Spaziergang.",
+      "cs": "## **3. Žádné seriály 100 dní:**\n\nAno, i v pátek večer. První týden je těžký, pak:\n• Každý večer ti zbudou dvě hodiny\n• Konec maratonů do 2:00\n• Čteš víc\n• Víc chodíš ven\n\nNahraď je knihou nebo procházkou.",
+      "lt": "## **3. Jokių serialų 100 dienų:**\n\nTaip, net penktadienio vakarą. Pirma savaitė sunki, o paskui:\n• Kas vakarą lieka dvi valandos\n• Jokių maratonų iki 2 nakties\n• Daugiau skaitai\n• Dažniau išeini\n\nPakeisk juos knyga arba pasivaikščiojimu."
+    },
+    {
+      "image": "images/source/7701731598177209633/5.jpg",
+      "efface": [
+        [
+          121,
+          259,
+          916,
+          760
+        ]
+      ],
+      "bloc": {
+        "x": 139,
+        "y": 277,
+        "bas": 1001,
+        "largeur": 880,
+        "taille": 47.1,
+        "tailleTitre": 56.4,
+        "pas": 1.39,
+        "pasTitre": 1.135,
+        "para": 34.5,
+        "ancre": "haut",
+        "limite": 1126,
+        "decalagePuce": 0.36,
+        "retraitPuce": 1.4,
+        "ecartPuce": 4
+      },
+      "it": "## **4. 100 pagine a settimana:**\n\nNiente abbonamenti, niente libreria.\n\nCome farle stare nella settimana:\n• 25 il lunedì\n• 25 il mercoledì\n• 25 il venerdì\n• 25 la domenica\n\nTra 100 giorni avrai letto più\ndi 5 libri.",
+      "en": "## **4. 100 pages a week:**\n\nNo subscriptions, no bookstore.\n\nHow to fit them into your week:\n• 25 on Monday\n• 25 on Wednesday\n• 25 on Friday\n• 25 on Sunday\n\nIn 100 days you’ll have read more than 5 books.",
+      "hu": "## **4. Heti 100 oldal:**\n\nSemmi előfizetés, semmi könyvesbolt.\n\nÍgy fér bele a hétbe:\n• 25 hétfőn\n• 25 szerdán\n• 25 pénteken\n• 25 vasárnap\n\n100 nap múlva több mint 5 könyvet fogsz elolvasni.",
+      "sr": "## **4. 100 strana nedeljno:**\n\nBez pretplata, bez knjižare.\n\nKako da ih uklopiš u nedelju:\n• 25 u ponedeljak\n• 25 u sredu\n• 25 u petak\n• 25 u nedelju\n\nZa 100 dana pročitaćeš više od 5 knjiga.",
+      "pt-BR": "## **4. 100 páginas por semana:**\n\nSem assinatura, sem livraria.\n\nComo encaixar na semana:\n• 25 na segunda\n• 25 na quarta\n• 25 na sexta\n• 25 no domingo\n\nEm 100 dias você vai ter lido mais de 5 livros.",
+      "ro": "## **4. 100 de pagini pe săptămână:**\n\nFără abonamente, fără librărie.\n\nCum le încadrezi în săptămână:\n• 25 luni\n• 25 miercuri\n• 25 vineri\n• 25 duminică\n\nÎn 100 de zile vei fi citit peste 5 cărți.",
+      "tr": "## **4. Haftada 100 sayfa:**\n\nAbonelik yok, kitapçı yok.\n\nHaftana nasıl sığdırırsın:\n• Pazartesi 25\n• Çarşamba 25\n• Cuma 25\n• Pazar 25\n\n100 gün sonra 5 kitaptan fazlasını okumuş olacaksın.",
+      "pl": "## **4. 100 stron tygodniowo:**\n\nBez abonamentów, bez księgarni.\n\nJak to zmieścić w tygodniu:\n• 25 w poniedziałek\n• 25 w środę\n• 25 w piątek\n• 25 w niedzielę\n\nZa 100 dni przeczytasz ponad 5 książek.",
+      "el": "## **4. 100 σελίδες την εβδομάδα:**\n\nΧωρίς συνδρομές, χωρίς βιβλιοπωλείο.\n\nΠώς χωράνε στην εβδομάδα:\n• 25 τη Δευτέρα\n• 25 την Τετάρτη\n• 25 την Παρασκευή\n• 25 την Κυριακή\n\nΣε 100 μέρες θα έχεις διαβάσει πάνω από 5 βιβλία.",
+      "fr": "## **4. 100 pages par semaine :**\n\nPas d’abonnement, pas de librairie.\n\nComment les caser dans la semaine :\n• 25 le lundi\n• 25 le mercredi\n• 25 le vendredi\n• 25 le dimanche\n\nDans 100 jours, tu auras lu plus de 5 livres.",
+      "sk": "## **4. 100 strán týždenne:**\n\nŽiadne predplatné, žiadne kníhkupectvo.\n\nAko ich vtesnať do týždňa:\n• 25 v pondelok\n• 25 v stredu\n• 25 v piatok\n• 25 v nedeľu\n\nZa 100 dní prečítaš viac ako 5 kníh.",
+      "de": "## **4. 100 Seiten pro Woche:**\n\nKein Abo, keine Buchhandlung.\n\nSo passen sie in deine Woche:\n• 25 am Montag\n• 25 am Mittwoch\n• 25 am Freitag\n• 25 am Sonntag\n\nIn 100 Tagen hast du mehr als 5 Bücher gelesen.",
+      "cs": "## **4. 100 stran týdně:**\n\nŽádné předplatné, žádné knihkupectví.\n\nJak je vměstnat do týdne:\n• 25 v pondělí\n• 25 ve středu\n• 25 v pátek\n• 25 v neděli\n\nZa 100 dní přečteš víc než 5 knih.",
+      "lt": "## **4. 100 puslapių per savaitę:**\n\nJokių prenumeratų, jokio knygyno.\n\nKaip juos sutalpinti į savaitę:\n• 25 pirmadienį\n• 25 trečiadienį\n• 25 penktadienį\n• 25 sekmadienį\n\nPo 100 dienų būsi perskaičiusi daugiau nei 5 knygas."
+    },
+    {
+      "image": "images/source/7701731598177209633/6.jpg",
+      "efface": [
+        [
+          113,
+          211,
+          916,
+          758
+        ]
+      ],
+      "bloc": {
+        "x": 131,
+        "y": 229,
+        "bas": 951,
+        "largeur": 880,
+        "taille": 47.1,
+        "tailleTitre": 56.4,
+        "pas": 1.39,
+        "pasTitre": 1.135,
+        "para": 34.5,
+        "ancre": "haut",
+        "limite": 1154,
+        "decalagePuce": 0.36,
+        "retraitPuce": 1.4,
+        "ecartPuce": 4
+      },
+      "it": "## **5. Zero cibo a domicilio per\n100 giorni:**\n\nCucini tutto tu, anche la domenica sera.\n\nIdee facili:\n• Pasta con le verdure\n• Una frittata\n• Ciotola di riso con uovo e avocado\n• Una pentola di minestra per 3 giorni\n\nIl tuo conto ti ringrazierà.",
+      "en": "## **5. No food delivery for 100 days:**\n\nYou cook everything yourself, even on Sunday nights.\n\nEasy ideas:\n• Pasta with vegetables\n• An omelet\n• A rice bowl with egg and avocado\n• A pot of soup for 3 days\n\nYour bank account will thank you.",
+      "hu": "## **5. Semmi ételrendelés 100 napig:**\n\nMindent te főzöl, vasárnap este is.\n\nEgyszerű ötletek:\n• Zöldséges tészta\n• Egy omlett\n• Rizses tál tojással és avokádóval\n• Egy fazék leves 3 napra\n\nA bankszámlád hálás lesz.",
+      "sr": "## **5. Nula dostave hrane 100 dana:**\n\nSve kuvaš sama, čak i nedeljom uveče.\n\nLake ideje:\n• Pasta sa povrćem\n• Omlet\n• Činija pirinča sa jajetom i avokadom\n• Lonac supe za 3 dana\n\nTvoj račun će ti biti zahvalan.",
+      "pt-BR": "## **5. Zero delivery por 100 dias:**\n\nVocê cozinha tudo, até no domingo à noite.\n\nIdeias fáceis:\n• Macarrão com legumes\n• Uma omelete\n• Tigela de arroz com ovo e abacate\n• Uma panela de sopa para 3 dias\n\nSua conta bancária agradece.",
+      "ro": "## **5. Zero mâncare la domiciliu timp de 100 de zile:**\n\nGătești totul tu, chiar și duminică seara.\n\nIdei simple:\n• Paste cu legume\n• O omletă\n• Un bol de orez cu ou și avocado\n• O oală de supă pentru 3 zile\n\nContul tău îți va mulțumi.",
+      "tr": "## **5. 100 gün sıfır yemek siparişi:**\n\nHer şeyi sen pişirirsin, pazar akşamı bile.\n\nKolay fikirler:\n• Sebzeli makarna\n• Bir omlet\n• Yumurtalı ve avokadolu pilav kâsesi\n• 3 günlük bir tencere çorba\n\nBanka hesabın sana teşekkür edecek.",
+      "pl": "## **5. Zero jedzenia na wynos przez 100 dni:**\n\nWszystko gotujesz sama, nawet w niedzielę wieczorem.\n\nŁatwe pomysły:\n• Makaron z warzywami\n• Omlet\n• Miska ryżu z jajkiem i awokado\n• Garnek zupy na 3 dni\n\nTwoje konto ci podziękuje.",
+      "el": "## **5. Καθόλου ντελίβερι για 100 μέρες:**\n\nΜαγειρεύεις τα πάντα μόνη σου, ακόμα και την Κυριακή το βράδυ.\n\nΕύκολες ιδέες:\n• Ζυμαρικά με λαχανικά\n• Μια ομελέτα\n• Μπολ με ρύζι, αυγό και αβοκάντο\n• Μια κατσαρόλα σούπα για 3 μέρες\n\nΟ λογαριασμός σου θα σε ευχαριστήσει.",
+      "fr": "## **5. Zéro livraison de repas pendant 100 jours :**\n\nTu cuisines tout toi-même, même le dimanche soir.\n\nIdées faciles :\n• Des pâtes aux légumes\n• Une omelette\n• Un bol de riz avec œuf et avocat\n• Une marmite de soupe pour 3 jours\n\nTon compte en banque te remerciera.",
+      "sk": "## **5. Žiadne jedlo z donášky 100 dní:**\n\nVšetko si uvaríš sama, aj v nedeľu večer.\n\nĽahké nápady:\n• Cestoviny so zeleninou\n• Omeleta\n• Miska ryže s vajcom a avokádom\n• Hrniec polievky na 3 dni\n\nTvoj účet ti poďakuje.",
+      "de": "## **5. 100 Tage kein Lieferessen:**\n\nDu kochst alles selbst, auch am Sonntagabend.\n\nEinfache Ideen:\n• Nudeln mit Gemüse\n• Ein Omelett\n• Eine Reisschüssel mit Ei und Avocado\n• Ein Topf Suppe für 3 Tage\n\nDein Konto wird es dir danken.",
+      "cs": "## **5. Žádné jídlo z donášky 100 dní:**\n\nVšechno si uvaříš sama, i v neděli večer.\n\nSnadné nápady:\n• Těstoviny se zeleninou\n• Omeleta\n• Miska rýže s vejcem a avokádem\n• Hrnec polévky na 3 dny\n\nTvůj účet ti poděkuje.",
+      "lt": "## **5. Jokio maisto į namus 100 dienų:**\n\nViską gamini pati, net sekmadienio vakarą.\n\nLengvos idėjos:\n• Makaronai su daržovėmis\n• Omletas\n• Ryžių dubenėlis su kiaušiniu ir avokadu\n• Puodas sriubos 3 dienoms\n\nTavo sąskaita tau padėkos."
+    },
+    {
+      "image": "images/source/7701731598177209633/7.jpg",
+      "efface": [
+        [
+          78,
+          357,
+          916,
+          754
+        ]
+      ],
+      "bloc": {
+        "x": 96,
+        "y": 375,
+        "bas": 1093,
+        "largeur": 880,
+        "taille": 47.1,
+        "tailleTitre": 56.4,
+        "pas": 1.39,
+        "pasTitre": 1.135,
+        "para": 34.5,
+        "ancre": "haut",
+        "limite": 1094,
+        "decalagePuce": 0.36,
+        "retraitPuce": 1.4,
+        "ecartPuce": 4
+      },
+      "it": "## **6. Un giorno a settimana senza\nspendere un euro:**\n\nNiente snack, niente aperitivo,\nniente di niente.\n\nTi insegna:\n• Di cosa hai davvero bisogno\n• A divertirti senza spendere\n• Dove finiscono i tuoi soldi\n\nScegli il giorno il lunedì e rispettalo.",
+      "en": "## **6. One day a week without spending a cent:**\n\nNo snacks, no drinks, nothing at all.\n\nIt teaches you:\n• What you really need\n• How to have fun without spending\n• Where your money goes\n\nPick the day on Monday and stick to it.",
+      "hu": "## **6. Heti egy nap egy fillér költés nélkül:**\n\nSemmi nasi, semmi ital, semmi az égvilágon.\n\nMegtanít:\n• Mire van igazán szükséged\n• Hogyan szórakozz költés nélkül\n• Hová megy el a pénzed\n\nHétfőn válaszd ki a napot, és tartsd be.",
+      "sr": "## **6. Jedan dan nedeljno bez potrošenog dinara:**\n\nBez grickalica, bez pića, bez ičega.\n\nUči te:\n• Šta ti zaista treba\n• Kako da se zabaviš bez trošenja\n• Gde ti odlazi novac\n\nIzaberi dan u ponedeljak i drži ga se.",
+      "pt-BR": "## **6. Um dia por semana sem gastar um real:**\n\nNada de lanchinho, nada de happy hour, nada de nada.\n\nTe ensina:\n• Do que você realmente precisa\n• A se divertir sem gastar\n• Para onde vai o seu dinheiro\n\nEscolha o dia na segunda e respeite.",
+      "ro": "## **6. O zi pe săptămână fără să cheltui niciun leu:**\n\nFără gustări, fără ieșit la un pahar, fără nimic.\n\nTe învață:\n• De ce ai nevoie cu adevărat\n• Să te distrezi fără să cheltui\n• Unde se duc banii tăi\n\nAlege ziua luni și respect-o.",
+      "tr": "## **6. Haftada bir gün tek kuruş harcamadan:**\n\nAtıştırmalık yok, içki yok, hiçbir şey yok.\n\nSana öğrettikleri:\n• Gerçekten neye ihtiyacın olduğunu\n• Para harcamadan eğlenmeyi\n• Paranın nereye gittiğini\n\nGünü pazartesi seç ve ona uy.",
+      "pl": "## **6. Jeden dzień w tygodniu bez wydania złotówki:**\n\nBez przekąsek, bez wyjść na drinka, bez niczego.\n\nUczy cię:\n• Czego naprawdę potrzebujesz\n• Jak bawić się bez wydawania\n• Gdzie znikają twoje pieniądze\n\nWybierz dzień w poniedziałek i się go trzymaj.",
+      "el": "## **6. Μία μέρα την εβδομάδα χωρίς να ξοδέψεις ούτε ένα ευρώ:**\n\nΧωρίς σνακ, χωρίς ποτάκι, χωρίς τίποτα.\n\nΣε μαθαίνει:\n• Τι χρειάζεσαι πραγματικά\n• Να περνάς καλά χωρίς να ξοδεύεις\n• Πού πάνε τα λεφτά σου\n\nΔιάλεξε τη μέρα τη Δευτέρα και τήρησέ τη.",
+      "fr": "## **6. Un jour par semaine sans dépenser un euro :**\n\nPas de snack, pas d’apéro, rien du tout.\n\nÇa t’apprend :\n• Ce dont tu as vraiment besoin\n• À t’amuser sans dépenser\n• Où part ton argent\n\nChoisis le jour le lundi et respecte-le.",
+      "sk": "## **6. Jeden deň v týždni bez minutého eura:**\n\nŽiadne maškrty, žiadny drink, vôbec nič.\n\nNaučí ťa to:\n• Čo naozaj potrebuješ\n• Baviť sa bez míňania\n• Kam miznú tvoje peniaze\n\nDeň si vyber v pondelok a dodrž ho.",
+      "de": "## **6. Ein Tag pro Woche, an dem du keinen Cent ausgibst:**\n\nKeine Snacks, kein Drink, gar nichts.\n\nDas lehrt dich:\n• Was du wirklich brauchst\n• Spaß zu haben, ohne Geld auszugeben\n• Wohin dein Geld verschwindet\n\nLeg den Tag am Montag fest und halte dich daran.",
+      "cs": "## **6. Jeden den v týdnu bez utracené koruny:**\n\nŽádné mlsání, žádný drink, vůbec nic.\n\nNaučí tě to:\n• Co opravdu potřebuješ\n• Bavit se bez utrácení\n• Kam mizí tvoje peníze\n\nDen si vyber v pondělí a dodrž ho.",
+      "lt": "## **6. Viena diena per savaitę neišleidžiant nė euro:**\n\nJokių užkandžių, jokių gėrimų, visiškai nieko.\n\nTai išmoko:\n• Ko tau iš tikrųjų reikia\n• Linksmintis neišlaidaujant\n• Kur dingsta tavo pinigai\n\nDieną išsirink pirmadienį ir jos laikykis."
+    },
+    {
+      "image": "images/source/7701731598177209633/8.jpg",
+      "efface": [
+        [
+          191,
+          296,
+          867,
+          819
+        ]
+      ],
+      "bloc": {
+        "x": 209,
+        "y": 314,
+        "bas": 1097,
+        "largeur": 831,
+        "taille": 47.1,
+        "tailleTitre": 56.4,
+        "pas": 1.39,
+        "pasTitre": 1.135,
+        "para": 34.5,
+        "ancre": "haut",
+        "limite": 1098,
+        "decalagePuce": 0.36,
+        "retraitPuce": 1.4,
+        "ecartPuce": 4
+      },
+      "it": "## **7. Impara 30 parole nuove a\nsettimana:**\n\nUna lingua, un mestiere, un hobby,\ntutto conta.\n\nCome arrivarci:\n• Un quaderno sempre in borsa\n• Foglietti sullo specchio\n• Tre parole al giorno, ad alta voce\n\nIl modo in cui parli cambia in\npoche settimane.",
+      "en": "## **7. Learn 30 new words a week:**\n\nA language, a trade, a hobby, everything counts.\n\nHow to get there:\n• A notebook always in your bag\n• Notes on the mirror\n• Three words a day, out loud\n\nThe way you speak changes in a few weeks.",
+      "hu": "## **7. Tanulj meg heti 30 új szót:**\n\nEgy nyelv, egy szakma, egy hobbi, minden számít.\n\nHogyan:\n• Egy füzet mindig a táskádban\n• Cetlik a tükrön\n• Napi három szó, hangosan\n\nNéhány hét alatt megváltozik, ahogy beszélsz.",
+      "sr": "## **7. Nauči 30 novih reči nedeljno:**\n\nJezik, zanat, hobi, sve se računa.\n\nKako da stigneš do toga:\n• Sveska uvek u torbi\n• Ceduljice na ogledalu\n• Tri reči dnevno, naglas\n\nNačin na koji govoriš menja se za nekoliko nedelja.",
+      "pt-BR": "## **7. Aprenda 30 palavras novas por semana:**\n\nUma língua, uma profissão, um hobby, tudo conta.\n\nComo chegar lá:\n• Um caderno sempre na bolsa\n• Bilhetes no espelho\n• Três palavras por dia, em voz alta\n\nO jeito que você fala muda em poucas semanas.",
+      "ro": "## **7. Învață 30 de cuvinte noi pe săptămână:**\n\nO limbă, o meserie, un hobby, totul contează.\n\nCum ajungi acolo:\n• Un caiet mereu în geantă\n• Bilețele pe oglindă\n• Trei cuvinte pe zi, cu voce tare\n\nFelul în care vorbești se schimbă în câteva săptămâni.",
+      "tr": "## **7. Haftada 30 yeni kelime öğren:**\n\nBir dil, bir meslek, bir hobi, hepsi sayılır.\n\nNasıl yapılır:\n• Çantanda hep bir defter\n• Aynada küçük notlar\n• Günde üç kelime, sesli\n\nKonuşma şeklin birkaç haftada değişir.",
+      "pl": "## **7. Ucz się 30 nowych słów tygodniowo:**\n\nJęzyk, zawód, hobby, wszystko się liczy.\n\nJak to osiągnąć:\n• Zeszyt zawsze w torebce\n• Karteczki na lustrze\n• Trzy słowa dziennie, na głos\n\nTwój sposób mówienia zmienia się w kilka tygodni.",
+      "el": "## **7. Μάθε 30 καινούριες λέξεις την εβδομάδα:**\n\nΜια γλώσσα, ένα επάγγελμα, ένα χόμπι, όλα μετράνε.\n\nΠώς να τα καταφέρεις:\n• Ένα τετράδιο πάντα στην τσάντα\n• Χαρτάκια στον καθρέφτη\n• Τρεις λέξεις τη μέρα, δυνατά\n\nΟ τρόπος που μιλάς αλλάζει μέσα σε λίγες εβδομάδες.",
+      "fr": "## **7. Apprends 30 nouveaux mots par semaine :**\n\nUne langue, un métier, un loisir, tout compte.\n\nComment y arriver :\n• Un carnet toujours dans ton sac\n• Des post-it sur le miroir\n• Trois mots par jour, à voix haute\n\nTa façon de parler change en quelques semaines.",
+      "sk": "## **7. Nauč sa 30 nových slov týždenne:**\n\nJazyk, remeslo, koníček, všetko sa počíta.\n\nAko na to:\n• Zošit stále v kabelke\n• Lístočky na zrkadle\n• Tri slová denne, nahlas\n\nTvoj spôsob reči sa zmení za pár týždňov.",
+      "de": "## **7. Lerne 30 neue Wörter pro Woche:**\n\nEine Sprache, ein Beruf, ein Hobby, alles zählt.\n\nSo schaffst du es:\n• Ein Heft immer in der Tasche\n• Zettel am Spiegel\n• Drei Wörter am Tag, laut ausgesprochen\n\nDeine Art zu sprechen ändert sich in wenigen Wochen.",
+      "cs": "## **7. Nauč se 30 nových slov týdně:**\n\nJazyk, řemeslo, koníček, všechno se počítá.\n\nJak na to:\n• Sešit pořád v kabelce\n• Lístečky na zrcadle\n• Tři slova denně, nahlas\n\nTvůj způsob mluvy se změní za pár týdnů.",
+      "lt": "## **7. Išmok 30 naujų žodžių per savaitę:**\n\nKalba, amatas, pomėgis, viskas skaičiuojasi.\n\nKaip to pasiekti:\n• Sąsiuvinis visada rankinėje\n• Lapeliai ant veidrodžio\n• Trys žodžiai per dieną, garsiai\n\nTavo kalbėjimo būdas pasikeičia per kelias savaites."
+    },
+    {
+      "image": "images/source/7701731598177209633/9.jpg",
+      "papier": "images/source/7701731598177209633/8.jpg",
+      "efface": [
+        [
+          69,
+          31,
+          950,
+          129
+        ]
+      ],
+      "bloc": {
+        "x": 87,
+        "y": 49,
+        "bas": 142,
+        "largeur": 920,
+        "taille": 45.3,
+        "pas": 1.17,
+        "para": 0,
+        "ancre": "centre",
+        "limite": 214
+      },
+      "it": "Tra 100 giorni sarai un’altra persona, oppure la\nstessa con 100 scuse in più.",
+      "en": "In 100 days you’ll be a different person, or the same one with 100 more excuses.",
+      "hu": "100 nap múlva más ember leszel, vagy ugyanaz, 100 kifogással többel.",
+      "sr": "Za 100 dana bićeš druga osoba, ili ista, sa 100 izgovora više.",
+      "pt-BR": "Em 100 dias você vai ser outra pessoa, ou a mesma com 100 desculpas a mais.",
+      "ro": "În 100 de zile vei fi altă persoană, sau aceeași cu 100 de scuze în plus.",
+      "tr": "100 gün sonra ya başka biri olacaksın ya da 100 bahanesi daha olan aynı kişi.",
+      "pl": "Za 100 dni będziesz inną osobą albo tą samą, tylko ze 100 wymówkami więcej.",
+      "el": "Σε 100 μέρες θα είσαι άλλος άνθρωπος, ή ο ίδιος με 100 δικαιολογίες παραπάνω.",
+      "fr": "Dans 100 jours, tu seras quelqu’un d’autre, ou la même avec 100 excuses de plus.",
+      "sk": "O 100 dní budeš iný človek, alebo ten istý so 100 výhovorkami navyše.",
+      "de": "In 100 Tagen bist du ein anderer Mensch, oder derselbe mit 100 Ausreden mehr.",
+      "cs": "Za 100 dní budeš jiný člověk, nebo ten samý se 100 výmluvami navíc.",
+      "lt": "Po 100 dienų būsi kitas žmogus, arba tas pats su 100 pasiteisinimų daugiau."
+    }
+  ]
 }

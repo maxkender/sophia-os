@@ -513,6 +513,7 @@ Sur une copie locale des lignes touchées (3 335 contenus, 2 316 familles, 140 c
    - Les 44 anciens comptes yellow qui postent demain (88 créneaux) : contenus yellow 47 → 0, contenus du podz 4 11 → 0, contenus de leurs labels 22 → 72 ; les 16 autres sont des récoltes de psycho_alpha_male sur des comptes alpha_male (même tribu). Les 22 autres comptes n'ont aucun créneau demain, dans les deux plans (2 en chauffe, 20 sans chauffe).
    - Les remplaçants marchent avec la règle : 120 candidats essayés sur 12 comptes alpha_male, aucun contenu sorti.
 7. **PR** [maxkender/sophia-os#3457](https://github.com/maxkender/sophia-os/pull/3457), mergée à 17 h 51 : la migration 1121, son retour arrière et le script de la relance du tirage.
+8. **Page Labels & applications** : yellow n'y était pas grisé, car la page ne lisait pas les fermetures des réglages. Elle grise maintenant, avec un badge « fermé », tout label fermé pour toutes les applications qu'il sert : 12 en prod (yellow, alpha_male_film, bitter_sophia, coolgirl_art, cozy_girl, dorian_art, ivy_art, mariadiana_art, Milly, Plony, scilla_art, ssazem). PR [maxkender/sophia-os#3458](https://github.com/maxkender/sophia-os/pull/3458), mergée à 18 h 13.
 
 **Comment on saura** :
 - part de 10 k des anciens comptes yellow à 7 et 14 jours (attendu : de 3,6 % vers 8 à 9 %) ;

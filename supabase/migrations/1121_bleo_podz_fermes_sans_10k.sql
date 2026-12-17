@@ -26,6 +26,9 @@
 --
 -- Retour arrière : docs/sql/1121_retour_arriere.sql (l'interrupteur à faux suffit ; le script remet aussi le
 -- code d'avant). Pas pendant les créneaux de nuit (21 h 50 – 23 h 15 et 3 h 55 – 4 h 15 UTC).
+--
+-- Appliquée le 17/12 à 17 h 40 (heure de Paris). Le tirage du 18/12 a ensuite été relancé
+-- (docs/sql/1121_relance_tirage_18_12.sql, run d3c1d56b) : 1 536 contenus sortis, 0 au plan.
 
 set lock_timeout = '5s';
 

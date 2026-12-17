@@ -236,3 +236,8 @@ Ce qui marche chez lui : titres « 10/10 … (neuroscience backed / niche editio
 - @thaddeus.octo depuis le 08/12 (célébrités permises) : tout en schéma, ses photos d'origine recadrées (`image` + `boite`), sa couverture refaite sans son personnage dessiné ; paragraphes placés par `corps()` (plus de contrainte de lignes). Modèle `posts/remakes-16-12.schema.py`. La capture Sophia veut un cadre au ratio ≈ 0,83 (ex. 420 × 506), sinon elle est trop zoomée.
 - Une slide source à une autre taille (couverture @detourdares en 2160 × 2880) : le schéma se dessine dans ses coordonnées à elle (×2).
 - Erreur de stockage passagère (HTTP 520) au dépôt : relancer `npm run livrer` suffit.
+
+### Notes de routine (17/12)
+- @studybuddy893 (nouveau compte modèle, 1er remake le 17/12) : pages blanches, titre + phrase soulignée + une gravure ancienne par slide, pas de slide d'appli. Tout en schéma, gravures gardées ; Sophia posée sur la slide la plus proche du sujet (« ils posent une bonne question »). Modèle `posts/remakes-17-12.schema.py`.
+- @detourdares en 2160 × 2880 : la géométrie échoue (textes vus comme des images) ; tout en schéma dans ces coordonnées (titre 92, sous-titre 64).
+- Rattrapage d'un post à slides schéma (physique @thaddeus.octo) : `posts/7715183600538275080.langues.py` copie l'anglais et remplace les textes, capture de, it à part.

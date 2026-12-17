@@ -218,7 +218,7 @@ describe("page Bible", () => {
     expect(api.creerBlocPodzACreer).toHaveBeenCalledTimes(1);
   });
 
-  it("« Propositions » : les cartes d'un sujet de recherche sont dans le cadre de ce sujet, les recherches libres dessous", async () => {
+  it("« Propositions » : les cartes d'un sujet demandé sont dans le carré « Recherche spéciale » tout en haut (17/12), les recherches libres dessous", async () => {
     prop.lirePropositions.mockResolvedValue([
       proposition({ id: "s1", handle: "du.sujet", sujetId: "S1", sujetNom: "weight loss, gym, fitness", creeLe: "2026-11-30T14:00:00Z" }),
       proposition({ id: "s2", handle: "du.sujet.aussi", sujetId: "S1", sujetNom: "weight loss, gym, fitness", creeLe: "2026-11-30T14:05:00Z", score: 60 }),
@@ -226,19 +226,14 @@ describe("page Bible", () => {
     ]);
     rendre();
     fireEvent.click(await screen.findByRole("tab", { name: /Propositions 3/ }));
-    // Par label par défaut (11/12) ; les cadres des sujets sont dans le rangement « Par jour ».
     fireEvent.click(await screen.findByRole("button", { name: "Par jour" }));
-    const cadre = await waitFor(() => {
-      const c = document.querySelector<HTMLElement>('[data-cadre-sujet="S1"]');
-      if (!c) throw new Error("pas encore de cadre");
-      return c;
-    });
-    expect(cadre.textContent).toContain("Sujet demandé");
+    const carre = await screen.findByTestId("recherche-speciale");
+    expect(carre.textContent).toContain("Recherche spéciale");
+    const cadre = carre.querySelector<HTMLElement>('[data-cadre-speciale="S1"]')!;
     expect(cadre.textContent).toContain("weight loss, gym, fitness");
     expect([...cadre.querySelectorAll("[data-proposition]")].map((e) => e.getAttribute("data-proposition"))).toEqual(["du.sujet", "du.sujet.aussi"]);
-    const libres = screen.getByTestId("libres-2026-11-30");
-    expect(libres.textContent).toContain("Recherche libre");
-    expect([...libres.querySelectorAll("[data-proposition]")].map((e) => e.getAttribute("data-proposition"))).toEqual(["en.libre"]);
+    // Pas une 2e fois dessous : le jour n'a plus que la recherche libre.
+    expect([...document.querySelectorAll("[data-jour] [data-proposition]")].map((e) => e.getAttribute("data-proposition"))).toEqual(["en.libre"]);
   });
 
   it("14/12 : « Voir les N cartes » d'une recherche libre rendue montre ses cartes, quel que soit leur label", async () => {

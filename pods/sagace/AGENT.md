@@ -91,6 +91,13 @@ rejette est validée toute seule 5 h après son dépôt.
 - **Bug corrigé le 16/12** : remplir.mjs laissait « undefined » au lieu des hashtags en da, sv, sr, pl, hu, hr et es-419.
   - 14 posts ont été corrigés et leurs langues redéposées avec --complement : le guichet met à jour la même livraison.
   - Avant de livrer, vérifie toujours : `grep -l undefined posts/*.json`.
+- **17/12, remakes** : les 2 @s_tier_escapes reportés du 16/12 sont faits en premier, en fr et en.
+  - sg-097 refait le post à 19 k (cta A). BuzzBallz est devenu Shein en fr : la marque n'existe pas en France.
+  - sg-098 refait le post à 111,4 k (cta B ; « Eyes Wide Open » de Comporio est une analyse d'Eyes Wide Shut).
+  - **Prochain cta : C.**
+  - **18/12, en premier** : les @s_tier_escapes suivants de la boîte (43,9 k, 65,6 k, 53,8 k). Pour vérifier une vidéo douteuse, lance `chk.mjs` (details() en en et dans la langue). Le titre DANS LA LANGUE doit être natif : un créateur qui ajoute une traduction anglaise reste valable (KI:NO, Sudehy, Okiem Chemika) ; un titre anglais dans la langue est refusé (Praxis et psyché, Novos Clássicos).
+- **17/12, rattrapages** : sg-001 → el, sk ; sg-086 → pl (pas de vidéo native ro, hu ou nl pour « grandir » ou « sentir bon ») ; sg-057 → et (tiramisu de Miele Eesti). sg-082 da/sv attend encore : pas de vidéo native « apprendre l'anglais ».
+- **Chaînes à titres traduits (17/12)** : All Day Fresh (pl), Wiem (pl), Read2Succeed (pl), Mad Over Marketing (fr), Praxis et psyché (fr). Jamais aucune de ces chaînes.
 - **Chaînes à titres traduits (16/12)** : Novos Clássicos (pt-BR), The School of Life en français, Kirsche (tiramisu, toutes langues), Into the Ether (fr). MundosOlvidados, IL LATO POSITIVO, OLUMLU BAK, JASNA STRONA et Orbinéa / Modysee sont des doublages. Jamais aucune de ces chaînes.
 - **Chaînes à titres traduits ou doublées (15/12)** : Noisulli Fécond, Madame Intentionnelle, Estranha História, JouwWeb (nl), Sprouts (toutes langues), Philosophy Origins, Sadhguru Français. Le réseau Histoire et Mythologie (La Minute d'Histoire et Mythologie, Storia e Mitologia, Geschichte und Mythologie) est doublé. Jamais aucune de ces chaînes.
 

@@ -1,0 +1,5173 @@
+{
+ "id": "fg-021",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@fitgirlglowup/photo/7695128874316746015",
+  "vues": 11600,
+  "publie_le": "2026-10-10",
+  "accroche": "IDENTIFY YOUR BODY TYPE · the wrist test, then the endomorph plan"
+ },
+ "titre": {
+  "en": "identify your body type: the endomorph plan",
+  "hu": "ismerd fel a testalkatod: az endomorf terv",
+  "sr": "prepoznaj svoj tip tela: endomorf plan",
+  "it": "scopri il tuo tipo di corpo: il piano endomorfo",
+  "ro": "află-ți tipul de corp: planul endomorf",
+  "pt-BR": "descubra seu tipo de corpo: o plano endomorfo",
+  "tr": "vücut tipini bul: endomorf planı"
+ },
+ "legendes": {
+  "en": "wrap your wrist: which one are you? the endomorph plan is inside 🤍\n\n#bodytype #endomorph #workoutplan #fitgirl #gymtok",
+  "hu": "fogd körbe a csuklód: te melyik vagy? benne az endomorf terv 🤍\n\n#testalkat #endomorf #edzésterv #fitness #fitlány",
+  "sr": "obuhvati zglob: koji si ti tip? unutra je endomorf plan 🤍\n\n#tiptela #endomorf #planteninga #fitness #fitgirl",
+  "it": "avvolgi il polso: tu quale sei? dentro c’è il piano endomorfo 🤍\n\n#tipodicorpo #endomorfo #schedaallenamento #fitness #gymgirl",
+  "ro": "cuprinde-ți încheietura: tu care ești? planul endomorf e înăuntru 🤍\n\n#tipdecorp #endomorf #planantrenament #fitness #gymgirl",
+  "pt-BR": "envolva o pulso: qual é o seu? o plano endomorfo tá aqui 🤍\n\n#tipodecorpo #endomorfo #treino #fitness #treinofeminino",
+  "tr": "bileğini sar: sen hangisisin? endomorf planı içeride 🤍\n\n#vücuttipi #endomorf #antrenmanplanı #fitness #gymgirl"
+ },
+ "musique": {
+  "titre": "Obsessed",
+  "url": "https://www.tiktok.com/music/son-222501275937034240"
+ },
+ "notes": "Son post « IDENTIFY YOUR BODY TYPE » version endomorphe (12 k vues) : le test du poignet, la fiche endomorphe, ses aliments et ses quatre jours, sur son papier crème et ses pastilles roses. Ses slides en 4:5 mises en 9:16 sans IA (`npm run reprendre -- 7695128874316746015 --etendre`) ; ses textes relevés sur son encre sombre (outils/fg021.py), effacés sur son papier ou dans ses pastilles, réécrits en Playfair Display 900, Noto Serif étroit 800 et Noto Serif 400 à sa taille ; « 3 x 10 » gardé, « reps » traduit. Sa slide Gymeo (sa dernière) devient la slide Calyra en 5e sur 9 : son titre réécrit, son paragraphe devenu le témoignage « Calyra is the app I use », la vraie capture à la place de ses deux téléphones, sa carte et ses trois rubriques sur les repas, son logo retiré.",
+ "images": {
+  "images/siennes/7695128874316746015/1.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7695128874316746015",
+   "slide": 1
+  },
+  "images/siennes/7695128874316746015/2.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7695128874316746015",
+   "slide": 2
+  },
+  "images/siennes/7695128874316746015/3.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7695128874316746015",
+   "slide": 3
+  },
+  "images/siennes/7695128874316746015/4.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7695128874316746015",
+   "slide": 4
+  },
+  "images/siennes/7695128874316746015/9.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7695128874316746015",
+   "slide": 9
+  },
+  "images/siennes/7695128874316746015/5.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7695128874316746015",
+   "slide": 5
+  },
+  "images/siennes/7695128874316746015/6.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7695128874316746015",
+   "slide": 6
+  },
+  "images/siennes/7695128874316746015/7.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7695128874316746015",
+   "slide": 7
+  },
+  "images/siennes/7695128874316746015/8.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7695128874316746015",
+   "slide": 8
+  }
+ },
+ "slides": [
+  {
+   "image": "images/siennes/7695128874316746015/1.jpg",
+   "zones": [
+    {
+     "id": "titre_fond",
+     "type": "efface",
+     "fond": "#FDFBEC",
+     "box": [
+      119,
+      427,
+      843,
+      225
+     ]
+    },
+    {
+     "id": "imp",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#0A080A",
+     "lignes": 1,
+     "taille": 51.4,
+     "tailles": {
+      "en": 51.4,
+      "hu": 51.4,
+      "sr": 51.4,
+      "it": 49.1,
+      "ro": 51.4,
+      "pt-BR": 49.1,
+      "tr": 51.4
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      400,
+      356,
+      280,
+      52
+     ],
+     "etire": 0.97,
+     "masque": "#0A080A",
+     "efface": [
+      402,
+      364,
+      276,
+      50
+     ]
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "playfair",
+     "couleur": "#01110E",
+     "lignes": 2,
+     "taille": 132.7,
+     "tailles": {
+      "en": 132.7,
+      "hu": 132.7,
+      "sr": 132.7,
+      "it": 132.7,
+      "ro": 132.7,
+      "pt-BR": 132.7,
+      "tr": 132.7
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 0.854,
+     "box": [
+      60,
+      437,
+      960,
+      247
+     ],
+     "etire": 0.8,
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#01110E"
+    },
+    {
+     "id": "c0",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#030C0A",
+     "lignes": 1,
+     "taille": 55.4,
+     "tailles": {
+      "en": 55.4,
+      "hu": 55.4,
+      "sr": 55.4,
+      "it": 55.4,
+      "ro": 55.4,
+      "pt-BR": 55.4,
+      "tr": 55.4
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      33,
+      1549,
+      340,
+      56
+     ],
+     "etire": 0.864,
+     "lisse": true,
+     "efface": [
+      61,
+      1556,
+      285,
+      57
+     ]
+    },
+    {
+     "id": "c1",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#030C0A",
+     "lignes": 1,
+     "taille": 55.4,
+     "tailles": {
+      "en": 55.4,
+      "hu": 55.4,
+      "sr": 55.4,
+      "it": 55.4,
+      "ro": 55.4,
+      "pt-BR": 55.4,
+      "tr": 55.4
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      370,
+      1549,
+      340,
+      56
+     ],
+     "etire": 0.872,
+     "lisse": true,
+     "efface": [
+      390,
+      1556,
+      296,
+      57
+     ]
+    },
+    {
+     "id": "c2",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#020B09",
+     "lignes": 1,
+     "taille": 55.4,
+     "tailles": {
+      "en": 55.4,
+      "hu": 55.4,
+      "sr": 55.4,
+      "it": 55.4,
+      "ro": 55.4,
+      "pt-BR": 55.4,
+      "tr": 55.4
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      713,
+      1549,
+      340,
+      56
+     ],
+     "etire": 0.853,
+     "lisse": true,
+     "efface": [
+      736,
+      1556,
+      291,
+      57
+     ]
+    }
+   ],
+   "en": {
+    "imp": "IMPORTANT",
+    "titre": "IDENTIFY YOUR\nBODY TYPE",
+    "c0": "ECTOMORPH",
+    "c1": "MESOMORPH",
+    "c2": "ENDOMORPH"
+   },
+   "hu": {
+    "imp": "FONTOS",
+    "titre": "ISMERD FEL A\nTESTALKATOD",
+    "c0": "EKTOMORF",
+    "c1": "MEZOMORF",
+    "c2": "ENDOMORF"
+   },
+   "sr": {
+    "imp": "VAŽNO",
+    "titre": "PREPOZNAJ SVOJ\nTIP TELA",
+    "c0": "EKTOMORF",
+    "c1": "MEZOMORF",
+    "c2": "ENDOMORF"
+   },
+   "it": {
+    "imp": "IMPORTANTE",
+    "titre": "SCOPRI IL TUO\nTIPO DI CORPO",
+    "c0": "ECTOMORFO",
+    "c1": "MESOMORFO",
+    "c2": "ENDOMORFO"
+   },
+   "ro": {
+    "imp": "IMPORTANT",
+    "titre": "TU CE TIP\nDE CORP AI?",
+    "c0": "ECTOMORF",
+    "c1": "MEZOMORF",
+    "c2": "ENDOMORF"
+   },
+   "pt-BR": {
+    "imp": "IMPORTANTE",
+    "titre": "DESCUBRA SEU\nTIPO DE CORPO",
+    "c0": "ECTOMORFO",
+    "c1": "MESOMORFO",
+    "c2": "ENDOMORFO"
+   },
+   "tr": {
+    "imp": "DİKKAT",
+    "titre": "VÜCUT TİPİNİ\nTANI",
+    "c0": "EKTOMORF",
+    "c1": "MEZOMORF",
+    "c2": "ENDOMORF"
+   }
+  },
+  {
+   "image": "images/siennes/7695128874316746015/2.jpg",
+   "zones": [
+    {
+     "id": "sous_fond",
+     "type": "efface",
+     "fond": "#FDFDF3",
+     "box": [
+      46,
+      607,
+      989,
+      67
+     ]
+    },
+    {
+     "id": "titre_fond",
+     "type": "efface",
+     "fond": "#FEFEF3",
+     "box": [
+      108,
+      367,
+      871,
+      231
+     ]
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "playfair",
+     "couleur": "#010A09",
+     "lignes": 2,
+     "taille": 135.4,
+     "tailles": {
+      "en": 135.4,
+      "hu": 135.4,
+      "sr": 117.6,
+      "it": 135.4,
+      "ro": 132.2,
+      "pt-BR": 135.4,
+      "tr": 135.4
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 0.849,
+     "box": [
+      60,
+      378,
+      960,
+      251
+     ],
+     "etire": 0.87,
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#010A09"
+    },
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#030505",
+     "lignes": 1,
+     "taille": 50.5,
+     "tailles": {
+      "en": 50.5,
+      "hu": 50.5,
+      "sr": 50.5,
+      "it": 50.5,
+      "ro": 49.2,
+      "pt-BR": 50.5,
+      "tr": 50.5
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      40,
+      603,
+      1000,
+      51
+     ],
+     "etire": 0.861,
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#030505"
+    },
+    {
+     "id": "c0",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#070102",
+     "lignes": 1,
+     "taille": 55.4,
+     "tailles": {
+      "en": 55.4,
+      "hu": 55.4,
+      "sr": 55.4,
+      "it": 55.4,
+      "ro": 55.4,
+      "pt-BR": 55.4,
+      "tr": 55.4
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      50,
+      1383,
+      320,
+      56
+     ],
+     "etire": 0.816,
+     "lisse": true,
+     "efface": [
+      60,
+      1390,
+      270,
+      57
+     ]
+    },
+    {
+     "id": "o0",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#050606",
+     "lignes": 2,
+     "taille": 39.1,
+     "tailles": {
+      "en": 39.1,
+      "hu": 39.1,
+      "sr": 39.1,
+      "it": 39.1,
+      "ro": 39.1,
+      "pt-BR": 39.1,
+      "tr": 39.1
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 1.024,
+     "box": [
+      50,
+      1480,
+      320,
+      81
+     ],
+     "etire": 0.891,
+     "lisse": true,
+     "efface": [
+      92,
+      1470,
+      209,
+      96
+     ]
+    },
+    {
+     "id": "c1",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#080102",
+     "lignes": 1,
+     "taille": 55.4,
+     "tailles": {
+      "en": 55.4,
+      "hu": 55.4,
+      "sr": 55.4,
+      "it": 55.4,
+      "ro": 55.4,
+      "pt-BR": 55.4,
+      "tr": 55.4
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      390,
+      1383,
+      310,
+      56
+     ],
+     "etire": 0.797,
+     "lisse": true,
+     "efface": [
+      405,
+      1390,
+      272,
+      57
+     ]
+    },
+    {
+     "id": "o1",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#050606",
+     "lignes": 2,
+     "taille": 40.9,
+     "tailles": {
+      "en": 40.9,
+      "hu": 40.9,
+      "sr": 40.9,
+      "it": 40.9,
+      "ro": 40.9,
+      "pt-BR": 40.9,
+      "tr": 40.9
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 1.033,
+     "box": [
+      390,
+      1479,
+      310,
+      85
+     ],
+     "etire": 0.854,
+     "lisse": true,
+     "efface": [
+      438,
+      1469,
+      207,
+      90
+     ]
+    },
+    {
+     "id": "c2",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#070102",
+     "lignes": 1,
+     "taille": 55.4,
+     "tailles": {
+      "en": 55.4,
+      "hu": 55.4,
+      "sr": 55.4,
+      "it": 55.4,
+      "ro": 55.4,
+      "pt-BR": 55.4,
+      "tr": 55.4
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      720,
+      1383,
+      320,
+      56
+     ],
+     "etire": 0.809,
+     "lisse": true,
+     "efface": [
+      751,
+      1390,
+      277,
+      57
+     ]
+    },
+    {
+     "id": "o2",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#050605",
+     "lignes": 2,
+     "taille": 40.9,
+     "tailles": {
+      "en": 40.9,
+      "hu": 40.9,
+      "sr": 40.9,
+      "it": 40.9,
+      "ro": 40.9,
+      "pt-BR": 40.9,
+      "tr": 40.9
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 1.033,
+     "box": [
+      720,
+      1479,
+      320,
+      85
+     ],
+     "etire": 0.845,
+     "lisse": true,
+     "efface": [
+      748,
+      1469,
+      289,
+      90
+     ]
+    }
+   ],
+   "en": {
+    "titre": "IDENTIFY YOUR\nFRAME",
+    "sous": "Wrap your wrist with your thumb and middle finger",
+    "c0": "ECTOMORPH",
+    "o0": "Your fingers\noverlap",
+    "c1": "MESOMORPH",
+    "o1": "Your fingers\ntouch",
+    "c2": "ENDOMORPH",
+    "o2": "Your fingers don't\nreach each other"
+   },
+   "hu": {
+    "titre": "ISMERD FEL A\nCSONTOZATOD",
+    "sous": "Fogd körbe a csuklód hüvelyk- és középső ujjaddal",
+    "c0": "EKTOMORF",
+    "o0": "Az ujjaid\nátfedik egymást",
+    "c1": "MEZOMORF",
+    "o1": "Az ujjaid\nösszeérnek",
+    "c2": "ENDOMORF",
+    "o2": "Az ujjaid nem\nérnek össze"
+   },
+   "sr": {
+    "titre": "PREPOZNAJ SVOJU\nGRAĐU",
+    "sous": "Obuhvati zglob palcem i srednjim prstom",
+    "c0": "EKTOMORF",
+    "o0": "Prsti ti se\npreklapaju",
+    "c1": "MEZOMORF",
+    "o1": "Prsti ti se\ndodiruju",
+    "c2": "ENDOMORF",
+    "o2": "Prsti ti se\nne dodiruju"
+   },
+   "it": {
+    "titre": "SCOPRI LA TUA\nSTRUTTURA",
+    "sous": "Avvolgi il polso con pollice e medio",
+    "c0": "ECTOMORFO",
+    "o0": "Le dita si\nsovrappongono",
+    "c1": "MESOMORFO",
+    "o1": "Le dita si\ntoccano",
+    "c2": "ENDOMORFO",
+    "o2": "Le dita non\nsi toccano"
+   },
+   "ro": {
+    "titre": "CUM E\nSTRUCTURA TA?",
+    "sous": "Cuprinde-ți încheietura cu degetul mare și cel mijlociu",
+    "c0": "ECTOMORF",
+    "o0": "Degetele se\nsuprapun",
+    "c1": "MEZOMORF",
+    "o1": "Degetele se\nating",
+    "c2": "ENDOMORF",
+    "o2": "Degetele nu\nse ating"
+   },
+   "pt-BR": {
+    "titre": "DESCUBRA SUA\nESTRUTURA",
+    "sous": "Envolva o pulso com o polegar e o dedo médio",
+    "c0": "ECTOMORFO",
+    "o0": "Os dedos se\nsobrepõem",
+    "c1": "MESOMORFO",
+    "o1": "Os dedos se\ntocam",
+    "c2": "ENDOMORFO",
+    "o2": "Os dedos não\nse encostam"
+   },
+   "tr": {
+    "titre": "KEMİK\nYAPINI TANI",
+    "sous": "Bileğini başparmak ve orta parmağınla sar",
+    "c0": "EKTOMORF",
+    "o0": "Parmakların\nüst üste biner",
+    "c1": "MEZOMORF",
+    "o1": "Parmakların\ndeğer",
+    "c2": "ENDOMORF",
+    "o2": "Parmakların\nbirbirine değmez"
+   }
+  },
+  {
+   "image": "images/siennes/7695128874316746015/3.jpg",
+   "zones": [
+    {
+     "id": "titre_fond",
+     "type": "efface",
+     "fond": "#FDFDF2",
+     "box": [
+      82,
+      372,
+      924,
+      142
+     ]
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "playfair",
+     "couleur": "#011413",
+     "lignes": 1,
+     "taille": 170.3,
+     "tailles": {
+      "en": 170.3,
+      "hu": 170.3,
+      "sr": 170.3,
+      "it": 170.3,
+      "ro": 170.3,
+      "pt-BR": 170.3,
+      "tr": 170.3
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      60,
+      333,
+      970,
+      170
+     ],
+     "etire": 0.761,
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#011413"
+    },
+    {
+     "id": "h0",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#030C0C",
+     "lignes": 2,
+     "taille": 64.9,
+     "tailles": {
+      "en": 64.9,
+      "hu": 62.8,
+      "sr": 64.9,
+      "it": 64.9,
+      "ro": 64.9,
+      "pt-BR": 64.9,
+      "tr": 64.9
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 0.894,
+     "box": [
+      690,
+      660,
+      368,
+      124
+     ],
+     "etire": 0.848,
+     "lisse": true,
+     "efface": [
+      682,
+      651,
+      265,
+      122
+     ]
+    },
+    {
+     "id": "b0",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#091020",
+     "lignes": 3,
+     "taille": 35.0,
+     "tailles": {
+      "en": 35.0,
+      "hu": 35.0,
+      "sr": 35.0,
+      "it": 35.0,
+      "ro": 31.5,
+      "pt-BR": 31.3,
+      "tr": 34.2
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.041,
+     "box": [
+      690,
+      792,
+      368,
+      109
+     ],
+     "etire": 0.886,
+     "lisse": true,
+     "efface": [
+      682,
+      782,
+      361,
+      124
+     ]
+    },
+    {
+     "id": "h1",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#020B0B",
+     "lignes": 1,
+     "taille": 64.9,
+     "tailles": {
+      "en": 64.7,
+      "hu": 64.9,
+      "sr": 64.9,
+      "it": 64.9,
+      "ro": 64.9,
+      "pt-BR": 64.9,
+      "tr": 64.9
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      688,
+      999,
+      370,
+      65
+     ],
+     "etire": 0.717,
+     "lisse": true,
+     "efface": [
+      680,
+      1009,
+      385,
+      64
+     ]
+    },
+    {
+     "id": "b1",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#0A1120",
+     "lignes": 2,
+     "taille": 35.0,
+     "tailles": {
+      "en": 35.0,
+      "hu": 35.0,
+      "sr": 35.0,
+      "it": 35.0,
+      "ro": 35.0,
+      "pt-BR": 35.0,
+      "tr": 35.0
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.029,
+     "box": [
+      690,
+      1090,
+      368,
+      73
+     ],
+     "etire": 0.887,
+     "lisse": true,
+     "efface": [
+      682,
+      1081,
+      329,
+      87
+     ]
+    },
+    {
+     "id": "h2",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#030D0D",
+     "lignes": 2,
+     "taille": 64.9,
+     "tailles": {
+      "en": 64.9,
+      "hu": 59.1,
+      "sr": 60.5,
+      "it": 64.9,
+      "ro": 64.9,
+      "pt-BR": 58.9,
+      "tr": 64.9
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 0.879,
+     "box": [
+      690,
+      1289,
+      368,
+      123
+     ],
+     "etire": 0.817,
+     "lisse": true,
+     "efface": [
+      682,
+      1280,
+      349,
+      121
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#09101E",
+     "lignes": 2,
+     "taille": 35.0,
+     "tailles": {
+      "en": 35.0,
+      "hu": 35.0,
+      "sr": 35.0,
+      "it": 35.0,
+      "ro": 35.0,
+      "pt-BR": 35.0,
+      "tr": 35.0
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.029,
+     "box": [
+      690,
+      1420,
+      368,
+      73
+     ],
+     "etire": 0.89,
+     "lisse": true,
+     "efface": [
+      682,
+      1411,
+      305,
+      87
+     ]
+    }
+   ],
+   "en": {
+    "titre": "ENDOMORPH",
+    "h0": "SATIETY &\nPROTEIN",
+    "b0": "Choose foods that fill you\nup and help you stick to\nthe plan.",
+    "h1": "STRENGTH 4 DAYS",
+    "b1": "Muscle mass helps you\nprogress better.",
+    "h2": "STEPS + LIGHT\nCARDIO",
+    "b2": "Add daily movement\nwithout overdoing it."
+   },
+   "hu": {
+    "titre": "ENDOMORF",
+    "h0": "JÓLLAKOTTSÁG\nÉS FEHÉRJE",
+    "b0": "Válassz laktató ételeket,\namelyekkel könnyebb\nkitartani a terv mellett.",
+    "h1": "HETI 4 ERŐS NAP",
+    "b1": "Az izomtömeg segít\njobban fejlődni.",
+    "h2": "LÉPÉSEK +\nKÖNNYŰ KARDIÓ",
+    "b2": "Mozogj minden nap,\nde ne vidd túlzásba."
+   },
+   "sr": {
+    "titre": "ENDOMORF",
+    "h0": "SITOST I\nPROTEINI",
+    "b0": "Biraj hranu koja te zasiti\ni pomaže ti da se držiš\nplana.",
+    "h1": "SNAGA 4 DANA",
+    "b1": "Mišićna masa ti pomaže\nda bolje napreduješ.",
+    "h2": "KORACI + LAGAN\nKARDIO",
+    "b2": "Dodaj svakodnevno\nkretanje bez preterivanja."
+   },
+   "it": {
+    "titre": "ENDOMORFO",
+    "h0": "SAZIETÀ E\nPROTEINE",
+    "b0": "Scegli cibi che ti saziano\ne ti aiutano a seguire\nil piano.",
+    "h1": "FORZA 4 GIORNI",
+    "b1": "La massa muscolare ti\naiuta a progredire.",
+    "h2": "PASSI + CARDIO\nLEGGERO",
+    "b2": "Muoviti ogni giorno\nsenza esagerare."
+   },
+   "ro": {
+    "titre": "ENDOMORF",
+    "h0": "SAȚIETATE ȘI\nPROTEINE",
+    "b0": "Alege alimente care te sațiază\nși te ajută să ții\nplanul.",
+    "h1": "FORȚĂ 4 ZILE",
+    "b1": "Masa musculară te ajută\nsă progresezi mai bine.",
+    "h2": "PAȘI + CARDIO\nUȘOR",
+    "b2": "Mișcă-te zilnic\nfără să exagerezi."
+   },
+   "pt-BR": {
+    "titre": "ENDOMORFO",
+    "h0": "SACIEDADE E\nPROTEÍNA",
+    "b0": "Escolha alimentos que saciam\ne ajudam você a seguir\no plano.",
+    "h1": "FORÇA 4 DIAS",
+    "b1": "A massa muscular ajuda\nvocê a evoluir melhor.",
+    "h2": "PASSOS + CARDIO\nLEVE",
+    "b2": "Movimente-se todo dia\nsem exagerar."
+   },
+   "tr": {
+    "titre": "ENDOMORF",
+    "h0": "TOKLUK VE\nPROTEİN",
+    "b0": "Seni doyuran ve plana\nbağlı kalmanı kolaylaştıran\nyiyecekler seç.",
+    "h1": "4 GÜN KUVVET",
+    "b1": "Kas kütlesi daha iyi\nilerlemene yardım eder.",
+    "h2": "ADIM + HAFİF\nKARDİYO",
+    "b2": "Abartmadan her gün\nhareket et."
+   }
+  },
+  {
+   "image": "images/siennes/7695128874316746015/4.jpg",
+   "zones": [
+    {
+     "id": "sous_fond",
+     "type": "efface",
+     "fond": "#FDFDF3",
+     "box": [
+      209,
+      614,
+      665,
+      67
+     ]
+    },
+    {
+     "id": "titre_fond",
+     "type": "efface",
+     "fond": "#FDFDF2",
+     "box": [
+      160,
+      361,
+      757,
+      253
+     ]
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "playfair",
+     "couleur": "#000E0C",
+     "lignes": 2,
+     "taille": 149.3,
+     "tailles": {
+      "en": 149.3,
+      "hu": 149.3,
+      "sr": 149.3,
+      "it": 149.3,
+      "ro": 149.3,
+      "pt-BR": 149.3,
+      "tr": 149.3
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 0.851,
+     "box": [
+      60,
+      373,
+      960,
+      277
+     ],
+     "etire": 0.756,
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#000E0C"
+    },
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#040808",
+     "lignes": 1,
+     "taille": 50.5,
+     "tailles": {
+      "en": 50.5,
+      "hu": 50.5,
+      "sr": 50.5,
+      "it": 50.5,
+      "ro": 50.5,
+      "pt-BR": 50.5,
+      "tr": 50.5
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      60,
+      610,
+      960,
+      51
+     ],
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#040808"
+    },
+    {
+     "id": "p0",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#060506",
+     "lignes": 1,
+     "taille": 63.5,
+     "tailles": {
+      "en": 63.5,
+      "hu": 58.3,
+      "sr": 51.8,
+      "it": 54.1,
+      "ro": 48.7,
+      "pt-BR": 47.9,
+      "tr": 46.1
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      60,
+      755,
+      310,
+      64
+     ],
+     "etire": 0.926,
+     "lisse": true,
+     "efface": [
+      111,
+      767,
+      182,
+      59
+     ]
+    },
+    {
+     "id": "a0",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#050706",
+     "lignes": 1,
+     "taille": 34.0,
+     "tailles": {
+      "en": 34.0,
+      "hu": 34.0,
+      "sr": 32.9,
+      "it": 34.0,
+      "ro": 34.0,
+      "pt-BR": 34.0,
+      "tr": 34.0
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      40,
+      838,
+      340,
+      35
+     ],
+     "etire": 1.03,
+     "lisse": true,
+     "efface": [
+      66,
+      839,
+      276,
+      50
+     ]
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#070607",
+     "lignes": 1,
+     "taille": 62.2,
+     "tailles": {
+      "en": 62.2,
+      "hu": 62.2,
+      "sr": 62.2,
+      "it": 62.2,
+      "ro": 62.2,
+      "pt-BR": 62.2,
+      "tr": 62.2
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      60,
+      1043,
+      310,
+      63
+     ],
+     "etire": 0.928,
+     "lisse": true,
+     "efface": [
+      84,
+      1053,
+      239,
+      60
+     ]
+    },
+    {
+     "id": "a1_e1",
+     "type": "efface",
+     "box": [
+      163,
+      1172,
+      223,
+      46
+     ],
+     "masque": "#050707"
+    },
+    {
+     "id": "a1",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#050806",
+     "lignes": 2,
+     "taille": 43.0,
+     "tailles": {
+      "en": 43.0,
+      "hu": 43.0,
+      "sr": 43.0,
+      "it": 42.3,
+      "ro": 43.0,
+      "pt-BR": 43.0,
+      "tr": 43.0
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 0.825,
+     "box": [
+      40,
+      1135,
+      340,
+      80
+     ],
+     "etire": 0.791,
+     "masque": "#050806",
+     "efface": [
+      40,
+      1127,
+      346,
+      56
+     ]
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#070407",
+     "lignes": 1,
+     "taille": 63.5,
+     "tailles": {
+      "en": 63.5,
+      "hu": 63.5,
+      "sr": 63.5,
+      "it": 63.5,
+      "ro": 63.5,
+      "pt-BR": 60.5,
+      "tr": 63.5
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      40,
+      1350,
+      340,
+      64
+     ],
+     "etire": 0.743,
+     "fond": "#FD6E9D",
+     "efface": [
+      40,
+      1363,
+      318,
+      57
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#050807",
+     "lignes": 1,
+     "taille": 30.4,
+     "tailles": {
+      "en": 30.4,
+      "hu": 30.4,
+      "sr": 24.1,
+      "it": 28.3,
+      "ro": 24.4,
+      "pt-BR": 28.3,
+      "tr": 23.1
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      40,
+      1446,
+      340,
+      31
+     ],
+     "etire": 1.038,
+     "lisse": true,
+     "efface": [
+      34,
+      1446,
+      337,
+      44
+     ]
+    }
+   ],
+   "en": {
+    "titre": "FOODS THAT\nHELP YOU",
+    "sous": "Choose simple, filling options",
+    "p0": "CARBS",
+    "a0": "Oats, rice, potato",
+    "p1": "PROTEIN",
+    "a1": "Salmon, Greek yogurt,\neggs",
+    "p2": "HEALTHY FATS",
+    "a2": "Avocado, nuts, olive oil"
+   },
+   "hu": {
+    "titre": "JÓ ÉTELEK\nA CÉLODHOZ",
+    "sous": "Válassz egyszerű, laktató ételeket",
+    "p0": "SZÉNHIDRÁT",
+    "a0": "Zab, rizs, burgonya",
+    "p1": "FEHÉRJE",
+    "a1": "Lazac, görög joghurt,\ntojás",
+    "p2": "JÓ ZSÍROK",
+    "a2": "Avokádó, dió, olívaolaj"
+   },
+   "sr": {
+    "titre": "HRANA KOJA\nTI POMAŽE",
+    "sous": "Biraj jednostavne, zasitne opcije",
+    "p0": "UGLJ. HIDRATI",
+    "a0": "Ovas, pirinač, krompir",
+    "p1": "PROTEINI",
+    "a1": "Losos, grčki jogurt,\njaja",
+    "p2": "ZDRAVE MASTI",
+    "a2": "Avokado, orasi, maslinovo ulje"
+   },
+   "it": {
+    "titre": "CIBI CHE\nTI AIUTANO",
+    "sous": "Scegli opzioni semplici e sazianti",
+    "p0": "CARBOIDRATI",
+    "a0": "Avena, riso, patate",
+    "p1": "PROTEINE",
+    "a1": "Salmone, yogurt greco,\nuova",
+    "p2": "GRASSI BUONI",
+    "a2": "Avocado, frutta secca, olio"
+   },
+   "ro": {
+    "titre": "ALIMENTE\nCARE TE AJUTĂ",
+    "sous": "Alege variante simple și sățioase",
+    "p0": "CARBOHIDRAȚI",
+    "a0": "Ovăz, orez, cartofi",
+    "p1": "PROTEINE",
+    "a1": "Somon, iaurt grecesc,\nouă",
+    "p2": "GRĂSIMI BUNE",
+    "a2": "Avocado, nuci, ulei de măsline"
+   },
+   "pt-BR": {
+    "titre": "ALIMENTOS\nA SEU FAVOR",
+    "sous": "Escolha opções simples e que saciam",
+    "p0": "CARBOIDRATOS",
+    "a0": "Aveia, arroz, batata",
+    "p1": "PROTEÍNA",
+    "a1": "Salmão, iogurte grego,\novos",
+    "p2": "GORDURAS BOAS",
+    "a2": "Abacate, castanhas, azeite"
+   },
+   "tr": {
+    "titre": "SANA YARDIM\nEDEN BESİNLER",
+    "sous": "Basit ve doyurucu seçenekler seç",
+    "p0": "KARBONHİDRAT",
+    "a0": "Yulaf, pirinç, patates",
+    "p1": "PROTEİN",
+    "a1": "Somon, süzme yoğurt,\nyumurta",
+    "p2": "SAĞLIKLI YAĞ",
+    "a2": "Avokado, kuruyemiş, zeytinyağı"
+   }
+  },
+  {
+   "image": "images/siennes/7695128874316746015/9.jpg",
+   "zones": [
+    {
+     "id": "imp",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#080103",
+     "lignes": 1,
+     "taille": 56.8,
+     "tailles": {
+      "en": 56.8,
+      "hu": 56.8,
+      "sr": 56.8,
+      "it": 56.8,
+      "ro": 56.8,
+      "pt-BR": 56.8,
+      "tr": 56.8
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      380,
+      258,
+      332,
+      57
+     ],
+     "etire": 0.827,
+     "lisse": true,
+     "efface": [
+      414,
+      268,
+      261,
+      54
+     ]
+    },
+    {
+     "id": "titre_e1",
+     "type": "efface",
+     "box": [
+      284,
+      454,
+      778,
+      112
+     ],
+     "masque": "#000304"
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "playfair",
+     "couleur": "#000304",
+     "lignes": 2,
+     "taille": 131.9,
+     "tailles": {
+      "en": 115.5,
+      "hu": 131.9,
+      "sr": 122.9,
+      "it": 131.9,
+      "ro": 131.9,
+      "pt-BR": 131.9,
+      "tr": 131.9
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 0.92,
+     "box": [
+      330,
+      345,
+      730,
+      254
+     ],
+     "etire": 0.7,
+     "masque": "#000304",
+     "efface": [
+      284,
+      340,
+      677,
+      121
+     ]
+    },
+    {
+     "id": "tem_e1",
+     "type": "efface",
+     "box": [
+      354,
+      648,
+      377,
+      47
+     ],
+     "lisse": true
+    },
+    {
+     "id": "tem_e2",
+     "type": "efface",
+     "box": [
+      369,
+      692,
+      389,
+      45
+     ],
+     "masque": "#0F1220"
+    },
+    {
+     "id": "tem_e3",
+     "type": "efface",
+     "box": [
+      369,
+      692,
+      389,
+      45
+     ],
+     "masque": "#141414"
+    },
+    {
+     "id": "tem_e4",
+     "type": "efface",
+     "box": [
+      379,
+      726,
+      379,
+      70
+     ],
+     "masque": "#000000"
+    },
+    {
+     "id": "tem_e5",
+     "type": "efface",
+     "box": [
+      379,
+      726,
+      379,
+      70
+     ],
+     "masque": "#141414"
+    },
+    {
+     "id": "tem",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#060609",
+     "lignes": 4,
+     "taille": 37.0,
+     "tailles": {
+      "en": 26.5,
+      "hu": 25.9,
+      "sr": 25.3,
+      "it": 25.6,
+      "ro": 26.3,
+      "pt-BR": 23.3,
+      "tr": 21.4
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 1.272,
+     "box": [
+      384,
+      609,
+      360,
+      180
+     ],
+     "policeAccent": "serifEtroit",
+     "accent": "#141414",
+     "etire": 0.798,
+     "lisse": true,
+     "efface": [
+      349,
+      597,
+      399,
+      55
+     ]
+    },
+    {
+     "id": "epaule",
+     "type": "original",
+     "box": [
+      270,
+      500,
+      60,
+      70
+     ],
+     "largeurs": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      22,
+      26,
+      28,
+      31,
+      32,
+      34,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      45,
+      46,
+      46,
+      47,
+      47,
+      48,
+      54,
+      49,
+      49,
+      49,
+      49,
+      50,
+      50,
+      50,
+      50,
+      51,
+      51,
+      51,
+      51,
+      52,
+      52,
+      52,
+      52,
+      53,
+      53,
+      53,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54
+     ]
+    },
+    {
+     "id": "telephones",
+     "type": "efface",
+     "fond": "#FEFDF8",
+     "box": [
+      725,
+      626,
+      345,
+      636
+     ]
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      756,
+      636,
+      290,
+      610
+     ]
+    },
+    {
+     "id": "k0t_e1",
+     "type": "efface",
+     "box": [
+      529,
+      893,
+      82,
+      39
+     ],
+     "masque": "#070208"
+    },
+    {
+     "id": "k0t",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#060106",
+     "lignes": 2,
+     "taille": 31.3,
+     "tailles": {
+      "en": 31.3,
+      "hu": 31.3,
+      "sr": 31.3,
+      "it": 31.3,
+      "ro": 31.3,
+      "pt-BR": 31.3,
+      "tr": 31.3
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 0.837,
+     "box": [
+      535,
+      871,
+      190,
+      59
+     ],
+     "etire": 0.814,
+     "masque": "#060106",
+     "efface": [
+      529,
+      860,
+      202,
+      40
+     ]
+    },
+    {
+     "id": "k0d_e1",
+     "type": "efface",
+     "box": [
+      529,
+      951,
+      88,
+      29
+     ],
+     "masque": "#786E75"
+    },
+    {
+     "id": "k0d",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#7A6C74",
+     "lignes": 2,
+     "taille": 21.5,
+     "tailles": {
+      "en": 21.5,
+      "hu": 21.5,
+      "sr": 21.5,
+      "it": 21.5,
+      "ro": 21.5,
+      "pt-BR": 21.5,
+      "tr": 21.5
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.152,
+     "box": [
+      535,
+      933,
+      187,
+      48
+     ],
+     "etire": 0.838,
+     "masque": "#7A6C74",
+     "efface": [
+      530,
+      927,
+      166,
+      33
+     ]
+    },
+    {
+     "id": "k1t",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#080207",
+     "lignes": 1,
+     "taille": 26.0,
+     "tailles": {
+      "en": 26.0,
+      "hu": 26.0,
+      "sr": 26.0,
+      "it": 26.0,
+      "ro": 26.0,
+      "pt-BR": 26.0,
+      "tr": 26.0
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      536,
+      1016,
+      186,
+      27
+     ],
+     "etire": 0.767,
+     "fond": "#FDE5E7",
+     "efface": [
+      531,
+      1018,
+      190,
+      36
+     ]
+    },
+    {
+     "id": "k1d_e1",
+     "type": "efface",
+     "box": [
+      529,
+      1076,
+      174,
+      33
+     ],
+     "masque": "#7B6E74"
+    },
+    {
+     "id": "k1d",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#796E74",
+     "lignes": 2,
+     "taille": 21.0,
+     "tailles": {
+      "en": 21.0,
+      "hu": 21.0,
+      "sr": 21.0,
+      "it": 21.0,
+      "ro": 21.0,
+      "pt-BR": 21.0,
+      "tr": 21.0
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.19,
+     "box": [
+      535,
+      1058,
+      187,
+      48
+     ],
+     "etire": 0.834,
+     "masque": "#796E74",
+     "efface": [
+      530,
+      1051,
+      130,
+      33
+     ]
+    },
+    {
+     "id": "k2t",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#080106",
+     "lignes": 1,
+     "taille": 26.0,
+     "tailles": {
+      "en": 26.0,
+      "hu": 26.0,
+      "sr": 26.0,
+      "it": 26.0,
+      "ro": 26.0,
+      "pt-BR": 26.0,
+      "tr": 26.0
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      535,
+      1142,
+      187,
+      27
+     ],
+     "etire": 0.872,
+     "lisse": true,
+     "efface": [
+      527,
+      1141,
+      162,
+      42
+     ]
+    },
+    {
+     "id": "k2d",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#756970",
+     "lignes": 3,
+     "taille": 22.0,
+     "tailles": {
+      "en": 22.0,
+      "hu": 22.0,
+      "sr": 22.0,
+      "it": 22.0,
+      "ro": 22.0,
+      "pt-BR": 22.0,
+      "tr": 22.0
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.159,
+     "box": [
+      535,
+      1187,
+      187,
+      75
+     ],
+     "etire": 0.806,
+     "lisse": true,
+     "efface": [
+      527,
+      1178,
+      191,
+      89
+     ]
+    },
+    {
+     "id": "b0t",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#04050A",
+     "lignes": 2,
+     "taille": 35.8,
+     "tailles": {
+      "en": 35.8,
+      "hu": 35.8,
+      "sr": 35.8,
+      "it": 35.8,
+      "ro": 35.8,
+      "pt-BR": 35.8,
+      "tr": 35.8
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 0.95,
+     "box": [
+      440,
+      1382,
+      210,
+      71
+     ],
+     "etire": 0.708,
+     "lisse": true,
+     "efface": [
+      451,
+      1373,
+      191,
+      77
+     ]
+    },
+    {
+     "id": "b0d_e1",
+     "type": "efface",
+     "box": [
+      444,
+      1478,
+      206,
+      36
+     ],
+     "masque": "#363A45"
+    },
+    {
+     "id": "b0d_e2",
+     "type": "efface",
+     "box": [
+      467,
+      1505,
+      161,
+      35
+     ],
+     "masque": "#3D414B"
+    },
+    {
+     "id": "b0d",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#393D46",
+     "lignes": 3,
+     "taille": 24.0,
+     "tailles": {
+      "en": 24.0,
+      "hu": 24.0,
+      "sr": 24.0,
+      "it": 24.0,
+      "ro": 24.0,
+      "pt-BR": 24.0,
+      "tr": 24.0
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 1.091,
+     "box": [
+      440,
+      1459,
+      210,
+      78
+     ],
+     "etire": 0.77,
+     "masque": "#393D46",
+     "efface": [
+      447,
+      1452,
+      200,
+      36
+     ]
+    },
+    {
+     "id": "b1t",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#05060A",
+     "lignes": 1,
+     "taille": 35.1,
+     "tailles": {
+      "en": 35.1,
+      "hu": 35.1,
+      "sr": 35.1,
+      "it": 35.1,
+      "ro": 35.1,
+      "pt-BR": 35.1,
+      "tr": 35.1
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      655,
+      1391,
+      185,
+      36
+     ],
+     "etire": 0.7,
+     "lisse": true,
+     "efface": [
+      665,
+      1393,
+      167,
+      42
+     ]
+    },
+    {
+     "id": "b1d_e1",
+     "type": "efface",
+     "box": [
+      664,
+      1471,
+      182,
+      36
+     ],
+     "masque": "#363946"
+    },
+    {
+     "id": "b1d_e2",
+     "type": "efface",
+     "box": [
+      682,
+      1497,
+      164,
+      36
+     ],
+     "masque": "#373B47"
+    },
+    {
+     "id": "b1d",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#383B47",
+     "lignes": 3,
+     "taille": 23.5,
+     "tailles": {
+      "en": 23.5,
+      "hu": 23.5,
+      "sr": 23.5,
+      "it": 23.5,
+      "ro": 22.6,
+      "pt-BR": 23.4,
+      "tr": 22.9
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 1.124,
+     "box": [
+      655,
+      1452,
+      185,
+      78
+     ],
+     "etire": 0.831,
+     "masque": "#383B47",
+     "efface": [
+      662,
+      1445,
+      170,
+      35
+     ]
+    },
+    {
+     "id": "b2t_e1",
+     "type": "efface",
+     "box": [
+      886,
+      1424,
+      120,
+      32
+     ],
+     "fond": "#FCFCF8"
+    },
+    {
+     "id": "b2t",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#05060B",
+     "lignes": 2,
+     "taille": 35.1,
+     "tailles": {
+      "en": 35.1,
+      "hu": 35.1,
+      "sr": 35.1,
+      "it": 35.1,
+      "ro": 35.1,
+      "pt-BR": 35.1,
+      "tr": 35.1
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 0.968,
+     "box": [
+      845,
+      1394,
+      205,
+      71
+     ],
+     "etire": 0.7,
+     "fond": "#FCFBF8",
+     "efface": [
+      895,
+      1389,
+      103,
+      34
+     ]
+    },
+    {
+     "id": "b2d",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#353944",
+     "lignes": 3,
+     "taille": 24.0,
+     "tailles": {
+      "en": 24.0,
+      "hu": 24.0,
+      "sr": 24.0,
+      "it": 24.0,
+      "ro": 24.0,
+      "pt-BR": 24.0,
+      "tr": 24.0
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 1.151,
+     "box": [
+      845,
+      1468,
+      205,
+      81
+     ],
+     "etire": 0.771,
+     "lisse": true,
+     "efface": [
+      850,
+      1458,
+      199,
+      96
+     ]
+    },
+    {
+     "id": "pied",
+     "type": "efface",
+     "lisse": true,
+     "box": [
+      40,
+      1590,
+      800,
+      100
+     ]
+    },
+    {
+     "id": "pied_t",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#141414",
+     "lignes": 1,
+     "taille": 64.8,
+     "align": "centre",
+     "vertical": "bas",
+     "etire": 0.85,
+     "box": [
+      60,
+      1599,
+      960,
+      65
+     ],
+     "masque": "#141414",
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "tailles": {
+      "en": 64.8,
+      "hu": 64.8,
+      "sr": 64.8,
+      "it": 64.8,
+      "ro": 64.8,
+      "pt-BR": 64.8,
+      "tr": 64.8
+     }
+    }
+   ],
+   "en": {
+    "imp": "IMPORTANT",
+    "titre": "YOUR MEALS,\nADAPTED TO YOU",
+    "tem": "I use the *Calyra* app to see\nwhat’s on my plate: one photo,\nand I know if I ate enough\nprotein for my training.",
+    "k0t": "A photo of\nmy plate",
+    "k0d": "Calories estimated\nin seconds.",
+    "k1t": "Protein every day",
+    "k1d": "So I know if I\nate enough.",
+    "k2t": "All my meals",
+    "k2d": "My whole day\nin one place,\nmeal by meal.",
+    "b0t": "PHOTO\nOF MY PLATE",
+    "b0d": "One photo and my\nmeal is logged\nwith its calories.",
+    "b1t": "MACROS",
+    "b1d": "Protein, carbs\nand fat for\nevery meal.",
+    "b2t": "MEAL\nHISTORY",
+    "b2d": "What I ate,\nday by day,\nall in one place.",
+    "pied_t": "Train well. Eat enough.",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "imp": "FONTOS",
+    "titre": "ÉTKEZÉSEK\nNEKED SZABVA",
+    "tem": "A *Calyra* alkalmazással látom,\nmi van a tányéromon: egy fotó,\nés tudom, ettem-e elég\nfehérjét az edzéseimhez.",
+    "k0t": "Egy fotó a\ntányéromról",
+    "k0d": "Kalória\npár másodperc alatt.",
+    "k1t": "Fehérje minden nap",
+    "k1d": "Tudom, ettem-e\neleget.",
+    "k2t": "Minden étkezésem",
+    "k2d": "Az egész napom\negy helyen,\nétkezésenként.",
+    "b0t": "FOTÓ A\nTÁNYÉRRÓL",
+    "b0d": "Egy fotó, és az\nétkezés rögzítve\na kalóriával.",
+    "b1t": "MAKRÓK",
+    "b1d": "Fehérje, szénhidrát\nés zsír minden\nétkezésnél.",
+    "b2t": "ÉTKEZÉSI\nELŐZMÉNYEK",
+    "b2d": "Mit ettem,\nnapról napra,\negy helyen.",
+    "pied_t": "Eddz jól. Egyél eleget.",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "imp": "VAŽNO",
+    "titre": "TVOJI OBROCI,\nPO TVOJOJ MERI",
+    "tem": "U aplikaciji *Calyra* vidim\nšta mi je na tanjiru: jedna slika\ni znam da li sam unela dovoljno\nproteina za trening.",
+    "k0t": "Slika mog\ntanjira",
+    "k0d": "Kalorije za\npar sekundi.",
+    "k1t": "Proteini svaki dan",
+    "k1d": "Znam da li sam\npojela dovoljno.",
+    "k2t": "Svi moji obroci",
+    "k2d": "Ceo dan na\njednom mestu,\nobrok po obrok.",
+    "b0t": "SLIKA\nTANJIRA",
+    "b0d": "Jedna slika i obrok\nje zapisan sa\nkalorijama.",
+    "b1t": "MAKROI",
+    "b1d": "Proteini, ugljeni\nhidrati i masti\nza svaki obrok.",
+    "b2t": "ISTORIJA\nOBROKA",
+    "b2d": "Šta sam jela,\ndan po dan,\nna jednom mestu.",
+    "pied_t": "Treniraj dobro. Jedi dovoljno.",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "imp": "IMPORTANTE",
+    "titre": "I TUOI PASTI,\nSU MISURA",
+    "tem": "Con l’app *Calyra* vedo\ncosa c’è nel piatto: una foto,\ne so se ho mangiato abbastanza\nproteine per allenarmi.",
+    "k0t": "Una foto del\npiatto",
+    "k0d": "Calorie stimate\nin pochi secondi.",
+    "k1t": "Proteine ogni giorno",
+    "k1d": "So se ho mangiato\nabbastanza.",
+    "k2t": "Tutti i miei pasti",
+    "k2d": "Tutta la giornata\nin un posto,\npasto per pasto.",
+    "b0t": "FOTO\nDEL PIATTO",
+    "b0d": "Una foto e il pasto\nè registrato con\nle calorie.",
+    "b1t": "MACRO",
+    "b1d": "Proteine, carboidrati\ne grassi di\nogni pasto.",
+    "b2t": "STORICO\nDEI PASTI",
+    "b2d": "Cosa ho mangiato,\ngiorno per giorno,\nin un posto.",
+    "pied_t": "Allenati bene. Mangia abbastanza.",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "imp": "IMPORTANT",
+    "titre": "MESE\nPENTRU TINE",
+    "tem": "Cu aplicația *Calyra* văd\nce am în farfurie: o poză,\nși știu dacă am mâncat destule\nproteine pentru antrenament.",
+    "k0t": "O poză cu\nfarfuria",
+    "k0d": "Calorii estimate\nîn câteva secunde.",
+    "k1t": "Proteine zilnic",
+    "k1d": "Știu dacă am\nmâncat destul.",
+    "k2t": "Toate mesele mele",
+    "k2d": "Toată ziua\nîntr-un loc,\nmasă cu masă.",
+    "b0t": "POZA\nFARFURIEI",
+    "b0d": "O poză și masa\ne notată cu\ncaloriile.",
+    "b1t": "MACRO",
+    "b1d": "Proteine, carbohidrați\nși grăsimi la\nfiecare masă.",
+    "b2t": "ISTORICUL\nMESELOR",
+    "b2d": "Ce am mâncat,\nzi de zi,\nîntr-un loc.",
+    "pied_t": "Antrenează-te bine. Mănâncă destul.",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "imp": "IMPORTANTE",
+    "titre": "REFEIÇÕES\nDO SEU JEITO",
+    "tem": "Com o app *Calyra* eu vejo\no que tem no meu prato: uma foto,\ne sei se comi proteína\nsuficiente para treinar.",
+    "k0t": "Uma foto\ndo prato",
+    "k0d": "Calorias estimadas\nem segundos.",
+    "k1t": "Proteína todo dia",
+    "k1d": "Sei se comi\no suficiente.",
+    "k2t": "Todas as refeições",
+    "k2d": "O dia inteiro\nnum só lugar,\nrefeição a refeição.",
+    "b0t": "FOTO\nDO PRATO",
+    "b0d": "Uma foto e a refeição\nfica registrada com\nas calorias.",
+    "b1t": "MACROS",
+    "b1d": "Proteína, carboidrato\ne gordura de\ncada refeição.",
+    "b2t": "HISTÓRICO\nDE REFEIÇÕES",
+    "b2d": "O que comi,\ndia a dia,\nnum lugar só.",
+    "pied_t": "Treine bem. Coma o suficiente.",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "imp": "DİKKAT",
+    "titre": "SANA GÖRE\nBESLENME",
+    "tem": "*Calyra* uygulamasıyla tabağımda\nne olduğunu görüyorum: bir fotoğraf,\nve antrenmanım için yeterince\nprotein yedim mi, biliyorum.",
+    "k0t": "Tabağımın\nfotoğrafı",
+    "k0d": "Saniyeler içinde\nkalori tahmini.",
+    "k1t": "Her gün protein",
+    "k1d": "Yeterince yedim mi,\nbiliyorum.",
+    "k2t": "Tüm öğünlerim",
+    "k2d": "Bütün günüm\ntek bir yerde,\nöğün öğün.",
+    "b0t": "TABAK\nFOTOĞRAFI",
+    "b0d": "Bir fotoğrafla öğünüm\nkalorisiyle birlikte\nkaydedilir.",
+    "b1t": "MAKROLAR",
+    "b1d": "Her öğünün\nprotein, karbonhidrat\nve yağı.",
+    "b2t": "ÖĞÜN\nGEÇMİŞİ",
+    "b2d": "Gün gün\nne yediğim,\ntek bir yerde.",
+    "pied_t": "İyi çalış. Yeterince ye.",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   }
+  },
+  {
+   "image": "images/siennes/7695128874316746015/5.jpg",
+   "zones": [
+    {
+     "id": "jour_fond",
+     "type": "efface",
+     "fond": "#FDFDF3",
+     "box": [
+      377,
+      352,
+      324,
+      110
+     ]
+    },
+    {
+     "id": "jour",
+     "type": "texte",
+     "police": "playfairL",
+     "couleur": "#020E0F",
+     "lignes": 1,
+     "taille": 131.5,
+     "tailles": {
+      "en": 131.5,
+      "hu": 131.5,
+      "sr": 131.5,
+      "it": 131.5,
+      "ro": 131.5,
+      "pt-BR": 131.5,
+      "tr": 131.5
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      100,
+      323,
+      880,
+      131
+     ],
+     "etire": 0.872,
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#020E0F"
+    },
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "playfair",
+     "couleur": "#06090C",
+     "lignes": 1,
+     "taille": 90.4,
+     "tailles": {
+      "en": 90.4,
+      "hu": 90.4,
+      "sr": 90.4,
+      "it": 90.4,
+      "ro": 77.0,
+      "pt-BR": 69.8,
+      "tr": 90.4
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      380,
+      449,
+      320,
+      91
+     ],
+     "etire": 0.864,
+     "masque": "#06090C",
+     "efface": [
+      403,
+      469,
+      278,
+      78
+     ]
+    },
+    {
+     "id": "focus",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#0F0108",
+     "lignes": 1,
+     "taille": 35.1,
+     "tailles": {
+      "en": 35.1,
+      "hu": 35.1,
+      "sr": 35.1,
+      "it": 35.1,
+      "ro": 35.1,
+      "pt-BR": 35.1,
+      "tr": 35.1
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      236,
+      566,
+      120,
+      36
+     ],
+     "etire": 0.907,
+     "masque": "#0F0108",
+     "efface": [
+      242,
+      570,
+      104,
+      38
+     ]
+    },
+    {
+     "id": "foc2",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#030709",
+     "lignes": 1,
+     "taille": 37.8,
+     "tailles": {
+      "en": 37.8,
+      "hu": 37.8,
+      "sr": 37.8,
+      "it": 34.0,
+      "ro": 37.8,
+      "pt-BR": 35.1,
+      "tr": 37.8
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      470,
+      565,
+      370,
+      38
+     ],
+     "etire": 1.1,
+     "fond": "#FEFBF8",
+     "efface": [
+      487,
+      571,
+      344,
+      38
+     ]
+    },
+    {
+     "id": "n0",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#030507",
+     "lignes": 1,
+     "taille": 43.4,
+     "tailles": {
+      "en": 43.4,
+      "hu": 36.6,
+      "sr": 43.4,
+      "it": 43.4,
+      "ro": 43.4,
+      "pt-BR": 43.4,
+      "tr": 43.4
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      692,
+      677,
+      348,
+      44
+     ],
+     "etire": 0.843,
+     "fond": "#FDFDF4",
+     "efface": [
+      687,
+      683,
+      348,
+      53
+     ]
+    },
+    {
+     "id": "r0",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#030407",
+     "lignes": 1,
+     "taille": 33.0,
+     "tailles": {
+      "en": 33.0,
+      "hu": 33.0,
+      "sr": 33.0,
+      "it": 33.0,
+      "ro": 33.0,
+      "pt-BR": 33.0,
+      "tr": 33.0
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      695,
+      729,
+      345,
+      34
+     ],
+     "etire": 0.968,
+     "lisse": true,
+     "efface": [
+      687,
+      731,
+      167,
+      48
+     ]
+    },
+    {
+     "id": "n1",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#030608",
+     "lignes": 1,
+     "taille": 46.5,
+     "tailles": {
+      "en": 46.5,
+      "hu": 46.5,
+      "sr": 46.5,
+      "it": 46.5,
+      "ro": 46.5,
+      "pt-BR": 46.5,
+      "tr": 46.5
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      693,
+      876,
+      347,
+      47
+     ],
+     "etire": 0.87,
+     "fond": "#FDFDF3",
+     "efface": [
+      688,
+      883,
+      240,
+      56
+     ]
+    },
+    {
+     "id": "r1",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#050608",
+     "lignes": 1,
+     "taille": 32.0,
+     "tailles": {
+      "en": 32.0,
+      "hu": 32.0,
+      "sr": 32.0,
+      "it": 32.0,
+      "ro": 32.0,
+      "pt-BR": 32.0,
+      "tr": 32.0
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      695,
+      933,
+      345,
+      33
+     ],
+     "etire": 0.979,
+     "fond": "#FDFDF6",
+     "efface": [
+      690,
+      937,
+      158,
+      41
+     ]
+    },
+    {
+     "id": "n2",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#030608",
+     "lignes": 1,
+     "taille": 48.1,
+     "tailles": {
+      "en": 48.1,
+      "hu": 48.1,
+      "sr": 48.1,
+      "it": 48.1,
+      "ro": 48.1,
+      "pt-BR": 48.1,
+      "tr": 48.1
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      695,
+      1073,
+      345,
+      49
+     ],
+     "etire": 0.857,
+     "lisse": true,
+     "efface": [
+      687,
+      1077,
+      316,
+      53
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#040407",
+     "lignes": 1,
+     "taille": 33.0,
+     "tailles": {
+      "en": 33.0,
+      "hu": 33.0,
+      "sr": 33.0,
+      "it": 33.0,
+      "ro": 33.0,
+      "pt-BR": 33.0,
+      "tr": 33.0
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      695,
+      1128,
+      345,
+      34
+     ],
+     "etire": 0.955,
+     "lisse": true,
+     "efface": [
+      687,
+      1130,
+      165,
+      48
+     ]
+    },
+    {
+     "id": "n3",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#040608",
+     "lignes": 1,
+     "taille": 47.5,
+     "tailles": {
+      "en": 47.5,
+      "hu": 47.5,
+      "sr": 47.5,
+      "it": 47.5,
+      "ro": 40.4,
+      "pt-BR": 47.5,
+      "tr": 47.5
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      694,
+      1263,
+      346,
+      48
+     ],
+     "etire": 0.847,
+     "fond": "#FCFDF3",
+     "efface": [
+      690,
+      1271,
+      279,
+      55
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#040508",
+     "lignes": 1,
+     "taille": 32.0,
+     "tailles": {
+      "en": 32.0,
+      "hu": 32.0,
+      "sr": 32.0,
+      "it": 32.0,
+      "ro": 32.0,
+      "pt-BR": 32.0,
+      "tr": 32.0
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      696,
+      1320,
+      344,
+      33
+     ],
+     "etire": 0.972,
+     "lisse": true,
+     "efface": [
+      688,
+      1321,
+      163,
+      47
+     ]
+    },
+    {
+     "id": "n4_e1",
+     "type": "efface",
+     "box": [
+      687,
+      1479,
+      295,
+      64
+     ],
+     "masque": "#040607"
+    },
+    {
+     "id": "n4",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#030608",
+     "lignes": 2,
+     "taille": 44.0,
+     "tailles": {
+      "en": 44.0,
+      "hu": 44.0,
+      "sr": 44.0,
+      "it": 44.0,
+      "ro": 44.0,
+      "pt-BR": 44.0,
+      "tr": 44.0
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.121,
+     "box": [
+      693,
+      1444,
+      347,
+      95
+     ],
+     "etire": 0.885,
+     "masque": "#030608",
+     "efface": [
+      687,
+      1442,
+      227,
+      48
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#030306",
+     "lignes": 1,
+     "taille": 32.0,
+     "tailles": {
+      "en": 32.0,
+      "hu": 32.0,
+      "sr": 32.0,
+      "it": 32.0,
+      "ro": 32.0,
+      "pt-BR": 32.0,
+      "tr": 32.0
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      695,
+      1535,
+      345,
+      33
+     ],
+     "etire": 0.979,
+     "fond": "#FDFDF6",
+     "efface": [
+      691,
+      1540,
+      156,
+      39
+     ]
+    },
+    {
+     "id": "pied",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#1A0009",
+     "lignes": 1,
+     "taille": 30.1,
+     "tailles": {
+      "en": 30.1,
+      "hu": 26.7,
+      "sr": 26.3,
+      "it": 30.1,
+      "ro": 30.1,
+      "pt-BR": 30.1,
+      "tr": 30.1
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      408,
+      1616,
+      76,
+      31
+     ],
+     "etire": 0.878,
+     "masque": "#1A0009",
+     "efface": [
+      402,
+      1619,
+      68,
+      34
+     ]
+    },
+    {
+     "id": "pied2",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#101011",
+     "lignes": 1,
+     "taille": 24.7,
+     "tailles": {
+      "en": 24.7,
+      "hu": 24.7,
+      "sr": 24.7,
+      "it": 24.7,
+      "ro": 24.7,
+      "pt-BR": 24.7,
+      "tr": 24.7
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      499,
+      1620,
+      401,
+      25
+     ],
+     "etire": 0.917,
+     "fond": "#FDFDF7",
+     "efface": [
+      495,
+      1623,
+      215,
+      27
+     ]
+    }
+   ],
+   "en": {
+    "jour": "DAY 1",
+    "sous": "UPPER",
+    "focus": "FOCUS",
+    "foc2": "FULL UPPER BODY",
+    "n0": "Dumbbell chest press",
+    "r0": "3 x 10 reps",
+    "n1": "Lat pulldown",
+    "r1": "3 x 12 reps",
+    "n2": "Seated cable row",
+    "r2": "3 x 10 reps",
+    "n3": "Overhead press",
+    "r3": "3 x 10 reps",
+    "n4": "Biceps curl +\ntriceps extension",
+    "r4": "3 x 12 reps",
+    "pied": "Rest:",
+    "pied2": "60–90 s between sets"
+   },
+   "hu": {
+    "jour": "1. NAP",
+    "sous": "FELSŐ",
+    "focus": "FÓKUSZ",
+    "foc2": "TELJES FELSŐTEST",
+    "n0": "Mellnyomás kézisúlyzóval",
+    "r0": "3 x 10 ism.",
+    "n1": "Mellhez húzás",
+    "r1": "3 x 12 ism.",
+    "n2": "Ülő kábeles evezés",
+    "r2": "3 x 10 ism.",
+    "n3": "Vállnyomás",
+    "r3": "3 x 10 ism.",
+    "n4": "Bicepszhajlítás +\ntricepsznyújtás",
+    "r4": "3 x 12 ism.",
+    "pied": "Pihenő:",
+    "pied2": "60–90 mp a sorozatok között"
+   },
+   "sr": {
+    "jour": "DAN 1",
+    "sous": "GORNJI",
+    "focus": "FOKUS",
+    "foc2": "CEO GORNJI DEO",
+    "n0": "Potisak bučicama",
+    "r0": "3 x 10 pon.",
+    "n1": "Lat povlačenje",
+    "r1": "3 x 12 pon.",
+    "n2": "Veslanje na sajli",
+    "r2": "3 x 10 pon.",
+    "n3": "Potisak iznad glave",
+    "r3": "3 x 10 pon.",
+    "n4": "Pregib za biceps +\nekstenzija za triceps",
+    "r4": "3 x 12 pon.",
+    "pied": "Odmor:",
+    "pied2": "60–90 s između serija"
+   },
+   "it": {
+    "jour": "GIORNO 1",
+    "sous": "BUSTO",
+    "focus": "FOCUS",
+    "foc2": "TUTTA LA PARTE ALTA",
+    "n0": "Panca con manubri",
+    "r0": "3 x 10 rip.",
+    "n1": "Lat machine",
+    "r1": "3 x 12 rip.",
+    "n2": "Rematore al cavo",
+    "r2": "3 x 10 rip.",
+    "n3": "Lento avanti",
+    "r3": "3 x 10 rip.",
+    "n4": "Curl bicipiti +\nestensione tricipiti",
+    "r4": "3 x 12 rip.",
+    "pied": "Pausa:",
+    "pied2": "60–90 s tra le serie"
+   },
+   "ro": {
+    "jour": "ZIUA 1",
+    "sous": "TRUNCHI",
+    "focus": "FOCUS",
+    "foc2": "TOT CORPUL DE SUS",
+    "n0": "Împins cu gantere",
+    "r0": "3 x 10 rep.",
+    "n1": "Helcometru",
+    "r1": "3 x 12 rep.",
+    "n2": "Ramezare la cablu",
+    "r2": "3 x 10 rep.",
+    "n3": "Presă deasupra capului",
+    "r3": "3 x 10 rep.",
+    "n4": "Flexii biceps +\nextensii triceps",
+    "r4": "3 x 12 rep.",
+    "pied": "Pauză:",
+    "pied2": "60–90 s între serii"
+   },
+   "pt-BR": {
+    "jour": "DIA 1",
+    "sous": "SUPERIOR",
+    "focus": "FOCO",
+    "foc2": "SUPERIOR COMPLETO",
+    "n0": "Supino com halteres",
+    "r0": "3 x 10 rep.",
+    "n1": "Puxada alta",
+    "r1": "3 x 12 rep.",
+    "n2": "Remada no cabo",
+    "r2": "3 x 10 rep.",
+    "n3": "Desenvolvimento",
+    "r3": "3 x 10 rep.",
+    "n4": "Rosca bíceps +\nextensão de tríceps",
+    "r4": "3 x 12 rep.",
+    "pied": "Pausa:",
+    "pied2": "60–90 s entre as séries"
+   },
+   "tr": {
+    "jour": "1. GÜN",
+    "sous": "ÜST",
+    "focus": "ODAK",
+    "foc2": "TÜM ÜST VÜCUT",
+    "n0": "Dambıl göğüs press",
+    "r0": "3 x 10 tekrar",
+    "n1": "Lat pulldown",
+    "r1": "3 x 12 tekrar",
+    "n2": "Kablo row",
+    "r2": "3 x 10 tekrar",
+    "n3": "Omuz press",
+    "r3": "3 x 10 tekrar",
+    "n4": "Biseps curl +\ntriseps extension",
+    "r4": "3 x 12 tekrar",
+    "pied": "Mola:",
+    "pied2": "Setler arası 60–90 sn"
+   }
+  },
+  {
+   "image": "images/siennes/7695128874316746015/6.jpg",
+   "zones": [
+    {
+     "id": "sous_fond",
+     "type": "efface",
+     "fond": "#FEFCF4",
+     "box": [
+      327,
+      463,
+      431,
+      112
+     ]
+    },
+    {
+     "id": "jour_fond",
+     "type": "efface",
+     "fond": "#FDFDF2",
+     "box": [
+      378,
+      364,
+      320,
+      99
+     ]
+    },
+    {
+     "id": "jour",
+     "type": "texte",
+     "police": "playfairL",
+     "couleur": "#000707",
+     "lignes": 1,
+     "taille": 113.7,
+     "tailles": {
+      "en": 113.7,
+      "hu": 113.7,
+      "sr": 113.7,
+      "it": 113.7,
+      "ro": 113.7,
+      "pt-BR": 113.7,
+      "tr": 113.7
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      100,
+      340,
+      880,
+      114
+     ],
+     "etire": 0.941,
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#000707"
+    },
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "playfair",
+     "couleur": "#010808",
+     "lignes": 1,
+     "taille": 132.4,
+     "tailles": {
+      "en": 132.4,
+      "hu": 132.4,
+      "sr": 132.4,
+      "it": 132.4,
+      "ro": 132.4,
+      "pt-BR": 132.4,
+      "tr": 132.4
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      100,
+      434,
+      880,
+      132
+     ],
+     "etire": 0.823,
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#010808"
+    },
+    {
+     "id": "focus",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#0D0002",
+     "lignes": 1,
+     "taille": 37.8,
+     "tailles": {
+      "en": 37.8,
+      "hu": 36.7,
+      "sr": 37.8,
+      "it": 37.8,
+      "ro": 37.8,
+      "pt-BR": 37.8,
+      "tr": 37.8
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      250,
+      581,
+      130,
+      38
+     ],
+     "lisse": true,
+     "efface": [
+      255,
+      586,
+      122,
+      40
+     ]
+    },
+    {
+     "id": "foc2",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#050504",
+     "lignes": 1,
+     "taille": 37.8,
+     "tailles": {
+      "en": 37.8,
+      "hu": 37.8,
+      "sr": 37.8,
+      "it": 29.1,
+      "ro": 27.5,
+      "pt-BR": 37.8,
+      "tr": 37.8
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      560,
+      581,
+      240,
+      38
+     ],
+     "lisse": true,
+     "efface": [
+      576,
+      585,
+      191,
+      42
+     ]
+    },
+    {
+     "id": "n0",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#070102",
+     "lignes": 1,
+     "taille": 46.5,
+     "tailles": {
+      "en": 46.5,
+      "hu": 46.5,
+      "sr": 46.5,
+      "it": 46.5,
+      "ro": 46.5,
+      "pt-BR": 46.5,
+      "tr": 46.5
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      624,
+      681,
+      416,
+      47
+     ],
+     "etire": 0.865,
+     "fond": "#FDD0D8",
+     "efface": [
+      620,
+      689,
+      228,
+      54
+     ]
+    },
+    {
+     "id": "r0",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#0A0202",
+     "lignes": 1,
+     "taille": 33.0,
+     "tailles": {
+      "en": 33.0,
+      "hu": 33.0,
+      "sr": 33.0,
+      "it": 33.0,
+      "ro": 33.0,
+      "pt-BR": 33.0,
+      "tr": 33.0
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      626,
+      754,
+      414,
+      34
+     ],
+     "etire": 0.942,
+     "lisse": true,
+     "efface": [
+      618,
+      756,
+      163,
+      48
+     ]
+    },
+    {
+     "id": "n1",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#080103",
+     "lignes": 1,
+     "taille": 46.8,
+     "tailles": {
+      "en": 46.8,
+      "hu": 46.8,
+      "sr": 43.8,
+      "it": 46.8,
+      "ro": 46.8,
+      "pt-BR": 46.8,
+      "tr": 46.8
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      625,
+      883,
+      415,
+      47
+     ],
+     "etire": 0.87,
+     "lisse": true,
+     "efface": [
+      617,
+      886,
+      343,
+      53
+     ]
+    },
+    {
+     "id": "r1",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#0A0202",
+     "lignes": 1,
+     "taille": 34.0,
+     "tailles": {
+      "en": 34.0,
+      "hu": 34.0,
+      "sr": 34.0,
+      "it": 34.0,
+      "ro": 34.0,
+      "pt-BR": 34.0,
+      "tr": 34.0
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      626,
+      954,
+      414,
+      35
+     ],
+     "etire": 0.914,
+     "lisse": true,
+     "efface": [
+      618,
+      956,
+      163,
+      49
+     ]
+    },
+    {
+     "id": "n2",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#090103",
+     "lignes": 1,
+     "taille": 47.4,
+     "tailles": {
+      "en": 47.4,
+      "hu": 47.4,
+      "sr": 47.4,
+      "it": 47.4,
+      "ro": 47.4,
+      "pt-BR": 47.4,
+      "tr": 47.4
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      625,
+      1069,
+      415,
+      48
+     ],
+     "etire": 0.866,
+     "fond": "#FDC4D1",
+     "efface": [
+      621,
+      1079,
+      173,
+      53
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#0A0202",
+     "lignes": 1,
+     "taille": 33.0,
+     "tailles": {
+      "en": 33.0,
+      "hu": 33.0,
+      "sr": 33.0,
+      "it": 33.0,
+      "ro": 33.0,
+      "pt-BR": 33.0,
+      "tr": 33.0
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      625,
+      1142,
+      415,
+      34
+     ],
+     "etire": 0.948,
+     "lisse": true,
+     "efface": [
+      617,
+      1144,
+      164,
+      48
+     ]
+    },
+    {
+     "id": "n3",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#080103",
+     "lignes": 1,
+     "taille": 45.5,
+     "tailles": {
+      "en": 45.5,
+      "hu": 45.5,
+      "sr": 45.5,
+      "it": 45.5,
+      "ro": 45.5,
+      "pt-BR": 45.5,
+      "tr": 45.5
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      623,
+      1248,
+      417,
+      46
+     ],
+     "etire": 0.907,
+     "fond": "#FDCAD5",
+     "efface": [
+      619,
+      1255,
+      278,
+      54
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#0A0202",
+     "lignes": 1,
+     "taille": 32.0,
+     "tailles": {
+      "en": 32.0,
+      "hu": 32.0,
+      "sr": 32.0,
+      "it": 32.0,
+      "ro": 32.0,
+      "pt-BR": 32.0,
+      "tr": 32.0
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      625,
+      1321,
+      415,
+      33
+     ],
+     "lisse": true,
+     "efface": [
+      617,
+      1321,
+      203,
+      48
+     ]
+    },
+    {
+     "id": "n4",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#0A0104",
+     "lignes": 1,
+     "taille": 46.8,
+     "tailles": {
+      "en": 46.8,
+      "hu": 46.8,
+      "sr": 46.8,
+      "it": 46.8,
+      "ro": 46.8,
+      "pt-BR": 46.8,
+      "tr": 46.8
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      625,
+      1432,
+      415,
+      47
+     ],
+     "etire": 0.849,
+     "lisse": true,
+     "efface": [
+      617,
+      1435,
+      195,
+      53
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#0A0202",
+     "lignes": 1,
+     "taille": 33.0,
+     "tailles": {
+      "en": 33.0,
+      "hu": 33.0,
+      "sr": 33.0,
+      "it": 33.0,
+      "ro": 33.0,
+      "pt-BR": 33.0,
+      "tr": 33.0
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      625,
+      1503,
+      415,
+      34
+     ],
+     "etire": 0.948,
+     "lisse": true,
+     "efface": [
+      617,
+      1505,
+      164,
+      48
+     ]
+    },
+    {
+     "id": "pied",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#100004",
+     "lignes": 1,
+     "taille": 32.7,
+     "tailles": {
+      "en": 32.7,
+      "hu": 31.2,
+      "sr": 32.7,
+      "it": 32.7,
+      "ro": 32.7,
+      "pt-BR": 32.7,
+      "tr": 32.7
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      360,
+      1603,
+      450,
+      33
+     ],
+     "etire": 0.849,
+     "lisse": true,
+     "efface": [
+      360,
+      1603,
+      446,
+      49
+     ]
+    }
+   ],
+   "en": {
+    "jour": "DAY 2",
+    "sous": "LOWER",
+    "focus": "FOCUS",
+    "foc2": "FULL LEGS",
+    "n0": "Goblet squat",
+    "r0": "3 x 10 reps",
+    "n1": "Romanian deadlift",
+    "r1": "3 x 10 reps",
+    "n2": "Leg press",
+    "r2": "3 x 12 reps",
+    "n3": "Walking lunges",
+    "r3": "3 x 10 per leg",
+    "n4": "Calf raises",
+    "r4": "3 x 15 reps",
+    "pied": "Optional finishing cardio: 10–15 min"
+   },
+   "hu": {
+    "jour": "2. NAP",
+    "sous": "ALSÓ",
+    "focus": "FÓKUSZ",
+    "foc2": "TELJES LÁB",
+    "n0": "Goblet guggolás",
+    "r0": "3 x 10 ism.",
+    "n1": "Román felhúzás",
+    "r1": "3 x 10 ism.",
+    "n2": "Lábtoló gép",
+    "r2": "3 x 12 ism.",
+    "n3": "Sétáló kitörés",
+    "r3": "3 x 10 lábanként",
+    "n4": "Vádliemelés",
+    "r4": "3 x 15 ism.",
+    "pied": "Választható levezető kardió: 10–15 perc"
+   },
+   "sr": {
+    "jour": "DAN 2",
+    "sous": "DONJI",
+    "focus": "FOKUS",
+    "foc2": "CELE NOGE",
+    "n0": "Goblet čučanj",
+    "r0": "3 x 10 pon.",
+    "n1": "Rumunsko mrtvo dizanje",
+    "r1": "3 x 10 pon.",
+    "n2": "Leg pres",
+    "r2": "3 x 12 pon.",
+    "n3": "Iskoraci u hodu",
+    "r3": "3 x 10 po nozi",
+    "n4": "Podizanje na prste",
+    "r4": "3 x 15 pon.",
+    "pied": "Opcioni kardio na kraju: 10–15 min"
+   },
+   "it": {
+    "jour": "GIORNO 2",
+    "sous": "GAMBE",
+    "focus": "FOCUS",
+    "foc2": "GAMBE COMPLETE",
+    "n0": "Goblet squat",
+    "r0": "3 x 10 rip.",
+    "n1": "Stacco rumeno",
+    "r1": "3 x 10 rip.",
+    "n2": "Leg press",
+    "r2": "3 x 12 rip.",
+    "n3": "Affondi camminati",
+    "r3": "3 x 10 per gamba",
+    "n4": "Calf raise",
+    "r4": "3 x 15 rip.",
+    "pied": "Cardio finale facoltativo: 10–15 min"
+   },
+   "ro": {
+    "jour": "ZIUA 2",
+    "sous": "PICIOARE",
+    "focus": "FOCUS",
+    "foc2": "PICIOARE COMPLET",
+    "n0": "Goblet squat",
+    "r0": "3 x 10 rep.",
+    "n1": "Îndreptări românești",
+    "r1": "3 x 10 rep.",
+    "n2": "Presă pentru picioare",
+    "r2": "3 x 12 rep.",
+    "n3": "Fandări mergând",
+    "r3": "3 x 10 pe picior",
+    "n4": "Ridicări pe vârfuri",
+    "r4": "3 x 15 rep.",
+    "pied": "Cardio opțional la final: 10–15 min"
+   },
+   "pt-BR": {
+    "jour": "DIA 2",
+    "sous": "INFERIOR",
+    "focus": "FOCO",
+    "foc2": "PERNAS",
+    "n0": "Agachamento goblet",
+    "r0": "3 x 10 rep.",
+    "n1": "Terra romeno",
+    "r1": "3 x 10 rep.",
+    "n2": "Leg press",
+    "r2": "3 x 12 rep.",
+    "n3": "Avanço andando",
+    "r3": "3 x 10 por perna",
+    "n4": "Panturrilha",
+    "r4": "3 x 15 rep.",
+    "pied": "Cardio final opcional: 10–15 min"
+   },
+   "tr": {
+    "jour": "2. GÜN",
+    "sous": "ALT",
+    "focus": "ODAK",
+    "foc2": "TÜM BACAK",
+    "n0": "Goblet squat",
+    "r0": "3 x 10 tekrar",
+    "n1": "Romanian deadlift",
+    "r1": "3 x 10 tekrar",
+    "n2": "Leg press",
+    "r2": "3 x 12 tekrar",
+    "n3": "Yürüyerek lunge",
+    "r3": "3 x 10 bacak başı",
+    "n4": "Baldır kaldırma",
+    "r4": "3 x 15 tekrar",
+    "pied": "İsteğe bağlı bitiş kardiyosu: 10–15 dk"
+   }
+  },
+  {
+   "image": "images/siennes/7695128874316746015/7.jpg",
+   "zones": [
+    {
+     "id": "jour_fond",
+     "type": "efface",
+     "fond": "#FEFEF3",
+     "box": [
+      317,
+      354,
+      450,
+      142
+     ]
+    },
+    {
+     "id": "jour",
+     "type": "texte",
+     "police": "playfairL",
+     "couleur": "#010F11",
+     "lignes": 1,
+     "taille": 172.6,
+     "tailles": {
+      "en": 172.6,
+      "hu": 172.6,
+      "sr": 172.6,
+      "it": 172.6,
+      "ro": 172.6,
+      "pt-BR": 172.6,
+      "tr": 172.6
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      100,
+      314,
+      880,
+      172
+     ],
+     "etire": 0.886,
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#010F11"
+    },
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#04090D",
+     "lignes": 1,
+     "taille": 77.0,
+     "tailles": {
+      "en": 77.0,
+      "hu": 77.0,
+      "sr": 60.2,
+      "it": 71.2,
+      "ro": 66.4,
+      "pt-BR": 66.4,
+      "tr": 75.1
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      260,
+      499,
+      570,
+      77
+     ],
+     "etire": 0.962,
+     "lisse": true,
+     "efface": [
+      313,
+      513,
+      462,
+      71
+     ]
+    },
+    {
+     "id": "focus",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#0F020A",
+     "lignes": 1,
+     "taille": 39.2,
+     "tailles": {
+      "en": 39.2,
+      "hu": 38.5,
+      "sr": 39.2,
+      "it": 39.2,
+      "ro": 39.2,
+      "pt-BR": 39.2,
+      "tr": 39.2
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      210,
+      609,
+      130,
+      40
+     ],
+     "etire": 0.955,
+     "masque": "#0F020A",
+     "efface": [
+      216,
+      614,
+      120,
+      41
+     ]
+    },
+    {
+     "id": "foc2",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#04080B",
+     "lignes": 1,
+     "taille": 39.2,
+     "tailles": {
+      "en": 39.2,
+      "hu": 39.2,
+      "sr": 30.9,
+      "it": 39.2,
+      "ro": 32.5,
+      "pt-BR": 39.2,
+      "tr": 39.2
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      560,
+      609,
+      300,
+      40
+     ],
+     "etire": 1.021,
+     "lisse": true,
+     "efface": [
+      615,
+      612,
+      245,
+      45
+     ]
+    },
+    {
+     "id": "n0",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#04080B",
+     "lignes": 1,
+     "taille": 41.0,
+     "tailles": {
+      "en": 41.0,
+      "hu": 39.7,
+      "sr": 39.1,
+      "it": 41.0,
+      "ro": 39.5,
+      "pt-BR": 41.0,
+      "tr": 41.0
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      473,
+      742,
+      347,
+      42
+     ],
+     "etire": 0.845,
+     "lisse": true,
+     "efface": [
+      465,
+      744,
+      349,
+      48
+     ]
+    },
+    {
+     "id": "r0",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#090608",
+     "lignes": 1,
+     "taille": 35.9,
+     "tailles": {
+      "en": 35.9,
+      "hu": 35.9,
+      "sr": 35.9,
+      "it": 35.9,
+      "ro": 35.9,
+      "pt-BR": 35.9,
+      "tr": 35.9
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      840,
+      747,
+      190,
+      37
+     ],
+     "lisse": true,
+     "efface": [
+      873,
+      748,
+      116,
+      44
+     ]
+    },
+    {
+     "id": "n1",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#04070A",
+     "lignes": 1,
+     "taille": 39.6,
+     "tailles": {
+      "en": 39.6,
+      "hu": 35.6,
+      "sr": 36.3,
+      "it": 39.6,
+      "ro": 39.6,
+      "pt-BR": 39.6,
+      "tr": 39.6
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      473,
+      886,
+      347,
+      40
+     ],
+     "etire": 0.932,
+     "lisse": true,
+     "efface": [
+      465,
+      888,
+      288,
+      56
+     ]
+    },
+    {
+     "id": "r1",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#080506",
+     "lignes": 1,
+     "taille": 38.5,
+     "tailles": {
+      "en": 38.5,
+      "hu": 38.5,
+      "sr": 38.5,
+      "it": 38.5,
+      "ro": 38.5,
+      "pt-BR": 38.5,
+      "tr": 38.5
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      840,
+      889,
+      190,
+      39
+     ],
+     "etire": 0.91,
+     "lisse": true,
+     "efface": [
+      873,
+      890,
+      115,
+      46
+     ]
+    },
+    {
+     "id": "n2",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#030608",
+     "lignes": 1,
+     "taille": 39.4,
+     "tailles": {
+      "en": 39.4,
+      "hu": 39.4,
+      "sr": 39.4,
+      "it": 39.4,
+      "ro": 39.4,
+      "pt-BR": 39.4,
+      "tr": 39.4
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      473,
+      1030,
+      347,
+      40
+     ],
+     "etire": 0.927,
+     "lisse": true,
+     "efface": [
+      465,
+      1032,
+      202,
+      55
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#090507",
+     "lignes": 1,
+     "taille": 36.5,
+     "tailles": {
+      "en": 36.5,
+      "hu": 36.5,
+      "sr": 36.5,
+      "it": 36.5,
+      "ro": 36.5,
+      "pt-BR": 36.5,
+      "tr": 36.5
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      840,
+      1034,
+      190,
+      37
+     ],
+     "etire": 0.979,
+     "lisse": true,
+     "efface": [
+      867,
+      1036,
+      123,
+      43
+     ]
+    },
+    {
+     "id": "n3",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#05070A",
+     "lignes": 1,
+     "taille": 39.6,
+     "tailles": {
+      "en": 39.6,
+      "hu": 39.6,
+      "sr": 39.6,
+      "it": 39.6,
+      "ro": 39.6,
+      "pt-BR": 39.6,
+      "tr": 39.6
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      473,
+      1159,
+      347,
+      40
+     ],
+     "etire": 0.923,
+     "lisse": true,
+     "efface": [
+      465,
+      1161,
+      172,
+      56
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#0B0506",
+     "lignes": 1,
+     "taille": 34.4,
+     "tailles": {
+      "en": 34.4,
+      "hu": 34.4,
+      "sr": 34.4,
+      "it": 34.4,
+      "ro": 34.4,
+      "pt-BR": 34.4,
+      "tr": 34.4
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      840,
+      1164,
+      190,
+      35
+     ],
+     "etire": 0.962,
+     "lisse": true,
+     "efface": [
+      840,
+      1166,
+      164,
+      49
+     ]
+    },
+    {
+     "id": "n4",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#04070A",
+     "lignes": 1,
+     "taille": 40.0,
+     "tailles": {
+      "en": 40.0,
+      "hu": 40.0,
+      "sr": 40.0,
+      "it": 40.0,
+      "ro": 40.0,
+      "pt-BR": 40.0,
+      "tr": 40.0
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      473,
+      1294,
+      347,
+      41
+     ],
+     "etire": 0.9,
+     "lisse": true,
+     "efface": [
+      465,
+      1296,
+      243,
+      56
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#0B0506",
+     "lignes": 1,
+     "taille": 34.4,
+     "tailles": {
+      "en": 34.4,
+      "hu": 34.4,
+      "sr": 34.4,
+      "it": 34.4,
+      "ro": 34.4,
+      "pt-BR": 34.4,
+      "tr": 34.4
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      840,
+      1300,
+      190,
+      35
+     ],
+     "etire": 0.962,
+     "lisse": true,
+     "efface": [
+      840,
+      1302,
+      164,
+      49
+     ]
+    },
+    {
+     "id": "n5",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#04080B",
+     "lignes": 1,
+     "taille": 41.0,
+     "tailles": {
+      "en": 41.0,
+      "hu": 41.0,
+      "sr": 41.0,
+      "it": 41.0,
+      "ro": 41.0,
+      "pt-BR": 41.0,
+      "tr": 41.0
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      473,
+      1447,
+      347,
+      42
+     ],
+     "etire": 0.906,
+     "lisse": true,
+     "efface": [
+      465,
+      1449,
+      228,
+      48
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#0A0607",
+     "lignes": 1,
+     "taille": 33.3,
+     "tailles": {
+      "en": 33.3,
+      "hu": 33.3,
+      "sr": 33.3,
+      "it": 33.3,
+      "ro": 33.3,
+      "pt-BR": 33.3,
+      "tr": 33.3
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      840,
+      1453,
+      190,
+      34
+     ],
+     "lisse": true,
+     "efface": [
+      840,
+      1455,
+      164,
+      48
+     ]
+    },
+    {
+     "id": "pied",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#06080B",
+     "lignes": 1,
+     "taille": 26.7,
+     "tailles": {
+      "en": 26.7,
+      "hu": 26.7,
+      "sr": 26.7,
+      "it": 26.7,
+      "ro": 26.7,
+      "pt-BR": 26.7,
+      "tr": 26.7
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      300,
+      1599,
+      480,
+      27
+     ],
+     "etire": 0.916,
+     "efface": [
+      344,
+      1603,
+      392,
+      33
+     ],
+     "fond": "#FDFDF3"
+    }
+   ],
+   "en": {
+    "jour": "DAY 3",
+    "sous": "CARDIO + ABS",
+    "focus": "FOCUS",
+    "foc2": "BURN + CORE",
+    "n0": "Incline treadmill walk",
+    "r0": "20 min",
+    "n1": "Moderate cycling",
+    "r1": "10 min",
+    "n2": "Front plank",
+    "r2": "3 x 40 s",
+    "n3": "Leg raises",
+    "r3": "3 x 15 reps",
+    "n4": "Bicycle crunch",
+    "r4": "3 x 20 reps",
+    "n5": "Russian twist",
+    "r5": "3 x 20 reps",
+    "pied": "Keep rest short and your form clean"
+   },
+   "hu": {
+    "jour": "3. NAP",
+    "sous": "KARDIÓ + HAS",
+    "focus": "FÓKUSZ",
+    "foc2": "ÉGETÉS + TÖRZS",
+    "n0": "Emelkedős futópad-séta",
+    "r0": "20 perc",
+    "n1": "Mérsékelt kerékpározás",
+    "r1": "10 perc",
+    "n2": "Alkarplank",
+    "r2": "3 x 40 mp",
+    "n3": "Lábemelés",
+    "r3": "3 x 15 ism.",
+    "n4": "Bicikliző hasprés",
+    "r4": "3 x 20 ism.",
+    "n5": "Orosz csavarás",
+    "r5": "3 x 20 ism.",
+    "pied": "Rövid pihenő, tiszta technika"
+   },
+   "sr": {
+    "jour": "DAN 3",
+    "sous": "KARDIO + TRBUŠNJACI",
+    "focus": "FOKUS",
+    "foc2": "SAGOREVANJE + TRUP",
+    "n0": "Hodanje na traci uzbrdo",
+    "r0": "20 min",
+    "n1": "Umerena vožnja bicikla",
+    "r1": "10 min",
+    "n2": "Prednji plank",
+    "r2": "3 x 40 s",
+    "n3": "Podizanje nogu",
+    "r3": "3 x 15 pon.",
+    "n4": "Bicikl trbušnjaci",
+    "r4": "3 x 20 pon.",
+    "n5": "Ruski uvrtaj",
+    "r5": "3 x 20 pon.",
+    "pied": "Kratak odmor, čista tehnika"
+   },
+   "it": {
+    "jour": "GIORNO 3",
+    "sous": "CARDIO + ADDOME",
+    "focus": "FOCUS",
+    "foc2": "BRUCIA + CORE",
+    "n0": "Camminata in salita",
+    "r0": "20 min",
+    "n1": "Bici moderata",
+    "r1": "10 min",
+    "n2": "Plank frontale",
+    "r2": "3 x 40 s",
+    "n3": "Alzate gambe",
+    "r3": "3 x 15 rip.",
+    "n4": "Crunch bicicletta",
+    "r4": "3 x 20 rip.",
+    "n5": "Russian twist",
+    "r5": "3 x 20 rip.",
+    "pied": "Recuperi brevi e tecnica pulita"
+   },
+   "ro": {
+    "jour": "ZIUA 3",
+    "sous": "CARDIO + ABDOMEN",
+    "focus": "FOCUS",
+    "foc2": "ARDERE + ABDOMEN",
+    "n0": "Mers pe bandă înclinată",
+    "r0": "20 min",
+    "n1": "Bicicletă moderată",
+    "r1": "10 min",
+    "n2": "Planșă",
+    "r2": "3 x 40 s",
+    "n3": "Ridicări de picioare",
+    "r3": "3 x 15 rep.",
+    "n4": "Abdomene bicicletă",
+    "r4": "3 x 20 rep.",
+    "n5": "Răsuciri rusești",
+    "r5": "3 x 20 rep.",
+    "pied": "Pauze scurte și tehnică curată"
+   },
+   "pt-BR": {
+    "jour": "DIA 3",
+    "sous": "CARDIO + ABDÔMEN",
+    "focus": "FOCO",
+    "foc2": "QUEIMA + CORE",
+    "n0": "Esteira inclinada",
+    "r0": "20 min",
+    "n1": "Bike moderada",
+    "r1": "10 min",
+    "n2": "Prancha frontal",
+    "r2": "3 x 40 s",
+    "n3": "Elevação de pernas",
+    "r3": "3 x 15 rep.",
+    "n4": "Abdominal bicicleta",
+    "r4": "3 x 20 rep.",
+    "n5": "Giro russo",
+    "r5": "3 x 20 rep.",
+    "pied": "Descanso curto e técnica limpa"
+   },
+   "tr": {
+    "jour": "3. GÜN",
+    "sous": "KARDİYO + KARIN",
+    "focus": "ODAK",
+    "foc2": "YAKIM + KARIN",
+    "n0": "Eğimli koşu bandı",
+    "r0": "20 dk",
+    "n1": "Orta tempo bisiklet",
+    "r1": "10 dk",
+    "n2": "Ön plank",
+    "r2": "3 x 40 sn",
+    "n3": "Bacak kaldırma",
+    "r3": "3 x 15 tekrar",
+    "n4": "Bisiklet mekik",
+    "r4": "3 x 20 tekrar",
+    "n5": "Russian twist",
+    "r5": "3 x 20 tekrar",
+    "pied": "Kısa dinlen, formunu temiz tut"
+   }
+  },
+  {
+   "image": "images/siennes/7695128874316746015/8.jpg",
+   "zones": [
+    {
+     "id": "sous_fond",
+     "type": "efface",
+     "fond": "#FEFDF4",
+     "box": [
+      191,
+      437,
+      700,
+      97
+     ]
+    },
+    {
+     "id": "jour",
+     "type": "texte",
+     "police": "playfairL",
+     "couleur": "#030407",
+     "lignes": 1,
+     "taille": 65.8,
+     "tailles": {
+      "en": 65.8,
+      "hu": 65.8,
+      "sr": 65.8,
+      "it": 45.7,
+      "ro": 65.8,
+      "pt-BR": 65.8,
+      "tr": 65.8
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      440,
+      349,
+      200,
+      66
+     ],
+     "etire": 0.872,
+     "masque": "#030407",
+     "efface": [
+      455,
+      362,
+      173,
+      60
+     ]
+    },
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "playfair",
+     "couleur": "#010606",
+     "lignes": 1,
+     "taille": 94.5,
+     "tailles": {
+      "en": 94.5,
+      "hu": 94.5,
+      "sr": 81.3,
+      "it": 85.1,
+      "ro": 86.2,
+      "pt-BR": 82.3,
+      "tr": 94.5
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      100,
+      416,
+      880,
+      95
+     ],
+     "etire": 0.845,
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#010606"
+    },
+    {
+     "id": "focus",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#DA1773",
+     "lignes": 1,
+     "taille": 36.5,
+     "tailles": {
+      "en": 36.5,
+      "hu": 36.5,
+      "sr": 36.5,
+      "it": 36.5,
+      "ro": 36.5,
+      "pt-BR": 36.5,
+      "tr": 36.5
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      80,
+      538,
+      440,
+      37
+     ],
+     "fond": "#FEDCE1",
+     "efface": [
+      252,
+      543,
+      115,
+      37
+     ]
+    },
+    {
+     "id": "foc2",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#DB1773",
+     "lignes": 1,
+     "taille": 37.8,
+     "tailles": {
+      "en": 37.8,
+      "hu": 37.8,
+      "sr": 37.8,
+      "it": 37.8,
+      "ro": 37.8,
+      "pt-BR": 37.8,
+      "tr": 37.8
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      570,
+      537,
+      435,
+      38
+     ],
+     "etire": 0.966,
+     "fond": "#FEDCE1",
+     "efface": [
+      629,
+      543,
+      312,
+      38
+     ]
+    },
+    {
+     "id": "n0",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#030505",
+     "lignes": 1,
+     "taille": 44.0,
+     "tailles": {
+      "en": 44.0,
+      "hu": 44.0,
+      "sr": 44.0,
+      "it": 44.0,
+      "ro": 44.0,
+      "pt-BR": 44.0,
+      "tr": 44.0
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      564,
+      618,
+      476,
+      45
+     ],
+     "etire": 1.032,
+     "lisse": true,
+     "efface": [
+      558,
+      623,
+      214,
+      56
+     ]
+    },
+    {
+     "id": "r0",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#0D0204",
+     "lignes": 1,
+     "taille": 30.9,
+     "tailles": {
+      "en": 30.9,
+      "hu": 30.9,
+      "sr": 30.9,
+      "it": 30.9,
+      "ro": 30.9,
+      "pt-BR": 30.9,
+      "tr": 30.9
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      591,
+      687,
+      449,
+      32
+     ],
+     "etire": 0.964,
+     "lisse": true,
+     "efface": [
+      585,
+      690,
+      153,
+      42
+     ]
+    },
+    {
+     "id": "n1",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#030505",
+     "lignes": 1,
+     "taille": 46.5,
+     "tailles": {
+      "en": 46.5,
+      "hu": 46.5,
+      "sr": 46.5,
+      "it": 46.5,
+      "ro": 46.5,
+      "pt-BR": 46.5,
+      "tr": 46.5
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      565,
+      777,
+      475,
+      47
+     ],
+     "fond": "#FDFDF3",
+     "efface": [
+      560,
+      783,
+      422,
+      57
+     ]
+    },
+    {
+     "id": "r1",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#0D0103",
+     "lignes": 1,
+     "taille": 31.0,
+     "tailles": {
+      "en": 31.0,
+      "hu": 31.0,
+      "sr": 31.0,
+      "it": 31.0,
+      "ro": 31.0,
+      "pt-BR": 31.0,
+      "tr": 31.0
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      591,
+      848,
+      449,
+      32
+     ],
+     "lisse": true,
+     "efface": [
+      583,
+      848,
+      197,
+      47
+     ]
+    },
+    {
+     "id": "n2",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#030404",
+     "lignes": 1,
+     "taille": 47.5,
+     "tailles": {
+      "en": 47.5,
+      "hu": 47.5,
+      "sr": 47.5,
+      "it": 47.5,
+      "ro": 47.5,
+      "pt-BR": 47.5,
+      "tr": 47.5
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      566,
+      960,
+      474,
+      48
+     ],
+     "etire": 0.932,
+     "fond": "#FDFCF3",
+     "efface": [
+      561,
+      966,
+      274,
+      58
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#0F0205",
+     "lignes": 1,
+     "taille": 30.9,
+     "tailles": {
+      "en": 30.9,
+      "hu": 30.9,
+      "sr": 30.9,
+      "it": 30.9,
+      "ro": 30.9,
+      "pt-BR": 30.9,
+      "tr": 30.9
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      591,
+      1032,
+      449,
+      32
+     ],
+     "etire": 0.971,
+     "lisse": true,
+     "efface": [
+      585,
+      1035,
+      154,
+      42
+     ]
+    },
+    {
+     "id": "n3",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#030504",
+     "lignes": 1,
+     "taille": 47.5,
+     "tailles": {
+      "en": 47.5,
+      "hu": 47.5,
+      "sr": 47.5,
+      "it": 47.5,
+      "ro": 47.5,
+      "pt-BR": 47.5,
+      "tr": 47.5
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      565,
+      1147,
+      475,
+      48
+     ],
+     "etire": 0.952,
+     "lisse": true,
+     "efface": [
+      559,
+      1152,
+      416,
+      60
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#0D0103",
+     "lignes": 1,
+     "taille": 30.0,
+     "tailles": {
+      "en": 30.0,
+      "hu": 30.0,
+      "sr": 30.0,
+      "it": 30.0,
+      "ro": 30.0,
+      "pt-BR": 30.0,
+      "tr": 30.0
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      591,
+      1220,
+      449,
+      31
+     ],
+     "etire": 1.034,
+     "lisse": true,
+     "efface": [
+      583,
+      1220,
+      197,
+      46
+     ]
+    },
+    {
+     "id": "n4",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#030505",
+     "lignes": 1,
+     "taille": 47.0,
+     "tailles": {
+      "en": 47.0,
+      "hu": 47.0,
+      "sr": 47.0,
+      "it": 47.0,
+      "ro": 47.0,
+      "pt-BR": 47.0,
+      "tr": 47.0
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      566,
+      1317,
+      474,
+      48
+     ],
+     "etire": 0.942,
+     "lisse": true,
+     "efface": [
+      560,
+      1322,
+      456,
+      59
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#0F0204",
+     "lignes": 1,
+     "taille": 29.9,
+     "tailles": {
+      "en": 29.9,
+      "hu": 29.9,
+      "sr": 29.9,
+      "it": 29.9,
+      "ro": 29.9,
+      "pt-BR": 29.9,
+      "tr": 29.9
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      591,
+      1389,
+      449,
+      31
+     ],
+     "lisse": true,
+     "efface": [
+      584,
+      1391,
+      155,
+      43
+     ]
+    },
+    {
+     "id": "n5",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#030504",
+     "lignes": 1,
+     "taille": 46.9,
+     "tailles": {
+      "en": 46.9,
+      "hu": 46.9,
+      "sr": 46.9,
+      "it": 46.9,
+      "ro": 46.9,
+      "pt-BR": 46.9,
+      "tr": 46.9
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      566,
+      1477,
+      474,
+      47
+     ],
+     "etire": 0.938,
+     "lisse": true,
+     "efface": [
+      560,
+      1484,
+      232,
+      57
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#0F0304",
+     "lignes": 1,
+     "taille": 30.9,
+     "tailles": {
+      "en": 30.9,
+      "hu": 30.9,
+      "sr": 30.9,
+      "it": 30.9,
+      "ro": 30.9,
+      "pt-BR": 30.9,
+      "tr": 30.9
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      591,
+      1548,
+      449,
+      32
+     ],
+     "etire": 0.964,
+     "lisse": true,
+     "efface": [
+      584,
+      1550,
+      155,
+      44
+     ]
+    },
+    {
+     "id": "pied",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#CF297B",
+     "lignes": 1,
+     "taille": 23.8,
+     "tailles": {
+      "en": 23.8,
+      "hu": 23.8,
+      "sr": 23.8,
+      "it": 23.8,
+      "ro": 23.3,
+      "pt-BR": 23.8,
+      "tr": 23.8
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      330,
+      1623,
+      420,
+      25
+     ],
+     "etire": 1.1,
+     "lisse": true,
+     "efface": [
+      334,
+      1621,
+      412,
+      40
+     ]
+    }
+   ],
+   "en": {
+    "jour": "DAY 4",
+    "sous": "QUADS + GLUTES",
+    "focus": "FOCUS",
+    "foc2": "TONE & STRENGTH",
+    "n0": "Hip thrust",
+    "r0": "4 x 10 reps",
+    "n1": "Bulgarian split squat",
+    "r1": "3 x 10 per leg",
+    "n2": "Leg extension",
+    "r2": "3 x 12 reps",
+    "n3": "Cable glute kickback",
+    "r3": "3 x 15 per leg",
+    "n4": "Hip abduction machine",
+    "r4": "3 x 15 reps",
+    "n5": "Sumo squat",
+    "r5": "3 x 12 reps",
+    "pied": "Focus on controlling the movement"
+   },
+   "hu": {
+    "jour": "4. NAP",
+    "sous": "COMB + FENÉK",
+    "focus": "FÓKUSZ",
+    "foc2": "FESZESSÉG ÉS ERŐ",
+    "n0": "Csípőemelés",
+    "r0": "4 x 10 ism.",
+    "n1": "Bolgár guggolás",
+    "r1": "3 x 10 lábanként",
+    "n2": "Lábnyújtás",
+    "r2": "3 x 12 ism.",
+    "n3": "Kábeles hátrarúgás",
+    "r3": "3 x 15 lábanként",
+    "n4": "Abduktorgép",
+    "r4": "3 x 15 ism.",
+    "n5": "Szumó guggolás",
+    "r5": "3 x 12 ism.",
+    "pied": "Figyelj a mozdulat kontrolljára"
+   },
+   "sr": {
+    "jour": "DAN 4",
+    "sous": "KVADRICEPSI + GLUTEUS",
+    "focus": "FOKUS",
+    "foc2": "TONUS I SNAGA",
+    "n0": "Hip thrust",
+    "r0": "4 x 10 pon.",
+    "n1": "Bugarski čučanj",
+    "r1": "3 x 10 po nozi",
+    "n2": "Ekstenzija nogu",
+    "r2": "3 x 12 pon.",
+    "n3": "Zabacivanje na sajli",
+    "r3": "3 x 15 po nozi",
+    "n4": "Mašina za abdukciju",
+    "r4": "3 x 15 pon.",
+    "n5": "Sumo čučanj",
+    "r5": "3 x 12 pon.",
+    "pied": "Fokus na kontroli pokreta"
+   },
+   "it": {
+    "jour": "GIORNO 4",
+    "sous": "QUADRICIPITI + GLUTEI",
+    "focus": "FOCUS",
+    "foc2": "TONO E FORZA",
+    "n0": "Hip thrust",
+    "r0": "4 x 10 rip.",
+    "n1": "Affondo bulgaro",
+    "r1": "3 x 10 per gamba",
+    "n2": "Leg extension",
+    "r2": "3 x 12 rip.",
+    "n3": "Kickback al cavo",
+    "r3": "3 x 15 per gamba",
+    "n4": "Macchina abduttori",
+    "r4": "3 x 15 rip.",
+    "n5": "Sumo squat",
+    "r5": "3 x 12 rip.",
+    "pied": "Controlla il movimento"
+   },
+   "ro": {
+    "jour": "ZIUA 4",
+    "sous": "CVADRICEPȘI + FESIERI",
+    "focus": "FOCUS",
+    "foc2": "TONUS ȘI FORȚĂ",
+    "n0": "Hip thrust",
+    "r0": "4 x 10 rep.",
+    "n1": "Fandare bulgărească",
+    "r1": "3 x 10 pe picior",
+    "n2": "Extensii picioare",
+    "r2": "3 x 12 rep.",
+    "n3": "Kickback la cablu",
+    "r3": "3 x 15 pe picior",
+    "n4": "Aparat de abducție",
+    "r4": "3 x 15 rep.",
+    "n5": "Genuflexiuni sumo",
+    "r5": "3 x 12 rep.",
+    "pied": "Concentrează-te pe controlul mișcării"
+   },
+   "pt-BR": {
+    "jour": "DIA 4",
+    "sous": "QUADRÍCEPS + GLÚTEOS",
+    "focus": "FOCO",
+    "foc2": "TÔNUS E FORÇA",
+    "n0": "Elevação pélvica",
+    "r0": "4 x 10 rep.",
+    "n1": "Agachamento búlgaro",
+    "r1": "3 x 10 por perna",
+    "n2": "Cadeira extensora",
+    "r2": "3 x 12 rep.",
+    "n3": "Coice no cabo",
+    "r3": "3 x 15 por perna",
+    "n4": "Cadeira abdutora",
+    "r4": "3 x 15 rep.",
+    "n5": "Agachamento sumô",
+    "r5": "3 x 12 rep.",
+    "pied": "Foque em controlar o movimento"
+   },
+   "tr": {
+    "jour": "4. GÜN",
+    "sous": "BACAK + KALÇA",
+    "focus": "ODAK",
+    "foc2": "SIKILIK VE GÜÇ",
+    "n0": "Hip thrust",
+    "r0": "4 x 10 tekrar",
+    "n1": "Bulgar split squat",
+    "r1": "3 x 10 bacak başı",
+    "n2": "Leg extension",
+    "r2": "3 x 12 tekrar",
+    "n3": "Kablo kickback",
+    "r3": "3 x 15 bacak başı",
+    "n4": "Abdüktör makinesi",
+    "r4": "3 x 15 tekrar",
+    "n5": "Sumo squat",
+    "r5": "3 x 12 tekrar",
+    "pied": "Hareketi kontrol etmeye odaklan"
+   }
+  }
+ ]
+}

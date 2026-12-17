@@ -213,6 +213,14 @@ export function parSujet(propositions: Proposition[]): { sujets: { id: string; s
 }
 
 /**
+ * 17/12 (Max) : « mets toutes les nouvelles trouvailles dans un carré tout en haut qui s'appelle Recherche spéciale ».
+ * Une recherche spéciale : un sujet demandé exprès (run ADHD + éloquence, sujet écrit à la main), pas un des sujets
+ * automatiques du matin « Sources pour le label … ».
+ */
+export const estRechercheSpeciale = (p: Pick<Proposition, "sujetId" | "sujetNom">): boolean =>
+  !!p.sujetId && !!p.sujetNom?.trim() && !/^\s*sources pour le label\b/i.test(p.sujetNom);
+
+/**
  * 11/12 (Max) : « comment avoir une meilleure vision sur le tri ». On décide par label (« de quoi a besoin History ? »),
  * pas par jour de dépôt : les propositions se rangent aussi par label, le label le plus en manque d'abord, avec ce
  * dont il a besoin à côté de ses cartes.
@@ -231,8 +239,28 @@ export interface BesoinLabel {
    * lui au dernier tirage ; absente : pas encore lue.
    */
   fileTest?: FileTestLabel | null;
-  /** 16/12 : un label qui ne fait que du podz (`labels_100_podz`) : on n'y importe rien. */
+  /** 16/12 : un label qui ne fait que du podz (`labels_100_podz`) : « Importer » y ajoute un compte modèle au podz. */
   centPodz?: boolean;
+  /**
+   * 17/12 (Max) : la réserve du podz d'un label 100 % podz (`podz_reserve_modeles`, 1118) ; `null` : pas lue (pas
+   * d'accès, ou le podz n'a pas de ligne) ; absente : pas encore lue.
+   */
+  reservePodz?: ReservePodz | null;
+}
+
+/**
+ * 17/12 (Max) : « ça dépend du nombre de remakes à faire ». La réserve du podz d'un label 100 % podz : les posts
+ * prouvés de ses modèles qu'il n'a pas encore refaits, et son rythme de remakes réel.
+ */
+export interface ReservePodz {
+  /** Le slug du podz (`remakes_kai`) et son nom (« Remakes @kai.maxed (Calyra) »). */
+  pod: string;
+  podNom: string | null;
+  actif: boolean;
+  /** Posts prouvés de ses comptes modèles, pas encore refaits (`podz_posts_prouves.restants`). */
+  restants: number;
+  /** Remakes livrés par jour : sur 7 jours, ou depuis sa première livraison s'il est plus jeune. */
+  parJour: number;
 }
 
 /** 16/12 (Max) : la file de test des imports d'un label, telle que la compte `bleo_imports_manquants()`. */
@@ -285,8 +313,8 @@ export function manquesDuLabel(b: BesoinLabel | null | undefined): string[] {
  *    testé à temps ;
  *  - pas urgent : ses sources remplissent déjà 70 % de ses places de test, ou ses imports récents attendent 5 jours ;
  *  - à importer : le reste (ses places de test partent ailleurs).
- * Un label 100 % podz n'importe rien ; un label sur lequel aucun compte ne publie, ou sans place de test, n'en a pas
- * besoin pour l'instant.
+ * Un label 100 % podz suit la réserve de son podz (`conseilPodz`, 17/12) ; un label sur lequel aucun compte ne publie,
+ * ou sans place de test, n'en a pas besoin pour l'instant.
  */
 export type VerdictImport = "importer" | "pas_urgent" | "pas_besoin";
 
@@ -303,12 +331,18 @@ export const CHARGE_PLEINE = 1;
 export const CHARGE_PAS_URGENTE = 0.7;
 /** Jours de tests en attente au-delà desquels un import de plus n'a plus sa chance. */
 export const FILE_LONGUE_JOURS = 14;
+/**
+ * 17/12 : un label 100 % podz. Sous 7 jours de remakes restants, un nouveau modèle sert (« À importer ») ; de 7 à 14
+ * jours, pas urgent ; au-delà, pas besoin.
+ */
+export const PODZ_A_SEC_JOURS = 7;
+export const PODZ_RESERVE_JOURS = 14;
 
 const pluriel = (n: number, mot: string) => `${mot}${n > 1 ? "s" : ""}`;
 
 export function conseilImport(b: BesoinLabel | null | undefined): ConseilImport | null {
   if (!b) return null;
-  if (b.centPodz) return { verdict: "pas_besoin", titre: "Pas d'import", raison: "Label 100 % podz : un compte n'y sert que de modèle au podz, rien ne s'importe." };
+  if (b.centPodz) return conseilPodz(b.reservePodz);
   if (b.demandeJour <= 0) return { verdict: "pas_besoin", titre: "Pas besoin pour l'instant", raison: "Aucun compte ne publie sur ce label : un import n'y servirait à personne." };
   const f = b.fileTest;
   if (f === undefined) return null;
@@ -350,6 +384,40 @@ export function conseilImport(b: BesoinLabel | null | undefined): ConseilImport 
       ? `Sa file de test est à sec : ses places de test partent ailleurs. Ses sources n'en remplissent que ${pct} (${debit}).`
       : `Ses sources ne remplissent que ${pct} de ses places de test (${debit}) ; ${attente}.`,
   };
+}
+
+/**
+ * 17/12 (Max) : « mais ça dépend du nombre de remakes à faire, non ? ». Sur un label 100 % podz, « Importer » n'importe
+ * rien : le compte devient un modèle du podz, qui refait ses posts qui ont marché. Un modèle de plus ne sert que si le
+ * podz arrive au bout des posts prouvés qu'il lui reste à refaire : jours restants = posts prouvés pas encore refaits ÷
+ * remakes livrés par jour.
+ *  - à importer : moins de 7 jours, ou plus aucun post prouvé à refaire ;
+ *  - pas urgent : de 7 à 14 jours ;
+ *  - pas besoin : 14 jours ou plus, podz en pause, ou podz qui n'a rien refait en 7 jours (un modèle de plus n'y
+ *    changerait rien).
+ */
+export function conseilPodz(r: ReservePodz | null | undefined): ConseilImport | null {
+  if (r === undefined) return null;
+  const ajout = "Importer = ajouter ce compte à ses modèles.";
+  if (r === null) {
+    return { verdict: "pas_besoin", titre: "Modèle du podz", raison: `Label 100 % podz : rien ne s'importe, « Importer » ajoute le compte aux modèles du podz. Sa réserve de posts à refaire n'a pas pu être lue.` };
+  }
+  const podz = `Le podz « ${r.podNom ?? r.pod} »`;
+  if (!r.actif) {
+    return { verdict: "pas_besoin", titre: "Pas besoin (podz en pause)", raison: `${podz} est en pause : un nouveau modèle n'y serait pas refait.` };
+  }
+  const posts = `${r.restants} ${pluriel(r.restants, "post")} ${r.restants > 1 ? "prouvés" : "prouvé"} à refaire`;
+  if (r.restants <= 0) {
+    return { verdict: "importer", titre: "À importer", raison: `${podz} n'a plus aucun post prouvé à refaire. ${ajout}` };
+  }
+  if (r.parJour <= 0) {
+    return { verdict: "pas_besoin", titre: "Pas besoin d'importer", raison: `${podz} n'a rien refait ces 7 derniers jours et a encore ${posts} : un modèle de plus n'y changerait rien.` };
+  }
+  const jours = r.restants / r.parJour;
+  const reste = `${podz} a encore ${posts}, soit ~${nombreFr(jours, jours < 10 ? 1 : 0)} j au rythme de ${nombreFr(r.parJour, 1)} remake${r.parJour >= 2 ? "s" : ""} par jour (7 derniers jours).`;
+  if (jours < PODZ_A_SEC_JOURS) return { verdict: "importer", titre: "À importer", raison: `${reste} ${ajout}` };
+  if (jours < PODZ_RESERVE_JOURS) return { verdict: "pas_urgent", titre: "Pas urgent", raison: `${reste} Seulement un très bon modèle.` };
+  return { verdict: "pas_besoin", titre: "Pas besoin d'importer", raison: reste };
 }
 
 /**

@@ -21,7 +21,12 @@
     "pl": "jak mieć więcej charyzmy (według nauki)",
     "sr": "kako da imaš više karizme (prema nauci)",
     "el": "πώς να έχεις περισσότερο χάρισμα (σύμφωνα με την επιστήμη)",
-    "tr": "daha fazla kari̇zma (bilime göre)"
+    "tr": "daha fazla kari̇zma (bilime göre)",
+    "fi": "miten saada enemmän karismaa (tieteen mukaan)",
+    "lt": "kaip turėti daugiau charizmos (pagal mokslą)",
+    "lv": "kā iegūt vairāk harismas (pēc zinātnes domām)",
+    "hr": "kako imati više karizme (prema znanosti)",
+    "sk": "ako mať viac karizmy (podľa vedy)"
   },
   "legendes": {
     "es": "#carisma #confianza #comunicacion #habitos #exito",
@@ -37,7 +42,12 @@
     "pl": "#charyzma #pewnosc #komunikacja #nawyki #sukces",
     "sr": "#karizma #samopouzdanje #komunikacija #navike #uspeh",
     "el": "#χάρισμα #αυτοπεποίθηση #επικοινωνία #συνήθειες #επιτυχία",
-    "tr": "#karizma #ozguven #iletisim #aliskanlik #basari"
+    "tr": "#karizma #ozguven #iletisim #aliskanlik #basari",
+    "fi": "#karisma #itseluottamus #viestinta #tavat #menestys",
+    "lt": "#charizma #pasitikejimas #bendravimas #iprociai #sekme",
+    "lv": "#harisma #pasapzina #komunikacija #ieradumi #panakumi",
+    "hr": "#karizma #samopouzdanje #komunikacija #navike #uspjeh",
+    "sk": "#karizma #sebavedomie #komunikacia #navyky #uspech"
   },
   "musique": {
     "titre": "retire final",
@@ -136,6 +146,31 @@
         "haut": "daha fazla",
         "mot": "KARİZMA",
         "note": "(bilime göre)"
+      },
+      "fi": {
+        "haut": "miten saada enemmän",
+        "mot": "KARISMAA",
+        "note": "(tieteen mukaan)"
+      },
+      "lt": {
+        "haut": "kaip turėti daugiau",
+        "mot": "CHARIZMOS",
+        "note": "(pagal mokslą)"
+      },
+      "lv": {
+        "haut": "kā iegūt vairāk",
+        "mot": "HARISMAS",
+        "note": "(pēc zinātnes domām)"
+      },
+      "hr": {
+        "haut": "kako imati više",
+        "mot": "KARIZME",
+        "note": "(prema znanosti)"
+      },
+      "sk": {
+        "haut": "ako mať viac",
+        "mot": "KARIZMY",
+        "note": "(podľa vedy)"
       }
     },
     {
@@ -260,6 +295,46 @@
           "verdikleri not, **o hocaların dönem sonundaki öğrencilerinin** notuna çok yakındı.",
           "sen konuşmadan **seni yargılıyorlar**: duruşuna ve enerjine dikkat et."
         ]
+      },
+      "fi": {
+        "titre": "30 sekuntia.",
+        "paragraphes": [
+          "harvardissa opiskelijat katsoivat **30 sekuntia ääntä vailla olevaa videota** professoreista, joita he eivät tunteneet.",
+          "heidän mielipiteensä muistutti paljon **näiden professorien oppilaiden** mielipidettä lukukauden lopussa.",
+          "sinua arvioidaan **ennen kuin puhut**: huolehdi asennosta ja energiasta."
+        ]
+      },
+      "lt": {
+        "titre": "30 sekundžių.",
+        "paragraphes": [
+          "harvarde studentai žiūrėjo **30 sekundžių vaizdo be garso** su dėstytojais, kurių nepažinojo.",
+          "jų nuomonė labai panaši į **tų dėstytojų studentų** nuomonę semestro pabaigoje.",
+          "tave vertina **dar prieš tau prabylant**: rūpinkis laikysena ir energija."
+        ]
+      },
+      "lv": {
+        "titre": "30 sekundes.",
+        "paragraphes": [
+          "hārvardā studenti skatījās **30 sekundes video bez skaņas** ar pasniedzējiem, kurus nepazina.",
+          "viņu viedoklis ļoti līdzinājās **šo pasniedzēju studentu** viedoklim semestra beigās.",
+          "tevi vērtē **pirms tu runā**: rūpējies par stāju un enerģiju."
+        ]
+      },
+      "hr": {
+        "titre": "30 sekundi.",
+        "paragraphes": [
+          "na harvardu su studenti gledali **30 sekundi snimke bez zvuka** profesora koje nisu poznavali.",
+          "njihovo se mišljenje jako podudaralo s mišljenjem **studenata tih profesora na kraju semestra**.",
+          "sude ti **prije nego što progovoriš**: pazi na držanje i energiju."
+        ]
+      },
+      "sk": {
+        "titre": "30 sekúnd.",
+        "paragraphes": [
+          "na harvarde študenti sledovali **30 sekúnd videa bez zvuku** profesorov, ktorých nepoznali.",
+          "ich názor sa veľmi podobal názoru **študentov týchto profesorov na konci semestra**.",
+          "súdia ťa **skôr, ako prehovoríš**: dbaj na držanie tela a energiu."
+        ]
       }
     },
     {
@@ -383,6 +458,46 @@
           "sonra diğerine **daha çok sempati** duyduklarını söylediler; başka yere bakanlardan fazla.",
           "dik dik bakmana gerek yok: **seninle konuşana bak**."
         ]
+      },
+      "fi": {
+        "titre": "katso silmiin",
+        "paragraphes": [
+          "vuoden 1989 tutkimuksessa tuntemattomat katsoivat toisiaan **silmiin kaksi minuuttia**.",
+          "sen jälkeen he sanoivat tuntevansa **enemmän kiintymystä** toista kohtaan kuin ne, jotka katsoivat muualle.",
+          "tuijottaa ei tarvitse: **katso sitä, joka puhuu sinulle**."
+        ]
+      },
+      "lt": {
+        "titre": "žiūrėk į akis",
+        "paragraphes": [
+          "1989 metų tyrime nepažįstami žmonės žiūrėjo vienas kitam **į akis dvi minutes**.",
+          "vėliau jie sakė jaučią **didesnį prieraišumą** kitam nei tie, kurie žiūrėjo kitur.",
+          "spoksoti nereikia: **žiūrėk į tą, kuris tau kalba**."
+        ]
+      },
+      "lv": {
+        "titre": "skaties acīs",
+        "paragraphes": [
+          "1989. gada pētījumā svešinieki skatījās viens otram **acīs divas minūtes**.",
+          "pēc tam viņi teica, ka jūt **lielāku pieķeršanos** otram nekā tie, kas skatījās citur.",
+          "nav jāskatās ar skatienu: **skaties uz to, kas tev runā**."
+        ]
+      },
+      "hr": {
+        "titre": "gledaj u oči",
+        "paragraphes": [
+          "u studiji iz 1989. nepoznati ljudi gledali su se **u oči dvije minute**.",
+          "poslije su rekli da osjećaju **veću naklonost** prema drugome nego oni koji su gledali na drugu stranu.",
+          "ne moraš piljiti: **gledaj onoga tko ti govori**."
+        ]
+      },
+      "sk": {
+        "titre": "pozeraj do očí",
+        "paragraphes": [
+          "v štúdii z roku 1989 sa cudzí ľudia pozerali **do očí dve minúty**.",
+          "potom povedali, že cítia **väčšiu náklonnosť** k druhému než tí, čo sa pozerali inam.",
+          "netreba civieť: **pozeraj na toho, kto ti hovorí**."
+        ]
       }
     },
     {
@@ -502,6 +617,46 @@
           "karizma aynı zamanda **söyleyecek bir şeyin olması**.",
           "metroda **Sophia uygulamasında 10 dakikalık bir ders** yapıyorum, sonunda bir test: tarih, felsefe, bilim ya da ekonomi.",
           "akşam yemeğinde de **kimsenin bilmediği bir hikâyem** oluyor."
+        ]
+      },
+      "fi": {
+        "titre": "pidä jotain kerrottavaa",
+        "paragraphes": [
+          "karisma on myös **jotain sanottavaa**.",
+          "metrossa teen **10 minuutin oppitunnin Sophia-sovelluksessa**, lopussa tietovisa: historiaa, filosofiaa, tiedettä tai taloutta.",
+          "ja illallisella minulla on **tarina, jota kukaan ei tunne**."
+        ]
+      },
+      "lt": {
+        "titre": "turėk, ką papasakoti",
+        "paragraphes": [
+          "charizma – tai ir **turėti ką pasakyti**.",
+          "metro atlieku **10 minučių pamoką Sophia programėlėje**, pabaigoje viktorina: istorija, filosofija, mokslas ar ekonomika.",
+          "o per vakarienę turiu **istoriją, kurios niekas nežino**."
+        ]
+      },
+      "lv": {
+        "titre": "ņem līdzi ko pastāstīt",
+        "paragraphes": [
+          "harisma ir arī **zināt, ko pateikt**.",
+          "metro es veicu **10 minūšu nodarbību Sophia lietotnē** ar viktorīnu beigās: vēsture, filozofija, zinātne vai ekonomika.",
+          "un pie vakariņām man ir **stāsts, ko neviens nezina**."
+        ]
+      },
+      "hr": {
+        "titre": "imaj što ispričati",
+        "paragraphes": [
+          "karizma je i **imati što reći**.",
+          "u metrou radim **lekciju od 10 minuta u aplikaciji Sophia** s kvizom na kraju: povijest, filozofija, znanost ili ekonomija.",
+          "a uz večeru imam **priču koju nitko ne zna**."
+        ]
+      },
+      "sk": {
+        "titre": "maj čo rozprávať",
+        "paragraphes": [
+          "karizma je aj **mať čo povedať**.",
+          "v metre robím **desaťminútovú lekciu v aplikácii Sophia** s kvízom na konci: história, filozofia, veda alebo ekonómia.",
+          "a pri večeri mám **príbeh, ktorý nikto nepozná**."
         ]
       }
     },
@@ -626,6 +781,46 @@
           "princeton'da insanlara yüzleri **saniyenin onda biri kadar** gösterdiler.",
           "güvenilir görünüp görünmediklerine bile karar verdiler; sınırsız zamanları olduğundaki kararlara çok yakın.",
           "gülümse ve **önce sen selam ver**: gördükleri ilk şey bu."
+        ]
+      },
+      "fi": {
+        "titre": "ensivaikutelma.",
+        "paragraphes": [
+          "princetonissa ihmisille näytettiin kasvoja **sekunnin kymmenesosan**.",
+          "he arvioivat jo, vaikuttavatko kasvot **luotettavilta**, melkein samoin kuin kun aikaa oli vaikka kuinka paljon.",
+          "hymyile ja **tervehdi ensin**: se on ensimmäinen, minkä he näkevät."
+        ]
+      },
+      "lt": {
+        "titre": "pirma sekundė.",
+        "paragraphes": [
+          "prinstone žmonėms rodė veidus **dešimtąją sekundės dalį**.",
+          "jie jau sprendė, ar veidai atrodo **patikimi**, beveik taip pat kaip turėdami visą laiką.",
+          "nusišypsok ir **pasisveikink pirmas**: tai pirmas dalykas, kurį jie mato."
+        ]
+      },
+      "lv": {
+        "titre": "pirmā sekunde.",
+        "paragraphes": [
+          "prinstonā cilvēkiem rādīja sejas **sekundes desmitdaļu**.",
+          "viņi jau vērtēja, vai tās šķiet **uzticamas**, gandrīz tāpat kā tad, kad bija viss laiks pasaulē.",
+          "pasmaidi un **sasveicinies pirmais**: tas ir pirmais, ko viņi redz."
+        ]
+      },
+      "hr": {
+        "titre": "prva sekunda.",
+        "paragraphes": [
+          "na princetonu su ljudima pokazivali lica **desetinku sekunde**.",
+          "već su procjenjivali djeluju li **pouzdano**, gotovo isto kao kad su imali sve vrijeme svijeta.",
+          "nasmiješi se i **pozdravi prvi**: to je prvo što vide."
+        ]
+      },
+      "sk": {
+        "titre": "prvá sekunda.",
+        "paragraphes": [
+          "na princetone ľuďom ukazovali tváre **desatinu sekundy**.",
+          "už posudzovali, či pôsobia **dôveryhodne**, takmer rovnako, ako keď mali všetok čas.",
+          "usmej sa a **pozdrav prvý**: je to prvé, čo vidia."
         ]
       }
     },
@@ -760,6 +955,51 @@
           "enerjine dikkat et, **gözlerine bak** ve anlatacak bir şeyin olsun.",
           "hangisini önce deneyeceksin? yorumlara numarasını yaz.",
           "kaydet ve **bugün önce sen selam ver**."
+        ]
+      },
+      "fi": {
+        "titre": "karisma opitaan.",
+        "paragraphes": [
+          "et synny sen kanssa: **sitä harjoitellaan**.",
+          "huolehdi energiastasi, **katso silmiin** ja pidä jotain kerrottavaa.",
+          "minkä kokeilet ensin? kommentoi numero.",
+          "tallenna ja **tervehdi tänään ensimmäisenä**."
+        ]
+      },
+      "lt": {
+        "titre": "charizmos išmokstama.",
+        "paragraphes": [
+          "su ja negimstama: **ji lavinama**.",
+          "rūpinkis energija, **žiūrėk į akis** ir turėk ką papasakoti.",
+          "kurį išbandysi pirmą? parašyk numerį komentaruose.",
+          "išsaugok ir **šiandien pasisveikink pirmas**."
+        ]
+      },
+      "lv": {
+        "titre": "harismu var apgūt.",
+        "paragraphes": [
+          "ar to nedzimst: **to trenē**.",
+          "rūpējies par enerģiju, **skaties acīs** un ņem līdzi ko pastāstīt.",
+          "kuru izmēģināsi pirmo? uzraksti numuru komentāros.",
+          "saglabā un **sasveicinies šodien pirmais**."
+        ]
+      },
+      "hr": {
+        "titre": "karizma se uči.",
+        "paragraphes": [
+          "ne rađaš se s njom: **vježba se**.",
+          "pazi na energiju, **gledaj u oči** i imaj što ispričati.",
+          "koju ćeš prvu isprobati? napiši broj u komentaru.",
+          "spremi i **pozdravi danas prvi**."
+        ]
+      },
+      "sk": {
+        "titre": "karizma sa učí.",
+        "paragraphes": [
+          "nerodíš sa s ňou: **cvičí sa**.",
+          "dbaj na energiu, **pozeraj do očí** a maj čo rozprávať.",
+          "ktorú vyskúšaš ako prvú? napíš číslo do komentára.",
+          "ulož si to a **pozdrav dnes prvý**."
         ]
       }
     }

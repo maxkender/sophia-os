@@ -1,0 +1,385 @@
+{
+ "post_id": "7705552412605467924",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 470,
+      "l": 1900,
+      "taille": 96,
+      "texte": "10/10 Gewohnheiten von Leuten, denen man nicht absagen kann",
+      "interligne": 1.2
+     },
+     {
+      "t": "image",
+      "x": 124,
+      "y": 808,
+      "l": 1612,
+      "h": 1560,
+      "source": "sources/7705552412605467924_1.jpg",
+      "boite": [
+       124,
+       808,
+       1612,
+       1560
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 2400,
+      "l": 1612,
+      "taille": 40,
+      "texte": "(Nischen-Edition)",
+      "align": "droite"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 470,
+      "l": 1800,
+      "taille": 92,
+      "texte": "1. sie fragen „bist du dabei?“, nicht „hast du Zeit?“",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 750,
+      "l": 1800,
+      "taille": 64,
+      "texte": "das ist eine Einladung, keine Frage"
+     },
+     {
+      "t": "image",
+      "x": 124,
+      "y": 943,
+      "l": 1612,
+      "h": 1380,
+      "source": "sources/7705552412605467924_2.jpg",
+      "boite": [
+       124,
+       943,
+       1612,
+       1380
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 470,
+      "l": 1800,
+      "taille": 92,
+      "texte": "2. sie haben den Plan schon",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 620,
+      "l": 1800,
+      "taille": 64,
+      "texte": "du musst nur auftauchen"
+     },
+     {
+      "t": "image",
+      "x": 123,
+      "y": 799,
+      "l": 1614,
+      "h": 1380,
+      "source": "sources/7705552412605467924_3.jpg",
+      "boite": [
+       123,
+       799,
+       1614,
+       1380
+      ]
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 470,
+      "l": 1800,
+      "taille": 92,
+      "texte": "3. bei ihnen fühlst du dich wie der Lustige",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 750,
+      "l": 1800,
+      "taille": 64,
+      "texte": "du gehst völlig aufgedreht nach Hause"
+     },
+     {
+      "t": "image",
+      "x": 124,
+      "y": 943,
+      "l": 1612,
+      "h": 1380,
+      "source": "sources/7705552412605467924_4.jpg",
+      "boite": [
+       124,
+       943,
+       1612,
+       1380
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 470,
+      "l": 1800,
+      "taille": 92,
+      "texte": "4. sie erinnern sich, was du letztes Mal gesagt hast",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 750,
+      "l": 1800,
+      "taille": 64,
+      "texte": "und sprechen es an"
+     },
+     {
+      "t": "image",
+      "x": 124,
+      "y": 943,
+      "l": 1612,
+      "h": 1380,
+      "source": "sources/7705552412605467924_5.jpg",
+      "boite": [
+       124,
+       943,
+       1612,
+       1380
+      ]
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 470,
+      "l": 1800,
+      "taille": 92,
+      "texte": "5. sie sagen nie ab",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 620,
+      "l": 1800,
+      "taille": 64,
+      "texte": "also du auch nicht"
+     },
+     {
+      "t": "image",
+      "x": 124,
+      "y": 799,
+      "l": 1613,
+      "h": 1381,
+      "source": "sources/7705552412605467924_6.jpg",
+      "boite": [
+       124,
+       799,
+       1613,
+       1381
+      ]
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 470,
+      "l": 1800,
+      "taille": 92,
+      "texte": "6. sie kennen immer noch einen Ort",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 620,
+      "l": 1800,
+      "taille": 64,
+      "texte": "der Abend endet nie früh"
+     },
+     {
+      "t": "image",
+      "x": 123,
+      "y": 942,
+      "l": 1614,
+      "h": 1382,
+      "source": "sources/7705552412605467924_7.jpg",
+      "boite": [
+       123,
+       942,
+       1614,
+       1382
+      ]
+     }
+    ]
+   }
+  },
+  "8": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 470,
+      "l": 1800,
+      "taille": 92,
+      "texte": "7. sie machen aus Fremden eine Gruppe",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 620,
+      "l": 1800,
+      "taille": 64,
+      "texte": "alle gehen mit einem neuen Freund heim"
+     },
+     {
+      "t": "image",
+      "x": 124,
+      "y": 942,
+      "l": 1613,
+      "h": 1382,
+      "source": "sources/7705552412605467924_8.jpg",
+      "boite": [
+       124,
+       942,
+       1613,
+       1382
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 2364,
+      "l": 1700,
+      "taille": 62,
+      "texte": "schick das der Person, der du nicht absagen kannst"
+     }
+    ]
+   }
+  },
+  "9": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 120,
+      "y": 140,
+      "l": 1920,
+      "taille": 112,
+      "texte": "sei diese Person.",
+      "align": "centre"
+     },
+     {
+      "t": "image",
+      "x": 580,
+      "y": 500,
+      "l": 1000,
+      "h": 1206,
+      "source": "assets/sophia/de/lecon.jpg",
+      "boite": [
+       0,
+       150,
+       924,
+       1113
+      ]
+     },
+     {
+      "t": "image",
+      "x": 660,
+      "y": 1780,
+      "l": 840,
+      "h": 340,
+      "source": "assets/sophia/appstore.jpg"
+     },
+     {
+      "t": "texte",
+      "x": 180,
+      "y": 2200,
+      "l": 1800,
+      "taille": 68,
+      "texte": "jeden Tag etwas Neues: 5 Minuten in [[der Sophia-App.]] heute: wie der Urknall ablief",
+      "align": "centre"
+     }
+    ]
+   }
+  }
+ }
+}

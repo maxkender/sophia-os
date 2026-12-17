@@ -1,0 +1,824 @@
+{
+ "id": "il-025",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ilona.pdt/photo/7643850774010694945",
+  "vues": 6617,
+  "publie_le": "2026-05-25",
+  "accroche": "“el acné es solo hormonal, no hay nada que hacer”"
+ },
+ "titre": {
+  "es": "“el acné es solo hormonal, no hay nada que hacer”",
+  "en": "“acne is only hormonal, there's nothing you can do”",
+  "hu": "„az akné csak hormonális, nincs mit tenni”",
+  "sr": "„akne su samo hormonske, nema šta da se uradi”",
+  "it": "“l'acne è solo ormonale, non c'è niente da fare”",
+  "pt-BR": "“acne é só hormonal, não tem o que fazer”",
+  "ro": "„acneea e doar hormonală, n-ai ce face”"
+ },
+ "legendes": {
+  "es": "#acne #skincare #dermatologa #tips",
+  "en": "#acne #skincare #dermatologist #tips",
+  "hu": "#akne #skincare #bőrgyógyász #tippek",
+  "sr": "#akne #negakože #dermatolog #saveti",
+  "it": "#acne #skincare #dermatologa #consigli",
+  "pt-BR": "#acne #skincare #dermatologista #dicas",
+  "ro": "#acnee #skincare #dermatolog #sfaturi"
+ },
+ "musique": {
+  "titre": "Missing",
+  "url": "https://www.tiktok.com/music/missing-7495164053149518634"
+ },
+ "notes": "Remake de son post à 6,6 k vues (25/05). Sa couverture et sa slide 2 (son visage, avant puis après) remplacées par des photos de la banque (une fille blonde de dos dans la rue ; une fille brune de dos), « mi piel 4 meses después » devenu « lo que entendí en 4 meses » ; les marques de son spray (slide 4), de ses produits (slide 5) et de son tube (slide 9) floutées, ses textes effacés d'abord ; ses slides 6 et 7 (des captures de son appli de skincare) retirées ; la slide Calyra ajoutée à la fin : un bol de fruits rouges et avoine de la banque, la vraie carte de l'appli.",
+ "images": {
+  "images/source/7643850774010694945/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7643850774010694945",
+   "slide": 1
+  },
+  "images/banque/blonde-rue-chouchou.jpg": {
+   "source": "banque",
+   "banque": "30082ffd-9110-4135-a008-5acf4930d82e"
+  },
+  "images/source/7643850774010694945/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7643850774010694945",
+   "slide": 2
+  },
+  "images/banque/brune-dos-nu.jpg": {
+   "source": "banque",
+   "banque": "50c69c9c-5a5f-4dce-8cd6-ef3d8afa23f2"
+  },
+  "images/source/7643850774010694945/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7643850774010694945",
+   "slide": 3
+  },
+  "images/source/7643850774010694945/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7643850774010694945",
+   "slide": 4
+  },
+  "images/source/7643850774010694945/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7643850774010694945",
+   "slide": 5
+  },
+  "images/source/7643850774010694945/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7643850774010694945",
+   "slide": 8
+  },
+  "images/source/7643850774010694945/9.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7643850774010694945",
+   "slide": 9
+  },
+  "images/banque/bol-fruits-rouges-avoine.jpg": {
+   "source": "banque",
+   "banque": "605b8545-48ee-4818-ae69-1b8bdd7a6793"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7643850774010694945/1.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/blonde-rue-chouchou.jpg"
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      840,
+      0,
+      240,
+      440
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      188,
+      1114,
+      740,
+      120
+     ],
+     "ecrire": [
+      154,
+      1130,
+      808,
+      348
+     ],
+     "taille": 38.0,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "“el acné es solo hormonal, no hay nada que hacer”"
+   },
+   "en": {
+    "t": "“acne is only hormonal, there's nothing you can do”"
+   },
+   "hu": {
+    "t": "„az akné csak hormonális, nincs mit tenni”"
+   },
+   "sr": {
+    "t": "„akne su samo hormonske, nema šta da se uradi”"
+   },
+   "it": {
+    "t": "“l'acne è solo ormonale, non c'è niente da fare”"
+   },
+   "pt-BR": {
+    "t": "“acne é só hormonal, não tem o que fazer”"
+   },
+   "ro": {
+    "t": "„acneea e doar hormonală, n-ai ce face”"
+   }
+  },
+  {
+   "image": "images/source/7643850774010694945/2.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/brune-dos-nu.jpg"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      280,
+      1112,
+      548,
+      75
+     ],
+     "ecrire": [
+      246,
+      1128,
+      616,
+      303
+     ],
+     "taille": 42.9,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "lo que entendí en 4 meses:"
+   },
+   "en": {
+    "t": "what i understood in 4 months:"
+   },
+   "hu": {
+    "t": "amit 4 hónap alatt megértettem:"
+   },
+   "sr": {
+    "t": "šta sam shvatila za 4 meseca:"
+   },
+   "it": {
+    "t": "cosa ho capito in 4 mesi:"
+   },
+   "pt-BR": {
+    "t": "o que eu entendi em 4 meses:"
+   },
+   "ro": {
+    "t": "ce am înțeles în 4 luni:"
+   }
+  },
+  {
+   "image": "images/source/7643850774010694945/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      192,
+      903,
+      730,
+      115
+     ],
+     "ecrire": [
+      158,
+      919,
+      798,
+      343
+     ],
+     "taille": 36.8,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      277,
+      1309,
+      552,
+      62
+     ],
+     "ecrire": [
+      243,
+      1325,
+      620,
+      290
+     ],
+     "taille": 29.6,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "que los omega-3 eran la clave para reducir la inflamación",
+    "s": "(pescados grasos, frutos secos, etc.)"
+   },
+   "en": {
+    "t": "that omega-3s were the key to reducing inflammation",
+    "s": "(oily fish, nuts, etc.)"
+   },
+   "hu": {
+    "t": "hogy az omega-3 a kulcs a gyulladás csökkentéséhez",
+    "s": "(zsíros halak, olajos magvak stb.)"
+   },
+   "sr": {
+    "t": "da su omega-3 ključ za smanjenje upale",
+    "s": "(masna riba, orašasti plodovi itd.)"
+   },
+   "it": {
+    "t": "che gli omega-3 erano la chiave per ridurre l'infiammazione",
+    "s": "(pesce grasso, frutta secca, ecc.)"
+   },
+   "pt-BR": {
+    "t": "que os ômega-3 eram a chave pra reduzir a inflamação",
+    "s": "(peixes gordos, oleaginosas, etc.)"
+   },
+   "ro": {
+    "t": "că omega-3 era cheia pentru a reduce inflamația",
+    "s": "(pește gras, nuci etc.)"
+   }
+  },
+  {
+   "image": "images/source/7643850774010694945/4.jpg",
+   "zones": [
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      116,
+      896,
+      888,
+      124
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      460,
+      560,
+      360,
+      1100
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      116,
+      896,
+      888,
+      124
+     ],
+     "ecrire": [
+      82,
+      912,
+      956,
+      352
+     ],
+     "taille": 43.7,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "que no hacía falta lavarse la cara mañana Y noche"
+   },
+   "en": {
+    "t": "that i didn't need to wash my face morning AND night"
+   },
+   "hu": {
+    "t": "hogy nem kell reggel ÉS este is arcot mosni"
+   },
+   "sr": {
+    "t": "da ne moram da umivam lice ujutru I uveče"
+   },
+   "it": {
+    "t": "che non serviva lavarsi il viso mattina E sera"
+   },
+   "pt-BR": {
+    "t": "que não precisava lavar o rosto de manhã E à noite"
+   },
+   "ro": {
+    "t": "că nu trebuie să mă spăl pe față dimineața ȘI seara"
+   }
+  },
+  {
+   "image": "images/source/7643850774010694945/5.jpg",
+   "zones": [
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      127,
+      714,
+      865,
+      132
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      313,
+      932,
+      480,
+      60
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      40,
+      1080,
+      1000,
+      700
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      127,
+      714,
+      865,
+      132
+     ],
+     "ecrire": [
+      93,
+      730,
+      932,
+      360
+     ],
+     "taille": 44.3,
+     "pas": 1.3,
+     "efface": "rien"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      313,
+      932,
+      480,
+      60
+     ],
+     "ecrire": [
+      279,
+      948,
+      548,
+      288
+     ],
+     "taille": 29.5,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "que necesitaba una rutina ADAPTADA a mi piel",
+    "s": "seguramente lo más importante"
+   },
+   "en": {
+    "t": "that i needed a routine MADE for my skin",
+    "s": "probably the most important part"
+   },
+   "hu": {
+    "t": "hogy a bőrömhöz SZABOTT rutin kell",
+    "s": "valószínűleg ez a legfontosabb"
+   },
+   "sr": {
+    "t": "da mi treba rutina PRILAGOĐENA mojoj koži",
+    "s": "verovatno najvažnije"
+   },
+   "it": {
+    "t": "che avevo bisogno di una routine ADATTA alla mia pelle",
+    "s": "probabilmente la cosa più importante"
+   },
+   "pt-BR": {
+    "t": "que eu precisava de uma rotina ADAPTADA à minha pele",
+    "s": "provavelmente o mais importante"
+   },
+   "ro": {
+    "t": "că aveam nevoie de o rutină POTRIVITĂ pentru pielea mea",
+    "s": "probabil cel mai important"
+   }
+  },
+  {
+   "image": "images/source/7643850774010694945/8.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      140,
+      902,
+      836,
+      119
+     ],
+     "ecrire": [
+      106,
+      918,
+      904,
+      347
+     ],
+     "taille": 38.5,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      178,
+      1138,
+      751,
+      62
+     ],
+     "ecrire": [
+      144,
+      1154,
+      818,
+      290
+     ],
+     "taille": 29.2,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "luego entendí que tenía que hacer cardio al menos 3 veces por semana",
+    "s": "reduce el cortisol y mejora la circulación bajo la piel"
+   },
+   "en": {
+    "t": "then i realized i had to do cardio at least 3 times a week",
+    "s": "it lowers cortisol and improves circulation under the skin"
+   },
+   "hu": {
+    "t": "aztán rájöttem, hogy hetente legalább 3-szor kardióznom kell",
+    "s": "csökkenti a kortizolt és javítja a bőr alatti keringést"
+   },
+   "sr": {
+    "t": "onda sam shvatila da moram da radim kardio bar 3 puta nedeljno",
+    "s": "smanjuje kortizol i poboljšava cirkulaciju ispod kože"
+   },
+   "it": {
+    "t": "poi ho capito che dovevo fare cardio almeno 3 volte a settimana",
+    "s": "riduce il cortisolo e migliora la circolazione sotto la pelle"
+   },
+   "pt-BR": {
+    "t": "depois entendi que precisava fazer cardio pelo menos 3 vezes por semana",
+    "s": "reduz o cortisol e melhora a circulação sob a pele"
+   },
+   "ro": {
+    "t": "apoi am înțeles că trebuie să fac cardio de cel puțin 3 ori pe săptămână",
+    "s": "reduce cortizolul și îmbunătățește circulația de sub piele"
+   }
+  },
+  {
+   "image": "images/source/7643850774010694945/9.jpg",
+   "zones": [
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      117,
+      907,
+      877,
+      102
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      215,
+      1096,
+      676,
+      62
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      500,
+      760,
+      330,
+      620
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      117,
+      907,
+      877,
+      102
+     ],
+     "ecrire": [
+      83,
+      923,
+      944,
+      330
+     ],
+     "taille": 33.4,
+     "pas": 1.3,
+     "efface": "rien"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      215,
+      1096,
+      676,
+      62
+     ],
+     "ecrire": [
+      181,
+      1112,
+      744,
+      290
+     ],
+     "taille": 29.4,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "y por último, que el protector solar era indispensable todos los días",
+    "s": "reduce las manchas y mejora el tono de la piel"
+   },
+   "en": {
+    "t": "and lastly, that sunscreen was a must every single day",
+    "s": "it reduces dark spots and evens out your skin tone"
+   },
+   "hu": {
+    "t": "és végül, hogy a fényvédő minden nap nélkülözhetetlen",
+    "s": "csökkenti a foltokat és egységesíti a bőrtónust"
+   },
+   "sr": {
+    "t": "i na kraju, da je krema za sunčanje neophodna svaki dan",
+    "s": "smanjuje fleke i ujednačava ten"
+   },
+   "it": {
+    "t": "e infine, che la crema solare era indispensabile tutti i giorni",
+    "s": "riduce le macchie e migliora il tono della pelle"
+   },
+   "pt-BR": {
+    "t": "e por último, que o protetor solar era indispensável todo dia",
+    "s": "reduz as manchas e melhora o tom da pele"
+   },
+   "ro": {
+    "t": "și în final, că protecția solară era indispensabilă în fiecare zi",
+    "s": "reduce petele și uniformizează tenul"
+   }
+  },
+  {
+   "image": "images/banque/bol-fruits-rouges-avoine.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      150,
+      180,
+      780,
+      300
+     ],
+     "taille": 44,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      180,
+      400,
+      720,
+      140
+     ],
+     "taille": 32,
+     "pas": 1.3
+    },
+    {
+     "id": "carte",
+     "type": "calyra",
+     "box": [
+      600,
+      1060,
+      420,
+      820
+     ],
+     "rotation": 6
+    }
+   ],
+   "es": {
+    "t": "come tu skincare: ahora sigo mis macros con la app Calyra",
+    "s": "lo que comes también se ve en tu piel",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "t": "eat your skincare: now i track my macros with the Calyra app",
+    "s": "what you eat shows on your skin too",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "edd meg a skincare-ed: most a Calyra alkalmazással követem a makróimat",
+    "s": "amit eszel, az a bőrödön is látszik",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "jedi svoj skincare: sada pratim makroe uz aplikaciju Calyra",
+    "s": "ono što jedeš vidi se i na tvojoj koži",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "mangia la tua skincare: ora traccio i miei macro con l'app Calyra",
+    "s": "quello che mangi si vede anche sulla pelle",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "coma seu skincare: agora acompanho meus macros com o app Calyra",
+    "s": "o que você come também aparece na sua pele",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "ro": {
+    "t": "mănâncă-ți skincare-ul: acum îmi urmăresc macro-urile cu aplicația Calyra",
+    "s": "ce mănânci se vede și pe pielea ta",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   }
+  }
+ ]
+}

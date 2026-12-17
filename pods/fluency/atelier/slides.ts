@@ -305,7 +305,11 @@ function placer(ctx: SKRSContext2D, s: Slide, b: Bloc, langue: string, idPost: s
       const x0 = gauche(l), x1 = x0 + mesure(ctx, l, b, taille);
       return (s.evite ?? []).some(([ex, ey, el, eh]) => h1 > ey - 6 && h0 < ey + eh + 6 && x1 > ex - 12 && x0 < ex + el + 12);
     });
-    if (haut >= b.min && bas <= b.max && !touche) return { lignes, base0, pas, taille };
+    if (haut >= b.min && bas <= b.max && !touche) {
+      // Un texte réduit n'est plus à SA taille : à raccourcir (« parfait ou rien »).
+      if (k < 0.99) console.warn(`RÉDUIT ${idPost} ${langue} slide ${s.image.split("/").pop()} « ${b.id} » à ${Math.round(k * 100)} %`);
+      return { lignes, base0, pas, taille };
+    }
   }
   throw new Error(`${idPost} ${langue} : le texte « ${b.id} » de la slide ${s.image} ne tient pas entre ${b.min} et ${b.max} px (ou touche une de ses images), même réduit à 80 % : raccourcis-le`);
 }

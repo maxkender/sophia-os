@@ -16,7 +16,7 @@ import {
 } from "../_shared/support_situations.ts";
 import { contactWhatsApp, envoyerWhatsApp } from "../_shared/whatsapp_envoi.ts";
 import { type CandidatJoin, candidatTexte, type DemandeNumero, extraireEmails, motifExact, suiteSansPosteur } from "../_shared/whatsapp_inconnu.ts";
-import { detecterLangue } from "../_shared/support_v2_regles.ts";
+import { detecterLangue, sansSignature } from "../_shared/support_v2_regles.ts";
 import {
   cequeVoitOS, type DonneesPaie, estPaieNonReglee, lireReglageGrokPaie, lireSolutions, nomCourt, promptSolutions, seuilGrok, semaineAttendue,
   solutionsParDefaut, texteGrokPaie,
@@ -1054,6 +1054,12 @@ async function deciderBot(
   if (finale.niveau === "adrien" && raisonIncertain(finale)) incertainVersMax(finale, await reglageMode(db, "support_incertain_max"));
   // 05/12 (boucle dashboard ↔ Slack) : une demande du dashboard se règle sur le dashboard, réponses fixes comprises.
   if (o.source !== "slack_salon") finale.reponse = sansRenvoiSlack(finale.reponse, { message: o.message, categorie: finale.categorie, action: finale.action });
+  // 17/12 (audit) : une réponse vide (rien que la signature « — the Vik Studios team ») ne part jamais : « on vérifie » et la demande à Max.
+  if (!sansSignature(finale.reponse ?? "")) {
+    finale.niveau = "max";
+    finale.reponse = TEXTE_ON_VERIFIE;
+    finale.raison = `${finale.raison ?? ""} (réponse vide : à Max)`.trim();
+  }
   const regle = finale.regle ? (entree.catalogue.find((c) => c.id === finale.regle)?.question ?? finale.regle) : null;
   return {
     plan,

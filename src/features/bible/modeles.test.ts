@@ -8,7 +8,7 @@ const sb = vi.hoisted(() => {
 });
 vi.mock("@/lib/supabase/client", () => ({ supabase: { from: sb.from, rpc: sb.rpc } }));
 
-import { changerModelePodz, lireLabelsCentPodz, lireModelesPodz, type PodzModeles } from "./api";
+import { changerModelePodz, lireLabelsCentPodz, lireModelesPodz, lireReservesPodz, type PodzModeles } from "./api";
 import { estModeleDe, filtrerPodzModeles, handleModele, podzDuLabel, podzParModele, remplacerModeles } from "./modeles";
 
 const PODZ: PodzModeles[] = [
@@ -100,6 +100,23 @@ describe("lecture et écriture des comptes modèles", () => {
 
     sb.requete.select.mockReturnValueOnce(Promise.resolve({ data: null, error: { message: "permission refusée" } }));
     await expect(lireLabelsCentPodz()).rejects.toThrow("permission refusée");
+  });
+
+  it("17/12 (1118) : lit la réserve du podz de chaque label 100 % podz, par id de label ; l'erreur remonte", async () => {
+    sb.rpc.mockResolvedValueOnce({
+      data: [
+        { label_id: "l-kai", pod: "remakes_kai", pod_nom: "Remakes @kai.maxed (Calyra)", pod_actif: true, restants: 30, remakes_7j: 6, par_jour: "0.86" },
+        { label_id: "l-bitter", pod: "remakes_bitter", pod_nom: null, pod_actif: null, restants: null, remakes_7j: 0, par_jour: null },
+      ],
+      error: null,
+    });
+    const r = await lireReservesPodz();
+    expect(sb.rpc).toHaveBeenLastCalledWith("podz_reserve_modeles");
+    expect(r.get("l-kai")).toEqual({ pod: "remakes_kai", podNom: "Remakes @kai.maxed (Calyra)", actif: true, restants: 30, parJour: 0.86 });
+    expect(r.get("l-bitter")).toEqual({ pod: "remakes_bitter", podNom: null, actif: false, restants: 0, parJour: 0 });
+
+    sb.rpc.mockResolvedValueOnce({ data: null, error: { message: "permission refusée" } });
+    await expect(lireReservesPodz()).rejects.toThrow("permission refusée");
   });
 
   it("ajoute ou retire par podz_modele et rend les comptes du podz ; l'erreur de la base remonte telle quelle", async () => {

@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 
 import { compte } from "./semaineComptes.test";
-import { csvMasterlist, evaluerCompte, type ExtrasCompte, nomsConcordent, ongletDe, ordreStatut } from "./statutCompte";
+import { csvMasterlist, evaluerCompte, type ExtrasCompte, type FantomeSemaine, nomsConcordent, ongletDe, ordreStatut } from "./statutCompte";
 
 const extras = (o: Partial<ExtrasCompte> = {}): ExtrasCompte => ({
   compte_id: "c1", poster_id: "p1", sans_contrat: false, contrat_id: "123", freelance_nom: "Ana S.", profil_nom: "Ana Silva",
@@ -69,6 +69,26 @@ describe("prompts 12 et 14 : le statut et la proposition, en direct", () => {
     expect(evaluerCompte(compte({}), extras({ freelance_nom: "Hussein F." }), O).contratAVerifier).toBe(true);
     const tri = [evaluerCompte(bon, extras(), O), evaluerCompte(zero, extras(), O)].sort(ordreStatut);
     expect(tri.map((e) => e.statut)).toEqual(["rouge", "vert"]);
+  });
+
+  it("1131 : un fantôme (mis de côté le mercredi) : son onglet, A → Kill sauf gardé, B → Keep", () => {
+    const f = (o: Partial<FantomeSemaine> = {}): FantomeSemaine => ({
+      compte_id: "c1", poster_id: "p1", regle_mercredi: "assigne_sans_post", fantome_depuis: "2026-10-28", proposition: "kill",
+      garde_le: null, posts_recus: 6, premier_jour: "2026-10-26", cohorte_lundi: "2026-10-26", canal: "mellow", mellow_pret: false,
+      warmup_commence: true, autres_comptes_actifs: 0, ...o,
+    });
+    const a = evaluerCompte(zero, extras(), { ...O, fantome: f() });
+    expect([a.statut, a.proposition, a.raison]).toEqual(["rouge", "kill", "fantome_a"]);
+    expect(a.signaux[0]).toEqual({ cle: "fantome_a", valeurs: { depuis: "28/10", n: 6 } });
+    expect(evaluerCompte(zero, extras(), { ...O, fantome: f({ proposition: "keep", garde_le: "2026-10-24" }) }))
+      .toMatchObject({ proposition: "keep", raison: "fantome_garde" });
+    const vide = compte({ jours: [], prevus_passes: 0, lien_passes: 0, lien_total: 0 });
+    const b = evaluerCompte(vide, extras(), { ...O, fantome: f({ regle_mercredi: "jamais_demarre", proposition: "keep", posts_recus: 0 }) });
+    expect([b.statut, b.proposition, b.raison]).toEqual(["orange", "keep", "fantome_b"]);
+    // Pas de contrat relié : le Kill reste bloqué, comme pour un compte actif.
+    expect(evaluerCompte(zero, extras({ sans_contrat: true }), { ...O, fantome: f() }).proposition).toBe("keep");
+    expect(ongletDe(zero, O.lundi, new Set(["c1"]))).toBe("fantomes");
+    expect(ongletDe(zero, O.lundi, new Set())).not.toBe("fantomes");
   });
 
   it("export CSV de la liste filtrée", () => {

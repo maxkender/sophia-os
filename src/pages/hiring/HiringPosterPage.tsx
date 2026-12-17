@@ -19,6 +19,8 @@ import {
 } from "@/components/ui/card";
 import { useAuth } from "@/features/auth/AuthContext";
 import { compteActif, repartirArchive } from "@/features/archive/archive";
+import { CLASSE_FANTOME, useFantomes } from "@/features/fantomes/api";
+import { BadgeFantome } from "@/features/fantomes/BadgeFantome";
 import { SectionArchive } from "@/features/archive/SectionArchive";
 import { CarteCreerRecruteur } from "@/features/hiring/CarteCreerRecruteur";
 import { CreationCoupee } from "@/features/hiring/CreationCoupee";
@@ -59,6 +61,7 @@ import {
 import { useChoixApplicationsCreation } from "@/features/moteur/repartition/useChoixApplicationsCreation";
 import { EnteteCompte } from "@/features/moteur/VignetteCompte";
 import { WarmupBadge } from "@/features/moteur/WarmupBadge";
+import { cn } from "@/lib/utils";
 import type { PosterProfil } from "@/features/moteur/types";
 
 /** Mot de passe commun à tous les posters (dicté de vive voix). */
@@ -158,6 +161,8 @@ function LignePoster({
   const queryClient = useQueryClient();
   const langues = useQuery({ queryKey: ["langues-reference"], queryFn: listerLanguesReference });
   const comptes = p.comptes ?? [];
+  // 1132 : un compte fantôme (1129) est grisé, avec l'icône fantôme.
+  const fantomes = useFantomes();
   const [compteId, setCompteId] = React.useState(
     () => comptePrincipal(comptes)?.id ?? p.compte_id ?? "",
   );
@@ -264,18 +269,24 @@ function LignePoster({
             return (
               <li
                 key={c.id}
-                className={
+                className={cn(
                   ouvert
                     ? "space-y-2 rounded-md border border-primary/40 bg-muted/20 p-2.5"
-                    : "space-y-2 rounded-md border p-2.5"
-                }
+                    : "space-y-2 rounded-md border p-2.5",
+                  fantomes.has(c.id) && !ouvert && CLASSE_FANTOME,
+                )}
+                data-fantome={fantomes.has(c.id) || undefined}
               >
                 <div className="cursor-pointer" onClick={() => setCompteId(c.id)}>
                   <EnteteCompte
                     compact
                     compte={c}
                     extra={
-                      !estCompteCm(c) ? (
+                      fantomes.get(c.id) ? (
+                        <div className="mt-1">
+                          <BadgeFantome fantome={fantomes.get(c.id)!} />
+                        </div>
+                      ) : !estCompteCm(c) ? (
                         <div className="mt-1">
                           <WarmupBadge
                             compteId={c.id}
@@ -395,9 +406,10 @@ function FormulairePosteurs() {
   // dormants, sous la liste, fermée par défaut. La RLS ne rend à une HM que
   // les comptes de ses posteurs.
   const comptesTous = useQuery({ queryKey: ["comptes", "avec-dormants"], queryFn: listerComptesAvecDormants });
+  const fantomes = useFantomes();
   const { actifs: createursActifs, archive } = React.useMemo(
-    () => repartirArchive(createurs, comptesTous.data),
-    [createurs, comptesTous.data],
+    () => repartirArchive(createurs, comptesTous.data, fantomes),
+    [createurs, comptesTous.data, fantomes],
   );
   const lignesArchive = archive.map((e) => ({
     posteurId: e.posteur.id,

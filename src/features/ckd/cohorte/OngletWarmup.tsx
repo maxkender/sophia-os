@@ -17,6 +17,8 @@ import { aujourdhuiParis } from "@/features/moteur/cohortes";
 import { EtapeBadge } from "@/features/moteur/EtapeBadge";
 import { cn } from "@/lib/utils";
 
+import { CLASSE_FANTOME, useFantomes } from "@/features/fantomes/api";
+
 import { etatCohorte } from "./etapeCohorte";
 import type { CompteCohorte, ResultatReleve } from "./api";
 import { CelluleExigences } from "./CelluleExigences";
@@ -380,14 +382,15 @@ function LigneWarmup({
 }) {
   const { t } = useTranslation();
   const { date, nombre } = useFormats();
+  const fantome = useFantomes().get(c.compte_id);
   return (
-    <TRow data-testid={`ligne-warmup-${c.handle}`}>
+    <TRow data-testid={`ligne-warmup-${c.handle}`} className={fantome ? CLASSE_FANTOME : undefined}>
       <TCell>
         <div className="flex min-w-0 flex-col gap-0.5">
           <span className="inline-flex items-center gap-1.5">
             <HandleTiktok handle={c.handle} pays={c.pays} />
             {c.application && <LogoApplication slug={c.application} taille="xs" />}
-            <EtapeBadge etat={etatCohorte(c, aujourdhuiParis())} />
+            <EtapeBadge etat={etatCohorte(c, aujourdhuiParis(), undefined, fantome?.depuis ?? null)} />
           </span>
           <span className="inline-flex items-center gap-1.5 text-xs text-muted-foreground">
             <LienPosteur compteId={c.compte_id} nom={nomPersonne(poster)} />

@@ -468,6 +468,8 @@ export const en = {
               liens_a_verifier: "{{n}} link(s) not checked yet.",
               vues_baisse: "Views down for 2 weeks.",
               message_traite: "Wrote this week (handled by the OS).",
+              fantome_a: "Ghost since {{depuis}}: got {{n}} post(s), published none.",
+              fantome_b: "Ghost since {{depuis}}: never got a post (not started).",
             },
             propositions: { kill: "Kill", keep: "Keep", double: "Double", recreate: "Recreate", repondre: "Reply", reporter: "Postpone" },
             raisons: {
@@ -477,6 +479,9 @@ export const en = {
               liens_introuvables: "check the links with the poster", sans_contrat: "link the contract first (Kill blocked)",
               message_recu: "answer the message", surveiller: "small signal, nothing to do", confiance: "trusted",
               controle_samedi: "Saturday check",
+              fantome_a: "ghost: nothing published since the start",
+              fantome_b: "ghost: comes back by itself if it starts",
+              fantome_garde: "ghost kept less than 14 days ago",
             },
           },
           samedi: {
@@ -498,7 +503,7 @@ export const en = {
             },
             filtreDecision: { titre: "Filter by decision", toutes: "All decisions", preparees: "Prepared before Saturday ({{n}})" },
             autre: "Other…",
-            onglets: { recrues: "Incoming cohort recruits ({{n}})", premiere: "1st week ({{n}})", anciens: "Older ({{n}})", tous: "All ({{n}})" },
+            onglets: { recrues: "Incoming cohort recruits ({{n}})", premiere: "1st week ({{n}})", anciens: "Older ({{n}})", fantomes: "Ghosts ({{n}})", tous: "All ({{n}})" },
             ongletsAria: "Accounts shown",
             tousLesComptes: "All accounts ({{n}})",
             aVenir: "Incoming cohort: Keep. Its warm-up is checked on Sunday evening (Sunday: warm-up); Validate doesn't touch it.",
@@ -1215,6 +1220,7 @@ export const en = {
       raisons: {
         absent: "missed posts",
         premiere_semaine: "1st week",
+        fantome: "ghost",
         manuel: "by hand",
         je_ne_veux_plus: "asked to stop",
         desactive: "deactivated",
@@ -2891,6 +2897,7 @@ export const en = {
         doubler: "Good week: enough good posts, almost no missed post, and a single account.",
         absent: "Absent: too many missed or unlinked posts from Monday to Friday. Check with the HM: the poster may have posted without pasting the links.",
         inactif: "Inactive: flagged by the 7 am agent (no post for several days and unanswered nudges, see the Inactive page).",
+        fantome: "Ghost: account set aside on Wednesday (no post published since its start). Kill cuts it for good (normal stop); Keep leaves it a ghost, it comes back by itself if it publishes.",
       },
       motifs: { reveil: "wake-up", surveiller: "to watch", discipline: "discipline" },
       periodeValeur: "from {{du}} to {{au}}",
@@ -3115,6 +3122,7 @@ export const en = {
         doubler: "good week",
         absent: "absent",
         inactif: "inactive",
+        fantome: "ghost",
       },
       systeme: "system",
       semaine: {
@@ -5660,6 +5668,7 @@ export const en = {
       raison: {
         inactif: "no post since Monday · Wednesday message {{date}} · nothing since",
         inactifSansMessage: "no post since Monday · nothing since",
+        fantome: "ghost since {{date}} · no post published",
         absent: "{{manques}} of {{attendus}} posts missed",
         premiere: "{{n}} posts, none above {{vues}} views",
         premiereSansVues: "{{n}} posts, no views measured",
@@ -7205,8 +7214,18 @@ export const en = {
       sansCompte: "no account",
       sansHandle: "account without @",
     },
+    fantomes: {
+      badge: "Ghost",
+      reactiver: "Reactivate",
+      aide: {
+        assigne_sans_post:
+          "Ghost since Wednesday {{date}}: received posts but published none. Set aside (no more posts, out of pods and stats), contract still open: it comes back if it publishes, otherwise Saturday's Kill decides.",
+        jamais_demarre:
+          "Ghost since Wednesday {{date}}: never received a post (warm-up not finished). Set aside (no more posts, out of pods and stats), contract still open: it comes back if its file gets ready or its start is postponed, otherwise Saturday's Kill decides.",
+      },
+    },
     etapes: {
-      legende: "Stages: Account not created → Not warming up → Warming up → Ready → Posting · week N (Inactive: no post for over 4 days) → Stopped / Dormant",
+      legende: "Stages: Account not created → Not warming up → Warming up → Ready → Posting · week N (Inactive: no post for over 4 days) → Ghost (set aside on Wednesday, nothing published) → Stopped / Dormant",
       filtre: "Stages",
       filtreMultiAide: "Pick one or more stages; none = all. Dormant and Stopped look in the Archive.",
       not_created: "Account not created",
@@ -7221,6 +7240,8 @@ export const en = {
       warmingRestant: "Warming up · {{temps}} left",
       tempsJours: "{{j}}d {{h}}h",
       tempsHeures: "{{h}}h",
+      ghost: "Ghost",
+      ghostDepuis: "Ghost · since {{date}}",
       dormant: "Dormant",
       stopped: "Stopped",
       compteurs: {
@@ -7230,6 +7251,7 @@ export const en = {
         ready: "{{n}} ready",
         posting: "{{n}} posting",
         inactive: "{{n}} inactive",
+        ghost: "{{n}} ghosts",
         dormant: "{{n}} dormant",
         stopped: "{{n}} stopped",
       },

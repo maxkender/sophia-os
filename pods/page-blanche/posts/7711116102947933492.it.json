@@ -1,0 +1,269 @@
+{
+ "post_id": "7711116102947933492",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 180,
+      "l": 900,
+      "taille": 64,
+      "texte": "5 tratti strani delle persone super intelligenti",
+      "interligne": 1.12
+     },
+     {
+      "t": "image",
+      "x": 86,
+      "y": 405,
+      "l": 886,
+      "h": 554,
+      "source": "sources/7711116102947933492_1.jpg",
+      "boite": [
+       86,
+       405,
+       886,
+       554
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 560,
+      "y": 990,
+      "l": 416,
+      "taille": 32,
+      "texte": "(copiali)",
+      "align": "droite"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 180,
+      "l": 960,
+      "taille": 62,
+      "texte": "sanno quanto sono stupidi",
+      "interligne": 1.12
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 322,
+      "l": 560,
+      "taille": 33,
+      "texte": "Più impari, più ti rendi conto di quanto non sai. Inizi a notare lacune nelle tue conoscenze che non sapevi nemmeno di avere. È un ciclo strano: diventare più intelligente ti rende più consapevole della tua stupidità.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 443,
+      "y": 922,
+      "l": 578,
+      "h": 349,
+      "source": "sources/7711116102947933492_2.jpg",
+      "boite": [
+       443,
+       922,
+       578,
+       349
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 180,
+      "l": 960,
+      "taille": 62,
+      "texte": "prendono in considerazione idee che rifiutano",
+      "interligne": 1.12
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 394,
+      "l": 560,
+      "taille": 33,
+      "texte": "Non scartano un'idea solo perché va contro quello che pensano. Sanno mettere da parte la loro opinione ed esplorare l'argomento opposto, solo per vedere se c'è qualcosa da imparare. Sbagliare non è proprio una questione di vita o di morte.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 443,
+      "y": 940,
+      "l": 578,
+      "h": 348,
+      "source": "sources/7711116102947933492_3.jpg",
+      "boite": [
+       443,
+       940,
+       578,
+       348
+      ]
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 180,
+      "l": 960,
+      "taille": 62,
+      "texte": "parlano da soli ad alta voce",
+      "interligne": 1.12
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 322,
+      "l": 560,
+      "taille": 33,
+      "texte": "A volte il modo più semplice per ordinare i pensieri è tirarli fuori dalla testa. Spiegano un problema a un pubblico immaginario, discutono entrambi i lati di una decisione o si guidano a voce in un compito difficile. In pratica, riunioni gratis con se stessi.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 492,
+      "y": 941,
+      "l": 529,
+      "h": 347,
+      "source": "sources/7711116102947933492_4.jpg",
+      "boite": [
+       492,
+       941,
+       529,
+       347
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 180,
+      "l": 960,
+      "taille": 62,
+      "texte": "ci mettono di più a farsi un'opinione",
+      "interligne": 1.12
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 394,
+      "l": 560,
+      "taille": 33,
+      "texte": "Non hanno fretta di schierarsi. Considerano spiegazioni diverse, cercano le informazioni mancanti e pensano a cosa potrebbe fargli cambiare idea. A volte «non ho ancora deciso» è segno che qualcuno sta pensando davvero.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 501,
+      "y": 948,
+      "l": 529,
+      "h": 344,
+      "source": "sources/7711116102947933492_5.jpg",
+      "boite": [
+       501,
+       948,
+       529,
+       344
+      ]
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 200,
+      "l": 960,
+      "taille": 62,
+      "texte": "imparano a piccole dosi"
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 380,
+      "l": 470,
+      "taille": 31,
+      "texte": "Non studiano 3 ore di fila per poi mollare tutto. Dividono l'apprendimento in piccoli pezzi durante la giornata.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 700,
+      "l": 470,
+      "taille": 31,
+      "texte": "Il mio è una lezione di 5 minuti sull'[[app Sophia]] tra una lezione e l'altra. Oggi: perché la porpora era il colore dei re.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 570,
+      "y": 380,
+      "l": 440,
+      "h": 530,
+      "source": "assets/sophia/it/accueil.jpg",
+      "boite": [
+       0,
+       120,
+       739,
+       890
+      ]
+     },
+     {
+      "t": "image",
+      "x": 570,
+      "y": 960,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,784 @@
+{
+ "id": "il-026",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ilona.pdt/photo/7632669528668900641",
+  "vues": 7060,
+  "publie_le": "2026-04-25",
+  "accroche": "hace 3 meses tenía granitos todos los días"
+ },
+ "titre": {
+  "es": "hace 3 meses tenía granitos todos los días",
+  "en": "3 months ago i had breakouts every day",
+  "hu": "3 hónapja még minden nap pattanásos voltam",
+  "sr": "pre 3 meseca sam imala bubuljice svaki dan",
+  "it": "3 mesi fa avevo brufoletti tutti i giorni",
+  "pt-BR": "3 meses atrás eu tinha espinha todo dia",
+  "ro": "acum 3 luni aveam coșuri în fiecare zi"
+ },
+ "legendes": {
+  "es": "#acne #skincare #dermatologa #tips",
+  "en": "#acne #skincare #dermatologist #tips",
+  "hu": "#akne #skincare #bőrgyógyász #tippek",
+  "sr": "#akne #negakože #dermatolog #saveti",
+  "it": "#acne #skincare #dermatologa #consigli",
+  "pt-BR": "#acne #skincare #dermatologista #dicas",
+  "ro": "#acnee #skincare #dermatolog #sfaturi"
+ },
+ "musique": {
+  "titre": "win again - slowed",
+  "url": "https://www.tiktok.com/music/win-again-slowed-7601410032115681297"
+ },
+ "notes": "Remake de son post à 7 k vues (25/04). Sa couverture et sa slide 2 (son visage, avant puis après) remplacées par des photos de la banque (une fille blonde de dos ; une silhouette aux cheveux au vent), leurs textes réécrits sans renvoi à sa photo ; les marques de son tube (slide 3) et de ses produits (slide 5) floutées ; ses slides 6 et 7 (des captures de son appli de skincare) retirées ; la slide Calyra ajoutée à la fin : une assiette d'œufs et d'avocat de la banque, la vraie carte de l'appli.",
+ "images": {
+  "images/source/7632669528668900641/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7632669528668900641",
+   "slide": 1
+  },
+  "images/banque/blonde-veste-grise.jpg": {
+   "source": "banque",
+   "banque": "3d6f8af7-23ff-45ca-9484-54d291e8f0bd"
+  },
+  "images/source/7632669528668900641/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7632669528668900641",
+   "slide": 2
+  },
+  "images/banque/silhouette-cheveux-vent.jpg": {
+   "source": "banque",
+   "banque": "04b2b30d-b3b3-47c7-b758-318cef80b65f"
+  },
+  "images/source/7632669528668900641/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7632669528668900641",
+   "slide": 3
+  },
+  "images/source/7632669528668900641/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7632669528668900641",
+   "slide": 4
+  },
+  "images/source/7632669528668900641/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7632669528668900641",
+   "slide": 5
+  },
+  "images/source/7632669528668900641/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7632669528668900641",
+   "slide": 8
+  },
+  "images/banque/oeufs-avocat-assiette.jpg": {
+   "source": "banque",
+   "banque": "a522f7b4-477d-4188-86d3-e94460ffc9cc"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7632669528668900641/1.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/blonde-veste-grise.jpg"
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      0,
+      460,
+      390,
+      450
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      283,
+      922,
+      512,
+      75
+     ],
+     "ecrire": [
+      249,
+      938,
+      580,
+      303
+     ],
+     "taille": 46.9,
+     "pas": 1.3,
+     "efface": "rien"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      226,
+      1286,
+      602,
+      61
+     ],
+     "ecrire": [
+      192,
+      1302,
+      670,
+      289
+     ],
+     "taille": 28.3,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "hace 3 meses tenía granitos todos los días",
+    "s": "nada funcionaba..."
+   },
+   "en": {
+    "t": "3 months ago i had breakouts every day",
+    "s": "nothing worked..."
+   },
+   "hu": {
+    "t": "3 hónapja még minden nap pattanásos voltam",
+    "s": "semmi nem működött..."
+   },
+   "sr": {
+    "t": "pre 3 meseca sam imala bubuljice svaki dan",
+    "s": "ništa nije pomagalo..."
+   },
+   "it": {
+    "t": "3 mesi fa avevo brufoletti tutti i giorni",
+    "s": "niente funzionava..."
+   },
+   "pt-BR": {
+    "t": "3 meses atrás eu tinha espinha todo dia",
+    "s": "nada funcionava..."
+   },
+   "ro": {
+    "t": "acum 3 luni aveam coșuri în fiecare zi",
+    "s": "nimic nu funcționa..."
+   }
+  },
+  {
+   "image": "images/source/7632669528668900641/2.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/silhouette-cheveux-vent.jpg"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      433,
+      540,
+      211,
+      65
+     ],
+     "ecrire": [
+      399,
+      556,
+      278,
+      293
+     ],
+     "taille": 41.2,
+     "pas": 1.3,
+     "efface": "rien"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      173,
+      1314,
+      732,
+      63
+     ],
+     "ecrire": [
+      139,
+      1330,
+      800,
+      291
+     ],
+     "taille": 31.3,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "¿y ahora?",
+    "s": "déjame enseñarte lo que REALMENTE funciona"
+   },
+   "en": {
+    "t": "and now?",
+    "s": "let me show you what ACTUALLY works"
+   },
+   "hu": {
+    "t": "és most?",
+    "s": "megmutatom, mi működik IGAZÁN"
+   },
+   "sr": {
+    "t": "a sad?",
+    "s": "da ti pokažem šta STVARNO pali"
+   },
+   "it": {
+    "t": "e adesso?",
+    "s": "ti mostro cosa funziona DAVVERO"
+   },
+   "pt-BR": {
+    "t": "e agora?",
+    "s": "deixa eu te mostrar o que REALMENTE funciona"
+   },
+   "ro": {
+    "t": "și acum?",
+    "s": "să-ți arăt ce funcționează CU ADEVĂRAT"
+   }
+  },
+  {
+   "image": "images/source/7632669528668900641/3.jpg",
+   "zones": [
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      199,
+      931,
+      680,
+      61
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      530,
+      1000,
+      350,
+      620
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      118,
+      618,
+      843,
+      71
+     ],
+     "ecrire": [
+      84,
+      634,
+      910,
+      299
+     ],
+     "taille": 38.5,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      199,
+      931,
+      680,
+      61
+     ],
+     "ecrire": [
+      165,
+      947,
+      748,
+      289
+     ],
+     "taille": 29.4,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "protector solar todos los días, sin excepción",
+    "s": "reduce las manchas y mejora el tono de tu piel"
+   },
+   "en": {
+    "t": "sunscreen every day, no exceptions",
+    "s": "it reduces dark spots and evens out your skin tone"
+   },
+   "hu": {
+    "t": "fényvédő minden nap, kivétel nélkül",
+    "s": "csökkenti a foltokat és egységesíti a bőrtónusodat"
+   },
+   "sr": {
+    "t": "krema za sunčanje svaki dan, bez izuzetka",
+    "s": "smanjuje fleke i ujednačava ten"
+   },
+   "it": {
+    "t": "crema solare tutti i giorni, senza eccezioni",
+    "s": "riduce le macchie e migliora il tono della pelle"
+   },
+   "pt-BR": {
+    "t": "protetor solar todo dia, sem exceção",
+    "s": "reduz as manchas e melhora o tom da sua pele"
+   },
+   "ro": {
+    "t": "protecție solară în fiecare zi, fără excepție",
+    "s": "reduce petele și uniformizează tenul"
+   }
+  },
+  {
+   "image": "images/source/7632669528668900641/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      134,
+      595,
+      862,
+      70
+     ],
+     "ecrire": [
+      100,
+      611,
+      930,
+      298
+     ],
+     "taille": 40.6,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      244,
+      1188,
+      642,
+      61
+     ],
+     "ecrire": [
+      210,
+      1204,
+      710,
+      289
+     ],
+     "taille": 31.8,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "hacer deporte (cardio) 3 veces por semana",
+    "s": "reduce el cortisol y mejora la circulación"
+   },
+   "en": {
+    "t": "working out (cardio) 3 times a week",
+    "s": "it lowers cortisol and improves circulation"
+   },
+   "hu": {
+    "t": "hetente 3-szor sport (kardió)",
+    "s": "csökkenti a kortizolt és javítja a keringést"
+   },
+   "sr": {
+    "t": "vežbanje (kardio) 3 puta nedeljno",
+    "s": "smanjuje kortizol i poboljšava cirkulaciju"
+   },
+   "it": {
+    "t": "fare sport (cardio) 3 volte a settimana",
+    "s": "riduce il cortisolo e migliora la circolazione"
+   },
+   "pt-BR": {
+    "t": "fazer exercício (cardio) 3 vezes por semana",
+    "s": "reduz o cortisol e melhora a circulação"
+   },
+   "ro": {
+    "t": "sport (cardio) de 3 ori pe săptămână",
+    "s": "reduce cortizolul și îmbunătățește circulația"
+   }
+  },
+  {
+   "image": "images/source/7632669528668900641/5.jpg",
+   "zones": [
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      76,
+      957,
+      926,
+      94
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      20,
+      1070,
+      1000,
+      700
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      246,
+      749,
+      587,
+      70
+     ],
+     "ecrire": [
+      212,
+      765,
+      654,
+      298
+     ],
+     "taille": 37.9,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      76,
+      957,
+      926,
+      94
+     ],
+     "ecrire": [
+      42,
+      973,
+      994,
+      322
+     ],
+     "taille": 29.5,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "productos adaptados a TU piel",
+    "s": "deja de elegir productos al azar. cada piel es diferente, tu rutina también"
+   },
+   "en": {
+    "t": "products made for YOUR skin",
+    "s": "stop picking products at random. every skin is different, your routine should be too"
+   },
+   "hu": {
+    "t": "a TE bőrödhöz illő termékek",
+    "s": "ne válassz többé találomra termékeket. minden bőr más, a rutinod is legyen más"
+   },
+   "sr": {
+    "t": "proizvodi prilagođeni TVOJOJ koži",
+    "s": "prestani da biraš proizvode nasumično. svaka koža je drugačija, i tvoja rutina"
+   },
+   "it": {
+    "t": "prodotti adatti alla TUA pelle",
+    "s": "smetti di scegliere prodotti a caso. ogni pelle è diversa, anche la tua routine"
+   },
+   "pt-BR": {
+    "t": "produtos adaptados à SUA pele",
+    "s": "para de escolher produto aleatório. cada pele é diferente, sua rotina também"
+   },
+   "ro": {
+    "t": "produse potrivite pentru pielea TA",
+    "s": "nu mai alege produse la întâmplare. fiecare piele e diferită, și rutina ta"
+   }
+  },
+  {
+   "image": "images/source/7632669528668900641/8.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      215,
+      903,
+      648,
+      110
+     ],
+     "ecrire": [
+      181,
+      919,
+      716,
+      338
+     ],
+     "taille": 37.5,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      130,
+      1143,
+      817,
+      62
+     ],
+     "ecrire": [
+      96,
+      1159,
+      884,
+      290
+     ],
+     "taille": 29.4,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "y por último, comer solo alimentos naturales",
+    "s": "equilibra tu microbiota intestinal y reduce la inflamación"
+   },
+   "en": {
+    "t": "and lastly, eating only natural foods",
+    "s": "it balances your gut microbiome and reduces inflammation"
+   },
+   "hu": {
+    "t": "és végül: csak természetes ételeket enni",
+    "s": "egyensúlyban tartja a bélflórát és csökkenti a gyulladást"
+   },
+   "sr": {
+    "t": "i na kraju, jesti samo prirodnu hranu",
+    "s": "uravnotežuje crevnu mikrobiotu i smanjuje upalu"
+   },
+   "it": {
+    "t": "e infine, mangiare solo cibi naturali",
+    "s": "equilibra il microbiota intestinale e riduce l'infiammazione"
+   },
+   "pt-BR": {
+    "t": "e por último, comer só alimentos naturais",
+    "s": "equilibra sua microbiota intestinal e reduz a inflamação"
+   },
+   "ro": {
+    "t": "și în final, să mănânci doar alimente naturale",
+    "s": "îți echilibrează microbiota intestinală și reduce inflamația"
+   }
+  },
+  {
+   "image": "images/banque/oeufs-avocat-assiette.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      150,
+      180,
+      780,
+      300
+     ],
+     "taille": 44,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      180,
+      400,
+      720,
+      140
+     ],
+     "taille": 32,
+     "pas": 1.3
+    },
+    {
+     "id": "carte",
+     "type": "calyra",
+     "box": [
+      600,
+      1060,
+      420,
+      820
+     ],
+     "rotation": 6
+    }
+   ],
+   "es": {
+    "t": "come tu skincare: ahora sigo mis macros con la app Calyra",
+    "s": "lo que comes también se ve en tu piel",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "t": "eat your skincare: now i track my macros with the Calyra app",
+    "s": "what you eat shows on your skin too",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "edd meg a skincare-ed: most a Calyra alkalmazással követem a makróimat",
+    "s": "amit eszel, az a bőrödön is látszik",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "jedi svoj skincare: sada pratim makroe uz aplikaciju Calyra",
+    "s": "ono što jedeš vidi se i na tvojoj koži",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "mangia la tua skincare: ora traccio i miei macro con l'app Calyra",
+    "s": "quello che mangi si vede anche sulla pelle",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "coma seu skincare: agora acompanho meus macros com o app Calyra",
+    "s": "o que você come também aparece na sua pele",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "ro": {
+    "t": "mănâncă-ți skincare-ul: acum îmi urmăresc macro-urile cu aplicația Calyra",
+    "s": "ce mănânci se vede și pe pielea ta",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   }
+  }
+ ]
+}

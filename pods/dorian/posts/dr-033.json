@@ -16,7 +16,18 @@
   "pt-BR": "5 ideias da ciência difíceis pra c*ralho",
   "sv": "5 vetenskapliga idéer som är sjukt jävla svåra",
   "hu": "5 tudományos ötlet, ami tényleg k*rva nehéz",
-  "sr": "5 naučnih ideja koje su stvarno j*beno teške"
+  "sr": "5 naučnih ideja koje su stvarno j*beno teške",
+  "bg": "5 научни идеи, които са адски трудни",
+  "cs": "5 vědeckých myšlenek, které jsou fakt k*revsky těžké",
+  "el": "5 επιστημονικές ιδέες που είναι γ*μημένα δύσκολες",
+  "es-419": "5 ideas científicas que son jodidamente difíciles",
+  "fi": "5 tiedeideaa, jotka ovat oikeasti v*tun vaikeita",
+  "fr": "5 idées scientifiques vraiment p*tain de difficiles",
+  "hr": "5 znanstvenih ideja koje su stvarno j*beno teške",
+  "lt": "5 mokslo idėjos, kurios tikrai prakeiktai sunkios",
+  "lv": "5 zinātnes idejas, kas ir tiešām sasodīti grūtas",
+  "pl": "5 idei naukowych, które są naprawdę k*rewsko trudne",
+  "sk": "5 vedeckých myšlienok, ktoré sú fakt k*revsky ťažké"
  },
  "legendes": {
   "en": "#niche #science #physics #smarttok #lockedin",
@@ -27,7 +38,18 @@
   "pt-BR": "#ciência #física #conhecimento #aprender",
   "sv": "#vetenskap #fysik #kunskap #lärande",
   "hu": "#tudomány #fizika #tudás #tanulás",
-  "sr": "#nauka #fizika #znanje #zanimljivosti"
+  "sr": "#nauka #fizika #znanje #zanimljivosti",
+  "bg": "#наука #физика #ниша #знание",
+  "cs": "#nika #věda #fyzika #smarttok",
+  "el": "#επιστήμη #φυσική #niche #γνώση",
+  "es-419": "#nicho #ciencia #física #smarttok",
+  "fi": "#niche #tiede #fysiikka #smarttok",
+  "fr": "#niche #science #physique #smarttok",
+  "hr": "#niša #znanost #fizika #smarttok",
+  "lt": "#niša #mokslas #fizika #smarttok",
+  "lv": "#niša #zinātne #fizika #smarttok",
+  "pl": "#nisza #nauka #fizyka #smarttok",
+  "sk": "#nika #veda #fyzika #smarttok"
  },
  "musique": {
   "titre": "original sound - Spëāķèř",
@@ -81,6 +103,61 @@
     "titre": "5 naučnih ideja koje su stvarno j*beno teške",
     "image": "images/cerveau-34.jpg",
     "legende": "(probaj da ih objasniš)"
+   },
+   "bg": {
+    "titre": "5 научни идеи, които са адски трудни",
+    "image": "images/cerveau-23.jpg",
+    "legende": "(опитай да ги обясниш)"
+   },
+   "cs": {
+    "titre": "5 vědeckých myšlenek, které jsou fakt k*revsky těžké",
+    "image": "images/cerveau-29.jpg",
+    "legende": "(zkus je vysvětlit)"
+   },
+   "el": {
+    "titre": "5 επιστημονικές ιδέες που είναι γ*μημένα δύσκολες",
+    "image": "images/cerveau-30.jpg",
+    "legende": "(δοκίμασε να τις εξηγήσεις)"
+   },
+   "es-419": {
+    "titre": "5 ideas científicas que son jodidamente difíciles",
+    "image": "images/cerveau-31.jpg",
+    "legende": "(intenta explicarlas)"
+   },
+   "fi": {
+    "titre": "5 tiedeideaa, jotka ovat oikeasti v*tun vaikeita",
+    "image": "images/cerveau-32.jpg",
+    "legende": "(yritä selittää ne)"
+   },
+   "fr": {
+    "titre": "5 idées scientifiques vraiment p*tain de difficiles",
+    "image": "images/cerveau-33.jpg",
+    "legende": "(essaie de les expliquer)"
+   },
+   "hr": {
+    "titre": "5 znanstvenih ideja koje su stvarno j*beno teške",
+    "image": "images/cerveau-34.jpg",
+    "legende": "(probaj ih objasniti)"
+   },
+   "lt": {
+    "titre": "5 mokslo idėjos, kurios tikrai prakeiktai sunkios",
+    "image": "images/cerveau-35.jpg",
+    "legende": "(pabandyk jas paaiškinti)"
+   },
+   "lv": {
+    "titre": "5 zinātnes idejas, kas ir tiešām sasodīti grūtas",
+    "image": "images/cerveau-36.jpg",
+    "legende": "(mēģini tās izskaidrot)"
+   },
+   "pl": {
+    "titre": "5 idei naukowych, które są naprawdę k*rewsko trudne",
+    "image": "images/cerveau-37.jpg",
+    "legende": "(spróbuj je wytłumaczyć)"
+   },
+   "sk": {
+    "titre": "5 vedeckých myšlienok, ktoré sú fakt k*revsky ťažké",
+    "image": "images/cerveau-38.jpg",
+    "legende": "(skús ich vysvetliť)"
    }
   },
   {
@@ -138,6 +215,72 @@
     "difficulte": "30/50",
     "texte": "ajnštajn: satovi idu brže na većoj visini, a sporije kad se brzo kreću. satovi gps satelita odstupaju oko 38 mikrosekundi dnevno i moraju da se ispravljaju",
     "image": "images/satellite.jpg"
+   },
+   "bg": {
+    "titre": "Времето тече с различна скорост",
+    "difficulte": "30/50",
+    "texte": "айнщайн: часовниците вървят по-бързо по-нагоре и по-бавно при бързо движение. часовниците на gps спътниците се разминават с около 38 микросекунди на ден и трябва да се коригират",
+    "image": "images/satellite.jpg"
+   },
+   "cs": {
+    "titre": "Čas běží různou rychlostí",
+    "difficulte": "30/50",
+    "texte": "einstein: hodiny jdou rychleji výš nad zemí a pomaleji při rychlém pohybu. hodiny gps satelitů se rozcházejí asi o 38 mikrosekund denně a musí se opravovat",
+    "image": "images/satellite.jpg"
+   },
+   "el": {
+    "titre": "Ο χρόνος κυλά με διαφορετική ταχύτητα",
+    "difficulte": "30/50",
+    "texte": "αϊνστάιν: τα ρολόγια πάνε πιο γρήγορα όσο πιο ψηλά και πιο αργά όταν κινούνται γρήγορα. τα ρολόγια των δορυφόρων gps αποκλίνουν περίπου 38 μικροδευτερόλεπτα τη μέρα και πρέπει να διορθώνονται",
+    "image": "images/satellite.jpg"
+   },
+   "es-419": {
+    "titre": "El tiempo corre a distintas velocidades",
+    "difficulte": "30/50",
+    "texte": "einstein: los relojes van más rápido más arriba y más lento cuando se mueven rápido. los relojes de los satélites gps se desfasan unos 38 microsegundos al día y hay que corregirlos",
+    "image": "images/satellite.jpg"
+   },
+   "fi": {
+    "titre": "Aika kulkee eri nopeuksilla",
+    "difficulte": "30/50",
+    "texte": "einstein: kellot käyvät nopeammin korkeammalla ja hitaammin nopeassa liikkeessä. gps-satelliittien kellot heittävät noin 38 mikrosekuntia päivässä, ja ne pitää korjata",
+    "image": "images/satellite.jpg"
+   },
+   "fr": {
+    "titre": "Le temps n'avance pas partout pareil",
+    "difficulte": "30/50",
+    "texte": "einstein : les horloges vont plus vite en altitude et plus lentement quand elles se déplacent vite. celles des satellites gps dérivent d'environ 38 microsecondes par jour et doivent être corrigées",
+    "image": "images/satellite.jpg"
+   },
+   "hr": {
+    "titre": "Vrijeme teče različitom brzinom",
+    "difficulte": "30/50",
+    "texte": "einstein: satovi idu brže na većoj visini i sporije kad se brzo kreću. satovi gps satelita odstupaju oko 38 mikrosekundi dnevno i moraju se ispravljati",
+    "image": "images/satellite.jpg"
+   },
+   "lt": {
+    "titre": "Laikas teka skirtingu greičiu",
+    "difficulte": "30/50",
+    "texte": "einšteinas: laikrodžiai eina greičiau aukščiau ir lėčiau, kai greitai juda. gps palydovų laikrodžiai per dieną nukrypsta apie 38 mikrosekundes, ir juos tenka taisyti",
+    "image": "images/satellite.jpg"
+   },
+   "lv": {
+    "titre": "Laiks rit dažādā ātrumā",
+    "difficulte": "30/50",
+    "texte": "einšteins: pulksteņi iet ātrāk augstāk un lēnāk, kad kustas ātri. gps satelītu pulksteņi dienā aiziet par aptuveni 38 mikrosekundēm, un tos jālabo",
+    "image": "images/satellite.jpg"
+   },
+   "pl": {
+    "titre": "Czas płynie w różnym tempie",
+    "difficulte": "30/50",
+    "texte": "einstein: zegary chodzą szybciej wyżej i wolniej, gdy szybko się poruszają. zegary satelitów gps rozjeżdżają się o około 38 mikrosekund dziennie i trzeba je poprawiać",
+    "image": "images/satellite.jpg"
+   },
+   "sk": {
+    "titre": "Čas plynie rôznou rýchlosťou",
+    "difficulte": "30/50",
+    "texte": "einstein: hodiny idú rýchlejšie vyššie nad zemou a pomalšie pri rýchlom pohybe. hodiny gps satelitov sa rozchádzajú asi o 38 mikrosekúnd denne a musia sa opravovať",
+    "image": "images/satellite.jpg"
    }
   },
   {
@@ -194,6 +337,72 @@
     "titre": "Neke beskonačnosti su veće",
     "difficulte": "36/50",
     "texte": "georg kantor je dokazao da između 0 i 1 ima više brojeva nego što ima celih brojeva, iako se oba spiska nikad ne završavaju",
+    "image": "images/miroirs.jpg"
+   },
+   "bg": {
+    "titre": "Някои безкрайности са по-големи",
+    "difficulte": "36/50",
+    "texte": "георг кантор доказва, че между 0 и 1 има повече числа, отколкото са целите числа, макар и двата списъка да нямат край",
+    "image": "images/miroirs.jpg"
+   },
+   "cs": {
+    "titre": "Některá nekonečna jsou větší",
+    "difficulte": "36/50",
+    "texte": "georg cantor dokázal, že mezi 0 a 1 je víc čísel než celých čísel, i když oba seznamy nikdy nekončí",
+    "image": "images/miroirs.jpg"
+   },
+   "el": {
+    "titre": "Κάποια άπειρα είναι μεγαλύτερα",
+    "difficulte": "36/50",
+    "texte": "ο γκέοργκ κάντορ απέδειξε ότι ανάμεσα στο 0 και στο 1 υπάρχουν περισσότεροι αριθμοί απ' ό,τι ακέραιοι, κι ας μην τελειώνουν ποτέ και οι δύο λίστες",
+    "image": "images/miroirs.jpg"
+   },
+   "es-419": {
+    "titre": "Hay infinitos más grandes",
+    "difficulte": "36/50",
+    "texte": "georg cantor demostró que hay más números entre 0 y 1 que números enteros, aunque ninguna de las dos listas termina",
+    "image": "images/miroirs.jpg"
+   },
+   "fi": {
+    "titre": "Jotkin äärettömyydet ovat suurempia",
+    "difficulte": "36/50",
+    "texte": "georg cantor todisti, että 0:n ja 1:n välissä on enemmän lukuja kuin kokonaislukuja, vaikka kumpikaan lista ei lopu koskaan",
+    "image": "images/miroirs.jpg"
+   },
+   "fr": {
+    "titre": "Certains infinis sont plus grands",
+    "difficulte": "36/50",
+    "texte": "georg cantor a prouvé qu'il y a plus de nombres entre 0 et 1 que de nombres entiers, alors que les deux listes ne finissent jamais",
+    "image": "images/miroirs.jpg"
+   },
+   "hr": {
+    "titre": "Neke su beskonačnosti veće",
+    "difficulte": "36/50",
+    "texte": "georg cantor dokazao je da između 0 i 1 ima više brojeva nego cijelih brojeva, iako nijedan popis nikad ne završava",
+    "image": "images/miroirs.jpg"
+   },
+   "lt": {
+    "titre": "Kai kurios begalybės didesnės",
+    "difficulte": "36/50",
+    "texte": "georgas kantoras įrodė, kad tarp 0 ir 1 yra daugiau skaičių nei sveikųjų skaičių, nors abu sąrašai niekada nesibaigia",
+    "image": "images/miroirs.jpg"
+   },
+   "lv": {
+    "titre": "Dažas bezgalības ir lielākas",
+    "difficulte": "36/50",
+    "texte": "georgs kantors pierādīja, ka starp 0 un 1 ir vairāk skaitļu nekā veselo skaitļu, lai gan abi saraksti nekad nebeidzas",
+    "image": "images/miroirs.jpg"
+   },
+   "pl": {
+    "titre": "Niektóre nieskończoności są większe",
+    "difficulte": "36/50",
+    "texte": "georg cantor udowodnił, że między 0 a 1 jest więcej liczb niż liczb całkowitych, choć obie listy nigdy się nie kończą",
+    "image": "images/miroirs.jpg"
+   },
+   "sk": {
+    "titre": "Niektoré nekonečná sú väčšie",
+    "difficulte": "36/50",
+    "texte": "georg cantor dokázal, že medzi 0 a 1 je viac čísel než celých čísel, hoci oba zoznamy nikdy nekončia",
     "image": "images/miroirs.jpg"
    }
   },
@@ -253,6 +462,72 @@
     "difficulte": "4/50",
     "texte": "10 minuta, lekcija koju je napisao pravi profesor, pa kviz da ostane u glavi. nauka objašnjena bez glavobolje",
     "telephone": "quiz"
+   },
+   "bg": {
+    "titre": "Един урок на ден в Sophia",
+    "difficulte": "4/50",
+    "texte": "10 минути, урок, написан от истински професор, после куиз, за да остане. наука, обяснена без главоболие",
+    "telephone": "quiz"
+   },
+   "cs": {
+    "titre": "Jedna lekce denně v Sophii",
+    "difficulte": "4/50",
+    "texte": "10 minut, lekce od skutečného profesora a pak kvíz, aby to zůstalo. věda vysvětlená bez bolení hlavy",
+    "telephone": "quiz"
+   },
+   "el": {
+    "titre": "Ένα μάθημα τη μέρα στη Sophia",
+    "difficulte": "4/50",
+    "texte": "10 λεπτά, ένα μάθημα γραμμένο από αληθινό καθηγητή, μετά ένα κουίζ για να μείνει. επιστήμη χωρίς πονοκέφαλο",
+    "telephone": "quiz"
+   },
+   "es-419": {
+    "titre": "Una lección al día en Sophia",
+    "difficulte": "4/50",
+    "texte": "10 minutos, una lección escrita por un profesor de verdad y luego un quiz para que se quede. ciencia explicada sin dolor de cabeza",
+    "telephone": "quiz"
+   },
+   "fi": {
+    "titre": "Yksi oppitunti päivässä Sophiassa",
+    "difficulte": "4/50",
+    "texte": "10 minuuttia, oikean professorin kirjoittama oppitunti ja sitten visa, jotta se jää mieleen. tiedettä ilman päänsärkyä",
+    "telephone": "quiz"
+   },
+   "fr": {
+    "titre": "Une leçon par jour sur Sophia",
+    "difficulte": "4/50",
+    "texte": "10 minutes, une leçon écrite par un vrai professeur, puis un quiz pour que ça reste. la science expliquée sans mal de tête",
+    "telephone": "quiz"
+   },
+   "hr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "difficulte": "4/50",
+    "texte": "10 minuta, lekcija koju je napisao pravi profesor, pa kviz da ostane. znanost bez glavobolje",
+    "telephone": "quiz"
+   },
+   "lt": {
+    "titre": "Viena pamoka per dieną su Sophia",
+    "difficulte": "4/50",
+    "texte": "10 minučių, tikro profesoriaus parašyta pamoka, tada viktorina, kad įsimintų. mokslas be galvos skausmo",
+    "telephone": "quiz"
+   },
+   "lv": {
+    "titre": "Viena nodarbība dienā ar Sophia",
+    "difficulte": "4/50",
+    "texte": "10 minūtes, īsta profesora rakstīta nodarbība, tad tests, lai paliek prātā. zinātne bez galvassāpēm",
+    "telephone": "quiz"
+   },
+   "pl": {
+    "titre": "Jedna lekcja dziennie w Sophii",
+    "difficulte": "4/50",
+    "texte": "10 minut, lekcja napisana przez prawdziwego profesora, potem quiz, żeby zostało. nauka bez bólu głowy",
+    "telephone": "quiz"
+   },
+   "sk": {
+    "titre": "Jedna lekcia denne v Sophii",
+    "difficulte": "4/50",
+    "texte": "10 minút, lekcia od skutočného profesora a potom kvíz, aby to ostalo. veda vysvetlená bez bolenia hlavy",
+    "telephone": "quiz"
    }
   },
   {
@@ -309,6 +584,72 @@
     "titre": "Kvantna isprepletenost",
     "difficulte": "42/50",
     "texte": "izmeri jednu česticu i odmah znaš nešto o njenom paru, ma koliko daleko bili. ajnštajn je to zvao \"sablasno delovanje na daljinu\"",
+    "image": "images/particules.jpg"
+   },
+   "bg": {
+    "titre": "Квантово заплитане",
+    "difficulte": "42/50",
+    "texte": "измериш ли една частица, веднага знаеш нещо за нейната двойка, колкото и далеч да са. айнщайн го нарича „призрачно действие от разстояние“",
+    "image": "images/particules.jpg"
+   },
+   "cs": {
+    "titre": "Kvantové provázání",
+    "difficulte": "42/50",
+    "texte": "změř jednu částici a hned víš něco o jejím partnerovi, ať jsou od sebe jakkoli daleko. einstein tomu říkal „strašidelné působení na dálku“",
+    "image": "images/particules.jpg"
+   },
+   "el": {
+    "titre": "Κβαντική διεμπλοκή",
+    "difficulte": "42/50",
+    "texte": "μέτρα ένα σωματίδιο και αμέσως ξέρεις κάτι για το ζευγάρι του, όσο μακριά κι αν είναι. ο αϊνστάιν το έλεγε „στοιχειωμένη δράση από απόσταση“",
+    "image": "images/particules.jpg"
+   },
+   "es-419": {
+    "titre": "Entrelazamiento cuántico",
+    "difficulte": "42/50",
+    "texte": "mides una partícula y al instante sabes algo de su pareja, por lejos que esté. einstein lo llamó \"acción fantasmal a distancia\"",
+    "image": "images/particules.jpg"
+   },
+   "fi": {
+    "titre": "Kvanttilomittuminen",
+    "difficulte": "42/50",
+    "texte": "mittaa yksi hiukkanen, niin tiedät heti jotain sen parista, olivat ne kuinka kaukana tahansa. einstein kutsui sitä ”aavemaiseksi etävaikutukseksi”",
+    "image": "images/particules.jpg"
+   },
+   "fr": {
+    "titre": "L'intrication quantique",
+    "difficulte": "42/50",
+    "texte": "mesure une particule et tu sais aussitôt quelque chose de sa jumelle, aussi loin soit-elle. einstein parlait d'« action fantôme à distance »",
+    "image": "images/particules.jpg"
+   },
+   "hr": {
+    "titre": "Kvantna isprepletenost",
+    "difficulte": "42/50",
+    "texte": "izmjeri jednu česticu i odmah znaš nešto o njezinu paru, koliko god daleko bili. einstein je to zvao „sablasno djelovanje na daljinu“",
+    "image": "images/particules.jpg"
+   },
+   "lt": {
+    "titre": "Kvantinis susietumas",
+    "difficulte": "42/50",
+    "texte": "išmatuok vieną dalelę ir iškart žinai kai ką apie jos porą, kad ir kaip toli jos būtų. einšteinas tai vadino „vaiduoklišku veikimu per atstumą“",
+    "image": "images/particules.jpg"
+   },
+   "lv": {
+    "titre": "Kvantu sapīšanās",
+    "difficulte": "42/50",
+    "texte": "izmēri vienu daļiņu, un uzreiz zini kaut ko par tās pāri, lai cik tālu tās būtu. einšteins to sauca par „spokainu darbību no attāluma“",
+    "image": "images/particules.jpg"
+   },
+   "pl": {
+    "titre": "Splątanie kwantowe",
+    "difficulte": "42/50",
+    "texte": "zmierz jedną cząstkę, a od razu wiesz coś o jej parze, choćby była bardzo daleko. einstein nazywał to „upiornym działaniem na odległość”",
+    "image": "images/particules.jpg"
+   },
+   "sk": {
+    "titre": "Kvantové previazanie",
+    "difficulte": "42/50",
+    "texte": "zmeraj jednu časticu a hneď vieš niečo o jej partnerovi, nech sú od seba akokoľvek ďaleko. einstein tomu hovoril „strašidelné pôsobenie na diaľku“",
     "image": "images/particules.jpg"
    }
   },
@@ -367,6 +708,72 @@
     "difficulte": "45/50",
     "texte": "nered u zatvorenom sistemu uvek teži da raste. neki fizičari misle da zato vreme ide samo napred",
     "image": "images/sablier-cosmos.jpg"
+   },
+   "bg": {
+    "titre": "Ентропия",
+    "difficulte": "45/50",
+    "texte": "безредието в затворена система винаги клони да расте. някои физици смятат, че затова времето върви само напред",
+    "image": "images/sablier-cosmos.jpg"
+   },
+   "cs": {
+    "titre": "Entropie",
+    "difficulte": "45/50",
+    "texte": "nepořádek v uzavřené soustavě má vždy sklon růst. někteří fyzici si myslí, že proto čas běží jen dopředu",
+    "image": "images/sablier-cosmos.jpg"
+   },
+   "el": {
+    "titre": "Εντροπία",
+    "difficulte": "45/50",
+    "texte": "η αταξία σε ένα κλειστό σύστημα τείνει πάντα να αυξάνεται. κάποιοι φυσικοί πιστεύουν ότι γι' αυτό ο χρόνος πάει μόνο μπροστά",
+    "image": "images/sablier-cosmos.jpg"
+   },
+   "es-419": {
+    "titre": "Entropía",
+    "difficulte": "45/50",
+    "texte": "el desorden en un sistema cerrado siempre tiende a crecer. algunos físicos creen que por eso el tiempo solo avanza",
+    "image": "images/sablier-cosmos.jpg"
+   },
+   "fi": {
+    "titre": "Entropia",
+    "difficulte": "45/50",
+    "texte": "epäjärjestyksellä suljetussa järjestelmässä on aina taipumus kasvaa. jotkut fyysikot uskovat, että siksi aika kulkee vain eteenpäin",
+    "image": "images/sablier-cosmos.jpg"
+   },
+   "fr": {
+    "titre": "L'entropie",
+    "difficulte": "45/50",
+    "texte": "le désordre d'un système fermé tend toujours à augmenter. certains physiciens pensent que c'est pour ça que le temps n'avance que dans un sens",
+    "image": "images/sablier-cosmos.jpg"
+   },
+   "hr": {
+    "titre": "Entropija",
+    "difficulte": "45/50",
+    "texte": "nered u zatvorenom sustavu uvijek teži rastu. neki fizičari misle da zato vrijeme ide samo naprijed",
+    "image": "images/sablier-cosmos.jpg"
+   },
+   "lt": {
+    "titre": "Entropija",
+    "difficulte": "45/50",
+    "texte": "netvarka uždaroje sistemoje visada linkusi didėti. kai kurie fizikai mano, kad todėl laikas eina tik į priekį",
+    "image": "images/sablier-cosmos.jpg"
+   },
+   "lv": {
+    "titre": "Entropija",
+    "difficulte": "45/50",
+    "texte": "nekārtība slēgtā sistēmā vienmēr tiecas augt. daži fiziķi domā, ka tāpēc laiks iet tikai uz priekšu",
+    "image": "images/sablier-cosmos.jpg"
+   },
+   "pl": {
+    "titre": "Entropia",
+    "difficulte": "45/50",
+    "texte": "nieporządek w układzie zamkniętym zawsze dąży do wzrostu. niektórzy fizycy uważają, że dlatego czas płynie tylko do przodu",
+    "image": "images/sablier-cosmos.jpg"
+   },
+   "sk": {
+    "titre": "Entropia",
+    "difficulte": "45/50",
+    "texte": "neporiadok v uzavretej sústave má vždy sklon rásť. niektorí fyzici si myslia, že preto čas plynie len dopredu",
+    "image": "images/sablier-cosmos.jpg"
    }
   },
   {
@@ -423,6 +830,72 @@
     "titre": "Gedelova nepotpunost",
     "difficulte": "49/50",
     "texte": "1931. kurt gedel je dokazao da svaki neprotivrečan sistem matematike koji ume osnovnu aritmetiku sadrži istinite tvrdnje koje nikad ne može da dokaže",
+    "image": "images/vieil-homme-livre.jpg"
+   },
+   "bg": {
+    "titre": "Непълнотата на Гьодел",
+    "difficulte": "49/50",
+    "texte": "през 1931 г. курт гьодел доказва, че всяка непротиворечива математическа система, способна на аритметика, съдържа истини, които никога не може да докаже",
+    "image": "images/vieil-homme-livre.jpg"
+   },
+   "cs": {
+    "titre": "Gödelova neúplnost",
+    "difficulte": "49/50",
+    "texte": "v roce 1931 kurt gödel dokázal, že každý bezesporný matematický systém, který zvládne aritmetiku, obsahuje pravdivá tvrzení, která nikdy nedokáže",
+    "image": "images/vieil-homme-livre.jpg"
+   },
+   "el": {
+    "titre": "Η μη πληρότητα του Γκέντελ",
+    "difficulte": "49/50",
+    "texte": "το 1931 ο κουρτ γκέντελ απέδειξε ότι κάθε συνεπές μαθηματικό σύστημα που κάνει αριθμητική περιέχει αληθείς προτάσεις που δεν μπορεί ποτέ να αποδείξει",
+    "image": "images/vieil-homme-livre.jpg"
+   },
+   "es-419": {
+    "titre": "La incompletitud de Gödel",
+    "difficulte": "49/50",
+    "texte": "en 1931 kurt gödel demostró que todo sistema matemático consistente capaz de hacer aritmética contiene verdades que nunca puede demostrar",
+    "image": "images/vieil-homme-livre.jpg"
+   },
+   "fi": {
+    "titre": "Gödelin epätäydellisyys",
+    "difficulte": "49/50",
+    "texte": "vuonna 1931 kurt gödel todisti, että jokainen ristiriidaton matemaattinen järjestelmä, joka osaa aritmetiikkaa, sisältää tosia väitteitä, joita se ei voi koskaan todistaa",
+    "image": "images/vieil-homme-livre.jpg"
+   },
+   "fr": {
+    "titre": "L'incomplétude de Gödel",
+    "difficulte": "49/50",
+    "texte": "en 1931, kurt gödel a prouvé que tout système mathématique cohérent capable d'arithmétique contient des vérités qu'il ne pourra jamais démontrer",
+    "image": "images/vieil-homme-livre.jpg"
+   },
+   "hr": {
+    "titre": "Gödelova nepotpunost",
+    "difficulte": "49/50",
+    "texte": "1931. kurt gödel dokazao je da svaki neproturječan matematički sustav koji zna aritmetiku sadrži istine koje nikad ne može dokazati",
+    "image": "images/vieil-homme-livre.jpg"
+   },
+   "lt": {
+    "titre": "Gödelio nepilnumas",
+    "difficulte": "49/50",
+    "texte": "1931 m. kurtas gödelis įrodė, kad kiekviena neprieštaringa matematinė sistema, mokanti aritmetikos, turi teisingų teiginių, kurių niekada negali įrodyti",
+    "image": "images/vieil-homme-livre.jpg"
+   },
+   "lv": {
+    "titre": "Gēdela nepilnība",
+    "difficulte": "49/50",
+    "texte": "1931. gadā kurts gēdels pierādīja, ka katrā bezpretrunīgā matemātiskā sistēmā, kas prot aritmētiku, ir patiesi apgalvojumi, ko tā nekad nevar pierādīt",
+    "image": "images/vieil-homme-livre.jpg"
+   },
+   "pl": {
+    "titre": "Niezupełność Gödla",
+    "difficulte": "49/50",
+    "texte": "w 1931 roku kurt gödel udowodnił, że każdy niesprzeczny system matematyczny zdolny do arytmetyki zawiera prawdy, których nigdy nie udowodni",
+    "image": "images/vieil-homme-livre.jpg"
+   },
+   "sk": {
+    "titre": "Gödelova neúplnosť",
+    "difficulte": "49/50",
+    "texte": "v roku 1931 kurt gödel dokázal, že každý bezosporný matematický systém, ktorý zvládne aritmetiku, obsahuje pravdivé tvrdenia, ktoré nikdy nedokáže",
     "image": "images/vieil-homme-livre.jpg"
    }
   }

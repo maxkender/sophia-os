@@ -22,7 +22,12 @@
     "pl": "jak przestać być nieśmiały (według nauki)",
     "sr": "kako da prestaneš da budeš stidljiv (prema nauci)",
     "el": "πώς να σταματήσεις να είσαι ντροπαλός (σύμφωνα με την επιστήμη)",
-    "tr": "utangaçlığı nasıl yenersi̇n (bilime göre)"
+    "tr": "utangaçlığı nasıl yenersi̇n (bilime göre)",
+    "fi": "miten lakata olemasta ujo (tieteen mukaan)",
+    "lt": "kaip nustoti būti drovus (pagal mokslą)",
+    "lv": "kā pārstāt būt kautrīgam (pēc zinātnes domām)",
+    "hr": "kako prestati biti stidljiv (prema znanosti)",
+    "sk": "ako prestať byť stydlivý (podľa vedy)"
   },
   "legendes": {
     "es": "#timido #timidez #confianza #conversacion #habitos",
@@ -38,7 +43,12 @@
     "pl": "#niesmialosc #pewnosc #rozmowa #nawyki #odwaga",
     "sr": "#stidljivost #samopouzdanje #razgovor #navike #hrabrost",
     "el": "#ντροπαλότητα #αυτοπεποίθηση #συζήτηση #συνήθειες #θάρρος",
-    "tr": "#utangaclik #ozguven #sohbet #aliskanlik #cesaret"
+    "tr": "#utangaclik #ozguven #sohbet #aliskanlik #cesaret",
+    "fi": "#ujous #itseluottamus #keskustelu #tavat #rohkeus",
+    "lt": "#drovumas #pasitikejimas #pokalbis #iprociai #drasa",
+    "lv": "#kautriba #paspalaviba #saruna #ieradumi #drosme",
+    "hr": "#stidljivost #samopouzdanje #razgovor #navike #hrabrost",
+    "sk": "#stydlivost #sebavedomie #rozhovor #navyky #odvaha"
   },
   "musique": {
     "titre": "original sound",
@@ -137,6 +147,31 @@
         "haut": "utangaçlığı nasıl",
         "mot": "YENERSİN",
         "note": "(bilime göre)"
+      },
+      "fi": {
+        "haut": "miten lakata olemasta",
+        "mot": "UJO",
+        "note": "(tieteen mukaan)"
+      },
+      "lt": {
+        "haut": "kaip nustoti būti",
+        "mot": "DROVUS",
+        "note": "(pagal mokslą)"
+      },
+      "lv": {
+        "haut": "kā pārstāt būt",
+        "mot": "KAUTRĪGAM",
+        "note": "(pēc zinātnes domām)"
+      },
+      "hr": {
+        "haut": "kako prestati biti",
+        "mot": "STIDLJIV",
+        "note": "(prema znanosti)"
+      },
+      "sk": {
+        "haut": "ako prestať byť",
+        "mot": "STYDLIVÝ",
+        "note": "(podľa vedy)"
       }
     },
     {
@@ -261,6 +296,46 @@
           "cornell'de insanlar hazırlıksız bir konuşma yaptı. gerginliklerinin çok belli olduğunu düşündüler ama **dinleyiciler neredeyse fark etmedi**.",
           "bunu önceden öğrenenler **daha iyi konuştu**."
         ]
+      },
+      "fi": {
+        "titre": "sitä ei näe.",
+        "paragraphes": [
+          "luulet, että kaikki **näkevät, kuinka hermostunut olet**.",
+          "cornellissa ihmiset pitivät vapaamuotoisen puheen. he luulivat hermostuneisuuden näkyvän selvästi, mutta **yleisö tuskin huomasi sitä**.",
+          "ne, joille se kerrottiin etukäteen, **pitivät paremman puheen**."
+        ]
+      },
+      "lt": {
+        "titre": "nesimato.",
+        "paragraphes": [
+          "manai, kad visi **mato, koks tu nervingas**.",
+          "cornellyje žmonės pasakė improvizuotą kalbą. jie manė, kad nervai labai matyti, bet **publika vos pastebėjo**.",
+          "tiems, kuriems tai paaiškino iš anksto, **kalba sekėsi geriau**."
+        ]
+      },
+      "lv": {
+        "titre": "tas nav redzams.",
+        "paragraphes": [
+          "tu domā, ka visi **redz, cik tu esi nervozs**.",
+          "kornelā cilvēki teica improvizētu runu. viņi domāja, ka nervozitāte ir ļoti redzama, bet **publika to tik tikko pamanīja**.",
+          "tiem, kam to izskaidroja iepriekš, **runa padevās labāk**."
+        ]
+      },
+      "hr": {
+        "titre": "ne vidi se.",
+        "paragraphes": [
+          "misliš da svi **vide koliko si nervozan**.",
+          "na cornellu su ljudi održali improvizirani govor. mislili su da im se živčanost jako vidi, ali **publika je jedva primijetila**.",
+          "onima kojima je to prije objašnjeno **govor je bio bolji**."
+        ]
+      },
+      "sk": {
+        "titre": "nevidno to.",
+        "paragraphes": [
+          "myslíš si, že všetci **vidia, aký si nervózny**.",
+          "na cornelli ľudia predniesli improvizovaný prejav. mysleli si, že je ich nervozita veľmi vidieť, ale **publikum si to sotva všimlo**.",
+          "tým, ktorým to vopred vysvetlili, **prejav vyšiel lepšie**."
+        ]
       }
     },
     {
@@ -384,6 +459,46 @@
           "chicago'da araştırmacılar yabancıları **kişisel konularda** konuşturdu: beklediklerinden **daha az garipti** ve onları **daha çok yakınlaştırdı**.",
           "**gerçek bir soru** sormaya cesaret et."
         ]
+      },
+      "fi": {
+        "titre": "puhu aidosti",
+        "paragraphes": [
+          "vältämme syviä keskusteluja tuntemattomien kanssa, koska luulemme niiden **olevan kiusallisia**.",
+          "chicagossa tutkijat panivat tuntemattomat puhumaan **henkilökohtaisista asioista**: se oli **vähemmän kiusallista** ja **toi heidät lähemmäs** kuin he odottivat.",
+          "uskalla kysyä **yksi oikea kysymys**."
+        ]
+      },
+      "lt": {
+        "titre": "kalbėk nuoširdžiai",
+        "paragraphes": [
+          "vengiame gilių pokalbių su nepažįstamais, nes manome, kad jie **bus nepatogūs**.",
+          "čikagoje tyrėjai privertė nepažįstamus žmones kalbėti apie **asmenines temas**: buvo **mažiau nepatogu** ir tai **juos suartino labiau**, nei tikėjosi.",
+          "išdrįsk užduoti **vieną tikrą klausimą**."
+        ]
+      },
+      "lv": {
+        "titre": "runā patiesi",
+        "paragraphes": [
+          "mēs izvairāmies no dziļām sarunām ar svešiniekiem, jo domājam, ka tās **būs neērtas**.",
+          "čikāgā pētnieki lika svešiniekiem runāt par **personīgām tēmām**: tas bija **mazāk neērti** un **tuvināja viņus vairāk**, nekā viņi gaidīja.",
+          "uzdrīksties uzdot **vienu īstu jautājumu**."
+        ]
+      },
+      "hr": {
+        "titre": "govori iskreno",
+        "paragraphes": [
+          "izbjegavamo dubinske razgovore s nepoznatima jer mislimo da će **biti neugodni**.",
+          "u chicagu su istraživači natjerali nepoznate ljude da pričaju o **osobnim temama**: bilo je **manje neugodno** i **više ih je zbližilo** nego što su očekivali.",
+          "usudi se postaviti **jedno pravo pitanje**."
+        ]
+      },
+      "sk": {
+        "titre": "hovor úprimne",
+        "paragraphes": [
+          "vyhýbame sa hlbokým rozhovorom s cudzími, lebo si myslíme, že **budú nepríjemné**.",
+          "v chicagu výskumníci nechali cudzích ľudí rozprávať o **osobných témach**: bolo to **menej nepríjemné** a **viac ich to zblížilo**, než čakali.",
+          "odváž sa na **jednu skutočnú otázku**."
+        ]
       }
     },
     {
@@ -503,6 +618,46 @@
           "ne diyeceğini bilmediğinde **sessizlik daha ağır gelir**.",
           "metroda **Sophia uygulamasında 10 dakikalık bir ders** yapıyorum, sonunda bir test: tarih, felsefe, bilim ya da ekonomi.",
           "sonraki sohbette **konuşacak bir şeyim** oluyor."
+        ]
+      },
+      "fi": {
+        "titre": "pidä jotain kerrottavaa",
+        "paragraphes": [
+          "kun et tiedä mitä sanoa, **hiljaisuus painaa enemmän**.",
+          "metrossa teen **10 minuutin oppitunnin Sophia-sovelluksessa**, lopussa tietovisa: historiaa, filosofiaa, tiedettä tai taloutta.",
+          "ja seuraavassa keskustelussa minulla on **jotain puhuttavaa**."
+        ]
+      },
+      "lt": {
+        "titre": "turėk ką papasakoti",
+        "paragraphes": [
+          "kai nežinai, ką pasakyti, **tyla slegia labiau**.",
+          "metro atlieku **10 minučių pamoką Sophia programėlėje**, pabaigoje viktorina: istorija, filosofija, mokslas ar ekonomika.",
+          "ir kitame pokalbyje turiu **apie ką kalbėti**."
+        ]
+      },
+      "lv": {
+        "titre": "ņem līdzi ko pastāstīt",
+        "paragraphes": [
+          "kad nezini, ko teikt, **klusums spiež vairāk**.",
+          "metro es veicu **10 minūšu nodarbību Sophia lietotnē** ar viktorīnu beigās: vēsture, filozofija, zinātne vai ekonomika.",
+          "un nākamajā sarunā man ir **par ko runāt**."
+        ]
+      },
+      "hr": {
+        "titre": "imaj što reći",
+        "paragraphes": [
+          "kad ne znaš što reći, **šutnja teže pada**.",
+          "u metrou radim **lekciju od 10 minuta u aplikaciji Sophia** s kvizom na kraju: povijest, filozofija, znanost ili ekonomija.",
+          "i u sljedećem razgovoru imam **o čemu pričati**."
+        ]
+      },
+      "sk": {
+        "titre": "maj čo povedať",
+        "paragraphes": [
+          "keď nevieš, čo povedať, **ticho ťaží viac**.",
+          "v metre robím **desaťminútovú lekciu v aplikácii Sophia** s kvízom na konci: história, filozofia, veda alebo ekonómia.",
+          "a v ďalšom rozhovore mám **o čom hovoriť**."
         ]
       }
     },
@@ -627,6 +782,46 @@
           "2022'de yapılan bir çalışmada insanlar **bir hafta boyunca yabancılarla konuştu**, görev oyunu gibi.",
           "sonunda **reddedilmekten daha az korktular** ve sohbetler **beklediklerinden iyi geçti**.",
           "kendine meydan oku: **günde bir yabancı**, yedi gün."
+        ]
+      },
+      "fi": {
+        "titre": "viikko harjoitusta.",
+        "paragraphes": [
+          "vuoden 2022 tutkimuksessa ihmiset viettivät **viikon puhuen tuntemattomille**, kuin tehtäväpelissä.",
+          "lopuksi he **pelkäsivät hylkäämistä vähemmän** ja keskustelut sujuivat **odotettua paremmin**.",
+          "aseta itsellesi haaste: **yksi tuntematon päivässä**, seitsemän päivää."
+        ]
+      },
+      "lt": {
+        "titre": "savaitė praktikos.",
+        "paragraphes": [
+          "2022 metų tyrime žmonės **savaitę kalbėjosi su nepažįstamais**, tarsi žaidžiant užduočių žaidimą.",
+          "pabaigoje jie **mažiau bijojo atstūmimo**, o pokalbiai sekėsi **geriau, nei tikėjosi**.",
+          "mesk sau iššūkį: **vienas nepažįstamasis per dieną**, septynias dienas."
+        ]
+      },
+      "lv": {
+        "titre": "nedēļa treniņa.",
+        "paragraphes": [
+          "2022. gada pētījumā cilvēki **nedēļu runāja ar svešiniekiem**, it kā spēlējot uzdevumu spēli.",
+          "beigās viņi **mazāk baidījās no noraidījuma**, un sarunas padevās **labāk, nekā gaidīts**.",
+          "uzstādi sev izaicinājumu: **viens svešinieks dienā**, septiņas dienas."
+        ]
+      },
+      "hr": {
+        "titre": "tjedan vježbe.",
+        "paragraphes": [
+          "u studiji iz 2022. ljudi su proveli **tjedan dana razgovarajući s nepoznatima**, kao u igri zadataka.",
+          "na kraju su **manje strahovali od odbijanja** i razgovori su prolazili **bolje nego što su očekivali**.",
+          "zadaj si izazov: **jedan nepoznat dnevno**, sedam dana."
+        ]
+      },
+      "sk": {
+        "titre": "týždeň cvičenia.",
+        "paragraphes": [
+          "v štúdii z roku 2022 ľudia strávili **týždeň rozprávaním s cudzími**, ako v hre s úlohami.",
+          "na konci sa **menej báli odmietnutia** a rozhovory šli **lepšie, než čakali**.",
+          "daj si výzvu: **jeden cudzí človek denne**, sedem dní."
         ]
       }
     },
@@ -761,6 +956,51 @@
           "belli olmadığını hatırla, **içtenlikle sor** ve bir hafta alıştırma yap.",
           "hangisini önce deneyeceksin? yorumlara numarasını yaz.",
           "kaydet ve **meydan okumaya bugün başla**."
+        ]
+      },
+      "fi": {
+        "titre": "ujous menee ohi.",
+        "paragraphes": [
+          "se menee ohi **joka kerta kun puhut**.",
+          "muista, ettei sitä näe, **kysy aidosti** ja harjoittele viikko.",
+          "minkä kokeilet ensin? kommentoi numero.",
+          "tallenna ja **aloita haaste jo tänään**."
+        ]
+      },
+      "lt": {
+        "titre": "drovumas praeina.",
+        "paragraphes": [
+          "jis praeina **kaskart, kai prabyli**.",
+          "prisimink, kad nesimato, **klausk nuoširdžiai** ir praktikuokis savaitę.",
+          "kurį išbandysi pirmą? parašyk numerį komentaruose.",
+          "išsaugok ir **pradėk iššūkį šiandien**."
+        ]
+      },
+      "lv": {
+        "titre": "kautrība pāriet.",
+        "paragraphes": [
+          "tā pāriet **katru reizi, kad tu runā**.",
+          "atceries, ka tas nav redzams, **jautā patiesi** un trenējies nedēļu.",
+          "kuru izmēģināsi pirmo? uzraksti numuru komentāros.",
+          "saglabā un **sāc izaicinājumu jau šodien**."
+        ]
+      },
+      "hr": {
+        "titre": "stidljivost prolazi.",
+        "paragraphes": [
+          "prolazi **svaki put kad progovoriš**.",
+          "sjeti se da se ne vidi, **pitaj iskreno** i vježbaj tjedan dana.",
+          "koju ćeš prvu isprobati? napiši broj u komentaru.",
+          "spremi i **započni izazov već danas**."
+        ]
+      },
+      "sk": {
+        "titre": "stydlivosť odchádza.",
+        "paragraphes": [
+          "odíde **zakaždým, keď prehovoríš**.",
+          "pamätaj, že to nevidno, **pýtaj sa úprimne** a cvič týždeň.",
+          "ktorú vyskúšaš ako prvú? napíš číslo do komentára.",
+          "ulož si to a **začni výzvu ešte dnes**."
         ]
       }
     }

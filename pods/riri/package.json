@@ -1,0 +1,26 @@
+{
+  "name": "pod-riri",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Podz 69 — remakes de @ririlvrx (glow-up en anglais sur fond blanc en 9:16 : « Want to gain weight healthy? i got you !! ») pour Calyra, au palier 1 (7 langues) : SES slides au pixel près, son pseudo effacé, ses textes effacés sur son blanc et réécrits en Source Serif 4 Black dans chaque langue ; LA slide Calyra ajoutée au milieu, dans son style (une vraie photo de la banque, la vraie carte de l'appli).",
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.65"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.4",
+    "typescript": "^7.0.2"
+  },
+  "scripts": {
+    "typecheck": "tsc -p .",
+    "veille": "NODE_USE_ENV_PROXY=1 node atelier/cli-veille.ts",
+    "rendu": "NODE_USE_ENV_PROXY=1 node atelier/cli-rendu.ts",
+    "apercu": "NODE_USE_ENV_PROXY=1 node atelier/cli-rendu.ts",
+    "livrer": "NODE_USE_ENV_PROXY=1 node atelier/cli-livrer.ts",
+    "etat": "NODE_USE_ENV_PROXY=1 node atelier/cli-etat.ts",
+    "boite": "NODE_USE_ENV_PROXY=1 node atelier/cli-boite.ts",
+    "zones": "node atelier/cli-zones.ts",
+    "source": "node atelier/cli-source.ts",
+    "photos": "NODE_USE_ENV_PROXY=1 node atelier/cli-photos.ts"
+  }
+}

@@ -1,0 +1,5815 @@
+{
+ "source_id": "7719690107715849502",
+ "format": "autre",
+ "titre": "31 most overpowered study methods, ranked",
+ "legendes": {
+  "en": "31 most overpowered study methods, ranked #studyhacks #studytips #selfimprovement #mentalmaxxing",
+  "fr": "31 méthodes de révision les plus cheatées, classées #methodesderevision #etudes #mentalmaxxing",
+  "de": "31 Lernmethoden, die op sind, gerankt #lerntipps #studium #mentalmaxxing",
+  "es": "31 métodos de estudio más rotos, clasificados #tecnicasdeestudio #estudiar #mentalmaxxing",
+  "pt-BR": "31 métodos de estudo mais apelões, ranqueados #dicasdeestudo #estudos #mentalmaxxing"
+ },
+ "app": {
+  "position": 2,
+  "icone": [
+   862,
+   1064,
+   74,
+   74
+  ],
+  "legende": "app"
+ },
+ "slides": [
+  {
+   "position": 1,
+   "blocs": [
+    {
+     "id": "t1",
+     "boite": [
+      89,
+      146,
+      899,
+      270
+     ],
+     "lignes": [
+      [
+       89,
+       146,
+       899,
+       90
+      ],
+      [
+       219,
+       246,
+       617,
+       90
+      ],
+      [
+       399,
+       346,
+       282,
+       70
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#1d1d1c",
+     "fond": "#f4f1ea",
+     "libre": [
+      6,
+      1073
+     ],
+     "probable": "texte",
+     "action": "effacer",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t2",
+     "boite": [
+      281,
+      775,
+      188,
+      132
+     ],
+     "lignes": [
+      [
+       281,
+       775,
+       188,
+       132
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#1b250d",
+     "fond": "#f4f1ea",
+     "libre": [
+      281,
+      660
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t3",
+     "boite": [
+      394,
+      822,
+      60,
+      20
+     ],
+     "lignes": [
+      [
+       394,
+       822,
+       60,
+       20
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#15201e",
+     "fond": "#7d9b97",
+     "libre": [
+      394,
+      454
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t4",
+     "boite": [
+      376,
+      897,
+      10,
+      9
+     ],
+     "lignes": [
+      [
+       376,
+       897,
+       10,
+       9
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#2a1300",
+     "fond": "#cfb927",
+     "libre": [
+      376,
+      386
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t5",
+     "boite": [
+      385,
+      903,
+      14,
+      11
+     ],
+     "lignes": [
+      [
+       385,
+       903,
+       14,
+       11
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#2a1200",
+     "fond": "#cdb726",
+     "libre": [
+      385,
+      399
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t6",
+     "boite": [
+      399,
+      911,
+      14,
+      11
+     ],
+     "lignes": [
+      [
+       399,
+       911,
+       14,
+       11
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#291000",
+     "fond": "#ccb525",
+     "libre": [
+      399,
+      413
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t7",
+     "boite": [
+      258,
+      932,
+      78,
+      51
+     ],
+     "lignes": [
+      [
+       258,
+       932,
+       78,
+       51
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#160c05",
+     "fond": "#f4f1ea",
+     "libre": [
+      258,
+      336
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t8",
+     "boite": [
+      336,
+      944,
+      2,
+      16
+     ],
+     "lignes": [
+      [
+       336,
+       944,
+       2,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#681300",
+     "fond": "#f33e07",
+     "libre": [
+      336,
+      344
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t9",
+     "boite": [
+      352,
+      951,
+      51,
+      16
+     ],
+     "lignes": [
+      [
+       352,
+       951,
+       51,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#7b0300",
+     "fond": "#f43b06",
+     "libre": [
+      346,
+      417
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t10",
+     "boite": [
+      916,
+      1088,
+      7,
+      16
+     ],
+     "lignes": [
+      [
+       916,
+       1088,
+       7,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#357bb9",
+     "fond": "#f2f1ed",
+     "libre": [
+      915,
+      923
+     ],
+     "probable": "autre",
+     "action": "effacer",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t11",
+     "boite": [
+      368,
+      1104,
+      7,
+      16
+     ],
+     "lignes": [
+      [
+       368,
+       1104,
+       7,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#c44b40",
+     "fond": "#f9eee9",
+     "libre": [
+      362,
+      375
+     ],
+     "probable": "autre",
+     "action": "effacer",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t12",
+     "boite": [
+      746,
+      1104,
+      6,
+      16
+     ],
+     "lignes": [
+      [
+       746,
+       1104,
+       6,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#307ebd",
+     "fond": "#f2f2ed",
+     "libre": [
+      745,
+      754
+     ],
+     "probable": "autre",
+     "action": "effacer",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t13",
+     "boite": [
+      784,
+      1104,
+      15,
+      16
+     ],
+     "lignes": [
+      [
+       784,
+       1104,
+       15,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#357cb6",
+     "fond": "#f4f1ea",
+     "libre": [
+      784,
+      814
+     ],
+     "probable": "autre",
+     "action": "effacer",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t14",
+     "boite": [
+      450,
+      1300,
+      167,
+      54
+     ],
+     "lignes": [
+      [
+       450,
+       1300,
+       167,
+       54
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#131311",
+     "fond": "#f4f1ea",
+     "libre": [
+      6,
+      617
+     ],
+     "probable": "texte",
+     "action": "effacer",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "c1",
+     "boite": [
+      89,
+      146,
+      899,
+      270
+     ],
+     "lignes": [
+      [
+       89,
+       146,
+       899,
+       90
+      ],
+      [
+       219,
+       246,
+       640,
+       90
+      ],
+      [
+       399,
+       346,
+       282,
+       70
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#1d1d1d",
+     "fond": "#f4f1ea",
+     "libre": [
+      40,
+      1040
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "31 most overpowered",
+      "study methods,",
+      "ranked"
+     ],
+     "textes": {
+      "en": [
+       "31 most overpowered",
+       "study methods,",
+       "ranked"
+      ],
+      "fr": [
+       "31 méthodes de révision",
+       "les plus cheatées,",
+       "classées"
+      ],
+      "de": [
+       "31 Lernmethoden,",
+       "die op sind,",
+       "gerankt"
+      ],
+      "es": [
+       "31 métodos de estudio",
+       "más rotos,",
+       "clasificados"
+      ],
+      "pt-BR": [
+       "31 métodos de estudo",
+       "mais apelões,",
+       "ranqueados"
+      ]
+     }
+    },
+    {
+     "id": "c2",
+     "boite": [
+      163,
+      1081,
+      274,
+      58
+     ],
+     "lignes": [
+      [
+       163,
+       1081,
+       274,
+       58
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#c54c40",
+     "fond": "#f4f1ea",
+     "libre": [
+      40,
+      530
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "feels busy"
+     ],
+     "textes": {
+      "en": [
+       "feels busy"
+      ],
+      "fr": [
+       "juste occupé"
+      ],
+      "de": [
+       "nur beschäftigt"
+      ],
+      "es": [
+       "solo ocupado"
+      ],
+      "pt-BR": [
+       "só ocupado"
+      ]
+     }
+    },
+    {
+     "id": "c3",
+     "boite": [
+      593,
+      1081,
+      376,
+      58
+     ],
+     "lignes": [
+      [
+       593,
+       1081,
+       376,
+       58
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#3077b5",
+     "fond": "#f4f1ea",
+     "libre": [
+      550,
+      1040
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "actually sticks"
+     ],
+     "textes": {
+      "en": [
+       "actually sticks"
+      ],
+      "fr": [
+       "ça reste vraiment"
+      ],
+      "de": [
+       "bleibt wirklich"
+      ],
+      "es": [
+       "se queda de verdad"
+      ],
+      "pt-BR": [
+       "fica de verdade"
+      ]
+     }
+    },
+    {
+     "id": "x2",
+     "boite": [
+      100,
+      1072,
+      900,
+      76
+     ],
+     "lignes": [
+      [
+       100,
+       1072,
+       900,
+       30
+      ],
+      [
+       100,
+       1102,
+       900,
+       30
+      ],
+      [
+       100,
+       1132,
+       900,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#111111",
+     "fond": "#f4f1ea",
+     "libre": [
+      0,
+      1080
+     ],
+     "probable": "autre",
+     "action": "effacer",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "x3",
+     "boite": [
+      440,
+      1292,
+      200,
+      72
+     ],
+     "lignes": [
+      [
+       440,
+       1292,
+       200,
+       30
+      ],
+      [
+       440,
+       1322,
+       200,
+       30
+      ],
+      [
+       440,
+       1352,
+       200,
+       12
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#111111",
+     "fond": "#f4f1ea",
+     "libre": [
+      0,
+      1080
+     ],
+     "probable": "autre",
+     "action": "effacer",
+     "en": [],
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "position": 2,
+   "blocs": [
+    {
+     "id": "t1",
+     "boite": [
+      64,
+      127,
+      615,
+      61
+     ],
+     "lignes": [
+      [
+       64,
+       127,
+       615,
+       61
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#010101",
+     "fond": "#f4f1ea",
+     "libre": [
+      6,
+      1073
+     ],
+     "probable": "texte",
+     "action": "effacer",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t2",
+     "boite": [
+      61,
+      219,
+      89,
+      12
+     ],
+     "lignes": [
+      [
+       61,
+       219,
+       89,
+       12
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#918d87",
+     "fond": "#f4f1ea",
+     "libre": [
+      6,
+      150
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t3",
+     "boite": [
+      162,
+      219,
+      47,
+      12
+     ],
+     "lignes": [
+      [
+       162,
+       219,
+       47,
+       12
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#918d87",
+     "fond": "#f4f1ea",
+     "libre": [
+      162,
+      870
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t4",
+     "boite": [
+      878,
+      219,
+      142,
+      12
+     ],
+     "lignes": [
+      [
+       878,
+       219,
+       142,
+       12
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#908c86",
+     "fond": "#f4f1ea",
+     "libre": [
+      216,
+      1073
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t5",
+     "boite": [
+      554,
+      253,
+      49,
+      24
+     ],
+     "lignes": [
+      [
+       554,
+       253,
+       49,
+       24
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#1f1d1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      547,
+      603
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t6",
+     "boite": [
+      623,
+      255,
+      26,
+      22
+     ],
+     "lignes": [
+      [
+       623,
+       255,
+       26,
+       22
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#1e1e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      623,
+      1073
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t7",
+     "boite": [
+      674,
+      300,
+      51,
+      103
+     ],
+     "lignes": [
+      [
+       674,
+       300,
+       51,
+       103
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0e0c0a",
+     "fond": "#f4f1ea",
+     "libre": [
+      547,
+      725
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t8",
+     "boite": [
+      674,
+      300,
+      176,
+      103
+     ],
+     "lignes": [
+      [
+       674,
+       300,
+       176,
+       103
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#393836",
+     "fond": "#f4f1ea",
+     "libre": [
+      547,
+      1073
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t9",
+     "boite": [
+      868,
+      390,
+      8,
+      15
+     ],
+     "lignes": [
+      [
+       868,
+       390,
+       8,
+       15
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#000000",
+     "fond": "#f4f1ea",
+     "libre": [
+      857,
+      876
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t10",
+     "boite": [
+      149,
+      400,
+      97,
+      21
+     ],
+     "lignes": [
+      [
+       149,
+       400,
+       97,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#1f1e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      149,
+      534
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t11",
+     "boite": [
+      771,
+      412,
+      80,
+      36
+     ],
+     "lignes": [
+      [
+       771,
+       412,
+       80,
+       21
+      ],
+      [
+       788,
+       434,
+       46,
+       14
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201f1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      765,
+      854
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t12",
+     "boite": [
+      666,
+      415,
+      67,
+      41
+     ],
+     "lignes": [
+      [
+       666,
+       415,
+       67,
+       21
+      ],
+      [
+       684,
+       440,
+       38,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      666,
+      733
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t13",
+     "boite": [
+      736,
+      435,
+      22,
+      21
+     ],
+     "lignes": [
+      [
+       736,
+       435,
+       22,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      736,
+      763
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t14",
+     "boite": [
+      154,
+      436,
+      37,
+      17
+     ],
+     "lignes": [
+      [
+       154,
+       436,
+       37,
+       17
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#a8a5a1",
+     "fond": "#f4f1ea",
+     "libre": [
+      6,
+      534
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t15",
+     "boite": [
+      641,
+      440,
+      30,
+      11
+     ],
+     "lignes": [
+      [
+       641,
+       440,
+       30,
+       11
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#21201d",
+     "fond": "#f4f1ea",
+     "libre": [
+      547,
+      671
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t16",
+     "boite": [
+      864,
+      444,
+      30,
+      20
+     ],
+     "lignes": [
+      [
+       864,
+       444,
+       30,
+       20
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#47413a",
+     "fond": "#f4f1ea",
+     "libre": [
+      858,
+      894
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t17",
+     "boite": [
+      901,
+      453,
+      14,
+      10
+     ],
+     "lignes": [
+      [
+       901,
+       453,
+       14,
+       10
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#3e3d38",
+     "fond": "#bdb7b1",
+     "libre": [
+      901,
+      915
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t18",
+     "boite": [
+      139,
+      462,
+      36,
+      66
+     ],
+     "lignes": [
+      [
+       139,
+       462,
+       36,
+       66
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#b5b4b1",
+     "fond": "#f4f1ea",
+     "libre": [
+      6,
+      534
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t19",
+     "boite": [
+      724,
+      470,
+      27,
+      37
+     ],
+     "lignes": [
+      [
+       724,
+       470,
+       27,
+       37
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#6cbb91",
+     "fond": "#f4f1ea",
+     "libre": [
+      663,
+      751
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t20",
+     "boite": [
+      882,
+      476,
+      55,
+      36
+     ],
+     "lignes": [
+      [
+       891,
+       476,
+       46,
+       16
+      ],
+      [
+       882,
+       496,
+       51,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      818,
+      1073
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t21",
+     "boite": [
+      807,
+      490,
+      4,
+      15
+     ],
+     "lignes": [
+      [
+       807,
+       490,
+       4,
+       15
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#000000",
+     "fond": "#f3f0ea",
+     "libre": [
+      807,
+      874
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t22",
+     "boite": [
+      117,
+      540,
+      96,
+      41
+     ],
+     "lignes": [
+      [
+       117,
+       540,
+       96,
+       21
+      ],
+      [
+       155,
+       560,
+       48,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      6,
+      485
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t23",
+     "boite": [
+      869,
+      541,
+      61,
+      36
+     ],
+     "lignes": [
+      [
+       869,
+       541,
+       61,
+       36
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      869,
+      1073
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t24",
+     "boite": [
+      846,
+      543,
+      18,
+      14
+     ],
+     "lignes": [
+      [
+       846,
+       543,
+       18,
+       14
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#211f1c",
+     "fond": "#f4f1ea",
+     "libre": [
+      810,
+      864
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t25",
+     "boite": [
+      768,
+      553,
+      35,
+      16
+     ],
+     "lignes": [
+      [
+       768,
+       553,
+       35,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201f1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      768,
+      838
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t26",
+     "boite": [
+      733,
+      558,
+      21,
+      16
+     ],
+     "lignes": [
+      [
+       733,
+       558,
+       21,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201f1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      733,
+      754
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t27",
+     "boite": [
+      139,
+      560,
+      7,
+      16
+     ],
+     "lignes": [
+      [
+       139,
+       560,
+       7,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#1e1e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      139,
+      146
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t28",
+     "boite": [
+      591,
+      572,
+      117,
+      21
+     ],
+     "lignes": [
+      [
+       591,
+       572,
+       117,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      547,
+      713
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t29",
+     "boite": [
+      721,
+      573,
+      94,
+      21
+     ],
+     "lignes": [
+      [
+       721,
+       573,
+       94,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201f1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      715,
+      861
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t30",
+     "boite": [
+      934,
+      590,
+      14,
+      26
+     ],
+     "lignes": [
+      [
+       934,
+       590,
+       14,
+       26
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#694741",
+     "fond": "#f4f1ea",
+     "libre": [
+      934,
+      948
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t31",
+     "boite": [
+      687,
+      602,
+      165,
+      73
+     ],
+     "lignes": [
+      [
+       687,
+       602,
+       165,
+       73
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#393734",
+     "fond": "#f4f1ea",
+     "libre": [
+      687,
+      852
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t32",
+     "boite": [
+      846,
+      628,
+      24,
+      14
+     ],
+     "lignes": [
+      [
+       846,
+       628,
+       24,
+       14
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#000000",
+     "fond": "#f4f1ea",
+     "libre": [
+      846,
+      874
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t33",
+     "boite": [
+      930,
+      634,
+      6,
+      4
+     ],
+     "lignes": [
+      [
+       930,
+       634,
+       6,
+       4
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#bcbdb8",
+     "fond": "#e0d6d0",
+     "libre": [
+      930,
+      936
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t34",
+     "boite": [
+      429,
+      639,
+      86,
+      36
+     ],
+     "lignes": [
+      [
+       429,
+       639,
+       86,
+       21
+      ],
+      [
+       446,
+       661,
+       53,
+       14
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      384,
+      534
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t35",
+     "boite": [
+      889,
+      678,
+      74,
+      21
+     ],
+     "lignes": [
+      [
+       889,
+       678,
+       74,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      878,
+      1073
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t36",
+     "boite": [
+      766,
+      679,
+      105,
+      21
+     ],
+     "lignes": [
+      [
+       766,
+       679,
+       105,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#211e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      756,
+      881
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t37",
+     "boite": [
+      692,
+      696,
+      52,
+      36
+     ],
+     "lignes": [
+      [
+       692,
+       696,
+       52,
+       36
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#1f1e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      692,
+      744
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t38",
+     "boite": [
+      287,
+      705,
+      62,
+      21
+     ],
+     "lignes": [
+      [
+       287,
+       705,
+       62,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      188,
+      349
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t39",
+     "boite": [
+      364,
+      710,
+      42,
+      11
+     ],
+     "lignes": [
+      [
+       364,
+       710,
+       42,
+       11
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#1f1e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      364,
+      534
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t40",
+     "boite": [
+      666,
+      716,
+      68,
+      16
+     ],
+     "lignes": [
+      [
+       666,
+       716,
+       68,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201f1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      547,
+      734
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t41",
+     "boite": [
+      600,
+      772,
+      109,
+      61
+     ],
+     "lignes": [
+      [
+       600,
+       772,
+       109,
+       61
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#472c1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      547,
+      719
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t42",
+     "boite": [
+      832,
+      804,
+      20,
+      14
+     ],
+     "lignes": [
+      [
+       832,
+       804,
+       20,
+       14
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#000000",
+     "fond": "#f4f1ea",
+     "libre": [
+      809,
+      852
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t43",
+     "boite": [
+      496,
+      805,
+      22,
+      19
+     ],
+     "lignes": [
+      [
+       496,
+       805,
+       22,
+       19
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#450e0e",
+     "fond": "#f5f0ea",
+     "libre": [
+      496,
+      534
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t44",
+     "boite": [
+      821,
+      832,
+      45,
+      74
+     ],
+     "lignes": [
+      [
+       825,
+       832,
+       41,
+       27
+      ],
+      [
+       828,
+       858,
+       27,
+       20
+      ],
+      [
+       821,
+       890,
+       10,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      815,
+      866
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t45",
+     "boite": [
+      610,
+      845,
+      25,
+      36
+     ],
+     "lignes": [
+      [
+       616,
+       845,
+       19,
+       16
+      ],
+      [
+       610,
+       865,
+       16,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#1f1e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      547,
+      635
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t46",
+     "boite": [
+      640,
+      845,
+      59,
+      41
+     ],
+     "lignes": [
+      [
+       648,
+       845,
+       46,
+       21
+      ],
+      [
+       640,
+       870,
+       59,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201f1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      640,
+      713
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t47",
+     "boite": [
+      98,
+      855,
+      269,
+      111
+     ],
+     "lignes": [
+      [
+       98,
+       855,
+       269,
+       111
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#503b2b",
+     "fond": "#f4f1ea",
+     "libre": [
+      6,
+      394
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t48",
+     "boite": [
+      186,
+      859,
+      73,
+      87
+     ],
+     "lignes": [
+      [
+       186,
+       859,
+       73,
+       87
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#090f0a",
+     "fond": "#f4f1ea",
+     "libre": [
+      186,
+      259
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t49",
+     "boite": [
+      865,
+      867,
+      14,
+      10
+     ],
+     "lignes": [
+      [
+       865,
+       867,
+       14,
+       10
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#34332e",
+     "fond": "#beb7b1",
+     "libre": [
+      865,
+      879
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t50",
+     "boite": [
+      721,
+      870,
+      56,
+      11
+     ],
+     "lignes": [
+      [
+       721,
+       870,
+       56,
+       11
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201f1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      706,
+      777
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t51",
+     "boite": [
+      791,
+      870,
+      17,
+      16
+     ],
+     "lignes": [
+      [
+       791,
+       870,
+       17,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201f1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      791,
+      813
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t52",
+     "boite": [
+      734,
+      885,
+      62,
+      16
+     ],
+     "lignes": [
+      [
+       734,
+       885,
+       62,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201f1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      684,
+      813
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t53",
+     "boite": [
+      846,
+      890,
+      75,
+      16
+     ],
+     "lignes": [
+      [
+       846,
+       890,
+       75,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      846,
+      1073
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t54",
+     "boite": [
+      445,
+      895,
+      66,
+      41
+     ],
+     "lignes": [
+      [
+       448,
+       895,
+       61,
+       16
+      ],
+      [
+       445,
+       915,
+       66,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201f1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      374,
+      534
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t55",
+     "boite": [
+      595,
+      896,
+      26,
+      26
+     ],
+     "lignes": [
+      [
+       595,
+       896,
+       26,
+       26
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#a10464",
+     "fond": "#e136a3",
+     "libre": [
+      595,
+      625
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t56",
+     "boite": [
+      647,
+      897,
+      21,
+      23
+     ],
+     "lignes": [
+      [
+       647,
+       897,
+       21,
+       23
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#7e5f00",
+     "fond": "#caaa04",
+     "libre": [
+      646,
+      669
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t57",
+     "boite": [
+      708,
+      909,
+      206,
+      97
+     ],
+     "lignes": [
+      [
+       708,
+       909,
+       206,
+       97
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#587262",
+     "fond": "#f4f1ea",
+     "libre": [
+      698,
+      1073
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t58",
+     "boite": [
+      708,
+      911,
+      96,
+      71
+     ],
+     "lignes": [
+      [
+       708,
+       911,
+       96,
+       71
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#1c3022",
+     "fond": "#f4f1ea",
+     "libre": [
+      684,
+      804
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t59",
+     "boite": [
+      595,
+      932,
+      70,
+      40
+     ],
+     "lignes": [
+      [
+       595,
+       932,
+       70,
+       40
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#ac810f",
+     "fond": "#f4f1ea",
+     "libre": [
+      547,
+      665
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t60",
+     "boite": [
+      866,
+      940,
+      15,
+      15
+     ],
+     "lignes": [
+      [
+       866,
+       940,
+       15,
+       15
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#b1a0a6",
+     "fond": "#f4f4fc",
+     "libre": [
+      866,
+      881
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t61",
+     "boite": [
+      402,
+      945,
+      85,
+      73
+     ],
+     "lignes": [
+      [
+       402,
+       945,
+       85,
+       73
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#896b6c",
+     "fond": "#f4f1ea",
+     "libre": [
+      377,
+      487
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t62",
+     "boite": [
+      95,
+      950,
+      77,
+      36
+     ],
+     "lignes": [
+      [
+       95,
+       950,
+       77,
+       36
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201f1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      6,
+      172
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t63",
+     "boite": [
+      480,
+      950,
+      11,
+      29
+     ],
+     "lignes": [
+      [
+       480,
+       950,
+       11,
+       29
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#a9b1b7",
+     "fond": "#f2f1ec",
+     "libre": [
+      480,
+      534
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t64",
+     "boite": [
+      193,
+      958,
+      67,
+      36
+     ],
+     "lignes": [
+      [
+       193,
+       958,
+       67,
+       16
+      ],
+      [
+       203,
+       978,
+       47,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201f1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      193,
+      260
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t65",
+     "boite": [
+      140,
+      975,
+      20,
+      11
+     ],
+     "lignes": [
+      [
+       140,
+       975,
+       20,
+       11
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201f1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      140,
+      160
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t66",
+     "boite": [
+      836,
+      975,
+      76,
+      31
+     ],
+     "lignes": [
+      [
+       836,
+       975,
+       76,
+       31
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#171816",
+     "fond": "#f4f1ea",
+     "libre": [
+      836,
+      1073
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t67",
+     "boite": [
+      329,
+      978,
+      41,
+      21
+     ],
+     "lignes": [
+      [
+       329,
+       978,
+       41,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#1f1e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      329,
+      394
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t68",
+     "boite": [
+      277,
+      983,
+      38,
+      11
+     ],
+     "lignes": [
+      [
+       277,
+       983,
+       38,
+       11
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      267,
+      315
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t69",
+     "boite": [
+      581,
+      984,
+      110,
+      16
+     ],
+     "lignes": [
+      [
+       581,
+       984,
+       110,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201f1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      547,
+      697
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t70",
+     "boite": [
+      705,
+      994,
+      102,
+      36
+     ],
+     "lignes": [
+      [
+       705,
+       994,
+       102,
+       16
+      ],
+      [
+       738,
+       1014,
+       37,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      698,
+      807
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t71",
+     "boite": [
+      280,
+      1004,
+      86,
+      81
+     ],
+     "lignes": [
+      [
+       280,
+       1004,
+       86,
+       81
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#232429",
+     "fond": "#f4f1ea",
+     "libre": [
+      239,
+      393
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t72",
+     "boite": [
+      826,
+      1018,
+      96,
+      36
+     ],
+     "lignes": [
+      [
+       826,
+       1018,
+       96,
+       16
+      ],
+      [
+       850,
+       1038,
+       49,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      822,
+      1073
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t73",
+     "boite": [
+      401,
+      1030,
+      90,
+      21
+     ],
+     "lignes": [
+      [
+       401,
+       1030,
+       90,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      373,
+      534
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t74",
+     "boite": [
+      690,
+      1041,
+      125,
+      52
+     ],
+     "lignes": [
+      [
+       690,
+       1041,
+       125,
+       52
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#a3958a",
+     "fond": "#f4f1ea",
+     "libre": [
+      547,
+      818
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t75",
+     "boite": [
+      414,
+      1055,
+      30,
+      11
+     ],
+     "lignes": [
+      [
+       414,
+       1055,
+       30,
+       11
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#1f1e1b",
+     "fond": "#f4f1e9",
+     "libre": [
+      373,
+      444
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t76",
+     "boite": [
+      458,
+      1055,
+      21,
+      16
+     ],
+     "lignes": [
+      [
+       458,
+       1055,
+       21,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      458,
+      534
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t77",
+     "boite": [
+      408,
+      1074,
+      86,
+      67
+     ],
+     "lignes": [
+      [
+       408,
+       1074,
+       86,
+       67
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#242424",
+     "fond": "#f4f1ea",
+     "libre": [
+      408,
+      534
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t78",
+     "boite": [
+      859,
+      1078,
+      80,
+      66
+     ],
+     "lignes": [
+      [
+       859,
+       1078,
+       80,
+       66
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#2d2e2c",
+     "fond": "#ece9e2",
+     "libre": [
+      822,
+      1073
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t79",
+     "boite": [
+      887,
+      1082,
+      19,
+      38
+     ],
+     "lignes": [
+      [
+       887,
+       1082,
+       19,
+       38
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#1b1b1b",
+     "fond": "#f9f8f4",
+     "libre": [
+      887,
+      906
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t80",
+     "boite": [
+      187,
+      1084,
+      47,
+      21
+     ],
+     "lignes": [
+      [
+       187,
+       1084,
+       47,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#3f4b38",
+     "fond": "#f4f1ea",
+     "libre": [
+      166,
+      249
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t81",
+     "boite": [
+      257,
+      1097,
+      70,
+      16
+     ],
+     "lignes": [
+      [
+       257,
+       1097,
+       70,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      241,
+      327
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t82",
+     "boite": [
+      338,
+      1097,
+      52,
+      21
+     ],
+     "lignes": [
+      [
+       338,
+       1097,
+       52,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      338,
+      400
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t83",
+     "boite": [
+      701,
+      1105,
+      104,
+      41
+     ],
+     "lignes": [
+      [
+       701,
+       1105,
+       104,
+       21
+      ],
+      [
+       712,
+       1125,
+       82,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      547,
+      849
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t84",
+     "boite": [
+      292,
+      1117,
+      63,
+      16
+     ],
+     "lignes": [
+      [
+       292,
+       1117,
+       63,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201f1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      252,
+      395
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t85",
+     "boite": [
+      204,
+      1119,
+      41,
+      21
+     ],
+     "lignes": [
+      [
+       204,
+       1119,
+       41,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      204,
+      284
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t86",
+     "boite": [
+      403,
+      1120,
+      4,
+      29
+     ],
+     "lignes": [
+      [
+       403,
+       1120,
+       4,
+       29
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#a5a29b",
+     "fond": "#f4f1ea",
+     "libre": [
+      362,
+      407
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t87",
+     "boite": [
+      172,
+      1124,
+      18,
+      11
+     ],
+     "lignes": [
+      [
+       172,
+       1124,
+       18,
+       11
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#211f1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      162,
+      190
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t88",
+     "boite": [
+      132,
+      1138,
+      20,
+      14
+     ],
+     "lignes": [
+      [
+       132,
+       1138,
+       20,
+       14
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#314c3d",
+     "fond": "#f4f1ea",
+     "libre": [
+      132,
+      177
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t89",
+     "boite": [
+      185,
+      1144,
+      47,
+      11
+     ],
+     "lignes": [
+      [
+       185,
+       1144,
+       47,
+       11
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#211f1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      159,
+      281
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t90",
+     "boite": [
+      825,
+      1151,
+      77,
+      37
+     ],
+     "lignes": [
+      [
+       852,
+       1151,
+       40,
+       16
+      ],
+      [
+       825,
+       1172,
+       77,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      547,
+      902
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t91",
+     "boite": [
+      911,
+      1156,
+      60,
+      37
+     ],
+     "lignes": [
+      [
+       911,
+       1156,
+       60,
+       37
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      911,
+      1073
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t92",
+     "boite": [
+      409,
+      1161,
+      77,
+      41
+     ],
+     "lignes": [
+      [
+       422,
+       1161,
+       52,
+       21
+      ],
+      [
+       409,
+       1181,
+       77,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      360,
+      534
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t93",
+     "boite": [
+      89,
+      1167,
+      66,
+      21
+     ],
+     "lignes": [
+      [
+       89,
+       1167,
+       66,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      6,
+      283
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t94",
+     "boite": [
+      554,
+      1233,
+      45,
+      25
+     ],
+     "lignes": [
+      [
+       554,
+       1233,
+       45,
+       25
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#1e1d1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      547,
+      599
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t95",
+     "boite": [
+      267,
+      1240,
+      113,
+      21
+     ],
+     "lignes": [
+      [
+       267,
+       1240,
+       113,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      6,
+      534
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t96",
+     "boite": [
+      618,
+      1240,
+      29,
+      22
+     ],
+     "lignes": [
+      [
+       618,
+       1240,
+       29,
+       22
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201f1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      618,
+      1073
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t97",
+     "boite": [
+      61,
+      1285,
+      85,
+      12
+     ],
+     "lignes": [
+      [
+       61,
+       1285,
+       85,
+       12
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#918d88",
+     "fond": "#f4f1ea",
+     "libre": [
+      6,
+      146
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t98",
+     "boite": [
+      158,
+      1285,
+      47,
+      12
+     ],
+     "lignes": [
+      [
+       158,
+       1285,
+       47,
+       12
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#908d86",
+     "fond": "#f4f1ea",
+     "libre": [
+      158,
+      874
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t99",
+     "boite": [
+      882,
+      1285,
+      138,
+      12
+     ],
+     "lignes": [
+      [
+       882,
+       1285,
+       138,
+       12
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#908d86",
+     "fond": "#f4f1ea",
+     "libre": [
+      212,
+      1073
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t100",
+     "boite": [
+      437,
+      1365,
+      93,
+      41
+     ],
+     "lignes": [
+      [
+       437,
+       1365,
+       93,
+       41
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#2a2824",
+     "fond": "#f4f1ea",
+     "libre": [
+      437,
+      530
+     ],
+     "probable": "autre",
+     "action": "effacer",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t101",
+     "boite": [
+      454,
+      1367,
+      11,
+      22
+     ],
+     "lignes": [
+      [
+       454,
+       1367,
+       11,
+       22
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#121211",
+     "fond": "#f9f8f4",
+     "libre": [
+      454,
+      465
+     ],
+     "probable": "autre",
+     "action": "effacer",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t102",
+     "boite": [
+      497,
+      1372,
+      143,
+      23
+     ],
+     "lignes": [
+      [
+       497,
+       1372,
+       143,
+       23
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#1f1e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      497,
+      1073
+     ],
+     "probable": "texte",
+     "action": "effacer",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "e0",
+     "boite": [
+      137,
+      400,
+      109,
+      21
+     ],
+     "lignes": [
+      [
+       137,
+       400,
+       109,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      66,
+      530
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "all-nighters"
+     ],
+     "textes": {
+      "en": [
+       "all-nighters"
+      ],
+      "fr": [
+       "nuits blanches"
+      ],
+      "de": [
+       "Nächte durchlernen"
+      ],
+      "es": [
+       "trasnochar"
+      ],
+      "pt-BR": [
+       "virar a noite"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e1",
+     "boite": [
+      641,
+      415,
+      117,
+      41
+     ],
+     "lignes": [
+      [
+       667,
+       415,
+       66,
+       19
+      ],
+      [
+       641,
+       434,
+       117,
+       22
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      600,
+      768
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "writing",
+      "essays early"
+     ],
+     "textes": {
+      "en": [
+       "writing",
+       "essays early"
+      ],
+      "fr": [
+       "rédiger",
+       "en avance"
+      ],
+      "de": [
+       "Essays früh",
+       "schreiben"
+      ],
+      "es": [
+       "escribir",
+       "con antelación"
+      ],
+      "pt-BR": [
+       "escrever",
+       "com antecedência"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e2",
+     "boite": [
+      771,
+      413,
+      80,
+      35
+     ],
+     "lignes": [
+      [
+       771,
+       413,
+       80,
+       18
+      ],
+      [
+       771,
+       431,
+       63,
+       17
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      550,
+      852
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "practice",
+      "tests"
+     ],
+     "textes": {
+      "en": [
+       "practice",
+       "tests"
+      ],
+      "fr": [
+       "examens",
+       "blancs"
+      ],
+      "de": [
+       "Probe-",
+       "klausuren"
+      ],
+      "es": [
+       "simulacros"
+      ],
+      "pt-BR": [
+       "simulados"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e3",
+     "boite": [
+      879,
+      477,
+      58,
+      35
+     ],
+     "lignes": [
+      [
+       879,
+       477,
+       58,
+       15
+      ],
+      [
+       882,
+       496,
+       51,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      818,
+      1014
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "active",
+      "recall"
+     ],
+     "textes": {
+      "en": [
+       "active",
+       "recall"
+      ],
+      "fr": [
+       "rappel",
+       "actif"
+      ],
+      "de": [
+       "aktives",
+       "Abrufen"
+      ],
+      "es": [
+       "recuerdo",
+       "activo"
+      ],
+      "pt-BR": [
+       "recordação",
+       "ativa"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e4",
+     "boite": [
+      117,
+      541,
+      96,
+      40
+     ],
+     "lignes": [
+      [
+       117,
+       541,
+       96,
+       19
+      ],
+      [
+       127,
+       560,
+       83,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      66,
+      434
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "cramming",
+      "all night"
+     ],
+     "textes": {
+      "en": [
+       "cramming",
+       "all night"
+      ],
+      "fr": [
+       "bachoter",
+       "toute la nuit"
+      ],
+      "de": [
+       "die ganze Nacht",
+       "pauken"
+      ],
+      "es": [
+       "empollar",
+       "toda la noche"
+      ],
+      "pt-BR": [
+       "virar a noite",
+       "estudando"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e5",
+     "boite": [
+      846,
+      541,
+      84,
+      36
+     ],
+     "lignes": [
+      [
+       846,
+       541,
+       84,
+       19
+      ],
+      [
+       851,
+       560,
+       77,
+       17
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      818,
+      1014
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "teaching",
+      "a friend"
+     ],
+     "textes": {
+      "en": [
+       "teaching",
+       "a friend"
+      ],
+      "fr": [
+       "expliquer",
+       "à un ami"
+      ],
+      "de": [
+       "es einem Freund",
+       "erklären"
+      ],
+      "es": [
+       "enseñar",
+       "a un amigo"
+      ],
+      "pt-BR": [
+       "ensinar",
+       "um amigo"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e6",
+     "boite": [
+      591,
+      572,
+      117,
+      21
+     ],
+     "lignes": [
+      [
+       591,
+       572,
+       117,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      550,
+      912
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "study group"
+     ],
+     "textes": {
+      "en": [
+       "study group"
+      ],
+      "fr": [
+       "groupe d’étude"
+      ],
+      "de": [
+       "Lerngruppe"
+      ],
+      "es": [
+       "en grupo"
+      ],
+      "pt-BR": [
+       "em grupo"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e7",
+     "boite": [
+      721,
+      553,
+      94,
+      41
+     ],
+     "lignes": [
+      [
+       733,
+       553,
+       70,
+       19
+      ],
+      [
+       721,
+       572,
+       94,
+       22
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      691,
+      912
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "spaced",
+      "repetition"
+     ],
+     "textes": {
+      "en": [
+       "spaced",
+       "repetition"
+      ],
+      "fr": [
+       "répétition",
+       "espacée"
+      ],
+      "de": [
+       "verteilte",
+       "Wiederholung"
+      ],
+      "es": [
+       "repetición",
+       "espaciada"
+      ],
+      "pt-BR": [
+       "repetição",
+       "espaçada"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e8",
+     "boite": [
+      429,
+      639,
+      86,
+      36
+     ],
+     "lignes": [
+      [
+       429,
+       639,
+       86,
+       19
+      ],
+      [
+       446,
+       658,
+       67,
+       17
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      389,
+      530
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "rewriting",
+      "notes"
+     ],
+     "textes": {
+      "en": [
+       "rewriting",
+       "notes"
+      ],
+      "fr": [
+       "recopier",
+       "ses notes"
+      ],
+      "de": [
+       "Notizen",
+       "abschreiben"
+      ],
+      "es": [
+       "pasar apuntes",
+       "a limpio"
+      ],
+      "pt-BR": [
+       "reescrever",
+       "anotações"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e9",
+     "boite": [
+      766,
+      679,
+      105,
+      21
+     ],
+     "lignes": [
+      [
+       766,
+       679,
+       105,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      758,
+      1014
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "mind maps"
+     ],
+     "textes": {
+      "en": [
+       "mind maps"
+      ],
+      "fr": [
+       "mind maps"
+      ],
+      "de": [
+       "Mindmaps"
+      ],
+      "es": [
+       "mapas mentales"
+      ],
+      "pt-BR": [
+       "mapas mentais"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e10",
+     "boite": [
+      889,
+      678,
+      74,
+      21
+     ],
+     "lignes": [
+      [
+       889,
+       678,
+       74,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      758,
+      1014
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "blurting"
+     ],
+     "textes": {
+      "en": [
+       "blurting"
+      ],
+      "fr": [
+       "blurting"
+      ],
+      "de": [
+       "Blurting"
+      ],
+      "es": [
+       "blurting"
+      ],
+      "pt-BR": [
+       "blurting"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e11",
+     "boite": [
+      666,
+      696,
+      86,
+      36
+     ],
+     "lignes": [
+      [
+       674,
+       696,
+       70,
+       19
+      ],
+      [
+       666,
+       715,
+       86,
+       17
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      550,
+      1014
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "a study",
+      "schedule"
+     ],
+     "textes": {
+      "en": [
+       "a study",
+       "schedule"
+      ],
+      "fr": [
+       "un",
+       "planning"
+      ],
+      "de": [
+       "ein",
+       "Lernplan"
+      ],
+      "es": [
+       "un horario",
+       "de estudio"
+      ],
+      "pt-BR": [
+       "um",
+       "cronograma"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e12",
+     "boite": [
+      287,
+      705,
+      119,
+      21
+     ],
+     "lignes": [
+      [
+       287,
+       705,
+       119,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      66,
+      530
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "new planner"
+     ],
+     "textes": {
+      "en": [
+       "new planner"
+      ],
+      "fr": [
+       "nouvel agenda"
+      ],
+      "de": [
+       "neuer Planer"
+      ],
+      "es": [
+       "agenda nueva"
+      ],
+      "pt-BR": [
+       "agenda nova"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e13",
+     "boite": [
+      610,
+      845,
+      89,
+      41
+     ],
+     "lignes": [
+      [
+       616,
+       845,
+       78,
+       19
+      ],
+      [
+       610,
+       864,
+       89,
+       22
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      572,
+      714
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "drawing",
+      "diagrams"
+     ],
+     "textes": {
+      "en": [
+       "drawing",
+       "diagrams"
+      ],
+      "fr": [
+       "faire des",
+       "schémas"
+      ],
+      "de": [
+       "Skizzen",
+       "zeichnen"
+      ],
+      "es": [
+       "dibujar",
+       "esquemas"
+      ],
+      "pt-BR": [
+       "desenhar",
+       "esquemas"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e14",
+     "boite": [
+      721,
+      870,
+      87,
+      31
+     ],
+     "lignes": [
+      [
+       721,
+       870,
+       87,
+       14
+      ],
+      [
+       734,
+       884,
+       69,
+       17
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      686,
+      816
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "summary",
+      "sheets"
+     ],
+     "textes": {
+      "en": [
+       "summary",
+       "sheets"
+      ],
+      "fr": [
+       "fiches",
+       "de révision"
+      ],
+      "de": [
+       "Zusammen-",
+       "fassungen"
+      ],
+      "es": [
+       "hojas",
+       "de resumen"
+      ],
+      "pt-BR": [
+       "resumos"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e15",
+     "boite": [
+      821,
+      890,
+      100,
+      16
+     ],
+     "lignes": [
+      [
+       821,
+       890,
+       100,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      811,
+      1014
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "flashcards"
+     ],
+     "textes": {
+      "en": [
+       "flashcards"
+      ],
+      "fr": [
+       "flashcards"
+      ],
+      "de": [
+       "Karteikarten"
+      ],
+      "es": [
+       "flashcards"
+      ],
+      "pt-BR": [
+       "flashcards"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e16",
+     "boite": [
+      445,
+      895,
+      66,
+      41
+     ],
+     "lignes": [
+      [
+       448,
+       895,
+       61,
+       16
+      ],
+      [
+       445,
+       915,
+       66,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      374,
+      530
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "colour",
+      "coding"
+     ],
+     "textes": {
+      "en": [
+       "colour",
+       "coding"
+      ],
+      "fr": [
+       "code",
+       "couleur"
+      ],
+      "de": [
+       "Farb-",
+       "codes"
+      ],
+      "es": [
+       "código",
+       "de colores"
+      ],
+      "pt-BR": [
+       "cores",
+       "nas notas"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e17",
+     "boite": [
+      95,
+      951,
+      77,
+      35
+     ],
+     "lignes": [
+      [
+       95,
+       951,
+       77,
+       18
+      ],
+      [
+       107,
+       969,
+       63,
+       17
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      66,
+      178
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "copying",
+      "slides"
+     ],
+     "textes": {
+      "en": [
+       "copying",
+       "slides"
+      ],
+      "fr": [
+       "recopier",
+       "les slides"
+      ],
+      "de": [
+       "Folien",
+       "abtippen"
+      ],
+      "es": [
+       "copiar",
+       "diapositivas"
+      ],
+      "pt-BR": [
+       "copiar",
+       "slides"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e18",
+     "boite": [
+      193,
+      958,
+      67,
+      36
+     ],
+     "lignes": [
+      [
+       193,
+       958,
+       67,
+       16
+      ],
+      [
+       203,
+       978,
+       46,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      66,
+      270
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "lecture",
+      "at 2x"
+     ],
+     "textes": {
+      "en": [
+       "lecture",
+       "at 2x"
+      ],
+      "fr": [
+       "cours",
+       "en x2"
+      ],
+      "de": [
+       "Vorlesung",
+       "auf 2x"
+      ],
+      "es": [
+       "clase",
+       "a 2x"
+      ],
+      "pt-BR": [
+       "aula",
+       "em 2x"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e19",
+     "boite": [
+      277,
+      978,
+      93,
+      21
+     ],
+     "lignes": [
+      [
+       277,
+       978,
+       93,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      266,
+      396
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "rereading"
+     ],
+     "textes": {
+      "en": [
+       "rereading"
+      ],
+      "fr": [
+       "relire"
+      ],
+      "de": [
+       "nochmal lesen"
+      ],
+      "es": [
+       "releer"
+      ],
+      "pt-BR": [
+       "reler"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e20",
+     "boite": [
+      581,
+      985,
+      110,
+      15
+     ],
+     "lignes": [
+      [
+       581,
+       985,
+       110,
+       15
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      550,
+      700
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "mnemonics"
+     ],
+     "textes": {
+      "en": [
+       "mnemonics"
+      ],
+      "fr": [
+       "mnémotechnie"
+      ],
+      "de": [
+       "Eselsbrücken"
+      ],
+      "es": [
+       "mnemotecnia"
+      ],
+      "pt-BR": [
+       "mnemônicos"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e21",
+     "boite": [
+      706,
+      994,
+      101,
+      36
+     ],
+     "lignes": [
+      [
+       706,
+       994,
+       101,
+       16
+      ],
+      [
+       738,
+       1014,
+       37,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      550,
+      826
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "worst task",
+      "first"
+     ],
+     "textes": {
+      "en": [
+       "worst task",
+       "first"
+      ],
+      "fr": [
+       "le pire",
+       "d’abord"
+      ],
+      "de": [
+       "Härtestes",
+       "zuerst"
+      ],
+      "es": [
+       "lo peor",
+       "primero"
+      ],
+      "pt-BR": [
+       "o pior",
+       "primeiro"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e22",
+     "boite": [
+      826,
+      1018,
+      96,
+      36
+     ],
+     "lignes": [
+      [
+       826,
+       1018,
+       96,
+       16
+      ],
+      [
+       850,
+       1038,
+       49,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      822,
+      1014
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "25 minute",
+      "timer"
+     ],
+     "textes": {
+      "en": [
+       "25 minute",
+       "timer"
+      ],
+      "fr": [
+       "minuteur",
+       "25 minutes"
+      ],
+      "de": [
+       "25-Minuten-",
+       "Timer"
+      ],
+      "es": [
+       "temporizador",
+       "de 25 min"
+      ],
+      "pt-BR": [
+       "timer",
+       "de 25 min"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e23",
+     "boite": [
+      402,
+      1030,
+      89,
+      45
+     ],
+     "lignes": [
+      [
+       402,
+       1030,
+       89,
+       21
+      ],
+      [
+       414,
+       1055,
+       66,
+       20
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      380,
+      512
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "watching",
+      "recaps"
+     ],
+     "textes": {
+      "en": [
+       "watching",
+       "recaps"
+      ],
+      "fr": [
+       "regarder",
+       "des résumés"
+      ],
+      "de": [
+       "Recaps",
+       "schauen"
+      ],
+      "es": [
+       "ver",
+       "resúmenes"
+      ],
+      "pt-BR": [
+       "ver",
+       "resumos"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e24",
+     "boite": [
+      257,
+      1097,
+      133,
+      36
+     ],
+     "lignes": [
+      [
+       257,
+       1097,
+       133,
+       19
+      ],
+      [
+       292,
+       1116,
+       93,
+       17
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      241,
+      399
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "how-to-study",
+      "videos"
+     ],
+     "textes": {
+      "en": [
+       "how-to-study",
+       "videos"
+      ],
+      "fr": [
+       "vidéos",
+       "de méthode"
+      ],
+      "de": [
+       "Lerntipp-",
+       "Videos"
+      ],
+      "es": [
+       "vídeos de",
+       "cómo estudiar"
+      ],
+      "pt-BR": [
+       "vídeos de",
+       "como estudar"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e25",
+     "boite": [
+      701,
+      1105,
+      104,
+      41
+     ],
+     "lignes": [
+      [
+       701,
+       1105,
+       104,
+       20
+      ],
+      [
+       712,
+       1125,
+       82,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      550,
+      1014
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "sleep after",
+      "studying"
+     ],
+     "textes": {
+      "en": [
+       "sleep after",
+       "studying"
+      ],
+      "fr": [
+       "dormir après",
+       "avoir révisé"
+      ],
+      "de": [
+       "nach dem Lernen",
+       "schlafen"
+      ],
+      "es": [
+       "dormir después",
+       "de estudiar"
+      ],
+      "pt-BR": [
+       "dormir depois",
+       "de estudar"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e26",
+     "boite": [
+      172,
+      1119,
+      73,
+      36
+     ],
+     "lignes": [
+      [
+       172,
+       1119,
+       73,
+       21
+      ],
+      [
+       185,
+       1144,
+       47,
+       11
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      169,
+      275
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "reading",
+      "once"
+     ],
+     "textes": {
+      "en": [
+       "reading",
+       "once"
+      ],
+      "fr": [
+       "lire",
+       "une fois"
+      ],
+      "de": [
+       "einmal",
+       "lesen"
+      ],
+      "es": [
+       "leer",
+       "una vez"
+      ],
+      "pt-BR": [
+       "ler",
+       "uma vez"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e27",
+     "boite": [
+      89,
+      1167,
+      66,
+      21
+     ],
+     "lignes": [
+      [
+       89,
+       1167,
+       66,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      66,
+      275
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "hoping"
+     ],
+     "textes": {
+      "en": [
+       "hoping"
+      ],
+      "fr": [
+       "espérer"
+      ],
+      "de": [
+       "hoffen"
+      ],
+      "es": [
+       "rezar"
+      ],
+      "pt-BR": [
+       "torcer"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e28",
+     "boite": [
+      409,
+      1161,
+      77,
+      41
+     ],
+     "lignes": [
+      [
+       422,
+       1161,
+       52,
+       20
+      ],
+      [
+       409,
+       1181,
+       77,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      372,
+      530
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "study",
+      "playlists"
+     ],
+     "textes": {
+      "en": [
+       "study",
+       "playlists"
+      ],
+      "fr": [
+       "playlists",
+       "de révision"
+      ],
+      "de": [
+       "Lern-",
+       "Playlists"
+      ],
+      "es": [
+       "playlists",
+       "para estudiar"
+      ],
+      "pt-BR": [
+       "playlists",
+       "de estudo"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e29",
+     "boite": [
+      267,
+      1240,
+      113,
+      21
+     ],
+     "lignes": [
+      [
+       267,
+       1240,
+       113,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      66,
+      530
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "highlighting"
+     ],
+     "textes": {
+      "en": [
+       "highlighting"
+      ],
+      "fr": [
+       "surligner"
+      ],
+      "de": [
+       "Markieren"
+      ],
+      "es": [
+       "subrayar"
+      ],
+      "pt-BR": [
+       "grifar"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "a30",
+     "boite": [
+      555,
+      254,
+      94,
+      23
+     ],
+     "lignes": [
+      [
+       555,
+       254,
+       94,
+       23
+      ]
+     ],
+     "alignement": "gauche",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      548,
+      1018
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "↑ Hard"
+     ],
+     "textes": {
+      "en": [
+       "↑ Hard"
+      ],
+      "fr": [
+       "↑ Difficile"
+      ],
+      "de": [
+       "↑ Schwer"
+      ],
+      "es": [
+       "↑ Difícil"
+      ],
+      "pt-BR": [
+       "↑ Difícil"
+      ]
+     }
+    },
+    {
+     "id": "a31",
+     "boite": [
+      555,
+      1233,
+      91,
+      29
+     ],
+     "lignes": [
+      [
+       555,
+       1233,
+       91,
+       29
+      ]
+     ],
+     "alignement": "gauche",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      548,
+      1018
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "↓ Easy"
+     ],
+     "textes": {
+      "en": [
+       "↓ Easy"
+      ],
+      "fr": [
+       "↓ Facile"
+      ],
+      "de": [
+       "↓ Leicht"
+      ],
+      "es": [
+       "↓ Fácil"
+      ],
+      "pt-BR": [
+       "↓ Fácil"
+      ]
+     }
+    },
+    {
+     "id": "fb",
+     "boite": [
+      63,
+      721,
+      181,
+      29
+     ],
+     "lignes": [
+      [
+       63,
+       721,
+       181,
+       29
+      ]
+     ],
+     "alignement": "gauche",
+     "couleur": "#b0544e",
+     "fond": "#f4f1ea",
+     "libre": [
+      58,
+      532
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "← Feels busy"
+     ],
+     "textes": {
+      "en": [
+       "← Feels busy"
+      ],
+      "fr": [
+       "← Juste occupé"
+      ],
+      "de": [
+       "← Nur beschäftigt"
+      ],
+      "es": [
+       "← Solo ocupado"
+      ],
+      "pt-BR": [
+       "← Só ocupado"
+      ]
+     }
+    },
+    {
+     "id": "as",
+     "boite": [
+      788,
+      721,
+      229,
+      29
+     ],
+     "lignes": [
+      [
+       788,
+       721,
+       229,
+       29
+      ]
+     ],
+     "alignement": "droite",
+     "couleur": "#4579a3",
+     "fond": "#f4f1ea",
+     "libre": [
+      548,
+      1022
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "Actually sticks →"
+     ],
+     "textes": {
+      "en": [
+       "Actually sticks →"
+      ],
+      "fr": [
+       "Ça reste vraiment →"
+      ],
+      "de": [
+       "Bleibt hängen →"
+      ],
+      "es": [
+       "Funciona →"
+      ],
+      "pt-BR": [
+       "Fica de verdade →"
+      ]
+     }
+    },
+    {
+     "id": "k0",
+     "boite": [
+      61,
+      219,
+      148,
+      12
+     ],
+     "lignes": [
+      [
+       61,
+       219,
+       148,
+       12
+      ]
+     ],
+     "alignement": "gauche",
+     "couleur": "#918e87",
+     "fond": "#f4f1ea",
+     "libre": [
+      58,
+      530
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "HARD & POINTLESS"
+     ],
+     "textes": {
+      "en": [
+       "HARD & POINTLESS"
+      ],
+      "fr": [
+       "DIFFICILE ET INUTILE"
+      ],
+      "de": [
+       "SCHWER & SINNLOS"
+      ],
+      "es": [
+       "DIFÍCIL E INÚTIL"
+      ],
+      "pt-BR": [
+       "DIFÍCIL E INÚTIL"
+      ]
+     }
+    },
+    {
+     "id": "k1",
+     "boite": [
+      878,
+      219,
+      142,
+      12
+     ],
+     "lignes": [
+      [
+       878,
+       219,
+       142,
+       12
+      ]
+     ],
+     "alignement": "droite",
+     "couleur": "#918e87",
+     "fond": "#f4f1ea",
+     "libre": [
+      550,
+      1022
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "HARD & WORTH IT"
+     ],
+     "textes": {
+      "en": [
+       "HARD & WORTH IT"
+      ],
+      "fr": [
+       "DIFFICILE MAIS UTILE"
+      ],
+      "de": [
+       "SCHWER & LOHNT SICH"
+      ],
+      "es": [
+       "DIFÍCIL PERO VALE"
+      ],
+      "pt-BR": [
+       "DIFÍCIL MAS VALE"
+      ]
+     }
+    },
+    {
+     "id": "k2",
+     "boite": [
+      61,
+      1285,
+      144,
+      12
+     ],
+     "lignes": [
+      [
+       61,
+       1285,
+       144,
+       12
+      ]
+     ],
+     "alignement": "gauche",
+     "couleur": "#918e87",
+     "fond": "#f4f1ea",
+     "libre": [
+      58,
+      530
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "EASY & POINTLESS"
+     ],
+     "textes": {
+      "en": [
+       "EASY & POINTLESS"
+      ],
+      "fr": [
+       "FACILE ET INUTILE"
+      ],
+      "de": [
+       "LEICHT & SINNLOS"
+      ],
+      "es": [
+       "FÁCIL E INÚTIL"
+      ],
+      "pt-BR": [
+       "FÁCIL E INÚTIL"
+      ]
+     }
+    },
+    {
+     "id": "k3",
+     "boite": [
+      882,
+      1285,
+      138,
+      12
+     ],
+     "lignes": [
+      [
+       882,
+       1285,
+       138,
+       12
+      ]
+     ],
+     "alignement": "droite",
+     "couleur": "#918e87",
+     "fond": "#f4f1ea",
+     "libre": [
+      550,
+      1022
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "EASY & WORTH IT"
+     ],
+     "textes": {
+      "en": [
+       "EASY & WORTH IT"
+      ],
+      "fr": [
+       "FACILE ET UTILE"
+      ],
+      "de": [
+       "LEICHT & LOHNT SICH"
+      ],
+      "es": [
+       "FÁCIL Y VALE"
+      ],
+      "pt-BR": [
+       "FÁCIL E VALE"
+      ]
+     }
+    },
+    {
+     "id": "ti",
+     "boite": [
+      64,
+      127,
+      615,
+      61
+     ],
+     "lignes": [
+      [
+       64,
+       127,
+       615,
+       61
+      ]
+     ],
+     "alignement": "gauche",
+     "couleur": "#121110",
+     "fond": "#f4f1ea",
+     "libre": [
+      40,
+      1040
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "prove me wrong"
+     ],
+     "textes": {
+      "en": [
+       "prove me wrong"
+      ],
+      "fr": [
+       "prouve-moi le contraire"
+      ],
+      "de": [
+       "beweis mir das Gegenteil"
+      ],
+      "es": [
+       "demuéstrame lo contrario"
+      ],
+      "pt-BR": [
+       "me prove o contrário"
+      ]
+     }
+    },
+    {
+     "id": "app",
+     "boite": [
+      826,
+      1151,
+      145,
+      42
+     ],
+     "lignes": [
+      [
+       852,
+       1151,
+       94,
+       20
+      ],
+      [
+       826,
+       1171,
+       145,
+       22
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#1f1e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      790,
+      1030
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "lock apps",
+      "while studying"
+     ],
+     "textes": {},
+     "taille": 21
+    },
+    {
+     "id": "x1",
+     "boite": [
+      430,
+      1356,
+      225,
+      64
+     ],
+     "lignes": [
+      [
+       430,
+       1356,
+       225,
+       30
+      ],
+      [
+       430,
+       1386,
+       225,
+       30
+      ],
+      [
+       430,
+       1416,
+       225,
+       4
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#111111",
+     "fond": "#f4f1ea",
+     "libre": [
+      0,
+      1080
+     ],
+     "probable": "autre",
+     "action": "effacer",
+     "en": [],
+     "textes": {}
+    }
+   ]
+  }
+ ],
+ "notes": "17/12, graphique 2×2 de @usefixate « 31 most overpowered study methods » (41,9 k vues), boîtes à la main mesurées sur les pixels : leur « f. lock apps while studying » devient l'élément Sophia, « f. check bio » effacé. Langues en, fr, de, es, pt-BR."
+}

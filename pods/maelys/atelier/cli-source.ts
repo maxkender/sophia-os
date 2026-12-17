@@ -59,13 +59,14 @@ for (const f of fichiers.sort((a, b) => num(a) - num(b))) {
     console.log(`images/source/${id}/${n}.jpg (${img.width} × ${img.height} recadrée à ${L} × ${H} dans son fond uni : ${y0} px en haut, ${exces - y0} en bas)`);
     continue;
   }
-  // Ses photos à texte incrusté (en largeur, 4:3 : « mes habitudes chelou… ») : gardées à leur taille, telles
+  // Ses photos à texte incrusté (en largeur, 4:3 : « mes habitudes chelou… » ; ou en 9:16 et 3:4 : ses listes de
+  // produits) : gardées à leur taille, telles
   // quelles (gabarit « photo » : `npm run effacer` en retire ses textes, le rendu les pose à cette taille).
-  if (img.width > img.height) {
+  if (img.width > img.height || (!courte && Math.abs(img.width / img.height - L / H) > 0.01)) {
     const c = createCanvas(img.width, img.height);
     c.getContext("2d").drawImage(img, 0, 0);
     writeFileSync(join(dossier, `${n}.jpg`), retirerMetadonnees(c.toBuffer("image/jpeg", 95)));
-    console.log(`images/source/${id}/${n}.jpg (${img.width} × ${img.height}, sa photo en largeur, telle quelle : gabarit « photo »)`);
+    console.log(`images/source/${id}/${n}.jpg (${img.width} × ${img.height}, telle quelle : gabarit « photo »)`);
     continue;
   }
   if (!courte && Math.abs(img.width / img.height - L / H) > 0.01) {

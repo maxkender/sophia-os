@@ -27,15 +27,30 @@ for (const f of fichiers.sort((a, b) => num(a) - num(b))) {
   const n = num(f);
   const img = await loadImage(readFileSync(join(cache, f)));
   const r = img.height / img.width;
-  const hauteur = Math.abs(r - 16 / 9) < 0.02 ? H : 0;
-  if (!hauteur) {
-    console.warn(`slide ${n} : ${img.width} × ${img.height}, pas en 9:16 : ignorée`);
-    continue;
-  }
+  const hauteur = H;
   const c = createCanvas(L, hauteur);
   const ctx = c.getContext("2d");
   ctx.imageSmoothingQuality = "high";
-  ctx.drawImage(img, 0, 0, L, hauteur);
+  if (Math.abs(r - 16 / 9) < 0.02) ctx.drawImage(img, 0, 0, L, hauteur);
+  else {
+    // Pas en 9:16 (ses captures de checklist iOS, ses photos) : posée au centre, comme TikTok
+    // l'affiche, sur la couleur de son pourtour s'il est uni, sinon sur le noir de TikTok.
+    const k = Math.min(L / img.width, H / img.height);
+    const w = Math.round(img.width * k), h = Math.round(img.height * k);
+    const t = createCanvas(img.width, img.height);
+    const tc = t.getContext("2d");
+    tc.drawImage(img, 0, 0);
+    const d = tc.getImageData(0, 0, img.width, img.height).data;
+    const pts: number[][] = [];
+    for (let x = 0; x < img.width; x += 4) for (const y of [1, img.height - 2]) { const p = (y * img.width + x) * 4; pts.push([d[p], d[p + 1], d[p + 2]]); }
+    for (let y = 0; y < img.height; y += 4) for (const x of [1, img.width - 2]) { const p = (y * img.width + x) * 4; pts.push([d[p], d[p + 1], d[p + 2]]); }
+    const med = [0, 1, 2].map((i) => pts.map((v) => v[i]).sort((a, b) => a - b)[pts.length >> 1]);
+    const uni = pts.filter((v) => Math.abs(v[0] - med[0]) + Math.abs(v[1] - med[1]) + Math.abs(v[2] - med[2]) < 30).length > pts.length * 0.95;
+    ctx.fillStyle = uni ? `rgb(${med.join(",")})` : "#000000";
+    ctx.fillRect(0, 0, L, H);
+    ctx.drawImage(img, (L - w) / 2, (H - h) / 2, w, h);
+    console.warn(`slide ${n} : ${img.width} × ${img.height}, pas en 9:16 : posée au centre sur ${uni ? `son pourtour rgb(${med.join(",")})` : "le noir de TikTok"}`);
+  }
   writeFileSync(join(dossier, `${n}.jpg`), retirerMetadonnees(c.toBuffer("image/jpeg", 95)));
   console.log(`images/source/${id}/${n}.jpg (${L} × ${hauteur}${img.width !== L ? `, ramenée de ${img.width} × ${img.height}` : ""})`);
 }

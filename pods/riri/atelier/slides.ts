@@ -66,6 +66,10 @@ export type Bloc = {
   souligne?: [number, number];
   /** La zone de SON texte, effacée (repeinte de son fond) avant d'écrire le nôtre. */
   zone: Box;
+  /** Sa police : « serif » (défaut, son Serif TikTok en Source Serif 4 Black) ou « inter » (ses captures iOS : Inter Regular). */
+  police?: "serif" | "inter";
+  /** « centre » (défaut, centré sur `cx`) ou « gauche » (ses listes iOS : chaque ligne commence à `cx`). */
+  aligne?: "centre" | "gauche";
 };
 export type Slide = {
   /** Sa slide (images/source/<son post>/<n>.jpg) : gardée entière, seuls ses textes changent ; « blanc » : la slide Calyra, sur son blanc uni. */
@@ -73,6 +77,8 @@ export type Slide = {
   blocs: Bloc[];
   /** D'autres zones à elle, effacées de la même façon (son pseudo « ♡ ririlvrx ♡ », toujours). */
   effacer?: Box[];
+  /** Sa capture de checklist iOS (noire, posée au centre) : elle ne porte pas son pseudo. */
+  sans_pseudo?: boolean;
   /** La slide Calyra : de vraies photos de la banque de l'OS (cadre [x, y, l, h], recadrage, coins arrondis). */
   photos?: Photo[];
   /** La slide Calyra : la carte (x, y de son coin, largeur), la colonne entourée, ses libellés par langue. */
@@ -164,7 +170,7 @@ function lireMarques(t: string): Car[] {
   return out;
 }
 
-const fonte = (_b: Bloc, taille: number) => `${taille}px "${POLICE.texte}"`;
+const fonte = (b: Bloc, taille: number) => `${taille}px "${b.police === "inter" ? POLICE.ios : POLICE.texte}"`;
 function mesure(ctx: SKRSContext2D, s: string, b: Bloc, taille: number): number {
   ctx.font = fonte(b, taille);
   return ctx.measureText(s).width;
@@ -207,7 +213,7 @@ function ecrire(ctx: SKRSContext2D, ligne: Ligne, b: Bloc, base: number, taille:
   if (!ligne.length) return;
   const s = chaine(ligne);
   const largeur = mesure(ctx, s, b, taille);
-  const x0 = b.cx - largeur / 2;
+  const x0 = b.aligne === "gauche" ? b.cx : b.cx - largeur / 2;
   ctx.save();
   ctx.font = fonte(b, taille);
   ctx.textBaseline = "alphabetic";

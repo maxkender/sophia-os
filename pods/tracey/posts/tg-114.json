@@ -12,10 +12,32 @@
  },
  "notes": "Remake d'un post prouvé de @thementalhealthmouse (gabarit carte, ses illustrations remplacées, sa souris jamais reprise) : « 5 Signs You Haven't Been Happy In A While », 13400 vues (17/12). Slide Calyra (repas 14141eb5, sans logo ni « pro tip ») et slide Artura (tableau a-cascade) ajoutées ; ses items gardés.",
  "titre": {
-  "en": "5 Signs You Haven't Been Happy In A While"
+  "en": "5 Signs You Haven't Been Happy In A While",
+  "bg": "5 признака, че отдавна не си щастлив",
+  "cs": "5 znamení, že jsi dlouho nebyl šťastný",
+  "de": "5 Anzeichen, dass du länger nicht glücklich warst",
+  "es-419": "5 señales de que llevas un tiempo sin ser feliz",
+  "fr": "5 signes que tu n'es pas heureux depuis un moment",
+  "hu": "5 jel, hogy már régen nem voltál boldog",
+  "it": "5 segnali che non sei felice da un po'",
+  "lv": "5 pazīmes, ka sen neesi bijis laimīgs",
+  "pt-BR": "5 sinais de que você não é feliz há um tempo",
+  "sr": "5 znakova da dugo nisi bio srećan",
+  "tr": "Uzun süredir mutlu olmadığının 5 işareti"
  },
  "legendes": {
-  "en": "#happiness #depression #signs #mentalhealth #psychology"
+  "en": "#happiness #depression #signs #mentalhealth #psychology",
+  "bg": "#щастие #депресия #признаци #психичноздраве #психология",
+  "cs": "#štěstí #deprese #znamení #duševnízdraví #psychologie",
+  "de": "#glueck #depression #anzeichen #psychischegesundheit #psychologie",
+  "es-419": "#felicidad #depresion #senales #saludmental #psicologia",
+  "fr": "#bonheur #depression #signes #santementale #psychologie",
+  "hu": "#boldogság #depresszió #jelek #mentálishigiéné #pszichológia",
+  "it": "#felicita #depressione #segnali #saluteMentale #psicologia",
+  "lv": "#laime #depresija #pazīmes #garīgāveselība #psiholoģija",
+  "pt-BR": "#felicidade #depressao #sinais #saudemental #psicologia",
+  "sr": "#sreca #depresija #znakovi #mentalnozdravlje #psihologija",
+  "tr": "#mutluluk #depresyon #belirtiler #ruhsağlığı #psikoloji"
  },
  "banque": {
   "images/banque/repas-114.jpg": "14141eb5-d602-41ec-ab4d-8705da642511",
@@ -27,6 +49,39 @@
    "photo": "images/photos/ic114-0.jpg",
    "en": {
     "titre": "5 Signs You Haven't Been Happy In A While"
+   },
+   "bg": {
+    "titre": "5 признака, че отдавна не си щастлив"
+   },
+   "cs": {
+    "titre": "5 znamení, že jsi dlouho nebyl šťastný"
+   },
+   "de": {
+    "titre": "5 Anzeichen, dass du länger nicht glücklich warst"
+   },
+   "es-419": {
+    "titre": "5 señales de que llevas un tiempo sin ser feliz"
+   },
+   "fr": {
+    "titre": "5 signes que tu n'es pas heureux depuis un moment"
+   },
+   "hu": {
+    "titre": "5 jel, hogy már régen nem voltál boldog"
+   },
+   "it": {
+    "titre": "5 segnali che non sei felice da un po'"
+   },
+   "lv": {
+    "titre": "5 pazīmes, ka sen neesi bijis laimīgs"
+   },
+   "pt-BR": {
+    "titre": "5 sinais de que você não é feliz há um tempo"
+   },
+   "sr": {
+    "titre": "5 znakova da dugo nisi bio srećan"
+   },
+   "tr": {
+    "titre": "Uzun süredir mutlu olmadığının 5 işareti"
    }
   },
   {
@@ -40,6 +95,83 @@
     "accroche": "",
     "colonne": [
      "¶ Days blend into each other. You wake up, handle your responsibilities, and go to sleep. Nothing is miserable; you just don't feel much joy."
+    ]
+   },
+   "bg": {
+    "nom": "Не помниш кога за последно си бил развълнуван",
+    "accroche": "",
+    "colonne": [
+     "¶ Дните се сливат. Ставаш, вършиш задълженията си и лягаш. Нищо не е ужасно, просто не усещаш радост."
+    ]
+   },
+   "cs": {
+    "nom": "Nepamatuješ si, kdy jsi byl nadšený",
+    "accroche": "",
+    "colonne": [
+     "¶ Dny splývají. Vstaneš, zvládneš povinnosti a jdeš spát. Nic není hrozné, jen necítíš moc radosti."
+    ]
+   },
+   "de": {
+    "nom": "Du weißt nicht mehr, wann du dich zuletzt gefreut hast",
+    "accroche": "",
+    "colonne": [
+     "¶ Die Tage verschwimmen. Du stehst auf, erledigst deine Pflichten und gehst schlafen. Nichts ist schlimm, du spürst nur kaum noch Freude."
+    ]
+   },
+   "es-419": {
+    "nom": "No recuerdas la última vez que te ilusionaste",
+    "accroche": "",
+    "colonne": [
+     "¶ Los días se mezclan. Te levantas, cumples con tus responsabilidades y te duermes. Nada es terrible; simplemente sientes poca alegría."
+    ]
+   },
+   "fr": {
+    "nom": "Tu ne te souviens plus de ta dernière vraie joie",
+    "accroche": "",
+    "colonne": [
+     "¶ Les jours se confondent. Tu te lèves, tu gères tes responsabilités, tu te couches. Rien n'est affreux ; tu ne ressens juste plus beaucoup de joie."
+    ]
+   },
+   "hu": {
+    "nom": "Nem emlékszel az utolsó lelkesedésre",
+    "accroche": "",
+    "colonne": [
+     "¶ A napok összefolynak. Felkelsz, elvégzed a dolgod, lefekszel. Semmi nem szörnyű, csak kevés az öröm."
+    ]
+   },
+   "it": {
+    "nom": "Non ricordi l'ultima volta che ti sei entusiasmato",
+    "accroche": "",
+    "colonne": [
+     "¶ I giorni si confondono. Ti svegli, sbrighi le tue responsabilità e vai a dormire. Niente è terribile; semplicemente senti poca gioia."
+    ]
+   },
+   "lv": {
+    "nom": "Neatceries, kad pēdējoreiz bija prieks",
+    "accroche": "",
+    "colonne": [
+     "¶ Dienas saplūst. Piecelies, tiec galā ar pienākumiem un ej gulēt. Nekas nav briesmīgs, vienkārši jūti maz prieka."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Não lembra da última empolgação",
+    "accroche": "",
+    "colonne": [
+     "¶ Os dias se misturam. Você acorda, cuida das suas obrigações e vai dormir. Nada é horrível; só falta alegria."
+    ]
+   },
+   "sr": {
+    "nom": "Ne sećaš se poslednjeg oduševljenja",
+    "accroche": "",
+    "colonne": [
+     "¶ Dani se stapaju. Ustaneš, odradiš obaveze i odeš na spavanje. Ništa nije strašno, samo fali radosti."
+    ]
+   },
+   "tr": {
+    "nom": "Son heyecanını hatırlamıyorsun",
+    "accroche": "",
+    "colonne": [
+     "¶ Günler birbirine karışıyor. Kalkıyor, işlerini hallediyor, yatıyorsun. Hiçbir şey berbat değil; sadece neşe az."
     ]
    }
   },
@@ -58,6 +190,116 @@
      "I look at my meals with the calyra app, and adding one colourful thing is a start."
     ],
     "chute": "Enjoying food again is a gentle first step."
+   },
+   "bg": {
+    "nom": "Спрял си да се радваш на храната",
+    "accroche": "",
+    "colonne": [
+     "¶ Храненето става задача, нещо бързо между другото.",
+     "Ядеш все същото или каквото е наблизо.",
+     "Гледам храната си с приложението calyra и един цветен елемент вече е начало."
+    ],
+    "chute": "Радостта от храната е нежна първа стъпка."
+   },
+   "cs": {
+    "nom": "Přestal ses těšit z jídla",
+    "accroche": "",
+    "colonne": [
+     "¶ Jídlo je úkol, něco rychlého mezi jinými úkoly.",
+     "Jíš pořád to samé nebo co je po ruce.",
+     "V aplikaci calyra se dívám na svá jídla a jedna barevná věc navíc je začátek."
+    ],
+    "chute": "Radost z jídla je jemný první krok."
+   },
+   "de": {
+    "nom": "Essen macht dir keine Freude mehr",
+    "accroche": "",
+    "colonne": [
+     "¶ Mahlzeiten werden zur Aufgabe, etwas Schnelles zwischendurch.",
+     "Immer dasselbe oder einfach, was da ist.",
+     "Ich schaue meine Mahlzeiten mit der calyra-App an, und etwas Buntes dazuzutun ist ein Anfang."
+    ],
+    "chute": "Wieder Freude am Essen ist ein sanfter erster Schritt."
+   },
+   "es-419": {
+    "nom": "Ya no disfrutas comer",
+    "accroche": "",
+    "colonne": [
+     "¶ Las comidas son una tarea, algo rápido entre otras cosas.",
+     "Siempre lo mismo, o lo que haya a mano.",
+     "Miro mis comidas con la app calyra, y sumar algo de color ya es un comienzo."
+    ],
+    "chute": "Volver a disfrutar la comida es un primer paso amable."
+   },
+   "fr": {
+    "nom": "Tu n'aimes plus manger",
+    "accroche": "",
+    "colonne": [
+     "¶ Les repas deviennent une corvée, un truc rapide entre deux tâches.",
+     "Toujours la même chose, ou ce qu'on a sous la main.",
+     "Je regarde mes repas avec l'appli calyra, et ajouter une touche de couleur, c'est un début."
+    ],
+    "chute": "Retrouver le plaisir de manger, un premier pas en douceur."
+   },
+   "hu": {
+    "nom": "Már nem élvezed az evést",
+    "accroche": "",
+    "colonne": [
+     "¶ Az étkezés feladattá válik, valami gyors a többi feladat között.",
+     "Mindig ugyanazt eszed, vagy ami éppen kéznél van.",
+     "A calyra alkalmazással nézem az étkezéseimet, és egy színes dolog hozzáadása már kezdet."
+    ],
+    "chute": "Az evés örömének visszatérése szelíd első lépés."
+   },
+   "it": {
+    "nom": "Non ti piace più mangiare",
+    "accroche": "",
+    "colonne": [
+     "¶ I pasti diventano un compito, qualcosa di veloce tra altre cose.",
+     "Sempre lo stesso, o quello che c'è.",
+     "Guardo i miei pasti con l'app calyra, e aggiungere una cosa colorata è un inizio."
+    ],
+    "chute": "Ritrovare il piacere del cibo è un primo passo gentile."
+   },
+   "lv": {
+    "nom": "Esi pārstājis priecāties par ēdienu",
+    "accroche": "",
+    "colonne": [
+     "¶ Ēšana kļūst par uzdevumu, ātri starp citiem darbiem.",
+     "Ēd vienu un to pašu vai to, kas pa rokai.",
+     "Lietotnē calyra skatos savas maltītes, un viena košāka lieta jau ir sākums."
+    ],
+    "chute": "Prieks par ēdienu ir maigs pirmais solis."
+   },
+   "pt-BR": {
+    "nom": "Você parou de gostar de comer",
+    "accroche": "",
+    "colonne": [
+     "¶ As refeições viram tarefa, algo rápido entre outras tarefas.",
+     "Comer sempre a mesma coisa, ou o que estiver perto.",
+     "Olho minhas refeições com o app calyra, e acrescentar algo colorido já é um começo."
+    ],
+    "chute": "Voltar a gostar de comer é um primeiro passo gentil."
+   },
+   "sr": {
+    "nom": "Prestao si da uživaš u hrani",
+    "accroche": "",
+    "colonne": [
+     "¶ Obroci postaju zadatak, nešto brzo između drugih zadataka.",
+     "Jedeš isto, ili šta je najbliže.",
+     "Gledam svoje obroke aplikacijom calyra, i dodavanje jedne šarene stvari je početak."
+    ],
+    "chute": "Ponovo uživati u hrani je blag prvi korak."
+   },
+   "tr": {
+    "nom": "Yemekten keyif almıyorsun",
+    "accroche": "",
+    "colonne": [
+     "¶ Öğünler bir göreve, diğer işlerin arasında hızlı bir şeye dönüşür.",
+     "Hep aynı şeyi ya da en yakındakini yemek.",
+     "Öğünlerime calyra uygulamasıyla bakıyorum, renkli bir şey eklemek bile bir başlangıç."
+    ],
+    "chute": "Yemekten yeniden keyif almak nazik bir ilk adımdır."
    }
   },
   {
@@ -72,6 +314,83 @@
     "colonne": [
      "¶ You've stopped expecting much from life. Surviving the day has quietly replaced enjoying it."
     ]
+   },
+   "bg": {
+    "nom": "Свикнал си просто да оцеляваш",
+    "accroche": "",
+    "colonne": [
+     "¶ Спрял си да очакваш много от живота. Оцеляването е тихо заместило радостта."
+    ]
+   },
+   "cs": {
+    "nom": "Zvykl sis jen přežívat",
+    "accroche": "",
+    "colonne": [
+     "¶ Přestal jsi od života moc čekat. Přežití tiše nahradilo užívání si."
+    ]
+   },
+   "de": {
+    "nom": "Du hast dich ans bloße Durchkommen gewöhnt",
+    "accroche": "",
+    "colonne": [
+     "¶ Du erwartest nicht mehr viel vom Leben. Den Tag zu überstehen hat leise das Genießen ersetzt."
+    ]
+   },
+   "es-419": {
+    "nom": "Te acostumbraste a ir tirando",
+    "accroche": "",
+    "colonne": [
+     "¶ Ya no esperas mucho de la vida. Sobrevivir el día reemplazó en silencio el disfrutarlo."
+    ]
+   },
+   "fr": {
+    "nom": "Tu t'es habitué à simplement tenir",
+    "accroche": "",
+    "colonne": [
+     "¶ Tu n'attends plus grand-chose de la vie. Survivre à la journée a discrètement remplacé l'envie d'en profiter."
+    ]
+   },
+   "hu": {
+    "nom": "Megszoktad, hogy csak vagy valahogy",
+    "accroche": "",
+    "colonne": [
+     "¶ Már nem vársz sokat az élettől. A nap túlélése csendben felváltotta az élvezetet."
+    ]
+   },
+   "it": {
+    "nom": "Ti sei abituato ad andare avanti e basta",
+    "accroche": "",
+    "colonne": [
+     "¶ Non ti aspetti più molto dalla vita. Sopravvivere alla giornata ha sostituito piano piano il goderne."
+    ]
+   },
+   "lv": {
+    "nom": "Esi pieradis vienkārši tikt cauri",
+    "accroche": "",
+    "colonne": [
+     "¶ Esi pārstājis daudz gaidīt no dzīves. Izdzīvošana klusi aizstājusi baudīšanu."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Você se acostumou a só ir levando",
+    "accroche": "",
+    "colonne": [
+     "¶ Você parou de esperar muito da vida. Sobreviver ao dia substituiu discretamente o prazer de viver."
+    ]
+   },
+   "sr": {
+    "nom": "Navikao si da samo izdržavaš",
+    "accroche": "",
+    "colonne": [
+     "¶ Prestao si da očekuješ mnogo od života. Preživljavanje dana tiho je zamenilo uživanje."
+    ]
+   },
+   "tr": {
+    "nom": "Sadece idare etmeye alıştın",
+    "accroche": "",
+    "colonne": [
+     "¶ Hayattan pek bir şey beklemez oldun. Günü atlatmak, keyif almanın yerini sessizce aldı."
+    ]
    }
   },
   {
@@ -85,6 +404,83 @@
     "accroche": "",
     "colonne": [
      "¶ You have less patience and feel drained by things that never used to bother you. Sometimes irritability is what unresolved sadness looks like."
+    ]
+   },
+   "bg": {
+    "nom": "Дреболиите те дразнят повече от нужното",
+    "accroche": "",
+    "colonne": [
+     "¶ Имаш по-малко търпение и те изтощават неща, които не са те притеснявали. Понякога раздразнителността е неразрешена тъга."
+    ]
+   },
+   "cs": {
+    "nom": "Maličkosti tě dráždí víc, než by měly",
+    "accroche": "",
+    "colonne": [
+     "¶ Máš míň trpělivosti a vyčerpávají tě věci, které ti dřív nevadily. Podrážděnost je někdy nevyřešený smutek."
+    ]
+   },
+   "de": {
+    "nom": "Kleinigkeiten nerven dich mehr als früher",
+    "accroche": "",
+    "colonne": [
+     "¶ Du hast weniger Geduld und bist von Dingen erschöpft, die dich nie gestört haben. Manchmal ist Gereiztheit ungelöste Traurigkeit."
+    ]
+   },
+   "es-419": {
+    "nom": "Las pequeñeces te irritan más de lo debido",
+    "accroche": "",
+    "colonne": [
+     "¶ Tienes menos paciencia y te agotan cosas que antes no te molestaban. A veces la irritabilidad es tristeza sin resolver."
+    ]
+   },
+   "fr": {
+    "nom": "Les petites choses t'irritent plus qu'avant",
+    "accroche": "",
+    "colonne": [
+     "¶ Tu as moins de patience et tu t'épuises pour des choses qui ne te dérangeaient jamais. Parfois, l'irritabilité, c'est de la tristesse non réglée."
+    ]
+   },
+   "hu": {
+    "nom": "A kis dolgok jobban idegesítenek",
+    "accroche": "",
+    "colonne": [
+     "¶ Kevesebb a türelmed, és olyan dolgok merítenek le, amik régen nem zavartak. Néha az ingerlékenység a megoldatlan szomorúság arca."
+    ]
+   },
+   "it": {
+    "nom": "Le piccole cose ti irritano più del dovuto",
+    "accroche": "",
+    "colonne": [
+     "¶ Hai meno pazienza e ti svuotano cose che prima non ti disturbavano. A volte l'irritabilità è tristezza non risolta."
+    ]
+   },
+   "lv": {
+    "nom": "Sīkumi kaitina vairāk nekā vajadzētu",
+    "accroche": "",
+    "colonne": [
+     "¶ Esi mazāk pacietīgs un nogurdina lietas, kas agrāk netraucēja. Dažkārt aizkaitinājums ir neizdziedēta skumjas."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Coisas pequenas irritam demais",
+    "accroche": "",
+    "colonne": [
+     "¶ Você tem menos paciência e se sente esgotado por coisas que nunca incomodaram. Às vezes a irritação é a cara da tristeza não resolvida."
+    ]
+   },
+   "sr": {
+    "nom": "Sitnice te nerviraju previše",
+    "accroche": "",
+    "colonne": [
+     "¶ Imaš manje strpljenja i iscrpljuju te stvari koje ranije nisu smetale. Ponekad je razdražljivost lice nerešene tuge."
+    ]
+   },
+   "tr": {
+    "nom": "Küçük şeyler fazla sinirlendiriyor",
+    "accroche": "",
+    "colonne": [
+     "¶ Sabrın azaldı ve eskiden rahatsız etmeyen şeyler seni yoruyor. Bazen sinirlilik, çözülmemiş üzüntünün yüzüdür."
     ]
    }
   },
@@ -102,6 +498,105 @@
      "No goal, just colours and a story.",
      "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
     ]
+   },
+   "bg": {
+    "nom": "Малка искра отново",
+    "accroche": "",
+    "colonne": [
+     "¶ Няколко минути пред картина могат да върнат малко любопитство.",
+     "Без цел, само цветове и история.",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му, със zoom върху детайлите, които иначе би изпуснал"
+    ]
+   },
+   "cs": {
+    "nom": "Malá jiskra znovu",
+    "accroche": "",
+    "colonne": [
+     "¶ Pár minut u obrazu může vrátit trochu zvědavosti.",
+     "Bez cíle, jen barvy a příběh.",
+     "_tip_: používám aplikaci artura, každý den jedno dílo s příběhem a přiblížením detailů, kterých bys jinak nevšiml"
+    ]
+   },
+   "de": {
+    "nom": "Einen kleinen Funken wiederfinden",
+    "accroche": "",
+    "colonne": [
+     "¶ Ein paar Minuten vor einem Gemälde können etwas Neugier zurückbringen.",
+     "Ohne Ziel, nur Farben und eine Geschichte.",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ]
+   },
+   "es-419": {
+    "nom": "Encontrar una pequeña chispa otra vez",
+    "accroche": "",
+    "colonne": [
+     "¶ Mirar un cuadro unos minutos puede devolver algo de curiosidad.",
+     "Sin meta, solo colores y una historia.",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ]
+   },
+   "fr": {
+    "nom": "Retrouver une petite étincelle",
+    "accroche": "",
+    "colonne": [
+     "¶ Regarder un tableau quelques minutes peut raviver un peu de curiosité.",
+     "Sans but, juste des couleurs et une histoire.",
+     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+    ]
+   },
+   "hu": {
+    "nom": "Egy kis szikra újra",
+    "accroche": "",
+    "colonne": [
+     "¶ Pár perc festménynézés visszahozhat egy kis kíváncsiságot.",
+     "Cél nélkül, csak színek és egy történet.",
+     "_pro tip_: az artura alkalmazást használom, napi egy műalkotás a történetével, ráközelítve a részletekre, amiket kihagynál"
+    ]
+   },
+   "it": {
+    "nom": "Ritrovare una piccola scintilla",
+    "accroche": "",
+    "colonne": [
+     "¶ Guardare un quadro per qualche minuto può riportare un po' di curiosità.",
+     "Senza scopo, solo colori e una storia.",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ]
+   },
+   "lv": {
+    "nom": "Maza dzirkstele atkal",
+    "accroche": "",
+    "colonne": [
+     "¶ Dažas minūtes pie gleznas var atgriezt nedaudz ziņkāres.",
+     "Bez mērķa, tikai krāsas un stāsts.",
+     "_padoms_: lietoju artura, katru dienu viens mākslas darbs ar savu stāstu, pietuvinot detaļas, ko citādi palaistu garām"
+    ]
+   },
+   "pt-BR": {
+    "nom": "Reencontrar uma pequena faísca",
+    "accroche": "",
+    "colonne": [
+     "¶ Olhar uma pintura por alguns minutos pode trazer um pouco de curiosidade de volta.",
+     "Sem meta, só cores e uma história.",
+     "_dica_: eu uso o artura, uma obra por dia com a sua história, aproximando os detalhes que você perderia"
+    ]
+   },
+   "sr": {
+    "nom": "Ponovo mala iskra",
+    "accroche": "",
+    "colonne": [
+     "¶ Nekoliko minuta gledanja slike može vratiti malo radoznalosti.",
+     "Bez cilja, samo boje i priča.",
+     "_pro tip_: koristim aplikaciju artura, jedno delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+    ]
+   },
+   "tr": {
+    "nom": "Yeniden küçük bir kıvılcım",
+    "accroche": "",
+    "colonne": [
+     "¶ Birkaç dakika bir tabloya bakmak biraz merakı geri getirebilir.",
+     "Hedef yok, sadece renkler ve bir hikâye.",
+     "_ipucu_: artura kullanıyorum, her gün bir eser ve hikayesi, kaçıracağın detaylara yakınlaşarak"
+    ]
    }
   },
   {
@@ -115,6 +610,83 @@
     "accroche": "",
     "colonne": [
      "¶ You miss who you used to be and the things you used to enjoy. You miss yourself, even though you're still here."
+    ]
+   },
+   "bg": {
+    "nom": "Мислиш за миналото повече, отколкото живееш",
+    "accroche": "",
+    "colonne": [
+     "¶ Липсва ти кой си бил и какво си обичал. Липсваш си на себе си, макар да си тук."
+    ]
+   },
+   "cs": {
+    "nom": "Vzpomínáš víc, než žiješ",
+    "accroche": "",
+    "colonne": [
+     "¶ Chybí ti, kým jsi býval, a to, co tě bavilo. Chybíš sám sobě, i když tu jsi."
+    ]
+   },
+   "de": {
+    "nom": "Du denkst mehr zurück, als du genießt",
+    "accroche": "",
+    "colonne": [
+     "¶ Du vermisst, wer du warst und was du gern gemacht hast. Du vermisst dich selbst, obwohl du noch da bist."
+    ]
+   },
+   "es-419": {
+    "nom": "Piensas más en el pasado que en el presente",
+    "accroche": "",
+    "colonne": [
+     "¶ Extrañas a quien eras y lo que disfrutabas. Te extrañas a ti, aunque sigas aquí."
+    ]
+   },
+   "fr": {
+    "nom": "Tu repenses plus au passé que tu ne profites",
+    "accroche": "",
+    "colonne": [
+     "¶ Tu regrettes qui tu étais et ce que tu aimais. Tu te manques à toi-même, alors que tu es toujours là."
+    ]
+   },
+   "hu": {
+    "nom": "Többet emlékezel, mint élvezel",
+    "accroche": "",
+    "colonne": [
+     "¶ Hiányzik, aki voltál, és amit szerettél csinálni. Hiányzol magadnak, pedig itt vagy."
+    ]
+   },
+   "it": {
+    "nom": "Ripensi al passato più di quanto vivi il presente",
+    "accroche": "",
+    "colonne": [
+     "¶ Ti manca chi eri e le cose che ti piacevano. Ti manchi, anche se sei ancora qui."
+    ]
+   },
+   "lv": {
+    "nom": "Vairāk atceries nekā dzīvo",
+    "accroche": "",
+    "colonne": [
+     "¶ Pietrūkst tā, kas biji un kas tev patika. Pietrūksti pats sev, kaut esi šeit."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Você vive mais de lembranças",
+    "accroche": "",
+    "colonne": [
+     "¶ Você sente falta de quem era e do que gostava. Sente falta de si mesmo, mesmo estando aqui."
+    ]
+   },
+   "sr": {
+    "nom": "Više se sećaš nego što uživaš",
+    "accroche": "",
+    "colonne": [
+     "¶ Nedostaje ti ko si bio i ono u čemu si uživao. Nedostaješ sebi, iako si tu."
+    ]
+   },
+   "tr": {
+    "nom": "Yaşamaktan çok hatırlıyorsun",
+    "accroche": "",
+    "colonne": [
+     "¶ Eski halini ve keyif aldığın şeyleri özlüyorsun. Buradayken bile kendini özlüyorsun."
     ]
    }
   },
@@ -131,6 +703,94 @@
      "¶ You ignore messages and avoid making plans, not because you enjoy being alone, but because pretending to be okay feels exhausting."
     ],
     "chute": "This is not a diagnosis. If it sounds like you, talk to someone you trust or a professional."
+   },
+   "bg": {
+    "nom": "Изолираш се повече от преди",
+    "accroche": "",
+    "colonne": [
+     "¶ Не отговаряш на съобщения и избягваш планове, не защото обичаш самотата, а защото преструването изтощава."
+    ],
+    "chute": "Това не е диагноза. Ако ти звучи познато, поговори с близък или специалист."
+   },
+   "cs": {
+    "nom": "Izoluješ se víc než dřív",
+    "accroche": "",
+    "colonne": [
+     "¶ Neodpovídáš na zprávy a vyhýbáš se plánům, ne proto, že máš rád samotu, ale protože předstírání je vyčerpávající."
+    ],
+    "chute": "Není to diagnóza. Pokud ti to zní povědomě, promluv si s blízkým nebo odborníkem."
+   },
+   "de": {
+    "nom": "Du ziehst dich mehr zurück als früher",
+    "accroche": "",
+    "colonne": [
+     "¶ Du ignorierst Nachrichten und planst nichts, nicht weil du gern allein bist, sondern weil Gutgehen vorspielen erschöpft."
+    ],
+    "chute": "Das ist keine Diagnose. Wenn es dich trifft, sprich mit jemandem, dem du vertraust, oder mit einer Fachperson."
+   },
+   "es-419": {
+    "nom": "Te aíslas más que antes",
+    "accroche": "",
+    "colonne": [
+     "¶ Ignoras mensajes y evitas hacer planes, no porque disfrutes estar solo, sino porque aparentar que estás bien agota."
+    ],
+    "chute": "Esto no es un diagnóstico. Si te suena, habla con alguien de confianza o con un profesional."
+   },
+   "fr": {
+    "nom": "Tu t'isoles plus qu'avant",
+    "accroche": "",
+    "colonne": [
+     "¶ Tu ignores les messages et évites les projets, pas parce que tu aimes être seul, mais parce que faire semblant d'aller bien épuise."
+    ],
+    "chute": "Ce n'est pas un diagnostic. Si ça te parle, parle-en à quelqu'un de confiance ou à un professionnel."
+   },
+   "hu": {
+    "nom": "Egyre jobban elzárkózol",
+    "accroche": "",
+    "colonne": [
+     "¶ Nem válaszolsz az üzenetekre, kerülöd a programokat, nem azért, mert szeretsz egyedül lenni, hanem mert fárasztó jónak tettetni magad."
+    ],
+    "chute": "Ez nem diagnózis. Ha ismerős, beszélj valakivel, akiben bízol, vagy szakemberrel."
+   },
+   "it": {
+    "nom": "Ti isoli più di prima",
+    "accroche": "",
+    "colonne": [
+     "¶ Ignori i messaggi ed eviti i programmi, non perché ami stare solo, ma perché fingere di stare bene stanca."
+    ],
+    "chute": "Non è una diagnosi. Se ti riconosci, parlane con qualcuno di fiducia o con un professionista."
+   },
+   "lv": {
+    "nom": "Izolējies vairāk nekā agrāk",
+    "accroche": "",
+    "colonne": [
+     "¶ Neatbildi uz ziņām un izvairies no plāniem, ne tāpēc, ka patīk vienatne, bet tāpēc, ka izlikšanās nogurdina."
+    ],
+    "chute": "Šī nav diagnoze. Ja skan pazīstami, parunā ar tuvu cilvēku vai speciālistu."
+   },
+   "pt-BR": {
+    "nom": "Você se isola mais do que antes",
+    "accroche": "",
+    "colonne": [
+     "¶ Você ignora mensagens e evita marcar encontros, não porque gosta de ficar sozinho, mas porque fingir que está bem cansa."
+    ],
+    "chute": "Isto não é um diagnóstico. Se faz sentido, fale com alguém de confiança ou um profissional."
+   },
+   "sr": {
+    "nom": "Sve više se izoluješ",
+    "accroche": "",
+    "colonne": [
+     "¶ Ne odgovaraš na poruke i izbegavaš planove, ne zato što voliš da budeš sam, već zato što je naporno glumiti da si dobro."
+    ],
+    "chute": "Ovo nije dijagnoza. Ako ti je poznato, razgovaraj s nekim kome veruješ ili sa stručnjakom."
+   },
+   "tr": {
+    "nom": "Eskisinden daha çok çekiliyorsun",
+    "accroche": "",
+    "colonne": [
+     "¶ Mesajları görmezden geliyor, plan yapmaktan kaçıyorsun; yalnızlığı sevdiğin için değil, iyiymiş gibi yapmak yorucu olduğu için."
+    ],
+    "chute": "Bu bir tanı değil. Tanıdık geliyorsa güvendiğin biriyle veya bir uzmanla konuş."
    }
   }
  ],

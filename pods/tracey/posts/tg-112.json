@@ -12,10 +12,32 @@
  },
  "notes": "Remake d'un post prouvé de @thementalhealthmouse (gabarit carte, ses illustrations remplacées, sa souris jamais reprise) : « 10 Lesser Known Signs of Autism in Adults », 81500 vues (17/12). Slide Calyra (repas 7303570c, sans logo ni « pro tip ») et slide Artura (tableau a-glacier) ajoutées ; ses items gardés.",
  "titre": {
-  "en": "10 Lesser Known Signs of Autism in Adults"
+  "en": "10 Lesser Known Signs of Autism in Adults",
+  "bg": "10 малко известни признака на аутизъм при възрастни",
+  "cs": "10 méně známých příznaků autismu u dospělých",
+  "de": "10 weniger bekannte Anzeichen von Autismus bei Erwachsenen",
+  "es-419": "10 señales poco conocidas del autismo en adultos",
+  "fr": "10 signes méconnus de l'autisme chez l'adulte",
+  "hu": "10 kevésbé ismert jele az autizmusnak felnőtteknél",
+  "it": "10 segnali poco noti dell'autismo negli adulti",
+  "lv": "10 mazāk zināmas autisma pazīmes pieaugušajiem",
+  "pt-BR": "10 sinais pouco conhecidos de autismo em adultos",
+  "sr": "10 manje poznatih znakova autizma kod odraslih",
+  "tr": "Yetişkinlerde otizmin az bilinen 10 belirtisi"
  },
  "legendes": {
-  "en": "#autism #adults #signs #neurodivergent #mentalhealth"
+  "en": "#autism #adults #signs #neurodivergent #mentalhealth",
+  "bg": "#аутизъм #възрастни #признаци #невроразнообразие #психичноздраве",
+  "cs": "#autismus #dospělí #příznaky #neurodiverzita #duševnízdraví",
+  "de": "#autismus #erwachsene #anzeichen #neurodivergenz #psychischegesundheit",
+  "es-419": "#autismo #adultos #senales #neurodivergencia #saludmental",
+  "fr": "#autisme #adultes #signes #neurodivergence #santementale",
+  "hu": "#autizmus #felnőttek #jelek #neurodivergens #mentálishigiéné",
+  "it": "#autismo #adulti #segnali #neurodivergenza #saluteMentale",
+  "lv": "#autisms #pieaugušie #pazīmes #neirodiversitāte #garīgāveselība",
+  "pt-BR": "#autismo #adultos #sinais #neurodivergente #saudemental",
+  "sr": "#autizam #odrasli #znakovi #neurodivergentnost #mentalnozdravlje",
+  "tr": "#otizm #yetişkin #belirtiler #nörogelişimsel #ruhsağlığı"
  },
  "banque": {
   "images/banque/repas-112.jpg": "7303570c-8c7e-4284-befc-a47270e5f881",
@@ -27,6 +49,39 @@
    "photo": "images/photos/ic112-0.jpg",
    "en": {
     "titre": "10 Lesser Known Signs of Autism in Adults"
+   },
+   "bg": {
+    "titre": "10 малко известни признака на аутизъм при възрастни"
+   },
+   "cs": {
+    "titre": "10 méně známých příznaků autismu u dospělých"
+   },
+   "de": {
+    "titre": "10 weniger bekannte Anzeichen von Autismus bei Erwachsenen"
+   },
+   "es-419": {
+    "titre": "10 señales poco conocidas del autismo en adultos"
+   },
+   "fr": {
+    "titre": "10 signes méconnus de l'autisme chez l'adulte"
+   },
+   "hu": {
+    "titre": "10 kevésbé ismert jele az autizmusnak felnőtteknél"
+   },
+   "it": {
+    "titre": "10 segnali poco noti dell'autismo negli adulti"
+   },
+   "lv": {
+    "titre": "10 mazāk zināmas autisma pazīmes pieaugušajiem"
+   },
+   "pt-BR": {
+    "titre": "10 sinais pouco conhecidos de autismo em adultos"
+   },
+   "sr": {
+    "titre": "10 manje poznatih znakova autizma kod odraslih"
+   },
+   "tr": {
+    "titre": "Yetişkinlerde otizmin az bilinen 10 belirtisi"
    }
   },
   {
@@ -42,6 +97,94 @@
      "¶ Social Exhaustion: feeling drained after socialising, even when you enjoyed it.",
      "¶ Overanalysing Conversations: replaying what you said or how you came across."
     ]
+   },
+   "bg": {
+    "nom": "Признаци 1 и 2",
+    "accroche": "",
+    "colonne": [
+     "¶ Социално изтощение: умора след общуване, дори да ти е било приятно.",
+     "¶ Преразглеждане на разговори: връщаш какво си казал и как си изглеждал."
+    ]
+   },
+   "cs": {
+    "nom": "Příznaky 1 a 2",
+    "accroche": "",
+    "colonne": [
+     "¶ Sociální vyčerpání: únava po společnosti, i když se ti líbilo.",
+     "¶ Rozebírání rozhovorů: pořád dokola, co jsi řekl a jak jsi působil."
+    ]
+   },
+   "de": {
+    "nom": "Anzeichen 1 und 2",
+    "accroche": "",
+    "colonne": [
+     "¶ Soziale Erschöpfung: sich nach Gesellschaft ausgelaugt fühlen, auch wenn es schön war.",
+     "¶ Gespräche zerdenken: immer wieder durchgehen, was man gesagt hat oder wie man wirkte."
+    ]
+   },
+   "es-419": {
+    "nom": "Señales 1 y 2",
+    "accroche": "",
+    "colonne": [
+     "¶ Agotamiento social: sentirte vacío tras socializar, aunque lo hayas disfrutado.",
+     "¶ Analizar de más las conversaciones: repasar lo que dijiste o cómo te viste."
+    ]
+   },
+   "fr": {
+    "nom": "Signes 1 et 2",
+    "accroche": "",
+    "colonne": [
+     "¶ Épuisement social : se sentir vidé après avoir socialisé, même si on a apprécié.",
+     "¶ Suranalyser les conversations : repasser ce qu'on a dit ou l'image qu'on a donnée."
+    ]
+   },
+   "hu": {
+    "nom": "1. és 2. jel",
+    "accroche": "",
+    "colonne": [
+     "¶ Társas kimerültség: lemerültnek érzed magad a társasági élet után, még ha jól érezted is magad.",
+     "¶ Beszélgetések túlgondolása: újra és újra lejátszod, mit mondtál vagy hogyan hatottál."
+    ]
+   },
+   "it": {
+    "nom": "Segnali 1 e 2",
+    "accroche": "",
+    "colonne": [
+     "¶ Stanchezza sociale: sentirsi svuotati dopo aver socializzato, anche se ti sei divertito.",
+     "¶ Analizzare troppo le conversazioni: ripercorrere cosa hai detto o che impressione hai dato."
+    ]
+   },
+   "lv": {
+    "nom": "1. un 2. pazīme",
+    "accroche": "",
+    "colonne": [
+     "¶ Sociālais nogurums: izsīkums pēc sarunām, pat ja bija patīkami.",
+     "¶ Sarunu pārdomāšana: atkārtoti pārdomā, ko teici un kā izskatījies."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Sinais 1 e 2",
+    "accroche": "",
+    "colonne": [
+     "¶ Exaustão social: sentir-se esgotado depois de socializar, mesmo tendo gostado.",
+     "¶ Análise excessiva das conversas: repassar o que você disse ou como pareceu."
+    ]
+   },
+   "sr": {
+    "nom": "Znakovi 1 i 2",
+    "accroche": "",
+    "colonne": [
+     "¶ Društveno iscrpljivanje: osećaj da si prazan posle druženja, čak i kad si uživao.",
+     "¶ Preterano analiziranje razgovora: vrtiš šta si rekao ili kako si delovao."
+    ]
+   },
+   "tr": {
+    "nom": "1. ve 2. belirti",
+    "accroche": "",
+    "colonne": [
+     "¶ Sosyal yorgunluk: eğlenmiş olsan bile sosyalleştikten sonra tamamen tükenmiş hissetmek.",
+     "¶ Konuşmaları aşırı analiz etmek: ne söylediğini veya nasıl göründüğünü tekrar tekrar düşünmek."
+    ]
    }
   },
   {
@@ -56,6 +199,94 @@
     "colonne": [
      "¶ Need for Routine: feeling anxious or overwhelmed when plans suddenly change.",
      "¶ Sensory Sensitivity: being unusually sensitive to noise, bright lights, textures or smells."
+    ]
+   },
+   "bg": {
+    "nom": "Признаци 3 и 4",
+    "accroche": "",
+    "colonne": [
+     "¶ Нужда от рутина: тревога, когато плановете внезапно се променят.",
+     "¶ Сензорна чувствителност: силна реакция на шум, светлини, текстури или миризми."
+    ]
+   },
+   "cs": {
+    "nom": "Příznaky 3 a 4",
+    "accroche": "",
+    "colonne": [
+     "¶ Potřeba rutiny: úzkost, když se plány náhle změní.",
+     "¶ Citlivost na podněty: silná reakce na hluk, světla, textury nebo vůně."
+    ]
+   },
+   "de": {
+    "nom": "Anzeichen 3 und 4",
+    "accroche": "",
+    "colonne": [
+     "¶ Bedürfnis nach Routine: Angst oder Überforderung, wenn sich Pläne plötzlich ändern.",
+     "¶ Sensorische Empfindlichkeit: besonders empfindlich gegen Lärm, grelles Licht, Texturen oder Gerüche."
+    ]
+   },
+   "es-419": {
+    "nom": "Señales 3 y 4",
+    "accroche": "",
+    "colonne": [
+     "¶ Necesidad de rutina: ansiedad o agobio cuando los planes cambian de repente.",
+     "¶ Sensibilidad sensorial: ser muy sensible al ruido, las luces fuertes, las texturas o los olores."
+    ]
+   },
+   "fr": {
+    "nom": "Signes 3 et 4",
+    "accroche": "",
+    "colonne": [
+     "¶ Besoin de routine : être anxieux ou dépassé quand les plans changent soudain.",
+     "¶ Sensibilité sensorielle : être très sensible au bruit, aux lumières vives, aux textures ou aux odeurs."
+    ]
+   },
+   "hu": {
+    "nom": "3. és 4. jel",
+    "accroche": "",
+    "colonne": [
+     "¶ Rutinigény: szorongsz vagy elbizonytalanodsz, ha hirtelen megváltoznak a tervek.",
+     "¶ Érzékszervi érzékenység: szokatlanul érzékeny vagy a zajra, erős fényre, textúrákra vagy szagokra."
+    ]
+   },
+   "it": {
+    "nom": "Segnali 3 e 4",
+    "accroche": "",
+    "colonne": [
+     "¶ Bisogno di routine: ansia o sopraffazione quando i piani cambiano all'improvviso.",
+     "¶ Sensibilità sensoriale: essere molto sensibili a rumori, luci forti, consistenze o odori."
+    ]
+   },
+   "lv": {
+    "nom": "3. un 4. pazīme",
+    "accroche": "",
+    "colonne": [
+     "¶ Nepieciešama rutīna: trauksme, kad plāni pēkšņi mainās.",
+     "¶ Jutība pret sajūtām: spēcīga reakcija uz troksni, gaismu, faktūrām vai smaržām."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Sinais 3 e 4",
+    "accroche": "",
+    "colonne": [
+     "¶ Necessidade de rotina: ficar ansioso ou sobrecarregado quando os planos mudam de repente.",
+     "¶ Sensibilidade sensorial: ser muito sensível a barulho, luzes fortes, texturas ou cheiros."
+    ]
+   },
+   "sr": {
+    "nom": "Znakovi 3 i 4",
+    "accroche": "",
+    "colonne": [
+     "¶ Potreba za rutinom: anksioznost ili preplavljenost kad se planovi iznenada promene.",
+     "¶ Senzorna osetljivost: neobična osetljivost na buku, jako svetlo, teksture ili mirise."
+    ]
+   },
+   "tr": {
+    "nom": "3. ve 4. belirti",
+    "accroche": "",
+    "colonne": [
+     "¶ Rutine ihtiyaç: planlar aniden değişince kaygılanmak veya bunalmak.",
+     "¶ Duyusal hassasiyet: gürültüye, parlak ışığa, dokulara veya kokulara alışılmadık derecede duyarlı olmak."
     ]
    }
   },
@@ -74,6 +305,116 @@
      "I look at my usual meals with the calyra app, and add one small thing at a time."
     ],
     "chute": "Small changes, at your own pace."
+   },
+   "bg": {
+    "nom": "Безопасната храна не е каприз",
+    "accroche": "",
+    "colonne": [
+     "¶ Някои хора ядат същите няколко храни заради текстура или мирис.",
+     "Безопасната храна е истинска утеха.",
+     "Гледам обичайните си ястия с приложението calyra и добавям по една малка промяна."
+    ],
+    "chute": "Малки промени, със свое темпо."
+   },
+   "cs": {
+    "nom": "Bezpečná jídla nejsou vybíravost",
+    "accroche": "",
+    "colonne": [
+     "¶ Někteří lidé jedí pořád stejná jídla kvůli textuře nebo vůni.",
+     "Bezpečné jídlo je skutečná útěcha.",
+     "V aplikaci calyra se dívám na svá obvyklá jídla a přidávám po jedné malé změně."
+    ],
+    "chute": "Malé změny, ve vlastním tempu."
+   },
+   "de": {
+    "nom": "Sichere Lebensmittel sind kein Mäkeln",
+    "accroche": "",
+    "colonne": [
+     "¶ Manche essen immer dasselbe wegen Textur oder Geruch.",
+     "Vertraute Lebensmittel sind echter Trost.",
+     "Ich schaue mir meine üblichen Mahlzeiten mit der calyra-App an und ergänze Schritt für Schritt eine Kleinigkeit."
+    ],
+    "chute": "Kleine Schritte, in deinem Tempo."
+   },
+   "es-419": {
+    "nom": "Los alimentos seguros no son capricho",
+    "accroche": "",
+    "colonne": [
+     "¶ Algunas personas comen siempre lo mismo por la textura o el olor.",
+     "Los alimentos seguros son un consuelo real.",
+     "Miro mis comidas de siempre con la app calyra y sumo una cosa pequeña a la vez."
+    ],
+    "chute": "Cambios pequeños, a tu ritmo."
+   },
+   "fr": {
+    "nom": "Les aliments sûrs, pas des caprices",
+    "accroche": "",
+    "colonne": [
+     "¶ Certains mangent toujours les mêmes aliments à cause de la texture ou de l'odeur.",
+     "Les aliments sûrs sont un vrai réconfort.",
+     "Je regarde mes repas habituels avec l'appli calyra et j'ajoute une petite chose à la fois."
+    ],
+    "chute": "Petits changements, à ton rythme."
+   },
+   "hu": {
+    "nom": "A biztonságos étel nem finnyásság",
+    "accroche": "",
+    "colonne": [
+     "¶ Van, aki ugyanazt a pár ételt eszi állag vagy illat miatt.",
+     "A biztonságos ételek valódi kényelmet adnak.",
+     "A calyra alkalmazással nézem meg a szokásos étkezéseimet, és egyszerre egy kis dolgot teszek hozzá."
+    ],
+    "chute": "Apró változtatások, a saját tempódban."
+   },
+   "it": {
+    "nom": "I cibi sicuri non sono capricci",
+    "accroche": "",
+    "colonne": [
+     "¶ Alcuni mangiano sempre gli stessi cibi per la consistenza o l'odore.",
+     "I cibi sicuri sono un vero conforto.",
+     "Guardo i miei pasti abituali con l'app calyra e aggiungo una piccola cosa alla volta."
+    ],
+    "chute": "Piccoli cambiamenti, ai tuoi tempi."
+   },
+   "lv": {
+    "nom": "Drošie ēdieni nav untums",
+    "accroche": "",
+    "colonne": [
+     "¶ Daži cilvēki ēd tos pašus ēdienus faktūras vai smaržas dēļ.",
+     "Drošs ēdiens ir īsts mierinājums.",
+     "Lietotnē calyra skatos savas ierastās maltītes un pievienoju pa mazai izmaiņai."
+    ],
+    "chute": "Mazas izmaiņas savā tempā."
+   },
+   "pt-BR": {
+    "nom": "Comida segura não é frescura",
+    "accroche": "",
+    "colonne": [
+     "¶ Algumas pessoas comem sempre os mesmos alimentos por causa da textura ou do cheiro.",
+     "Alimentos seguros são um conforto real.",
+     "Olho minhas refeições habituais com o app calyra, e acrescento uma coisinha de cada vez."
+    ],
+    "chute": "Pequenas mudanças, no seu ritmo."
+   },
+   "sr": {
+    "nom": "Sigurna hrana nije hirovitost",
+    "accroche": "",
+    "colonne": [
+     "¶ Neki ljudi jedu isto nekoliko namirnica zbog teksture ili mirisa.",
+     "Sigurna hrana je pravi oslonac.",
+     "Gledam svoje uobičajene obroke aplikacijom calyra i dodajem po jednu sitnicu."
+    ],
+    "chute": "Male promene, svojim tempom."
+   },
+   "tr": {
+    "nom": "Güvenli yemek nazlılık değildir",
+    "accroche": "",
+    "colonne": [
+     "¶ Bazı insanlar doku veya koku yüzünden hep aynı birkaç yiyeceği yer.",
+     "Güvenli yiyecekler gerçek bir rahatlıktır.",
+     "Her zamanki öğünlerime calyra uygulamasıyla bakıyorum ve her seferinde küçük bir şey ekliyorum."
+    ],
+    "chute": "Küçük değişiklikler, kendi hızında."
    }
   },
   {
@@ -88,6 +429,94 @@
     "colonne": [
      "¶ Masking: copying other people's behaviour, expressions or mannerisms to fit in.",
      "¶ Difficulty Identifying Emotions: struggling to understand, recognise or explain what you're feeling."
+    ]
+   },
+   "bg": {
+    "nom": "Признаци 5 и 6",
+    "accroche": "",
+    "colonne": [
+     "¶ Маскиране: копиране на поведение и изражения на другите, за да се впишеш.",
+     "¶ Трудно разпознаване на емоции: трудно разбираш или обясняваш какво чувстваш."
+    ]
+   },
+   "cs": {
+    "nom": "Příznaky 5 a 6",
+    "accroche": "",
+    "colonne": [
+     "¶ Maskování: napodobování chování a výrazů druhých, abys zapadl.",
+     "¶ Těžké poznávání emocí: těžko chápeš nebo vysvětlíš, co cítíš."
+    ]
+   },
+   "de": {
+    "nom": "Anzeichen 5 und 6",
+    "accroche": "",
+    "colonne": [
+     "¶ Maskieren: das Verhalten, die Mimik oder Eigenheiten anderer nachahmen, um dazuzugehören.",
+     "¶ Gefühle schwer erkennen: Mühe, die eigenen Gefühle zu verstehen, zu benennen oder zu erklären."
+    ]
+   },
+   "es-419": {
+    "nom": "Señales 5 y 6",
+    "accroche": "",
+    "colonne": [
+     "¶ Enmascarar: copiar la conducta, las expresiones o los gestos de otros para encajar.",
+     "¶ Dificultad para identificar emociones: costarte entender, reconocer o explicar lo que sientes."
+    ]
+   },
+   "fr": {
+    "nom": "Signes 5 et 6",
+    "accroche": "",
+    "colonne": [
+     "¶ Masquage : copier les comportements, expressions ou manières des autres pour s'intégrer.",
+     "¶ Mal à identifier ses émotions : avoir du mal à comprendre, reconnaître ou expliquer ce qu'on ressent."
+    ]
+   },
+   "hu": {
+    "nom": "5. és 6. jel",
+    "accroche": "",
+    "colonne": [
+     "¶ Maszkolás: mások viselkedésének, arckifejezéseinek vagy modorának másolása, hogy beilleszkedj.",
+     "¶ Az érzelmek felismerésének nehézsége: nehéz megérteni, felismerni vagy elmagyarázni, mit érzel."
+    ]
+   },
+   "it": {
+    "nom": "Segnali 5 e 6",
+    "accroche": "",
+    "colonne": [
+     "¶ Mascheramento: copiare comportamenti, espressioni o modi di fare degli altri per adattarsi.",
+     "¶ Difficoltà a riconoscere le emozioni: fare fatica a capire, riconoscere o spiegare cosa si prova."
+    ]
+   },
+   "lv": {
+    "nom": "5. un 6. pazīme",
+    "accroche": "",
+    "colonne": [
+     "¶ Maskēšanās: citu uzvedības un izteiksmju kopēšana, lai iederētos.",
+     "¶ Grūtības atpazīt emocijas: grūti saprast vai izskaidrot, ko jūti."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Sinais 5 e 6",
+    "accroche": "",
+    "colonne": [
+     "¶ Máscara social: copiar o comportamento, as expressões ou os trejeitos dos outros para se encaixar.",
+     "¶ Dificuldade em identificar emoções: ter dificuldade em entender, reconhecer ou explicar o que sente."
+    ]
+   },
+   "sr": {
+    "nom": "Znakovi 5 i 6",
+    "accroche": "",
+    "colonne": [
+     "¶ Maskiranje: kopiranje tuđeg ponašanja, izraza lica ili manira da bi se uklopio.",
+     "¶ Teškoće u prepoznavanju emocija: teško razumeš, prepoznaješ ili objašnjavaš šta osećaš."
+    ]
+   },
+   "tr": {
+    "nom": "5. ve 6. belirti",
+    "accroche": "",
+    "colonne": [
+     "¶ Maskeleme: uyum sağlamak için başkalarının davranışlarını, ifadelerini veya tavırlarını taklit etmek.",
+     "¶ Duyguları tanımada zorluk: ne hissettiğini anlamakta, tanımakta veya anlatmakta zorlanmak."
     ]
    }
   },
@@ -105,6 +534,105 @@
      "Looking at one for a few minutes helps you notice what you feel.",
      "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
     ]
+   },
+   "bg": {
+    "nom": "Тих начин да назовеш чувствата",
+    "accroche": "",
+    "colonne": [
+     "¶ Картината може да даде форма на чувства, които трудно се обясняват.",
+     "Няколко минути пред нея помагат да усетиш какво чувстваш.",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му, със zoom върху детайлите, които иначе би изпуснал"
+    ]
+   },
+   "cs": {
+    "nom": "Tichý způsob, jak pojmenovat pocity",
+    "accroche": "",
+    "colonne": [
+     "¶ Obraz může dát tvar pocitům, které se těžko vysvětlují.",
+     "Pár minut u něj pomáhá všimnout si, co cítíš.",
+     "_tip_: používám aplikaci artura, každý den jedno dílo s příběhem a přiblížením detailů, kterých bys jinak nevšiml"
+    ]
+   },
+   "de": {
+    "nom": "Ein ruhiger Weg, Gefühle zu benennen",
+    "accroche": "",
+    "colonne": [
+     "¶ Ein Gemälde kann Gefühlen Form geben, die schwer zu erklären sind.",
+     "Ein paar Minuten Betrachten helfen zu spüren, was man fühlt.",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ]
+   },
+   "es-419": {
+    "nom": "Una forma tranquila de nombrar lo que sientes",
+    "accroche": "",
+    "colonne": [
+     "¶ Un cuadro puede dar forma a emociones difíciles de explicar.",
+     "Mirar uno unos minutos ayuda a notar lo que sientes.",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ]
+   },
+   "fr": {
+    "nom": "Une façon calme de nommer ce qu'on ressent",
+    "accroche": "",
+    "colonne": [
+     "¶ Un tableau peut donner forme à des émotions difficiles à expliquer.",
+     "En regarder un quelques minutes aide à voir ce qu'on ressent.",
+     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+    ]
+   },
+   "hu": {
+    "nom": "Csendes mód az érzések megnevezésére",
+    "accroche": "",
+    "colonne": [
+     "¶ Egy festmény formát adhat a nehezen megmagyarázható érzéseknek.",
+     "Pár percnyi nézés segít észrevenni, mit érzel.",
+     "_pro tip_: az artura alkalmazást használom, napi egy műalkotás a történetével, ráközelítve a részletekre, amiket kihagynál"
+    ]
+   },
+   "it": {
+    "nom": "Un modo calmo per dare un nome alle emozioni",
+    "accroche": "",
+    "colonne": [
+     "¶ Un quadro può dare forma a emozioni difficili da spiegare.",
+     "Guardarne uno per qualche minuto aiuta a notare cosa senti.",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ]
+   },
+   "lv": {
+    "nom": "Kluss veids, kā nosaukt jūtas",
+    "accroche": "",
+    "colonne": [
+     "¶ Glezna var dot formu jūtām, ko grūti izskaidrot.",
+     "Dažas minūtes pie tās palīdz saprast, ko jūti.",
+     "_padoms_: lietoju artura, katru dienu viens mākslas darbs ar savu stāstu, pietuvinot detaļas, ko citādi palaistu garām"
+    ]
+   },
+   "pt-BR": {
+    "nom": "Um jeito calmo de nomear sentimentos",
+    "accroche": "",
+    "colonne": [
+     "¶ Uma pintura pode dar forma a sentimentos difíceis de explicar.",
+     "Olhar para uma por alguns minutos ajuda a notar o que você sente.",
+     "_dica_: eu uso o artura, uma obra por dia com a sua história, aproximando os detalhes que você perderia"
+    ]
+   },
+   "sr": {
+    "nom": "Tih način da imenuješ osećanja",
+    "accroche": "",
+    "colonne": [
+     "¶ Slika može dati oblik osećanjima koja je teško objasniti.",
+     "Nekoliko minuta gledanja pomaže ti da primetiš šta osećaš.",
+     "_pro tip_: koristim aplikaciju artura, jedno delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+    ]
+   },
+   "tr": {
+    "nom": "Duyguları adlandırmanın sakin yolu",
+    "accroche": "",
+    "colonne": [
+     "¶ Bir tablo, anlatması zor duygulara biçim verebilir.",
+     "Birkaç dakika bakmak ne hissettiğini fark etmene yardım eder.",
+     "_ipucu_: artura kullanıyorum, her gün bir eser ve hikayesi, kaçıracağın detaylara yakınlaşarak"
+    ]
    }
   },
   {
@@ -119,6 +647,94 @@
     "colonne": [
      "¶ Intense Interests: becoming deeply absorbed in particular subjects or hobbies.",
      "¶ Autistic Shutdowns: becoming unusually quiet, withdrawn or unable to communicate when overwhelmed."
+    ]
+   },
+   "bg": {
+    "nom": "Признаци 7 и 8",
+    "accroche": "",
+    "colonne": [
+     "¶ Силни интереси: потапяне в определени теми или хобита.",
+     "¶ Аутистично затваряне: ставаш тих или не можеш да общуваш, когато си претоварен."
+    ]
+   },
+   "cs": {
+    "nom": "Příznaky 7 a 8",
+    "accroche": "",
+    "colonne": [
+     "¶ Intenzivní zájmy: hluboké pohlcení určitými tématy nebo koníčky.",
+     "¶ Autistický shutdown: jsi nezvykle tichý nebo nezvládáš komunikovat, když jsi zahlcený."
+    ]
+   },
+   "de": {
+    "nom": "Anzeichen 7 und 8",
+    "accroche": "",
+    "colonne": [
+     "¶ Intensive Interessen: sich tief in bestimmte Themen oder Hobbys versenken.",
+     "¶ Autistische Shutdowns: ungewöhnlich still, zurückgezogen oder sprachlos werden, wenn alles zu viel ist."
+    ]
+   },
+   "es-419": {
+    "nom": "Señales 7 y 8",
+    "accroche": "",
+    "colonne": [
+     "¶ Intereses intensos: absorberte por completo en ciertos temas o pasatiempos.",
+     "¶ Shutdowns autistas: quedarte inusualmente callado, retraído o sin poder comunicarte cuando te desbordas."
+    ]
+   },
+   "fr": {
+    "nom": "Signes 7 et 8",
+    "accroche": "",
+    "colonne": [
+     "¶ Intérêts intenses : être profondément absorbé par certains sujets ou passions.",
+     "¶ Shutdowns autistiques : devenir très silencieux, replié ou incapable de communiquer quand on est dépassé."
+    ]
+   },
+   "hu": {
+    "nom": "7. és 8. jel",
+    "accroche": "",
+    "colonne": [
+     "¶ Intenzív érdeklődés: mélyen elmerülsz bizonyos témákban vagy hobbikban.",
+     "¶ Autista shutdown: szokatlanul csendes, visszahúzódó leszel, vagy nem tudsz kommunikálni, ha túlterhelt vagy."
+    ]
+   },
+   "it": {
+    "nom": "Segnali 7 e 8",
+    "accroche": "",
+    "colonne": [
+     "¶ Interessi intensi: assorbirsi profondamente in certi argomenti o passioni.",
+     "¶ Shutdown autistici: diventare insolitamente silenziosi, chiusi o incapaci di comunicare quando si è sopraffatti."
+    ]
+   },
+   "lv": {
+    "nom": "7. un 8. pazīme",
+    "accroche": "",
+    "colonne": [
+     "¶ Spēcīgas intereses: dziļa iegremdēšanās noteiktās tēmās vai hobijos.",
+     "¶ Autisma izslēgšanās: kļūsti neparasti kluss vai nespēj sazināties, kad esi pārslogots."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Sinais 7 e 8",
+    "accroche": "",
+    "colonne": [
+     "¶ Interesses intensos: ficar profundamente absorvido por certos assuntos ou hobbies.",
+     "¶ Shutdowns autistas: ficar muito quieto, retraído ou sem conseguir se comunicar quando sobrecarregado."
+    ]
+   },
+   "sr": {
+    "nom": "Znakovi 7 i 8",
+    "accroche": "",
+    "colonne": [
+     "¶ Intenzivna interesovanja: duboko se udubljuješ u određene teme ili hobije.",
+     "¶ Autistični shutdown: postaješ neobično tih, povučen ili ne možeš da komuniciraš kad si preopterećen."
+    ]
+   },
+   "tr": {
+    "nom": "7. ve 8. belirti",
+    "accroche": "",
+    "colonne": [
+     "¶ Yoğun ilgi alanları: belirli konulara veya hobilere derinden dalmak.",
+     "¶ Otistik shutdown: bunaldığında alışılmadık şekilde sessizleşmek, içine kapanmak veya iletişim kuramamak."
     ]
    }
   },
@@ -136,6 +752,105 @@
      "¶ Feeling Different: a lifelong sense of not quite fitting in or understanding social expectations naturally."
     ],
     "chute": "These signs can overlap with many things. Only a professional can tell."
+   },
+   "bg": {
+    "nom": "Признаци 9 и 10",
+    "accroche": "",
+    "colonne": [
+     "¶ Затруднения в изпълнителните функции: трудно планираш, организираш и започваш задачи.",
+     "¶ Чувство, че си различен: усещане за цял живот, че не се вписваш съвсем."
+    ],
+    "chute": "Тези признаци може да съвпадат с много неща. Само специалист може да прецени."
+   },
+   "cs": {
+    "nom": "Příznaky 9 a 10",
+    "accroche": "",
+    "colonne": [
+     "¶ Potíže s výkonnými funkcemi: těžko plánuješ, organizuješ a začínáš úkoly.",
+     "¶ Pocit, že jsi jiný: celoživotní pocit, že úplně nezapadáš."
+    ],
+    "chute": "Tyto příznaky se mohou překrývat s mnoha věcmi. Posoudit to může jen odborník."
+   },
+   "de": {
+    "nom": "Anzeichen 9 und 10",
+    "accroche": "",
+    "colonne": [
+     "¶ Schwierigkeiten bei den exekutiven Funktionen: Mühe mit Planen, Organisieren, Anfangen oder Alltagspflichten.",
+     "¶ Sich anders fühlen: ein lebenslanges Gefühl, nicht ganz dazuzugehören oder soziale Erwartungen nicht von selbst zu verstehen."
+    ],
+    "chute": "Diese Anzeichen können viele Ursachen haben. Nur eine Fachperson kann das klären."
+   },
+   "es-419": {
+    "nom": "Señales 9 y 10",
+    "accroche": "",
+    "colonne": [
+     "¶ Dificultades con las funciones ejecutivas: costarte planificar, organizarte, empezar tareas o manejar lo cotidiano.",
+     "¶ Sentirte diferente: la sensación de toda la vida de no encajar del todo ni entender de forma natural las expectativas sociales."
+    ],
+    "chute": "Estas señales pueden coincidir con muchas otras cosas. Solo un profesional puede saberlo."
+   },
+   "fr": {
+    "nom": "Signes 9 et 10",
+    "accroche": "",
+    "colonne": [
+     "¶ Difficultés des fonctions exécutives : peiner à planifier, s'organiser, démarrer une tâche ou gérer le quotidien.",
+     "¶ Se sentir différent : avoir toujours eu l'impression de ne pas tout à fait s'intégrer ni comprendre les attentes sociales."
+    ],
+    "chute": "Ces signes peuvent recouper bien d'autres choses. Seul un professionnel peut trancher."
+   },
+   "hu": {
+    "nom": "9. és 10. jel",
+    "accroche": "",
+    "colonne": [
+     "¶ Végrehajtó funkciók nehézsége: nehéz tervezni, szervezni, belekezdeni vagy a mindennapi teendőket intézni.",
+     "¶ Másnak érzés: egész életen át tartó érzés, hogy nem illesz be, és nem érted magától értetődően a társas elvárásokat."
+    ],
+    "chute": "Ezek a jelek sok mással is összefügghetnek. Csak szakember tudja megmondani."
+   },
+   "it": {
+    "nom": "Segnali 9 e 10",
+    "accroche": "",
+    "colonne": [
+     "¶ Difficoltà nelle funzioni esecutive: fatica a pianificare, organizzarsi, iniziare i compiti o gestire la quotidianità.",
+     "¶ Sentirsi diversi: la sensazione di sempre di non adattarsi del tutto o di non capire spontaneamente le aspettative sociali."
+    ],
+    "chute": "Questi segnali possono coincidere con molte altre cose. Solo un professionista può dirlo."
+   },
+   "lv": {
+    "nom": "9. un 10. pazīme",
+    "accroche": "",
+    "colonne": [
+     "¶ Izpildfunkciju grūtības: grūti plānot, organizēt un sākt uzdevumus.",
+     "¶ Sajūta, ka esi atšķirīgs: mūža sajūta, ka pilnībā neiederies."
+    ],
+    "chute": "Šīs pazīmes var sakrist ar daudz ko. Spriest var tikai speciālists."
+   },
+   "pt-BR": {
+    "nom": "Sinais 9 e 10",
+    "accroche": "",
+    "colonne": [
+     "¶ Dificuldades de funções executivas: ter dificuldade para planejar, organizar, começar tarefas ou cuidar das responsabilidades do dia a dia.",
+     "¶ Sentir-se diferente: uma sensação desde sempre de não se encaixar ou de não entender naturalmente as regras sociais."
+    ],
+    "chute": "Esses sinais podem ter muitas outras causas. Só um profissional pode dizer."
+   },
+   "sr": {
+    "nom": "Znakovi 9 i 10",
+    "accroche": "",
+    "colonne": [
+     "¶ Teškoće izvršnih funkcija: teško planiraš, organizuješ, započinješ zadatke ili vodiš svakodnevne obaveze.",
+     "¶ Osećaj da si drugačiji: doživotni osećaj da se ne uklapaš ili da ne razumeš društvena očekivanja prirodno."
+    ],
+    "chute": "Ovi znaci mogu imati mnogo drugih uzroka. Samo stručnjak može da kaže."
+   },
+   "tr": {
+    "nom": "9. ve 10. belirti",
+    "accroche": "",
+    "colonne": [
+     "¶ Yürütücü işlev güçlükleri: planlamada, düzenlemede, işe başlamada veya günlük sorumluluklarda zorlanmak.",
+     "¶ Farklı hissetmek: hayat boyu süren, uyum sağlayamama veya sosyal beklentileri doğal olarak anlayamama hissi."
+    ],
+    "chute": "Bu belirtilerin başka nedenleri de olabilir. Ancak bir uzman söyleyebilir."
    }
   }
  ],

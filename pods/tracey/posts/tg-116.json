@@ -12,10 +12,32 @@
  },
  "notes": "Remake d'un post prouvé de @traceygreen589 : « 10/10 skills that make your brain faster », 17200 vues (17/12). Slide Calyra (repas 68494c56, sans logo ni « pro tip ») et slide Artura (tableau a-lac-fleurs) ajoutées ; ses items gardés.",
  "titre": {
-  "en": "10/10 skills that make your brain faster"
+  "en": "10/10 skills that make your brain faster",
+  "bg": "10/10 умения, които правят мозъка ти по-бърз",
+  "cs": "10/10 dovedností, které zrychlí tvůj mozek",
+  "de": "10/10 fähigkeiten, die dein gehirn schneller machen",
+  "es-419": "10/10 habilidades que hacen tu cerebro más rápido",
+  "fr": "10/10 aptitudes qui rendent ton cerveau plus rapide",
+  "hu": "10/10 készség, amitől gyorsabb az agyad",
+  "it": "10/10 abilità che rendono il cervello più veloce",
+  "lv": "10/10 prasmes, kas padara tavas smadzenes ātrākas",
+  "pt-BR": "10/10 habilidades que deixam seu cérebro mais rápido",
+  "sr": "10/10 veština zbog kojih ti je mozak brži",
+  "tr": "beynini hızlandıran 10/10 beceri"
  },
  "legendes": {
-  "en": "#brain #skills #focus #selfimprovement #neuroscience"
+  "en": "#brain #skills #focus #selfimprovement #neuroscience",
+  "bg": "#мозък #умения #фокус #саморазвитие #невронаука",
+  "cs": "#mozek #dovednosti #soustředění #sebezdokonalování #neurověda",
+  "de": "#gehirn #faehigkeiten #fokus #selbstentwicklung #neurowissenschaft",
+  "es-419": "#cerebro #habilidades #concentracion #crecimientopersonal #neurociencia",
+  "fr": "#cerveau #competences #concentration #developpementpersonnel #neurosciences",
+  "hu": "#agy #készségek #fókusz #önfejlesztés #idegtudomány",
+  "it": "#cervello #abilita #concentrazione #crescitapersonale #neuroscienze",
+  "lv": "#smadzenes #prasmes #fokuss #pašattīstība #neirozinātne",
+  "pt-BR": "#cerebro #habilidades #foco #desenvolvimentopessoal #neurociencia",
+  "sr": "#mozak #vestine #fokus #samorazvoj #neuronauka",
+  "tr": "#beyin #beceriler #odak #kendinigeliştir #nörobilim"
  },
  "banque": {
   "images/banque/repas-116.jpg": "68494c56-eec9-401a-84fd-7a1a84484e6a",
@@ -28,6 +50,50 @@
    "en": {
     "titre": "10/10 skills that make\nyour brain faster",
     "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "10/10 умения, които правят\nмозъка ти по-бърз",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "10/10 dovedností, které\nzrychlí tvůj mozek",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "10/10 fähigkeiten, die dein\ngehirn schneller machen",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "es-419": {
+    "titre": "10/10 habilidades que hacen\ntu cerebro más rápido",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "10/10 aptitudes qui rendent\nton cerveau plus rapide",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "10/10 készség, amitől\ngyorsabb az agyad",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "10/10 abilità che rendono\nil cervello più veloce",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "10/10 prasmes, kas padara\ntavas smadzenes ātrākas",
+    "note": "(neirozinātnes pamatots)"
+   },
+   "pt-BR": {
+    "titre": "10/10 habilidades que deixam\nseu cérebro mais rápido",
+    "note": "(baseado em neurociência)"
+   },
+   "sr": {
+    "titre": "10/10 veština zbog kojih\nti je mozak brži",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "beynini hızlandıran\n10/10 beceri",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -43,6 +109,94 @@
      "fast games force your brain to spot patterns instead of calculating every move, which is how strong players see the answer in a flash"
     ],
     "chute": "play 5 games a day online and review one of your losses"
+   },
+   "bg": {
+    "nom": "блиц шах",
+    "accroche": "3 минути на часовника, _без време да мислиш много_",
+    "colonne": [
+     "бързите партии те карат да виждаш модели, вместо да изчисляваш всеки ход, така силните играчи виждат отговора за миг"
+    ],
+    "chute": "играй по 5 партии на ден онлайн и анализирай една загуба"
+   },
+   "cs": {
+    "nom": "bleskový šach",
+    "accroche": "3 minuty na hodinách, _není čas přemýšlet_",
+    "colonne": [
+     "rychlé partie nutí mozek hledat vzorce místo počítání každého tahu, tak silní hráči vidí odpověď v mžiku"
+    ],
+    "chute": "hraj 5 partií denně online a rozeber jednu prohru"
+   },
+   "de": {
+    "nom": "blitzschach",
+    "accroche": "3 minuten auf der uhr, _keine zeit zum grübeln_",
+    "colonne": [
+     "schnelle partien zwingen dein gehirn, muster zu erkennen statt jeden zug zu berechnen, so sehen starke spieler die antwort im nu"
+    ],
+    "chute": "spiel täglich 5 partien online und analysiere eine niederlage"
+   },
+   "es-419": {
+    "nom": "ajedrez blitz",
+    "accroche": "3 minutos en el reloj, _sin tiempo para darle vueltas_",
+    "colonne": [
+     "las partidas rápidas obligan a tu cerebro a detectar patrones en vez de calcular cada jugada, así ven la respuesta los buenos jugadores en un instante"
+    ],
+    "chute": "juega 5 partidas al día en línea y revisa una de tus derrotas"
+   },
+   "fr": {
+    "nom": "les échecs en blitz",
+    "accroche": "3 minutes à la pendule, _pas le temps de trop réfléchir_",
+    "colonne": [
+     "les parties rapides forcent ton cerveau à repérer des schémas au lieu de calculer chaque coup, c'est ainsi que les forts joueurs voient la réponse en un éclair"
+    ],
+    "chute": "joue 5 parties par jour en ligne et analyse une de tes défaites"
+   },
+   "hu": {
+    "nom": "villámsakk",
+    "accroche": "3 perc az órán, _nincs idő túlgondolni_",
+    "colonne": [
+     "a gyors játszmák mintázatfelismerésre kényszerítik az agyat a minden lépés kiszámolása helyett, így látják az erős játékosok a választ egy pillanat alatt"
+    ],
+    "chute": "játssz napi 5 játszmát online, és elemezz át egy vereséget"
+   },
+   "it": {
+    "nom": "scacchi blitz",
+    "accroche": "3 minuti sull'orologio, _niente tempo per rimuginare_",
+    "colonne": [
+     "le partite veloci costringono il cervello a cogliere schemi invece di calcolare ogni mossa, è così che i forti vedono la risposta in un lampo"
+    ],
+    "chute": "gioca 5 partite al giorno online e analizza una sconfitta"
+   },
+   "lv": {
+    "nom": "zibensšahs",
+    "accroche": "3 minūtes uz pulksteņa, _nav laika pārdomāt_",
+    "colonne": [
+     "ātrās partijas liek smadzenēm pamanīt likumsakarības, nevis rēķināt katru gājienu, tā spēcīgie spēlētāji atbildi redz acumirklī"
+    ],
+    "chute": "spēlē 5 partijas dienā un izanalizē vienu zaudējumu"
+   },
+   "pt-BR": {
+    "nom": "xadrez blitz",
+    "accroche": "3 minutos no relógio, _sem tempo para pensar demais_",
+    "colonne": [
+     "partidas rápidas forçam o cérebro a reconhecer padrões em vez de calcular cada lance, e assim os bons jogadores veem a resposta num instante"
+    ],
+    "chute": "jogue 5 partidas por dia online e revise uma das derrotas"
+   },
+   "sr": {
+    "nom": "blic šah",
+    "accroche": "3 minuta na satu, _nema vremena za preterano razmišljanje_",
+    "colonne": [
+     "brze partije teraju mozak da prepoznaje obrasce umesto da računa svaki potez, tako jaki igrači vide odgovor za tren"
+    ],
+    "chute": "odigraj 5 partija dnevno onlajn i analiziraj jedan poraz"
+   },
+   "tr": {
+    "nom": "blitz satranç",
+    "accroche": "saatte 3 dakika, _fazla düşünmeye vakit yok_",
+    "colonne": [
+     "hızlı oyunlar beyni her hamleyi hesaplamak yerine kalıpları görmeye zorlar, güçlü oyuncular cevabı böyle bir anda görür"
+    ],
+    "chute": "günde 5 oyun oyna ve kayıplarından birini incele"
    }
   },
   {
@@ -59,6 +213,105 @@
      "i check my breakfast with the calyra app, and tweak it when it's mostly sugar"
     ],
     "chute": "pancakes with yoghurt and fruit"
+   },
+   "bg": {
+    "nom": "закуска за бърз мозък",
+    "accroche": "_стабилно_ начало, _по-остро_ утро",
+    "colonne": [
+     "закуска с протеини сутрин помага на мнозина да са по-будни",
+     "проверявам закуската с приложението calyra и я променям, когато е почти само захар"
+    ],
+    "chute": "палачинки с кисело мляко и плодове"
+   },
+   "cs": {
+    "nom": "snídaně pro rychlý mozek",
+    "accroche": "_stabilní_ start, _bystřejší_ ráno",
+    "colonne": [
+     "snídaně s bílkovinami ráno pomáhá mnoha lidem být bdělejší",
+     "v aplikaci calyra kontroluji snídani a upravuji ji, když je skoro samý cukr"
+    ],
+    "chute": "palačinky s jogurtem a ovocem"
+   },
+   "de": {
+    "nom": "ein schnelles frühstück",
+    "accroche": "ein _stabiler_ start, ein _klarerer_ morgen",
+    "colonne": [
+     "morgens etwas mit eiweiß zu essen hilft vielen, sich wacher zu fühlen",
+     "ich schaue mein frühstück mit der calyra-app an und ändere es, wenn es fast nur zucker ist"
+    ],
+    "chute": "pfannkuchen mit joghurt und obst"
+   },
+   "es-419": {
+    "nom": "desayuno rápido, cerebro rápido",
+    "accroche": "un inicio _firme_, una mañana más _lúcida_",
+    "colonne": [
+     "comer algo con proteína por la mañana ayuda a muchas personas a sentirse más alertas",
+     "miro mi desayuno con la app calyra y lo ajusto cuando es casi puro azúcar"
+    ],
+    "chute": "panqueques con yogur y fruta"
+   },
+   "fr": {
+    "nom": "un petit-déj pour un cerveau vif",
+    "accroche": "un départ _régulier_, un matin plus _vif_",
+    "colonne": [
+     "manger quelque chose avec des protéines le matin aide beaucoup de gens à se sentir plus alertes",
+     "je regarde mon petit-déj avec l'appli calyra, et je le corrige quand c'est surtout du sucre"
+    ],
+    "chute": "crêpes, yaourt et fruits"
+   },
+   "hu": {
+    "nom": "gyors reggeli, gyors agy",
+    "accroche": "_stabil_ kezdés, _élesebb_ reggel",
+    "colonne": [
+     "a fehérjés reggeli sokaknak segít éberebbnek lenni",
+     "a calyra alkalmazással nézem a reggelimet, és javítok rajta, ha főleg cukor"
+    ],
+    "chute": "palacsinta joghurttal és gyümölccsel"
+   },
+   "it": {
+    "nom": "colazione veloce, mente veloce",
+    "accroche": "un inizio _costante_, una mattina più _lucida_",
+    "colonne": [
+     "mangiare qualcosa con proteine al mattino aiuta molti a sentirsi più svegli",
+     "guardo la mia colazione con l'app calyra e la correggo quando è quasi solo zucchero"
+    ],
+    "chute": "pancake con yogurt e frutta"
+   },
+   "lv": {
+    "nom": "brokastis ātrām smadzenēm",
+    "accroche": "_stabils_ sākums, _asāks_ rīts",
+    "colonne": [
+     "brokastis ar olbaltumvielām no rīta daudziem palīdz būt modrākiem",
+     "lietotnē calyra pārbaudu savas brokastis un maināju, ja tur galvenokārt cukurs"
+    ],
+    "chute": "pankūkas ar jogurtu un augļiem"
+   },
+   "pt-BR": {
+    "nom": "café para um cérebro rápido",
+    "accroche": "um começo _firme_, uma manhã _mais afiada_",
+    "colonne": [
+     "comer algo com proteína de manhã ajuda muita gente a se sentir mais alerta",
+     "olho meu café da manhã com o app calyra, e ajusto quando é quase só açúcar"
+    ],
+    "chute": "panquecas com iogurte e frutas"
+   },
+   "sr": {
+    "nom": "brz doručak za brz mozak",
+    "accroche": "_miran_ početak, _oštrije_ jutro",
+    "colonne": [
+     "jelo s proteinima ujutru mnogima pomaže da budu budniji",
+     "gledam svoj doručak aplikacijom calyra, i popravim ga kad je uglavnom šećer"
+    ],
+    "chute": "palačinke s jogurtom i voćem"
+   },
+   "tr": {
+    "nom": "hızlı beyin, hızlı kahvaltı",
+    "accroche": "_sağlam_ bir başlangıç, _daha keskin_ bir sabah",
+    "colonne": [
+     "sabah protein içeren bir şey yemek birçok kişinin daha uyanık hissetmesine yardım eder",
+     "kahvaltıma calyra uygulamasıyla bakıyorum ve çoğunlukla şekerse düzeltiyorum"
+    ],
+    "chute": "yoğurtlu ve meyveli pankek"
    }
   },
   {
@@ -74,6 +327,94 @@
      "your brain has to predict where it will bounce before it lands, racket sports train reaction time and split decisions"
     ],
     "chute": "most public courts are free and a beginner racket is $25"
+   },
+   "bg": {
+    "nom": "тенис",
+    "accroche": "топката прекосява корта за _един удар на сърцето_",
+    "colonne": [
+     "мозъкът трябва да предвиди къде ще отскочи, преди да падне, ракетните спортове тренират реакцията и бързите решения"
+    ],
+    "chute": "повечето публични кортове са безплатни, а ракета за начинаещи е 25 $"
+   },
+   "cs": {
+    "nom": "tenis",
+    "accroche": "míček přeletí kurt za _tep srdce_",
+    "colonne": [
+     "mozek musí předvídat, kam se odrazí, než dopadne, raketové sporty trénují reakci a rychlá rozhodnutí"
+    ],
+    "chute": "většina veřejných kurtů je zdarma a raketa pro začátečníky stojí 25 $"
+   },
+   "de": {
+    "nom": "tennis",
+    "accroche": "der ball fliegt in _einem herzschlag_ übers feld",
+    "colonne": [
+     "dein gehirn muss vorhersagen, wo er aufspringt, bevor er landet, schlägersport trainiert reaktionszeit und blitzentscheidungen"
+    ],
+    "chute": "die meisten öffentlichen plätze sind kostenlos, ein anfängerschläger kostet 25 $"
+   },
+   "es-419": {
+    "nom": "tenis",
+    "accroche": "la pelota cruza la cancha _en un latido_",
+    "colonne": [
+     "tu cerebro debe predecir dónde rebotará antes de que caiga, los deportes de raqueta entrenan el tiempo de reacción y las decisiones rápidas"
+    ],
+    "chute": "la mayoría de las canchas públicas son gratis y una raqueta de principiante cuesta 25 $"
+   },
+   "fr": {
+    "nom": "le tennis",
+    "accroche": "la balle traverse le court _en un battement de cœur_",
+    "colonne": [
+     "ton cerveau doit prédire où elle rebondira avant qu'elle retombe, les sports de raquette entraînent le temps de réaction et les décisions rapides"
+    ],
+    "chute": "la plupart des courts publics sont gratuits et une raquette de débutant coûte 25 $"
+   },
+   "hu": {
+    "nom": "tenisz",
+    "accroche": "a labda _egy szívdobbanás_ alatt átér a pályán",
+    "colonne": [
+     "az agyadnak előre kell jeleznie, hol pattan, mielőtt leér, az ütős sportok a reakcióidőt és a villámdöntéseket edzik"
+    ],
+    "chute": "a legtöbb nyilvános pálya ingyenes, egy kezdő ütő $25"
+   },
+   "it": {
+    "nom": "tennis",
+    "accroche": "la palla attraversa il campo _in un battito_",
+    "colonne": [
+     "il cervello deve prevedere dove rimbalzerà prima che cada, gli sport con la racchetta allenano i tempi di reazione e le decisioni rapide"
+    ],
+    "chute": "molti campi pubblici sono gratis e una racchetta da principiante costa 25 $"
+   },
+   "lv": {
+    "nom": "teniss",
+    "accroche": "bumba šķērso laukumu _sirds sitiena_ laikā",
+    "colonne": [
+     "smadzenēm jānoprognozē, kur tā atsitīsies, pirms nokrīt, raketes sporti trenē reakciju un ātrus lēmumus"
+    ],
+    "chute": "lielākā daļa publisko laukumu ir bez maksas, raketes sākumam 25 $"
+   },
+   "pt-BR": {
+    "nom": "tênis",
+    "accroche": "a bola cruza a quadra num _piscar de olhos_",
+    "colonne": [
+     "seu cérebro precisa prever onde ela vai quicar antes de cair, esportes de raquete treinam o tempo de reação e decisões em frações de segundo"
+    ],
+    "chute": "a maioria das quadras públicas é grátis e uma raquete de iniciante custa $25"
+   },
+   "sr": {
+    "nom": "tenis",
+    "accroche": "loptica pređe teren _u tren oka_",
+    "colonne": [
+     "mozak mora da predvidi gde će odskočiti pre nego što padne, reketski sportovi treniraju reakciju i odluke u deliću sekunde"
+    ],
+    "chute": "većina javnih terena je besplatna, a reket za početnike košta $25"
+   },
+   "tr": {
+    "nom": "tenis",
+    "accroche": "top kortu _bir kalp atışında_ geçer",
+    "colonne": [
+     "beynin topun nereye sekeceğini yere düşmeden tahmin etmeli, raket sporları tepki süresini ve anlık kararları çalıştırır"
+    ],
+    "chute": "çoğu halka açık kort ücretsiz ve başlangıç raketi $25"
    }
   },
   {
@@ -90,6 +431,105 @@
      "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
     ],
     "chute": "ten paintings, ten seconds each"
+   },
+   "bg": {
+    "nom": "бързо забелязване на детайли",
+    "accroche": "_десет секунди_ на картина, после кажи какво видя",
+    "colonne": [
+     "бързото гледане учи окото да намира най-важното първо, а бързото око помага на бърз мозък",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за броени минути"
+    ],
+    "chute": "десет картини, по десет секунди"
+   },
+   "cs": {
+    "nom": "rychlé vnímání detailů",
+    "accroche": "_deset vteřin_ na obraz, pak řekni, co jsi viděl",
+    "colonne": [
+     "rychlé dívání učí oko najít nejdřív to důležité a rychlé oko pomáhá rychlému mozku",
+     "_tip_: artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "deset obrazů, každý deset vteřin"
+   },
+   "de": {
+    "nom": "details schnell erkennen",
+    "accroche": "_zehn sekunden_ pro gemälde, dann sag, was du gesehen hast",
+    "colonne": [
+     "schnelles hinschauen trainiert dein auge, zuerst das wichtige zu finden, und ein schnelles auge hilft einem schnellen gehirn",
+     "_pro tipp_: artura gibt mir jeden tag ein gemälde und die geschichte dahinter, in wenigen minuten"
+    ],
+    "chute": "zehn gemälde, je zehn sekunden"
+   },
+   "es-419": {
+    "nom": "detectar detalles rápido",
+    "accroche": "_diez segundos_ por cuadro, luego di lo que viste",
+    "colonne": [
+     "mirar rápido entrena tu ojo para hallar primero lo importante, y un ojo rápido ayuda a un cerebro rápido",
+     "_tip extra_: artura me da un cuadro al día y la historia detrás, en pocos minutos"
+    ],
+    "chute": "diez cuadros, diez segundos cada uno"
+   },
+   "fr": {
+    "nom": "repérer vite les détails",
+    "accroche": "_dix secondes_ par tableau, puis dis ce que tu as vu",
+    "colonne": [
+     "regarder vite entraîne ton œil à trouver d'abord l'essentiel, et un œil rapide aide un cerveau rapide",
+     "_petite astuce_: artura me donne un tableau par jour et l'histoire derrière, en quelques minutes"
+    ],
+    "chute": "dix tableaux, dix secondes chacun"
+   },
+   "hu": {
+    "nom": "gyors részletlátás",
+    "accroche": "_tíz másodperc_ egy festményre, aztán mondd el, mit láttál",
+    "colonne": [
+     "a gyors nézés megtanítja a szemet először a lényegre, és a gyors szem gyors agyat segít",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte álló történetet, pár perc alatt"
+    ],
+    "chute": "tíz festmény, egyenként tíz másodperc"
+   },
+   "it": {
+    "nom": "cogliere i dettagli in fretta",
+    "accroche": "_dieci secondi_ per quadro, poi di' cosa hai visto",
+    "colonne": [
+     "guardare in fretta allena l'occhio a trovare prima ciò che conta, e un occhio veloce aiuta un cervello veloce",
+     "_piccolo consiglio_: artura mi dà un quadro al giorno e la storia dietro, in pochi minuti"
+    ],
+    "chute": "dieci quadri, dieci secondi ciascuno"
+   },
+   "lv": {
+    "nom": "ātra detaļu pamanīšana",
+    "accroche": "_desmit sekundes_ uz gleznu, tad pastāsti, ko redzēji",
+    "colonne": [
+     "ātra skatīšanās apmāca aci vispirms atrast svarīgāko, un ātra acs palīdz ātrām smadzenēm",
+     "_padoms_: artura katru dienu dod man vienu gleznu un stāstu aiz tās, dažās minūtēs"
+    ],
+    "chute": "desmit gleznas, katra desmit sekundes"
+   },
+   "pt-BR": {
+    "nom": "olhar detalhes rápido",
+    "accroche": "_dez segundos_ por pintura, depois diga o que viu",
+    "colonne": [
+     "olhar rápido treina o olho a achar primeiro o que importa, e um olho rápido ajuda um cérebro rápido",
+     "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
+    ],
+    "chute": "dez pinturas, dez segundos cada"
+   },
+   "sr": {
+    "nom": "brzo uočavanje detalja",
+    "accroche": "_deset sekundi_ po slici, pa reci šta si video",
+    "colonne": [
+     "brzo gledanje uči oko da prvo nađe ono što je važno, a brzo oko pomaže brzom mozgu",
+     "_pro tip_: artura mi svaki dan da jednu sliku i priču iza nje, za par minuta"
+    ],
+    "chute": "deset slika, po deset sekundi"
+   },
+   "tr": {
+    "nom": "ayrıntıları hızlı görmek",
+    "accroche": "tablo başına _on saniye_, sonra gördüğünü söyle",
+    "colonne": [
+     "hızlı bakmak gözünü önce önemli olanı bulmaya alıştırır, hızlı göz hızlı beyne yardım eder",
+     "_ipucu_: artura bana her gün bir tablo ve arkasındaki hikayeyi, birkaç dakikada veriyor"
+    ],
+    "chute": "on tablo, her biri on saniye"
    }
   },
   {
@@ -105,6 +545,94 @@
      "your eyes stay a beat ahead of your hands, so your brain learns to read, plan and act at the same time"
     ],
     "chute": "one new easy piece a day, 5 minutes, and no stopping to fix mistakes"
+   },
+   "bg": {
+    "nom": "свирене от пръв поглед",
+    "accroche": "свириш музика, _която не си виждал_",
+    "colonne": [
+     "очите са крачка пред ръцете, така мозъкът се учи да чете, планира и действа едновременно"
+    ],
+    "chute": "по едно ново лесно парче на ден, 5 минути, без спиране при грешки"
+   },
+   "cs": {
+    "nom": "hra z listu",
+    "accroche": "hraješ hudbu, _kterou jsi nikdy neviděl_",
+    "colonne": [
+     "oči jsou o krok před rukama, takže se mozek učí číst, plánovat a jednat zároveň"
+    ],
+    "chute": "jeden nový snadný kousek denně, 5 minut, bez zastavování kvůli chybám"
+   },
+   "de": {
+    "nom": "vom blatt spielen",
+    "accroche": "musik spielen, _die du noch nie gesehen hast_",
+    "colonne": [
+     "deine augen sind deinen händen einen takt voraus, so lernt dein gehirn, gleichzeitig zu lesen, zu planen und zu handeln"
+    ],
+    "chute": "jeden tag ein neues leichtes stück, 5 minuten, ohne zum korrigieren anzuhalten"
+   },
+   "es-419": {
+    "nom": "leer a primera vista",
+    "accroche": "tocar música _que nunca has visto_",
+    "colonne": [
+     "tus ojos van un compás por delante de tus manos, así tu cerebro aprende a leer, planear y actuar a la vez"
+    ],
+    "chute": "una pieza fácil nueva al día, 5 minutos, sin parar a corregir"
+   },
+   "fr": {
+    "nom": "le déchiffrage",
+    "accroche": "jouer une musique _que tu n'as jamais vue_",
+    "colonne": [
+     "tes yeux ont une longueur d'avance sur tes mains, donc ton cerveau apprend à lire, planifier et agir en même temps"
+    ],
+    "chute": "un nouveau morceau facile par jour, 5 minutes, sans s'arrêter pour corriger"
+   },
+   "hu": {
+    "nom": "lapról olvasás",
+    "accroche": "zenét játszani, _amit sosem láttál_",
+    "colonne": [
+     "a szemed egy ütemmel a kezed előtt jár, így az agyad egyszerre tanul olvasni, tervezni és cselekedni"
+    ],
+    "chute": "naponta egy új könnyű darab, 5 perc, hibajavításkori megállás nélkül"
+   },
+   "it": {
+    "nom": "leggere a prima vista",
+    "accroche": "suonare musica _che non hai mai visto_",
+    "colonne": [
+     "gli occhi restano una battuta avanti alle mani, così il cervello impara a leggere, pianificare e agire insieme"
+    ],
+    "chute": "un nuovo pezzo facile al giorno, 5 minuti, senza fermarti a correggere"
+   },
+   "lv": {
+    "nom": "spēle no lapas",
+    "accroche": "spēlē mūziku, _ko neesi redzējis_",
+    "colonne": [
+     "acis ir soli priekšā rokām, tāpēc smadzenes mācās lasīt, plānot un darboties vienlaikus"
+    ],
+    "chute": "viens jauns viegls skaņdarbs dienā, 5 minūtes, bez apstāšanās pie kļūdām"
+   },
+   "pt-BR": {
+    "nom": "leitura à primeira vista",
+    "accroche": "tocar uma música _que você nunca viu_",
+    "colonne": [
+     "seus olhos ficam um passo à frente das mãos, então o cérebro aprende a ler, planejar e agir ao mesmo tempo"
+    ],
+    "chute": "uma peça fácil nova por dia, 5 minutos, sem parar para corrigir erros"
+   },
+   "sr": {
+    "nom": "sviranje s lista",
+    "accroche": "sviraj muziku _koju nikad nisi video_",
+    "colonne": [
+     "oči su ti korak ispred ruku, pa mozak uči da čita, planira i deluje istovremeno"
+    ],
+    "chute": "jedno novo lako delo dnevno, 5 minuta, bez zaustavljanja da ispraviš greške"
+   },
+   "tr": {
+    "nom": "ilk görüşte nota okumak",
+    "accroche": "_hiç görmediğin_ müziği çalmak",
+    "colonne": [
+     "gözlerin ellerinin bir adım önünde, böylece beynin aynı anda okumayı, planlamayı ve harekete geçmeyi öğrenir"
+    ],
+    "chute": "günde yeni bir kolay parça, 5 dakika, hataları düzeltmek için durmadan"
    }
   }
  ]

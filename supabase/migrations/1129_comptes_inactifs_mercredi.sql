@@ -14,6 +14,8 @@
 --   * 288 créneaux du plan du 18/12 sont sur ces comptes (presque tous ceux de A, à 2 posts par jour).
 --   * Comptes actifs : 2 054 → 1 124. Dans les labels des pods : 1 025 → 623 (473 ont posté sur 7 jours).
 --   * Exclus pour info : 6 comptes sans lundi de départ. Réactivation : rien à réactiver (table vide).
+-- Second test, avec 1131 (17/12 vers 23 h, voir son en-tête) : A 138, B 785 au 16/12 ; 274 créneaux du plan du 17/12
+-- sur ces comptes ; aucun posteur du Hub Ruul suivi à part parmi eux.
 --
 -- POURQUOI (Adrien, 17/12). Beaucoup de comptes ne publient pas. Ils prennent de la place au tirage, faussent
 -- les stats et font paraître remplis des pods où une ou deux personnes postent vraiment. Les comptes démarrent
@@ -32,14 +34,23 @@
 --      La règle suit cohorte_lundi et pas la date de création : un posteur reporté (Reporter des recrues rouges)
 --      ou en attente (posteurs_attente, 1128) a un lundi de départ plus loin et n'est pas touché.
 --   Ne sont jamais touchés : les posteurs en attente (posteurs_attente ouverte), les comptes « ne pas
---   renouveler » (déjà en sortie), les posteurs sans lundi de départ (cohorte_lundi vide), les comptes UGC IA
---   et vidéo seule.
+--   renouveler » (déjà en sortie), les posteurs sans lundi de départ (cohorte_lundi vide), les posteurs suivis à
+--   part sur le Hub Ruul (hub_posteurs.exclu_suivi : ni Check, Kill or Double ni la masterlist ne les voient,
+--   leurs décisions passent par les cartes Ruul), les comptes UGC IA et vidéo seule.
 --
 -- CE QUE FAIT « INACTIF ». comptes.is_active = false, rien d'autre : ni le profil du posteur, ni son contrat,
 -- ni sa paie, ni Slack. Le tirage et minuit ne prennent que les comptes actifs : dès le tirage suivant, le compte
 -- ne reçoit plus de posts. Chaque passage est noté dans comptes_inactivations_auto (règle, jour, détail).
 --
+-- FANTÔME, PAS COUPÉ (vocabulaire d'Adrien, 17/12 : « inactif c'est genre un fantôme »). Un compte passé
+-- inactif par ces règles est un FANTÔME : mis de côté, contrat ouvert, il peut revenir. Il en sort de deux
+-- façons seulement, notées sur sa ligne de comptes_inactivations_auto :
+--   * RÉACTIVÉ (reactive_at, reactive_raison) : la réactivation automatique ci-dessous, ou à la main ;
+--   * COUPÉ (coupe_at) : le Kill du samedi (1131) a décidé « Kill » (comptes.non_renouveler) ; le compte suit
+--     alors l'arrêt normal (ckd_arreter_comptes : contrat, Mellow / Ruul, Slack) et n'est plus jamais réactivé.
+--
 -- RÉACTIVATION (comptes_reactivation_auto), automatique, avec la raison notée :
+--   * a_publie          : le compte a publié malgré tout (un lien collé sur un de ses posts déjà reçus) ;
 --   * mellow_pret       : posteur Mellow dont le dossier n'était pas « prêt » et l'est devenu depuis
 --                         (la piste du 14/12 : 82 des 95 non-démarrés sont Mellow, 16 seulement « prêts ») ;
 --   * cohorte_reportee  : règle B, le lundi de départ du posteur a été reporté après le jour de l'inactivation ;
@@ -47,16 +58,16 @@
 --   Réactivé à la main (is_active remis à true) : la ligne se ferme d'elle-même au passage suivant
 --   (raison a_la_main), et la règle A recompte trois jours à partir de là.
 --
--- ⚠ AVANT D'ALLUMER : LE SAMEDI. Check, Kill or Double (ckd_calculer, ckd_controle) et la règle « inactif » ne
--- regardent que les comptes actifs. Un compte passé inactif le mercredi n'y apparaîtrait plus : pas de
--- proposition Kill, donc pas d'arrêt, et son contrat (milestone Upwork financée, Mellow, Ruul) resterait ouvert.
--- Il faut que le samedi voie aussi les comptes de comptes_inactivations_auto encore inactifs (à faire avec le go).
+-- LE SAMEDI : 1131. Check, Kill or Double et la masterlist du samedi ne regardaient que les comptes actifs : un
+-- fantôme n'y serait plus apparu (pas de Kill, donc pas d'arrêt, contrat ouvert). 1131 les y remet, à part, en
+-- règle « fantome ». 1129 et 1131 s'appliquent ensemble.
 --
 -- Le réglage `comptes_inactivation_auto` : actif false. Rien ne tourne tant qu'il n'est pas allumé et qu'aucun
 -- cron n'appelle comptes_inactivation_auto(true).
 --
 -- Retour arrière : update public.comptes set is_active = true
---                   where id in (select compte_id from public.comptes_inactivations_auto where reactive_at is null);
+--                   where id in (select compte_id from public.comptes_inactivations_auto
+--                                 where reactive_at is null and coupe_at is null);
 --                  puis drop des deux fonctions, de la table et du réglage.
 
 -- ---------------------------------------------------------------------------
@@ -79,15 +90,19 @@ create table if not exists public.comptes_inactivations_auto (
   detail jsonb not null default '{}'::jsonb,
   desactive_at timestamptz not null default now(),
   reactive_at timestamptz,
-  reactive_raison text check (reactive_raison in ('mellow_pret', 'cohorte_reportee', 'attente_levee', 'a_la_main'))
+  reactive_raison text check (reactive_raison in ('a_publie', 'mellow_pret', 'cohorte_reportee', 'attente_levee', 'a_la_main')),
+  -- coupé : le Kill du samedi a décidé « Kill » pour ce fantôme (1131) ; jamais réactivé ensuite
+  coupe_at timestamptz,
+  check (reactive_at is null or coupe_at is null)
 );
+-- un fantôme ouvert (ni réactivé ni coupé) au plus par compte
 create unique index if not exists comptes_inactivations_auto_ouverte
-  on public.comptes_inactivations_auto (compte_id) where reactive_at is null;
+  on public.comptes_inactivations_auto (compte_id) where reactive_at is null and coupe_at is null;
 create index if not exists comptes_inactivations_auto_compte on public.comptes_inactivations_auto (compte_id);
 alter table public.comptes_inactivations_auto enable row level security;
 revoke all on public.comptes_inactivations_auto from anon, authenticated;
 comment on table public.comptes_inactivations_auto is
-  '1129 : les comptes passés inactifs par la règle du mercredi (A assigne_sans_post, B jamais_demarre), et leur réactivation.';
+  '1129 : les fantômes, comptes passés inactifs par la règle du mercredi (A assigne_sans_post, B jamais_demarre) ; ils en sortent réactivés (reactive_at) ou coupés au Kill du samedi (coupe_at, 1131).';
 
 -- ---------------------------------------------------------------------------
 -- 3. L'inactivation (à blanc par défaut)
@@ -120,12 +135,17 @@ begin
     return jsonb_build_object('ignore', 'réglage comptes_inactivation_auto éteint');
   end if;
 
-  -- Réactivés à la main depuis leur inactivation : la ligne se ferme (a_la_main), la règle A repart de là.
   if p_appliquer then
+    -- Coupés au Kill du samedi (1131) : la ligne se ferme en « coupé ».
+    update public.comptes_inactivations_auto i
+       set coupe_at = coalesce(c.non_renouveler_at, now())
+      from public.comptes c
+     where c.id = i.compte_id and i.reactive_at is null and i.coupe_at is null and coalesce(c.non_renouveler, false);
+    -- Réactivés à la main depuis leur inactivation : la ligne se ferme (a_la_main), la règle A repart de là.
     update public.comptes_inactivations_auto i
        set reactive_at = now(), reactive_raison = 'a_la_main'
       from public.comptes c
-     where c.id = i.compte_id and i.reactive_at is null and c.is_active;
+     where c.id = i.compte_id and i.reactive_at is null and i.coupe_at is null and c.is_active;
     get diagnostics v_fermees = row_count;
   end if;
 
@@ -137,9 +157,11 @@ begin
          pr.cohorte_lundi, pr.canal_paie,
          coalesce(c.non_renouveler, false) as non_renouveler,
          exists (select 1 from public.posteurs_attente a where a.poster_id = c.poster_id and a.leve_at is null) as en_attente,
+         exists (select 1 from public.hub_posteurs h where h.profile_id = c.poster_id and h.exclu_suivi) as ruul_a_part,
          -- dernière réactivation : la fermeture la plus récente, ou l'ouverte si le compte a été remis à la main
          (select max(coalesce(i.reactive_at, case when c.is_active then now() end))
             from public.comptes_inactivations_auto i where i.compte_id = c.id) as reactive_at,
+         -- vraiment publié (un jour de panne « compté comme fait », credite_raison, n'est pas une publication)
          exists (select 1 from public.passages p where p.compte_id = c.id
                   and (p.statut = 'publie' or p.publie_url is not null))
       or exists (select 1 from public.posts po where po.compte_id = c.id
@@ -172,6 +194,7 @@ begin
      and (reactive_at is null or (reactive_at at time zone 'Europe/Paris')::date <= v_jour - 7);
   update ci_cand set exclu = case when en_attente then 'en_attente'
                                   when non_renouveler then 'ne_pas_renouveler'
+                                  when ruul_a_part then 'ruul_suivi_a_part'
                                   -- départ du posteur reporté plus loin, mais le compte reçoit déjà des posts :
                                   -- cas à part, on ne touche pas (7 comptes au test du 17/12)
                                   when cohorte_lundi > v_jour then 'depart_pas_encore' end
@@ -263,6 +286,12 @@ begin
   create temp table cr_cand on commit drop as
   select i.id, i.compte_id, i.poster_id, i.regle,
          case
+           -- un fantôme n'avait jamais rien publié : un lien collé depuis le remet en route (un jour de panne
+           -- « compté comme fait », credite_raison, n'en est pas un : même définition que l'inactivation)
+           when exists (select 1 from public.passages p where p.compte_id = i.compte_id
+                         and (p.statut = 'publie' or p.publie_url is not null))
+             or exists (select 1 from public.posts po where po.compte_id = i.compte_id
+                         and (po.statut::text = 'publie' or po.publie_url is not null)) then 'a_publie'
            when coalesce(v_mellow, true) and pr.canal_paie = 'mellow'
                 and not coalesce((i.detail->>'mellow_pret')::boolean, false)
                 and m.pret and coalesce(m.pret_at, now()) > i.desactive_at then 'mellow_pret'
@@ -274,7 +303,8 @@ begin
     join public.comptes c on c.id = i.compte_id and not c.is_active
     join public.profiles pr on pr.id = i.poster_id and coalesce(pr.is_active, true)
     left join public.mellow_posteurs m on m.poster_id = i.poster_id
-   where i.reactive_at is null;
+   -- jamais un coupé : ni ligne fermée en coupe_at, ni compte passé « ne pas renouveler » entre-temps
+   where i.reactive_at is null and i.coupe_at is null and not coalesce(c.non_renouveler, false);
 
   if p_appliquer then
     update public.comptes c set is_active = true
@@ -297,4 +327,4 @@ $$;
 revoke all on function public.comptes_reactivation_auto(boolean) from public, anon;
 grant execute on function public.comptes_reactivation_auto(boolean) to authenticated;
 comment on function public.comptes_reactivation_auto(boolean) is
-  '1129 : remet actifs les comptes de la règle du mercredi dont le dossier Mellow est devenu prêt, le lundi de départ a été reporté, ou l''attente levée. À blanc par défaut.';
+  '1129 : remet actifs les fantômes (jamais les coupés) qui ont publié malgré tout, dont le dossier Mellow est devenu prêt, le lundi de départ a été reporté, ou l''attente levée. À blanc par défaut.';

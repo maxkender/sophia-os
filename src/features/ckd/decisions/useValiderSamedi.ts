@@ -89,7 +89,7 @@ export function useValiderSamedi(s: EtatSamedi) {
       setRaisons({});
       void qc.invalidateQueries({ queryKey: ["samedi-brouillons"] });
       setBilan(t("autoOnglets.decisions.liste.samedi.bilan", r) + (r.erreurs.length ? ` · ${r.erreurs.join(" · ")}` : ""));
-      for (const k of ["semaine-comptes", "semaine-extras", "demandes-arret", "ckd", "samedi-forces", "samedi-couverture"]) {
+      for (const k of ["semaine-comptes", "semaine-extras", "ckd-fantomes", "demandes-arret", "ckd", "samedi-forces", "samedi-couverture"]) {
         void qc.invalidateQueries({ queryKey: [k] });
       }
     },

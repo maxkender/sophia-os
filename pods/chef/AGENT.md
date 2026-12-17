@@ -39,12 +39,12 @@ Les podz :
 | 1 · Page blanche | `page-blanche` | `session_011nGAayE7CJZhm1ZkV1Le3Z` | white_bg |
 | 2 · Originaux weird_alpha | `originaux` | `session_01868tGo5z82VrmUHMLN1W59` | weird_alpha |
 | 3 · Réactions vidéo (en pause) | `reactions` | `session_01VS4KLri3cw1YkZrx8ZdYBX` | — |
-| 4 · Originaux alpha_male_yellow | `alpha-yellow` | `session_014ZhTRbi5iRvv2vfZ5JeAfr` | alpha_male_yellow |
+| 4 · Originaux alpha_male_yellow (en pause) | `alpha-yellow` | `session_014ZhTRbi5iRvv2vfZ5JeAfr` | alpha_male_yellow : **en pause depuis le 17/12**. Le label alpha_male_yellow a été fermé le 17/12 (1120, 3,6 % de posts à 10 k contre 9,4 % pour alpha_male) et ses comptes replacés sur alpha_male et psycho_alpha_male ; son meilleur est passé sur alpha_male ; guichet fermé (`pods.actif = false`), routine du matin coupée. Ne le signale pas comme une panne. Avant : alpha_male_yellow |
 | 5 · Originaux RH | `rh` | `session_01LfA4fSWqnaCFDYsWjJCVjU` | RH |
 | 6 · Remakes @mentalapp (Sophia) | `mentalapp` | `session_011K2Rbg2qneX3JJLP7cYmC7` | mentalmaxxing (Sophia seul, anglais ; relancé par Adrien le 15/11 en test sur 3 ou 4 comptes, arrêt si r médian sous 1 après une semaine ; il servait UnSwipe du 17/10 au 4/11) |
 | 7 · Originaux beau_smart_girl | `beau-smart-girl` | `session_01THEUnC81JyhMwLkGH5utSQ` | beau_smart_girl |
 | 8 · Originaux smart_girl | `smart-girl` | `session_01Tm4VDGW1KMgkF1hzdLhHL1` | smart_girl |
-| 9 · Originaux alpha_male | `alpha-male` | `session_01EvmYq9dqbSLEAHnULpx8f7` | alpha_male |
+| 9 · Originaux alpha_male (en pause) | `alpha-male` | `session_01EvmYq9dqbSLEAHnULpx8f7` | alpha_male : **en pause depuis le 17/12**. Podz arrêté le 17/12 (1120) : 2,9 % de posts à 10 k sur 14 jours, contre 10,5 à 17 % pour les imports du label. Le label alpha_male reste ouvert et vit de ses imports ; guichet fermé (`pods.actif = false`), routine du matin coupée. Ne le signale pas comme une panne. Avant : alpha_male |
 | 10 · Remakes @yasminespixels (en pause) | `yasmine` | `session_01QT1sUhhR1rWp6BoCvA6xN5` | that_girl_study : **en pause depuis le 20/11** à la demande d'Adrien (refonte des labels micabo). Le label ne sert plus aucune application et ses comptes sont passés à d'autres labels ; routine du matin coupée, guichet fermé (`pods.actif = false`). Ne le signale pas comme une panne |
 | 11 · Remakes @fathom0g (Sophia) | `fathom` | `session_01T1YweZ2oXEptQ6jpdRf18c` | Fathomly (Sophia seul, anglais ; plus de carte UnSwipe depuis le 4/11) |
 | 12 · Originaux clean_study | `clean-study` | `session_017vrvWpn3BvUR1gGwHo2he4` | clean_study (Sophia seule depuis le 20/11, 0788 ; avant : UnSwipe, puis micabo ; anglais, une slide Sophia par original) |

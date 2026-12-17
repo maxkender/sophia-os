@@ -1,8 +1,7 @@
 -- 1129 · Les comptes qui ne démarrent pas passent inactifs dès le mercredi soir (règles prêtes, ÉTEINTES).
 --
--- ⏸ Préparée le 17/12 (Adrien : « prépare les deux règles et teste à blanc, sans rien désactiver »). PAS
--- appliquée : rien n'est désactivé, aucun cron. À appliquer seulement au go d'Adrien, et après avoir réglé le
--- point « samedi » plus bas.
+-- ✅ APPLIQUÉE le 17/12 vers 23 h 30 au go d'Adrien, avec 1131 ; réglage allumé, passage du 16/12 rattrapé
+-- (923 fantômes), crons posés par 1132. Préparée le 17/12 (« prépare les deux règles et teste à blanc »).
 --
 -- Test à blanc du 17/12 vers 22 h 30 (les deux fonctions recréées en fonctions temporaires, p_appliquer false,
 -- rien d'écrit) :
@@ -62,8 +61,8 @@
 -- fantôme n'y serait plus apparu (pas de Kill, donc pas d'arrêt, contrat ouvert). 1131 les y remet, à part, en
 -- règle « fantome ». 1129 et 1131 s'appliquent ensemble.
 --
--- Le réglage `comptes_inactivation_auto` : actif false. Rien ne tourne tant qu'il n'est pas allumé et qu'aucun
--- cron n'appelle comptes_inactivation_auto(true).
+-- Le réglage `comptes_inactivation_auto` est inséré éteint (actif false) ; allumé le 17/12 après application.
+-- Les passages (mercredi soir, réactivation chaque jour) sont posés par 1132.
 --
 -- Retour arrière : update public.comptes set is_active = true
 --                   where id in (select compte_id from public.comptes_inactivations_auto

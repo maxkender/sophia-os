@@ -1,7 +1,7 @@
 -- 1131 · Le Kill du samedi voit les fantômes (les comptes passés inactifs le mercredi par 1129).
 --
--- ⏸ Préparée le 17/12, PAS appliquée. S'applique avec 1129, au go d'Adrien (1129 d'abord : la table
--- comptes_inactivations_auto doit exister).
+-- ✅ APPLIQUÉE le 17/12 vers 23 h 30 au go d'Adrien, juste après 1129 (la table comptes_inactivations_auto doit
+-- exister). Le 1er samedi avec les fantômes : le 19/12.
 --
 -- TEST À BLANC du 17/12 vers 23 h : 1129 + 1131 appliquées dans une transaction annulée à la fin (rien n'est resté),
 -- 1129 lancée comme le mercredi 16/12, puis le contrôle du samedi 19/12 :

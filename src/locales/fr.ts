@@ -7227,8 +7227,18 @@ export const fr = {
       sansCompte: "aucun compte",
       sansHandle: "compte sans @",
     },
+    fantomes: {
+      badge: "Fantôme",
+      reactiver: "Réactiver",
+      aide: {
+        assigne_sans_post:
+          "Fantôme depuis le mercredi {{date}} : a reçu des posts sans en publier aucun. Mis de côté (plus de posts, hors des pods et des stats), contrat ouvert : il revient s'il publie, sinon le Kill du samedi décide.",
+        jamais_demarre:
+          "Fantôme depuis le mercredi {{date}} : n'a jamais reçu de post (warm-up pas fini). Mis de côté (plus de posts, hors des pods et des stats), contrat ouvert : il revient si son dossier est prêt ou son départ reporté, sinon le Kill du samedi décide.",
+      },
+    },
     etapes: {
-      legende: "Étapes : Account not created → Not warming up → Warming up → Ready → Posting · week N (Inactive : plus de 4 jours sans post) → Stopped / Dormant",
+      legende: "Étapes : Account not created → Not warming up → Warming up → Ready → Posting · week N (Inactive : plus de 4 jours sans post) → Fantôme (mis de côté le mercredi, rien publié) → Stopped / Dormant",
       filtre: "Étapes",
       filtreMultiAide: "Choisis une ou plusieurs étapes ; aucune = toutes. Dormant et Stopped vont chercher dans l'Archive.",
       not_created: "Account not created",
@@ -7243,6 +7253,8 @@ export const fr = {
       warmingRestant: "Warming up · {{temps}} left",
       tempsJours: "{{j}}d {{h}}h",
       tempsHeures: "{{h}}h",
+      ghost: "Fantôme",
+      ghostDepuis: "Fantôme · depuis le {{date}}",
       dormant: "Dormant",
       stopped: "Stopped",
       compteurs: {
@@ -7252,6 +7264,7 @@ export const fr = {
         ready: "{{n}} ready",
         posting: "{{n}} posting",
         inactive: "{{n}} inactive",
+        ghost: "{{n}} fantômes",
         dormant: "{{n}} dormant",
         stopped: "{{n}} stopped",
       },

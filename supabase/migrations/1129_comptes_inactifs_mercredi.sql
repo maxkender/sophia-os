@@ -1,8 +1,19 @@
 -- 1129 · Les comptes qui ne démarrent pas passent inactifs dès le mercredi soir (règles prêtes, ÉTEINTES).
 --
--- ⏸ Préparée le 17/12 (Adrien : « prépare les deux règles et teste à blanc, sans rien désactiver »), test à
--- blanc à faire (fonctions temporaires, rien d'écrit). PAS appliquée : rien n'est désactivé, aucun cron. À
--- appliquer seulement au go d'Adrien, et après avoir réglé le point « samedi » plus bas.
+-- ⏸ Préparée le 17/12 (Adrien : « prépare les deux règles et teste à blanc, sans rien désactiver »). PAS
+-- appliquée : rien n'est désactivé, aucun cron. À appliquer seulement au go d'Adrien, et après avoir réglé le
+-- point « samedi » plus bas.
+--
+-- Test à blanc du 17/12 vers 22 h 30 (les deux fonctions recréées en fonctions temporaires, p_appliquer false,
+-- rien d'écrit) :
+--   * A (assigne_sans_post) : 145 comptes, 145 posteurs (Mellow 116 dont 100 pas « prêts », Upwork 18, Ruul 11).
+--     1er jour de posts : 14/12 pour 90, 07-08/12 pour 26, plus ancien pour 29. 7 ont un lundi de départ au
+--     21/12 : exclus depuis (depart_pas_encore).
+--   * B (jamais_demarre) : 785 comptes, 785 posteurs (Mellow 719 dont 699 pas « prêts », Upwork 64, Ruul 2).
+--     Lundi de départ : 14/12 pour 376, 07/12 pour 355, 30/11 pour 46, plus ancien pour 8.
+--   * 288 créneaux du plan du 18/12 sont sur ces comptes (presque tous ceux de A, à 2 posts par jour).
+--   * Comptes actifs : 2 054 → 1 124. Dans les labels des pods : 1 025 → 623 (473 ont posté sur 7 jours).
+--   * Exclus pour info : 6 comptes sans lundi de départ. Réactivation : rien à réactiver (table vide).
 --
 -- POURQUOI (Adrien, 17/12). Beaucoup de comptes ne publient pas. Ils prennent de la place au tirage, faussent
 -- les stats et font paraître remplis des pods où une ou deux personnes postent vraiment. Les comptes démarrent
@@ -160,7 +171,10 @@ begin
      and cohorte_lundi is not null and cohorte_lundi <= v_jour - v_j_lundi
      and (reactive_at is null or (reactive_at at time zone 'Europe/Paris')::date <= v_jour - 7);
   update ci_cand set exclu = case when en_attente then 'en_attente'
-                                  when non_renouveler then 'ne_pas_renouveler' end
+                                  when non_renouveler then 'ne_pas_renouveler'
+                                  -- départ du posteur reporté plus loin, mais le compte reçoit déjà des posts :
+                                  -- cas à part, on ne touche pas (7 comptes au test du 17/12)
+                                  when cohorte_lundi > v_jour then 'depart_pas_encore' end
    where regle is not null;
   update ci_cand set exclu = 'sans_lundi_de_depart'
    where regle is null and not a_eu_des_posts and cohorte_lundi is null;

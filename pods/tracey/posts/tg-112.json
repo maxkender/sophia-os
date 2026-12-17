@@ -1,0 +1,143 @@
+{
+ "id": "tg-112",
+ "source": {
+  "url": "https://www.tiktok.com/@thementalhealthmouse/photo/7719482899396939041",
+  "vues": 81500,
+  "publie_le": "2026-12-15",
+  "accroche": "10 lesser known signs of autism in adults"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @thementalhealthmouse (gabarit carte, ses illustrations remplacées, sa souris jamais reprise) : « 10 Lesser Known Signs of Autism in Adults », 81500 vues (17/12). Slide Calyra (repas 7303570c, sans logo ni « pro tip ») et slide Artura (tableau a-glacier) ajoutées ; ses items gardés.",
+ "titre": {
+  "en": "10 Lesser Known Signs of Autism in Adults"
+ },
+ "legendes": {
+  "en": "#autism #adults #signs #neurodivergent #mentalhealth"
+ },
+ "banque": {
+  "images/banque/repas-112.jpg": "7303570c-8c7e-4284-befc-a47270e5f881",
+  "images/banque/a-glacier.jpg": "2413117d-c91a-4553-acc7-3e1d02addcaf"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/ic112-0.jpg",
+   "en": {
+    "titre": "10 Lesser Known Signs of Autism in Adults"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic112-1.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Signs 1 and 2",
+    "accroche": "",
+    "colonne": [
+     "¶ Social Exhaustion: feeling drained after socialising, even when you enjoyed it.",
+     "¶ Overanalysing Conversations: replaying what you said or how you came across."
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic112-2.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Signs 3 and 4",
+    "accroche": "",
+    "colonne": [
+     "¶ Need for Routine: feeling anxious or overwhelmed when plans suddenly change.",
+     "¶ Sensory Sensitivity: being unusually sensitive to noise, bright lights, textures or smells."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-112.jpg",
+   "cadrage": {
+    "y": 0.08
+   },
+   "en": {
+    "nom": "Safe Foods Are Not Fussiness",
+    "accroche": "",
+    "colonne": [
+     "¶ Some people eat the same few foods because of texture or smell.",
+     "Safe foods are a real comfort.",
+     "I look at my usual meals with the calyra app, and add one small thing at a time."
+    ],
+    "chute": "Small changes, at your own pace."
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic112-4.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Signs 5 and 6",
+    "accroche": "",
+    "colonne": [
+     "¶ Masking: copying other people's behaviour, expressions or mannerisms to fit in.",
+     "¶ Difficulty Identifying Emotions: struggling to understand, recognise or explain what you're feeling."
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-glacier.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "A Quiet Way to Name Feelings",
+    "accroche": "",
+    "colonne": [
+     "¶ A painting can give shape to feelings that are hard to explain.",
+     "Looking at one for a few minutes helps you notice what you feel.",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic112-6.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Signs 7 and 8",
+    "accroche": "",
+    "colonne": [
+     "¶ Intense Interests: becoming deeply absorbed in particular subjects or hobbies.",
+     "¶ Autistic Shutdowns: becoming unusually quiet, withdrawn or unable to communicate when overwhelmed."
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic112-7.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Signs 9 and 10",
+    "accroche": "",
+    "colonne": [
+     "¶ Executive Functioning Difficulties: struggling with planning, organising, starting tasks or managing everyday responsibilities.",
+     "¶ Feeling Different: a lifelong sense of not quite fitting in or understanding social expectations naturally."
+    ],
+    "chute": "These signs can overlap with many things. Only a professional can tell."
+   }
+  }
+ ],
+ "gabarit": "carte"
+}

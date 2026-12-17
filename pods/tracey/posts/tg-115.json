@@ -1,0 +1,111 @@
+{
+ "id": "tg-115",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7719195563173973278",
+  "vues": 63900,
+  "publie_le": "2026-12-14",
+  "accroche": "10/10 memory skills that feel like cheating"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @traceygreen589 : « 10/10 memory skills that feel like cheating », 63900 vues (17/12). Slide Calyra (repas 87afcc2f, sans logo ni « pro tip ») et slide Artura (tableau a-amandier) ajoutées ; ses items gardés.",
+ "titre": {
+  "en": "10/10 memory skills that feel like cheating"
+ },
+ "legendes": {
+  "en": "#memory #brain #learning #selfimprovement #neuroscience"
+ },
+ "banque": {
+  "images/banque/repas-115.jpg": "87afcc2f-135e-43fc-85ab-5871f0ca17ff",
+  "images/banque/a-amandier.jpg": "90467941-6bd4-41d7-b083-83bf1520f5ef"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-115.jpg",
+   "en": {
+    "titre": "10/10 memory skills that\nfeel like cheating",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/cartes.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "memorising a deck of cards",
+    "accroche": "champions memorise all 52 in _under a minute_",
+    "colonne": [
+     "each card becomes a person doing something, and your brain remembers a weird little story far better than a list of numbers"
+    ],
+    "chute": "start with one suit, 13 cards, and time yourself"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-115.jpg",
+   "cadrage": {
+    "y": 0.3
+   },
+   "en": {
+    "nom": "remembering what you ate",
+    "accroche": "yesterday's _meals_, from memory",
+    "colonne": [
+     "recalling every meal of yesterday is a surprisingly good memory drill, and it takes two minutes",
+     "i check my answers with the calyra app, and i'm getting faster at remembering"
+    ],
+    "chute": "write it down first, then check"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/livre-lit.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a poem by heart",
+    "accroche": "4 lines a day, _out loud_",
+    "colonne": [
+     "pulling words back from memory, again and again, is what makes them stick, rereading barely does"
+    ],
+    "chute": "pick a poem you like, by the end of the month you'll know it"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-amandier.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "remembering a painting",
+    "accroche": "look for _one minute_, then _draw it_",
+    "colonne": [
+     "trying to redraw a painting from memory shows you exactly what you didn't notice",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "one painting, one minute, then a sketch"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/carte.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "navigating without gps",
+    "accroche": "your own city, _no blue dot_",
+    "colonne": [
+     "in one famous study, london cab drivers who learned every street grew a bigger hippocampus, the brain's memory centre"
+    ],
+    "chute": "walk somewhere new with the map in your head"
+   }
+  }
+ ]
+}

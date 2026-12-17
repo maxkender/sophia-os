@@ -1,0 +1,138 @@
+{
+ "id": "tg-114",
+ "source": {
+  "url": "https://www.tiktok.com/@thementalhealthmouse/photo/7719666169812110631",
+  "vues": 13400,
+  "publie_le": "2026-12-15",
+  "accroche": "5 signs you haven't been happy in a while"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @thementalhealthmouse (gabarit carte, ses illustrations remplacées, sa souris jamais reprise) : « 5 Signs You Haven't Been Happy In A While », 13400 vues (17/12). Slide Calyra (repas 14141eb5, sans logo ni « pro tip ») et slide Artura (tableau a-cascade) ajoutées ; ses items gardés.",
+ "titre": {
+  "en": "5 Signs You Haven't Been Happy In A While"
+ },
+ "legendes": {
+  "en": "#happiness #depression #signs #mentalhealth #psychology"
+ },
+ "banque": {
+  "images/banque/repas-114.jpg": "14141eb5-d602-41ec-ab4d-8705da642511",
+  "images/banque/a-cascade.jpg": "0e8cca18-c32a-44e6-a4bf-33f7c5ca1ccd"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/ic114-0.jpg",
+   "en": {
+    "titre": "5 Signs You Haven't Been Happy In A While"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic114-1.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "You can't remember the last time you felt excited",
+    "accroche": "",
+    "colonne": [
+     "¶ Days blend into each other. You wake up, handle your responsibilities, and go to sleep. Nothing is miserable; you just don't feel much joy."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-114.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "You've stopped enjoying food",
+    "accroche": "",
+    "colonne": [
+     "¶ Meals become a task, something quick between other tasks.",
+     "Eating the same thing, or whatever is closest.",
+     "I look at my meals with the calyra app, and adding one colourful thing is a start."
+    ],
+    "chute": "Enjoying food again is a gentle first step."
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic114-3.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "You've become comfortable with just getting by",
+    "accroche": "",
+    "colonne": [
+     "¶ You've stopped expecting much from life. Surviving the day has quietly replaced enjoying it."
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic114-4.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Little things irritate you more than they should",
+    "accroche": "",
+    "colonne": [
+     "¶ You have less patience and feel drained by things that never used to bother you. Sometimes irritability is what unresolved sadness looks like."
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-cascade.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Finding a Small Spark Again",
+    "accroche": "",
+    "colonne": [
+     "¶ Looking at a painting for a few minutes can bring back a bit of curiosity.",
+     "No goal, just colours and a story.",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic114-6.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "You spend more time remembering than enjoying",
+    "accroche": "",
+    "colonne": [
+     "¶ You miss who you used to be and the things you used to enjoy. You miss yourself, even though you're still here."
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic114-7.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "You isolate yourself more than you used to",
+    "accroche": "",
+    "colonne": [
+     "¶ You ignore messages and avoid making plans, not because you enjoy being alone, but because pretending to be okay feels exhausting."
+    ],
+    "chute": "This is not a diagnosis. If it sounds like you, talk to someone you trust or a professional."
+   }
+  }
+ ],
+ "gabarit": "carte"
+}

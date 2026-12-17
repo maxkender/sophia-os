@@ -1,0 +1,119 @@
+{
+ "id": "tg-113",
+ "source": {
+  "url": "https://www.tiktok.com/@thementalhealthmouse/photo/7719839780262939937",
+  "vues": 29900,
+  "publie_le": "2026-12-16",
+  "accroche": "3 signs someone is masking their autism"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @thementalhealthmouse (gabarit carte, ses illustrations remplacées, sa souris jamais reprise) : « 3 Signs Someone Is Masking Their Autism », 29900 vues (17/12). Slide Calyra (repas a935c0c8, sans logo ni « pro tip ») et slide Artura (tableau a-cosmos) ajoutées ; ses items gardés.",
+ "titre": {
+  "en": "3 Signs Someone Is Masking Their Autism"
+ },
+ "legendes": {
+  "en": "#autism #masking #neurodivergent #mentalhealth #psychology"
+ },
+ "banque": {
+  "images/banque/repas-113.jpg": "a935c0c8-5d24-4853-8331-d09ca868984a",
+  "images/banque/a-cosmos.jpg": "338985cb-4828-4bbf-8d45-e64a5527552d"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/ic113-0.jpg",
+   "en": {
+    "titre": "3 Signs Someone Is Masking Their Autism"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic113-1.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "They mentally rehearse tiny interactions",
+    "accroche": "",
+    "colonne": [
+     "¶ For example:",
+     "Before asking a question, they build the sentence in their head.",
+     "They weigh whether to say 'Hey, how are you?' first.",
+     "After a chat, they replay whether they sounded rude or awkward."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-113.jpg",
+   "cadrage": {
+    "y": 0.08
+   },
+   "en": {
+    "nom": "Masking Is Tiring, So Fuel Up",
+    "accroche": "",
+    "colonne": [
+     "¶ Hiding who you are takes a lot of energy.",
+     "Regular meals help you recover after a social day.",
+     "I check my plate with the calyra app on drained days, so i still eat something real."
+    ],
+    "chute": "Rest and food both count."
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic113-3.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "They manufacture natural-looking reactions",
+    "accroche": "",
+    "colonne": [
+     "¶ For example:",
+     "They remember to smile at the right moment in a story.",
+     "They laugh when everyone laughs, even if they missed the joke.",
+     "They watch their own face to avoid looking bored."
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-cosmos.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "A Place to Stop Performing",
+    "accroche": "",
+    "colonne": [
+     "¶ A painting asks nothing from you.",
+     "Looking at one for a few minutes is time off from masking.",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic113-5.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "They are different when nobody is watching",
+    "accroche": "",
+    "colonne": [
+     "¶ For example:",
+     "Around people, a carefully controlled tone; alone, they talk to themselves.",
+     "They hold back stimming in public, then do it freely at home.",
+     "After socialising, they need silence to recover."
+    ],
+    "chute": "Masking is tiring. Kindness helps."
+   }
+  }
+ ],
+ "gabarit": "carte"
+}

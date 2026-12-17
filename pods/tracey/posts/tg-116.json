@@ -1,0 +1,111 @@
+{
+ "id": "tg-116",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7719519256005610783",
+  "vues": 17200,
+  "publie_le": "2026-12-15",
+  "accroche": "10/10 skills that make your brain faster"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @traceygreen589 : « 10/10 skills that make your brain faster », 17200 vues (17/12). Slide Calyra (repas 68494c56, sans logo ni « pro tip ») et slide Artura (tableau a-lac-fleurs) ajoutées ; ses items gardés.",
+ "titre": {
+  "en": "10/10 skills that make your brain faster"
+ },
+ "legendes": {
+  "en": "#brain #skills #focus #selfimprovement #neuroscience"
+ },
+ "banque": {
+  "images/banque/repas-116.jpg": "68494c56-eec9-401a-84fd-7a1a84484e6a",
+  "images/banque/a-lac-fleurs.jpg": "2cd5b7fe-fd5c-4941-928c-142d4fc38626"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-116.jpg",
+   "en": {
+    "titre": "10/10 skills that make\nyour brain faster",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/echecs.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "blitz chess",
+    "accroche": "3 minutes on the clock, _no time to overthink_",
+    "colonne": [
+     "fast games force your brain to spot patterns instead of calculating every move, which is how strong players see the answer in a flash"
+    ],
+    "chute": "play 5 games a day online and review one of your losses"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-116.jpg",
+   "cadrage": {
+    "y": 0.3
+   },
+   "en": {
+    "nom": "a quick breakfast for a quick brain",
+    "accroche": "a _steady_ start, a _sharper_ morning",
+    "colonne": [
+     "eating something with protein in the morning helps many people feel more alert",
+     "i check my breakfast with the calyra app, and tweak it when it's mostly sugar"
+    ],
+    "chute": "pancakes with yoghurt and fruit"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/tennis.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "tennis",
+    "accroche": "the ball crosses the court in _a heartbeat_",
+    "colonne": [
+     "your brain has to predict where it will bounce before it lands, racket sports train reaction time and split decisions"
+    ],
+    "chute": "most public courts are free and a beginner racket is $25"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-lac-fleurs.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "spotting details fast",
+    "accroche": "_ten seconds_ per painting, then say what you saw",
+    "colonne": [
+     "quick looking trains your eye to find what matters first, and a fast eye helps a fast brain",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "ten paintings, ten seconds each"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/piano.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "sight reading",
+    "accroche": "playing music _you've never seen_ before",
+    "colonne": [
+     "your eyes stay a beat ahead of your hands, so your brain learns to read, plan and act at the same time"
+    ],
+    "chute": "one new easy piece a day, 5 minutes, and no stopping to fix mistakes"
+   }
+  }
+ ]
+}

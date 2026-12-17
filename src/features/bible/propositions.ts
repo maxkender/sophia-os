@@ -8,7 +8,7 @@ import { type CandidatSource, deciderCandidatSource, versCandidat, vuesCourtes }
 import { supabase } from "@/lib/supabase/client";
 
 import type { FicheStyle } from "./ficheStyle";
-import type { EtapeManuelle, Section } from "./moodboard";
+import { type EtapeManuelle, type Section, SECTIONS, TITRE_PODZ_A_CREER } from "./moodboard";
 
 export interface Proposition extends CandidatSource {
   /** Quand l'agent l'a déposée. */
@@ -130,13 +130,49 @@ export interface FiltrePropositions {
   sujetId?: string;
 }
 
-/** La clé de label d'une proposition : l'id de son label, ou « concepts » pour un concept nouveau. */
-export const cleLabelDe = (p: Proposition): string => (p.sorte === "label" && p.labelId ? p.labelId : CLE_CONCEPTS);
+/**
+ * 17/12 (Max, 1120) : une carte « Label podz à créer (Calyra) » n'est pas un concept nouveau : c'est un compte au
+ * format podz (texte au design spécial, pas retapable dans TikTok), rangé sous son application. Rend la section de
+ * cette application (« calyra »), ou `null` pour une autre carte.
+ */
+export function sectionPodzDe(p: Pick<Proposition, "sorte" | "labelId" | "concept">): Section | null {
+  if (p.sorte === "label" && p.labelId) return null;
+  const m = /^Label podz à créer \((.+)\)$/i.exec((p.concept ?? "").trim());
+  if (!m) return null;
+  const nom = m[1]!.trim().toLowerCase();
+  return SECTIONS.find((s) => s.applicationId && (s.cle === nom || s.libelle.toLowerCase() === nom))?.cle ?? nom;
+}
+
+/** La clé du groupe « Label podz à créer » d'une application. */
+export const clePodzACreer = (section: Section): string => `${PREFIXE_CLE_PODZ}${section}`;
+const PREFIXE_CLE_PODZ = "podz_a_creer:";
+/** La section d'une clé « Label podz à créer », ou `null` pour un label ou les concepts. */
+export const sectionDeClePodz = (cle: string): Section | null => (cle.startsWith(PREFIXE_CLE_PODZ) ? cle.slice(PREFIXE_CLE_PODZ.length) : null);
+/** « Label podz à créer (Calyra) ». */
+export const nomPodzACreer = (section: Section): string =>
+  `${TITRE_PODZ_A_CREER} (${SECTIONS.find((s) => s.cle === section)?.libelle ?? section})`;
+
+/**
+ * La clé de label d'une proposition : l'id de son label, « podz_a_creer:<app> » pour une carte « Label podz à créer »
+ * (17/12), ou « concepts » pour un concept nouveau.
+ */
+export const cleLabelDe = (p: Proposition): string => {
+  if (p.sorte === "label" && p.labelId) return p.labelId;
+  const podz = sectionPodzDe(p);
+  return podz ? clePodzACreer(podz) : CLE_CONCEPTS;
+};
+
+/** Le nom d'une clé de label : « Concepts nouveaux », « Label podz à créer (Calyra) », ou celui du label. */
+const nomDeCle = (cle: string, labelNom: string | null | undefined, sinon: string): string => {
+  if (cle === CLE_CONCEPTS) return "Concepts nouveaux";
+  const podz = sectionDeClePodz(cle);
+  return podz ? nomPodzACreer(podz) : labelNom ?? sinon;
+};
 
 /** Les propositions que les filtres laissent voir (statut, recherche, app du label proposé, label, recherche d'origine). */
 export function filtrerPropositions(tous: Proposition[], filtre: FiltrePropositions, sectionDe: (labelId: string) => Section): Proposition[] {
   const q = filtre.recherche.trim().toLowerCase().replace(/^@/, "");
-  const sectionDeLa = (p: Proposition): Section | "sans" => (p.sorte === "label" && p.labelId ? sectionDe(p.labelId) : "sans");
+  const sectionDeLa = (p: Proposition): Section | "sans" => (p.sorte === "label" && p.labelId ? sectionDe(p.labelId) : sectionPodzDe(p) ?? "sans");
   return tous.filter((p) =>
     (filtre.sujetId
       ? p.sujetId === filtre.sujetId
@@ -146,23 +182,26 @@ export function filtrerPropositions(tous: Proposition[], filtre: FiltrePropositi
     && (!q || p.handle.includes(q) || (p.labelNom ?? "").toLowerCase().includes(q) || (p.concept ?? "").toLowerCase().includes(q)));
 }
 
+/** Les labels d'abord, puis les « Label podz à créer » des applications, les concepts nouveaux à la fin. */
+const rangCle = (cle: string): number => (cle === CLE_CONCEPTS ? 2 : sectionDeClePodz(cle) ? 1 : 0);
+
 /**
  * 14/12 (Max) : les labels qu'on peut choisir dans l'onglet, avec leur nombre de cartes, par ordre alphabétique ; les
- * concepts nouveaux à la fin. Un label choisi reste dans la liste même quand il n'a plus de carte.
+ * « Label podz à créer » de chaque application ensuite (17/12), les concepts nouveaux à la fin. Un label choisi reste
+ * dans la liste même quand il n'a plus de carte.
  */
 export function labelsDesPropositions(ps: readonly Proposition[], choisis: readonly string[] = []): { cle: string; nom: string; n: number }[] {
   const m = new Map<string, { cle: string; nom: string; n: number }>();
   for (const p of ps) {
     const cle = cleLabelDe(p);
-    const x = m.get(cle) ?? { cle, nom: cle === CLE_CONCEPTS ? "Concepts nouveaux" : p.labelNom ?? "Label", n: 0 };
+    const x = m.get(cle) ?? { cle, nom: nomDeCle(cle, p.labelNom, "Label"), n: 0 };
     x.n += 1;
     m.set(cle, x);
   }
   for (const choisi of choisis) {
-    if (choisi && !m.has(choisi)) m.set(choisi, { cle: choisi, nom: choisi === CLE_CONCEPTS ? "Concepts nouveaux" : "Label choisi", n: 0 });
+    if (choisi && !m.has(choisi)) m.set(choisi, { cle: choisi, nom: nomDeCle(choisi, null, "Label choisi"), n: 0 });
   }
-  return [...m.values()].sort((a, b) =>
-    (a.cle === CLE_CONCEPTS ? 1 : 0) - (b.cle === CLE_CONCEPTS ? 1 : 0) || a.nom.localeCompare(b.nom, "fr", { sensitivity: "base" }));
+  return [...m.values()].sort((a, b) => rangCle(a.cle) - rangCle(b.cle) || a.nom.localeCompare(b.nom, "fr", { sensitivity: "base" }));
 }
 
 /** 14/12 : les cartes d'une recherche déjà décidées (validées ou refusées), qui ne sont plus dans l'onglet. */
@@ -450,9 +489,11 @@ export function filesTestParLabel(r: {
 }
 
 export interface GroupeLabel {
-  /** L'id du label, ou « concepts » pour les concepts nouveaux (sans label). */
+  /** L'id du label, « podz_a_creer:<app> » (17/12), ou « concepts » pour les concepts nouveaux (sans label). */
   cle: string;
   labelId: string | null;
+  /** 17/12 : la section de l'application d'un groupe « Label podz à créer » ; `null` sinon. */
+  podz: Section | null;
   nom: string;
   besoin: BesoinLabel | null;
   priorite: number;
@@ -463,7 +504,8 @@ export const CLE_CONCEPTS = "concepts";
 
 /**
  * Les propositions rangées par label : le plus en manque d'abord (à besoin égal, celui qui a le plus de cartes), et
- * dans un label la meilleure carte d'abord, puis la plus récente. Les concepts nouveaux ferment la liste.
+ * dans un label la meilleure carte d'abord, puis la plus récente. Les « Label podz à créer » de chaque application
+ * suivent (17/12), les concepts nouveaux ferment la liste.
  */
 export function rangerParLabel(
   tous: Proposition[],
@@ -474,11 +516,11 @@ export function rangerParLabel(
   const parLabel = new Map<string, GroupeLabel>();
   for (const p of filtrerPropositions(tous, filtre, sectionDe)) {
     const labelId = p.sorte === "label" && p.labelId ? p.labelId : null;
-    const cle = labelId ?? CLE_CONCEPTS;
+    const cle = cleLabelDe(p);
     let g = parLabel.get(cle);
     if (!g) {
       const besoin = labelId ? besoins.get(labelId) ?? null : null;
-      g = { cle, labelId, nom: labelId ? p.labelNom ?? "Label" : "Concepts nouveaux", besoin, priorite: labelId ? prioriteDuLabel(besoin) : -1, propositions: [] };
+      g = { cle, labelId, podz: sectionDeClePodz(cle), nom: nomDeCle(cle, p.labelNom, "Label"), besoin, priorite: labelId ? prioriteDuLabel(besoin) : -1, propositions: [] };
       parLabel.set(cle, g);
     }
     g.propositions.push(p);
@@ -487,7 +529,7 @@ export function rangerParLabel(
     g.propositions.sort((a, b) => b.score - a.score || b.creeLe.localeCompare(a.creeLe) || a.handle.localeCompare(b.handle));
   }
   return [...parLabel.values()].sort((a, b) =>
-    (a.labelId ? 0 : 1) - (b.labelId ? 0 : 1)
+    rangCle(a.cle) - rangCle(b.cle)
     || b.priorite - a.priorite
     || b.propositions.length - a.propositions.length
     || a.nom.localeCompare(b.nom));

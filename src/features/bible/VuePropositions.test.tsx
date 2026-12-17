@@ -158,6 +158,45 @@ describe("onglet « Propositions » : chercher par label, résultat d'une recher
     expect(screen.queryByTestId("choix-labels")).not.toBeInTheDocument();
   });
 
+  it("17/12 : une carte « Label podz à créer (Calyra) » se range sous Calyra (groupe, filtre, menu « Podz à créer »), pas dans les concepts", () => {
+    const apps = [{ cle: "sophia", libelle: "Sophia" }, { cle: "artura", libelle: "Artura" }, { cle: "calyra", libelle: "Calyra" }];
+    const plus: ActionsProposition = { ...actions, onPodzACreer: vi.fn(), appsPodz: apps };
+    const podz = proposition({ id: "f", handle: "grille.food", score: 88, concept: "Label podz à créer (Calyra)" });
+    rendre([...ps, podz], { actions: plus });
+
+    const groupe = document.querySelector<HTMLElement>('[data-groupe-label="podz_a_creer:calyra"]')!;
+    expect(within(groupe).getByRole("heading")).toHaveTextContent("Label podz à créer (Calyra)");
+    expect(groupe).toHaveTextContent("Calyra");
+    expect(within(groupe).getByTestId("besoin-podz_a_creer:calyra")).toHaveTextContent("au format podz");
+    expect(within(groupe).queryByText("concept nouveau")).toBeNull();
+    const concepts = document.querySelector<HTMLElement>('[data-groupe-label="concepts"]')!;
+    expect(concepts.querySelector('[data-proposition="grille.food"]')).toBeNull();
+    // L'ordre des groupes : les labels, puis les « Label podz à créer », les concepts nouveaux à la fin.
+    expect([...document.querySelectorAll<HTMLElement>("[data-groupe-label]")].map((g) => g.dataset.groupeLabel)).toEqual(["L1", "L2", "podz_a_creer:calyra", "concepts"]);
+
+    // « Podz à créer » propose Calyra d'abord.
+    fireEvent.click(within(groupe).getByRole("button", { name: /Podz à créer/ }));
+    expect(within(screen.getByRole("menu", { name: "Podz à créer : l'application de @grille.food" })).getAllByRole("menuitem").map((b) => b.textContent))
+      .toEqual(["Calyra (son app)", "Sophia", "Artura"]);
+
+    // Dans la liste des labels à cocher : avant les concepts, avec son application.
+    fireEvent.click(screen.getByRole("button", { name: "Choisir les labels : Tous les labels" }));
+    const liste = screen.getByTestId("choix-labels");
+    expect(within(liste).getAllByRole("checkbox").map((c) => c.closest("label")?.textContent)).toEqual([
+      "dailyfit_calyraSophia(2)", "radiant_calyraSophia(1)", "Label podz à créer (Calyra)Calyra(1)", "Concepts nouveaux(1)",
+    ]);
+  });
+
+  it("17/12 : le filtre par application garde les cartes « Label podz à créer » de cette application ; « Sans label » ne les montre pas", () => {
+    const podz = proposition({ id: "f", handle: "grille.food", concept: "Label podz à créer (Calyra)" });
+    const affichees = () => [...document.querySelectorAll<HTMLElement>("[data-proposition]")].map((t) => t.dataset.proposition).sort();
+    const vue = rendre([...ps, podz], { section: "calyra" });
+    expect(affichees()).toEqual(["grille.food"]);
+    vue.unmount();
+    rendre([...ps, podz], { section: "sans" });
+    expect(affichees()).toEqual(["noxstrip"]);
+  });
+
   it("16/12 : « Labels en manque » coche les labels où importer sert ; sous chaque label, s'il faut importer ou pas", () => {
     const file = (o: Partial<FileTestLabel>): FileTestLabel => ({ rythme: 18, jours: 3, imports: 20, importsFrais: 2, acceptes14j: 10, passagesTest: 2, fraisJours: 10, ...o });
     const besoin = (o: Partial<BesoinLabel>): BesoinLabel => ({ demandeJour: 100, reserveJours: 2, sources: 4, enRoute: 0, fileTest: file({}), ...o });

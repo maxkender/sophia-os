@@ -29,7 +29,8 @@ import { cn } from "@/lib/utils";
 import { CadreTiktok, ChoixTiktok, LienCompteTiktok, type VueTiktok } from "./DialogueTiktok";
 import { NoticeImport } from "./PastilleImport";
 import {
-  appsDAbord, cleLabelDe, type ConseilImport, ligneChiffres, phraseReference, type Proposition, RAISONS_REFUS, type ReferenceCompte,
+  appsDAbord, cleLabelDe, type ConseilImport, ligneChiffres, nomPodzACreer, phraseReference, type Proposition, RAISONS_REFUS, type ReferenceCompte,
+  sectionPodzDe,
 } from "./propositions";
 import type { ActionsProposition } from "./VuePropositions";
 
@@ -220,6 +221,8 @@ export function TriUneParUne({ ps, labels, choisis, onChoisir, conseils, actions
   }
 
   const conseil = conseils?.get(cleLabelDe(c)) ?? null;
+  // 17/12 : une carte « Label podz à créer (Calyra) » le dit, au lieu de « concept nouveau ».
+  const podzCarte = sectionPodzDe(c);
   const enReference = phraseReference(references?.get(c.handle.trim().replace(/^@+/, "").toLowerCase()));
   const chiffres = ligneChiffres(c);
   return (
@@ -249,7 +252,9 @@ export function TriUneParUne({ ps, labels, choisis, onChoisir, conseils, actions
             <div className="mt-1 flex flex-wrap gap-1">
               {c.sorte === "label" && c.labelNom
                 ? <span className="rounded-full bg-emerald-50 px-1.5 py-px text-[11px] font-medium text-emerald-700 ring-1 ring-emerald-200">pour {c.labelNom}</span>
-                : <span className="rounded-full bg-violet-50 px-1.5 py-px text-[11px] font-medium text-violet-700 ring-1 ring-violet-200">concept nouveau</span>}
+                : podzCarte
+                  ? <span className="rounded-full bg-amber-50 px-1.5 py-px text-[11px] font-medium text-amber-800 ring-1 ring-amber-200" title="Format podz : texte au design spécial, pas retapable dans TikTok">pour {nomPodzACreer(podzCarte)}</span>
+                  : <span className="rounded-full bg-violet-50 px-1.5 py-px text-[11px] font-medium text-violet-700 ring-1 ring-violet-200">concept nouveau</span>}
               {c.sujetNom && <span className="rounded-full bg-sky-50 px-1.5 py-px text-[11px] font-medium text-sky-700 ring-1 ring-sky-200">{c.sujetNom}</span>}
               {handlesBible.has(c.handle) && <span className="rounded-full bg-sky-50 px-1.5 py-px text-[11px] font-medium text-sky-700 ring-1 ring-sky-200">déjà dans la Bible</span>}
             </div>

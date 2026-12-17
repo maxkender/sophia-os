@@ -21,9 +21,9 @@
 --      semblable). Passe après « a_publie » et « mellow_pret ».
 --   3. La contrainte de reactive_raison accepte « compte_neuf ».
 --
--- ⏳ À APPLIQUER (attend le go d'Adrien), puis lancer
--- `comptes_reactivation_auto(true)` pour remettre les 17 comptes (sinon le
--- passage quotidien de 12 h 41 le fait).
+-- ✅ Appliquée le 18/12 (MCP, go d'Adrien). À blanc juste après :
+-- `comptes_reactivation_auto(false)` → compte_neuf 17 (et mellow_pret 1) ;
+-- le passage quotidien de 12 h 41 (avant le tirage de 14 h) les remet actifs.
 -- Retour arrière : retirer les deux marques `/* 1135 */` des définitions.
 
 set lock_timeout = '5s';

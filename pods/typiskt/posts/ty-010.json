@@ -1,0 +1,515 @@
+{
+ "id": "ty-010",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@typisktadhd/photo/7465745304088759574",
+  "vues": 151500,
+  "publie_le": "2025-01-30",
+  "accroche": "5 TECKEN PÅ ADHD i skolan"
+ },
+ "titre": {
+  "sv": "5 tecken på ADHD i skolan",
+  "en": "5 signs of ADHD at school",
+  "hu": "5 jel: ADHD az iskolában",
+  "tr": "5 işaret: okulda DEHB",
+  "sr": "5 znakova ADHD u školi",
+  "it": "5 segnali di ADHD a scuola",
+  "pt-BR": "5 sinais de TDAH na escola"
+ },
+ "legendes": {
+  "sv": "Vem mer känner så här i skolan? 😕 #adhd #adhdcheck #adhdawareness #adhdsvenska",
+  "en": "Who else feels like this at school? 😕 #adhd #adhdcheck #adhdawareness #fyp",
+  "hu": "Ki érzi még így magát az iskolában? 😕 #adhd #adhdcheck #fyp #magyar",
+  "tr": "Okulda böyle hisseden başka kim var? 😕 #dehb #adhd #keşfet #fyp",
+  "sr": "Ko se još ovako oseća u školi? 😕 #adhd #adhdcheck #fyp #srbija",
+  "it": "Chi altro si sente così a scuola? 😕 #adhd #adhdcheck #perte #fyp",
+  "pt-BR": "Quem mais se sente assim na escola? 😕 #tdah #adhd #fyp #paravoce"
+ },
+ "musique": {
+  "titre": "hotline bling",
+  "url": "https://www.tiktok.com/music/hotline-bling-7214235640157637381"
+ },
+ "notes": "Son post du 30/01/2025 (152 k), en 1080 × 1920 : couverture (« 5 TECKEN PÅ » et « ADHD » manuscrits, « i skolan » souligné en Bree ; gardés en sv, réécrits ailleurs), 5 paragraphes, son « @typisktadhd » bleu effacé. Sa slide bleu clair « Om du vill veta mer… Finns i bion! » devient la slide Artura (comme ty-008), « Finns i bion! » effacé.",
+ "images": {
+  "images/source/7465745304088759574/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7465745304088759574",
+   "slide": 1
+  },
+  "images/source/7465745304088759574/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7465745304088759574",
+   "slide": 2
+  },
+  "images/source/7465745304088759574/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7465745304088759574",
+   "slide": 3
+  },
+  "images/source/7465745304088759574/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7465745304088759574",
+   "slide": 4
+  },
+  "images/source/7465745304088759574/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7465745304088759574",
+   "slide": 5
+  },
+  "images/source/7465745304088759574/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7465745304088759574",
+   "slide": 6
+  },
+  "images/source/7465745304088759574/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7465745304088759574",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7465745304088759574/1.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 135,
+     "pas": 135,
+     "couleur": "#6a969d",
+     "cx": 540,
+     "largeur": 900,
+     "base": 428,
+     "ancre": "haut",
+     "min": 280,
+     "max": 460,
+     "zone": [
+      150,
+      290,
+      780,
+      150
+     ],
+     "police": "main",
+     "garder": "5 TECKEN PÅ"
+    },
+    {
+     "id": "m",
+     "taille": 173,
+     "pas": 173,
+     "couleur": "#6a959c",
+     "cx": 540,
+     "largeur": 980,
+     "base": 616,
+     "ancre": "haut",
+     "min": 440,
+     "max": 655,
+     "zone": [
+      300,
+      450,
+      480,
+      180
+     ],
+     "police": "main",
+     "garder": "ADHD"
+    },
+    {
+     "id": "b",
+     "taille": 121,
+     "pas": 121,
+     "couleur": "#6b969e",
+     "cx": 540,
+     "largeur": 860,
+     "base": 764,
+     "ancre": "haut",
+     "min": 640,
+     "max": 830,
+     "zone": [
+      290,
+      660,
+      500,
+      135
+     ],
+     "souligne": [
+      5,
+      12
+     ],
+     "garder": "i skolan"
+    }
+   ],
+   "sv": {
+    "t": "5 TECKEN PÅ",
+    "m": "ADHD",
+    "b": "i skolan"
+   },
+   "en": {
+    "t": "5 SIGNS OF",
+    "m": "ADHD",
+    "b": "at school"
+   },
+   "hu": {
+    "t": "5 JEL:",
+    "m": "ADHD",
+    "b": "az iskolában"
+   },
+   "tr": {
+    "t": "5 İŞARET:",
+    "m": "DEHB",
+    "b": "okulda"
+   },
+   "sr": {
+    "t": "5 ZNAKOVA",
+    "m": "ADHD",
+    "b": "u školi"
+   },
+   "it": {
+    "t": "5 SEGNALI DI",
+    "m": "ADHD",
+    "b": "a scuola"
+   },
+   "pt-BR": {
+    "t": "5 SINAIS DE",
+    "m": "TDAH",
+    "b": "na escola"
+   }
+  },
+  {
+   "image": "images/source/7465745304088759574/2.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 68.5,
+     "pas": 95.5,
+     "couleur": "#fdfbf5",
+     "cx": 540,
+     "largeur": 850,
+     "base": 489,
+     "ancre": "haut",
+     "min": 340,
+     "max": 921,
+     "zone": [
+      60,
+      425,
+      960,
+      365
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Du hatar tråkiga uppgifter och det känns som att en tråkig lektion tar 1 år istället för 50 minuter."
+   },
+   "en": {
+    "t": "You hate boring tasks and a boring lesson feels like it lasts 1 year instead of 50 minutes."
+   },
+   "hu": {
+    "t": "Utálod az unalmas feladatokat, és egy unalmas óra 50 perc helyett 1 évnek tűnik."
+   },
+   "tr": {
+    "t": "Sıkıcı işlerden nefret ediyorsun ve sıkıcı bir ders 50 dakika değil, 1 yıl sürüyormuş gibi geliyor."
+   },
+   "sr": {
+    "t": "Mrziš dosadne zadatke i dosadan čas ti deluje kao da traje 1 godinu umesto 50 minuta."
+   },
+   "it": {
+    "t": "Odi i compiti noiosi e una lezione noiosa sembra durare 1 anno invece di 50 minuti."
+   },
+   "pt-BR": {
+    "t": "Você odeia tarefas chatas e uma aula chata parece durar 1 ano em vez de 50 minutos."
+   },
+   "effacer": [
+    [
+     100,
+     1590,
+     440,
+     92
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7465745304088759574/3.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 68.5,
+     "pas": 95.5,
+     "couleur": "#fdfbf5",
+     "cx": 540,
+     "largeur": 850,
+     "base": 447,
+     "ancre": "haut",
+     "min": 340,
+     "max": 830,
+     "zone": [
+      60,
+      383,
+      960,
+      378
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Du läser en text men minns ofta inte vad den handlade om så du måste läsa om texten igen."
+   },
+   "en": {
+    "t": "You read a text but often can't remember what it was about, so you have to read it again."
+   },
+   "hu": {
+    "t": "Elolvasol egy szöveget, de gyakran nem emlékszel, miről szólt, ezért újra el kell olvasnod."
+   },
+   "tr": {
+    "t": "Bir metni okuyorsun ama ne anlattığını çoğu zaman hatırlamıyorsun, o yüzden tekrar okuyorsun."
+   },
+   "sr": {
+    "t": "Pročitaš tekst, ali se često ne sećaš o čemu se radi, pa moraš ponovo da ga čitaš."
+   },
+   "it": {
+    "t": "Leggi un testo ma spesso non ricordi di cosa parlava, quindi devi rileggerlo."
+   },
+   "pt-BR": {
+    "t": "Você lê um texto, mas muitas vezes não lembra do que ele falava, então tem que ler de novo."
+   },
+   "effacer": [
+    [
+     100,
+     1590,
+     440,
+     92
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7465745304088759574/4.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 68.5,
+     "pas": 95.5,
+     "couleur": "#fdfbf5",
+     "cx": 540,
+     "largeur": 850,
+     "base": 427,
+     "ancre": "haut",
+     "min": 340,
+     "max": 851,
+     "zone": [
+      60,
+      361,
+      960,
+      380
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Man känner att man måste röra på sig, och att sitta stilla under en hel lektion känns väldigt svårt."
+   },
+   "en": {
+    "t": "You feel like you have to move, and sitting still through a whole lesson feels really hard."
+   },
+   "hu": {
+    "t": "Úgy érzed, mozognod kell, és egy egész órán át egy helyben ülni nagyon nehéz."
+   },
+   "tr": {
+    "t": "Hareket etmen gerekiyormuş gibi hissediyorsun ve bütün bir ders yerinde oturmak çok zor geliyor."
+   },
+   "sr": {
+    "t": "Osećaš da moraš da se pomeriš, a da sediš mirno ceo čas je baš teško."
+   },
+   "it": {
+    "t": "Senti di doverti muovere, e stare seduti fermi per un'intera lezione è davvero difficile."
+   },
+   "pt-BR": {
+    "t": "Você sente que precisa se mexer, e passar a aula inteira sem se mexer é muito difícil."
+   },
+   "effacer": [
+    [
+     100,
+     1590,
+     440,
+     92
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7465745304088759574/5.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 68.5,
+     "pas": 95.5,
+     "couleur": "#fdfbf5",
+     "cx": 540,
+     "largeur": 875,
+     "base": 447,
+     "ancre": "haut",
+     "min": 340,
+     "max": 814,
+     "zone": [
+      60,
+      383,
+      960,
+      378
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Man zonar ut när läraren har genomgång eller pratar länge, så man inte kommer ihåg vad dem sa eller visade."
+   },
+   "en": {
+    "t": "You zone out when the teacher explains or talks for a long time, so you can't remember what they said or showed."
+   },
+   "hu": {
+    "t": "Elkalandozol, amikor a tanár magyaráz vagy sokáig beszél, így nem emlékszel, mit mondott vagy mutatott."
+   },
+   "tr": {
+    "t": "Öğretmen anlatırken ya da uzun konuşurken dalıp gidiyorsun, sonra ne dediğini hatırlamıyorsun."
+   },
+   "sr": {
+    "t": "Odlutaš kad nastavnik objašnjava ili dugo priča, pa se ne sećaš šta je rekao ili pokazao."
+   },
+   "it": {
+    "t": "Ti perdi quando l'insegnante spiega o parla a lungo, così non ricordi cosa ha detto o mostrato."
+   },
+   "pt-BR": {
+    "t": "Você se desliga quando o professor explica ou fala muito, aí não lembra o que ele disse ou mostrou."
+   },
+   "effacer": [
+    [
+     100,
+     1590,
+     440,
+     92
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7465745304088759574/6.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 68.5,
+     "pas": 95.5,
+     "couleur": "#fdfbf5",
+     "cx": 540,
+     "largeur": 850,
+     "base": 487,
+     "ancre": "haut",
+     "min": 340,
+     "max": 854,
+     "zone": [
+      60,
+      423,
+      960,
+      270
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Du glömmer alltid bort att göra läxor eller gör dem i sista sekunden."
+   },
+   "en": {
+    "t": "You always forget to do your homework or do it at the last second."
+   },
+   "hu": {
+    "t": "Mindig elfelejted megírni a házit, vagy az utolsó pillanatban csinálod meg."
+   },
+   "tr": {
+    "t": "Ödevlerini yapmayı hep unutuyorsun ya da son saniyede yapıyorsun."
+   },
+   "sr": {
+    "t": "Uvek zaboraviš da uradiš domaći ili ga radiš u poslednjoj sekundi."
+   },
+   "it": {
+    "t": "Ti dimentichi sempre di fare i compiti o li fai all'ultimo secondo."
+   },
+   "pt-BR": {
+    "t": "Você sempre esquece de fazer a lição ou faz no último segundo."
+   },
+   "effacer": [
+    [
+     100,
+     1590,
+     440,
+     92
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7465745304088759574/7.jpg",
+   "app": true,
+   "logo": {
+    "x": 18,
+    "y": 1330,
+    "taille": 200
+   },
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 126,
+     "pas": 170,
+     "couleur": "#f7fdfd",
+     "cx": 525,
+     "largeur": 900,
+     "base": 373,
+     "ancre": "haut",
+     "min": 240,
+     "max": 600,
+     "zone": [
+      80,
+      265,
+      920,
+      310
+     ],
+     "souligne": [
+      3,
+      14
+     ]
+    },
+    {
+     "id": "x",
+     "taille": 73,
+     "pas": 96,
+     "couleur": "#f8fdfe",
+     "cx": 523,
+     "largeur": 960,
+     "base": 700,
+     "ancre": "haut",
+     "min": 625,
+     "max": 1132,
+     "zone": [
+      60,
+      630,
+      960,
+      395
+     ],
+     "accent": "#024eaa"
+    }
+   ],
+   "sv": {
+    "t": "Det som hjälpte mig",
+    "x": "Att lära mig om *konst* hjälpte mig att minska min *ångest*. Jag använder appen *Artura*: varje dag en målning och dess historia."
+   },
+   "en": {
+    "t": "What helped me",
+    "x": "Learning about *art* helped me reduce my *anxiety*. I use the *Artura* app: one painting and its story a day."
+   },
+   "hu": {
+    "t": "Ami nekem segített",
+    "x": "A *művészetről* tanulni segített csökkenteni a *szorongásomat*. Az *Artura* appot használom: minden nap egy festmény és a története."
+   },
+   "tr": {
+    "t": "Bana iyi gelen şey",
+    "x": "*Sanat* hakkında öğrenmek *kaygımı* azaltmama yardımcı oldu. *Artura* uygulamasını kullanıyorum: her gün bir tablo ve hikâyesi."
+   },
+   "sr": {
+    "t": "Šta mi je pomoglo",
+    "x": "Učenje o *umetnosti* mi je pomoglo da smanjim *anksioznost*. Koristim aplikaciju *Artura*: jedna slika i njena priča svaki dan."
+   },
+   "it": {
+    "t": "Cosa mi ha aiutato",
+    "x": "Imparare a conoscere l'*arte* mi ha aiutato a ridurre la mia *ansia*. Uso l'app *Artura*: ogni giorno un dipinto e la sua storia."
+   },
+   "pt-BR": {
+    "t": "O que me ajudou",
+    "x": "Aprender sobre *arte* me ajudou a diminuir minha *ansiedade*. Uso o app *Artura*: uma pintura e a história dela por dia."
+   }
+  }
+ ]
+}

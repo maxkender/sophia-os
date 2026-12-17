@@ -24,7 +24,10 @@
 -- changé et le plan de 14 h reste.
 --
 -- À lancer seulement avec le go, après 1121, et hors des fenêtres de nuit
--- (21 h 50 – 23 h 15 et 3 h 55 – 4 h 15 UTC). Environ 2 min 30.
+-- (21 h 50 – 23 h 15 et 3 h 55 – 4 h 15 UTC). Environ 2 min 30 : plus que la
+-- limite de 2 min des requêtes, d'où les 20 min comme dans le cron.
+
+set statement_timeout = '20min';
 
 do $$
 declare
@@ -82,3 +85,5 @@ begin
     (select resume->>'podz_fermes_exclus' from public.bleo_runs where id = v_run);
 end;
 $$;
+
+reset statement_timeout;

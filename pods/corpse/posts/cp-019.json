@@ -1,0 +1,895 @@
+{
+ "id": "cp-019",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@corpseprize/photo/7699820016023375106",
+  "vues": 639900,
+  "publie_le": "2026-10-23",
+  "accroche": "ideas for your author journal"
+ },
+ "titre": {
+  "en": "ideas for your author journal",
+  "hu": "ötletek az írói naplódhoz",
+  "sr": "ideje za tvoj spisateljski dnevnik",
+  "it": "idee per il tuo diario da scrittrice",
+  "pt-BR": "ideias pro seu diário de escritora",
+  "ro": "idei pentru jurnalul tău de scriitoare",
+  "tr": "yazar günlüğün için fikirler"
+ },
+ "legendes": {
+  "en": "for every writer who keeps a journal\n\n#writer #writingprompts #writingabook #writing #writersoftiktok",
+  "hu": "minden írónak, aki naplót vezet\n\n#író #írás #könyvírás #írásötletek #írók",
+  "sr": "za svakog pisca koji vodi dnevnik\n\n#pisac #pisanje #knjiga #idejezapisanje #pisci",
+  "it": "per chi scrive e tiene un diario\n\n#scrittura #scrittrice #scriverelibro #spuntidiscrittura #scrittori",
+  "pt-BR": "pra todo escritor que mantém um diário\n\n#escrita #escritora #escreverumlivro #ideiasdeescrita #escritores",
+  "ro": "pentru fiecare scriitor care ține un jurnal\n\n#scris #scriitoare #carte #ideidescris #scriitori",
+  "tr": "günlük tutan her yazar için\n\n#yazar #yazmak #kitapyazmak #yazmafikirleri #yazarlar"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7489511603703925526"
+ },
+ "couleurs": {
+  "fond": "#FAFAFA",
+  "titre": "#050404",
+  "sous": "#050404"
+ },
+ "notes": "Preuve : « ideas for your author journal » (639,9 k vues, publié le 23/10), en tête des posts prouvés de la boîte du 17/12. Son fond blanc (#FAFAFA), titres noirs en haut, ses images dessous (aucun texte sur ses images). Remake SANS IA de ses 13 slides, ses titres effacés et réécrits à ses tailles (superposées). Floutés discrètement : le nom de l'écrivain dans son extrait d'interview (4), les photos de personnes de ses fiches de personnage (9), le @ d'un compte sur un moodboard (11), le pseudo et l'avatar de son post d'un autre réseau, l'en-tête de l'appli de notes et une ligne citant une marque (12), le crédit d'un site (13). Slide d'appli en 7 : Sophia sur SON carnet de tarot (slide 5), « learn about the writers you love » ; Artura sur « The Oxbow » de Thomas Cole (1836, The Met 10497), « use paintings as writing prompts ». Traduit à la main.",
+ "images": {
+  "images/source/7699820016023375106/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7699820016023375106",
+   "slide": 1
+  },
+  "images/source/7699820016023375106/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7699820016023375106",
+   "slide": 2
+  },
+  "images/source/7699820016023375106/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7699820016023375106",
+   "slide": 3
+  },
+  "images/source/7699820016023375106/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7699820016023375106",
+   "slide": 4
+  },
+  "images/source/7699820016023375106/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7699820016023375106",
+   "slide": 5
+  },
+  "images/source/7699820016023375106/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7699820016023375106",
+   "slide": 6
+  },
+  "images/source/7699820016023375106/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7699820016023375106",
+   "slide": 7
+  },
+  "images/source/7699820016023375106/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7699820016023375106",
+   "slide": 8
+  },
+  "images/source/7699820016023375106/9.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7699820016023375106",
+   "slide": 9
+  },
+  "images/source/7699820016023375106/10.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7699820016023375106",
+   "slide": 10
+  },
+  "images/source/7699820016023375106/11.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7699820016023375106",
+   "slide": 11
+  },
+  "images/source/7699820016023375106/12.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7699820016023375106",
+   "slide": 12
+  },
+  "images/source/7699820016023375106/13.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7699820016023375106",
+   "slide": 13
+  }
+ },
+ "oeuvres": {
+  "images/oeuvres/cole-oxbow.jpg": {
+   "musee": "The Met",
+   "id": "10497",
+   "titre": "View from Mount Holyoke, Northampton, Massachusetts, after a Thunderstorm—The Oxbow",
+   "artiste": "Thomas Cole",
+   "date": "1836",
+   "url": "https://www.metmuseum.org/art/collection/search/10497"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7699820016023375106/1.jpg",
+   "efface": [
+    [
+     20,
+     495,
+     700,
+     215
+    ]
+   ],
+   "obstacles": [
+    [
+     440,
+     60,
+     610,
+     430
+    ],
+    [
+     395,
+     745,
+     560,
+     535
+    ]
+   ],
+   "bloc": {
+    "x": 47.3,
+    "base": 587,
+    "titre": 105.7,
+    "pas": 100,
+    "bas": 740,
+    "min": 0.55
+   },
+   "en": {
+    "titre": "ideas for your\nauthor journal"
+   },
+   "hu": {
+    "titre": "ötletek az írói naplódhoz"
+   },
+   "sr": {
+    "titre": "ideje za tvoj spisateljski dnevnik"
+   },
+   "it": {
+    "titre": "idee per il tuo diario da scrittrice"
+   },
+   "pt-BR": {
+    "titre": "ideias pro seu diário de escritora"
+   },
+   "ro": {
+    "titre": "idei pentru jurnalul tău de scriitoare"
+   },
+   "tr": {
+    "titre": "yazar günlüğün için fikirler"
+   }
+  },
+  {
+   "image": "images/source/7699820016023375106/2.jpg",
+   "efface": [
+    [
+     20,
+     70,
+     1050,
+     225
+    ]
+   ],
+   "obstacles": [],
+   "bloc": {
+    "x": 40.4,
+    "base": 162,
+    "titre": 101.6,
+    "pas": 97,
+    "bas": 300,
+    "min": 0.55
+   },
+   "en": {
+    "titre": "draw maps and places\nfrom your world"
+   },
+   "hu": {
+    "titre": "rajzolj térképeket és helyeket a világodból"
+   },
+   "sr": {
+    "titre": "crtaj mape i mesta iz svog sveta"
+   },
+   "it": {
+    "titre": "disegna mappe e luoghi del tuo mondo"
+   },
+   "pt-BR": {
+    "titre": "desenhe mapas e lugares do seu mundo"
+   },
+   "ro": {
+    "titre": "desenează hărți și locuri din lumea ta"
+   },
+   "tr": {
+    "titre": "dünyandaki haritaları ve yerleri çiz"
+   }
+  },
+  {
+   "image": "images/source/7699820016023375106/3.jpg",
+   "efface": [
+    [
+     20,
+     95,
+     1050,
+     320
+    ]
+   ],
+   "obstacles": [],
+   "bloc": {
+    "x": 41.4,
+    "base": 186,
+    "titre": 102.8,
+    "pas": 99.5,
+    "bas": 418,
+    "min": 0.55
+   },
+   "en": {
+    "titre": "character relationship\ncharts and family\ntrees"
+   },
+   "hu": {
+    "titre": "szereplők kapcsolati térképei és családfák"
+   },
+   "sr": {
+    "titre": "mape odnosa likova i porodična stabla"
+   },
+   "it": {
+    "titre": "schemi delle relazioni tra personaggi e alberi genealogici"
+   },
+   "pt-BR": {
+    "titre": "mapas de relação dos personagens e árvores genealógicas"
+   },
+   "ro": {
+    "titre": "scheme cu relațiile dintre personaje și arbori genealogici"
+   },
+   "tr": {
+    "titre": "karakter ilişki şemaları ve soy ağaçları"
+   }
+  },
+  {
+   "image": "images/source/7699820016023375106/4.jpg",
+   "efface": [
+    [
+     20,
+     70,
+     1050,
+     215
+    ]
+   ],
+   "obstacles": [],
+   "bloc": {
+    "x": 37.4,
+    "base": 158,
+    "titre": 101.7,
+    "pas": 99,
+    "bas": 380,
+    "min": 0.55
+   },
+   "en": {
+    "titre": "an interview as if you\nwere already famous"
+   },
+   "retouches": [
+    {
+     "type": "flou",
+     "box": [
+      470,
+      520,
+      130,
+      26
+     ],
+     "rayon": 5
+    },
+    {
+     "type": "flou",
+     "box": [
+      470,
+      770,
+      130,
+      26
+     ],
+     "rayon": 5
+    }
+   ],
+   "hu": {
+    "titre": "interjú, mintha már híres lennél"
+   },
+   "sr": {
+    "titre": "intervju kao da si već poznata"
+   },
+   "it": {
+    "titre": "un'intervista come se fossi già famosa"
+   },
+   "pt-BR": {
+    "titre": "uma entrevista como se você já fosse famosa"
+   },
+   "ro": {
+    "titre": "un interviu ca și cum ai fi deja celebră"
+   },
+   "tr": {
+    "titre": "zaten ünlüymüşsün gibi bir röportaj"
+   }
+  },
+  {
+   "image": "images/source/7699820016023375106/5.jpg",
+   "efface": [
+    [
+     20,
+     85,
+     1050,
+     260
+    ]
+   ],
+   "obstacles": [],
+   "bloc": {
+    "x": 47.7,
+    "base": 157,
+    "titre": 80.4,
+    "pas": 78,
+    "bas": 368,
+    "min": 0.55
+   },
+   "en": {
+    "titre": "tarot readings (for your\nwriting project, characters,\nbefore writing sessions, etc)"
+   },
+   "hu": {
+    "titre": "tarotkártya-húzások (az írói projektedhez, a szereplőidhez, írás előtt stb.)"
+   },
+   "sr": {
+    "titre": "tarot čitanja (za tvoj projekat, likove, pre pisanja itd.)"
+   },
+   "it": {
+    "titre": "letture dei tarocchi (per il tuo progetto, i personaggi, prima di scrivere, ecc.)"
+   },
+   "pt-BR": {
+    "titre": "leituras de tarô (pro seu projeto, personagens, antes de escrever etc)"
+   },
+   "ro": {
+    "titre": "citiri în tarot (pentru proiectul tău, personaje, înainte de scris etc.)"
+   },
+   "tr": {
+    "titre": "tarot açılımları (yazı projen, karakterlerin, yazmaya başlamadan önce vb.)"
+   }
+  },
+  {
+   "image": "images/source/7699820016023375106/6.jpg",
+   "efface": [
+    [
+     20,
+     45,
+     1050,
+     290
+    ]
+   ],
+   "obstacles": [],
+   "bloc": {
+    "x": 38.5,
+    "base": 129,
+    "titre": 96.8,
+    "pas": 93.5,
+    "bas": 380,
+    "min": 0.55
+   },
+   "en": {
+    "titre": "diary entries and letters\nfrom the pov of your\nmain character(s)"
+   },
+   "hu": {
+    "titre": "naplóbejegyzések és levelek a főszereplő(i)d szemszögéből"
+   },
+   "sr": {
+    "titre": "dnevnički zapisi i pisma iz ugla tvog glavnog lika (likova)"
+   },
+   "it": {
+    "titre": "pagine di diario e lettere dal punto di vista del tuo protagonista"
+   },
+   "pt-BR": {
+    "titre": "entradas de diário e cartas do ponto de vista do(s) seu(s) protagonista(s)"
+   },
+   "ro": {
+    "titre": "pagini de jurnal și scrisori din perspectiva personajului principal"
+   },
+   "tr": {
+    "titre": "ana karakter(ler)inin gözünden günlük sayfaları ve mektuplar"
+   }
+  },
+  {
+   "image": "fond",
+   "colle": [
+    {
+     "de": "images/source/7699820016023375106/5.jpg",
+     "box": [
+      320,
+      790,
+      750,
+      450
+     ],
+     "a": [
+      330,
+      700
+     ],
+     "echelle": 1.0
+    }
+   ],
+   "oeuvre": {
+    "artura": {
+     "de": "images/oeuvres/cole-oxbow.jpg",
+     "a": [
+      330,
+      720,
+      680,
+      470
+     ],
+     "angle": 2
+    }
+   },
+   "appli": {
+    "box": [
+     90,
+     780,
+     240,
+     330
+    ]
+   },
+   "obstacles": [
+    [
+     80,
+     700,
+     1000,
+     620
+    ]
+   ],
+   "bloc": {
+    "x": 40.4,
+    "base": 162,
+    "titre": 101.6,
+    "pas": 97,
+    "sous": 58,
+    "pasSous": 60,
+    "xSous": 44,
+    "ecart": 90,
+    "bas": 690,
+    "droiteSous": 1045,
+    "min": 0.6
+   },
+   "en": {
+    "sophia": {
+     "titre": "learn about the writers you love",
+     "sous": "a little literature every day. i use the Sophia app for it: short lessons written by teachers, a quiz after each one, ten minutes a day"
+    },
+    "artura": {
+     "titre": "use paintings as writing prompts",
+     "sous": "describe the scene, then invent its story. i use the Artura app: one masterpiece a day and the story behind it, in a few minutes"
+    }
+   },
+   "hu": {
+    "sophia": {
+     "titre": "tanulj a kedvenc íróidról",
+     "sous": "minden nap egy kis irodalom. én a Sophia appot használom hozzá: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc"
+    },
+    "artura": {
+     "titre": "használj festményeket írási ötletnek",
+     "sous": "írd le a jelenetet, aztán találd ki a történetét. én az Artura appot használom: napi egy remekmű és a története, pár perc alatt"
+    }
+   },
+   "sr": {
+    "sophia": {
+     "titre": "uči o piscima koje voliš",
+     "sous": "malo književnosti svaki dan. ja za to koristim aplikaciju Sophia: kratke lekcije koje pišu nastavnici, kviz posle svake, deset minuta dnevno"
+    },
+    "artura": {
+     "titre": "koristi slike kao podsticaj za pisanje",
+     "sous": "opiši scenu, pa izmisli njenu priču. ja koristim aplikaciju Artura: jedno remek-delo dnevno i priča iza njega, za nekoliko minuta"
+    }
+   },
+   "it": {
+    "sophia": {
+     "titre": "scopri di più sugli scrittori che ami",
+     "sous": "un po' di letteratura ogni giorno. io uso l'app Sophia: brevi lezioni scritte da insegnanti, un quiz dopo ognuna, dieci minuti al giorno"
+    },
+    "artura": {
+     "titre": "usa i quadri come spunti di scrittura",
+     "sous": "descrivi la scena, poi inventa la sua storia. io uso l'app Artura: un capolavoro al giorno e la storia che c'è dietro, in pochi minuti"
+    }
+   },
+   "pt-BR": {
+    "sophia": {
+     "titre": "aprenda sobre os escritores que você ama",
+     "sous": "um pouco de literatura todo dia. eu uso o app Sophia pra isso: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia"
+    },
+    "artura": {
+     "titre": "use pinturas como ponto de partida pra escrever",
+     "sous": "descreva a cena e depois invente a história dela. eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos"
+    }
+   },
+   "ro": {
+    "sophia": {
+     "titre": "învață despre scriitorii pe care îi iubești",
+     "sous": "puțină literatură în fiecare zi. eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi"
+    },
+    "artura": {
+     "titre": "folosește picturile ca idei de scris",
+     "sous": "descrie scena, apoi inventează-i povestea. eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute"
+    }
+   },
+   "tr": {
+    "sophia": {
+     "titre": "sevdiğin yazarları tanı",
+     "sous": "her gün biraz edebiyat. ben Sophia uygulamasını kullanıyorum: öğretmenlerin yazdığı kısa dersler, her dersten sonra bir test, günde on dakika"
+    },
+    "artura": {
+     "titre": "tabloları yazı ilhamı olarak kullan",
+     "sous": "sahneyi anlat, sonra onun hikâyesini uydur. ben Artura uygulamasını kullanıyorum: her gün bir başyapıt ve arkasındaki hikâye, birkaç dakikada"
+    }
+   }
+  },
+  {
+   "image": "images/source/7699820016023375106/7.jpg",
+   "efface": [
+    [
+     20,
+     190,
+     1050,
+     290
+    ]
+   ],
+   "obstacles": [],
+   "bloc": {
+    "x": 52.8,
+    "base": 302,
+    "titre": 135.8,
+    "pas": 134,
+    "bas": 600,
+    "min": 0.55
+   },
+   "en": {
+    "titre": "timeline for your\nplot"
+   },
+   "hu": {
+    "titre": "a cselekmény idővonala"
+   },
+   "sr": {
+    "titre": "vremenska linija radnje"
+   },
+   "it": {
+    "titre": "la linea del tempo della trama"
+   },
+   "pt-BR": {
+    "titre": "linha do tempo da sua trama"
+   },
+   "ro": {
+    "titre": "cronologia intrigii"
+   },
+   "tr": {
+    "titre": "olay örgün için zaman çizelgesi"
+   }
+  },
+  {
+   "image": "images/source/7699820016023375106/8.jpg",
+   "efface": [
+    [
+     20,
+     115,
+     1050,
+     250
+    ]
+   ],
+   "obstacles": [],
+   "bloc": {
+    "x": 62,
+    "base": 218,
+    "titre": 123,
+    "pas": 120,
+    "bas": 405,
+    "min": 0.55
+   },
+   "en": {
+    "titre": "plan your book\ncover"
+   },
+   "hu": {
+    "titre": "tervezd meg a könyved borítóját"
+   },
+   "sr": {
+    "titre": "isplaniraj korice svoje knjige"
+   },
+   "it": {
+    "titre": "progetta la copertina del tuo libro"
+   },
+   "pt-BR": {
+    "titre": "planeje a capa do seu livro"
+   },
+   "ro": {
+    "titre": "plănuiește coperta cărții tale"
+   },
+   "tr": {
+    "titre": "kitap kapağını tasarla"
+   }
+  },
+  {
+   "image": "images/source/7699820016023375106/9.jpg",
+   "efface": [
+    [
+     20,
+     135,
+     1050,
+     310
+    ]
+   ],
+   "obstacles": [],
+   "bloc": {
+    "x": 34.4,
+    "base": 222,
+    "titre": 102.3,
+    "pas": 99,
+    "bas": 505,
+    "min": 0.55
+   },
+   "en": {
+    "titre": "print out character\nprofile templates and\nfill them out"
+   },
+   "retouches": [
+    {
+     "type": "flou",
+     "box": [
+      35,
+      535,
+      178,
+      145
+     ],
+     "rayon": 7
+    },
+    {
+     "type": "flou",
+     "box": [
+      35,
+      800,
+      178,
+      380
+     ],
+     "rayon": 7
+    }
+   ],
+   "hu": {
+    "titre": "nyomtass ki karakterlap-sablonokat, és töltsd ki őket"
+   },
+   "sr": {
+    "titre": "odštampaj i popuni šablone profila likova"
+   },
+   "it": {
+    "titre": "stampa le schede dei personaggi e compilale"
+   },
+   "pt-BR": {
+    "titre": "imprima fichas de personagem e preencha"
+   },
+   "ro": {
+    "titre": "printează fișe de personaj și completează-le"
+   },
+   "tr": {
+    "titre": "karakter profili şablonları yazdır ve doldur"
+   }
+  },
+  {
+   "image": "images/source/7699820016023375106/10.jpg",
+   "efface": [
+    [
+     20,
+     50,
+     1050,
+     225
+    ]
+   ],
+   "obstacles": [],
+   "bloc": {
+    "x": 47.4,
+    "base": 138,
+    "titre": 102.2,
+    "pas": 99,
+    "bas": 284,
+    "min": 0.55
+   },
+   "en": {
+    "titre": "tracking progress and\ngoals"
+   },
+   "hu": {
+    "titre": "haladás és célok követése"
+   },
+   "sr": {
+    "titre": "praćenje napretka i ciljeva"
+   },
+   "it": {
+    "titre": "segnare progressi e obiettivi"
+   },
+   "pt-BR": {
+    "titre": "acompanhar progresso e metas"
+   },
+   "ro": {
+    "titre": "urmărirea progresului și a obiectivelor"
+   },
+   "tr": {
+    "titre": "ilerlemeyi ve hedefleri takip etmek"
+   }
+  },
+  {
+   "image": "images/source/7699820016023375106/11.jpg",
+   "efface": [
+    [
+     20,
+     45,
+     1050,
+     310
+    ]
+   ],
+   "obstacles": [],
+   "bloc": {
+    "x": 49.4,
+    "base": 132,
+    "titre": 101.8,
+    "pas": 100,
+    "bas": 360,
+    "min": 0.55
+   },
+   "en": {
+    "titre": "moodboards (for the\nproject, characters,\nscenes, places, etc)"
+   },
+   "retouches": [
+    {
+     "type": "flou",
+     "box": [
+      495,
+      800,
+      125,
+      30
+     ],
+     "rayon": 5
+    }
+   ],
+   "hu": {
+    "titre": "moodboardok (a projekthez, szereplőkhöz, jelenetekhez, helyszínekhez stb.)"
+   },
+   "sr": {
+    "titre": "moodboardovi (za projekat, likove, scene, mesta itd.)"
+   },
+   "it": {
+    "titre": "moodboard (per il progetto, i personaggi, le scene, i luoghi, ecc.)"
+   },
+   "pt-BR": {
+    "titre": "moodboards (pro projeto, personagens, cenas, lugares etc)"
+   },
+   "ro": {
+    "titre": "moodboarduri (pentru proiect, personaje, scene, locuri etc.)"
+   },
+   "tr": {
+    "titre": "moodboardlar (proje, karakterler, sahneler, mekânlar vb. için)"
+   }
+  },
+  {
+   "image": "images/source/7699820016023375106/12.jpg",
+   "efface": [
+    [
+     20,
+     60,
+     1050,
+     225
+    ]
+   ],
+   "obstacles": [],
+   "bloc": {
+    "x": 41.4,
+    "base": 150,
+    "titre": 102.1,
+    "pas": 99,
+    "bas": 305,
+    "min": 0.55
+   },
+   "en": {
+    "titre": "your writing motivation\nand goals"
+   },
+   "retouches": [
+    {
+     "type": "flou",
+     "box": [
+      45,
+      322,
+      260,
+      44
+     ],
+     "rayon": 5
+    },
+    {
+     "type": "flou",
+     "box": [
+      600,
+      718,
+      400,
+      98
+     ],
+     "rayon": 6
+    },
+    {
+     "type": "flou",
+     "box": [
+      640,
+      1040,
+      360,
+      32
+     ],
+     "rayon": 5
+    }
+   ],
+   "hu": {
+    "titre": "az írási motivációd és céljaid"
+   },
+   "sr": {
+    "titre": "tvoja motivacija za pisanje i ciljevi"
+   },
+   "it": {
+    "titre": "la tua motivazione e i tuoi obiettivi di scrittura"
+   },
+   "pt-BR": {
+    "titre": "sua motivação pra escrever e suas metas"
+   },
+   "ro": {
+    "titre": "motivația ta de a scrie și obiectivele tale"
+   },
+   "tr": {
+    "titre": "yazma motivasyonun ve hedeflerin"
+   }
+  },
+  {
+   "image": "images/source/7699820016023375106/13.jpg",
+   "efface": [
+    [
+     100,
+     100,
+     880,
+     130
+    ]
+   ],
+   "obstacles": [],
+   "bloc": {
+    "x": 60,
+    "base": 205,
+    "titre": 123.7,
+    "pas": 120,
+    "bas": 245,
+    "min": 0.55,
+    "centre": true,
+    "droite": 1020
+   },
+   "en": {
+    "titre": "scene outlines"
+   },
+   "retouches": [
+    {
+     "type": "flou",
+     "box": [
+      290,
+      912,
+      225,
+      28
+     ],
+     "rayon": 4
+    }
+   ],
+   "hu": {
+    "titre": "jelenetvázlatok"
+   },
+   "sr": {
+    "titre": "nacrti scena"
+   },
+   "it": {
+    "titre": "scalette delle scene"
+   },
+   "pt-BR": {
+    "titre": "roteiros de cenas"
+   },
+   "ro": {
+    "titre": "schițele scenelor"
+   },
+   "tr": {
+    "titre": "sahne taslakları"
+   }
+  }
+ ]
+}

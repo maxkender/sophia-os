@@ -11186,7 +11186,7 @@ export const fr = {
       mesVide: "Aucune proposition pour l’instant.",
       dashTitre: "Parrainage créateur",
       dashCorps:
-        "Recommande quelqu’un pour devenir créateur. S’il ou elle termine sa première semaine de posts, tu reçois 5 $. 10 personnes = 50 $.",
+        "Recommande quelqu’un pour devenir créateur. S’il ou elle termine sa première semaine de posts, tu reçois {{montant}} $. 10 personnes = {{total}} $.",
       dashLien: "Ouvrir le parrainage →",
       parrain: "Recommandé par",
       recuLe: "Reçu le",

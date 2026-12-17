@@ -333,7 +333,7 @@ const zh: Record<string, string> = {
   "posts.texteSlide": "要放在照片上的文字",
   "posts.title": "帖子",
   "recreationPosteur.texte": "你的账号 @{{ancien}} 已于 {{le}} 换成 @{{nouveau}}。请在 TikTok 上创建 @{{nouveau}}，并在周日午夜前开始预热：你的帖子将于 {{lundi}} 恢复。",
-  "referral.dashCorps": "推荐别人成为创作者。如果对方完成了第一周的发帖，你将获得 $5。10 个人 = $50。",
+  "referral.dashCorps": "推荐别人成为创作者。如果对方完成了第一周的发帖，你将获得 ${{montant}}。10 个人 = ${{total}}。",
   "referral.dashLien": "打开推荐 →",
   "referral.dashTitre": "创作者推荐",
   "retour.aideComparer": "一张一张地对比滑动两边。反馈在下一页。",

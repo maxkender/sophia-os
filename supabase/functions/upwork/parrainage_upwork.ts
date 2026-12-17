@@ -222,6 +222,11 @@ export function portUpwork(supabase: Supabase, par: string | null, lire: Lire, e
       const { data } = await supabase.rpc("parrainage_upwork_rattacher", { p_referral: l.referral_id });
       return Boolean(data);
     },
+    async contratAmi(l) {
+      const { data, error } = await supabase.rpc("parrainage_upwork_contrat_ami", { p_referral: l.referral_id });
+      if (error) throw new Error(`parrainage_upwork_contrat_ami : ${error.message}`);
+      return Boolean(data);
+    },
     async maj(l, patch) {
       const { error } = await supabase.rpc("parrainage_upwork_maj", { p_referral: l.referral_id, p_patch: patch });
       if (error) throw new Error(`parrainage_upwork_maj : ${error.message}`);
@@ -271,6 +276,7 @@ export async function passageParrainageUpwork(
     recrue_id: (x.recrue_id as string | null) ?? null,
     email: (x.email as string | null) ?? null,
     email_at: (x.email_at as string | null) ?? null,
+    offre_at: (x.offre_at as string | null) ?? null,
   }));
   return await passageParrainage(portUpwork(supabase, par, o.lire, o.ecrire, reglage), lignes, {
     reglage,

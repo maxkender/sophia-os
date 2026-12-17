@@ -33,6 +33,7 @@ export function ParrainerDashboard() {
       pays={pays}
       filleuls={filleuls}
       ceMois={q.data.ce_mois}
+      bonus={q.data.bonus ?? undefined}
       ruul={Boolean(ruul.data?.ruul)}
       mellow={mellow.data?.canal === "mellow"}
       envoyer={async (f) => {

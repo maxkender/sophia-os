@@ -520,6 +520,45 @@ Sur une copie locale des lignes touchées (3 335 contenus, 2 316 familles, 140 c
 - imports gardés par semaine d'alpha_male (au moins 100, P111) ;
 - % à 10 k en test des 38 repris.
 
+## Complément du soir : alpha_male tient-il la charge ?
+
+Question du 17/12 au soir : avec les 41 comptes de yellow en plus, alpha_male va-t-il tenir, langue par langue ? Mesuré en lecture seule sur le plan relancé du 18/12 (run `d3c1d56b`).
+
+**Demain, oui.**
+- 216 créneaux d'alpha_male (137 dans le plan de 14 h), sur 115 comptes qui postent, dont les 41 venus de yellow.
+- 60 tests d'imports et 151 gagnants qui ont déjà fait 10 k ; 1 perdant, aucun créneau vide.
+
+**Le stock par langue** : gagnants à 10 k jamais postés dans la langue, au rythme de demain, en comptant les nouveaux 10 k (0,7 par jour ; 6 par semaine le 8/12, 3,5 aujourd'hui).
+- 4 à 7 jours en allemand, anglais, turc, hongrois, grec et italien ;
+- 9 à 20 jours en roumain, croate, bulgare, tchèque, finnois, espagnol, polonais, suédois, français et portugais du Brésil ;
+- plus de 3 semaines dans les 10 autres langues.
+- Une langue à sec ne laisse pas de créneau vide : le moteur ressert des gagnants déjà postés dans la langue, qui font beaucoup moins de 10 k (P122).
+
+**Ce qui décide : les imports.**
+- alpha_male a maintenant 57 créneaux de test par jour (36 avant), tous pris demain.
+- Il ne reste que 35 contenus à tester (68 passages) : la file est vide après le 18/12.
+- Les imports gardés (80 à 100 par semaine, une vingtaine de passages de test par jour) ne remplissent que 40 % de cette capacité. Le reste repart en récolte, ce qui vide plus vite les langues justes.
+- La tenue du moteur, refaite sur le plan relancé, passe de vert à orange (r14 0,41 pour un seuil de 0,5 ; imports à 0,47 de la capacité pour 0,5). `bleo_tenue_jours` montre encore le plan de 14 h pour le 18/12 : la tenue n'est calculée qu'à 14 h 25.
+
+**Les langues qui patinent déjà** (posts publiés il y a 3 à 17 jours ; alpha_male : 9,7 % à 10 k sur 1 943 posts) :
+- allemand 1,4 % (143 posts), anglais 0,9 % (109), letton 1,9 % (54), slovène 2,5 % (81), estonien 3,0 % (33), roumain 3,8 % (79) ;
+- en face : japonais 43 % (28), lituanien 25 % (28), portugais du Brésil 17 % (58), hébreu 16 % (76), turc 16 % (140), polonais 15 % (73), hongrois 14 % (121).
+- L'allemand cumule les deux : résultats faibles et stock parmi les plus justes. Il a reçu 3 comptes de yellow (7 en tout).
+
+**psycho_alpha_male** :
+- il marche bien : 20,6 % à 10 k (233 posts) ;
+- mais seuls 23 de ses 77 comptes postent. Les 54 autres n'ont pas commencé (22 venus de yellow, 23 créés cette semaine) : pas de chauffe, aucun post depuis 7 jours ;
+- 192 imports attendent leurs tests, pour 9 créneaux de test par jour ; ses gagnants jamais postés par langue sont rares (4 à 18) ;
+- quand ses 54 comptes démarreront, sa demande passera d'environ 46 à 150 posts par jour : plus de tests, mais d'abord des reposts des mêmes gagnants.
+- alpha_male a aussi 31 comptes qui ne postent pas encore (28 sans chauffe, 3 en chauffe).
+
+**Proposé (rien n'est fait)** :
+1. Plus d'imports pour alpha_male : environ 200 gardés par semaine pour remplir ses tests (nouvelles sources, imports plus fréquents des sources rebranchées).
+2. Ne plus mettre de comptes allemands ni anglais sur alpha_male tant que ces langues restent sous 2 %.
+3. Tester les imports de psycho_alpha_male sur les créneaux de test libres d'alpha_male (même tribu) : à vérifier dans le moteur.
+
+**Comment on saura** : la tenue d'alpha_male au tirage du 19/12, ses tests par jour, et la part de 10 k par langue des anciens comptes yellow à 7 et 14 jours.
+
 ## Suivi des pistes précédentes
 
 - **P9** (alpha_male_film faible) : confirmée et close.

@@ -1,0 +1,24 @@
+{
+  "name": "pod-biendicho",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Podz 74 — remakes de @biendicho.app (espagnol bien dit : ses portraits de gentilhomme « en vez de «aguas» · di «Le ruego extreme precauciones…» » en TikTok Sans, et ses cartes vertes « deja de decir «muy» » en DM Serif Display) pour Bovary, au palier 1 (7 langues) : ses portraits refaits sur des portraits du Met (Open Access), ses cartes refaites entières, l'argot et les mots de chaque langue ; sa slide de marque devient la slide Bovary, et une slide Bovary s'ajoute à la fin de ses portraits.",
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.65"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.4",
+    "typescript": "^7.0.2"
+  },
+  "scripts": {
+    "typecheck": "tsc -p .",
+    "veille": "NODE_USE_ENV_PROXY=1 node atelier/cli-veille.ts",
+    "rendu": "NODE_USE_ENV_PROXY=1 node atelier/cli-rendu.ts",
+    "apercu": "NODE_USE_ENV_PROXY=1 node atelier/cli-rendu.ts",
+    "livrer": "NODE_USE_ENV_PROXY=1 node atelier/cli-livrer.ts",
+    "etat": "NODE_USE_ENV_PROXY=1 node atelier/cli-etat.ts",
+    "boite": "NODE_USE_ENV_PROXY=1 node atelier/cli-boite.ts",
+    "fond": "NODE_USE_ENV_PROXY=1 node atelier/cli-fond.ts"
+  }
+}

@@ -18,7 +18,8 @@
   "de": "was mich klüger gemacht hat, ohne mich anzustrengen",
   "sk": "veci, vďaka ktorým som bez námahy rozhľadenejšia",
   "sv": "saker som gjorde mig smartare utan att jag försökte",
-  "hu": "dolgok, amiktől okosabb lettem, erőlködés nélkül"
+  "hu": "dolgok, amiktől okosabb lettem, erőlködés nélkül",
+  "sr": "stvari koje su me učinile pametnijom bez truda"
  },
  "legendes": {
   "en": "none of these feel like studying, that's the whole point. save it for the next slow week <3 #girlblogger #selfimprovement #learning #thatgirl #booktok",
@@ -32,7 +33,8 @@
   "de": "nichts davon fühlt sich nach lernen an, genau darum geht's. speicher es für deine nächste ruhige woche <3 #girlblogger #selbstverbesserung #lernen #thatgirl #booktokdeutschland",
   "sk": "nič z toho sa nepodobá na učenie, a o to práve ide. ulož si to na ďalší pokojný týždeň <3 #girlblogger #osobnyrozvoj #ucenie #thatgirl #booktok",
   "sv": "inget av det här känns som plugg, det är hela poängen. spara den till nästa lugna vecka <3 #girlblogger #självutveckling #lärande #thatgirl #booktoksverige",
-  "hu": "ezek egyike sem érződik tanulásnak, és pont ez a lényeg. mentsd el a következő lassú hétre <3 #girlblogger #önfejlesztés #tanulás #thatgirl #booktok"
+  "hu": "ezek egyike sem érződik tanulásnak, és pont ez a lényeg. mentsd el a következő lassú hétre <3 #girlblogger #önfejlesztés #tanulás #thatgirl #booktok",
+  "sr": "ništa od ovoga ne liči na učenje, i u tome je cela poenta. sačuvaj za sledeću sporu nedelju <3 #girlblogger #licnirazvoj #ucenje #thatgirl #booktok"
  },
  "musique": {
   "titre": "use your inner eyes x i was all over her",
@@ -110,6 +112,9 @@
    },
    "hu": {
     "titre": "dolgok, amiktől\nokosabb lettem,\nerőlködés nélkül"
+   },
+   "sr": {
+    "titre": "stvari koje su me\nučinile pametnijom\nbez truda"
    }
   },
   {
@@ -206,6 +211,13 @@
     "paragraphes": [
      "Mielőtt megnézel egy adaptációt, először olvasd el a könyvet. büszkeség és balítélet, kisasszonyok, dűne. aztán nézd meg, és figyeld, mit hagytak ki.",
      "Véleményed lesz, és a vélemények tesznek érdekessé"
+    ]
+   },
+   "sr": {
+    "titre": "1. knjiga pre filma",
+    "paragraphes": [
+     "Pre nego što pogledaš adaptaciju, prvo pročitaj knjigu. gordost i predrasude, male žene, dina. onda gledaj i primeti šta su izbacili.",
+     "Na kraju imaš mišljenje, a mišljenja te čine zanimljivom"
     ]
    }
   },
@@ -304,6 +316,13 @@
      "Valahányszor egy ország előkerül a hírekben vagy egy könyvben, keresd meg a térképen, és olvass róla egy oldalt.",
      "Egy év után a hírek már nem ismeretlen nevek listája"
     ]
+   },
+   "sr": {
+    "titre": "2. mapa sveta iznad stola",
+    "paragraphes": [
+     "Svaki put kad se neka zemlja pomene u vestima ili u knjizi, nađi je na mapi i pročitaj jednu stranu o njoj.",
+     "Posle godinu dana vesti više nisu spisak imena koja ne znaš"
+    ]
    }
   },
   {
@@ -396,6 +415,13 @@
     "paragraphes": [
      "Minden este görgetés helyett csinálok egy rövid leckét a Sophia appban. történelem, filozófia vagy tudomány, valódi professzoroktól, a végén egy kis kvízzel.",
      "Rómára gondolva alszom el, nem idegenek történeteire"
+    ]
+   },
+   "sr": {
+    "titre": "3. lekcija u krevetu",
+    "paragraphes": [
+     "Svake večeri uradim jednu kratku lekciju na Sophiji umesto skrolovanja. istorija, filozofija ili nauka, koju pišu pravi profesori, sa malim kvizom posle.",
+     "Zaspim misleći o rimu, a ne o tuđim pričama"
     ]
    }
   },
@@ -494,6 +520,13 @@
      "Ha valami meglep, kérdezd meg, miért. aztán még egyszer, és még egyszer. három válasz mélyen kezd érdekes lenni.",
      "Nem tényeket gyűjtesz többé, hanem megérted a dolgokat"
     ]
+   },
+   "sr": {
+    "titre": "4. pitati zašto tri puta",
+    "paragraphes": [
+     "Kad te nešto iznenadi, pitaj zašto. pa opet zašto, i još jednom. tri odgovora dublje postaje zanimljivo.",
+     "Prestaneš da skupljaš činjenice i počneš da razumeš stvari"
+    ]
    }
   },
   {
@@ -591,6 +624,13 @@
      "Vasárnap este egy dokumentumfilm három epizód helyett. történelem, természet, űr, az a téma, amit az iskolában sosem választottál volna.",
      "Hétfőn már van egy új történeted az ebédhez"
     ]
+   },
+   "sr": {
+    "titre": "5. nedeljom dokumentarac",
+    "paragraphes": [
+     "Nedeljom uveče jedan dokumentarac umesto tri epizode. istorija, priroda, svemir, tema koju u školi nikad ne bi izabrala.",
+     "U ponedeljak imaš novu priču spremnu za ručak"
+    ]
    }
   },
   {
@@ -660,6 +700,12 @@
     "lignes": [
      "köszönöm, hogy megnézted",
      "mentsd el & kövess"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "hvala što si pogledala",
+     "sačuvaj i zaprati"
     ]
    }
   }

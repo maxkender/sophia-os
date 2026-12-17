@@ -13,6 +13,8 @@
 #   textes : boîtes [x0, y0, x1, y1] où ses lettres blanches (et leur ombre) sont retirées ;
 #   blocs  : boîtes retirées entières (son icône Delesta, un logo de marque) ;
 #   marques: boîtes où l'encre sombre d'une marque sur fond clair est retirée (étiquette, lavabo) ;
+#   blanc  : boîtes de ses textes sur un fond blanc uni, repeintes de la couleur de leur bord ;
+#   claires: boîtes où les lettres claires d'une marque sont retirées (un nom blanc sur une boîte sombre) ;
 #   uni    : la slide est une capture à fond uni : le trou est repeint de sa couleur ;
 #   meilleur : masque serré et reconstruction FSR la plus fine (lente) pour ses grandes lettres sur fond structuré.
 # Écrit images/propre/<son post>/<n>.jpg (le `fond` de la slide).
@@ -92,6 +94,9 @@ def effacer(post_id):
         meilleur = bool(e.get("meilleur"))
         d = 7 if meilleur else 11
         trou = cv2.dilate(trou, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (d, d)))
+        # Les lettres claires d'une marque (« Hatch » sur sa boîte, un nom blanc sur un emballage) : sans le filtre de ses mots.
+        for b in e.get("claires", []):
+            trou |= cv2.dilate(lettres(img, b), cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (5, 5)))
         for b in e.get("marques", []):
             trou |= encre(img, b)
         for x0, y0, x1, y1 in e.get("blocs", []):
@@ -104,6 +109,10 @@ def effacer(post_id):
         else:
             out = np.zeros_like(img)
             cv2.xphoto.inpaint(img, 255 - trou, out, cv2.xphoto.INPAINT_FSR_BEST if meilleur else cv2.xphoto.INPAINT_FSR_FAST)
+        # Ses textes sur un fond blanc uni (ses listes de produits) : la boîte repeinte de la couleur de son bord.
+        for x0, y0, x1, y1 in e.get("blanc", []):
+            bord = np.concatenate([out[y0, x0:x1], out[y1 - 1, x0:x1], out[y0:y1, x0], out[y0:y1, x1 - 1]])
+            out[y0:y1, x0:x1] = np.median(bord, axis=0)
         dest = s.get("fond") or f"images/propre/{s['image'].split('/')[-2]}/{i}.jpg"
         os.makedirs(os.path.dirname(os.path.join(RACINE, dest)), exist_ok=True)
         cv2.imwrite(os.path.join(RACINE, dest), out, [cv2.IMWRITE_JPEG_QUALITY, 95])

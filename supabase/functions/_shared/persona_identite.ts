@@ -20,6 +20,7 @@ import {
   MOTS_QUOTIDIEN,
   MOTS_QUOTIDIEN_F,
   MOTS_QUOTIDIEN_H,
+  racineAvecNombre,
   tirerDiminutif,
   tirerHandle,
 } from "./persona_handle.ts";
@@ -83,10 +84,7 @@ export function composerIdentite(
     choisi = candidat;
   }
   // Tout est pris (jamais vu) : la première racine tirée, que seuls ses chiffres distingueront.
-  const retenu = choisi ?? {
-    ...secours!,
-    handle: `${racineHandle(secours!.handle).slice(0, HANDLE_MAX - 3)}${Math.floor(hasard() * 900) + 100}`,
-  };
+  const retenu = choisi ?? { ...secours!, handle: racineAvecNombre(racineHandle(secours!.handle), hasard) };
   const bio = composerBio(
     { prenom: retenu.prenom, langue: entree.langue, theme: themeMotsDuLabel(entree.labelNom), annee: entree.annee },
     hasard,

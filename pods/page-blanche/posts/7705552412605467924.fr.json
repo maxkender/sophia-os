@@ -1,0 +1,385 @@
+{
+ "post_id": "7705552412605467924",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 470,
+      "l": 1900,
+      "taille": 96,
+      "texte": "10/10 habitudes des gens à qui on ne peut pas dire non",
+      "interligne": 1.2
+     },
+     {
+      "t": "image",
+      "x": 124,
+      "y": 808,
+      "l": 1612,
+      "h": 1560,
+      "source": "sources/7705552412605467924_1.jpg",
+      "boite": [
+       124,
+       808,
+       1612,
+       1560
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 2400,
+      "l": 1612,
+      "taille": 40,
+      "texte": "(version niche)",
+      "align": "droite"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 470,
+      "l": 1800,
+      "taille": 92,
+      "texte": "1. ils demandent « tu viens ? », pas « t'es dispo ? »",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 750,
+      "l": 1800,
+      "taille": 64,
+      "texte": "c'est une invitation, pas une question"
+     },
+     {
+      "t": "image",
+      "x": 124,
+      "y": 943,
+      "l": 1612,
+      "h": 1380,
+      "source": "sources/7705552412605467924_2.jpg",
+      "boite": [
+       124,
+       943,
+       1612,
+       1380
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 470,
+      "l": 1800,
+      "taille": 92,
+      "texte": "2. ils ont déjà le plan",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 620,
+      "l": 1800,
+      "taille": 64,
+      "texte": "t'as juste à venir"
+     },
+     {
+      "t": "image",
+      "x": 123,
+      "y": 799,
+      "l": 1614,
+      "h": 1380,
+      "source": "sources/7705552412605467924_3.jpg",
+      "boite": [
+       123,
+       799,
+       1614,
+       1380
+      ]
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 470,
+      "l": 1800,
+      "taille": 92,
+      "texte": "3. ils te font sentir que t'es le plus drôle",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 750,
+      "l": 1800,
+      "taille": 64,
+      "texte": "tu repars sur un nuage"
+     },
+     {
+      "t": "image",
+      "x": 124,
+      "y": 943,
+      "l": 1612,
+      "h": 1380,
+      "source": "sources/7705552412605467924_4.jpg",
+      "boite": [
+       124,
+       943,
+       1612,
+       1380
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 470,
+      "l": 1800,
+      "taille": 92,
+      "texte": "4. ils se souviennent de ce que t'as dit la dernière fois",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 750,
+      "l": 1800,
+      "taille": 64,
+      "texte": "et ils en reparlent"
+     },
+     {
+      "t": "image",
+      "x": 124,
+      "y": 943,
+      "l": 1612,
+      "h": 1380,
+      "source": "sources/7705552412605467924_5.jpg",
+      "boite": [
+       124,
+       943,
+       1612,
+       1380
+      ]
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 470,
+      "l": 1800,
+      "taille": 92,
+      "texte": "5. ils n'annulent jamais",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 620,
+      "l": 1800,
+      "taille": 64,
+      "texte": "alors toi non plus"
+     },
+     {
+      "t": "image",
+      "x": 124,
+      "y": 799,
+      "l": 1613,
+      "h": 1381,
+      "source": "sources/7705552412605467924_6.jpg",
+      "boite": [
+       124,
+       799,
+       1613,
+       1381
+      ]
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 470,
+      "l": 1800,
+      "taille": 92,
+      "texte": "6. ils connaissent toujours un dernier endroit",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 750,
+      "l": 1800,
+      "taille": 64,
+      "texte": "la soirée ne finit jamais tôt"
+     },
+     {
+      "t": "image",
+      "x": 123,
+      "y": 942,
+      "l": 1614,
+      "h": 1382,
+      "source": "sources/7705552412605467924_7.jpg",
+      "boite": [
+       123,
+       942,
+       1614,
+       1382
+      ]
+     }
+    ]
+   }
+  },
+  "8": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 470,
+      "l": 1800,
+      "taille": 92,
+      "texte": "7. ils transforment des inconnus en bande",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 750,
+      "l": 1800,
+      "taille": 64,
+      "texte": "tout le monde repart avec un nouvel ami"
+     },
+     {
+      "t": "image",
+      "x": 124,
+      "y": 942,
+      "l": 1613,
+      "h": 1382,
+      "source": "sources/7705552412605467924_8.jpg",
+      "boite": [
+       124,
+       942,
+       1613,
+       1382
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 2364,
+      "l": 1700,
+      "taille": 62,
+      "texte": "envoie ça à la personne à qui tu ne sais pas dire non"
+     }
+    ]
+   }
+  },
+  "9": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 120,
+      "y": 140,
+      "l": 1920,
+      "taille": 112,
+      "texte": "sois cette personne.",
+      "align": "centre"
+     },
+     {
+      "t": "image",
+      "x": 580,
+      "y": 500,
+      "l": 1000,
+      "h": 1206,
+      "source": "assets/sophia/fr/lecon.jpg",
+      "boite": [
+       0,
+       120,
+       739,
+       890
+      ]
+     },
+     {
+      "t": "image",
+      "x": 660,
+      "y": 1780,
+      "l": 840,
+      "h": 340,
+      "source": "assets/sophia/appstore.jpg"
+     },
+     {
+      "t": "texte",
+      "x": 180,
+      "y": 2200,
+      "l": 1800,
+      "taille": 68,
+      "texte": "une chose nouvelle par jour : 5 min sur [[l'appli Sophia.]] aujourd'hui : pourquoi camus imagine sisyphe heureux",
+      "align": "centre"
+     }
+    ]
+   }
+  }
+ }
+}

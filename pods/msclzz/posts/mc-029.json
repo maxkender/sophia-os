@@ -18,7 +18,8 @@
   "tr": "Birinin Gizlice Senden Hoşlanıp Hoşlanmadığını Nasıl Anlarsın",
   "hu": "Hogyan tudd meg, hogy valaki titokban kedvel",
   "sr": "Kako da znaš da li te neko krišom voli",
-  "el": "Πώς να καταλάβεις αν κάποιος σε γουστάρει κρυφά"
+  "el": "Πώς να καταλάβεις αν κάποιος σε γουστάρει κρυφά",
+  "sk": "Ako zistiť, či ťa niekto tajne má rád"
  },
  "legendes": {
   "en": "The first look after a laugh tells you everything.\n\n#psychology #crush #bodylanguage #relationships #socialskills",
@@ -32,7 +33,8 @@
   "tr": "Bir kahkahadan sonraki ilk bakış her şeyi söyler.\n\n#psikoloji #crush #bedendili #iliskiler #sosyalbecerilar",
   "hu": "A nevetés utáni első pillantás mindent elárul.\n\n#pszichologia #crush #testbeszed #kapcsolatok #tarsasagikeszsegek",
   "sr": "Prvi pogled posle smeha govori sve.\n\n#psihologija #crush #govortela #odnosi #socijalnevestine",
-  "el": "Το πρώτο βλέμμα μετά από ένα γέλιο τα λέει όλα.\n\n#ψυχολογία #crush #γλώσσατουσώματος #σχέσεις #κοινωνικεςδεξιοτητες"
+  "el": "Το πρώτο βλέμμα μετά από ένα γέλιο τα λέει όλα.\n\n#ψυχολογία #crush #γλώσσατουσώματος #σχέσεις #κοινωνικεςδεξιοτητες",
+  "sk": "Prvý pohľad po smiechu prezradí všetko.\n\n#psychologia #crush #telesnarec #vztahy #socialnezrucnosti"
  },
  "musique": {
   "titre": "original sound - user63604177032",
@@ -104,6 +106,9 @@
    },
    "el": {
     "titre": "Πώς να καταλάβεις αν κάποιος {σε γουστάρει κρυφά}"
+   },
+   "sk": {
+    "titre": "Ako zistiť, či ťa niekto {tajne má rád}"
    }
   },
   {
@@ -228,6 +233,16 @@
      "Συμβαίνει σχεδόν σε κάθε παρέα, και δεν έχουν ΚΑΜΙΑ ιδέα ότι το κάνουν.",
      "Οι περισσότεροι κοιτούν [το λάθος πράγμα] όλη την ώρα.",
      "[Προσοχή. Μόλις το δεις, δεν μπορείς να μην το βλέπεις... και μερικές φορές δεν είναι αυτός που ήλπιζες.]"
+    ]
+   },
+   "sk": {
+    "surtitre": "UPOZORNENIE",
+    "titre": "PREČÍTAJ SI TO, KÝM TO POUŽIJEŠ",
+    "avant": [
+     "Existuje dvojsekundový moment, ktorý ti povie, či o teba niekto stojí... oveľa viac než akákoľvek správa.",
+     "Deje sa to na takmer každom stretnutí v skupine a oni NEMAJÚ ani tušenie, že to robia.",
+     "Väčšina ľudí sleduje celý čas [nesprávnu vec.]",
+     "[Pozor. Keď to raz uvidíš, už to nezabudneš... a niekedy to nie je ten, v koho si dúfal.]"
     ]
    }
   },
@@ -377,6 +392,18 @@
      "{Ό,τι έχει κάποιος χρόνο να σκεφτεί, μπορεί να το προσποιηθεί.}",
      "Το πραγματικό σημάδι συμβαίνει πολύ γρήγορα για να {ελεγχθεί...}"
     ]
+   },
+   "sk": {
+    "titre": "PRESTAŇ ČÍTAŤ ICH {SPRÁVY}",
+    "avant": [
+     "Posielaš snímku konverzácie kamarátom.",
+     "Čas odpovede, emoji, {„prečo napísal heyy s dvoma y.“}",
+     "Správy môžu LHAŤ. Mali všetok čas sveta premyslieť si každé slovo."
+    ],
+    "apres": [
+     "{Čokoľvek, nad čím má niekto čas rozmýšľať, môže predstierať.}",
+     "Skutočný signál sa deje príliš rýchlo na to, aby sa dal {kontrolovať...}"
+    ]
    }
   },
   {
@@ -525,6 +552,18 @@
      "{Αν τα μάτια τους πέσουν ΠΡΩΤΑ σε ΣΕΝΑ, είσαι εκείνο το πρόσωπο.}",
      "Ένα βλέμμα από μόνο του δεν σημαίνει πολλά όμως..."
     ]
+   },
+   "sk": {
+    "titre": "SLEDUJ, NA KOHO {SA DÍVAJÚ}",
+    "avant": [
+     "Keď sa nabudúce celá skupina rozosmeje, nepozeraj na toho, kto spravil vtip. Pozeraj na {OČI.}",
+     "Hneď po smiechu takmer každý najprv pozrie na JEDNU osobu. Tú, ku ktorej sa cíti najbližšie... alebo by chcel.",
+     "Keď je niečo vtipné, chceme sa o to podeliť. Oči preto hľadajú tvár, ktorej reakcia im naozaj {záleží.}"
+    ],
+    "apres": [
+     "{Ak ich oči dopadnú PRVÉ na TEBA, si tou tvárou.}",
+     "Jeden pohľad sám o sebe veľa neznamená, ale..."
+    ]
    }
   },
   {
@@ -662,6 +701,17 @@
     "apres": [
      "{Μία φορά είναι σύμπτωση. Κάθε φορά είναι ένδειξη.}"
     ]
+   },
+   "sk": {
+    "titre": "POČÍTA SA IBA VTEDY, KEĎ BOL VTIPNÝ {NIEKTO INÝ}",
+    "avant": [
+     "Ak si spravil vtip ty, všetci pozerajú na teba. To nie je signál, len odkiaľ vtip prišiel.",
+     "Počíta sa to iba vtedy, keď všetkých rozosmial NIEKTO INÝ... a oni aj tak najprv skontrolovali TVOJU tvár.",
+     "Raz môže byť šťastie. Sleduj to niekoľkokrát počas večera."
+    ],
+    "apres": [
+     "{Raz je to náhoda. Zakaždým je to signál.}"
+    ]
    }
   },
   {
@@ -796,6 +846,17 @@
     "apres": [
      "Κάθε μέρα διαβάζω ένα μάθημα στο {Sophia.} Οι περίεργοι άνθρωποι θυμούνται εύκολα.",
      "{Όσοι προσέχουν περισσότερο, προσέχονται περισσότερο.}"
+    ]
+   },
+   "sk": {
+    "titre": "{VŠÍMAJ SI,} ČO ĽUDIA PRESEHNÚ",
+    "avant": [
+     "Čítať ľudí je zručnosť ako každá iná.",
+     "Čím viac sa dozvieš o tom, ako fungujú mysle, tým viac drobností si začneš všímať."
+    ],
+    "apres": [
+     "Každý deň si prečítam jednu lekciu na {Sophia.} Zvedaví ľudia sa ľahko zapamätajú.",
+     "{Kto si všíma viac, toho si viac všímajú.}"
     ]
    }
   },
@@ -933,6 +994,17 @@
     "apres": [
      "{Τα μηνύματα μπορούν να ψεύδονται. Το πρώτο βλέμμα μετά από ένα γέλιο όχι.}",
      "Σκέψου τον έναν άνθρωπο που δεν μπορείς να καταλάβεις. Την επόμενη φορά που θα γελάσει η παρέα, δες πού πάνε τα μάτια του... και πρόσεξε πού πάνε {ΤΑ ΔΙΚΑ ΣΟΥ} πρώτα."
+    ]
+   },
+   "sk": {
+    "titre": "NECH ŤA {PRISTIHNÚ} (ULOŽ SI TO)",
+    "avant": [
+     "Ich oči dopadnú po smiechu na teba. Podrž to sekundu, malý úsmev... potom odvráť zrak ako prvý.",
+     "Teraz vedia, že si si to všimol. Ich mozog povie {„počkaj... videl to?“} a celú noc ťa kontrolujú."
+    ],
+    "apres": [
+     "{Správy môžu klamať. Prvý pohľad po smiechu nie.}",
+     "Pomysli na človeka, ktorého nevieš rozlúštiť. Keď sa skupina nabudúce rozosmeje, sleduj, kam idú jeho oči... a všimni si, kam idú {TVOJE} ako prvé."
     ]
    }
   }

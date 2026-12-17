@@ -2884,7 +2884,7 @@ export const en = {
       abonnes: "{{n}} followers",
       regles: {
         jeudi: "Thursday check: its first 4 posts.",
-        premiere_semaine: "First week: too many dead posts from Monday to Friday.",
+        premiere_semaine: "New account (from its first full week): too many dead posts, or no good post and a median well below the country's, from Monday to Friday.",
         anciens: "Older account: no good post in 28 days and a median well below the country's.",
         doubler: "Good week: enough good posts, almost no missed post, and a single account.",
         absent: "Absent: too many missed or unlinked posts from Monday to Friday. Check with the HM: the poster may have posted without pasting the links.",
@@ -4138,6 +4138,8 @@ export const en = {
     handleChange: {
       deja: "This @ is already taken on TikTok? Add a few digits, create the account, then enter the @ you created here:",
       champ: "The @ you created",
+      lienAutre: "TikTok didn't accept the @ we gave you and you created @{{handle}} instead?",
+      lienUtiliser: "Yes, @{{handle}} is my account",
       enregistrer: "Save",
       ok: "Saved: @{{handle}}.",
       introuvable: "We can't find @{{handle}} on TikTok. Check the spelling and try again.",

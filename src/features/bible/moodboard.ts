@@ -204,6 +204,17 @@ export async function lireCartes(): Promise<CarteLabel[]> {
 
 export const nomCarte = (c: CarteLabel): string => c.titre ?? c.label_nom ?? c.nom;
 
+/**
+ * 16/12 (Max, 1115) : « Label podz à créer », un bloc par application dans « À importer » : les comptes à refaire en
+ * podz pour un label qu'on n'a pas encore. Sans label dans l'OS, ses comptes ne partent pas à l'import.
+ */
+export const TITRE_PODZ_A_CREER = "Label podz à créer";
+const PREFIXE_PODZ_A_CREER = "label_podz_a_creer_";
+export const estPodzACreer = (c: { nom: string } | null | undefined): boolean => Boolean(c?.nom.startsWith(PREFIXE_PODZ_A_CREER));
+/** Le bloc « Label podz à créer » d'une application, s'il existe. */
+export const blocPodzACreer = <T extends { nom: string; section: string; statut?: string }>(cartes: readonly T[], section: Section): T | null =>
+  cartes.find((c) => c.nom === PREFIXE_PODZ_A_CREER + section && c.statut !== "refuse") ?? null;
+
 export async function changerEtape(ids: string[], etape: EtapeManuelle): Promise<void> {
   const { error } = await supabase.from("bible_comptes").update({ etape, etape_at: new Date().toISOString() }).in("id", ids);
   if (error) throw new Error(error.message);
@@ -390,6 +401,17 @@ export async function modifierCarte(id: string, p: { nom: string; section: Secti
 }
 
 /** « + nouveau label » : une proposition à valider (jamais un vrai label). */
+/** Le bloc « Label podz à créer » d'une application qui n'en a pas encore (une application ajoutée après 1115). */
+export async function creerBlocPodzACreer(section: Section): Promise<CarteLabel> {
+  const { data, error } = await supabase.from("labels_proposes").insert({
+    nom: PREFIXE_PODZ_A_CREER + section, titre: TITRE_PODZ_A_CREER, statut: "a_valider", section, badge: "idee", ordre: 0,
+    description_da: "Les comptes à refaire en podz, pour un label qu'on n'a pas encore. Quand le podz est créé, « Fusionner » les verse dans son label.",
+    ...appsDeSection(section),
+  }).select(COLONNES_CARTE).single();
+  if (error) throw new Error(error.message);
+  return data as unknown as CarteLabel;
+}
+
 export async function creerCarte(p: { nom: string; section: Section; description: string; genre?: GenreLabel | null }): Promise<CarteLabel> {
   const { data, error } = await supabase.from("labels_proposes").insert({
     nom: p.nom, description_da: p.description || null, statut: "a_valider", section: p.section, badge: "nouveau", ordre: 99,
@@ -560,9 +582,10 @@ export function ranger(
             ...visibles.filter((c) => c.label_propose_id !== carte.id && c.autres_cartes?.includes(carte.id)).map((compte) => ({ compte, aussi: true })),
           ],
         }))
-        .filter((g) => g.comptes.length > 0);
+        // 16/12 : « Label podz à créer » reste visible, même vide, dans une application qui a des comptes à importer.
+        .filter((g) => g.comptes.length > 0 || (estPodzACreer(g.carte) && filtre.etape === "a_importer" && !q && !filtre.podzer));
       const total = new Set(liste.flatMap((g) => g.comptes.filter((x) => !x.aussi).map((x) => x.compte.id))).size;
-      return { section: s.cle, cartes: liste, total };
+      return { section: s.cle, cartes: liste.some((g) => g.comptes.length > 0) ? liste : [], total };
     })
     .filter((g) => g.cartes.length > 0);
 }

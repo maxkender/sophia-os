@@ -69,7 +69,7 @@ const LOGO_CALYRA = "assets/calyra/logo.png";
 
 type ParLangue = Record<string, string>;
 /** Sa mise en page quand un post s'écarte de df-001 (tailles et écarts relevés sur SES slides, en px sur 1080 × 1440). */
-export type MiseCouverture = { taille?: number; largeur?: number; taille_sous?: number; largeur_sous?: number; /** Le pas des lignes du titre, en fraction de sa taille (df-001 : 0.86). */ /** Son sous-titre tient sur une ligne (la taille baisse plutôt). */ sous_une_ligne?: boolean; pas?: number; /** L'écart titre → sous-titre, en fraction de la taille du sous-titre (df-001 : 0.25). */ ecart_sous?: number };
+export type MiseCouverture = { taille?: number; largeur?: number; taille_sous?: number; largeur_sous?: number; /** Le pas des lignes du titre, en fraction de sa taille (df-001 : 0.86). */ /** Son sous-titre tient sur une ligne (la taille baisse plutôt). */ sous_une_ligne?: boolean; /** Son sous-titre droit, gras, bleu marine (« 5 Common Reasons ») au lieu de l'italique bleu canard. */ sous_droit?: boolean; /** Son approche serrée, en fraction de la taille (« What causes bloating? » : -0.03). */ approche?: number; pas?: number; /** L'écart titre → sous-titre, en fraction de la taille du sous-titre (df-001 : 0.25). */ ecart_sous?: number };
 export type MisePoint = {
   /** Du haut du numéro au haut du titre (df-001 : 138). */
   titre_haut?: number;
@@ -221,24 +221,31 @@ function couverture(ctx: SKRSContext2D, t: Extract<Texte, { style: "couverture" 
   for (let k = 1; k > 0.5; k -= 0.03) {
     const tt = (m.taille ?? 118) * k;
     const ts = (m.taille_sous ?? 70) * k;
+    const polS = m.sous_droit ? "Titre" : "TitreItalique";
+    ctx.letterSpacing = `${tt * (m.approche ?? 0)}px`;
     ctx.font = `${tt}px Titre`;
     const lt = lignes(ctx, titre, m.largeur ?? 640);
-    ctx.font = `${ts}px TitreItalique`;
+    ctx.letterSpacing = "0px";
+    ctx.font = `${ts}px ${polS}`;
     const ls = sous ? lignes(ctx, sous, m.largeur_sous ?? 880) : [];
     const pasT = tt * (m.pas ?? 0.86);
     const pasS = ts * 1.08;
     const ecS = ts * (m.ecart_sous ?? 0.25);
     const hauteur = tt * 0.72 + (lt.length - 1) * pasT + (ls.length ? ecS + ls.length * pasS : 0);
+    ctx.letterSpacing = `${tt * (m.approche ?? 0)}px`;
     const plusLarge = Math.max(...lt.map((l) => (ctx.font = `${tt}px Titre`, ctx.measureText(l).width)));
+    ctx.letterSpacing = "0px";
     if (haut + hauteur > bas || plusLarge > Math.max(760, (m.largeur ?? 640) + 120) || (m.sous_une_ligne && ls.length > 1)) continue;
     ctx.textAlign = "center";
     ctx.fillStyle = NOIR;
     ctx.font = `${tt}px Titre`;
+    ctx.letterSpacing = `${tt * (m.approche ?? 0)}px`;
     let y = haut + tt * 0.72;
     for (const l of lt) (ctx.fillText(l, L / 2, y), (y += pasT));
     y += -pasT + ecS + pasS;
-    ctx.fillStyle = CANARD;
-    ctx.font = `${ts}px TitreItalique`;
+    ctx.letterSpacing = "0px";
+    ctx.fillStyle = m.sous_droit ? "#1A3759" : CANARD;
+    ctx.font = `${ts}px ${polS}`;
     for (const l of ls) (ctx.fillText(l, L / 2, y), (y += pasS));
     return;
   }

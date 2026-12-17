@@ -1,0 +1,648 @@
+{
+ "id": "ys-001",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@youngsmertoo/photo/7557424779796417823",
+  "vues": 965500,
+  "publie_le": "2025-10-04",
+  "accroche": "I'll teach you how to be confident in 6 steps"
+ },
+ "titre": {
+  "en": "I'll teach you how to be confident in 7 steps",
+  "tr": "Sana 7 adımda özgüvenli olmayı öğreteceğim",
+  "hu": "Megtanítalak 7 lépésben magabiztosnak lenni",
+  "pt-BR": "Vou te ensinar a ser confiante em 7 passos",
+  "sr": "Naučiću te da budeš samopouzdan u 7 koraka",
+  "it": "Ti insegno a essere sicuro di te in 7 passi",
+  "pl": "Nauczę cię być pewnym siebie w 7 krokach"
+ },
+ "legendes": {
+  "en": "#slideshow #relateable #confidence #boxing #hopecore",
+  "tr": "#slideshow #özgüven #boks #hopecore #motivasyon",
+  "hu": "#slideshow #magabiztosság #boksz #hopecore #motiváció",
+  "pt-BR": "#slideshow #confiança #boxe #hopecore #motivação",
+  "sr": "#slideshow #samopouzdanje #boks #hopecore #motivacija",
+  "it": "#slideshow #autostima #boxe #hopecore #motivazione",
+  "pl": "#slideshow #pewnośćsiebie #boks #hopecore #motywacja"
+ },
+ "musique": {
+  "titre": "original sound · Valentina",
+  "url": "https://www.tiktok.com/music/original-sound-7546302484097043214"
+ },
+ "notes": "Son tube (966 k), Terence Crawford. Ses 7 slides gardées, son bandeau réécrit ; l'étape Bovary « 6. Words and Thought: » ajoutée avant sa dernière (sa « 6. Physical confidence: » devient la 7, son « 6 steps » « 7 steps »), sur sa photo de Crawford aux ceintures (7567113758271753502, slide 3).",
+ "images": {
+  "images/source/7557424779796417823/1.jpg": {
+   "source": "@youngsmertoo",
+   "url": "https://www.tiktok.com/@youngsmertoo/photo/7557424779796417823",
+   "slide": 1
+  },
+  "images/source/7557424779796417823/2.jpg": {
+   "source": "@youngsmertoo",
+   "url": "https://www.tiktok.com/@youngsmertoo/photo/7557424779796417823",
+   "slide": 2
+  },
+  "images/source/7557424779796417823/3.jpg": {
+   "source": "@youngsmertoo",
+   "url": "https://www.tiktok.com/@youngsmertoo/photo/7557424779796417823",
+   "slide": 3
+  },
+  "images/source/7557424779796417823/4.jpg": {
+   "source": "@youngsmertoo",
+   "url": "https://www.tiktok.com/@youngsmertoo/photo/7557424779796417823",
+   "slide": 4
+  },
+  "images/source/7557424779796417823/5.jpg": {
+   "source": "@youngsmertoo",
+   "url": "https://www.tiktok.com/@youngsmertoo/photo/7557424779796417823",
+   "slide": 5
+  },
+  "images/source/7557424779796417823/6.jpg": {
+   "source": "@youngsmertoo",
+   "url": "https://www.tiktok.com/@youngsmertoo/photo/7557424779796417823",
+   "slide": 6
+  },
+  "images/source/7557424779796417823/7.jpg": {
+   "source": "@youngsmertoo",
+   "url": "https://www.tiktok.com/@youngsmertoo/photo/7557424779796417823",
+   "slide": 7
+  },
+  "images/source/7567113758271753502/3.jpg": {
+   "source": "@youngsmertoo",
+   "url": "https://www.tiktok.com/@youngsmertoo/photo/7567113758271753502",
+   "slide": 3
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7557424779796417823/1.jpg",
+   "fond": "#F1F4ED",
+   "blocs": [
+    {
+     "id": "titre",
+     "police": "titre",
+     "taille": 133.4,
+     "pas": 194.0,
+     "espacement": 0.02,
+     "couleur": "#151515",
+     "cx": 737,
+     "largeur": 1094,
+     "base": 170.3,
+     "min": 6,
+     "max": 469,
+     "zone": [
+      0,
+      0,
+      1440,
+      471
+     ]
+    }
+   ],
+   "en": {
+    "titre": "I'll teach you how to be confident in 7 steps"
+   },
+   "tr": {
+    "titre": "Sana 7 adımda özgüvenli olmayı öğreteceğim"
+   },
+   "hu": {
+    "titre": "Megtanítalak 7 lépésben magabiztosnak lenni"
+   },
+   "pt-BR": {
+    "titre": "Vou te ensinar a ser confiante em 7 passos"
+   },
+   "sr": {
+    "titre": "Naučiću te da budeš samopouzdan u 7 koraka"
+   },
+   "it": {
+    "titre": "Ti insegno a essere sicuro di te in 7 passi"
+   },
+   "pl": {
+    "titre": "Nauczę cię być pewnym siebie w 7 krokach"
+   }
+  },
+  {
+   "image": "images/source/7557424779796417823/2.jpg",
+   "fond": "#F1F4ED",
+   "blocs": [
+    {
+     "id": "titre",
+     "police": "titre",
+     "taille": 112.8,
+     "pas": 135.4,
+     "espacement": 0.02,
+     "couleur": "#151515",
+     "cx": 720,
+     "largeur": 1320,
+     "base": 104.9,
+     "min": 6,
+     "max": 686,
+     "zone": [
+      0,
+      0,
+      1440,
+      688
+     ]
+    },
+    {
+     "id": "texte",
+     "police": "corps",
+     "taille": 49.8,
+     "pas": 70.7,
+     "espacement": 0.0,
+     "couleur": "#151515",
+     "cx": 720,
+     "largeur": 1260,
+     "base": 252.9,
+     "min": 6,
+     "max": 686,
+     "zone": [
+      0,
+      0,
+      1440,
+      688
+     ],
+     "suit": "titre",
+     "ecart": 148.0
+    }
+   ],
+   "en": {
+    "titre": "1. Realization:",
+    "texte": "Confidence begins when you understand that nobody is truly watching you.\nPeople are too focused on themselves to notice your every move, so live freely.\nYou don’t need validation from anyone but yourself.\nLet go of control. Let go of fear. Just be."
+   },
+   "tr": {
+    "titre": "1. Farkındalık:",
+    "texte": "Özgüven, kimsenin seni gerçekten izlemediğini anladığında başlar.\nİnsanlar her hareketini fark edemeyecek kadar kendileriyle meşgul, o yüzden özgürce yaşa.\nKendinden başka kimsenin onayına ihtiyacın yok.\nKontrolü bırak. Korkuyu bırak. Sadece ol."
+   },
+   "hu": {
+    "titre": "1. Felismerés:",
+    "texte": "A magabiztosság ott kezdődik, amikor megérted, hogy valójában senki sem figyel téged.\nAz emberek túlságosan magukkal vannak elfoglalva ahhoz, hogy minden mozdulatodat észrevegyék, úgyhogy élj szabadon.\nNincs szükséged más jóváhagyására, csak a tiédre.\nEngedd el az irányítást. Engedd el a félelmet. Csak légy."
+   },
+   "pt-BR": {
+    "titre": "1. Percepção:",
+    "texte": "A confiança começa quando você entende que ninguém está realmente te observando.\nAs pessoas estão ocupadas demais consigo mesmas para notar cada passo seu, então viva livre.\nVocê não precisa da aprovação de ninguém além de você mesmo.\nSolte o controle. Solte o medo. Apenas seja."
+   },
+   "sr": {
+    "titre": "1. Spoznaja:",
+    "texte": "Samopouzdanje počinje kada shvatiš da te niko zapravo ne posmatra.\nLjudi su previše zaokupljeni sobom da bi primetili svaki tvoj pokret, zato živi slobodno.\nNe treba ti ničije odobrenje osim tvog.\nPusti kontrolu. Pusti strah. Samo budi."
+   },
+   "it": {
+    "titre": "1. Consapevolezza:",
+    "texte": "La sicurezza inizia quando capisci che nessuno ti sta davvero guardando.\nLe persone sono troppo concentrate su sé stesse per notare ogni tua mossa, quindi vivi libero.\nNon ti serve l’approvazione di nessuno tranne la tua.\nLascia andare il controllo. Lascia andare la paura. Sii e basta."
+   },
+   "pl": {
+    "titre": "1. Uświadomienie:",
+    "texte": "Pewność siebie zaczyna się, gdy rozumiesz, że nikt tak naprawdę cię nie obserwuje.\nLudzie są zbyt zajęci sobą, żeby zauważać każdy twój ruch, więc żyj swobodnie.\nNie potrzebujesz niczyjej aprobaty poza własną.\nOdpuść kontrolę. Odpuść strach. Po prostu bądź."
+   }
+  },
+  {
+   "image": "images/source/7557424779796417823/3.jpg",
+   "fond": "#F1F4ED",
+   "blocs": [
+    {
+     "id": "titre",
+     "police": "titre",
+     "taille": 103.4,
+     "pas": 124.1,
+     "espacement": 0.02,
+     "couleur": "#151515",
+     "cx": 720,
+     "largeur": 1320,
+     "base": 99.3,
+     "min": 6,
+     "max": 779,
+     "zone": [
+      0,
+      0,
+      1440,
+      781
+     ]
+    },
+    {
+     "id": "texte",
+     "police": "etroit",
+     "taille": 54.3,
+     "pas": 77.5,
+     "espacement": 0.02,
+     "couleur": "#151515",
+     "cx": 720,
+     "largeur": 1378,
+     "base": 240.2,
+     "min": 6,
+     "max": 779,
+     "zone": [
+      0,
+      0,
+      1440,
+      781
+     ],
+     "suit": "titre",
+     "ecart": 140.9
+    }
+   ],
+   "en": {
+    "titre": "2. Passion and Purpose:",
+    "texte": "Understand that nobody is truly watching you.\nFind something that lights a fire in you, a sport, a skill, a craft.\nDo it because it makes you feel alive, not because others approve.\nIf you’re already on a path, master it. Study it. Evolve daily.\nWhen you give yourself fully to something, confidence naturally follows.\nYou don’t need validation from anyone but yourself.\nLet go of control. Let go of fear. Just be."
+   },
+   "tr": {
+    "titre": "2. Tutku ve Amaç:",
+    "texte": "Kimsenin seni gerçekten izlemediğini anla.\nİçinde ateş yakan bir şey bul: bir spor, bir beceri, bir zanaat.\nBaşkaları onaylasın diye değil, seni canlı hissettirdiği için yap.\nZaten bir yoldaysan, ustalaş. Çalış. Her gün geliş.\nKendini bir şeye tamamen verdiğinde özgüven kendiliğinden gelir.\nKendinden başka kimsenin onayına ihtiyacın yok.\nKontrolü bırak. Korkuyu bırak. Sadece ol."
+   },
+   "hu": {
+    "titre": "2. Szenvedély és cél:",
+    "texte": "Értsd meg, hogy valójában senki sem figyel téged.\nTalálj valamit, ami tüzet gyújt benned: egy sportot, egy készséget, egy mesterséget.\nAzért csináld, mert élőnek érzed magad tőle, ne azért, mert mások helyeslik.\nHa már úton vagy, légy benne mester. Tanuld. Fejlődj minden nap.\nHa teljesen odaadod magad valaminek, a magabiztosság magától jön.\nNincs szükséged senki jóváhagyására, csak a sajátodra.\nEngedd el az irányítást. Engedd el a félelmet. Csak légy."
+   },
+   "pt-BR": {
+    "titre": "2. Paixão e Propósito:",
+    "texte": "Entenda que ninguém está realmente te observando.\nEncontre algo que acenda um fogo em você: um esporte, uma habilidade, um ofício.\nFaça porque te faz sentir vivo, não porque os outros aprovam.\nSe você já está num caminho, domine-o. Estude. Evolua todo dia.\nQuando você se entrega por inteiro a algo, a confiança vem naturalmente.\nVocê não precisa da aprovação de ninguém além de você mesmo.\nSolte o controle. Solte o medo. Apenas seja."
+   },
+   "sr": {
+    "titre": "2. Strast i svrha:",
+    "texte": "Shvati da te niko zapravo ne posmatra.\nPronađi nešto što pali vatru u tebi: sport, veštinu, zanat.\nRadi to jer se zbog toga osećaš živim, a ne zato što drugi odobravaju.\nAko si već na putu, savladaj ga. Uči. Napreduj svaki dan.\nKada se potpuno predaš nečemu, samopouzdanje dolazi samo od sebe.\nNe treba ti ničije odobrenje osim tvog.\nPusti kontrolu. Pusti strah. Samo budi."
+   },
+   "it": {
+    "titre": "2. Passione e scopo:",
+    "texte": "Capisci che nessuno ti sta davvero guardando.\nTrova qualcosa che accenda un fuoco in te: uno sport, un’abilità, un mestiere.\nFallo perché ti fa sentire vivo, non perché gli altri approvano.\nSe sei già su una strada, padroneggiala. Studia. Migliora ogni giorno.\nQuando ti dai completamente a qualcosa, la sicurezza arriva da sola.\nNon ti serve l’approvazione di nessuno tranne la tua.\nLascia andare il controllo. Lascia andare la paura. Sii e basta."
+   },
+   "pl": {
+    "titre": "2. Pasja i cel:",
+    "texte": "Zrozum, że nikt tak naprawdę cię nie obserwuje.\nZnajdź coś, co rozpala w tobie ogień: sport, umiejętność, rzemiosło.\nRób to, bo czujesz, że żyjesz, a nie dlatego, że inni to akceptują.\nJeśli już jesteś na drodze, opanuj ją. Ucz się. Rozwijaj się codziennie.\nGdy oddajesz się czemuś w całości, pewność siebie przychodzi sama.\nNie potrzebujesz niczyjej aprobaty poza własną.\nOdpuść kontrolę. Odpuść strach. Po prostu bądź."
+   }
+  },
+  {
+   "image": "images/source/7557424779796417823/4.jpg",
+   "fond": "#F1F4ED",
+   "blocs": [
+    {
+     "id": "titre",
+     "police": "titre",
+     "taille": 104.3,
+     "pas": 125.2,
+     "espacement": 0.02,
+     "couleur": "#151515",
+     "cx": 720,
+     "largeur": 1320,
+     "base": 101.2,
+     "min": 6,
+     "max": 699,
+     "zone": [
+      0,
+      0,
+      1440,
+      701
+     ]
+    },
+    {
+     "id": "texte",
+     "police": "etroit",
+     "taille": 70.0,
+     "pas": 99.8,
+     "espacement": 0.02,
+     "couleur": "#151515",
+     "cx": 720,
+     "largeur": 1321,
+     "base": 263.0,
+     "min": 6,
+     "max": 699,
+     "zone": [
+      0,
+      0,
+      1440,
+      701
+     ],
+     "suit": "titre",
+     "ecart": 161.8
+    }
+   ],
+   "en": {
+    "titre": "3. Self Trust:",
+    "texte": "Confidence is built on promises the ones you keep to yourself.\nWhen you say you’ll do something and follow through, you prove to your mind that it can rely on you.\nThat’s where self-respect is born."
+   },
+   "tr": {
+    "titre": "3. Kendine Güven:",
+    "texte": "Özgüven sözler üzerine kurulur, kendine tuttuğun sözler.\nBir şey yapacağını söyleyip sonuna kadar götürdüğünde, zihnine sana güvenebileceğini kanıtlarsın.\nÖzsaygı işte orada doğar."
+   },
+   "hu": {
+    "titre": "3. Bízz magadban:",
+    "texte": "A magabiztosság ígéretekre épül: azokra, amelyeket magadnak megtartasz.\nHa azt mondod, megteszel valamit, és végig is viszed, bebizonyítod az elmédnek, hogy számíthat rád.\nItt születik az önbecsülés."
+   },
+   "pt-BR": {
+    "titre": "3. Confiar em Si:",
+    "texte": "A confiança é construída com promessas, as que você cumpre consigo mesmo.\nQuando você diz que vai fazer algo e vai até o fim, prova para a sua mente que ela pode contar com você.\nÉ aí que nasce o respeito próprio."
+   },
+   "sr": {
+    "titre": "3. Poverenje u sebe:",
+    "texte": "Samopouzdanje se gradi na obećanjima, onima koja održiš sebi.\nKada kažeš da ćeš nešto uraditi i to ispuniš, dokazuješ svom umu da može da se osloni na tebe.\nTu se rađa samopoštovanje."
+   },
+   "it": {
+    "titre": "3. Fiducia in te stesso:",
+    "texte": "La sicurezza si costruisce sulle promesse, quelle che mantieni con te stesso.\nQuando dici che farai qualcosa e lo porti a termine, dimostri alla tua mente che può contare su di te.\nÈ lì che nasce il rispetto di sé."
+   },
+   "pl": {
+    "titre": "3. Zaufanie do siebie:",
+    "texte": "Pewność siebie buduje się na obietnicach, tych, których dotrzymujesz sobie.\nGdy mówisz, że coś zrobisz, i doprowadzasz to do końca, udowadniasz umysłowi, że może na tobie polegać.\nTam rodzi się szacunek do siebie."
+   }
+  },
+  {
+   "image": "images/source/7557424779796417823/5.jpg",
+   "fond": "#F1F4ED",
+   "blocs": [
+    {
+     "id": "titre",
+     "police": "titre",
+     "taille": 103.3,
+     "pas": 124.0,
+     "espacement": 0.02,
+     "couleur": "#151515",
+     "cx": 720,
+     "largeur": 1320,
+     "base": 101.2,
+     "min": 6,
+     "max": 730,
+     "zone": [
+      0,
+      0,
+      1440,
+      732
+     ]
+    },
+    {
+     "id": "texte",
+     "police": "etroit",
+     "taille": 72.2,
+     "pas": 103.5,
+     "espacement": 0.02,
+     "couleur": "#151515",
+     "cx": 720,
+     "largeur": 1366,
+     "base": 270.1,
+     "min": 6,
+     "max": 730,
+     "zone": [
+      0,
+      0,
+      1440,
+      732
+     ],
+     "suit": "titre",
+     "ecart": 168.9
+    }
+   ],
+   "en": {
+    "titre": "4. Discipline and Growth:",
+    "texte": "Do the hard things. The uncomfortable things.\nDiscipline forges the mind the way fire hardens steel.\nIt strengthens your spirit, teaches resilience and transforms pain into power.\nThrough struggle you find your real self."
+   },
+   "tr": {
+    "titre": "4. Disiplin ve Gelişim:",
+    "texte": "Zor şeyleri yap. Rahatsız edici şeyleri.\nDisiplin zihni, ateşin çeliği sertleştirdiği gibi döver.\nRuhunu güçlendirir, sana dayanıklılığı öğretir ve acıyı güce dönüştürür.\nMücadelenin içinde gerçek kendini bulursun."
+   },
+   "hu": {
+    "titre": "4. Fegyelem és fejlődés:",
+    "texte": "Csináld a nehéz dolgokat. A kényelmetleneket.\nA fegyelem úgy kovácsolja az elmét, ahogy a tűz megedzi az acélt.\nErősíti a lelked, kitartásra tanít, és a fájdalmat erővé alakítja.\nA küzdelemben találod meg az igazi önmagad."
+   },
+   "pt-BR": {
+    "titre": "4. Disciplina e Crescimento:",
+    "texte": "Faça as coisas difíceis. As desconfortáveis.\nA disciplina forja a mente como o fogo endurece o aço.\nEla fortalece o seu espírito, ensina resiliência e transforma dor em poder.\nNa luta você encontra quem você realmente é."
+   },
+   "sr": {
+    "titre": "4. Disciplina i rast:",
+    "texte": "Radi teške stvari. Neprijatne stvari.\nDisciplina kuje um kao što vatra kali čelik.\nJača tvoj duh, uči te otpornosti i pretvara bol u snagu.\nKroz borbu pronalaziš pravog sebe."
+   },
+   "it": {
+    "titre": "4. Disciplina e crescita:",
+    "texte": "Fai le cose difficili. Quelle scomode.\nLa disciplina forgia la mente come il fuoco tempra l’acciaio.\nRafforza il tuo spirito, ti insegna la resilienza e trasforma il dolore in forza.\nNella lotta trovi il tuo vero io."
+   },
+   "pl": {
+    "titre": "4. Dyscyplina i rozwój:",
+    "texte": "Rób trudne rzeczy. Niewygodne rzeczy.\nDyscyplina kuje umysł tak, jak ogień hartuje stal.\nWzmacnia ducha, uczy odporności i zamienia ból w siłę.\nW walce odnajdujesz prawdziwego siebie."
+   }
+  },
+  {
+   "image": "images/source/7557424779796417823/6.jpg",
+   "fond": "#F1F4ED",
+   "blocs": [
+    {
+     "id": "titre",
+     "police": "titre",
+     "taille": 103.0,
+     "pas": 123.6,
+     "espacement": 0.02,
+     "couleur": "#151515",
+     "cx": 720,
+     "largeur": 1320,
+     "base": 128.0,
+     "min": 6,
+     "max": 781,
+     "zone": [
+      0,
+      0,
+      1440,
+      783
+     ]
+    },
+    {
+     "id": "texte",
+     "police": "etroit",
+     "taille": 73.0,
+     "pas": 104.2,
+     "espacement": 0.02,
+     "couleur": "#151515",
+     "cx": 720,
+     "largeur": 1442,
+     "base": 312.0,
+     "min": 6,
+     "max": 781,
+     "zone": [
+      0,
+      0,
+      1440,
+      783
+     ],
+     "suit": "titre",
+     "ecart": 184.0
+    }
+   ],
+   "en": {
+    "titre": "5. Self-Talk and Identity:",
+    "texte": "Your words shape your reality.\nIf you tell yourself you’re not enough, you’ll live like it.\nBut if you speak power into your name I am strong. I am worthy. I am becoming.\nyou’ll start walking like someone who believes it."
+   },
+   "tr": {
+    "titre": "5. İç Ses ve Kimlik:",
+    "texte": "Kelimelerin gerçekliğini şekillendirir.\nKendine yeterli olmadığını söylersen, öyle yaşarsın.\nAma kendine güçle seslenirsen: Ben güçlüyüm. Ben değerliyim. Ben gelişiyorum.\nkendine inanan biri gibi yürümeye başlarsın."
+   },
+   "hu": {
+    "titre": "5. Belső hang és identitás:",
+    "texte": "A szavaid formálják a valóságodat.\nHa azt mondod magadnak, hogy nem vagy elég, úgy is fogsz élni.\nDe ha erőt mondasz magadba: Erős vagyok. Értékes vagyok. Fejlődöm.\núgy kezdesz járni, mint aki hisz magában."
+   },
+   "pt-BR": {
+    "titre": "5. Diálogo Interno e Identidade:",
+    "texte": "Suas palavras moldam a sua realidade.\nSe você diz a si mesmo que não é suficiente, vai viver assim.\nMas se você fala com força sobre si: Eu sou forte. Eu sou digno. Eu estou me tornando.\nvocê começa a andar como alguém que acredita nisso."
+   },
+   "sr": {
+    "titre": "5. Unutrašnji glas i identitet:",
+    "texte": "Tvoje reči oblikuju tvoju stvarnost.\nAko sebi govoriš da nisi dovoljan, tako ćeš i živeti.\nAli ako sebi govoriš snagom: Jak sam. Vredan sam. Postajem.\npočećeš da hodaš kao neko ko u to veruje."
+   },
+   "it": {
+    "titre": "5. Dialogo interiore e identità:",
+    "texte": "Le tue parole plasmano la tua realtà.\nSe ti dici che non sei abbastanza, vivrai così.\nMa se dai forza al tuo nome: Sono forte. Valgo. Sto diventando.\ncomincerai a camminare come qualcuno che ci crede."
+   },
+   "pl": {
+    "titre": "5. Dialog wewnętrzny i tożsamość:",
+    "texte": "Twoje słowa kształtują twoją rzeczywistość.\nJeśli mówisz sobie, że nie wystarczasz, tak będziesz żyć.\nAle jeśli mówisz do siebie z mocą: Jestem silny. Jestem wart. Staję się.\nzaczniesz chodzić jak ktoś, kto w to wierzy."
+   }
+  },
+  {
+   "image": "images/source/7567113758271753502/3.jpg",
+   "app": true,
+   "bande": {
+    "hauteur": 700,
+    "couleur": "#F1F4ED",
+    "photo": 578,
+    "decalage": -1
+   },
+   "fond": "#F1F4ED",
+   "blocs": [
+    {
+     "id": "titre",
+     "police": "titre",
+     "taille": 103.0,
+     "pas": 123.6,
+     "espacement": 0.02,
+     "couleur": "#151515",
+     "cx": 720,
+     "largeur": 1320,
+     "base": 128.0,
+     "min": 6,
+     "max": 692,
+     "zone": [
+      0,
+      0,
+      1440,
+      700
+     ]
+    },
+    {
+     "id": "texte",
+     "police": "etroit",
+     "taille": 73.0,
+     "pas": 104.2,
+     "espacement": 0.02,
+     "couleur": "#151515",
+     "cx": 720,
+     "largeur": 1442,
+     "base": 312.0,
+     "min": 6,
+     "max": 692,
+     "zone": [
+      0,
+      0,
+      1440,
+      700
+     ],
+     "suit": "titre",
+     "ecart": 184.0
+    }
+   ],
+   "en": {
+    "titre": "6. Words and Thought:",
+    "texte": "Learn how to speak so you can learn how to think.\nEvery word you learn is a thought you can finally have.\nI learn one new word every day with Bovary.\nClear words. Clear mind. Calm confidence."
+   },
+   "tr": {
+    "titre": "6. Kelimeler ve Düşünce:",
+    "texte": "Düşünmeyi öğrenmek için konuşmayı öğren.\nÖğrendiğin her kelime, sonunda kurabildiğin bir düşüncedir.\nHer gün Bovary ile yeni bir kelime öğreniyorum.\nNet kelimeler. Net zihin. Sakin özgüven."
+   },
+   "hu": {
+    "titre": "6. Szavak és gondolatok:",
+    "texte": "Tanulj meg beszélni, hogy megtanulj gondolkodni.\nMinden új szó egy gondolat, amit végre meg tudsz fogalmazni.\nMinden nap egy új szót tanulok a Bovaryval.\nTiszta szavak. Tiszta fej. Nyugodt magabiztosság."
+   },
+   "pt-BR": {
+    "titre": "6. Palavras e Pensamento:",
+    "texte": "Aprenda a falar para poder aprender a pensar.\nCada palavra que você aprende é um pensamento que você finalmente pode ter.\nTodo dia eu aprendo uma palavra nova com o Bovary.\nPalavras claras. Mente clara. Confiança tranquila."
+   },
+   "sr": {
+    "titre": "6. Reči i misli:",
+    "texte": "Nauči da govoriš da bi naučio da misliš.\nSvaka reč koju naučiš je misao koju konačno možeš da imaš.\nSvaki dan učim jednu novu reč uz Bovary.\nJasne reči. Jasan um. Mirno samopouzdanje."
+   },
+   "it": {
+    "titre": "6. Parole e pensiero:",
+    "texte": "Impara a parlare, così impari a pensare.\nOgni parola che impari è un pensiero che finalmente puoi avere.\nOgni giorno imparo una parola nuova con Bovary.\nParole chiare. Mente chiara. Sicurezza calma."
+   },
+   "pl": {
+    "titre": "6. Słowa i myśli:",
+    "texte": "Naucz się mówić, żeby nauczyć się myśleć.\nKażde nowe słowo to myśl, którą wreszcie możesz mieć.\nCodziennie uczę się jednego nowego słowa z Bovary.\nJasne słowa. Jasny umysł. Spokojna pewność siebie."
+   }
+  },
+  {
+   "image": "images/source/7557424779796417823/7.jpg",
+   "fond": "#F1F4ED",
+   "blocs": [
+    {
+     "id": "titre",
+     "police": "titre",
+     "taille": 102.3,
+     "pas": 122.8,
+     "espacement": 0.02,
+     "couleur": "#151515",
+     "cx": 720,
+     "largeur": 1320,
+     "base": 127.2,
+     "min": 6,
+     "max": 834,
+     "zone": [
+      0,
+      0,
+      1440,
+      836
+     ]
+    },
+    {
+     "id": "texte",
+     "police": "etroit",
+     "taille": 71.3,
+     "pas": 101.6,
+     "espacement": 0.02,
+     "couleur": "#151515",
+     "cx": 720,
+     "largeur": 1140,
+     "base": 287.2,
+     "min": 6,
+     "max": 834,
+     "zone": [
+      0,
+      0,
+      1440,
+      836
+     ],
+     "suit": "titre",
+     "ecart": 160.0
+    }
+   ],
+   "en": {
+    "titre": "7. Physical confidence:",
+    "texte": "Move your body. Train it. Challenge it.\nWorking out isn’t just about looks it’s about presence.\nEach rep, each drop of sweat, tells your mind you are capable.\nA strong body creates a strong mind."
+   },
+   "tr": {
+    "titre": "7. Fiziksel Özgüven:",
+    "texte": "Bedenini hareket ettir. Çalıştır. Zorla.\nSpor sadece görünüşle ilgili değil, duruşla ilgili.\nHer tekrar, her ter damlası zihnine yapabileceğini söyler.\nGüçlü bir beden güçlü bir zihin yaratır."
+   },
+   "hu": {
+    "titre": "7. Testi magabiztosság:",
+    "texte": "Mozgasd a tested. Edzd. Tedd próbára.\nAz edzés nem csak a külsőről szól, hanem a kisugárzásról.\nMinden ismétlés, minden csepp verejték azt üzeni az elmédnek, hogy képes vagy rá.\nAz erős test erős elmét teremt."
+   },
+   "pt-BR": {
+    "titre": "7. Confiança Física:",
+    "texte": "Mova o seu corpo. Treine. Desafie.\nTreinar não é só sobre aparência, é sobre presença.\nCada repetição, cada gota de suor diz à sua mente que você é capaz.\nUm corpo forte cria uma mente forte."
+   },
+   "sr": {
+    "titre": "7. Fizičko samopouzdanje:",
+    "texte": "Pokreni telo. Treniraj ga. Izazovi ga.\nTrening nije samo zbog izgleda, već zbog prisustva.\nSvako ponavljanje, svaka kap znoja govori tvom umu da si sposoban.\nJako telo stvara jak um."
+   },
+   "it": {
+    "titre": "7. Sicurezza fisica:",
+    "texte": "Muovi il corpo. Allenalo. Sfidalo.\nAllenarsi non riguarda solo l’aspetto, riguarda la presenza.\nOgni ripetizione, ogni goccia di sudore dice alla tua mente che sei capace.\nUn corpo forte crea una mente forte."
+   },
+   "pl": {
+    "titre": "7. Pewność fizyczna:",
+    "texte": "Ruszaj ciałem. Trenuj je. Rzucaj mu wyzwania.\nTrening to nie tylko wygląd, to obecność.\nKażde powtórzenie, każda kropla potu mówi twojemu umysłowi, że dasz radę.\nSilne ciało tworzy silny umysł."
+   }
+  }
+ ]
+}

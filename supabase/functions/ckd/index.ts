@@ -232,7 +232,7 @@ Deno.serve(async (request) => {
       case "doubles_jeudi_labels":
         // 17/12 (Max) : le label du 2e compte selon l'assignation classique (réserve, fermeture, diversité).
         if (acces.role !== "admin") return json({ ok: false, error: "réservé à Max" }, 403);
-        return json(await doublesJeudiLabels(supabase, String(body.jeudi ?? ""), body.executer === true));
+        return json(await doublesJeudiLabels(supabase, String(body.jeudi ?? ""), body.executer === true, Number(body.offset ?? 0) || 0, Number(body.limite ?? 8) || 8));
       case "recrutement":
         return json(await enregistrerRecrutement(supabase, body));
       case "rappel_lundi": {
@@ -657,11 +657,12 @@ async function doubleJeudi(supabase: Supabase, id: string): Promise<{ ok: boolea
  * dans l'application déjà proposée (« autre app d'abord » reste). Seules les lignes pas encore décidées et sans
  * label choisi à la main changent. `executer: false` = simulation, rien n'est écrit.
  */
-async function doublesJeudiLabels(supabase: Supabase, jeudi: string, executer: boolean) {
+async function doublesJeudiLabels(supabase: Supabase, jeudi: string, executer: boolean, offset = 0, limite = 8) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(jeudi)) return { ok: false, error: "jeudi (AAAA-MM-JJ) requis" };
   const { data: lignes, error } = await supabase.from("doubles_jeudi")
     .select("id, compte_id, poster_id, label_propose_id")
-    .eq("jeudi", jeudi).eq("statut", "propose").is("decision", null).is("label_choisi_id", null);
+    .eq("jeudi", jeudi).eq("statut", "propose").is("decision", null).is("label_choisi_id", null)
+    .order("id").range(Math.max(0, offset), Math.max(0, offset) + Math.min(Math.max(1, limite), 20) - 1);
   if (error) throw error;
   const { data: labels } = await supabase.from("labels").select("id, nom, application_id");
   const { data: apps } = await supabase.from("applications").select("id, slug");
@@ -689,7 +690,7 @@ async function doublesJeudiLabels(supabase: Supabase, jeudi: string, executer: b
       erreurs.push(`${l.id} : ${messageErreur(e)}`);
     }
   }
-  return { ok: true, jeudi, executer, lignes: lignes?.length ?? 0, changes, erreurs };
+  return { ok: true, jeudi, executer, offset, lignes: lignes?.length ?? 0, changes, erreurs };
 }
 
 async function traduireDouble(texte: string, langue: string | null): Promise<string> {

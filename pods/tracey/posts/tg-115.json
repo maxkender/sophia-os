@@ -1,0 +1,639 @@
+{
+ "id": "tg-115",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7719195563173973278",
+  "vues": 63900,
+  "publie_le": "2026-12-14",
+  "accroche": "10/10 memory skills that feel like cheating"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @traceygreen589 : « 10/10 memory skills that feel like cheating », 63900 vues (17/12). Slide Calyra (repas 87afcc2f, sans logo ni « pro tip ») et slide Artura (tableau a-amandier) ajoutées ; ses items gardés.",
+ "titre": {
+  "en": "10/10 memory skills that feel like cheating",
+  "bg": "10/10 умения за памет, които приличат на измама",
+  "cs": "10/10 paměťových dovedností, co působí jako podvod",
+  "de": "10/10 Gedächtnistricks, die sich wie Schummeln anfühlen",
+  "es-419": "10/10 trucos de memoria que parecen trampa",
+  "fr": "10/10 techniques de mémoire qui font tricher",
+  "hu": "10/10 memóriakészség, ami csalásnak tűnik",
+  "it": "10/10 tecniche di memoria che sembrano barare",
+  "lv": "10/10 atmiņas prasmes, kas šķiet kā krāpšanās",
+  "pt-BR": "10/10 habilidades de memória que parecem trapaça",
+  "sr": "10/10 veština pamćenja koje liče na varanje",
+  "tr": "hile gibi hissettiren 10/10 hafıza becerisi"
+ },
+ "legendes": {
+  "en": "#memory #brain #learning #selfimprovement #neuroscience",
+  "bg": "#памет #мозък #учене #саморазвитие #невронаука",
+  "cs": "#paměť #mozek #učení #sebezdokonalování #neurověda",
+  "de": "#gedaechtnis #gehirn #lernen #selbstentwicklung #neurowissenschaft",
+  "es-419": "#memoria #cerebro #aprender #crecimientopersonal #neurociencia",
+  "fr": "#memoire #cerveau #apprendre #developpementpersonnel #neurosciences",
+  "hu": "#memória #agy #tanulás #önfejlesztés #idegtudomány",
+  "it": "#memoria #cervello #imparare #crescitapersonale #neuroscienze",
+  "lv": "#atmiņa #smadzenes #mācīšanās #pašattīstība #neirozinātne",
+  "pt-BR": "#memoria #cerebro #aprendizado #desenvolvimentopessoal #neurociencia",
+  "sr": "#pamcenje #mozak #ucenje #samorazvoj #neuronauka",
+  "tr": "#hafıza #beyin #öğrenme #kendinigeliştir #nörobilim"
+ },
+ "banque": {
+  "images/banque/repas-115.jpg": "87afcc2f-135e-43fc-85ab-5871f0ca17ff",
+  "images/banque/a-amandier.jpg": "90467941-6bd4-41d7-b083-83bf1520f5ef"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-115.jpg",
+   "en": {
+    "titre": "10/10 memory skills that\nfeel like cheating",
+    "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "10/10 умения за памет,\nкоито приличат на измама",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "10/10 paměťových dovedností,\nco působí jako podvod",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "10/10 gedächtnistricks, die\nsich wie schummeln anfühlen",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "es-419": {
+    "titre": "10/10 trucos de memoria\nque parecen trampa",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "10/10 techniques de mémoire\nqui font tricher",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "10/10 memóriakészség,\nami csalásnak tűnik",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "10/10 tecniche di memoria\nche sembrano barare",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "10/10 atmiņas prasmes,\nkas šķiet kā krāpšanās",
+    "note": "(neirozinātnes pamatots)"
+   },
+   "pt-BR": {
+    "titre": "10/10 habilidades de memória\nque parecem trapaça",
+    "note": "(baseado em neurociência)"
+   },
+   "sr": {
+    "titre": "10/10 veština pamćenja\nkoje liče na varanje",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "hile gibi hissettiren\n10/10 hafıza becerisi",
+    "note": "(nörobilim destekli)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/cartes.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "memorising a deck of cards",
+    "accroche": "champions memorise all 52 in _under a minute_",
+    "colonne": [
+     "each card becomes a person doing something, and your brain remembers a weird little story far better than a list of numbers"
+    ],
+    "chute": "start with one suit, 13 cards, and time yourself"
+   },
+   "bg": {
+    "nom": "запомняне на тесте карти",
+    "accroche": "шампионите помнят и 52 за _под минута_",
+    "colonne": [
+     "всяка карта става човек, който прави нещо, и мозъкът помни странна малка история по-добре от списък с числа"
+    ],
+    "chute": "започни с една боя, 13 карти, и засичай времето"
+   },
+   "cs": {
+    "nom": "pamatování balíčku karet",
+    "accroche": "šampioni si zapamatují všech 52 za _méně než minutu_",
+    "colonne": [
+     "každá karta se stane člověkem, který něco dělá, a mozek si zvláštní příběh pamatuje mnohem líp než seznam čísel"
+    ],
+    "chute": "začni jednou barvou, 13 kartami, a měř si čas"
+   },
+   "de": {
+    "nom": "ein kartenspiel merken",
+    "accroche": "meister merken sich alle 52 in _unter einer minute_",
+    "colonne": [
+     "jede karte wird zu einer person, die etwas tut, und dein gehirn behält eine schräge kleine geschichte viel besser als eine zahlenliste"
+    ],
+    "chute": "fang mit einer farbe an, 13 karten, und stopp die zeit"
+   },
+   "es-419": {
+    "nom": "memorizar un mazo de cartas",
+    "accroche": "los campeones memorizan las 52 en _menos de un minuto_",
+    "colonne": [
+     "cada carta se vuelve una persona haciendo algo, y tu cerebro recuerda una historia rara mucho mejor que una lista de números"
+    ],
+    "chute": "empieza con un palo, 13 cartas, y cronométrate"
+   },
+   "fr": {
+    "nom": "mémoriser un jeu de cartes",
+    "accroche": "les champions retiennent les 52 en _moins d'une minute_",
+    "colonne": [
+     "chaque carte devient une personne qui fait quelque chose, et ton cerveau retient une petite histoire bizarre bien mieux qu'une liste de chiffres"
+    ],
+    "chute": "commence par une couleur, 13 cartes, et chronomètre-toi"
+   },
+   "hu": {
+    "nom": "egy pakli kártya megjegyzése",
+    "accroche": "a bajnokok mind az 52-t megjegyzik _egy percen belül_",
+    "colonne": [
+     "minden kártya egy személlyé válik, aki csinál valamit, és az agyad egy fura kis történetet sokkal jobban megjegyez, mint egy számsort"
+    ],
+    "chute": "kezdd egy színnel, 13 lappal, és mérd az időt"
+   },
+   "it": {
+    "nom": "memorizzare un mazzo di carte",
+    "accroche": "i campioni ricordano tutte e 52 in _meno di un minuto_",
+    "colonne": [
+     "ogni carta diventa una persona che fa qualcosa, e il cervello ricorda una strana storiella molto meglio di un elenco di numeri"
+    ],
+    "chute": "parti da un seme, 13 carte, e cronometrati"
+   },
+   "lv": {
+    "nom": "kāršu kavas iegaumēšana",
+    "accroche": "čempioni iegaumē visas 52 _mazāk nekā minūtē_",
+    "colonne": [
+     "katra kārts kļūst par cilvēku, kas kaut ko dara, un smadzenes dīvainu stāstiņu atceras daudz labāk nekā ciparu sarakstu"
+    ],
+    "chute": "sāc ar vienu mastu, 13 kārtis, un mēri laiku"
+   },
+   "pt-BR": {
+    "nom": "decorar um baralho",
+    "accroche": "campeões decoram as 52 em _menos de um minuto_",
+    "colonne": [
+     "cada carta vira uma pessoa fazendo algo, e seu cérebro lembra uma história esquisita bem melhor que uma lista de números"
+    ],
+    "chute": "comece com um naipe, 13 cartas, e cronometre"
+   },
+   "sr": {
+    "nom": "pamćenje špila karata",
+    "accroche": "šampioni zapamte svih 52 za _manje od minuta_",
+    "colonne": [
+     "svaka karta postaje osoba koja nešto radi, a mozak pamti čudnu malu priču mnogo bolje od niza brojeva"
+    ],
+    "chute": "počni jednom bojom, 13 karata, i meri vreme"
+   },
+   "tr": {
+    "nom": "bir deste kartı ezberlemek",
+    "accroche": "şampiyonlar 52'sini _bir dakikadan kısa sürede_ ezberler",
+    "colonne": [
+     "her kart bir şey yapan bir kişiye dönüşür ve beynin garip küçük bir hikâyeyi sayı listesinden çok daha iyi hatırlar"
+    ],
+    "chute": "bir takımla, 13 kartla başla ve süre tut"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-115.jpg",
+   "cadrage": {
+    "y": 0.3
+   },
+   "en": {
+    "nom": "remembering what you ate",
+    "accroche": "yesterday's _meals_, from memory",
+    "colonne": [
+     "recalling every meal of yesterday is a surprisingly good memory drill, and it takes two minutes",
+     "i check my answers with the calyra app, and i'm getting faster at remembering"
+    ],
+    "chute": "write it down first, then check"
+   },
+   "bg": {
+    "nom": "да си спомниш храненията си",
+    "accroche": "вчерашните _хранения_, по памет",
+    "colonne": [
+     "да си спомниш всичко от вчера е изненадващо добро упражнение и отнема две минути",
+     "проверявам отговорите с приложението calyra и ставам по-бърз"
+    ],
+    "chute": "първо го запиши, после провери"
+   },
+   "cs": {
+    "nom": "vzpomínání na jídlo",
+    "accroche": "včerejší _jídla_ zpaměti",
+    "colonne": [
+     "vzpomenout si na všechna včerejší jídla je překvapivě dobré paměťové cvičení a zabere dvě minuty",
+     "v aplikaci calyra si kontroluji odpovědi a jsem rychlejší"
+    ],
+    "chute": "nejdřív si to zapiš, pak zkontroluj"
+   },
+   "de": {
+    "nom": "sich ans essen erinnern",
+    "accroche": "die _mahlzeiten_ von gestern, aus dem kopf",
+    "colonne": [
+     "jede mahlzeit von gestern aufzuzählen ist eine überraschend gute gedächtnisübung und dauert zwei minuten",
+     "ich prüfe meine antworten mit der calyra-app, und ich erinnere mich immer schneller"
+    ],
+    "chute": "erst aufschreiben, dann prüfen"
+   },
+   "es-419": {
+    "nom": "recordar lo que comiste",
+    "accroche": "las _comidas_ de ayer, de memoria",
+    "colonne": [
+     "recordar cada comida de ayer es un buen ejercicio de memoria y toma dos minutos",
+     "reviso mis respuestas con la app calyra, y cada vez recuerdo más rápido"
+    ],
+    "chute": "anótalo primero, luego revisa"
+   },
+   "fr": {
+    "nom": "se souvenir de ses repas",
+    "accroche": "les _repas_ d'hier, de mémoire",
+    "colonne": [
+     "retrouver chaque repas d'hier est un très bon exercice de mémoire, et ça prend deux minutes",
+     "je vérifie mes réponses avec l'appli calyra, et je me souviens de plus en plus vite"
+    ],
+    "chute": "note-le d'abord, vérifie ensuite"
+   },
+   "hu": {
+    "nom": "emlékezz, mit ettél",
+    "accroche": "tegnapi _étkezések_, fejből",
+    "colonne": [
+     "a tegnapi étkezések felidézése meglepően jó memóriagyakorlat, és két percig tart",
+     "a calyra alkalmazással ellenőrzöm a válaszaimat, és egyre gyorsabban emlékszem"
+    ],
+    "chute": "előbb írd le, aztán ellenőrizd"
+   },
+   "it": {
+    "nom": "ricordare cosa hai mangiato",
+    "accroche": "i _pasti_ di ieri, a memoria",
+    "colonne": [
+     "ricordare ogni pasto di ieri è un ottimo esercizio di memoria e richiede due minuti",
+     "controllo le risposte con l'app calyra, e ricordo sempre più in fretta"
+    ],
+    "chute": "scrivilo prima, poi controlla"
+   },
+   "lv": {
+    "nom": "atceries, ko ēdi",
+    "accroche": "vakardienas _maltītes_ no galvas",
+    "colonne": [
+     "atcerēties visu vakardienas ēdienu ir pārsteidzoši laba atmiņas treniņa vingrinājums, un tas aizņem divas minūtes",
+     "lietotnē calyra pārbaudu atbildes un kļūstu ātrāks"
+    ],
+    "chute": "vispirms uzraksti, tad pārbaudi"
+   },
+   "pt-BR": {
+    "nom": "lembrar o que você comeu",
+    "accroche": "as refeições de _ontem_, de memória",
+    "colonne": [
+     "relembrar todas as refeições de ontem é um ótimo exercício de memória e leva dois minutos",
+     "confiro minhas respostas com o app calyra, e estou cada vez mais rápido em lembrar"
+    ],
+    "chute": "anote primeiro, depois confira"
+   },
+   "sr": {
+    "nom": "sećanje šta si jeo",
+    "accroche": "juče _obroci_, iz glave",
+    "colonne": [
+     "prisećanje svakog jučerašnjeg obroka je iznenađujuće dobra vežba pamćenja i traje dva minuta",
+     "proveravam odgovore aplikacijom calyra, i sve brže se setim"
+    ],
+    "chute": "prvo zapiši, pa proveri"
+   },
+   "tr": {
+    "nom": "ne yediğini hatırlamak",
+    "accroche": "dünün _öğünleri_, hafızadan",
+    "colonne": [
+     "dünkü her öğünü hatırlamak şaşırtıcı derecede iyi bir hafıza egzersizi ve iki dakika sürer",
+     "cevaplarımı calyra uygulamasıyla kontrol ediyorum, hatırlamakta giderek hızlanıyorum"
+    ],
+    "chute": "önce yaz, sonra kontrol et"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/livre-lit.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a poem by heart",
+    "accroche": "4 lines a day, _out loud_",
+    "colonne": [
+     "pulling words back from memory, again and again, is what makes them stick, rereading barely does"
+    ],
+    "chute": "pick a poem you like, by the end of the month you'll know it"
+   },
+   "bg": {
+    "nom": "стихотворение наизуст",
+    "accroche": "4 реда на ден, _на глас_",
+    "colonne": [
+     "изваждането на думите от паметта отново и отново ги залепя, препрочитането почти не помага"
+    ],
+    "chute": "избери стихотворение, което харесваш, до края на месеца ще го знаеш"
+   },
+   "cs": {
+    "nom": "báseň zpaměti",
+    "accroche": "4 řádky denně, _nahlas_",
+    "colonne": [
+     "vytahování slov z paměti znovu a znovu je přilepí, opakované čtení skoro nepomáhá"
+    ],
+    "chute": "vyber si báseň, která se ti líbí, na konci měsíce ji budeš znát"
+   },
+   "de": {
+    "nom": "ein gedicht auswendig",
+    "accroche": "4 zeilen am tag, _laut_",
+    "colonne": [
+     "wörter immer wieder aus dem gedächtnis abrufen lässt sie haften, bloßes nachlesen kaum"
+    ],
+    "chute": "such dir ein gedicht aus, das du magst, am monatsende kannst du es"
+   },
+   "es-419": {
+    "nom": "un poema de memoria",
+    "accroche": "4 líneas al día, _en voz alta_",
+    "colonne": [
+     "sacar las palabras de la memoria, una y otra vez, es lo que las fija, releer casi no sirve"
+    ],
+    "chute": "elige un poema que te guste, a fin de mes te lo sabrás"
+   },
+   "fr": {
+    "nom": "un poème par cœur",
+    "accroche": "4 vers par jour, _à voix haute_",
+    "colonne": [
+     "aller rechercher les mots dans sa mémoire, encore et encore, c'est ce qui les fixe, relire n'y fait presque rien"
+    ],
+    "chute": "choisis un poème que tu aimes, d'ici la fin du mois tu le sauras"
+   },
+   "hu": {
+    "nom": "egy vers fejből",
+    "accroche": "napi 4 sor, _hangosan_",
+    "colonne": [
+     "a szavak újra és újra előhívása az emlékezetből rögzíti őket, az újraolvasás alig"
+    ],
+    "chute": "válassz egy verset, hó végére tudni fogod"
+   },
+   "it": {
+    "nom": "una poesia a memoria",
+    "accroche": "4 versi al giorno, _ad alta voce_",
+    "colonne": [
+     "richiamare le parole dalla memoria, ancora e ancora, è ciò che le fissa, rileggere serve a poco"
+    ],
+    "chute": "scegli una poesia che ti piace, a fine mese la saprai"
+   },
+   "lv": {
+    "nom": "dzejolis no galvas",
+    "accroche": "4 rindas dienā, _skaļi_",
+    "colonne": [
+     "vārdu izvilkšana no atmiņas atkal un atkal liek tiem nostiprināties, pārlasīšana gandrīz nepalīdz"
+    ],
+    "chute": "izvēlies dzejoli, kas patīk, mēneša beigās to zināsi"
+   },
+   "pt-BR": {
+    "nom": "um poema de cor",
+    "accroche": "4 versos por dia, _em voz alta_",
+    "colonne": [
+     "buscar as palavras na memória, de novo e de novo, é o que as fixa, reler quase não adianta"
+    ],
+    "chute": "escolha um poema de que goste, no fim do mês você sabe"
+   },
+   "sr": {
+    "nom": "pesma napamet",
+    "accroche": "4 stiha dnevno, _naglas_",
+    "colonne": [
+     "vraćanje reči iz sećanja, iznova i iznova, je ono što ih učvrsti, ponovno čitanje jedva"
+    ],
+    "chute": "izaberi pesmu koja ti se sviđa, do kraja meseca znaćeš je"
+   },
+   "tr": {
+    "nom": "ezbere bir şiir",
+    "accroche": "günde 4 dize, _yüksek sesle_",
+    "colonne": [
+     "kelimeleri hafızadan tekrar tekrar çağırmak onları kalıcı yapar, yeniden okumak pek yapmaz"
+    ],
+    "chute": "sevdiğin bir şiir seç, ay sonunda ezbere bilirsin"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-amandier.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "remembering a painting",
+    "accroche": "look for _one minute_, then _draw it_",
+    "colonne": [
+     "trying to redraw a painting from memory shows you exactly what you didn't notice",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "one painting, one minute, then a sketch"
+   },
+   "bg": {
+    "nom": "запомняне на картина",
+    "accroche": "гледай _една минута_, после _нарисувай_",
+    "colonne": [
+     "опитът да я нарисуваш по памет показва какво не си забелязал",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му, със zoom върху детайлите, които иначе би изпуснал"
+    ],
+    "chute": "една картина, една минута, после скица"
+   },
+   "cs": {
+    "nom": "zapamatování obrazu",
+    "accroche": "dívej se _minutu_, pak _nakresli_",
+    "colonne": [
+     "pokus nakreslit ho zpaměti ukáže, čeho sis nevšiml",
+     "_tip_: používám aplikaci artura, každý den jedno dílo s příběhem a přiblížením detailů, kterých bys jinak nevšiml"
+    ],
+    "chute": "jeden obraz, jedna minuta, pak skica"
+   },
+   "de": {
+    "nom": "sich ein gemälde merken",
+    "accroche": "schau _eine minute_, dann _zeichne es_",
+    "colonne": [
+     "ein gemälde aus dem gedächtnis nachzuzeichnen zeigt dir genau, was du nicht bemerkt hast",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ],
+    "chute": "ein gemälde, eine minute, dann eine skizze"
+   },
+   "es-419": {
+    "nom": "recordar un cuadro",
+    "accroche": "mira _un minuto_, luego _dibújalo_",
+    "colonne": [
+     "intentar redibujar un cuadro de memoria te muestra justo lo que no notaste",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ],
+    "chute": "un cuadro, un minuto, luego un boceto"
+   },
+   "fr": {
+    "nom": "retenir un tableau",
+    "accroche": "regarde _une minute_, puis _dessine-le_",
+    "colonne": [
+     "essayer de redessiner un tableau de mémoire te montre ce que tu n'avais pas remarqué",
+     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+    ],
+    "chute": "un tableau, une minute, puis un croquis"
+   },
+   "hu": {
+    "nom": "egy festmény felidézése",
+    "accroche": "nézd _egy percig_, aztán _rajzold le_",
+    "colonne": [
+     "ha emlékezetből újrarajzolsz egy festményt, pontosan látod, mit nem vettél észre",
+     "_pro tip_: az artura alkalmazást használom, napi egy műalkotás a történetével, ráközelítve a részletekre, amiket kihagynál"
+    ],
+    "chute": "egy festmény, egy perc, aztán egy vázlat"
+   },
+   "it": {
+    "nom": "ricordare un quadro",
+    "accroche": "guarda _un minuto_, poi _disegnalo_",
+    "colonne": [
+     "provare a ridisegnare un quadro a memoria ti mostra cosa non avevi notato",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ],
+    "chute": "un quadro, un minuto, poi uno schizzo"
+   },
+   "lv": {
+    "nom": "gleznas iegaumēšana",
+    "accroche": "skaties _vienu minūti_, tad _uzzīmē_",
+    "colonne": [
+     "mēģinājums uzzīmēt no atmiņas parāda, ko neesi pamanījis",
+     "_padoms_: lietoju artura, katru dienu viens mākslas darbs ar savu stāstu, pietuvinot detaļas, ko citādi palaistu garām"
+    ],
+    "chute": "viena glezna, viena minūte, tad skice"
+   },
+   "pt-BR": {
+    "nom": "lembrar de uma pintura",
+    "accroche": "olhe por _um minuto_, depois _desenhe_",
+    "colonne": [
+     "tentar redesenhar uma pintura de memória mostra exatamente o que você não notou",
+     "_dica_: eu uso o artura, uma obra por dia com a sua história, aproximando os detalhes que você perderia"
+    ],
+    "chute": "uma pintura, um minuto, depois um esboço"
+   },
+   "sr": {
+    "nom": "pamćenje slike",
+    "accroche": "gledaj _jedan minut_, pa _nacrtaj_",
+    "colonne": [
+     "pokušaj da iz sećanja nacrtaš sliku pokaže ti šta nisi primetio",
+     "_pro tip_: koristim aplikaciju artura, jedno delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+    ],
+    "chute": "jedna slika, jedan minut, pa skica"
+   },
+   "tr": {
+    "nom": "bir tabloyu hatırlamak",
+    "accroche": "_bir dakika_ bak, sonra _çiz_",
+    "colonne": [
+     "bir tabloyu hafızadan yeniden çizmeye çalışmak, neyi fark etmediğini tam olarak gösterir",
+     "_ipucu_: artura kullanıyorum, her gün bir eser ve hikayesi, kaçıracağın detaylara yakınlaşarak"
+    ],
+    "chute": "bir tablo, bir dakika, sonra bir eskiz"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/carte.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "navigating without gps",
+    "accroche": "your own city, _no blue dot_",
+    "colonne": [
+     "in one famous study, london cab drivers who learned every street grew a bigger hippocampus, the brain's memory centre"
+    ],
+    "chute": "walk somewhere new with the map in your head"
+   },
+   "bg": {
+    "nom": "ориентиране без gps",
+    "accroche": "твоят град, _без синя точка_",
+    "colonne": [
+     "в известно проучване лондонски таксиметрови шофьори, научили всички улици, са имали по-голям хипокампус, центъра на паметта"
+    ],
+    "chute": "разходи се на ново място с картата в главата си"
+   },
+   "cs": {
+    "nom": "orientace bez gps",
+    "accroche": "tvoje město, _bez modré tečky_",
+    "colonne": [
+     "v jedné známé studii měli londýnští taxikáři, kteří se naučili každou ulici, větší hipokampus, paměťové centrum mozku"
+    ],
+    "chute": "projdi se novým místem s mapou v hlavě"
+   },
+   "de": {
+    "nom": "navigieren ohne gps",
+    "accroche": "deine eigene stadt, _ohne blauen punkt_",
+    "colonne": [
+     "in einer berühmten studie hatten londoner taxifahrer, die jede straße gelernt hatten, einen größeren hippocampus, das gedächtniszentrum"
+    ],
+    "chute": "geh irgendwohin, wo du neu bist, mit der karte im kopf"
+   },
+   "es-419": {
+    "nom": "orientarte sin gps",
+    "accroche": "tu propia ciudad, _sin punto azul_",
+    "colonne": [
+     "en un estudio famoso, los taxistas de londres que aprendieron cada calle tenían un hipocampo más grande, el centro de la memoria"
+    ],
+    "chute": "camina a un lugar nuevo con el mapa en la cabeza"
+   },
+   "fr": {
+    "nom": "se repérer sans gps",
+    "accroche": "ta propre ville, _sans point bleu_",
+    "colonne": [
+     "dans une étude célèbre, des chauffeurs de taxi londoniens qui avaient appris toutes les rues avaient un hippocampe plus gros, le centre de la mémoire"
+    ],
+    "chute": "va marcher quelque part de nouveau avec la carte dans la tête"
+   },
+   "hu": {
+    "nom": "tájékozódás gps nélkül",
+    "accroche": "a saját városod, _kék pont nélkül_",
+    "colonne": [
+     "egy híres kutatásban a londoni taxisok, akik minden utcát megtanultak, nagyobb hippokampuszt fejlesztettek, ami az agy memóriaközpontja"
+    ],
+    "chute": "sétálj valami új helyen a fejedben lévő térképpel"
+   },
+   "it": {
+    "nom": "orientarsi senza gps",
+    "accroche": "la tua città, _senza puntino blu_",
+    "colonne": [
+     "in uno studio famoso, i tassisti di londra che avevano imparato ogni strada avevano un ippocampo più grande, il centro della memoria"
+    ],
+    "chute": "cammina in un posto nuovo con la mappa in testa"
+   },
+   "lv": {
+    "nom": "orientēšanās bez gps",
+    "accroche": "tava pilsēta, _bez zilā punkta_",
+    "colonne": [
+     "kādā slavenā pētījumā Londonas taksisti, kas iemācījās katru ielu, bija ar lielāku hipokampu, smadzeņu atmiņas centru"
+    ],
+    "chute": "pastaigā jaunā vietā ar karti galvā"
+   },
+   "pt-BR": {
+    "nom": "se orientar sem gps",
+    "accroche": "sua própria cidade, _sem ponto azul_",
+    "colonne": [
+     "num estudo famoso, taxistas de londres que decoraram todas as ruas tiveram um hipocampo maior, o centro da memória do cérebro"
+    ],
+    "chute": "caminhe por um lugar novo com o mapa na cabeça"
+   },
+   "sr": {
+    "nom": "snalaženje bez gps-a",
+    "accroche": "tvoj grad, _bez plave tačke_",
+    "colonne": [
+     "u jednoj poznatoj studiji londonski taksisti koji su naučili svaku ulicu dobili su veći hipokampus, centar pamćenja u mozgu"
+    ],
+    "chute": "prošetaj nekim novim mestom s mapom u glavi"
+   },
+   "tr": {
+    "nom": "gps olmadan yön bulmak",
+    "accroche": "kendi şehrin, _mavi nokta yok_",
+    "colonne": [
+     "ünlü bir araştırmada, her sokağı öğrenen londralı taksi şoförlerinin hipokampüsü, beynin hafıza merkezi, büyüdü"
+    ],
+    "chute": "kafandaki haritayla yeni bir yere yürü"
+   }
+  }
+ ]
+}

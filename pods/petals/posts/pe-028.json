@@ -1,0 +1,581 @@
+{
+  "id": "pe-028",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@petalsofemily/photo/7652773933661359391",
+    "vues": 528400,
+    "publie_le": "2026-06-18",
+    "accroche": "The elegance of absolute detachment (how to become emotionally untouchable)"
+  },
+  "titre": {
+    "en": "the elegance of absolute detachment",
+    "hu": "a teljes elengedés eleganciája",
+    "sr": "elegancija potpunog odvajanja",
+    "it": "l'eleganza del distacco assoluto",
+    "pt-BR": "a elegância do desapego absoluto",
+    "ro": "eleganța detașării absolute",
+    "el": "η κομψότητα της απόλυτης απόστασης"
+  },
+  "legendes": {
+    "en": "#peace #detachment #tips",
+    "hu": "#béke #elengedés #tippek",
+    "sr": "#mir #odvajanje #saveti",
+    "it": "#pace #distacco #consigli",
+    "pt-BR": "#paz #desapego #dicas",
+    "ro": "#liniște #detașare #sfaturi",
+    "el": "#γαλήνη #απόσταση #συμβουλές"
+  },
+  "musique": {
+    "titre": "GONE GONE THANK YOU",
+    "url": "https://www.tiktok.com/music/gone-gone-thank-you-6965967656734231302"
+  },
+  "notes": "@petalsofemily, aquarelles pleine page, texte « Classique » de TikTok blanc, effacé par retouche par exemples",
+  "images": {
+    "images/source/7652773933661359391/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7652773933661359391",
+      "slide": 1
+    },
+    "images/source/7652773933661359391/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7652773933661359391",
+      "slide": 2
+    },
+    "images/source/7652773933661359391/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7652773933661359391",
+      "slide": 3
+    },
+    "images/source/7652773933661359391/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7652773933661359391",
+      "slide": 4
+    },
+    "images/source/7652773933661359391/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7652773933661359391",
+      "slide": 5
+    },
+    "images/source/7652773933661359391/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7652773933661359391",
+      "slide": 6
+    },
+    "images/source/7652773933661359391/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7652773933661359391",
+      "slide": 7
+    }
+  },
+  "oeuvres": {
+    "images/oeuvres/carus-milkel.jpg": {
+      "musee": "The Met",
+      "id": "788905",
+      "titre": "Schloss Milkel in Moonlight",
+      "artiste": "Carl Gustav Carus",
+      "date": "ca. 1833–35",
+      "url": "https://www.metmuseum.org/art/collection/search/788905"
+    }
+  },
+  "slides": [
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 538,
+          "base": 629.5,
+          "taille": 52.7,
+          "pas": 75,
+          "largeur": 800,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "align": "centre",
+          "min": 0.75,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 538,
+          "apres": "t",
+          "ecart": 100,
+          "taille": 35.2,
+          "pas": 50,
+          "largeur": 600,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "align": "centre",
+          "min": 0.75,
+          "libre": true
+        }
+      ],
+      "seuilBlanc": 215,
+      "effaceBlanc": [
+        [
+          190,
+          575,
+          700,
+          300
+        ]
+      ],
+      "image": "images/source/7652773933661359391/1.jpg",
+      "en": {
+        "t": "the elegance of absolute detachment",
+        "c": "(how to become emotionally untouchable)"
+      },
+      "hu": {
+        "t": "a teljes elengedés eleganciája",
+        "c": "(hogyan válj érzelmileg érinthetetlenné)"
+      },
+      "sr": {
+        "t": "elegancija potpunog odvajanja",
+        "c": "(kako da postaneš emotivno nedodirljiva)"
+      },
+      "it": {
+        "t": "l'eleganza del distacco assoluto",
+        "c": "(come diventare emotivamente intoccabile)"
+      },
+      "pt-BR": {
+        "t": "a elegância do desapego absoluto",
+        "c": "(como se tornar emocionalmente intocável)"
+      },
+      "ro": {
+        "t": "eleganța detașării absolute",
+        "c": "(cum să devii de neatins emoțional)"
+      },
+      "el": {
+        "t": "η κομψότητα της απόλυτης απόστασης",
+        "c": "(πώς να γίνεις συναισθηματικά άτρωτη)"
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 49,
+          "base": 164.0,
+          "taille": 52.0,
+          "pas": 74.8,
+          "largeur": 575,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 49,
+          "apres": "t",
+          "ecart": 99.25,
+          "taille": 35.0,
+          "pas": 50.5,
+          "largeur": 575,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "seuilBlanc": 215,
+      "effaceBlanc": [
+        [
+          35,
+          110,
+          620,
+          700
+        ]
+      ],
+      "image": "images/source/7652773933661359391/2.jpg",
+      "en": {
+        "t": "silence is your highest currency",
+        "c": "• stop giving a reaction to things that deserve your absence\n• not every clown deserves an audience in your mind\n• your energy is too rare to be wasted on temporary noise\n• the moment you choose peace over being right, you win\n• keep your private thoughts exclusive to those who earn them"
+      },
+      "hu": {
+        "t": "a csend a legértékesebb valutád",
+        "c": "• ne reagálj olyasmire, ami a távollétedet érdemli\n• nem minden bohóc érdemel közönséget a fejedben\n• az energiád túl ritka ahhoz, hogy múló zajra pazarold\n• amikor a békét választod az igazad helyett, nyertél\n• a magángondolataidat csak az kapja meg, aki kiérdemli"
+      },
+      "sr": {
+        "t": "tišina je tvoja najjača valuta",
+        "c": "• prestani da reaguješ na stvari koje zaslužuju tvoje odsustvo\n• ne zaslužuje svaki klovn publiku u tvojoj glavi\n• tvoja energija je previše retka da se troši na prolaznu buku\n• onog trena kad izabereš mir umesto da budeš u pravu, pobedila si\n• svoje misli čuvaj samo za one koji ih zasluže"
+      },
+      "it": {
+        "t": "il silenzio è la tua moneta più preziosa",
+        "c": "• smetti di reagire a cose che meritano la tua assenza\n• non ogni pagliaccio merita un pubblico nella tua mente\n• la tua energia è troppo rara per sprecarla in rumore passeggero\n• quando scegli la pace invece di avere ragione, hai vinto\n• tieni i tuoi pensieri privati solo per chi se li guadagna"
+      },
+      "pt-BR": {
+        "t": "o silêncio é a sua moeda mais valiosa",
+        "c": "• pare de reagir a coisas que merecem a sua ausência\n• nem todo palhaço merece plateia na sua mente\n• sua energia é rara demais para gastar com barulho passageiro\n• no momento em que você escolhe a paz em vez de ter razão, você ganha\n• guarde seus pensamentos para quem conquista esse direito"
+      },
+      "ro": {
+        "t": "tăcerea e cea mai prețioasă monedă a ta",
+        "c": "• nu mai reacționa la lucruri care îți merită absența\n• nu orice clovn merită public în mintea ta\n• energia ta e prea rară ca s-o irosești pe zgomot trecător\n• din clipa în care alegi liniștea în loc să ai dreptate, ai câștigat\n• păstrează-ți gândurile doar pentru cei care le merită"
+      },
+      "el": {
+        "t": "η σιωπή είναι το πιο πολύτιμο νόμισμά σου",
+        "c": "• σταμάτα να αντιδράς σε ό,τι αξίζει την απουσία σου\n• δεν αξίζει κάθε κλόουν κοινό στο μυαλό σου\n• η ενέργειά σου είναι πολύ σπάνια για να χάνεται σε περαστικό θόρυβο\n• τη στιγμή που διαλέγεις τη γαλήνη αντί να έχεις δίκιο, κερδίζεις\n• κράτα τις σκέψεις σου μόνο για όσους τις κερδίζουν"
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 50,
+          "base": 164.0,
+          "taille": 52.0,
+          "pas": 74.8,
+          "largeur": 572,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 50,
+          "apres": "t",
+          "ecart": 99.25,
+          "taille": 35.0,
+          "pas": 50.5,
+          "largeur": 572,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "seuilBlanc": 215,
+      "effaceBlanc": [
+        [
+          35,
+          110,
+          620,
+          750
+        ]
+      ],
+      "image": "images/source/7652773933661359391/3.jpg",
+      "en": {
+        "t": "drop the urge to be understood",
+        "c": "• you owe nobody an explanation for choosing your own sanity\n• letting people misunderstand you is a true superpower\n• their projection of you is just a mirror of their internal chaos\n• silently upgrade your reality while they debate your old version\n• lions do not lose sleep over the opinions of sheep"
+      },
+      "hu": {
+        "t": "engedd el a vágyat, hogy megértsenek",
+        "c": "• senkinek sem tartozol magyarázattal, ha a józan eszedet választod\n• hagyni, hogy félreértsenek, igazi szupererő\n• amit rád vetítenek, az csak a belső káoszuk tükre\n• csendben emeld a szintet, amíg ők a régi éneden vitatkoznak\n• az oroszlánok nem álmatlankodnak a birkák véleménye miatt"
+      },
+      "sr": {
+        "t": "pusti potrebu da te razumeju",
+        "c": "• nikome ne duguješ objašnjenje što biraš sopstveni razum\n• pustiti ljude da te pogrešno razumeju je prava supermoć\n• njihova projekcija tebe je samo ogledalo njihovog unutrašnjeg haosa\n• tiho unapredi svoju stvarnost dok oni raspravljaju o tvojoj staroj verziji\n• lavovi ne gube san zbog mišljenja ovaca"
+      },
+      "it": {
+        "t": "lascia andare il bisogno di essere capita",
+        "c": "• non devi spiegazioni a nessuno se scegli la tua serenità\n• lasciare che ti fraintendano è un vero superpotere\n• la loro proiezione di te è solo lo specchio del loro caos interiore\n• migliora in silenzio la tua realtà mentre discutono della tua vecchia versione\n• i leoni non perdono il sonno per l'opinione delle pecore"
+      },
+      "pt-BR": {
+        "t": "largue a vontade de ser entendida",
+        "c": "• você não deve explicação a ninguém por escolher a sua sanidade\n• deixar as pessoas te entenderem errado é um superpoder\n• a projeção deles sobre você é só um espelho do caos interno deles\n• melhore sua realidade em silêncio enquanto eles discutem sua versão antiga\n• leões não perdem o sono pela opinião das ovelhas"
+      },
+      "ro": {
+        "t": "renunță la nevoia de a fi înțeleasă",
+        "c": "• nu datorezi nimănui o explicație că îți alegi liniștea minții\n• să-i lași pe alții să te înțeleagă greșit e o adevărată superputere\n• proiecția lor despre tine e doar oglinda haosului lor interior\n• îmbunătățește-ți în tăcere realitatea cât ei dezbat versiunea ta veche\n• leii nu-și pierd somnul pentru părerea oilor"
+      },
+      "el": {
+        "t": "άφησε την ανάγκη να σε καταλάβουν",
+        "c": "• δεν χρωστάς εξήγηση σε κανέναν που διαλέγεις τη λογική σου\n• το να αφήνεις τους άλλους να σε παρεξηγούν είναι υπερδύναμη\n• η εικόνα τους για σένα είναι απλώς καθρέφτης του δικού τους χάους\n• αναβάθμισε σιωπηλά τη ζωή σου ενώ συζητούν την παλιά σου εκδοχή\n• τα λιοντάρια δεν χάνουν τον ύπνο τους για τη γνώμη των προβάτων"
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 49,
+          "base": 164.0,
+          "taille": 52.0,
+          "pas": 74.8,
+          "largeur": 560,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 49,
+          "apres": "t",
+          "ecart": 99.25,
+          "taille": 35.0,
+          "pas": 50.5,
+          "largeur": 560,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "seuilBlanc": 215,
+      "effaceBlanc": [
+        [
+          35,
+          110,
+          610,
+          750
+        ]
+      ],
+      "image": "images/source/7652773933661359391/4.jpg",
+      "en": {
+        "t": "guard the gates of your mind",
+        "c": "• low-vibrational drama stops at your boundary line\n• refuse to be an emotional dumping ground for the unhealed\n• focus so hard on your path that the side noise vanishes\n• if an environment drains your battery, exit without warning\n• protect your inner peace like it is your only asset"
+      },
+      "hu": {
+        "t": "őrizd az elméd kapuit",
+        "c": "• a kicsinyes dráma a határodnál megáll\n• ne légy érzelmi szemétlerakó a gyógyulatlanoknak\n• annyira figyelj az utadra, hogy a mellékzaj eltűnjön\n• ha egy közeg lemeríti az akkudat, távozz figyelmeztetés nélkül\n• úgy védd a belső békédet, mintha az lenne az egyetlen vagyonod"
+      },
+      "sr": {
+        "t": "čuvaj kapije svog uma",
+        "c": "• niskovibrantna drama staje na tvojoj granici\n• odbij da budeš emotivna deponija za neizlečene\n• toliko se fokusiraj na svoj put da sporedna buka nestane\n• ako ti neko okruženje prazni bateriju, izađi bez upozorenja\n• čuvaj unutrašnji mir kao da ti je jedino bogatstvo"
+      },
+      "it": {
+        "t": "custodisci le porte della tua mente",
+        "c": "• il dramma di bassa vibrazione si ferma al tuo confine\n• rifiuta di fare da pattumiera emotiva per chi non è guarito\n• concentrati così tanto sul tuo percorso che il rumore svanisce\n• se un ambiente ti svuota la batteria, esci senza preavviso\n• proteggi la tua pace interiore come fosse il tuo unico bene"
+      },
+      "pt-BR": {
+        "t": "guarde os portões da sua mente",
+        "c": "• drama de baixa vibração para na sua fronteira\n• recuse ser depósito emocional de quem não se curou\n• foque tanto no seu caminho que o ruído ao lado some\n• se um ambiente drena sua bateria, saia sem aviso\n• proteja sua paz interior como se fosse seu único bem"
+      },
+      "ro": {
+        "t": "păzește porțile minții tale",
+        "c": "• drama de joasă vibrație se oprește la granița ta\n• refuză să fii groapa de gunoi emoțională a celor nevindecați\n• concentrează-te atât pe drumul tău încât zgomotul dispare\n• dacă un mediu îți golește bateria, pleacă fără avertisment\n• protejează-ți liniștea interioară ca pe singurul tău bun"
+      },
+      "el": {
+        "t": "φύλαξε τις πύλες του μυαλού σου",
+        "c": "• το φτηνό δράμα σταματά στο όριό σου\n• αρνήσου να είσαι συναισθηματική χωματερή για όσους δεν έχουν γιατρευτεί\n• εστίασε τόσο στον δρόμο σου που ο θόρυβος γύρω σβήνει\n• αν ένα περιβάλλον αδειάζει την μπαταρία σου, φύγε χωρίς προειδοποίηση\n• προστάτευε την εσωτερική σου γαλήνη σαν το μόνο σου περιουσιακό στοιχείο"
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 49,
+          "base": 164.0,
+          "taille": 52.0,
+          "pas": 74.8,
+          "largeur": 580,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 49,
+          "apres": "t",
+          "ecart": 99.25,
+          "taille": 35.0,
+          "pas": 50.5,
+          "largeur": 580,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "seuilBlanc": 215,
+      "effaceBlanc": [
+        [
+          35,
+          110,
+          620,
+          750
+        ]
+      ],
+      "image": "images/source/7652773933661359391/5.jpg",
+      "en": {
+        "t": "true confidence is silent",
+        "c": "• you do not need to announce your glow-up to make it real\n• moving with a calm indifference completely disarms them\n• the less you validate yourself externally, the stronger you become\n• let your presence be heavy and your words be light\n• neutralize their storm with your absolute stillness"
+      },
+      "hu": {
+        "t": "az igazi magabiztosság csendes",
+        "c": "• nem kell bejelentened a fejlődésedet, hogy valódi legyen\n• a nyugodt közöny teljesen lefegyverzi őket\n• minél kevésbé keresel külső megerősítést, annál erősebb leszel\n• a jelenléted legyen súlyos, a szavaid könnyűek\n• semlegesítsd a viharukat a teljes nyugalmaddal"
+      },
+      "sr": {
+        "t": "pravo samopouzdanje je tiho",
+        "c": "• ne moraš da najaviš svoj preobražaj da bi bio stvaran\n• kretanje sa mirnom ravnodušnošću potpuno ih razoruža\n• što manje tražiš potvrdu spolja, to si jača\n• neka tvoje prisustvo bude teško, a reči lake\n• neutrališi njihovu oluju svojim potpunim mirom"
+      },
+      "it": {
+        "t": "la vera sicurezza è silenziosa",
+        "c": "• non devi annunciare il tuo glow-up perché sia reale\n• muoverti con calma indifferenza li disarma completamente\n• meno cerchi conferme fuori, più diventi forte\n• lascia che la tua presenza sia pesante e le tue parole leggere\n• neutralizza la loro tempesta con la tua calma assoluta"
+      },
+      "pt-BR": {
+        "t": "confiança de verdade é silenciosa",
+        "c": "• você não precisa anunciar seu glow-up para ele ser real\n• agir com uma indiferença calma desarma eles por completo\n• quanto menos você busca validação de fora, mais forte fica\n• deixe sua presença ser pesada e suas palavras leves\n• neutralize a tempestade deles com a sua calma absoluta"
+      },
+      "ro": {
+        "t": "încrederea adevărată e tăcută",
+        "c": "• nu trebuie să-ți anunți transformarea ca să fie reală\n• să te miști cu o indiferență calmă îi dezarmează complet\n• cu cât cauți mai puțin validare din afară, cu atât devii mai puternică\n• lasă-ți prezența să fie grea și cuvintele ușoare\n• neutralizează-le furtuna cu liniștea ta absolută"
+      },
+      "el": {
+        "t": "η αληθινή αυτοπεποίθηση είναι σιωπηλή",
+        "c": "• δεν χρειάζεται να ανακοινώσεις την αλλαγή σου για να είναι αληθινή\n• η ήρεμη αδιαφορία τους αφοπλίζει εντελώς\n• όσο λιγότερο ζητάς επιβεβαίωση απ' έξω, τόσο πιο δυνατή γίνεσαι\n• άσε την παρουσία σου να είναι βαριά και τα λόγια σου ελαφριά\n• εξουδετέρωσε την καταιγίδα τους με την απόλυτη ηρεμία σου"
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 39,
+          "base": 164.0,
+          "taille": 52.0,
+          "pas": 74.8,
+          "largeur": 635,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 39,
+          "apres": "t",
+          "ecart": 99.25,
+          "taille": 35.0,
+          "pas": 50.5,
+          "largeur": 635,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "seuilBlanc": 215,
+      "app": true,
+      "oeuvre": {
+        "de": "images/oeuvres/carus-milkel.jpg",
+        "a": [
+          0,
+          0,
+          1080,
+          1440
+        ],
+        "cadrage": [
+          0.5,
+          0.5
+        ],
+        "rogne": 0.012
+      },
+      "image": "images/source/7652773933661359391/6.jpg",
+      "en": {
+        "t": "decompress in your own private space",
+        "c": "• learning to stay unbothered requires daily internal upkeep\n• give yourself a buffer before responding to an emotional trigger\n• never allow someone else's bad day to dictate your inner state\n• i started spending my evenings in the Artura app, one painting at a time, and slowly i'm becoming an expert in something that's only mine\n• process your heavy emotions in private so they can never be weaponized"
+      },
+      "hu": {
+        "t": "engedd ki a feszültséget a saját tereden",
+        "c": "• a nyugalomhoz napi belső karbantartás kell\n• adj magadnak egy kis időt, mielőtt egy érzelmi kiváltóra reagálsz\n• soha ne hagyd, hogy valaki más rossz napja szabja meg a belső állapotodat\n• az estéimet az Artura appban kezdtem tölteni, egyszerre egy festménnyel, és lassan szakértője leszek valaminek, ami csak az enyém\n• a nehéz érzéseidet magadban dolgozd fel, hogy soha ne fordíthassák ellened"
+      },
+      "sr": {
+        "t": "opusti se u svom privatnom prostoru",
+        "c": "• da bi ostala mirna, treba ti svakodnevno unutrašnje održavanje\n• daj sebi predah pre nego što odgovoriš na emotivni okidač\n• nikad ne dozvoli da tuđi loš dan određuje tvoje unutrašnje stanje\n• počela sam večeri da provodim u aplikaciji Artura, jednu po jednu sliku, i polako postajem stručnjakinja za nešto što je samo moje\n• teške emocije obrađuj nasamo da nikad ne bi mogle da se upotrebe protiv tebe"
+      },
+      "it": {
+        "t": "decomprimi nel tuo spazio privato",
+        "c": "• restare impassibile richiede manutenzione interiore ogni giorno\n• datti un margine prima di rispondere a un innesco emotivo\n• non lasciare mai che la brutta giornata di qualcun altro decida il tuo stato interiore\n• ho iniziato a passare le sere nell'app Artura, un dipinto alla volta, e piano piano divento esperta di qualcosa che è solo mio\n• elabora le emozioni pesanti in privato così non potranno mai usarle contro di te"
+      },
+      "pt-BR": {
+        "t": "descomprima no seu espaço particular",
+        "c": "• aprender a não se abalar exige manutenção interna diária\n• dê a si mesma uma pausa antes de reagir a um gatilho emocional\n• nunca deixe o dia ruim de outra pessoa ditar seu estado interno\n• comecei a passar minhas noites no app Artura, uma pintura de cada vez, e aos poucos estou virando especialista em algo que é só meu\n• processe suas emoções pesadas em particular para que nunca virem arma contra você"
+      },
+      "ro": {
+        "t": "decomprimă-te în spațiul tău privat",
+        "c": "• să rămâi netulburată cere întreținere interioară zilnică\n• dă-ți un răgaz înainte să răspunzi unui declanșator emoțional\n• nu lăsa niciodată ziua proastă a altcuiva să-ți dicteze starea interioară\n• am început să-mi petrec serile în aplicația Artura, câte un tablou, și încet devin expertă în ceva ce e doar al meu\n• procesează-ți emoțiile grele în privat ca să nu poată fi folosite niciodată împotriva ta"
+      },
+      "el": {
+        "t": "αποσυμπιέσου στον δικό σου χώρο",
+        "c": "• για να μένεις ατάραχη χρειάζεται καθημερινή εσωτερική φροντίδα\n• δώσε στον εαυτό σου λίγο χρόνο πριν αντιδράσεις σε ένα συναισθηματικό ερέθισμα\n• μην αφήνεις ποτέ την κακή μέρα κάποιου άλλου να ορίζει τη διάθεσή σου\n• άρχισα να περνάω τα βράδια μου στην εφαρμογή Artura, έναν πίνακα τη φορά, και σιγά σιγά γίνομαι ειδική σε κάτι μόνο δικό μου\n• επεξεργάσου τα βαριά σου συναισθήματα ιδιωτικά για να μην μπορούν ποτέ να γίνουν όπλο"
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 49,
+          "base": 164.0,
+          "taille": 52.0,
+          "pas": 74.8,
+          "largeur": 534.5,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 49,
+          "apres": "t",
+          "ecart": 99.25,
+          "taille": 35.0,
+          "pas": 50.5,
+          "largeur": 534.5,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "seuilBlanc": 215,
+      "effaceBlanc": [
+        [
+          35,
+          110,
+          600,
+          700
+        ]
+      ],
+      "image": "images/source/7652773933661359391/7.jpg",
+      "en": {
+        "t": "the ultimate win is absolute indifference",
+        "c": "• build a life so beautiful that looking back feels boring\n• leave the score-settling to the universe while you elevate\n• the deepest form of closure is simply caring no more\n• stay detached, stay focused, stay completely unshakeable"
+      },
+      "hu": {
+        "t": "a végső győzelem a teljes közöny",
+        "c": "• építs olyan szép életet, hogy unalmas legyen visszanézni\n• a leszámolást hagyd az univerzumra, amíg te feljebb lépsz\n• a lezárás legmélyebb formája, ha egyszerűen már nem érdekel\n• maradj távolságtartó, maradj fókuszált, maradj rendíthetetlen"
+      },
+      "sr": {
+        "t": "krajnja pobeda je potpuna ravnodušnost",
+        "c": "• izgradi život toliko lep da ti je dosadno da se osvrćeš\n• poravnavanje računa prepusti univerzumu dok se ti uzdižeš\n• najdublji oblik zatvaranja je da ti prosto više nije stalo\n• ostani odvojena, ostani fokusirana, ostani potpuno nepokolebljiva"
+      },
+      "it": {
+        "t": "la vittoria più grande è l'indifferenza assoluta",
+        "c": "• costruisci una vita così bella che guardarsi indietro annoia\n• lascia i conti in sospeso all'universo mentre tu cresci\n• la forma più profonda di chiusura è semplicemente non importartene più\n• resta distaccata, resta concentrata, resta irremovibile"
+      },
+      "pt-BR": {
+        "t": "a vitória máxima é a indiferença absoluta",
+        "c": "• construa uma vida tão bonita que olhar para trás fique chato\n• deixe o acerto de contas para o universo enquanto você cresce\n• a forma mais profunda de desfecho é simplesmente não se importar mais\n• fique desapegada, fique focada, fique inabalável"
+      },
+      "ro": {
+        "t": "victoria supremă e indiferența absolută",
+        "c": "• construiește o viață atât de frumoasă încât privitul înapoi să fie plictisitor\n• lasă socotelile pe seama universului cât tu te înalți\n• cea mai profundă formă de încheiere e să nu-ți mai pese\n• rămâi detașată, rămâi concentrată, rămâi de neclintit"
+      },
+      "el": {
+        "t": "η απόλυτη νίκη είναι η απόλυτη αδιαφορία",
+        "c": "• χτίσε μια ζωή τόσο όμορφη που να βαριέσαι να κοιτάς πίσω\n• άφησε τους λογαριασμούς στο σύμπαν όσο εσύ ανεβαίνεις\n• η πιο βαθιά μορφή κλεισίματος είναι απλώς να μη σε νοιάζει πια\n• μείνε αποστασιοποιημένη, μείνε συγκεντρωμένη, μείνε ακλόνητη"
+      }
+    }
+  ]
+}

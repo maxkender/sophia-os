@@ -1,0 +1,26 @@
+{
+  "name": "pod-awooga",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Podz 70 — remakes de @awoogaworld (glow-up pour hommes en anglais : grilles « TITRE, filtre TikTok = un visage » sur fond crème, « Use these filters for a glow up ») pour Calyra, au palier 1 (7 langues) : SES slides au pixel près, ses titres effacés sur son crème et réécrits en Poppins Bold ; sa pub d'appli (Depuff AI…) devient la case Calyra, dans son style.",
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.65"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.4",
+    "typescript": "^7.0.2"
+  },
+  "scripts": {
+    "typecheck": "tsc -p .",
+    "veille": "NODE_USE_ENV_PROXY=1 node atelier/cli-veille.ts",
+    "rendu": "NODE_USE_ENV_PROXY=1 node atelier/cli-rendu.ts",
+    "apercu": "NODE_USE_ENV_PROXY=1 node atelier/cli-rendu.ts",
+    "livrer": "NODE_USE_ENV_PROXY=1 node atelier/cli-livrer.ts",
+    "etat": "NODE_USE_ENV_PROXY=1 node atelier/cli-etat.ts",
+    "boite": "NODE_USE_ENV_PROXY=1 node atelier/cli-boite.ts",
+    "zones": "node atelier/cli-zones.ts",
+    "source": "node atelier/cli-source.ts",
+    "photos": "NODE_USE_ENV_PROXY=1 node atelier/cli-photos.ts"
+  }
+}

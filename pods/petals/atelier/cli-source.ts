@@ -30,8 +30,14 @@ for (const f of fichiers.sort((a, b) => num(a) - num(b))) {
   const c = createCanvas(L, H);
   const ctx = c.getContext("2d");
   ctx.imageSmoothingQuality = "high";
-  if (Math.abs(img.width / img.height - L / H) <= 0.01) ctx.drawImage(img, 0, 0, L, H);
-  else {
+  const ratio = img.width / img.height;
+  if (Math.abs(ratio - L / H) <= 0.01) ctx.drawImage(img, 0, 0, L, H);
+  else if (ratio < L / H && ratio >= L / H - 0.03) {
+    // Une photo pleine page à peine plus haute que le 3:4 (988 × 1336, 16/12) :
+    // rognée au centre de la poignée de rangées en trop (1,4 % de sa hauteur), rien d'inventé.
+    const sh = (img.width * H) / L;
+    ctx.drawImage(img, 0, (img.height - sh) / 2, img.width, sh, 0, 0, L, H);
+  } else {
     // Un autre format (4:5 de 1080 × 1350 chez certains modèles, plus haut que
     // large) : sa slide entière, à pleine largeur, centrée en hauteur sur le
     // 3:4, et les deux bandes comblées par SON fond, s'il est uni sur ses bords

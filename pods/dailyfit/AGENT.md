@@ -179,7 +179,15 @@ affichée.
    (**df-021**, **df-022**), à 3 slides avec la slide Calyra au milieu
    (ROUTINE du 14/12 : rien ne s'écarte) ; `npm run livrer` accepte 3 slides
    quand les siennes sont 2. Le 15/12 aussi **df-023** (« If You Don't Poop
-   Daily… part 2 », 26,5 k).
+   Daily… part 2 », 26,5 k). Le 16/12 **df-024** (« What causes bloating?
+   5 Common Reasons »), **df-025** (« If You Don't Poop Daily… part 1 », son
+   point « Toxins hang around longer » gardé : rien dans CALYRA.md ne
+   l'interdit) et **df-026** (« Causes of Gas Bloating (Part 2) », la suite de
+   df-002, numérotée 06 à 10 comme la sienne).
+   Couverture : `mise.sous_droit` (son sous-titre droit, gras, bleu marine,
+   « 5 Common Reasons ») et `mise.approche` (son titre serré, -0.045). Le
+   `bas` d'une couverture se mesure sur CHAQUE post : son illustration peut
+   commencer plus haut (df-025 : 515, pas 600).
    **Ses polices ajoutées le 15/12** (style `blocs`) : `main` (Patrick Hand,
    sa main), `pochoir` (Allerta Stencil), `bd` (Bangers, ses légendes en
    capitales penchées), `plume` (Mountains of Christmas, son titre à la plume),

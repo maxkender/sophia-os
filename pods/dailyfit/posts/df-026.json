@@ -1,0 +1,421 @@
+{
+ "id": "df-026",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7630086589246475540",
+  "vues": 21300,
+  "publie_le": "2026-04-18",
+  "accroche": "Causes of Gas Bloating (Part 2. Swallowing Air)"
+ },
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@dailyfitfoodies/photo/7630086589246475540",
+ "titre": {
+  "en": "Causes of Gas Bloating (Part 2. Swallowing Air)",
+  "sr": "Uzroci nadutosti od gasova (2. deo: gutanje vazduha)",
+  "hu": "A gázos puffadás okai (2. rész: levegőnyelés)",
+  "it": "Cause del gonfiore da gas (Parte 2. Ingoiare aria)",
+  "pt-BR": "Causas do inchaço por gases (Parte 2. Engolir ar)",
+  "ro": "Cauzele balonării cu gaze (Partea 2. Înghițirea aerului)",
+  "el": "Αιτίες φουσκώματος από αέρια (Μέρος 2. Κατάποση αέρα)"
+ },
+ "legendes": {
+  "en": "Part 2: Swallowing Air\n\n#bloating #guthealth",
+  "sr": "2. deo: gutanje vazduha\n\n#nadutost #zdravljecreva",
+  "hu": "2. rész: levegőnyelés\n\n#puffadás #bélegészség",
+  "it": "Parte 2: ingoiare aria\n\n#gonfiore #saluteintestinale",
+  "pt-BR": "Parte 2: engolir ar\n\n#inchaço #saudeintestinal",
+  "ro": "Partea 2: înghițirea aerului\n\n#balonare #sanatateintestinala",
+  "el": "Μέρος 2: κατάποση αέρα\n\n#φούσκωμα #υγείαεντέρου"
+ },
+ "musique": {
+  "titre": "Little Things - Adrián Berenguer",
+  "url": "https://www.tiktok.com/music/little-things-6981828410792216577"
+ },
+ "images": {
+  "images/source/7630086589246475540/1.jpg": {
+   "source": "sa slide 1",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7630086589246475540",
+   "slide": 1
+  },
+  "images/source/7630086589246475540/2.jpg": {
+   "source": "sa slide 2",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7630086589246475540",
+   "slide": 2
+  },
+  "images/source/7630086589246475540/3.jpg": {
+   "source": "sa slide 3",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7630086589246475540",
+   "slide": 3
+  },
+  "images/source/7616670308858219796/1.jpg": {
+   "source": "sa couverture « Morning Habits That Prevent Bloating » (son fond nu, sans illustration), vidée de son titre",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7616670308858219796",
+   "slide": 1
+  },
+  "images/source/7630086589246475540/4.jpg": {
+   "source": "sa slide 4",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7630086589246475540",
+   "slide": 4
+  },
+  "images/source/7630086589246475540/5.jpg": {
+   "source": "sa slide 5",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7630086589246475540",
+   "slide": 5
+  }
+ },
+ "notes": "Son « Causes of Gas Bloating (Part 2. Swallowing Air) » (21,3 k vues, 18/04), la suite de df-002 : ses points numérotés 06 à 09, comme les siens. Ses 5 slides au pixel près, son texte retiré sans IA (FSR) et réécrit à ses polices (sa phrase en Open Sans). Un point ajouté au milieu (08, la slide Calyra, celui de df-001) : « Bloated after carb-heavy meals », suivre ses glucides une semaine pour voir un schéma, « I use the Calyra app », sur son fond nu (sa couverture « Morning Habits », sans illustration, vidée de son titre) avec la vraie carte calories et macros de l’appli, libellés traduits. Ses points 08 et 09 renumérotés 09 et 10. Aucune promesse ni conseil médical. 7 langues traduites à la main (16/12).",
+ "slides": [
+  {
+   "image": "images/source/7630086589246475540/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      80,
+      170,
+      920,
+      390
+     ]
+    ],
+    "seuil": 215,
+    "dilate": 7
+   },
+   "texte": {
+    "style": "couverture",
+    "haut": 185,
+    "bas": 570,
+    "titre": {
+     "en": "Causes of Gas Bloating",
+     "sr": "Uzroci nadutosti od gasova",
+     "hu": "A gázos puffadás okai",
+     "it": "Cause del gonfiore da gas",
+     "pt-BR": "Causas do inchaço por gases",
+     "ro": "Cauzele balonării cu gaze",
+     "el": "Αιτίες φουσκώματος από αέρια"
+    },
+    "sous_titre": {
+     "en": "(Part 2. Swallowing Air)",
+     "sr": "(2. deo: gutanje vazduha)",
+     "hu": "(2. rész: levegőnyelés)",
+     "it": "(Parte 2. Ingoiare aria)",
+     "pt-BR": "(Parte 2. Engolir ar)",
+     "ro": "(Partea 2. Înghițirea aerului)",
+     "el": "(Μέρος 2. Κατάποση αέρα)"
+    },
+    "mise": {
+     "taille": 127,
+     "largeur": 900,
+     "pas": 0.95,
+     "taille_sous": 68,
+     "ecart_sous": 0.5,
+     "largeur_sous": 900
+    }
+   },
+   "fond": "images/fond/7630086589246475540/1.jpg"
+  },
+  {
+   "image": "images/source/7630086589246475540/2.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      96,
+      960,
+      366
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 110,
+    "bas": 468,
+    "numero": "06",
+    "titre": {
+     "en": "Carbonated drinks",
+     "sr": "Gazirana pića",
+     "hu": "Szénsavas italok",
+     "it": "Bevande gassate",
+     "pt-BR": "Bebidas com gás",
+     "ro": "Băuturi carbogazoase",
+     "el": "Ανθρακούχα ποτά"
+    },
+    "phrase": {
+     "en": "Already filled with gas bubbles",
+     "sr": "Već su puna mehurića gasa",
+     "hu": "Eleve tele vannak buborékokkal",
+     "it": "Sono già piene di bollicine",
+     "pt-BR": "Já vêm cheias de bolhas de gás",
+     "ro": "Sunt deja pline de bule de gaz",
+     "el": "Είναι ήδη γεμάτα φυσαλίδες αερίου"
+    },
+    "mise": {
+     "titre_haut": 78,
+     "taille_titre": 81,
+     "pas_titre": 1.07,
+     "largeur_titre": 880,
+     "police": "sans",
+     "taille_phrase": 51,
+     "ecart_phrase": 72,
+     "pas_phrase": 70,
+     "largeur_phrase": 900
+    }
+   },
+   "fond": "images/fond/7630086589246475540/2.jpg"
+  },
+  {
+   "image": "images/source/7630086589246475540/3.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      96,
+      960,
+      364
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 110,
+    "bas": 466,
+    "numero": "07",
+    "titre": {
+     "en": "Poorly fitted dentures",
+     "sr": "Loše prilagođena proteza",
+     "hu": "Rosszul illeszkedő műfogsor",
+     "it": "Dentiere che non calzano bene",
+     "pt-BR": "Dentaduras mal ajustadas",
+     "ro": "Proteze dentare nepotrivite",
+     "el": "Οδοντοστοιχίες που δεν εφαρμόζουν"
+    },
+    "phrase": {
+     "en": "Small gaps trap and push air inside",
+     "sr": "Procepi hvataju vazduh i guraju ga unutra",
+     "hu": "A rések levegőt préselnek befelé",
+     "it": "Piccoli spazi spingono dentro aria",
+     "pt-BR": "Folgas empurram ar para dentro",
+     "ro": "Mici spații prind aer și îl împing înăuntru",
+     "el": "Τα κενά σπρώχνουν αέρα μέσα"
+    },
+    "mise": {
+     "titre_haut": 78,
+     "taille_titre": 81,
+     "pas_titre": 1.07,
+     "largeur_titre": 880,
+     "police": "sans",
+     "taille_phrase": 51,
+     "ecart_phrase": 72,
+     "pas_phrase": 70,
+     "largeur_phrase": 900
+    }
+   },
+   "fond": "images/fond/7630086589246475540/3.jpg"
+  },
+  {
+   "image": "images/source/7616670308858219796/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      120,
+      440,
+      840,
+      580
+     ]
+    ],
+    "seuil": 215,
+    "dilate": 7,
+    "vide": true
+   },
+   "texte": {
+    "style": "point",
+    "haut": 110,
+    "bas": 760,
+    "numero": "08",
+    "titre": {
+     "en": "Bloated after carb-heavy meals",
+     "sr": "Nadutost posle mnogo ugljenih hidrata",
+     "hu": "Puffadás szénhidrátdús étkezés után",
+     "it": "Gonfiore dopo pasti ricchi di carboidrati",
+     "pt-BR": "Inchaço depois de muito carboidrato",
+     "ro": "Balonare după mese bogate în carbohidrați",
+     "el": "Φούσκωμα μετά από πολλούς υδατάνθρακες"
+    },
+    "phrase": {
+     "en": "Track your carbs for a week to spot a pattern. I use the Calyra app.",
+     "sr": "Prati ugljene hidrate nedelju dana da uočiš obrazac. Ja koristim aplikaciju Calyra.",
+     "hu": "Kövesd egy hétig a szénhidrátot, hogy lásd, van-e minta. Én a Calyra alkalmazást használom.",
+     "it": "Traccia i carboidrati per una settimana per capire se c’è uno schema. Io uso l’app Calyra.",
+     "pt-BR": "Registre seus carboidratos por uma semana pra ver se tem um padrão. Eu uso o app Calyra.",
+     "ro": "Notează-ți carbohidrații o săptămână ca să vezi dacă apare un tipar. Eu folosesc aplicația Calyra.",
+     "el": "Κατέγραψε τους υδατάνθρακές σου για μια εβδομάδα για να δεις αν υπάρχει μοτίβο. Εγώ χρησιμοποιώ την εφαρμογή Calyra."
+    },
+    "mise": {
+     "titre_haut": 78,
+     "taille_titre": 81,
+     "pas_titre": 1.07,
+     "largeur_titre": 880,
+     "police": "sans",
+     "taille_phrase": 51,
+     "ecart_phrase": 72,
+     "pas_phrase": 70,
+     "largeur_phrase": 880
+    }
+   },
+   "calyra": {
+    "x": 160,
+    "y": 810,
+    "largeur": 760,
+    "carte": {
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     },
+     "ro": {
+      "calories": "Calorii",
+      "proteines": "Proteine",
+      "lipides": "Grăsimi",
+      "glucides": "Carbohidrați"
+     },
+     "el": {
+      "calories": "Θερμίδες",
+      "proteines": "Πρωτεΐνες",
+      "lipides": "Λιπαρά",
+      "glucides": "Υδατάνθρακες"
+     }
+    }
+   },
+   "fond": "images/fond/7616670308858219796/1-vide.jpg"
+  },
+  {
+   "image": "images/source/7630086589246475540/4.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      96,
+      960,
+      426
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 110,
+    "bas": 528,
+    "numero": "09",
+    "titre": {
+     "en": "Drinking from narrow bottle openings",
+     "sr": "Pijenje iz flaša sa uskim grlom",
+     "hu": "Ivás szűk szájú palackból",
+     "it": "Bere da bottiglie col collo stretto",
+     "pt-BR": "Beber de garrafas de bico estreito",
+     "ro": "Băutul din sticle cu gât îngust",
+     "el": "Πίνεις από μπουκάλια με στενό στόμιο"
+    },
+    "phrase": {
+     "en": "Creates suction (more air intake)",
+     "sr": "Stvara usisavanje (više vazduha)",
+     "hu": "Szívóhatást kelt (több levegő)",
+     "it": "Crea un risucchio (più aria)",
+     "pt-BR": "Cria sucção (mais ar)",
+     "ro": "Creează aspirație (mai mult aer)",
+     "el": "Δημιουργεί αναρρόφηση (περισσότερος αέρας)"
+    },
+    "mise": {
+     "titre_haut": 78,
+     "taille_titre": 81,
+     "pas_titre": 1.07,
+     "largeur_titre": 880,
+     "police": "sans",
+     "taille_phrase": 51,
+     "ecart_phrase": 72,
+     "pas_phrase": 70,
+     "largeur_phrase": 900
+    }
+   },
+   "fond": "images/fond/7630086589246475540/4.jpg"
+  },
+  {
+   "image": "images/source/7630086589246475540/5.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      96,
+      960,
+      418
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 110,
+    "bas": 520,
+    "numero": "10",
+    "titre": {
+     "en": "Eating while stressed",
+     "sr": "Jedenje pod stresom",
+     "hu": "Evés stresszesen",
+     "it": "Mangiare sotto stress",
+     "pt-BR": "Comer estressada",
+     "ro": "Mâncatul sub stres",
+     "el": "Τρως με άγχος"
+    },
+    "phrase": {
+     "en": "Shallow breathing = more air swallowed",
+     "sr": "Plitko disanje = više progutanog vazduha",
+     "hu": "Felületes légzés = több lenyelt levegő",
+     "it": "Respiro corto = più aria ingoiata",
+     "pt-BR": "Respiração curta = mais ar engolido",
+     "ro": "Respirație superficială = mai mult aer înghițit",
+     "el": "Ρηχή αναπνοή = περισσότερος αέρας στο στομάχι"
+    },
+    "mise": {
+     "titre_haut": 78,
+     "taille_titre": 81,
+     "pas_titre": 1.07,
+     "largeur_titre": 880,
+     "police": "sans",
+     "taille_phrase": 51,
+     "ecart_phrase": 72,
+     "pas_phrase": 70,
+     "largeur_phrase": 760
+    }
+   },
+   "fond": "images/fond/7630086589246475540/5.jpg"
+  }
+ ]
+}

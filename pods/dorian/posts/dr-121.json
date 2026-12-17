@@ -1,0 +1,200 @@
+{
+ "id": "dr-121",
+ "format": "liste",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7692417963252583700",
+  "vues": 20200,
+  "publie_le": "2026-10-03",
+  "accroche": "5 niche ways to get annoyingly good at learning"
+ },
+ "titre": {
+  "en": "5 niche ways to get annoyingly good at learning",
+  "de": "5 Nischen-Tricks, um nervig gut zu lernen",
+  "it": "5 modi di nicchia per imparare da paura",
+  "tr": "öğrenmede sinir bozucu derecede iyi olmanın 5 niş yolu",
+  "nl": "5 niche manieren om irritant goed te worden in leren"
+ },
+ "legendes": {
+  "en": "#nerd #lockedin #niche #selfimprovement #study",
+  "de": "#nerd #lockedin #nische #lernen",
+  "it": "#nerd #lockedin #nicchia #studio",
+  "tr": "#nerd #lockedin #niş #öğrenme",
+  "nl": "#nerd #lockedin #niche #studeren"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7667704162410400534"
+ },
+ "notes": "Remake du post prouvé de @dorian.frog (« 5 niche ways to get annoyingly good at learning », 20,2 k vues, 03/10) : ses cinq méthodes réécrites (titre, texte noir) ; sa slide d'appli (3e, « make your learning goal-based » avec Wondering) devient l'item Sophia au même endroit (« make learning a daily habit », rien de faux sur l'appli), téléphone « quiz ». Images : le Penseur de la banque et Seedream sans visage. En, de, it, tr, nl.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 niche ways to get annoyingly good at learning",
+    "image": "images/cerveau-39.jpg",
+    "legende": "(save for later)"
+   },
+   "de": {
+    "titre": "5 Nischen-Tricks, um nervig gut zu lernen",
+    "image": "images/cerveau-40.jpg",
+    "legende": "(für später speichern)"
+   },
+   "it": {
+    "titre": "5 modi di nicchia per imparare da paura",
+    "image": "images/cerveau-41.jpg",
+    "legende": "(salvalo per dopo)"
+   },
+   "tr": {
+    "titre": "öğrenmede sinir bozucu derecede iyi olmanın 5 niş yolu",
+    "image": "images/cerveau-42.jpg",
+    "legende": "(sonra için kaydet)"
+   },
+   "nl": {
+    "titre": "5 niche manieren om irritant goed te worden in leren",
+    "image": "images/cerveau-43.jpg",
+    "legende": "(bewaar voor later)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "keep a \"stupid questions\" list",
+    "texte": "whenever something doesn't make sense, write down the question instead of pretending you understand it.\n\ncuriosity gives your brain somewhere to dig.",
+    "image": "images/penseur-bronze.jpg"
+   },
+   "de": {
+    "titre": "führ eine liste mit „dummen fragen“",
+    "texte": "wenn etwas keinen sinn ergibt, schreib die frage auf, statt so zu tun, als hättest du's verstanden.\n\nneugier gibt deinem gehirn einen ort zum graben.",
+    "image": "images/penseur-bronze.jpg"
+   },
+   "it": {
+    "titre": "tieni una lista di \"domande stupide\"",
+    "texte": "quando qualcosa non ha senso, scrivi la domanda invece di fingere di aver capito.\n\nla curiosità dà al cervello un posto dove scavare.",
+    "image": "images/penseur-bronze.jpg"
+   },
+   "tr": {
+    "titre": "\"aptal sorular\" listesi tut",
+    "texte": "bir şey mantıklı gelmediğinde, anlamış gibi yapmak yerine soruyu yaz.\n\nmerak, beynine kazacak bir yer verir.",
+    "image": "images/penseur-bronze.jpg"
+   },
+   "nl": {
+    "titre": "houd een lijst met \"domme vragen\" bij",
+    "texte": "als iets niet klopt, schrijf de vraag op in plaats van te doen alsof je het snapt.\n\nnieuwsgierigheid geeft je brein een plek om te graven.",
+    "image": "images/penseur-bronze.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "use projects",
+    "texte": "want to learn programming? build something.\nwant to learn photography? take photos.\nwant to learn a language? have conversations.\n\nyou learn from experience, not from theorizing.",
+    "image": "images/bureau-globe-laptop.jpg"
+   },
+   "de": {
+    "titre": "lern mit projekten",
+    "texte": "du willst programmieren lernen? bau etwas.\ndu willst fotografieren lernen? mach fotos.\ndu willst eine sprache lernen? führ gespräche.\n\nman lernt aus erfahrung, nicht aus theorie.",
+    "image": "images/bureau-globe-laptop.jpg"
+   },
+   "it": {
+    "titre": "usa i progetti",
+    "texte": "vuoi imparare a programmare? costruisci qualcosa.\nvuoi imparare la fotografia? scatta foto.\nvuoi imparare una lingua? fai conversazione.\n\nsi impara dall'esperienza, non dalla teoria.",
+    "image": "images/bureau-globe-laptop.jpg"
+   },
+   "tr": {
+    "titre": "projelerle öğren",
+    "texte": "programlama mı öğrenmek istiyorsun? bir şey yap.\nfotoğrafçılık mı? fotoğraf çek.\nbir dil mi? sohbet et.\n\ninsan teoriden değil, deneyimden öğrenir.",
+    "image": "images/bureau-globe-laptop.jpg"
+   },
+   "nl": {
+    "titre": "leer met projecten",
+    "texte": "wil je leren programmeren? bouw iets.\nwil je fotografie leren? maak foto's.\nwil je een taal leren? voer gesprekken.\n\nje leert van ervaring, niet van theorie.",
+    "image": "images/bureau-globe-laptop.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "make learning a daily habit",
+    "texte": "most people learn in random bursts. i do one short lesson a day on sophia, written by real professors, then a quiz so it sticks.",
+    "telephone": "quiz"
+   },
+   "de": {
+    "titre": "mach lernen zur täglichen gewohnheit",
+    "texte": "die meisten lernen in zufälligen schüben. ich mache jeden tag eine kurze lektion in sophia, von echten professoren geschrieben, dann ein quiz, damit es hängen bleibt.",
+    "telephone": "quiz"
+   },
+   "it": {
+    "titre": "fai dello studio un'abitudine",
+    "texte": "la maggior parte delle persone impara a raffiche casuali. io faccio una lezione breve al giorno su sophia, scritta da veri professori, poi un quiz così resta.",
+    "telephone": "quiz"
+   },
+   "tr": {
+    "titre": "öğrenmeyi günlük alışkanlık yap",
+    "texte": "çoğu insan rastgele patlamalarla öğrenir. ben her gün sophia'da gerçek profesörlerin yazdığı kısa bir ders yapıyorum, sonra akılda kalsın diye bir quiz.",
+    "telephone": "quiz"
+   },
+   "nl": {
+    "titre": "maak leren een dagelijkse gewoonte",
+    "texte": "de meeste mensen leren in willekeurige vlagen. ik doe elke dag een korte les in sophia, geschreven door echte professoren, en dan een quiz zodat het blijft hangen.",
+    "telephone": "quiz"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "visualize boring info",
+    "texte": "if you need to remember something abstract, make it visual. turn the concept into a stupid story or make the information weird.\n\nyour brain remembers an absurd mental image better than chapter 7 of a textbook.",
+    "image": "images/poisson-ciel.jpg"
+   },
+   "de": {
+    "titre": "mach langweiliges sichtbar",
+    "texte": "wenn du dir etwas abstraktes merken musst, mach es bildlich. mach aus dem konzept eine dumme geschichte oder mach die info absurd.\n\ndein gehirn merkt sich ein absurdes bild besser als kapitel 7 im lehrbuch.",
+    "image": "images/poisson-ciel.jpg"
+   },
+   "it": {
+    "titre": "visualizza le cose noiose",
+    "texte": "se devi ricordare qualcosa di astratto, rendilo visivo. trasforma il concetto in una storia stupida o rendi l'informazione strana.\n\nil cervello ricorda un'immagine assurda meglio del capitolo 7 di un manuale.",
+    "image": "images/poisson-ciel.jpg"
+   },
+   "tr": {
+    "titre": "sıkıcı bilgiyi görselleştir",
+    "texte": "soyut bir şeyi hatırlaman gerekiyorsa onu görsel yap. kavramı saçma bir hikâyeye çevir ya da bilgiyi tuhaflaştır.\n\nbeynin saçma bir görüntüyü ders kitabının 7. bölümünden daha iyi hatırlar.",
+    "image": "images/poisson-ciel.jpg"
+   },
+   "nl": {
+    "titre": "maak saaie info visueel",
+    "texte": "moet je iets abstracts onthouden, maak het beeldend. maak van het concept een dom verhaal of maak de info raar.\n\nje brein onthoudt een absurd beeld beter dan hoofdstuk 7 van een studieboek.",
+    "image": "images/poisson-ciel.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "ask better questions",
+    "texte": "studying economics is boring. asking why a company charges $5 for something that costs $1 to make isn't.\n\nthat one question leads you into pricing, supply and demand, branding and behavioral economics.",
+    "image": "images/loupe-main.jpg"
+   },
+   "de": {
+    "titre": "stell bessere fragen",
+    "texte": "vwl lernen ist langweilig. zu fragen, warum eine firma 5 $ für etwas verlangt, das 1 $ kostet, ist es nicht.\n\ndiese eine frage führt dich zu preisen, angebot und nachfrage, marken und verhaltensökonomie.",
+    "image": "images/loupe-main.jpg"
+   },
+   "it": {
+    "titre": "fai domande migliori",
+    "texte": "studiare economia è noioso. chiedersi perché un'azienda fa pagare 5 $ una cosa che costa 1 $ non lo è.\n\nquella sola domanda ti porta a prezzi, domanda e offerta, branding ed economia comportamentale.",
+    "image": "images/loupe-main.jpg"
+   },
+   "tr": {
+    "titre": "daha iyi sorular sor",
+    "texte": "ekonomi çalışmak sıkıcı. bir şirketin 1 $'a mal olan bir şeyi neden 5 $'a sattığını sormak değil.\n\no tek soru seni fiyatlamaya, arz ve talebe, markalaşmaya ve davranışsal ekonomiye götürür.",
+    "image": "images/loupe-main.jpg"
+   },
+   "nl": {
+    "titre": "stel betere vragen",
+    "texte": "economie studeren is saai. vragen waarom een bedrijf $5 vraagt voor iets dat $1 kost is dat niet.\n\ndie ene vraag brengt je bij prijzen, vraag en aanbod, branding en gedragseconomie.",
+    "image": "images/loupe-main.jpg"
+   }
+  }
+ ]
+}

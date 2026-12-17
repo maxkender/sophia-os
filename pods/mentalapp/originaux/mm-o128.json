@@ -13,7 +13,8 @@
   "cs": "co ti potají zabíjí soustředění, seřazeno #soustredeni #mentalmaxxing #tierlist #produktivita",
   "sk": "čo ti potajomky zabíja sústredenie, zoradené #sustredenie #mentalmaxxing #tierlist #produktivita",
   "lt": "kas slapta žudo tavo dėmesį, surikiuota #demesys #mentalmaxxing #tierlist #produktyvumas",
-  "fi": "mikä salaa tappaa keskittymisesi, järjestyksessä #keskittyminen #mentalmaxxing #tierlist #tuottavuus"
+  "fi": "mikä salaa tappaa keskittymisesi, järjestyksessä #keskittyminen #mentalmaxxing #tierlist #tuottavuus",
+  "el": "τι σκοτώνει κρυφά τη συγκέντρωσή σου, σε κατάταξη #συγκέντρωση #mentalmaxxing #tierlist #παραγωγικότητα"
  },
  "couverture": {
   "mise": "classique",
@@ -35,7 +36,8 @@
    "cs": "co ti potají",
    "sk": "čo ti potajomky",
    "lt": "kas slapta",
-   "fi": "mikä salaa"
+   "fi": "mikä salaa",
+   "el": "τι σκοτώνει κρυφά"
   },
   "gros": {
    "en": "killing",
@@ -46,7 +48,8 @@
    "cs": "zabíjí",
    "sk": "zabíja",
    "lt": "žudo",
-   "fi": "tappaa"
+   "fi": "tappaa",
+   "el": "τη συγκέντρωσή"
   },
   "bas": {
    "en": "your focus",
@@ -57,7 +60,8 @@
    "cs": "soustředění",
    "sk": "sústredenie",
    "lt": "tavo dėmesį",
-   "fi": "keskittymisesi"
+   "fi": "keskittymisesi",
+   "el": "σου"
   },
   "edition": {
    "en": "silent killers edition",
@@ -68,7 +72,8 @@
    "cs": "tiší zabijáci",
    "sk": "tichí zabijaci",
    "lt": "tylieji žudikai",
-   "fi": "hiljaiset tappajat"
+   "fi": "hiljaiset tappajat",
+   "el": "σιωπηλοί δολοφόνοι"
   },
   "par_langue": {
    "pl": {
@@ -166,6 +171,18 @@
      ]
     },
     "mise": "classique"
+   },
+   "el": {
+    "image": {
+     "src": "7691710452002327826/1",
+     "boite": [
+      210,
+      400,
+      660,
+      690
+     ]
+    },
+    "mise": "classique"
    }
   }
  },
@@ -178,7 +195,8 @@
   "cs": "vinen, nebo ne?",
   "sk": "vinný, alebo nie?",
   "lt": "kaltas ar ne?",
-  "fi": "syyllinen vai ei?"
+  "fi": "syyllinen vai ei?",
+  "el": "ένοχο ή όχι;"
  },
  "pied": {
   "en": "what killed your focus today?",
@@ -189,7 +207,8 @@
   "cs": "co ti dnes zabilo soustředění?",
   "sk": "čo ti dnes zabilo sústredenie?",
   "lt": "kas šiandien nužudė tavo dėmesį?",
-  "fi": "mikä tappoi keskittymisesi tänään?"
+  "fi": "mikä tappoi keskittymisesi tänään?",
+  "el": "τι σκότωσε σήμερα τη συγκέντρωσή σου;"
  },
  "rangs": [
   {
@@ -205,7 +224,8 @@
     "cs": "odolné",
     "sk": "odolné",
     "lt": "atsparu",
-    "fi": "pitävä"
+    "fi": "pitävä",
+    "el": "αλώβητη"
    },
    "cases": [
     {
@@ -225,7 +245,8 @@
       "cs": "jeden jasný|cíl",
       "sk": "jeden jasný|cieľ",
       "lt": "vienas aiškus|tikslas",
-      "fi": "yksi selkeä|tavoite"
+      "fi": "yksi selkeä|tavoite",
+      "el": "ένας σαφής|στόχος"
      }
     },
     {
@@ -245,7 +266,8 @@
       "cs": "8 h spánku",
       "sk": "8 h spánku",
       "lt": "8 val. miego",
-      "fi": "8 h unta"
+      "fi": "8 h unta",
+      "el": "8 ώρες ύπνου"
      }
     },
     {
@@ -268,7 +290,8 @@
       "cs": "mobil v jiné|místnosti",
       "sk": "mobil v inej|izbe",
       "lt": "telefonas kitame|kambaryje",
-      "fi": "puhelin toisessa|huoneessa"
+      "fi": "puhelin toisessa|huoneessa",
+      "el": "κινητό σε άλλο|δωμάτιο"
      }
     }
    ]
@@ -286,7 +309,8 @@
     "cs": "neškodné",
     "sk": "neškodné",
     "lt": "nekenksminga",
-    "fi": "harmiton"
+    "fi": "harmiton",
+    "el": "αβλαβές"
    },
    "cases": [
     {
@@ -306,7 +330,8 @@
       "cs": "uklizený|stůl",
       "sk": "uprataný|stôl",
       "lt": "tvarkingas|stalas",
-      "fi": "siisti|pöytä"
+      "fi": "siisti|pöytä",
+      "el": "καθαρό|γραφείο"
      }
     },
     {
@@ -326,7 +351,8 @@
       "cs": "voda",
       "sk": "voda",
       "lt": "vanduo",
-      "fi": "vesi"
+      "fi": "vesi",
+      "el": "νερό"
      }
     },
     {
@@ -346,7 +372,8 @@
       "cs": "ticho",
       "sk": "ticho",
       "lt": "tyla",
-      "fi": "hiljaisuus"
+      "fi": "hiljaisuus",
+      "el": "ησυχία"
      }
     },
     {
@@ -366,7 +393,8 @@
       "cs": "denní|světlo",
       "sk": "denné|svetlo",
       "lt": "dienos|šviesa",
-      "fi": "päivänvalo"
+      "fi": "päivänvalo",
+      "el": "φως|της μέρας"
      }
     }
    ]
@@ -384,7 +412,8 @@
     "cs": "malý únik",
     "sk": "malý únik",
     "lt": "mažas nuotėkis",
-    "fi": "pieni vuoto"
+    "fi": "pieni vuoto",
+    "el": "μικρή διαρροή"
    },
    "cases": [
     {
@@ -404,7 +433,8 @@
       "cs": "hudba|s textem",
       "sk": "hudba|s textom",
       "lt": "muzika|su žodžiais",
-      "fi": "musiikki|sanoilla"
+      "fi": "musiikki|sanoilla",
+      "el": "μουσική|με στίχους"
      }
     },
     {
@@ -424,7 +454,8 @@
       "cs": "dlouhé|šlofíky",
       "sk": "dlhé|šlofíky",
       "lt": "ilgi|pogulio miegai",
-      "fi": "pitkät|päiväunet"
+      "fi": "pitkät|päiväunet",
+      "el": "μεγάλοι|υπνάκοι"
      }
     },
     {
@@ -444,7 +475,8 @@
       "cs": "třetí káva",
       "sk": "tretia káva",
       "lt": "trečia kava",
-      "fi": "kolmas kahvi"
+      "fi": "kolmas kahvi",
+      "el": "τρίτος καφές"
      }
     },
     {
@@ -464,7 +496,8 @@
       "cs": "ujídání",
       "sk": "maškrtenie",
       "lt": "užkandžiavimas",
-      "fi": "napostelu"
+      "fi": "napostelu",
+      "el": "τσιμπολόγημα"
      }
     }
    ]
@@ -482,7 +515,8 @@
     "cs": "velký únik",
     "sk": "veľký únik",
     "lt": "didelis nuotėkis",
-    "fi": "iso vuoto"
+    "fi": "iso vuoto",
+    "el": "μεγάλη διαρροή"
    },
    "cases": [
     {
@@ -502,7 +536,8 @@
       "cs": "cukrový|nával",
       "sk": "cukrový|nával",
       "lt": "cukraus|šuolis",
-      "fi": "sokeri-|piikki"
+      "fi": "sokeri-|piikki",
+      "el": "έκρηξη|ζάχαρης"
      }
     },
     {
@@ -522,7 +557,8 @@
       "cs": "online|nákupy",
       "sk": "online|nákupy",
       "lt": "apsipirkimas|internetu",
-      "fi": "netti-|shoppailu"
+      "fi": "netti-|shoppailu",
+      "el": "online|ψώνια"
      }
     },
     {
@@ -542,7 +578,8 @@
       "cs": "youtube|na pozadí",
       "sk": "youtube|v pozadí",
       "lt": "youtube|fone",
-      "fi": "youtube|taustalla"
+      "fi": "youtube|taustalla",
+      "el": "youtube|στο φόντο"
      }
     },
     {
@@ -562,7 +599,8 @@
       "cs": "notifikace",
       "sk": "notifikácie",
       "lt": "pranešimai",
-      "fi": "ilmoitukset"
+      "fi": "ilmoitukset",
+      "el": "ειδοποιήσεις"
      }
     }
    ]
@@ -580,7 +618,8 @@
     "cs": "soustředění pryč",
     "sk": "sústredenie preč",
     "lt": "dėmesio nebėra",
-    "fi": "keskittyminen poissa"
+    "fi": "keskittyminen poissa",
+    "el": "συγκέντρωση τέλος"
    },
    "cases": [
     {
@@ -600,7 +639,8 @@
       "cs": "skupinové|chaty",
       "sk": "skupinové|chaty",
       "lt": "grupiniai|pokalbiai",
-      "fi": "ryhmächatit"
+      "fi": "ryhmächatit",
+      "el": "ομαδικά|chat"
      }
     },
     {
@@ -620,7 +660,8 @@
       "cs": "„jeden“|zápas",
       "sk": "„jeden“|zápas",
       "lt": "„vienos“|rungtynės",
-      "fi": "”yksi”|peli"
+      "fi": "”yksi”|peli",
+      "el": "«ένα»|παιχνίδι"
      }
     },
     {
@@ -640,7 +681,8 @@
       "cs": "ponocování",
       "sk": "ponocovanie",
       "lt": "vėlyvos naktys",
-      "fi": "myöhäiset|illat"
+      "fi": "myöhäiset|illat",
+      "el": "ξενύχτια"
      }
     },
     {
@@ -660,7 +702,8 @@
       "cs": "seriál|při práci",
       "sk": "seriál|pri práci",
       "lt": "serialas|dirbant",
-      "fi": "sarja|töiden aikana"
+      "fi": "sarja|töiden aikana",
+      "el": "σειρά|ενώ δουλεύεις"
      }
     }
    ]
@@ -679,7 +722,8 @@
    "cs": "zabiják soustředění",
    "sk": "zabijak sústredenia",
    "lt": "dėmesio žudikas",
-   "fi": "keskittymisen tappaja"
+   "fi": "keskittymisen tappaja",
+   "el": "δολοφόνος συγκέντρωσης"
   },
   "cases": [
    {
@@ -699,7 +743,8 @@
      "cs": "nekonečné|reels",
      "sk": "nekonečné|reels",
      "lt": "begaliniai|reels",
-     "fi": "loputtomat|reelsit"
+     "fi": "loputtomat|reelsit",
+     "el": "ατελείωτα|reels"
     }
    },
    {
@@ -719,7 +764,8 @@
      "cs": "doomscrolling",
      "sk": "doomscrolling",
      "lt": "doomscrolling",
-     "fi": "doomscrollaus"
+     "fi": "doomscrollaus",
+     "el": "doomscrolling"
     }
    },
    {
@@ -739,7 +785,8 @@
      "cs": "sázkové|aplikace",
      "sk": "stávkové|aplikácie",
      "lt": "lažybų|programėlės",
-     "fi": "vedonlyönti-|sovellukset"
+     "fi": "vedonlyönti-|sovellukset",
+     "el": "εφαρμογές|στοιχημάτων"
     }
    },
    {
@@ -759,7 +806,8 @@
      "cs": "tvoje volba|(komentář)",
      "sk": "tvoja voľba|(komentár)",
      "lt": "tavo variantas|(komentaras)",
-     "fi": "sinun valintasi|(kommentoi)"
+     "fi": "sinun valintasi|(kommentoi)",
+     "el": "η επιλογή σου|(σχόλιο)"
     }
    }
   ]

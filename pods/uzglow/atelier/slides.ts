@@ -12,7 +12,7 @@
 //     droite (« KIŞIN CİLT BARİYERİ ») : Inter 600 ;
 //   - `serifgras` : son titre à empattements gras (« HORMON , STRES — DÖNGÜSÜNDE », DM Serif Display) ;
 //   - `tiktok` : ses titres de partie droits (« BEYİN DOSTU BESLENME VE HİDRASYON », TikTok Sans
-//     Medium) ; `spartan` : son encadré gris (League Spartan 500) ; `tiktokgras` : le titre de l'article (TikTok Sans SemiBold) ; `tiktokbold` : ses collages « Aralık » (TikTok Sans Bold) ; `figtree`, `poppins5`, `poppins4`, `dejavugras`, `garamond`, `garamondgras`, `didone` : sa compilation « bu yaz için ; glowup » (uz-007) ; `italiana` (Italiana, les lettres qu'il n'a pas en Lexend), `montserrat`, `figtree8`, `figtree5`, `figtree4`, `lexend3`, `garamond4`, `lora6` : sa compilation « glowup » à 1,3 M (uz-008) ; `times` et
+//     Medium) ; `spartan` : son encadré gris (League Spartan 500) ; `tiktokgras` : le titre de l'article (TikTok Sans SemiBold) ; `tiktokbold` : ses collages « Aralık » (TikTok Sans Bold) ; `figtree`, `poppins5`, `poppins4`, `dejavugras`, `garamond`, `garamondgras`, `didone` : sa compilation « bu yaz için ; glowup » (uz-007) ; `italiana` (Italiana, les lettres qu'il n'a pas en Lexend), `montserrat`, `figtree8`, `figtree5`, `figtree4`, `lexend3`, `garamond4`, `lora6` : sa compilation « glowup » à 1,3 M (uz-008) ; `timesgras`, `barlow8`, `source7`, `arimo`, `intergras` : sa compilation à 1,1 M (uz-009) ; `times` et
 //     `arimogras` : la page d'article qu'elle cite (Tinos, Arimo Bold).
 // Une slide du post :
 //   - `image` : SA slide (images/source/<son post>/<n>.jpg), ou `blanc` (son blanc uni, pour la
@@ -63,11 +63,16 @@ GlobalFonts.registerFromPath(P("Figtree-Regular.ttf"), "UzFigtree4");
 GlobalFonts.registerFromPath(P("Lexend-300.ttf"), "UzLexend3");
 GlobalFonts.registerFromPath(P("EBGaramond-400.ttf"), "UzGaramond4");
 GlobalFonts.registerFromPath(P("Lora-600.ttf"), "UzLora6");
+GlobalFonts.registerFromPath(P("LiberationSerif-Bold.ttf"), "UzTimesGras");
+GlobalFonts.registerFromPath(P("BarlowCondensed-800.ttf"), "UzBarlow8");
+GlobalFonts.registerFromPath(P("SourceSans3-700.ttf"), "UzSource7");
+GlobalFonts.registerFromPath(P("Arimo-Regular.ttf"), "UzArimo");
+GlobalFonts.registerFromPath(P("Inter-Bold.ttf"), "UzInterGras");
 GlobalFonts.registerFromPath(P("Tinos-Regular.ttf"), "UzTimes");
 GlobalFonts.registerFromPath(P("Arimo-Bold.ttf"), "UzArimoGras");
 GlobalFonts.registerFromPath(P("Inter-500.ttf"), "Carte");
 GlobalFonts.registerFromPath(P("Inter-700.ttf"), "CarteGras");
-const FAMILLES = { titre: "UzTitre", gras: "UzGras", affiche: "UzAffiche", serif: "UzSerif", etiquette: "UzEtiquette", serifgras: "UzSerifGras", tiktok: "UzTiktok", spartan: "UzSpartan", tiktokgras: "UzTiktokGras", tiktokbold: "UzTiktokBold", figtree: "UzFigtree", poppins5: "UzPoppins5", poppins4: "UzPoppins4", dejavugras: "UzDejavuGras", garamond: "UzGaramond", garamondgras: "UzGaramondGras", didone: "UzDidone", italiana: "UzItaliana, UzLexend3", montserrat: "UzMontserrat", figtree8: "UzFigtree8", figtree5: "UzFigtree5", figtree4: "UzFigtree4", lexend3: "UzLexend3", garamond4: "UzGaramond4", lora6: "UzLora6", times: "UzTimes", arimogras: "UzArimoGras" } as const;
+const FAMILLES = { titre: "UzTitre", gras: "UzGras", affiche: "UzAffiche", serif: "UzSerif", etiquette: "UzEtiquette", serifgras: "UzSerifGras", tiktok: "UzTiktok", spartan: "UzSpartan", tiktokgras: "UzTiktokGras", tiktokbold: "UzTiktokBold", figtree: "UzFigtree", poppins5: "UzPoppins5", poppins4: "UzPoppins4", dejavugras: "UzDejavuGras", garamond: "UzGaramond", garamondgras: "UzGaramondGras", didone: "UzDidone", italiana: "UzItaliana, UzLexend3", montserrat: "UzMontserrat", figtree8: "UzFigtree8", figtree5: "UzFigtree5", figtree4: "UzFigtree4", lexend3: "UzLexend3", garamond4: "UzGaramond4", lora6: "UzLora6", timesgras: "UzTimesGras", barlow8: "UzBarlow8", source7: "UzSource7", arimo: "UzArimo", intergras: "UzInterGras", times: "UzTimes", arimogras: "UzArimoGras" } as const;
 const police = (p: keyof typeof FAMILLES, taille: number) => `${taille}px ${FAMILLES[p]}`;
 
 const NOIR = "#0A0A0A";

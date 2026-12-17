@@ -225,6 +225,48 @@ un natif**, comme les phrases.
 
 ---
 
+## 4. Les @ déjà pris sur TikTok (16/12)
+
+Signalé par Max le 16/12 : beaucoup de @ donnés par l'OS sont déjà pris sur
+TikTok. Le tirage du 08/12 (lot 1) donnait des @ courts, sans nombre une fois
+sur deux, et ne les comparait qu'à nos propres comptes.
+
+**Mesure** (`handles_proposes`, premier @ déclaré par compte) : seules **19 %**
+des recrues des comptes créés depuis le 08/12 ont pu garder le @ donné (13 sur
+70), contre 66 % avant. Par longueur du @ donné :
+
+| Longueur | Gardé tel quel |
+| --- | --- |
+| 5-6 caractères | 0 sur 24 |
+| 7-9 | 24 % |
+| 10-12, avec chiffres | ~65 % |
+| 13 et plus, avec chiffres | ~70 % |
+
+Le tirage du 08/12 donnait 21 % de @ de 5-6 caractères et 36 % de 7-9.
+
+**Ce qui change** :
+
+1. `persona_handle.ts` : un @ fait au moins **10 caractères** (`HANDLE_MIN`),
+   et sous **13 caractères** (`HANDLE_COURT`) il finit toujours par **2 à 4
+   chiffres** (`tirerNombreCourt`). Au-dessus, le nombre reste au hasard. Le
+   tirage donne maintenant ~51 % de @ de 10-12 caractères et ~49 % de 13 et
+   plus ; ~9 % sans chiffre (tous de 13 caractères ou plus).
+2. `persona_dispo.ts` : avant d'être donné, le @ est lu sur sa page TikTok
+   (`profil_tiktok.ts`). Introuvable : il est donné. Pris : un autre est tiré,
+   sans sa racine, au plus 4 lectures. Illisible (TikTok bloque) : il est donné
+   sans relire, puisqu'il suit déjà la règle 1. Pas de lecture quand le compte
+   a déjà un @ (saisi par le HM). Chaque tirage écrit une ligne
+   `[persona] @… : libre | illisible | tous_pris | delai` dans les logs.
+
+**Test du 16/12** (action `ckd` `lire_handle`, depuis Supabase) : 20 @ que les
+recrues n'avaient pas pu prendre, 17 « pris » et 3 illisibles, aucun dit libre
+à tort ; 5 de nos comptes, tous « pris » ; 10 @ inventés, tous libres. Une
+deuxième rafale de 25 lectures juste après : toutes illisibles (TikTok bloque) ;
+5 minutes plus tard, 8 sur 8 de nouveau lisibles.
+
+Limite : une page introuvable ne garantit pas tout à fait que TikTok laisse
+prendre le @ (le @ d'un compte supprimé peut rester réservé un temps).
+
 ## Annexe : le relevé des vrais comptes (08/12)
 
 Relevé Apify du 08/12, 4,84 $ en tout. Pour chaque langue : 4 recherches TikTok de sujets 18-30 ans (études, salle, recettes, couple) depuis le pays, les 20 vidéos les plus commentées (créateurs différents), 30 commentaires par vidéo ; les auteurs des commentaires sont les « vrais comptes ». 150 d'entre eux tirés au hasard sont lus en entier (nom affiché, bio). Un profil sans vidéo ne rend ni nom ni bio : les mesures de nom et de bio portent sur les profils **actifs** (3 vidéos ou plus), les plus proches de nos comptes. « Nous » : nos comptes de la même langue créés depuis le 15/11, hors import Calyra.

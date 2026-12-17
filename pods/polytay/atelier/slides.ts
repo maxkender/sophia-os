@@ -561,9 +561,18 @@ async function couverture(ctx: Ctx, s: Slide, c: TexteCouverture) {
   ctx.font = `${COUV.titre.taille}px "${POLICE.titre}"`;
   const cx = s.titre?.cx ?? COUV.titre.cx;
   const base = s.titre?.base ?? COUV.titre.base;
-  for (const [i, l] of c.titre.split("\n").entries()) {
+  const lignes = c.titre.split("\n");
+  for (const [i, l] of lignes.entries()) {
     if (ctx.measureText(l).width > 2 * Math.min(cx, L - cx)) throw new Error(`couverture : « ${l} » déborde (coupe la ligne ou déplace titre.cx)`);
     ctx.fillText(l, cx, base + i * COUV.titre.pas);
+  }
+  // Sa petite ligne grise sous le titre (« from the alarm to the last page », relevé du 17/12).
+  if (c.sous) {
+    ctx.fillStyle = GRIS;
+    ctx.font = `26px "${POLICE.texte}"`;
+    const sl = couper(ctx, c.sous, 2 * Math.min(cx, L - cx) - 20);
+    if (sl.length > 2) throw new Error("couverture : la ligne grise tient en deux lignes");
+    for (const [i, l] of sl.entries()) ctx.fillText(l, cx, base + (lignes.length - 1) * COUV.titre.pas + 50 + i * 34);
   }
 }
 

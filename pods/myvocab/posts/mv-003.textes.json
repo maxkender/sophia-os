@@ -1,0 +1,245 @@
+{
+ "id": "mv-003",
+ "source": {
+  "tid": "7709034872899194143",
+  "vues": 296800,
+  "publie_le": "2026-11-17",
+  "accroche": "3 simple ways to express yourself better"
+ },
+ "titre": {
+  "en": "3 simple ways to express yourself better",
+  "tr": "Kendini daha iyi ifade etmenin 3 basit yolu",
+  "hu": "3 egyszerű módszer, hogy jobban fejezd ki magad",
+  "pt-BR": "3 jeitos simples de se expressar melhor",
+  "sr": "3 jednostavna načina da se bolje izraziš",
+  "it": "3 modi semplici per esprimerti meglio",
+  "pl": "3 proste sposoby, by lepiej się wyrażać"
+ },
+ "legendes": {
+  "en": "3 simple ways to express yourself better #vocabulary #writing #englishvocabulary #booktok #vocab",
+  "tr": "Kendini daha iyi ifade etmenin 3 basit yolu #vocabulary #writing #englishvocabulary #booktok #vocab",
+  "hu": "3 egyszerű módszer, hogy jobban fejezd ki magad #vocabulary #writing #englishvocabulary #booktok #vocab",
+  "pt-BR": "3 jeitos simples de se expressar melhor #vocabulary #writing #englishvocabulary #booktok #vocab",
+  "sr": "3 jednostavna načina da se bolje izraziš #vocabulary #writing #englishvocabulary #booktok #vocab",
+  "it": "3 modi semplici per esprimerti meglio #vocabulary #writing #englishvocabulary #booktok #vocab",
+  "pl": "3 proste sposoby, by lepiej się wyrażać #vocabulary #writing #englishvocabulary #booktok #vocab"
+ },
+ "musique": {
+  "titre": "Open",
+  "url": "https://www.tiktok.com/music/open-7657677538592294928"
+ },
+ "notes": "Remake de son 296 k (« Words that make you sound INTELLIGENT », format « Instead of saying… », carte verte), même gabarit que mv-002 (atelier/cli-dire.ts). En anglais, ses slides 1 à 4 telles quelles ; ailleurs, un mot soutenu DE la langue par carte. Sa slide 5 (pub MyVocab) devient LA slide Bovary : son texte exact, une capture de Bovary (03_word-detail) dans son téléphone, sa carte App Store refaite.",
+ "couverture": {
+  "quadrillage": true,
+  "couleurMot": "#07a13e"
+ },
+ "couleurs": {
+  "carte": "#93cb95",
+  "essai": "#114b2d",
+  "prononciation": "#193a1a"
+ },
+ "telephone": [
+  77,
+  354,
+  408,
+  881
+ ],
+ "carte": [
+  540,
+  526,
+  385,
+  148
+ ],
+ "ecran": "03_word-detail.jpg",
+ "textes": {
+  "en": {
+   "couverture": "Words that make\nyou sound",
+   "mot": "INTELLIGENT",
+   "titre": "Instead of saying...",
+   "essai": "TRY THIS",
+   "paires": [
+    {
+     "banale": "“You keep avoiding the question.”",
+     "soutenue": "“You’re being evasive.”",
+     "prononciation": "ih-VAY-siv",
+     "definition": "Avoiding clear or direct answers."
+    },
+    {
+     "banale": "“That sounds right, but it isn’t.”",
+     "soutenue": "“That argument is specious.”",
+     "prononciation": "SPEE-shus",
+     "definition": "Sounds convincing, but isn’t true."
+    },
+    {
+     "banale": "“That answer is too simplistic.”",
+     "soutenue": "“That’s a glib response.”",
+     "prononciation": "GLIB",
+     "definition": "Sounds clever, but lacks thought."
+    }
+   ],
+   "pub": "Search “Bovary: Learn New Words”\non the App Store for more!"
+  },
+  "tr": {
+   "couverture": "Seni daha\nzeki gösteren",
+   "mot": "KELİMELER",
+   "titre": "Bunu söylemek yerine...",
+   "essai": "ŞUNU DENE",
+   "paires": [
+    {
+     "banale": "“Sorudan kaçıp duruyorsun.”",
+     "soutenue": "“Çok kaçamak davranıyorsun.”",
+     "prononciation": "ka-ça-MAK",
+     "definition": "Açık ve doğrudan cevap vermekten kaçınan."
+    },
+    {
+     "banale": "“Kulağa doğru geliyor ama değil.”",
+     "soutenue": "“Bu argüman bir safsata.”",
+     "prononciation": "saf-sa-TA",
+     "definition": "İkna edici görünen ama doğru olmayan akıl yürütme."
+    },
+    {
+     "banale": "“Bu cevap fazla basit.”",
+     "soutenue": "“Bu, yüzeysel bir cevap.”",
+     "prononciation": "yü-zey-SEL",
+     "definition": "Zekice görünür ama derinlikten yoksundur."
+    }
+   ],
+   "pub": "Daha fazlası için App Store’da\n“Bovary: Learn New Words” diye arat!"
+  },
+  "hu": {
+   "couverture": "Szavak, amelyektől\núgy hangzol, mint egy",
+   "mot": "ZSENI",
+   "titre": "Ne azt mondd...",
+   "essai": "MONDD INKÁBB",
+   "paires": [
+    {
+     "banale": "„Folyton kerülöd a kérdést.”",
+     "soutenue": "„Kitérő vagy.”",
+     "prononciation": "KI-té-rő",
+     "definition": "Kerüli a világos, egyenes válaszokat."
+    },
+    {
+     "banale": "„Jól hangzik, de nem igaz.”",
+     "soutenue": "„Ez az érv csalóka.”",
+     "prononciation": "CSA-ló-ka",
+     "definition": "Meggyőzőnek tűnik, de nem igaz."
+    },
+    {
+     "banale": "„Ez a válasz túl egyszerű.”",
+     "soutenue": "„Ez felszínes válasz.”",
+     "prononciation": "FEL-szí-nes",
+     "definition": "Okosan hangzik, de nincs mögötte gondolat."
+    }
+   ],
+   "pub": "Keresd a „Bovary: Learn New Words”\nappot az App Store-ban még többért!"
+  },
+  "pt-BR": {
+   "couverture": "Palavras que fazem\nvocê parecer",
+   "mot": "INTELIGENTE",
+   "titre": "Em vez de dizer...",
+   "essai": "TENTE ISTO",
+   "paires": [
+    {
+     "banale": "“Você fica fugindo da pergunta.”",
+     "soutenue": "“Você está sendo evasivo.”",
+     "prononciation": "e-va-SI-vo",
+     "definition": "Que evita respostas claras ou diretas."
+    },
+    {
+     "banale": "“Parece certo, mas não é.”",
+     "soutenue": "“Esse argumento é especioso.”",
+     "prononciation": "es-pe-ci-O-so",
+     "definition": "Parece convincente, mas não é verdadeiro."
+    },
+    {
+     "banale": "“Essa resposta é simplista demais.”",
+     "soutenue": "“Essa é uma resposta leviana.”",
+     "prononciation": "le-vi-A-na",
+     "definition": "Soa esperta, mas falta reflexão."
+    }
+   ],
+   "pub": "Pesquise “Bovary: Learn New Words”\nna App Store para ver mais!"
+  },
+  "sr": {
+   "couverture": "Reči zbog kojih\nzvučiš",
+   "mot": "PAMETNO",
+   "titre": "Umesto da kažeš...",
+   "essai": "PROBAJ OVO",
+   "paires": [
+    {
+     "banale": "„Stalno izbegavaš pitanje.“",
+     "soutenue": "„Odgovaraš uvijeno.“",
+     "prononciation": "U-vi-je-no",
+     "definition": "Izbegava jasne i direktne odgovore."
+    },
+    {
+     "banale": "„Zvuči tačno, ali nije.“",
+     "soutenue": "„Taj argument je varljiv.“",
+     "prononciation": "VAR-ljiv",
+     "definition": "Deluje uverljivo, ali nije istinit."
+    },
+    {
+     "banale": "„Taj odgovor je previše jednostavan.“",
+     "soutenue": "„To je površan odgovor.“",
+     "prononciation": "PO-vr-šan",
+     "definition": "Zvuči pametno, ali mu nedostaje promišljenosti."
+    }
+   ],
+   "pub": "Potraži „Bovary: Learn New Words“\nna App Store-u za još više!"
+  },
+  "it": {
+   "couverture": "Parole che ti fanno\nsembrare",
+   "mot": "INTELLIGENTE",
+   "titre": "Invece di dire...",
+   "essai": "PROVA QUESTO",
+   "paires": [
+    {
+     "banale": "«Continui a evitare la domanda.»",
+     "soutenue": "«Sei evasivo.»",
+     "prononciation": "e-va-SI-vo",
+     "definition": "Che evita risposte chiare o dirette."
+    },
+    {
+     "banale": "«Sembra giusto, ma non lo è.»",
+     "soutenue": "«Questo argomento è specioso.»",
+     "prononciation": "spe-CIO-so",
+     "definition": "Sembra convincente, ma non è vero."
+    },
+    {
+     "banale": "«Questa risposta è troppo semplicistica.»",
+     "soutenue": "«È una risposta superficiale.»",
+     "prononciation": "su-per-fi-CIA-le",
+     "definition": "Sembra brillante, ma manca di riflessione."
+    }
+   ],
+   "pub": "Cerca «Bovary: Learn New Words»\nsull’App Store per scoprirne di più!"
+  },
+  "pl": {
+   "couverture": "Słowa, dzięki którym\nbrzmisz",
+   "mot": "INTELIGENTNIE",
+   "titre": "Zamiast mówić...",
+   "essai": "SPRÓBUJ TEGO",
+   "paires": [
+    {
+     "banale": "„Ciągle unikasz pytania.”",
+     "soutenue": "„Jesteś wymijający.”",
+     "prononciation": "wy-mi-ja-JĄ-cy",
+     "definition": "Unikający jasnych, bezpośrednich odpowiedzi."
+    },
+    {
+     "banale": "„Brzmi dobrze, ale to nieprawda.”",
+     "soutenue": "„Ten argument jest pozorny.”",
+     "prononciation": "po-ZOR-ny",
+     "definition": "Wydaje się przekonujący, ale nie jest prawdziwy."
+    },
+    {
+     "banale": "„Ta odpowiedź jest zbyt uproszczona.”",
+     "soutenue": "„To płytka odpowiedź.”",
+     "prononciation": "PŁYT-ka",
+     "definition": "Brzmi błyskotliwie, ale brak w niej przemyślenia."
+    }
+   ],
+   "pub": "Wyszukaj „Bovary: Learn New Words”\nw App Store, by poznać więcej!"
+  }
+ }
+}

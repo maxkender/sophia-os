@@ -1,0 +1,1209 @@
+{
+ "id": "pa-044",
+ "format": "remake",
+ "qualite": 72,
+ "source": {
+  "url": "https://www.tiktok.com/@gymbratzzzz/photo/7701906263495511310",
+  "vues": 25900,
+  "publie_le": "2026-10-29",
+  "accroche": "your glutes won't grow until you understand how this actually works"
+ },
+ "titre": {
+  "fr": "tes fessiers ne pousseront pas tant que tu n'auras pas compris comment ça marche vraiment",
+  "en": "your glutes won't grow until you understand how this actually works",
+  "hu": "a fenekad nem fog nőni, amíg nem érted, hogyan működik ez valójában",
+  "sr": "tvoji gluteusi neće rasti dok ne shvatiš kako ovo zapravo funkcioniše",
+  "it": "i tuoi glutei non cresceranno finché non capisci come funziona davvero",
+  "ro": "fesierii tăi nu vor crește până nu înțelegi cum funcționează de fapt",
+  "pt-BR": "seu glúteo não vai crescer até você entender como isso realmente funciona"
+ },
+ "legendes": {
+  "fr": "enregistre pour ta prochaine séance fessiers 🍑\n\n#fessiers #muscu #salledesport #gymgirl #pourtoi",
+  "en": "save it for your next glute day 🍑\n\n#gymtok #gymgirl #glutesworkout #girlswholift #gymtipsforbeginner",
+  "hu": "mentsd el a következő fenékedzésedre 🍑\n\n#fenékedzés #edzőterem #gymgirl #fitness #fyp",
+  "sr": "sačuvaj za sledeći trening zadnjice 🍑\n\n#gluteus #teretana #trening #fitnes #fyp",
+  "it": "salvalo per il tuo prossimo allenamento glutei 🍑\n\n#glutei #palestra #allenamento #gymgirl #perte",
+  "ro": "salvează-l pentru următorul antrenament de fesieri 🍑\n\n#fesieri #sala #antrenament #gymgirl #pentrutine",
+  "pt-BR": "salva pro seu próximo treino de glúteo 🍑\n\n#gluteo #academia #treino #gymgirl #fyp"
+ },
+ "musique": {
+  "titre": "Victory Lap",
+  "url": "https://www.tiktok.com/music/victory-lap-7515953206133737488"
+ },
+ "notes": "Remake de @gymbratzzzz (compte modèle) : « your glutes won’t grow until you understand how this actually works » (26 k vues, 3,4 % d’enregistrements, 29/10/2026). SANS IA : ses 5 premières slides au pixel près ; ses textes blancs retirés par retouche FSR (npm run fond) et réécrits dans les 7 langues (TikTok Sans comme le texte de TikTok, Google Sans Flex OFL pour ses pages) ; son étiquette blanche « Glute Minimus » redessinée à la largeur du texte ; ses dessins anatomiques et ses abréviations latines Med / Min / Max gardés. Sa 6e slide (la pub d’une autre appli) n’est pas reprise. Page Calyra ajoutée en 4e, au milieu, dans son style sombre : assez de protéines, et l’appli Calyra estime les calories et les macros d’une photo de l’assiette ; la vraie capture, libellés traduits.",
+ "images": {
+  "images/source/7701906263495511310/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7701906263495511310",
+   "slide": 1
+  },
+  "images/source/7701906263495511310/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7701906263495511310",
+   "slide": 2
+  },
+  "images/source/7701906263495511310/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7701906263495511310",
+   "slide": 3
+  },
+  "images/source/7701906263495511310/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7701906263495511310",
+   "slide": 4
+  },
+  "images/source/7701906263495511310/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7701906263495511310",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7701906263495511310/1.jpg",
+   "retouche": "images/retouche/7701906263495511310/1.jpg",
+   "effacer": [
+    {
+     "zone": [
+      190,
+      846,
+      700,
+      222
+     ],
+     "seuil": 185,
+     "dilate": 6
+    }
+   ],
+   "zones": [
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      110,
+      840,
+      860,
+      230
+     ],
+     "taille": 58,
+     "pas": 1.26
+    }
+   ],
+   "fr": {
+    "q": "tes fessiers ne pousseront pas\ntant que tu n'auras pas compris\ncomment ça marche vraiment"
+   },
+   "en": {
+    "q": "your glutes won't grow\nuntil you understand how\nthis actually works"
+   },
+   "hu": {
+    "q": "a fenekad nem fog nőni,\namíg nem érted, hogyan\nműködik ez valójában"
+   },
+   "sr": {
+    "q": "tvoji gluteusi neće rasti\ndok ne shvatiš kako\novo zapravo funkcioniše"
+   },
+   "it": {
+    "q": "i tuoi glutei non cresceranno\nfinché non capisci come\nfunziona davvero"
+   },
+   "ro": {
+    "q": "fesierii tăi nu vor crește\npână nu înțelegi cum\nfuncționează de fapt"
+   },
+   "pt-BR": {
+    "q": "seu glúteo não vai crescer\naté você entender como\nisso realmente funciona"
+   }
+  },
+  {
+   "image": "images/source/7701906263495511310/2.jpg",
+   "retouche": "images/retouche/7701906263495511310/2.jpg",
+   "effacer": [
+    {
+     "zone": [
+      112,
+      350,
+      840,
+      232
+     ],
+     "seuil": 185,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      368,
+      1220,
+      346,
+      46
+     ],
+     "seuil": 185,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      258,
+      1284,
+      562,
+      80
+     ],
+     "seuil": 185,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      118,
+      1408,
+      345,
+      52
+     ],
+     "seuil": 185,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      118,
+      1468,
+      314,
+      78
+     ],
+     "seuil": 185,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      644,
+      1408,
+      272,
+      48
+     ],
+     "seuil": 185,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      598,
+      1470,
+      332,
+      44
+     ],
+     "seuil": 185,
+     "dilate": 6
+    }
+   ],
+   "zones": [
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      60,
+      346,
+      960,
+      240
+     ],
+     "taille": 46,
+     "pas": 1.3
+    },
+    {
+     "id": "a",
+     "type": "couverture",
+     "box": [
+      260,
+      1216,
+      560,
+      52
+     ],
+     "taille": 36.4,
+     "police": "gsans_gras",
+     "espace": 0,
+     "pas": 1.25,
+     "align": "centre"
+    },
+    {
+     "id": "b",
+     "type": "couverture",
+     "box": [
+      120,
+      1284,
+      840,
+      80
+     ],
+     "taille": 29.0,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.24,
+     "align": "centre"
+    },
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      118,
+      1404,
+      420,
+      56
+     ],
+     "taille": 37.7,
+     "police": "gsans_gras",
+     "espace": 0,
+     "pas": 1.25,
+     "align": "gauche"
+    },
+    {
+     "id": "d",
+     "type": "couverture",
+     "box": [
+      118,
+      1466,
+      440,
+      80
+     ],
+     "taille": 29.2,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.24,
+     "align": "gauche"
+    },
+    {
+     "id": "e",
+     "type": "couverture",
+     "box": [
+      570,
+      1404,
+      420,
+      56
+     ],
+     "taille": 36.6,
+     "police": "gsans_gras",
+     "espace": 0,
+     "pas": 1.25,
+     "align": "centre"
+    },
+    {
+     "id": "f",
+     "type": "couverture",
+     "box": [
+      560,
+      1468,
+      440,
+      44
+     ],
+     "taille": 29.5,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.25,
+     "align": "centre"
+    }
+   ],
+   "fr": {
+    "q": "Si tu veux faire pousser\ntes fessiers, tu dois entraîner\nLES TROIS PARTIES qui les composent…\npas seulement le grand fessier",
+    "a": "Maximus = Volume",
+    "b": "Rondeur et volume du fessier.\nPuissance pour soulever, sprinter, pousser.",
+    "c": "Minimus = Stabilité",
+    "d": "Forme latérale lisse\nImportant pour l'équilibre",
+    "e": "Medius = Galbe",
+    "f": "Haut et côté du fessier"
+   },
+   "en": {
+    "q": "If you want to grow\nyour glutes, you need to train\nALL THREE PART that make them up...\nnot just the glute max",
+    "a": "Maximus = Volume",
+    "b": "Roundness and fullness of the glute.\nPower in lifting, sprinting, thrusts, hinges.",
+    "c": "Minimus = Stability",
+    "d": "Smooth lateral shape\nImportant for balance",
+    "e": "Medius = Shelf",
+    "f": "Upper/side glute shape"
+   },
+   "hu": {
+    "q": "Ha nőni akarod a fenekedet,\nmind a HÁROM RÉSZÉT\nedzened kell, ami alkotja…\nnem csak a nagy farizmot",
+    "a": "Maximus = Volumen",
+    "b": "A fenék kereksége és teltsége.\nErő emeléshez, sprinthez, csípőtoláshoz.",
+    "c": "Minimus = Stabilitás",
+    "d": "Sima oldalsó forma\nFontos az egyensúlyhoz",
+    "e": "Medius = Forma",
+    "f": "Felső és oldalsó forma"
+   },
+   "sr": {
+    "q": "Ako želiš da ti gluteusi rastu,\nmoraš da treniraš SVA TRI DELA\nkoja ih čine…\nne samo veliki gluteus",
+    "a": "Maximus = Volumen",
+    "b": "Oblina i punoća zadnjice.\nSnaga u dizanju, sprintu, potisku kukova.",
+    "c": "Minimus = Stabilnost",
+    "d": "Glatka bočna linija\nVažan za ravnotežu",
+    "e": "Medius = Oblik",
+    "f": "Gornji i bočni oblik"
+   },
+   "it": {
+    "q": "Se vuoi far crescere i glutei,\ndevi allenare TUTTE E TRE\nLE PARTI che li formano…\nnon solo il grande gluteo",
+    "a": "Maximus = Volume",
+    "b": "Rotondità e pienezza del gluteo.\nForza nei sollevamenti, sprint, thrust.",
+    "c": "Minimus = Stabilità",
+    "d": "Forma laterale liscia\nImportante per l'equilibrio",
+    "e": "Medius = Forma",
+    "f": "Forma alta e laterale"
+   },
+   "ro": {
+    "q": "Dacă vrei să-ți crească fesierii,\ntrebuie să antrenezi TOATE CELE\nTREI PĂRȚI care îi formează…\nnu doar fesierul mare",
+    "a": "Maximus = Volum",
+    "b": "Rotunjimea și plinătatea fesierului.\nForță la ridicări, sprint, împingeri.",
+    "c": "Minimus = Stabilitate",
+    "d": "Formă laterală netedă\nImportant pentru echilibru",
+    "e": "Medius = Formă",
+    "f": "Forma de sus și laterală"
+   },
+   "pt-BR": {
+    "q": "Se você quer que o glúteo cresça,\nprecisa treinar AS TRÊS\nPARTES que formam ele…\nnão só o glúteo máximo",
+    "a": "Maximus = Volume",
+    "b": "Arredondado e volume do glúteo.\nForça pra levantar, correr, empurrar.",
+    "c": "Minimus = Estabilidade",
+    "d": "Formato lateral suave\nImportante pro equilíbrio",
+    "e": "Medius = Contorno",
+    "f": "Formato alto e lateral"
+   }
+  },
+  {
+   "image": "images/source/7701906263495511310/3.jpg",
+   "retouche": "images/retouche/7701906263495511310/3.jpg",
+   "effacer": [
+    {
+     "zone": [
+      188,
+      430,
+      700,
+      52
+     ],
+     "seuil": 185,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      124,
+      552,
+      416,
+      60
+     ],
+     "seuil": 185,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      128,
+      662,
+      412,
+      82
+     ],
+     "seuil": 185,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      166,
+      854,
+      368,
+      54
+     ],
+     "seuil": 185,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      166,
+      980,
+      656,
+      254
+     ],
+     "seuil": 185,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      182,
+      1424,
+      450,
+      78
+     ],
+     "seuil": 185,
+     "dilate": 6
+    }
+   ],
+   "zones": [
+    {
+     "id": "a",
+     "type": "couverture",
+     "box": [
+      110,
+      430,
+      860,
+      50
+     ],
+     "taille": 36.2,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.25,
+     "align": "centre"
+    },
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      132,
+      548,
+      490,
+      68
+     ],
+     "taille": 55.5,
+     "police": "gsans_gras",
+     "espace": 0,
+     "pas": 1.25,
+     "align": "gauche"
+    },
+    {
+     "id": "p",
+     "type": "couverture",
+     "box": [
+      136,
+      660,
+      420,
+      86
+     ],
+     "taille": 30.4,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.3,
+     "align": "gauche"
+    },
+    {
+     "id": "b",
+     "type": "couverture",
+     "box": [
+      174,
+      852,
+      450,
+      58
+     ],
+     "taille": 51.4,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.25,
+     "align": "gauche"
+    },
+    {
+     "id": "i",
+     "type": "couverture",
+     "box": [
+      172,
+      978,
+      800,
+      262
+     ],
+     "taille": 51.9,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.3,
+     "align": "gauche"
+    },
+    {
+     "id": "k",
+     "type": "couverture",
+     "box": [
+      150,
+      1424,
+      540,
+      120
+     ],
+     "taille": 29.6,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.25,
+     "align": "centre"
+    }
+   ],
+   "fr": {
+    "a": "(muscle principal pour le volume et la projection)",
+    "t": "Grand fessier",
+    "p": "(crée volume, projection\net puissance)",
+    "b": "Meilleurs exercices :",
+    "i": "• Fente bulgare\n• Squat barre\n• Soulevé roumain (RDL)\n• Hip thrusts",
+    "k": "Conseil : charge lourde, amplitude complète, reps lentes et contrôlées."
+   },
+   "en": {
+    "a": "(main muscle for booty size & projection)",
+    "t": "Glute Maximus",
+    "p": "(creates volume, projection,\nand power)",
+    "b": "Best exercises:",
+    "i": "• Bulgarian Split Squat\n• Back Squat\n• Romanian Deadlift (RDLs)\n• Hip Thrusts",
+    "k": "Training tip: Go heavy, full range\nof motion, slow controlled reps."
+   },
+   "hu": {
+    "a": "(a fő izom a fenék méretéért és kiemeléséért)",
+    "t": "Nagy farizom",
+    "p": "(volument, kiemelést\nés erőt ad)",
+    "b": "Legjobb gyakorlatok:",
+    "i": "• Bolgár guggolás\n• Guggolás rúddal\n• Román felhúzás (RDL)\n• Hip thrust",
+    "k": "Edzéstipp: nehéz súly, teljes mozgástartomány, lassú, kontrollált ismétlések."
+   },
+   "sr": {
+    "a": "(glavni mišić za veličinu i isturenost zadnjice)",
+    "t": "Veliki gluteus",
+    "p": "(daje volumen, isturenost\ni snagu)",
+    "b": "Najbolje vežbe:",
+    "i": "• Bugarski čučanj\n• Čučanj sa šipkom\n• Rumunsko mrtvo (RDL)\n• Hip thrust",
+    "k": "Savet: teško, pun opseg pokreta, spora i kontrolisana ponavljanja."
+   },
+   "it": {
+    "a": "(il muscolo principale per volume e proiezione)",
+    "t": "Grande gluteo",
+    "p": "(crea volume, proiezione\ne potenza)",
+    "b": "Esercizi migliori:",
+    "i": "• Squat bulgaro\n• Back squat\n• Stacco rumeno (RDL)\n• Hip thrust",
+    "k": "Consiglio: carichi pesanti, escursione completa, ripetizioni lente e controllate."
+   },
+   "ro": {
+    "a": "(mușchiul principal pentru mărimea și proiecția fundului)",
+    "t": "Fesierul mare",
+    "p": "(creează volum, proiecție\nși forță)",
+    "b": "Top exerciții:",
+    "i": "• Fandare bulgărească\n• Genuflexiuni cu bara\n• Îndreptări românești (RDL)\n• Hip thrust",
+    "k": "Sfat: greutăți mari, amplitudine completă, repetări lente și controlate."
+   },
+   "pt-BR": {
+    "a": "(músculo principal pro tamanho e projeção do bumbum)",
+    "t": "Glúteo máximo",
+    "p": "(cria volume, projeção\ne força)",
+    "b": "Melhores exercícios:",
+    "i": "• Agachamento búlgaro\n• Agachamento livre\n• Stiff (RDL)\n• Elevação pélvica",
+    "k": "Dica: carga pesada, amplitude completa, repetições lentas e controladas."
+   }
+  },
+  {
+   "fond": "#0E0E0E",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      250,
+      960,
+      150
+     ],
+     "taille": 70,
+     "couleur": "#FFFFFF"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      110,
+      410,
+      860,
+      230
+     ],
+     "taille": 44,
+     "couleur": "#FFFFFF"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      260,
+      690,
+      560,
+      1090
+     ]
+    }
+   ],
+   "fr": {
+    "t": "Et pour qu’ils poussent : assez de protéines",
+    "c": "je prends mon assiette en photo dans l’appli Calyra, elle estime les calories et les macros",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Voir tout",
+     "calcium": "Calcium"
+    }
+   },
+   "en": {
+    "t": "And to make them grow: enough protein",
+    "c": "I snap my plate in the Calyra app and it estimates the calories and macros",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "És hogy nőjenek: elég fehérje",
+    "c": "lefotózom a tányérom a Calyra alkalmazásban, és megbecsüli a kalóriákat és a makrókat",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "A da bi rasli: dovoljno proteina",
+    "c": "slikam tanjir u aplikaciji Calyra i ona proceni kalorije i makroe",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "E per farli crescere: abbastanza proteine",
+    "c": "fotografo il piatto con l’app Calyra e lei stima calorie e macro",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t": "Iar ca să crească: destule proteine",
+    "c": "îmi fotografiez farfuria în aplicația Calyra și ea estimează caloriile și macro-urile",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t": "E pra eles crescerem: proteína suficiente",
+    "c": "tiro foto do prato no app Calyra e ele estima as calorias e os macros",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  },
+  {
+   "image": "images/source/7701906263495511310/4.jpg",
+   "retouche": "images/retouche/7701906263495511310/4.jpg",
+   "effacer": [
+    {
+     "zone": [
+      194,
+      398,
+      694,
+      94
+     ],
+     "seuil": 185,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      140,
+      582,
+      392,
+      64
+     ],
+     "seuil": 185,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      104,
+      686,
+      444,
+      42
+     ],
+     "seuil": 185,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      132,
+      842,
+      356,
+      50
+     ],
+     "seuil": 185,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      132,
+      962,
+      804,
+      246
+     ],
+     "seuil": 185,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      172,
+      1418,
+      528,
+      84
+     ],
+     "seuil": 185,
+     "dilate": 6
+    }
+   ],
+   "zones": [
+    {
+     "id": "a",
+     "type": "couverture",
+     "box": [
+      110,
+      394,
+      860,
+      100
+     ],
+     "taille": 35.5,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.3,
+     "align": "centre"
+    },
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      146,
+      578,
+      460,
+      72
+     ],
+     "taille": 59.0,
+     "police": "gsans_gras",
+     "espace": 0,
+     "pas": 1.25,
+     "align": "gauche"
+    },
+    {
+     "id": "p",
+     "type": "couverture",
+     "box": [
+      112,
+      684,
+      490,
+      46
+     ],
+     "taille": 29.8,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.25,
+     "align": "gauche"
+    },
+    {
+     "id": "b",
+     "type": "couverture",
+     "box": [
+      140,
+      840,
+      460,
+      56
+     ],
+     "taille": 49.8,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.25,
+     "align": "gauche"
+    },
+    {
+     "id": "i",
+     "type": "couverture",
+     "box": [
+      140,
+      960,
+      900,
+      252
+     ],
+     "taille": 50.3,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.27,
+     "align": "gauche"
+    },
+    {
+     "id": "k",
+     "type": "couverture",
+     "box": [
+      178,
+      1418,
+      580,
+      120
+     ],
+     "taille": 31.6,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.25,
+     "align": "gauche"
+    }
+   ],
+   "fr": {
+    "a": "(un galbe rond et rebondi de profil, et aide à stabiliser les mouvements sur une jambe)",
+    "t": "Moyen fessier",
+    "p": "(fessier latéral = largeur et hanches)",
+    "b": "Meilleurs exercices :",
+    "i": "• Step-ups\n• Hyperextensions (fessiers)\n• Fentes statiques\n• Presse à cuisses (focus fessiers)",
+    "k": "Conseil : pousse dans le talon et garde les genoux légèrement ouverts."
+   },
+   "en": {
+    "a": "(round, lifted look from the side and helps\nstabilize single-leg movements)",
+    "t": "Glute Medius",
+    "p": "(side glute = width & hip shape)",
+    "b": "Best exercises:",
+    "i": "• Step-Ups\n• Hyperextensions (glute-focused)\n• Split Squats\n• Leg Press (glute focus)",
+    "k": "Training tip: Push through your heel\nand keep your knees slightly open."
+   },
+   "hu": {
+    "a": "(kerek, feszes forma oldalról, és segít stabilizálni az egylábas mozdulatokat)",
+    "t": "Középső farizom",
+    "p": "(oldalsó far = szélesség és csípőforma)",
+    "b": "Legjobb gyakorlatok:",
+    "i": "• Fellépés\n• Hiperextenzió (farizomra)\n• Helyben kitörés\n• Lábtolás (farizomra)",
+    "k": "Edzéstipp: a sarkadon át tolj, és tartsd kicsit nyitva a térded."
+   },
+   "sr": {
+    "a": "(okrugao, podignut izgled sa strane i pomaže stabilnost u vežbama na jednoj nozi)",
+    "t": "Srednji gluteus",
+    "p": "(bočni gluteus = širina i kukovi)",
+    "b": "Najbolje vežbe:",
+    "i": "• Step up\n• Hiperekstenzije (za gluteus)\n• Split čučanj\n• Leg press (fokus na gluteus)",
+    "k": "Savet: guraj kroz petu i drži kolena blago otvorena."
+   },
+   "it": {
+    "a": "(look rotondo e alto di profilo, e aiuta a stabilizzare i movimenti su una gamba)",
+    "t": "Medio gluteo",
+    "p": "(gluteo laterale = larghezza e fianchi)",
+    "b": "Esercizi migliori:",
+    "i": "• Step-up\n• Iperestensioni (sui glutei)\n• Split squat\n• Leg press (focus glutei)",
+    "k": "Consiglio: spingi col tallone e tieni le ginocchia leggermente aperte."
+   },
+   "ro": {
+    "a": "(aspect rotund și ridicat din profil, ajută la stabilitate în mișcările pe un picior)",
+    "t": "Fesierul mijlociu",
+    "p": "(fesier lateral = lățime și șold)",
+    "b": "Top exerciții:",
+    "i": "• Step-up\n• Hiperextensii (pe fesieri)\n• Fandări pe loc\n• Presa de picioare (pe fesieri)",
+    "k": "Sfat: împinge prin călcâi și ține genunchii ușor deschiși."
+   },
+   "pt-BR": {
+    "a": "(visual redondo e empinado de lado, e ajuda a estabilizar movimentos unilaterais)",
+    "t": "Glúteo médio",
+    "p": "(glúteo lateral = largura e quadril)",
+    "b": "Melhores exercícios:",
+    "i": "• Subida no banco\n• Hiperextensão (foco no glúteo)\n• Afundo\n• Leg press (foco no glúteo)",
+    "k": "Dica: empurre pelo calcanhar e mantenha os joelhos levemente abertos."
+   }
+  },
+  {
+   "image": "images/source/7701906263495511310/5.jpg",
+   "retouche": "images/retouche/7701906263495511310/5.jpg",
+   "effacer": [
+    {
+     "zone": [
+      150,
+      386,
+      780,
+      94
+     ],
+     "seuil": 185,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      110,
+      550,
+      474,
+      110
+     ],
+     "seuil": 0,
+     "dilate": 0
+    },
+    {
+     "zone": [
+      110,
+      676,
+      482,
+      42
+     ],
+     "seuil": 185,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      180,
+      850,
+      340,
+      48
+     ],
+     "seuil": 185,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      180,
+      966,
+      720,
+      350
+     ],
+     "seuil": 185,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      170,
+      1496,
+      540,
+      80
+     ],
+     "seuil": 185,
+     "dilate": 6
+    }
+   ],
+   "zones": [
+    {
+     "id": "a",
+     "type": "couverture",
+     "box": [
+      110,
+      384,
+      860,
+      96
+     ],
+     "taille": 38.3,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.28,
+     "align": "centre"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      150,
+      575,
+      700,
+      62
+     ],
+     "taille": 58.4,
+     "police": "gsans",
+     "espace": 0,
+     "couleur": "#111111",
+     "align": "gauche",
+     "efface": "aucun",
+     "pastille": "#FFFFFF",
+     "pastille_marge": [
+      30,
+      22
+     ],
+     "pastille_rayon": 14
+    },
+    {
+     "id": "p",
+     "type": "couverture",
+     "box": [
+      116,
+      678,
+      500,
+      40
+     ],
+     "taille": 29.4,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.25,
+     "align": "gauche"
+    },
+    {
+     "id": "b",
+     "type": "couverture",
+     "box": [
+      186,
+      848,
+      440,
+      54
+     ],
+     "taille": 47.2,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.25,
+     "align": "gauche"
+    },
+    {
+     "id": "i",
+     "type": "texte",
+     "box": [
+      186,
+      964,
+      760,
+      470
+     ],
+     "taille": 47.4,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.25,
+     "align": "gauche",
+     "couleur": "#FFFFFF",
+     "efface": "aucun",
+     "valign": "haut"
+    },
+    {
+     "id": "k",
+     "type": "couverture",
+     "box": [
+      176,
+      1494,
+      580,
+      120
+     ],
+     "taille": 32.1,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.28,
+     "align": "gauche"
+    }
+   ],
+   "fr": {
+    "a": "(dessine le contour, améliore la connexion esprit-muscle et soutient la stabilité des hanches)",
+    "t": "Petit fessier",
+    "p": "(muscle profond = stabilité et équilibre)",
+    "b": "Meilleurs exercices :",
+    "i": "• Kickbacks à la poulie\n• Kickbacks à quatre pattes lestés\n• Fire hydrants / variantes à quatre pattes\n• Machine d’abduction assise",
+    "k": "Conseil : charge légère, reps lentes et contractions fortes."
+   },
+   "en": {
+    "a": "(shapes the contour, improves mind-muscle\nconnection, and supports hip stability)",
+    "t": "Glute Minimus",
+    "p": "(deep muscle = stability & balance)",
+    "b": "Best exercises:",
+    "i": "• Cable Kickbacks\n• Quadruped Kickbacks with ankle weights\n• Fire Hydrants / quadruped variations\n• Seated Hip Abduction Machine",
+    "k": "Training tip: Light weight, slow reps,\nand strong contractions."
+   },
+   "hu": {
+    "a": "(formálja a kontúrt, javítja az izom-agy kapcsolatot, és segíti a csípő stabilitását)",
+    "t": "Kis farizom",
+    "p": "(mély izom = stabilitás és egyensúly)",
+    "b": "Legjobb gyakorlatok:",
+    "i": "• Kábeles hátrarúgás\n• Négykézláb hátrarúgás bokasúllyal\n• Fire hydrant / négykézláb változatok\n• Ülő csípőtávolító gép",
+    "k": "Edzéstipp: könnyű súly, lassú ismétlések, erős összehúzódások."
+   },
+   "sr": {
+    "a": "(oblikuje konturu, poboljšava vezu uma i mišića i podržava stabilnost kukova)",
+    "t": "Mali gluteus",
+    "p": "(duboki mišić = stabilnost i ravnoteža)",
+    "b": "Najbolje vežbe:",
+    "i": "• Kickback na sajli\n• Kickback na sve četiri sa tegovima\n• Fire hydrant / varijacije na sve četiri\n• Mašina za abdukciju u sedu",
+    "k": "Savet: lak teg, spora ponavljanja i jake kontrakcije."
+   },
+   "it": {
+    "a": "(modella il contorno, migliora la connessione mente-muscolo e sostiene la stabilità dell’anca)",
+    "t": "Piccolo gluteo",
+    "p": "(muscolo profondo = stabilità ed equilibrio)",
+    "b": "Esercizi migliori:",
+    "i": "• Kickback al cavo\n• Kickback a quattro zampe con pesi\n• Fire hydrant / varianti a quattro zampe\n• Abductor machine da seduti",
+    "k": "Consiglio: peso leggero, ripetizioni lente e contrazioni forti."
+   },
+   "ro": {
+    "a": "(modelează conturul, îmbunătățește conexiunea minte-mușchi și susține stabilitatea șoldului)",
+    "t": "Fesierul mic",
+    "p": "(mușchi profund = stabilitate și echilibru)",
+    "b": "Top exerciții:",
+    "i": "• Kickback la cablu\n• Kickback în patru labe cu greutăți\n• Fire hydrants / variante în patru labe\n• Aparat de abducție șezând",
+    "k": "Sfat: greutate mică, repetări lente și contracții puternice."
+   },
+   "pt-BR": {
+    "a": "(desenha o contorno, melhora a conexão mente-músculo e ajuda na estabilidade do quadril)",
+    "t": "Glúteo mínimo",
+    "p": "(músculo profundo = estabilidade e equilíbrio)",
+    "b": "Melhores exercícios:",
+    "i": "• Coice na polia\n• Coice de quatro com caneleira\n• Fire hydrant / variações de quatro\n• Cadeira abdutora",
+    "k": "Dica: carga leve, repetições lentas e contrações fortes."
+   }
+  }
+ ]
+}

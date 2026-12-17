@@ -21,7 +21,18 @@ export interface Proposition extends CandidatSource {
   sujetNom: string | null;
   /** 08/12 (veille 0b) : la fiche de style relevée par l'éclaireur (`sources_candidats.style_profile`), même grille que la Bible. */
   ficheStyle?: FicheStyle | null;
+  /** 18/12 (1122) : le rangeur l'a rangée (Plus tard : pas adaptée), avec sa raison ; rien : un humain, ou personne. */
+  rangeAuto?: RangementAuto | null;
 }
+
+/** 17/12 (Max) : « chaque jour, après le passage de l'éclaireur, tu ranges les posts nouveaux ». Le rangement du rangeur. */
+export interface RangementAuto { rangement: "a_importer" | "prochain_batch" | "plus_tard"; raison: string | null; le: string }
+
+const rangementDe = (l: Record<string, unknown>): RangementAuto | null => {
+  const r = l.rangement_auto;
+  if ((r !== "a_importer" && r !== "prochain_batch" && r !== "plus_tard") || typeof l.rangement_auto_le !== "string") return null;
+  return { rangement: r, raison: typeof l.rangement_auto_raison === "string" ? l.rangement_auto_raison : null, le: l.rangement_auto_le };
+};
 
 /** La fiche telle que la base la rend : un objet, sinon rien. */
 const ficheDe = (v: unknown): FicheStyle | null => (v && typeof v === "object" && !Array.isArray(v) ? (v as FicheStyle) : null);
@@ -29,14 +40,45 @@ const ficheDe = (v: unknown): FicheStyle | null => (v && typeof v === "object" &
 export async function lirePropositions(): Promise<Proposition[]> {
   const { data, error } = await supabase
     .from("sources_candidats")
-    .select("id, handle_tiktok, langue, sorte, label_id, concept, pourquoi, risques, score, chiffres, exemples, piste, statut, raison_refus, note, created_at, sujet_id, style_profile, labels(nom), sources_sujets(sujet)")
+    .select("id, handle_tiktok, langue, sorte, label_id, concept, pourquoi, risques, score, chiffres, exemples, piste, statut, raison_refus, note, created_at, sujet_id, style_profile, rangement_auto, rangement_auto_raison, rangement_auto_le, labels(nom), sources_sujets(sujet)")
     .in("statut", ["propose", "plus_tard"])
     .order("created_at", { ascending: false })
     .limit(2000);
   if (error) throw new Error(error.message);
   type Ligne = Record<string, unknown> & { created_at: string; sujet_id: string | null; labels: { nom: string } | null; sources_sujets: { sujet: string } | null; style_profile?: FicheStyle | null };
   return ((data ?? []) as unknown as Ligne[])
-    .map((l) => ({ ...versCandidat(l), creeLe: l.created_at, labelNom: l.labels?.nom ?? null, sujetId: l.sujet_id ?? null, sujetNom: l.sources_sujets?.sujet ?? null, ficheStyle: ficheDe(l.style_profile) }));
+    .map((l) => ({ ...versCandidat(l), creeLe: l.created_at, labelNom: l.labels?.nom ?? null, sujetId: l.sujet_id ?? null, sujetNom: l.sources_sujets?.sujet ?? null, ficheStyle: ficheDe(l.style_profile), rangeAuto: rangementDe(l) }));
+}
+
+/** Le dernier passage du rangeur (table `sources_rangements`, 1122) : ce qu'il a rangé, et son compte rendu. */
+export interface PassageRangeur { fin: string; cartes: number; aImporter: number; prochainBatch: number; plusTard: number; compteRendu: string | null }
+
+export async function lireDernierRangement(): Promise<PassageRangeur | null> {
+  const { data, error } = await supabase
+    .from("sources_rangements")
+    .select("fin, cartes, a_importer, prochain_batch, plus_tard, compte_rendu")
+    .not("fin", "is", null)
+    .order("debut", { ascending: false })
+    .limit(1)
+    .maybeSingle();
+  if (error) throw new Error(error.message);
+  if (!data) return null;
+  const l = data as { fin: string; cartes: number; a_importer: number; prochain_batch: number; plus_tard: number; compte_rendu: string | null };
+  return { fin: l.fin, cartes: l.cartes, aImporter: l.a_importer, prochainBatch: l.prochain_batch, plusTard: l.plus_tard, compteRendu: l.compte_rendu };
+}
+
+const HEURE_PARIS = new Intl.DateTimeFormat("fr-FR", { timeZone: "Europe/Paris", hour: "numeric", minute: "2-digit" });
+
+/** « Rangement auto du jeudi 18 décembre à 9 h 52 : 14 cartes — 4 dans À importer, 1 en Prochain batch, 9 en Plus tard. » */
+export function phrasePassage(r: PassageRangeur): string {
+  const quand = `Rangement auto du ${jourEnLettres(jourDe(r.fin))} à ${HEURE_PARIS.format(new Date(r.fin)).replace(":", " h ")}`;
+  if (r.cartes === 0) return `${quand} : aucune carte rangée.`;
+  const parts = [
+    r.aImporter > 0 && `${r.aImporter} dans À importer`,
+    r.prochainBatch > 0 && `${r.prochainBatch} en Prochain batch`,
+    r.plusTard > 0 && `${r.plusTard} en Plus tard`,
+  ].filter(Boolean);
+  return `${quand} : ${r.cartes} carte${r.cartes > 1 ? "s" : ""} rangée${r.cartes > 1 ? "s" : ""} — ${parts.join(", ")}.`;
 }
 
 /**

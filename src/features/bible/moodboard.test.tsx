@@ -19,7 +19,7 @@ const src = vi.hoisted(() => ({ lireSources: vi.fn(), leverEssai: vi.fn(async ()
 vi.mock("./sources", async (orig) => ({ ...(await orig<typeof import("./sources")>()), ...src }));
 const prop = vi.hoisted(() => ({
   lirePropositions: vi.fn(), passerDansLaBible: vi.fn(), deciderProposition: vi.fn(), chargerApercus: vi.fn(async () => false),
-  lireCartesDecideesDuSujet: vi.fn(async () => []),
+  lireCartesDecideesDuSujet: vi.fn(async () => []), lireDernierRangement: vi.fn(async () => null),
 }));
 vi.mock("./propositions", async (orig) => ({ ...(await orig<typeof import("./propositions")>()), ...prop }));
 // Le panneau des sujets de recherche (0853) lit la base à part : ici, une file vide.

@@ -9,7 +9,7 @@ import type { TweetVeille } from "./tweets";
 
 const tw = vi.hoisted(() => ({ lireTweets: vi.fn(), deciderTweet: vi.fn() }));
 vi.mock("./tweets", async (orig) => ({ ...(await orig<typeof import("./tweets")>()), ...tw }));
-const pr = vi.hoisted(() => ({ lireCartesDecideesDuSujet: vi.fn() }));
+const pr = vi.hoisted(() => ({ lireCartesDecideesDuSujet: vi.fn(), lireDernierRangement: vi.fn() }));
 vi.mock("./propositions", async (orig) => ({ ...(await orig<typeof import("./propositions")>()), ...pr }));
 
 import { type ActionsProposition, VuePropositions } from "./VuePropositions";
@@ -38,6 +38,7 @@ describe("onglet « Propositions » : fiche de style et Twitter", () => {
     vi.clearAllMocks();
     tw.lireTweets.mockResolvedValue([]);
     tw.deciderTweet.mockResolvedValue(undefined);
+    pr.lireDernierRangement.mockResolvedValue(null);
   });
 
   it("« Fiche de style » sur une proposition qui en a une : le résumé sous la carte, la grille au clic", () => {
@@ -87,6 +88,28 @@ describe("onglet « Propositions » : fiche de style et Twitter", () => {
     rendre([]);
     fireEvent.click(await screen.findByRole("button", { name: /Twitter 0/ }));
     expect(screen.getByText("Aucun tweet pour l'instant.")).toBeInTheDocument();
+  });
+
+  it("18/12 : le dernier passage du rangeur en tête (compte rendu à déplier), et sa raison sur les cartes qu'il a mises à plus tard", async () => {
+    pr.lireDernierRangement.mockResolvedValue({
+      fin: "2026-12-18T08:52:00Z", cartes: 3, aImporter: 2, prochainBatch: 0, plusTard: 1, compteRendu: "18/12 : 3 cartes nouvelles.\nAucune correction.",
+    });
+    const ps = [proposition({
+      id: "b", handle: "de.cote", statut: "plus_tard", sorte: "label", labelId: "L1", labelNom: "male_fit", concept: null,
+      rangeAuto: { rangement: "plus_tard", raison: "Pas adaptée : inactif depuis 4 mois.", le: "2026-12-18T08:52:00Z" },
+    })];
+    rendre(ps, { mise: "plus_tard" });
+    const passage = await screen.findByTestId("dernier-rangement");
+    expect(passage).toHaveTextContent("Rangement auto du vendredi 18 décembre à 9 h 52 : 3 cartes rangées — 2 dans À importer, 1 en Plus tard. Compte rendu");
+    expect(passage).toHaveTextContent("Aucune correction.");
+    expect(screen.getByTestId("range-auto-de.cote")).toHaveTextContent("Rangée par l'agent le 18 déc. : Pas adaptée : inactif depuis 4 mois.");
+  });
+
+  it("sans passage du rangeur : rien en tête, et une carte mise à plus tard par un humain ne dit rien de l'agent", async () => {
+    rendre([proposition({ id: "b", handle: "de.cote", statut: "plus_tard" })], { mise: "plus_tard" });
+    await waitFor(() => expect(pr.lireDernierRangement).toHaveBeenCalled());
+    expect(screen.queryByTestId("dernier-rangement")).toBeNull();
+    expect(screen.queryByTestId("range-auto-de.cote")).toBeNull();
   });
 
   it("11/12 : Sorties → Plus tard ne montre que les cartes mises de côté, sans Twitter ; « Idées → Autre » et le titre du label", () => {

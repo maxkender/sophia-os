@@ -1,0 +1,25 @@
+{
+  "name": "pod-growthjohn",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Podz 76 — remakes de @growthwithjohn2 (listes de « self-improvement » en anglais : « 5 niche things that make people instantly comfortable around you », minuscules en Arial Narrow sur blanc, le texte qui habille une photo, 4:5) pour Bovary, au palier 1 (7 langues) : SES photos au pixel près, ses textes réécrits ; sa slide de pub (son app blocker brainmaxx) devient la slide Bovary, une vraie capture de Bovary dans son cadre.",
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.65"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.4",
+    "typescript": "^7.0.2"
+  },
+  "scripts": {
+    "typecheck": "tsc -p .",
+    "veille": "NODE_USE_ENV_PROXY=1 node atelier/cli-veille.ts",
+    "rendu": "NODE_USE_ENV_PROXY=1 node atelier/cli-rendu.ts",
+    "apercu": "NODE_USE_ENV_PROXY=1 node atelier/cli-rendu.ts",
+    "livrer": "NODE_USE_ENV_PROXY=1 node atelier/cli-livrer.ts",
+    "etat": "NODE_USE_ENV_PROXY=1 node atelier/cli-etat.ts",
+    "boite": "NODE_USE_ENV_PROXY=1 node atelier/cli-boite.ts",
+    "zones": "node atelier/cli-zones.ts",
+    "source": "node atelier/cli-source.ts"
+  }
+}

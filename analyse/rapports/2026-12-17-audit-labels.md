@@ -2,7 +2,7 @@
 
 *17 décembre 2026, vers 12 h. Analyste, lecture seule de la base de prod. Rien n'est appliqué.*
 
-*Mise à jour de fin de journée : le plan de fusion est validé (yellow fermé, podz 4 et 9 arrêtés). Le script est prêt, essayé sur une copie locale, et attend le go : voir « Complément de fin de journée » en bas.*
+*Mise à jour de fin de journée : le plan de fusion est validé et appliqué le 17/12 à 17 h 10 (migration 1120) : yellow fermé, podz 4 et 9 arrêtés. Voir « Complément de fin de journée » en bas.*
 
 **Données.**
 - Dernier relevé de vues : 17/12 à 1 h 59 (heure de Paris). Posts mûrs sans vues : 1,5 %. Âge médian du relevé : 56 h.
@@ -444,13 +444,13 @@ D'accord sur le fond. Concrètement (Max décide ; moteur, ops) :
   - plus si une partie va sur psycho_alpha_male.
 - **L'A/B weird_alpha du 22/12 (P78)** n'est plus un préalable pour yellow : alpha_male est devant dans 16 langues sur 18. Il reste utile pour weird_alpha.
 
-## Complément de fin de journée : le plan validé, prêt à appliquer
+## Complément de fin de journée : le plan validé et appliqué
 
-Plan validé le 17/12 en fin d'après-midi, avec un changement : **les deux podz s'arrêtent**, le 4 (yellow) et le 9 (alpha_male). Le podz 9 fait 2,9 % de posts à 10 k sur 14 jours, presque tout en récolte de vieux contenus, contre 10,5 à 17 % pour les imports d'alpha_male. Rien n'est appliqué : le script attend le go.
+Plan validé le 17/12 en fin d'après-midi, avec un changement : **les deux podz s'arrêtent**, le 4 (yellow) et le 9 (alpha_male). Le podz 9 fait 2,9 % de posts à 10 k sur 14 jours, presque tout en récolte de vieux contenus, contre 10,5 à 17 % pour les imports d'alpha_male. Appliqué le 17/12 à 17 h 10 (heure de Paris) : voir « Appliqué » plus bas.
 
 ### Ce que fait le script
 
-Brouillon : `analyse/outils/audit-labels-2026-12-17/brouillon_1120_fermer_alpha_yellow.sql` (une seule transaction ; il s'arrête sans rien faire si une vérification échoue).
+Brouillon : `analyse/outils/audit-labels-2026-12-17/brouillon_1120_fermer_alpha_yellow.sql` ; version appliquée : `supabase/migrations/1120_fermer_alpha_yellow.sql` (une seule transaction ; il s'arrête sans rien faire si une vérification échoue).
 
 1. **27 contenus passent sur alpha_male, avec leurs familles BLEO** :
    - les 10 gagnants frais des imports yellow ;
@@ -489,12 +489,20 @@ Sur une copie locale des lignes touchées (3 335 contenus, 2 316 familles, 140 c
 - la migration passe, et une deuxième passe ne change rien ;
 - la migration suivie du script de retour (`brouillon_1120_retour.sql`) rend l'état d'avant, sauf le journal des 66 déplacements annulés.
 
-### Après le go
+### Appliqué le 17/12
 
-1. Appliquer la migration, hors créneaux de nuit.
-2. Couper les 2 routines du matin des podz 4 et 9.
-3. PR avec la migration, la pause des 2 podz dans `pods/rythme.json` et le tableau du chef des podz.
-4. Vérifier que les 38 réimports passent, que les comptes ont bougé et que yellow est fermé.
+1. **Migration 1120**, appliquée à 17 h 10 (heure de Paris), en une transaction, vérifiée après coup :
+   - 27 contenus et 14 familles sur alpha_male ; `ce4de436` réunie à `c18907c2`, gagnante ;
+   - podz 4 et 9 fermés (guichet et validation automatique) ;
+   - comptes : 41 sur alpha_male, 25 sur psycho_alpha_male, et yellow retiré à sofia.cultura4148, qui avait déjà alpha_male. Plus aucun compte actif sur yellow ;
+   - yellow fermé pour Sophia, retiré des ouverts forcés ;
+   - king.sokas, stonemag.co et aesthetico7647 importent dans alpha_male ; plus aucune source yellow allumée. Leurs 309 vieux contenus restent sur yellow ;
+   - sauvegarde : 144 lignes dans `sauvegarde_1120_alpha`. Retour arrière : `docs/sql/1120_retour_arriere.sql`.
+2. **Les 2 routines du matin des podz 4 et 9 sont coupées.**
+3. **PR** [maxkender/sophia-os#3455](https://github.com/maxkender/sophia-os/pull/3455), mergée à 17 h 17 : la migration, le retour arrière, et les 2 podz en pause dans `pods/rythme.json` et dans le tableau du chef des podz.
+4. **Les 38 réimports** sont passés en 4 minutes (17 h 10 à 17 h 14) :
+   - 24 sont gardés à la note (pertinence d'environ 70) et continuent (nettoyage, ELO) ;
+   - 14 sont de nouveau refusés (pertinence d'environ 22 : sujets trop loin de la culture générale pour Sophia) : king.sokas 7 sur 19, millyjhino 3 sur 3, fremrag 2 sur 4, daily.geez 1 sur 11, stonemag.co 1 sur 1.
 
 **Comment on saura** :
 - part de 10 k des anciens comptes yellow à 7 et 14 jours (attendu : de 3,6 % vers 8 à 9 %) ;

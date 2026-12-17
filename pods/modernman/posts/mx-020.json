@@ -1,0 +1,1664 @@
+{
+ "id": "mx-020",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@the.modern.man/photo/7702886162834263298",
+  "vues": 33400,
+  "publie_le": "2026-10-31",
+  "accroche": "HOW TO ACTUALLY FIX DARK CIRCLES (Most people treat the wrong type)"
+ },
+ "papier": "images/source/7702886162834263298/papier.jpg",
+ "titre": {
+  "en": "How to actually fix dark circles",
+  "hu": "Így javítsd tényleg a sötét karikákat",
+  "sr": "Kako da stvarno središ podočnjake",
+  "it": "Come sistemare davvero le occhiaie",
+  "pt-BR": "Como resolver de verdade as olheiras",
+  "tr": "Göz altı morlukları nasıl düzeltilir",
+  "de": "So gehst du Augenringe richtig an"
+ },
+ "legendes": {
+  "en": "Match the fix to the type 🗿 #darkcircles #skincare #mensgrooming #glowup #selfimprovement",
+  "hu": "A típushoz igazítsd 🗿 #sotetkarikak #borapolas #ferfiapolas #glowup #onfejlesztes",
+  "sr": "Uskladi rešenje sa tipom 🗿 #podocnjaci #negakoze #muskanega #glowup #samorazvoj",
+  "it": "Adatta il rimedio al tipo 🗿 #occhiaie #skincare #curauomo #glowup #crescitapersonale",
+  "pt-BR": "Combine a solução com o tipo 🗿 #olheiras #skincare #cuidadosmasculinos #glowup #autocuidado",
+  "tr": "Çözümü türe göre seç 🗿 #gözaltımorlukları #ciltbakımı #erkekbakımı #glowup #kişiselgelişim",
+  "de": "Pass die Lösung an den Typ an 🗿 #augenringe #hautpflege #maennerpflege #glowup #selbstverbesserung"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7544814979451521824"
+ },
+ "notes": "Son post du 31/10 (33,4 k vues), 5 slides : couverture, BEFORE | AFTER, WHICH TYPE DO YOU HAVE?, HOW TO FIX IT (3 points), fin. Le point Calyra est AJOUTÉ en 5e, sur son papier recomposé, dans le gabarit de sa slide 4 (« YOUR PLATE », la vraie capture, SANS logo). « Check ferritin » (prise de sang, médical) remplacé par « Cut late salt » ; ses marques (Finacea, The Ordinary) floutées ; son @ de couverture effacé. Ses mots marron et bleu gardés dans leurs couleurs (couleurs « brun » et « bleu » ajoutées à l'atelier).",
+ "images": {
+  "images/source/7702886162834263298/1.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7702886162834263298",
+   "slide": 1
+  },
+  "images/source/7702886162834263298/2.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7702886162834263298",
+   "slide": 2
+  },
+  "images/source/7702886162834263298/3.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7702886162834263298",
+   "slide": 3
+  },
+  "images/source/7702886162834263298/4.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7702886162834263298",
+   "slide": 4
+  },
+  "images/source/7702886162834263298/5.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7702886162834263298",
+   "slide": 5
+  },
+  "images/source/7702886162834263298/papier.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7702886162834263298",
+   "slides": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7702886162834263298/1.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      170,
+      240,
+      750,
+      122
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      170,
+      423,
+      750,
+      122
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      165,
+      606,
+      755,
+      122
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      125,
+      778,
+      830,
+      58
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      460,
+      835,
+      155,
+      58
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      48,
+      1560,
+      322,
+      36
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      246,
+      1000,
+      530
+     ],
+     "taille": 157,
+     "espace": 0.05,
+     "pas": 1.166,
+     "lignes": 3,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      60,
+      784,
+      960,
+      120
+     ],
+     "taille": 47,
+     "espace": 0.07,
+     "pas": 1.21,
+     "lignes": 2,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "HOW TO\nACTUALLY FIX\n*DARK CIRCLES*",
+    "s": "(Most people treat the wrong\ntype)",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍGY JAVÍTSD\nTÉNYLEG A\n*SÖTÉT KARIKÁKAT*",
+    "s": "(A legtöbben rossz típust\nkezelnek)",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO DA STVARNO\nSREDIŠ\n*PODOČNJAKE*",
+    "s": "(Većina leči pogrešan\ntip)",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME SISTEMARE\nDAVVERO LE\n*OCCHIAIE*",
+    "s": "(Quasi tutti trattano il tipo\nsbagliato)",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO RESOLVER\nDE VERDADE AS\n*OLHEIRAS*",
+    "s": "(A maioria trata o tipo\nerrado)",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "GÖZ ALTI\n*MORLUKLARI*\nNASIL DÜZELTİLİR",
+    "s": "(Çoğu kişi yanlış türle\nuğraşıyor)",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SO GEHST DU\n*AUGENRINGE*\nRICHTIG AN",
+    "s": "(Die meisten gehen den falschen\nTyp an)",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7702886162834263298/2.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      35,
+      380,
+      500,
+      150
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      570,
+      390,
+      400,
+      145
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      280,
+      1532,
+      378,
+      56
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "w",
+     "type": "titre",
+     "box": [
+      40,
+      398,
+      480,
+      135
+     ],
+     "taille": 190,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "rouge"
+    },
+    {
+     "id": "r",
+     "type": "titre",
+     "box": [
+      578,
+      398,
+      480,
+      135
+     ],
+     "taille": 190,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      60,
+      1544,
+      592,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.03,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "droite",
+     "couleur": "grisfonce"
+    }
+   ],
+   "en": {
+    "w": "BEFORE",
+    "r": "AFTER",
+    "f": "SLIDE TO LEARN",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "w": "ELŐTTE",
+    "r": "UTÁNA",
+    "f": "LAPOZZ A MEGOLDÁSÉRT",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "w": "PRE",
+    "r": "POSLE",
+    "f": "PREVUCI DA SAZNAŠ",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "w": "PRIMA",
+    "r": "DOPO",
+    "f": "SCORRI PER SCOPRIRLO",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "w": "ANTES",
+    "r": "DEPOIS",
+    "f": "ARRASTE PARA APRENDER",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "w": "ÖNCE",
+    "r": "SONRA",
+    "f": "ÖĞRENMEK İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "w": "VORHER",
+    "r": "NACHHER",
+    "f": "WISCH WEITER ZUM LERNEN",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7702886162834263298/3.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      180,
+      277,
+      720,
+      108
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      285,
+      436,
+      510,
+      108
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      100,
+      1072,
+      880,
+      535
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      130,
+      1640,
+      665,
+      58
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      283,
+      960,
+      300
+     ],
+     "taille": 136,
+     "espace": 0.055,
+     "pas": 1.16,
+     "lignes": 2,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "a",
+     "type": "sous",
+     "box": [
+      60,
+      1086,
+      960,
+      125
+     ],
+     "taille": 47,
+     "espace": 0.1,
+     "pas": 1.234,
+     "lignes": 2,
+     "couleur": "noir",
+     "accent": "brun",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b",
+     "type": "sous",
+     "box": [
+      60,
+      1198,
+      960,
+      130
+     ],
+     "taille": 47,
+     "espace": 0.1,
+     "pas": 1.25,
+     "lignes": 2,
+     "couleur": "noir",
+     "accent": "bleu",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "c",
+     "type": "sous",
+     "box": [
+      60,
+      1318,
+      960,
+      310
+     ],
+     "taille": 47,
+     "espace": 0.1,
+     "pas": 1.277,
+     "lignes": 5,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      110,
+      1646,
+      710,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.025,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "encre"
+    }
+   ],
+   "en": {
+    "t": "WHICH *TYPE* DO\nYOU HAVE?",
+    "a": "Three types.\n*Brown* is pigment.",
+    "b": "*Blue-purple* is thin skin over\nblood vessels.",
+    "c": "Stretch the skin: if the colour\nfades, it's vascular. Tilt your\nhead up: if it vanishes, it's a\n*hollow*.\nThe fix is different for each.",
+    "f": "SLIDE TO SEE HOW TO FIX IT",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "MILYEN *TÍPUSOD*\nVAN?",
+    "a": "Három típus.\nA *barna* pigment.",
+    "b": "A *kék-lila* vékony bőr\naz erek fölött.",
+    "c": "Feszítsd ki a bőrt: ha a szín\nelhalványul, ér. Emeld fel a\nfejed: ha eltűnik, az\n*beesés*.\nMindegyiket másképp kezeld.",
+    "f": "LAPOZZ A MEGOLDÁSÉRT",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KOJI *TIP*\nIMAŠ?",
+    "a": "Tri tipa.\n*Smeđi* je pigment.",
+    "b": "*Plavo-ljubičasti* je tanka\nkoža preko krvnih sudova.",
+    "c": "Zategni kožu: ako boja\nizbledi, to su sudovi. Podigni\nglavu: ako nestane, to je\n*udubljenje*.\nZa svaki je drugačije rešenje.",
+    "f": "PREVUCI DA VIDIŠ REŠENJE",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "CHE *TIPO*\nHAI?",
+    "a": "Tre tipi.\nIl *marrone* è pigmento.",
+    "b": "Il *blu-viola* è pelle sottile\nsopra i vasi.",
+    "c": "Tendi la pelle: se il colore\nsbiadisce, sono i vasi. Alza\nla testa: se sparisce, è un\n*incavo*.\nOgnuno si tratta in modo diverso.",
+    "f": "SCORRI PER LA SOLUZIONE",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "QUAL *TIPO*\nVOCÊ TEM?",
+    "a": "Três tipos.\nO *marrom* é pigmento.",
+    "b": "O *azul-roxo* é pele fina\nsobre os vasos.",
+    "c": "Estique a pele: se a cor\nsome, são vasos. Levante a\ncabeça: se desaparece, é\n*afundamento*.\nCada tipo tem uma solução.",
+    "f": "DESLIZE PARA A SOLUÇÃO",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "SENDE HANGİ\n*TÜR* VAR?",
+    "a": "Üç tür.\n*Kahverengi* pigmenttir.",
+    "b": "*Mavi-mor* damarların\nüstündeki ince deridir.",
+    "c": "Deriyi ger: renk solarsa\ndamardır. Başını kaldır:\nkayboluyorsa\n*çöküklüktür*.\nHer birinin çözümü farklı.",
+    "f": "ÇÖZÜM İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "WELCHEN *TYP*\nHAST DU?",
+    "a": "Drei Typen.\n*Braun* ist Pigment.",
+    "b": "*Blau-lila* ist dünne Haut\nüber Gefäßen.",
+    "c": "Spann die Haut: verblasst die\nFarbe, sind es Gefäße. Kopf\nhoch: verschwindet es, ist es\neine *Mulde*.\nJeder Typ braucht etwas anderes.",
+    "f": "WISCHE FÜR DIE LÖSUNG",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7702886162834263298/4.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      150,
+      280,
+      780,
+      124
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      12,
+      530,
+      725,
+      66
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      45,
+      626,
+      690,
+      182
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      12,
+      883,
+      725,
+      66
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      45,
+      980,
+      690,
+      180
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      12,
+      1235,
+      720,
+      66
+     ]
+    },
+    {
+     "id": "e8",
+     "type": "efface",
+     "box": [
+      45,
+      1334,
+      690,
+      200
+     ]
+    },
+    {
+     "id": "e9",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      285,
+      960,
+      125
+     ],
+     "taille": 163,
+     "espace": 0.045,
+     "lignes": 1,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "fl1",
+     "type": "flou",
+     "box": [
+      795,
+      450,
+      110,
+      320
+     ]
+    },
+    {
+     "id": "fl2",
+     "type": "flou",
+     "box": [
+      805,
+      1380,
+      120,
+      160
+     ]
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      20,
+      545,
+      765,
+      80
+     ],
+     "taille": 57.5,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "brun",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      55,
+      633,
+      680,
+      200
+     ],
+     "taille": 50.5,
+     "pas": 1.3,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      20,
+      898,
+      720,
+      80
+     ],
+     "taille": 57.5,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "bleu",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      55,
+      987,
+      640,
+      200
+     ],
+     "taille": 50.5,
+     "pas": 1.3,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h3",
+     "type": "sous",
+     "box": [
+      20,
+      1250,
+      720,
+      80
+     ],
+     "taille": 57.5,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b3",
+     "type": "corps",
+     "box": [
+      55,
+      1346,
+      680,
+      200
+     ],
+     "taille": 50.5,
+     "pas": 1.35,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "e_btn",
+     "type": "efface",
+     "box": [
+      243,
+      1590,
+      594,
+      108
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "btn",
+     "type": "sous",
+     "box": [
+      252,
+      1595,
+      576,
+      98
+     ],
+     "taille": 42,
+     "espace": 0.03,
+     "pas": 1.25,
+     "lignes": 2,
+     "couleur": "blanc",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "centre",
+     "remplir": false,
+     "souligne": true
+    }
+   ],
+   "en": {
+    "t": "HOW TO *FIX* IT",
+    "btn": "SLIDE FOR YOUR PLATE",
+    "h1": "01 / *Brown*: azelaic acid",
+    "h2": "02 / *Blue*: raise head",
+    "h3": "03 / *Hollow*: retinol",
+    "b1": "10% every night, plus SPF\naround the eye. Rubbing\nand sun darken it",
+    "b2": "Sleep with your head 15cm\nhigher, press a cold spoon on\nfor 2 minutes. Cut late salt",
+    "b3": "3 nights a week on the bone\nedge, never the lid. Crash\ndieting deepens hollows",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍGY *JAVÍTSD*",
+    "btn": "LAPOZZ A TÁNYÉRODÉRT",
+    "h1": "01 / *Barna*: azelainsav",
+    "h2": "02 / *Kék*: emeld a fejed",
+    "h3": "03 / *Beesés*: retinol",
+    "b1": "10% minden este, plusz SPF a szem körül. A dörzsölés és a nap sötétíti",
+    "b2": "Aludj 15 cm-rel magasabb fejjel, nyomj rá hideg kanalat 2 percig. Este kevesebb só",
+    "b3": "Heti 3 este a csontperemre, soha a szemhéjra. A villámfogyókúra mélyíti",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO DA *POPRAVIŠ*",
+    "btn": "PREVUCI ZA SVOJ TANJIR",
+    "h1": "01 / *Smeđi*: azelaična kiselina",
+    "h2": "02 / *Plavi*: glava više",
+    "h3": "03 / *Udubljenje*: retinol",
+    "b1": "10% svako veče, plus SPF oko oka. Trljanje i sunce ga tamne",
+    "b2": "Spavaj s glavom 15 cm više, prisloni hladnu kašiku 2 minuta. Manje soli uveče",
+    "b3": "3 večeri nedeljno na ivicu kosti, nikad na kapak. Nagla dijeta produbljuje udubljenja",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME *SISTEMARLE*",
+    "btn": "SCORRI PER IL TUO PIATTO",
+    "h1": "01 / *Marrone*: acido azelaico",
+    "h2": "02 / *Blu*: testa alta",
+    "h3": "03 / *Incavo*: retinolo",
+    "b1": "10% ogni sera, più SPF intorno all'occhio. Strofinare e sole le scuriscono",
+    "b2": "Dormi con la testa 15 cm più alta, premi un cucchiaio freddo per 2 minuti. Meno sale la sera",
+    "b3": "3 sere a settimana sul bordo dell'osso, mai sulla palpebra. Le diete lampo scavano gli incavi",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO *RESOLVER*",
+    "btn": "ARRASTE PARA O SEU PRATO",
+    "h1": "01 / *Marrom*: ácido azelaico",
+    "h2": "02 / *Azul*: cabeça alta",
+    "h3": "03 / *Fundo*: retinol",
+    "b1": "10% toda noite, mais FPS ao redor do olho. Coçar e sol escurecem",
+    "b2": "Durma com a cabeça 15 cm mais alta, colher gelada por 2 minutos. Menos sal à noite",
+    "b3": "3 noites por semana na borda do osso, nunca na pálpebra. Dieta radical afunda os olhos",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "NASIL *DÜZELTİLİR*",
+    "btn": "TABAĞIN İÇİN KAYDIR",
+    "h1": "01 / *Kahverengi*: azelaik asit",
+    "h2": "02 / *Mavi*: başı yükselt",
+    "h3": "03 / *Çöküklük*: retinol",
+    "b1": "Her gece %10, göz çevresine SPF. Ovalamak ve güneş koyulaştırır",
+    "b2": "Başın 15 cm yüksekte uyu, 2 dakika soğuk kaşık bastır. Akşam tuzu azalt",
+    "b3": "Haftada 3 gece kemik kenarına, asla göz kapağına. Şok diyet çöküklüğü derinleştirir",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SO *PACKST* DU ES AN",
+    "btn": "WISCH WEITER ZU DEINEM TELLER",
+    "h1": "01 / *Braun*: Azelainsäure",
+    "h2": "02 / *Blau*: Kopf hoch",
+    "h3": "03 / *Mulde*: Retinol",
+    "b1": "10% jeden Abend, dazu LSF ums Auge. Reiben und Sonne dunkeln es nach",
+    "b2": "Schlaf mit dem Kopf 15 cm höher, 2 Minuten kalter Löffel. Abends weniger Salz",
+    "b3": "3 Abende pro Woche auf den Knochenrand, nie aufs Lid. Crash-Diäten vertiefen Mulden",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "ajoutee": true,
+   "fond": "images/source/7702886162834263298/papier.jpg",
+   "zones": [
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      285,
+      960,
+      125
+     ],
+     "taille": 163,
+     "espace": 0.045,
+     "lignes": 1,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      20,
+      545,
+      610,
+      80
+     ],
+     "taille": 57.5,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      55,
+      633,
+      580,
+      266
+     ],
+     "taille": 50.5,
+     "pas": 1.3,
+     "lignes": 4,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      20,
+      968,
+      630,
+      80
+     ],
+     "taille": 57.5,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      55,
+      1057,
+      580,
+      463
+     ],
+     "taille": 50.5,
+     "pas": 1.3,
+     "lignes": 7,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      660,
+      470,
+      420,
+      1040
+     ],
+     "rotation": -3
+    },
+    {
+     "id": "pbtn",
+     "type": "piece",
+     "box": [
+      243,
+      1590,
+      594,
+      109
+     ],
+     "de": "images/source/7702886162834263298/4.jpg"
+    },
+    {
+     "id": "e_btn",
+     "type": "efface",
+     "box": [
+      243,
+      1590,
+      594,
+      108
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "btn",
+     "type": "sous",
+     "box": [
+      252,
+      1595,
+      576,
+      98
+     ],
+     "taille": 42,
+     "espace": 0.03,
+     "pas": 1.25,
+     "lignes": 2,
+     "couleur": "blanc",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "centre",
+     "remplir": false,
+     "souligne": true
+    }
+   ],
+   "en": {
+    "t": "YOUR *PLATE*",
+    "h1": "01 / *Steady salt*",
+    "b1": "Salt swings show up as puffy, shadowed eyes. Keep it even, day to day.",
+    "h2": "02 / *Know your plate*",
+    "b2": "I snap my meals in the Calyra app: it estimates the calories, protein, carbs and fat from the photo.",
+    "btn": "SAVE THIS AND START TODAY",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "A *TÁNYÉROD*",
+    "h1": "01 / *Egyenletes só*",
+    "b1": "A só ingadozása duzzadt, árnyékos szemként látszik. Tartsd egyformán, napról napra.",
+    "h2": "02 / *Tudd, mit eszel*",
+    "b2": "Lefotózom az ételeimet a Calyra alkalmazásban: a fotóból megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "btn": "MENTSD EL, ÉS KEZDD EL MA",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "TVOJ *TANJIR*",
+    "h1": "01 / *Ista so*",
+    "b1": "Kad so skače, oči deluju natečeno i tamno. Drži je istom, dan za danom.",
+    "h2": "02 / *Znaj šta jedeš*",
+    "b2": "Slikam obroke u aplikaciji Calyra: sa fotografije procenjuje kalorije, proteine, ugljene hidrate i masti.",
+    "btn": "SAČUVAJ I POČNI DANAS",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "IL TUO *PIATTO*",
+    "h1": "01 / *Sale costante*",
+    "b1": "Gli sbalzi di sale si vedono in occhi gonfi e in ombra. Tienilo uguale, giorno dopo giorno.",
+    "h2": "02 / *Sappi cosa mangi*",
+    "b2": "Fotografo i miei pasti con l'app Calyra: dalla foto stima calorie, proteine, carboidrati e grassi.",
+    "btn": "SALVALO E INIZIA OGGI",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "SEU *PRATO*",
+    "h1": "01 / *Sal constante*",
+    "b1": "Sal que oscila aparece como olhos inchados e sombreados. Mantenha igual, dia após dia.",
+    "h2": "02 / *Saiba o que come*",
+    "b2": "Fotografo minhas refeições no app Calyra: pela foto, ele estima as calorias, proteínas, carboidratos e gorduras.",
+    "btn": "SALVE E COMECE HOJE",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "t": "*TABAĞIN*",
+    "h1": "01 / *Sabit tuz*",
+    "b1": "Tuz inip çıkınca gözler şiş ve gölgeli görünür. Her gün aynı tut.",
+    "h2": "02 / *Tabağını bil*",
+    "b2": "Öğünlerimi Calyra uygulamasıyla fotoğraflıyorum: fotoğraftan kaloriyi, proteini, karbonhidratı ve yağı tahmin ediyor.",
+    "btn": "KAYDET VE BUGÜN BAŞLA",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   },
+   "de": {
+    "t": "DEIN *TELLER*",
+    "h1": "01 / *Gleiches Salz*",
+    "b1": "Schwankendes Salz zeigt sich als geschwollene, dunkle Augen. Halte es gleich, Tag für Tag.",
+    "h2": "02 / *Dein Teller*",
+    "b2": "Ich fotografiere meine Mahlzeiten mit der Calyra-App: Sie schätzt anhand des Fotos Kalorien, Protein, Kohlenhydrate und Fett.",
+    "btn": "SPEICHERN UND HEUTE STARTEN",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER",
+    "carte": {
+     "mois": "Februar 2026",
+     "jours": [
+      "MO",
+      "DI",
+      "MI",
+      "DO",
+      "FR",
+      "SA",
+      "SO"
+     ],
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate",
+     "micronutriments": "Mikronährstoffe",
+     "voir_tout": "Alle",
+     "calcium": "Calcium"
+    }
+   }
+  },
+  {
+   "image": "images/source/7702886162834263298/5.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      150,
+      618,
+      775,
+      108
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      255,
+      777,
+      565,
+      118
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      190,
+      936,
+      695,
+      108
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      135,
+      1174,
+      795,
+      125
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      130,
+      1421,
+      818,
+      250
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      624,
+      960,
+      480
+     ],
+     "taille": 136,
+     "espace": 0.01,
+     "pas": 1.17,
+     "lignes": 3,
+     "valign": "haut"
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      80,
+      1180,
+      920,
+      130
+     ],
+     "taille": 40,
+     "espace": 0.08,
+     "pas": 1.75,
+     "lignes": 2,
+     "couleur": "rouge",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "fo",
+     "type": "sous",
+     "box": [
+      100,
+      1475,
+      880,
+      200
+     ],
+     "taille": 56,
+     "espace": 0.07,
+     "pas": 1.7,
+     "lignes": 2,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "MATCH THE FIX TO\nTHE TYPE, OR\nNOTHING WORKS",
+    "r": "(SAVE THIS, THEN CHECK YOURS\nIN DAYLIGHT TOMORROW)",
+    "fo": "FOLLOW\n*FOR MORE*",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "IGAZÍTSD A\nTÍPUSHOZ, KÜLÖNBEN\nSEMMI SEM HAT",
+    "r": "(MENTSD EL, ÉS HOLNAP NÉZD\nMEG A TIÉD NAPPALI FÉNYBEN)",
+    "fo": "KÖVESS\n*TÖBBÉRT*",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "USKLADI REŠENJE\nSA TIPOM, ILI\nNIŠTA NE RADI",
+    "r": "(SAČUVAJ, PA SUTRA PROVERI\nSVOJE NA DNEVNOM SVETLU)",
+    "fo": "ZAPRATI\n*ZA JOŠ*",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "ADATTA IL RIMEDIO\nAL TIPO, O NON\nFUNZIONA NIENTE",
+    "r": "(SALVALO, POI DOMANI GUARDA\nI TUOI ALLA LUCE DEL GIORNO)",
+    "fo": "SEGUI\n*PER ALTRO*",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMBINE A SOLUÇÃO\nCOM O TIPO, OU\nNADA FUNCIONA",
+    "r": "(SALVE E AMANHÃ CONFIRA\nAS SUAS NA LUZ DO DIA)",
+    "fo": "SIGA\n*PARA MAIS*",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "ÇÖZÜMÜ TÜRE\nGÖRE SEÇ, YOKSA\nHİÇBİR ŞEY İŞLEMEZ",
+    "r": "(KAYDET, YARIN GÜN IŞIĞINDA\nKENDİNİNKİNE BAK)",
+    "fo": "DAHA FAZLASI İÇİN\n*TAKİP ET*",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "PASS DIE LÖSUNG\nAN DEN TYP AN,\nSONST WIRKT NICHTS",
+    "r": "(SPEICHERN, DANN MORGEN BEI\nTAGESLICHT DEINE PRÜFEN)",
+    "fo": "FOLG MIR\n*FÜR MEHR*",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  }
+ ]
+}

@@ -22,6 +22,18 @@
 //   « Télécharge Bovary »), son texte en Nunito, son badge App Store (Bovary
 //   n'est que sur l'App Store : son badge Google Play n'est pas repris).
 //
+// Son format « carte » (ajouté le 17/12, ses posts « Les 5 plus beaux mots »
+// et la série depuis le 03/12) :
+// - `carte` : l'œuvre en couleur, adoucie (son traitement clair), et dessus SA
+//   carte crème liserée de bleu : le label « MOT », sa pastille bleue au livre
+//   ouvert, le mot en Cormorant Garamond aux lettres de couleurs, la nature en
+//   italique doré, la définition en Nunito alignée à gauche, la citation en
+//   italique centrée, le mot de la citation (entre crochets) plus foncé ;
+// - `traitement: "clair"` sur une couverture : son fond en couleur adoucie
+//   (ses couvertures de ce format) au lieu du sépia assombri ;
+// - `mise: "serree"` sur la slide `app` : SA pub de ce format (le titre, le
+//   bouton juste dessous, le texte, puis les badges), resserrée vers le haut.
+//
 // Sur chaque slide sauf la pub, en haut à droite, SA marque (son cygne et
 // « Swann ») devient celle de Bovary : son icône et « Bovary ».
 //
@@ -49,7 +61,11 @@ export type TexteCouverture = { titre: string };
 export type TexteMot = { mot: string; nature: string; def: string; cit: string };
 export type TexteApp = { titre: string; bouton: string; corps: string };
 export type Slide = {
-  type: "couverture" | "mot" | "app";
+  type: "couverture" | "mot" | "carte" | "app";
+  /** Couverture du format « carte » : le fond en couleur adoucie. */
+  traitement?: "clair";
+  /** Slide `app` du format « carte » : sa mise en page resserrée. */
+  mise?: "serree";
   /** Le fond (images/fonds/met-<objet>.jpg, `npm run fond`) ; pas pour `app`. */
   fond?: string;
   /** Les textes, par langue. */
@@ -85,7 +101,7 @@ export const BADGE: Record<string, { haut: string; bas: string }> = {
   pl: { haut: "Pobierz z", bas: "App Store" },
 };
 
-const CHAMPS = { couverture: ["titre"], mot: ["mot", "nature", "def", "cit"], app: ["titre", "bouton", "corps"] } as const;
+const CHAMPS = { couverture: ["titre"], mot: ["mot", "nature", "def", "cit"], carte: ["mot", "nature", "def", "cit"], app: ["titre", "bouton", "corps"] } as const;
 
 export function lirePost(id: string): Post {
   return JSON.parse(readFileSync(join(RACINE, "posts", `${id}.json`), "utf8")) as Post;
@@ -250,6 +266,18 @@ function sepia(ctx: SKRSContext2D) {
   }
   ctx.putImageData(d, 0, 0);
 }
+/** Son traitement du format « carte » : l'œuvre en couleur, désaturée d'un tiers et adoucie vers son papier (≈ #BAA896, mesuré sur ses slides). */
+function clair(ctx: SKRSContext2D) {
+  const d = ctx.getImageData(0, 0, L, H);
+  const p = d.data;
+  for (let i = 0; i < p.length; i += 4) {
+    const g = 0.299 * p[i] + 0.587 * p[i + 1] + 0.114 * p[i + 2];
+    p[i] = 4 + 0.8 * (g + 0.68 * (p[i] - g));
+    p[i + 1] = 2 + 0.76 * (g + 0.68 * (p[i + 1] - g));
+    p[i + 2] = 0.72 * (g + 0.68 * (p[i + 2] - g));
+  }
+  ctx.putImageData(d, 0, 0);
+}
 function rectArrondi(ctx: SKRSContext2D, x: number, y: number, l: number, h: number, r: number) {
   ctx.beginPath();
   ctx.moveTo(x + r, y);
@@ -342,6 +370,118 @@ function mot(ctx: SKRSContext2D, t: TexteMot, langue: string, quoi: string) {
   ctx.restore();
 }
 
+// ——— Son format « carte » ———
+
+/** Son label « MOT » en haut de la carte, dans la langue. */
+export const ETIQUETTE: Record<string, string> = { en: "WORD", tr: "KELİME", hu: "SZÓ", "pt-BR": "PALAVRA", sr: "REČ", it: "PAROLA", pl: "SŁOWO", fr: "MOT" };
+/** Les couleurs des lettres de son mot (relevées lettre à lettre sur ses cartes), dans l'ordre. */
+const LETTRES = ["#1A2E6B", "#6E9BC8", "#D2823E", "#7E5DA6", "#4F8A55", "#D2823E", "#C8606A", "#4F8A55"];
+/** Écrit une ligne dont les passages entre crochets prennent un autre style ; `x` = début (gauche) ou centre. */
+function ecrireRiche(ctx: SKRSContext2D, l: Ligne, s: Style, sFort: Style, x: number, centre: boolean, base: number, couleur: string, couleurFort: string) {
+  const ms = morceaux(l);
+  const larg = ms.map((m) => mesure(ctx, m.t, m.b ? sFort : s));
+  let cx = centre ? x - larg.reduce((a, b) => a + b, 0) / 2 : x;
+  ctx.textBaseline = "alphabetic";
+  ctx.textAlign = "left";
+  ms.forEach((m, i) => {
+    regler(ctx, m.b ? sFort : s);
+    ctx.fillStyle = m.b ? couleurFort : couleur;
+    ctx.fillText(m.t, cx, base);
+    cx += larg[i];
+  });
+  ctx.letterSpacing = "0px";
+}
+/**
+ * Sa carte (mesurée sur ses slides, 1080 × 1350) : 690 × 1038 en (195, 284),
+ * coins de 48, liseré bleu de 13 px, fond #F8F5EE, ombre portée ; « MOT » en
+ * Montserrat 600 (23 px, espacé de 0,2 em) en (254, 381) ; sa pastille bleue
+ * (rayon 35) au centre (793, 374) ; le mot en Cormorant Garamond 500 (143 px
+ * au plus, 580 px de large au plus) centré, ligne 557 ; la nature en Nunito
+ * italique doré (30 px) en (257, 793) ; la définition en Nunito 400 (38 px,
+ * pas de 52, 566 px) dès 851 ; la citation en Nunito italique (32 px, pas de
+ * 47, 520 px) centrée, 97 px sous la définition.
+ */
+function carte(ctx: SKRSContext2D, t: TexteMot, langue: string, quoi: string) {
+  const X = 195, Y = 284, W = 690, Hc = 1038;
+  ctx.save();
+  ctx.shadowColor = "rgba(20,14,8,0.45)";
+  ctx.shadowBlur = 48;
+  ctx.shadowOffsetY = 12;
+  rectArrondi(ctx, X, Y, W, Hc, 48);
+  ctx.fillStyle = BLEU;
+  ctx.fill();
+  ctx.restore();
+  rectArrondi(ctx, X + 13, Y + 13, W - 26, Hc - 26, 36);
+  ctx.fillStyle = "#F8F5EE";
+  ctx.fill();
+  // « MOT ».
+  ctx.fillStyle = "#1C1914";
+  regler(ctx, { police: "semi", taille: 23, espacement: 0.2 });
+  ctx.textAlign = "left";
+  const etiquette = ETIQUETTE[langue];
+  if (!etiquette) throw new Error(`${langue} : pas de label « MOT » (ETIQUETTE de slides.ts)`);
+  ctx.fillText(etiquette, 254, 381);
+  ctx.letterSpacing = "0px";
+  // Sa pastille : un livre ouvert blanc sur un rond bleu.
+  ctx.beginPath();
+  ctx.arc(793, 374, 35, 0, Math.PI * 2);
+  ctx.fillStyle = BLEU;
+  ctx.fill();
+  ctx.save();
+  ctx.strokeStyle = "#FFFFFF";
+  ctx.lineWidth = 3.2;
+  ctx.lineJoin = "round";
+  ctx.beginPath();
+  ctx.moveTo(793, 364); ctx.quadraticCurveTo(785, 359, 777, 361); ctx.lineTo(777, 387); ctx.quadraticCurveTo(785, 385, 793, 390); ctx.closePath();
+  ctx.moveTo(793, 364); ctx.quadraticCurveTo(801, 359, 809, 361); ctx.lineTo(809, 387); ctx.quadraticCurveTo(801, 385, 793, 390); ctx.closePath();
+  ctx.stroke();
+  ctx.restore();
+  // Le mot, lettre à lettre, en couleurs, resserré comme le sien (85 % de la chasse).
+  const SERRE = 0.85;
+  if (t.mot.includes("[") || t.mot.includes("\n")) throw new Error(`${quoi} (mot) : pas de crochets ni de retour dans le mot`);
+  let k = 1;
+  const sM = (): Style => ({ police: "titre", taille: 143 * k });
+  while (mesure(ctx, t.mot, sM()) * SERRE > 580 && k > 0.55) k -= 0.01;
+  if (mesure(ctx, t.mot, sM()) * SERRE > 580) throw new Error(`${quoi} (mot) : « ${t.mot} » trop long pour sa carte`);
+  regler(ctx, sM());
+  ctx.save();
+  ctx.translate(540, 557);
+  ctx.scale(SERRE, 1);
+  let x = -mesure(ctx, t.mot, sM()) / 2;
+  let i = 0;
+  for (const c of t.mot) {
+    ctx.fillStyle = LETTRES[i % LETTRES.length];
+    ctx.fillText(c, x, 0);
+    x += ctx.measureText(c).width;
+    if (c !== " ") i++;
+  }
+  ctx.restore();
+  // La nature.
+  const sN: Style = { police: "italique", taille: 30 };
+  if (mesure(ctx, t.nature, sN) > 566) throw new Error(`${quoi} (nature) : trop longue`);
+  regler(ctx, sN);
+  ctx.fillStyle = "#7A6320";
+  ctx.fillText(t.nature, 257, 793);
+  // La définition, à gauche.
+  const sD: Style = { police: "texte", taille: 38 };
+  const d = couper(ctx, t.def, sD, 566);
+  if (d.length > 5) throw new Error(`${quoi} (définition) : plus de 5 lignes : raccourcis-la`);
+  d.forEach((l, j) => ecrireRiche(ctx, l, sD, sD, 257, false, 851 + j * 52, "#1F1C17", "#1F1C17"));
+  // La citation, centrée, équilibrée comme la sienne.
+  const sC: Style = { police: "italique", taille: 32 };
+  const sCf: Style = { police: "italiqueGras", taille: 32 };
+  const c = ajuster(ctx, t.cit, { ...sC }, 520, 4, `${quoi} (citation)`);
+  if (c.k < 1) throw new Error(`${quoi} (citation) : trop longue pour sa carte : raccourcis-la`);
+  const b0 = 851 + (d.length - 1) * 52 + 97;
+  if (b0 + (c.lignes.length - 1) * 47 > Y + Hc - 70) throw new Error(`${quoi} : trop de texte pour sa carte`);
+  c.lignes.forEach((l, j) => ecrireRiche(ctx, l, sC, sCf, 540, true, b0 + j * 47, "#3D3A35", "#1F1C17"));
+  // Son point gris en bas à droite de la carte.
+  ctx.beginPath();
+  ctx.arc(X + W - 60, Y + Hc - 52, 5, 0, Math.PI * 2);
+  ctx.fillStyle = "#B9B4AB";
+  ctx.fill();
+}
+
 /** Son dégradé bleu : clair vers (330, 280), sombre aux bords (mesuré en 6 points de sa slide). */
 function degrade(ctx: SKRSContext2D) {
   const g = ctx.createRadialGradient(330, 280, 0, 330, 280, 1100);
@@ -392,7 +532,8 @@ async function badge(ctx: SKRSContext2D, y: number, langue: string) {
  * en Nunito 800 (40,2 px, pas de 52, première ligne 811, coupé à 620 px) ; un
  * badge App Store au milieu de la place de ses deux badges.
  */
-async function app(ctx: SKRSContext2D, t: TexteApp, langue: string, quoi: string) {
+async function app(ctx: SKRSContext2D, t: TexteApp, langue: string, quoi: string, serree = false) {
+  if (serree) return appSerree(ctx, t, langue, quoi);
   degrade(ctx);
   await icone(ctx, 476, 113, 128);
   ctx.save();
@@ -420,6 +561,40 @@ async function app(ctx: SKRSContext2D, t: TexteApp, langue: string, quoi: string
   await badge(ctx, yBadge, langue);
 }
 
+/**
+ * Sa pub du format « carte » (« Tu veux découvrir plus de cartes ? »,
+ * « Alors, combien sur 5 ? ») : l'icône (128 px en 113) ; le titre en
+ * Cormorant Garamond 500 (100,5 px, pas de 100, dernière ligne sur 475) ; le
+ * bouton crème juste dessous (97 px en 538, texte ligne 604) ; le texte en
+ * Nunito 800 (40,2 px, pas de 52) dès 707 ; un badge App Store au milieu de la
+ * place de ses deux badges (880 à 1195).
+ */
+async function appSerree(ctx: SKRSContext2D, t: TexteApp, langue: string, quoi: string) {
+  degrade(ctx);
+  await icone(ctx, 476, 113, 128);
+  ctx.save();
+  const sT: Style = { police: "titre", taille: 100.5 };
+  const ti = ajuster(ctx, t.titre, sT, 860, 2, `${quoi} (titre)`);
+  const pas = 100 * ti.k;
+  ti.lignes.forEach((l, i) => ecrireLigne(ctx, l, { ...sT, taille: sT.taille * ti.k }, 540, 475 - (ti.lignes.length - 1 - i) * pas, "#F8F6F2"));
+  const sB: Style = { police: "extra", taille: 60.2 };
+  const bo = ajuster(ctx, t.bouton, sB, 900, 1, `${quoi} (bouton)`);
+  const tb = { ...sB, taille: sB.taille * bo.k };
+  const wb = mesure(ctx, chaine(bo.lignes[0]), tb) + 64;
+  rectArrondi(ctx, 540 - wb / 2, 538, wb, 97, 6);
+  ctx.fillStyle = "#FCF6F1";
+  ctx.fill();
+  ecrireLigne(ctx, bo.lignes[0], tb, 540, 604, BLEU);
+  const sC: Style = { police: "nunito", taille: 40.2 };
+  const co = ajuster(ctx, t.corps, sC, 620, 4, `${quoi} (texte)`);
+  co.lignes.forEach((l, i) => ecrireLigne(ctx, l, { ...sC, taille: sC.taille * co.k }, 540, 707 + i * 52 * co.k, "#F5F6F4"));
+  const finCorps = 707 + (co.lignes.length - 1) * 52 * co.k;
+  ctx.restore();
+  const yBadge = Math.max(966, Math.round(finCorps + 90));
+  if (yBadge + 143 > H - 20) throw new Error(`${quoi} : le texte pousse le badge hors de la slide : raccourcis-le`);
+  await badge(ctx, yBadge, langue);
+}
+
 /** Rend une slide dans une langue : JPEG 1080 × 1350, sans métadonnées. */
 export async function rendreSlide(post: Post, s: Slide, langue: string, qualite = 92): Promise<Buffer> {
   const c = createCanvas(L, H);
@@ -428,7 +603,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, qualite 
   const quoi = `${post.id} ${langue} slide ${post.slides.indexOf(s) + 1}`;
   const t = textes(s, langue);
   if (s.type === "app") {
-    await app(ctx, t as TexteApp, langue, quoi);
+    await app(ctx, t as TexteApp, langue, quoi, s.mise === "serree");
   } else {
     if (!s.fond) throw new Error(`${quoi} : pas de fond`);
     const f = join(RACINE, s.fond);
@@ -436,9 +611,11 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, qualite 
     const img = await loadImage(readFileSync(f));
     if (img.width !== L || img.height !== H) throw new Error(`${s.fond} : ${img.width} × ${img.height}, pas ${L} × ${H} (npm run fond)`);
     ctx.drawImage(img, 0, 0);
-    sepia(ctx);
+    if (s.type === "carte" || s.traitement === "clair") clair(ctx);
+    else sepia(ctx);
     await marque(ctx);
     if (s.type === "couverture") couverture(ctx, t as TexteCouverture, quoi);
+    else if (s.type === "carte") carte(ctx, t as TexteMot, langue, quoi);
     else mot(ctx, t as TexteMot, langue, quoi);
   }
   return retirerMetadonnees(c.toBuffer("image/jpeg", qualite));

@@ -1,0 +1,380 @@
+{
+ "id": "sw-003",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@swannapp/photo/7719922400560827687",
+  "vues": 40100,
+  "publie_le": "2026-12-16",
+  "accroche": "Les 5 plus beaux mots de la langue française"
+ },
+ "titre": {
+  "en": "The 5 most beautiful words in the English language.",
+  "tr": "Türkçenin en güzel 5 kelimesi.",
+  "hu": "A magyar nyelv 5 legszebb szava.",
+  "pt-BR": "As 5 palavras mais bonitas da língua portuguesa.",
+  "sr": "5 najlepših reči srpskog jezika.",
+  "it": "Le 5 parole più belle della lingua italiana.",
+  "pl": "5 najpiękniejszych słów języka polskiego."
+ },
+ "legendes": {
+  "en": "Which one is your favourite? Tell us in the comments and save the post. Public domain artworks (The Met). #vocabulary #englishwords #beautifulwords #booktok",
+  "tr": "En sevdiğin hangisi? Yorumlara yaz ve gönderiyi kaydet. Kamu malı eserler (The Met). #kelime #türkçe #güzelkelimeler #edebiyat",
+  "hu": "Melyik a kedvenced? Írd meg kommentben, és mentsd el a posztot. Közkincs műalkotások (The Met). #szókincs #magyarnyelv #szépszavak #szavak",
+  "pt-BR": "Qual é a sua favorita? Conta nos comentários e salva o post. Obras em domínio público (The Met). #vocabulário #portugues #palavrasbonitas #palavras",
+  "sr": "Koja ti je omiljena? Napiši u komentaru i sačuvaj objavu. Dela u javnom domenu (The Met). #rečnik #srpskijezik #lepereči #reči",
+  "it": "Qual è la tua preferita? Scrivilo nei commenti e salva il post. Opere di pubblico dominio (The Met). #vocabolario #linguaitaliana #parolebelle #parole",
+  "pl": "Które jest twoje ulubione? Napisz w komentarzu i zapisz post. Dzieła z domeny publicznej (The Met). #słownictwo #językpolski #pięknesłowa #słowa"
+ },
+ "musique": {
+  "titre": "The Final Act of a Divided Mind · edivieira",
+  "url": "https://www.tiktok.com/music/The-Final-Act-of-a-Divided-Mind-7604943082875996177"
+ },
+ "notes": "Son post « Les 5 plus beaux mots de la langue française » (16/12, 40 k : Évanescent, Nitescence, Séraphique, Diaphane, Vénusté), à son format « carte » (ajouté au moteur le 17/12 : sa carte crème au mot multicolore sur l'œuvre en couleur adoucie). Dans chaque langue, les plus beaux mots DE la langue sur ses idées (ce qui s'efface, une lueur, l'angélique, le translucide, la grâce). Fonds du Met (Fragonard, Boilly). Pas de pub chez elle : la slide Bovary ajoutée en dernière, avec le texte de SA pub de sw-001, à sa mise de ce format. Musique : la sienne sur ce post.",
+ "images": {
+  "images/fonds/met-436325.jpg": {
+   "source": "met",
+   "objet": 436325,
+   "titre": "The Stolen Kiss",
+   "artiste": "Jean Honoré Fragonard",
+   "date": "ca. 1760",
+   "url": "https://www.metmuseum.org/art/collection/search/436325"
+  },
+  "images/fonds/met-394905.jpg": {
+   "source": "met",
+   "objet": 394905,
+   "titre": "Fear",
+   "artiste": "Louis Léopold Boilly",
+   "date": "1825",
+   "url": "https://www.metmuseum.org/art/collection/search/394905"
+  },
+  "images/fonds/met-394904.jpg": {
+   "source": "met",
+   "objet": 394904,
+   "titre": "The Little Beggar",
+   "artiste": "Louis Léopold Boilly",
+   "date": "1826",
+   "url": "https://www.metmuseum.org/art/collection/search/394904"
+  },
+  "images/fonds/met-394903.jpg": {
+   "source": "met",
+   "objet": 394903,
+   "titre": "The Beggars",
+   "artiste": "Louis Léopold Boilly",
+   "date": "1823",
+   "url": "https://www.metmuseum.org/art/collection/search/394903"
+  },
+  "images/fonds/met-394898.jpg": {
+   "source": "met",
+   "objet": 394898,
+   "titre": "The Comb Punch",
+   "artiste": "Louis Léopold Boilly",
+   "date": "1822",
+   "url": "https://www.metmuseum.org/art/collection/search/394898"
+  },
+  "images/fonds/met-394786.jpg": {
+   "source": "met",
+   "objet": 394786,
+   "titre": "The Ill-Fated Family",
+   "artiste": "Louis Léopold Boilly",
+   "date": "1826",
+   "url": "https://www.metmuseum.org/art/collection/search/394786"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "traitement": "clair",
+   "fond": "images/fonds/met-436325.jpg",
+   "en": {
+    "titre": "The 5\n[most beautiful]\nwords in the\nEnglish\nlanguage"
+   },
+   "tr": {
+    "titre": "Türkçenin\n[en güzel]\n5 kelimesi"
+   },
+   "hu": {
+    "titre": "A magyar\nnyelv 5\n[legszebb]\nszava"
+   },
+   "pt-BR": {
+    "titre": "As 5 palavras\n[mais bonitas]\nda língua\nportuguesa"
+   },
+   "sr": {
+    "titre": "5\n[najlepših]\nreči srpskog\njezika"
+   },
+   "it": {
+    "titre": "Le 5 parole\n[più belle]\ndella lingua\nitaliana"
+   },
+   "pl": {
+    "titre": "5\n[najpiękniejszych]\nsłów języka\npolskiego"
+   }
+  },
+  {
+   "type": "carte",
+   "fond": "images/fonds/met-394905.jpg",
+   "en": {
+    "mot": "Evanescent",
+    "nature": "adjective",
+    "def": "Fading little by little, until it disappears.",
+    "cit": "“All she kept of him was an [evanescent] memory.”"
+   },
+   "tr": {
+    "mot": "Fâni",
+    "nature": "sıfat",
+    "def": "Yavaş yavaş silinip sonunda yok olan; geçici.",
+    "cit": "“Ondan geriye yalnızca [fâni] bir hatıra kaldı.”"
+   },
+   "hu": {
+    "mot": "Tünékeny",
+    "nature": "melléknév",
+    "def": "Ami lassan elhalványul, míg végleg el nem tűnik.",
+    "cit": "„Csak egy [tünékeny] emlék maradt neki róla.”"
+   },
+   "pt-BR": {
+    "mot": "Evanescente",
+    "nature": "adjetivo",
+    "def": "Que se desfaz pouco a pouco, até desaparecer.",
+    "cit": "“Dele, ela guarda só uma lembrança [evanescente].”"
+   },
+   "sr": {
+    "mot": "Prolazan",
+    "nature": "pridev",
+    "def": "Koji polako bledi, dok sasvim ne nestane.",
+    "cit": "„Ostalo joj je od njega samo [prolazno] sećanje.”"
+   },
+   "it": {
+    "mot": "Evanescente",
+    "nature": "aggettivo",
+    "def": "Che svanisce a poco a poco, fino a scomparire.",
+    "cit": "«Di lui le resta solo un ricordo [evanescente].»"
+   },
+   "pl": {
+    "mot": "Ulotny",
+    "nature": "przymiotnik",
+    "def": "Taki, który znika powoli, aż przepada bez śladu.",
+    "cit": "„Został jej po nim tylko [ulotny] obraz.”"
+   }
+  },
+  {
+   "type": "carte",
+   "fond": "images/fonds/met-394904.jpg",
+   "en": {
+    "mot": "Effulgence",
+    "nature": "noun",
+    "def": "A radiant glow; the brilliance of what shines.",
+    "cit": "“The [effulgence] of the moon was enough to light the way.”"
+   },
+   "tr": {
+    "mot": "Nur",
+    "nature": "isim",
+    "def": "Parlayan şeyin yumuşak ışığı, aydınlığı.",
+    "cit": "“Ayın [nuru] yolu aydınlatmaya yetiyordu.”"
+   },
+   "hu": {
+    "mot": "Derengés",
+    "nature": "főnév",
+    "def": "Halvány, lágy fény, ami lassan kibontakozik.",
+    "cit": "„A hold [derengése] elég volt, hogy lássuk az utat.”"
+   },
+   "pt-BR": {
+    "mot": "Fulgor",
+    "nature": "substantivo masculino",
+    "def": "Brilho intenso, o clarão do que reluz.",
+    "cit": "“O [fulgor] da lua bastava para iluminar o caminho.”"
+   },
+   "sr": {
+    "mot": "Odsjaj",
+    "nature": "imenica",
+    "def": "Blaga svetlost onoga što sija.",
+    "cit": "„[Odsjaj] meseca bio je dovoljan da osvetli put.”"
+   },
+   "it": {
+    "mot": "Nitore",
+    "nature": "sostantivo maschile",
+    "def": "Splendore limpido, la luce di ciò che brilla.",
+    "cit": "«Il [nitore] della luna bastava a illuminare il sentiero.»"
+   },
+   "pl": {
+    "mot": "Poświata",
+    "nature": "rzeczownik",
+    "def": "Słaby, łagodny blask tego, co świeci.",
+    "cit": "„[Poświata] księżyca wystarczała, by oświetlić drogę.”"
+   }
+  },
+  {
+   "type": "carte",
+   "fond": "images/fonds/met-394903.jpg",
+   "en": {
+    "mot": "Seraphic",
+    "nature": "adjective",
+    "def": "Worthy of an angel, in its gentleness and purity.",
+    "cit": "“The moment she sang in her [seraphic] voice, the room fell silent.”"
+   },
+   "tr": {
+    "mot": "Melekî",
+    "nature": "sıfat",
+    "def": "Yumuşaklığı ve saflığıyla bir meleğe yakışan.",
+    "cit": "“[Melekî] sesiyle şarkıya başlar başlamaz salon sustu.”"
+   },
+   "hu": {
+    "mot": "Szeráfi",
+    "nature": "melléknév",
+    "def": "Angyalhoz méltó szelídségében és tisztaságában.",
+    "cit": "„Amint [szeráfi] hangján énekelni kezdett, a terem elcsendesedett.”"
+   },
+   "pt-BR": {
+    "mot": "Seráfico",
+    "nature": "adjetivo",
+    "def": "Digno de um anjo, pela doçura e pela pureza.",
+    "cit": "“Quando ela cantou com sua voz [seráfica], a sala se calou.”"
+   },
+   "sr": {
+    "mot": "Serafski",
+    "nature": "pridev",
+    "def": "Anđeoski po blagosti i čistoti.",
+    "cit": "„Čim je zapevala [serafskim] glasom, sala je utihnula.”"
+   },
+   "it": {
+    "mot": "Serafico",
+    "nature": "aggettivo",
+    "def": "Degno di un angelo, per dolcezza e purezza.",
+    "cit": "«Quando ha cantato con la sua voce [serafica], la sala è ammutolita.»"
+   },
+   "pl": {
+    "mot": "Seraficzny",
+    "nature": "przymiotnik",
+    "def": "Anielski w swej łagodności i czystości.",
+    "cit": "„Gdy zaśpiewała [seraficznym] głosem, sala ucichła.”"
+   }
+  },
+  {
+   "type": "carte",
+   "fond": "images/fonds/met-394898.jpg",
+   "en": {
+    "mot": "Diaphanous",
+    "nature": "adjective",
+    "def": "Letting light through without being transparent; softly pale.",
+    "cit": "“At dawn, the river slept under a [diaphanous] sky.”"
+   },
+   "tr": {
+    "mot": "Buğulu",
+    "nature": "sıfat",
+    "def": "Işığı geçiren ama net göstermeyen; soluk ve yumuşak.",
+    "cit": "“Şafakta nehir [buğulu] bir göğün altında uyuyordu.”"
+   },
+   "hu": {
+    "mot": "Áttetsző",
+    "nature": "melléknév",
+    "def": "Átengedi a fényt, de nem átlátszó; lágyan halvány.",
+    "cit": "„Hajnalban a folyó [áttetsző] ég alatt aludt.”"
+   },
+   "pt-BR": {
+    "mot": "Diáfano",
+    "nature": "adjetivo",
+    "def": "Que deixa passar a luz sem ser transparente; de claridade suave e pálida.",
+    "cit": "“De manhãzinha, o rio dormia sob um céu [diáfano].”"
+   },
+   "sr": {
+    "mot": "Prozračan",
+    "nature": "pridev",
+    "def": "Propušta svetlost, a nije providan; nežan i bled.",
+    "cit": "„U svitanje, reka je spavala pod [prozračnim] nebom.”"
+   },
+   "it": {
+    "mot": "Diafano",
+    "nature": "aggettivo",
+    "def": "Che lascia passare la luce senza essere trasparente; tenue e pallido.",
+    "cit": "«All'alba, il fiume dormiva sotto un cielo [diafano].»"
+   },
+   "pl": {
+    "mot": "Zwiewny",
+    "nature": "przymiotnik",
+    "def": "Lekki i delikatny, jakby utkany z powietrza i światła.",
+    "cit": "„O świcie rzeka spała pod [zwiewną] mgłą.”"
+   }
+  },
+  {
+   "type": "carte",
+   "fond": "images/fonds/met-394786.jpg",
+   "en": {
+    "mot": "Pulchritude",
+    "nature": "noun",
+    "def": "Beauty full of grace and elegance.",
+    "cit": "“He lost his train of thought before the [pulchritude] of her smile.”"
+   },
+   "tr": {
+    "mot": "Letafet",
+    "nature": "isim",
+    "def": "Zarafet ve incelikle dolu güzellik.",
+    "cit": "“Gülüşünün [letafeti] karşısında ne diyeceğini unuttu.”"
+   },
+   "hu": {
+    "mot": "Báj",
+    "nature": "főnév",
+    "def": "Kecsességgel és eleganciával teli szépség.",
+    "cit": "„Elvesztette a fonalat a mosolya [bája] láttán.”"
+   },
+   "pt-BR": {
+    "mot": "Venustidade",
+    "nature": "substantivo feminino",
+    "def": "Beleza cheia de graça e elegância, digna de Vênus.",
+    "cit": "“Ele perdeu o fio da frase diante da [venustidade] do sorriso dela.”"
+   },
+   "sr": {
+    "mot": "Ljupkost",
+    "nature": "imenica",
+    "def": "Lepota puna miline i otmenosti.",
+    "cit": "„Izgubio je nit pred [ljupkošću] njenog osmeha.”"
+   },
+   "it": {
+    "mot": "Venustà",
+    "nature": "sostantivo femminile",
+    "def": "Bellezza piena di grazia ed eleganza, degna di Venere.",
+    "cit": "«Ha perso il filo davanti alla [venustà] del suo sorriso.»"
+   },
+   "pl": {
+    "mot": "Powab",
+    "nature": "rzeczownik",
+    "def": "Wdzięk i uroda, które przyciągają i zachwycają.",
+    "cit": "„Stracił wątek, widząc [powab] jej uśmiechu.”"
+   }
+  },
+  {
+   "type": "app",
+   "en": {
+    "titre": "Want to know more words like these?",
+    "bouton": "Download Bovary",
+    "corps": "Bovary is the app that teaches you words and quotes as cards to collect."
+   },
+   "tr": {
+    "titre": "Bunlar gibi daha fazla kelime bilmek ister misin?",
+    "bouton": "Bovary'yi indir",
+    "corps": "Bovary, sana kelimeleri ve alıntıları koleksiyon kartları hâlinde öğreten uygulama."
+   },
+   "hu": {
+    "titre": "Szeretnél még több ilyen szót ismerni?",
+    "bouton": "Töltsd le a Bovaryt",
+    "corps": "A Bovary az app, amely gyűjthető kártyákon tanít szavakat és idézeteket."
+   },
+   "pt-BR": {
+    "titre": "Quer conhecer mais palavras como essas?",
+    "bouton": "Baixe o Bovary",
+    "corps": "O Bovary é o app que te ensina palavras e citações em forma de cartas colecionáveis."
+   },
+   "sr": {
+    "titre": "Želiš da znaš još ovakvih reči?",
+    "bouton": "Preuzmi Bovary",
+    "corps": "Bovary je aplikacija koja te uči rečima i citatima u obliku kartica za sakupljanje."
+   },
+   "it": {
+    "titre": "Vuoi conoscere altre parole come queste?",
+    "bouton": "Scarica Bovary",
+    "corps": "Bovary è l'app che ti insegna parole e citazioni sotto forma di carte da collezionare."
+   },
+   "pl": {
+    "titre": "Chcesz poznać więcej takich słów?",
+    "bouton": "Pobierz Bovary",
+    "corps": "Bovary to aplikacja, która uczy słów i cytatów w formie kart do kolekcjonowania."
+   },
+   "mise": "serree"
+  }
+ ]
+}

@@ -229,6 +229,10 @@ Deno.serve(async (request) => {
         // 18/11 (Max) : le doublement du jeudi : le 2e compte d'une ligne validée OUI (doubles_jeudi).
         if (acces.role !== "admin") return json({ ok: false, error: "réservé à Max" }, 403);
         return json(await doubleJeudi(supabase, String(body.id ?? "")));
+      case "doubles_jeudi_labels":
+        // 17/12 (Max) : le label du 2e compte selon l'assignation classique (réserve, fermeture, diversité).
+        if (acces.role !== "admin") return json({ ok: false, error: "réservé à Max" }, 403);
+        return json(await doublesJeudiLabels(supabase, String(body.jeudi ?? ""), body.executer === true));
       case "recrutement":
         return json(await enregistrerRecrutement(supabase, body));
       case "rappel_lundi": {
@@ -645,6 +649,47 @@ async function doubleJeudi(supabase: Supabase, id: string): Promise<{ ok: boolea
   } catch (e) {
     return await echec(messageErreur(e));
   }
+}
+
+/**
+ * 17/12 (Max) : le label proposé pour le 2e compte du jeudi suit l'assignation classique des comptes
+ * (`labelDuDeuxieme` : réserve, fermeture, performance, diversité langue et pays, sans les labels du posteur),
+ * dans l'application déjà proposée (« autre app d'abord » reste). Seules les lignes pas encore décidées et sans
+ * label choisi à la main changent. `executer: false` = simulation, rien n'est écrit.
+ */
+async function doublesJeudiLabels(supabase: Supabase, jeudi: string, executer: boolean) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(jeudi)) return { ok: false, error: "jeudi (AAAA-MM-JJ) requis" };
+  const { data: lignes, error } = await supabase.from("doubles_jeudi")
+    .select("id, compte_id, poster_id, label_propose_id")
+    .eq("jeudi", jeudi).eq("statut", "propose").is("decision", null).is("label_choisi_id", null);
+  if (error) throw error;
+  const { data: labels } = await supabase.from("labels").select("id, nom, application_id");
+  const { data: apps } = await supabase.from("applications").select("id, slug");
+  const nom = new Map((labels ?? []).map((l) => [l.id as string, l.nom as string]));
+  const appDuLabel = new Map((labels ?? []).map((l) => [l.id as string, l.application_id as string | null]));
+  const slugApp = new Map((apps ?? []).map((a) => [a.id as string, a.slug as string]));
+  const changes: { id: string; avant: string | null; apres: string | null }[] = [];
+  const erreurs: string[] = [];
+  for (const l of lignes ?? []) {
+    try {
+      const avant = (l.label_propose_id as string | null) ?? null;
+      const slug = avant ? slugApp.get(appDuLabel.get(avant) ?? "") : undefined;
+      if (!slug) continue;
+      const { data: c } = await supabase.from("comptes").select("langue, pays").eq("id", l.compte_id).maybeSingle();
+      if (!c) continue;
+      const apres = await labelDuDeuxieme(supabase, String(l.poster_id), slug, String(c.langue ?? ""), (c.pays as string | null) ?? null);
+      if (!apres || apres === avant) continue;
+      changes.push({ id: String(l.id), avant: avant ? nom.get(avant) ?? avant : null, apres: nom.get(apres) ?? apres });
+      if (executer) {
+        const { error: e } = await supabase.from("doubles_jeudi").update({ label_propose_id: apres })
+          .eq("id", l.id).eq("statut", "propose").is("decision", null).is("label_choisi_id", null);
+        if (e) erreurs.push(`${l.id} : ${e.message}`);
+      }
+    } catch (e) {
+      erreurs.push(`${l.id} : ${messageErreur(e)}`);
+    }
+  }
+  return { ok: true, jeudi, executer, lignes: lignes?.length ?? 0, changes, erreurs };
 }
 
 async function traduireDouble(texte: string, langue: string | null): Promise<string> {

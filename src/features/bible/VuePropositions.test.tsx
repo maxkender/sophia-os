@@ -429,3 +429,53 @@ describe("onglet « Propositions » : « Une par une » (15/12)", () => {
     expect(actions.onDecider).toHaveBeenCalledWith(cartes[0], "refuse", RAISONS_REFUS[0].raison);
   });
 });
+
+describe("carré « Recherche spéciale » : trier une par une (17/12)", () => {
+  beforeEach(() => {
+    vi.clearAllMocks();
+    tw.lireTweets.mockResolvedValue([]);
+  });
+  const ouverte = () => screen.getByTestId("une-par-une").getAttribute("data-proposition-ouverte");
+  const cartes = [
+    proposition({ id: "l1", handle: "en.libre", score: 99 }),
+    proposition({ id: "m1", handle: "du.matin", score: 98, sujetId: "M", sujetNom: "Sources pour le label History" }),
+    proposition({ id: "a1", handle: "adhd.un", score: 50, sujetId: "S1", sujetNom: "ADHD + éloquence" }),
+    proposition({ id: "r1", handle: "run.un", score: 90, sujetId: "S2", sujetNom: "running" }),
+    proposition({ id: "a2", handle: "adhd.deux", score: 40, sujetId: "S1", sujetNom: "ADHD + éloquence" }),
+  ];
+
+  it("ouvre les seules trouvailles du carré, sujet par sujet, puis « Retour au carré »", () => {
+    rendre(cartes);
+    const carre = screen.getByTestId("recherche-speciale");
+    expect(carre).toHaveTextContent("3 trouvailles à décider");
+    fireEvent.click(within(carre).getByRole("button", { name: /Trier une par une/ }));
+
+    expect(screen.queryByTestId("recherche-speciale")).toBeNull();
+    expect(screen.getByTestId("tri-speciale")).toHaveTextContent("une par une · 3 trouvailles à décider");
+    expect(screen.getByTestId("une-par-une-compte")).toHaveTextContent("3 cartes à voir");
+    // L'ordre du carré : le 1er sujet en entier, puis le suivant ; ni la recherche libre ni les sources du matin.
+    expect(ouverte()).toBe("adhd.un");
+    fireEvent.keyDown(window, { key: "ArrowDown" });
+    expect(actions.onDecider).toHaveBeenCalledWith(cartes[2], "plus_tard");
+    expect(ouverte()).toBe("adhd.deux");
+    fireEvent.keyDown(window, { key: "1" });
+    expect(actions.onDecider).toHaveBeenCalledWith(cartes[4], "refuse", RAISONS_REFUS[0].raison);
+    expect(ouverte()).toBe("run.un");
+    fireEvent.keyDown(window, { key: " " });
+
+    const fin = screen.getByTestId("une-par-une");
+    expect(fin).toHaveTextContent("Toutes les cartes sont vues : 2 décidées ici, 1 passée (toujours à décider).");
+    fireEvent.click(within(fin).getByRole("button", { name: "Retour au carré" }));
+    expect(screen.queryByTestId("tri-speciale")).toBeNull();
+    expect(screen.getByTestId("recherche-speciale")).toBeInTheDocument();
+  });
+
+  it("le choix d'un rangement (Par label…) referme le tri du carré", () => {
+    rendre(cartes);
+    fireEvent.click(within(screen.getByTestId("recherche-speciale")).getByRole("button", { name: /Trier une par une/ }));
+    expect(screen.getByTestId("tri-speciale")).toBeInTheDocument();
+    fireEvent.click(screen.getByRole("button", { name: "Par jour" }));
+    expect(screen.queryByTestId("tri-speciale")).toBeNull();
+    expect(screen.getByTestId("recherche-speciale")).toBeInTheDocument();
+  });
+});

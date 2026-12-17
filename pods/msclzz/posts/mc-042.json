@@ -14,7 +14,11 @@
   "pt-BR": "Como fazer qualquer pessoa mudar de ideia",
   "es-419": "Cómo hacer que cualquiera cambie de opinión",
   "pl": "Jak sprawić, żeby każdy zmienił zdanie",
-  "cs": "Jak přimět kohokoli, aby změnil názor"
+  "cs": "Jak přimět kohokoli, aby změnil názor",
+  "tr": "Herkesin Fikrini Değiştirmesini Nasıl Sağlarsın",
+  "hu": "Hogyan változtassa meg bárki a véleményét",
+  "sr": "Kako učiniti da bilo ko promeni mišljenje",
+  "el": "Πώς να κάνεις οποιονδήποτε να αλλάξει γνώμη"
  },
  "legendes": {
   "en": "People rarely change their mind in the middle of a conversation.\n\n#psychology #communication #socialskills #persuasion #humanbehavior",
@@ -24,7 +28,11 @@
   "pt-BR": "As pessoas raramente mudam de ideia no meio de uma conversa.\n\n#psicologia #comunicacao #habilidadessociais #persuasao #comportamentohumano",
   "es-419": "La gente rara vez cambia de opinión a mitad de una conversación.\n\n#psicologia #comunicacion #habilidadessociales #persuasion #comportamientohumano",
   "pl": "Ludzie rzadko zmieniają zdanie w środku rozmowy.\n\n#psychologia #komunikacja #umiejetnoscispoleczne #perswazja #zachowanialudzkie",
-  "cs": "Lidé jen zřídka změní názor uprostřed rozhovoru.\n\n#psychologie #komunikace #socialniinteligence #presvedcovani #lidskechovani"
+  "cs": "Lidé jen zřídka změní názor uprostřed rozhovoru.\n\n#psychologie #komunikace #socialniinteligence #presvedcovani #lidskechovani",
+  "tr": "İnsanlar fikirlerini nadiren bir sohbetin ortasında değiştirir.\n\n#psikoloji #iletisim #sosyalbecerilar #ikna #insandavranisi",
+  "hu": "Az emberek ritkán változtatnak véleményt egy beszélgetés közepén.\n\n#pszichologia #kommunikacio #tarsasagikeszsegek #meggyozes #emberiviselkedes",
+  "sr": "Ljudi retko menjaju mišljenje usred razgovora.\n\n#psihologija #komunikacija #socijalnevestine #ubedjivanje #ljudskoponasanje",
+  "el": "Οι άνθρωποι σπάνια αλλάζουν γνώμη στη μέση μιας συζήτησης.\n\n#ψυχολογία #επικοινωνία #κοινωνικεςδεξιοτητες #πειθώ #ανθρώπινηςυμπεριφορά"
  },
  "musique": {
   "titre": "оригинальный звук - he1zx",
@@ -84,6 +92,18 @@
    },
    "cs": {
     "titre": "Jak přimět kohokoli, aby {změnil názor}"
+   },
+   "tr": {
+    "titre": "Herkesin {Fikrini Değiştirmesini} Nasıl Sağlarsın"
+   },
+   "hu": {
+    "titre": "Hogyan {változtassa meg} bárki a véleményét"
+   },
+   "sr": {
+    "titre": "Kako učiniti da bilo ko {promeni mišljenje}"
+   },
+   "el": {
+    "titre": "Πώς να κάνεις οποιονδήποτε να {αλλάξει γνώμη}"
    }
   },
   {
@@ -169,7 +189,47 @@
      "Je to udělat změnu názoru bezpečnou."
     ]
    },
-   "hauteur": 300
+   "hauteur": 300,
+   "tr": {
+    "surtitre": "UYARI",
+    "titre": "KULLANMADAN ÖNCE BUNU OKU",
+    "avant": [
+     "İnsanlar fikirlerini nadiren bir sohbetin ortasında değiştirir.",
+     "Daha sonra, tek başlarına, kimse [bakmazken] değiştirir.",
+     "Yani amaç o anı kazanmak değil.",
+     "Fikir değiştirmeyi güvenli hissettirmek."
+    ]
+   },
+   "hu": {
+    "surtitre": "FIGYELEM",
+    "titre": "OLVASD EL, MIELŐTT HASZNÁLOD",
+    "avant": [
+     "Az emberek ritkán változtatnak véleményt egy beszélgetés közepén.",
+     "Később teszik, egyedül, amikor senki sem [néz.]",
+     "Tehát a cél nem az, hogy megnyerd a pillanatot.",
+     "Hanem hogy biztonságossá tedd a véleményváltoztatást."
+    ]
+   },
+   "sr": {
+    "surtitre": "PAŽNJA",
+    "titre": "PROČITAJ OVO PRE NEGO ŠTO GA KORISTIŠ",
+    "avant": [
+     "Ljudi retko menjaju mišljenje usred razgovora.",
+     "Menjaju ga kasnije, sami, kad niko ne [gleda.]",
+     "Dakle cilj nije da dobiješ trenutak.",
+     "Cilj je da promena mišljenja deluje bezbedno."
+    ]
+   },
+   "el": {
+    "surtitre": "ΠΡΟΣΟΧΗ",
+    "titre": "ΔΙΑΒΑΣΕ ΑΥΤΟ ΠΡΙΝ ΤΟ ΧΡΗΣΙΜΟΠΟΙΗΣΕΙΣ",
+    "avant": [
+     "Οι άνθρωποι σπάνια αλλάζουν γνώμη στη μέση μιας συζήτησης.",
+     "Την αλλάζουν αργότερα, μόνοι τους, όταν κανείς δεν [κοιτάει.]",
+     "Άρα ο στόχος δεν είναι να κερδίσεις τη στιγμή.",
+     "Είναι να κάνεις την αλλαγή γνώμης να φαίνεται ασφαλής."
+    ]
+   }
   },
   {
    "type": "etape",
@@ -252,6 +312,46 @@
     ],
     "apres": [
      "{Lidé se uvolní, když se už nemusí bránit.}"
+    ]
+   },
+   "tr": {
+    "titre": "{DOĞRU OLANDAN} BAŞLA",
+    "avant": [
+     "Görüşlerinin gerçekten ayakta kalan kısmını bul. “Haklısın, fiyat gerçekten fırladı.”",
+     "Dinlendiklerini hissettiklerinde, her şeyi savunmayı bırakırlar."
+    ],
+    "apres": [
+     "{İnsanlar savunmada kalmak zorunda olmadıklarında rahatlar.}"
+    ]
+   },
+   "hu": {
+    "titre": "KEZDD {AZZAL, AMI IGAZ}",
+    "avant": [
+     "Keresd meg a nézetük azon részét, amely tényleg megáll. „Igazad van, az ár tényleg megugrott.”",
+     "Ha úgy érzik, meghallgattad őket, abbahagyják az egész védelmét."
+    ],
+    "apres": [
+     "{Az emberek ellazulnak, amikor már nem kell védekezniük.}"
+    ]
+   },
+   "sr": {
+    "titre": "POČNI OD {ONOGA ŠTO JE ISTINA}",
+    "avant": [
+     "Nađi deo njihovog stava koji zaista stoji. „U pravu si, cena je stvarno skočila.“",
+     "Kad osete da su saslušani, prestaju da brane celu stvar."
+    ],
+    "apres": [
+     "{Ljudi se opuste kad više ne moraju da se čuvaju.}"
+    ]
+   },
+   "el": {
+    "titre": "ΞΕΚΙΝΑ ΑΠΟ {ΑΥΤΟ ΠΟΥ ΕΙΝΑΙ ΑΛΗΘΙΝΟ}",
+    "avant": [
+     "Βρες το κομμάτι της άποψής τους που πράγματι στέκει. «Έχεις δίκιο, η τιμή όντως εκτοξεύτηκε.»",
+     "Όταν νιώσουν ότι τους άκουσες, σταματούν να υπερασπίζονται το όλο θέμα."
+    ],
+    "apres": [
+     "{Οι άνθρωποι χαλαρώνουν όταν δεν χρειάζεται πια να φυλάγονται.}"
     ]
    }
   },
@@ -336,6 +436,46 @@
     ],
     "apres": [
      "{Změna názoru v soukromí nestojí hrdost.}"
+    ]
+   },
+   "tr": {
+    "titre": "BİR KEZ SÖYLE, SONRA {ZAMAN TANI}",
+    "avant": [
+     "Fikrini bir kez söyle. Sonra bırak. “Neyse, bir düşün, baskı yok.”",
+     "Baskı insanı sağlama alır. Boşluk, kendi başına yeniden düşünmesini sağlar."
+    ],
+    "apres": [
+     "{Özelde değiştirilen fikir gurura mal olmaz.}"
+    ]
+   },
+   "hu": {
+    "titre": "MONDD EL EGYSZER, AZTÁN {ADJ IDŐT}",
+    "avant": [
+     "Mondd el egyszer a véleményed. Aztán engedd el. „Mindenesetre gondold át, nincs nyomás.”",
+     "A nyomás beásásra készteti az embereket. A tér lehetővé teszi, hogy magukban újragondolják."
+    ],
+    "apres": [
+     "{A magánban megváltoztatott vélemény nem kerül büszkeségbe.}"
+    ]
+   },
+   "sr": {
+    "titre": "REČI JEDNOM, PA {DAJ VREMENA}",
+    "avant": [
+     "Iznesi svoje jednom. Pa ostavi. „Uglavnom, razmisli, bez pritiska.“",
+     "Pritisak tera ljude da se ukopaju. Prostor im dozvoljava da sami ponovo razmisle."
+    ],
+    "apres": [
+     "{Mišljenje promenjeno u privatnosti ne košta ponos.}"
+    ]
+   },
+   "el": {
+    "titre": "ΠΕΣ ΤΟ ΜΙΑ ΦΟΡΑ ΚΑΙ ΜΕΤΑ {ΔΩΣΕ ΧΡΟΝΟ}",
+    "avant": [
+     "Πες το σημείο σου μία φορά. Μετά άφησέ το. «Τέλος πάντων, σκέψου το, χωρίς πίεση.»",
+     "Η πίεση κάνει τους ανθρώπους να χώνονται στη θέση τους. Ο χώρος τους αφήνει να το ξανασκεφτούν μόνοι."
+    ],
+    "apres": [
+     "{Μια γνώμη που αλλάζει στα κρυφά δεν κοστίζει περηφάνια.}"
     ]
    }
   },
@@ -428,6 +568,50 @@
      "Každý den se naučím jednu krátkou lekci na {Sophia,} takže vždycky nějakou mám po ruce.",
      "{Mýlit se je snazší, když jsi zvyklý se učit.}"
     ]
+   },
+   "tr": {
+    "titre": "{SEN DE AÇIK} KAL",
+    "avant": [
+     "Birinin fikrini değiştirmek, kendi fikrini değiştirmeye istekli olmakla başlar.",
+     "Meraklı insanlar bunu sürekli yapar, bu yüzden hiç kaybetmek gibi hissettirmez."
+    ],
+    "apres": [
+     "Her gün {Sophia'da} kısa bir ders öğreniyorum, böylece hep elimde bir tane oluyor.",
+     "{Öğrenmeye alışkınsan yanılmak daha kolaydır.}"
+    ]
+   },
+   "hu": {
+    "titre": "{LÉGY NYITOTT} TE IS",
+    "avant": [
+     "Valaki véleményének megváltoztatása azzal kezdődik, hogy hajlandó vagy megváltoztatni a sajátodat.",
+     "A kíváncsi emberek ezt folyton megteszik, ezért sosem érződik vesztésnek."
+    ],
+    "apres": [
+     "Minden nap tanulok egy rövid leckét a {Sophia} appon, így mindig van kéznél egy.",
+     "{Tévedni könnyebb, ha hozzászoktál a tanuláshoz.}"
+    ]
+   },
+   "sr": {
+    "titre": "{BUDI OTVOREN} I TI",
+    "avant": [
+     "Menjanje tuđeg mišljenja počinje spremnošću da promeniš svoje.",
+     "Radoznali ljudi to rade stalno, pa nikad ne deluje kao poraz."
+    ],
+    "apres": [
+     "Svaki dan naučim po jednu kratku lekciju na {Sophia,} pa uvek imam jednu pri ruci.",
+     "{Lakše je grešiti kad si navikao da učiš.}"
+    ]
+   },
+   "el": {
+    "titre": "{ΜΕΙΝΕ ΑΝΟΙΧΤΟΣ} ΚΙ ΕΣΥ",
+    "avant": [
+     "Το να αλλάξεις τη γνώμη κάποιου ξεκινά από το να είσαι πρόθυμος να αλλάξεις τη δική σου.",
+     "Οι περίεργοι άνθρωποι το κάνουν συνεχώς, οπότε ποτέ δεν μοιάζει με ήττα."
+    ],
+    "apres": [
+     "Μαθαίνω κάθε μέρα ένα σύντομο μάθημα στο {Sophia,} ώστε να έχω πάντα ένα έτοιμο.",
+     "{Το να κάνεις λάθος είναι πιο εύκολο όταν έχεις συνηθίσει να μαθαίνεις.}"
+    ]
    }
   },
   {
@@ -512,6 +696,46 @@
     "apres": [
      "{Nikdo nenásleduje toho, kdo se nikdy nemýlil.}"
     ]
+   },
+   "tr": {
+    "titre": "{KENDİ U DÖNÜŞÜNÜ} ANLAT",
+    "avant": [
+     "“Ben de tam böyle düşünürdüm. Sonra bir şey okudum ve her şey değişti.”",
+     "Senin değiştiğini anlatan bir hikâye, onların da değişmesini güvenli kılar."
+    ],
+    "apres": [
+     "{Hiç yanılmamış birini kimse takip etmez.}"
+    ]
+   },
+   "hu": {
+    "titre": "MESÉLD EL {A SAJÁT FORDULATODAT}",
+    "avant": [
+     "„Én is pont így gondolkodtam. Aztán olvastam valamit, ami mindent megfordított.”",
+     "Egy történet arról, hogy te változtál, biztonságossá teszi nekik is a változást."
+    ],
+    "apres": [
+     "{Senki sem követ valakit, aki sosem tévedett.}"
+    ]
+   },
+   "sr": {
+    "titre": "ISPRIČAJ {SVOJ SOPSTVENI OKRET}",
+    "avant": [
+     "„I ja sam mislio baš tako. Onda sam pročitao nešto što je sve preokrenulo.“",
+     "Priča o tome kako si se ti promenio čini bezbednim i njima da se promene."
+    ],
+    "apres": [
+     "{Niko ne sledi nekoga ko nikad nije pogrešio.}"
+    ]
+   },
+   "el": {
+    "titre": "ΠΕΣ {ΤΗ ΔΙΚΗ ΣΟΥ ΑΝΑΣΤΡΟΦΗ}",
+    "avant": [
+     "«Κι εγώ το ίδιο σκεφτόμουν. Μετά διάβασα κάτι που τα ανέτρεψε όλα.»",
+     "Μια ιστορία όπου άλλαξες εσύ κάνει ασφαλές και για εκείνους να αλλάξουν."
+    ],
+    "apres": [
+     "{Κανείς δεν ακολουθεί κάποιον που δεν έκανε ποτέ λάθος.}"
+    ]
    }
   },
   {
@@ -595,6 +819,46 @@
     ],
     "apres": [
      "{Příště vynech hádku a nech mu prostor, aby si to promyslel.}"
+    ]
+   },
+   "tr": {
+    "titre": "{BUNU KAYDET,} SONRAYA KALSIN",
+    "avant": [
+     "Doğru olandan başla. Bir kez söyle. Zaman tanı. Kendi U dönüşünü anlat.",
+     "Hep tartıştığın tek kişiyi düşün."
+    ],
+    "apres": [
+     "{Bir dahaki sefere kavgayı atla ve yeniden düşünmesi için ona yer bırak.}"
+    ]
+   },
+   "hu": {
+    "titre": "{MENTSD EL} KÉSŐBBRE",
+    "avant": [
+     "Kezdd azzal, ami igaz. Mondd el egyszer. Adj időt. Mesélj a saját fordulatodról.",
+     "Gondolj arra az egy emberre, akivel mindig vitatkozol."
+    ],
+    "apres": [
+     "{Legközelebb hagyd ki a vitát, és hagyj helyet, hogy újragondolhassa.}"
+    ]
+   },
+   "sr": {
+    "titre": "{SAČUVAJ OVO} ZA KASNIJE",
+    "avant": [
+     "Počni od onoga što je istina. Reci jednom. Daj vremena. Ispričaj svoj okret.",
+     "Pomisli na osobu s kojom se uvek završiš u svađi."
+    ],
+    "apres": [
+     "{Sledeći put preskoči svađu i ostavi im prostora da ponovo razmisle.}"
+    ]
+   },
+   "el": {
+    "titre": "{ΚΡΑΤΑ ΑΥΤΟ} ΓΙΑ ΑΡΓΟΤΕΡΑ",
+    "avant": [
+     "Ξεκίνα από αυτό που είναι αληθινό. Πες το μία φορά. Δώσε χρόνο. Πες τη δική σου ανατροπή.",
+     "Σκέψου τον έναν άνθρωπο με τον οποίο πάντα καταλήγεις να μαλώνεις."
+    ],
+    "apres": [
+     "{Την επόμενη φορά παράλειψε τον καβγά και άφησέ του χώρο να το ξανασκεφτεί.}"
     ]
    }
   }

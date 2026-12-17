@@ -180,8 +180,20 @@ async function image(chemin: string): Promise<Image> {
   if (!cache.has(f)) cache.set(f, await loadImage(f));
   return cache.get(f)!;
 }
+/** Le relais grec d'une police latine : serif ou sans, à sa graisse (ses polices n'ont pas le grec). */
+export function relaisGrec(nom: string): string {
+  const serif = /Playfair|DM Serif|Gelasio|Abril|Caslon|Bodoni/.test(nom);
+  const italique = /Ital/.test(nom);
+  if (/Gelasio/.test(nom)) return POLICE.grecTexteGras;
+  if (serif) return italique ? POLICE.grecSerifItal : /Black|900/.test(nom) ? POLICE.grecSerifNoir : /Bold|700|DM Serif|Abril/.test(nom) ? POLICE.grecSerifGras : POLICE.grecSerif;
+  if (/Black/.test(nom) && italique) return POLICE.grecSansNoirItal;
+  if (/ExtraBold|Black|800|900/.test(nom)) return POLICE.grecSans800;
+  if (/Bold|700/.test(nom)) return POLICE.grecSansGras;
+  if (/SemiBold|600/.test(nom)) return POLICE.grecSans600;
+  return POLICE.grecSans;
+}
 function police(ctx: Ctx, nom: string, taille: number, espace = 0) {
-  ctx.font = `${taille}px "${nom}"`;
+  ctx.font = `${taille}px "${nom}", "${relaisGrec(nom)}"`;
   ctx.letterSpacing = `${espace * taille}px`;
 }
 function rectArrondi(ctx: Ctx, x: number, y: number, l: number, h: number, r: number) {

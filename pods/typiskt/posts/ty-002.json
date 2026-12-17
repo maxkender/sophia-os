@@ -1,0 +1,457 @@
+{
+ "id": "ty-002",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@typisktadhd/photo/7636813565583691030",
+  "vues": 272400,
+  "publie_le": "2026-05-06",
+  "accroche": "5 tecken på att du har ADHD"
+ },
+ "titre": {
+  "sv": "5 tecken på att du har ADHD",
+  "en": "5 signs that you have ADHD",
+  "hu": "5 jel: nálad is lehet ADHD",
+  "tr": "5 işaret: sende de olabilir DEHB",
+  "sr": "5 znakova da imaš ADHD",
+  "it": "5 segnali che soffri di ADHD",
+  "pt-BR": "5 sinais de que você tem TDAH"
+ },
+ "legendes": {
+  "sv": "5 tecken på att du har ADHD! 🌟 #adhd #adhdcheck #adhdproblems #fyp",
+  "en": "5 signs that you have ADHD! 🌟 #adhd #adhdcheck #adhdproblems #fyp",
+  "hu": "5 jel: nálad is lehet ADHD! 🌟 #adhd #adhdcheck #fyp #magyar",
+  "tr": "5 işaret: sende de olabilir DEHB! 🌟 #dehb #adhd #keşfet #fyp",
+  "sr": "5 znakova da imaš ADHD! 🌟 #adhd #adhdcheck #fyp #srbija",
+  "it": "5 segnali che soffri di ADHD! 🌟 #adhd #adhdcheck #perte #fyp",
+  "pt-BR": "5 sinais de que você tem TDAH! 🌟 #tdah #adhd #fyp #paravoce"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7296627417131633441"
+ },
+ "notes": "Son post du 06/05/2026 (272 k) : couverture (son titre noir, son « ADHD » manuscrit gardé en sv, en, sr, it ; gardé aussi en hu (« 5 jel: nálad is lehet ADHD ») ; réécrit en Fredoka penchée en tr « DEHB », pt-BR « TDAH », assez court pour tenir entre ses traits), 5 points. Il n'a pas de slide de pub : la slide Artura est sa slide bleue de 7490121166485589270 (slide 7, celle du pilote ty-001), ajoutée à la fin. NB : 7494937566144187670 (357 k) a les mêmes six slides (c'est le même post reposté) : pas refait deux fois.",
+ "images": {
+  "images/source/7636813565583691030/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7636813565583691030",
+   "slide": 1
+  },
+  "images/source/7636813565583691030/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7636813565583691030",
+   "slide": 2
+  },
+  "images/source/7636813565583691030/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7636813565583691030",
+   "slide": 3
+  },
+  "images/source/7636813565583691030/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7636813565583691030",
+   "slide": 4
+  },
+  "images/source/7636813565583691030/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7636813565583691030",
+   "slide": 5
+  },
+  "images/source/7636813565583691030/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7636813565583691030",
+   "slide": 6
+  },
+  "images/source/7490121166485589270/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7490121166485589270",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7636813565583691030/1.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 138,
+     "pas": 196,
+     "couleur": "#020306",
+     "cx": 546,
+     "largeur": 980,
+     "base": 377,
+     "ancre": "bas",
+     "min": 40,
+     "max": 410,
+     "zone": [
+      40,
+      65,
+      1000,
+      325
+     ]
+    },
+    {
+     "id": "m",
+     "taille": 160,
+     "pas": 160,
+     "couleur": "#020306",
+     "cx": 545,
+     "largeur": 980,
+     "base": 595,
+     "ancre": "haut",
+     "min": 440,
+     "max": 640,
+     "zone": [
+      335,
+      445,
+      420,
+      165
+     ],
+     "police": "main",
+     "garder": "ADHD"
+    }
+   ],
+   "sv": {
+    "t": "5 tecken på att du har",
+    "m": "ADHD"
+   },
+   "en": {
+    "t": "5 signs that you have",
+    "m": "ADHD"
+   },
+   "hu": {
+    "t": "5 jel: nálad\nis lehet",
+    "m": "ADHD"
+   },
+   "tr": {
+    "t": "5 işaret: sende\nde olabilir",
+    "m": "DEHB"
+   },
+   "sr": {
+    "t": "5 znakova da imaš",
+    "m": "ADHD"
+   },
+   "it": {
+    "t": "5 segnali che\nsoffri di",
+    "m": "ADHD"
+   },
+   "pt-BR": {
+    "t": "5 sinais de que você tem",
+    "m": "TDAH"
+   }
+  },
+  {
+   "image": "images/source/7636813565583691030/2.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 103,
+     "couleur": "#fefcf6",
+     "cx": 544,
+     "largeur": 980,
+     "base": 302,
+     "ancre": "haut",
+     "min": 150,
+     "max": 665,
+     "zone": [
+      40,
+      237,
+      1000,
+      384
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Du läser samma mening tre gånger – och inser att du tänkt på något helt annat hela tiden."
+   },
+   "en": {
+    "t": "You read the same sentence three times – and realize you were thinking about something else the whole time."
+   },
+   "hu": {
+    "t": "Háromszor elolvasod ugyanazt a mondatot – és rájössz, hogy végig valami egészen másra gondoltál."
+   },
+   "tr": {
+    "t": "Aynı cümleyi üç kez okuyorsun – ve baştan beri bambaşka bir şey düşündüğünü fark ediyorsun."
+   },
+   "sr": {
+    "t": "Pročitaš istu rečenicu tri puta – i shvatiš da ti je misao sve vreme bila negde sasvim drugde."
+   },
+   "it": {
+    "t": "Leggi la stessa frase tre volte – e ti accorgi che per tutto il tempo pensavi a tutt'altro."
+   },
+   "pt-BR": {
+    "t": "Você lê a mesma frase três vezes – e percebe que estava pensando em outra coisa o tempo todo."
+   }
+  },
+  {
+   "image": "images/source/7636813565583691030/3.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 103,
+     "couleur": "#fefcf6",
+     "cx": 540,
+     "largeur": 980,
+     "base": 315,
+     "ancre": "haut",
+     "min": 150,
+     "max": 609,
+     "zone": [
+      30,
+      248,
+      1020,
+      196
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Du försöker sova men det går inte att stoppa tankarna."
+   },
+   "en": {
+    "t": "You try to sleep but you just can't stop your thoughts."
+   },
+   "hu": {
+    "t": "Próbálsz aludni, de nem tudod leállítani a gondolataidat."
+   },
+   "tr": {
+    "t": "Uyumaya çalışıyorsun ama düşüncelerini durduramıyorsun."
+   },
+   "sr": {
+    "t": "Pokušavaš da zaspiš, ali ne možeš da zaustaviš misli."
+   },
+   "it": {
+    "t": "Provi a dormire ma non riesci a fermare i pensieri."
+   },
+   "pt-BR": {
+    "t": "Você tenta dormir, mas não consegue parar os pensamentos."
+   }
+  },
+  {
+   "image": "images/source/7636813565583691030/4.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 103,
+     "couleur": "#fefcf6",
+     "cx": 540,
+     "largeur": 1000,
+     "base": 323,
+     "ancre": "haut",
+     "min": 150,
+     "max": 682,
+     "zone": [
+      26,
+      257,
+      1028,
+      399
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Du sitter fastklistrad i soffan i en timme, stirrar på mobilen och tänker hela tiden: \"jag ska bara resa mig snart\""
+   },
+   "en": {
+    "t": "You sit glued to the couch for an hour, staring at your phone and thinking the whole time: \"I'll get up soon\""
+   },
+   "hu": {
+    "t": "Egy órája a kanapéhoz ragadva ülsz, a telefonodat bámulod, és közben végig azt gondolod: „mindjárt felkelek”"
+   },
+   "tr": {
+    "t": "Bir saattir kanepeye yapışmış, telefona bakıyor ve sürekli şunu düşünüyorsun: \"birazdan kalkacağım\""
+   },
+   "sr": {
+    "t": "Već sat vremena ne možeš da se odlepiš od kauča, buljiš u telefon i sve vreme misliš: „sad ću da ustanem”"
+   },
+   "it": {
+    "t": "Passi un'ora incollata al divano, fissi il telefono e pensi tutto il tempo: \"tra poco mi alzo\""
+   },
+   "pt-BR": {
+    "t": "Você fica uma hora grudada no sofá, olhando o celular e pensando o tempo todo: \"já já eu levanto\""
+   }
+  },
+  {
+   "image": "images/source/7636813565583691030/5.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 75.5,
+     "pas": 103,
+     "couleur": "#fefcf6",
+     "cx": 540,
+     "largeur": 1020,
+     "base": 320,
+     "ancre": "haut",
+     "min": 150,
+     "max": 608,
+     "zone": [
+      22,
+      254,
+      1036,
+      297
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Du tänkte städa rummet men det slutar med att du möblerar om allt, och glömmer att städa."
+   },
+   "en": {
+    "t": "You meant to clean your room, but you end up rearranging everything and forget to clean."
+   },
+   "hu": {
+    "t": "Ki akartad takarítani a szobát, de végül mindent átrendezel, és elfelejtesz takarítani."
+   },
+   "tr": {
+    "t": "Odanı toplamak istedin ama sonunda her şeyin yerini değiştirip toplamayı unutuyorsun."
+   },
+   "sr": {
+    "t": "Namera ti je bila da središ sobu, ali na kraju sve premestiš i zaboraviš da središ."
+   },
+   "it": {
+    "t": "Volevi pulire la stanza, ma finisci per spostare tutti i mobili e ti scordi di pulire."
+   },
+   "pt-BR": {
+    "t": "Você ia limpar o quarto, mas acaba mudando tudo de lugar e esquece de limpar."
+   }
+  },
+  {
+   "image": "images/source/7636813565583691030/6.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 75,
+     "pas": 103,
+     "couleur": "#fefcf6",
+     "cx": 540,
+     "largeur": 1040,
+     "base": 315,
+     "ancre": "haut",
+     "min": 150,
+     "max": 691,
+     "zone": [
+      22,
+      247,
+      1036,
+      285
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Du är supertaggad på en idé – i tio minuter. Sen tappar du intresset helt."
+   },
+   "en": {
+    "t": "You're super excited about an idea – for ten minutes. Then you lose interest completely."
+   },
+   "hu": {
+    "t": "Nagyon lelkes vagy egy ötlettől – tíz percig. Aztán teljesen elveszted az érdeklődésed."
+   },
+   "tr": {
+    "t": "Bir fikir için çok heyecanlısın – on dakikalığına. Sonra tüm ilgini kaybediyorsun."
+   },
+   "sr": {
+    "t": "Neka ideja te potpuno oduševi – na deset minuta. Onda potpuno izgubiš interesovanje."
+   },
+   "it": {
+    "t": "Sei super entusiasta di un'idea – per dieci minuti. Poi perdi completamente interesse."
+   },
+   "pt-BR": {
+    "t": "Você fica superanimada com uma ideia – por dez minutos. Depois perde totalmente o interesse."
+   }
+  },
+  {
+   "image": "images/source/7490121166485589270/7.jpg",
+   "app": true,
+   "effacer": [
+    [
+     300,
+     676,
+     540,
+     84
+    ],
+    [
+     118,
+     798,
+     190,
+     84
+    ]
+   ],
+   "logo": {
+    "x": 96,
+    "y": 880,
+    "taille": 210
+   },
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 109,
+     "pas": 130,
+     "couleur": "#f8fdfe",
+     "cx": 555,
+     "largeur": 1000,
+     "base": 263,
+     "ancre": "haut",
+     "min": 100,
+     "max": 330,
+     "souligne": [
+      4,
+      10
+     ],
+     "zone": [
+      50,
+      168,
+      1010,
+      118
+     ]
+    },
+    {
+     "id": "x",
+     "taille": 76,
+     "pas": 105,
+     "couleur": "#f8fdfe",
+     "accent": "#3db3fe",
+     "cx": 551,
+     "largeur": 940,
+     "base": 412,
+     "ancre": "haut",
+     "min": 330,
+     "max": 800,
+     "zone": [
+      60,
+      340,
+      980,
+      300
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Det som hjälpte mig",
+    "x": "Att lära mig om *konst* hjälpte\nmig att minska min *ångest*.\nJag använder appen *Artura*:\nvarje dag en målning\noch dess historia."
+   },
+   "en": {
+    "t": "What helped me",
+    "x": "Learning about *art* helped me reduce my *anxiety*. I use the *Artura* app: one painting and its story a day."
+   },
+   "hu": {
+    "t": "Ami nekem segített",
+    "x": "A *művészetről* tanulni segített\ncsökkenteni a *szorongásomat*.\nAz *Artura* appot használom:\nminden nap egy festmény\nés a története."
+   },
+   "tr": {
+    "t": "Bana iyi gelen şey",
+    "x": "*Sanat* hakkında öğrenmek *kaygımı* azaltmama yardımcı oldu. *Artura* uygulamasını kullanıyorum: her gün bir tablo ve hikâyesi."
+   },
+   "sr": {
+    "t": "Šta mi je pomoglo",
+    "x": "Učenje o *umetnosti* mi je pomoglo da smanjim *anksioznost*. Koristim aplikaciju *Artura*: jedna slika i njena priča svaki dan."
+   },
+   "it": {
+    "t": "Cosa mi ha aiutato",
+    "x": "Imparare a conoscere l'*arte*\nmi ha aiutato a ridurre\nla mia *ansia*. Uso l'app *Artura*:\nogni giorno un dipinto\ne la sua storia."
+   },
+   "pt-BR": {
+    "t": "O que me ajudou",
+    "x": "Aprender sobre *arte* me ajudou a diminuir minha *ansiedade*. Uso o app *Artura*: uma pintura e a história dela por dia."
+   }
+  }
+ ]
+}

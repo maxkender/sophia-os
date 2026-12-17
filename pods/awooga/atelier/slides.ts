@@ -72,12 +72,16 @@ export type Bloc = {
   souligne?: [number, number];
   /** La zone de SON texte, effacée (repeinte de son fond) avant d'écrire le nôtre. */
   zone: Box;
+  /** Son texte cerclé (ses légendes TikTok blanches cerclées de noir) : `[couleur, épaisseur du trait en px à sa taille]`. */
+  contour?: [string, number];
 };
 export type Slide = {
   /** Sa slide (images/source/<son post>/<n>.jpg) : gardée entière, seuls ses textes changent ; « blanc » : une slide Calyra entière, sur son crème (`fond`). */
   image: string;
   /** La couleur d'une slide « blanc » (son crème par défaut). */
   fond?: string;
+  /** Son fond en dégradé (ses podiums gris) : chaque zone est repeinte du dégradé de son pourtour (interpolé), pas d'une couleur unie. */
+  degrade?: boolean;
   /** LA slide Calyra (sa slide de pub d'appli, devenue la slide Calyra). */
   app?: boolean;
   /** La case Calyra : une carte noire comme ses cartes de filtres (coin, largeur, hauteur), le logo de Calyra, « Calyra », une ligne grise par langue. */
@@ -159,6 +163,43 @@ function fondAutour(ctx: SKRSContext2D, [x, y, w, h]: Box): string {
   return `#${hex(med(r))}${hex(med(g))}${hex(med(b))}`;
 }
 
+/** Son fond en dégradé : la zone repeinte d'un dégradé interpolé de son pourtour (bords lissés, patch de Coons), sans rien inventer. */
+function degradeAutour(ctx: SKRSContext2D, [x, y, w, h]: Box) {
+  fondAutour(ctx, [x, y, w, h]); // même contrôle : un pourtour sans dessin
+  const W = ctx.canvas.width, Hc = ctx.canvas.height;
+  const bande = (x0: number, y0: number, l: number, hh: number) => ctx.getImageData(Math.max(0, x0), Math.max(0, y0), l, hh).data;
+  const moyLigne = (yy: number) => {
+    const d = bande(x, yy, w, 3);
+    return Array.from({ length: w }, (_, i) => [0, 1, 2].map((c) => (d[i * 4 + c] + d[(w + i) * 4 + c] + d[(2 * w + i) * 4 + c]) / 3));
+  };
+  const moyColonne = (xx: number) => {
+    const d = bande(xx, y, 3, h);
+    return Array.from({ length: h }, (_, j) => [0, 1, 2].map((c) => (d[(j * 3) * 4 + c] + d[(j * 3 + 1) * 4 + c] + d[(j * 3 + 2) * 4 + c]) / 3));
+  };
+  const lisser = (v: number[][], r = 6) => v.map((_, i) => [0, 1, 2].map((c) => {
+    let s = 0, n = 0;
+    for (let k = Math.max(0, i - r); k <= Math.min(v.length - 1, i + r); k++) { s += v[k][c]; n++; }
+    return s / n;
+  }));
+  const T = lisser(moyLigne(Math.max(0, y - 4))), B = lisser(moyLigne(Math.min(Hc - 3, y + h + 1)));
+  const G = lisser(moyColonne(Math.max(0, x - 4))), D = lisser(moyColonne(Math.min(W - 3, x + w + 1)));
+  const c00 = T[0], c10 = T[w - 1], c01 = B[0], c11 = B[w - 1];
+  const img = ctx.createImageData(w, h);
+  for (let j = 0; j < h; j++) {
+    const v = (j + 0.5) / h;
+    for (let i = 0; i < w; i++) {
+      const u = (i + 0.5) / w;
+      for (let c = 0; c < 3; c++) {
+        const val = (1 - v) * T[i][c] + v * B[i][c] + (1 - u) * G[j][c] + u * D[j][c]
+          - ((1 - u) * (1 - v) * c00[c] + u * (1 - v) * c10[c] + (1 - u) * v * c01[c] + u * v * c11[c]);
+        img.data[(j * w + i) * 4 + c] = Math.max(0, Math.min(255, Math.round(val)));
+      }
+      img.data[(j * w + i) * 4 + 3] = 255;
+    }
+  }
+  return img;
+}
+
 // ——— Le texte : lignes, coupures, accents ———
 
 type Car = { c: string; a: boolean };
@@ -231,6 +272,12 @@ function ecrire(ctx: SKRSContext2D, ligne: Ligne, b: Bloc, base: number, taille:
     while (j + 1 < ligne.length && ligne[j + 1].a === ligne[i].a) j++;
     const x = x0 + mesure(ctx, s.slice(0, i), b, taille);
     ctx.font = fonte(b, taille);
+    if (b.contour) {
+      ctx.strokeStyle = b.contour[0];
+      ctx.lineWidth = b.contour[1] * (taille / b.taille) * 2;
+      ctx.lineJoin = "round";
+      ctx.strokeText(s.slice(i, j + 1), x, base);
+    }
     ctx.fillStyle = ligne[i].a ? (b.accent ?? b.couleur) : b.couleur;
     ctx.fillText(s.slice(i, j + 1), x, base);
     i = j + 1;
@@ -412,11 +459,16 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, qualite 
   if (sienne) ctx.drawImage(sienne, 0, 0);
   // D'abord tout effacer (sur SA slide intacte), puis poser et écrire.
   const zones = [...(s.effacer ?? []), ...s.blocs.map((b) => b.zone)];
-  const couleurs = zones.map((z) => fondAutour(ctx, z));
-  zones.forEach((z, i) => {
-    ctx.fillStyle = couleurs[i];
-    ctx.fillRect(z[0], z[1], z[2], z[3]);
-  });
+  if (s.degrade) {
+    const patchs = zones.map((z) => degradeAutour(ctx, z));
+    zones.forEach((z, i) => ctx.putImageData(patchs[i], z[0], z[1]));
+  } else {
+    const couleurs = zones.map((z) => fondAutour(ctx, z));
+    zones.forEach((z, i) => {
+      ctx.fillStyle = couleurs[i];
+      ctx.fillRect(z[0], z[1], z[2], z[3]);
+    });
+  }
   for (const p of s.photos ?? []) {
     const img = await loadImage(readFileSync(join(RACINE, p.src)));
     const [sx, sy, sl, sh] = p.recadrage ?? [0, 0, img.width, img.height];

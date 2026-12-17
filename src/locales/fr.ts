@@ -4,6 +4,7 @@ export const fr = {
     ruulOnboarding: {
       titre: "Avant de commencer",
       avant: "Termine avant dimanche {{dimanche}}, minuit (heure de Paris), pour commencer le lundi {{date}}.",
+      attente: "Tu es sur notre liste d'attente. Tu n'as rien à faire pour l'instant. On t'écrira avant ta date de départ.",
       identite: "Ton prénom et ton nom, exactement comme sur ta pièce d'identité",
       prenom: "Prénom",
       nom: "Nom",

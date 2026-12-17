@@ -164,14 +164,16 @@ describe("onglet « Propositions » : chercher par label, résultat d'une recher
     const avecTrois = [...ps, proposition({ id: "f", handle: "psycho.compte", score: 70, ...enLabel("L3", "psychologiefaits") })];
     const besoins = new Map<string, BesoinLabel>([
       ["L1", besoin({})],
-      ["L2", besoin({ centPodz: true })],
+      ["L2", besoin({ centPodz: true, reservePodz: { pod: "remakes_corpse", podNom: "Remakes @corpseprize (Sophia + Artura)", actif: true, restants: 769, parJour: 1.43 } })],
       ["L3", besoin({ reserveJours: 9, fileTest: file({ jours: 28.1, imports: 261, importsFrais: 84, acceptes14j: 119 }) })],
     ]);
     rendre(avecTrois, { besoins });
     expect(screen.getByTestId("import-L3")).toHaveTextContent("Pas besoin d'importer");
     expect(screen.getByTestId("import-L3")).toHaveTextContent("Un nouvel import a peu de chance d'être testé à temps : 28 j de tests déjà en attente (261 imports)");
     expect(screen.getByTestId("import-L1")).toHaveTextContent(/^À importer/);
-    expect(screen.getByTestId("import-L2")).toHaveTextContent("Pas d'import");
+    // 17/12 : un label 100 % podz suit les remakes qu'il reste à son podz.
+    expect(screen.getByTestId("import-L2")).toHaveTextContent("Pas besoin d'importer");
+    expect(screen.getByTestId("import-L2")).toHaveTextContent("Le podz « Remakes @corpseprize (Sophia + Artura) » a encore 769 posts prouvés à refaire, soit ~538 j");
     expect(screen.queryByTestId("import-concepts")).not.toBeInTheDocument();
 
     const enManque = screen.getByRole("button", { name: "Labels en manque (1)" });

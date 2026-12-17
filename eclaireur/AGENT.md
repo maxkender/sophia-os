@@ -164,6 +164,32 @@ souvent `mots_cles`, `voisins` si la consigne cite des comptes modèles. Si le
 sujet vise un label, tes cartes sont des sources pour ce label ; sinon des
 concepts, ou des sources pour le label existant qui s'en approche le plus.
 
+**Jamais une carte sur un label 100 % podz** (17/12, Max : « arrête de proposer
+directement un contenu à un label podz […] propose à chaque fois de mettre dans
+Label podz à créer de l'app »). Un label 100 % podz n'importe rien : ses posts
+sont refaits par son podz. Un compte qui lui ressemble (texte au design
+spécial : polices, cartes, dessins, captures, collages légendés, pas retapable
+dans TikTok) se dépose en **concept**, sans `label_id`, avec pour `concept`
+exactement `Label podz à créer (App)`, l'app étant celle que sert le label
+(`Label podz à créer (Calyra)`) ; `pourquoi` nomme le label le plus proche. Même
+règle pour un compte au format podz trouvé pour un label classique : ses slides
+ne se retapent pas, ce n'est pas une source. La liste des labels 100 % podz et
+de l'app qu'ils servent (built_run sert Calyra, pas Atala) :
+
+```sql
+select v.label,
+       coalesce((select string_agg(a.nom, ', ' order by a.nom) from public.label_applications la
+                  join public.applications a on a.id = la.application_id where la.label_id = v.label_id),
+                (select a.nom from public.labels l join public.applications a on a.id = l.application_id
+                  where l.id = v.label_id)) as app
+  from public.labels_100_podz v
+ order by 2, 1;
+```
+
+Depuis 1120, la base fait de même toute seule : une carte posée sur un label
+100 % podz y est déplacée à l'insertion. Ne compte pas dessus : dépose-la
+directement au bon endroit.
+
 **Un sujet qui a un `label_id` : RÈGLE D'OR, la carte colle à l'app du label**
 (09/12, Max : « pas besoin d'exactement ressembler », « l'idée c'est surtout
 que ça colle pour l'app, c'est le plus important » ; remplace la règle du 08/12
@@ -457,6 +483,10 @@ values (
   réserve ; 60 à 69 pour un pari. En dessous de 60, ne propose pas.
 - Un concept qui ne s'importe pas le dit en toutes lettres dans `risques`
   (« un modèle pour un podz, pas une source à importer »).
+- Un compte au format podz pour une app qu'on sert (Calyra, Sophia, Artura,
+  Bovary…) : `sorte = 'concept'`, `label_id` null, `concept` =
+  `Label podz à créer (Calyra)`, jamais un label 100 % podz (« Choisir où
+  chercher »). L'onglet « Propositions » le range sous son app.
 
 #### La fiche de style
 

@@ -1,0 +1,559 @@
+{
+  "id": "kt-042",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@kittyglows.skin/photo/7704828206376815886",
+    "vues": 8339,
+    "publie_le": "2026-11-05",
+    "accroche": "top 4 things that ruin your face faster than you think: (backed by actual research & studies)"
+  },
+  "titre": {
+    "en": "4 habits that undo your routine fast",
+    "hu": "4 szokás, ami gyorsan lerontja a rutinodat",
+    "sr": "4 navike koje brzo ponište tvoju rutinu",
+    "it": "4 abitudini che rovinano in fretta la tua routine",
+    "ro": "4 obiceiuri care îți strică repede rutina",
+    "pt-BR": "4 hábitos que desfazem sua rotina rapidinho",
+    "tr": "rutinini hızla bozan 4 alışkanlık"
+  },
+  "legendes": {
+    "en": "the shortcuts that backfire, with the studies ✨\n\n#skincare #skintok #skincaretips #glowup #selfcare",
+    "hu": "a rövidítések, amik visszaütnek, tanulmányokkal ✨\n\n#bőrápolás #skincare #szépség #glowup #tippek",
+    "sr": "prečice koje se obiju o glavu, sa studijama ✨\n\n#negakoze #skincare #lepota #glowup #saveti",
+    "it": "le scorciatoie che si ritorcono contro, con gli studi ✨\n\n#skincare #skincaretips #bellezza #glowup #consigli",
+    "ro": "scurtăturile care se întorc împotriva ta, cu studii ✨\n\n#ingrijireapielii #skincare #frumusete #glowup #sfaturi",
+    "pt-BR": "os atalhos que dão errado, com os estudos ✨\n\n#skincare #cuidadoscomapele #beleza #glowup #dicas",
+    "tr": "ters tepen kestirmeler, çalışmalarıyla ✨\n\n#ciltbakımı #skincare #güzellik #glowup #tavsiye"
+  },
+  "musique": {
+    "titre": "Solace",
+    "url": "https://www.tiktok.com/music/solace-7629352188019509265"
+  },
+  "notes": "Remake de son post à 8,3 k (05/11, « top 4 things that ruin your face faster than you think: (backed by actual research & studies) », 6 slides), « Posts prouvés à refaire ». Le même contenu que son post du 07/11 refait en kt-036 : ici d'autres textes, une autre couverture et d'autres photos. SANS IA : ses slides au pixel près. Textes neufs, rien de ses phrases ni de kt-036. Ses études, déjà vérifiées : Tan et al. 2017, Smith et al. 2007 (12 semaines, charge glycémique plus basse, moins de lésions), Lynde et al. 2014, Mills & Kligman 1983. Slide 3 (sa slide Acnera, au milieu) devenue la slide Calyra : « checking beats guessing, on my plate too… », rien sur la peau ; carte et logo ; un visage et une boîte de biscuits de marque → des tartines avocat et œufs, des poires sur glace. Gardés : son ventre et sa célébrité (couverture), ses gros plans du bas du visage et de la joue (slides 2 et 4), son chaton. Remplacés : slide 5 (des piles de produits de marque) → des bougies et une lettre, un café et des pelotes de laine. Son @ effacé, « follow for more! ».",
+  "images": {
+    "images/source/7704828206376815886/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7704828206376815886",
+      "slide": 1
+    },
+    "images/source/7704828206376815886/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7704828206376815886",
+      "slide": 2
+    },
+    "images/source/7704828206376815886/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7704828206376815886",
+      "slide": 3
+    },
+    "images/source/7704828206376815886/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7704828206376815886",
+      "slide": 4
+    },
+    "images/source/7704828206376815886/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7704828206376815886",
+      "slide": 5
+    },
+    "images/source/7704828206376815886/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7704828206376815886",
+      "slide": 6
+    },
+    "images/banque/tartines-avocat-oeufs.jpg": {
+      "source": "banque",
+      "banque": "3147bf81-92a5-492b-95c4-61f1eee43176"
+    },
+    "images/banque/poires-glace-fleurs.jpg": {
+      "source": "banque",
+      "banque": "1782df32-2c98-49ae-a92a-ee18b86e069f"
+    },
+    "images/banque/bougies-lettre-stylo.jpg": {
+      "source": "banque",
+      "banque": "0acfe446-daea-45b8-8a4e-c421c59ad18a"
+    },
+    "images/banque/cafe-laine-pelotes.jpg": {
+      "source": "banque",
+      "banque": "062d46c8-e22c-4c09-b5f4-54970a2849f7"
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7704828206376815886/1.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "couverture",
+          "box": [
+            60,
+            562,
+            960,
+            206
+          ],
+          "taille": 59,
+          "pas": 1.5
+        },
+        {
+          "id": "arobase",
+          "type": "efface",
+          "box": [
+            395,
+            798,
+            290,
+            52
+          ]
+        },
+        {
+          "id": "s",
+          "type": "petit",
+          "box": [
+            60,
+            1372,
+            960,
+            62
+          ],
+          "taille": 42
+        }
+      ],
+      "en": {
+        "t": "4 habits that undo\nyour routine fast:",
+        "s": "(backed by actual research & studies)"
+      },
+      "hu": {
+        "t": "4 szokás, ami gyorsan\nlerontja a rutinodat:",
+        "s": "(valódi kutatások és tanulmányok alapján)"
+      },
+      "sr": {
+        "t": "4 navike koje brzo\nponište tvoju rutinu:",
+        "s": "(potkrepljeno pravim istraživanjima i studijama)"
+      },
+      "it": {
+        "t": "4 abitudini che rovinano\nin fretta la tua routine:",
+        "s": "(basato su vere ricerche e studi)"
+      },
+      "ro": {
+        "t": "4 obiceiuri care îți strică\nrepede rutina:",
+        "s": "(susținut de cercetări și studii reale)"
+      },
+      "pt-BR": {
+        "t": "4 hábitos que desfazem\nsua rotina rapidinho:",
+        "s": "(com base em pesquisas e estudos de verdade)"
+      },
+      "tr": {
+        "t": "rutinini hızla bozan\n4 alışkanlık:",
+        "s": "(gerçek araştırmalara ve çalışmalara dayalı)"
+      }
+    },
+    {
+      "image": "images/source/7704828206376815886/2.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            471,
+            226,
+            445,
+            240
+          ],
+          "taille": 56,
+          "pas": 1.2
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            960,
+            857,
+            460
+          ]
+        }
+      ],
+      "en": {
+        "t": "you pick at a spot that was almost gone",
+        "c": "a scab means the skin is closing up. picking it reopens it, and researchers building a scar risk tool counted **picking and squeezing among the factors behind acne scars**.\n\n**let it finish what it started.**\n\n[[(Tan et al., 2017, Journal of the European Academy of Dermatology and Venereology)]]"
+      },
+      "hu": {
+        "t": "piszkálod a pattanást, ami már majdnem eltűnt",
+        "c": "a var azt jelenti, hogy a bőr bezárul. ha piszkálod, újra kinyitod, és a hegkockázat-mérő eszközt készítő kutatók **a piszkálást és nyomkodást a pattanásos hegek okai közé** számították.\n\n**hagyd, hogy befejezze, amit elkezdett.**\n\n[[(Tan et al., 2017, Journal of the European Academy of Dermatology and Venereology)]]"
+      },
+      "sr": {
+        "t": "čačkaš bubuljicu koja je skoro nestala",
+        "c": "krasta znači da se koža zatvara. čačkanje je ponovo otvara, a istraživači koji su pravili alat za rizik od ožiljaka ubrojali su **čačkanje i ceđenje među uzroke ožiljaka od akni**.\n\n**pusti je da završi ono što je počela.**\n\n[[(Tan et al., 2017, Journal of the European Academy of Dermatology and Venereology)]]"
+      },
+      "it": {
+        "t": "stuzzichi un brufolo che era quasi sparito",
+        "c": "la crosticina vuol dire che la pelle si sta chiudendo. toccarla la riapre, e i ricercatori che hanno creato uno strumento per il rischio di cicatrici hanno contato **toccare e schiacciare tra i fattori dietro le cicatrici da acne**.\n\n**lasciale finire quello che ha iniziato.**\n\n[[(Tan et al., 2017, Journal of the European Academy of Dermatology and Venereology)]]"
+      },
+      "ro": {
+        "t": "scormonești un coș care aproape dispăruse",
+        "c": "coaja înseamnă că pielea se închide. dacă o scormonești, o redeschizi, iar cercetătorii care au creat un instrument pentru riscul de cicatrici au pus **scormonitul și stoarsul printre factorii din spatele cicatricilor de acnee**.\n\n**las-o să termine ce a început.**\n\n[[(Tan et al., 2017, Journal of the European Academy of Dermatology and Venereology)]]"
+      },
+      "pt-BR": {
+        "t": "você cutuca uma espinha que já quase tinha sumido",
+        "c": "a casquinha quer dizer que a pele está fechando. cutucar abre de novo, e pesquisadores que criaram uma ferramenta de risco de cicatriz contaram **cutucar e espremer entre os fatores por trás das cicatrizes de acne**.\n\n**deixa ela terminar o que começou.**\n\n[[(Tan et al., 2017, Journal of the European Academy of Dermatology and Venereology)]]"
+      },
+      "tr": {
+        "t": "neredeyse geçmiş bir sivilceyi kurcalıyorsun",
+        "c": "kabuk, cildin kapandığı anlamına gelir. kurcalamak onu yeniden açar ve iz riski aracını geliştiren araştırmacılar **koparmayı ve sıkmayı akne izlerinin ardındaki etkenler arasında** saydı.\n\n**başladığı işi bitirmesine izin ver.**\n\n[[(Tan et al., 2017, Journal of the European Academy of Dermatology and Venereology)]]"
+      }
+    },
+    {
+      "image": "images/source/7704828206376815886/3.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            471,
+            226,
+            445,
+            170
+          ],
+          "taille": 50,
+          "pas": 1.2
+        },
+        {
+          "id": "g",
+          "type": "image",
+          "box": [
+            64,
+            435,
+            449,
+            408
+          ],
+          "src": "images/banque/tartines-avocat-oeufs.jpg",
+          "cadre": [
+            0,
+            356,
+            756,
+            686
+          ]
+        },
+        {
+          "id": "d",
+          "type": "image",
+          "box": [
+            525,
+            435,
+            492,
+            408
+          ],
+          "src": "images/banque/poires-glace-fleurs.jpg",
+          "cadre": [
+            0,
+            268,
+            1041,
+            863
+          ]
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            885,
+            860,
+            420
+          ]
+        },
+        {
+          "id": "app",
+          "type": "calyra",
+          "box": [
+            60,
+            1305,
+            960,
+            275
+          ]
+        },
+        {
+          "id": "src",
+          "type": "texte",
+          "box": [
+            62,
+            1582,
+            856,
+            90
+          ]
+        }
+      ],
+      "en": {
+        "t": "a little sugar, every day",
+        "c": "in a 12 week trial, young men eating a **lower glycemic load diet ended up with fewer acne spots** than the control group. small daily sugar adds up.\n\n**checking beats guessing, on my plate too: i use the Calyra app to see what i'm actually eating. one photo and it estimates the calories and macros.**",
+        "src": "[[(Smith et al., 2007, American Journal of Clinical Nutrition)]]",
+        "carte": {
+          "calories": "Calories",
+          "proteines": "Protein",
+          "lipides": "Fat",
+          "glucides": "Carbs"
+        }
+      },
+      "hu": {
+        "t": "egy kis cukor, minden nap",
+        "c": "egy 12 hetes vizsgálatban az **alacsonyabb glikémiás terhelésű étrenden lévő fiatal férfiaknak kevesebb pattanásuk lett**, mint a kontrollcsoportnak. a napi kis cukor összeadódik.\n\n**ellenőrizni jobb, mint találgatni, a tányéromon is: én a Calyra alkalmazással nézem meg, mit eszem valójában. egy fotó, és megbecsüli a kalóriát és a makrókat.**",
+        "src": "[[(Smith et al., 2007, American Journal of Clinical Nutrition)]]",
+        "carte": {
+          "calories": "Kalória",
+          "proteines": "Fehérje",
+          "lipides": "Zsír",
+          "glucides": "Szénhidrát"
+        }
+      },
+      "sr": {
+        "t": "malo šećera, svakog dana",
+        "c": "u studiji od 12 nedelja, mladići na **ishrani sa nižim glikemijskim opterećenjem završili su sa manje akni** od kontrolne grupe. malo šećera svakog dana se sabira.\n\n**bolje proveriti nego nagađati, i na tanjiru: ja koristim aplikaciju Calyra da vidim šta zaista jedem. jedna fotografija i ona proceni kalorije i makroe.**",
+        "src": "[[(Smith et al., 2007, American Journal of Clinical Nutrition)]]",
+        "carte": {
+          "calories": "Kalorije",
+          "proteines": "Proteini",
+          "lipides": "Masti",
+          "glucides": "Ugljeni hidrati"
+        }
+      },
+      "it": {
+        "t": "un po' di zucchero, ogni giorno",
+        "c": "in uno studio di 12 settimane, i ragazzi con una **dieta a basso carico glicemico hanno finito con meno brufoli** del gruppo di controllo. il poco zucchero di ogni giorno si somma.\n\n**controllare è meglio che tirare a indovinare, anche nel piatto: io uso l'app Calyra per vedere cosa mangio davvero. una foto e stima le calorie e i macro.**",
+        "src": "[[(Smith et al., 2007, American Journal of Clinical Nutrition)]]",
+        "carte": {
+          "calories": "Calorie",
+          "proteines": "Proteine",
+          "lipides": "Grassi",
+          "glucides": "Carboidrati"
+        }
+      },
+      "ro": {
+        "t": "puțin zahăr, în fiecare zi",
+        "c": "într-un studiu de 12 săptămâni, tinerii cu o **dietă cu încărcătură glicemică mai mică au ajuns la mai puține coșuri** decât grupul de control. puținul zahăr zilnic se adună.\n\n**mai bine verifici decât să ghicești, și în farfurie: eu folosesc aplicația Calyra ca să văd ce mănânc de fapt. o poză și îmi estimează caloriile și macro-urile.**",
+        "src": "[[(Smith et al., 2007, American Journal of Clinical Nutrition)]]",
+        "carte": {
+          "calories": "Calorii",
+          "proteines": "Proteine",
+          "lipides": "Grăsimi",
+          "glucides": "Carbohidrați"
+        }
+      },
+      "pt-BR": {
+        "t": "um pouco de açúcar, todo dia",
+        "c": "num estudo de 12 semanas, rapazes numa **dieta de menor carga glicêmica terminaram com menos espinhas** que o grupo controle. o pouquinho de açúcar diário vai somando.\n\n**conferir é melhor que chutar, no prato também: eu uso o app Calyra pra ver o que eu realmente como. uma foto e ele estima as calorias e os macros.**",
+        "src": "[[(Smith et al., 2007, American Journal of Clinical Nutrition)]]",
+        "carte": {
+          "calories": "Calorias",
+          "proteines": "Proteínas",
+          "lipides": "Gorduras",
+          "glucides": "Carboidratos"
+        }
+      },
+      "tr": {
+        "t": "her gün biraz şeker",
+        "c": "12 haftalık bir çalışmada **düşük glisemik yüklü beslenen genç erkekler**, kontrol grubuna göre **daha az sivilceyle** bitirdi. her günkü az şeker birikir.\n\n**tahmin etmek yerine kontrol etmek daha iyi, tabakta da: gerçekte ne yediğimi görmek için Calyra uygulamasını kullanıyorum. bir fotoğraf yeterli, kalorileri ve makroları tahmin ediyor.**",
+        "src": "[[(Smith et al., 2007, American Journal of Clinical Nutrition)]]",
+        "carte": {
+          "calories": "Kalori",
+          "proteines": "Protein",
+          "lipides": "Yağ",
+          "glucides": "Karbonhidrat"
+        }
+      }
+    },
+    {
+      "image": "images/source/7704828206376815886/4.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            66,
+            322,
+            850,
+            150
+          ],
+          "taille": 55,
+          "pas": 1.23
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            975,
+            857,
+            420
+          ]
+        }
+      ],
+      "en": {
+        "t": "you think cracked, peeling skin is a detox",
+        "c": "when skin tightens and flakes, people push on, sure it means progress. dermatologists say **dryness and irritation make many people give up on acne care altogether**.\n\n**gentle and steady goes further.**\n\n[[(Lynde et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]"
+      },
+      "hu": {
+        "t": "azt hiszed, a repedezett, hámló bőr méregtelenítés",
+        "c": "amikor a bőr feszül és hámlik, sokan folytatják, biztosak benne, hogy ez fejlődés. a bőrgyógyászok szerint **a szárazság és az irritáció miatt sokan teljesen feladják a pattanásápolást**.\n\n**a kíméletes és kitartó tovább visz.**\n\n[[(Lynde et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]"
+      },
+      "sr": {
+        "t": "misliš da je ispucala koža koja se ljušti detoks",
+        "c": "kad se koža zateže i ljušti, ljudi nastave, sigurni da je to napredak. dermatolozi kažu da **zbog suvoće i iritacije mnogi potpuno odustanu od nege akni**.\n\n**nežno i postojano stiže dalje.**\n\n[[(Lynde et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]"
+      },
+      "it": {
+        "t": "pensi che la pelle screpolata e squamata sia un detox",
+        "c": "quando la pelle tira e si squama, si va avanti convinti che sia un progresso. i dermatologi dicono che **secchezza e irritazione fanno abbandonare a molti la cura dell'acne**.\n\n**delicato e costante porta più lontano.**\n\n[[(Lynde et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]"
+      },
+      "ro": {
+        "t": "crezi că pielea crăpată și descuamată e un detox",
+        "c": "când pielea se strânge și se descuamează, oamenii continuă, siguri că e progres. dermatologii spun că **uscăciunea și iritația îi fac pe mulți să renunțe complet la îngrijirea acneei**.\n\n**blând și constant te duce mai departe.**\n\n[[(Lynde et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]"
+      },
+      "pt-BR": {
+        "t": "você acha que pele rachada e descascando é detox",
+        "c": "quando a pele repuxa e descasca, as pessoas seguem em frente, certas de que é progresso. dermatologistas dizem que **ressecamento e irritação fazem muita gente desistir de vez do cuidado com a acne**.\n\n**suave e constante vai mais longe.**\n\n[[(Lynde et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]"
+      },
+      "tr": {
+        "t": "çatlamış, soyulan cildin detoks olduğunu sanıyorsun",
+        "c": "cilt gerilip pul pul döküldüğünde insanlar bunun ilerleme olduğundan emin, devam eder. dermatologlar **kuruluk ve tahrişin pek çok kişiye akne bakımını tamamen bıraktırdığını** söylüyor.\n\n**nazik ve istikrarlı olan daha uzağa gider.**\n\n[[(Lynde et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]"
+      }
+    },
+    {
+      "image": "images/source/7704828206376815886/5.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            66,
+            322,
+            850,
+            150
+          ],
+          "taille": 55,
+          "pas": 1.23
+        },
+        {
+          "id": "g",
+          "type": "image",
+          "box": [
+            63,
+            525,
+            450,
+            408
+          ],
+          "src": "images/banque/bougies-lettre-stylo.jpg",
+          "cadre": [
+            125,
+            0,
+            1148,
+            1041
+          ]
+        },
+        {
+          "id": "d",
+          "type": "image",
+          "box": [
+            531,
+            525,
+            486,
+            408
+          ],
+          "src": "images/banque/cafe-laine-pelotes.jpg",
+          "cadre": [
+            79,
+            0,
+            1240,
+            1041
+          ]
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            975,
+            857,
+            620
+          ]
+        }
+      ],
+      "en": {
+        "t": "you keep using the wrong product for the problem",
+        "c": "seven common acne treatments were compared for how well they unclog pores. **salicylic acid and tretinoin reduced the clogs, the others didn't**.\n\n**knowing what each one is for saves you months.**\n\n[[(Mills & Kligman, 1983, Acta Dermato-Venereologica)]]"
+      },
+      "hu": {
+        "t": "továbbra is rossz terméket használsz a problémára",
+        "c": "hét gyakori akne elleni szert hasonlítottak össze aszerint, mennyire tisztítják a pórusokat. **a szalicilsav és a tretinoin csökkentette az eltömődéseket, a többi nem**.\n\n**ha tudod, melyik mire való, hónapokat spórolsz.**\n\n[[(Mills & Kligman, 1983, Acta Dermato-Venereologica)]]"
+      },
+      "sr": {
+        "t": "i dalje koristiš pogrešan proizvod za problem",
+        "c": "uporedili su sedam čestih preparata protiv akni po tome koliko otčepljuju pore. **salicilna kiselina i tretinoin su smanjili začepljenja, ostali nisu**.\n\n**kad znaš čemu šta služi, uštediš mesece.**\n\n[[(Mills & Kligman, 1983, Acta Dermato-Venereologica)]]"
+      },
+      "it": {
+        "t": "continui a usare il prodotto sbagliato per il problema",
+        "c": "sono stati confrontati sette trattamenti comuni per l'acne su quanto liberano i pori. **acido salicilico e tretinoina hanno ridotto le ostruzioni, gli altri no**.\n\n**sapere a cosa serve ognuno ti fa risparmiare mesi.**\n\n[[(Mills & Kligman, 1983, Acta Dermato-Venereologica)]]"
+      },
+      "ro": {
+        "t": "folosești în continuare produsul greșit pentru problemă",
+        "c": "au fost comparate șapte tratamente obișnuite pentru acnee după cât de bine desfundă porii. **acidul salicilic și tretinoina au redus înfundările, celelalte nu**.\n\n**când știi la ce e bun fiecare, câștigi luni întregi.**\n\n[[(Mills & Kligman, 1983, Acta Dermato-Venereologica)]]"
+      },
+      "pt-BR": {
+        "t": "você continua usando o produto errado pro problema",
+        "c": "sete tratamentos comuns para acne foram comparados em quanto desentopem os poros. **o ácido salicílico e a tretinoína diminuíram os entupimentos, os outros não**.\n\n**saber pra que serve cada um te poupa meses.**\n\n[[(Mills & Kligman, 1983, Acta Dermato-Venereologica)]]"
+      },
+      "tr": {
+        "t": "soruna yanlış ürünü kullanmaya devam ediyorsun",
+        "c": "yaygın yedi akne tedavisi gözenekleri ne kadar açtıklarına göre karşılaştırıldı. **salisilik asit ve tretinoin tıkanıklıkları azalttı, diğerleri azaltmadı**.\n\n**hangisinin ne işe yaradığını bilmek sana aylar kazandırır.**\n\n[[(Mills & Kligman, 1983, Acta Dermato-Venereologica)]]"
+      }
+    },
+    {
+      "image": "images/source/7704828206376815886/6.jpg",
+      "zones": [
+        {
+          "id": "merci",
+          "type": "italique",
+          "box": [
+            100,
+            1026,
+            880,
+            90
+          ]
+        },
+        {
+          "id": "suis",
+          "type": "italique",
+          "box": [
+            132,
+            1178,
+            900,
+            90
+          ]
+        }
+      ],
+      "en": {
+        "merci": "thanks for reading.",
+        "suis": "follow for more!"
+      },
+      "hu": {
+        "merci": "köszi, hogy elolvastad.",
+        "suis": "kövess még többért!"
+      },
+      "sr": {
+        "merci": "hvala na čitanju.",
+        "suis": "zaprati za još!"
+      },
+      "it": {
+        "merci": "grazie per aver letto.",
+        "suis": "seguimi per altri consigli!"
+      },
+      "ro": {
+        "merci": "mersi că ai citit.",
+        "suis": "urmărește-mă pentru mai multe!"
+      },
+      "pt-BR": {
+        "merci": "obrigada por ler.",
+        "suis": "me segue pra mais!"
+      },
+      "tr": {
+        "merci": "okuduğun için teşekkürler.",
+        "suis": "daha fazlası için takip et!"
+      }
+    }
+  ]
+}

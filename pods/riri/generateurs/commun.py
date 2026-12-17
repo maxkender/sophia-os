@@ -102,3 +102,34 @@ def ecrire(post):
         json.dump(post, f, ensure_ascii=False, indent=1)
         f.write("\n")
     print(chemin)
+
+
+# ——— Jamais un mot seul en fin de paragraphe dans les traductions ———
+def _fonte(b, taille):
+    from PIL import ImageFont
+    f = "Inter-Regular.otf" if b.get("police") == "inter" else "SourceSerif4-Black.ttf"
+    return ImageFont.truetype(os.path.join(RACINE, "polices", f), size=taille)
+
+
+def souder(post):
+    """Dans chaque langue sauf l'anglais (ses coupures à elle), colle les deux derniers mots de chaque
+    paragraphe d'une espace insécable quand ils tiennent ensemble dans la largeur du bloc."""
+    for s in post["slides"]:
+        for b in s["blocs"]:
+            if b.get("police") == "inter":
+                continue
+            f = _fonte(b, b["taille"])
+            for l in LANGUES:
+                if l == "en" or b["id"] not in s.get(l, {}):
+                    continue
+                paras = s[l][b["id"]].split("\n")
+                for k, p in enumerate(paras):
+                    i = p.rfind(" ")
+                    if i <= 0 or p[:i].strip() in ("-", ""):
+                        continue
+                    j = p.rfind(" ", 0, i)
+                    duo = p[j + 1:]
+                    if f.getlength(duo) <= b["largeur"] * 0.95:
+                        paras[k] = p[:i] + "\u00a0" + p[i + 1:]
+                s[l][b["id"]] = "\n".join(paras)
+    return post

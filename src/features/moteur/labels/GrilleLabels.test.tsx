@@ -4,6 +4,7 @@ import { MemoryRouter } from "react-router-dom";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
 import type { LabelsApplications } from "@/features/moteur/multiapp/useLabelsApplications";
+import { lireReglagesChoixLabel } from "@/features/moteur/repartition/scoreLabel";
 import type { Label } from "@/features/moteur/types";
 import i18n from "@/locales";
 
@@ -19,6 +20,7 @@ const api = vi.hoisted(() => ({
   listerAnglesPlacement: vi.fn(),
   listerLabels100Podz: vi.fn(),
   listerPodzDesLabels: vi.fn(),
+  lireReglagesRepartition: vi.fn(),
 }));
 vi.mock("./pageLabel", async (orig) => ({
   ...(await orig<typeof import("./pageLabel")>()),
@@ -31,6 +33,10 @@ vi.mock("@/features/moteur/apiAngles", async (orig) => ({
   listerAnglesPlacement: () => api.listerAnglesPlacement(),
   listerLabels100Podz: () => api.listerLabels100Podz(),
   listerPodzDesLabels: () => api.listerPodzDesLabels(),
+}));
+vi.mock("@/features/moteur/repartition/apiRepartition", async (orig) => ({
+  ...(await orig<typeof import("@/features/moteur/repartition/apiRepartition")>()),
+  lireReglagesRepartition: () => api.lireReglagesRepartition(),
 }));
 
 import { GrilleLabels } from "./GrilleLabels";
@@ -77,6 +83,7 @@ describe("GrilleLabels", () => {
     api.listerLabels100Podz.mockResolvedValue([]);
     api.listerPodzDesLabels.mockResolvedValue([]);
     api.lireRemakesLabels.mockResolvedValue([]);
+    api.lireReglagesRepartition.mockResolvedValue(lireReglagesChoixLabel({}));
     api.listerAnglesPlacement.mockResolvedValue([{ id: "a1", label_id: "l1", application_id: ID_SOPHIA, texte: "x", statut: "actif", created_at: "", updated_at: "" }]);
     api.lireStocksLabels.mockResolvedValue(versStocks([
       { label_id: "l1", imports: 192, imports_frais: 58, langues: [{ langue: "en", comptes: 7, gagnants: 55, a_prendre: 17 }, { langue: "fr", comptes: 1, gagnants: 55, a_prendre: 51 }] },
@@ -162,6 +169,54 @@ describe("GrilleLabels", () => {
     expect(ordre()).toEqual(["art_analyse", "orphelin", "history"]);
     fireEvent.click(screen.getByRole("button", { name: "Paused (1)" }));
     expect(ordre()).toEqual(["history"]);
+  });
+
+  it("17/12 : un label fermé dans les réglages pour toutes ses applications est « closed », grisé, en fin de grille, et a son filtre", async () => {
+    // history (Sophia) est fermé pour Sophia et poste encore (comme alpha_male_yellow le soir de sa fermeture) ;
+    // art_analyse est fermé pour une autre application que la sienne : il reste ouvert.
+    api.lireReglagesRepartition.mockResolvedValue(
+      lireReglagesChoixLabel({ labels_fermes_app: [`${ID_SOPHIA}:l1`, `${ID_SOPHIA}:l2`] }),
+    );
+    // history est aussi un 100 % podz arrêté : la fermeture l'emporte sur la pause.
+    api.listerLabels100Podz.mockResolvedValue([{ label_id: "l1", voie: 2 }]);
+    api.listerPodzDesLabels.mockResolvedValue([{ label_id: "l1", nom: "Originaux history", actif: false }]);
+    rendre();
+    const badge = await screen.findByTestId("ferme-history");
+    expect(badge.textContent).toBe("closed");
+    expect(badge.getAttribute("title")).toBe(
+      "Label closed in the settings: no account gets it anymore, and the night removes it from accounts that still carry it. Its content stays in the database.",
+    );
+    const carte = screen.getByTestId("carte-label-history");
+    expect(carte.hasAttribute("data-ferme")).toBe(true);
+    expect(carte.className).toContain("grayscale");
+    expect(screen.queryByTestId("en-pause-history")).toBeNull();
+    expect(carte.hasAttribute("data-en-pause")).toBe(false);
+    expect(screen.queryByTestId("ferme-art_analyse")).toBeNull();
+    expect(screen.getByTestId("carte-label-art_analyse").className).not.toContain("grayscale");
+    // history a le plus de vues, mais un label fermé passe en fin de grille.
+    expect(ordre()).toEqual(["art_analyse", "orphelin", "history"]);
+    // La pause ne compte plus un label fermé : pas de filtre « Paused ».
+    expect(screen.queryByRole("button", { name: /^Paused/ })).toBeNull();
+    fireEvent.click(screen.getByRole("button", { name: "Closed (1)" }));
+    expect(ordre()).toEqual(["history"]);
+  });
+
+  it("17/12 : un label fermé par la nuit dit « closed » avec l'aide de la nuit ; sans réglages lus, rien n'est fermé", async () => {
+    api.lireReglagesRepartition.mockResolvedValue(
+      lireReglagesChoixLabel({ fermes_auto: { [`${ID_ARTURA}:l2`]: { depuis: "2026-10-16", perf: 0.4, posts: 300 } } }),
+    );
+    rendre();
+    const badge = await screen.findByTestId("ferme-art_analyse");
+    expect(badge.getAttribute("title")).toBe("Label closed by the night on its numbers: no account gets it anymore. Its content stays in the database.");
+    expect(screen.queryByTestId("ferme-history")).toBeNull();
+  });
+
+  it("17/12 : les réglages illisibles ne ferment rien", async () => {
+    api.lireReglagesRepartition.mockRejectedValue(new Error("refusé"));
+    rendre();
+    await waitFor(() => expect(ordre()).toEqual(["history", "art_analyse", "orphelin"]));
+    expect(screen.queryByTestId(/^ferme-/)).toBeNull();
+    expect(screen.queryByRole("button", { name: /^Closed/ })).toBeNull();
   });
 
   it("1021 : sans post en 30 jours, la carte montre une image de la bibliothèque, avec un badge", async () => {

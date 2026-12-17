@@ -2,7 +2,7 @@ import * as React from "react";
 import { Link } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
-import { AlertTriangle, ArrowDownRight, ArrowRight, ArrowUpRight, ImageOff, Pause } from "lucide-react";
+import { AlertTriangle, ArrowDownRight, ArrowRight, ArrowUpRight, ImageOff, Lock, Pause } from "lucide-react";
 
 import { LogoApplication } from "@/components/brand/LogoApplication";
 import { abrege, exact } from "@/components/charts/echelle";
@@ -15,6 +15,8 @@ import { applicationsDuLabel } from "@/features/moteur/multiApp";
 import { anglesManquants, estLabelNeuf } from "@/features/moteur/multiapp/angles";
 import type { LabelsApplications } from "@/features/moteur/multiapp/useLabelsApplications";
 import { SEUIL_STOCK_JOURS } from "@/features/moteur/pilotage";
+import { lireReglagesRepartition } from "@/features/moteur/repartition/apiRepartition";
+import type { MotifFermeture } from "@/features/moteur/repartition/scoreLabel";
 import type { Label as LabelMoteur } from "@/features/moteur/types";
 import { cn } from "@/lib/utils";
 import { localeDate } from "@/locales/localeDate";
@@ -24,6 +26,7 @@ import {
   estLabelInactif,
   FENETRE_JOURS,
   labelsEnPause,
+  labelsFermes,
   lireForme,
   lireGrilleLabels,
   lireRemakesLabels,
@@ -96,6 +99,7 @@ function CarteDuLabel({
   sansAngle,
   inactif,
   enPause,
+  ferme,
 }: {
   label: LabelMoteur;
   carte: CarteLabel | undefined;
@@ -112,6 +116,8 @@ function CarteDuLabel({
   inactif: boolean;
   /** 10/12 : les podz arrêtés d'un label en pause (100 % podz, aucun podz actif) ; nul sinon. Grisée comme inactive. */
   enPause: string[] | null;
+  /** 17/12 : fermé dans les réglages pour toutes ses applications (`labelsFermes`) ; nul sinon. Grisée comme inactive. */
+  ferme: MotifFermeture | null;
 }) {
   const { t, i18n } = useTranslation();
   const langue = localeDate(i18n.language);
@@ -128,10 +134,11 @@ function CarteDuLabel({
       data-a-agir={aAgir ? "" : undefined}
       data-inactif={inactif ? "" : undefined}
       data-en-pause={enPause ? "" : undefined}
+      data-ferme={ferme ? "" : undefined}
       className={cn(
         "group flex flex-col overflow-hidden rounded-lg border bg-card transition-shadow hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
         aAgir && "border-2 border-destructive bg-destructive/5 shadow-md ring-4 ring-destructive/20",
-        (inactif || enPause) && "border-dashed bg-muted/40 opacity-60 grayscale transition-opacity hover:opacity-100",
+        (inactif || enPause || ferme) && "border-dashed bg-muted/40 opacity-60 grayscale transition-opacity hover:opacity-100",
       )}
     >
       {aAgir && (
@@ -165,8 +172,19 @@ function CarteDuLabel({
           </span>
         )}
         <div className="absolute left-2 top-2 flex flex-wrap gap-1">
-          {/* La pause dit déjà pourquoi le label ne poste plus : pas de badge « inactif » en plus. */}
-          {enPause ? (
+          {/* La fermeture, puis la pause, disent déjà pourquoi le label ne poste plus : pas de badge « inactif » en plus. */}
+          {ferme ? (
+            <Badge
+              variant="neutral"
+              size="sm"
+              className="bg-foreground text-background"
+              title={t(ferme === "auto" ? "labelsPage.fermeNuitAide" : "labelsPage.fermeAide")}
+              data-testid={`ferme-${label.nom}`}
+            >
+              <Lock aria-hidden />
+              {t("labelsPage.ferme")}
+            </Badge>
+          ) : enPause ? (
             <Badge
               variant="neutral"
               size="sm"
@@ -304,6 +322,12 @@ export function GrilleLabels({
     () => (podz.data && tousPodz.data ? labelsEnPause(tousPodz.data, podz.data) : new Map<string, string[]>()),
     [podz.data, tousPodz.data],
   );
+  // 17/12 : les labels fermés dans les réglages (même clé que la page Répartition). Un label fermé n'est pas « en pause ».
+  const reglages = useQuery({ queryKey: ["repartition-reglages"], queryFn: lireReglagesRepartition, retry: false });
+  const fermes = React.useMemo(
+    () => (reglages.data && multi.liens ? labelsFermes(labels, multi.liens, reglages.data) : new Map<string, MotifFermeture>()),
+    [labels, multi.liens, reglages.data],
+  );
   const stocks = useQuery({ queryKey: ["labels-stock"], queryFn: () => lireStocksLabels(), staleTime: 5 * 60_000 });
   // 1017 : les remakes des podz, lus à part (une seconde ou deux) ; sans eux, la grille reste telle quelle.
   const remakes = useQuery({ queryKey: ["labels-remakes"], queryFn: lireRemakesLabels, staleTime: 5 * 60_000, retry: false });
@@ -326,8 +350,9 @@ export function GrilleLabels({
         const rm = remakes.data?.find((x) => x.labelId === label.id);
         const carte = cartes.data?.get(label.id);
         const inactif = estLabelInactif(carte, label.created_at);
-        const pause = enPause.get(label.id) ?? null;
-        return { label, servies, sansAngle, centPodz, carte, inactif, pause, stock: stocks.data?.get(label.id), remakes: rm };
+        const ferme = fermes.get(label.id) ?? null;
+        const pause = ferme ? null : (enPause.get(label.id) ?? null);
+        return { label, servies, sansAngle, centPodz, carte, inactif, pause, ferme, stock: stocks.data?.get(label.id), remakes: rm };
       })
       .filter((l) =>
         filtre === "toutes"
@@ -336,13 +361,15 @@ export function GrilleLabels({
             ? l.servies.length === 0
             : filtre === "pause"
               ? l.pause !== null
-              : l.servies.includes(filtre),
+              : filtre === "fermes"
+                ? l.ferme !== null
+                : l.servies.includes(filtre),
       )
       .filter((l) => !r || l.label.nom.toLowerCase().includes(r));
     const forme = (c: CarteLabel | undefined) => lireForme(c?.forme).ecart ?? -Infinity;
     const stock = (l: (typeof liste)[number]) => stockMin(l.label.id, l.servies, multi) ?? Infinity;
-    // Les labels en pause ou inactifs à la fin, quel que soit le tri (sauf par nom).
-    const enFin = (l: (typeof liste)[number]) => l.inactif || l.pause !== null;
+    // Les labels fermés, en pause ou inactifs à la fin, quel que soit le tri (sauf par nom).
+    const enFin = (l: (typeof liste)[number]) => l.inactif || l.pause !== null || l.ferme !== null;
     return liste.sort((a, b) => {
       const parNom = a.label.nom.localeCompare(b.label.nom);
       if (tri === "nom") return parNom;
@@ -360,10 +387,11 @@ export function GrilleLabels({
       if (tri === "mediane") return (b.carte?.mediane ?? -1) - (a.carte?.mediane ?? -1) || parNom;
       return (b.carte?.vues ?? -1) - (a.carte?.vues ?? -1) || parNom;
     });
-  }, [labels, multi, podz.data, angles.data, cartes.data, stocks.data, remakes.data, enPause, filtre, tri, recherche]);
+  }, [labels, multi, podz.data, angles.data, cartes.data, stocks.data, remakes.data, enPause, fermes, filtre, tri, recherche]);
 
   const sansAppli = multi.liens ? labels.some((l) => applicationsDuLabel(l.id, multi.liens!).length === 0) : false;
-  const nbEnPause = labels.filter((l) => enPause.has(l.id)).length;
+  const nbEnPause = labels.filter((l) => enPause.has(l.id) && !fermes.has(l.id)).length;
+  const nbFermes = labels.filter((l) => fermes.has(l.id)).length;
 
   return (
     <div className="space-y-4" data-testid="grille-labels">
@@ -386,6 +414,7 @@ export function GrilleLabels({
               })),
               ...(sansAppli ? [{ cle: "sans", contenu: t("labelsPage.grille.sansAppli") }] : []),
               ...(nbEnPause > 0 ? [{ cle: "pause", contenu: t("labelsPage.grille.enPauseFiltre", { n: nbEnPause }) }] : []),
+              ...(nbFermes > 0 ? [{ cle: "fermes", contenu: t("labelsPage.grille.fermesFiltre", { n: nbFermes }) }] : []),
             ]}
           />
         )}
@@ -424,6 +453,7 @@ export function GrilleLabels({
               sansAngle={l.sansAngle}
               inactif={l.inactif}
               enPause={l.pause}
+              ferme={l.ferme}
             />
           ))}
         </div>

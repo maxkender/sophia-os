@@ -1,0 +1,812 @@
+{
+ "id": "fl-005",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@fluencytok/photo/7717809249459506454",
+  "vues": 286700,
+  "publie_le": "2026-12-10",
+  "accroche": "The greatest speech openings in history, ranked."
+ },
+ "titre": {
+  "en": "The greatest speech openings in history, ranked.",
+  "tr": "Tarihin en iyi konuşma açılışları, sıralı.",
+  "hu": "A történelem legjobb beszédnyitásai, rangsorolva.",
+  "pt-BR": "As maiores aberturas de discurso da história, ranqueadas.",
+  "sr": "Najbolji počeci govora u istoriji, rangirani.",
+  "it": "Le migliori aperture di discorsi della storia, in classifica.",
+  "pl": "Najlepsze otwarcia przemówień w historii – ranking."
+ },
+ "legendes": {
+  "en": "The greatest speech openings in history, ranked. #intelligence #presenting #speeches #persuasion #socialskills",
+  "tr": "Tarihin en iyi konuşma açılışları, sıralı. #intelligence #presenting #speeches #persuasion #socialskills",
+  "hu": "A történelem legjobb beszédnyitásai, rangsorolva. #intelligence #presenting #speeches #persuasion #socialskills",
+  "pt-BR": "As maiores aberturas de discurso da história, ranqueadas. #intelligence #presenting #speeches #persuasion #socialskills",
+  "sr": "Najbolji počeci govora u istoriji, rangirani. #intelligence #presenting #speeches #persuasion #socialskills",
+  "it": "Le migliori aperture di discorsi della storia, in classifica. #intelligence #presenting #speeches #persuasion #socialskills",
+  "pl": "Najlepsze otwarcia przemówień w historii – ranking. #intelligence #presenting #speeches #persuasion #socialskills"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7640565251863284493"
+ },
+ "notes": "Remake de son post du 10/12 (287 k). Ses 7 slides gardées, ses textes réécrits ; sa slide 5 (pub Rhetoric) devient LA slide Bovary : son texte exact (« with Bovary »), une capture de Bovary (« word detail », l'écran seul, dans la langue), sa carte App Store refaite.",
+ "images": {
+  "images/source/7717809249459506454/1.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717809249459506454",
+   "slide": 1
+  },
+  "images/source/7717809249459506454/2.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717809249459506454",
+   "slide": 2
+  },
+  "images/source/7717809249459506454/3.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717809249459506454",
+   "slide": 3
+  },
+  "images/source/7717809249459506454/4.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717809249459506454",
+   "slide": 4
+  },
+  "images/source/7717809249459506454/5.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717809249459506454",
+   "slide": 5
+  },
+  "images/source/7717809249459506454/6.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717809249459506454",
+   "slide": 6
+  },
+  "images/source/7717809249459506454/7.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717809249459506454",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7717809249459506454/1.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58,
+     "pas": 61,
+     "espacement": -0.05,
+     "couleur": "#1f1f1f",
+     "cx": 538.5,
+     "largeur": 860,
+     "base": 354.5,
+     "min": 255,
+     "max": 484,
+     "zone": [
+      157,
+      304,
+      763,
+      133
+     ]
+    }
+   ],
+   "evite": [
+    [
+     207,
+     492,
+     666,
+     559
+    ]
+   ],
+   "en": {
+    "titre": "The greatest speech openings in\nhistory, ranked."
+   },
+   "tr": {
+    "titre": "Tarihin en iyi konuşma açılışları, sıralı."
+   },
+   "hu": {
+    "titre": "A történelem legjobb beszédnyitásai, rangsorolva."
+   },
+   "pt-BR": {
+    "titre": "As maiores aberturas de discurso da história, ranqueadas."
+   },
+   "sr": {
+    "titre": "Najbolji počeci govora u istoriji, rangirani."
+   },
+   "it": {
+    "titre": "Le migliori aperture di discorsi della storia, in classifica."
+   },
+   "pl": {
+    "titre": "Najlepsze otwarcia przemówień w historii – ranking."
+   }
+  },
+  {
+   "image": "images/source/7717809249459506454/2.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 301.8,
+     "min": 192,
+     "max": 1265,
+     "zone": [
+      98,
+      251,
+      930,
+      133
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 680,
+     "base": 431.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      397,
+      657,
+      100
+     ],
+     "gras": true,
+     "suit": "titre",
+     "ecart": 68.3
+    },
+    {
+     "id": "b2",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 640,
+     "base": 572.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      538,
+      633,
+      194
+     ],
+     "suit": "b1",
+     "ecart": 93.7
+    }
+   ],
+   "evite": [
+    [
+     270,
+     785,
+     703,
+     458
+    ]
+   ],
+   "en": {
+    "titre": "5 - Steve Jobs Stanford Commencement Address, 2005",
+    "b1": "“Truth be told, I never graduated from college.”",
+    "b2": "One of the world's most successful businessmen opened his address to university graduates by admitting he'd never graduated himself."
+   },
+   "tr": {
+    "titre": "5 - Steve Jobs, Stanford Mezuniyet Konuşması, 2005",
+    "b1": "“Doğrusunu söylemek gerekirse, üniversiteden hiç mezun olmadım.”",
+    "b2": "Dünyanın en başarılı iş insanlarından biri, mezunlara yaptığı konuşmaya kendisinin hiç mezun olmadığını itiraf ederek başladı."
+   },
+   "hu": {
+    "titre": "5 - Steve Jobs stanfordi diplomaosztó beszéde, 2005",
+    "b1": "„Az igazat megvallva, sosem végeztem el az egyetemet.”",
+    "b2": "A világ egyik legsikeresebb üzletembere úgy kezdte beszédét a végzősöknek, hogy bevallotta: ő maga sosem diplomázott le."
+   },
+   "pt-BR": {
+    "titre": "5 - Steve Jobs, discurso de formatura em Stanford, 2005",
+    "b1": "“Para falar a verdade, eu nunca me formei na faculdade.”",
+    "b2": "Um dos empresários mais bem-sucedidos do mundo abriu seu discurso para formandos admitindo que ele mesmo nunca havia se formado."
+   },
+   "sr": {
+    "titre": "5 - Stiv Džobs, govor na Stenfordu, 2005",
+    "b1": "„Iskreno govoreći, nikada nisam završio fakultet.“",
+    "b2": "Jedan od najuspešnijih poslovnih ljudi na svetu počeo je govor pred diplomcima priznanjem da on sam nikada nije diplomirao."
+   },
+   "it": {
+    "titre": "5 - Steve Jobs, discorso ai laureati di Stanford, 2005",
+    "b1": "“A dire il vero, non mi sono mai laureato.”",
+    "b2": "Uno degli imprenditori di maggior successo al mondo aprì il suo discorso ai neolaureati ammettendo di non essersi mai laureato."
+   },
+   "pl": {
+    "titre": "5 - Steve Jobs, przemówienie na Stanfordzie, 2005",
+    "b1": "„Prawdę mówiąc, nigdy nie skończyłem studiów.”",
+    "b2": "Jeden z najbardziej utytułowanych przedsiębiorców na świecie zaczął przemówienie do absolwentów od wyznania, że sam nigdy nie ukończył studiów."
+   }
+  },
+  {
+   "image": "images/source/7717809249459506454/3.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 278.8,
+     "min": 169,
+     "max": 1265,
+     "zone": [
+      98,
+      228,
+      930,
+      194
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 640,
+     "base": 466.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      432,
+      632,
+      147
+     ],
+     "gras": true,
+     "suit": "titre",
+     "ecart": 65.3
+    },
+    {
+     "id": "b2",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 640,
+     "base": 654.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      620,
+      651,
+      96
+     ],
+     "suit": "b1",
+     "ecart": 93.4
+    }
+   ],
+   "evite": [
+    [
+     458,
+     755,
+     514,
+     487
+    ]
+   ],
+   "effacer": [
+    [
+     98,
+     714,
+     300,
+     46
+    ]
+   ],
+   "en": {
+    "titre": "4 - Frederick Douglass\nWhat to the Slave Is the Fourth of July?, 1852",
+    "b1": "“He who could address this audience without a quailing sensation, has stronger nerves than I have.”",
+    "b2": "Instead of pretending to be fearless, he acknowledged the gravity of what he was about to say."
+   },
+   "tr": {
+    "titre": "4 - Frederick Douglass\nKöle İçin Dört Temmuz Nedir?, 1852",
+    "b1": "“Bu dinleyicilere hiç ürpermeden hitap edebilen biri, benden daha sağlam sinirlere sahiptir.”",
+    "b2": "Korkusuzmuş gibi davranmak yerine, söyleyeceklerinin ağırlığını kabul etti."
+   },
+   "hu": {
+    "titre": "4 - Frederick Douglass\nMit jelent a rabszolgának július negyedike?, 1852",
+    "b1": "„Akinek nem remeg a hangja, amikor ehhez a hallgatósághoz szól, annak erősebbek az idegei, mint nekem.”",
+    "b2": "Ahelyett, hogy rettenthetetlennek tettette volna magát, elismerte szavai súlyát."
+   },
+   "pt-BR": {
+    "titre": "4 - Frederick Douglass\nO que é o 4 de Julho para o escravo?, 1852",
+    "b1": "“Quem conseguisse falar a este público sem estremecer teria nervos mais fortes que os meus.”",
+    "b2": "Em vez de fingir que não tinha medo, ele reconheceu o peso do que ia dizer."
+   },
+   "sr": {
+    "titre": "4 - Frederik Daglas\nŠta je robu Četvrti jul?, 1852",
+    "b1": "„Ko bi mogao da se obrati ovoj publici bez treme, ima jače živce od mene.“",
+    "b2": "Umesto da se pretvara da se ne boji, priznao je težinu onoga što će reći."
+   },
+   "it": {
+    "titre": "4 - Frederick Douglass\nChe cos’è per lo schiavo il 4 luglio?, 1852",
+    "b1": "“Chi riuscisse a rivolgersi a questo pubblico senza un fremito avrebbe nervi più saldi dei miei.”",
+    "b2": "Invece di fingersi impavido, riconobbe la gravità di ciò che stava per dire."
+   },
+   "pl": {
+    "titre": "4 - Frederick Douglass\nCzym dla niewolnika jest Czwarty Lipca?, 1852",
+    "b1": "„Kto potrafiłby przemówić do tych słuchaczy bez drżenia, ma mocniejsze nerwy niż ja.”",
+    "b2": "Nie udawał nieustraszonego: przyznał, jak ważne jest to, co powie."
+   }
+  },
+  {
+   "image": "images/source/7717809249459506454/4.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 324.8,
+     "min": 215,
+     "max": 1265,
+     "zone": [
+      98,
+      274,
+      930,
+      133
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 560,
+     "base": 461.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      427,
+      559,
+      147
+     ],
+     "gras": true,
+     "suit": "titre",
+     "ecart": 75.3
+    },
+    {
+     "id": "b2",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 570,
+     "base": 649.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      615,
+      566,
+      147
+     ],
+     "suit": "b1",
+     "ecart": 93.4
+    }
+   ],
+   "evite": [
+    [
+     316,
+     856,
+     656,
+     386
+    ]
+   ],
+   "en": {
+    "titre": "3 - Abraham Lincoln\nThe Gettysburg Address, 1863",
+    "b1": "“Four score and seven years ago our fathers brought forth on this continent, a new nation…”",
+    "b2": "Lincoln began by reminding his audience of the ideals upon which their nation was founded."
+   },
+   "tr": {
+    "titre": "3 - Abraham Lincoln\nGettysburg Konuşması, 1863",
+    "b1": "“Seksen yedi yıl önce atalarımız bu kıtada yeni bir ulus kurdu…”",
+    "b2": "Lincoln söze, dinleyicilerine uluslarının hangi idealler üzerine kurulduğunu hatırlatarak başladı."
+   },
+   "hu": {
+    "titre": "3 - Abraham Lincoln\nA gettysburgi beszéd, 1863",
+    "b1": "„Nyolcvanhét évvel ezelőtt atyáink új nemzetet hoztak létre ezen a kontinensen…”",
+    "b2": "Lincoln azzal kezdte, hogy emlékeztette hallgatóit azokra az eszmékre, amelyekre nemzetüket alapították."
+   },
+   "pt-BR": {
+    "titre": "3 - Abraham Lincoln\nO Discurso de Gettysburg, 1863",
+    "b1": "“Há oitenta e sete anos, nossos pais criaram neste continente uma nova nação…”",
+    "b2": "Lincoln começou lembrando ao público os ideais sobre os quais a nação havia sido fundada."
+   },
+   "sr": {
+    "titre": "3 - Abraham Linkoln\nGetisburški govor, 1863",
+    "b1": "„Pre osamdeset i sedam godina naši očevi stvorili su na ovom kontinentu novu naciju…“",
+    "b2": "Linkoln je počeo podsećajući publiku na ideale na kojima je njihova nacija osnovana."
+   },
+   "it": {
+    "titre": "3 - Abraham Lincoln\nIl discorso di Gettysburg, 1863",
+    "b1": "“Ottantasette anni fa i nostri padri diedero vita, su questo continente, a una nuova nazione…”",
+    "b2": "Lincoln iniziò ricordando al pubblico gli ideali su cui era stata fondata la loro nazione."
+   },
+   "pl": {
+    "titre": "3 - Abraham Lincoln\nPrzemówienie gettysburskie, 1863",
+    "b1": "„Osiemdziesiąt siedem lat temu nasi ojcowie powołali na tym kontynencie nowy naród…”",
+    "b2": "Lincoln zaczął od przypomnienia słuchaczom ideałów, na których zbudowano ich naród."
+   }
+  },
+  {
+   "image": "images/source/7717809249459506454/5.jpg",
+   "app": true,
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 319.8,
+     "min": 210,
+     "max": 396,
+     "zone": [
+      98,
+      269,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 541,
+     "largeur": 430,
+     "base": 433.1,
+     "min": 150,
+     "max": 665,
+     "zone": [
+      531,
+      399,
+      429,
+      194
+     ]
+    }
+   ],
+   "evite": [
+    [
+     108,
+     393,
+     366,
+     749
+    ],
+    [
+     510,
+     675,
+     462,
+     169
+    ]
+   ],
+   "effacer": [
+    [
+     100,
+     385,
+     382,
+     765
+    ],
+    [
+     529,
+     690,
+     144,
+     144
+    ],
+    [
+     680,
+     692,
+     282,
+     62
+    ]
+   ],
+   "capture": {
+    "ecran": "03_word-detail.jpg",
+    "cadre": [
+     108,
+     393,
+     366,
+     677
+    ],
+    "recadrage": [
+     67,
+     452,
+     510,
+     944
+    ]
+   },
+   "magasin": {
+    "icone": [
+     533.5,
+     693.8,
+     135.2,
+     135.2
+    ],
+    "x": 688.4,
+    "baseNom": 717.7,
+    "baseSous": 743.5,
+    "tailleNom": 24.9,
+    "tailleSous": 16.9,
+    "largeur": 266.6,
+    "basMax": 789.5
+   },
+   "en": {
+    "titre": "Learn to give impactful speeches",
+    "b1": "Practise speaking, improvisation, presenting and persuasion with Bovary."
+   },
+   "tr": {
+    "titre": "Etkileyici konuşmalar yapmayı öğren",
+    "b1": "Konuşmayı, doğaçlamayı, sunum yapmayı ve ikna etmeyi Bovary ile çalış."
+   },
+   "hu": {
+    "titre": "Tanulj meg hatásos beszédeket tartani",
+    "b1": "Gyakorold a beszédet, az improvizációt, a prezentálást és a meggyőzést a Bovaryval."
+   },
+   "pt-BR": {
+    "titre": "Aprenda a fazer discursos marcantes",
+    "b1": "Pratique fala, improvisação, apresentações e persuasão com o Bovary."
+   },
+   "sr": {
+    "titre": "Nauči da držiš upečatljive govore",
+    "b1": "Vežbaj govor, improvizaciju, prezentovanje i ubeđivanje uz Bovary."
+   },
+   "it": {
+    "titre": "Impara a tenere discorsi d’impatto",
+    "b1": "Esercitati a parlare, improvvisare, presentare e persuadere con Bovary."
+   },
+   "pl": {
+    "titre": "Naucz się przemawiać z mocą",
+    "b1": "Ćwicz mówienie, improwizację, prezentowanie i perswazję z Bovary."
+   }
+  },
+  {
+   "image": "images/source/7717809249459506454/6.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 289.8,
+     "min": 180,
+     "max": 1265,
+     "zone": [
+      98,
+      239,
+      930,
+      133
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 460,
+     "base": 437.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      403,
+      381,
+      100
+     ],
+     "gras": true,
+     "suit": "titre",
+     "ecart": 86.3
+    },
+    {
+     "id": "b2",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 460,
+     "base": 578.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      544,
+      478,
+      194
+     ],
+     "suit": "b1",
+     "ecart": 93.7
+    }
+   ],
+   "evite": [
+    [
+     232,
+     782,
+     740,
+     460
+    ]
+   ],
+   "en": {
+    "titre": "2 - Malcolm X The Ballot or the Bullet, 1964",
+    "b1": "“Brothers and sisters, friends and enemies.”",
+    "b2": "He broke the conventions of a formal introduction with six words. Unexpected. Witty. Unapologetic."
+   },
+   "tr": {
+    "titre": "2 - Malcolm X, Oy ya da Kurşun, 1964",
+    "b1": "“Kardeşlerim, dostlar ve düşmanlar.”",
+    "b2": "Resmî bir açılışın kurallarını altı kelimeyle yıktı. Beklenmedik. Esprili. Özür dilemeden."
+   },
+   "hu": {
+    "titre": "2 - Malcolm X, A szavazócédula vagy a golyó, 1964",
+    "b1": "„Fivéreim és nővéreim, barátok és ellenségek.”",
+    "b2": "Hat szóval rúgta fel a hivatalos bemutatkozás szabályait. Váratlan. Szellemes. Kertelés nélkül."
+   },
+   "pt-BR": {
+    "titre": "2 - Malcolm X, O voto ou a bala, 1964",
+    "b1": "“Irmãos e irmãs, amigos e inimigos.”",
+    "b2": "Ele quebrou as regras de uma introdução formal com seis palavras. Inesperado. Espirituoso. Sem pedir desculpas."
+   },
+   "sr": {
+    "titre": "2 - Malkolm Iks, Glasački listić ili metak, 1964",
+    "b1": "„Braćo i sestre, prijatelji i neprijatelji.“",
+    "b2": "Sa šest reči prekršio je pravila formalnog uvoda. Neočekivano. Duhovito. Bez izvinjenja."
+   },
+   "it": {
+    "titre": "2 - Malcolm X, La scheda o il proiettile, 1964",
+    "b1": "“Fratelli e sorelle, amici e nemici.”",
+    "b2": "Ruppe le convenzioni di un’introduzione formale con sei parole. Inaspettato. Arguto. Senza scuse."
+   },
+   "pl": {
+    "titre": "2 - Malcolm X, Kartka wyborcza albo kula, 1964",
+    "b1": "„Bracia i siostry, przyjaciele i wrogowie.”",
+    "b2": "Sześcioma słowami złamał zasady oficjalnego wstępu. Niespodziewanie. Dowcipnie. Bez przeprosin."
+   }
+  },
+  {
+   "image": "images/source/7717809249459506454/7.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 291.8,
+     "min": 182,
+     "max": 1265,
+     "zone": [
+      98,
+      241,
+      930,
+      133
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 775,
+     "base": 428.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      394,
+      665,
+      100
+     ],
+     "gras": true,
+     "suit": "titre",
+     "ecart": 75.3
+    },
+    {
+     "id": "b2",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 775,
+     "base": 569.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      535,
+      781,
+      194
+     ],
+     "suit": "b1",
+     "ecart": 93.7
+    }
+   ],
+   "evite": [
+    [
+     498,
+     769,
+     474,
+     473
+    ]
+   ],
+   "en": {
+    "titre": "1 - Cicero First Oration Against Catiline,\n63 BC",
+    "b1": "“How long, Catiline, will you abuse our patience?”",
+    "b2": "Standing before the Roman Senate, Cicero opened his speech by confronting the very man he accused of conspiring against Rome.\nNo introduction. Straight into the accusation."
+   },
+   "tr": {
+    "titre": "1 - Cicero, Catilina’ya Karşı Birinci Söylev, MÖ 63",
+    "b1": "“Ne zamana dek, Catilina, sabrımızı istismar edeceksin?”",
+    "b2": "Roma Senatosu’nun önünde Cicero, söze Roma’ya karşı komplo kurmakla suçladığı adamla doğrudan yüzleşerek başladı.\nGiriş yok. Doğrudan suçlama."
+   },
+   "hu": {
+    "titre": "1 - Cicero, Első beszéd Catilina ellen, i. e. 63",
+    "b1": "„Meddig élsz még vissza, Catilina, a türelmünkkel?”",
+    "b2": "A római szenátus előtt Cicero azzal kezdte beszédét, hogy szembefordult azzal, akit Róma elleni összeesküvéssel vádolt.\nSemmi bevezetés. Egyenesen a vád."
+   },
+   "pt-BR": {
+    "titre": "1 - Cícero, Primeira Catilinária, 63 a.C.",
+    "b1": "“Até quando, Catilina, abusarás da nossa paciência?”",
+    "b2": "Diante do Senado romano, Cícero abriu o discurso confrontando o próprio homem que acusava de conspirar contra Roma.\nSem introdução. Direto à acusação."
+   },
+   "sr": {
+    "titre": "1 - Ciceron, Prvi govor protiv Katiline, 63. p. n. e.",
+    "b1": "„Dokle ćeš, Katilina, zloupotrebljavati naše strpljenje?“",
+    "b2": "Pred rimskim Senatom Ciceron je počeo govor suočavajući se upravo s čovekom kojeg je optužio za zaveru protiv Rima.\nBez uvoda. Pravo na optužbu."
+   },
+   "it": {
+    "titre": "1 - Cicerone, Prima Catilinaria, 63 a.C.",
+    "b1": "“Fino a quando, Catilina, abuserai della nostra pazienza?”",
+    "b2": "Davanti al Senato romano, Cicerone aprì il discorso affrontando proprio l’uomo che accusava di cospirare contro Roma.\nNessuna introduzione. Dritto all’accusa."
+   },
+   "pl": {
+    "titre": "1 - Cyceron, Pierwsza mowa przeciw Katylinie, 63 r. p.n.e.",
+    "b1": "„Jak długo jeszcze, Katylino, będziesz nadużywał naszej cierpliwości?”",
+    "b2": "Stojąc przed rzymskim senatem, Cyceron zaczął mowę od konfrontacji z człowiekiem, którego oskarżał o spisek przeciw Rzymowi.\nBez wstępu. Prosto do oskarżenia."
+   }
+  }
+ ]
+}

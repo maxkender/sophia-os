@@ -1,0 +1,747 @@
+{
+ "id": "ri-004",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ririlvrx/photo/7511814251967745302",
+  "vues": 414500,
+  "publie_le": "2025-06-03",
+  "accroche": "Want to glow up?"
+ },
+ "titre": {
+  "en": "Want to glow up?",
+  "hu": "Glow upra vágysz?",
+  "tr": "Glow up olmak mı istiyorsun?",
+  "sr": "Želiš glow up?",
+  "it": "Vuoi fare glow up?",
+  "pt-BR": "Quer dar um glow up?",
+  "pl": "Chcesz glow up?"
+ },
+ "legendes": {
+  "en": "self care glow up checklist 🫧 #glowup #glowuptips #selfcare #selfcarechecklist #fyp",
+  "hu": "énidő glow up lista 🫧 #glowup #énidő #selfcare #tippek #fyp",
+  "tr": "öz bakım glow up listesi 🫧 #glowup #özbakım #selfcare #ipuçları #keşfet",
+  "sr": "glow up lista brige o sebi 🫧 #glowup #brigaosebi #selfcare #saveti #fyp",
+  "it": "checklist self care per il glow up 🫧 #glowup #selfcare #benessere #consigli #perte",
+  "pt-BR": "checklist de autocuidado pro glow up 🫧 #glowup #autocuidado #selfcare #dicas #fyp",
+  "pl": "lista dbania o siebie na glow up 🫧 #glowup #selfcare #dbanieosiebie #porady #dlaciebie"
+ },
+ "musique": {
+  "titre": "good days",
+  "url": "https://www.tiktok.com/music/good-days-7327834087098845984"
+ },
+ "notes": "Routine du 17/12. Son « Want to glow up? » (415 k, selfcare) : sa couverture, sa checklist iOS (cheveux, corps, peau cochés, traduite), sa « Selfcare checklist » (ses 14 conseils en deux colonnes, réécrits case par case à SA taille), LA slide Calyra (angle du label), sa checklist (selfcare cochée). Ses slides 4 à 7, infographies d'autres sites (@balancedwithamber, Flaffees.com, une « Sunday routine »), retirées. Son pseudo effacé.",
+ "images": {
+  "images/source/7511814251967745302/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7511814251967745302",
+   "slide": 1
+  },
+  "images/source/7511814251967745302/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7511814251967745302",
+   "slide": 2
+  },
+  "images/source/7511814251967745302/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7511814251967745302",
+   "slide": 3
+  },
+  "images/source/7511814251967745302/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7511814251967745302",
+   "slide": 8
+  },
+  "images/banque/saumon-pommes-asperges.jpg": {
+   "source": "banque de l'OS (photo réelle, saumon, pommes de terre et asperges)",
+   "banque": "c6bb7097-8bf2-4b2f-8901-d81de49f8bbc"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7511814251967745302/1.jpg",
+   "effacer": [
+    [
+     365,
+     772,
+     350,
+     44
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 77,
+     "pas": 85,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 980,
+     "base": 891,
+     "ancre": "bas",
+     "min": 600,
+     "max": 1300,
+     "zone": [
+      60,
+      826,
+      960,
+      98
+     ]
+    }
+   ],
+   "en": {
+    "titre": "Want to glow up?"
+   },
+   "hu": {
+    "titre": "Glow upra vágysz?"
+   },
+   "tr": {
+    "titre": "Glow up olmak\nmı istiyorsun?"
+   },
+   "sr": {
+    "titre": "Želiš glow up?"
+   },
+   "it": {
+    "titre": "Vuoi fare glow up?"
+   },
+   "pt-BR": {
+    "titre": "Quer dar um\nglow up?"
+   },
+   "pl": {
+    "titre": "Chcesz glow up?"
+   }
+  },
+  {
+   "image": "images/source/7511814251967745302/2.jpg",
+   "sans_pseudo": true,
+   "blocs": [
+    {
+     "id": "liste",
+     "taille": 45,
+     "pas": 93.73,
+     "couleur": "#ebebeb",
+     "cx": 168,
+     "largeur": 600,
+     "base": 461,
+     "ancre": "haut",
+     "min": 406,
+     "max": 1519,
+     "zone": [
+      160,
+      411,
+      640,
+      1103
+     ],
+     "police": "inter",
+     "aligne": "gauche"
+    }
+   ],
+   "en": {
+    "liste": "Hair\nBody\nSkincare\nSelf care\nNails\nMakeup\nLips\nTeeth\nFashion\nJewellery\nPosture\nSmell"
+   },
+   "hu": {
+    "liste": "Haj\nTest\nBőrápolás\nÉnidő\nKörmök\nSmink\nAjkak\nFogak\nDivat\nÉkszerek\nTesttartás\nIllat"
+   },
+   "tr": {
+    "liste": "Saç\nVücut\nCilt bakımı\nÖz bakım\nTırnaklar\nMakyaj\nDudaklar\nDişler\nModa\nTakılar\nDuruş\nKoku"
+   },
+   "sr": {
+    "liste": "Kosa\nTelo\nNega kože\nBriga o sebi\nNokti\nŠminka\nUsne\nZubi\nModa\nNakit\nDržanje\nMiris"
+   },
+   "it": {
+    "liste": "Capelli\nCorpo\nSkincare\nSelf care\nUnghie\nTrucco\nLabbra\nDenti\nModa\nGioielli\nPostura\nProfumo"
+   },
+   "pt-BR": {
+    "liste": "Cabelo\nCorpo\nSkincare\nAutocuidado\nUnhas\nMaquiagem\nLábios\nDentes\nModa\nJoias\nPostura\nCheiro"
+   },
+   "pl": {
+    "liste": "Włosy\nCiało\nPielęgnacja skóry\nDbanie o siebie\nPaznokcie\nMakijaż\nUsta\nZęby\nModa\nBiżuteria\nPostawa\nZapach"
+   }
+  },
+  {
+   "image": "images/source/7511814251967745302/3.jpg",
+   "effacer": [
+    [
+     370,
+     146,
+     340,
+     42
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 66,
+     "pas": 72,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 960,
+     "base": 253,
+     "ancre": "haut",
+     "min": 185,
+     "max": 275,
+     "zone": [
+      60,
+      195,
+      960,
+      72
+     ]
+    },
+    {
+     "id": "g1",
+     "taille": 49.1,
+     "pas": 56,
+     "couleur": "#030303",
+     "cx": 292,
+     "largeur": 490,
+     "base": 470,
+     "ancre": "haut",
+     "min": 420,
+     "max": 590,
+     "zone": [
+      20,
+      420,
+      1040,
+      1310
+     ]
+    },
+    {
+     "id": "g2",
+     "taille": 46.0,
+     "pas": 53,
+     "couleur": "#030303",
+     "cx": 272,
+     "largeur": 490,
+     "base": 645,
+     "ancre": "haut",
+     "min": 598,
+     "max": 800,
+     "zone": [
+      20,
+      420,
+      1040,
+      1310
+     ]
+    },
+    {
+     "id": "g3",
+     "taille": 50.7,
+     "pas": 57,
+     "couleur": "#030303",
+     "cx": 281,
+     "largeur": 490,
+     "base": 876,
+     "ancre": "haut",
+     "min": 815,
+     "max": 1000,
+     "zone": [
+      20,
+      420,
+      1040,
+      1310
+     ]
+    },
+    {
+     "id": "g4",
+     "taille": 47.2,
+     "pas": 54,
+     "couleur": "#030303",
+     "cx": 274,
+     "largeur": 490,
+     "base": 1082,
+     "ancre": "haut",
+     "min": 1025,
+     "max": 1215,
+     "zone": [
+      20,
+      420,
+      1040,
+      1310
+     ]
+    },
+    {
+     "id": "g5",
+     "taille": 49.6,
+     "pas": 55,
+     "couleur": "#030303",
+     "cx": 297,
+     "largeur": 490,
+     "base": 1285,
+     "ancre": "haut",
+     "min": 1232,
+     "max": 1385,
+     "zone": [
+      20,
+      420,
+      1040,
+      1310
+     ]
+    },
+    {
+     "id": "g6",
+     "taille": 48.0,
+     "pas": 55,
+     "couleur": "#030303",
+     "cx": 302,
+     "largeur": 530,
+     "base": 1448,
+     "ancre": "haut",
+     "min": 1400,
+     "max": 1580,
+     "zone": [
+      20,
+      420,
+      1040,
+      1310
+     ]
+    },
+    {
+     "id": "g7",
+     "taille": 50.9,
+     "pas": 59,
+     "couleur": "#030303",
+     "cx": 300,
+     "largeur": 490,
+     "base": 1650,
+     "ancre": "haut",
+     "min": 1598,
+     "max": 1728,
+     "zone": [
+      20,
+      420,
+      1040,
+      1310
+     ]
+    },
+    {
+     "id": "d1",
+     "taille": 56.3,
+     "pas": 64,
+     "couleur": "#030303",
+     "cx": 778,
+     "largeur": 470,
+     "base": 475,
+     "ancre": "haut",
+     "min": 420,
+     "max": 600,
+     "zone": [
+      20,
+      420,
+      1040,
+      1310
+     ]
+    },
+    {
+     "id": "d2",
+     "taille": 46.7,
+     "pas": 53,
+     "couleur": "#030303",
+     "cx": 783,
+     "largeur": 470,
+     "base": 671,
+     "ancre": "haut",
+     "min": 615,
+     "max": 800,
+     "zone": [
+      20,
+      420,
+      1040,
+      1310
+     ]
+    },
+    {
+     "id": "d3",
+     "taille": 61.2,
+     "pas": 66,
+     "couleur": "#030303",
+     "cx": 780,
+     "largeur": 470,
+     "base": 913,
+     "ancre": "haut",
+     "min": 840,
+     "max": 1010,
+     "zone": [
+      20,
+      420,
+      1040,
+      1310
+     ]
+    },
+    {
+     "id": "d4",
+     "taille": 43.3,
+     "pas": 50.5,
+     "couleur": "#030303",
+     "cx": 782,
+     "largeur": 470,
+     "base": 1066,
+     "ancre": "haut",
+     "min": 1025,
+     "max": 1215,
+     "zone": [
+      20,
+      420,
+      1040,
+      1310
+     ]
+    },
+    {
+     "id": "d5",
+     "taille": 47.1,
+     "pas": 52,
+     "couleur": "#030303",
+     "cx": 793,
+     "largeur": 470,
+     "base": 1280,
+     "ancre": "haut",
+     "min": 1232,
+     "max": 1385,
+     "zone": [
+      20,
+      420,
+      1040,
+      1310
+     ]
+    },
+    {
+     "id": "d6",
+     "taille": 50.6,
+     "pas": 55,
+     "couleur": "#030303",
+     "cx": 790,
+     "largeur": 470,
+     "base": 1494,
+     "ancre": "haut",
+     "min": 1400,
+     "max": 1580,
+     "zone": [
+      20,
+      420,
+      1040,
+      1310
+     ]
+    },
+    {
+     "id": "d7",
+     "taille": 51.3,
+     "pas": 59,
+     "couleur": "#030303",
+     "cx": 794,
+     "largeur": 470,
+     "base": 1649,
+     "ancre": "haut",
+     "min": 1598,
+     "max": 1728,
+     "zone": [
+      20,
+      420,
+      1040,
+      1310
+     ]
+    }
+   ],
+   "en": {
+    "titre": "Selfcare checklist",
+    "g1": "- Create an evening\nroutine",
+    "g2": "-Do what you love\nmost for 1-2 hours a\nday",
+    "g3": "- Make yourself a\nhealthy breakfast",
+    "g4": "- Go for a walk if you\nare too stressed",
+    "g5": "- Drink much water",
+    "g6": "- Listen to music while\nyou clean or study",
+    "g7": "- Workout if you feel\nmotivated",
+    "d1": "- find a relaxing\nhobby",
+    "d2": "- shower after a long\nday",
+    "d3": "- Do a to do list",
+    "d4": "- go to sleep and wake\nup at the same time\nevery day",
+    "d5": "- make a new playlist",
+    "d6": "- Clean your room",
+    "d7": "- Spend time with\nfriends"
+   },
+   "hu": {
+    "titre": "Énidő lista",
+    "g1": "- Legyen esti rutinod",
+    "g2": "- Napi 1-2 órát csinálj olyat, amit a legjobban szeretsz",
+    "g3": "- Készíts magadnak egészséges reggelit",
+    "g4": "- Sétálj egyet, ha túl stresszes vagy",
+    "g5": "- Igyál sok vizet",
+    "g6": "- Hallgass zenét takarítás vagy tanulás közben",
+    "g7": "- Eddz, ha motivált vagy",
+    "d1": "- keress egy pihentető hobbit",
+    "d2": "- zuhanyozz le egy hosszú nap után",
+    "d3": "- Írj teendőlistát",
+    "d4": "- feküdj le és kelj fel\nnaponta ugyanakkor",
+    "d5": "- készíts új\nlejátszási listát",
+    "d6": "- Takarítsd ki a szobád",
+    "d7": "- Tölts időt a barátaiddal"
+   },
+   "tr": {
+    "titre": "Öz bakım listesi",
+    "g1": "- Bir akşam rutini oluştur",
+    "g2": "- Günde 1-2 saat en sevdiğin şeyi yap",
+    "g3": "- Kendine sağlıklı bir kahvaltı hazırla",
+    "g4": "- Çok stresliysen yürüyüşe çık",
+    "g5": "- Bol su iç",
+    "g6": "- Temizlik yaparken ya da ders çalışırken müzik dinle",
+    "g7": "- Hevesliysen\nspor yap",
+    "d1": "- rahatlatıcı bir hobi bul",
+    "d2": "- uzun bir günün ardından duş al",
+    "d3": "- Yapılacaklar listesi yap",
+    "d4": "- her gün aynı saatte uyu ve uyan",
+    "d5": "- yeni bir çalma listesi yap",
+    "d6": "- Odanı topla",
+    "d7": "- Arkadaşlarınla vakit geçir"
+   },
+   "sr": {
+    "titre": "Lista brige o sebi",
+    "g1": "- Napravi večernju rutinu",
+    "g2": "- Radi ono što najviše voliš 1-2 sata dnevno",
+    "g3": "- Napravi sebi zdrav doručak",
+    "g4": "- Prošetaj ako si previše pod stresom",
+    "g5": "- Pij mnogo vode",
+    "g6": "- Slušaj muziku dok čistiš ili učiš",
+    "g7": "- Vežbaj ako se osećaš motivisano",
+    "d1": "- nađi hobi koji te opušta",
+    "d2": "- istuširaj se posle dugog dana",
+    "d3": "- Napravi listu obaveza",
+    "d4": "- idi na spavanje i budi se u isto vreme svaki dan",
+    "d5": "- napravi novu plejlistu",
+    "d6": "- Očisti svoju sobu",
+    "d7": "- Provedi vreme\nsa prijateljima"
+   },
+   "it": {
+    "titre": "Checklist self care",
+    "g1": "- Crea una routine serale",
+    "g2": "- Fai ciò che ami di più per 1-2 ore al giorno",
+    "g3": "- Preparati una colazione sana",
+    "g4": "- Fai una passeggiata se sei troppo stressata",
+    "g5": "- Bevi tanta acqua",
+    "g6": "- Ascolta musica mentre pulisci o studi",
+    "g7": "- Allenati se ti senti motivata",
+    "d1": "- trova un hobby\nche ti rilassa",
+    "d2": "- fai una doccia dopo una lunga giornata",
+    "d3": "- Fai una\nto do list",
+    "d4": "- vai a dormire e svegliati alla stessa ora ogni giorno",
+    "d5": "- crea una nuova playlist",
+    "d6": "- Pulisci la tua camera",
+    "d7": "- Passa del tempo con le amiche"
+   },
+   "pt-BR": {
+    "titre": "Checklist de autocuidado",
+    "g1": "- Crie uma rotina noturna",
+    "g2": "- Faça o que você mais ama por 1-2 horas por dia",
+    "g3": "- Prepare um café da manhã saudável",
+    "g4": "- Faça uma caminhada se estiver estressada",
+    "g5": "- Beba bastante água",
+    "g6": "- Ouça música enquanto limpa ou estuda",
+    "g7": "- Treine quando\nestiver motivada",
+    "d1": "- encontre um hobby relaxante",
+    "d2": "- tome um banho depois de um dia longo",
+    "d3": "- Faça uma lista de tarefas",
+    "d4": "- durma e acorde no mesmo horário todo dia",
+    "d5": "- faça uma nova playlist",
+    "d6": "- Arrume seu quarto",
+    "d7": "- Passe tempo com as amigas"
+   },
+   "pl": {
+    "titre": "Lista dbania o siebie",
+    "g1": "- Stwórz wieczorną rutynę",
+    "g2": "- Rób to, co kochasz,\n1-2 godziny dziennie",
+    "g3": "- Zrób sobie\nzdrowe śniadanie",
+    "g4": "- Idź na spacer, gdy jesteś zestresowana",
+    "g5": "- Pij dużo wody",
+    "g6": "- Słuchaj muzyki podczas sprzątania lub nauki",
+    "g7": "- Ćwicz, gdy masz motywację",
+    "d1": "- znajdź hobby,\nktóre relaksuje",
+    "d2": "- weź prysznic po długim dniu",
+    "d3": "- Zrób listę zadań",
+    "d4": "- chodź spać i wstawaj codziennie o tej samej porze",
+    "d5": "- zrób nową playlistę",
+    "d6": "- Posprzątaj pokój",
+    "d7": "- Spędzaj czas z przyjaciółmi"
+   }
+  },
+  {
+   "image": "blanc",
+   "app": true,
+   "photos": [
+    {
+     "src": "images/banque/saumon-pommes-asperges.jpg",
+     "cadre": [
+      290,
+      420,
+      500,
+      560
+     ],
+     "recadrage": [
+      100,
+      150,
+      1000,
+      1120
+     ],
+     "rayon": 34
+    }
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 80,
+     "pas": 87,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 940,
+     "base": 260,
+     "ancre": "haut",
+     "min": 150,
+     "max": 400,
+     "zone": [
+      60,
+      190,
+      960,
+      10
+     ]
+    },
+    {
+     "id": "phrase",
+     "taille": 62,
+     "pas": 74,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 900,
+     "base": 1470,
+     "ancre": "haut",
+     "min": 1400,
+     "max": 1840,
+     "zone": [
+      60,
+      1410,
+      960,
+      10
+     ]
+    }
+   ],
+   "calyra": {
+    "x": 210,
+    "y": 905,
+    "largeur": 660,
+    "colonne": "proteines",
+    "carte": {
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "tr": {
+      "calories": "Kalori",
+      "proteines": "Protein",
+      "lipides": "Yağ",
+      "glucides": "Karbonhidrat"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     },
+     "pl": {
+      "calories": "Kalorie",
+      "proteines": "Białko",
+      "lipides": "Tłuszcze",
+      "glucides": "Węglowodany"
+     }
+    }
+   },
+   "en": {
+    "titre": "Glow up from\nthe inside",
+    "phrase": "i track my protein with the Calyra app: i take a photo of my plate and it estimates the calories and macros"
+   },
+   "hu": {
+    "titre": "Glow up\nbelülről",
+    "phrase": "a Calyra alkalmazással követem a fehérjét: lefotózom a tányérom, és megbecsüli a kalóriát és a makrókat"
+   },
+   "tr": {
+    "titre": "İçeriden\nglow up",
+    "phrase": "proteinimi Calyra uygulamasıyla takip ediyorum: tabağımın fotoğrafını çekiyorum, kaloriyi ve makroları tahmin ediyor"
+   },
+   "sr": {
+    "titre": "Glow up\niznutra",
+    "phrase": "pratim proteine uz aplikaciju Calyra: slikam tanjir, a ona proceni kalorije i makroe"
+   },
+   "it": {
+    "titre": "Il glow up parte\nda dentro",
+    "phrase": "tengo d’occhio le proteine con l’app Calyra: fotografo il piatto e lei stima calorie e macro"
+   },
+   "pt-BR": {
+    "titre": "Glow up de\ndentro pra fora",
+    "phrase": "eu acompanho minha proteína com o app Calyra: tiro uma foto do prato e ele estima as calorias e os macros"
+   },
+   "pl": {
+    "titre": "Glow up\nod środka",
+    "phrase": "śledzę białko w aplikacji Calyra: robię zdjęcie talerza, a ona szacuje kalorie i makro"
+   }
+  },
+  {
+   "image": "images/source/7511814251967745302/8.jpg",
+   "sans_pseudo": true,
+   "blocs": [
+    {
+     "id": "liste",
+     "taille": 45,
+     "pas": 93.73,
+     "couleur": "#ebebeb",
+     "cx": 168,
+     "largeur": 600,
+     "base": 458,
+     "ancre": "haut",
+     "min": 403,
+     "max": 1516,
+     "zone": [
+      160,
+      408,
+      640,
+      1103
+     ],
+     "police": "inter",
+     "aligne": "gauche"
+    }
+   ],
+   "en": {
+    "liste": "Hair\nBody\nSkincare\nSelf care\nNails\nMakeup\nLips\nTeeth\nFashion\nJewellery\nPosture\nSmell"
+   },
+   "hu": {
+    "liste": "Haj\nTest\nBőrápolás\nÉnidő\nKörmök\nSmink\nAjkak\nFogak\nDivat\nÉkszerek\nTesttartás\nIllat"
+   },
+   "tr": {
+    "liste": "Saç\nVücut\nCilt bakımı\nÖz bakım\nTırnaklar\nMakyaj\nDudaklar\nDişler\nModa\nTakılar\nDuruş\nKoku"
+   },
+   "sr": {
+    "liste": "Kosa\nTelo\nNega kože\nBriga o sebi\nNokti\nŠminka\nUsne\nZubi\nModa\nNakit\nDržanje\nMiris"
+   },
+   "it": {
+    "liste": "Capelli\nCorpo\nSkincare\nSelf care\nUnghie\nTrucco\nLabbra\nDenti\nModa\nGioielli\nPostura\nProfumo"
+   },
+   "pt-BR": {
+    "liste": "Cabelo\nCorpo\nSkincare\nAutocuidado\nUnhas\nMaquiagem\nLábios\nDentes\nModa\nJoias\nPostura\nCheiro"
+   },
+   "pl": {
+    "liste": "Włosy\nCiało\nPielęgnacja skóry\nDbanie o siebie\nPaznokcie\nMakijaż\nUsta\nZęby\nModa\nBiżuteria\nPostawa\nZapach"
+   }
+  }
+ ]
+}

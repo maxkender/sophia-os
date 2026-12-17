@@ -1,0 +1,263 @@
+{
+ "id": "mv-006",
+ "source": {
+  "tid": "7714724391896059167",
+  "vues": 66800,
+  "publie_le": "2026-12-02",
+  "accroche": "say it better with these three words."
+ },
+ "titre": {
+  "en": "say it better with these three words.",
+  "tr": "Bu üç kelimeyle daha iyi ifade et.",
+  "hu": "Mondd jobban ezzel a három szóval.",
+  "pt-BR": "Diga melhor com estas três palavras.",
+  "sr": "Reci to bolje uz ove tri reči.",
+  "it": "Dillo meglio con queste tre parole.",
+  "pl": "Powiedz to lepiej tymi trzema słowami."
+ },
+ "legendes": {
+  "en": "say it better with these three words. #advancedwords #vocabulary #wordoftheday #englishwords",
+  "tr": "Bu üç kelimeyle daha iyi ifade et. #advancedwords #vocabulary #wordoftheday #englishwords",
+  "hu": "Mondd jobban ezzel a három szóval. #advancedwords #vocabulary #wordoftheday #englishwords",
+  "pt-BR": "Diga melhor com estas três palavras. #advancedwords #vocabulary #wordoftheday #englishwords",
+  "sr": "Reci to bolje uz ove tri reči. #advancedwords #vocabulary #wordoftheday #englishwords",
+  "it": "Dillo meglio con queste tre parole. #advancedwords #vocabulary #wordoftheday #englishwords",
+  "pl": "Powiedz to lepiej tymi trzema słowami. #advancedwords #vocabulary #wordoftheday #englishwords"
+ },
+ "musique": {
+  "titre": "Dawn Of Life",
+  "url": "https://www.tiktok.com/music/dawn-of-life-7603340920911382566"
+ },
+ "notes": "Remake de son 66 k (« Words that make you sound effortlessly SMARTER », format « Instead of saying… », carte lavande, gabarit « lavande » d'atelier/cli-dire.ts) ; son hashtag #myvocab retiré. En anglais, ses slides 1 à 4 telles quelles ; ailleurs, un mot soutenu DE la langue par carte (au féminin là où la langue l'exige : label genre femme). Sa slide 5 (pub « Upgrade your everyday vocabulary with MyVocab! Link in bio. ») devient LA slide Bovary : son texte exact sans « Link in bio. », une capture de Bovary (03_word-detail) dans son premier téléphone, le widget de Bovary (05_widget) dans le second, sa carte App Store refaite.",
+ "couverture": {
+  "quadrillage": false,
+  "couleurMot": "#8ea2d2"
+ },
+ "couleurs": {
+  "carte": "#aab8dd",
+  "essai": "#104a3a",
+  "prononciation": "#2b3245"
+ },
+ "telephone": [
+  77,
+  354,
+  408,
+  881
+ ],
+ "carte": [
+  540,
+  526,
+  385,
+  148
+ ],
+ "ecran": "03_word-detail.jpg",
+ "textes": {
+  "en": {
+   "couverture": "Words that make\nyou sound effortlessly",
+   "mot": "SMARTER",
+   "titre": "Instead of saying...",
+   "essai": "TRY THIS",
+   "paires": [
+    {
+     "banale": "“I’m so angry.”",
+     "soutenue": "“I’m livid.”",
+     "prononciation": "LIV-id",
+     "definition": "Extremely angry."
+    },
+    {
+     "banale": "“This is so boring.”",
+     "soutenue": "“This is tedious.”",
+     "prononciation": "TEE-dee-us",
+     "definition": "Boring because it is long or repetitive."
+    },
+    {
+     "banale": "“There’s no point in trying.”",
+     "soutenue": "“It’s futile.”",
+     "prononciation": "FYOO-tul",
+     "definition": "Unlikely to achieve anything."
+    }
+   ],
+   "pub": "Upgrade your everyday vocabulary\nwith Bovary!"
+  },
+  "tr": {
+   "couverture": "Seni zahmetsizce\ndaha zeki gösteren",
+   "mot": "KELİMELER",
+   "titre": "Bunu söylemek yerine...",
+   "essai": "ŞUNU DENE",
+   "paires": [
+    {
+     "banale": "“Çok sinirliyim.”",
+     "soutenue": "“Öfkeden kuduruyorum.”",
+     "prononciation": "ku-du-RU-yo-rum",
+     "definition": "Son derece öfkeli olmak."
+    },
+    {
+     "banale": "“Bu çok sıkıcı.”",
+     "soutenue": "“Bu çok usandırıcı.”",
+     "prononciation": "u-san-dı-rı-CI",
+     "definition": "Uzun ya da tekrarlı olduğu için sıkıcı."
+    },
+    {
+     "banale": "“Denemenin bir anlamı yok.”",
+     "soutenue": "“Bu nafile.”",
+     "prononciation": "na-fi-LE",
+     "definition": "Hiçbir sonuca ulaşması olası olmayan."
+    }
+   ],
+   "pub": "Günlük kelime dağarcığını\nBovary ile geliştir!"
+  },
+  "hu": {
+   "couverture": "Szavak, amelyekkel\nkönnyedén úgy hangzol,\nmint egy",
+   "mot": "ZSENI",
+   "titre": "Ne azt mondd...",
+   "essai": "MONDD INKÁBB",
+   "paires": [
+    {
+     "banale": "„Nagyon dühös vagyok.”",
+     "soutenue": "„Tajtékzom.”",
+     "prononciation": "TAJ-ték-zom",
+     "definition": "Rendkívül dühös."
+    },
+    {
+     "banale": "„Ez nagyon unalmas.”",
+     "soutenue": "„Ez vontatott.”",
+     "prononciation": "VON-ta-tott",
+     "definition": "Unalmas, mert hosszú vagy ismétlődő."
+    },
+    {
+     "banale": "„Nincs értelme próbálkozni.”",
+     "soutenue": "„Ez hiábavaló.”",
+     "prononciation": "HI-á-ba-va-ló",
+     "definition": "Valószínűleg semmit sem ér el."
+    }
+   ],
+   "pub": "Fejleszd a hétköznapi szókincsed\na Bovaryvel!"
+  },
+  "pt-BR": {
+   "couverture": "Palavras que te fazem\nparecer sem esforço",
+   "mot": "INTELIGENTE",
+   "titre": "Em vez de dizer...",
+   "essai": "TENTE ISTO",
+   "paires": [
+    {
+     "banale": "“Estou com muita raiva.”",
+     "soutenue": "“Estou furiosa.”",
+     "prononciation": "fu-ri-O-sa",
+     "definition": "Extremamente irritada."
+    },
+    {
+     "banale": "“Isso é muito chato.”",
+     "soutenue": "“Isso é maçante.”",
+     "prononciation": "ma-ÇAN-te",
+     "definition": "Chato por ser longo ou repetitivo."
+    },
+    {
+     "banale": "“Não adianta tentar.”",
+     "soutenue": "“É inútil.”",
+     "prononciation": "i-NÚ-til",
+     "definition": "Que dificilmente leva a algum resultado."
+    }
+   ],
+   "pub": "Turbine seu vocabulário do dia a dia\ncom o Bovary!"
+  },
+  "sr": {
+   "couverture": "Reči zbog kojih\nbez napora zvučiš",
+   "mot": "PAMETNIJE",
+   "titre": "Umesto da kažeš...",
+   "essai": "PROBAJ OVO",
+   "paires": [
+    {
+     "banale": "„Baš sam ljuta.“",
+     "soutenue": "„Besna sam.“",
+     "prononciation": "BES-na",
+     "definition": "Izuzetno ljuta."
+    },
+    {
+     "banale": "„Ovo je baš dosadno.“",
+     "soutenue": "„Ovo je zamorno.“",
+     "prononciation": "ZA-mor-no",
+     "definition": "Dosadno jer je dugo ili se ponavlja."
+    },
+    {
+     "banale": "„Nema svrhe pokušavati.“",
+     "soutenue": "„To je uzaludno.“",
+     "prononciation": "U-za-lud-no",
+     "definition": "Teško da će bilo šta postići."
+    }
+   ],
+   "pub": "Unapredi svoj svakodnevni rečnik\nuz Bovary!"
+  },
+  "it": {
+   "couverture": "Parole che ti fanno\nsembrare senza sforzo",
+   "mot": "INTELLIGENTE",
+   "titre": "Invece di dire...",
+   "essai": "PROVA QUESTO",
+   "paires": [
+    {
+     "banale": "«Sono arrabbiatissima.»",
+     "soutenue": "«Sono furibonda.»",
+     "prononciation": "fu-ri-BON-da",
+     "definition": "Estremamente arrabbiata."
+    },
+    {
+     "banale": "«Che noia.»",
+     "soutenue": "«È tedioso.»",
+     "prononciation": "te-DIO-so",
+     "definition": "Noioso perché lungo o ripetitivo."
+    },
+    {
+     "banale": "«Non ha senso provarci.»",
+     "soutenue": "«È futile.»",
+     "prononciation": "FU-ti-le",
+     "definition": "Che difficilmente porta a qualcosa."
+    }
+   ],
+   "pub": "Migliora il tuo vocabolario quotidiano\ncon Bovary!"
+  },
+  "pl": {
+   "couverture": "Słowa, dzięki którym\nbez wysiłku brzmisz",
+   "mot": "MĄDRZEJ",
+   "titre": "Zamiast mówić...",
+   "essai": "SPRÓBUJ TEGO",
+   "paires": [
+    {
+     "banale": "„Jestem strasznie zła.”",
+     "soutenue": "„Jestem wściekła.”",
+     "prononciation": "WŚCIEK-ła",
+     "definition": "Skrajnie zła."
+    },
+    {
+     "banale": "„To strasznie nudne.”",
+     "soutenue": "„To nużące.”",
+     "prononciation": "nu-ŻĄ-ce",
+     "definition": "Nudne, bo długie albo powtarzalne."
+    },
+    {
+     "banale": "„Nie ma sensu próbować.”",
+     "soutenue": "„To daremne.”",
+     "prononciation": "da-REM-ne",
+     "definition": "Mało prawdopodobne, by cokolwiek dało."
+    }
+   ],
+   "pub": "Ulepsz swoje codzienne słownictwo\nz Bovary!"
+  }
+ },
+ "gabarit": "lavande",
+ "pub": {
+  "taille": 54.6,
+  "base": 156,
+  "pas": 63,
+  "couleur": "#050505",
+  "lignesSiennes": 2
+ },
+ "telephone2": {
+  "cadre": [
+   546,
+   712,
+   379,
+   770
+  ],
+  "rayon": 40,
+  "ecran": "05_widget.jpg"
+ }
+}

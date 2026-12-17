@@ -14,7 +14,12 @@
   "pt-BR": "Como fazer qualquer pessoa te respeitar",
   "es-419": "Cómo hacer que cualquiera te respete",
   "pl": "Jak sprawić, żeby każdy cię szanował",
-  "cs": "Jak si získat respekt kohokoli"
+  "cs": "Jak si získat respekt kohokoli",
+  "tr": "Herkesin Sana Saygı Duymasını Nasıl Sağlarsın",
+  "hu": "Hogyan tiszteljen téged bárki",
+  "sr": "Kako učiniti da te bilo ko poštuje",
+  "el": "Πώς να σε σέβεται οποιοσδήποτε",
+  "sk": "Ako docieliť, aby ťa ktokoľvek rešpektoval"
  },
  "legendes": {
   "en": "Respect was never about being loud.\n\n#psychology #respect #socialskills #confidence #selfimprovement",
@@ -24,7 +29,12 @@
   "pt-BR": "Respeito nunca foi sobre falar alto.\n\n#psicologia #respeito #habilidadessociais #confianca #autoconhecimento",
   "es-419": "El respeto nunca fue cuestión de gritar.\n\n#psicologia #respeto #habilidadessociales #confianza #crecimientopersonal",
   "pl": "Szacunek nigdy nie polegał na byciu głośnym.\n\n#psychologia #szacunek #umiejetnoscispoleczne #pewnosc #rozwojosobisty",
-  "cs": "Respekt nikdy nebyl o tom být hlasitý.\n\n#psychologie #respekt #socialniskills #sebevedomi #seberozvoj"
+  "cs": "Respekt nikdy nebyl o tom být hlasitý.\n\n#psychologie #respekt #socialniskills #sebevedomi #seberozvoj",
+  "tr": "Saygı hiçbir zaman bağırmakla ilgili olmadı.\n\n#psikoloji #saygi #sosyalbecerilar #ozguven #kisiselgelisim",
+  "hu": "A tisztelet sosem a hangoskodásról szólt.\n\n#pszichologia #tisztelet #tarsasagikeszsegek #onbizalom #onfejlesztes",
+  "sr": "Poštovanje nikad nije bilo u galami.\n\n#psihologija #postovanje #socijalnevestine #samopouzdanje #samorazvoj",
+  "el": "Ο σεβασμός δεν είχε ποτέ να κάνει με το να φωνάζεις.\n\n#ψυχολογία #σεβασμός #κοινωνικεςδεξιοτητες #αυτοπεποίθηση #αυτοβελτίωση",
+  "sk": "Rešpekt nikdy nebol o kriku.\n\n#psychologia #respekt #socialnezrucnosti #sebavedomie #osobnyrozvoj"
  },
  "musique": {
   "titre": "оригинальный звук - 𝐖𝟑𝐑𝐊𝐗",
@@ -84,6 +94,21 @@
    },
    "cs": {
     "titre": "Jak si získat respekt {kohokoli}"
+   },
+   "tr": {
+    "titre": "Herkesin {Sana Saygı Duymasını} Nasıl Sağlarsın"
+   },
+   "hu": {
+    "titre": "Hogyan {tiszteljen téged} bárki"
+   },
+   "sr": {
+    "titre": "Kako učiniti da te {bilo ko poštuje}"
+   },
+   "el": {
+    "titre": "Πώς να σε {σέβεται} οποιοσδήποτε"
+   },
+   "sk": {
+    "titre": "Ako docieliť, aby ťa {ktokoľvek rešpektoval}"
    }
   },
   {
@@ -159,6 +184,51 @@
      "Zvýšit [HLAS] je způsob, jak respekt ztratit... lidi, které všichni respektují, skoro nereagují.",
      "Existuje jedna klidná otázka, po které lidi přestanou do tebe rýpat, a ani si nevšimnou, proč přestali.",
      "[Ale pozor... používej ji v klidu, nikdy kvůli výhře v hádce.]"
+    ]
+   },
+   "tr": {
+    "surtitre": "UYARI",
+    "titre": "KULLANMADAN ÖNCE BUNU OKU",
+    "avant": [
+     "[BAĞIRMAK] saygıyı kaybetmenin yoludur... herkesin saygı duyduğu insanlar neredeyse hiç tepki vermez.",
+     "İnsanların sana küçük laf atmayı bırakmasını sağlayan sessiz bir soru var ve neden bıraktıklarını bile fark etmeyecekler.",
+     "[Dikkat... serinkanlı kal, asla bir kavgayı kazanmak için değil.]"
+    ]
+   },
+   "hu": {
+    "surtitre": "FIGYELEM",
+    "titre": "OLVASD EL, MIELŐTT HASZNÁLOD",
+    "avant": [
+     "[HANGOSKODNI] a tisztelet elvesztésének útja... akiket mindenki tisztel, azok alig reagálnak.",
+     "Van egy csendes kérdés, amitől az emberek abbahagyják a kis beszólásokat, és észre sem veszik, miért hagyták abba.",
+     "[Vigyázat... maradj higgadt, soha ne azért, hogy megnyerj egy vitát.]"
+    ]
+   },
+   "sr": {
+    "surtitre": "PAŽNJA",
+    "titre": "PROČITAJ OVO PRE NEGO ŠTO GA KORISTIŠ",
+    "avant": [
+     "[GALAMA] je način da izgubiš poštovanje... ljudi koje svi poštuju jedva da reaguju.",
+     "Postoji jedno tiho pitanje zbog kog ljudi prestaju da ti dobacuju, a neće ni primetiti zašto su prestali.",
+     "[Oprez... ostani hladnokrvan, nikad da bi dobio svađu.]"
+    ]
+   },
+   "el": {
+    "surtitre": "ΠΡΟΣΟΧΗ",
+    "titre": "ΔΙΑΒΑΣΕ ΑΥΤΟ ΠΡΙΝ ΤΟ ΧΡΗΣΙΜΟΠΟΙΗΣΕΙΣ",
+    "avant": [
+     "Το να [ΦΩΝΑΖΕΙΣ] είναι ο τρόπος να χάσεις τον σεβασμό... οι άνθρωποι που σέβονται όλοι σχεδόν δεν αντιδρούν.",
+     "Υπάρχει μια ήσυχη ερώτηση που κάνει τους ανθρώπους να σταματήσουν τα μικρά τσιμπήματα, και δεν θα καταλάβουν καν γιατί σταμάτησαν.",
+     "[Προσοχή... μείνε ψύχραιμος, ποτέ για να κερδίσεις έναν καβγά.]"
+    ]
+   },
+   "sk": {
+    "surtitre": "UPOZORNENIE",
+    "titre": "PREČÍTAJ SI TO, KÝM TO POUŽIJEŠ",
+    "avant": [
+     "[KRIČAŤ] je spôsob, ako stratiť rešpekt... ľudia, ktorých rešpektujú všetci, takmer nereagujú.",
+     "Existuje jedna tichá otázka, vďaka ktorej ťa ľudia prestanú popichovať, a ani si nevšimnú, prečo prestali.",
+     "[Pozor... zostaň v pohode, nikdy nie preto, aby si vyhral hádku.]"
     ]
    }
   },
@@ -259,6 +329,66 @@
     "apres": [
      "{Tak či tak odcházejí s VÝHROU a příští týden to zopakují.}",
      "Existuje třetí možnost, kterou skoro nikdo nepoužívá."
+    ]
+   },
+   "tr": {
+    "titre": "NEDEN SÜREKLİ {SENİ SINIYORLAR}",
+    "avant": [
+     "Biri herkesin önünde küçük bir yorum yapıyor... “vay be, karanlıkta mı giyindin?”",
+     "Herkes gülüyor ve elinde ikisi de kötü iki seçenek kalıyor. Birlikte gülersen, bütün odaya bunun {SERBEST} olduğunu söylemiş olursun.",
+     "Sert karşılık verirsen {İNCİNMİŞ} görünürsün... bu da onların kazandığı anlamına gelir."
+    ],
+    "apres": [
+     "{Her iki durumda da bir ZAFERLE ayrılırlar ve gelecek hafta yine yaparlar.}",
+     "Neredeyse kimsenin kullanmadığı üçüncü bir seçenek var."
+    ]
+   },
+   "hu": {
+    "titre": "MIÉRT {PRÓBÁLNAK MEG} FOLYTON",
+    "avant": [
+     "Valaki mindenki előtt odaszúr egy kis megjegyzést... „na, sötétben öltöztél?”",
+     "Mindenki nevet, és most két rossz lehetőséged van. Ha nevetsz, az egész teremnek jelzed, hogy ez {MEGENGEDETT.}",
+     "Ha visszavágsz, {SÉRTETTNEK} tűnsz... ami azt jelenti, hogy ők nyertek."
+    ],
+    "apres": [
+     "{Így vagy úgy, GYŐZELEMMEL távoznak, és jövő héten újra megteszik.}",
+     "Van egy harmadik lehetőség, amit alig valaki használ."
+    ]
+   },
+   "sr": {
+    "titre": "ZAŠTO TE STALNO {TESTIRAJU}",
+    "avant": [
+     "Neko pred svima baci mali komentar... „brate, jesi li se obukao u MRAKU?“",
+     "Svi se smeju i sad imaš dve opcije, obe loše. Ako se smeješ, rekao si celoj sobi da je to {DOZVOLJENO.}",
+     "Ako uzvratiš, izgledaš {POVREĐENO...} što znači da su pobedili."
+    ],
+    "apres": [
+     "{Ovako ili onako odlaze s POBEDOM i uradiće to opet sledeće nedelje.}",
+     "Postoji treća opcija koju skoro niko ne koristi."
+    ]
+   },
+   "el": {
+    "titre": "ΓΙΑΤΙ ΣΥΝΕΧΙΖΟΥΝ ΝΑ {ΣΕ ΔΟΚΙΜΑΖΟΥΝ}",
+    "avant": [
+     "Κάποιος ρίχνει ένα μικρό σχόλιο μπροστά σε όλους... «ρε φίλε, ντύθηκες στο ΣΚΟΤΑΔΙ;»",
+     "Όλοι γελούν και τώρα έχεις δύο επιλογές, και οι δύο χάλια. Αν γελάσεις μαζί, είπες σε όλη την αίθουσα ότι αυτό είναι {ΕΠΙΤΡΕΠΤΟ.}",
+     "Αν απαντήσεις απότομα, φαίνεσαι {ΠΛΗΓΩΜΕΝΟΣ...} που σημαίνει ότι κέρδισαν."
+    ],
+    "apres": [
+     "{Έτσι κι αλλιώς φεύγουν με ΝΙΚΗ, και θα το ξανακάνουν την επόμενη εβδομάδα.}",
+     "Υπάρχει μια τρίτη επιλογή που σχεδόν κανείς δεν χρησιμοποιεί."
+    ]
+   },
+   "sk": {
+    "titre": "PREČO {ŤA STÁLE TESTUJÚ}",
+    "avant": [
+     "Niekto hodí pred všetkými malý komentár... „kámo, obliekal si sa potme?“",
+     "Všetci sa smejú a ty máš dve možnosti, obe zlé. Ak sa smeješ s nimi, povedal si celej miestnosti, že toto je {POVOLENÉ.}",
+     "Ak odsekneš, pôsobíš {ZRANENE...} čo znamená, že vyhrali."
+    ],
+    "apres": [
+     "{Tak či onak odchádzajú s VÝHROU a budúci týždeň to urobia znova.}",
+     "Existuje tretia možnosť, ktorú takmer nikto nepoužíva."
     ]
    }
   },
@@ -361,6 +491,66 @@
      "{Skoro nikdo nemá odvahu zopakovat urážku s vážnou tváří.}",
      "Zeptej se ale špatně... a vybuchne to TOBĚ do obličeje."
     ]
+   },
+   "tr": {
+    "titre": "ONA {AÇIKÇA SÖYLETT}",
+    "avant": [
+     "Gülme ve karşılık verme. Gözlerinin içine bak, tamamen rahat... “dur, bununla ne demek istiyorsun?”",
+     "Küçük laflar yalnızca bir şakanın içine {GİZLENDİĞİNDE} işe yarar.",
+     "Düz söylemelerini istediğin an, herkesin önünde onu SAHİPLENMEK zorunda kalırlar."
+    ],
+    "apres": [
+     "{Neredeyse kimsenin bir hakareti dümdüz bir yüzle tekrar edecek cesareti yoktur.}",
+     "Yanlış sorarsan ise... yüzüne patlar."
+    ]
+   },
+   "hu": {
+    "titre": "KÉSZTESD {EGYENESEN MONDANI}",
+    "avant": [
+     "Ne nevess és ne vágj vissza. Nézz rájuk, teljesen nyugodtan... „várj, ezt hogy érted?”",
+     "A kis beszólások csak akkor működnek, ha egy viccbe {BEBURKOLVA} érkeznek.",
+     "Amint megkéred őket, hogy mondják ki világosan, MEG KELL VÁLLALNIUK mindenki előtt."
+    ],
+    "apres": [
+     "{Szinte senkinek sincs mersze egy sértést kőarccal megismételni.}",
+     "De ha rosszul kérdezed... az az arcodba robban."
+    ]
+   },
+   "sr": {
+    "titre": "NAVEDI IH DA {KAŽU OTVORENO}",
+    "avant": [
+     "Ne smej se i ne uzvraćaj. Pogledaj ih, potpuno opušteno... „čekaj, šta tačno misliš time?“",
+     "Mali podbadanja rade samo kad su {SKRIVENA} u šali.",
+     "Čim ih zamoliš da kažu otvoreno, moraju da PREUZMU to pred svima."
+    ],
+    "apres": [
+     "{Skoro niko nema petlju da ponovi uvredu ozbiljnog lica.}",
+     "Ali pitaš li pogrešno... eksplodira ti u lice."
+    ]
+   },
+   "el": {
+    "titre": "ΚΑΝΕ ΤΟΥΣ {ΝΑ ΤΟ ΠΟΥΝ ΑΠΕΥΘΕΙΑΣ}",
+    "avant": [
+     "Μη γελάς και μην απαντάς απότομα. Κοίταξέ τους, εντελώς χαλαρά... «στάσου, τι εννοείς με αυτό;»",
+     "Τα μικρά τσιμπήματα δουλεύουν μόνο όταν είναι {ΚΡΥΜΜΕΝΑ} μέσα σε ένα αστείο.",
+     "Τη στιγμή που τους ζητάς να το πουν καθαρά, πρέπει να το ΑΝΑΛΑΒΟΥΝ μπροστά σε όλους."
+    ],
+    "apres": [
+     "{Σχεδόν κανείς δεν έχει το θράσος να επαναλάβει μια προσβολή με σοβαρό πρόσωπο.}",
+     "Αν όμως το ρωτήσεις λάθος... σου σκάει στα μούτρα."
+    ]
+   },
+   "sk": {
+    "titre": "NECH TO {POVEDIA PRIAMO}",
+    "avant": [
+     "Nesmej sa a neodsekávaj. Pozri sa na nich, úplne v pohode... „počkaj, čo tým myslíš?“",
+     "Malé poznámky fungujú, len keď sú {SCHOVANÉ} vo vtipe.",
+     "V momente, keď ich požiadaš, aby to povedali jasne, musia si to PRED VŠETKÝMI PREVZIAŤ."
+    ],
+    "apres": [
+     "{Takmer nikto nemá odvahu zopakovať urážku s vážnou tvárou.}",
+     "Ak sa však opýtaš zle... exploduje ti to v tvári."
+    ]
    }
   },
   {
@@ -454,6 +644,61 @@
     "apres": [
      "{Vtip, který musíš VYSVĚTLOVAT, je už mrtvý.}"
     ]
+   },
+   "tr": {
+    "titre": "KARARI {TON} VERİR",
+    "avant": [
+     "Tavırla sorarsan “kavga mı istiyorsun?” gibi duyulur. Artık {HASSAS} olan sensin ve onlar sana “rahat ol, şaka” diyebilir.",
+     "O yüzden meraklı gibi sor, {neredeyse sıkılmış gibi...} Şaka kartını çekerlerse tam orada kal. “yok kızgın değilim, sadece anlamadım... açıklar mısın?”",
+     "Şimdi herkes izlerken kendi şakalarını açıklıyorlar."
+    ],
+    "apres": [
+     "{Açıklamak zorunda kaldığın bir şaka zaten ölmüştür.}"
+    ]
+   },
+   "hu": {
+    "titre": "A {HANGNEM} DÖNT",
+    "avant": [
+     "Ha beállással kérdezed, úgy hangzik: „verekedni akarsz?” Most te vagy az {ÉRZÉKENY,} ők pedig rávághatják: „nyugi, vicc volt.”",
+     "Úgy kérdezz, mintha {kíváncsi lennél...} szinte unott. Ha a vicc-kártyát húzzák, maradj ott. „nem, nem vagyok mérges, csak nem értettem... elmagyaráznád?”",
+     "Most mindenki előtt a saját viccüket magyarázzák."
+    ],
+    "apres": [
+     "{Az a vicc, amit magyarázni kell, már halott.}"
+    ]
+   },
+   "sr": {
+    "titre": "{TON} ODLUČUJE",
+    "avant": [
+     "Pitaj sa stavom i zvuči kao „hoćeš da se TUČEMO?“ Sad si ti {OSETLJIV,} a oni mogu da ti kažu „opusti se, šala je.“",
+     "Zato pitaj kao da si {radoznao...} skoro dosadno. Ako izvuku kartu šale, ostani tu. „ne, nisam ljut, samo nisam shvatio... objasni?“",
+     "Sad objašnjavaju sopstvenu šalu dok svi gledaju."
+    ],
+    "apres": [
+     "{Šala koju moraš da OBJASNIŠ već je mrtva.}"
+    ]
+   },
+   "el": {
+    "titre": "Ο {ΤΟΝΟΣ} ΤΟ ΑΠΟΦΑΣΙΖΕΙ",
+    "avant": [
+     "Ρώτα με ύφος και ακούγεται σαν «θες καβγά;» Τώρα είσαι ο {ΕΥΑΙΣΘΗΤΟΣ} και μπορούν να σου πουν «χαλάρωσε, αστείο ήταν.»",
+     "Γι' αυτό ρώτα σαν να είσαι {περίεργος...} σχεδόν βαριεστημένος. Αν παίξουν το χαρτί του αστείου, μείνε εκεί. «όχι δεν θύμωσα, απλώς δεν το κατάλαβα... μου το εξηγείς;»",
+     "Τώρα εξηγούν το δικό τους αστείο ενώ όλοι κοιτούν."
+    ],
+    "apres": [
+     "{Ένα αστείο που πρέπει να το ΕΞΗΓΗΣΕΙΣ είναι ήδη νεκρό.}"
+    ]
+   },
+   "sk": {
+    "titre": "{TÓN} ROZHODUJE",
+    "avant": [
+     "Opýtaj sa s postojom a znie to ako „chceš sa BIŤ?“ Teraz si {CITLIVÝ} ty a oni ti môžu povedať „pokoj, je to vtip.“",
+     "Preto sa pýtaj, akoby si bol {zvedavý...} takmer znudený. Ak vytiahnu kartu vtipu, zostaň tam. „nie, nehnevám sa, len som to nepochopil... vysvetlíš?“",
+     "Teraz vysvetľujú vlastný vtip, kým všetci sledujú."
+    ],
+    "apres": [
+     "{Vtip, ktorý musíš VYSVETĽOVAŤ, je už mŕtvy.}"
+    ]
    }
   },
   {
@@ -544,6 +789,61 @@
     "apres": [
      "Deset minut na {Sophia} každé ráno a nikdy mi nedojdou témata k hovoru.",
      "{Klidný a zajímavý vždycky porazí hlasitého.}"
+    ]
+   },
+   "tr": {
+    "titre": "{DAHA İYİ BİR ŞEYİN} OLSUN",
+    "avant": [
+     "Karşılık bulmak için telaşlanmadığında serinkanlı kalmak daha kolay.",
+     "Konuşacak çok şeyi olan insanların her alışverişi kazanmaya ihtiyacı yoktur. Sohbeti daha ilginç bir yere taşırlar."
+    ],
+    "apres": [
+     "Her sabah {Sophia'da} on dakika, ve konuşacak şey hiç bitmiyor.",
+     "{Rahat ve ilginç olmak her zaman bağırmaktan iyidir.}"
+    ]
+   },
+   "hu": {
+    "titre": "LEGYEN {JOBB MONDANIVALÓD}",
+    "avant": [
+     "Higgadtnak maradni könnyebb, ha nem kapkodsz visszavágóért.",
+     "Akinek sok mondanivalója van, annak nem kell minden szópárbajt megnyernie. Egyszerűen érdekesebb helyre viszi a beszélgetést."
+    ],
+    "apres": [
+     "Minden reggel tíz perc a {Sophia} appon, és sosem fogynak ki a beszélgetéstémák.",
+     "{A higgadt és érdekes mindig legyőzi a hangosat.}"
+    ]
+   },
+   "sr": {
+    "titre": "{IMAJ NEŠTO} BOLJE ZA REĆI",
+    "avant": [
+     "Lakše je ostati hladnokrvan kad ne lupaš glavu oko odgovora.",
+     "Ljudi kojima ne manjka tema ne moraju da pobede u svakoj razmeni. Samo odvedu razgovor negde zanimljivije."
+    ],
+    "apres": [
+     "Deset minuta na {Sophia} svakog jutra, i nikad mi ne ponestane tema za razgovor.",
+     "{Hladnokrvno i zanimljivo uvek pobeđuje glasno.}"
+    ]
+   },
+   "el": {
+    "titre": "{ΝΑ ΕΧΕΙΣ ΚΑΤΙ} ΚΑΛΥΤΕΡΟ ΝΑ ΠΕΙΣ",
+    "avant": [
+     "Είναι πιο εύκολο να μένεις ψύχραιμος όταν δεν παλεύεις για μια αντεπίθεση.",
+     "Οι άνθρωποι που έχουν πολλά να πουν δεν χρειάζεται να κερδίζουν κάθε ανταλλαγή. Απλώς μεταφέρουν τη συζήτηση κάπου πιο ενδιαφέρον."
+    ],
+    "apres": [
+     "Δέκα λεπτά στο {Sophia} κάθε πρωί, και δεν μου τελειώνουν ποτέ τα θέματα συζήτησης.",
+     "{Το ψύχραιμο και ενδιαφέρον νικά πάντα το θορυβώδες.}"
+    ]
+   },
+   "sk": {
+    "titre": "{MAJ NIEČO} LEPŠIE NA POVEDANIE",
+    "avant": [
+     "Zostať v pohode je ľahšie, keď sa nehrnieš za odpoveďou.",
+     "Ľudia, ktorí majú o čom rozprávať, nepotrebujú vyhrať každú výmenu. Len presunú rozhovor niekam zaujímavejšie."
+    ],
+    "apres": [
+     "Desať minút na {Sophia} každé ráno a nikdy mi nedôjdu témy na rozhovor.",
+     "{Pokojné a zaujímavé vždy poráža hlasné.}"
     ]
    }
   },
@@ -645,6 +945,66 @@
     "apres": [
      "{Lidi rýpou, protože je to NIC nestojí. Jedna klidná otázka a najednou je to něco stojí.}",
      "Je ten jeden člověk, co má pro tebe vždycky připravenou poznámku... příště ho nech, ať ji {VYSVĚTLÍ.}"
+    ]
+   },
+   "tr": {
+    "titre": "{BUNU KAYDET}",
+    "avant": [
+     "Biri insanların önünde küçük bir laf attığında... “dur, tekrar söyler misin?”",
+     "Şaka kartını çekmeye kalkarsa... “yok gerçekten, bunu bana açıkla.”",
+     "Açıklamayı bitirince... küçük bir “ahh tamam” de ve devam et. Konuşma yok, {ZAFER TURU} yok."
+    ],
+    "apres": [
+     "{İnsanlar laf atmaya devam eder çünkü onlara HİÇBİR ŞEYE mal olmaz. Tek bir sessiz soru ve birden bir bedeli olur.}",
+     "Hep sana küçük bir yorum hazırlayan biri var... bir dahaki sefere {AÇIKLAMASINA} izin ver."
+    ]
+   },
+   "hu": {
+    "titre": "{MENTSD EL}",
+    "avant": [
+     "Amikor valaki a többiek előtt odaszúr... „várj, mondd még egyszer?”",
+     "Ha megpróbálják a vicc-kártyát... „nem, tényleg, ezt magyarázd el nekem.”",
+     "Ha végeztek a magyarázattal... egy kis „ahh, oké” és tovább. Nincs beszéd, nincs {DICSŐSÉGKÖR.}"
+    ],
+    "apres": [
+     "{Az emberek azért beszólogatnak, mert SEMMI sem kerül nekik. Egyetlen csendes kérdés, és hirtelen kerül valamibe.}",
+     "Van valaki, aki mindig kész egy kis megjegyzéssel neked... legközelebb hagyd, hogy {MAGYARÁZZA EL.}"
+    ]
+   },
+   "sr": {
+    "titre": "{SAČUVAJ OVO}",
+    "avant": [
+     "Kad neko baci mali komentar pred ljudima... „čekaj, ponovi to?“",
+     "Ako pokušaju kartu šale... „ne, ozbiljno, objasni mi to.“",
+     "Kad završe sa objašnjavanjem... mali „aha, ok“ i nastavi. Bez govora, bez {KRUGA POBEDE.}"
+    ],
+    "apres": [
+     "{Ljudi nastavljaju da dobacuju jer ih to ne košta NIŠTA. Jedno tiho pitanje i odjednom ih košta.}",
+     "Postoji osoba koja uvek ima mali komentar spreman za tebe... sledeći put neka {OBJASNI.}"
+    ]
+   },
+   "el": {
+    "titre": "{ΚΡΑΤΑ ΑΥΤΟ}",
+    "avant": [
+     "Όταν κάποιος ρίξει ένα μικρό τσιμπημα μπροστά σε κόσμο... «στάσου, πες το ξανά;»",
+     "Αν δοκιμάσουν το χαρτί του αστείου... «όχι σοβαρά, εξήγησέ μου το.»",
+     "Όταν τελειώσουν την εξήγηση... ένα μικρό «αα εντάξει» και προχώρα. Χωρίς λόγο, χωρίς {ΓΥΡΟ ΝΙΚΗΣ.}"
+    ],
+    "apres": [
+     "{Οι άνθρωποι συνεχίζουν να τσιμπούν επειδή δεν τους κοστίζει ΤΙΠΟΤΑ. Μία ήσυχη ερώτηση και ξαφνικά τους κοστίζει.}",
+     "Υπάρχει ένας άνθρωπος που έχει πάντα έτοιμο ένα μικρό σχόλιο για σένα... την επόμενη φορά, άφησέ τον να {ΤΟ ΕΞΗΓΗΣΕΙ.}"
+    ]
+   },
+   "sk": {
+    "titre": "{ULOŽ SI TO}",
+    "avant": [
+     "Keď niekto pred ľuďmi hodí malú poznámku... „počkaj, povedz to ešte raz?“",
+     "Ak skúsia kartu vtipu... „nie vážne, vysvetli mi to.“",
+     "Keď dohovoria vysvetľovanie... malé „aha, ok“ a pokračuj. Žiadny príhovor, žiadne {KOLO VÍŤAZSTVA.}"
+    ],
+    "apres": [
+     "{Ľudia popichujú, lebo ich to nestojí NIČ. Jedna tichá otázka a zrazu ich to niečo stojí.}",
+     "Je jeden človek, ktorý má pre teba vždy pripravený malý komentár... nabudúce ho nechaj {VYSVETLIŤ TO.}"
     ]
    }
   }

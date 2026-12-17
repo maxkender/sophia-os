@@ -201,7 +201,14 @@ sortie affichée.
    (`accroche_existante`) et a écarté le post pour de bon. **Le titre d'un
    remake doit être unique dans le label** : quand deux de ses posts ont la
    même couverture, titre-le d'après son contenu, et vérifie avec
-   `npm run etat` avant de livrer. Suivant : 1,2 M (7313137752374021382). Les planches des 15 posts
+   `npm run etat` avant de livrer. **uz-010** (« 3 - 4 ay
+   için de saçlarınız anca düzelir », 895 k, 3 slides) déposé le 17/12.
+   Restent dans l'ordre : 1,2 M (7313137752374021382 : ~60 étiquettes de
+   calories, dont des étiquettes en biais, et un filigrane @acikangurme en
+   biais sur la nourriture : il faut d'abord une rotation des blocs dans
+   `slides.ts`) ; 589 k (7443428361780710663 : 20 slides, au-delà des
+   12 de `livrer` : décision du chef) ; 709 k (7323205513666235653 : sa page
+   de régime dense, les logos 3x15FITNESS et BuseÇapraz à retirer). Les planches des 15 posts
    restants sont dans `sortie/veille/2026-12-14/` (`npm run veille -- --urls …`).
    Jamais deux fois le même post. Seuls ses diaporamas comptent.
 3. **Le lundi et le jeudi**, le relevé des comptes modèles fait entrer ses

@@ -1,9 +1,11 @@
 import { describe, expect, it } from "vitest";
 
 import {
-  type BesoinLabel, blocAutreIdees, CLE_CONCEPTS, compterPropositions, conseilImport, estEnManque, type FileTestLabel, filesTestParLabel,
+  estRechercheSpeciale,
+  type BesoinLabel, blocAutreIdees, CLE_CONCEPTS, compterPropositions, conseilImport, conseilPodz, estEnManque, type FileTestLabel, filesTestParLabel,
   filtrerPropositions, jourCourtDe, jourDe, jourEnLettres, labelsDesPropositions, manquesDuLabel, parSujet, phraseBesoin, phraseReference,
-  prioriteDuLabel, type Proposition, RAISONS_REFUS, rangerParLabel, rangerPropositions, referencesParHandle,
+  PODZ_A_SEC_JOURS, PODZ_RESERVE_JOURS, prioriteDuLabel, type Proposition, RAISONS_REFUS, rangerParLabel, rangerPropositions,
+  referencesParHandle, type ReservePodz,
 } from "./propositions";
 import { sectionDuLabel } from "./sources";
 import type { CarteLabel } from "./moodboard";
@@ -264,12 +266,57 @@ describe("faut-il importer sur ce label ? (16/12)", () => {
     expect(sec?.raison).toMatch(/^Sa file de test est à sec : ses places de test partent ailleurs\. Ses sources n'en remplissent que 9 %/);
   });
 
-  it("100 % podz, aucun compte, aucune place de test : pas d'import ; la file pas encore lue : pas de conseil", () => {
-    expect(conseilImport(besoin({ centPodz: true }))).toMatchObject({ verdict: "pas_besoin", titre: "Pas d'import" });
+  it("aucun compte, aucune place de test : pas besoin ; la file pas encore lue : pas de conseil", () => {
     expect(conseilImport(besoin({ demandeJour: 0, fileTest: undefined }))).toMatchObject({ verdict: "pas_besoin", titre: "Pas besoin pour l'instant" });
     expect(conseilImport(besoin({ demandeJour: 4, fileTest: null }))?.raison).toBe("Aucune place de test pour ses imports au dernier tirage : un import n'y serait pas testé.");
     expect(conseilImport(besoin({ fileTest: undefined }))).toBeNull();
     expect(conseilImport(null)).toBeNull();
+  });
+
+  describe("17/12 (Max) : un label 100 % podz suit les remakes qu'il reste à son podz", () => {
+    const reserve = (o: Partial<ReservePodz>): ReservePodz => ({ pod: "remakes_kai", podNom: "Remakes @kai.maxed (Calyra)", actif: true, restants: 30, parJour: 4, ...o });
+    const podz = (r: ReservePodz | null | undefined) => conseilImport(besoin({ centPodz: true, fileTest: undefined, reservePodz: r }));
+
+    it("moins de 7 jours de remakes : à importer (un modèle de plus) ; de 7 à 14 : pas urgent ; au-delà : pas besoin", () => {
+      const sec = podz(reserve({ restants: 15, parJour: 3.43 }));
+      expect(sec).toEqual({
+        verdict: "importer",
+        titre: "À importer",
+        raison: "Le podz « Remakes @kai.maxed (Calyra) » a encore 15 posts prouvés à refaire, soit ~4,4 j au rythme de 3,4 remakes par jour (7 derniers jours). Importer = ajouter ce compte à ses modèles.",
+      });
+      expect(podz(reserve({ restants: 27, parJour: 4 }))?.verdict).toBe("importer");
+      const pu = podz(reserve({ restants: 28, parJour: 4 }));
+      expect(pu?.verdict).toBe("pas_urgent");
+      expect(pu?.raison).toBe("Le podz « Remakes @kai.maxed (Calyra) » a encore 28 posts prouvés à refaire, soit ~7 j au rythme de 4 remakes par jour (7 derniers jours). Seulement un très bon modèle.");
+      expect(podz(reserve({ restants: 55, parJour: 4 }))?.verdict).toBe("pas_urgent");
+      const non = podz(reserve({ restants: 769, parJour: 1.43 }));
+      expect(non).toMatchObject({ verdict: "pas_besoin", titre: "Pas besoin d'importer" });
+      expect(non?.raison).toBe("Le podz « Remakes @kai.maxed (Calyra) » a encore 769 posts prouvés à refaire, soit ~538 j au rythme de 1,4 remake par jour (7 derniers jours).");
+    });
+
+    it("plus aucun post à refaire : à importer ; rien refait en 7 jours, ou podz en pause : pas besoin", () => {
+      expect(podz(reserve({ restants: 0, parJour: 3 }))).toEqual({
+        verdict: "importer",
+        titre: "À importer",
+        raison: "Le podz « Remakes @kai.maxed (Calyra) » n'a plus aucun post prouvé à refaire. Importer = ajouter ce compte à ses modèles.",
+      });
+      expect(podz(reserve({ restants: 1, parJour: 0 }))?.raison).toBe("Le podz « Remakes @kai.maxed (Calyra) » n'a rien refait ces 7 derniers jours et a encore 1 post prouvé à refaire : un modèle de plus n'y changerait rien.");
+      expect(podz(reserve({ actif: false, restants: 0, podNom: null, pod: "remakes_bitter" }))).toEqual({
+        verdict: "pas_besoin",
+        titre: "Pas besoin (podz en pause)",
+        raison: "Le podz « remakes_bitter » est en pause : un nouveau modèle n'y serait pas refait.",
+      });
+    });
+
+    it("réserve pas encore lue : pas de conseil ; illisible : « Modèle du podz » ; « Labels en manque » le suit", () => {
+      expect(podz(undefined)).toBeNull();
+      expect(podz(null)).toMatchObject({ verdict: "pas_besoin", titre: "Modèle du podz" });
+      expect(conseilPodz(null)?.raison).toMatch(/^Label 100 % podz : rien ne s'importe, « Importer » ajoute le compte aux modèles du podz\./);
+      expect(estEnManque(besoin({ centPodz: true, reservePodz: reserve({ restants: 7, parJour: 2 }) }))).toBe(true);
+      expect(estEnManque(besoin({ centPodz: true, reservePodz: reserve({ restants: 87, parJour: 3.71 }) }))).toBe(false);
+      expect(PODZ_A_SEC_JOURS).toBe(7);
+      expect(PODZ_RESERVE_JOURS).toBe(14);
+    });
   });
 
   it("« Labels en manque » : ceux à importer ; tant que la file n'est pas lue, réserve basse ou peu de sources", () => {
@@ -287,5 +334,13 @@ describe("faut-il importer sur ce label ? (16/12)", () => {
     });
     expect(m.get("L1")).toEqual({ rythme: 18, jours: 28.1, imports: 261, importsFrais: 84, acceptes14j: 119, passagesTest: 2, fraisJours: 10 });
     expect(m.get("L2")).toBeUndefined();
+  });
+});
+
+describe("estRechercheSpeciale (17/12)", () => {
+  it("garde les sujets demandés exprès, pas les sujets automatiques du matin ni la recherche libre", () => {
+    expect(estRechercheSpeciale({ sujetId: "a", sujetNom: "ADHD (Artura) — voisins des meilleures sources adhd" })).toBe(true);
+    expect(estRechercheSpeciale({ sujetId: "b", sujetNom: "Sources pour le label History (history)" })).toBe(false);
+    expect(estRechercheSpeciale({ sujetId: null, sujetNom: null })).toBe(false);
   });
 });

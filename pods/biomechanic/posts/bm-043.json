@@ -1,0 +1,539 @@
+{
+ "id": "bm-043",
+ "source": {
+  "url": "https://www.tiktok.com/@evofaceprime/photo/7719258698681552149",
+  "vues": 15400,
+  "publie_le": "2026-12-14",
+  "accroche": "(sans texte) squelette faible entouré de mauvaises habitudes / squelette fort entouré de bonnes habitudes"
+ },
+ "titre": {
+  "en": "bone density tierlist for optimal health",
+  "it": "tierlist ossa forti per la salute",
+  "hu": "csontsűrűség tierlist az egészségért",
+  "sr": "tierlista za jake kosti i zdravlje",
+  "ro": "tierlist oase puternice pentru sănătate",
+  "de": "knochendichte tierlist für deine gesundheit",
+  "tr": "sağlık için kemik tier listesi"
+ },
+ "legendes": {
+  "en": "your skeleton is listening 🦴 #bones #health #fitness #longevity #wellness",
+  "it": "il tuo scheletro ti ascolta 🦴 #ossa #salute #fitness #longevità #benessere",
+  "hu": "a csontvázad figyel 🦴 #csontok #egészség #fitness #hosszúélet #wellness",
+  "sr": "tvoj kostur sluša 🦴 #kosti #zdravlje #fitness #dugovečnost #wellness",
+  "ro": "scheletul tău ascultă 🦴 #oase #sănătate #fitness #longevitate #wellness",
+  "de": "dein skelett hört mit 🦴 #knochen #gesundheit #fitness #langlebigkeit #wellness",
+  "tr": "iskeletin seni dinliyor 🦴 #kemik #sağlık #fitness #uzunömür #wellness"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "notes": "Remake du 17/12 (pods/ROUTINE.md, précisions du 14/12) du post prouvé de @evofaceprime 7719258698681552149 (15,4 k vues, 14/12, squelette faible et mauvaises habitudes / squelette fort et bonnes habitudes), 2e de la boîte. C'est le même concept que bm-029 (« bones tierlist ») : titre neuf (« Bone Density Tierlist ») et éléments neufs, rien de repris de bm-029. Le lait cru du modèle n'est pas repris. Sources : F jeux vidéo — Winther et al., BMJ Open 2015 (Tromsø Fit Futures, garçons : plus d'écrans, densité osseuse plus basse) ; D vélo seul — Rector et al., Metabolism 2008 (ostéopénie chez 63 % des cyclistes contre 19 % des coureurs) ; C 4 cafés et plus — Hallström et al., BMJ 2013 (61 433 Suédoises, densité −2 à 4 %, pas plus de fractures) ; B randonnée au soleil — mise en charge et synthèse cutanée de la vitamine D (Holick, NEJM 2007) ; A tennis — Kannus et al., Ann Intern Med 1995 (8 à 22 % de contenu minéral en plus dans le bras dominant, plus chez ceux qui ont commencé jeunes) ; A Calyra assez de protéines — Darling et al., Am J Clin Nutr 2009 et Groenendijk et al., Nutrients 2019 (plus de protéines, densité osseuse un peu plus haute), chiffres estimés par l'app ; S sauts — Kato et al., J Bone Miner Metab 2006 (10 sauts/j, 3 j/sem, 6 mois, densité du col du fémur et du rachis en hausse).",
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/cardio.jpg",
+   "en": {
+    "lignes": [
+     "Bone Density Tierlist",
+     "For *Optimal* Health"
+    ],
+    "note": "(Science based)"
+   },
+   "it": {
+    "lignes": [
+     "Tierlist Ossa Forti",
+     "Salute *Ottimale*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "Csont Tierlist",
+     "*Optimális* Egészség"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "Tierlista Za Kosti",
+     "*Optimalno* Zdravlje"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Oase",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Knochen Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Kemik Tierlist",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/ob-jeux.jpg",
+   "cadrage": {
+    "y": 0.3
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Gaming All Evening",
+    "paragraphes": [
+     "In a Norwegian study of teenagers, boys who spent more hours gaming and on computers had lower bone density.",
+     "Bones only grow strong when they carry your weight. Play, then get up and move."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Giocare ai Videogiochi Tutta la Sera",
+    "paragraphes": [
+     "In uno studio norvegese sugli adolescenti, i ragazzi che passavano più ore a giocare e al computer avevano ossa meno dense.",
+     "Le ossa si rinforzano solo quando portano il tuo peso. Gioca, poi alzati e muoviti."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Egész Esti Gamelés",
+    "paragraphes": [
+     "Egy norvég vizsgálatban azoknak a tinédzser fiúknak, akik több órát töltöttek játékkal és számítógéppel, kisebb volt a csontsűrűségük.",
+     "A csont csak akkor erősödik, ha a testsúlyodat viseli. Játssz, aztán állj fel és mozogj."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Igranje Igrica Celo Veče",
+    "paragraphes": [
+     "U norveškoj studiji o tinejdžerima, dečaci koji su provodili više sati igrajući igrice i za računarom imali su manju gustinu kostiju.",
+     "Kosti jačaju samo kad nose tvoju težinu. Igraj, pa ustani i pokreni se."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Jocuri Video Toată Seara",
+    "paragraphes": [
+     "Într-un studiu norvegian pe adolescenți, băieții care petreceau mai multe ore jucându-se și la calculator aveau oasele mai puțin dense.",
+     "Oasele se întăresc doar când îți poartă greutatea. Joacă-te, apoi ridică-te și mișcă-te."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Den Ganzen Abend Zocken",
+    "paragraphes": [
+     "In einer norwegischen Studie mit Jugendlichen hatten Jungen, die mehr Stunden mit Zocken und am Computer verbrachten, eine geringere Knochendichte.",
+     "Knochen werden nur stark, wenn sie dein Gewicht tragen. Spiel, dann steh auf und beweg dich."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Bütün Akşam Oyun Oynamak",
+    "paragraphes": [
+     "Gençlerle yapılan bir Norveç çalışmasında oyun ve bilgisayar başında daha çok saat geçiren erkeklerin kemik yoğunluğu daha düşüktü.",
+     "Kemikler ancak ağırlığını taşıdıklarında güçlenir. Oyna, sonra kalk ve hareket et."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/ob-velo.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Cycling As Your Only Sport",
+    "paragraphes": [
+     "In a study, 63 % of trained cyclists had low bone density in the spine or hip, against 19 % of runners.",
+     "Great for your heart, but the bike carries your weight. Add runs, jumps or weights."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Solo Bicicletta",
+    "paragraphes": [
+     "In uno studio, il 63 % dei ciclisti allenati aveva una densità ossea bassa alla colonna o all'anca, contro il 19 % dei corridori.",
+     "Ottima per il cuore, ma il tuo peso lo porta la bici. Aggiungi corsa, salti o pesi."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Csak Kerékpározás",
+    "paragraphes": [
+     "Egy vizsgálatban az edzett kerékpárosok 63 %-ának volt alacsony a csontsűrűsége a gerincben vagy a csípőben, a futók 19 %-ával szemben.",
+     "Remek a szívednek, de a súlyodat a bicikli viseli. Tegyél mellé futást, ugrást vagy súlyzót."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Samo Biciklizam",
+    "paragraphes": [
+     "U jednoj studiji, 63 % treniranih biciklista imalo je nisku gustinu kostiju u kičmi ili kuku, naspram 19 % trkača.",
+     "Odlično za srce, ali tvoju težinu nosi bicikl. Dodaj trčanje, skokove ili tegove."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Doar Ciclism",
+    "paragraphes": [
+     "Într-un studiu, 63 % dintre cicliștii antrenați aveau densitate osoasă scăzută la coloană sau la șold, față de 19 % dintre alergători.",
+     "Excelent pentru inimă, dar greutatea ta o duce bicicleta. Adaugă alergare, sărituri sau greutăți."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Nur Radfahren",
+    "paragraphes": [
+     "In einer Studie hatten 63 % der trainierten Radfahrer eine niedrige Knochendichte an Wirbelsäule oder Hüfte, gegenüber 19 % der Läufer.",
+     "Super fürs Herz, aber dein Gewicht trägt das Rad. Ergänze Laufen, Sprünge oder Gewichte."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Sadece Bisiklet",
+    "paragraphes": [
+     "Bir çalışmada antrenmanlı bisikletçilerin %63'ünün omurga ya da kalçada kemik yoğunluğu düşüktü, koşucularda bu oran %19'du.",
+     "Kalbin için harika ama ağırlığını bisiklet taşıyor. Koşu, sıçrama ya da ağırlık ekle."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/ob-cafe.jpg",
+   "cadrage": {
+    "y": 0.75
+   },
+   "en": {
+    "tier": "C",
+    "nom": "4+ Coffees A Day",
+    "paragraphes": [
+     "In a study of 61,000 Swedish women, those who drank 4 or more cups a day had 2 to 4 % lower bone density, but no more fractures.",
+     "A small effect: two or three cups are fine, just keep calcium-rich foods on your plate."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "4+ Caffè al Giorno",
+    "paragraphes": [
+     "In uno studio su 61.000 donne svedesi, chi beveva 4 o più tazze al giorno aveva una densità ossea più bassa del 2-4 %, ma non più fratture.",
+     "Un effetto piccolo: due o tre tazze vanno bene, basta tenere nel piatto cibi ricchi di calcio."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Napi 4+ Kávé",
+    "paragraphes": [
+     "Egy 61 000 svéd nő bevonásával végzett vizsgálatban a napi 4 vagy több csészét ivóknak 2-4 %-kal kisebb volt a csontsűrűsége, de több törésük nem volt.",
+     "Kis hatás: két-három csésze rendben van, csak maradjanak a tányéron a kalciumban gazdag ételek."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "4+ Kafe Dnevno",
+    "paragraphes": [
+     "U studiji na 61.000 Šveđanki, one koje su pile 4 ili više šoljica dnevno imale su 2 do 4 % manju gustinu kostiju, ali ne i više preloma.",
+     "Mali efekat: dve-tri šoljice su u redu, samo neka na tanjiru ostane hrana bogata kalcijumom."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "4+ Cafele pe Zi",
+    "paragraphes": [
+     "Într-un studiu pe 61.000 de femei din Suedia, cele care beau 4 sau mai multe cești pe zi aveau densitatea osoasă cu 2-4 % mai mică, dar nu mai multe fracturi.",
+     "Un efect mic: două-trei cești sunt în regulă, doar păstrează în farfurie alimente bogate în calciu."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "4+ Kaffee am Tag",
+    "paragraphes": [
+     "In einer Studie mit 61.000 Schwedinnen hatten Frauen mit 4 oder mehr Tassen am Tag eine um 2 bis 4 % geringere Knochendichte, aber nicht mehr Brüche.",
+     "Ein kleiner Effekt: Zwei, drei Tassen sind okay, halte nur kalziumreiche Lebensmittel auf dem Teller."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Günde 4+ Kahve",
+    "paragraphes": [
+     "61.000 İsveçli kadınla yapılan bir çalışmada günde 4 ya da daha fazla fincan içenlerin kemik yoğunluğu %2-4 daha düşüktü ama daha fazla kırıkları yoktu.",
+     "Küçük bir etki: iki üç fincan sorun değil, sadece tabağında kalsiyumdan zengin yiyecekler olsun."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/ob-rando.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Hiking In Daylight",
+    "paragraphes": [
+     "Walking uphill loads your hips and spine, and sunlight on your skin makes the vitamin D your body needs to absorb calcium.",
+     "A weekend hike does both at once."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Camminate alla Luce del Giorno",
+    "paragraphes": [
+     "Camminare in salita carica anche e colonna, e il sole sulla pelle produce la vitamina D che serve al corpo per assorbire il calcio.",
+     "Un'escursione nel weekend fa entrambe le cose."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Túrázás Napfényben",
+    "paragraphes": [
+     "Az emelkedőn gyaloglás terheli a csípőt és a gerincet, a bőrödet érő napfény pedig D-vitamint termel, amire a szervezetnek a kalcium felszívásához van szüksége.",
+     "Egy hétvégi túra egyszerre mindkettőt elintézi."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Planinarenje Po Danu",
+    "paragraphes": [
+     "Hodanje uzbrdo opterećuje kukove i kičmu, a sunce na koži stvara vitamin D koji je telu potreban da upije kalcijum.",
+     "Vikend planinarenje radi oba odjednom."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Drumeții la Lumina Zilei",
+    "paragraphes": [
+     "Mersul în pantă îți încarcă șoldurile și coloana, iar soarele pe piele produce vitamina D de care corpul are nevoie ca să absoarbă calciul.",
+     "O drumeție de weekend le face pe amândouă."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Wandern bei Tageslicht",
+    "paragraphes": [
+     "Bergauf gehen belastet Hüfte und Wirbelsäule, und Sonne auf der Haut bildet das Vitamin D, das dein Körper braucht, um Kalzium aufzunehmen.",
+     "Eine Wanderung am Wochenende schafft beides."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Gün Işığında Yürüyüş",
+    "paragraphes": [
+     "Yokuş yukarı yürümek kalça ve omurgana yük bindirir, cildine vuran güneş de vücudunun kalsiyumu emmek için ihtiyaç duyduğu D vitaminini üretir.",
+     "Hafta sonu bir yürüyüş ikisini birden yapar."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/ob-tennis.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "en": {
+    "tier": "A",
+    "nom": "Tennis And Ball Sports",
+    "paragraphes": [
+     "Tennis players have up to 20 % more bone in their playing arm than in the other, and the gap is biggest in those who started young.",
+     "Quick stops, jumps and turns tell your skeleton to build."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Tennis e Sport con la Palla",
+    "paragraphes": [
+     "I tennisti hanno fino al 20 % di osso in più nel braccio con cui giocano rispetto all'altro, e la differenza è più grande in chi ha iniziato da giovane.",
+     "Frenate, salti e cambi di direzione dicono allo scheletro di costruire."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Tenisz és Labdajátékok",
+    "paragraphes": [
+     "A teniszezők ütőkarjában akár 20 %-kal több csont van, mint a másikban, és a különbség azoknál a legnagyobb, akik fiatalon kezdték.",
+     "A hirtelen megállások, ugrások és fordulások építésre utasítják a csontvázat."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Tenis i Sportovi sa Loptom",
+    "paragraphes": [
+     "Teniseri imaju do 20 % više kosti u ruci kojom igraju nego u drugoj, a razlika je najveća kod onih koji su počeli mladi.",
+     "Nagla zaustavljanja, skokovi i okreti govore kosturu da gradi."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Tenis și Sporturi cu Mingea",
+    "paragraphes": [
+     "Jucătorii de tenis au până la 20 % mai mult os în brațul cu care joacă decât în celălalt, iar diferența e cea mai mare la cei care au început de mici.",
+     "Opririle bruște, săriturile și întoarcerile îi spun scheletului să construiască."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Tennis und Ballsport",
+    "paragraphes": [
+     "Tennisspieler haben im Schlagarm bis zu 20 % mehr Knochen als im anderen, am meisten bei denen, die jung angefangen haben.",
+     "Schnelle Stopps, Sprünge und Drehungen sagen deinem Skelett: aufbauen."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Tenis ve Top Sporları",
+    "paragraphes": [
+     "Tenisçilerin raket kolunda diğer koluna göre %20'ye kadar daha fazla kemik vardır ve fark erken yaşta başlayanlarda en büyüktür.",
+     "Ani duruşlar, sıçramalar ve dönüşler iskeletine yapılanma sinyali verir."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/ob-repas.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "format": "carre",
+   "en": {
+    "tier": "A",
+    "nom": "Enough Protein Every Day",
+    "paragraphes": [
+     "Reviews of the research find that eating more protein goes with slightly stronger bones, not weaker ones as people once thought.",
+     "I snap my plates with the Calyra app: it estimates around 30 g of protein for a salmon dinner, so I can see if I eat enough."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Abbastanza Proteine Ogni Giorno",
+    "paragraphes": [
+     "Le revisioni degli studi trovano che mangiare più proteine va con ossa un po' più forti, non più deboli come si pensava una volta.",
+     "Fotografo i miei piatti con l'app Calyra: stima circa 30 g di proteine per una cena a base di salmone, così vedo se ne mangio abbastanza."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Elég Fehérje Minden Nap",
+    "paragraphes": [
+     "A kutatások áttekintései szerint a több fehérje kicsit erősebb csontokkal jár, nem gyengébbekkel, ahogy régen hitték.",
+     "A tányéraimat a Calyra alkalmazással fotózom le: egy lazacos vacsorára kb. 30 g fehérjét becsül, így látom, hogy eleget eszem-e."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Dovoljno Proteina Svaki Dan",
+    "paragraphes": [
+     "Pregledi istraživanja pokazuju da više proteina ide uz malo jače kosti, a ne slabije kako se nekad mislilo.",
+     "Slikam tanjire aplikacijom Calyra: za večeru sa lososom proceni oko 30 g proteina, pa vidim da li jedem dovoljno."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Destule Proteine Zilnic",
+    "paragraphes": [
+     "Analizele studiilor arată că mai multe proteine merg cu oase puțin mai puternice, nu mai slabe, cum se credea odată.",
+     "Îmi fotografiez farfuriile cu aplicația Calyra: estimează cam 30 g de proteine pentru o cină cu somon, așa văd dacă mănânc destul."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Genug Eiweiß Jeden Tag",
+    "paragraphes": [
+     "Übersichtsarbeiten zeigen: Mehr Eiweiß geht mit etwas stärkeren Knochen einher, nicht mit schwächeren, wie man früher dachte.",
+     "Ich fotografiere meine Teller mit der Calyra-App: Sie schätzt etwa 30 g Eiweiß für ein Lachsgericht, so sehe ich, ob ich genug esse."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Her Gün Yeterli Protein",
+    "paragraphes": [
+     "Araştırma derlemeleri, daha fazla protein yemenin bir zamanlar sanıldığı gibi daha zayıf değil, biraz daha güçlü kemiklerle ilişkili olduğunu buluyor.",
+     "Tabaklarımı Calyra uygulamasıyla fotoğraflarım: somonlu bir akşam yemeği için yaklaşık 30 g protein tahmin eder, böylece yeterince yiyip yemediğimi görürüm."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/ob-saut.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "S",
+    "nom": "10 Jumps A Day",
+    "paragraphes": [
+     "In a 6-month study, young women who did 10 high jumps a day, 3 days a week, raised the bone density of their hips and spine.",
+     "Under a minute, no gear, and your bones feel every landing."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "10 Salti al Giorno",
+    "paragraphes": [
+     "In uno studio di 6 mesi, giovani donne che facevano 10 salti alti al giorno, 3 giorni a settimana, hanno aumentato la densità ossea di anche e colonna.",
+     "Meno di un minuto, niente attrezzi, e le ossa sentono ogni atterraggio."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Napi 10 Ugrás",
+    "paragraphes": [
+     "Egy 6 hónapos vizsgálatban azoknak a fiatal nőknek, akik heti 3 napon napi 10 nagyot ugrottak, nőtt a csípő és a gerinc csontsűrűsége.",
+     "Egy perc sem, eszköz nélkül, és a csontjaid minden érkezést éreznek."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "10 Skokova Dnevno",
+    "paragraphes": [
+     "U studiji od 6 meseci, mlade žene koje su 3 dana nedeljno radile 10 visokih skokova dnevno povećale su gustinu kostiju kukova i kičme.",
+     "Manje od minuta, bez opreme, a kosti osete svako doskakivanje."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "10 Sărituri pe Zi",
+    "paragraphes": [
+     "Într-un studiu de 6 luni, femeile tinere care făceau 10 sărituri înalte pe zi, 3 zile pe săptămână, și-au crescut densitatea osoasă la șold și la coloană.",
+     "Sub un minut, fără echipament, iar oasele simt fiecare aterizare."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "10 Sprünge am Tag",
+    "paragraphes": [
+     "In einer 6-monatigen Studie steigerten junge Frauen mit 10 hohen Sprüngen am Tag, an 3 Tagen pro Woche, die Knochendichte von Hüfte und Wirbelsäule.",
+     "Weniger als eine Minute, ohne Ausrüstung, und deine Knochen spüren jede Landung."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Günde 10 Sıçrama",
+    "paragraphes": [
+     "6 aylık bir çalışmada haftada 3 gün, günde 10 yüksek sıçrama yapan genç kadınların kalça ve omurga kemik yoğunluğu arttı.",
+     "Bir dakikadan kısa, ekipmansız ve kemiklerin her inişi hisseder."
+    ]
+   }
+  }
+ ],
+ "banque": {
+  "images/banque/ob-jeux.jpg": "c7119952-6787-4028-91fa-dd2494a6b3e7",
+  "images/banque/ob-velo.jpg": "18ca525f-b5c4-491c-b37a-25b253f11982",
+  "images/banque/ob-cafe.jpg": "099f54f4-f395-4809-9490-941376791dd6",
+  "images/banque/ob-rando.jpg": "9bd8c2eb-2c05-4e2b-aa1d-98dc6f8ccac3",
+  "images/banque/ob-tennis.jpg": "3cfedf52-ac0e-4829-ad5b-8d7e03911acd",
+  "images/banque/ob-repas.jpg": "9480e99a-20b0-499d-aeee-5aebed383e80",
+  "images/banque/ob-saut.jpg": "5a7b6f7e-025d-46c7-b463-62bd76540d4d"
+ }
+}

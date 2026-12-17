@@ -124,7 +124,9 @@ for i, s in enumerate(post["slides"], start=1):
         alpha[y - y0 : y - y0 + h, x - x0 : x - x0 + l] = 1
         alpha = cv2.GaussianBlur(cv2.dilate(alpha, np.ones((b + 1, b + 1), np.uint8)), (0, 0), b / 2.5)[..., None]
         if dx:
-            dessus = sortie[y0:y1, x0 + dx[0] : x1 + dx[0]].astype(np.float32)
+            # [x, y, l, h, dx] ou [x, y, l, h, dx, dy] (17/12 : une boule de lumière voisine, plus bas).
+            dy = dx[1] if len(dx) > 1 else 0
+            dessus = sortie[y0 + dy : y1 + dy, x0 + dx[0] : x1 + dx[0]].astype(np.float32)
         else:
             cadre = sortie[y0:y1, x0:x1]
             bord = np.concatenate([cadre[:6].reshape(-1, 3), cadre[-6:].reshape(-1, 3), cadre[:, :6].reshape(-1, 3), cadre[:, -6:].reshape(-1, 3)])
@@ -145,7 +147,8 @@ for i, s in enumerate(post["slides"], start=1):
     dossier = os.path.join(racine, "images", "fond", os.path.basename(os.path.dirname(s["image"])))
     os.makedirs(dossier, exist_ok=True)
     # Le fond vidé de son illustration (la slide Calyra) a son propre nom : la slide d'origine sert aussi telle quelle.
-    nom = os.path.basename(s["image"]).replace(".jpg", "-vide.jpg") if e.get("tout") else os.path.basename(s["image"])
+    # `vide: false` (17/12) : un `tout` qui ne fait que recouvrir une petite zone par son fond voisin garde le nom de sa slide.
+    nom = os.path.basename(s["image"]).replace(".jpg", "-vide.jpg") if e.get("tout") and e.get("vide", True) else os.path.basename(s["image"])
     cv2.imwrite(os.path.join(dossier, nom), sortie, [cv2.IMWRITE_JPEG_QUALITY, 95])
     cv2.imwrite(os.path.join(racine, "sortie", "fonds", f"{pid}-{i}.jpg"), sortie, [cv2.IMWRITE_JPEG_QUALITY, 90])
     s["fond"] = os.path.relpath(os.path.join(dossier, nom), racine)

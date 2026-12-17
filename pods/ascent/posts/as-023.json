@@ -1,0 +1,241 @@
+{
+ "id": "as-023",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ascentialism/photo/7644079426161888543",
+  "vues": 4429,
+  "publie_le": "2026-05-26",
+  "accroche": "Things to Research When You're Disgustingly Bored"
+ },
+ "titre": {
+  "en": "Things to Research When You’re Disgustingly Bored",
+  "hu": "Témák, ha iszonyúan unatkozol",
+  "sr": "Stvari koje možeš da istražuješ kad ti je užasno dosadno",
+  "it": "Cose da ricercare quando ti annoi terribilmente",
+  "pt-BR": "Coisas para pesquisar quando estiver absurdamente entediado",
+  "el": "Πράγματα να ψάξεις όταν βαριέσαι απίστευτα",
+  "ro": "Lucruri de cercetat când te plictisești îngrozitor"
+ },
+ "legendes": {
+  "en": "#knowledge #polymath #darkacademia #history #curiosity",
+  "hu": "#tudás #polihisztor #darkacademia #történelem #kíváncsiság",
+  "sr": "#znanje #polimata #darkacademia #istorija #radoznalost",
+  "it": "#conoscenza #polimata #darkacademia #storia #curiosità",
+  "pt-BR": "#conhecimento #polímata #darkacademia #história #curiosidade",
+  "el": "#γνώση #πολυμάθεια #darkacademia #ιστορία #περιέργεια",
+  "ro": "#cunoastere #polimat #darkacademia #istorie #curiozitate"
+ },
+ "musique": {
+  "titre": "The Hidden Library",
+  "url": "https://www.tiktok.com/music/the-hidden-library-7091737226409478146"
+ },
+ "notes": "Remake de « Things to Research When You're Disgustingly Bored » (4,4 k vues), 2 slides : sa couverture (lecteur, titre blanc Instrument Serif 172 px, « Disgustingly » en italique jaune, sa flèche dessinée gardée, effacé par npm run fond ligne par ligne), puis sa page crème : 8 sujets en Instrument Serif 43,6 px, puces « · ». La slide d’appli s’ajoute en 2e (au milieu : il n’a que deux slides), au même format, sur une page de « Rabbit Holes Worth Falling Down » (le même papier crème, tout son texte effacé), SANS LOGO. « Frankenstein » et « Winchester Mystery House » gardés tels quels.",
+ "images": {
+  "images/source/7644079426161888543/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7644079426161888543",
+   "slide": 1
+  },
+  "images/source/7644079426161888543/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7644079426161888543",
+   "slide": 2
+  },
+  "images/source/7647367110292802847/4.jpg": {
+   "source": "sa slide (le même papier crème, de son post « Rabbit Holes Worth Falling Down », 43,3 k vues ; tout son texte effacé)",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7647367110292802847",
+   "slide": 4
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7644079426161888543/1.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      160,
+      220,
+      410,
+      170
+     ],
+     [
+      160,
+      380,
+      665,
+      150
+     ],
+     [
+      156,
+      540,
+      720,
+      140
+     ],
+     [
+      150,
+      692,
+      815,
+      185
+     ],
+     [
+      836,
+      700,
+      124,
+      175,
+      45
+     ],
+     [
+      160,
+      846,
+      520,
+      145
+     ]
+    ],
+    "seuil": 110,
+    "dilate": 3,
+    "local": true,
+    "tout": [
+     [
+      850,
+      705,
+      100,
+      110,
+      40,
+      125
+     ]
+    ],
+    "vide": false
+   },
+   "bloc": {
+    "x": 170,
+    "y": 230,
+    "largeur": 880,
+    "taille": 172,
+    "tailleTitre": 172,
+    "pas": 0.913,
+    "pasTitre": 0.913,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(250,248,244)",
+    "couleurTitre": "rgb(250,248,244)",
+    "accent": "rgb(227,178,46)",
+    "ajuste": true,
+    "ombre": true,
+    "motSeul": true,
+    "limite": 1160
+   },
+   "en": "## Things\nto Research\nWhen You’re\n*Disgustingly*\nBored",
+   "hu": "## Témák,\nha\n*iszonyúan*\nunatkozol",
+   "sr": "## Stvari\nkoje možeš\nda istražuješ\nkad ti je\n*užasno* dosadno",
+   "it": "## Cose\nda ricercare\nquando ti\nannoi\n*terribilmente*",
+   "pt-BR": "## Coisas\npara pesquisar\nquando estiver\n*absurdamente*\nentediado",
+   "el": "## Πράγματα\nνα ψάξεις\nόταν βαριέσαι\n*απίστευτα*",
+   "ro": "## Lucruri\nde cercetat\ncând te\nplictisești\n*îngrozitor*",
+   "fond": "images/fond/7644079426161888543/1.jpg"
+  },
+  {
+   "image": "images/source/7647367110292802847/4.jpg",
+   "efface": [
+    [
+     110,
+     230,
+     880,
+     1000
+    ]
+   ],
+   "bloc": {
+    "x": 130,
+    "y": 275,
+    "largeur": 845,
+    "taille": 43.9,
+    "tailleTitre": 43.9,
+    "pas": 1.2984,
+    "pasTitre": 1.2984,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(66,65,63)",
+    "couleurTitre": "rgb(66,65,63)",
+    "niveaux": [
+     {
+      "marque": "•",
+      "puce": "·",
+      "decalage": 0.2,
+      "retrait": 1.08
+     },
+     {
+      "marque": "⁃",
+      "puce": "",
+      "decalage": 0,
+      "retrait": 1.08
+     }
+    ],
+    "motSeul": true,
+    "limite": 1400
+   },
+   "app": true,
+   "artura": {
+    "en": "## • why some painters hid secret messages inside their masterpieces\n• I use the Artura app: one masterpiece a day and the story behind it, in a few minutes",
+    "hu": "## • miért rejtettek el egyes festők titkos üzeneteket a remekműveikben\n• Én az Artura appot használom: napi egy remekmű és a mögötte álló történet, pár perc alatt",
+    "sr": "## • zašto su neki slikari skrivali tajne poruke u svojim remek-delima\n• Ja koristim aplikaciju Artura: jedno remek-delo dnevno i priču iza njega, za par minuta",
+    "it": "## • perché alcuni pittori nascondevano messaggi segreti nei loro capolavori\n• Io uso l’app Artura: un capolavoro al giorno e la storia che c’è dietro, in pochi minuti",
+    "pt-BR": "## • por que alguns pintores escondiam mensagens secretas em suas obras-primas\n• Eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos",
+    "el": "## • γιατί κάποιοι ζωγράφοι έκρυβαν μυστικά μηνύματα στα αριστουργήματά τους\n• Χρησιμοποιώ την εφαρμογή Artura: ένα αριστούργημα την ημέρα και την ιστορία πίσω του, σε λίγα λεπτά",
+    "ro": "## • de ce unii pictori ascundeau mesaje secrete în capodoperele lor\n• Eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute"
+   },
+   "en": "## • how a ten-minute daily habit quietly adds up to real knowledge\n• I use the Sophia app: short lessons written by teachers, a quiz after each one, ten minutes a day",
+   "hu": "## • hogyan áll össze egy napi tízperces szokásból valódi tudás\n• Én a Sophia appot használom: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc",
+   "sr": "## • kako se navika od deset minuta dnevno tiho pretvara u pravo znanje\n• Ja koristim aplikaciju Sophia: kratke lekcije koje pišu profesori, kviz posle svake, deset minuta dnevno",
+   "it": "## • come un’abitudine di dieci minuti al giorno diventa, in silenzio, vera conoscenza\n• Io uso l’app Sophia: brevi lezioni scritte da professori, un quiz dopo ognuna, dieci minuti al giorno",
+   "pt-BR": "## • como um hábito de dez minutos por dia vira, aos poucos, conhecimento de verdade\n• Eu uso o app Sophia: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia",
+   "el": "## • πώς μια καθημερινή συνήθεια δέκα λεπτών γίνεται σιγά σιγά πραγματική γνώση\n• Χρησιμοποιώ την εφαρμογή Sophia: σύντομα μαθήματα γραμμένα από καθηγητές, ένα κουίζ μετά από καθένα, δέκα λεπτά την ημέρα",
+   "ro": "## • cum un obicei de zece minute pe zi devine, pe nesimțite, cunoaștere adevărată\n• Eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi"
+  },
+  {
+   "image": "images/source/7644079426161888543/2.jpg",
+   "efface": [
+    [
+     110,
+     255,
+     890,
+     940
+    ]
+   ],
+   "bloc": {
+    "x": 130,
+    "y": 275,
+    "largeur": 845,
+    "taille": 43.9,
+    "tailleTitre": 43.9,
+    "pas": 1.2984,
+    "pasTitre": 1.2984,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(66,65,63)",
+    "couleurTitre": "rgb(66,65,63)",
+    "niveaux": [
+     {
+      "marque": "•",
+      "puce": "·",
+      "decalage": 0.2,
+      "retrait": 1.08
+     },
+     {
+      "marque": "⁃",
+      "puce": "",
+      "decalage": 0,
+      "retrait": 1.08
+     }
+    ],
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "## • why monks in the Middle Ages sometimes erased ancient books and wrote over them\n• how Miyamoto Musashi disappeared into a cave to write about strategy and death\n• the forgotten Native American trade networks that stretched across North America before Columbus\n• what happened at The Winchester Mystery House and why its owner believed spirits haunted her\n• why some scientists think humans nearly went\n⁃ extinct 900,000 years ago\n• the true story behind Frankenstein and the\n⁃ nightmare that inspired it\n• how ancient Polynesian navigators crossed the Pacific without modern instruments\n• the reason Victorian arsenic wallpaper may have poisoned entire households",
+   "hu": "## • miért törölték le néha a középkori szerzetesek az ókori könyveket, hogy fölébük írjanak\n• hogyan vonult el Mijamoto Muszasi egy barlangba, hogy a stratégiáról és a halálról írjon\n• az elfeledett indián kereskedelmi hálózatok, amelyek Kolumbusz előtt átszőtték Észak-Amerikát\n• mi történt a Winchester Mystery House-ban, és miért hitte a tulajdonosa, hogy szellemek kísértik\n• miért gondolják egyes tudósok, hogy az emberiség 900 000 éve majdnem kihalt\n• a Frankenstein valódi története és a rémálom, amely ihlette\n• hogyan szelték át az ókori polinéz hajósok a Csendes-óceánt modern műszerek nélkül\n• miért mérgezhetett meg egész háztartásokat a viktoriánus kori arzénes tapéta",
+   "sr": "## • zašto su monasi u srednjem veku ponekad brisali drevne knjige i pisali preko njih\n• kako se Mijamoto Musaši povukao u pećinu da piše o strategiji i smrti\n• zaboravljene trgovačke mreže američkih domorodaca koje su se protezale Severnom Amerikom pre Kolumba\n• šta se dogodilo u kući Winchester Mystery House i zašto je njena vlasnica verovala da je progone duhovi\n• zašto neki naučnici misle da su ljudi pre 900.000 godina skoro izumrli\n• istinita priča iza Frankenštajna i noćne more koja ga je nadahnula\n• kako su drevni polinežanski moreplovci prelazili Pacifik bez modernih instrumenata\n• zašto su viktorijanske tapete sa arsenom možda trovale čitava domaćinstva",
+   "it": "## • perché nel Medioevo i monaci a volte cancellavano libri antichi per scriverci sopra\n• come Miyamoto Musashi si ritirò in una grotta per scrivere di strategia e di morte\n• le reti commerciali dimenticate dei nativi americani che attraversavano il Nord America prima di Colombo\n• cosa accadde alla Winchester Mystery House e perché la sua proprietaria credeva di essere perseguitata dagli spiriti\n• perché alcuni scienziati pensano che l’umanità abbia quasi rischiato l’estinzione 900.000 anni fa\n• la vera storia dietro Frankenstein e l’incubo che lo ispirò\n• come gli antichi navigatori polinesiani attraversavano il Pacifico senza strumenti moderni\n• perché la carta da parati all’arsenico dell’epoca vittoriana potrebbe aver avvelenato intere famiglie",
+   "pt-BR": "## • por que monges da Idade Média às vezes apagavam livros antigos para escrever por cima\n• como Miyamoto Musashi se recolheu numa caverna para escrever sobre estratégia e morte\n• as esquecidas redes de comércio indígenas que cruzavam a América do Norte antes de Colombo\n• o que aconteceu na Winchester Mystery House e por que a dona acreditava ser assombrada por espíritos\n• por que alguns cientistas acham que a humanidade quase foi extinta há 900 mil anos\n• a história real por trás de Frankenstein e o pesadelo que o inspirou\n• como os antigos navegadores polinésios cruzaram o Pacífico sem instrumentos modernos\n• por que o papel de parede vitoriano com arsênico pode ter envenenado famílias inteiras",
+   "el": "## • γιατί οι μοναχοί τον Μεσαίωνα έσβηναν μερικές φορές αρχαία βιβλία για να γράψουν από πάνω\n• πώς ο Μιγιαμότο Μουσάσι αποσύρθηκε σε μια σπηλιά για να γράψει για τη στρατηγική και τον θάνατο\n• τα ξεχασμένα εμπορικά δίκτυα των ιθαγενών που διέσχιζαν τη Βόρεια Αμερική πριν από τον Κολόμβο\n• τι συνέβη στο Winchester Mystery House και γιατί η ιδιοκτήτρια πίστευε ότι τη στοίχειωναν πνεύματα\n• γιατί κάποιοι επιστήμονες πιστεύουν ότι οι άνθρωποι παραλίγο να εξαφανιστούν πριν από 900.000 χρόνια\n• η αληθινή ιστορία πίσω από τον Φρανκενστάιν και τον εφιάλτη που τον ενέπνευσε\n• πώς οι αρχαίοι Πολυνήσιοι θαλασσοπόροι διέσχιζαν τον Ειρηνικό χωρίς σύγχρονα όργανα\n• γιατί οι βικτωριανές ταπετσαρίες με αρσενικό ίσως δηλητηρίασαν ολόκληρα νοικοκυριά",
+   "ro": "## • de ce călugării din Evul Mediu ștergeau uneori cărți vechi ca să scrie peste ele\n• cum s-a retras Miyamoto Musashi într-o peșteră ca să scrie despre strategie și moarte\n• rețelele comerciale uitate ale amerindienilor, care străbăteau America de Nord înainte de Columb\n• ce s-a întâmplat la Winchester Mystery House și de ce proprietara credea că o bântuie spiritele\n• de ce unii oameni de știință cred că omenirea aproape a dispărut acum 900.000 de ani\n• povestea adevărată din spatele lui Frankenstein și coșmarul care l-a inspirat\n• cum traversau vechii navigatori polinezieni Pacificul fără instrumente moderne\n• de ce tapetul victorian cu arsenic ar fi putut otrăvi gospodării întregi"
+  }
+ ]
+}

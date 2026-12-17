@@ -15,7 +15,11 @@
   "es-419": "Cómo hacer que a la gente le encante hablar contigo",
   "pl": "Jak sprawić, żeby ludzie uwielbiali z tobą rozmawiać",
   "cs": "Jak zařídit, aby si s tebou lidé rádi povídali",
-  "tr": "İnsanların Seninle Konuşmayı Sevmesini Nasıl Sağlarsın"
+  "tr": "İnsanların Seninle Konuşmayı Sevmesini Nasıl Sağlarsın",
+  "hu": "Hogyan szeressenek veled az emberek beszélgetni",
+  "sr": "Kako učiniti da ljudi vole da razgovaraju s tobom",
+  "el": "Πώς να κάνεις τους ανθρώπους να λατρεύουν να μιλούν μαζί σου",
+  "sk": "Ako docieliť, aby ľudia radi rozprávali s tebou"
  },
  "legendes": {
   "en": "Good conversations are about listening, not talking.\n\n#psychology #charisma #socialskills #communication #socialintelligence",
@@ -26,7 +30,11 @@
   "es-419": "Las buenas conversaciones se tratan de escuchar, no de hablar.\n\n#psicologia #carisma #habilidadessociales #comunicacion #comportamientohumano",
   "pl": "Dobra rozmowa to słuchanie, a nie mówienie.\n\n#psychologia #charyzma #umiejetnoscispoleczne #komunikacja #rozwojosobisty",
   "cs": "Dobrý rozhovor je o naslouchání, ne o mluvení.\n\n#psychologie #charisma #socialniinteligence #komunikace #osobnirozvoj",
-  "tr": "İyi sohbetler dinlemekle ilgilidir, konuşmakla değil.\n\n#psikoloji #karizma #sosyalbecerilar #iletisim #sosyalzeka"
+  "tr": "İyi sohbetler dinlemekle ilgilidir, konuşmakla değil.\n\n#psikoloji #karizma #sosyalbecerilar #iletisim #sosyalzeka",
+  "hu": "A jó beszélgetés a hallgatásról szól, nem a beszélésről.\n\n#pszichologia #karizma #tarsasagikeszsegek #kommunikacio #tarsasagiintelligencia",
+  "sr": "Dobri razgovori se tiču slušanja, a ne govorenja.\n\n#psihologija #harizma #socijalnevestine #komunikacija #socijalnainteligencija",
+  "el": "Οι καλές συζητήσεις αφορούν το να ακούς, όχι το να μιλάς.\n\n#ψυχολογία #χάρισμα #κοινωνικεςδεξιοτητες #επικοινωνία #κοινωνικήνοημοσύνη",
+  "sk": "Dobré rozhovory sú o počúvaní, nie o rozprávaní.\n\n#psychologia #charizma #socialnezrucnosti #komunikacia #socialnainteligencia"
  },
  "musique": {
   "titre": "son original - Trendformusic",
@@ -93,6 +101,18 @@
    },
    "tr": {
     "titre": "İnsanların {Seninle Konuşmayı Sevmesini} Nasıl Sağlarsın"
+   },
+   "hu": {
+    "titre": "Hogyan szeressenek {veled az emberek beszélgetni}"
+   },
+   "sr": {
+    "titre": "Kako učiniti da ljudi {vole da razgovaraju s tobom}"
+   },
+   "el": {
+    "titre": "Πώς να κάνεις τους ανθρώπους να {λατρεύουν να μιλούν μαζί σου}"
+   },
+   "sk": {
+    "titre": "Ako docieliť, aby ľudia {radi rozprávali s tebou}"
    }
   },
   {
@@ -178,7 +198,7 @@
      "[To, co to dělá, je přesně to, co lidi kazí, když se snaží vypadat zaujatě.]"
     ]
    },
-   "hauteur": 680,
+   "hauteur": 300,
    "tr": {
     "surtitre": "UYARI",
     "titre": "KULLANMADAN ÖNCE BUNU OKU",
@@ -187,6 +207,46 @@
      "Üstelik kendin hakkında neredeyse hiç konuşmazsın.",
      "Nedenini açıklayamazlar bile.",
      "[Bunu yaptıran şey, insanların ilgili görünmeye çalışırken tam olarak berbat ettikleri şey.]"
+    ]
+   },
+   "hu": {
+    "surtitre": "FIGYELEM",
+    "titre": "OLVASD EL, MIELŐTT HASZNÁLOD",
+    "avant": [
+     "Tíz perc veled, és valaki közelebb érzi magát hozzád, mint azokhoz, akiket hónapok óta ismer.",
+     "Pedig alig beszélsz magadról.",
+     "Még azt sem tudják majd megmondani, miért.",
+     "[Az, ami ezt eléri, pont az, amit az emberek elrontanak, miközben érdeklődőnek akarnak tűnni.]"
+    ]
+   },
+   "sr": {
+    "surtitre": "PAŽNJA",
+    "titre": "PROČITAJ OVO PRE NEGO ŠTO GA KORISTIŠ",
+    "avant": [
+     "Deset minuta s tobom i neko se oseća bliže tebi nego ljudima koje poznaje mesecima.",
+     "A ti jedva da govoriš o sebi.",
+     "Neće moći ni da objasne zašto.",
+     "[Ono što to postiže je baš ono što ljudi pokvare dok pokušavaju da deluju zainteresovano.]"
+    ]
+   },
+   "el": {
+    "surtitre": "ΠΡΟΣΟΧΗ",
+    "titre": "ΔΙΑΒΑΣΕ ΑΥΤΟ ΠΡΙΝ ΤΟ ΧΡΗΣΙΜΟΠΟΙΗΣΕΙΣ",
+    "avant": [
+     "Δέκα λεπτά μαζί σου και κάποιος νιώθει πιο κοντά σου παρά σε ανθρώπους που ξέρει μήνες.",
+     "Και σχεδόν δεν μιλάς για τον εαυτό σου.",
+     "Δεν θα μπορούν καν να εξηγήσουν γιατί.",
+     "[Αυτό που το κάνει είναι ακριβώς αυτό που οι άνθρωποι χαλάνε προσπαθώντας να φανούν ενδιαφερόμενοι.]"
+    ]
+   },
+   "sk": {
+    "surtitre": "UPOZORNENIE",
+    "titre": "PREČÍTAJ SI TO, KÝM TO POUŽIJEŠ",
+    "avant": [
+     "Desať minút s tebou a niekto sa cíti bližšie k tebe než k ľuďom, ktorých pozná celé mesiace.",
+     "A ty o sebe takmer nehovoríš.",
+     "Nebudú vedieť ani vysvetliť prečo.",
+     "[To, čo to dokáže, je presne to, čo ľudia pokazia, keď sa snažia pôsobiť zaujato.]"
     ]
    }
   },
@@ -300,6 +360,54 @@
     "apres": [
      "{Her cevabın en güzel kısmını çöpe atıyorsun.}",
      "Bazen bütün sohbet tek bir kelimenin içinde saklıdır..."
+    ]
+   },
+   "hu": {
+    "titre": "{HAGYD ABBA} A VÁLASZOK GYŰJTÉSÉT",
+    "avant": [
+     "Tudod, milyen egy unalmas beszélgetés. Kérdés. Válasz. Következő kérdés. Válasz. Következő kérdés.",
+     "Borzasztóan udvarias, és olyan, mintha állásjelentkezési lapot töltenél ki.",
+     "A kérdésekkel nincs baj."
+    ],
+    "apres": [
+     "{Minden válasz legjobb részét kidobják.}",
+     "Néha az egész beszélgetés egyetlen szóban rejtőzik..."
+    ]
+   },
+   "sr": {
+    "titre": "{PRESTANI} DA SAKUPLJAŠ ODGOVORE",
+    "avant": [
+     "Znaš kako ide dosadan razgovor. Pitanje. Odgovor. Sledeće pitanje. Odgovor. Sledeće pitanje.",
+     "Preterano pristojno, a deluje kao popunjavanje prijave za posao.",
+     "Pitanja nisu problem."
+    ],
+    "apres": [
+     "{Bacaju najbolji deo svakog odgovora.}",
+     "Ponekad se ceo razgovor krije u jednoj reči..."
+    ]
+   },
+   "el": {
+    "titre": "{ΣΤΑΜΑΤΑ} ΝΑ ΜΑΖΕΥΕΙΣ ΑΠΑΝΤΗΣΕΙΣ",
+    "avant": [
+     "Ξέρεις πώς πάει μια βαρετή κουβέντα. Ερώτηση. Απάντηση. Επόμενη ερώτηση. Απάντηση. Επόμενη ερώτηση.",
+     "Υπερβολικά ευγενική, και μοιάζει με συμπλήρωση αίτησης εργασίας.",
+     "Οι ερωτήσεις δεν είναι το πρόβλημα."
+    ],
+    "apres": [
+     "{Πετούν το καλύτερο κομμάτι κάθε απάντησης.}",
+     "Μερικές φορές όλη η συζήτηση κρύβεται σε μία λέξη..."
+    ]
+   },
+   "sk": {
+    "titre": "{PRESTAŇ} ZBIERAŤ ODPOVEDE",
+    "avant": [
+     "Vieš, ako ide nudný rozhovor. Otázka. Odpoveď. Ďalšia otázka. Odpoveď. Ďalšia otázka.",
+     "Strašne zdvorilé a pôsobí to ako vypĺňanie žiadosti o prácu.",
+     "Otázky nie sú problém."
+    ],
+    "apres": [
+     "{Vyhadzujú to najlepšie z každej odpovede.}",
+     "Niekedy sa celý rozhovor skrýva v jedinom slove..."
     ]
    }
   },
@@ -423,6 +531,58 @@
      "{Şimdi beklemediği bir sohbetin içinde.}",
      "Sonra söylediğin şey onu ya yaşatır ya öldürür."
     ]
+   },
+   "hu": {
+    "titre": "A SZÓ, {AMIT MINDENKI KIHAGY}",
+    "avant": [
+     "Valaki azt mondja: „tavaly majdnem külföldre költöztem.” Mindenki azt kérdezi, hova.",
+     "Rossz szó. A szó a MAJDNEM.",
+     "Majdnem otthagyta az egész életét, és valami itt tartotta. Ez a történet.",
+     "Te azt kérdezed: „mi tartott itt?”"
+    ],
+    "apres": [
+     "{Most egy olyan beszélgetésben van, amire nem számított.}",
+     "Az dönt, amit ezután mondasz."
+    ]
+   },
+   "sr": {
+    "titre": "REČ {KOJU SVI PRESKAČU}",
+    "avant": [
+     "Neko kaže: „prošle godine sam skoro otišao u inostranstvo.“ Svi pitaju gde.",
+     "Pogrešna reč. Reč je SKORO.",
+     "Zamalo je napustio ceo svoj život i nešto ga je zadržalo. To je priča.",
+     "Pa pitaš: „šta te je zadržalo?“"
+    ],
+    "apres": [
+     "{Sad je u razgovoru koji nije očekivao.}",
+     "Ono što kažeš sledeće ga čini ili ubija."
+    ]
+   },
+   "el": {
+    "titre": "Η ΛΕΞΗ {ΠΟΥ ΟΛΟΙ ΠΑΡΑΛΕΙΠΟΥΝ}",
+    "avant": [
+     "Κάποιος λέει: «πέρυσι παραλίγο να μετακομίσω στο εξωτερικό.» Όλοι ρωτούν πού.",
+     "Λάθος λέξη. Η λέξη είναι ΠΑΡΑΛΙΓΟ.",
+     "Παραλίγο να αφήσει όλη του τη ζωή και κάτι τον κράτησε. Αυτή είναι η ιστορία.",
+     "Οπότε ρωτάς: «τι σε έκανε να μείνεις;»"
+    ],
+    "apres": [
+     "{Τώρα βρίσκεται σε μια συζήτηση που δεν περίμενε.}",
+     "Αυτό που θα πεις μετά τη φτιάχνει ή την καταστρέφει."
+    ]
+   },
+   "sk": {
+    "titre": "SLOVO, {KTORÉ VŠETCI PRESKAKUJÚ}",
+    "avant": [
+     "Niekto povie: „minulý rok som sa takmer odsťahoval do zahraničia.“ Všetci sa pýtajú kam.",
+     "Zlé slovo. Slovo je TAKMER.",
+     "Skoro opustil celý svoj život a niečo ho zastavilo. To je ten príbeh.",
+     "Tak sa spýtaš: „čo ťa zastavilo?“"
+    ],
+    "apres": [
+     "{Teraz je v rozhovore, ktorý nečakal.}",
+     "To, čo povieš potom, ho buď vytvorí, alebo zabije."
+    ]
    }
   },
   {
@@ -545,6 +705,58 @@
     "apres": [
      "{Yanlış anlamak, garip biçimde olabilecek en iyi şey.}"
     ]
+   },
+   "hu": {
+    "titre": "ITT {ROMBOLJÁK LE} AZ EMBEREK",
+    "avant": [
+     "Elmondja, hogy félt újrakezdeni.",
+     "Az ösztönöd, hogy újabb kérdést lőj rá.",
+     "Ne. Így lesz kihallgatás belőle.",
+     "Adj neki valamit, amivel szembeszállhat. „Úgy hangzik, a maradás volt a bátrabb döntés.”",
+     "Talán azt mondja: igen. Talán azt: nem, félreértetted."
+    ],
+    "apres": [
+     "{A tévedés furcsa módon a legjobb, ami történhet.}"
+    ]
+   },
+   "sr": {
+    "titre": "OVDE {LJUDI SVE POKVARE}",
+    "avant": [
+     "Kažu ti da su se plašili da počnu iznova.",
+     "Tvoj nagon je da ispališ još jedno pitanje.",
+     "Nemoj. Tako se pretvara u ispitivanje.",
+     "Daj im umesto toga nešto čemu mogu da se suprotstave. „Zvuči kao da je ostanak bila hrabrija odluka.“",
+     "Možda kažu da. Možda kažu ne, pogrešno si shvatio."
+    ],
+    "apres": [
+     "{Pogrešiti je čudno najbolje što može da se desi.}"
+    ]
+   },
+   "el": {
+    "titre": "ΕΔΩ {ΤΑ ΧΑΛΑΝΕ} ΟΙ ΑΝΘΡΩΠΟΙ",
+    "avant": [
+     "Σου λένε ότι φοβήθηκαν να ξεκινήσουν από την αρχή.",
+     "Το ένστικτό σου είναι να πετάξεις άλλη μια ερώτηση.",
+     "Μην το κάνεις. Έτσι γίνεται ανάκριση.",
+     "Δώσε τους αντί γι' αυτό κάτι να αντιπαρατεθούν. «Ακούγεται ότι το να μείνεις ήταν η πιο γενναία επιλογή.»",
+     "Ίσως πουν ναι. Ίσως πουν όχι, το κατάλαβες λάθος."
+    ],
+    "apres": [
+     "{Το να κάνεις λάθος είναι παράξενα το καλύτερο που μπορεί να συμβεί.}"
+    ]
+   },
+   "sk": {
+    "titre": "TU {ĽUDIA VŠETKO POKAZIA}",
+    "avant": [
+     "Povedia ti, že sa báli začať odznova.",
+     "Tvoj inštinkt je vystreliť ďalšiu otázku.",
+     "Nerob to. Takto sa z toho stane výsluch.",
+     "Daj im radšej niečo, proti čomu sa môžu ohradiť. „Znie to, akoby zostať bolo odvážnejšie rozhodnutie.“",
+     "Možno povedia áno. Možno povedia nie, pochopil si to zle."
+    ],
+    "apres": [
+     "{Pochopiť to zle je zvláštne to najlepšie, čo sa môže stať.}"
+    ]
    }
   },
   {
@@ -666,6 +878,58 @@
      "{Şimdi ikiniz birlikte kuruyorsunuz ve artık iş gibi gelmiyor.}",
      "Birini açmak işin yalnızca yarısı."
     ]
+   },
+   "hu": {
+    "titre": "HAGYD, HOGY {JAVÍTSANAK}",
+    "avant": [
+     "Amikor valaki kijavít, el kell magyaráznia, mit értett valójában.",
+     "Nem a rövid verziót, amit mindenkinek mond.",
+     "Az igazit. Amit végiggondolt, de soha nem mondott ki hangosan.",
+     "Nem a gondolataiban olvasol. Adsz neki valamit, amin dolgozhat."
+    ],
+    "apres": [
+     "{Most ketten építitek, és már nem érződik munkának.}",
+     "Rávenni valakit a megnyílásra azonban csak a fele."
+    ]
+   },
+   "sr": {
+    "titre": "DOZVOLI IM DA {TE ISPRAVE}",
+    "avant": [
+     "Kad te neko ispravi, mora da objasni šta je zapravo mislio.",
+     "Ne kratku verziju koju daje svima.",
+     "Pravu. Ono o čemu je razmišljao, ali nikad nije rekao naglas.",
+     "Ne pokušavaš da čitaš misli. Daješ im nešto na čemu mogu da rade."
+    ],
+    "apres": [
+     "{Sad to gradite zajedno i više ne deluje kao posao.}",
+     "Navesti nekoga da se otvori je ipak samo pola."
+    ]
+   },
+   "el": {
+    "titre": "ΑΦΗΣΕ ΤΟΥΣ {ΝΑ ΣΕ ΔΙΟΡΘΩΣΟΥΝ}",
+    "avant": [
+     "Όταν κάποιος σε διορθώνει, πρέπει να εξηγήσει τι εννοούσε πραγματικά.",
+     "Όχι τη σύντομη εκδοχή που λέει σε όλους.",
+     "Την αληθινή. Αυτά που σκέφτηκε αλλά δεν είπε ποτέ δυνατά.",
+     "Δεν προσπαθείς να διαβάσεις τη σκέψη του. Του δίνεις κάτι να δουλέψει."
+    ],
+    "apres": [
+     "{Τώρα το χτίζετε μαζί και δεν μοιάζει πια με δουλειά.}",
+     "Το να ανοίξει κάποιος είναι μόνο το μισό όμως."
+    ]
+   },
+   "sk": {
+    "titre": "NECH {TA OPRAVIA}",
+    "avant": [
+     "Keď ťa niekto opraví, musí vysvetliť, čo naozaj myslel.",
+     "Nie krátku verziu, ktorú dáva všetkým.",
+     "Skutočnú. Veci, o ktorých premýšľal, ale nikdy ich nepovedal nahlas.",
+     "Nesnažíš sa čítať myšlienky. Dávaš im niečo, na čom môžu pracovať."
+    ],
+    "apres": [
+     "{Teraz to budujete obaja a už to nepôsobí ako práca.}",
+     "Priviesť niekoho k otvoreniu je však len polovica."
+    ]
    }
   },
   {
@@ -768,6 +1032,50 @@
      "Her sabah {Sophia'da} on dakika, ve konuşacak şey hiç bitmiyor.",
      "{Şimdi o da senden bir şey alıyor.}"
     ]
+   },
+   "hu": {
+    "titre": "{ADJ VALAMIT} VISSZA",
+    "avant": [
+     "A másik fele az, amit magával visz.",
+     "Egy furcsa tény. Egy történet, amit még nem hallott. Valami, amitől azt mondja: „várj, tényleg?”"
+    ],
+    "apres": [
+     "Minden reggel tíz perc a {Sophia} appon, és sosem fogynak ki a beszélgetéstémák.",
+     "{Most ő is kap tőled valamit.}"
+    ]
+   },
+   "sr": {
+    "titre": "{VRATI NEŠTO}",
+    "avant": [
+     "Druga polovina je ono što odnose sa sobom.",
+     "Čudna činjenica. Priča koju nikad nisu čuli. Nešto zbog čega kažu „čekaj, stvarno?“"
+    ],
+    "apres": [
+     "Deset minuta na {Sophia} svakog jutra, i nikad mi ne ponestane tema za razgovor.",
+     "{Sad i oni dobijaju nešto od tebe.}"
+    ]
+   },
+   "el": {
+    "titre": "{ΔΩΣΕ ΚΑΤΙ} ΠΙΣΩ",
+    "avant": [
+     "Το άλλο μισό είναι αυτό που παίρνουν φεύγοντας.",
+     "Ένα παράξενο στοιχείο. Μια ιστορία που δεν είχαν ακούσει. Κάτι που τους κάνει να πουν «στάσου, αλήθεια;»"
+    ],
+    "apres": [
+     "Δέκα λεπτά στο {Sophia} κάθε πρωί, και δεν μου τελειώνουν ποτέ τα θέματα συζήτησης.",
+     "{Τώρα παίρνουν κάτι κι εκείνοι από σένα.}"
+    ]
+   },
+   "sk": {
+    "titre": "{DAJ NIEČO} NASPÄŤ",
+    "avant": [
+     "Druhá polovica je to, čo si odnesú.",
+     "Zvláštny fakt. Príbeh, ktorý nikdy nepočuli. Niečo, po čom povedia „počkaj, naozaj?“"
+    ],
+    "apres": [
+     "Desať minút na {Sophia} každé ráno a nikdy mi nedôjdu témy na rozhovor.",
+     "{Teraz získavajú niečo aj od teba.}"
+    ]
    }
   },
   {
@@ -869,7 +1177,7 @@
      "{Ať se lidi mají rádi, když mluví s tebou.}"
     ]
    },
-   "hauteur": 640,
+   "hauteur": 300,
    "tr": {
     "titre": "{GERÇEKTEN ÖNEMLİ} OLAN KISIM",
     "avant": [
@@ -880,6 +1188,54 @@
     "apres": [
      "Çılgın hikâyelere ya da büyük bir kişiliğe ihtiyacın yok.",
      "{İnsanlar seninle konuşurken kendi olmaktan hoşlansın.}"
+    ]
+   },
+   "hu": {
+    "titre": "A RÉSZ, {AMI IGAZÁN SZÁMÍT}",
+    "avant": [
+     "Senki sem a jó kérdéseidet számolgatva megy el.",
+     "Arra emlékszik, milyen volt veled beszélni.",
+     "Elkaptad, amit majdnem kihagyott. Hagytad, hogy mélyre menjen. Adtál valamit vissza."
+    ],
+    "apres": [
+     "Nincs szükséged őrült történetekre vagy nagy személyiségre.",
+     "{Érezd úgy az embereket, hogy szeretnek önmaguk lenni, amikor veled beszélnek.}"
+    ]
+   },
+   "sr": {
+    "titre": "DEO {KOJI ZAISTA VAŽI}",
+    "avant": [
+     "Niko ne odlazi brojeći tvoja dobra pitanja.",
+     "Pamte kako je bilo razgovarati s tobom.",
+     "Uhvatio si ono što su zamalo preskočili. Pustio si ih da idu duboko. Vratio si nešto."
+    ],
+    "apres": [
+     "Ne trebaju ti ludi događaji ili velika ličnost.",
+     "{Učini da ljudi vole ko su kad razgovaraju s tobom.}"
+    ]
+   },
+   "el": {
+    "titre": "ΤΟ ΜΕΡΟΣ {ΠΟΥ ΕΧΕΙ ΠΡΑΓΜΑΤΙΚΑ ΣΗΜΑΣΙΑ}",
+    "avant": [
+     "Κανείς δεν φεύγει μετρώντας τις καλές σου ερωτήσεις.",
+     "Θυμούνται πώς ήταν να μιλούν μαζί σου.",
+     "Έπιασες αυτό που παραλίγο να παραλείψουν. Τους άφησες να σκάψουν βαθιά. Έδωσες κάτι πίσω."
+    ],
+    "apres": [
+     "Δεν χρειάζεσαι τρελές ιστορίες ή μεγάλη προσωπικότητα.",
+     "{Κάνε τους ανθρώπους να αγαπούν αυτό που είναι όταν μιλούν μαζί σου.}"
+    ]
+   },
+   "sk": {
+    "titre": "ČASŤ, {KTORÁ NAOZAJ ZÁLEŽÍ}",
+    "avant": [
+     "Nikto neodchádza a nepočíta tvoje dobré otázky.",
+     "Pamätajú si, aké to bolo rozprávať sa s tebou.",
+     "Zachytil si, čo takmer preskočili. Nechal si ich ísť do hĺbky. Niečo si dal späť."
+    ],
+    "apres": [
+     "Nepotrebuješ šialené príbehy ani veľkú osobnosť.",
+     "{Spôsob, aby mali ľudia radi, kým sú, keď sa s tebou rozprávajú.}"
     ]
    }
   }

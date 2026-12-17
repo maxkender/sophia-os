@@ -33,17 +33,19 @@ import { ArrowLeft, ArrowRight, BadgeCheck, Check, ChevronDown, ChevronRight, Gi
 
 import { PageHeader } from "@/components/layout/PageHeader";
 import { Button } from "@/components/ui/button";
+import { lireImportsManquants } from "@/features/bleo/api";
 import { listerReserveLabels } from "@/features/moteur/api";
 import { cn } from "@/lib/utils";
 
-import { lancerRelevesModeles, lireLabelsCentPodz, lireModelesPodz, lireModelesTousPodz } from "./api";
+import { lancerRelevesModeles, lireLabelsCentPodz, lireModelesPodz, lireModelesTousPodz, lireReservesPodz } from "./api";
 import { DialogueAjout, DialogueCarte, DialogueChoixLabel, DialogueFusion, DialogueLabel } from "./DialoguesBible";
 import { DialogueACocher } from "./DialogueACocher";
 import { DialogueImportPost } from "./DialogueImportPost";
 import { CLE_A_COCHER, lireACocher } from "./finApp";
 import { type ComptePret, DialogueLancement } from "./LancementBatch";
 import {
-  type Blocage, blocageImport, blocsVersesDans, type CarteLabel, carteValidable, changerCarte, changerEtape, type CompteBible, compterEtapes, detacherCarte, estPodzValide, estVueSource,
+  type Blocage, blocageImport, blocPodzACreer, blocsVersesDans, type CarteLabel, carteValidable, changerCarte, changerEtape, type CompteBible, compterEtapes, creerBlocPodzACreer,
+  detacherCarte, estPodzACreer, estPodzValide, estVueSource,
   estVuePropositions, etapeAvantImport, lancerBatch, LIBELLE_BADGE, LIBELLE_BLOCAGE, lireApplications, lireCartes, lireComptes, marquerPodz, mettreCorbeille, modifierCompte, nomCarte, rafraichirMiniatures, ranger,
   restaurerCompte, type Section, SECTIONS, supprimerDefinitivement, valeurDuLabel, validerCarte, validerPodz, type Vue, VUES,
 } from "./moodboard";
@@ -55,9 +57,10 @@ import { BarrePliage } from "./Pli";
 import { usePliage } from "./pliage";
 import { PanneauLabel } from "./PanneauLabel";
 import { PanneauSujets } from "./PanneauSujets";
+import type { SujetRecherche } from "./sujets";
 import {
-  type BesoinLabel, blocAutreIdees, chargerApercus, deciderProposition, lirePropositions, LOT_APERCUS, passerDansLaBible, type Proposition, referencesParHandle,
-  sansApercu,
+  type BesoinLabel, blocAutreIdees, chargerApercus, deciderProposition, filesTestParLabel, lirePropositions, LOT_APERCUS, passerDansLaBible, type Proposition,
+  referencesParHandle, sansApercu, sectionPodzDe,
 } from "./propositions";
 import { compterSources, lireSources, rangerSources, regleDeLaVue, REGLES_DEFAUT, sectionDuLabel, sourcesParHandle } from "./sources";
 import { couleurSection, PASTILLE_A_CREER, PASTILLE_PODZ } from "./teintes";
@@ -96,7 +99,15 @@ export function PageBible() {
   // 11/12 : les comptes modèles de tous les podz, même arrêtés : une proposition dit si son compte est déjà en référence.
   const modelesTous = useQuery({ queryKey: ["pods", "modeles-tous"], queryFn: lireModelesTousPodz, staleTime: 5 * 60_000 });
   const [vue, setVue] = React.useState<Vue>("a_importer");
+  // 16/12 (Max) : la file de test des imports de chaque label (`bleo_imports_manquants`), pour dire sous chaque label de
+  // l'onglet « Propositions » s'il faut importer ou pas. Lue seulement sur cet onglet ; hors de la clé « bible ».
+  const filesTest = useQuery({ queryKey: ["bible-files-test-imports"], queryFn: lireImportsManquants, staleTime: 5 * 60_000, enabled: estVuePropositions(vue) });
+  // 17/12 (Max, 1118) : la réserve du podz de chaque label 100 % podz (posts prouvés à refaire, remakes par jour), pour
+  // son conseil d'import. Même règle de lecture que la file de test.
+  const reservesPodz = useQuery({ queryKey: ["pods", "reserves-podz"], queryFn: lireReservesPodz, staleTime: 5 * 60_000, enabled: estVuePropositions(vue) });
   const [recherche, setRecherche] = React.useState("");
+  // 14/12 : la recherche (sujet des éclaireurs) dont on regarde les cartes dans « Propositions » ; rien : toutes.
+  const [sujetVu, setSujetVu] = React.useState<SujetRecherche | null>(null);
   const [section, setSection] = React.useState<Section | "sans" | "">("");
   const [podzer, setPodzer] = React.useState(false);
   const [ajout, setAjout] = React.useState(false);
@@ -146,6 +157,8 @@ export function PageBible() {
 
   const liste = React.useMemo(() => comptes.data ?? [], [comptes.data]);
   const toutes = React.useMemo(() => cartes.data ?? [], [cartes.data]);
+  // 17/12 : le bloc « Label podz à créer » de l'application d'une carte « Label podz à créer (App) », s'il existe.
+  const blocPodzDeLaCarte = (p: Proposition) => { const section = sectionPodzDe(p); return section ? blocPodzACreer(toutes, section) : null; };
   const sources = React.useMemo(() => donnees.data?.sources ?? [], [donnees.data]);
   const regles = donnees.data?.regles ?? REGLES_DEFAUT;
   // Tous les labels de l'OS : un compte ou un bloc se rattache à n'importe lequel, pas seulement à ceux qui ont déjà un bloc.
@@ -183,7 +196,11 @@ export function PageBible() {
       enRoute.set(labelId, (enRoute.get(labelId) ?? 0) + 1);
     }
     const m = new Map<string, BesoinLabel>();
-    const ids = new Set([...(reserves.data ?? []).map((r) => r.label_id), ...sourcesActives.keys(), ...enRoute.keys()]);
+    // 16/12 : la file de test (absente tant qu'elle n'est pas lue, ou si elle n'a pas pu l'être : pas de conseil).
+    const fileDe = filesTest.data ? filesTestParLabel(filesTest.data) : null;
+    const ids = new Set([
+      ...(reserves.data ?? []).map((r) => r.label_id), ...sourcesActives.keys(), ...enRoute.keys(), ...(fileDe?.keys() ?? []), ...labelsCentPodz,
+    ]);
     const reserveDe = new Map((reserves.data ?? []).map((r) => [r.label_id, r]));
     for (const id of ids) {
       const r = reserveDe.get(id);
@@ -192,12 +209,16 @@ export function PageBible() {
         reserveJours: r?.reserve_jours ?? null,
         sources: donnees.data ? sourcesActives.get(id) ?? 0 : null,
         enRoute: enRoute.get(id) ?? 0,
+        fileTest: fileDe ? fileDe.get(id) ?? null : undefined,
+        centPodz: labelsCentPodz.has(id),
+        // 17/12 : absente tant qu'elle n'est pas lue (pas de conseil) ; `null` si la lecture a échoué ou n'a pas le label.
+        reservePodz: reservesPodz.data ? reservesPodz.data.get(id) ?? null : reservesPodz.isError ? null : undefined,
       });
     }
     return m;
     // carteDe / etapeDe se recalculent à chaque rendu : leurs vraies dépendances sont listées ici.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [vue, reserves.data, donnees.data, sources, liste, carteParId, sourceParHandle, labelsCentPodz, podzActifs]);
+  }, [vue, reserves.data, donnees.data, sources, liste, carteParId, sourceParHandle, labelsCentPodz, podzActifs, filesTest.data, reservesPodz.data, reservesPodz.isError]);
 
   // Les labels à podzer validés : jamais importés, rangés avec leurs comptes dans « Mise à jour hebdo » (catégorie Podz).
   const blocsPodz = toutes.filter(estPodzValide);
@@ -444,6 +465,15 @@ export function PageBible() {
         if (r.bibleId && r.miniatures === "a_faire") void rafraichirMiniatures(r.bibleId).catch(() => null).then(rafraichir);
       })
       : undefined,
+    // 16/12 : « Podz à créer » : d'un clic dans À importer, sous le bloc « Label podz à créer » de l'application choisie.
+    appsPodz: SECTIONS.filter((s) => s.applicationId).map((s) => ({ cle: s.cle, libelle: s.libelle })),
+    onPodzACreer: (p, section) => void surProposition(p, async () => {
+      const bloc = blocPodzACreer(toutes, section) ?? await creerBlocPodzACreer(section);
+      const r = await passerDansLaBible(p.id, "a_importer", bloc);
+      const app = SECTIONS.find((s) => s.cle === section)?.libelle ?? section;
+      setInfo(`@${p.handle} est dans « À importer », ${app} → ${nomCarte(bloc)}.`);
+      if (r.bibleId && r.miniatures === "a_faire") void rafraichirMiniatures(r.bibleId).catch(() => null).then(rafraichir);
+    }),
     onOuvrirLabel: setLabelOuvert,
     onDecider: (p, statut, raison) => void surProposition(p, async () => {
       await deciderProposition(p.id, statut, raison);
@@ -502,7 +532,10 @@ export function PageBible() {
     </>
   );
   /** Le menu « ⋯ » d'un label : tout ce qui n'est pas l'action du moment. */
-  const menuDuLabel = (carte: CarteLabel): (EntreeMenu | false | null)[] => [
+  // « Label podz à créer » (1115) n'a que « Fusionner » : ses comptes vont dans le label du podz une fois créé.
+  const menuDuLabel = (carte: CarteLabel): (EntreeMenu | false | null)[] => estPodzACreer(carte) ? [
+    { libelle: "Fusionner", icone: GitMerge, titre: "Verser ces comptes dans le label du podz, une fois créé. La fusion s'annule depuis le label qui les reçoit.", onClick: () => setBlocAFusionner(carte) },
+  ] : [
     { libelle: "Fusionner", icone: GitMerge, titre: "Verser tous les comptes de ce label dans un autre label. La fusion s'annule depuis le label qui les reçoit.", onClick: () => setBlocAFusionner(carte) },
     {
       libelle: carte.a_podzer ? "Plus à podzer" : "À podzer",
@@ -655,7 +688,7 @@ export function PageBible() {
       {(comptes.isLoading || cartes.isLoading || (estVueSource(vue) && donnees.isLoading) || (estVuePropositions(vue) && propositions.isLoading)) && <p className="text-sm text-stone-500">Chargement…</p>}
       {estVuePropositions(vue) && propositions.isError && <p className="text-sm text-destructive">Les propositions n'ont pas pu être lues : {(propositions.error as Error).message}</p>}
       {donnees.isError && <p className="text-sm text-destructive">Les sources n'ont pas pu être lues : {(donnees.error as Error).message}</p>}
-      {vue === "propositions" && <PanneauSujets />}
+      {vue === "propositions" && <PanneauSujets onVoirCartes={setSujetVu} sujetVu={sujetVu?.id ?? null} />}
 
       {estVuePropositions(vue) ? (
         propositions.data && (
@@ -670,6 +703,8 @@ export function PageBible() {
             references={references}
             actions={actionsProposition}
             occupes={occupes}
+            sujet={vue === "propositions" ? sujetVu : null}
+            onFermerSujet={() => setSujetVu(null)}
           />
         )
       ) : estVueSource(vue) ? (
@@ -746,6 +781,9 @@ export function PageBible() {
                       </>
                     )}
                   >
+                    {cs.length === 0 && carte && estPodzACreer(carte) && (
+                      <p className="text-sm text-stone-400">Vide pour l'instant : « Podz à créer » sur une proposition y envoie le compte.</p>
+                    )}
                     {cs.map(({ compte, aussi }) => (
                       <TuileCompte
                         key={compte.id + (aussi ? "-aussi" : "")}
@@ -824,7 +862,10 @@ export function PageBible() {
       <DialogueChoixLabel
         cible={propositionAPasser ? {
           handle: propositionAPasser.p.handle,
-          valeur: propositionAPasser.p.sorte === "label" ? valeurDuLabel(propositionAPasser.p.labelId, toutes, labelsOs) : "",
+          // 17/12 : une carte « Label podz à créer (Calyra) » arrive sous le bloc « Label podz à créer » de son application.
+          valeur: propositionAPasser.p.sorte === "label"
+            ? valeurDuLabel(propositionAPasser.p.labelId, toutes, labelsOs)
+            : blocPodzDeLaCarte(propositionAPasser.p)?.id ?? "",
           langue: propositionAPasser.p.langue ?? "",
         } : null}
         titre={propositionAPasser?.etape === "prochain_batch" ? "Envoyer dans le prochain batch" : "Envoyer dans « À importer »"}

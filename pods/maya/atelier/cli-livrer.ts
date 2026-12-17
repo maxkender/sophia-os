@@ -82,7 +82,16 @@ if (post.format === "programme") {
   // Les plans de séances de @kenziefit7 : la couverture photo, des cartes de séance (6 exercices, un bonus), la slide Calyra au milieu.
   if (post.slides.slice(1).some((s) => s.type !== "plan" && s.type !== "calyra")) throw new Error(`${id} : plan : après la couverture, des cartes de séance et la slide Calyra`);
   if (post.slides.length < 5 || post.slides.length > 8) throw new Error(`${id} : plan : 5 à 8 slides (trouvé ${post.slides.length})`);
-} else throw new Error(`${id} : le format (programme, liste, collage, jour ou plan)`);
+} else if (post.format === "cartes") {
+  // Les infographies de @kenziefit7 (« screenshots every gym girl needs ») : la couverture photo, des cartes (lignes, tuiles ou colonnes), la slide Calyra au milieu.
+  if (post.slides.slice(1).some((s) => s.type !== "carte" && s.type !== "calyra")) throw new Error(`${id} : cartes : après la couverture, des cartes et la slide Calyra`);
+  if (post.slides.length < 5 || post.slides.length > 10) throw new Error(`${id} : cartes : 5 à 10 slides (trouvé ${post.slides.length})`);
+} else if (post.format === "photos") {
+  // Un journal en photos : la couverture, des photos plein cadre avec leur texte, la slide Calyra (sur une photo de repas) au milieu.
+  if (post.slides.slice(1).some((s) => s.type !== "photo" && s.type !== "calyra")) throw new Error(`${id} : photos : après la couverture, des photos et la slide Calyra`);
+  if (post.slides.length < 5 || post.slides.length > 12) throw new Error(`${id} : photos : 5 à 12 slides (trouvé ${post.slides.length})`);
+  for (const [i, s] of post.slides.entries()) if (s.type === "calyra" && !s.fond) throw new Error(`${id} slide ${i + 1} : photos : la slide Calyra sur une photo de repas (fond)`);
+} else throw new Error(`${id} : le format (programme, liste, collage, jour, plan, cartes ou photos)`);
 // Chaque image : dans images/, jamais deux fois, avec son origine (`images` du post : générée, modèle et prompt).
 const images = post.slides.flatMap(photosSlide);
 for (const [i, s] of post.slides.entries()) {

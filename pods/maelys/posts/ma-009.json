@@ -14,7 +14,12 @@
     "sr": "čudne navike koje su zapravo depresija",
     "it": "le abitudini strane che in realtà sono depressione",
     "pt-BR": "os hábitos estranhos que na verdade são depressão",
-    "ro": "obiceiurile ciudate care sunt de fapt depresie"
+    "ro": "obiceiurile ciudate care sunt de fapt depresie",
+    "tr": "aslında depresyon olan garip alışkanlıklar",
+    "de": "seltsame gewohnheiten, die eigentlich depression sind",
+    "el": "παράξενες συνήθειες που στην πραγματικότητα είναι κατάθλιψη",
+    "es-419": "hábitos raros que en realidad son depresión",
+    "sk": "zvláštne zvyky, ktoré sú v skutočnosti depresia"
   },
   "legendes": {
     "fr": "courage <3\n\n#santementale #pourtoi",
@@ -23,7 +28,12 @@
     "sr": "drži se <3\n\n#mentalnozdravlje #fyp",
     "it": "forza <3\n\n#salutementale #perte",
     "pt-BR": "força <3\n\n#saudemental #fyp",
-    "ro": "curaj <3\n\n#sanatatemintala #fyp"
+    "ro": "curaj <3\n\n#sanatatemintala #fyp",
+    "tr": "güçlü kal <3\n\n#ruhsağlığı #keşfet",
+    "de": "kopf hoch <3\n\n#mentalegesundheit #fyp",
+    "el": "κουράγιο <3\n\n#ψυχικήυγεία #fyp",
+    "es-419": "ánimo <3\n\n#saludmental #parati",
+    "sk": "drž sa <3\n\n#dusevnezdravie #fyp"
   },
   "musique": {
     "titre": "Heart To Heart - Mac DeMarco",
@@ -128,6 +138,26 @@
       "ro": {
         "t": "obiceiurile ciudate care sunt de fapt depresie",
         "s": "de la o fată care\na trecut prin asta"
+      },
+      "tr": {
+        "t": "aslında depresyon olan garip alışkanlıklar",
+        "s": "bunu yaşamış\nbir kızdan"
+      },
+      "de": {
+        "t": "seltsame gewohnheiten, die eigentlich depression sind",
+        "s": "von einem\nmädchen, das\ndas durchgemacht hat"
+      },
+      "el": {
+        "t": "παράξενες συνήθειες που στην πραγματικότητα\nείναι κατάθλιψη",
+        "s": "από ένα κορίτσι που\nτο έχει περάσει"
+      },
+      "es-419": {
+        "t": "hábitos raros que en realidad son depresión",
+        "s": "de una chica que\npasó por eso"
+      },
+      "sk": {
+        "t": "zvláštne zvyky, ktoré sú v skutočnosti depresia",
+        "s": "od dievčaťa, ktoré\nsi tým prešlo"
       }
     },
     {
@@ -172,6 +202,26 @@
       "ro": {
         "t": "1.să porți aceeași pijama zile întregi",
         "c": "nu e lene. să te îmbraci e _o decizie în plus_ într-o zi deja grea."
+      },
+      "tr": {
+        "t": "1.aynı pijamayı\ngünlerce giymek",
+        "c": "bu tembellik değil. giyinmek, zaten ağır bir günde _bir karar daha_ demek."
+      },
+      "de": {
+        "t": "1.tagelang denselben pyjama tragen",
+        "c": "das ist keine faulheit. sich anzuziehen ist _eine entscheidung zu viel_ an einem schon\nschweren tag."
+      },
+      "el": {
+        "t": "1.να φοράς την ίδια πιτζάμα για μέρες",
+        "c": "δεν είναι τεμπελιά. το να ντυθείς είναι _μία απόφαση παραπάνω_ σε μια ήδη βαριά μέρα."
+      },
+      "es-419": {
+        "t": "1.usar la misma pijama varios días",
+        "c": "no es flojera. vestirte es _una decisión de más_ en un día que ya pesa."
+      },
+      "sk": {
+        "t": "1.nosiť to isté pyžamo niekoľko dní",
+        "c": "to nie je lenivosť. obliecť sa je _jedno rozhodnutie navyše_ v už aj tak ťažkom dni."
       }
     },
     {
@@ -216,6 +266,26 @@
       "ro": {
         "t": "2.să dormi ca ziua să treacă mai repede",
         "c": "somnul e singurul moment în care _mintea te lasă în pace_."
+      },
+      "tr": {
+        "t": "2.gün çabuk geçsin\ndiye uyumak",
+        "c": "uyku, _kafanın seni rahat bıraktığı_ tek an."
+      },
+      "de": {
+        "t": "2.schlafen, damit der tag schneller vergeht",
+        "c": "schlaf ist der einzige moment, in dem _dein kopf dich in ruhe lässt_."
+      },
+      "el": {
+        "t": "2.να κοιμάσαι για να περάσει πιο γρήγορα η μέρα",
+        "c": "ο ύπνος είναι η μόνη στιγμή που _το μυαλό σου σε αφήνει ήσυχη_."
+      },
+      "es-419": {
+        "t": "2.dormir para que el día pase más rápido",
+        "c": "dormir es el único momento en que _tu cabeza te deja en paz_."
+      },
+      "sk": {
+        "t": "2.spať, aby deň\nubehol rýchlejšie",
+        "c": "spánok je jediná chvíľa, keď _ťa hlava nechá_\n_na pokoji_."
       }
     },
     {
@@ -260,6 +330,26 @@
       "ro": {
         "t": "3.să le spui tuturor „sunt doar obosită”",
         "c": "e mai simplu decât să explici _ce simți_\n_cu adevărat_."
+      },
+      "tr": {
+        "t": "3.herkese “sadece yorgunum” demek",
+        "c": "_gerçekte ne hissettiğini_ anlatmaktan daha kolay."
+      },
+      "de": {
+        "t": "3.allen sagen „ich bin\nnur müde“",
+        "c": "das ist einfacher, als zu erklären, _was du_\n_wirklich fühlst_."
+      },
+      "el": {
+        "t": "3.να λες σε όλους «απλώς είμαι κουρασμένη»",
+        "c": "είναι πιο εύκολο από το να εξηγήσεις _τι_\n_νιώθεις πραγματικά_."
+      },
+      "es-419": {
+        "t": "3.decirle a todo el mundo “solo estoy cansada”",
+        "c": "es más fácil que explicar _lo que sientes_\n_de verdad_."
+      },
+      "sk": {
+        "t": "3.hovoriť všetkým „som\nlen unavená“",
+        "c": "je to jednoduchšie, než vysvetľovať, _čo_\n_naozaj cítiš_."
       }
     },
     {
@@ -304,6 +394,26 @@
       "ro": {
         "t": "4.să lași vasele și rufele să se adune",
         "c": "fiecare treabă pare uriașă, așa că _totul așteaptă_, și vinovăția la fel."
+      },
+      "tr": {
+        "t": "4.bulaşıkların ve çamaşırların birikmesine\nizin vermek",
+        "c": "her iş gözüne dev gibi görünüyor, o yüzden _her şey bekliyor_, suçluluk da."
+      },
+      "de": {
+        "t": "4.geschirr und wäsche liegen lassen",
+        "c": "jede aufgabe wirkt riesig, also _wartet alles_, und das schlechte gewissen auch."
+      },
+      "el": {
+        "t": "4.να αφήνεις τα πιάτα και τα ρούχα να μαζεύονται",
+        "c": "κάθε δουλειά φαίνεται τεράστια, οπότε _όλα περιμένουν_, και οι ενοχές επίσης."
+      },
+      "es-419": {
+        "t": "4.dejar que se acumulen los platos y la ropa",
+        "c": "cada tarea se ve enorme, así que _todo espera_, y la culpa también."
+      },
+      "sk": {
+        "t": "4.nechať riad a prádlo hromadiť sa",
+        "c": "každá úloha sa zdá obrovská, tak _všetko čaká_, aj pocit viny."
       }
     },
     {
@@ -354,6 +464,26 @@
       "ro": {
         "t": "5.să dai scroll ore întregi fără să te uiți la nimic",
         "c": "dai scroll doar ca _să nu te gândești_.\n\neu, ca să ies din capul meu, folosesc aplicația Artura: a fost creată ca să reducă anxietatea prin învățarea artei, câte un tablou pe rând. și chiar _mă ajută_."
+      },
+      "tr": {
+        "t": "5.hiçbir şey izlemeden saatlerce kaydırmak",
+        "c": "sırf _düşünmemek için_ kaydırıyorsun.\n\nben kafamdan çıkmak için Artura uygulamasını kullanıyorum: sanatı öğrenerek kaygıyı azaltmak için yaratıldı, her seferinde bir tablo. ve _bana_\n_iyi geliyor_."
+      },
+      "de": {
+        "t": "5.stundenlang scrollen, ohne etwas anzuschauen",
+        "c": "du scrollst nur, um _nicht nachzudenken_.\n\nich nutze, um aus meinem kopf rauszukommen, die app Artura: sie wurde entwickelt, um angst durch das kennenlernen von kunst zu reduzieren, ein gemälde nach dem anderen. und _sie hilft mir_."
+      },
+      "el": {
+        "t": "5.να σκρολάρεις για ώρες χωρίς να βλέπεις τίποτα",
+        "c": "σκρολάρεις μόνο για να _μη σκέφτεσαι_.\n\nεγώ, για να βγω από το μυαλό μου, χρησιμοποιώ την εφαρμογή Artura: δημιουργήθηκε για να μειώνει το άγχος μαθαίνοντας για την τέχνη, έναν πίνακα τη φορά. και _με βοηθάει_."
+      },
+      "es-419": {
+        "t": "5.scrollear horas sin\nver nada",
+        "c": "haces scroll solo para _no pensar_.\n\nyo, para salir de mi cabeza, uso la app Artura: fue creada para reducir la ansiedad aprendiendo sobre arte, una pintura a la vez. y _me ayuda_."
+      },
+      "sk": {
+        "t": "5.hodiny scrollovať a\nnič nepozerať",
+        "c": "scrolluješ len preto, aby si _nemusela myslieť_.\n\nja, aby som sa dostala z hlavy, používam aplikáciu Artura: vznikla na to, aby znižovala úzkosť cez učenie o umení, jeden obraz po druhom. a _pomáha mi to_."
       }
     },
     {
@@ -398,6 +528,26 @@
       "ro": {
         "t": "6.să anulezi în\nultimul moment",
         "c": "voiai să mergi, dar în ziua aia _nu mai ai energia_ să te prefaci."
+      },
+      "tr": {
+        "t": "6.son anda\niptal etmek",
+        "c": "gitmek istiyordun ama o gün gelince _rol yapacak enerjin_ kalmıyor."
+      },
+      "de": {
+        "t": "6.in letzter minute absagen",
+        "c": "du wolltest hin, aber am tag selbst _hast du keine energie mehr_, so zu tun als ob."
+      },
+      "el": {
+        "t": "6.να ακυρώνεις την τελευταία στιγμή",
+        "c": "ήθελες να πας, αλλά τη μέρα εκείνη _δεν έχεις πια την ενέργεια_ να προσποιηθείς."
+      },
+      "es-419": {
+        "t": "6.cancelar a\núltimo momento",
+        "c": "tenías ganas de ir, pero llegado el día _ya no tienes energía_ para fingir."
+      },
+      "sk": {
+        "t": "6.rušiť plány na\nposlednú chvíľu",
+        "c": "chcela si ísť, ale v ten deň _už nemáš energiu_\nsa pretvarovať."
       }
     },
     {
@@ -442,6 +592,26 @@
       "ro": {
         "t": "7.să nu mai asculți muzica pe care o iubeai",
         "c": "chiar și ce îți făcea bine _pare departe_."
+      },
+      "tr": {
+        "t": "7.sevdiğin müziği\nartık dinlememek",
+        "c": "sana iyi gelen şeyler bile _çok uzak geliyor_."
+      },
+      "de": {
+        "t": "7.die musik nicht mehr hören, die du geliebt hast",
+        "c": "selbst was dir gutgetan hat, _wirkt weit weg_."
+      },
+      "el": {
+        "t": "7.να μην ακούς πια τη μουσική που αγαπούσες",
+        "c": "ακόμα κι ό,τι σου έκανε καλό _μοιάζει μακρινό_."
+      },
+      "es-419": {
+        "t": "7.dejar de escuchar la música que amabas",
+        "c": "hasta lo que te hacía bien _se siente lejos_."
+      },
+      "sk": {
+        "t": "7.prestať počúvať hudbu, ktorú si milovala",
+        "c": "aj to, čo ti robilo dobre, _sa zdá ďaleko_."
       }
     },
     {
@@ -486,6 +656,21 @@
       },
       "ro": {
         "c": "salvează-l pentru zilele grele,\nși dă follow <3"
+      },
+      "tr": {
+        "c": "zor günler için kaydet\nve takip et <3"
+      },
+      "de": {
+        "c": "speicher es für schwere tage\nund folg mir <3"
+      },
+      "el": {
+        "c": "αποθήκευσέ το για τις δύσκολες\nμέρες και κάνε follow <3"
+      },
+      "es-419": {
+        "c": "guárdalo para los días\ndifíciles y sígueme <3"
+      },
+      "sk": {
+        "c": "ulož si to na ťažké dni\na sleduj ma <3"
       }
     }
   ],

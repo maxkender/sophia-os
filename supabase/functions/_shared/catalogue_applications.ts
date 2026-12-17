@@ -84,6 +84,13 @@ export const CATALOGUE_APPLICATIONS: readonly FicheApplication[] = [
     marque: "Calyra",
     concept: "compteur de calories (une photo de l'assiette)",
   },
+  {
+    slug: "bovary",
+    id: "00000000-0000-4000-8000-000000000007",
+    nom: "Bovary",
+    marque: "Bovary",
+    concept: "vocabulaire (un mot par jour)",
+  },
 ];
 
 /** Les slugs, dans l'ordre du catalogue. */
@@ -124,7 +131,7 @@ export function marqueCapitalisee(slug: string | null | undefined): string {
 }
 
 /**
- * « Sophia, Micabo, UnSwipe, Atala, Artura et Calyra » : toutes nos applis dans une phrase de
+ * « Sophia, Micabo, UnSwipe, Atala, Artura, Calyra et Bovary » : toutes nos applis dans une phrase de
  * prompt. `liaison` vide = une simple liste à virgules.
  */
 export function enumererMarques(liaison: "et" | "ou" | "" = ""): string {

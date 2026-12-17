@@ -190,10 +190,13 @@ function bloc(ctx: Ctx, t: string, police: string, taille: number, pas: number, 
   return y + (lignes.length - 1) * pas;
 }
 
+/** La police des paragraphes : Golos Text, sauf en grec (Golos n'a pas l'alphabet grec : Manrope Bold, qui l'a). */
+let policeTexte: string = POLICE.texte;
+
 /** Des paragraphes à partir de la ligne de base `y` ; rend la dernière ligne de base. */
 function paragraphes(ctx: Ctx, ps: string[], y: number): number {
   let base = y;
-  for (const [i, p] of ps.entries()) base = bloc(ctx, p, POLICE.texte, TEXTE.taille, TEXTE.pas, i === 0 ? base : base + 2 * TEXTE.pas);
+  for (const [i, p] of ps.entries()) base = bloc(ctx, p, policeTexte, TEXTE.taille, TEXTE.pas, i === 0 ? base : base + 2 * TEXTE.pas);
   return base;
 }
 
@@ -221,6 +224,7 @@ async function poserImage(ctx: Ctx, chemin: string | null, haut: number, hauteur
 // ---------------------------------------------------------------------------
 
 export async function rendreSlide(post: Post, s: Slide, langue: string): Promise<Buffer> {
+  policeTexte = langue === "el" ? POLICE.titre : POLICE.texte;
   const n = post.slides.indexOf(s) + 1;
   const ou = `${post.id} slide ${n}`;
   const canvas = createCanvas(L, H);

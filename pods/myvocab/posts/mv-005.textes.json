@@ -1,0 +1,263 @@
+{
+ "id": "mv-005",
+ "source": {
+  "tid": "7713239300430712095",
+  "vues": 107300,
+  "publie_le": "2026-11-28",
+  "accroche": "smarter ways to say what you really mean."
+ },
+ "titre": {
+  "en": "smarter ways to say what you really mean.",
+  "tr": "Gerçekten demek istediğini söylemenin daha akıllıca yolları.",
+  "hu": "Okosabb módok arra, hogy kimondd, amit valójában gondolsz.",
+  "pt-BR": "Jeitos mais inteligentes de dizer o que você realmente quer dizer.",
+  "sr": "Pametniji načini da kažeš ono što zaista misliš.",
+  "it": "Modi più intelligenti per dire ciò che intendi davvero.",
+  "pl": "Mądrzejsze sposoby, by powiedzieć to, co naprawdę masz na myśli."
+ },
+ "legendes": {
+  "en": "smarter ways to say what you really mean. #vocabulary #advancedwords #englishwords #learnenglish",
+  "tr": "Gerçekten demek istediğini söylemenin daha akıllıca yolları. #vocabulary #advancedwords #englishwords #learnenglish",
+  "hu": "Okosabb módok arra, hogy kimondd, amit valójában gondolsz. #vocabulary #advancedwords #englishwords #learnenglish",
+  "pt-BR": "Jeitos mais inteligentes de dizer o que você realmente quer dizer. #vocabulary #advancedwords #englishwords #learnenglish",
+  "sr": "Pametniji načini da kažeš ono što zaista misliš. #vocabulary #advancedwords #englishwords #learnenglish",
+  "it": "Modi più intelligenti per dire ciò che intendi davvero. #vocabulary #advancedwords #englishwords #learnenglish",
+  "pl": "Mądrzejsze sposoby, by powiedzieć to, co naprawdę masz na myśli. #vocabulary #advancedwords #englishwords #learnenglish"
+ },
+ "musique": {
+  "titre": "Solitary Reflections",
+  "url": "https://www.tiktok.com/music/solitary-reflections-7603331320467605513"
+ },
+ "notes": "Remake de son 106 k (« Words that make you sound instantly SMARTER », format « Instead of saying… », carte lavande, gabarit « lavande » d'atelier/cli-dire.ts). En anglais, ses slides 1 à 4 telles quelles ; ailleurs, un mot soutenu DE la langue par carte. Sa slide 5 (pub « Expand your vocabulary with MyVocab! Link in bio. ») devient LA slide Bovary : son texte exact sans « Link in bio. », une capture de Bovary (03_word-detail) dans son premier téléphone, le widget de Bovary (05_widget) dans le second, sa carte App Store refaite.",
+ "couverture": {
+  "quadrillage": false,
+  "couleurMot": "#8ea2d2"
+ },
+ "couleurs": {
+  "carte": "#aab8dd",
+  "essai": "#104a3a",
+  "prononciation": "#2b3245"
+ },
+ "telephone": [
+  77,
+  354,
+  408,
+  881
+ ],
+ "carte": [
+  540,
+  526,
+  385,
+  148
+ ],
+ "ecran": "03_word-detail.jpg",
+ "textes": {
+  "en": {
+   "couverture": "Words that make\nyou sound instantly",
+   "mot": "SMARTER",
+   "titre": "Instead of saying...",
+   "essai": "TRY THIS",
+   "paires": [
+    {
+     "banale": "“You’re mixing things up.”",
+     "soutenue": "“You’re conflating two issues.”",
+     "prononciation": "kun-FLAYT",
+     "definition": "To mistakenly treat two different things as the same."
+    },
+    {
+     "banale": "“You’re assuming too much.”",
+     "soutenue": "“That’s presumptuous of you.”",
+     "prononciation": "prih-ZUMP-choo-us",
+     "definition": "Too confident in assuming what is appropriate or acceptable."
+    },
+    {
+     "banale": "“It’s not worth arguing about.”",
+     "soutenue": "“It’s inconsequential.”",
+     "prononciation": "in-kon-sih-KWEN-shul",
+     "definition": "Having little or no importance."
+    }
+   ],
+   "pub": "Expand your vocabulary with Bovary!"
+  },
+  "tr": {
+   "couverture": "Seni anında\ndaha zeki gösteren",
+   "mot": "KELİMELER",
+   "titre": "Bunu söylemek yerine...",
+   "essai": "ŞUNU DENE",
+   "paires": [
+    {
+     "banale": "“Her şeyi birbirine karıştırıyorsun.”",
+     "soutenue": "“İki ayrı meseleyi özdeşleştiriyorsun.”",
+     "prononciation": "öz-deş-leş-ti-Rİ-yor-sun",
+     "definition": "Farklı iki şeyi yanlışlıkla aynıymış gibi görmek."
+    },
+    {
+     "banale": "“Çok fazla şey varsayıyorsun.”",
+     "soutenue": "“Bu senin için fazla cüretkâr.”",
+     "prononciation": "cü-ret-KÂR",
+     "definition": "Neyin uygun ya da kabul edilebilir olduğunu varsaymakta aşırı emin."
+    },
+    {
+     "banale": "“Tartışmaya değmez.”",
+     "soutenue": "“Bu tamamen önemsiz.”",
+     "prononciation": "ö-nem-SİZ",
+     "definition": "Çok az önemi olan ya da hiç önemi olmayan."
+    }
+   ],
+   "pub": "Bovary ile kelime hazineni genişlet!"
+  },
+  "hu": {
+   "couverture": "Szavak, amelyekkel\nazonnal úgy hangzol,\nmint egy",
+   "mot": "ZSENI",
+   "titre": "Ne azt mondd...",
+   "essai": "MONDD INKÁBB",
+   "paires": [
+    {
+     "banale": "„Összekevered a dolgokat.”",
+     "soutenue": "„Két kérdést mosol össze.”",
+     "prononciation": "MO-sol",
+     "definition": "Két különböző dolgot tévesen egynek tekint."
+    },
+    {
+     "banale": "„Túl sokat feltételezel.”",
+     "soutenue": "„Ez elbizakodott tőled.”",
+     "prononciation": "EL-bi-za-ko-dott",
+     "definition": "Túl magabiztosan dönti el, mi helyénvaló vagy elfogadható."
+    },
+    {
+     "banale": "„Nem éri meg vitatkozni rajta.”",
+     "soutenue": "„Ez jelentéktelen.”",
+     "prononciation": "JE-len-ték-te-len",
+     "definition": "Alig vagy egyáltalán nem fontos."
+    }
+   ],
+   "pub": "Bővítsd a szókincsed a Bovaryvel!"
+  },
+  "pt-BR": {
+   "couverture": "Palavras que te fazem\nparecer na hora",
+   "mot": "INTELIGENTE",
+   "titre": "Em vez de dizer...",
+   "essai": "TENTE ISTO",
+   "paires": [
+    {
+     "banale": "“Você está misturando as coisas.”",
+     "soutenue": "“Você está confundindo duas questões.”",
+     "prononciation": "con-fun-DIN-do",
+     "definition": "Tratar por engano duas coisas diferentes como iguais."
+    },
+    {
+     "banale": "“Você está supondo demais.”",
+     "soutenue": "“Isso é presunçoso da sua parte.”",
+     "prononciation": "pre-sun-ÇO-so",
+     "definition": "Confiante demais ao supor o que é adequado ou aceitável."
+    },
+    {
+     "banale": "“Não vale a pena discutir.”",
+     "soutenue": "“Isso é irrelevante.”",
+     "prononciation": "ir-re-le-VAN-te",
+     "definition": "Que tem pouca ou nenhuma importância."
+    }
+   ],
+   "pub": "Amplie seu vocabulário com o Bovary!"
+  },
+  "sr": {
+   "couverture": "Reči zbog kojih\nodmah zvučiš",
+   "mot": "PAMETNIJE",
+   "titre": "Umesto da kažeš...",
+   "essai": "PROBAJ OVO",
+   "paires": [
+    {
+     "banale": "„Mešaš stvari.“",
+     "soutenue": "„Poistovećuješ dva pitanja.“",
+     "prononciation": "po-is-to-VE-ću-ješ",
+     "definition": "Pogrešno smatra dve različite stvari istim."
+    },
+    {
+     "banale": "„Previše pretpostavljaš.“",
+     "soutenue": "„To je drsko od tebe.“",
+     "prononciation": "DRS-ko",
+     "definition": "Previše slobodno, bez osećaja za granice."
+    },
+    {
+     "banale": "„Ne vredi se raspravljati.“",
+     "soutenue": "„To je nebitno.“",
+     "prononciation": "NE-bit-no",
+     "definition": "Od malog ili nikakvog značaja."
+    }
+   ],
+   "pub": "Proširi svoj rečnik uz Bovary!"
+  },
+  "it": {
+   "couverture": "Parole che ti fanno\nsembrare subito più",
+   "mot": "INTELLIGENTE",
+   "titre": "Invece di dire...",
+   "essai": "PROVA QUESTO",
+   "paires": [
+    {
+     "banale": "«Stai facendo confusione.»",
+     "soutenue": "«Stai confondendo due questioni.»",
+     "prononciation": "con-fon-DEN-do",
+     "definition": "Trattare per errore due cose diverse come se fossero uguali."
+    },
+    {
+     "banale": "«Stai dando troppo per scontato.»",
+     "soutenue": "«È presuntuoso da parte tua.»",
+     "prononciation": "pre-sun-tu-O-so",
+     "definition": "Troppo sicuro nel decidere cosa sia appropriato o accettabile."
+    },
+    {
+     "banale": "«Non vale la pena discuterne.»",
+     "soutenue": "«È irrilevante.»",
+     "prononciation": "ir-ri-le-VAN-te",
+     "definition": "Di poca o nessuna importanza."
+    }
+   ],
+   "pub": "Amplia il tuo vocabolario con Bovary!"
+  },
+  "pl": {
+   "couverture": "Słowa, dzięki którym\nod razu brzmisz",
+   "mot": "MĄDRZEJ",
+   "titre": "Zamiast mówić...",
+   "essai": "SPRÓBUJ TEGO",
+   "paires": [
+    {
+     "banale": "„Mieszasz wszystko ze sobą.”",
+     "soutenue": "„Utożsamiasz dwie różne kwestie.”",
+     "prononciation": "u-to-ŻSA-miasz",
+     "definition": "Błędnie traktować dwie różne rzeczy jak jedną."
+    },
+    {
+     "banale": "„Za dużo zakładasz.”",
+     "soutenue": "„To zuchwałe z twojej strony.”",
+     "prononciation": "zu-CHWA-łe",
+     "definition": "Zbyt pewny siebie w ocenie, co jest stosowne lub dopuszczalne."
+    },
+    {
+     "banale": "„Nie warto się o to kłócić.”",
+     "soutenue": "„To bez znaczenia.”",
+     "prononciation": "bez zna-CZE-nia",
+     "definition": "Mający niewielkie znaczenie albo żadne."
+    }
+   ],
+   "pub": "Poszerz swoje słownictwo z Bovary!"
+  }
+ },
+ "gabarit": "lavande",
+ "pub": {
+  "taille": 54.7,
+  "base": 186,
+  "pas": 65,
+  "couleur": "#050505",
+  "lignesSiennes": 2
+ },
+ "telephone2": {
+  "cadre": [
+   546,
+   712,
+   379,
+   770
+  ],
+  "rayon": 40,
+  "ecran": "05_widget.jpg"
+ }
+}

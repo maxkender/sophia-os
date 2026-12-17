@@ -18,6 +18,7 @@ export const POLICE = {
   glacial: "YM Glacial Bold",
   glacialFin: "YM Glacial",
   moyen: "YM League Spartan Medium",
+  oswald: "YM Oswald SemiBold",
 } as const;
 
 GlobalFonts.registerFromPath(join(DOSSIER, "LeagueSpartan-700.ttf"), POLICE.gras);
@@ -25,3 +26,5 @@ GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-Regular.ttf"), POLICE.tex
 GlobalFonts.registerFromPath(join(DOSSIER, "GlacialIndifference-Bold.otf"), POLICE.glacial);
 GlobalFonts.registerFromPath(join(DOSSIER, "GlacialIndifference-Regular.otf"), POLICE.glacialFin);
 GlobalFonts.registerFromPath(join(DOSSIER, "LeagueSpartan-500.ttf"), POLICE.moyen);
+// Oswald SemiBold (SIL OFL, OFL-Oswald.txt) : ses légendes condensées des posts en 3:4.
+GlobalFonts.registerFromPath(join(DOSSIER, "Oswald-600.ttf"), POLICE.oswald);

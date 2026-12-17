@@ -1,0 +1,1590 @@
+{
+ "id": "ik-015",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@health.archive/photo/7712061413052796181",
+ "qualite": 80,
+ "source": {
+  "url": "https://www.tiktok.com/@health.archive/photo/7712061413052796181",
+  "vues": 4300000,
+  "publie_le": "2026-11-25",
+  "accroche": "ORANG YANG BANYAK DUDUK PERLU MELATIH OTOT BOKONG."
+ },
+ "titre": {
+  "en": "sit all day? 7 moves your glutes need",
+  "hu": "egész nap ülsz? 7 gyakorlat, amire a farizmodnak szüksége van",
+  "sr": "sediš ceo dan? 7 vežbi koje trebaju tvojim gluteusima",
+  "it": "stai seduta tutto il giorno? 7 esercizi per i tuoi glutei",
+  "ro": "stai toată ziua pe scaun? 7 mișcări de care au nevoie fesierii tăi",
+  "pt-BR": "passa o dia sentada? 7 exercícios que seus glúteos precisam",
+  "tr": "bütün gün oturuyor musun? kalçanın ihtiyacı olan 7 hareket"
+ },
+ "legendes": {
+  "en": "7 moves, no equipment, 3 sets each 🍑 save it and do it between work days\n\n#glutesworkout #homeworkout #fitness #gymgirl #workoutplan",
+  "hu": "7 gyakorlat, eszköz nélkül, mindegyik 3 sorozat 🍑 mentsd el, és csináld meg a munkanapok között\n\n#fenékedzés #otthoniedzés #fitness #edzés #edzésterv",
+  "sr": "7 vežbi, bez opreme, po 3 serije 🍑 sačuvaj i radi ih između radnih dana\n\n#gluteusi #treningkodkuce #fitnes #trening #plantreninga",
+  "it": "7 esercizi, senza attrezzi, 3 serie ciascuno 🍑 salvalo e fallo tra un giorno di lavoro e l’altro\n\n#glutei #allenamentoacasa #fitness #palestra #gymgirl",
+  "ro": "7 mișcări, fără echipament, câte 3 serii 🍑 salvează-l și fă-l între zilele de muncă\n\n#fesieri #antrenamentacasa #fitness #sala #gymgirl",
+  "pt-BR": "7 exercícios, sem equipamento, 3 séries cada 🍑 salva e faz entre os dias de trabalho\n\n#gluteos #treinoemcasa #fitness #academia #gymgirl",
+  "tr": "7 hareket, ekipmansız, her biri 3 set 🍑 kaydet ve iş günlerinin arasında yap\n\n#kalçaantrenmanı #evdeantrenman #fitness #spor #gymgirl"
+ },
+ "musique": {
+  "titre": "Training Season",
+  "url": "https://www.tiktok.com/music/training-season-7364576683909416977"
+ },
+ "notes": "Remake de son post du 25/11 (@health.archive, 4,3 M vues, en indonésien, 9 slides : couverture 3:4, son schéma, 7 exercices en photo ; ses slides d'exercice en 1924 × 2140 ramenées à 3:4 en prolongeant son blanc uni, sans IA). Elle n'a pas de slide de pub : la slide Calyra est ajoutée au milieu (7e sur 10, après le 4e exercice), faite de sa propre slide d'exercice (sa pastille rose, son surligneur jaune, son haltère), sa photo remplacée par la vraie capture de Calyra. Ses photos, son schéma et ses dessins gardés au pixel ; ses textes effacés (fonds unis) et réécrits en Noto Sans (gras, noir italique cerné pour son titre orange).",
+ "images": {
+  "images/source/7712061413052796181/1.jpg": {
+   "source": "@health.archive",
+   "url": "https://www.tiktok.com/@health.archive/photo/7712061413052796181",
+   "slide": 1
+  },
+  "images/source/7712061413052796181/2.jpg": {
+   "source": "@health.archive",
+   "url": "https://www.tiktok.com/@health.archive/photo/7712061413052796181",
+   "slide": 2
+  },
+  "images/source/7712061413052796181/3.jpg": {
+   "source": "@health.archive",
+   "url": "https://www.tiktok.com/@health.archive/photo/7712061413052796181",
+   "slide": 3
+  },
+  "images/source/7712061413052796181/4.jpg": {
+   "source": "@health.archive",
+   "url": "https://www.tiktok.com/@health.archive/photo/7712061413052796181",
+   "slide": 4
+  },
+  "images/source/7712061413052796181/5.jpg": {
+   "source": "@health.archive",
+   "url": "https://www.tiktok.com/@health.archive/photo/7712061413052796181",
+   "slide": 5
+  },
+  "images/source/7712061413052796181/6.jpg": {
+   "source": "@health.archive",
+   "url": "https://www.tiktok.com/@health.archive/photo/7712061413052796181",
+   "slide": 6
+  },
+  "images/source/7712061413052796181/10.jpg": {
+   "source": "@health.archive",
+   "url": "https://www.tiktok.com/@health.archive/photo/7712061413052796181",
+   "slide": 10
+  },
+  "images/source/7712061413052796181/7.jpg": {
+   "source": "@health.archive",
+   "url": "https://www.tiktok.com/@health.archive/photo/7712061413052796181",
+   "slide": 7
+  },
+  "images/source/7712061413052796181/8.jpg": {
+   "source": "@health.archive",
+   "url": "https://www.tiktok.com/@health.archive/photo/7712061413052796181",
+   "slide": 8
+  },
+  "images/source/7712061413052796181/9.jpg": {
+   "source": "@health.archive",
+   "url": "https://www.tiktok.com/@health.archive/photo/7712061413052796181",
+   "slide": 9
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7712061413052796181/1.jpg",
+   "zones": [
+    {
+     "id": "l1",
+     "type": "texte",
+     "box": [
+      44,
+      84,
+      997,
+      77
+     ],
+     "ecrit": [
+      30,
+      91,
+      1020,
+      110
+     ],
+     "police": "noto-gras",
+     "taille": 82.4,
+     "etroit": 0.9,
+     "pas": 1.2,
+     "couleur": "#0A0A08",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "l2",
+     "type": "texte",
+     "box": [
+      261,
+      176,
+      561,
+      75
+     ],
+     "ecrit": [
+      200,
+      183,
+      680,
+      106
+     ],
+     "police": "noto-gras",
+     "taille": 79.7,
+     "etroit": 0.9,
+     "pas": 1.2,
+     "couleur": "#0A0A08",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "l3",
+     "type": "texte",
+     "box": [
+      271,
+      266,
+      552,
+      77
+     ],
+     "ecrit": [
+      250,
+      273,
+      580,
+      110
+     ],
+     "police": "noto-gras",
+     "taille": 82.4,
+     "etroit": 0.9,
+     "pas": 1.2,
+     "couleur": "#0A0A08",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "a",
+     "type": "texte",
+     "box": [
+      319,
+      784,
+      180,
+      91
+     ],
+     "ecrit": [
+      300,
+      792,
+      220,
+      101
+     ],
+     "police": "noto-gras",
+     "taille": 40.5,
+     "etroit": 0.9,
+     "pas": 1.11,
+     "couleur": "#B5292A",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "b",
+     "type": "texte",
+     "box": [
+      641,
+      650,
+      213,
+      95
+     ],
+     "ecrit": [
+      630,
+      657,
+      240,
+      111
+     ],
+     "police": "noto-gras",
+     "taille": 51.4,
+     "etroit": 0.9,
+     "pas": 0.798,
+     "couleur": "#B5292A",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "f",
+     "type": "texte",
+     "box": [
+      128,
+      1356,
+      860,
+      48
+     ],
+     "ecrit": [
+      40,
+      1364,
+      1000,
+      59
+     ],
+     "police": "noto-gras",
+     "taille": 43.2,
+     "etroit": 0.915,
+     "pas": 1.2,
+     "couleur": "#0A0A08",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "l1": "PEOPLE WHO SIT A LOT",
+    "l2": "NEED TO TRAIN",
+    "l3": "THEIR GLUTES.",
+    "a": "SAGGY\nGLUTES",
+    "b": "FIRM\nGLUTES",
+    "f": "RESULTS TAKE CONSISTENT TRAINING."
+   },
+   "hu": {
+    "l1": "AKI SOKAT ÜL,",
+    "l2": "EDDZE A",
+    "l3": "FARIZMAIT.",
+    "a": "LÓGÓ\nFENÉK",
+    "b": "FESZES\nFENÉK",
+    "f": "AZ EREDMÉNYHEZ KITARTÓ EDZÉS KELL."
+   },
+   "sr": {
+    "l1": "KO MNOGO SEDI",
+    "l2": "TREBA DA TRENIRA",
+    "l3": "GLUTEUSE.",
+    "a": "OPUŠTENI\nGLUTEUSI",
+    "b": "ZATEGNUTI\nGLUTEUSI",
+    "f": "REZULTATI TRAŽE DOSLEDAN TRENING."
+   },
+   "it": {
+    "l1": "CHI STA MOLTO SEDUTO",
+    "l2": "DEVE ALLENARE",
+    "l3": "I GLUTEI.",
+    "a": "GLUTEI\nCADENTI",
+    "b": "GLUTEI\nSODI",
+    "f": "I RISULTATI RICHIEDONO COSTANZA."
+   },
+   "ro": {
+    "l1": "CINE STĂ MULT PE SCAUN",
+    "l2": "TREBUIE SĂ LUCREZE",
+    "l3": "FESIERII.",
+    "a": "FESIERI\nLĂSAȚI",
+    "b": "FESIERI\nFERMI",
+    "f": "REZULTATELE CER ANTRENAMENT CONSECVENT."
+   },
+   "pt-BR": {
+    "l1": "QUEM FICA MUITO SENTADO",
+    "l2": "PRECISA TREINAR",
+    "l3": "OS GLÚTEOS.",
+    "a": "GLÚTEOS\nCAÍDOS",
+    "b": "GLÚTEOS\nFIRMES",
+    "f": "RESULTADO EXIGE TREINO CONSTANTE."
+   },
+   "tr": {
+    "l1": "ÇOK OTURANLAR",
+    "l2": "KALÇA KASLARINI",
+    "l3": "ÇALIŞTIRMALI.",
+    "a": "SARKIK\nKALÇA",
+    "b": "SIKI\nKALÇA",
+    "f": "SONUÇ İÇİN DÜZENLİ ANTRENMAN ŞART."
+   }
+  },
+  {
+   "image": "images/source/7712061413052796181/2.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "texte",
+     "box": [
+      227,
+      105,
+      794,
+      91
+     ],
+     "ecrit": [
+      236,
+      111,
+      804,
+      136
+     ],
+     "police": "noto-italique-noir",
+     "taille": 102.7,
+     "etroit": 0.9,
+     "pas": 1.2,
+     "couleur": "#0A0A08",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "contour": 9,
+     "lisse": true
+    },
+    {
+     "id": "a2",
+     "type": "texte",
+     "box": [
+      1078,
+      0,
+      2,
+      2
+     ],
+     "ecrit": [
+      236,
+      111,
+      804,
+      136
+     ],
+     "police": "noto-italique-noir",
+     "taille": 102.7,
+     "etroit": 0.9,
+     "pas": 1.2,
+     "couleur": "#F5A510",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "b",
+     "type": "texte",
+     "box": [
+      205,
+      178,
+      801,
+      80
+     ],
+     "ecrit": [
+      214,
+      184,
+      826,
+      116
+     ],
+     "police": "noto-italique-noir",
+     "taille": 87.7,
+     "etroit": 0.9,
+     "pas": 1.2,
+     "couleur": "#0A0A08",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "a": "BEST MOVES",
+    "a2": "BEST MOVES",
+    "b": "FOR YOUR GLUTES"
+   },
+   "hu": {
+    "a": "LEGJOBB GYAKORLAT",
+    "a2": "LEGJOBB GYAKORLAT",
+    "b": "A FARIZMAIDRA"
+   },
+   "sr": {
+    "a": "NAJBOLJIH VEŽBI",
+    "a2": "NAJBOLJIH VEŽBI",
+    "b": "ZA GLUTEUSE"
+   },
+   "it": {
+    "a": "MOSSE MIGLIORI",
+    "a2": "MOSSE MIGLIORI",
+    "b": "PER I GLUTEI"
+   },
+   "ro": {
+    "a": "CELE MAI BUNE MIȘCĂRI",
+    "a2": "CELE MAI BUNE MIȘCĂRI",
+    "b": "PENTRU FESIERI"
+   },
+   "pt-BR": {
+    "a": "MELHORES EXERCÍCIOS",
+    "a2": "MELHORES EXERCÍCIOS",
+    "b": "PARA OS GLÚTEOS"
+   },
+   "tr": {
+    "a": "EN İYİ HAREKET",
+    "a2": "EN İYİ HAREKET",
+    "b": "KALÇA İÇİN"
+   }
+  },
+  {
+   "image": "images/source/7712061413052796181/3.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "texte",
+     "box": [
+      273,
+      141,
+      543,
+      71
+     ],
+     "ecrit": [
+      279,
+      147,
+      530,
+      102
+     ],
+     "police": "noto-gras",
+     "taille": 76.4,
+     "etroit": 0.9,
+     "pas": 1.2,
+     "couleur": "#0A0A08",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      89,
+      1046,
+      761,
+      79
+     ],
+     "ecrit": [
+      98,
+      1053,
+      758,
+      94
+     ],
+     "police": "noto-gras",
+     "taille": 70,
+     "etroit": 0.914,
+     "pas": 1.2,
+     "couleur": "#0A0A08",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "box": [
+      166,
+      1181,
+      736,
+      57
+     ],
+     "ecrit": [
+      175,
+      1189,
+      875,
+      65
+     ],
+     "police": "noto-gras",
+     "taille": 47.7,
+     "etroit": 0.948,
+     "pas": 1.2,
+     "couleur": "#0A0A08",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "g",
+     "type": "texte",
+     "box": [
+      167,
+      1257,
+      839,
+      51
+     ],
+     "ecrit": [
+      176,
+      1266,
+      874,
+      48
+     ],
+     "police": "noto",
+     "taille": 34.7,
+     "etroit": 0.972,
+     "pas": 1.2,
+     "couleur": "#5A5A5A",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "h": "7 STRENGTH MOVES",
+    "n": "1. BODYWEIGHT SQUAT",
+    "s": "15 REPS PER SET, DO 3 SETS",
+    "g": "Helps activate your lower-body muscles."
+   },
+   "hu": {
+    "h": "7 ERŐSÍTŐ GYAKORLAT",
+    "n": "1. GUGGOLÁS SÚLY NÉLKÜL",
+    "s": "15 ISMÉTLÉS, 3 SOROZAT",
+    "g": "Segít aktiválni az alsótest izmait."
+   },
+   "sr": {
+    "h": "7 VEŽBI SNAGE",
+    "n": "1. ČUČANJ BEZ TEGOVA",
+    "s": "15 PONAVLJANJA, 3 SERIJE",
+    "g": "Pomaže da aktiviraš mišiće donjeg dela tela."
+   },
+   "it": {
+    "h": "7 ESERCIZI DI FORZA",
+    "n": "1. SQUAT A CORPO LIBERO",
+    "s": "15 RIPETIZIONI, 3 SERIE",
+    "g": "Aiuta ad attivare i muscoli della parte bassa."
+   },
+   "ro": {
+    "h": "7 EXERCIȚII DE FORȚĂ",
+    "n": "1. GENUFLEXIUNI FĂRĂ GREUTĂȚI",
+    "s": "15 REPETĂRI, 3 SERII",
+    "g": "Ajută la activarea mușchilor din partea inferioară."
+   },
+   "pt-BR": {
+    "h": "7 EXERCÍCIOS DE FORÇA",
+    "n": "1. AGACHAMENTO LIVRE",
+    "s": "15 REPETIÇÕES, 3 SÉRIES",
+    "g": "Ajuda a ativar os músculos da parte inferior."
+   },
+   "tr": {
+    "h": "7 GÜÇ HAREKETİ",
+    "n": "1. AĞIRLIKSIZ SQUAT",
+    "s": "15 TEKRAR, 3 SET",
+    "g": "Alt vücut kaslarını çalıştırmaya yardımcı olur."
+   }
+  },
+  {
+   "image": "images/source/7712061413052796181/4.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "texte",
+     "box": [
+      276,
+      135,
+      533,
+      70
+     ],
+     "ecrit": [
+      283,
+      142,
+      519,
+      100
+     ],
+     "police": "noto-gras",
+     "taille": 75,
+     "etroit": 0.9,
+     "pas": 1.2,
+     "couleur": "#0A0A08",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      99,
+      1108,
+      410,
+      71
+     ],
+     "ecrit": [
+      108,
+      1115,
+      396,
+      99
+     ],
+     "police": "noto-gras",
+     "taille": 74.3,
+     "etroit": 0.935,
+     "pas": 1.2,
+     "couleur": "#0A0A08",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "box": [
+      173,
+      1235,
+      847,
+      52
+     ],
+     "ecrit": [
+      182,
+      1243,
+      868,
+      58
+     ],
+     "police": "noto-gras",
+     "taille": 41.9,
+     "etroit": 0.979,
+     "pas": 1.2,
+     "couleur": "#0A0A08",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "h": "7 STRENGTH MOVES",
+    "n": "2. WALL SIT",
+    "s": "HOLD 40 SECONDS PER SET, DO 3 SETS"
+   },
+   "hu": {
+    "h": "7 ERŐSÍTŐ GYAKORLAT",
+    "n": "2. FALNAK ÜLÉS",
+    "s": "TARTSD 40 MÁSODPERCIG, 3 SOROZAT"
+   },
+   "sr": {
+    "h": "7 VEŽBI SNAGE",
+    "n": "2. STOLICA UZ ZID",
+    "s": "DRŽI 40 SEKUNDI, 3 SERIJE"
+   },
+   "it": {
+    "h": "7 ESERCIZI DI FORZA",
+    "n": "2. WALL SIT",
+    "s": "TIENI 40 SECONDI, 3 SERIE"
+   },
+   "ro": {
+    "h": "7 EXERCIȚII DE FORȚĂ",
+    "n": "2. SCĂUNELUL",
+    "s": "ȚINE 40 DE SECUNDE, 3 SERII"
+   },
+   "pt-BR": {
+    "h": "7 EXERCÍCIOS DE FORÇA",
+    "n": "2. CADEIRINHA",
+    "s": "SEGURE 40 SEGUNDOS, 3 SÉRIES"
+   },
+   "tr": {
+    "h": "7 GÜÇ HAREKETİ",
+    "n": "2. WALL SIT",
+    "s": "40 SANİYE TUT, 3 SET"
+   }
+  },
+  {
+   "image": "images/source/7712061413052796181/5.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "texte",
+     "box": [
+      274,
+      150,
+      540,
+      67
+     ],
+     "ecrit": [
+      280,
+      157,
+      527,
+      95
+     ],
+     "police": "noto-gras",
+     "taille": 70.8,
+     "etroit": 0.9,
+     "pas": 1.2,
+     "couleur": "#0A0A08",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      100,
+      1075,
+      871,
+      69
+     ],
+     "ecrit": [
+      109,
+      1082,
+      864,
+      96
+     ],
+     "police": "noto-gras",
+     "taille": 71.6,
+     "etroit": 0.9,
+     "pas": 1.2,
+     "couleur": "#0A0A08",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "box": [
+      167,
+      1214,
+      818,
+      53
+     ],
+     "ecrit": [
+      176,
+      1222,
+      874,
+      59
+     ],
+     "police": "noto-gras",
+     "taille": 43,
+     "etroit": 0.9,
+     "pas": 1.2,
+     "couleur": "#0A0A08",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "h": "7 STRENGTH MOVES",
+    "n": "3. ALTERNATING REVERSE LUNGE",
+    "s": "12 REPS PER LEG PER SET, DO 3 SETS"
+   },
+   "hu": {
+    "h": "7 ERŐSÍTŐ GYAKORLAT",
+    "n": "3. VÁLTOTT HÁTRAKITÖRÉS",
+    "s": "LÁBANKÉNT 12 ISMÉTLÉS, 3 SOROZAT"
+   },
+   "sr": {
+    "h": "7 VEŽBI SNAGE",
+    "n": "3. NAIZMENIČNI ISKORAK UNAZAD",
+    "s": "12 PONAVLJANJA PO NOZI, 3 SERIJE"
+   },
+   "it": {
+    "h": "7 ESERCIZI DI FORZA",
+    "n": "3. AFFONDO INDIETRO ALTERNATO",
+    "s": "12 RIPETIZIONI PER GAMBA, 3 SERIE"
+   },
+   "ro": {
+    "h": "7 EXERCIȚII DE FORȚĂ",
+    "n": "3. FANDĂRI ÎNAPOI ALTERNATIVE",
+    "s": "12 REPETĂRI PE PICIOR, 3 SERII"
+   },
+   "pt-BR": {
+    "h": "7 EXERCÍCIOS DE FORÇA",
+    "n": "3. AFUNDO REVERSO ALTERNADO",
+    "s": "12 REPETIÇÕES POR PERNA, 3 SÉRIES"
+   },
+   "tr": {
+    "h": "7 GÜÇ HAREKETİ",
+    "n": "3. DÖNÜŞÜMLÜ GERİ LUNGE",
+    "s": "BACAK BAŞINA 12 TEKRAR, 3 SET"
+   }
+  },
+  {
+   "image": "images/source/7712061413052796181/6.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "texte",
+     "box": [
+      273,
+      141,
+      537,
+      67
+     ],
+     "ecrit": [
+      280,
+      148,
+      524,
+      95
+     ],
+     "police": "noto-gras",
+     "taille": 70.8,
+     "etroit": 0.9,
+     "pas": 1.2,
+     "couleur": "#0A0A08",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      73,
+      1037,
+      376,
+      74
+     ],
+     "ecrit": [
+      82,
+      1044,
+      373,
+      104
+     ],
+     "police": "noto-gras",
+     "taille": 78.4,
+     "etroit": 1,
+     "pas": 1.2,
+     "couleur": "#0A0A08",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "box": [
+      151,
+      1170,
+      862,
+      55
+     ],
+     "ecrit": [
+      160,
+      1178,
+      890,
+      62
+     ],
+     "police": "noto-gras",
+     "taille": 45.3,
+     "etroit": 0.92,
+     "pas": 1.2,
+     "couleur": "#0A0A08",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "h": "7 STRENGTH MOVES",
+    "n": "4. PLANK",
+    "s": "HOLD 40 SECONDS PER SET, DO 3 SETS"
+   },
+   "hu": {
+    "h": "7 ERŐSÍTŐ GYAKORLAT",
+    "n": "4. PLANK",
+    "s": "TARTSD 40 MÁSODPERCIG, 3 SOROZAT"
+   },
+   "sr": {
+    "h": "7 VEŽBI SNAGE",
+    "n": "4. PLANK",
+    "s": "DRŽI 40 SEKUNDI, 3 SERIJE"
+   },
+   "it": {
+    "h": "7 ESERCIZI DI FORZA",
+    "n": "4. PLANK",
+    "s": "TIENI 40 SECONDI, 3 SERIE"
+   },
+   "ro": {
+    "h": "7 EXERCIȚII DE FORȚĂ",
+    "n": "4. PLANȘĂ",
+    "s": "ȚINE 40 DE SECUNDE, 3 SERII"
+   },
+   "pt-BR": {
+    "h": "7 EXERCÍCIOS DE FORÇA",
+    "n": "4. PRANCHA",
+    "s": "SEGURE 40 SEGUNDOS, 3 SÉRIES"
+   },
+   "tr": {
+    "h": "7 GÜÇ HAREKETİ",
+    "n": "4. PLANK",
+    "s": "40 SANİYE TUT, 3 SET"
+   }
+  },
+  {
+   "image": "images/source/7712061413052796181/10.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "efface",
+     "box": [
+      150,
+      230,
+      752,
+      796
+     ],
+     "lisse": true
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      356,
+      246,
+      368,
+      756
+     ]
+    },
+    {
+     "id": "h",
+     "type": "texte",
+     "box": [
+      289,
+      166,
+      508,
+      59
+     ],
+     "ecrit": [
+      296,
+      173,
+      494,
+      80
+     ],
+     "police": "noto-gras",
+     "taille": 59.7,
+     "etroit": 0.92,
+     "pas": 1.2,
+     "couleur": "#0A0A08",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      93,
+      1059,
+      526,
+      69
+     ],
+     "ecrit": [
+      102,
+      1066,
+      521,
+      96
+     ],
+     "police": "noto-gras",
+     "taille": 71.6,
+     "etroit": 0.9,
+     "pas": 1.2,
+     "couleur": "#0A0A08",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "box": [
+      141,
+      1185,
+      719,
+      54
+     ],
+     "ecrit": [
+      150,
+      1193,
+      900,
+      61
+     ],
+     "police": "noto-gras",
+     "taille": 44.2,
+     "etroit": 0.999,
+     "pas": 1.2,
+     "couleur": "#0A0A08",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "g",
+     "type": "texte",
+     "box": [
+      150,
+      1262,
+      4,
+      4
+     ],
+     "ecrit": [
+      150,
+      1270,
+      900,
+      115
+     ],
+     "police": "noto",
+     "taille": 38,
+     "etroit": 1,
+     "pas": 1.2,
+     "couleur": "#5A5A5A",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": false,
+     "min": 0.6,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "h": "BETWEEN WORKOUTS",
+    "n": "PROTEIN COUNTS TOO",
+    "s": "I use the Calyra app:",
+    "g": "one photo of my plate shows the calories and protein, so I know if I’m eating enough.",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "h": "EDZÉSEK KÖZÖTT",
+    "n": "A FEHÉRJE IS SZÁMÍT",
+    "s": "A Calyra alkalmazást használom:",
+    "g": "egy fotó a tányéromról megmutatja a kalóriát és a fehérjét, így tudom, eleget eszem-e.",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "h": "IZMEĐU TRENINGA",
+    "n": "I PROTEINI SU VAŽNI",
+    "s": "Koristim aplikaciju Calyra:",
+    "g": "jedna fotografija mog tanjira pokaže kalorije i proteine, pa znam da li jedem dovoljno.",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "h": "TRA GLI ALLENAMENTI",
+    "n": "CONTANO LE PROTEINE",
+    "s": "Uso l’app Calyra:",
+    "g": "una foto del mio piatto mostra calorie e proteine, così so se mangio abbastanza.",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "h": "ÎNTRE ANTRENAMENTE",
+    "n": "CONTEAZĂ ȘI PROTEINELE",
+    "s": "Folosesc aplicația Calyra:",
+    "g": "o poză cu farfuria mea arată caloriile și proteinele, așa că știu dacă mănânc destul.",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "h": "ENTRE OS TREINOS",
+    "n": "A PROTEÍNA CONTA",
+    "s": "Eu uso o app Calyra:",
+    "g": "uma foto do meu prato mostra as calorias e a proteína, então sei se estou comendo o suficiente.",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "h": "ANTRENMANLAR ARASINDA",
+    "n": "PROTEİN DE ÖNEMLİ",
+    "s": "Calyra uygulamasını kullanıyorum:",
+    "g": "tabağımın tek bir fotoğrafı kaloriyi ve proteini gösteriyor, böylece yeterince yiyip yemediğimi biliyorum.",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   }
+  },
+  {
+   "image": "images/source/7712061413052796181/7.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "texte",
+     "box": [
+      289,
+      166,
+      508,
+      59
+     ],
+     "ecrit": [
+      296,
+      173,
+      494,
+      80
+     ],
+     "police": "noto-gras",
+     "taille": 59.7,
+     "etroit": 0.92,
+     "pas": 1.2,
+     "couleur": "#0A0A08",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      93,
+      1059,
+      526,
+      69
+     ],
+     "ecrit": [
+      102,
+      1066,
+      521,
+      96
+     ],
+     "police": "noto-gras",
+     "taille": 71.6,
+     "etroit": 0.9,
+     "pas": 1.2,
+     "couleur": "#0A0A08",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "box": [
+      141,
+      1185,
+      719,
+      54
+     ],
+     "ecrit": [
+      150,
+      1193,
+      900,
+      61
+     ],
+     "police": "noto-gras",
+     "taille": 44.2,
+     "etroit": 0.999,
+     "pas": 1.2,
+     "couleur": "#0A0A08",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "h": "7 STRENGTH MOVES",
+    "n": "5. GLUTE BRIDGE",
+    "s": "20 REPS PER SET, DO 3 SETS"
+   },
+   "hu": {
+    "h": "7 ERŐSÍTŐ GYAKORLAT",
+    "n": "5. FARIZOMHÍD",
+    "s": "20 ISMÉTLÉS, 3 SOROZAT"
+   },
+   "sr": {
+    "h": "7 VEŽBI SNAGE",
+    "n": "5. GLUTEUS MOST",
+    "s": "20 PONAVLJANJA, 3 SERIJE"
+   },
+   "it": {
+    "h": "7 ESERCIZI DI FORZA",
+    "n": "5. PONTE GLUTEI",
+    "s": "20 RIPETIZIONI, 3 SERIE"
+   },
+   "ro": {
+    "h": "7 EXERCIȚII DE FORȚĂ",
+    "n": "5. PUNTE FESIERĂ",
+    "s": "20 REPETĂRI, 3 SERII"
+   },
+   "pt-BR": {
+    "h": "7 EXERCÍCIOS DE FORÇA",
+    "n": "5. PONTE DE GLÚTEO",
+    "s": "20 REPETIÇÕES, 3 SÉRIES"
+   },
+   "tr": {
+    "h": "7 GÜÇ HAREKETİ",
+    "n": "5. KALÇA KÖPRÜSÜ",
+    "s": "20 TEKRAR, 3 SET"
+   }
+  },
+  {
+   "image": "images/source/7712061413052796181/8.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "texte",
+     "box": [
+      288,
+      154,
+      502,
+      65
+     ],
+     "ecrit": [
+      295,
+      161,
+      488,
+      91
+     ],
+     "police": "noto-gras",
+     "taille": 68.1,
+     "etroit": 0.9,
+     "pas": 1.2,
+     "couleur": "#0A0A08",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      95,
+      1098,
+      820,
+      72
+     ],
+     "ecrit": [
+      104,
+      1105,
+      814,
+      101
+     ],
+     "police": "noto-gras",
+     "taille": 75.7,
+     "etroit": 0.9,
+     "pas": 1.2,
+     "couleur": "#0A0A08",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "box": [
+      162,
+      1230,
+      818,
+      52
+     ],
+     "ecrit": [
+      171,
+      1238,
+      879,
+      58
+     ],
+     "police": "noto-gras",
+     "taille": 41.9,
+     "etroit": 0.9,
+     "pas": 1.2,
+     "couleur": "#0A0A08",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "h": "7 STRENGTH MOVES",
+    "n": "6. BACK LEG KICK",
+    "s": "15 REPS PER LEG PER SET, DO 3 SETS."
+   },
+   "hu": {
+    "h": "7 ERŐSÍTŐ GYAKORLAT",
+    "n": "6. HÁTRARÚGÁS",
+    "s": "LÁBANKÉNT 15 ISMÉTLÉS, 3 SOROZAT."
+   },
+   "sr": {
+    "h": "7 VEŽBI SNAGE",
+    "n": "6. ZABAČAJ NOGE UNAZAD",
+    "s": "15 PONAVLJANJA PO NOZI, 3 SERIJE."
+   },
+   "it": {
+    "h": "7 ESERCIZI DI FORZA",
+    "n": "6. SLANCIO INDIETRO",
+    "s": "15 RIPETIZIONI PER GAMBA, 3 SERIE."
+   },
+   "ro": {
+    "h": "7 EXERCIȚII DE FORȚĂ",
+    "n": "6. RIDICARE PICIOR ÎNAPOI",
+    "s": "15 REPETĂRI PE PICIOR, 3 SERII."
+   },
+   "pt-BR": {
+    "h": "7 EXERCÍCIOS DE FORÇA",
+    "n": "6. COICE PARA TRÁS",
+    "s": "15 REPETIÇÕES POR PERNA, 3 SÉRIES."
+   },
+   "tr": {
+    "h": "7 GÜÇ HAREKETİ",
+    "n": "6. GERİYE BACAK TEKMESİ",
+    "s": "BACAK BAŞINA 15 TEKRAR, 3 SET."
+   }
+  },
+  {
+   "image": "images/source/7712061413052796181/9.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "texte",
+     "box": [
+      272,
+      173,
+      538,
+      65
+     ],
+     "ecrit": [
+      279,
+      180,
+      525,
+      91
+     ],
+     "police": "noto-gras",
+     "taille": 68.1,
+     "etroit": 0.9,
+     "pas": 1.2,
+     "couleur": "#0A0A08",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      75,
+      1071,
+      933,
+      62
+     ],
+     "ecrit": [
+      84,
+      1078,
+      924,
+      84
+     ],
+     "police": "noto-gras",
+     "taille": 62.2,
+     "etroit": 0.9,
+     "pas": 1.2,
+     "couleur": "#0A0A08",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "box": [
+      154,
+      1197,
+      699,
+      54
+     ],
+     "ecrit": [
+      163,
+      1205,
+      887,
+      61
+     ],
+     "police": "noto-gras",
+     "taille": 44.2,
+     "etroit": 0.971,
+     "pas": 1.2,
+     "couleur": "#0A0A08",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "h": "7 STRENGTH MOVES",
+    "n": "7. KNEE PUSH-UP",
+    "s": "12 REPS PER SET, DO 3 SETS"
+   },
+   "hu": {
+    "h": "7 ERŐSÍTŐ GYAKORLAT",
+    "n": "7. TÉRDELŐ FEKVŐTÁMASZ",
+    "s": "12 ISMÉTLÉS, 3 SOROZAT"
+   },
+   "sr": {
+    "h": "7 VEŽBI SNAGE",
+    "n": "7. SKLEK NA KOLENIMA",
+    "s": "12 PONAVLJANJA, 3 SERIJE"
+   },
+   "it": {
+    "h": "7 ESERCIZI DI FORZA",
+    "n": "7. PIEGAMENTI SULLE GINOCCHIA",
+    "s": "12 RIPETIZIONI, 3 SERIE"
+   },
+   "ro": {
+    "h": "7 EXERCIȚII DE FORȚĂ",
+    "n": "7. FLOTĂRI PE GENUNCHI",
+    "s": "12 REPETĂRI, 3 SERII"
+   },
+   "pt-BR": {
+    "h": "7 EXERCÍCIOS DE FORÇA",
+    "n": "7. FLEXÃO COM JOELHOS NO CHÃO",
+    "s": "12 REPETIÇÕES, 3 SÉRIES"
+   },
+   "tr": {
+    "h": "7 GÜÇ HAREKETİ",
+    "n": "7. DİZ ÜSTÜ ŞINAV",
+    "s": "12 TEKRAR, 3 SET"
+   }
+  }
+ ]
+}

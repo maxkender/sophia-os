@@ -1,0 +1,389 @@
+{
+ "post_id": "7700472081493822721",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 0,
+      "y": 702,
+      "l": 1080,
+      "h": 648,
+      "source": "sources/7700472081493822721_1.jpg",
+      "boite": [
+       0,
+       702,
+       1080,
+       648
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 20,
+      "y": 500,
+      "l": 760,
+      "taille": 44,
+      "texte": "twój mózg reaguje na dźwięk bardziej, niż myślisz"
+     },
+     {
+      "t": "texte",
+      "x": 20,
+      "y": 640,
+      "l": 1000,
+      "taille": 24,
+      "texte": "[dźwięk na każdy stan twojego mózgu]"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 521,
+      "y": 786,
+      "l": 526,
+      "h": 528,
+      "source": "sources/7700472081493822721_2.jpg",
+      "boite": [
+       521,
+       786,
+       526,
+       528
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 553,
+      "l": 960,
+      "taille": 40,
+      "texte": "gonitwa myśli → dudnienia binauralne 10 hz"
+     },
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 623,
+      "l": 880,
+      "taille": 28,
+      "texte": "słuchawki na uszy. w każdym uchu trochę inny ton, a mózg dostraja się do spokojnego rytmu 10 hz."
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 62,
+      "y": 233,
+      "l": 515,
+      "h": 416,
+      "source": "sources/7700472081493822721_3.jpg",
+      "boite": [
+       62,
+       233,
+       515,
+       416
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 731,
+      "l": 960,
+      "taille": 40,
+      "texte": "brak kreatywności → szum kawiarni"
+     },
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 801,
+      "l": 880,
+      "taille": 28,
+      "texte": "badanie z 2012 pokazało, że umiarkowany szum w tle, jak w gwarnej kawiarni, pobudza kreatywność bardziej niż cisza."
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 424,
+      "y": 218,
+      "l": 496,
+      "h": 372,
+      "source": "sources/7700472081493822721_4.jpg",
+      "boite": [
+       424,
+       218,
+       496,
+       372
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 719,
+      "l": 960,
+      "taille": 40,
+      "texte": "nie możesz czytać ani się uczyć → muzyka z gier"
+     },
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 844,
+      "l": 880,
+      "taille": 28,
+      "texte": "nieoczekiwane, ale jest pisana tak, by gracze byli skupieni godzinami i się nie irytowali. do nauki działa tak samo."
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 482,
+      "y": 225,
+      "l": 490,
+      "h": 369,
+      "source": "sources/7700472081493822721_5.jpg",
+      "boite": [
+       482,
+       225,
+       490,
+       369
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 720,
+      "l": 960,
+      "taille": 40,
+      "texte": "potrzebujesz resetu → mruczący kot"
+     },
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 790,
+      "l": 880,
+      "taille": 28,
+      "texte": "miękki pomruk 25–50 hz. jakoś wszystko wydaje się mniej pilne."
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 402,
+      "y": 279,
+      "l": 529,
+      "h": 390,
+      "source": "sources/7700472081493822721_6.jpg",
+      "boite": [
+       402,
+       279,
+       529,
+       390
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 761,
+      "l": 960,
+      "taille": 40,
+      "texte": "nie możesz zasnąć → szum różowy"
+     },
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 831,
+      "l": 880,
+      "taille": 28,
+      "texte": "łagodniejszy niż biały szum, jak równy deszcz. badania wiążą go z głębszym snem."
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 398,
+      "y": 749,
+      "l": 560,
+      "h": 419,
+      "source": "sources/7700472081493822721_7.jpg",
+      "boite": [
+       398,
+       749,
+       560,
+       419
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 386,
+      "l": 960,
+      "taille": 40,
+      "texte": "przebodźcowanie → misy dźwiękowe"
+     },
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 456,
+      "l": 880,
+      "taille": 28,
+      "texte": "tybetańskie misy wydają jeden długi ton, który powoli cichnie. mózg za nim podąża i też zwalnia."
+     }
+    ]
+   }
+  },
+  "8": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 277,
+      "y": 830,
+      "l": 656,
+      "h": 456,
+      "source": "sources/7700472081493822721_8.jpg",
+      "boite": [
+       277,
+       830,
+       656,
+       456
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 442,
+      "l": 960,
+      "taille": 40,
+      "texte": "niespokojny oddech → fale oceanu"
+     },
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 512,
+      "l": 880,
+      "taille": 28,
+      "texte": "rytm fal pasuje do powolnego oddechu i zaczynasz oddychać razem z nimi."
+     }
+    ]
+   }
+  },
+  "9": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 0,
+      "y": 0,
+      "l": 538,
+      "h": 648,
+      "source": "assets/sophia/en/lecon.jpg",
+      "boite": [
+       0,
+       150,
+       924,
+       1113
+      ]
+     },
+     {
+      "t": "image",
+      "x": 542,
+      "y": 0,
+      "l": 538,
+      "h": 648,
+      "source": "sources/7700472081493822721_9.jpg",
+      "boite": [
+       540,
+       0,
+       540,
+       648
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 20,
+      "y": 684,
+      "l": 1000,
+      "taille": 40,
+      "texte": "jak ich używać"
+     },
+     {
+      "t": "texte",
+      "x": 24,
+      "y": 770,
+      "l": 1000,
+      "taille": 32,
+      "texte": "• dudnienia binauralne działają tylko w słuchawkach\n• niska głośność\n• 10–30 minut wystarczy\n• wyszukaj nazwę na spotify albo youtube",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 24,
+      "y": 1010,
+      "l": 1000,
+      "taille": 28,
+      "texte": "a kiedy mózg potrzebuje czegoś nowego: 5 minut w [[aplikacji Sophia.]] dziś: dlaczego renesans zaczął się we Włoszech"
+     },
+     {
+      "t": "image",
+      "x": 24,
+      "y": 1150,
+      "l": 336,
+      "h": 136,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  }
+ }
+}

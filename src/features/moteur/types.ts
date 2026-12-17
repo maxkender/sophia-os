@@ -462,6 +462,11 @@ export interface ReglagesPaiement {
 export interface ReglagesNettoyage {
   /** Qui est appelé en premier ; l'autre sert de fallback. */
   provider_principal: "fal" | "replicate";
+  /**
+   * 14/12 : à l'import, Kontext rapide passe avant le principal au premier essai (gardé si l'écart avec l'original
+   * reste ≤ 25 sur 255). Absent = actif ; `false` le coupe.
+   */
+  kontext_rapide?: boolean;
 }
 
 /** Entrée de la file des prochains comptes (label + mode UGC). */

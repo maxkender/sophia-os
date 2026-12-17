@@ -53,10 +53,10 @@ const STYLE: Record<"titre" | "script" | "texte" | "pastille", Style> = {
   texte: { police: POLICE.texte, taille: 36, pas: 1.3, min: 0.65, lignes: 5 },
 };
 
-type NomPolice = "rond" | "noir" | "serif" | "italique" | "sans" | "sansDemi" | "sansGras" | "notes" | "notesGras" | "tiktok" | "anton" | "cond" | "condDemi" | "archivo" | "nunito9" | "barlow" | "barlowGras" | "barlowDemi" | "barlowI" | "barlowGrasI" | "outfit" | "notesI" | "mont" | "montDemi" | "montGras" | "montNoir" | "montMoyen" | "oswald" | "oswaldGras" | "oswaldFin" | "playfair" | "playfairI" | "serifEtroit" | "serifTexte" | "nunito6" | "nunito7" | "sacramento";
+type NomPolice = "rond" | "noir" | "serif" | "italique" | "sans" | "sansDemi" | "sansGras" | "notes" | "notesGras" | "tiktok" | "anton" | "cond" | "condDemi" | "archivo" | "nunito9" | "barlow" | "barlowGras" | "barlowDemi" | "barlowI" | "barlowGrasI" | "outfit" | "notesI" | "mont" | "montDemi" | "montGras" | "montNoir" | "montMoyen" | "oswald" | "oswaldGras" | "oswaldFin" | "playfair" | "playfairI" | "serifEtroit" | "serifTexte" | "nunito6" | "nunito7" | "sacramento" | "italiqueFin" | "playfairL";
 export type Zone = {
   id: string;
-  type: "titre" | "script" | "texte" | "pastille" | "calyra" | "efface" | "flou";
+  type: "titre" | "script" | "texte" | "pastille" | "calyra" | "efface" | "flou" | "original";
   /** x, y, largeur, hauteur, dans sa slide (1080 × 1920). */
   box: [number, number, number, number];
   /** Taille de départ de la police (px) ; sinon celle du type. */
@@ -97,7 +97,7 @@ export type Zone = {
   /** Effacer la zone dans cette couleur unie (son papier crème), quand un bord touche un dessin. */
   fond?: `#${string}`;
   /** Effacer toute la zone sur son fond lissé depuis ses 4 bords (son papier à halo, sans dessin dedans) ; `"sans-bas"` : sans son bord du bas, que ses lettres traversent. */
-  lisse?: boolean | "sans-bas" | "gauche";
+  lisse?: boolean | "sans-bas" | "gauche" | "rangees";
   /** `titre` : son trait violet sous la dernière ligne, à la largeur du texte. */
   souligne?: boolean;
   /** `texte` : Nunito 600 au lieu de 700 (ses petites phrases dans les cases). */
@@ -110,6 +110,10 @@ export type Zone = {
   doux?: number;
   /** Ses lettres comprimées horizontalement (× ce facteur) : son serif très étroit (fg-013). */
   etire?: number;
+  /** `original` : sa slide reprise seulement à gauche d'une limite inclinée [largeur en haut, pente en px par rangée] (fg-021). */
+  penche?: [number, number];
+  /** `original` : sa slide reprise sur cette largeur (px depuis x de `box`) à chaque rangée. */
+  largeurs?: number[];
   /** `calyra` et les textes : inclinaison en degrés (sa couverture penche de -2,5°). */
   rotation?: number;
 };
@@ -282,10 +286,31 @@ function fondLisse(d: Uint8ClampedArray, l: number, h: number, sansBas = false):
   return f;
 }
 /** Toute la zone reprend son fond lissé (aucun dessin dedans). */
-function effacerLisse(ctx: Ctx, [x, y, l, h]: Zone["box"], mode: true | "sans-bas" | "gauche") {
+function effacerLisse(ctx: Ctx, [x, y, l, h]: Zone["box"], mode: true | "sans-bas" | "gauche" | "rangees") {
   const img = ctx.getImageData(x, y, l, h);
   let f: Float32Array;
-  if (mode === "gauche") {
+  if (mode === "rangees") {
+    // Son papier rayé horizontalement (fg-020) : chaque rangée reprise de ses deux bords (médiane de 5 px), sans lissage vertical,
+    // pour garder ses rayures. Le milieu prend celui des deux bords le plus proche de son papier (la médiane de tous ses bords) ;
+    // l'autre bord (dans l'ombre d'un objet) n'est rejoint que sur le quart de la largeur de son côté.
+    const med = (v: number[]) => v.sort((a, b) => a - b)[v.length >> 1];
+    f = new Float32Array(l * h * 3);
+    const G: number[][] = [], D: number[][] = [];
+    for (let j = 0; j < h; j++) {
+      G.push([0, 1, 2].map((c) => med([0, 1, 2, 3, 4].map((e) => img.data[(j * l + e) * 4 + c]))));
+      D.push([0, 1, 2].map((c) => med([0, 1, 2, 3, 4].map((e) => img.data[(j * l + l - 1 - e) * 4 + c]))));
+    }
+    const P = [0, 1, 2].map((c) => med([...G, ...D].map((p) => p[c])));
+    const ecart = (p: number[]) => Math.abs(p[0] - P[0]) + Math.abs(p[1] - P[1]) + Math.abs(p[2] - P[2]);
+    const bord = Math.max(4, Math.round(l * 0.25));
+    for (let j = 0; j < h; j++) {
+      const g = G[j], d = D[j], m = ecart(g) <= ecart(d) ? g : d;
+      for (let i = 0; i < l; i++) {
+        const wg = i < bord ? 1 - i / bord : 0, wd = i > l - 1 - bord ? 1 - (l - 1 - i) / bord : 0;
+        for (let c = 0; c < 3; c++) f[(j * l + i) * 3 + c] = m[c] + (g[c] - m[c]) * wg + (d[c] - m[c]) * wd;
+      }
+    }
+  } else if (mode === "gauche") {
     // Seulement son bord gauche (les autres touchent un dessin) : chaque rangée reprend son papier de gauche, lissé sur 15 px.
     const med = (v: number[]) => v.sort((a, b) => a - b)[v.length >> 1];
     const brut = Array.from({ length: h }, (_, j) => [0, 1, 2].map((c) => med([0, 1, 2, 3, 4].map((e) => img.data[(j * l + e) * 4 + c]))));
@@ -720,7 +745,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
     }
     if (z.type === "flou" && z.doux) flouterDoux(ctx, z.box, z.doux);
     else if (z.type === "flou") flouter(ctx, z.box);
-    else if (z.type === "calyra") continue;
+    else if (z.type === "calyra" || z.type === "original") continue;
     else if (z.masque) effacerMasque(ctx, z.efface ?? z.box, z.masque, z.dans, z.recopie);
     else if (z.lisse) effacerLisse(ctx, z.efface ?? z.box, z.lisse);
     else if (z.fond) {
@@ -728,9 +753,20 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
       ctx.fillRect(...(z.efface ?? z.box));
     } else effacer(ctx, z.efface ?? z.box);
   }
+  // 1 bis. Ses dessins que touchait un effacement (son épaule contre son titre, fg-021) : leur cadre reprend sa slide telle quelle.
+  // `penche` : seulement à gauche d'une limite inclinée x = x0 + penche[0] + (y − y0) × penche[1] (le bord de son « A »).
+  for (const z of s.zones) {
+    if (z.type !== "original") continue;
+    const [x0, y0, l0, h0] = z.box;
+    if (!z.penche && !z.largeurs) { ctx.drawImage(src, ...z.box, ...z.box); continue; }
+    for (let j = 0; j < h0; j++) {
+      const w = Math.max(0, Math.min(l0, Math.round(z.largeurs ? z.largeurs[j] ?? 0 : z.penche![0] + j * z.penche![1])));
+      if (w) ctx.drawImage(src, x0, y0 + j, w, 1, x0, y0 + j, w, 1);
+    }
+  }
   // 2. Puis on pose la capture de Calyra et on écrit les textes (sauf `--efface` : ses fonds effacés seuls, pour y chercher un reste de ses lettres).
   for (const z of effaceSeul ? [] : s.zones) {
-    if (z.type === "flou" || z.type === "efface") continue;
+    if (z.type === "flou" || z.type === "efface" || z.type === "original") continue;
     if (z.type === "calyra") {
       if (!carteComplete(t.carte)) throw new Error(`${ou} : la capture de Calyra sans ses libellés (carte)`);
       await caseCalyra(ctx, z.box, t.carte!, z.rotation ?? 0);
@@ -739,7 +775,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
     let texte = t[z.id];
     if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
     const base = STYLE[z.type];
-    const POL = { rond: POLICE.rond, noir: POLICE.texteNoir, serif: POLICE.serif, italique: POLICE.italique, sans: POLICE.sans, sansDemi: POLICE.sansDemi, sansGras: POLICE.sansGras, notes: POLICE.notes, notesGras: POLICE.notesGras, tiktok: POLICE.tiktok, anton: POLICE.anton, cond: POLICE.cond, condDemi: POLICE.condDemi, archivo: POLICE.archivo, nunito9: POLICE.nunito9, barlow: POLICE.barlow, barlowGras: POLICE.barlowGras, barlowDemi: POLICE.barlowDemi, barlowI: POLICE.barlowI, barlowGrasI: POLICE.barlowGrasI, outfit: POLICE.outfit, notesI: POLICE.notesI, mont: POLICE.mont, montDemi: POLICE.montDemi, montGras: POLICE.montGras, montNoir: POLICE.montNoir, montMoyen: POLICE.montMoyen, oswald: POLICE.oswald, oswaldGras: POLICE.oswaldGras, oswaldFin: POLICE.oswaldFin, playfair: POLICE.playfair, playfairI: POLICE.playfairI, serifEtroit: POLICE.serifEtroit, serifTexte: POLICE.serifTexte, nunito6: POLICE.texteLeger, nunito7: POLICE.texte, sacramento: POLICE.sacramento } as const;
+    const POL = { rond: POLICE.rond, noir: POLICE.texteNoir, serif: POLICE.serif, italique: POLICE.italique, sans: POLICE.sans, sansDemi: POLICE.sansDemi, sansGras: POLICE.sansGras, notes: POLICE.notes, notesGras: POLICE.notesGras, tiktok: POLICE.tiktok, anton: POLICE.anton, cond: POLICE.cond, condDemi: POLICE.condDemi, archivo: POLICE.archivo, nunito9: POLICE.nunito9, barlow: POLICE.barlow, barlowGras: POLICE.barlowGras, barlowDemi: POLICE.barlowDemi, barlowI: POLICE.barlowI, barlowGrasI: POLICE.barlowGrasI, outfit: POLICE.outfit, notesI: POLICE.notesI, mont: POLICE.mont, montDemi: POLICE.montDemi, montGras: POLICE.montGras, montNoir: POLICE.montNoir, montMoyen: POLICE.montMoyen, oswald: POLICE.oswald, oswaldGras: POLICE.oswaldGras, oswaldFin: POLICE.oswaldFin, playfair: POLICE.playfair, playfairI: POLICE.playfairI, serifEtroit: POLICE.serifEtroit, serifTexte: POLICE.serifTexte, nunito6: POLICE.texteLeger, nunito7: POLICE.texte, sacramento: POLICE.sacramento, italiqueFin: POLICE.italiqueFin, playfairL: POLICE.playfairL } as const;
     // Paytone One seulement pour un titre et Nunito 800 pour un texte (fg-002) ; ses polices serif et Inter partout.
     const nomPolice = z.police === "rond" ? (z.type === "titre" ? POLICE.rond : base.police) : z.police === "noir" ? (z.type === "texte" ? POLICE.texteNoir : base.police) : z.police ? POL[z.police] : z.type === "texte" && z.leger ? POLICE.texteLeger : base.police;
     espacementCourant = z.espacement ?? 0;
@@ -759,7 +795,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
     police(ctx, st.police, r.taille);
     const pasL = r.taille * st.pas;
     // La hauteur visible d'une ligne : la capitale (League Gothic 0,74), l'ascendante et la jambe (Great Vibes), Nunito ; mesurée pour Paytone One.
-    const mesuree = [POLICE.rond, POLICE.serif, POLICE.italique, POLICE.sans, POLICE.sansDemi, POLICE.sansGras, POLICE.notes, POLICE.notesGras, POLICE.tiktok, POLICE.anton, POLICE.cond, POLICE.condDemi, POLICE.archivo, POLICE.nunito9, POLICE.barlow, POLICE.barlowGras, POLICE.barlowDemi, POLICE.barlowI, POLICE.barlowGrasI, POLICE.outfit, POLICE.notesI, POLICE.mont, POLICE.montDemi, POLICE.montGras, POLICE.montNoir, POLICE.montMoyen, POLICE.oswald, POLICE.oswaldGras, POLICE.oswaldFin, POLICE.playfair, POLICE.playfairI, POLICE.serifEtroit, POLICE.serifTexte, POLICE.sacramento] as string[];
+    const mesuree = [POLICE.rond, POLICE.serif, POLICE.italique, POLICE.sans, POLICE.sansDemi, POLICE.sansGras, POLICE.notes, POLICE.notesGras, POLICE.tiktok, POLICE.anton, POLICE.cond, POLICE.condDemi, POLICE.archivo, POLICE.nunito9, POLICE.barlow, POLICE.barlowGras, POLICE.barlowDemi, POLICE.barlowI, POLICE.barlowGrasI, POLICE.outfit, POLICE.notesI, POLICE.mont, POLICE.montDemi, POLICE.montGras, POLICE.montNoir, POLICE.montMoyen, POLICE.oswald, POLICE.oswaldGras, POLICE.oswaldFin, POLICE.playfair, POLICE.playfairI, POLICE.serifEtroit, POLICE.serifTexte, POLICE.sacramento, POLICE.italiqueFin, POLICE.playfairL] as string[];
     const capK = mesuree.includes(st.police) ? capitale(ctx, st.police) : z.type === "titre" ? 0.74 : z.type === "script" ? 0.8 : 0.71;
     const bloc = (r.lignes.length - 1) * pasL + r.taille * capK;
     const vertical = z.vertical ?? "centre";
@@ -853,7 +889,14 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
         if (tr) {
           ctx.lineWidth = r.taille * tr;
           ctx.lineJoin = "round";
-          ctx.strokeText(sg.t, sx, ly);
+          if (etirementCourant !== 1) {
+            // le trait suit la même compression que les lettres (fg-020)
+            ctx.save();
+            ctx.translate(sx, ly);
+            ctx.scale(etirementCourant, 1);
+            ctx.strokeText(sg.t, 0, 0);
+            ctx.restore();
+          } else ctx.strokeText(sg.t, sx, ly);
         }
         sx += ctx.measureText(sg.t).width * etirementCourant;
         ctx.font = f0;

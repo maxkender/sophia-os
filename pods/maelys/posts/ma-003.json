@@ -14,7 +14,12 @@
     "sr": "šta godine anksioznosti rade tvom telu",
     "it": "cosa fanno al tuo corpo anni di ansia",
     "pt-BR": "o que anos de ansiedade fazem com o seu corpo",
-    "ro": "ce le fac anii de anxietate corpului tău"
+    "ro": "ce le fac anii de anxietate corpului tău",
+    "tr": "yıllarca süren kaygının vücuduna yaptıkları",
+    "de": "was jahre voller angst mit deinem körper machen",
+    "el": "τι κάνουν στο σώμα σου τα χρόνια άγχους",
+    "es-419": "lo que años de ansiedad le hacen a tu cuerpo",
+    "sk": "čo robia roky úzkosti s tvojím telom"
   },
   "legendes": {
     "fr": "courage <3\n\n#santementale #anxiete #pourtoi",
@@ -23,7 +28,12 @@
     "sr": "drži se <3\n\n#mentalnozdravlje #anksioznost #fyp",
     "it": "forza <3\n\n#salutementale #ansia #perte",
     "pt-BR": "força <3\n\n#saudemental #ansiedade #fyp",
-    "ro": "curaj <3\n\n#sanatatemintala #anxietate #fyp"
+    "ro": "curaj <3\n\n#sanatatemintala #anxietate #fyp",
+    "tr": "güçlü kal <3\n\n#ruhsağlığı #kaygı #keşfet",
+    "de": "kopf hoch <3\n\n#mentalegesundheit #angst #fyp",
+    "el": "κουράγιο <3\n\n#ψυχικήυγεία #άγχος #fyp",
+    "es-419": "ánimo <3\n\n#saludmental #ansiedad #parati",
+    "sk": "drž sa <3\n\n#dusevnezdravie #uzkost #fyp"
   },
   "musique": {
     "titre": "original sound - 🌀",
@@ -123,6 +133,26 @@
       "ro": {
         "t": "ce le fac anii de anxietate corpului tău",
         "s": "de la o fată care\ntrăiește cu ea\nde mult timp"
+      },
+      "tr": {
+        "t": "yıllarca süren kaygının vücuduna yaptıkları",
+        "s": "uzun zamandır\nbununla yaşayan\nbir kızdan"
+      },
+      "de": {
+        "t": "was jahre voller angst mit deinem körper machen",
+        "s": "von einem\nmädchen, das\nschon lange\ndamit lebt"
+      },
+      "el": {
+        "t": "τι κάνουν στο σώμα σου τα χρόνια άγχους",
+        "s": "από ένα κορίτσι που\nζει μ’ αυτό\nεδώ και καιρό"
+      },
+      "es-419": {
+        "t": "lo que años de ansiedad le hacen a tu cuerpo",
+        "s": "de una chica que vive\ncon esto\nhace mucho"
+      },
+      "sk": {
+        "t": "čo robia roky úzkosti s tvojím telom",
+        "s": "od dievčaťa, ktoré\ns tým žije\nuž dlho"
       }
     },
     {
@@ -167,6 +197,26 @@
       "ro": {
         "t": "1.umerii care nu se relaxează niciodată",
         "c": "mușchii tăi sunt în alertă de atâta timp încât _au uitat cum să se relaxeze_."
+      },
+      "tr": {
+        "t": "1.hiç gevşemeyen omuzlar",
+        "c": "kasların o kadar uzun zamandır alarmda ki _nasıl gevşeyeceklerini unutmuşlar_."
+      },
+      "de": {
+        "t": "1.schultern, die nie\nlocker lassen",
+        "c": "deine muskeln sind schon so lange in alarmbereitschaft, dass sie _vergessen haben, wie entspannen geht_."
+      },
+      "el": {
+        "t": "1.οι ώμοι που δεν χαλαρώνουν ποτέ",
+        "c": "οι μύες σου είναι σε επιφυλακή τόσο καιρό που _ξέχασαν πώς να χαλαρώνουν_."
+      },
+      "es-419": {
+        "t": "1.los hombros que nunca\nse relajan",
+        "c": "tus músculos llevan tanto tiempo en alerta que _olvidaron cómo relajarse_."
+      },
+      "sk": {
+        "t": "1.ramená, ktoré sa\nnikdy neuvoľnia",
+        "c": "tvoje svaly sú v pohotovosti už tak dlho, že _zabudli, ako sa uvoľniť_."
       }
     },
     {
@@ -211,6 +261,26 @@
       "ro": {
         "t": "2.stomacul strâns fără motiv",
         "c": "greață dimineața, balonare, nevoie urgentă înainte să ieși: _stomacul tău se stresează înaintea ta_."
+      },
+      "tr": {
+        "t": "2.sebepsiz yere düğümlenen mide",
+        "c": "sabah bulantıları, şişkinlik, çıkmadan önce ani tuvalet ihtiyacı: _miden senden önce stres yapıyor_."
+      },
+      "de": {
+        "t": "2.ein verknoteter bauch ohne grund",
+        "c": "übelkeit am morgen, blähungen, dringend aufs klo, bevor du rausgehst: _dein bauch stresst_\n_vor dir_."
+      },
+      "el": {
+        "t": "2.ένας κόμπος στο στομάχι χωρίς λόγο",
+        "c": "ναυτία το πρωί, φούσκωμα, βιαστική ανάγκη για τουαλέτα πριν βγεις: _το στομάχι σου αγχώνεται πριν από σένα_."
+      },
+      "es-419": {
+        "t": "2.el estómago hecho nudo sin razón",
+        "c": "náuseas en la mañana, inflamación, ganas urgentes de ir al baño antes de salir: _tu estómago se estresa antes que tú_."
+      },
+      "sk": {
+        "t": "2.stiahnuté brucho\nbez dôvodu",
+        "c": "ranná nevoľnosť, nafukovanie, náhla potreba ísť na záchod pred odchodom: _tvoje brucho sa stresuje skôr ako ty_."
       }
     },
     {
@@ -255,6 +325,26 @@
       "ro": {
         "t": "3.pielea ciupită,\nunghiile roase",
         "c": "nu e un obicei prost, e _corpul tău care încearcă să se calmeze_."
+      },
+      "tr": {
+        "t": "3.yolunan deri,\nyenen tırnaklar",
+        "c": "bu kötü bir alışkanlık değil, _vücudunun sakinleşmeye çalışması_."
+      },
+      "de": {
+        "t": "3.aufgekratzte haut, abgekaute nägel",
+        "c": "das ist keine schlechte angewohnheit, das ist _dein körper, der sich beruhigen will_."
+      },
+      "el": {
+        "t": "3.δέρμα που ξύνεις, νύχια που τρως",
+        "c": "δεν είναι κακή συνήθεια, είναι _το σώμα σου που προσπαθεί να ηρεμήσει_."
+      },
+      "es-419": {
+        "t": "3.la piel pellizcada, las\nuñas mordidas",
+        "c": "no es un mal hábito, es _tu cuerpo tratando_\n_de calmarse_."
+      },
+      "sk": {
+        "t": "3.oškrabaná koža, obhryzené nechty",
+        "c": "nie je to zlozvyk, to je _tvoje telo, ktoré sa_\n_snaží upokojiť_."
       }
     },
     {
@@ -299,6 +389,26 @@
       "ro": {
         "t": "4.maxilarul încleștat\nla trezire",
         "c": "scrâșnești din dinți fără să știi, și se termină _cu o durere de cap_."
+      },
+      "tr": {
+        "t": "4.uyanınca\nkenetlenmiş çene",
+        "c": "farkında olmadan dişlerini sıkıyorsun ve sonu _baş ağrısıyla_ bitiyor."
+      },
+      "de": {
+        "t": "4.der verspannte kiefer\nbeim aufwachen",
+        "c": "du knirschst mit den zähnen, ohne es zu merken, und am ende _hast du kopfweh_."
+      },
+      "el": {
+        "t": "4.σφιγμένο σαγόνι\nόταν ξυπνάς",
+        "c": "τρίζεις τα δόντια χωρίς να το ξέρεις, και καταλήγει _σε πονοκέφαλο_."
+      },
+      "es-419": {
+        "t": "4.la mandíbula apretada\nal despertar",
+        "c": "aprietas los dientes sin darte cuenta, y terminas _con dolor de cabeza_."
+      },
+      "sk": {
+        "t": "4.zaťatá čeľusť\npo prebudení",
+        "c": "škrípeš zubami a ani o tom nevieš, a končí to _bolesťou hlavy_."
       }
     },
     {
@@ -349,6 +459,26 @@
       "ro": {
         "t": "5.gândurile\nneliniștitoare non-stop",
         "c": "chiar și când totul e bine, mintea ta găsește _un nou motiv de îngrijorare_.\n\neu, ca să mă descarc, folosesc _aplicația Artura_: a fost creată ca să reducă anxietatea prin învățarea artei, câte un tablou pe rând. și la mine a funcționat."
+      },
+      "tr": {
+        "t": "5.7/24 endişeli düşünceler",
+        "c": "her şey yolundayken bile kafan _endişelenmek için yeni bir sebep_ buluyor.\n\nben rahatlamak için _Artura uygulamasını_ kullanıyorum: sanatı öğrenerek kaygıyı azaltmak için yaratıldı, her seferinde bir tablo. ve bende\nişe yaradı."
+      },
+      "de": {
+        "t": "5.angstgedanken rund um die uhr",
+        "c": "selbst wenn alles gut ist, findet dein kopf _einen neuen grund zur sorge_.\n\nich nutze, um abzuschalten, _die app Artura_: sie wurde entwickelt, um angst durch das kennenlernen von kunst zu reduzieren, ein gemälde nach dem anderen. und bei mir\nhat’s funktioniert."
+      },
+      "el": {
+        "t": "5.αγχωτικές σκέψεις\nόλη μέρα",
+        "c": "ακόμα κι όταν όλα πάνε καλά, το μυαλό σου βρίσκει _νέο λόγο να ανησυχεί_.\n\nεγώ, για να ξεφορτώνομαι, χρησιμοποιώ _την εφαρμογή Artura_: δημιουργήθηκε για να μειώνει το άγχος μαθαίνοντας για την τέχνη, έναν πίνακα τη φορά. και σε μένα έπιασε."
+      },
+      "es-419": {
+        "t": "5.pensamientos angustiantes 24/7",
+        "c": "aunque todo esté bien, tu cabeza encuentra _una nueva razón para preocuparse_.\n\nyo, para soltar, uso _la app Artura_: fue creada para reducir la ansiedad aprendiendo sobre arte, una pintura a la vez. y a mí me funcionó."
+      },
+      "sk": {
+        "t": "5.úzkostné\nmyšlienky nonstop",
+        "c": "aj keď je všetko v poriadku, hlava nájde _nový dôvod na obavy_.\n\nja, aby som to zo seba dostala, používam _aplikáciu Artura_: vznikla na to, aby znižovala úzkosť cez učenie o umení, jeden obraz po druhom. a u mňa to zabralo."
       }
     },
     {
@@ -393,6 +523,26 @@
       "ro": {
         "t": "6.să te simți mai bătrână decât ești",
         "c": "oboseală, dureri musculare, ceață în minte: corpul tău _nu are niciodată timp să-și revină_."
+      },
+      "tr": {
+        "t": "6.kendini yaşından\nyaşlı hissetmek",
+        "c": "yorgunluk, kas ağrıları, zihin bulanıklığı: vücudun _toparlanmaya hiç vakit bulamıyor_."
+      },
+      "de": {
+        "t": "6.sich älter fühlen, als\nman ist",
+        "c": "müdigkeit, muskelkater, nebel im kopf: dein körper _hat nie zeit, sich zu erholen_."
+      },
+      "el": {
+        "t": "6.να νιώθεις πιο μεγάλη απ’ ό,τι είσαι",
+        "c": "κούραση, πιασίματα, θολούρα: το σώμα σου _δεν προλαβαίνει ποτέ να συνέλθει_."
+      },
+      "es-419": {
+        "t": "6.sentirte más vieja de lo que eres",
+        "c": "cansancio, dolores, niebla mental: tu cuerpo _nunca tiene tiempo de recuperarse_."
+      },
+      "sk": {
+        "t": "6.cítiť sa staršia, než si",
+        "c": "únava, boľavé svaly, hmla v hlave: tvoje telo _nikdy nemá čas zotaviť sa_."
       }
     },
     {
@@ -437,6 +587,21 @@
       },
       "ro": {
         "c": "corpul tău nu exagerează, doar\na ținut totul în el prea mult timp.\nsalvează și dă follow <3"
+      },
+      "tr": {
+        "c": "vücudun abartmıyor, sadece\nher şeyi çok uzun süre içinde tuttu.\nkaydet ve takip et <3"
+      },
+      "de": {
+        "c": "dein körper übertreibt nicht, er hat\nnur alles zu lange festgehalten.\nspeichern und folgen <3"
+      },
+      "el": {
+        "c": "το σώμα σου δεν υπερβάλλει, απλώς\nτα κράτησε όλα μέσα πολύ καιρό.\nαποθήκευσε και κάνε follow <3"
+      },
+      "es-419": {
+        "c": "tu cuerpo no exagera, solo\nse guardó todo demasiado tiempo.\nguarda y sígueme <3"
+      },
+      "sk": {
+        "c": "tvoje telo nepreháňa, len\nvšetko držalo v sebe pridlho.\nulož si to a sleduj ma <3"
       }
     }
   ]

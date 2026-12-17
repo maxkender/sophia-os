@@ -16,7 +16,18 @@
   "nl": "10/10 skills om te leren als je je snel verveelt",
   "pt-BR": "habilidades 10/10 pra aprender se você se entedia fácil",
   "sv": "10/10 färdigheter att lära sig om du har lätt för att bli uttråkad",
-  "sr": "10/10 veštine ako ti brzo dosadi"
+  "sr": "10/10 veštine ako ti brzo dosadi",
+  "bg": "10/10 умения, ако ти омръзва лесно",
+  "cs": "10/10 dovedností, když tě všechno rychle omrzí",
+  "el": "10/10 δεξιότητες αν βαριέσαι εύκολα",
+  "es-419": "10/10 habilidades si te aburres fácil",
+  "fi": "10/10 taitoa, jos kyllästyt helposti",
+  "fr": "10/10 compétences si tu t'ennuies vite",
+  "hr": "10/10 vještina ako ti brzo dosadi",
+  "lt": "10/10 įgūdžių, jei greitai nusibosta",
+  "lv": "10/10 prasmes, ja tev ātri apnīk",
+  "pl": "10/10 umiejętności, jeśli szybko się nudzisz",
+  "sk": "10/10 zručností, keď ťa všetko rýchlo omrzí"
  },
  "legendes": {
   "en": "#niche #skills #selfimprovement #lockedin",
@@ -27,7 +38,18 @@
   "nl": "#skills #zelfontwikkeling #leren #hobbys",
   "pt-BR": "#habilidades #autodesenvolvimento #aprender #hobbies",
   "sv": "#färdigheter #självutveckling #lärande #hobby",
-  "sr": "#veštine #samorazvoj #učenje #hobiji"
+  "sr": "#veštine #samorazvoj #učenje #hobiji",
+  "bg": "#ниша #умения #развитие #учене",
+  "cs": "#nika #dovednosti #seberozvoj #učení",
+  "el": "#niche #δεξιότητες #αυτοβελτίωση #μάθηση",
+  "es-419": "#nicho #habilidades #superación #aprender",
+  "fi": "#niche #taidot #itsensäkehittäminen #oppiminen",
+  "fr": "#niche #compétences #développementpersonnel #apprendre",
+  "hr": "#niša #vještine #samorazvoj #učenje",
+  "lt": "#niša #įgūdžiai #saviugda #mokymasis",
+  "lv": "#niša #prasmes #pašattīstība #mācības",
+  "pl": "#nisza #umiejętności #rozwój #nauka",
+  "sk": "#nika #zručnosti #sebarozvoj #učenie"
  },
  "musique": {
   "titre": "original sound - mel - mel",
@@ -81,6 +103,61 @@
     "titre": "10/10 veštine ako ti brzo dosadi",
     "image": "images/cerveau-40.jpg",
     "legende": "(svaka za jedno veče)"
+   },
+   "bg": {
+    "titre": "10/10 умения, ако ти омръзва лесно",
+    "image": "images/cerveau-08.jpg",
+    "legende": "(по една вечер всяко)"
+   },
+   "cs": {
+    "titre": "10/10 dovedností, když tě všechno rychle omrzí",
+    "image": "images/cerveau-09.jpg",
+    "legende": "(na každou jeden večer)"
+   },
+   "el": {
+    "titre": "10/10 δεξιότητες αν βαριέσαι εύκολα",
+    "image": "images/cerveau-10.jpg",
+    "legende": "(ένα βράδυ η καθεμία)"
+   },
+   "es-419": {
+    "titre": "10/10 habilidades si te aburres fácil",
+    "image": "images/cerveau-11.jpg",
+    "legende": "(una noche cada una)"
+   },
+   "fi": {
+    "titre": "10/10 taitoa, jos kyllästyt helposti",
+    "image": "images/cerveau-12.jpg",
+    "legende": "(yksi ilta kuhunkin)"
+   },
+   "fr": {
+    "titre": "10/10 compétences si tu t'ennuies vite",
+    "image": "images/cerveau-13.jpg",
+    "legende": "(une soirée chacune)"
+   },
+   "hr": {
+    "titre": "10/10 vještina ako ti brzo dosadi",
+    "image": "images/cerveau-14.jpg",
+    "legende": "(jedna večer za svaku)"
+   },
+   "lt": {
+    "titre": "10/10 įgūdžių, jei greitai nusibosta",
+    "image": "images/cerveau-15.jpg",
+    "legende": "(po vieną vakarą)"
+   },
+   "lv": {
+    "titre": "10/10 prasmes, ja tev ātri apnīk",
+    "image": "images/cerveau-16.jpg",
+    "legende": "(katrai viens vakars)"
+   },
+   "pl": {
+    "titre": "10/10 umiejętności, jeśli szybko się nudzisz",
+    "image": "images/cerveau-17.jpg",
+    "legende": "(jeden wieczór na każdą)"
+   },
+   "sk": {
+    "titre": "10/10 zručností, keď ťa všetko rýchlo omrzí",
+    "image": "images/cerveau-18.jpg",
+    "legende": "(na každú jeden večer)"
    }
   },
   {
@@ -129,6 +206,61 @@
     "titre": "Pet čvorova",
     "texte": "osmica, pramčani čvor, vezni uzao, ravni čvor, mrežni čvor. jedno veče s komadom konopca i koristićeš ih celog života",
     "image": "images/objets/corde-noeud.png"
+   },
+   "bg": {
+    "titre": "Пет възела",
+    "texte": "осморка, булин, рибарски, плосък и шкотов възел. една вечер с парче въже и ги ползваш цял живот",
+    "image": "images/objets/corde-noeud.png"
+   },
+   "cs": {
+    "titre": "Pět uzlů",
+    "texte": "osmičkový, lodní smyčka, lodní úvaz, ambulantní a škotový uzel. jeden večer s kusem lana a budeš je používat celý život",
+    "image": "images/objets/corde-noeud.png"
+   },
+   "el": {
+    "titre": "Πέντε κόμποι",
+    "texte": "οχτάρι, μπολίνι, ψαλιδιά, σταυρόκομπος και σκοτσάδα. ένα βράδυ με ένα κομμάτι σχοινί και τους χρησιμοποιείς για πάντα",
+    "image": "images/objets/corde-noeud.png"
+   },
+   "es-419": {
+    "titre": "Cinco nudos",
+    "texte": "ocho, as de guía, ballestrinque, nudo llano y vuelta de escota. una noche con un pedazo de cuerda y los usas toda la vida",
+    "image": "images/objets/corde-noeud.png"
+   },
+   "fi": {
+    "titre": "Viisi solmua",
+    "texte": "kahdeksikko, paalusolmu, siansorkka, merimiessolmu ja jalussolmu. yksi ilta narunpätkän kanssa, niin käytät niitä koko ikäsi",
+    "image": "images/objets/corde-noeud.png"
+   },
+   "fr": {
+    "titre": "Cinq nœuds",
+    "texte": "nœud en huit, de chaise, cabestan, plat et d'écoute. une soirée avec un bout de corde et tu t'en serviras toute ta vie",
+    "image": "images/objets/corde-noeud.png"
+   },
+   "hr": {
+    "titre": "Pet čvorova",
+    "texte": "osmica, pašnjak, vezni uzao, ravni čvor i škotni čvor. jedna večer s komadom užeta i koristiš ih cijeli život",
+    "image": "images/objets/corde-noeud.png"
+   },
+   "lt": {
+    "titre": "Penki mazgai",
+    "texte": "aštuoniukė, bulinas, stabdomasis, plokščiasis ir škoto mazgas. vienas vakaras su virvės gabalu, ir naudosi juos visą gyvenimą",
+    "image": "images/objets/corde-noeud.png"
+   },
+   "lv": {
+    "titre": "Pieci mezgli",
+    "texte": "astotnieks, bulinis, stabmezgls, taisnais mezgls un šķota mezgls. viens vakars ar virves gabalu, un tos lietosi visu mūžu",
+    "image": "images/objets/corde-noeud.png"
+   },
+   "pl": {
+    "titre": "Pięć węzłów",
+    "texte": "ósemka, ratowniczy, wyblinka, płaski i szotowy. jeden wieczór z kawałkiem liny i będziesz ich używać całe życie",
+    "image": "images/objets/corde-noeud.png"
+   },
+   "sk": {
+    "titre": "Päť uzlov",
+    "texte": "osmičkový, lodná slučka, lodný úväz, ambulantný a škotový uzol. jeden večer s kúskom lana a budeš ich používať celý život",
+    "image": "images/objets/corde-noeud.png"
    }
   },
   {
@@ -176,6 +308,61 @@
    "sr": {
     "titre": "Jedan trik sa kartama",
     "texte": "počni od mešanja na preskok. zanimljivost: matematičari su pokazali da je sedam takvih mešanja dovoljno da se špil zaista izmeša",
+    "image": "images/objets/cartes.png"
+   },
+   "bg": {
+    "titre": "Един фокус с карти",
+    "texte": "започни с разбъркването „рифъл“. интересен факт: математици показват, че седем такива разбърквания стигат, за да се смеси добре едно тесте",
+    "image": "images/objets/cartes.png"
+   },
+   "cs": {
+    "titre": "Jeden karetní trik",
+    "texte": "začni s riffle mícháním. zajímavost: matematici ukázali, že sedm takových zamíchání stačí, aby byl balíček pořádně promíchaný",
+    "image": "images/objets/cartes.png"
+   },
+   "el": {
+    "titre": "Ένα κόλπο με τράπουλα",
+    "texte": "ξεκίνα με το ανακάτεμα riffle. ενδιαφέρον: μαθηματικοί έδειξαν ότι επτά τέτοια ανακατέματα αρκούν για να ανακατευτεί σωστά μια τράπουλα",
+    "image": "images/objets/cartes.png"
+   },
+   "es-419": {
+    "titre": "Un truco de cartas",
+    "texte": "empieza con la mezcla americana. dato curioso: unos matemáticos demostraron que siete de esas mezclas bastan para revolver bien una baraja",
+    "image": "images/objets/cartes.png"
+   },
+   "fi": {
+    "titre": "Yksi korttitemppu",
+    "texte": "aloita lomitussekoituksesta. hauska fakta: matemaatikot osoittivat, että seitsemän lomitusta riittää sekoittamaan pakan kunnolla",
+    "image": "images/objets/cartes.png"
+   },
+   "fr": {
+    "titre": "Un tour de cartes",
+    "texte": "commence par le mélange à l'américaine. fun fact : des mathématiciens ont montré que sept mélanges de ce type suffisent à bien mélanger un jeu",
+    "image": "images/objets/cartes.png"
+   },
+   "hr": {
+    "titre": "Jedan trik s kartama",
+    "texte": "počni s riffle miješanjem. zanimljivost: matematičari su pokazali da je sedam takvih miješanja dovoljno da se špil dobro izmiješa",
+    "image": "images/objets/cartes.png"
+   },
+   "lt": {
+    "titre": "Vienas kortų triukas",
+    "texte": "pradėk nuo riffle maišymo. įdomu: matematikai parodė, kad septynių tokių maišymų pakanka gerai sumaišyti kaladę",
+    "image": "images/objets/cartes.png"
+   },
+   "lv": {
+    "titre": "Viens kāršu triks",
+    "texte": "sāc ar riffle jaukšanu. interesanti: matemātiķi parādīja, ka pietiek ar septiņām šādām jaukšanām, lai kava būtu kārtīgi sajaukta",
+    "image": "images/objets/cartes.png"
+   },
+   "pl": {
+    "titre": "Jedna sztuczka z kartami",
+    "texte": "zacznij od tasowania riffle. ciekawostka: matematycy pokazali, że siedem takich tasowań wystarcza, by porządnie wymieszać talię",
+    "image": "images/objets/cartes.png"
+   },
+   "sk": {
+    "titre": "Jeden kartový trik",
+    "texte": "začni s riffle miešaním. zaujímavosť: matematici ukázali, že sedem takých zamiešaní stačí, aby bol balíček poriadne premiešaný",
     "image": "images/objets/cartes.png"
    }
   },
@@ -226,6 +413,61 @@
     "titre": "Jedna lekcija dnevno na Sophiji",
     "texte": "10 minuta, lekcija koju je napisao pravi profesor, pa kviz da ostane u glavi. svaki dan nova tema",
     "telephone": "cours"
+   },
+   "bg": {
+    "titre": "Един урок на ден в Sophia",
+    "texte": "10 минути, урок, написан от истински професор, после куиз, за да остане. всеки ден нова тема",
+    "telephone": "cours"
+   },
+   "cs": {
+    "titre": "Jedna lekce denně v Sophii",
+    "texte": "10 minut, lekce od skutečného profesora a pak kvíz, aby to zůstalo. každý den nové téma",
+    "telephone": "cours"
+   },
+   "el": {
+    "titre": "Ένα μάθημα τη μέρα στη Sophia",
+    "texte": "10 λεπτά, ένα μάθημα γραμμένο από αληθινό καθηγητή, μετά ένα κουίζ για να μείνει. κάθε μέρα νέο θέμα",
+    "telephone": "cours"
+   },
+   "es-419": {
+    "titre": "Una lección al día en Sophia",
+    "texte": "10 minutos, una lección escrita por un profesor de verdad y luego un quiz para que se quede. un tema nuevo cada día",
+    "telephone": "cours"
+   },
+   "fi": {
+    "titre": "Yksi oppitunti päivässä Sophiassa",
+    "texte": "10 minuuttia, oikean professorin kirjoittama oppitunti ja sitten visa, jotta se jää mieleen. joka päivä uusi aihe",
+    "telephone": "cours"
+   },
+   "fr": {
+    "titre": "Une leçon par jour sur Sophia",
+    "texte": "10 minutes, une leçon écrite par un vrai professeur, puis un quiz pour que ça reste. un nouveau sujet chaque jour",
+    "telephone": "cours"
+   },
+   "hr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "10 minuta, lekcija koju je napisao pravi profesor, pa kviz da ostane. svaki dan nova tema",
+    "telephone": "cours"
+   },
+   "lt": {
+    "titre": "Viena pamoka per dieną su Sophia",
+    "texte": "10 minučių, tikro profesoriaus parašyta pamoka, tada viktorina, kad įsimintų. kasdien nauja tema",
+    "telephone": "cours"
+   },
+   "lv": {
+    "titre": "Viena nodarbība dienā ar Sophia",
+    "texte": "10 minūtes, īsta profesora rakstīta nodarbība, tad tests, lai paliek prātā. katru dienu jauna tēma",
+    "telephone": "cours"
+   },
+   "pl": {
+    "titre": "Jedna lekcja dziennie w Sophii",
+    "texte": "10 minut, lekcja napisana przez prawdziwego profesora, potem quiz, żeby zostało. codziennie nowy temat",
+    "telephone": "cours"
+   },
+   "sk": {
+    "titre": "Jedna lekcia denne v Sophii",
+    "texte": "10 minút, lekcia od skutočného profesora a potom kvíz, aby to ostalo. každý deň nová téma",
+    "telephone": "cours"
    }
   },
   {
@@ -274,6 +516,61 @@
     "titre": "Šahovski problemi",
     "texte": "jedan problem dnevno. jaki igrači uglavnom prepoznaju obrasce koje su već videli, pa je svaki problem jedan sačuvan obrazac",
     "image": "images/echiquier.jpg"
+   },
+   "bg": {
+    "titre": "Шахматни задачи",
+    "texte": "по една задача на ден. силните играчи най-вече разпознават модели, които са виждали, така че всяка задача е запазен модел",
+    "image": "images/echiquier.jpg"
+   },
+   "cs": {
+    "titre": "Šachové úlohy",
+    "texte": "jedna úloha denně. silní hráči hlavně poznávají vzory, které už viděli, takže každá úloha je uložený vzor",
+    "image": "images/echiquier.jpg"
+   },
+   "el": {
+    "titre": "Γρίφοι σκακιού",
+    "texte": "ένας γρίφος τη μέρα. οι δυνατοί παίκτες κυρίως αναγνωρίζουν μοτίβα που έχουν ξαναδεί, οπότε κάθε γρίφος είναι ένα μοτίβο που κρατάς",
+    "image": "images/echiquier.jpg"
+   },
+   "es-419": {
+    "titre": "Problemas de ajedrez",
+    "texte": "un problema al día. los jugadores fuertes sobre todo reconocen patrones que ya vieron, así que cada problema es un patrón guardado",
+    "image": "images/echiquier.jpg"
+   },
+   "fi": {
+    "titre": "Shakkitehtävät",
+    "texte": "yksi tehtävä päivässä. vahvat pelaajat lähinnä tunnistavat kuvioita, jotka ovat nähneet ennen, joten jokainen tehtävä on tallennettu kuvio",
+    "image": "images/echiquier.jpg"
+   },
+   "fr": {
+    "titre": "Problèmes d'échecs",
+    "texte": "un problème par jour. les bons joueurs reconnaissent surtout des schémas déjà vus, donc chaque problème est un schéma de plus en mémoire",
+    "image": "images/echiquier.jpg"
+   },
+   "hr": {
+    "titre": "Šahovski problemi",
+    "texte": "jedan problem dnevno. jaki igrači uglavnom prepoznaju obrasce koje su već vidjeli, pa je svaki problem spremljen obrazac",
+    "image": "images/echiquier.jpg"
+   },
+   "lt": {
+    "titre": "Šachmatų uždaviniai",
+    "texte": "po vieną uždavinį per dieną. stiprūs žaidėjai daugiausia atpažįsta jau matytus šablonus, tad kiekvienas uždavinys yra išsaugotas šablonas",
+    "image": "images/echiquier.jpg"
+   },
+   "lv": {
+    "titre": "Šaha uzdevumi",
+    "texte": "viens uzdevums dienā. spēcīgi spēlētāji galvenokārt atpazīst jau redzētus rakstus, tāpēc katrs uzdevums ir saglabāts raksts",
+    "image": "images/echiquier.jpg"
+   },
+   "pl": {
+    "titre": "Zadania szachowe",
+    "texte": "jedno zadanie dziennie. silni gracze głównie rozpoznają wzorce, które już widzieli, więc każde zadanie to zapisany wzorzec",
+    "image": "images/echiquier.jpg"
+   },
+   "sk": {
+    "titre": "Šachové úlohy",
+    "texte": "jedna úloha denne. silní hráči hlavne spoznávajú vzory, ktoré už videli, takže každá úloha je uložený vzor",
+    "image": "images/echiquier.jpg"
    }
   },
   {
@@ -321,6 +618,61 @@
    "sr": {
     "titre": "Otvaranje brava",
     "texte": "samo na bravama koje su tvoje. obična cilindar brava ti za sat vremena nauči više o mehanici nego većina videa",
+    "image": "images/objets/cadenas.png"
+   },
+   "bg": {
+    "titre": "Отключване на брави",
+    "texte": "само на твои брави. една обикновена цилиндрова брава те учи на повече механика за час, отколкото повечето видеа",
+    "image": "images/objets/cadenas.png"
+   },
+   "cs": {
+    "titre": "Otevírání zámků",
+    "texte": "jen u zámků, které vlastníš. obyčejná cylindrická vložka tě za hodinu naučí víc o mechanice než většina videí",
+    "image": "images/objets/cadenas.png"
+   },
+   "el": {
+    "titre": "Άνοιγμα κλειδαριών",
+    "texte": "μόνο σε κλειδαριές που σου ανήκουν. μια απλή κλειδαριά με πείρους σε μαθαίνει περισσότερη μηχανική σε μία ώρα απ' ό,τι τα περισσότερα βίντεο",
+    "image": "images/objets/cadenas.png"
+   },
+   "es-419": {
+    "titre": "Abrir cerraduras",
+    "texte": "solo cerraduras tuyas. una cerradura de pines básica te enseña más mecánica en una hora que la mayoría de los videos",
+    "image": "images/objets/cadenas.png"
+   },
+   "fi": {
+    "titre": "Tiirikointi",
+    "texte": "vain omiin lukkoihin. tavallinen sylinterilukko opettaa tunnissa enemmän mekaniikasta kuin useimmat videot",
+    "image": "images/objets/cadenas.png"
+   },
+   "fr": {
+    "titre": "Le crochetage",
+    "texte": "seulement sur tes propres serrures. une serrure à goupilles basique t'apprend plus de mécanique en une heure que la plupart des vidéos",
+    "image": "images/objets/cadenas.png"
+   },
+   "hr": {
+    "titre": "Otvaranje brava",
+    "texte": "samo na tvojim bravama. obična cilindrična brava nauči te više mehanike u sat vremena nego većina videa",
+    "image": "images/objets/cadenas.png"
+   },
+   "lt": {
+    "titre": "Spynų atrakinimas",
+    "texte": "tik savo spynų. paprasta cilindrinė spyna per valandą išmoko daugiau mechanikos nei dauguma vaizdo įrašų",
+    "image": "images/objets/cadenas.png"
+   },
+   "lv": {
+    "titre": "Slēdzeņu atmūķēšana",
+    "texte": "tikai savām slēdzenēm. vienkārša cilindra slēdzene stundā iemāca vairāk mehānikas nekā vairums video",
+    "image": "images/objets/cadenas.png"
+   },
+   "pl": {
+    "titre": "Otwieranie zamków",
+    "texte": "tylko w zamkach, które są twoje. zwykła wkładka bębenkowa nauczy cię w godzinę więcej mechaniki niż większość filmików",
+    "image": "images/objets/cadenas.png"
+   },
+   "sk": {
+    "titre": "Otváranie zámkov",
+    "texte": "len pri zámkoch, ktoré vlastníš. obyčajná cylindrická vložka ťa za hodinu naučí viac o mechanike než väčšina videí",
     "image": "images/objets/cadenas.png"
    }
   }

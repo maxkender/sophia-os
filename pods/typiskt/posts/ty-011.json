@@ -1,0 +1,482 @@
+{
+ "id": "ty-011",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@typisktadhd/photo/7489878006278655254",
+  "vues": 124100,
+  "publie_le": "2025-04-05",
+  "accroche": "5 sätt ADHD påverkar vänskap"
+ },
+ "titre": {
+  "sv": "5 sätt ADHD påverkar vänskap",
+  "en": "5 ways ADHD affects friendships",
+  "hu": "5 mód, ahogy az ADHD hat a barátságra",
+  "tr": "5 şekilde DEHB arkadaşlığı etkiler",
+  "sr": "5 načina na koje ADHD utiče na prijateljstva",
+  "it": "5 modi in cui ADHD influisce sulle amicizie",
+  "pt-BR": "5 formas como o TDAH afeta amizades"
+ },
+ "legendes": {
+  "sv": "Brukar du också göra dessa grejer? 🤔💭 #adhd #adhdcheck #adhdsvenska #fyp",
+  "en": "Do you do these things too? 🤔💭 #adhd #adhdcheck #adhdtiktok #fyp",
+  "hu": "Te is szoktad ezeket csinálni? 🤔💭 #adhd #adhdcheck #fyp #magyar",
+  "tr": "Sen de bunları yapıyor musun? 🤔💭 #dehb #adhd #keşfet #fyp",
+  "sr": "Da li i ti radiš ove stvari? 🤔💭 #adhd #adhdcheck #fyp #srbija",
+  "it": "Anche tu fai queste cose? 🤔💭 #adhd #adhdcheck #perte #fyp",
+  "pt-BR": "Você também faz essas coisas? 🤔💭 #tdah #adhd #fyp #paravoce"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7296627417131633441"
+ },
+ "notes": "Son post du 05/04/2025 (124 k) : couverture en trois blocs (« 5 sätt », son « ADHD » manuscrit gardé sauf tr « DEHB », pt-BR « TDAH », « påverkar vänskap »), 5 points. Sa slide bleue « Om du vill veta mer… Finns i vår bio! » devient la slide Artura, sur sa slide bleue du pilote (7490121166485589270, slide 7, même modèle).",
+ "images": {
+  "images/source/7489878006278655254/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7489878006278655254",
+   "slide": 1
+  },
+  "images/source/7489878006278655254/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7489878006278655254",
+   "slide": 2
+  },
+  "images/source/7489878006278655254/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7489878006278655254",
+   "slide": 3
+  },
+  "images/source/7489878006278655254/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7489878006278655254",
+   "slide": 4
+  },
+  "images/source/7489878006278655254/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7489878006278655254",
+   "slide": 5
+  },
+  "images/source/7489878006278655254/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7489878006278655254",
+   "slide": 6
+  },
+  "images/source/7490121166485589270/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7490121166485589270",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7489878006278655254/1.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 150.7,
+     "pas": 150,
+     "couleur": "#6a969e",
+     "cx": 541,
+     "largeur": 1040,
+     "base": 239,
+     "ancre": "haut",
+     "min": 100,
+     "max": 275,
+     "zone": [
+      30,
+      115,
+      1020,
+      140
+     ]
+    },
+    {
+     "id": "m",
+     "taille": 170,
+     "pas": 170,
+     "couleur": "#6a959c",
+     "cx": 539,
+     "largeur": 980,
+     "base": 450,
+     "ancre": "haut",
+     "min": 280,
+     "max": 490,
+     "zone": [
+      310,
+      287,
+      460,
+      178
+     ],
+     "police": "main",
+     "garder": "ADHD"
+    },
+    {
+     "id": "b",
+     "taille": 119.6,
+     "pas": 120,
+     "couleur": "#6c969e",
+     "cx": 547,
+     "largeur": 1040,
+     "base": 609,
+     "ancre": "haut",
+     "min": 490,
+     "max": 690,
+     "zone": [
+      30,
+      505,
+      1020,
+      145
+     ]
+    }
+   ],
+   "sv": {
+    "t": "5 sätt",
+    "m": "ADHD",
+    "b": "påverkar vänskap"
+   },
+   "en": {
+    "t": "5 ways",
+    "m": "ADHD",
+    "b": "affects friendships"
+   },
+   "hu": {
+    "t": "5 mód, ahogy az",
+    "m": "ADHD",
+    "b": "hat a barátságra"
+   },
+   "tr": {
+    "t": "5 şekilde",
+    "m": "DEHB",
+    "b": "arkadaşlığı etkiler"
+   },
+   "sr": {
+    "t": "5 načina na koje",
+    "m": "ADHD",
+    "b": "utiče na prijateljstva"
+   },
+   "it": {
+    "t": "5 modi in cui",
+    "m": "ADHD",
+    "b": "influisce sulle amicizie"
+   },
+   "pt-BR": {
+    "t": "5 formas como o",
+    "m": "TDAH",
+    "b": "afeta amizades"
+   }
+  },
+  {
+   "image": "images/source/7489878006278655254/2.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 102,
+     "couleur": "#fdfcf6",
+     "cx": 540,
+     "largeur": 940,
+     "base": 292,
+     "ancre": "haut",
+     "min": 150,
+     "max": 693,
+     "zone": [
+      40,
+      226,
+      1000,
+      398
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Ibland har du jättemycket energi när du pratar och andra gånger orkar du inte ens prata."
+   },
+   "en": {
+    "t": "Sometimes you have tons of energy when you talk, and other times you can't even bring yourself to speak."
+   },
+   "hu": {
+    "t": "Néha rengeteg energiád van, amikor beszélsz, máskor meg még megszólalni sincs erőd."
+   },
+   "tr": {
+    "t": "Bazen konuşurken enerjin tavan yapıyor, bazen de konuşacak gücün bile olmuyor."
+   },
+   "sr": {
+    "t": "Nekad imaš gomilu energije dok pričaš, a nekad nemaš snage ni da progovoriš."
+   },
+   "it": {
+    "t": "A volte hai tantissima energia quando parli, altre volte non hai nemmeno la forza di parlare."
+   },
+   "pt-BR": {
+    "t": "Às vezes você tem muita energia quando fala, e outras vezes não tem nem forças pra falar."
+   }
+  },
+  {
+   "image": "images/source/7489878006278655254/3.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 102,
+     "couleur": "#fdfcf6",
+     "cx": 540,
+     "largeur": 985,
+     "base": 316,
+     "ancre": "haut",
+     "min": 150,
+     "max": 688,
+     "zone": [
+      30,
+      250,
+      1020,
+      297
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Du avbryter i samtal utan att vilja det – för att du är rädd att glömma vad du tänkte."
+   },
+   "en": {
+    "t": "You interrupt conversations without meaning to – because you're afraid of forgetting what you were thinking."
+   },
+   "hu": {
+    "t": "Közbevágsz a beszélgetésekben, pedig nem akarsz – mert félsz, hogy elfelejted, mire gondoltál."
+   },
+   "tr": {
+    "t": "İstemeden sohbetlerde araya giriyorsun – çünkü ne düşündüğünü unutmaktan korkuyorsun."
+   },
+   "sr": {
+    "t": "Prekidaš druge u razgovoru i kad ne želiš – jer se plašiš da ćeš zaboraviti šta ti je bilo na umu."
+   },
+   "it": {
+    "t": "Interrompi nelle conversazioni senza volerlo – perché hai paura di dimenticare cosa pensavi."
+   },
+   "pt-BR": {
+    "t": "Você interrompe as conversas sem querer – porque tem medo de esquecer o que estava pensando."
+   }
+  },
+  {
+   "image": "images/source/7489878006278655254/4.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 102,
+     "couleur": "#fdfcf6",
+     "cx": 540,
+     "largeur": 980,
+     "base": 316,
+     "ancre": "haut",
+     "min": 150,
+     "max": 677,
+     "zone": [
+      40,
+      250,
+      1000,
+      297
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Du vill höra av dig – men glömmer, fast du tänkt på personen hela veckan."
+   },
+   "en": {
+    "t": "You want to get in touch – but forget, even though you've thought about the person all week."
+   },
+   "hu": {
+    "t": "Szeretnél jelentkezni – de elfelejted, pedig egész héten rá gondoltál."
+   },
+   "tr": {
+    "t": "Haber vermek istiyorsun – ama unutuyorsun, oysa bütün hafta o kişiyi düşündün."
+   },
+   "sr": {
+    "t": "Želiš da se javiš – ali zaboraviš, iako ti je ta osoba celu nedelju bila u mislima."
+   },
+   "it": {
+    "t": "Vuoi farti sentire – ma te ne dimentichi, anche se ci hai pensato tutta la settimana."
+   },
+   "pt-BR": {
+    "t": "Você quer dar notícias – mas esquece, mesmo tendo pensado na pessoa a semana toda."
+   }
+  },
+  {
+   "image": "images/source/7489878006278655254/5.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 102,
+     "couleur": "#fdfcf6",
+     "cx": 540,
+     "largeur": 980,
+     "base": 316,
+     "ancre": "haut",
+     "min": 150,
+     "max": 715,
+     "zone": [
+      40,
+      248,
+      1000,
+      402
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Du har svårt med småsnack ibland – men kan prata i timmar om det som känns viktigt på riktigt."
+   },
+   "en": {
+    "t": "Small talk is sometimes hard for you – but you can talk for hours about things that truly matter."
+   },
+   "hu": {
+    "t": "Néha nehezen megy a csevegés – de órákig tudsz beszélni arról, ami igazán fontos."
+   },
+   "tr": {
+    "t": "Bazen havadan sudan konuşmak zor geliyor – ama önemli şeyler hakkında saatlerce konuşabiliyorsun."
+   },
+   "sr": {
+    "t": "Ćaskanje ti ponekad teško ide – ali satima možeš da pričaš o onome što je stvarno važno."
+   },
+   "it": {
+    "t": "A volte fai fatica con le chiacchiere – ma puoi parlare per ore di ciò che conta davvero."
+   },
+   "pt-BR": {
+    "t": "Às vezes papo furado é difícil pra você – mas você fala por horas sobre o que realmente importa."
+   }
+  },
+  {
+   "image": "images/source/7489878006278655254/6.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 102,
+     "couleur": "#fdfcf6",
+     "cx": 540,
+     "largeur": 980,
+     "base": 316,
+     "ancre": "haut",
+     "min": 150,
+     "max": 736,
+     "zone": [
+      40,
+      250,
+      1000,
+      385
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Du avbokar i sista minuten, inte för att du inte vill ses – utan för att hjärnan är överfull."
+   },
+   "en": {
+    "t": "You cancel at the last minute, not because you don't want to meet up – but because your brain is overloaded."
+   },
+   "hu": {
+    "t": "Az utolsó percben lemondod, nem azért, mert nem akarsz találkozni – hanem mert túlterhelt az agyad."
+   },
+   "tr": {
+    "t": "Son dakikada iptal ediyorsun; görüşmek istemediğin için değil – beynin aşırı dolu olduğu için."
+   },
+   "sr": {
+    "t": "Otkažeš u poslednjem trenutku, ne zato što ne želiš da se vidite – nego zato što ti je mozak prepun."
+   },
+   "it": {
+    "t": "Disdici all'ultimo minuto, non perché non ti va di uscire – ma perché hai il cervello sovraccarico."
+   },
+   "pt-BR": {
+    "t": "Você cancela em cima da hora, não porque não quer encontrar a pessoa – mas porque o cérebro está sobrecarregado."
+   }
+  },
+  {
+   "image": "images/source/7490121166485589270/7.jpg",
+   "app": true,
+   "effacer": [
+    [
+     300,
+     676,
+     540,
+     84
+    ],
+    [
+     118,
+     798,
+     190,
+     84
+    ]
+   ],
+   "logo": {
+    "x": 96,
+    "y": 880,
+    "taille": 210
+   },
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 109,
+     "pas": 130,
+     "couleur": "#f8fdfe",
+     "cx": 555,
+     "largeur": 1000,
+     "base": 263,
+     "ancre": "haut",
+     "min": 100,
+     "max": 330,
+     "souligne": [
+      4,
+      10
+     ],
+     "zone": [
+      50,
+      168,
+      1010,
+      118
+     ]
+    },
+    {
+     "id": "x",
+     "taille": 76,
+     "pas": 105,
+     "couleur": "#f8fdfe",
+     "accent": "#3db3fe",
+     "cx": 551,
+     "largeur": 940,
+     "base": 412,
+     "ancre": "haut",
+     "min": 330,
+     "max": 800,
+     "zone": [
+      60,
+      340,
+      980,
+      300
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Det som hjälpte mig",
+    "x": "Att lära mig om *konst* hjälpte\nmig att minska min *ångest*.\nJag använder appen *Artura*:\nvarje dag en målning\noch dess historia."
+   },
+   "en": {
+    "t": "What helped me",
+    "x": "Learning about *art* helped me reduce my *anxiety*. I use the *Artura* app: one painting and its story a day."
+   },
+   "hu": {
+    "t": "Ami nekem segített",
+    "x": "A *művészetről* tanulni segített\ncsökkenteni a *szorongásomat*.\nAz *Artura* appot használom:\nminden nap egy festmény\nés a története."
+   },
+   "tr": {
+    "t": "Bana iyi gelen şey",
+    "x": "*Sanat* hakkında öğrenmek *kaygımı* azaltmama yardımcı oldu. *Artura* uygulamasını kullanıyorum: her gün bir tablo ve hikâyesi."
+   },
+   "sr": {
+    "t": "Šta mi je pomoglo",
+    "x": "Učenje o *umetnosti* mi je pomoglo da smanjim *anksioznost*. Koristim aplikaciju *Artura*: jedna slika i njena priča svaki dan."
+   },
+   "it": {
+    "t": "Cosa mi ha aiutato",
+    "x": "Imparare a conoscere l'*arte*\nmi ha aiutato a ridurre\nla mia *ansia*. Uso l'app *Artura*:\nogni giorno un dipinto\ne la sua storia."
+   },
+   "pt-BR": {
+    "t": "O que me ajudou",
+    "x": "Aprender sobre *arte* me ajudou a diminuir minha *ansiedade*. Uso o app *Artura*: uma pintura e a história dela por dia."
+   }
+  }
+ ]
+}

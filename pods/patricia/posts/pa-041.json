@@ -1,0 +1,1384 @@
+{
+ "id": "pa-041",
+ "format": "remake",
+ "qualite": 76,
+ "source": {
+  "url": "https://www.tiktok.com/@gymbratzzzz/photo/7711420462315654430",
+  "vues": 23400,
+  "publie_le": "2026-11-23",
+  "accroche": "You’ll start to see REAL glute growth once you understand this:"
+ },
+ "titre": {
+  "fr": "Tes fessiers pousseront VRAIMENT quand tu auras compris ça :",
+  "en": "You’ll start to see REAL glute growth once you understand this:",
+  "hu": "VALÓDI fenéknövekedést akkor fogsz látni, ha ezt megérted:",
+  "sr": "PRAVI rast gluteusa videćeš kad shvatiš ovo:",
+  "it": "Inizierai a vedere una VERA crescita dei glutei quando capirai questo:",
+  "ro": "Vei începe să vezi o creștere REALĂ a fesierilor când înțelegi asta:",
+  "pt-BR": "Você vai começar a ver um crescimento REAL do glúteo quando entender isso:"
+ },
+ "legendes": {
+  "fr": "enregistre pour ta prochaine séance fessiers 🍑\n\n#fessiers #muscu #salledesport #gymgirl #pourtoi",
+  "en": "save it for your next glute day 🍑\n\n#gymgirl #girlswholift #glutesworkout #gymtipsforbeginner #glutegrowth",
+  "hu": "mentsd el a következő fenékedzésedre 🍑\n\n#fenékedzés #edzőterem #gymgirl #fitness #fyp",
+  "sr": "sačuvaj za sledeći trening zadnjice 🍑\n\n#gluteus #teretana #trening #fitnes #fyp",
+  "it": "salvalo per il tuo prossimo allenamento glutei 🍑\n\n#glutei #palestra #allenamento #gymgirl #perte",
+  "ro": "salvează-l pentru următorul antrenament de fesieri 🍑\n\n#fesieri #sala #antrenament #gymgirl #pentrutine",
+  "pt-BR": "salva pro seu próximo treino de glúteo 🍑\n\n#gluteo #academia #treino #gymgirl #fyp"
+ },
+ "musique": {
+  "titre": "All My Girls",
+  "url": "https://www.tiktok.com/music/all-my-girls-7683917481266726950"
+ },
+ "notes": "Remake de @gymbratzzzz (compte modèle) : « You’ll start to see REAL glute growth once you understand this: » (23 k vues, 4,9 % d’enregistrements, 23/11/2026). SANS IA : ses 5 premières slides au pixel près ; ses textes blancs sur photo retirés par retouche FSR (npm run fond), ses textes sur fond noir effacés (`uni`), tous réécrits dans les 7 langues (TikTok Sans en couverture, Albert Sans OFL pour ses pages) ; ses autocollants, ses vignettes d’exercices, ses étiquettes latines et son « >>> » gardés. Sa 6e slide (la pub d’une autre appli) n’est pas reprise. Page Calyra ajoutée en 4e, au milieu, dans son style sombre : assez de protéines, et l’appli Calyra estime les calories et les macros d’une photo de l’assiette ; la vraie capture, libellés traduits.",
+ "images": {
+  "images/source/7711420462315654430/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7711420462315654430",
+   "slide": 1
+  },
+  "images/source/7711420462315654430/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7711420462315654430",
+   "slide": 2
+  },
+  "images/source/7711420462315654430/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7711420462315654430",
+   "slide": 3
+  },
+  "images/source/7711420462315654430/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7711420462315654430",
+   "slide": 4
+  },
+  "images/source/7711420462315654430/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7711420462315654430",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7711420462315654430/1.jpg",
+   "effacer": [
+    {
+     "zone": [
+      216,
+      570,
+      660,
+      312
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "retouche": "images/retouche/7711420462315654430/1.jpg",
+   "zones": [
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      150,
+      565,
+      780,
+      320
+     ],
+     "taille": 60,
+     "pas": 1.3
+    }
+   ],
+   "fr": {
+    "q": "Tes fessiers pousseront VRAIMENT quand tu auras compris ça :"
+   },
+   "en": {
+    "q": "You’ll start to see\nREAL glute growth\nonce you understand\nthis:"
+   },
+   "hu": {
+    "q": "VALÓDI fenéknövekedést akkor fogsz látni, ha ezt megérted:"
+   },
+   "sr": {
+    "q": "PRAVI rast gluteusa videćeš kad shvatiš ovo:"
+   },
+   "it": {
+    "q": "Inizierai a vedere una VERA crescita dei glutei quando capirai questo:"
+   },
+   "ro": {
+    "q": "Vei începe să vezi o creștere REALĂ a fesierilor când înțelegi asta:"
+   },
+   "pt-BR": {
+    "q": "Você vai começar a ver um crescimento REAL do glúteo quando entender isso:"
+   }
+  },
+  {
+   "image": "images/source/7711420462315654430/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      120,
+      350,
+      840,
+      140
+     ],
+     "taille": 58,
+     "police": "albert",
+     "espace": 0,
+     "pas": 1.25,
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "efface": "uni"
+    },
+    {
+     "id": "u",
+     "type": "texte",
+     "box": [
+      40,
+      548,
+      1000,
+      144
+     ],
+     "taille": 52,
+     "police": "albert",
+     "espace": 0,
+     "pas": 1.25,
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "efface": "uni"
+    },
+    {
+     "id": "a",
+     "type": "texte",
+     "box": [
+      60,
+      1296,
+      290,
+      76
+     ],
+     "taille": 58,
+     "police": "albert",
+     "espace": 0,
+     "pas": 1.2,
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "efface": "uni"
+    },
+    {
+     "id": "b",
+     "type": "texte",
+     "box": [
+      400,
+      1296,
+      290,
+      76
+     ],
+     "taille": 58,
+     "police": "albert",
+     "espace": 0,
+     "pas": 1.2,
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "efface": "uni"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      740,
+      1296,
+      310,
+      76
+     ],
+     "taille": 58,
+     "police": "albert",
+     "espace": 0,
+     "pas": 1.2,
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "efface": "uni"
+    }
+   ],
+   "fr": {
+    "t": "Tes fessiers ne sont PAS qu’un seul muscle...",
+    "u": "Ils sont trois, et chacun doit être entraîné et isolé différemment.",
+    "a": "Volume",
+    "b": "Rondeur",
+    "c": "Stabilité"
+   },
+   "en": {
+    "t": "Your glutes are NOT just\none muscle...",
+    "u": "They are three, and all of them need\nto be trained and isolated differently.",
+    "a": "Volume",
+    "b": "P-shape",
+    "c": "Stability"
+   },
+   "hu": {
+    "t": "A farizmod NEM csak egy izom...",
+    "u": "Három van belőlük, és mindegyiket máshogy kell edzeni és izolálni.",
+    "a": "Volumen",
+    "b": "Kerekség",
+    "c": "Stabilitás"
+   },
+   "sr": {
+    "t": "Tvoji gluteusi NISU samo jedan mišić...",
+    "u": "Ima ih tri, i svaki treba trenirati i izolovati drugačije.",
+    "a": "Volumen",
+    "b": "Oblina",
+    "c": "Stabilnost"
+   },
+   "it": {
+    "t": "I tuoi glutei NON sono un solo muscolo...",
+    "u": "Sono tre, e ognuno va allenato e isolato in modo diverso.",
+    "a": "Volume",
+    "b": "Rotondità",
+    "c": "Stabilità"
+   },
+   "ro": {
+    "t": "Fesierii tăi NU sunt un singur mușchi...",
+    "u": "Sunt trei și fiecare trebuie antrenat și izolat altfel.",
+    "a": "Volum",
+    "b": "Rotunjime",
+    "c": "Stabilitate"
+   },
+   "pt-BR": {
+    "t": "Seu glúteo NÃO é um músculo só...",
+    "u": "São três, e cada um precisa ser treinado e isolado de um jeito diferente.",
+    "a": "Volume",
+    "b": "Formato",
+    "c": "Estabilidade"
+   }
+  },
+  {
+   "image": "images/source/7711420462315654430/3.jpg",
+   "effacer": [
+    {
+     "zone": [
+      160,
+      478,
+      680,
+      70
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      358,
+      606,
+      652,
+      60
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      358,
+      736,
+      652,
+      60
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      358,
+      858,
+      652,
+      60
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      400,
+      916,
+      572,
+      58
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      358,
+      1020,
+      652,
+      60
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      358,
+      1136,
+      652,
+      60
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      400,
+      1192,
+      612,
+      58
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      358,
+      1286,
+      652,
+      60
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      400,
+      1346,
+      572,
+      58
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "retouche": "images/retouche/7711420462315654430/3.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "couverture",
+     "box": [
+      150,
+      474,
+      700,
+      78
+     ],
+     "taille": 68,
+     "police": "albert_lourd",
+     "pas": 1.25
+    },
+    {
+     "id": "i0",
+     "type": "couverture",
+     "box": [
+      358,
+      604,
+      652,
+      66
+     ],
+     "taille": 52,
+     "police": "albert",
+     "pas": 1.25,
+     "align": "gauche"
+    },
+    {
+     "id": "i1",
+     "type": "couverture",
+     "box": [
+      358,
+      734,
+      652,
+      66
+     ],
+     "taille": 52,
+     "police": "albert",
+     "pas": 1.25,
+     "align": "gauche"
+    },
+    {
+     "id": "i2",
+     "type": "couverture",
+     "box": [
+      358,
+      856,
+      652,
+      66
+     ],
+     "taille": 52,
+     "police": "albert",
+     "pas": 1.25,
+     "align": "gauche"
+    },
+    {
+     "id": "c2",
+     "type": "couverture",
+     "box": [
+      400,
+      914,
+      572,
+      64
+     ],
+     "taille": 52,
+     "police": "albert",
+     "pas": 1.25,
+     "align": "gauche"
+    },
+    {
+     "id": "i3",
+     "type": "couverture",
+     "box": [
+      358,
+      1018,
+      652,
+      66
+     ],
+     "taille": 52,
+     "police": "albert",
+     "pas": 1.25,
+     "align": "gauche"
+    },
+    {
+     "id": "i4",
+     "type": "couverture",
+     "box": [
+      358,
+      1134,
+      652,
+      66
+     ],
+     "taille": 52,
+     "police": "albert",
+     "pas": 1.25,
+     "align": "gauche"
+    },
+    {
+     "id": "c4",
+     "type": "couverture",
+     "box": [
+      400,
+      1190,
+      612,
+      64
+     ],
+     "taille": 52,
+     "police": "albert",
+     "pas": 1.25,
+     "align": "gauche"
+    },
+    {
+     "id": "i5",
+     "type": "couverture",
+     "box": [
+      358,
+      1284,
+      652,
+      66
+     ],
+     "taille": 52,
+     "police": "albert",
+     "pas": 1.25,
+     "align": "gauche"
+    },
+    {
+     "id": "c5",
+     "type": "couverture",
+     "box": [
+      400,
+      1344,
+      572,
+      64
+     ],
+     "taille": 52,
+     "police": "albert",
+     "pas": 1.25,
+     "align": "gauche"
+    }
+   ],
+   "fr": {
+    "h": "GRAND FESSIER",
+    "i0": "• Hip thrusts",
+    "i1": "• Squats",
+    "i2": "• Soulevés roumains",
+    "c2": "(RDL)",
+    "i3": "• Fentes",
+    "i4": "• Presse à cuisses",
+    "c4": "(pieds hauts et écartés)",
+    "i5": "• Extensions du dos",
+    "c5": "à 45°"
+   },
+   "en": {
+    "h": "GLUTEUS MAXIMUS",
+    "i0": "• Hip thrusts",
+    "i1": "• Squats",
+    "i2": "• Romanian deadlifts",
+    "c2": "(RDLs)",
+    "i3": "• Lunges",
+    "i4": "• Leg press",
+    "c4": "(high and wide stance)",
+    "i5": "• Back extensions",
+    "c5": "at 45°"
+   },
+   "hu": {
+    "h": "NAGY FARIZOM",
+    "i0": "• Hip thrust",
+    "i1": "• Guggolás",
+    "i2": "• Román felhúzás",
+    "c2": "(RDL)",
+    "i3": "• Kitörés",
+    "i4": "• Lábtolás",
+    "c4": "(magas, széles állás)",
+    "i5": "• Hátnyújtás",
+    "c5": "45°-ban"
+   },
+   "sr": {
+    "h": "VELIKI GLUTEUS",
+    "i0": "• Hip thrust",
+    "i1": "• Čučnjevi",
+    "i2": "• Rumunsko mrtvo dizanje",
+    "c2": "(RDL)",
+    "i3": "• Iskoraci",
+    "i4": "• Leg press",
+    "c4": "(visok i širok stav)",
+    "i5": "• Ekstenzije leđa",
+    "c5": "na 45°"
+   },
+   "it": {
+    "h": "GRANDE GLUTEO",
+    "i0": "• Hip thrust",
+    "i1": "• Squat",
+    "i2": "• Stacchi rumeni",
+    "c2": "(RDL)",
+    "i3": "• Affondi",
+    "i4": "• Leg press",
+    "c4": "(piedi alti e larghi)",
+    "i5": "• Estensioni schiena",
+    "c5": "a 45°"
+   },
+   "ro": {
+    "h": "FESIERUL MARE",
+    "i0": "• Hip thrust",
+    "i1": "• Genuflexiuni",
+    "i2": "• Îndreptări românești",
+    "c2": "(RDL)",
+    "i3": "• Fandări",
+    "i4": "• Presa de picioare",
+    "c4": "(picioare sus și depărtate)",
+    "i5": "• Extensii de spate",
+    "c5": "la 45°"
+   },
+   "pt-BR": {
+    "h": "GLÚTEO MÁXIMO",
+    "i0": "• Elevação pélvica",
+    "i1": "• Agachamento",
+    "i2": "• Stiff",
+    "c2": "(RDL)",
+    "i3": "• Afundo",
+    "i4": "• Leg press",
+    "c4": "(pés altos e afastados)",
+    "i5": "• Extensão lombar",
+    "c5": "a 45°"
+   }
+  },
+  {
+   "fond": "#0E0E0E",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      250,
+      960,
+      150
+     ],
+     "taille": 70,
+     "couleur": "#FFFFFF"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      110,
+      410,
+      860,
+      230
+     ],
+     "taille": 44,
+     "couleur": "#FFFFFF"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      260,
+      690,
+      560,
+      1090
+     ]
+    }
+   ],
+   "fr": {
+    "t": "Et pour qu’ils poussent : assez de protéines",
+    "c": "je prends mon assiette en photo dans l’appli Calyra, elle estime les calories et les macros",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Voir tout",
+     "calcium": "Calcium"
+    }
+   },
+   "en": {
+    "t": "And to make them grow: enough protein",
+    "c": "I snap my plate in the Calyra app and it estimates the calories and macros",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "És hogy nőjenek: elég fehérje",
+    "c": "lefotózom a tányérom a Calyra alkalmazásban, és megbecsüli a kalóriákat és a makrókat",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "A da bi rasli: dovoljno proteina",
+    "c": "slikam tanjir u aplikaciji Calyra i ona proceni kalorije i makroe",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "E per farli crescere: abbastanza proteine",
+    "c": "fotografo il piatto con l’app Calyra e lei stima calorie e macro",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t": "Iar ca să crească: destule proteine",
+    "c": "îmi fotografiez farfuria în aplicația Calyra și ea estimează caloriile și macro-urile",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t": "E pra eles crescerem: proteína suficiente",
+    "c": "tiro foto do prato no app Calyra e ele estima as calorias e os macros",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  },
+  {
+   "image": "images/source/7711420462315654430/4.jpg",
+   "effacer": [
+    {
+     "zone": [
+      160,
+      514,
+      760,
+      70
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      380,
+      632,
+      602,
+      60
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      380,
+      770,
+      602,
+      60
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      380,
+      906,
+      602,
+      60
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      380,
+      1036,
+      602,
+      60
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      420,
+      1094,
+      572,
+      58
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      380,
+      1196,
+      602,
+      60
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      380,
+      1326,
+      602,
+      60
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      422,
+      1384,
+      572,
+      58
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "retouche": "images/retouche/7711420462315654430/4.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "couverture",
+     "box": [
+      150,
+      510,
+      780,
+      78
+     ],
+     "taille": 70,
+     "police": "albert_lourd",
+     "pas": 1.25
+    },
+    {
+     "id": "i0",
+     "type": "couverture",
+     "box": [
+      380,
+      630,
+      602,
+      66
+     ],
+     "taille": 52,
+     "police": "albert",
+     "pas": 1.25,
+     "align": "gauche"
+    },
+    {
+     "id": "i1",
+     "type": "couverture",
+     "box": [
+      380,
+      768,
+      602,
+      66
+     ],
+     "taille": 52,
+     "police": "albert",
+     "pas": 1.25,
+     "align": "gauche"
+    },
+    {
+     "id": "i2",
+     "type": "couverture",
+     "box": [
+      380,
+      904,
+      602,
+      66
+     ],
+     "taille": 52,
+     "police": "albert",
+     "pas": 1.25,
+     "align": "gauche"
+    },
+    {
+     "id": "i3",
+     "type": "couverture",
+     "box": [
+      380,
+      1034,
+      602,
+      66
+     ],
+     "taille": 52,
+     "police": "albert",
+     "pas": 1.25,
+     "align": "gauche"
+    },
+    {
+     "id": "c3",
+     "type": "couverture",
+     "box": [
+      420,
+      1092,
+      572,
+      64
+     ],
+     "taille": 52,
+     "police": "albert",
+     "pas": 1.25,
+     "align": "gauche"
+    },
+    {
+     "id": "i4",
+     "type": "couverture",
+     "box": [
+      380,
+      1194,
+      602,
+      66
+     ],
+     "taille": 52,
+     "police": "albert",
+     "pas": 1.25,
+     "align": "gauche"
+    },
+    {
+     "id": "i5",
+     "type": "couverture",
+     "box": [
+      380,
+      1324,
+      602,
+      66
+     ],
+     "taille": 52,
+     "police": "albert",
+     "pas": 1.25,
+     "align": "gauche"
+    },
+    {
+     "id": "c5",
+     "type": "couverture",
+     "box": [
+      422,
+      1382,
+      572,
+      64
+     ],
+     "taille": 52,
+     "police": "albert",
+     "pas": 1.25,
+     "align": "gauche"
+    }
+   ],
+   "fr": {
+    "h": "MOYEN FESSIER",
+    "i0": "• Kickback poulie",
+    "i1": "• Step-ups",
+    "i2": "• Fente bulgare",
+    "i3": "• Soulevé roumain",
+    "c3": "sur une jambe",
+    "i4": "• Fente latérale",
+    "i5": "• Hip hikes",
+    "c5": "(sur une marche)"
+   },
+   "en": {
+    "h": "GLUTEUS MEDIUS",
+    "i0": "• Cable glute kickback",
+    "i1": "• Step-ups",
+    "i2": "• Bulgarian split squat",
+    "i3": "• Single-leg Romanian",
+    "c3": "deadlift",
+    "i4": "• Lateral lunge",
+    "i5": "• Hip hikes",
+    "c5": "(with a step)"
+   },
+   "hu": {
+    "h": "KÖZÉPSŐ FARIZOM",
+    "i0": "• Kábeles hátrarúgás",
+    "i1": "• Fellépés",
+    "i2": "• Bolgár guggolás",
+    "i3": "• Egylábas román",
+    "c3": "felhúzás",
+    "i4": "• Oldalkitörés",
+    "i5": "• Csípőemelés",
+    "c5": "(lépcsőn)"
+   },
+   "sr": {
+    "h": "SREDNJI GLUTEUS",
+    "i0": "• Kickback na sajli",
+    "i1": "• Step up",
+    "i2": "• Bugarski čučanj",
+    "i3": "• Rumunsko mrtvo",
+    "c3": "na jednoj nozi",
+    "i4": "• Bočni iskorak",
+    "i5": "• Podizanje kuka",
+    "c5": "(na stepeniku)"
+   },
+   "it": {
+    "h": "MEDIO GLUTEO",
+    "i0": "• Kickback al cavo",
+    "i1": "• Step-up",
+    "i2": "• Affondo bulgaro",
+    "i3": "• Stacco rumeno",
+    "c3": "a una gamba",
+    "i4": "• Affondo laterale",
+    "i5": "• Hip hike",
+    "c5": "(su uno step)"
+   },
+   "ro": {
+    "h": "FESIERUL MIJLOCIU",
+    "i0": "• Kickback la cablu",
+    "i1": "• Step-up",
+    "i2": "• Fandare bulgărească",
+    "i3": "• Îndreptări românești",
+    "c3": "pe un picior",
+    "i4": "• Fandare laterală",
+    "i5": "• Ridicări de șold",
+    "c5": "(pe o treaptă)"
+   },
+   "pt-BR": {
+    "h": "GLÚTEO MÉDIO",
+    "i0": "• Coice na polia",
+    "i1": "• Subida no banco",
+    "i2": "• Agachamento búlgaro",
+    "i3": "• Stiff",
+    "c3": "unilateral",
+    "i4": "• Afundo lateral",
+    "i5": "• Elevação de quadril",
+    "c5": "(num degrau)"
+   }
+  },
+  {
+   "image": "images/source/7711420462315654430/5.jpg",
+   "effacer": [
+    {
+     "zone": [
+      160,
+      518,
+      760,
+      70
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      134,
+      626,
+      510,
+      60
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      170,
+      684,
+      492,
+      58
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      134,
+      796,
+      510,
+      60
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      134,
+      936,
+      510,
+      60
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      134,
+      1070,
+      510,
+      60
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      134,
+      1206,
+      510,
+      60
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      134,
+      1308,
+      510,
+      60
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      170,
+      1362,
+      492,
+      58
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "retouche": "images/retouche/7711420462315654430/5.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "couverture",
+     "box": [
+      150,
+      514,
+      780,
+      78
+     ],
+     "taille": 70,
+     "police": "albert_lourd",
+     "pas": 1.25
+    },
+    {
+     "id": "i0",
+     "type": "couverture",
+     "box": [
+      134,
+      624,
+      510,
+      66
+     ],
+     "taille": 52,
+     "police": "albert",
+     "pas": 1.25,
+     "align": "gauche"
+    },
+    {
+     "id": "c0",
+     "type": "couverture",
+     "box": [
+      170,
+      682,
+      492,
+      64
+     ],
+     "taille": 52,
+     "police": "albert",
+     "pas": 1.25,
+     "align": "gauche"
+    },
+    {
+     "id": "i1",
+     "type": "couverture",
+     "box": [
+      134,
+      794,
+      510,
+      66
+     ],
+     "taille": 52,
+     "police": "albert",
+     "pas": 1.25,
+     "align": "gauche"
+    },
+    {
+     "id": "i2",
+     "type": "couverture",
+     "box": [
+      134,
+      934,
+      510,
+      66
+     ],
+     "taille": 52,
+     "police": "albert",
+     "pas": 1.25,
+     "align": "gauche"
+    },
+    {
+     "id": "i3",
+     "type": "couverture",
+     "box": [
+      134,
+      1068,
+      510,
+      66
+     ],
+     "taille": 52,
+     "police": "albert",
+     "pas": 1.25,
+     "align": "gauche"
+    },
+    {
+     "id": "i4",
+     "type": "couverture",
+     "box": [
+      134,
+      1204,
+      510,
+      66
+     ],
+     "taille": 52,
+     "police": "albert",
+     "pas": 1.25,
+     "align": "gauche"
+    },
+    {
+     "id": "i5",
+     "type": "couverture",
+     "box": [
+      134,
+      1306,
+      510,
+      66
+     ],
+     "taille": 52,
+     "police": "albert",
+     "pas": 1.25,
+     "align": "gauche"
+    },
+    {
+     "id": "c5",
+     "type": "couverture",
+     "box": [
+      170,
+      1360,
+      492,
+      64
+     ],
+     "taille": 52,
+     "police": "albert",
+     "pas": 1.25,
+     "align": "gauche"
+    }
+   ],
+   "fr": {
+    "h": "PETIT FESSIER",
+    "i0": "• Abductions",
+    "c0": "(machine)",
+    "i1": "• Abduction poulie",
+    "i2": "• Clamshells",
+    "i3": "• Pas latéraux élastique",
+    "i4": "• Monster walks",
+    "i5": "• Abduction allongée",
+    "c5": "sur le côté"
+   },
+   "en": {
+    "h": "GLUTEUS MINIMUS",
+    "i0": "• Hip abductions",
+    "c0": "(machine)",
+    "i1": "• Cable hip abduction",
+    "i2": "• Clamshells",
+    "i3": "• Lateral band walks",
+    "i4": "• Monster walks",
+    "i5": "• Side-lying hip",
+    "c5": "abduction"
+   },
+   "hu": {
+    "h": "KIS FARIZOM",
+    "i0": "• Csípőtávolítás",
+    "c0": "(gépen)",
+    "i1": "• Kábeles csípőtávolítás",
+    "i2": "• Kagylónyitás",
+    "i3": "• Oldalazás gumival",
+    "i4": "• Monster walk",
+    "i5": "• Oldalfekvéses",
+    "c5": "csípőtávolítás"
+   },
+   "sr": {
+    "h": "MALI GLUTEUS",
+    "i0": "• Abdukcija kuka",
+    "c0": "(mašina)",
+    "i1": "• Abdukcija na sajli",
+    "i2": "• Školjka",
+    "i3": "• Bočni hod sa trakom",
+    "i4": "• Monster hod",
+    "i5": "• Abdukcija u bočnom",
+    "c5": "ležanju"
+   },
+   "it": {
+    "h": "PICCOLO GLUTEO",
+    "i0": "• Abduzioni",
+    "c0": "(macchina)",
+    "i1": "• Abduzione al cavo",
+    "i2": "• Clamshell",
+    "i3": "• Passi laterali elastico",
+    "i4": "• Monster walk",
+    "i5": "• Abduzione sdraiata",
+    "c5": "sul fianco"
+   },
+   "ro": {
+    "h": "FESIERUL MIC",
+    "i0": "• Abducții de șold",
+    "c0": "(aparat)",
+    "i1": "• Abducție la cablu",
+    "i2": "• Clamshells",
+    "i3": "• Mers lateral cu banda",
+    "i4": "• Monster walks",
+    "i5": "• Abducție culcat",
+    "c5": "pe o parte"
+   },
+   "pt-BR": {
+    "h": "GLÚTEO MÍNIMO",
+    "i0": "• Abdução de quadril",
+    "c0": "(máquina)",
+    "i1": "• Abdução na polia",
+    "i2": "• Concha",
+    "i3": "• Passada lateral elástico",
+    "i4": "• Monster walk",
+    "i5": "• Abdução deitada",
+    "c5": "de lado"
+   }
+  }
+ ]
+}

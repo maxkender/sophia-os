@@ -1,0 +1,269 @@
+{
+ "post_id": "7711116102947933492",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 180,
+      "l": 900,
+      "taille": 64,
+      "texte": "5 traits bizarres des gens hyper intelligents",
+      "interligne": 1.12
+     },
+     {
+      "t": "image",
+      "x": 86,
+      "y": 405,
+      "l": 886,
+      "h": 554,
+      "source": "sources/7711116102947933492_1.jpg",
+      "boite": [
+       86,
+       405,
+       886,
+       554
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 560,
+      "y": 990,
+      "l": 416,
+      "taille": 32,
+      "texte": "(copie-les)",
+      "align": "droite"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 180,
+      "l": 960,
+      "taille": 62,
+      "texte": "ils savent à quel point ils sont bêtes",
+      "interligne": 1.12
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 394,
+      "l": 560,
+      "taille": 33,
+      "texte": "Plus tu apprends, plus tu réalises tout ce que tu ne sais pas. Tu remarques des trous dans tes connaissances dont tu ignorais l'existence. C'est un drôle de cycle : devenir plus intelligent te rend plus conscient de ta propre bêtise.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 443,
+      "y": 922,
+      "l": 578,
+      "h": 349,
+      "source": "sources/7711116102947933492_2.jpg",
+      "boite": [
+       443,
+       922,
+       578,
+       349
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 180,
+      "l": 960,
+      "taille": 62,
+      "texte": "ils considèrent les idées qu'ils rejettent",
+      "interligne": 1.12
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 394,
+      "l": 560,
+      "taille": 33,
+      "texte": "Ils n'écartent pas une idée juste parce qu'elle va contre ce qu'ils pensent. Ils peuvent mettre leur avis de côté et explorer l'argument opposé, juste pour voir s'il y a quelque chose à apprendre. Avoir tort, ça ne tue personne.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 443,
+      "y": 940,
+      "l": 578,
+      "h": 348,
+      "source": "sources/7711116102947933492_3.jpg",
+      "boite": [
+       443,
+       940,
+       578,
+       348
+      ]
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 180,
+      "l": 960,
+      "taille": 62,
+      "texte": "ils se parlent à voix haute",
+      "interligne": 1.12
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 322,
+      "l": 560,
+      "taille": 33,
+      "texte": "Parfois, le plus simple pour ranger ses pensées, c'est de les sortir de sa tête. Ils expliquent un problème à un public imaginaire, débattent des deux côtés d'une décision ou se guident à voix haute dans une tâche difficile. En gros, des réunions gratuites avec soi-même.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 492,
+      "y": 941,
+      "l": 529,
+      "h": 347,
+      "source": "sources/7711116102947933492_4.jpg",
+      "boite": [
+       492,
+       941,
+       529,
+       347
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 180,
+      "l": 960,
+      "taille": 62,
+      "texte": "ils prennent leur temps pour se faire un avis",
+      "interligne": 1.12
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 394,
+      "l": 560,
+      "taille": 33,
+      "texte": "Ils ne se précipitent pas pour choisir un camp. Ils envisagent plusieurs explications, cherchent ce qui manque et se demandent ce qui pourrait les faire changer d'avis. Parfois, « je ne sais pas encore » montre que quelqu'un réfléchit vraiment.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 501,
+      "y": 948,
+      "l": 529,
+      "h": 344,
+      "source": "sources/7711116102947933492_5.jpg",
+      "boite": [
+       501,
+       948,
+       529,
+       344
+      ]
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 200,
+      "l": 960,
+      "taille": 62,
+      "texte": "ils apprennent par micro-doses"
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 380,
+      "l": 470,
+      "taille": 31,
+      "texte": "Ils ne révisent pas 3 heures d'affilée pour ensuite tout lâcher. Ils découpent l'apprentissage en petits morceaux tout au long de la journée.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 700,
+      "l": 470,
+      "taille": 31,
+      "texte": "Moi, c'est une leçon de 5 minutes sur [[l'appli Sophia]] entre deux cours. Aujourd'hui : pourquoi Camus imagine Sisyphe heureux.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 570,
+      "y": 380,
+      "l": 440,
+      "h": 530,
+      "source": "assets/sophia/fr/lecon.jpg",
+      "boite": [
+       0,
+       120,
+       739,
+       890
+      ]
+     },
+     {
+      "t": "image",
+      "x": 570,
+      "y": 960,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  }
+ }
+}

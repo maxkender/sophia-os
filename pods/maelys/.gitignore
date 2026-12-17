@@ -1,3 +1,5 @@
 node_modules
 sortie/
 donnees/
+images/propre/**/*.masque.png
+atelier/__pycache__/

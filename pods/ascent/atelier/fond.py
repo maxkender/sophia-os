@@ -40,7 +40,44 @@ for i, s in enumerate(post["slides"], start=1):
         s["fond"] = os.path.relpath(deja, racine)
         print(f"#{i} : déjà retouchée → {s['fond']}")
         continue
-    img = cv2.imread(os.path.join(racine, s["image"]))
+    if "pile" in e:
+        # `pile` (roadmap, 15/12) : toutes ses slides sont la MÊME photo, ses textes posés à des places
+        # différentes. Sa photo propre : pixel par pixel, sa slide la plus sombre là où elles diffèrent (ses
+        # textes et ses boîtes sont plus clairs que sa photo), leur médiane ailleurs. `pile` : les zones
+        # [n, x, y, l, h] où le texte de sa slide n est plus SOMBRE que la photo (sa boîte blanche à lettres noires).
+        dossier = os.path.dirname(os.path.join(racine, s["image"]))
+        noms = sorted((f for f in os.listdir(dossier) if f.endswith(".jpg")), key=lambda f: int(f.split(".")[0]))
+        images_pile = [cv2.imread(os.path.join(dossier, f)) for f in noms]
+        # Seules ses slides de la même taille que celle-ci (sa couverture peut être d'un autre format).
+        ref = cv2.imread(os.path.join(racine, s["image"])).shape
+        garde = [k for k, im in enumerate(images_pile) if im.shape == ref]
+        pile = np.stack([images_pile[k].astype(np.int32) for k in garde])
+        noms = [noms[k] for k in garde]
+        lum = pile.sum(axis=3).astype(np.float64)
+        for n, x, y, l, h in e["pile"]:
+            if n - 1 in garde:
+                lum[garde.index(n - 1), y : y + h, x : x + l] = np.nan
+        ecart = np.nanmax(lum, axis=0) - np.nanmin(lum, axis=0)
+        # `clair: true` (Marcus Aurelius, 15/12) : son encre est plus SOMBRE que son papier, on prend la plus claire.
+        if e.get("clair"):
+            plus_sombre = np.nanargmax(np.where(np.isnan(lum), -np.inf, lum), axis=0)
+        else:
+            plus_sombre = np.nanargmin(np.where(np.isnan(lum), np.inf, lum), axis=0)
+        sombre = np.take_along_axis(pile, plus_sombre[None, ..., None].repeat(3, axis=3), axis=0)[0]
+        mediane = np.median(pile, axis=0)
+        propre = np.where((ecart < e.get("seuil_pile", e.get("seuil", 60)))[..., None], mediane, sombre).astype(np.uint8)
+        if not e.get("zones"):
+            fp = os.path.join(racine, s["image"].replace("images/source/", "images/fond/"))
+            os.makedirs(os.path.dirname(fp), exist_ok=True)
+            cv2.imwrite(fp, propre, [cv2.IMWRITE_JPEG_QUALITY, 95])
+            s["fond"] = os.path.relpath(fp, racine)
+            print(f"#{i} : sa photo propre, tirée de ses {len(noms)} slides → {s['fond']}")
+            continue
+        # Ce qui reste pareil sur toutes ses slides (son attribution) : retouché ensuite dans ses `zones`.
+        print(f"#{i} : sa photo propre, tirée de ses {len(noms)} slides, puis ses zones retouchées")
+        img = propre
+    else:
+        img = cv2.imread(os.path.join(racine, s["image"]))
     masque = np.zeros(img.shape[:2], np.uint8)
     for x, y, l, h, *propre in e.get("zones", []):
         # Une zone peut avoir son propre seuil (5e nombre) : son blanc sur un ciel clair (REACHER, 14/12).
@@ -87,7 +124,9 @@ for i, s in enumerate(post["slides"], start=1):
         alpha[y - y0 : y - y0 + h, x - x0 : x - x0 + l] = 1
         alpha = cv2.GaussianBlur(cv2.dilate(alpha, np.ones((b + 1, b + 1), np.uint8)), (0, 0), b / 2.5)[..., None]
         if dx:
-            dessus = sortie[y0:y1, x0 + dx[0] : x1 + dx[0]].astype(np.float32)
+            # [x, y, l, h, dx] ou [x, y, l, h, dx, dy] (17/12 : une boule de lumière voisine, plus bas).
+            dy = dx[1] if len(dx) > 1 else 0
+            dessus = sortie[y0 + dy : y1 + dy, x0 + dx[0] : x1 + dx[0]].astype(np.float32)
         else:
             cadre = sortie[y0:y1, x0:x1]
             bord = np.concatenate([cadre[:6].reshape(-1, 3), cadre[-6:].reshape(-1, 3), cadre[:, :6].reshape(-1, 3), cadre[:, -6:].reshape(-1, 3)])
@@ -108,7 +147,8 @@ for i, s in enumerate(post["slides"], start=1):
     dossier = os.path.join(racine, "images", "fond", os.path.basename(os.path.dirname(s["image"])))
     os.makedirs(dossier, exist_ok=True)
     # Le fond vidé de son illustration (la slide Calyra) a son propre nom : la slide d'origine sert aussi telle quelle.
-    nom = os.path.basename(s["image"]).replace(".jpg", "-vide.jpg") if e.get("tout") else os.path.basename(s["image"])
+    # `vide: false` (17/12) : un `tout` qui ne fait que recouvrir une petite zone par son fond voisin garde le nom de sa slide.
+    nom = os.path.basename(s["image"]).replace(".jpg", "-vide.jpg") if e.get("tout") and e.get("vide", True) else os.path.basename(s["image"])
     cv2.imwrite(os.path.join(dossier, nom), sortie, [cv2.IMWRITE_JPEG_QUALITY, 95])
     cv2.imwrite(os.path.join(racine, "sortie", "fonds", f"{pid}-{i}.jpg"), sortie, [cv2.IMWRITE_JPEG_QUALITY, 90])
     s["fond"] = os.path.relpath(os.path.join(dossier, nom), racine)

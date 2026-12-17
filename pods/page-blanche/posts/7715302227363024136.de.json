@@ -1,0 +1,380 @@
+{
+ "post_id": "7715302227363024136",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 110,
+      "y": 80,
+      "l": 420,
+      "h": 420,
+      "source": "sources/7715302227363024136_1.jpg",
+      "boite": [
+       170,
+       0,
+       200,
+       190
+      ]
+     },
+     {
+      "t": "image",
+      "x": 550,
+      "y": 80,
+      "l": 420,
+      "h": 420,
+      "source": "sources/7715302227363024136_1.jpg",
+      "boite": [
+       700,
+       0,
+       240,
+       190
+      ]
+     },
+     {
+      "t": "image",
+      "x": 110,
+      "y": 520,
+      "l": 420,
+      "h": 420,
+      "source": "sources/7715302227363024136_1.jpg",
+      "boite": [
+       40,
+       690,
+       290,
+       290
+      ]
+     },
+     {
+      "t": "image",
+      "x": 550,
+      "y": 520,
+      "l": 420,
+      "h": 420,
+      "source": "sources/7715302227363024136_1.jpg",
+      "boite": [
+       770,
+       690,
+       310,
+       310
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 990,
+      "l": 960,
+      "taille": 60,
+      "texte": "10/10 Gewohnheiten, die du Patrick Jane klauen solltest",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 1180,
+      "l": 960,
+      "taille": 32,
+      "texte": "(Genie-Edition)",
+      "align": "centre"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 960,
+      "taille": 56,
+      "texte": "Achte auf Details",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 360,
+      "l": 970,
+      "taille": 33,
+      "texte": "Merk dir Namen, Dinge, die nebenbei erwähnt werden, und kleine Veränderungen im Verhalten. Wenn ein Freund erzählt, dass er sich auf ein wichtiges Vorstellungsgespräch vorbereitet, frag später, wie es lief. Meine Freunde sind jedes Mal überrascht, wenn ich etwas anspreche, das sie vor Monaten nur einmal erwähnt haben, haha.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 445,
+      "y": 801,
+      "l": 573,
+      "h": 495,
+      "source": "sources/7715302227363024136_2.jpg",
+      "boite": [
+       445,
+       801,
+       573,
+       495
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 960,
+      "taille": 56,
+      "texte": "Denk mehrere Züge voraus",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 360,
+      "l": 970,
+      "taille": 33,
+      "texte": "Bevor du entscheidest, überleg, wie andere reagieren könnten und wohin das führen kann. Wenn du zum Beispiel verhandelst, denk nicht nur daran, was du sagen wirst.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 528,
+      "l": 970,
+      "taille": 33,
+      "texte": "Überleg, wie sie antworten, was sie als Nächstes fragen und wie du damit umgehst. Das ist kein Overthinking, wenn du es richtig nutzt.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 470,
+      "y": 901,
+      "l": 573,
+      "h": 409,
+      "source": "sources/7715302227363024136_3.jpg",
+      "boite": [
+       470,
+       901,
+       573,
+       409
+      ]
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 960,
+      "taille": 56,
+      "texte": "Beobachte, bevor du sprichst",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 360,
+      "l": 970,
+      "taille": 33,
+      "texte": "Die meisten sind so damit beschäftigt, was sie sagen wollen, dass sie kaum merken, was um sie herum passiert. Patrick Jane macht das Gegenteil: Er achtet auf Mimik, Tonfall, Haltung und kleine Verhaltensmuster.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 571,
+      "l": 970,
+      "taille": 33,
+      "texte": "Gewöhn dir an zu beobachten, bevor du Schlüsse ziehst. Du wirst Dinge bemerken, die andere übersehen.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 536,
+      "y": 969,
+      "l": 507,
+      "h": 339,
+      "source": "sources/7715302227363024136_4.jpg",
+      "boite": [
+       536,
+       969,
+       507,
+       339
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 960,
+      "taille": 56,
+      "texte": "Werd lächerlich neugierig",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 360,
+      "l": 970,
+      "taille": 33,
+      "texte": "Patrick Janes Wissen über menschliches Verhalten, Psychologie und alle möglichen Themen verschafft ihm fast überall einen Vorteil. Erkunde fremde Themen und lerne Dinge, einfach weil sie dich faszinieren.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 591,
+      "l": 500,
+      "taille": 33,
+      "texte": "Bei mir: 5 Minuten am Tag in [[der Sophia-App.]] Heute: wie der Urknall ablief.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 600,
+      "y": 571,
+      "l": 420,
+      "h": 506,
+      "source": "assets/sophia/de/lecon.jpg",
+      "boite": [
+       0,
+       150,
+       924,
+       1113
+      ]
+     },
+     {
+      "t": "image",
+      "x": 55,
+      "y": 831,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 960,
+      "taille": 56,
+      "texte": "Hinterfrag deine Annahmen",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 360,
+      "l": 970,
+      "taille": 33,
+      "texte": "Deine erste Deutung einer Situation ist nicht unbedingt die richtige. Wenn jemand still ist, heißt das nicht automatisch, dass er sauer auf dich ist. Selbstbewusst heißt nicht kompetent, und eine beliebte Meinung ist nicht automatisch wahr.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 614,
+      "l": 970,
+      "taille": 33,
+      "texte": "Gewöhn dir an, zu trennen, was du weißt und was du nur annimmst.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 531,
+      "y": 901,
+      "l": 512,
+      "h": 407,
+      "source": "sources/7715302227363024136_6.jpg",
+      "boite": [
+       531,
+       901,
+       512,
+       407
+      ]
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 960,
+      "taille": 56,
+      "texte": "Stell bessere Fragen",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 360,
+      "l": 970,
+      "taille": 33,
+      "texte": "Gib dich nicht mit der ersten Antwort zufrieden. Stell Nachfragen, damit Leute ihre Gedanken erklären. Statt zu fragen, ob jemandem ein Film gefallen hat, frag, was genau ihm gefallen hat. Je genauer deine Fragen, desto spannender deine Gespräche.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 552,
+      "y": 888,
+      "l": 491,
+      "h": 382,
+      "source": "sources/7715302227363024136_7.jpg",
+      "boite": [
+       552,
+       888,
+       491,
+       382
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

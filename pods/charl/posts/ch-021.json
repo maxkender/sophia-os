@@ -14,7 +14,18 @@
     "de": "so denkst du wie ein genie (laut wissenschaft)",
     "ro": "cum să gândești ca un geniu (după știință)",
     "hu": "gondolkodj úgy, mint egy zseni (a tudomány szerint)",
-    "es-419": "cómo pensar como un genio (según la ciencia)"
+    "es-419": "cómo pensar como un genio (según la ciencia)",
+    "fi": "miten ajatella kuin nero (tieteen mukaan)",
+    "lt": "kaip mąstyti kaip genijus (pagal mokslą)",
+    "lv": "kā domāt kā ģēnijam (pēc zinātnes domām)",
+    "hr": "kako misliti kao genije (prema znanosti)",
+    "sk": "ako myslieť ako génius (podľa vedy)",
+    "cs": "jak myslet jako genius (podle vědy)",
+    "el": "πώς να σκέφτεσαι σαν ιδιοφυια (σύμφωνα με την επιστήμη)",
+    "en": "how to think like a genius (according to science)",
+    "pl": "jak myśleć jak geniusz (według nauki)",
+    "sr": "kako da misliš kao genije (prema nauci)",
+    "tr": "dahi gibi düşünmek (bilime göre)"
   },
   "legendes": {
     "es": "#genio #aprender #creatividad #habitos #exito",
@@ -24,7 +35,18 @@
     "de": "#genie #lernen #kreativitaet #gewohnheiten #erfolg",
     "ro": "#geniu #invatare #creativitate #obiceiuri #succes",
     "hu": "#zseni #tanulas #kreativitas #szokasok #siker",
-    "es-419": "#genio #aprender #creatividad #habitos #exito"
+    "es-419": "#genio #aprender #creatividad #habitos #exito",
+    "fi": "#nero #oppiminen #luovuus #tavat #menestys",
+    "lt": "#genijus #mokymasis #kurybiskumas #iprociai #sekme",
+    "lv": "#genijs #macisanas #radosums #ieradumi #panakumi",
+    "hr": "#genij #ucenje #kreativnost #navike #uspjeh",
+    "sk": "#genius #ucenie #kreativita #navyky #uspech",
+    "cs": "#genius #uceni #kreativita #navyky #uspech",
+    "el": "#ιδιοφυΐα #μάθηση #δημιουργικότητα #συνήθειες #επιτυχία",
+    "en": "#genius #learning #creativity #habits #success",
+    "pl": "#geniusz #nauka #kreatywnosc #nawyki #sukces",
+    "sr": "#genije #ucenje #kreativnost #navike #uspeh",
+    "tr": "#dahi #ogrenme #yaraticilik #aliskanlik #basari"
   },
   "musique": {
     "titre": "sonido original",
@@ -93,6 +115,61 @@
         "haut": "cómo pensar como un",
         "mot": "GENIO",
         "note": "(según la ciencia)"
+      },
+      "fi": {
+        "haut": "miten ajatella kuin",
+        "mot": "NERO",
+        "note": "(tieteen mukaan)"
+      },
+      "lt": {
+        "haut": "kaip mąstyti kaip",
+        "mot": "GENIJUS",
+        "note": "(pagal mokslą)"
+      },
+      "lv": {
+        "haut": "kā domāt kā",
+        "mot": "ĢĒNIJAM",
+        "note": "(pēc zinātnes domām)"
+      },
+      "hr": {
+        "haut": "kako misliti kao",
+        "mot": "GENIJE",
+        "note": "(prema znanosti)"
+      },
+      "sk": {
+        "haut": "ako myslieť ako",
+        "mot": "GÉNIUS",
+        "note": "(podľa vedy)"
+      },
+      "cs": {
+        "haut": "jak myslet jako",
+        "mot": "GENIUS",
+        "note": "(podle vědy)"
+      },
+      "el": {
+        "haut": "πώς να σκέφτεσαι σαν",
+        "mot": "ΙΔΙΟΦΥΙΑ",
+        "note": "(σύμφωνα με την επιστήμη)"
+      },
+      "en": {
+        "haut": "how to think like a",
+        "mot": "GENIUS",
+        "note": "(according to science)"
+      },
+      "pl": {
+        "haut": "jak myśleć jak",
+        "mot": "GENIUSZ",
+        "note": "(według nauki)"
+      },
+      "sr": {
+        "haut": "kako da misliš kao",
+        "mot": "GENIJE",
+        "note": "(prema nauci)"
+      },
+      "tr": {
+        "haut": "dahi gibi",
+        "mot": "DÜŞÜNMEK",
+        "note": "(bilime göre)"
       }
     },
     {
@@ -169,6 +246,94 @@
           "**edison** registró más de **1.000 patentes** en estados unidos. el psicólogo **dean simonton** vio que los grandes creadores no aciertan más por intento: **lo intentan muchas más veces**.",
           "cuantas más ideas tienes, **más buenas te salen**."
         ]
+      },
+      "fi": {
+        "titre": "tee paljon.",
+        "paragraphes": [
+          "luulet, että neroilla **menee oikein ensimmäisellä yrityksellä**. ei mene.",
+          "**edison** rekisteröi yli **1 000 patenttia** yhdysvalloissa. psykologi **dean simonton** huomasi, etteivät suuret luojat onnistu useammin yrityksellä: **he yrittävät paljon useammin**.",
+          "mitä enemmän ideoita sinulla on, **sitä enemmän hyviä syntyy**."
+        ]
+      },
+      "lt": {
+        "titre": "daryk daug.",
+        "paragraphes": [
+          "manai, kad genijai **pataiko iš pirmo karto**. taip nėra.",
+          "**edisonas** užregistravo daugiau nei **1000 patentų** jungtinėse valstijose. psichologas **dean simonton** pastebėjo, kad dideli kūrėjai ne dažniau pataiko per bandymą: **jie bando daug kartų daugiau**.",
+          "kuo daugiau idėjų turi, **tuo daugiau gerų išeina**."
+        ]
+      },
+      "lv": {
+        "titre": "dari daudz.",
+        "paragraphes": [
+          "tu domā, ka ģēniji **trāpa jau no pirmās reizes**. tā nav.",
+          "**edisons** reģistrēja vairāk nekā **1000 patentu** amerikas savienotajās valstīs. psihologs **dean simonton** redzēja, ka lieli radītāji netrāpa biežāk uz mēģinājumu: **viņi mēģina daudz vairāk reižu**.",
+          "jo vairāk ideju tev ir, **jo vairāk labu sanāk**."
+        ]
+      },
+      "hr": {
+        "titre": "radi puno stvari.",
+        "paragraphes": [
+          "misliš da genijalci **pogađaju iz prve**. nije tako.",
+          "**edison** je registrirao više od **1000 patenata** u sjedinjenim državama. psiholog **dean simonton** vidio je da veliki stvaratelji ne pogađaju češće po pokušaju: **pokušavaju mnogo više puta**.",
+          "što više ideja imaš, **više dobrih ti izlazi**."
+        ]
+      },
+      "sk": {
+        "titre": "rob veľa vecí.",
+        "paragraphes": [
+          "myslíš si, že géniovia **trafia na prvýkrát**. nie je to tak.",
+          "**edison** zaregistroval viac ako **1000 patentov** v spojených štátoch. psychológ **dean simonton** videl, že veľkí tvorcovia netrafia častejšie na pokus: **skúšajú to oveľa viackrát**.",
+          "čím viac nápadov máš, **tým viac dobrých ti vyjde**."
+        ]
+      },
+      "cs": {
+        "titre": "dělej hodně věcí.",
+        "paragraphes": [
+          "myslíš, že géniové **trefí na poprvé**. není to tak.",
+          "**edison** zaregistroval více než **1 000 patentů** ve spojených státech. psycholog **dean simonton** zjistil, že velcí tvůrci netrefí častěji na pokus: **zkoušejí to mnohem víckrát**.",
+          "čím víc nápadů máš, **tím víc dobrých ti vyjde**."
+        ]
+      },
+      "el": {
+        "titre": "κάνε πολλά πράγματα.",
+        "paragraphes": [
+          "νομίζεις ότι οι ιδιοφυΐες **πετυχαίνουν με την πρώτη**. δεν είναι έτσι.",
+          "ο **έντισον** κατοχύρωσε πάνω από **1.000 πατέντες** στις ηπα. ο ψυχολόγος **ντιν σάιμοντον** είδε ότι οι μεγάλοι δημιουργοί δεν πετυχαίνουν συχνότερα ανά προσπάθεια: **προσπαθούν πολύ περισσότερες φορές**.",
+          "όσο περισσότερες ιδέες έχεις, **τόσο περισσότερες καλές βγαίνουν**."
+        ]
+      },
+      "en": {
+        "titre": "do lots of things.",
+        "paragraphes": [
+          "you think geniuses **get it right the first time**. they don't.",
+          "**edison** registered more than **1,000 patents** in the united states. psychologist **dean simonton** saw that great creators aren't more likely to succeed per attempt: **they try many more times**.",
+          "the more ideas you have, **the more good ones you get**."
+        ]
+      },
+      "pl": {
+        "titre": "rób dużo rzeczy.",
+        "paragraphes": [
+          "myślisz, że geniusze **trafiają za pierwszym razem**. tak nie jest.",
+          "**edison** zarejestrował ponad **1000 patentów** w stanach zjednoczonych. psycholog **dean simonton** zauważył, że wielcy twórcy nie trafiają częściej na próbę: **próbują znacznie więcej razy**.",
+          "im więcej masz pomysłów, **tym więcej dobrych ci wychodzi**."
+        ]
+      },
+      "sr": {
+        "titre": "radi mnogo stvari.",
+        "paragraphes": [
+          "misliš da genijalci **pogode iz prve**. nije tako.",
+          "**edison** je registrovao više od **1000 patenata** u sjedinjenim državama. psiholog **dean simonton** video je da veliki stvaraoci ne pogađaju češće po pokušaju: **pokušavaju mnogo više puta**.",
+          "što više ideja imaš, **više dobrih ti izlazi**."
+        ]
+      },
+      "tr": {
+        "titre": "çok şey yap.",
+        "paragraphes": [
+          "dahilerin **ilk seferde bildiğini** sanıyorsun. öyle değil.",
+          "**edison** amerika birleşik devletleri'nde **1.000'den fazla patent** kaydetti. psikolog **dean simonton**, büyük yaratıcıların deneme başına daha çok tutturmadığını gördü: **çok daha fazla deniyorlar**.",
+          "ne kadar çok fikrin olursa, **o kadar çok iyisi çıkar**."
+        ]
       }
     },
     {
@@ -244,6 +409,94 @@
           "ahí se le ocurrió la idea de **la selección natural**.",
           "las grandes ideas vienen de **juntar dos mundos**."
         ]
+      },
+      "fi": {
+        "titre": "lue muualta",
+        "paragraphes": [
+          "vuonna 1838 **darwin** luki huvikseen thomas malthusin esseen **taloudesta** ja väestöstä.",
+          "siitä hänelle tuli ajatus **luonnonvalinnasta**.",
+          "suuret ideat syntyvät **kahden maailman yhdistämisestä**."
+        ]
+      },
+      "lt": {
+        "titre": "skaityk ne savo srities",
+        "paragraphes": [
+          "1838 metais **darvinas** iš malonumo skaitė thomaso malthuso esė apie **ekonomiką** ir gyventojus.",
+          "tada jam kilo **natūralios atrankos** idėja.",
+          "didelės idėjos kyla **sujungus du pasaulius**."
+        ]
+      },
+      "lv": {
+        "titre": "lasi ārpus sava lauka",
+        "paragraphes": [
+          "1838. gadā **darvins** prieka pēc lasīja tomasa maltusa eseju par **ekonomiku** un iedzīvotājiem.",
+          "tur viņam radās ideja par **dabisko atlasi**.",
+          "lielas idejas rodas, **savienojot divas pasaules**."
+        ]
+      },
+      "hr": {
+        "titre": "čitaj izvan svog",
+        "paragraphes": [
+          "1838. je **darwin** iz užitka čitao esej o **ekonomiji** i stanovništvu thomasa malthusa.",
+          "tu mu je pala na pamet ideja o **prirodnom odabiru**.",
+          "velike ideje dolaze iz **spajanja dvaju svjetova**."
+        ]
+      },
+      "sk": {
+        "titre": "čítaj mimo svojho",
+        "paragraphes": [
+          "v roku 1838 **darwin** z radosti čítal esej o **ekonómii** a populácii od thomasa malthusa.",
+          "tam ho napadla myšlienka **prirodzeného výberu**.",
+          "veľké nápady prichádzajú zo **spojenia dvoch svetov**."
+        ]
+      },
+      "cs": {
+        "titre": "čti mimo svůj obor",
+        "paragraphes": [
+          "v roce 1838 **darwin** pro radost četl esej o **ekonomii** a populaci od thomase malthuse.",
+          "tam ho napadla myšlenka **přirozeného výběru**.",
+          "velké nápady vznikají **spojením dvou světů**."
+        ]
+      },
+      "el": {
+        "titre": "διάβασε εκτός τομέα",
+        "paragraphes": [
+          "το 1838, ο **δαρβίνος** διάβαζε για ευχαρίστηση ένα δοκίμιο για την **οικονομία** και τον πληθυσμό του τόμας μάλθους.",
+          "εκεί του ήρθε η ιδέα της **φυσικής επιλογής**.",
+          "οι μεγάλες ιδέες έρχονται από το **ενώνουν δύο κόσμους**."
+        ]
+      },
+      "en": {
+        "titre": "read outside your field",
+        "paragraphes": [
+          "in 1838, **darwin** was reading for pleasure an essay on **economics** and population by thomas malthus.",
+          "that's where he got the idea of **natural selection**.",
+          "great ideas come from **combining two worlds**."
+        ]
+      },
+      "pl": {
+        "titre": "czytaj poza dziedziną",
+        "paragraphes": [
+          "w 1838 roku **darwin** dla przyjemności czytał esej thomasa malthusa o **ekonomii** i ludności.",
+          "wtedy wpadł na pomysł **doboru naturalnego**.",
+          "wielkie pomysły rodzą się z **połączenia dwóch światów**."
+        ]
+      },
+      "sr": {
+        "titre": "čitaj van svog polja",
+        "paragraphes": [
+          "1838. je **darvin** iz zadovoljstva čitao esej o **ekonomiji** i stanovništvu tomasa maltusa.",
+          "tu mu je pala na pamet ideja o **prirodnoj selekciji**.",
+          "velike ideje dolaze iz **spajanja dva sveta**."
+        ]
+      },
+      "tr": {
+        "titre": "alanın dışında oku",
+        "paragraphes": [
+          "1838'de **darwin**, thomas malthus'un **ekonomi** ve nüfus üzerine bir denemesini keyif için okuyordu.",
+          "**doğal seçilim** fikri orada aklına geldi.",
+          "büyük fikirler **iki dünyayı birleştirmekten** gelir."
+        ]
       }
     },
     {
@@ -315,6 +568,94 @@
           "para conectar ideas, necesitas **muchas ideas distintas** en la cabeza.",
           "en el metro hago **una lección de 10 minutos en Sophia**, con un quiz al final: historia, filosofía, ciencia o economía.",
           "hoy un tema, mañana otro: **y un día se juntan**."
+        ]
+      },
+      "fi": {
+        "titre": "joka päivä eri aihe",
+        "paragraphes": [
+          "ideoiden yhdistämiseen tarvitset **paljon erilaisia ideoita** päässäsi.",
+          "metrossa teen **10 minuutin oppitunnin Sophia-sovelluksessa**, lopussa tietovisa: historiaa, filosofiaa, tiedettä tai taloutta.",
+          "tänään yksi aihe, huomenna toinen: **ja jonain päivänä ne kohtaavat**."
+        ]
+      },
+      "lt": {
+        "titre": "kasdien kita tema",
+        "paragraphes": [
+          "norint jungti idėjas, reikia **daug skirtingų idėjų** galvoje.",
+          "metro atlieku **10 minučių pamoką Sophia programėlėje**, pabaigoje viktorina: istorija, filosofija, mokslas ar ekonomika.",
+          "šiandien viena tema, rytoj kita: **ir vieną dieną jos susijungs**."
+        ]
+      },
+      "lv": {
+        "titre": "katru dienu cita tēma",
+        "paragraphes": [
+          "lai savienotu idejas, galvā vajag **daudz dažādu ideju**.",
+          "metro es veicu **10 minūšu nodarbību Sophia lietotnē** ar viktorīnu beigās: vēsture, filozofija, zinātne vai ekonomika.",
+          "šodien viena tēma, rīt cita: **un kādu dienu tās savienosies**."
+        ]
+      },
+      "hr": {
+        "titre": "svaki dan druga tema",
+        "paragraphes": [
+          "da bi povezivao ideje, trebaš **mnogo različitih ideja** u glavi.",
+          "u metrou radim **lekciju od 10 minuta u aplikaciji Sophia** s kvizom na kraju: povijest, filozofija, znanost ili ekonomija.",
+          "danas jedna tema, sutra druga: **i jednog se dana spoje**."
+        ]
+      },
+      "sk": {
+        "titre": "každý deň iná téma",
+        "paragraphes": [
+          "aby si spájal nápady, potrebuješ v hlave **veľa rôznych nápadov**.",
+          "v metre robím **desaťminútovú lekciu v aplikácii Sophia** s kvízom na konci: história, filozofia, veda alebo ekonómia.",
+          "dnes jedna téma, zajtra iná: **a jedného dňa sa spoja**."
+        ]
+      },
+      "cs": {
+        "titre": "každý den jiné téma",
+        "paragraphes": [
+          "abys mohl propojovat nápady, potřebuješ v hlavě **mnoho různých nápadů**.",
+          "v metru dělám **desetiminutovou lekci v aplikaci Sophia** s kvízem na konci: historie, filozofie, věda nebo ekonomie.",
+          "dnes jedno téma, zítra druhé: **a jednou se propojí**."
+        ]
+      },
+      "el": {
+        "titre": "κάθε μέρα άλλο θέμα",
+        "paragraphes": [
+          "για να συνδέεις ιδέες, χρειάζεσαι **πολλές διαφορετικές ιδέες** στο κεφάλι σου.",
+          "στο μετρό κάνω **ένα μάθημα 10 λεπτών στην εφαρμογή Sophia**, με ένα κουίζ στο τέλος: ιστορία, φιλοσοφία, επιστήμη ή οικονομία.",
+          "σήμερα ένα θέμα, αύριο άλλο: **και μια μέρα συνδέονται**."
+        ]
+      },
+      "en": {
+        "titre": "a different topic every day",
+        "paragraphes": [
+          "to connect ideas, you need **lots of different ideas** in your head.",
+          "on the subway i do **a 10-minute lesson in the Sophia app**, with a quiz at the end: history, philosophy, science or economics.",
+          "one topic today, another tomorrow: **and one day they connect**."
+        ]
+      },
+      "pl": {
+        "titre": "codziennie inny temat",
+        "paragraphes": [
+          "żeby łączyć pomysły, potrzebujesz w głowie **wielu różnych pomysłów**.",
+          "w metrze robię **10-minutową lekcję w aplikacji Sophia** z quizem na końcu: historia, filozofia, nauka lub ekonomia.",
+          "dziś jeden temat, jutro drugi: **a któregoś dnia się połączą**."
+        ]
+      },
+      "sr": {
+        "titre": "svaki dan druga tema",
+        "paragraphes": [
+          "da bi povezivao ideje, treba ti **mnogo različitih ideja** u glavi.",
+          "u metrou radim **desetominutnu lekciju u aplikaciji Sophia** sa kvizom na kraju: istorija, filozofija, nauka ili ekonomija.",
+          "danas jedna tema, sutra druga: **i jednog dana se spoje**."
+        ]
+      },
+      "tr": {
+        "titre": "her gün farklı bir konu",
+        "paragraphes": [
+          "fikirleri birbirine bağlamak için kafanda **çok farklı fikir** olmalı.",
+          "metroda **Sophia uygulamasında 10 dakikalık bir ders** yapıyorum, sonunda bir test: tarih, felsefe, bilim ya da ekonomi.",
+          "bugün bir konu, yarın başka: **ve bir gün birleşirler**."
         ]
       }
     },
@@ -391,6 +732,94 @@
           "en san luis, a unos estudiantes les dijeron que después **tendrían que enseñar** un texto. a otros, solo que tendrían un examen.",
           "los que esperaban enseñar **recordaron más** y **ordenaron mejor** lo que habían leído.",
           "si no lo puedes explicar, **aún no lo entiendes**."
+        ]
+      },
+      "fi": {
+        "titre": "selitä se.",
+        "paragraphes": [
+          "st. louisissa joillekin opiskelijoille kerrottiin, että heidän pitäisi myöhemmin **opettaa** teksti. toisille sanottiin vain, että tulee koe.",
+          "ne, jotka odottivat opettavansa, **muistivat enemmän** ja **jäsensivät paremmin** lukemansa.",
+          "jos et osaa selittää, **et vielä ymmärrä**."
+        ]
+      },
+      "lt": {
+        "titre": "paaiškink.",
+        "paragraphes": [
+          "sent luise kai kuriems studentams pasakė, kad vėliau **turės mokyti** tekstą. kitiems – tik kad bus egzaminas.",
+          "tie, kurie tikėjosi mokyti, **daugiau prisiminė** ir **geriau sutvarkė** perskaitytą.",
+          "jei negali paaiškinti, **dar nesupranti**."
+        ]
+      },
+      "lv": {
+        "titre": "izskaidro to.",
+        "paragraphes": [
+          "sentluisā dažiem studentiem teica, ka vēlāk **būs jāmāca** teksts. citiem tikai to, ka būs eksāmens.",
+          "tie, kas gaidīja mācīt, **atcerējās vairāk** un **labāk sakārtoja** izlasīto.",
+          "ja nevari izskaidrot, **tu vēl nesaproti**."
+        ]
+      },
+      "hr": {
+        "titre": "objasni to.",
+        "paragraphes": [
+          "u st. louisu su nekim studentima rekli da će poslije **morati podučavati** tekst. drugima samo da će imati ispit.",
+          "oni koji su očekivali podučavanje **bolje su zapamtili** i **bolje posložili** pročitano.",
+          "ako ne možeš objasniti, **još ne razumiješ**."
+        ]
+      },
+      "sk": {
+        "titre": "vysvetli to.",
+        "paragraphes": [
+          "v st. louis povedali niektorým študentom, že potom **budú musieť učiť** text. iným len to, že budú mať skúšku.",
+          "tí, čo čakali, že budú učiť, **si zapamätali viac** a **lepšie si usporiadali** prečítané.",
+          "ak to nevieš vysvetliť, **ešte tomu nerozumieš**."
+        ]
+      },
+      "cs": {
+        "titre": "vysvětli to.",
+        "paragraphes": [
+          "v st. louis řekli některým studentům, že později **budou muset učit** text. jiným jen, že budou mít zkoušku.",
+          "ti, kdo čekali, že budou učit, **si zapamatovali víc** a **lépe si uspořádali** přečtené.",
+          "pokud to nedokážeš vysvětlit, **ještě tomu nerozumíš**."
+        ]
+      },
+      "el": {
+        "titre": "εξήγησέ το.",
+        "paragraphes": [
+          "στο σεντ λούις, σε κάποιους φοιτητές είπαν ότι αργότερα **θα έπρεπε να διδάξουν** ένα κείμενο. σε άλλους, μόνο ότι θα είχαν εξέταση.",
+          "όσοι περίμεναν να διδάξουν **θυμήθηκαν περισσότερα** και **οργάνωσαν καλύτερα** όσα διάβασαν.",
+          "αν δεν μπορείς να το εξηγήσεις, **δεν το έχεις καταλάβει ακόμα**."
+        ]
+      },
+      "en": {
+        "titre": "explain it.",
+        "paragraphes": [
+          "in st. louis, some students were told they'd later **have to teach** a text. others, only that they'd have an exam.",
+          "those who expected to teach **remembered more** and **organized better** what they'd read.",
+          "if you can't explain it, **you don't understand it yet**."
+        ]
+      },
+      "pl": {
+        "titre": "wytłumacz to.",
+        "paragraphes": [
+          "w st. louis niektórym studentom powiedziano, że później **będą musieli uczyć** tekstu. innym tylko, że będzie egzamin.",
+          "ci, którzy spodziewali się uczyć, **zapamiętali więcej** i **lepiej uporządkowali** przeczytane.",
+          "jeśli nie umiesz wytłumaczyć, **jeszcze tego nie rozumiesz**."
+        ]
+      },
+      "sr": {
+        "titre": "objasni to.",
+        "paragraphes": [
+          "u sent luisu su nekim studentima rekli da će kasnije **morati da predaju** tekst. drugima samo da će imati ispit.",
+          "oni koji su očekivali da predaju **bolje su zapamtili** i **bolje složili** pročitano.",
+          "ako ne možeš da objasniš, **još ne razumeš**."
+        ]
+      },
+      "tr": {
+        "titre": "anlat.",
+        "paragraphes": [
+          "st. louis'de bazı öğrencilere sonra bir metni **öğretmeleri gerekeceği** söylendi. diğerlerine yalnızca sınav olacağı.",
+          "öğreteceğini düşünenler **daha çok hatırladı** ve okuduklarını **daha iyi düzenledi**.",
+          "anlatamıyorsan, **henüz anlamamışsındır**."
         ]
       }
     },
@@ -471,6 +900,105 @@
           "produce mucho, **lee fuera de lo tuyo** y explica lo que aprendes.",
           "¿cuál vas a probar primero? comenta el número.",
           "guárdalo y **explícale a alguien lo que aprendas hoy**."
+        ]
+      },
+      "fi": {
+        "titre": "neroksi harjoitellaan.",
+        "paragraphes": [
+          "se ei ole lahja: **se on tapa**.",
+          "tuota paljon, **lue oman alasi ulkopuolelta** ja selitä oppimasi.",
+          "minkä kokeilet ensin? kommentoi numero.",
+          "tallenna ja **selitä jollekulle, mitä opit tänään**."
+        ]
+      },
+      "lt": {
+        "titre": "genijus lavinamas.",
+        "paragraphes": [
+          "tai ne dovana: **tai įprotis**.",
+          "kurk daug, **skaityk ne savo srities** ir aiškink, ką išmoksti.",
+          "kurį išbandysi pirmą? parašyk numerį komentaruose.",
+          "išsaugok ir **paaiškink kam nors, ką šiandien išmoksi**."
+        ]
+      },
+      "lv": {
+        "titre": "ģēniju trenē.",
+        "paragraphes": [
+          "tā nav dāvana: **tas ir ieradums**.",
+          "rada daudz, **lasi ārpus sava lauka** un skaidro, ko apgūsti.",
+          "kuru izmēģināsi pirmo? uzraksti numuru komentāros.",
+          "saglabā un **izskaidro kādam, ko šodien apguvi**."
+        ]
+      },
+      "hr": {
+        "titre": "genij se trenira.",
+        "paragraphes": [
+          "nije dar: **to je navika**.",
+          "proizvodi puno, **čitaj izvan svog** i objasni što naučiš.",
+          "koju ćeš prvu isprobati? napiši broj u komentaru.",
+          "spremi i **objasni nekome što danas naučiš**."
+        ]
+      },
+      "sk": {
+        "titre": "génia možno vycvičiť.",
+        "paragraphes": [
+          "nie je to dar: **je to zvyk**.",
+          "tvor veľa, **čítaj mimo svojho** a vysvetľuj, čo sa naučíš.",
+          "ktorú vyskúšaš ako prvú? napíš číslo do komentára.",
+          "ulož si to a **vysvetli niekomu, čo sa dnes naučíš**."
+        ]
+      },
+      "cs": {
+        "titre": "génia lze trénovat.",
+        "paragraphes": [
+          "není to dar: **je to zvyk**.",
+          "tvoř hodně, **čti mimo svůj obor** a vysvětluj, co se naučíš.",
+          "kterou zkusíš první? napiš číslo do komentáře.",
+          "ulož si to a **vysvětli někomu, co se dnes naučíš**."
+        ]
+      },
+      "el": {
+        "titre": "η ιδιοφυΐα εκπαιδεύεται.",
+        "paragraphes": [
+          "δεν είναι χάρισμα: **είναι συνήθεια**.",
+          "παρήγαγε πολλά, **διάβαζε έξω από τον τομέα σου** και εξήγησε όσα μαθαίνεις.",
+          "ποιο θα δοκιμάσεις πρώτο; γράψε τον αριθμό στα σχόλια.",
+          "αποθήκευσέ το και **εξήγησε σε κάποιον όσα μαθαίνεις σήμερα**."
+        ]
+      },
+      "en": {
+        "titre": "genius is trained.",
+        "paragraphes": [
+          "it's not a gift: **it's a habit**.",
+          "produce a lot, **read outside your field** and explain what you learn.",
+          "which one will you try first? comment the number.",
+          "save it and **explain to someone what you learn today**."
+        ]
+      },
+      "pl": {
+        "titre": "geniusza się trenuje.",
+        "paragraphes": [
+          "to nie dar: **to nawyk**.",
+          "twórz dużo, **czytaj poza swoją dziedziną** i tłumacz to, czego się uczysz.",
+          "którą spróbujesz najpierw? napisz numer w komentarzu.",
+          "zapisz to i **wytłumacz komuś, czego dziś się nauczysz**."
+        ]
+      },
+      "sr": {
+        "titre": "genije se trenira.",
+        "paragraphes": [
+          "nije dar: **to je navika**.",
+          "stvaraj mnogo, **čitaj van svog polja** i objašnjavaj šta naučiš.",
+          "koju ćeš prvu da probaš? napiši broj u komentaru.",
+          "sačuvaj i **objasni nekome šta danas naučiš**."
+        ]
+      },
+      "tr": {
+        "titre": "dahi yetiştirilir.",
+        "paragraphes": [
+          "bir yetenek değil: **bir alışkanlık**.",
+          "çok üret, **alanının dışında oku** ve öğrendiğini anlat.",
+          "hangisini önce deneyeceksin? yorumlara numarasını yaz.",
+          "kaydet ve **bugün öğrendiğini birine anlat**."
         ]
       }
     }

@@ -20,7 +20,8 @@
   "lt": "5 filosofinės idėjos, kurios tikrai perjungia tavo smegenis",
   "lv": "5 filozofijas idejas, kas tiešām pārslēdz tavas smadzenes",
   "pl": "5 idei filozoficznych, które naprawdę przestawiają mózg",
-  "sk": "5 filozofických myšlienok, ktoré ti fakt prestavia mozog"
+  "sk": "5 filozofických myšlienok, ktoré ti fakt prestavia mozog",
+  "es-419": "5 ideas filosóficas que te reprograman el cerebro"
  },
  "legendes": {
   "en": "#philosophy #stoicism #mindset #lockedin",
@@ -41,7 +42,8 @@
   "lt": "#filosofija #stoicizmas #mąstymas #žinios",
   "lv": "#filozofija #stoicisms #domāšana #zināšanas",
   "pl": "#filozofia #stoicyzm #myślenie #wiedza",
-  "sk": "#filozofia #stoicizmus #myslenie #nika"
+  "sk": "#filozofia #stoicizmus #myslenie #nika",
+  "es-419": "#filosofía #estoicismo #mentalidad #lockedin"
  },
  "musique": {
   "titre": "оригинальный звук - butazer",
@@ -145,6 +147,11 @@
     "titre": "5 filozofických myšlienok, ktoré ti fakt prestavia mozog",
     "image": "images/cerveau-41.jpg",
     "legende": "(tretia časť)"
+   },
+   "es-419": {
+    "titre": "5 ideas filosóficas que te reprograman el cerebro",
+    "image": "images/cerveau-15.jpg",
+    "legende": "(parte tres)"
    }
   },
   {
@@ -243,6 +250,11 @@
     "titre": "Memento mori",
     "texte": "„pamätaj, že zomrieš.“ stoici to používali, aby nemrhali dňami. marcus aurelius napísal: mohol by si odísť zo života hneď teraz, nech to rozhoduje, čo robíš, hovoríš a myslíš",
     "image": "images/vanite.jpg"
+   },
+   "es-419": {
+    "titre": "Memento mori",
+    "texte": "\"recuerda que vas a morir.\" los estoicos lo usaban para no desperdiciar días. marco aurelio escribió: podrías irte de la vida ahora mismo, que eso decida lo que haces, dices y piensas",
+    "image": "images/vanite.jpg"
    }
   },
   {
@@ -340,6 +352,11 @@
    "sk": {
     "titre": "Stroj na zážitky",
     "texte": "v roku 1974 sa robert nozick spýtal: pripojil by si sa k stroju, ktorý ti navždy dá dokonalý falošný život? väčšina povie nie. takže chceme viac než len pôžitok",
+    "image": "images/machine-experience.jpg"
+   },
+   "es-419": {
+    "titre": "La máquina de experiencias",
+    "texte": "en 1974 robert nozick preguntó: ¿te conectarías a una máquina que te da una vida falsa perfecta para siempre? casi todos dicen que no. o sea, queremos más que placer",
     "image": "images/machine-experience.jpg"
    }
   },
@@ -440,6 +457,11 @@
     "titre": "Jedna lekcia denne v Sophii",
     "texte": "10 minút, lekcia od skutočného profesora a potom kvíz, aby to ostalo. jedna veľká myšlienka denne",
     "telephone": "cours"
+   },
+   "es-419": {
+    "titre": "Una lección al día en Sophia",
+    "texte": "10 minutos, una lección escrita por un profesor de verdad y luego un quiz para que se quede. una gran idea al día",
+    "telephone": "cours"
    }
   },
   {
@@ -538,6 +560,11 @@
     "titre": "Wu wej",
     "texte": "taoistická myšlienka konať bez nátlaku. ako voda, ktorá porazí kameň tým, že s ním nebojuje. je v tao te ťingu, starom vyše 2 000 rokov",
     "image": "images/paysage-wang.jpg"
+   },
+   "es-419": {
+    "titre": "Wu wei",
+    "texte": "la idea taoísta de actuar sin forzar. como el agua, que vence a la piedra sin pelear con ella. está en el tao te ching, de hace más de 2.000 años",
+    "image": "images/paysage-wang.jpg"
    }
   },
   {
@@ -635,6 +662,11 @@
    "sk": {
     "titre": "Problém električky",
     "texte": "philippa foot, 1967: rozbehnutá električka zabije päť ľudí, ak nepotiahneš páku a nezabiješ jedného. väčšina potiahne. v neskoršej verzii by si musel zhodiť muža z mosta. väčšina povie nie",
+    "image": "images/aiguillage.jpg"
+   },
+   "es-419": {
+    "titre": "El dilema del tranvía",
+    "texte": "philippa foot, 1967: un tranvía sin frenos va a matar a cinco personas, salvo que jales una palanca y mate a una. casi todos dicen jalar. en otra versión tendrías que empujar a un hombre desde un puente. casi todos dicen que no",
     "image": "images/aiguillage.jpg"
    }
   }

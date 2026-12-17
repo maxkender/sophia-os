@@ -1,0 +1,575 @@
+{
+ "id": "nh-040",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@jeniiii0214/photo/7694710698047180046",
+  "vues": 13400,
+  "publie_le": "2026-10-09",
+  "accroche": "5 things that are quietly making you dumber (neuroscience backed)"
+ },
+ "titre": {
+  "en": "5 things that are quietly making you dumber (neuroscience backed)",
+  "hu": "5 dolog, ami csendben butít téged (idegtudomány alapján)",
+  "sr": "5 stvari koje te tiho čine glupljim (potvrđeno neuronaukom)",
+  "it": "5 cose che ti stanno rendendo più stupido (basato sulle neuroscienze)",
+  "ro": "5 lucruri care te fac încet mai prost (susținut de neuroștiință)",
+  "pt-BR": "5 coisas que estão te deixando mais burro (com base na neurociência)",
+  "tr": "seni sessizce aptallaştıran 5 şey (nörobilim destekli)"
+ },
+ "legendes": {
+  "en": "your brain needs reps too. save this.\n\n#selfimprovement #screentime #dopamine #discipline #lockedin",
+  "hu": "az agyadnak is kell az edzés. mentsd el.\n\n#önfejlesztés #képernyőidő #dopamin #fegyelem #fókusz",
+  "sr": "i mozgu treba trening. sačuvaj ovo.\n\n#samorazvoj #vremeekrana #dopamin #disciplina #fokus",
+  "it": "anche il cervello ha bisogno di allenamento. salvalo.\n\n#crescitapersonale #tempodischermo #dopamina #disciplina #focus",
+  "ro": "și creierul are nevoie de antrenament. salvează asta.\n\n#dezvoltarepersonala #timpecran #dopamina #disciplina #focus",
+  "pt-BR": "seu cérebro também precisa de treino. salva isso.\n\n#autodesenvolvimento #tempodetela #dopamina #disciplina #foco",
+  "tr": "beyninin de antrenmana ihtiyacı var. bunu kaydet.\n\n#kişiselgelişim #ekransüresi #dopamin #disiplin #odak"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7636068211729599264"
+ },
+ "images": {
+  "images/source/7694710698047180046/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7694710698047180046",
+   "slide": 1
+  },
+  "images/source/7694710698047180046/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7694710698047180046",
+   "slide": 2
+  },
+  "images/source/7694710698047180046/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7694710698047180046",
+   "slide": 3
+  },
+  "images/source/7694710698047180046/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7694710698047180046",
+   "slide": 4
+  },
+  "images/source/7694710698047180046/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7694710698047180046",
+   "slide": 5
+  },
+  "images/source/7694710698047180046/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7694710698047180046",
+   "slide": 6
+  },
+  "images/banque/homme-front-bureau.jpg": {
+   "source": "banque",
+   "banque": "73ae038a-cce2-4d1d-9e42-3c51cd729120"
+  },
+  "images/banque/statue-archer.jpg": {
+   "source": "banque",
+   "banque": "03a46d36-1e28-4898-bd45-1794203a530b"
+  },
+  "images/banque/statues-marbre.jpg": {
+   "source": "banque",
+   "banque": "284f4005-7f5d-49a7-aaec-8ffaaf30ee30"
+  },
+  "images/banque/homme-seul-ordi.jpg": {
+   "source": "banque",
+   "banque": "0636c749-ef3c-4314-bd7f-308dd58a20a4"
+  },
+  "images/banque/fenetre-ville-nuit.jpg": {
+   "source": "banque",
+   "banque": "019eee17-65d4-46c9-8dba-24657dd984fb"
+  },
+  "images/banque/homme-casque-cafe.jpg": {
+   "source": "banque",
+   "banque": "b91ded6c-eec3-4b9a-9fe1-920450c1f80c"
+  }
+ },
+ "notes": "Remake d'un post prouvé de la liste : @jeniiii0214, « 5 things that are quietly making you dumber » (13,4 k vues, 09/10). SANS IA : ses 6 slides au pixel près, ses textes réécrits (titres à gauche, mots soulignés gardés) dans les 7 langues. Couverture : sa scène de film (une actrice connue, un logo Apple sur l'ordinateur) remplacée par un homme penché sur son ordinateur (banque). Slide 2 : ses deux logos d'applis d'ia remplacés par deux statues (banque). Label genre homme : ses photos de femmes remplacées par la banque (slide 3 : un homme sur son ordinateur ; slide 6 : un homme au casque avec son café) ; ses deux silhouettes devant la ville (slide 4) par une baie vitrée sur la ville de nuit. Sa slide 5 (Brainmaxx, capture et nom) devient la slide Sophia : logo et nom, phrase vraie (une leçon courte, écrite par des profs, un quiz après chaque leçon, 10 minutes par jour).",
+ "slides": [
+  {
+   "image": "images/source/7694710698047180046/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      70,
+      236,
+      960,
+      180
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      92,
+      422,
+      746,
+      686
+     ],
+     "src": "images/banque/homme-front-bureau.jpg"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "taille": 38,
+     "box": [
+      340,
+      1128,
+      500,
+      72
+     ]
+    }
+   ],
+   "en": {
+    "t": "5 things that are quietly\n_making you dumber_",
+    "p": "(neuroscience backed)"
+   },
+   "hu": {
+    "t": "5 dolog, ami csendben\n_butít téged_",
+    "p": "(idegtudomány alapján)"
+   },
+   "sr": {
+    "t": "5 stvari koje te tiho\n_čine glupljim_",
+    "p": "(potvrđeno neuronaukom)"
+   },
+   "it": {
+    "t": "5 cose che ti stanno\n_rendendo più stupido_",
+    "p": "(basato sulle neuroscienze)"
+   },
+   "ro": {
+    "t": "5 lucruri care te fac\nîncet _mai prost_",
+    "p": "(susținut de neuroștiință)"
+   },
+   "pt-BR": {
+    "t": "5 coisas que estão te\ndeixando _mais burro_",
+    "p": "(com base na neurociência)"
+   },
+   "tr": {
+    "t": "seni sessizce\n_aptallaştıran_ 5 şey",
+    "p": "(nörobilim destekli)"
+   }
+  },
+  {
+   "image": "images/source/7694710698047180046/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      640,
+      340
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      764,
+      500,
+      262,
+      272
+     ],
+     "src": "images/banque/statue-archer.jpg"
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      722,
+      812,
+      286,
+      292
+     ],
+     "src": "images/banque/statues-marbre.jpg"
+    }
+   ],
+   "en": {
+    "t": "1. letting ai _write everything_",
+    "s": "your emails, your captions, your texts to friends. every time it writes for you, _you skip the thinking_",
+    "c": "writing is how you find out what you think. use it to check your work, _not to do it_"
+   },
+   "hu": {
+    "t": "1. az ai-jal _íratsz meg mindent_",
+    "s": "e-mailek, posztok, üzenetek a barátaidnak. valahányszor helyetted ír, _kihagyod a gondolkodást_",
+    "c": "írás közben derül ki, mit gondolsz. használd az ellenőrzésre, _ne a munkára_"
+   },
+   "sr": {
+    "t": "1. puštaš ai da _piše sve_",
+    "s": "tvoje mejlove, opise, poruke prijateljima. svaki put kad piše umesto tebe, _preskačeš razmišljanje_",
+    "c": "pisanjem otkrivaš šta misliš. koristi ga da proveriš svoj rad, _ne da ga uradi_"
+   },
+   "it": {
+    "t": "1. far _scrivere tutto_ all'ai",
+    "s": "le tue email, le tue didascalie, i messaggi agli amici. ogni volta che scrive al posto tuo, _salti il pensiero_",
+    "c": "scrivere è il modo in cui scopri cosa pensi. usala per controllare il tuo lavoro, _non per farlo_"
+   },
+   "ro": {
+    "t": "1. lași ai-ul _să scrie tot_",
+    "s": "mailurile, descrierile, mesajele către prieteni. de fiecare dată când scrie în locul tău, _sari peste gândire_",
+    "c": "scrisul e felul în care afli ce gândești. folosește-l ca să-ți verifici munca, _nu ca s-o facă_"
+   },
+   "pt-BR": {
+    "t": "1. deixar a ia _escrever tudo_",
+    "s": "seus e-mails, suas legendas, suas mensagens pros amigos. toda vez que ela escreve por você, _você pula o pensar_",
+    "c": "escrever é como você descobre o que pensa. use pra revisar seu trabalho, _não pra fazer ele_"
+   },
+   "tr": {
+    "t": "1. her şeyi _yapay zekâya yazdırmak_",
+    "s": "e-postaların, açıklamaların, arkadaşlarına mesajların. senin yerine her yazdığında _düşünmeyi atlıyorsun_",
+    "c": "yazmak, ne düşündüğünü keşfetme yoludur. onu işini kontrol etmek için kullan, _yapmak için değil_"
+   }
+  },
+  {
+   "image": "images/source/7694710698047180046/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      170
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      412,
+      1030,
+      120
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      44,
+      560,
+      566,
+      428
+     ],
+     "src": "images/banque/homme-seul-ordi.jpg"
+    }
+   ],
+   "en": {
+    "t": "2. never reading anything _longer\nthan a caption_",
+    "s": "headlines, summaries, hot takes. your brain forgets how to _follow an argument_ to the end"
+   },
+   "hu": {
+    "t": "2. soha nem olvasol _semmit, ami hosszabb egy képaláírásnál_",
+    "s": "címek, összefoglalók, kommentszekciók. az agyad elfelejti, hogyan kövessen _egy gondolatmenetet_ a végéig"
+   },
+   "sr": {
+    "t": "2. nikad ne čitaš _ništa duže od opisa_",
+    "s": "naslovi, sažeci, komentari. mozak zaboravlja kako da _isprati argument_ do kraja"
+   },
+   "it": {
+    "t": "2. non leggere mai _niente di più lungo di una didascalia_",
+    "s": "titoli, riassunti, sezioni dei commenti. il cervello dimentica come _seguire un ragionamento_ fino alla fine"
+   },
+   "ro": {
+    "t": "2. nu citești niciodată _nimic mai lung decât o descriere_",
+    "s": "titluri, rezumate, secțiuni de comentarii. creierul uită cum să _urmărească un argument_ până la capăt"
+   },
+   "pt-BR": {
+    "t": "2. nunca ler _nada maior que uma legenda_",
+    "s": "manchetes, resumos, comentários. seu cérebro esquece como _acompanhar um raciocínio_ até o fim"
+   },
+   "tr": {
+    "t": "2. _bir açıklamadan uzun_ hiçbir şey okumamak",
+    "s": "başlıklar, özetler, yorumlar. beynin bir argümanı _sonuna kadar takip etmeyi_ unutur"
+   }
+  },
+  {
+   "image": "images/source/7694710698047180046/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      440,
+      400
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      470,
+      488,
+      572,
+      614
+     ],
+     "src": "images/banque/fenetre-ville-nuit.jpg"
+    }
+   ],
+   "en": {
+    "t": "3. using gps _everywhere_",
+    "s": "a 2020 study found that people who relied on gps more had _worse spatial memory_ over time",
+    "c": "walk somewhere you know _without the map_ once in a while"
+   },
+   "hu": {
+    "t": "3. _mindenhol_ gps-t használsz",
+    "s": "egy 2020-as kutatás szerint akik jobban támaszkodtak a gps-re, idővel _gyengébb térbeli memóriát_ mutattak",
+    "c": "néha menj el valahová, amit ismersz, _térkép nélkül_"
+   },
+   "sr": {
+    "t": "3. koristiš gps _svuda_",
+    "s": "studija iz 2020. pokazala je da su ljudi koji su se više oslanjali na gps vremenom imali _lošije prostorno pamćenje_",
+    "c": "s vremena na vreme idi negde gde znaš put _bez mape_"
+   },
+   "it": {
+    "t": "3. usare il gps _ovunque_",
+    "s": "uno studio del 2020 ha scoperto che chi si affidava di più al gps aveva col tempo _una memoria spaziale peggiore_",
+    "c": "ogni tanto vai in un posto che conosci _senza mappa_"
+   },
+   "ro": {
+    "t": "3. folosești gps-ul _peste tot_",
+    "s": "un studiu din 2020 a arătat că oamenii care se bazau mai mult pe gps aveau în timp _o memorie spațială mai slabă_",
+    "c": "din când în când, mergi undeva unde știi drumul _fără hartă_"
+   },
+   "pt-BR": {
+    "t": "3. usar gps _pra tudo_",
+    "s": "um estudo de 2020 descobriu que quem dependia mais do gps tinha, com o tempo, _memória espacial pior_",
+    "c": "de vez em quando, vá a algum lugar que você conhece _sem o mapa_"
+   },
+   "tr": {
+    "t": "3. _her yerde_ gps kullanmak",
+    "s": "2020'de yapılan bir çalışma, gps'e daha çok güvenen insanların zamanla _daha zayıf uzamsal hafızaya_ sahip olduğunu buldu",
+    "c": "arada bir, bildiğin bir yere _haritasız_ yürü"
+   }
+  },
+  {
+   "image": "images/source/7694710698047180046/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      170
+     ]
+    },
+    {
+     "id": "s2",
+     "type": "sophia",
+     "box": [
+      38,
+      536,
+      476,
+      626
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      520,
+      536,
+      520,
+      620
+     ]
+    }
+   ],
+   "en": {
+    "t": "4. scrolling for _6 hours_ a day",
+    "s": "short videos train your brain to expect _a new hit_ every few seconds, so thinking about anything for longer feels painful",
+    "c": "i swapped part of that scroll for one short lesson a day on the Sophia app: written by teachers, with a quiz after each one\n\nten minutes, and long things _stopped feeling painful_"
+   },
+   "hu": {
+    "t": "4. napi _6 óra_ görgetés",
+    "s": "a rövid videók arra szoktatják az agyad, hogy pár másodpercenként _új löketet_ várjon, így bármin hosszabban gondolkodni fájdalmas",
+    "c": "a görgetés egy részét lecseréltem napi egy rövid leckére a Sophia alkalmazásban: tanárok írják, mindegyik után egy kvíz\n\ntíz perc, és a hosszabb dolgok _már nem esnek nehezemre_"
+   },
+   "sr": {
+    "t": "4. skrolovanje _6 sati_ dnevno",
+    "s": "kratki video snimci uče mozak da na svakih par sekundi očekuje _novu dozu_, pa je svako duže razmišljanje bolno",
+    "c": "deo tog skrolovanja zamenio sam jednom kratkom lekcijom dnevno u aplikaciji Sophia: pišu ih profesori, sa kvizom posle svake\n\ndeset minuta, i duže stvari _više nisu muka_"
+   },
+   "it": {
+    "t": "4. scrollare _6 ore_ al giorno",
+    "s": "i video brevi abituano il cervello ad aspettarsi _una nuova dose_ ogni pochi secondi, così pensare a qualcosa più a lungo fa male",
+    "c": "ho sostituito un po' di quello scroll con una lezione breve al giorno sull'app Sophia: scritte da professori, con un quiz dopo ognuna\n\ndieci minuti, e le cose lunghe _non mi pesano più_"
+   },
+   "ro": {
+    "t": "4. _6 ore_ de scroll pe zi",
+    "s": "videoclipurile scurte îți antrenează creierul să aștepte _o nouă doză_ la câteva secunde, așa că orice gândire mai lungă doare",
+    "c": "am înlocuit o parte din scroll cu o lecție scurtă pe zi în aplicația Sophia: scrise de profesori, cu un quiz după fiecare\n\nzece minute, și lucrurile lungi _nu mă mai chinuie_"
+   },
+   "pt-BR": {
+    "t": "4. rolar o feed _6 horas_ por dia",
+    "s": "vídeos curtos treinam seu cérebro a esperar _uma nova dose_ a cada poucos segundos, então pensar em qualquer coisa por mais tempo dói",
+    "c": "troquei parte desse scroll por uma lição curta por dia no app Sophia: escritas por professores, com um quiz depois de cada uma\n\ndez minutos, e coisas longas _pararam de doer_"
+   },
+   "tr": {
+    "t": "4. günde _6 saat_ kaydırmak",
+    "s": "kısa videolar beynini birkaç saniyede bir _yeni bir doz_ beklemeye alıştırır, bu yüzden bir şeyi uzun düşünmek acı verir",
+    "c": "o kaydırmanın bir kısmını Sophia uygulamasında günde bir kısa dersle değiştirdim: öğretmenlerin yazdığı dersler, her birinin ardından bir test\n\non dakika ve uzun şeyler _artık zor gelmiyor_"
+   }
+  },
+  {
+   "image": "images/source/7694710698047180046/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      440,
+      400
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      470,
+      488,
+      566,
+      422
+     ],
+     "src": "images/banque/homme-casque-cafe.jpg"
+    }
+   ],
+   "en": {
+    "t": "5. never _being wrong out loud_",
+    "s": "you only share opinions you know people will agree with",
+    "c": "the smartest people you know ask _dumb questions_ all the time. that's how they got smart"
+   },
+   "hu": {
+    "t": "5. soha nem _tévedsz hangosan_",
+    "s": "csak olyan véleményt mondasz, amivel tudod, hogy egyetértenek",
+    "c": "a legokosabb ismerőseid folyton _buta kérdéseket_ tesznek fel. így lettek okosak"
+   },
+   "sr": {
+    "t": "5. nikad ne _grešiš naglas_",
+    "s": "deliš samo mišljenja za koja znaš da će se ljudi složiti",
+    "c": "najpametniji ljudi koje znaš stalno postavljaju _glupa pitanja_. tako su i postali pametni"
+   },
+   "it": {
+    "t": "5. non _sbagliare mai ad alta voce_",
+    "s": "condividi solo opinioni su cui sai che tutti saranno d'accordo",
+    "c": "le persone più intelligenti che conosci fanno _domande stupide_ di continuo. è così che sono diventate intelligenti"
+   },
+   "ro": {
+    "t": "5. nu _greșești niciodată cu voce tare_",
+    "s": "spui doar păreri cu care știi că oamenii vor fi de acord",
+    "c": "cei mai deștepți oameni pe care îi știi pun mereu _întrebări proaste_. așa au ajuns deștepți"
+   },
+   "pt-BR": {
+    "t": "5. nunca _errar em voz alta_",
+    "s": "você só compartilha opiniões que sabe que as pessoas vão concordar",
+    "c": "as pessoas mais inteligentes que você conhece fazem _perguntas bobas_ o tempo todo. foi assim que ficaram inteligentes"
+   },
+   "tr": {
+    "t": "5. asla _yüksek sesle yanılmamak_",
+    "s": "sadece insanların katılacağını bildiğin fikirleri paylaşıyorsun",
+    "c": "tanıdığın en zeki insanlar sürekli _aptalca sorular_ sorar. zeki olmalarının sebebi bu"
+   }
+  }
+ ]
+}

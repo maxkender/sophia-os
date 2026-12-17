@@ -7,7 +7,10 @@
   "pt-BR": "os hábitos da noite que decidem sua manhã, em ranking #rotinadanoite #mentalmaxxing #tierlist #desenvolvimentopessoal",
   "hu": "esti szokások, amik eldöntik a reggeled, rangsorolva #estirutin #mentalmaxxing #tierlist #önfejlesztés",
   "es": "los hábitos de noche que deciden tu mañana, en ranking #rutinadenoche #mentalmaxxing #tierlist #superacionpersonal",
-  "ro": "obiceiurile de seară care îți decid dimineața, clasament #rutinadeseara #mentalmaxxing #tierlist #dezvoltarepersonala"
+  "ro": "obiceiurile de seară care îți decid dimineața, clasament #rutinadeseara #mentalmaxxing #tierlist #dezvoltarepersonala",
+  "lt": "vakaro įpročiai, kurie nulemia tavo rytą, surikiuota #vakarorutina #mentalmaxxing #tierlist #savitobulejimas",
+  "fi": "iltatavat, jotka ratkaisevat aamusi, järjestyksessä #iltarutiini #mentalmaxxing #tierlist #itsensakehittaminen",
+  "el": "οι βραδινές συνήθειες που κρίνουν το πρωινό σου, σε κατάταξη #βραδινήρουτίνα #mentalmaxxing #tierlist #αυτοβελτίωση"
  },
  "couverture": {
   "mise": "collage",
@@ -25,28 +28,40 @@
    "pt-BR": "hábitos da noite",
    "hu": "esti szokások,",
    "es": "hábitos de noche",
-   "ro": "obiceiuri de seară"
+   "ro": "obiceiuri de seară",
+   "lt": "vakaro įpročiai,",
+   "fi": "iltatavat, jotka",
+   "el": "βραδινές συνήθειες"
   },
   "gros": {
    "en": "that decide",
    "pt-BR": "que decidem",
    "hu": "amik eldöntik",
    "es": "que deciden",
-   "ro": "care îți decid"
+   "ro": "care îți decid",
+   "lt": "kurie nulemia",
+   "fi": "ratkaisevat",
+   "el": "που κρίνουν"
   },
   "bas": {
    "en": "your morning",
    "pt-BR": "sua manhã",
    "hu": "a reggeled",
    "es": "tu mañana",
-   "ro": "dimineața"
+   "ro": "dimineața",
+   "lt": "tavo rytą",
+   "fi": "aamusi",
+   "el": "το πρωινό σου"
   },
   "edition": {
    "en": "morning-after edition",
    "pt-BR": "edição manhã seguinte",
    "hu": "másnap reggel kiadás",
    "es": "edición mañana siguiente",
-   "ro": "ediția a doua zi"
+   "ro": "ediția a doua zi",
+   "lt": "kito ryto leidimas",
+   "fi": "seuraavan aamun versio",
+   "el": "έκδοση επόμενου πρωινού"
   },
   "par_langue": {
    "pt-BR": {
@@ -96,6 +111,42 @@
      ]
     },
     "mise": "classique"
+   },
+   "lt": {
+    "image": {
+     "src": "7689862426627525906/1",
+     "boite": [
+      330,
+      300,
+      420,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "fi": {
+    "image": {
+     "src": "7691710452002327826/1",
+     "boite": [
+      210,
+      400,
+      660,
+      690
+     ]
+    },
+    "mise": "classique"
+   },
+   "el": {
+    "image": {
+     "src": "7705592407714254081/1",
+     "boite": [
+      200,
+      380,
+      650,
+      490
+     ]
+    },
+    "mise": "collage"
    }
   }
  },
@@ -104,14 +155,20 @@
   "pt-BR": "avalie minha noite",
   "hu": "értékeld az estém",
   "es": "califica mi noche",
-  "ro": "notează-mi seara"
+  "ro": "notează-mi seara",
+  "lt": "įvertink mano vakarą",
+  "fi": "arvioi iltani",
+  "el": "βαθμολόγησε το βράδυ μου"
  },
  "pied": {
   "en": "how was your morning?",
   "pt-BR": "como foi sua manhã?",
   "hu": "milyen volt a reggeled?",
   "es": "¿qué tal tu mañana?",
-  "ro": "cum a fost dimineața ta?"
+  "ro": "cum a fost dimineața ta?",
+  "lt": "koks buvo tavo rytas?",
+  "fi": "millainen aamusi oli?",
+  "el": "πώς ήταν το πρωινό σου;"
  },
  "rangs": [
   {
@@ -123,7 +180,10 @@
     "pt-BR": "protege o amanhã",
     "hu": "megvédi a holnapot",
     "es": "protege tu mañana",
-    "ro": "protejează mâine"
+    "ro": "protejează mâine",
+    "lt": "saugo rytojų",
+    "fi": "suojaa huomista",
+    "el": "προστατεύει το αύριο"
    },
    "cases": [
     {
@@ -139,7 +199,10 @@
       "pt-BR": "definir a meta|de amanhã",
       "hu": "holnapi cél|kitűzése",
       "es": "fijar la meta|de mañana",
-      "ro": "obiectivul|de mâine"
+      "ro": "obiectivul|de mâine",
+      "lt": "rytojaus|tikslas",
+      "fi": "huomisen|tavoite",
+      "el": "ο στόχος|του αύριο"
      }
     },
     {
@@ -155,7 +218,10 @@
       "pt-BR": "celular fora|do quarto",
       "hu": "telefon|a szobán kívül",
       "es": "móvil fuera|del cuarto",
-      "ro": "telefonul|în altă cameră"
+      "ro": "telefonul|în altă cameră",
+      "lt": "telefonas|už kambario",
+      "fi": "puhelin pois|huoneesta",
+      "el": "κινητό έξω|από το δωμάτιο"
      }
     },
     {
@@ -174,7 +240,10 @@
       "pt-BR": "ler antes|de dormir",
       "hu": "olvasás|lefekvés előtt",
       "es": "leer antes|de dormir",
-      "ro": "citit seara|în pat"
+      "ro": "citit seara|în pat",
+      "lt": "skaitymas|prieš miegą",
+      "fi": "lukeminen|ennen nukkumaan",
+      "el": "διάβασμα|πριν τον ύπνο"
      }
     }
    ]
@@ -188,7 +257,10 @@
     "pt-BR": "forte",
     "hu": "erős",
     "es": "fuerte",
-    "ro": "puternic"
+    "ro": "puternic",
+    "lt": "stipru",
+    "fi": "vahva",
+    "el": "δυνατό"
    },
    "cases": [
     {
@@ -204,7 +276,10 @@
       "pt-BR": "meditação",
       "hu": "meditáció",
       "es": "meditación",
-      "ro": "meditație"
+      "ro": "meditație",
+      "lt": "meditacija",
+      "fi": "meditaatio",
+      "el": "διαλογισμός"
      }
     },
     {
@@ -220,7 +295,10 @@
       "pt-BR": "caminhada|à noite",
       "hu": "esti séta",
       "es": "paseo nocturno",
-      "ro": "plimbare|de seară"
+      "ro": "plimbare|de seară",
+      "lt": "vakarinis|pasivaikščiojimas",
+      "fi": "iltakävely",
+      "el": "βραδινή|βόλτα"
      }
     },
     {
@@ -236,7 +314,10 @@
       "pt-BR": "banho quente",
       "hu": "forró zuhany",
       "es": "ducha caliente",
-      "ro": "duș|fierbinte"
+      "ro": "duș|fierbinte",
+      "lt": "šiltas dušas",
+      "fi": "lämmin suihku",
+      "el": "ζεστό ντους"
      }
     },
     {
@@ -252,7 +333,10 @@
       "pt-BR": "chá de ervas",
       "hu": "gyógytea",
       "es": "infusión",
-      "ro": "ceai|de plante"
+      "ro": "ceai|de plante",
+      "lt": "žolelių|arbata",
+      "fi": "yrttitee",
+      "el": "τσάι|του βουνού"
      }
     }
    ]
@@ -266,7 +350,10 @@
     "pt-BR": "sólido",
     "hu": "stabil",
     "es": "sólido",
-    "ro": "solid"
+    "ro": "solid",
+    "lt": "solidu",
+    "fi": "hyvä",
+    "el": "σταθερό"
    },
    "cases": [
     {
@@ -282,7 +369,10 @@
       "pt-BR": "fazer|o jantar",
       "hu": "vacsorát|főzni",
       "es": "cocinar|la cena",
-      "ro": "să gătești|cina"
+      "ro": "să gătești|cina",
+      "lt": "vakarienės|gaminimas",
+      "fi": "illallisen|kokkaus",
+      "el": "μαγείρεμα|βραδινού"
      }
     },
     {
@@ -298,7 +388,10 @@
       "pt-BR": "um álbum inteiro",
       "hu": "egy teljes album",
       "es": "un álbum entero",
-      "ro": "un album|întreg"
+      "ro": "un album|întreg",
+      "lt": "visas albumas",
+      "fi": "koko albumi",
+      "el": "ολόκληρο|άλμπουμ"
      }
     },
     {
@@ -314,7 +407,10 @@
       "pt-BR": "tempo com|um pet",
       "hu": "idő a|háziállattal",
       "es": "tiempo con|tu mascota",
-      "ro": "timp cu|animăluțul"
+      "ro": "timp cu|animăluțul",
+      "lt": "laikas|su augintiniu",
+      "fi": "aikaa|lemmikin kanssa",
+      "el": "χρόνος|με κατοικίδιο"
      }
     },
     {
@@ -330,7 +426,10 @@
       "pt-BR": "uma partida|de xadrez",
       "hu": "egy parti|sakk",
       "es": "una partida|de ajedrez",
-      "ro": "o partidă|de șah"
+      "ro": "o partidă|de șah",
+      "lt": "šachmatų|partija",
+      "fi": "shakki-|peli",
+      "el": "μια παρτίδα|σκάκι"
      }
     }
    ]
@@ -344,7 +443,10 @@
     "pt-BR": "depende",
     "hu": "attól függ",
     "es": "depende",
-    "ro": "depinde"
+    "ro": "depinde",
+    "lt": "priklauso",
+    "fi": "riippuu",
+    "el": "εξαρτάται"
    },
    "cases": [
     {
@@ -360,7 +462,10 @@
       "pt-BR": "playlists|antigas",
       "hu": "régi playlistek",
       "es": "playlists viejas",
-      "ro": "playlisturi|vechi"
+      "ro": "playlisturi|vechi",
+      "lt": "seni grojaraščiai",
+      "fi": "vanhat soittolistat",
+      "el": "παλιές playlist"
      }
     },
     {
@@ -376,7 +481,10 @@
       "pt-BR": "lanche|de madrugada",
       "hu": "késői nasi",
       "es": "picoteo tardío",
-      "ro": "gustare|târzie"
+      "ro": "gustare|târzie",
+      "lt": "vėlyvas|užkandis",
+      "fi": "iltapala|myöhään",
+      "el": "βραδινό|σνακ"
      }
     },
     {
@@ -392,7 +500,10 @@
       "pt-BR": "um filme",
       "hu": "egy film",
       "es": "una peli",
-      "ro": "un singur|film"
+      "ro": "un singur|film",
+      "lt": "vienas filmas",
+      "fi": "yksi elokuva",
+      "el": "μία ταινία"
      }
     },
     {
@@ -408,7 +519,10 @@
       "pt-BR": "cochilo|à noite",
       "hu": "esti szundi",
       "es": "siesta de tarde",
-      "ro": "somn|de seară"
+      "ro": "somn|de seară",
+      "lt": "vakarinis|pogulis",
+      "fi": "illan|päiväunet",
+      "el": "βραδινός|υπνάκος"
      }
     }
    ]
@@ -422,7 +536,10 @@
     "pt-BR": "te custa caro",
     "hu": "megfizetsz érte",
     "es": "te cuesta",
-    "ro": "te costă"
+    "ro": "te costă",
+    "lt": "kainuoja",
+    "fi": "maksaa",
+    "el": "σου κοστίζει"
    },
    "cases": [
     {
@@ -438,7 +555,10 @@
       "pt-BR": "junk food",
       "hu": "szemétkaja",
       "es": "comida basura",
-      "ro": "junk food"
+      "ro": "junk food",
+      "lt": "greitas|maistas",
+      "fi": "roskaruoka",
+      "el": "πρόχειρο|φαγητό"
      }
     },
     {
@@ -454,7 +574,10 @@
       "pt-BR": "café|depois das 17h",
       "hu": "kávé|17 óra után",
       "es": "café|después de las 5",
-      "ro": "cafea|după ora 17"
+      "ro": "cafea|după ora 17",
+      "lt": "kava|po 17 val.",
+      "fi": "kahvi|klo 17 jälkeen",
+      "el": "καφές|μετά τις 5"
      }
     },
     {
@@ -470,7 +593,10 @@
       "pt-BR": "youtube|na cama",
       "hu": "youtube|az ágyban",
       "es": "youtube|en la cama",
-      "ro": "youtube|în pat"
+      "ro": "youtube|în pat",
+      "lt": "youtube|lovoje",
+      "fi": "youtube|sängyssä",
+      "el": "youtube|στο κρεβάτι"
      }
     },
     {
@@ -486,7 +612,10 @@
       "pt-BR": "games|até as 2h",
       "hu": "gaming|hajnali 2-ig",
       "es": "gaming|hasta las 2",
-      "ro": "gaming|până la 2"
+      "ro": "gaming|până la 2",
+      "lt": "žaidimai|iki 2 nakties",
+      "fi": "pelaaminen|klo 2 asti",
+      "el": "gaming|μέχρι τις 2"
      }
     }
    ]
@@ -501,7 +630,10 @@
    "pt-BR": "destrói o amanhã",
    "hu": "tönkreteszi a holnapot",
    "es": "arruina tu mañana",
-   "ro": "îți strică mâine"
+   "ro": "îți strică mâine",
+   "lt": "sugadina rytojų",
+   "fi": "pilaa huomisen",
+   "el": "χαλάει το αύριο"
   },
   "cases": [
    {
@@ -517,7 +649,10 @@
      "pt-BR": "reels na cama",
      "hu": "reels az ágyban",
      "es": "reels en la cama",
-     "ro": "reels în pat"
+     "ro": "reels în pat",
+     "lt": "reels lovoje",
+     "fi": "reelsit sängyssä",
+     "el": "reels στο κρεβάτι"
     }
    },
    {
@@ -533,7 +668,10 @@
      "pt-BR": "doomscrolling",
      "hu": "doomscrolling",
      "es": "doomscrolling",
-     "ro": "doomscrolling"
+     "ro": "doomscrolling",
+     "lt": "doomscrolling",
+     "fi": "doomscrollaus",
+     "el": "doomscrolling"
     }
    },
    {
@@ -549,7 +687,10 @@
      "pt-BR": "apps de aposta",
      "hu": "fogadási appok",
      "es": "apps de apuestas",
-     "ro": "aplicații|de pariuri"
+     "ro": "aplicații|de pariuri",
+     "lt": "lažybų|programėlės",
+     "fi": "vedonlyönti-|sovellukset",
+     "el": "εφαρμογές|στοιχημάτων"
     }
    },
    {
@@ -565,7 +706,10 @@
      "pt-BR": "sua opção|(comenta)",
      "hu": "a te tipped|(kommenteld)",
      "es": "tu opción|(comenta)",
-     "ro": "opțiunea ta|(comentează)"
+     "ro": "opțiunea ta|(comentează)",
+     "lt": "tavo variantas|(komentaras)",
+     "fi": "sinun valintasi|(kommentoi)",
+     "el": "η επιλογή σου|(σχόλιο)"
     }
    }
   ]

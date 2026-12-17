@@ -47,7 +47,7 @@ export const LOGO_CALYRA = "assets/calyra/logo.png";
 
 type Style = { police: string; taille: number; espace: number; pas: number; min: number; lignes: number; casse?: "majuscules" };
 /** Leurs réglages, mesurés sur leurs slides (01/12). */
-const STYLE: Record<"gras" | "titre" | "fin" | "serie" | "pilule" | "grand" | "capitales" | "penche" | "barlow", Style> = {
+const STYLE: Record<"gras" | "titre" | "fin" | "serie" | "pilule" | "grand" | "capitales" | "penche" | "barlow" | "anton" | "corps" | "serif", Style> = {
   gras: { police: POLICE.inter, taille: 100, espace: -0.02, pas: 1.08, min: 0.45, lignes: 3 },
   titre: { police: POLICE.noir, taille: 160, espace: -0.03, pas: 1.05, min: 0.4, lignes: 2 },
   fin: { police: POLICE.texte, taille: 38, espace: 0, pas: 1.15, min: 0.55, lignes: 1 },
@@ -59,6 +59,10 @@ const STYLE: Record<"gras" | "titre" | "fin" | "serie" | "pilule" | "grand" | "c
   // ses titres d'exercice en italique étroit (« Couch Stretch ») : Oswald penché au rendu (`penche`).
   penche: { police: POLICE.grand, taille: 76, espace: 0, pas: 1.0, min: 0.45, lignes: 1 },
   // les légendes en capitales de @guiafitness69 (« TIENE FUERZA / DE SOBRA », « ENDOMORFO ») : Barlow Bold.
+  // @guiafitness69, ses planches « MESOMORFO » (15/12) : ses titres et noms d'exercices en Anton, ses petits textes en TikTok Sans.
+  anton: { police: POLICE.anton, taille: 120, espace: 0, pas: 0.95, min: 0.4, lignes: 2, casse: "majuscules" },
+  serif: { police: POLICE.serif, taille: 50, espace: -0.02, pas: 1.0, min: 0.45, lignes: 1, casse: "majuscules" },
+  corps: { police: POLICE.texte, taille: 30, espace: 0, pas: 1.22, min: 0.5, lignes: 4 },
   barlow: { police: POLICE.barlow, taille: 72, espace: 0, pas: 1.26, min: 0.45, lignes: 2, casse: "majuscules" },
 };
 /** Ses couleurs (relevées le 02/12). */
@@ -71,7 +75,7 @@ const VERT = "#137F21";
 export type Effacement = "masque" | "miroir" | "rangs" | "aucun" | [number, number] | "grain" | "gauche";
 export type Zone = {
   id: string;
-  type: "gras" | "titre" | "fin" | "serie" | "pilule" | "grand" | "capitales" | "penche" | "barlow" | "calyra" | "logo" | "image" | "masque" | "efface" | "flou";
+  type: "gras" | "titre" | "fin" | "serie" | "pilule" | "grand" | "capitales" | "penche" | "barlow" | "anton" | "corps" | "serif" | "calyra" | "logo" | "image" | "masque" | "efface" | "flou";
   /** x, y, largeur, hauteur, dans sa slide ramenée à 1080 px de large. */
   box: [number, number, number, number];
   /** Taille de départ ; sinon celle du type. */
@@ -84,6 +88,8 @@ export type Zone = {
   efface?: Effacement;
   /** Le texte : noir (« sombre », défaut), « bleu » (sa slide d'appli) ; « clair » ou « cerne » ne servent qu'à la retouche d'un texte clair. */
   couleur?: "sombre" | "clair" | "cerne" | "gris" | "bleu" | "rouge" | "vert";
+  /** La couleur de ses mots entre accolades (sinon son rouge). */
+  accent?: string;
   /** La couleur exacte de son texte (« #F10B0C »), mesurée sur sa slide ; prime sur `couleur` pour le tracé. */
   hex?: string;
   /** Une boîte par langue (sinon `box`) pour un texte dont la place dépend de la longueur de la traduction. */
@@ -92,6 +98,12 @@ export type Zone = {
   etroit?: number;
   /** Un halo blanc autour des lettres (flou en px) : son titre lumineux sur fond noir. */
   lueur?: number;
+  /** Une ombre sombre et douce sous les lettres (flou en px) : ses légendes noires sur blanc. */
+  ombre?: number;
+  /** Sa police plus grasse que la nôtre : les lettres épaissies d'un contour de cette largeur (px). */
+  epais?: number;
+  /** « telle » : le texte gardé tel qu'écrit (ses légendes en minuscules), même pour un style en majuscules. */
+  casse?: "telle" | "majuscules";
   /** Un premier plan de sa slide (x1, y1, x2, y2, …) redessiné par-dessus le texte : son titre passe derrière la tête. */
   devant?: number[];
   /** L'inclinaison de l'italique (cisaillement, 0,2 ≈ 11°) ; par défaut 0,2 pour `penche`. */
@@ -142,7 +154,7 @@ export type Post = {
 export function lirePost(id: string): Post {
   return JSON.parse(readFileSync(join(RACINE, "posts", `${id}.json`), "utf8")) as Post;
 }
-const AVEC_TEXTE = new Set(["gras", "titre", "fin", "serie", "pilule", "grand", "capitales", "penche", "barlow"]);
+const AVEC_TEXTE = new Set(["gras", "titre", "fin", "serie", "pilule", "grand", "capitales", "penche", "barlow", "anton", "corps", "serif"]);
 type Textes = Record<string, string> & { carte?: TexteCalyra };
 export const textes = (s: Slide, langue: string) => s[langue] as Textes | undefined;
 const carteComplete = (c?: TexteCalyra) => !!c && c.jours?.length === 7 && [c.mois, c.calories, c.proteines, c.lipides, c.glucides, c.micronutriments, c.voir_tout, c.calcium, ...c.jours].every((v) => typeof v === "string" && v.trim() !== "");
@@ -781,7 +793,19 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     let texte = t[z.id];
     if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
     const st = { ...STYLE[z.type], ...(z.pas ? { pas: z.pas } : {}), ...(z.lignes ? { lignes: z.lignes } : {}) };
+    if (z.casse) st.casse = z.casse === "telle" ? undefined : z.casse;
     if (st.casse === "majuscules") texte = texte.toLocaleUpperCase(langue);
+    // Ses mots en rouge dans une ligne noire (« FUERZA {4 DÍAS} », « {10–12} repeticiones ») : entre accolades.
+    const rouge: boolean[] = [];
+    {
+      let plat = "", dedans = false;
+      for (const ch of texte) {
+        if (ch === "{") dedans = true;
+        else if (ch === "}") dedans = false;
+        else { plat += ch; rouge.push(dedans); }
+      }
+      texte = plat;
+    }
     // (Dans une pastille, le texte garde une marge de 5 % de chaque côté : il ne touche jamais le pinceau.)
     const marge = z.type === "pilule" ? l * 0.05 : 0;
     const ex = z.etroit ?? 1;
@@ -793,6 +817,32 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     const align = z.align ?? "centre";
     ctx.fillStyle = z.hex ?? (z.type === "pilule" ? "#FFFFFF" : couleur === "bleu" ? BLEU : couleur === "rouge" ? ROUGE : couleur === "vert" ? VERT : NOIR);
     const k = z.penche ?? (z.type === "penche" ? 0.2 : 0);
+    const encre = ctx.fillStyle;
+    let curseur = 0;
+    const trace = (ln: string, lx: number, by: number) => {
+      const debut = texte.indexOf(ln, curseur);
+      curseur = debut + ln.length;
+      if (z.epais && (debut < 0 || !rouge.some(Boolean))) {
+        // Sa police plus grasse que la nôtre : un contour de la couleur du texte épaissit les lettres.
+        ctx.save();
+        ctx.strokeStyle = encre;
+        ctx.lineWidth = z.epais;
+        ctx.lineJoin = "round";
+        ctx.strokeText(ln, lx, by);
+        ctx.restore();
+      }
+      if (debut < 0 || !rouge.some(Boolean)) return ctx.fillText(ln, lx, by);
+      let a = 0;
+      while (a < ln.length) {
+        const r0 = rouge[debut + a];
+        let b = a;
+        while (b < ln.length && rouge[debut + b] === r0) b++;
+        ctx.fillStyle = r0 ? (z.accent ?? ROUGE) : encre;
+        ctx.fillText(ln.slice(a, b), lx + ctx.measureText(ln.slice(0, a)).width, by);
+        a = b;
+      }
+      ctx.fillStyle = encre;
+    };
     for (const [i, ln] of r.lignes.entries()) {
       const w = ctx.measureText(ln).width * ex;
       const lx = align === "centre" ? x + (l - w) / 2 : x;
@@ -801,15 +851,23 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
         // Penché autour de sa ligne de base (le pied des lettres reste en place), resserré depuis son bord gauche.
         ctx.save();
         ctx.transform(ex, 0, -k, 1, lx * (1 - ex) + k * by, 0);
-        ctx.fillText(ln, lx, by);
+        trace(ln, lx, by);
+        ctx.restore();
+      } else if (z.ombre) {
+        ctx.save();
+        ctx.shadowColor = "rgba(0,0,0,0.6)";
+        ctx.shadowBlur = z.ombre;
+        ctx.shadowOffsetX = Math.round(z.ombre / 3);
+        ctx.shadowOffsetY = Math.round(z.ombre / 3);
+        trace(ln, lx, by);
         ctx.restore();
       } else if (z.lueur) {
         ctx.save();
         ctx.shadowColor = "rgba(255,255,255,0.95)";
         ctx.shadowBlur = z.lueur;
-        for (let p = 0; p < 3; p++) ctx.fillText(ln, lx, by);
+        for (let p = 0; p < 3; p++) { curseur = p ? curseur - ln.length : curseur; trace(ln, lx, by); }
         ctx.restore();
-      } else ctx.fillText(ln, lx, by);
+      } else trace(ln, lx, by);
     }
     if (z.devant && src) {
       ctx.save();

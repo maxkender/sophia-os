@@ -15,7 +15,8 @@
   "ro": "Cum scapi de fața umflată",
   "pt-BR": "Como acabar com o inchaço do rosto",
   "tr": "Yüz şişkinliği nasıl geçer",
-  "sk": "Ako na opuchnutú tvár"
+  "sk": "Ako na opuchnutú tvár",
+  "fr": "Comment dégonfler son visage"
  },
  "legendes": {
   "en": "5 minutes a day for a less puffy face 🔥 #face #debloat #morningroutine #faceexercises #glowup",
@@ -25,7 +26,8 @@
   "ro": "5 minute pe zi pentru o față mai puțin umflată 🔥 #fata #exercitiifaciale #rutinademimineata #glowup #dezvoltarepersonala",
   "pt-BR": "5 minutos por dia para um rosto menos inchado 🔥 #rosto #exerciciosfaciais #rotinamatinal #glowup #autocuidado",
   "tr": "Daha az şiş bir yüz için günde 5 dakika 🔥 #yüz #yüzegzersizleri #sabahrutini #glowup #kişiselgelişim",
-  "sk": "5 minút denne pre menej opuchnutú tvár 🔥 #tvar #rannarutina #cvikynatvar #glowup #debloat"
+  "sk": "5 minút denne pre menej opuchnutú tvár 🔥 #tvar #rannarutina #cvikynatvar #glowup #debloat",
+  "fr": "5 minutes par jour pour un visage moins gonflé 🔥 #visage #routinematin #exercicesvisage #glowup #debloat"
  },
  "musique": {
   "titre": "original sound",
@@ -104,6 +106,9 @@
    },
    "sk": {
     "t": "Ako na\nopuchnutú tvár"
+   },
+   "fr": {
+    "t": "Comment dégonfler\nson visage"
    }
   },
   {
@@ -323,6 +328,17 @@
     "s3": "3 × 15s",
     "p4": "Tlak na líca",
     "s4": "3 × 20s (každá strana)"
+   },
+   "fr": {
+    "t": "Joues",
+    "p1": "Bouche gonflée",
+    "s1": "3 × 30s",
+    "p2": "Menton levé",
+    "s2": "3 × 15s",
+    "p3": "Bouche de poisson",
+    "s3": "3 × 15s",
+    "p4": "Pression des joues",
+    "s4": "3 × 20s (chaque côté)"
    }
   },
   {
@@ -542,6 +558,17 @@
     "s3": "3 × 20s",
     "p4": "Odpor čeľuste",
     "s4": "3 × 15s (každá strana)"
+   },
+   "fr": {
+    "t": "Mâchoire",
+    "p1": "Menton levé",
+    "s1": "3 × 15s",
+    "p2": "Mâchoire en avant",
+    "s2": "3 × 15s",
+    "p3": "Mâchoire serrée",
+    "s3": "3 × 20s",
+    "p4": "Résistance mâchoire",
+    "s4": "3 × 15s (chaque côté)"
    }
   },
   {
@@ -914,6 +941,34 @@
      "voir_tout": "Všetko",
      "calcium": "Vápnik"
     }
+   },
+   "fr": {
+    "t1": "SUIS",
+    "t2": "TES REPAS",
+    "nom": "CALYRA",
+    "avec": "AVEC L'APPLI CALYRA",
+    "i1": "PHOTOGRAPHIE\nTON ASSIETTE",
+    "i2": "CALORIES\n& MACROS",
+    "i3": "JOURNAL\nDES REPAS",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Tout voir",
+     "calcium": "Calcium"
+    }
    }
   },
   {
@@ -1143,6 +1198,17 @@
     "s3": "3 × 15 opak.",
     "p4": "Krúženie očami",
     "s4": "3 × 10 opak. (každý smer)"
+   },
+   "fr": {
+    "t": "Yeux",
+    "p1": "Yeux plissés",
+    "s1": "3 × 10s",
+    "p2": "Regard gauche-droite",
+    "s2": "3 × 15 rép.",
+    "p3": "Regard haut-bas",
+    "s3": "3 × 15 rép.",
+    "p4": "Cercles des yeux",
+    "s4": "3 × 10 rép. (chaque sens)"
    }
   },
   {
@@ -1361,6 +1427,17 @@
     "p3": "Široký úsmev",
     "s3": "3 × 15s",
     "p4": "Stlačenie pier",
+    "s4": "3 × 15s"
+   },
+   "fr": {
+    "t": "Bouche",
+    "p1": "Forme en O",
+    "s1": "3 × 15s",
+    "p2": "Joues gonflées",
+    "s2": "3 × 10s",
+    "p3": "Grand sourire",
+    "s3": "3 × 15s",
+    "p4": "Lèvres pincées",
     "s4": "3 × 15s"
    }
   }

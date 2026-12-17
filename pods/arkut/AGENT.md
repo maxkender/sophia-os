@@ -151,7 +151,37 @@ sortie affichée.
    Faits le 13/12 : **ak-015** « only dead fish go with the flow », **ak-016**
    « cause you're free », **ak-017** « just dream » (« you create you » attend
    toujours).
+   Faits le 14/12 : **ak-018** « I'm lost without your love », **ak-019** « are
+   you still you? », **ak-020** « can't stop thinking » (sa couverture lettrée
+   remplacée par son tweet en carte). En attente : « you create you »
+   (lettrage peint), « can't rush greatness » (7703732200159595789 : sa carte
+   en lettres tamponnées usées), et les posts de **@futureunreleased** (ses
+   slides sont en paysage 16:9 : l'atelier ne sait faire que sa bande 4:3 sur
+   un fond 9:16).
+   Faits le 15/12 : **ak-021**, le premier de **@futureunreleased** (en
+   paysage), **ak-022** « you create you » (son fond peint recopié par motifs),
+   **ak-023** « can't rush greatness » (sa carte tamponnée refaite). Plus rien
+   n'attend.
+   **@futureunreleased** : ses slides sont des photos en **paysage 16:9**
+   (1920 × 1080 après `npm run source`), plein cadre, sans fond blanc ; ses
+   textes sont des sous-titres de film. Le post porte `"cadre": "16:9"` :
+   le rendu se fait en 1920 × 1080, le tableau Artura plein cadre, le
+   sous-titre à 50 px du bas (`taille` 48 à 50).
+   Un fond peint ou texturé sous son texte : `methode: "texture"` dans
+   `effacer` (INPAINT_SHIFTMAP d'OpenCV, recopie de motifs, sans IA).
+   Sa carte tamponnée en grotesque très étroite : `police: "FiraEtroite"`
+   (Fira Sans Extra Condensed Black, SIL OFL 1.1), `hauteur` (étirement
+   vertical), `usure` (encre usée, grain fixe), `interligne` 1,2 au moins pour
+   les accents.
+   Faits le 16/12 : **ak-024** « know ur worth », **ak-025** « don't follow
+   crowds » (son tweet en carte), **ak-026** « living well is the best
+   revenge ».
+   Sa carte sur mur en capitales à empattements justifiées en bloc :
+   `police: "SerifGras"` (Liberation Serif Bold, SIL OFL 1.1),
+   `alignement: "justifie"`, `justifierTout: true` ; une ligne forcée trop
+   large fait baisser la taille.
    Jamais deux fois le même post. Seuls ses diaporamas comptent.
+   Un sous-titre en italique : `italique: true`.
    Son feutre épais : `epais` (contour de la même couleur) sur `libre` ; un
    sous-titre décentré : `x` (son centre) sur `sous-titre`.
    Un sous-titre à contour sombre : `dilate` 7 à 10 pour emporter le contour ;
@@ -167,7 +197,11 @@ sortie affichée.
    `interligne` ; la taille baisse seule quand une langue est plus longue).
    Ses logos de vêtements (Nike, Wilson) et un camion à @ : `flous`, répétés
    deux ou trois fois pour un texte bien lisible.
-3. **Le lundi et le jeudi**, le relevé des comptes modèles fait entrer ses
+3. **@futureunreleased, 3e compte modèle (ajouté le 10/12)** : son gabarit
+   paysage est monté depuis le 15/12 (ak-021, voir plus haut). Ses posts se
+   refont à leur rang dans la liste, comme ceux de @arkutstudios et
+   @aleo.g (`pods/ROUTINE.md`, précisions du 14/12).
+4. **Le lundi et le jeudi**, le relevé des comptes modèles fait entrer ses
    nouveaux posts dans la liste (`pods/manifestes.mjs`).
 
 ## Règles

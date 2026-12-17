@@ -18,7 +18,8 @@
   "de": "hobbys für ein gehirn, das sich nie langweilt",
   "sk": "hobby pre mozog, ktorý sa nikdy nenudí",
   "sv": "hobbys för en hjärna som aldrig blir uttråkad",
-  "hu": "hobbik egy agynak, ami sosem unatkozik"
+  "hu": "hobbik egy agynak, ami sosem unatkozik",
+  "sr": "hobiji za mozak kome nikad nije dosadno"
  },
  "legendes": {
   "en": "for the slow afternoons and the rainy sundays. pick one for this weekend <3 #girlblogger #selfimprovement #hobbies #learning #booktok",
@@ -32,7 +33,8 @@
   "de": "für langsame nachmittage und verregnete sonntage. such dir eins fürs wochenende aus <3 #girlblogger #selbstverbesserung #hobbys #lernen #booktokdeutschland",
   "sk": "na pomalé popoludnia a daždivé nedele. vyber si jedno na tento víkend <3 #girlblogger #osobnyrozvoj #hobby #ucenie #booktok",
   "sv": "för långsamma eftermiddagar och regniga söndagar. välj en till helgen <3 #girlblogger #självutveckling #hobbys #lärande #booktoksverige",
-  "hu": "a lassú délutánokra és az esős vasárnapokra. válassz egyet erre a hétvégére <3 #girlblogger #önfejlesztés #hobbik #tanulás #booktok"
+  "hu": "a lassú délutánokra és az esős vasárnapokra. válassz egyet erre a hétvégére <3 #girlblogger #önfejlesztés #hobbik #tanulás #booktok",
+  "sr": "za spora popodneva i kišne nedelje. izaberi jedan za ovaj vikend <3 #girlblogger #licnirazvoj #hobiji #ucenje #booktok"
  },
  "musique": {
   "titre": "original sound",
@@ -110,6 +112,9 @@
    },
    "hu": {
     "titre": "hobbik egy agynak,\nami sosem\nunatkozik"
+   },
+   "sr": {
+    "titre": "hobiji za mozak\nkome nikad nije\ndosadno"
    }
   },
   {
@@ -206,6 +211,13 @@
     "paragraphes": [
      "Hetente egyszer menj el a könyvtárba terv nélkül. keresd meg a legfurcsább címet egy részlegben, ahová sosem mész, és olvasd el ott az első fejezetet.",
      "Így találod meg azokat a témákat, amiket senki sem mondott, hogy szeress"
+    ]
+   },
+   "sr": {
+    "titre": "1. biblioteka bez spiska",
+    "paragraphes": [
+     "Jednom nedeljno idi u biblioteku bez plana. nađi najčudniji naslov u odeljku u koji nikad ne zalaziš i pročitaj prvo poglavlje na licu mesta.",
+     "Tako pronalaziš teme za koje ti niko nije rekao da ćeš ih voleti"
     ]
    }
   },
@@ -304,6 +316,13 @@
      "Ha esik, válassz egy furcsa témát, például a voynich-kéziratot vagy azt, hogyan készülnek a templomharangok, és kövesd egy órán át. cél nélkül.",
      "Olyasmivel jössz vissza, amit a vacsoránál senki más nem tud"
     ]
+   },
+   "sr": {
+    "titre": "2. istraživanje za kišni dan",
+    "paragraphes": [
+     "Kad pada kiša, izaberi jednu čudnu temu, kao vojničev rukopis ili kako se prave crkvena zvona, i prati je sat vremena. bez cilja.",
+     "Vratiš se sa nečim što niko drugi za večerom ne zna"
+    ]
    }
   },
   {
@@ -396,6 +415,13 @@
     "paragraphes": [
      "Minden nap egy lecke a Sophia appban, például hogy miért álmodunk, a végén egy kis kvízzel. ez most a vacsora és a lefekvés közötti szokásom.",
      "Tíz perc, és a feed reggelig nem lát többé"
+    ]
+   },
+   "sr": {
+    "titre": "3. lekcija umesto rilsa",
+    "paragraphes": [
+     "Jedna lekcija dnevno na Sophiji, na primer zašto sanjamo, sa malim kvizom posle. to mi je sada između večere i spavanja.",
+     "Deset minuta, i fid me ne vidi do jutra"
     ]
    }
   },
@@ -494,6 +520,13 @@
      "Minden reggel egy feladvány, mielőtt ránéznél a telefonodra. kezdd a könnyűekkel, a nehezek maguktól jönnek.",
      "Az agyad valami sajáttal ébred, nem a feeddel"
     ]
+   },
+   "sr": {
+    "titre": "4. sudoku uz doručak",
+    "paragraphes": [
+     "Jedna zagonetka svako jutro pre nego što pogledaš telefon. počni od lakih, teške dođu same.",
+     "Mozak se budi uz nešto tvoje, a ne uz fid"
+    ]
    }
   },
   {
@@ -591,6 +624,13 @@
      "Minden héten egy tea egy új helyről: hojicha, rooibos, masala chai. nézz utána, hol terem, és kik isszák minden nap.",
      "Ez földrajz, amit megízlelhetsz. és ok arra, hogy beszélgess a teabolt eladójával"
     ]
+   },
+   "sr": {
+    "titre": "5. čaj odnekud novo",
+    "paragraphes": [
+     "Svake nedelje čaj sa novog mesta: hođiča, rooibos, masala čaj. potraži gde raste i ko ga pije svaki dan.",
+     "To je geografija koju možeš da okusiš. i razlog da porazgovaraš sa ženom u prodavnici čaja"
+    ]
    }
   },
   {
@@ -660,6 +700,12 @@
     "lignes": [
      "köszönöm, hogy megnézted",
      "mentsd el & kövess"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "hvala što si pogledala",
+     "sačuvaj i zaprati"
     ]
    }
   }

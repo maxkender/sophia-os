@@ -1,0 +1,363 @@
+{
+ "post_id": "7715302566162074888",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 140,
+      "y": 99,
+      "l": 232,
+      "h": 233,
+      "source": "sources/7715302566162074888_1.jpg",
+      "boite": [
+       140,
+       99,
+       232,
+       233
+      ]
+     },
+     {
+      "t": "image",
+      "x": 419,
+      "y": 94,
+      "l": 242,
+      "h": 243,
+      "source": "sources/7715302566162074888_1.jpg",
+      "boite": [
+       419,
+       94,
+       242,
+       243
+      ]
+     },
+     {
+      "t": "image",
+      "x": 707,
+      "y": 99,
+      "l": 233,
+      "h": 234,
+      "source": "sources/7715302566162074888_1.jpg",
+      "boite": [
+       707,
+       99,
+       233,
+       234
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 400,
+      "l": 960,
+      "taille": 56,
+      "texte": "how to become UNRECOGNIZABLE in 3 months",
+      "align": "centre",
+      "interligne": 1.15
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 650,
+      "l": 960,
+      "taille": 30,
+      "texte": "(college edition)",
+      "align": "centre"
+     },
+     {
+      "t": "image",
+      "x": 270,
+      "y": 740,
+      "l": 540,
+      "h": 580,
+      "source": "sources/os_21b2bb54.jpg"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 80,
+      "y": 230,
+      "l": 920,
+      "taille": 56,
+      "texte": "learn to speak up for yourself",
+      "align": "centre",
+      "interligne": 1.15
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 470,
+      "l": 970,
+      "taille": 33,
+      "texte": "ask questions in class, talk to your professors when you're stuck, and stop pretending you understand something just to avoid looking stupid. if you need help, ask for it. if you disagree, explain why. looking stupid is way better than being stupid.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 484,
+      "y": 962,
+      "l": 550,
+      "h": 344,
+      "source": "sources/7715302566162074888_2.jpg",
+      "boite": [
+       484,
+       962,
+       550,
+       344
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 80,
+      "y": 230,
+      "l": 920,
+      "taille": 56,
+      "texte": "move your body consistently",
+      "align": "centre",
+      "interligne": 1.15
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 470,
+      "l": 970,
+      "taille": 33,
+      "texte": "lift a few times a week, play a sport, or walk more between classes. pick something you can keep doing even when college gets busy. three months of consistency will do more for you than one intense week followed by two months of avoiding exercise.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 484,
+      "y": 963,
+      "l": 550,
+      "h": 343,
+      "source": "sources/7715302566162074888_3.jpg",
+      "boite": [
+       484,
+       963,
+       550,
+       343
+      ]
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 80,
+      "y": 230,
+      "l": 920,
+      "taille": 56,
+      "texte": "get your sleep schedule under control",
+      "align": "centre",
+      "interligne": 1.15
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 470,
+      "l": 970,
+      "taille": 33,
+      "texte": "you don't need to become a 5 a.m. person. you just gotta stop adding an extra 30 minutes after the time you said you'd sleep. wake up around the same time, and don't sacrifice a whole night's sleep for something you could've started earlier. you'll feel it in your mood, focus and energy first.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 484,
+      "y": 963,
+      "l": 550,
+      "h": 343,
+      "source": "sources/7715302566162074888_4.jpg",
+      "boite": [
+       484,
+       963,
+       550,
+       343
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 80,
+      "y": 230,
+      "l": 920,
+      "taille": 56,
+      "texte": "stop saying yes to everything",
+      "align": "centre",
+      "interligne": 1.15
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 470,
+      "l": 970,
+      "taille": 33,
+      "texte": "you don't have to attend every party, join every group project, or accept every invitation just because someone asked. choose what you want to do, and protect the time you need for school, sleep, and yourself. being social is good. being permanently unavailable to yourself isn't.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 484,
+      "y": 874,
+      "l": 550,
+      "h": 432,
+      "source": "sources/7715302566162074888_5.jpg",
+      "boite": [
+       484,
+       874,
+       550,
+       432
+      ]
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 80,
+      "y": 230,
+      "l": 920,
+      "taille": 56,
+      "texte": "become a familiar face somewhere",
+      "align": "centre",
+      "interligne": 1.15
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 470,
+      "l": 970,
+      "taille": 33,
+      "texte": "go to the same club meetings, attend campus events, or study in a shared space regularly. you don't have to be the most interesting person in every room. just show up often enough that people start recognising you. familiarity makes starting conversations a lot less awkward.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 484,
+      "y": 963,
+      "l": 550,
+      "h": 343,
+      "source": "sources/7715302566162074888_6.jpg",
+      "boite": [
+       484,
+       963,
+       550,
+       343
+      ]
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 80,
+      "y": 150,
+      "l": 920,
+      "taille": 56,
+      "texte": "learn beyond your syllabus",
+      "align": "centre",
+      "interligne": 1.15
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 400,
+      "l": 520,
+      "taille": 31,
+      "texte": "you probably have a list of things you're curious about but never have time for: art, history, how the universe began.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 591,
+      "l": 520,
+      "taille": 31,
+      "texte": "i do one 5-minute lesson a day on [[the Sophia app]] between classes. today: why the renaissance started in italy.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 782,
+      "l": 520,
+      "taille": 31,
+      "texte": "three months of that and you'll have something to say in every conversation.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 610,
+      "y": 400,
+      "l": 420,
+      "h": 506,
+      "source": "assets/sophia/en/lecon.jpg",
+      "boite": [
+       0,
+       150,
+       924,
+       1113
+      ]
+     },
+     {
+      "t": "image",
+      "x": 630,
+      "y": 960,
+      "l": 380,
+      "h": 153,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  }
+ }
+}

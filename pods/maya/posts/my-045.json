@@ -1,0 +1,881 @@
+{
+ "id": "my-045",
+ "format": "cartes",
+ "source": {
+  "url": "https://www.tiktok.com/@kenziefit7/photo/7705982311371738399",
+  "vues": 5400,
+  "publie_le": "2026-11-09",
+  "accroche": "tips I wish I knew sooner for the gym girls"
+ },
+ "titre": {
+  "fr": "les conseils que j’aurais aimé connaître plus tôt, pour les gym girls",
+  "en": "tips I wish I knew sooner for the gym girls",
+  "sr": "saveti koje bih volela da sam znala ranije, za gym girls",
+  "hu": "tippek, amiket bárcsak korábban megtudtam volna, gym girloknak",
+  "it": "i consigli che avrei voluto conoscere prima, per le gym girl",
+  "ro": "sfaturile pe care mi-aș fi dorit să le știu mai devreme, pentru gym girls",
+  "de": "Tipps, die ich gern früher gewusst hätte, für Gym Girls"
+ },
+ "legendes": {
+  "fr": "enregistre-les pour plus tard 💗 #gymgirls #conseilsmuscu #fitness",
+  "en": "save these for later 💗 #gymgirls #gymtips #fitness",
+  "sr": "sačuvaj za kasnije 💗 #gymgirls #saveti #fitnes",
+  "hu": "mentsd el későbbre 💗 #gymgirls #edzestippek #fitnesz",
+  "it": "salvali per dopo 💗 #gymgirls #consiglipalestra #fitness",
+  "ro": "salvează-le pentru mai târziu 💗 #gymgirls #sfaturisala #fitness",
+  "de": "speicher sie dir für später 💗 #gymgirls #fitnesstipps #fitness"
+ },
+ "musique": {
+  "titre": "original sound - Rêvernal",
+  "url": "https://www.tiktok.com/music/original-sound-7615292029123595021"
+ },
+ "notes": "Remake (16/12) de son post prouvé du 09/11 (5,4 k vues, « tips I wish I knew sooner for the gym girls », ses cartes de conseils de @kenziefit7, compte modèle ajouté), à son rang dans la liste : son format cartes (une photo de couverture, des infographies : la semaine type, quoi manger autour de la séance, des habitudes de salle), nos sujets, nos textes, aucune carte sur la créatine ni le moindre chiffre de calories, la slide Calyra au milieu à la place de sa slide d’appli (carte et phrase neuves). Couverture neuve (Seedream), vue de dessus, sans visage, marque ni texte. 7 langues traduites à la main.",
+ "images": {
+  "images/photos/couverture-carte-c.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, overhead photo of a plain black foam roller and a pair of smooth black hex dumbbells with no markings on a dark gym rubber floor, a plain grey towel beside them, soft gym light, no people, nothing written anywhere. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face.",
+   "retouche": "aucune"
+  },
+  "images/photos/bol-yaourt.png": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Top-down food photo of a round ceramic bowl of thick greek yogurt topped with blueberries, blackberries, banana slices and a little granola, centered, isolated on a plain pure white background with a soft shadow, natural light, appetizing, no text, no logo.",
+   "detoure": "remove_background (Higgsfield)"
+  },
+  "assets/calyra/capture-accueil.png": {
+   "source": "capture de l’appli Calyra fournie par Adrien (30/11), détourée et agrandie (Higgsfield remove_background + upscale) ; libellés réécrits au rendu"
+  },
+  "assets/calyra/logo.png": {
+   "source": "logo de Calyra fourni par Adrien (30/11), agrandi (Higgsfield upscale)"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/photos/couverture-carte-c.jpg",
+   "texte_y": 230,
+   "fr": {
+    "texte": "les conseils que j’aurais aimé connaître plus tôt, pour les gym girls"
+   },
+   "en": {
+    "texte": "tips I wish I knew sooner for the gym girls"
+   },
+   "sr": {
+    "texte": "saveti koje bih volela da sam znala ranije, za gym girls"
+   },
+   "hu": {
+    "texte": "tippek, amiket bárcsak korábban megtudtam volna, gym girloknak"
+   },
+   "it": {
+    "texte": "i consigli che avrei voluto conoscere prima, per le gym girl"
+   },
+   "ro": {
+    "texte": "sfaturile pe care mi-aș fi dorit să le știu mai devreme, pentru gym girls"
+   },
+   "de": {
+    "texte": "Tipps, die ich gern früher gewusst hätte, für Gym Girls"
+   }
+  },
+  {
+   "type": "carte",
+   "mode": "lignes",
+   "fr": {
+    "focus": "la régularité avant tout",
+    "titre": [
+     "ma semaine",
+     "type"
+    ],
+    "sous": "4 séances, 3 jours calmes",
+    "lignes": [
+     {
+      "titre": "lundi",
+      "texte": "jambes : fessiers et quadriceps"
+     },
+     {
+      "titre": "mardi",
+      "texte": "haut du corps : dos et biceps"
+     },
+     {
+      "titre": "mercredi",
+      "texte": "gainage et cardio léger"
+     },
+     {
+      "titre": "jeudi",
+      "texte": "jambes : ischios et fessiers"
+     },
+     {
+      "titre": "vendredi",
+      "texte": "haut du corps : épaules et pectoraux"
+     },
+     {
+      "titre": "samedi",
+      "texte": "repos : mouvement doux, étirements"
+     },
+     {
+      "titre": "dimanche",
+      "texte": "repos : une marche ou du yoga"
+     }
+    ]
+   },
+   "en": {
+    "focus": "consistency is key",
+    "titre": [
+     "weekly",
+     "split"
+    ],
+    "sous": "4 workouts, 3 calm days",
+    "lignes": [
+     {
+      "titre": "monday",
+      "texte": "legs: glutes and quads"
+     },
+     {
+      "titre": "tuesday",
+      "texte": "upper body: back and biceps"
+     },
+     {
+      "titre": "wednesday",
+      "texte": "core and easy cardio"
+     },
+     {
+      "titre": "thursday",
+      "texte": "legs: hamstrings and glutes"
+     },
+     {
+      "titre": "friday",
+      "texte": "upper body: shoulders and chest"
+     },
+     {
+      "titre": "saturday",
+      "texte": "rest: light movement, stretching"
+     },
+     {
+      "titre": "sunday",
+      "texte": "rest: a walk or yoga"
+     }
+    ]
+   },
+   "sr": {
+    "focus": "doslednost je ključ",
+    "titre": [
+     "nedeljni",
+     "plan"
+    ],
+    "sous": "4 treninga, 3 mirna dana",
+    "lignes": [
+     {
+      "titre": "ponedeljak",
+      "texte": "noge: gluteusi i kvadricepsi"
+     },
+     {
+      "titre": "utorak",
+      "texte": "gornji deo tela: leđa i bicepsi"
+     },
+     {
+      "titre": "sreda",
+      "texte": "core i lagani kardio"
+     },
+     {
+      "titre": "četvrtak",
+      "texte": "noge: zadnja loža i gluteusi"
+     },
+     {
+      "titre": "petak",
+      "texte": "gornji deo tela: ramena i grudi"
+     },
+     {
+      "titre": "subota",
+      "texte": "odmor: lagano kretanje, istezanje"
+     },
+     {
+      "titre": "nedelja",
+      "texte": "odmor: šetnja ili joga"
+     }
+    ]
+   },
+   "hu": {
+    "focus": "a következetesség a kulcs",
+    "titre": [
+     "heti",
+     "terv"
+    ],
+    "sous": "4 edzés, 3 nyugis nap",
+    "lignes": [
+     {
+      "titre": "hétfő",
+      "texte": "láb: farizom és combfeszítő"
+     },
+     {
+      "titre": "kedd",
+      "texte": "felsőtest: hát és bicepsz"
+     },
+     {
+      "titre": "szerda",
+      "texte": "törzs és könnyű kardió"
+     },
+     {
+      "titre": "csütörtök",
+      "texte": "láb: combhajlító és farizom"
+     },
+     {
+      "titre": "péntek",
+      "texte": "felsőtest: váll és mell"
+     },
+     {
+      "titre": "szombat",
+      "texte": "pihenő: könnyű mozgás, nyújtás"
+     },
+     {
+      "titre": "vasárnap",
+      "texte": "pihenő: séta vagy jóga"
+     }
+    ]
+   },
+   "it": {
+    "focus": "la costanza è la chiave",
+    "titre": [
+     "piano",
+     "settimanale"
+    ],
+    "sous": "4 allenamenti, 3 giorni tranquilli",
+    "lignes": [
+     {
+      "titre": "lunedì",
+      "texte": "gambe: glutei e quadricipiti"
+     },
+     {
+      "titre": "martedì",
+      "texte": "parte alta: schiena e bicipiti"
+     },
+     {
+      "titre": "mercoledì",
+      "texte": "core e cardio leggero"
+     },
+     {
+      "titre": "giovedì",
+      "texte": "gambe: femorali e glutei"
+     },
+     {
+      "titre": "venerdì",
+      "texte": "parte alta: spalle e petto"
+     },
+     {
+      "titre": "sabato",
+      "texte": "riposo: movimento leggero, stretching"
+     },
+     {
+      "titre": "domenica",
+      "texte": "riposo: una camminata o yoga"
+     }
+    ]
+   },
+   "ro": {
+    "focus": "constanța este cheia",
+    "titre": [
+     "planul",
+     "săptămânii"
+    ],
+    "sous": "4 antrenamente, 3 zile liniștite",
+    "lignes": [
+     {
+      "titre": "luni",
+      "texte": "picioare: fesieri și cvadricepși"
+     },
+     {
+      "titre": "marți",
+      "texte": "partea de sus: spate și bicepși"
+     },
+     {
+      "titre": "miercuri",
+      "texte": "core și cardio ușor"
+     },
+     {
+      "titre": "joi",
+      "texte": "picioare: femurali și fesieri"
+     },
+     {
+      "titre": "vineri",
+      "texte": "partea de sus: umeri și piept"
+     },
+     {
+      "titre": "sâmbătă",
+      "texte": "odihnă: mișcare ușoară, întinderi"
+     },
+     {
+      "titre": "duminică",
+      "texte": "odihnă: o plimbare sau yoga"
+     }
+    ]
+   },
+   "de": {
+    "focus": "Beständigkeit ist der Schlüssel",
+    "titre": [
+     "Wochen",
+     "plan"
+    ],
+    "sous": "4 Einheiten, 3 ruhige Tage",
+    "lignes": [
+     {
+      "titre": "Montag",
+      "texte": "Beine: Po und Quadrizeps"
+     },
+     {
+      "titre": "Dienstag",
+      "texte": "Oberkörper: Rücken und Bizeps"
+     },
+     {
+      "titre": "Mittwoch",
+      "texte": "Rumpf und leichtes Cardio"
+     },
+     {
+      "titre": "Donnerstag",
+      "texte": "Beine: Beinbeuger und Po"
+     },
+     {
+      "titre": "Freitag",
+      "texte": "Oberkörper: Schultern und Brust"
+     },
+     {
+      "titre": "Samstag",
+      "texte": "Ruhe: leichte Bewegung, Dehnen"
+     },
+     {
+      "titre": "Sonntag",
+      "texte": "Ruhe: ein Spaziergang oder Yoga"
+     }
+    ]
+   }
+  },
+  {
+   "type": "carte",
+   "mode": "colonnes",
+   "fr": {
+    "focus": "mange malin",
+    "titre": [
+     "quoi manger",
+     "autour de la séance"
+    ],
+    "sous": "du carburant simple",
+    "colonnes": [
+     {
+      "titre": "avant la séance",
+      "puces": [
+       "une banane pour l’énergie rapide",
+       "du pain avec du miel",
+       "un yaourt grec aux fruits rouges"
+      ]
+     },
+     {
+      "titre": "après la séance",
+      "puces": [
+       "un shake de protéines",
+       "du poulet et du riz",
+       "des œufs et du pain"
+      ]
+     }
+    ],
+    "verdict": "un repas simple vaut mieux qu’une règle compliquée"
+   },
+   "en": {
+    "focus": "fuel smart",
+    "titre": [
+     "what to eat",
+     "around training"
+    ],
+    "sous": "simple fuel",
+    "colonnes": [
+     {
+      "titre": "before training",
+      "puces": [
+       "a banana for quick energy",
+       "toast with honey",
+       "greek yogurt with berries"
+      ]
+     },
+     {
+      "titre": "after training",
+      "puces": [
+       "a protein shake",
+       "chicken and rice",
+       "eggs and toast"
+      ]
+     }
+    ],
+    "verdict": "simple fuel beats complicated rules"
+   },
+   "sr": {
+    "focus": "jedi pametno",
+    "titre": [
+     "šta jesti",
+     "oko treninga"
+    ],
+    "sous": "jednostavno gorivo",
+    "colonnes": [
+     {
+      "titre": "pre treninga",
+      "puces": [
+       "banana za brzu energiju",
+       "tost sa medom",
+       "grčki jogurt sa bobicama"
+      ]
+     },
+     {
+      "titre": "posle treninga",
+      "puces": [
+       "protein šejk",
+       "piletina i pirinač",
+       "jaja i tost"
+      ]
+     }
+    ],
+    "verdict": "jednostavno gorivo pobeđuje komplikovana pravila"
+   },
+   "hu": {
+    "focus": "egyél okosan",
+    "titre": [
+     "mit egyél",
+     "az edzés körül"
+    ],
+    "sous": "egyszerű üzemanyag",
+    "colonnes": [
+     {
+      "titre": "edzés előtt",
+      "puces": [
+       "banán a gyors energiáért",
+       "pirítós mézzel",
+       "görög joghurt bogyós gyümölcsökkel"
+      ]
+     },
+     {
+      "titre": "edzés után",
+      "puces": [
+       "fehérjeturmix",
+       "csirke rizzsel",
+       "tojás pirítóssal"
+      ]
+     }
+    ],
+    "verdict": "az egyszerű étel többet ér a bonyolult szabályoknál"
+   },
+   "it": {
+    "focus": "mangia in modo intelligente",
+    "titre": [
+     "cosa mangiare",
+     "intorno all’allenamento"
+    ],
+    "sous": "carburante semplice",
+    "colonnes": [
+     {
+      "titre": "prima di allenarti",
+      "puces": [
+       "una banana per energia veloce",
+       "pane tostato con miele",
+       "yogurt greco con frutti di bosco"
+      ]
+     },
+     {
+      "titre": "dopo l’allenamento",
+      "puces": [
+       "uno shake proteico",
+       "pollo e riso",
+       "uova e pane tostato"
+      ]
+     }
+    ],
+    "verdict": "il cibo semplice batte le regole complicate"
+   },
+   "ro": {
+    "focus": "mănâncă inteligent",
+    "titre": [
+     "ce să mănânci",
+     "în jurul antrenamentului"
+    ],
+    "sous": "combustibil simplu",
+    "colonnes": [
+     {
+      "titre": "înainte de efort",
+      "puces": [
+       "o banană pentru energie rapidă",
+       "pâine prăjită cu miere",
+       "iaurt grecesc cu fructe de pădure"
+      ]
+     },
+     {
+      "titre": "după efort",
+      "puces": [
+       "un shake proteic",
+       "pui cu orez",
+       "ouă cu pâine prăjită"
+      ]
+     }
+    ],
+    "verdict": "mâncarea simplă bate regulile complicate"
+   },
+   "de": {
+    "focus": "iss clever",
+    "titre": [
+     "was essen",
+     "rund ums Training"
+    ],
+    "sous": "einfacher Treibstoff",
+    "colonnes": [
+     {
+      "titre": "vor dem Training",
+      "puces": [
+       "eine Banane für schnelle Energie",
+       "Toast mit Honig",
+       "griechischer Joghurt mit Beeren"
+      ]
+     },
+     {
+      "titre": "nach dem Training",
+      "puces": [
+       "ein Proteinshake",
+       "Hähnchen mit Reis",
+       "Eier mit Toast"
+      ]
+     }
+    ],
+    "verdict": "einfaches Essen schlägt komplizierte Regeln"
+   }
+  },
+  {
+   "type": "calyra",
+   "numero": "03",
+   "fr": {
+    "titre": [
+     "calories &",
+     "protéines"
+    ],
+    "texte": "Un conseil de plus : l’assiette fait aussi partie du plan. Je prends mes repas en photo sur **l’appli Calyra** pour voir mes protéines et mes macros.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "en": {
+    "titre": [
+     "calories &",
+     "protein"
+    ],
+    "texte": "One more tip: your plate is part of the plan too. I snap my meals on **the Calyra app** to see my protein and macros.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "titre": [
+     "kalorije &",
+     "proteini"
+    ],
+    "texte": "Još jedan savet: tanjir je deo plana. Slikam obroke u **aplikaciji Calyra** da vidim proteine i makroe.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "titre": [
+     "kalória &",
+     "fehérje"
+    ],
+    "texte": "Még egy tipp: a tányér is a terv része. Lefotózom az étkezéseimet a **Calyra alkalmazásban**, hogy lássam a fehérjét és a makrókat.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "titre": [
+     "calorie &",
+     "proteine"
+    ],
+    "texte": "Un consiglio in più: anche il piatto fa parte del piano. Fotografo i pasti con l’**app Calyra** per vedere proteine e macro.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "titre": [
+     "calorii &",
+     "proteine"
+    ],
+    "texte": "Încă un sfat: și farfuria face parte din plan. Îmi fotografiez mesele cu **aplicația Calyra** ca să-mi văd proteinele și macronutrienții.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "titre": [
+     "kalorien &",
+     "protein"
+    ],
+    "texte": "Noch ein Tipp: Auch der Teller gehört zum Plan. Ich fotografiere meine Mahlzeiten mit der **Calyra-App**, um Protein und Makros zu sehen.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   }
+  },
+  {
+   "type": "carte",
+   "mode": "tuiles",
+   "fr": {
+    "focus": "conseils de gym girl",
+    "titre": [
+     "habitudes",
+     "qui aident"
+    ],
+    "sous": "des petits gestes qui s’additionnent",
+    "tuiles": [
+     {
+      "titre": "échauffe-toi",
+      "texte": "5 minutes avant de soulever"
+     },
+     {
+      "titre": "note tes charges",
+      "texte": "écris tes poids et tes reps"
+     },
+     {
+      "titre": "contrôle la rep",
+      "texte": "ralentis, ne précipite pas la charge"
+     },
+     {
+      "titre": "repose-toi entre les séries",
+      "texte": "60 à 90 secondes suffisent"
+     },
+     {
+      "titre": "filme ta technique",
+      "texte": "vérifie ton exécution"
+     },
+     {
+      "titre": "pars à l’heure",
+      "texte": "des séances ciblées valent mieux que des longues"
+     }
+    ]
+   },
+   "en": {
+    "focus": "gym girl tips",
+    "titre": [
+     "gym habits",
+     "that help"
+    ],
+    "sous": "small things that add up",
+    "tuiles": [
+     {
+      "titre": "warm up first",
+      "texte": "5 minutes before lifting"
+     },
+     {
+      "titre": "track your lifts",
+      "texte": "write down weights and reps"
+     },
+     {
+      "titre": "control the rep",
+      "texte": "slow down, don’t rush the weight"
+     },
+     {
+      "titre": "rest between sets",
+      "texte": "60 to 90 seconds is enough"
+     },
+     {
+      "titre": "film your form",
+      "texte": "check your technique"
+     },
+     {
+      "titre": "leave on time",
+      "texte": "focused sessions beat long ones"
+     }
+    ]
+   },
+   "sr": {
+    "focus": "saveti za gym girl",
+    "titre": [
+     "navike",
+     "koje pomažu"
+    ],
+    "sous": "male stvari koje se sabiraju",
+    "tuiles": [
+     {
+      "titre": "zagrej se",
+      "texte": "5 minuta pre dizanja"
+     },
+     {
+      "titre": "beleži težine",
+      "texte": "upiši kilaže i ponavljanja"
+     },
+     {
+      "titre": "kontroliši ponavljanje",
+      "texte": "uspori, ne žuri sa tegom"
+     },
+     {
+      "titre": "odmori između serija",
+      "texte": "60 do 90 sekundi je dovoljno"
+     },
+     {
+      "titre": "snimi tehniku",
+      "texte": "proveri izvođenje"
+     },
+     {
+      "titre": "izađi na vreme",
+      "texte": "fokusiran trening je bolji od dugog"
+     }
+    ]
+   },
+   "hu": {
+    "focus": "gym girl tippek",
+    "titre": [
+     "szokások",
+     "amik segítenek"
+    ],
+    "sous": "apróságok, amik összeadódnak",
+    "tuiles": [
+     {
+      "titre": "melegíts be",
+      "texte": "5 perc emelés előtt"
+     },
+     {
+      "titre": "jegyezd a súlyokat",
+      "texte": "írd fel a súlyt és az ismétlést"
+     },
+     {
+      "titre": "kontrolláld az ismétlést",
+      "texte": "lassíts, ne kapkodd a súlyt"
+     },
+     {
+      "titre": "pihenj a sorozatok közt",
+      "texte": "60-90 másodperc elég"
+     },
+     {
+      "titre": "filmezd a technikát",
+      "texte": "ellenőrizd a kivitelezést"
+     },
+     {
+      "titre": "menj időben",
+      "texte": "a fókuszált edzés jobb a hosszúnál"
+     }
+    ]
+   },
+   "it": {
+    "focus": "consigli da gym girl",
+    "titre": [
+     "abitudini",
+     "che aiutano"
+    ],
+    "sous": "piccoli gesti che si sommano",
+    "tuiles": [
+     {
+      "titre": "riscaldati",
+      "texte": "5 minuti prima di sollevare"
+     },
+     {
+      "titre": "annota i carichi",
+      "texte": "scrivi pesi e ripetizioni"
+     },
+     {
+      "titre": "controlla la ripetizione",
+      "texte": "rallenta, non affrettare il peso"
+     },
+     {
+      "titre": "riposa tra le serie",
+      "texte": "bastano 60-90 secondi"
+     },
+     {
+      "titre": "filma la tecnica",
+      "texte": "controlla l’esecuzione"
+     },
+     {
+      "titre": "esci in orario",
+      "texte": "sedute mirate valgono più di quelle lunghe"
+     }
+    ]
+   },
+   "ro": {
+    "focus": "sfaturi de gym girl",
+    "titre": [
+     "obiceiuri",
+     "care ajută"
+    ],
+    "sous": "gesturi mici care se adună",
+    "tuiles": [
+     {
+      "titre": "încălzește-te",
+      "texte": "5 minute înainte de ridicare"
+     },
+     {
+      "titre": "notează greutățile",
+      "texte": "scrie kilogramele și repetările"
+     },
+     {
+      "titre": "controlează repetarea",
+      "texte": "încetinește, nu grăbi greutatea"
+     },
+     {
+      "titre": "odihnește-te între serii",
+      "texte": "60-90 de secunde sunt de ajuns"
+     },
+     {
+      "titre": "filmează-ți tehnica",
+      "texte": "verifică execuția"
+     },
+     {
+      "titre": "pleacă la timp",
+      "texte": "ședințele concentrate bat pe cele lungi"
+     }
+    ]
+   },
+   "de": {
+    "focus": "Gym-Girl-Tipps",
+    "titre": [
+     "Gewohnheiten",
+     "die helfen"
+    ],
+    "sous": "kleine Dinge, die sich summieren",
+    "tuiles": [
+     {
+      "titre": "wärm dich auf",
+      "texte": "5 Minuten vor dem Heben"
+     },
+     {
+      "titre": "Gewichte notieren",
+      "texte": "schreib Gewicht und Wiederholungen auf"
+     },
+     {
+      "titre": "kontrollierte Wiederholung",
+      "texte": "langsamer, das Gewicht nicht hetzen"
+     },
+     {
+      "titre": "Satzpausen",
+      "texte": "zwischen den Sätzen reichen 60 bis 90 Sekunden"
+     },
+     {
+      "titre": "filme deine Technik",
+      "texte": "prüfe die Ausführung"
+     },
+     {
+      "titre": "geh pünktlich",
+      "texte": "konzentrierte Einheiten schlagen lange"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -316,6 +316,7 @@ const pt: Record<string, string> = {
   "reviews.compris": "Entendi, obrigado",
   "reviews.popupSous": "Da equipe Vik Studios",
   "reviews.videoProgress": "Vídeo {{current}} / {{total}}",
+  "ruulOnboarding.attente": "Você está na nossa lista de espera. Não precisa fazer nada por enquanto. Vamos te avisar antes da sua data de início.",
   "ruulOnboarding.avant": "Termine antes de domingo {{dimanche}}, meia-noite (horário de Paris), para começar na segunda {{date}}.",
   "ruulOnboarding.enregistrer": "Salvar",
   "ruulOnboarding.erreur": "Algo deu errado. Tente de novo.",

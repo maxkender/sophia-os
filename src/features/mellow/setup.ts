@@ -279,3 +279,17 @@ export function lienMellowDuTexte(texte: string | null | undefined): string {
 export function useMonMellow(actif = true) {
   return useQuery({ queryKey: ["mon-mellow"], queryFn: lireMonMellow, enabled: actif, staleTime: 5 * 60_000, refetchInterval: 10 * 60_000 });
 }
+
+/** 17/12 (1128) : le posteur connecté est sur la liste d'attente (sans date) : on ne montre pas de date de départ. */
+export async function lireMonAttente(): Promise<boolean> {
+  try {
+    const { data, error } = await supabase.rpc("mon_attente");
+    return !error && data === true;
+  } catch {
+    return false;
+  }
+}
+
+export function useMonAttente() {
+  return useQuery({ queryKey: ["mon-attente"], queryFn: lireMonAttente, staleTime: 5 * 60_000 });
+}

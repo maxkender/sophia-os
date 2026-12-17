@@ -11,12 +11,16 @@ import type { DonneesSources, SourceBible } from "./sources";
 const api = vi.hoisted(() => ({
   lireComptes: vi.fn(), lireCartes: vi.fn(), lireApplications: vi.fn(async () => []), changerEtape: vi.fn(), lancerBatch: vi.fn(), validerCarte: vi.fn(), changerCarte: vi.fn(),
   validerPodz: vi.fn(), marquerPodz: vi.fn(), rattacherCarte: vi.fn(), detacherCarte: vi.fn(), fusionnerCartes: vi.fn(), modifierCarte: vi.fn(), carteDuLabel: vi.fn(), creerCarte: vi.fn(),
+  creerBlocPodzACreer: vi.fn(),
   modifierCompte: vi.fn(), mettreCorbeille: vi.fn(), restaurerCompte: vi.fn(), supprimerDefinitivement: vi.fn(), ajouterComptes: vi.fn(), rafraichirMiniatures: vi.fn(),
 }));
 vi.mock("./moodboard", async (orig) => ({ ...(await orig<typeof import("./moodboard")>()), ...api }));
 const src = vi.hoisted(() => ({ lireSources: vi.fn(), leverEssai: vi.fn(async () => undefined) }));
 vi.mock("./sources", async (orig) => ({ ...(await orig<typeof import("./sources")>()), ...src }));
-const prop = vi.hoisted(() => ({ lirePropositions: vi.fn(), passerDansLaBible: vi.fn(), deciderProposition: vi.fn(), chargerApercus: vi.fn(async () => false) }));
+const prop = vi.hoisted(() => ({
+  lirePropositions: vi.fn(), passerDansLaBible: vi.fn(), deciderProposition: vi.fn(), chargerApercus: vi.fn(async () => false),
+  lireCartesDecideesDuSujet: vi.fn(async () => []), lireDernierRangement: vi.fn(async () => null),
+}));
 vi.mock("./propositions", async (orig) => ({ ...(await orig<typeof import("./propositions")>()), ...prop }));
 // Le panneau des sujets de recherche (0853) lit la base à part : ici, une file vide.
 const sujets = vi.hoisted(() => ({
@@ -46,7 +50,9 @@ vi.mock("@/pages/admin/AdminLabelPage", () => ({ FicheLabel: ({ id }: { id: stri
 const moteur = vi.hoisted(() => ({ listerReserveLabels: vi.fn(async (): Promise<unknown[]> => []) }));
 vi.mock("@/features/moteur/api", async (orig) => ({ ...(await orig<typeof import("@/features/moteur/api")>()), ...moteur }));
 
-import { appsDe, compterEtapes, declarerApplications, handlesDuTexte, ranger, REMARQUE_UGC, SECTIONS, vuesCourtes } from "./moodboard";
+import {
+  appsDe, blocPodzACreer, compterEtapes, declarerApplications, estPodzACreer, handlesDuTexte, ranger, REMARQUE_UGC, SECTIONS, TITRE_PODZ_A_CREER, vuesCourtes,
+} from "./moodboard";
 import { DialogueAjout } from "./DialoguesBible";
 import { PageBible } from "./PageBible";
 import { REGLES_DEFAUT } from "./sources";
@@ -133,6 +139,26 @@ describe("rangement du moodboard", () => {
     });
   });
 
+  it("16/12 : « Label podz à créer » se voit, même vide, dans une app qui a des comptes à importer ; pas dans une app vide, ni en recherche, ni hors d'« À importer »", () => {
+    const podz = (section: string, id: string) => carte({ id, nom: `label_podz_a_creer_${section}`, titre: TITRE_PODZ_A_CREER, section, badge: "idee", ordre: 0 });
+    const cartes = [...CARTES, podz("sophia", "kp1"), podz("calyra", "kp2")];
+    const comptes = [compte({ id: "c3", handle: "chiara", label_propose_id: "k3" })];
+    const g = ranger(comptes, cartes, { etape: "a_importer", recherche: "", section: "" });
+    expect(g.map((x) => x.section)).toEqual(["sophia"]);
+    expect(g[0]!.cartes.map((c) => [c.carte?.nom, c.comptes.length])).toEqual([["label_podz_a_creer_sophia", 0], ["smart_girl", 1]]);
+    expect(g[0]!.total).toBe(1);
+    expect(ranger(comptes, cartes, { etape: "a_importer", recherche: "chia", section: "" })[0]!.cartes.map((c) => c.carte?.nom)).toEqual(["smart_girl"]);
+    const batch = [compte({ id: "c3", handle: "chiara", label_propose_id: "k3", etape: "prochain_batch" })];
+    expect(ranger(batch, cartes, { etape: "prochain_batch", recherche: "", section: "" })[0]!.cartes.map((c) => c.carte?.nom)).toEqual(["smart_girl"]);
+    // Un compte envoyé dedans : le bloc compte comme les autres.
+    const avec = ranger([...comptes, compte({ id: "c8", handle: "a.podzer", label_propose_id: "kp2" })], cartes, { etape: "a_importer", recherche: "", section: "" });
+    expect(avec.map((x) => [x.section, x.total])).toEqual([["sophia", 1], ["calyra", 1]]);
+    expect(blocPodzACreer(cartes, "calyra")?.id).toBe("kp2");
+    expect(blocPodzACreer(cartes, "artura")).toBeNull();
+    expect(estPodzACreer(cartes.find((c) => c.id === "kp1"))).toBe(true);
+    expect(estPodzACreer(CARTES[0])).toBe(false);
+  });
+
   it("lit un collage de liens (profils, posts, @handle, liens courts)", () => {
     expect(handlesDuTexte("https://www.tiktok.com/@Arunnersmind\n@sally.htg https://www.tiktok.com/@sally.htg/video/1 https://vm.tiktok.com/ZNabc/ bonjour")).toEqual({
       handles: ["arunnersmind", "sally.htg"], courts: ["https://vm.tiktok.com/ZNabc/"], ignores: ["bonjour"],
@@ -154,7 +180,45 @@ describe("page Bible", () => {
     modeles.lireModelesPodz.mockResolvedValue([]);
   });
 
-  it("« Propositions » : les cartes d'un sujet de recherche sont dans le cadre de ce sujet, les recherches libres dessous", async () => {
+  it("16/12 : « Label podz à créer » dans À importer (vide : une phrase) ; « Podz à créer » d'une proposition l'y envoie, dans l'app choisie (bloc créé s'il manque)", async () => {
+    const podzSophia = carte({ id: "kp1", nom: "label_podz_a_creer_sophia", titre: TITRE_PODZ_A_CREER, section: "sophia", badge: "idee", ordre: 0 });
+    api.lireComptes.mockResolvedValue([compte({ id: "c3", handle: "chiara", label_propose_id: "k3" })]);
+    api.lireCartes.mockResolvedValue([...CARTES, podzSophia]);
+    api.creerBlocPodzACreer.mockResolvedValue(carte({ id: "kp2", nom: "label_podz_a_creer_calyra", titre: TITRE_PODZ_A_CREER, section: "calyra", badge: "idee", ordre: 0 }));
+    prop.lirePropositions.mockResolvedValue([
+      proposition({}),
+      proposition({ id: "p2", handle: "pour.smart", sorte: "label", labelId: "L1", labelNom: "smart_girl" }),
+    ]);
+    prop.passerDansLaBible.mockResolvedValue({ bibleId: "b1", handle: "x", deja: false, miniatures: "ok" });
+    rendre();
+
+    fireEvent.click(await screen.findByRole("tab", { name: /À importer/ }));
+    expect(await screen.findByText(TITRE_PODZ_A_CREER)).toBeInTheDocument();
+    expect(screen.getByText("Vide pour l'instant : « Podz à créer » sur une proposition y envoie le compte.")).toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole("tab", { name: /Propositions/ }));
+    const tuile = (h: string) => document.querySelector<HTMLElement>(`[data-proposition="${h}"]`)!;
+    await waitFor(() => expect(tuile("encantre")).not.toBeNull());
+
+    // Un concept nouveau : on choisit l'app ; Calyra n'a pas encore de bloc, il est créé.
+    fireEvent.click(within(tuile("encantre")).getByRole("button", { name: "Podz à créer" }));
+    const menu = within(tuile("encantre")).getByRole("menu");
+    expect(within(menu).getAllByRole("menuitem").map((m) => m.textContent)).toEqual(SECTIONS.filter((x) => x.applicationId).map((x) => x.libelle));
+    fireEvent.click(within(menu).getByRole("menuitem", { name: "Calyra" }));
+    await waitFor(() => expect(prop.passerDansLaBible).toHaveBeenCalledWith("p1", "a_importer", expect.objectContaining({ id: "kp2" })));
+    expect(api.creerBlocPodzACreer).toHaveBeenCalledWith("calyra");
+    expect(await screen.findByTestId("info")).toHaveTextContent("@encantre est dans « À importer », Calyra → Label podz à créer.");
+
+    // Une carte de label : son app d'abord, et son bloc existe déjà.
+    fireEvent.click(within(tuile("pour.smart")).getByRole("button", { name: "Podz à créer" }));
+    const items = within(within(tuile("pour.smart")).getByRole("menu")).getAllByRole("menuitem");
+    expect(items[0]).toHaveTextContent("Sophia (son app)");
+    fireEvent.click(items[0]!);
+    await waitFor(() => expect(prop.passerDansLaBible).toHaveBeenCalledWith("p2", "a_importer", expect.objectContaining({ id: "kp1" })));
+    expect(api.creerBlocPodzACreer).toHaveBeenCalledTimes(1);
+  });
+
+  it("« Propositions » : les cartes d'un sujet demandé sont dans le carré « Recherche spéciale » tout en haut (17/12), les recherches libres dessous", async () => {
     prop.lirePropositions.mockResolvedValue([
       proposition({ id: "s1", handle: "du.sujet", sujetId: "S1", sujetNom: "weight loss, gym, fitness", creeLe: "2026-11-30T14:00:00Z" }),
       proposition({ id: "s2", handle: "du.sujet.aussi", sujetId: "S1", sujetNom: "weight loss, gym, fitness", creeLe: "2026-11-30T14:05:00Z", score: 60 }),
@@ -162,19 +226,40 @@ describe("page Bible", () => {
     ]);
     rendre();
     fireEvent.click(await screen.findByRole("tab", { name: /Propositions 3/ }));
-    // Par label par défaut (11/12) ; les cadres des sujets sont dans le rangement « Par jour ».
     fireEvent.click(await screen.findByRole("button", { name: "Par jour" }));
-    const cadre = await waitFor(() => {
-      const c = document.querySelector<HTMLElement>('[data-cadre-sujet="S1"]');
-      if (!c) throw new Error("pas encore de cadre");
-      return c;
-    });
-    expect(cadre.textContent).toContain("Sujet demandé");
+    const carre = await screen.findByTestId("recherche-speciale");
+    expect(carre.textContent).toContain("Recherche spéciale");
+    const cadre = carre.querySelector<HTMLElement>('[data-cadre-speciale="S1"]')!;
     expect(cadre.textContent).toContain("weight loss, gym, fitness");
     expect([...cadre.querySelectorAll("[data-proposition]")].map((e) => e.getAttribute("data-proposition"))).toEqual(["du.sujet", "du.sujet.aussi"]);
-    const libres = screen.getByTestId("libres-2026-11-30");
-    expect(libres.textContent).toContain("Recherche libre");
-    expect([...libres.querySelectorAll("[data-proposition]")].map((e) => e.getAttribute("data-proposition"))).toEqual(["en.libre"]);
+    // Pas une 2e fois dessous : le jour n'a plus que la recherche libre.
+    expect([...document.querySelectorAll("[data-jour] [data-proposition]")].map((e) => e.getAttribute("data-proposition"))).toEqual(["en.libre"]);
+  });
+
+  it("14/12 : « Voir les N cartes » d'une recherche libre rendue montre ses cartes, quel que soit leur label", async () => {
+    sujets.lireSujets.mockResolvedValueOnce([{
+      id: "S9", sujet: "Recherche libre", consigne: null, langues: [], labelId: null, labelNom: null, budgetUsd: 5, cartesMax: 5, jour: "2026-12-14", statut: "fait",
+      agent: "eclaireur-3", prisLe: "2026-12-14T15:40:00Z", faitLe: "2026-12-14T16:10:00Z", compteRendu: "3 cartes.", creeLe: "2026-12-14T15:30:00Z", depenseUsd: 3.03, cartes: 3,
+    }] as never);
+    prop.lirePropositions.mockResolvedValue([
+      proposition({ id: "a", handle: "minuto.desalud", sorte: "label", labelId: "L1", labelNom: "smart_girl", concept: null, sujetId: "S9", sujetNom: "Recherche libre" }),
+      proposition({ id: "b", handle: "noxstrip", sujetId: "S9", sujetNom: "Recherche libre" }),
+      proposition({ id: "c", handle: "plus.tard", statut: "plus_tard", sujetId: "S9", sujetNom: "Recherche libre" }),
+      proposition({ id: "d", handle: "pas.de.lui" }),
+    ]);
+    rendre();
+    fireEvent.click(await screen.findByRole("tab", { name: /Propositions 3/ }));
+    fireEvent.click(await screen.findByText(/Derniers sujets rendus/));
+    fireEvent.click(await screen.findByRole("button", { name: "Voir les 3 cartes" }));
+    const cadre = await screen.findByTestId("resultat-recherche");
+    expect(cadre).toHaveTextContent("Recherche libre");
+    expect(cadre).toHaveTextContent("eclaireur-3 · 14 déc. · 3 cartes");
+    await waitFor(() => expect([...document.querySelectorAll("[data-proposition]")].map((e) => e.getAttribute("data-proposition")).sort())
+      .toEqual(["minuto.desalud", "noxstrip", "plus.tard"]));
+    expect(screen.getByRole("button", { name: "Cartes affichées" })).toHaveAttribute("aria-pressed", "true");
+    fireEvent.click(within(cadre).getByRole("button", { name: /Revenir à toutes les propositions/ }));
+    await waitFor(() => expect(screen.queryByTestId("resultat-recherche")).toBeNull());
+    expect([...document.querySelectorAll("[data-proposition]")].map((e) => e.getAttribute("data-proposition")).sort()).toEqual(["minuto.desalud", "noxstrip", "pas.de.lui"]);
   });
 
   it("« Propositions », avant « À importer » : par jour, à décider seulement ; → À importer (label et langue demandés), Idées → Autre, Plus tard (Sorties → Plus tard), déjà en référence", async () => {
@@ -213,7 +298,11 @@ describe("page Bible", () => {
     const tuile = (h: RegExp) => screen.getByRole("link", { name: h }).closest("[data-proposition]") as HTMLElement;
     expect(tuile(/^@encantre$/)).toHaveTextContent("concept nouveau");
     expect(tuile(/^@encantre$/)).toHaveTextContent("38 slideshows sur 40 posts · méd. 33 k · pic 205 k · 2 à 100 k ou plus");
-    expect(within(tuile(/^@encantre$/)).getByRole("link", { name: /Um dieses Haar/ })).toHaveAttribute("href", "https://www.tiktok.com/@encantre/photo/1");
+    // 14/12 : l'accroche lit le post ici, dans le lecteur officiel de TikTok.
+    fireEvent.click(within(tuile(/^@encantre$/)).getByRole("button", { name: /Um dieses Haar/ }));
+    expect(within(screen.getByRole("dialog")).getByTitle(/^Post 1/)).toHaveAttribute("src", "https://www.tiktok.com/embed/v2/1");
+    fireEvent.keyDown(screen.getByRole("dialog"), { key: "Escape" });
+    await waitFor(() => expect(screen.queryByRole("dialog")).toBeNull());
     expect(tuile(/^@pour\.un\.label$/)).toHaveTextContent("pour smart_girl");
     expect(tuile(/^@deja\.la$/)).toHaveTextContent("déjà dans la Bible");
     await waitFor(() => expect(screen.getByTestId("reference-encantre")).toHaveTextContent("Déjà en référence : modèle du podz « Remakes tableaux (Sophia) » (arrêté)."));
@@ -941,8 +1030,9 @@ describe("aperçus des propositions", () => {
     await waitFor(() => expect(prop.chargerApercus).toHaveBeenCalledWith(["p1"]));
     const img = await screen.findByAltText("@encantre, TikTok 1");
     expect(img).toHaveAttribute("src", "https://img.test/1.jpg");
-    expect(img.closest("a")).toHaveAttribute("href", ex(1).url);
-    expect(within(screen.getByTestId("apercus-encantre")).getAllByRole("link")).toHaveLength(2);
+    // 14/12 : la miniature lit le post ici (lecteur TikTok), elle n'ouvre plus TikTok.
+    expect(img.closest("button")).not.toBeNull();
+    expect(within(screen.getByTestId("apercus-encantre")).getAllByRole("button")).toHaveLength(2);
     expect(screen.getByAltText("@complet, TikTok 1")).toBeInTheDocument();
     expect(prop.chargerApercus).toHaveBeenCalledTimes(1);
   });
@@ -958,7 +1048,7 @@ describe("une section par application", () => {
 
   it("Artura (du catalogue, inactive) a sa section ; UnSwipe n'en a pas ; une application créée dans l'OS arrive seule, avant Idées", async () => {
     const cles = () => SECTIONS.map((s) => s.cle);
-    expect(cles()).toEqual(["atala", "micabo", "sophia", "artura", "calyra", "idees", "sans"]);
+    expect(cles()).toEqual(["atala", "micabo", "sophia", "artura", "calyra", "bovary", "idees", "sans"]);
     expect(appsDe(["artura"])).toEqual({ application_ids: ["00000000-0000-4000-8000-000000000005"], apps_attente: [] });
     // La page lit les applications de la base : celle qui manque au code s'ajoute, sans doublon.
     api.lireApplications.mockImplementation(async () => {
@@ -970,12 +1060,12 @@ describe("une section par application", () => {
     api.lireCartes.mockResolvedValue([carte({ id: "k9", nom: "tableaux_secrets", section: "lumen" })]);
     rendre();
     expect((await screen.findByText("tableaux_secrets")).closest("[data-section]")).toHaveAttribute("data-section", "lumen");
-    expect(cles()).toEqual(["atala", "micabo", "sophia", "artura", "calyra", "lumen", "idees", "sans"]);
+    expect(cles()).toEqual(["atala", "micabo", "sophia", "artura", "calyra", "bovary", "lumen", "idees", "sans"]);
     expect(within(screen.getByRole("group", { name: "App" })).getByRole("button", { name: /Lumen 1/ })).toBeInTheDocument();
     // Dans « Changer de label » → nouveau label, l'app se choisit parmi toutes, Artura et la nouvelle comprises.
     fireEvent.click(dansMenu(screen.getByText("@compte.un").closest("[data-compte]") as HTMLElement, "Changer de label"));
     fireEvent.change(await screen.findByLabelText("Label"), { target: { value: "__nouveau__" } });
-    expect(within(screen.getByRole("combobox", { name: "App" })).getAllByRole("option").map((o) => o.textContent)).toEqual(["Atala", "Micabo", "Sophia", "Artura", "Calyra", "Lumen", "Idées"]);
+    expect(within(screen.getByRole("combobox", { name: "App" })).getAllByRole("option").map((o) => o.textContent)).toEqual(["Atala", "Micabo", "Sophia", "Artura", "Calyra", "Bovary", "Lumen", "Idées"]);
     SECTIONS.splice(SECTIONS.findIndex((s) => s.cle === "lumen"), 1);
   });
 });

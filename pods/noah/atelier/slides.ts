@@ -42,7 +42,7 @@ const STYLE = {
 
 export type Zone = {
   id: string;
-  type: "titre" | "texte" | "petit" | "image" | "sophia" | "efface" | "flou";
+  type: "titre" | "texte" | "petit" | "image" | "sophia" | "efface" | "flou" | "calque";
   /** x, y, largeur, hauteur, dans sa slide (1080 × 1350). */
   box: [number, number, number, number];
   /** Taille de départ ; sinon celle du type. */
@@ -54,6 +54,8 @@ export type Zone = {
   largeur?: number;
   /** `image` : l'image qui remplace la sienne (images/compte/… ou images/banque/…, provenance dans `images` du post). */
   src?: string;
+  /** Texte posé sur SA photo (sa couverture en collage, 15/12) : lettres blanches cernées de noir, sans case blanche dessous. */
+  contour?: boolean;
 };
 export type Slide = { image: string; zones: Zone[]; [langue: string]: unknown };
 export type Source = { source: string; url?: string; slide?: number; banque?: string };
@@ -177,13 +179,19 @@ function coupe(ctx: Ctx, texte: string, max: number): string[] {
     return ouvert ? `${r}_` : r;
   });
 }
-function ecrireLigne(ctx: Ctx, l: string, x0: number, largeur: number, y: number, align: "centre" | "gauche", taille: number) {
+function ecrireLigne(ctx: Ctx, l: string, x0: number, largeur: number, y: number, align: "centre" | "gauche", taille: number, contour = false) {
   const m = morceaux(l);
   const total = ctx.measureText(nu(l)).width;
   let x = align === "centre" ? x0 + (largeur - total) / 2 : x0;
   for (const p of m) {
     const w = ctx.measureText(p.t).width;
-    ctx.fillStyle = NOIR;
+    if (contour) {
+      ctx.lineJoin = "round";
+      ctx.lineWidth = Math.max(3.5, taille * 0.09);
+      ctx.strokeStyle = NOIR;
+      ctx.strokeText(p.t, x, y);
+      ctx.fillStyle = BLANC;
+    } else ctx.fillStyle = NOIR;
     ctx.fillText(p.t, x, y);
     if (p.souligne) {
       // Son soulignement : un trait fin sous le mot, sans les espaces autour.
@@ -280,8 +288,16 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       flouter(ctx, z.box);
       continue;
     }
-    ctx.fillStyle = BLANC;
-    ctx.fillRect(x, y, l, h);
+    if (z.type === "calque") {
+      // Un découpage de SA slide (son dessin détouré, en PNG transparent), reposé tel quel par-dessus les photos qui remplacent les siennes.
+      if (!z.src) throw new Error(`${ou} : la zone calque ${z.id} sans \`src\``);
+      ctx.drawImage(await image(z.src), x, y, l, h);
+      continue;
+    }
+    if (!z.contour) {
+      ctx.fillStyle = BLANC;
+      ctx.fillRect(x, y, l, h);
+    }
     if (z.type === "efface") continue;
     if (z.type === "image") {
       if (!z.src) throw new Error(`${ou} : la zone image ${z.id} sans \`src\``);
@@ -304,7 +320,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     const bloc = (r.lignes.length - 1) * pasL + r.taille * 0.95;
     const haut = vertical === "haut" ? y : vertical === "bas" ? y + h - bloc : y + (h - bloc) / 2;
     const base0 = haut + r.taille * 0.74;
-    r.lignes.forEach((ln, i) => ecrireLigne(ctx, ln, align === "centre" ? x + (l - lt) / 2 : x, lt, base0 + i * pasL, align, r.taille));
+    r.lignes.forEach((ln, i) => ecrireLigne(ctx, ln, align === "centre" ? x + (l - lt) / 2 : x, lt, base0 + i * pasL, align, r.taille, z.contour));
     ctx.letterSpacing = "0px";
   }
   return retirerMetadonnees(c.toBuffer("image/jpeg", 92));

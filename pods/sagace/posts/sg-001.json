@@ -23,7 +23,9 @@
   "nl": "10/10 vaardigheden om te leren voor je 20e",
   "sv": "10/10 färdigheter att lära sig före 20",
   "sr": "Veštine 10/10 koje treba naučiti pre 20.",
-  "da": "10/10 færdigheder at lære før du fylder 20"
+  "da": "10/10 færdigheder at lære før du fylder 20",
+  "el": "Δεξιότητες 10/10 να μάθεις πριν τα 20",
+  "sk": "Zručnosti 10/10, ktoré sa naučiť pred dvadsiatkou"
  },
  "legendes": {
   "fr": "Compétence 10/10 à apprendre avant 20 ans #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -35,14 +37,16 @@
   "ro": "Abilitate 10/10 de învățat înainte de 20 de ani #invatapetiktok #dezvoltarepersonala #abilitati",
   "cs": "Dovednost 10/10, kterou se nauč před dvacítkou #učímesenatiktoku #osobnírozvoj #dovednosti",
   "es": "Habilidades 10/10 que aprender antes de los 20 #aprendeentiktok #desarrollopersonal #habilidades",
-  "pl": "Umiejętności 10/10 do nauczenia się przed 20-tką undefined",
-  "hu": "10/10 készségek, amiket 20 éves korod előtt tanulj meg undefined",
-  "hr": "Vještine 10/10 koje trebaš naučiti prije 20. undefined",
+  "pl": "Umiejętności 10/10 do nauczenia się przed 20-tką #uczsięnatiktoku #rozwójosobisty #umiejętności",
+  "hu": "10/10 készségek, amiket 20 éves korod előtt tanulj meg #tanuljtiktokon #önfejlesztés #készségek",
+  "hr": "Vještine 10/10 koje trebaš naučiti prije 20. #učinatiktoku #osobnirazvoj #vještine",
   "bg": "Умения 10/10, които да научиш преди 20 #учисвтикток #саморазвитие #умения",
   "nl": "10/10 vaardigheden om te leren voor je 20e #leerioptiktok #persoonlijkegroei #vaardigheden",
-  "sv": "10/10 färdigheter att lära sig före 20 undefined",
-  "sr": "Veštine 10/10 koje treba naučiti pre 20. undefined",
-  "da": "10/10 færdigheder at lære før du fylder 20 undefined"
+  "sv": "10/10 färdigheter att lära sig före 20 #lärdigpåtiktok #självutveckling #färdigheter",
+  "sr": "Veštine 10/10 koje treba naučiti pre 20. #učinatiktoku #samorazvoj #veštine",
+  "da": "10/10 færdigheder at lære før du fylder 20 #lærpåtiktok #selvudvikling #færdigheder",
+  "el": "Δεξιότητες 10/10 να μάθεις πριν τα 20 #μάθεστοtiktok #αυτοβελτίωση #δεξιότητες",
+  "sk": "Zručnosti 10/10, ktoré sa naučiť pred dvadsiatkou #učímesanatiktoku #osobnýrozvoj #zručnosti"
  },
  "musique": {
   "titre": "original sound - rithu",
@@ -417,6 +421,50 @@
      },
      {
       "t": "FØR",
+      "couleur": "brun",
+      "cap": 283
+     },
+     {
+      "t": "20",
+      "cap": 169
+     }
+    ]
+   },
+   "el": {
+    "lignes": [
+     {
+      "t": "ΔΕΞΙΟΤΗΤΕΣ",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "ΝΑ ΜΑΘΕΙΣ",
+      "cap": 93
+     },
+     {
+      "t": "ΠΡΙΝ ΤΑ",
+      "couleur": "brun",
+      "cap": 283
+     },
+     {
+      "t": "20",
+      "cap": 169
+     }
+    ]
+   },
+   "sk": {
+    "lignes": [
+     {
+      "t": "ZRUČNOSTI,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "KTORÉ SA NAUČIŤ",
+      "cap": 93
+     },
+     {
+      "t": "PRED",
       "couleur": "brun",
       "cap": 283
      },
@@ -819,6 +867,52 @@
     "sous": [
      "1 time at lære"
     ]
+   },
+   "el": {
+    "titre": [
+     [
+      {
+       "t": "ΔΙΑΧΕΙΡΙΣΟΥ",
+       "couleur": "#d0a239"
+      }
+     ],
+     "ΤΑ ΧΡΗΜΑΤΑ ΣΟΥ"
+    ],
+    "video": {
+     "id": "0XVOHzjIMso",
+     "titre": "Ο πιο Απλός Τρόπος να Κάνεις Οικονομία (Κανόνας 50/30/20)",
+     "chaine": "Money Minority",
+     "vues": "47 χιλ. προβολές",
+     "date": "πριν από 6 έτη",
+     "duree": "7:23",
+     "avatar": "https://yt3.ggpht.com/C4a3c7Y-o6MOOQTrGGBjg0PALJDNufEYbxybaH82agD6uODV57vSOG-xZdNozCpVOtJcgamFDg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ώρα για να το μάθεις"
+    ]
+   },
+   "sk": {
+    "titre": [
+     [
+      {
+       "t": "HOSPODÁR",
+       "couleur": "#d0a239"
+      }
+     ],
+     "S PENIAZMI"
+    ],
+    "video": {
+     "id": "vBbbOgRsLVA",
+     "titre": "AKO NARÁBAŤ S PENIAZMI",
+     "chaine": "Growth",
+     "vues": "2,4 tis. zhliadnutí",
+     "date": "pred 6 rokmi",
+     "duree": "12:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mtbW3GwN17iM7J5UZLsX7mKMof-7zoGk9D0T5055xlSHI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina učenia"
+    ]
    }
   },
   {
@@ -1213,6 +1307,52 @@
     "sous": [
      "2 timer at lære"
     ]
+   },
+   "el": {
+    "titre": [
+     [
+      {
+       "t": "ΜΑΘΕ",
+       "couleur": "#66696f"
+      }
+     ],
+     "ΠΩΣ ΝΑ ΜΑΘΑΙΝΕΙΣ"
+    ],
+    "video": {
+     "id": "Sfum_9M3uC0",
+     "titre": "Πως Να Θυμάσαι τα Πάντα 10 Φορές Πιο Γρήγορα!",
+     "chaine": "Εγκέφαλος - Μνήμη - Μάθηση",
+     "vues": "1,9 χιλ. προβολές",
+     "date": "πριν από 3 μήνες",
+     "duree": "14:19",
+     "avatar": "https://yt3.ggpht.com/x_iGTTbl0_hxu7pVawP11se6kg_uYnP2zsUKXAZMX13bGF4vkIRzDLzqFpTogwag63971U5l=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 ώρες για να το μάθεις"
+    ]
+   },
+   "sk": {
+    "titre": [
+     [
+      {
+       "t": "NAUČ SA",
+       "couleur": "#66696f"
+      }
+     ],
+     "SA UČIŤ"
+    ],
+    "video": {
+     "id": "PxPQeSsV2Dc",
+     "titre": "Ako sa učiť sám? Tipy na samoštúdium | Zmudri",
+     "chaine": "Zmudri",
+     "vues": "10 tis. zhliadnutí",
+     "date": "pred 5 rokmi",
+     "duree": "7:24",
+     "avatar": "https://yt3.ggpht.com/xZKDYhC-Y7ImQZo-48SSWC0cH8Bt_89FNDhs808CRafYsrWwG-oVnyCezqfFGqdC_igp25lF=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 hodiny učenia"
+    ]
    }
   },
   {
@@ -1573,6 +1713,48 @@
     },
     "sous": [
      "5 min om dagen"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΑΠΟΚΤΗΣΕ",
+     [
+      {
+       "t": "ΓΕΝΙΚΗ ΜΟΡΦΩΣΗ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "σύντομα μαθήματα",
+      "από αληθινούς καθηγητές."
+     ]
+    },
+    "sous": [
+     "5 λεπτά τη μέρα"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "MAŤ",
+     [
+      {
+       "t": "VŠEOBECNÝ PREHĽAD",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "krátke lekcie od",
+      "skutočných učiteľov."
+     ]
+    },
+    "sous": [
+     "5 min denne"
     ]
    }
   },
@@ -1968,6 +2150,52 @@
     "sous": [
      "2-3 timer at lære"
     ]
+   },
+   "el": {
+    "titre": [
+     "ΠΩΣ ΝΑ",
+     [
+      {
+       "t": "ΔΙΑΠΡΑΓΜΑΤΕΥΕΣΑΙ",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "uiADNj6EDU8",
+     "titre": "TIPS ΔΙΑΠΡΑΓΜΑΤΕΥΣΗΣ ΜΙΣΘΟΥ ΣΕ ΣΥΝΕΝΤΕΥΞΗ by CollegeLink",
+     "chaine": "linq",
+     "vues": "5 χιλ. προβολές",
+     "date": "πριν από 4 έτη",
+     "duree": "4:51",
+     "avatar": "https://yt3.ggpht.com/xWI-Oh5LQHpspOcVNE-M4YE1CIOwFOv0EkLcf5_JvYpBEDqLsXc0PErwJq7rZ2QTSeTrDYRE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 ώρες για να το μάθεις"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "AKO",
+     [
+      {
+       "t": "VYJEDNÁVAŤ",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "0rDw-8C6D0M",
+     "titre": "Ako vyjednať vyšší plat? Zlé vyjednávanie vás stojí tisíce eur! – Money Talk 48",
+     "chaine": "Milan Dubec",
+     "vues": "40 tis. zhliadnutí",
+     "date": "pred 1 rokom",
+     "duree": "45:28",
+     "avatar": "https://yt3.ggpht.com/UG1xrr9gJ7jjaG3AK9eO_vTdORkjZEBYvX3k0cQ5Iwg1QwiNLnBmDp68_p7ZCzF-cURqJd5_=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 hodiny učenia"
+    ]
    }
   },
   {
@@ -2362,6 +2590,52 @@
     "sous": [
      "træning over flere dage"
     ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΜΙΛΑΣ",
+     [
+      {
+       "t": "ΣΕ ΚΟΙΝΟ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ZYnuNsbfu74",
+     "titre": "Ξεπέρασε το φόβο για τη δημόσια ομιλία | Παναγιώτης Φάσσας, Νίνα Καλούτσα",
+     "chaine": "Nina Kaloutsa - VOICE. PUBLIC SPEAKING. PRESENCE.",
+     "vues": "5,4 χιλ. προβολές",
+     "date": "πριν από 4 έτη",
+     "duree": "48:57",
+     "avatar": "https://yt3.ggpht.com/KOXn-EzywU8PzoMq488A8WyrcpXpMS4pfr_vARxHlY1Ds20DEElkgzWOVwNJD-a2o0X6iOxW3g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Εξάσκηση λίγων ημερών"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "VYSTUPOVAŤ",
+     [
+      {
+       "t": "PRED PUBLIKOM",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "aaPRbI-tVZ0",
+     "titre": "Ako prezentovať s radosťou a sebavedomo",
+     "chaine": "VIDEO ACADEMY",
+     "vues": "8,3 tis. zhliadnutí",
+     "date": "pred 9 rokmi",
+     "duree": "11:33",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kTKNKQxbwoA1GjvfcXlKj3L7KxqfanOB4s6MwCdRVq67M=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Tréning niekoľko dní"
+    ]
    }
   },
   {
@@ -2755,6 +3029,52 @@
     },
     "sous": [
      "30 min at lære"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΜΑΘΕ",
+     [
+      {
+       "t": "ΝΑ ΜΑΓΕΙΡΕΥΕΙΣ",
+       "couleur": "#d9b07f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "toVW8Rufb_A",
+     "titre": "Φακές συνταγή (πολύ απλή)",
+     "chaine": "sintages365",
+     "vues": "145 χιλ. προβολές",
+     "date": "πριν από 5 έτη",
+     "duree": "3:48",
+     "avatar": "https://yt3.ggpht.com/dsbSkkaq1V9S_wmC-_xOPzfzpaBSazICfNkxXyVeTfGHoTZ3QcwCnu0SEYobrgNXl1X24k8X=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 λεπτά για να το μάθεις"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "NAUČ SA",
+     [
+      {
+       "t": "VARIŤ",
+       "couleur": "#d9b07f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "hf6731H5aPs",
+     "titre": "Kuracie prsia, zemiaky, cibuľa a vynikajúci recept na jednej panvici",
+     "chaine": "Rýchlo chutné",
+     "vues": "83 tis. zhliadnutí",
+     "date": "pred 5 rokmi",
+     "duree": "2:28",
+     "avatar": "https://yt3.ggpht.com/QAzYNzcqTht-7Qqtj6T0jZuojmqurfmhwsDf-MrG3KJdq1M5IkANyRbaP3hPINW5-M-hqdPZ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min učenia"
     ]
    }
   }

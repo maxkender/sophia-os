@@ -1,0 +1,380 @@
+{
+ "post_id": "7715302227363024136",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 110,
+      "y": 80,
+      "l": 420,
+      "h": 420,
+      "source": "sources/7715302227363024136_1.jpg",
+      "boite": [
+       170,
+       0,
+       200,
+       190
+      ]
+     },
+     {
+      "t": "image",
+      "x": 550,
+      "y": 80,
+      "l": 420,
+      "h": 420,
+      "source": "sources/7715302227363024136_1.jpg",
+      "boite": [
+       700,
+       0,
+       240,
+       190
+      ]
+     },
+     {
+      "t": "image",
+      "x": 110,
+      "y": 520,
+      "l": 420,
+      "h": 420,
+      "source": "sources/7715302227363024136_1.jpg",
+      "boite": [
+       40,
+       690,
+       290,
+       290
+      ]
+     },
+     {
+      "t": "image",
+      "x": 550,
+      "y": 520,
+      "l": 420,
+      "h": 420,
+      "source": "sources/7715302227363024136_1.jpg",
+      "boite": [
+       770,
+       690,
+       310,
+       310
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 990,
+      "l": 960,
+      "taille": 60,
+      "texte": "10/10 hábitos para roubar do Patrick Jane",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 1180,
+      "l": 960,
+      "taille": 32,
+      "texte": "(edição gênio)",
+      "align": "centre"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 960,
+      "taille": 56,
+      "texte": "Preste atenção aos detalhes",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 360,
+      "l": 970,
+      "taille": 33,
+      "texte": "Lembre os nomes das pessoas, as coisas que elas falam de passagem e as pequenas mudanças no comportamento. Se um amigo diz que está se preparando para uma entrevista importante, lembre de perguntar como foi. Meus amigos se surpreendem toda vez que eu falo de algo que eles mencionaram uma vez só, meses atrás, haha.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 445,
+      "y": 801,
+      "l": 573,
+      "h": 495,
+      "source": "sources/7715302227363024136_2.jpg",
+      "boite": [
+       445,
+       801,
+       573,
+       495
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 960,
+      "taille": 56,
+      "texte": "Pense vários passos à frente",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 360,
+      "l": 970,
+      "taille": 33,
+      "texte": "Antes de decidir, pense em como os outros podem reagir e aonde essas reações podem levar. Se você está negociando com alguém, por exemplo, não pense só no que você vai dizer.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 528,
+      "l": 970,
+      "taille": 33,
+      "texte": "Pense em como ele vai responder, no que provavelmente vai perguntar depois e em como você vai lidar. Não é pensar demais se você usa do jeito certo.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 470,
+      "y": 901,
+      "l": 573,
+      "h": 409,
+      "source": "sources/7715302227363024136_3.jpg",
+      "boite": [
+       470,
+       901,
+       573,
+       409
+      ]
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 960,
+      "taille": 56,
+      "texte": "Observe antes de falar",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 360,
+      "l": 970,
+      "taille": 33,
+      "texte": "A maioria das pessoas está tão ocupada pensando no que vai dizer que mal percebe o que acontece ao redor. Patrick Jane faz o contrário: presta atenção nas expressões, no tom de voz, na postura e nos pequenos padrões de comportamento.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 571,
+      "l": 970,
+      "taille": 33,
+      "texte": "Crie o hábito de observar antes de tirar conclusões. Você vai começar a notar coisas que os outros deixam passar.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 536,
+      "y": 969,
+      "l": 507,
+      "h": 339,
+      "source": "sources/7715302227363024136_4.jpg",
+      "boite": [
+       536,
+       969,
+       507,
+       339
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 960,
+      "taille": 56,
+      "texte": "Fique ridiculamente curioso",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 360,
+      "l": 970,
+      "taille": 33,
+      "texte": "O que Patrick Jane sabe de comportamento humano, psicologia e mil assuntos dá a ele vantagem em quase toda situação. Explore assuntos desconhecidos e aprenda coisas só porque elas te fascinam.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 591,
+      "l": 500,
+      "taille": 33,
+      "texte": "O meu: 5 min por dia no [[app Sophia.]] Hoje: por que o Renascimento começou na Itália.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 600,
+      "y": 571,
+      "l": 420,
+      "h": 506,
+      "source": "assets/sophia/en/lecon.jpg",
+      "boite": [
+       0,
+       150,
+       924,
+       1113
+      ]
+     },
+     {
+      "t": "image",
+      "x": 55,
+      "y": 831,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 960,
+      "taille": 56,
+      "texte": "Questione suas suposições",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 360,
+      "l": 970,
+      "taille": 33,
+      "texte": "Sua primeira leitura de uma situação não é necessariamente a certa. Alguém quieto não está necessariamente chateado com você. Uma pessoa confiante não é necessariamente competente, e uma opinião popular não é necessariamente verdadeira.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 614,
+      "l": 970,
+      "taille": 33,
+      "texte": "Crie o hábito de separar o que você sabe do que você só supõe.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 531,
+      "y": 901,
+      "l": 512,
+      "h": 407,
+      "source": "sources/7715302227363024136_6.jpg",
+      "boite": [
+       531,
+       901,
+       512,
+       407
+      ]
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 960,
+      "taille": 56,
+      "texte": "Faça perguntas melhores",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 360,
+      "l": 970,
+      "taille": 33,
+      "texte": "Não se contente com a primeira resposta. Faça perguntas de acompanhamento que levem as pessoas a explicar o raciocínio. Em vez de perguntar se alguém gostou de um filme, pergunte do que ela realmente gostou. Quanto mais específicas suas perguntas, mais interessantes ficam suas conversas.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 552,
+      "y": 888,
+      "l": 491,
+      "h": 382,
+      "source": "sources/7715302227363024136_7.jpg",
+      "boite": [
+       552,
+       888,
+       491,
+       382
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

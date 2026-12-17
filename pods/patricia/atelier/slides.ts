@@ -50,7 +50,7 @@ const STYLE: Record<"couverture" | "titre" | "sous" | "texte", Style> = {
   texte: { police: POLICE.moyen, taille: 40, espace: -0.01, pas: 1.3, min: 0.7, lignes: 8 },
 };
 
-export type Effacement = "clair" | "sombre" | "rangs" | "aucun" | [number, number];
+export type Effacement = "clair" | "sombre" | "rangs" | "aucun" | "uni" | [number, number];
 export type Zone = {
   id: string;
   type: "couverture" | "titre" | "sous" | "texte" | "calyra" | "image" | "masque" | "efface" | "flou";
@@ -61,9 +61,32 @@ export type Zone = {
   /** Comment effacer son texte (voir plus haut). */
   efface?: Effacement;
   /** Alignement (centré par défaut). */
-  align?: "centre" | "gauche";
+  align?: "centre" | "gauche" | "droite";
+  /** Calé en haut de sa zone (centré par défaut) : ses sous-lignes à côté de son tiret. */
+  valign?: "haut";
   /** Couleur du texte noir (« #111111 » par défaut) : son gris d'une page de texte. */
   couleur?: string;
+  /** Une autre police que celle du type (une clé de POLICE : `albert`, `albert_lourd`…). */
+  police?: keyof typeof POLICE;
+  /** Son texte détouré (le style « contour » du texte de TikTok) : blanc détouré de noir par défaut, sinon `couleur` dedans et `contour_couleur` autour. */
+  contour?: boolean;
+  contour_couleur?: string;
+  /** Épaisseur du contour, en tailles (0.14 par défaut). */
+  contour_epais?: number;
+  /** Son étiquette : un cadre arrondi de cette couleur autour du texte, ajusté à sa largeur (son titre d'exercice en noir sur blanc). */
+  pastille?: string;
+  /** Marges de l'étiquette autour du texte (x, y), en pixels ([44, 30] par défaut). */
+  pastille_marge?: [number, number];
+  /** Rayon des coins de l'étiquette, en pixels (20 par défaut). */
+  pastille_rayon?: number;
+  /** Le bord de son étiquette : [couleur, épaisseur sur les côtés et en haut, épaisseur en plus en bas] (son cadre beige). */
+  pastille_bord?: [string, number, number];
+  /** Largeur minimale du texte dans l'étiquette, en pixels : son onglet noir recouvert en entier même par un texte plus court. */
+  pastille_min?: number;
+  /** Un autre espacement des lettres que celui du type (en tailles). */
+  espace?: number;
+  /** Un autre interligne que celui du type (en tailles). */
+  pas?: number;
   /** `calyra` : inclinaison en degrés (0 par défaut). */
   rotation?: number;
   /** `image` : la photo qui remplace la sienne (images/banque/…, id dans `images` du post). */
@@ -154,6 +177,18 @@ function police(ctx: Ctx, nom: string, taille: number, espace = 0) {
 // --- Effacer un texte, sans IA ------------------------------------------------
 
 /** Retouche par diffusion : les pixels du texte (plus clairs, ou plus sombres, que le fond de la zone), élargis, refaits de leurs voisins. */
+/** Son fond uni (une page blanche) : la zone remplie de la couleur médiane de son pourtour. */
+function uni(ctx: Ctx, [x, y, l, h]: Zone["box"]) {
+  const px: number[][] = [];
+  const bord = (X: number, Y: number, W: number, Hh: number) => {
+    const d = ctx.getImageData(Math.max(0, X), Math.max(0, Y), W, Hh).data;
+    for (let i = 0; i < d.length; i += 4) px.push([d[i], d[i + 1], d[i + 2]]);
+  };
+  bord(x, y - 3, l, 2); bord(x, y + h + 1, l, 2); bord(x - 3, y, 2, h); bord(x + l + 1, y, 2, h);
+  const med = (c: number) => px.map((p) => p[c]).sort((a, b) => a - b)[Math.floor(px.length / 2)];
+  ctx.fillStyle = `rgb(${med(0)},${med(1)},${med(2)})`;
+  ctx.fillRect(x, y, l, h);
+}
 function retoucher(ctx: Ctx, [x, y, l, h]: Zone["box"], sombre = false) {
   const m = 8;
   const X = Math.max(0, x - m), Y = Math.max(0, y - m);
@@ -449,6 +484,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       if (methode === "aucun") { /* son texte déjà retiré (`retouche`, npm run fond) */ }
       else if (methode === "clair" || methode === "sombre") retoucher(ctx, z.box, methode === "sombre");
       else if (methode === "rangs") rangs(ctx, z.box);
+      else if (methode === "uni") uni(ctx, z.box);
       else rapiecer(ctx, src, z.box, methode);
     }
     if (z.type === "masque" || z.type === "efface") continue;
@@ -459,16 +495,38 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     }
     const texte = t[z.id];
     if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
-    const st = STYLE[z.type];
+    const st0 = STYLE[z.type];
+    const st = { ...st0, police: z.police ? POLICE[z.police] : st0.police, pas: z.pas ?? st0.pas, espace: z.espace ?? st0.espace };
     const r = ajuste(ctx, st, texte, z.taille ?? st.taille, l, h, `${ou} ${z.id}`);
     police(ctx, st.police, r.taille, st.espace);
     const pasL = r.taille * st.pas;
     const bloc = (r.lignes.length - 1) * pasL + r.taille * 0.95;
-    const base0 = y + (h - bloc) / 2 + r.taille * 0.74;
+    const base0 = (z.valign === "haut" ? y : y + (h - bloc) / 2) + r.taille * 0.74;
     const align = z.align ?? "centre";
+    if (z.pastille) {
+      const [mx, my] = z.pastille_marge ?? [44, 30];
+      const cap = ctx.measureText("H").actualBoundingBoxAscent;
+      const larg = Math.max(z.pastille_min ?? 0, ...r.lignes.map((ln) => ctx.measureText(ln).width));
+      const px = align === "centre" ? x + (l - larg) / 2 : align === "droite" ? x + l - larg : x;
+      const haut = base0 - cap - my, bas = base0 + (r.lignes.length - 1) * pasL + my;
+      ctx.save();
+      const rayon = z.pastille_rayon ?? 20;
+      if (z.pastille_bord) {
+        const [cb, e, eb] = z.pastille_bord;
+        ctx.fillStyle = cb;
+        ctx.beginPath();
+        ctx.roundRect(px - mx - e, haut - e, larg + 2 * mx + 2 * e, bas - haut + 2 * e + eb, rayon + e);
+        ctx.fill();
+      }
+      ctx.fillStyle = z.pastille;
+      ctx.beginPath();
+      ctx.roundRect(px - mx, haut, larg + 2 * mx, bas - haut, rayon);
+      ctx.fill();
+      ctx.restore();
+    }
     for (const [i, ln] of r.lignes.entries()) {
       const w = ctx.measureText(ln).width;
-      const lx = align === "centre" ? x + (l - w) / 2 : x;
+      const lx = align === "centre" ? x + (l - w) / 2 : align === "droite" ? x + l - w : x;
       const ly = base0 + i * pasL;
       if (st.blanc) {
         // Son texte blanc sur la photo, avec l'ombre douce du texte de TikTok.
@@ -477,6 +535,15 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
         ctx.shadowBlur = 6;
         ctx.shadowOffsetY = 1;
         ctx.fillStyle = "#FFFFFF";
+        ctx.fillText(ln, lx, ly);
+        ctx.restore();
+      } else if (z.contour) {
+        ctx.save();
+        ctx.lineJoin = "round";
+        ctx.lineWidth = r.taille * (z.contour_epais ?? 0.14);
+        ctx.strokeStyle = z.contour_couleur ?? "#000000";
+        ctx.strokeText(ln, lx, ly);
+        ctx.fillStyle = z.couleur ?? "#FFFFFF";
         ctx.fillText(ln, lx, ly);
         ctx.restore();
       } else {

@@ -37,7 +37,7 @@ import { lireImportsManquants } from "@/features/bleo/api";
 import { listerReserveLabels } from "@/features/moteur/api";
 import { cn } from "@/lib/utils";
 
-import { lancerRelevesModeles, lireLabelsCentPodz, lireModelesPodz, lireModelesTousPodz } from "./api";
+import { lancerRelevesModeles, lireLabelsCentPodz, lireModelesPodz, lireModelesTousPodz, lireReservesPodz } from "./api";
 import { DialogueAjout, DialogueCarte, DialogueChoixLabel, DialogueFusion, DialogueLabel } from "./DialoguesBible";
 import { DialogueACocher } from "./DialogueACocher";
 import { DialogueImportPost } from "./DialogueImportPost";
@@ -102,6 +102,9 @@ export function PageBible() {
   // 16/12 (Max) : la file de test des imports de chaque label (`bleo_imports_manquants`), pour dire sous chaque label de
   // l'onglet « Propositions » s'il faut importer ou pas. Lue seulement sur cet onglet ; hors de la clé « bible ».
   const filesTest = useQuery({ queryKey: ["bible-files-test-imports"], queryFn: lireImportsManquants, staleTime: 5 * 60_000, enabled: estVuePropositions(vue) });
+  // 17/12 (Max, 1118) : la réserve du podz de chaque label 100 % podz (posts prouvés à refaire, remakes par jour), pour
+  // son conseil d'import. Même règle de lecture que la file de test.
+  const reservesPodz = useQuery({ queryKey: ["pods", "reserves-podz"], queryFn: lireReservesPodz, staleTime: 5 * 60_000, enabled: estVuePropositions(vue) });
   const [recherche, setRecherche] = React.useState("");
   // 14/12 : la recherche (sujet des éclaireurs) dont on regarde les cartes dans « Propositions » ; rien : toutes.
   const [sujetVu, setSujetVu] = React.useState<SujetRecherche | null>(null);
@@ -206,12 +209,14 @@ export function PageBible() {
         enRoute: enRoute.get(id) ?? 0,
         fileTest: fileDe ? fileDe.get(id) ?? null : undefined,
         centPodz: labelsCentPodz.has(id),
+        // 17/12 : absente tant qu'elle n'est pas lue (pas de conseil) ; `null` si la lecture a échoué ou n'a pas le label.
+        reservePodz: reservesPodz.data ? reservesPodz.data.get(id) ?? null : reservesPodz.isError ? null : undefined,
       });
     }
     return m;
     // carteDe / etapeDe se recalculent à chaque rendu : leurs vraies dépendances sont listées ici.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [vue, reserves.data, donnees.data, sources, liste, carteParId, sourceParHandle, labelsCentPodz, podzActifs, filesTest.data]);
+  }, [vue, reserves.data, donnees.data, sources, liste, carteParId, sourceParHandle, labelsCentPodz, podzActifs, filesTest.data, reservesPodz.data, reservesPodz.isError]);
 
   // Les labels à podzer validés : jamais importés, rangés avec leurs comptes dans « Mise à jour hebdo » (catégorie Podz).
   const blocsPodz = toutes.filter(estPodzValide);

@@ -1,0 +1,25 @@
+{
+  "name": "pod-fluency",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Podz 71 — remakes de @fluencytok (classements d'histoire et d'éloquence en anglais : « The hardest lines ever spoken in history ranked », titres et paragraphes en Hanken Grotesk sur blanc, 4:5) pour Bovary, au palier 1 (7 langues) : SES slides au pixel près, ses textes réécrits ; sa slide de pub Rhetoric devient la slide Bovary, même texte.",
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.65"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.4",
+    "typescript": "^7.0.2"
+  },
+  "scripts": {
+    "typecheck": "tsc -p .",
+    "veille": "NODE_USE_ENV_PROXY=1 node atelier/cli-veille.ts",
+    "rendu": "NODE_USE_ENV_PROXY=1 node atelier/cli-rendu.ts",
+    "apercu": "NODE_USE_ENV_PROXY=1 node atelier/cli-rendu.ts",
+    "livrer": "NODE_USE_ENV_PROXY=1 node atelier/cli-livrer.ts",
+    "etat": "NODE_USE_ENV_PROXY=1 node atelier/cli-etat.ts",
+    "boite": "NODE_USE_ENV_PROXY=1 node atelier/cli-boite.ts",
+    "zones": "node atelier/cli-zones.ts",
+    "source": "node atelier/cli-source.ts"
+  }
+}

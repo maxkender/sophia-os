@@ -19,7 +19,8 @@
     "el": "το σώμα σου σου λέει ότι έχεις άγχος και δεν το ξέρεις καν",
     "es-419": "tu cuerpo te dice que estás ansiosa y ni lo sabes",
     "sk": "tvoje telo ti hovorí, že máš úzkosť, a ty o tom ani nevieš",
-    "tr": "vücudun sana kaygılı olduğunu söylüyor ve sen farkında bile değilsin"
+    "tr": "vücudun sana kaygılı olduğunu söylüyor ve sen farkında bile değilsin",
+    "cs": "tvoje tělo ti říká, že máš úzkost, a ty o tom ani nevíš"
   },
   "legendes": {
     "fr": "courage <3\n\n#santementale #anxiete #pourtoi",
@@ -33,7 +34,8 @@
     "el": "κουράγιο <3\n\n#ψυχικήυγεία #άγχος #fyp",
     "es-419": "ánimo <3\n\n#saludmental #ansiedad #parati",
     "sk": "drž sa <3\n\n#dusevnezdravie #uzkost #fyp",
-    "tr": "güçlü kal <3\n\n#ruhsağlığı #kaygı #keşfet"
+    "tr": "güçlü kal <3\n\n#ruhsağlığı #kaygı #keşfet",
+    "cs": "drž se <3\n\n#dusevnizdravi #uzkost #fyp"
   },
   "musique": {
     "titre": "original sound - darkbouquets_",
@@ -164,6 +166,10 @@
       "tr": {
         "t": "vücudun sana _kaygılı_\nolduğunu söylüyor ve\nsen farkında bile değilsin",
         "s": "sebepsiz yere her\nyeri ağrıyanlar\niçin"
+      },
+      "cs": {
+        "t": "tvoje tělo ti říká,\nže jsi _úzkostná_, a ty\no tom ani nevíš",
+        "s": "pro ty, které všechno\nbolí bez\ndůvodu"
       }
     },
     {
@@ -210,7 +216,7 @@
         "c": "ba ți-e frig, ba ți-e cald, _fără să înțelegi de ce_."
       },
       "de": {
-        "t": "1.zu warm oder zu\nkalt haben",
+        "t": "1.zu warm oder zu kalt haben",
         "c": "mal ist dir kalt, mal ist dir warm, _ohne dass du verstehst, warum_."
       },
       "el": {
@@ -219,15 +225,19 @@
       },
       "es-419": {
         "t": "1.tener demasiado calor o demasiado frío",
-        "c": "a ratos tienes frío, a ratos calor, _sin entender_\n_por qué_."
+        "c": "a ratos tienes frío, a ratos calor, _sin entender por qué_."
       },
       "sk": {
         "t": "1.byť ti príliš teplo alebo príliš zima",
         "c": "raz ti je zima, raz teplo, _a nechápeš prečo_."
       },
       "tr": {
-        "t": "1.çok sıcaklamak ya da\nçok üşümek",
-        "c": "bir üşüyorsun bir sıcaklıyorsun,\n_nedenini anlamadan_."
+        "t": "1.çok sıcaklamak ya da çok üşümek",
+        "c": "bir üşüyorsun bir sıcaklıyorsun, _nedenini anlamadan_."
+      },
+      "cs": {
+        "t": "1.mít moc teplo nebo\nmoc zima",
+        "c": "chvíli je ti zima, chvíli teplo, _a nechápeš proč_."
       }
     },
     {
@@ -278,7 +288,7 @@
         "c": "du liegst auf deinem bett und dein herz schlägt, _als wärst du gerannt_."
       },
       "el": {
-        "t": "2.η καρδιά που\nχτυπάει δυνατά",
+        "t": "2.η καρδιά που χτυπάει δυνατά",
         "c": "είσαι ξαπλωμένη στο κρεβάτι και η καρδιά σου χτυπάει _σαν να έτρεχες_."
       },
       "es-419": {
@@ -291,7 +301,11 @@
       },
       "tr": {
         "t": "2.hızlanan kalp",
-        "c": "yatağında uzanıyorsun ve kalbin _koşmuşsun_\n_gibi_ atıyor."
+        "c": "yatağında uzanıyorsun ve kalbin _koşmuşsun gibi_ atıyor."
+      },
+      "cs": {
+        "t": "2.bušení srdce",
+        "c": "ležíš na posteli a srdce ti buší, _jako bys běžela_."
       }
     },
     {
@@ -338,7 +352,7 @@
         "c": "chestia aia care rămâne blocată _și nu mai pleacă_, chiar și când totul e bine."
       },
       "de": {
-        "t": "3.ein kloß im bauch oder\nim hals",
+        "t": "3.ein kloß im bauch oder im hals",
         "c": "dieses ding, das feststeckt _und nicht weggeht_, selbst wenn alles gut ist."
       },
       "el": {
@@ -350,12 +364,16 @@
         "c": "esa cosa que se queda atorada _y no se va_, aunque todo esté bien."
       },
       "sk": {
-        "t": "3.hrča v bruchu alebo\nv hrdle",
+        "t": "3.hrča v bruchu alebo v hrdle",
         "c": "tá vec, ktorá zostane zaseknutá _a neodchádza_, aj keď je všetko v poriadku."
       },
       "tr": {
-        "t": "3.midede ya da boğazda\nbir düğüm",
+        "t": "3.midede ya da boğazda bir düğüm",
         "c": "o takılıp kalan _ve geçmeyen_ şey, her şey yolundayken bile."
+      },
+      "cs": {
+        "t": "3.knedlík v břiše nebo v krku",
+        "c": "ta věc, co zůstane zaseknutá _a neodchází_, i když je všechno v pořádku."
       }
     },
     {
@@ -402,15 +420,15 @@
         "c": "uită-te acum la umerii tăi. _sunt lipiți de_\n_urechi_, nu?"
       },
       "de": {
-        "t": "4.verspannte schultern\nund nacken",
+        "t": "4.verspannte schultern und nacken",
         "c": "schau mal jetzt auf deine schultern. _sie kleben an deinen ohren_, oder?"
       },
       "el": {
-        "t": "4.σφιγμένοι ώμοι\nκαι αυχένας",
+        "t": "4.σφιγμένοι ώμοι και αυχένας",
         "c": "κοίτα τους ώμους σου τώρα. _είναι κολλημένοι στα αυτιά σου_, σωστά;"
       },
       "es-419": {
-        "t": "4.los hombros y el\ncuello tensos",
+        "t": "4.los hombros y el cuello tensos",
         "c": "mira tus hombros ahorita. _están pegados a tus orejas_, ¿no?"
       },
       "sk": {
@@ -420,6 +438,10 @@
       "tr": {
         "t": "4.gergin omuzlar ve ense",
         "c": "şu an omuzlarına bak. _kulaklarına yapışmışlar_, değil mi?"
+      },
+      "cs": {
+        "t": "4.ztuhlá ramena a krk",
+        "c": "podívej se teď na svoje ramena. _jsou přilepená k uším_, ne?"
       }
     },
     {
@@ -475,7 +497,7 @@
       },
       "es-419": {
         "t": "5.el pecho que se aprieta",
-        "c": "ya no logras respirar profundo, _se queda a_\n_la mitad_."
+        "c": "ya no logras respirar profundo, _se queda a la mitad_."
       },
       "sk": {
         "t": "5.zvieranie na hrudi",
@@ -484,6 +506,10 @@
       "tr": {
         "t": "5.sıkışan göğüs",
         "c": "artık derin bir nefes alamıyorsun, _yarıda takılıyor_."
+      },
+      "cs": {
+        "t": "5.sevřený hrudník",
+        "c": "už se nedokážeš pořádně nadechnout, _zasekne se to v půlce_."
       }
     },
     {
@@ -537,23 +563,27 @@
       },
       "de": {
         "t": "6.angstgedanken",
-        "c": "oft sind sie es, die deinen körper in den angstmodus versetzen.\n\nich nutze, um diese gedanken loszuwerden, die app Artura: sie wurde entwickelt, um angst durch das kennenlernen von kunst zu reduzieren, ein gemälde nach dem anderen. und bei mir\nhat’s funktioniert."
+        "c": "oft sind sie es, die deinen körper in den angstmodus versetzen.\n\nich nutze, um diese gedanken loszuwerden, die app Artura: sie wurde entwickelt, um angst durch das kennenlernen von kunst zu reduzieren, ein gemälde nach dem anderen. und bei mir hat’s funktioniert."
       },
       "el": {
         "t": "6.οι αγχωτικές σκέψεις",
-        "c": "συχνά αυτές βάζουν το σώμα σου σε\nλειτουργία άγχους.\n\nεγώ, για να ξεφορτώνομαι αυτές τις σκέψεις, χρησιμοποιώ την εφαρμογή Artura: δημιουργήθηκε για να μειώνει το άγχος μαθαίνοντας για την τέχνη, έναν πίνακα τη φορά. και σε μένα έπιασε."
+        "c": "συχνά αυτές βάζουν το σώμα σου σε λειτουργία άγχους.\n\nεγώ, για να ξεφορτώνομαι αυτές τις σκέψεις, χρησιμοποιώ την εφαρμογή Artura: δημιουργήθηκε για να μειώνει το άγχος μαθαίνοντας για την τέχνη, έναν πίνακα τη φορά. και σε μένα έπιασε."
       },
       "es-419": {
-        "t": "6.los\npensamientos angustiantes",
+        "t": "6.los pensamientos angustiantes",
         "c": "muchas veces son ellos los que ponen tu cuerpo en modo ansiedad.\n\nyo, para soltar esos pensamientos, uso la app Artura: fue creada para reducir la ansiedad aprendiendo sobre arte, una pintura a la vez. y a mí me funcionó."
       },
       "sk": {
         "t": "6.úzkostné myšlienky",
-        "c": "často práve ony prepnú tvoje telo do\nrežimu úzkosti.\n\nja, aby som sa tých myšlienok zbavila, používam aplikáciu Artura: vznikla na to, aby znižovala úzkosť cez učenie o umení, jeden obraz po druhom. a u mňa to zabralo."
+        "c": "často práve ony prepnú tvoje telo do režimu úzkosti.\n\nja, aby som sa tých myšlienok zbavila, používam aplikáciu Artura: vznikla na to, aby znižovala úzkosť cez učenie o umení, jeden obraz po druhom. a u mňa to zabralo."
       },
       "tr": {
         "t": "6.kaygılı düşünceler",
-        "c": "vücudunu kaygı moduna sokan çoğu\nzaman onlar.\n\nben bu düşüncelerden kurtulmak için Artura uygulamasını kullanıyorum: sanatı öğrenerek kaygıyı azaltmak için yaratıldı, her seferinde bir tablo. ve bende işe yaradı."
+        "c": "vücudunu kaygı moduna sokan çoğu zaman onlar.\n\nben bu düşüncelerden kurtulmak için Artura uygulamasını kullanıyorum: sanatı öğrenerek kaygıyı azaltmak için yaratıldı, her seferinde bir tablo. ve bende işe yaradı."
+      },
+      "cs": {
+        "t": "6.úzkostné myšlenky",
+        "c": "často právě ony přepnou tvoje tělo do\nrežimu úzkosti.\n\nabych se těch myšlenek zbavila, používám aplikaci Artura: vznikla, aby snižovala úzkost díky poznávání umění, jeden obraz po druhém. a u mě to fungovalo."
       }
     },
     {
@@ -601,11 +631,11 @@
       },
       "de": {
         "t": "7.der verkrampfte kiefer",
-        "c": "du beißt den ganzen tag die zähne zusammen, _ohne es zu merken_, und abends hast\ndu kopfweh."
+        "c": "du beißt den ganzen tag die zähne zusammen, _ohne es zu merken_, und abends hast du kopfweh."
       },
       "el": {
         "t": "7.το σφιγμένο σαγόνι",
-        "c": "σφίγγεις τα δόντια όλη μέρα _χωρίς να το καταλαβαίνεις_, και το βράδυ πονάει το\nκεφάλι σου."
+        "c": "σφίγγεις τα δόντια όλη μέρα _χωρίς να το καταλαβαίνεις_, και το βράδυ πονάει το κεφάλι σου."
       },
       "es-419": {
         "t": "7.la mandíbula tensa",
@@ -618,6 +648,10 @@
       "tr": {
         "t": "7.kasılmış çene",
         "c": "bütün gün _farkında olmadan_ dişlerini sıkıyorsun ve akşam başın ağrıyor."
+      },
+      "cs": {
+        "t": "7.zaťatá čelist",
+        "c": "celý den zatínáš zuby, _ani si toho nevšimneš_, a večer tě bolí hlava."
       }
     },
     {
@@ -682,6 +716,10 @@
       "tr": {
         "t": "8.karın ağrıları",
         "c": "miden _her önemli şeyden önce_ kasılıyor, bazen sebepsiz bile."
+      },
+      "cs": {
+        "t": "8.bolesti břicha",
+        "c": "břicho se ti stáhne _před každou důležitou věcí_, a někdy i bez důvodu."
       }
     },
     {
@@ -741,6 +779,9 @@
       },
       "tr": {
         "c": "tekrar okumak için kaydet\nve takip et <3"
+      },
+      "cs": {
+        "c": "ulož si to na později\na sleduj mě <3"
       }
     }
   ]

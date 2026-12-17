@@ -20,7 +20,12 @@
     "pl": "jak przestać być mierny (wobec siebie)",
     "sr": "kako da prestaneš da budeš prosečan (prema sebi)",
     "el": "πώς να σταματήσεις να είσαι μέτριος (με τον εαυτό σου)",
-    "tr": "kendine karşı siradan olmayı bırakmak"
+    "tr": "kendine karşı siradan olmayı bırakmak",
+    "fi": "miten lakata olemasta tavallinen (itsesi kanssa)",
+    "lt": "kaip nustoti būti vidutiniškas (sau pačiam)",
+    "lv": "kā pārstāt būt viduvējam (pret sevi)",
+    "hr": "kako prestati biti prosječan (prema sebi)",
+    "sk": "ako prestať byť priemerný (sám sebe)"
   },
   "legendes": {
     "es": "#disciplina #habitos #mentalidad #constancia #exito",
@@ -36,7 +41,12 @@
     "pl": "#dyscyplina #nawyki #mindset #konsekwencja #sukces",
     "sr": "#disciplina #navike #mentalitet #istrajnost #uspeh",
     "el": "#πειθαρχία #συνήθειες #νοοτροπία #επιμονή #επιτυχία",
-    "tr": "#disiplin #aliskanlik #zihniyet #azim #basari"
+    "tr": "#disiplin #aliskanlik #zihniyet #azim #basari",
+    "fi": "#kuri #tavat #ajattelutapa #sinnikkyys #menestys",
+    "lt": "#disciplina #iprociai #mastymas #atkaklumas #sekme",
+    "lv": "#disciplina #ieradumi #domasana #neatlaidiba #panakumi",
+    "hr": "#disciplina #navike #mentalitet #ustrajnost #uspjeh",
+    "sk": "#disciplina #navyky #mentalita #vytrvalost #uspech"
   },
   "musique": {
     "titre": "zzz",
@@ -135,6 +145,31 @@
         "haut": "kendine karşı",
         "mot": "SIRADAN",
         "note": "olmayı bırakmak"
+      },
+      "fi": {
+        "haut": "miten lakata olemasta",
+        "mot": "TAVALLINEN",
+        "note": "(itsesi kanssa)"
+      },
+      "lt": {
+        "haut": "kaip nustoti būti",
+        "mot": "VIDUTINIŠKAS",
+        "note": "(sau pačiam)"
+      },
+      "lv": {
+        "haut": "kā pārstāt būt",
+        "mot": "VIDUVĒJAM",
+        "note": "(pret sevi)"
+      },
+      "hr": {
+        "haut": "kako prestati biti",
+        "mot": "PROSJEČAN",
+        "note": "(prema sebi)"
+      },
+      "sk": {
+        "haut": "ako prestať byť",
+        "mot": "PRIEMERNÝ",
+        "note": "(sám sebe)"
       }
     },
     {
@@ -259,6 +294,46 @@
           "«seçmen olacak mısın?» diye sorulanlar **daha çok oy kullandı**.",
           "«spora gidiyorum» deme: **«spor yapan biriyim»** de."
         ]
+      },
+      "fi": {
+        "titre": "sano kuka olet.",
+        "paragraphes": [
+          "stanfordissa ennen vaaleja joiltakin kysyttiin «aiotko **äänestää**?» ja toisilta «aiotko **olla äänestäjä**?».",
+          "«olla äänestäjä» -ryhmä **kävi äänestämässä useammin**.",
+          "älä sano «menen treenaamaan»: sano **«olen joku, joka treenaa»**."
+        ]
+      },
+      "lt": {
+        "titre": "pasakyk, kas esi.",
+        "paragraphes": [
+          "stanforde prieš rinkimus vienų klausė «ar **balsuosi**?», kitų – «ar **būsi rinkėjas**?».",
+          "tie, kuriems sakė «būsi rinkėjas», **balsavo dažniau**.",
+          "nesakyk «einu sportuoti»: sakyk **«esu tas, kuris sportuoja»**."
+        ]
+      },
+      "lv": {
+        "titre": "pasaki, kas tu esi.",
+        "paragraphes": [
+          "stenfordā pirms vēlēšanām vieniem jautāja «vai tu **balsosi**?», citiem «vai tu **būsi vēlētājs**?».",
+          "tie, kam teica «būsi vēlētājs», **balsoja biežāk**.",
+          "nesaki «eju trenēties»: saki **«es esmu tas, kas trenējas»**."
+        ]
+      },
+      "hr": {
+        "titre": "reci tko si.",
+        "paragraphes": [
+          "na stanfordu su prije izbora jedne pitali „hoćeš li **glasovati**?“, a druge „hoćeš li **biti glasač**?“.",
+          "oni s „biti glasač“ **češće su glasovali**.",
+          "ne govori „idem trenirati“: reci **„ja sam netko tko trenira“**."
+        ]
+      },
+      "sk": {
+        "titre": "povedz, kto si.",
+        "paragraphes": [
+          "na stanforde sa pred voľbami jedných pýtali „pôjdeš **voliť**?“ a iných „budeš **voličom**?“.",
+          "tí s „budeš voličom“ **chodili voliť častejšie**.",
+          "nehovor „idem trénovať“: povedz **„som niekto, kto trénuje“**."
+        ]
       }
     },
     {
@@ -382,6 +457,46 @@
           "**yazıya döktüklerinde** ya da **başkalarına söylediklerinde** daha da iyi işledi.",
           "her gün kâğıda bir çarpı: **kendine yeniden güvenmeye böyle başlarsın**."
         ]
+      },
+      "fi": {
+        "titre": "kirjaa edistys",
+        "paragraphes": [
+          "**138 tutkimuksen** analyysi osoitti, että ne, jotka **seuraavat edistymistään**, saavuttavat tavoitteensa useammin.",
+          "ja se toimi paremmin, kun he **kirjasivat** sen tai **kertoivat muille**.",
+          "rasti paperiin joka päivä: **näin alat taas luottaa itseesi**."
+        ]
+      },
+      "lt": {
+        "titre": "užsirašyk pažangą",
+        "paragraphes": [
+          "**138 tyrimų** analizė parodė, kad tie, kurie **stebi savo pažangą**, dažniau pasiekia tikslus.",
+          "ir dar geriau veikė, kai jie tai **užsirašydavo** arba **papasakodavo kitiems**.",
+          "kryželis ant popieriaus kiekvieną dieną: **taip vėl pradedi savimi pasitikėti**."
+        ]
+      },
+      "lv": {
+        "titre": "pieraksti progresu",
+        "paragraphes": [
+          "**138 pētījumu** analīze parādīja, ka tie, kas **seko savam progresam**, biežāk sasniedz mērķus.",
+          "un tas darbojās labāk, kad viņi to **pierakstīja** vai **pastāstīja citiem**.",
+          "krustiņš uz papīra katru dienu: **tā tu atkal sāc uzticēties sev**."
+        ]
+      },
+      "hr": {
+        "titre": "bilježi napredak",
+        "paragraphes": [
+          "analiza **138 studija** pokazala je da oni koji **prate svoj napredak** češće postižu ciljeve.",
+          "a bolje je išlo kad bi to **zapisali** ili **rekli drugima**.",
+          "križić na papiru svaki dan: **tako opet počinješ vjerovati sebi**."
+        ]
+      },
+      "sk": {
+        "titre": "zapisuj pokrok",
+        "paragraphes": [
+          "analýza **138 štúdií** zistila, že kto **sleduje svoj pokrok**, plní ciele častejšie.",
+          "a lepšie to fungovalo, keď to **zapísali** alebo **povedali iným**.",
+          "krížik na papieri každý deň: **tak sa znova začneš spoliehať na seba**."
+        ]
       }
     },
     {
@@ -501,6 +616,46 @@
           "kendine güven, **tuttuğun küçük sözlerle** geri gelir.",
           "akşamları tiktok açmak yerine **Sophia uygulamasında günün dersini** yapıyorum: tarih, felsefe, bilim, ekonomi.",
           "**10 dakika ve bir test**: küçük ama **her gün tutuyorum**."
+        ]
+      },
+      "fi": {
+        "titre": "pieni lupaus",
+        "paragraphes": [
+          "luottamus itseen palaa **pienillä lupauksilla, jotka pidät**.",
+          "iltaisin tiktokin avaamisen sijaan teen **päivän oppitunnin Sophia-sovelluksessa**: historiaa, filosofiaa, tiedettä, taloutta.",
+          "**10 minuuttia ja tietovisa**: pieni, mutta **pidän sen joka päivä**."
+        ]
+      },
+      "lt": {
+        "titre": "mažas pažadas",
+        "paragraphes": [
+          "pasitikėjimas savimi grįžta su **mažais pažadais, kuriuos ištesi**.",
+          "vakare užuot atsidaręs tiktok atlieku **dienos pamoką Sophia programėlėje**: istorija, filosofija, mokslas, ekonomika.",
+          "**10 minučių ir viktorina**: mažai, bet **tai ištesiu kiekvieną dieną**."
+        ]
+      },
+      "lv": {
+        "titre": "mazs solījums",
+        "paragraphes": [
+          "uzticēšanās sev atgriežas ar **maziem solījumiem, ko tu izpildi**.",
+          "vakarā tiktok vietā es veicu **dienas nodarbību Sophia lietotnē**: vēsture, filozofija, zinātne, ekonomika.",
+          "**10 minūtes un viktorīna**: maz, bet **es to izpildu katru dienu**."
+        ]
+      },
+      "hr": {
+        "titre": "malo obećanje",
+        "paragraphes": [
+          "povjerenje u sebe vraća se s **malim obećanjima koja ispuniš**.",
+          "navečer umjesto da otvorim tiktok radim **lekciju dana u aplikaciji Sophia**: povijest, filozofija, znanost, ekonomija.",
+          "**10 minuta i kviz**: malo, ali **ispunjavam to svaki dan**."
+        ]
+      },
+      "sk": {
+        "titre": "malý sľub",
+        "paragraphes": [
+          "dôvera v seba sa vracia s **malými sľubmi, ktoré splníš**.",
+          "večer namiesto otvárania tiktoku robím **lekciu dňa v aplikácii Sophia**: história, filozofia, veda, ekonómia.",
+          "**10 minút a kvíz**: málo, ale **plním to každý deň**."
         ]
       }
     },
@@ -625,6 +780,46 @@
           "philadelphia'da gönüllüler **en sevdikleri sesli kitapları yalnızca spor salonunda** dinleyebiliyordu.",
           "onları her yerde dinleyenlerden **daha sık spora gittiler**.",
           "yapman gerekeni **sevdiğin bir şeye** bağla."
+        ]
+      },
+      "fi": {
+        "titre": "yhdistä hyvään.",
+        "paragraphes": [
+          "philadelphiassa vapaaehtoiset saivat kuunnella **lempiäänikirjojaan vain kuntosalilla**.",
+          "he kävivät **treenaamassa useammin** kuin ne, jotka saivat kuunnella niitä missä vain.",
+          "sido se, mitä sinun pitää tehdä, **johonkin, mistä pidät**."
+        ]
+      },
+      "lt": {
+        "titre": "susiek su malonumu.",
+        "paragraphes": [
+          "filadelfijoje savanoriams buvo leista klausytis **mėgstamų audioknygų tik sporto salėje**.",
+          "jie **sportuoti ėjo dažniau** nei tie, kurie galėjo jų klausytis bet kur.",
+          "susiek tai, ką privalai, su **tuo, kas tau patinka**."
+        ]
+      },
+      "lv": {
+        "titre": "savieno ar patīkamo.",
+        "paragraphes": [
+          "filadelfijā brīvprātīgie drīkstēja klausīties **savas iecienītākās audiogrāmatas tikai sporta zālē**.",
+          "viņi **gāja trenēties biežāk** nekā tie, kas tās varēja klausīties jebkur.",
+          "sasien to, kas tev jādara, ar **to, kas tev patīk**."
+        ]
+      },
+      "hr": {
+        "titre": "spoji s lijepim.",
+        "paragraphes": [
+          "u philadelphiji su dobrovoljci mogli slušati **svoje omiljene audioknjige samo u teretani**.",
+          "išli su **češće trenirati** od onih koji su ih mogli slušati bilo gdje.",
+          "veži ono što moraš za **nešto što voliš**."
+        ]
+      },
+      "sk": {
+        "titre": "spoj to s príjemným.",
+        "paragraphes": [
+          "vo philadelphii mohli dobrovoľníci počúvať **svoje obľúbené audioknihy iba v posilňovni**.",
+          "chodili **cvičiť častejšie** než tí, ktorí ich mohli počúvať kdekoľvek.",
+          "spoj to, čo musíš, s **niečím, čo máš rád**."
         ]
       }
     },
@@ -759,6 +954,51 @@
           "kim olduğunu söyle, **yaz** ve güzel bir şeye bağla.",
           "hangisini önce deneyeceksin? yorumlara numarasını yaz.",
           "kaydet ve **bugün kendine bir söz tut**."
+        ]
+      },
+      "fi": {
+        "titre": "et ole keskinkertainen.",
+        "paragraphes": [
+          "olet joku, joka **ei vielä pidä sanaansa itselleen**.",
+          "sano kuka olet, **kirjaa se ylös** ja yhdistä johonkin hyvään.",
+          "minkä kokeilet ensin? kommentoi numero.",
+          "tallenna ja **pidä yksi lupaus itsellesi tänään**."
+        ]
+      },
+      "lt": {
+        "titre": "tu ne vidutiniškas.",
+        "paragraphes": [
+          "tu esi tas, kuris **dar netesi savo žodžio sau**.",
+          "pasakyk, kas esi, **užsirašyk** ir susiek su kuo nors malonu.",
+          "kurį išbandysi pirmą? parašyk numerį komentaruose.",
+          "išsaugok ir **ištesėk sau vieną pažadą šiandien**."
+        ]
+      },
+      "lv": {
+        "titre": "tu neesi viduvējs.",
+        "paragraphes": [
+          "tu esi tas, kas **vēl nepilda vārdu sev**.",
+          "pasaki, kas tu esi, **pieraksti** un savieno ar kaut ko patīkamu.",
+          "kuru izmēģināsi pirmo? uzraksti numuru komentāros.",
+          "saglabā un **izpildi sev vienu solījumu šodien**."
+        ]
+      },
+      "hr": {
+        "titre": "nisi prosječan.",
+        "paragraphes": [
+          "ti si netko tko **još ne drži riječ sebi**.",
+          "reci tko si, **zapiši to** i spoji s nečim lijepim.",
+          "koju ćeš prvu isprobati? napiši broj u komentaru.",
+          "spremi i **ispuni sebi jedno obećanje danas**."
+        ]
+      },
+      "sk": {
+        "titre": "nie si priemerný.",
+        "paragraphes": [
+          "si niekto, kto **si ešte nedrží slovo**.",
+          "povedz, kto si, **zapíš to** a spoj s niečím príjemným.",
+          "ktorú vyskúšaš ako prvú? napíš číslo do komentára.",
+          "ulož si to a **splň si dnes jeden sľub**."
         ]
       }
     }

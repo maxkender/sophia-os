@@ -188,6 +188,19 @@ affichée.
    « 5 Common Reasons ») et `mise.approche` (son titre serré, -0.045). Le
    `bas` d'une couverture se mesure sur CHAQUE post : son illustration peut
    commencer plus haut (df-025 : 515, pas 600).
+   Le 17/12 **df-027** (« Relaxing Activities to Avoid Bloating »), **df-028**
+   (« Why Your Belly Won't Stay Flat », son logo final non repris) et
+   **df-029** (« Food Swap to Debloat », 11 slides en paires « mauvais choix
+   numéroté >>>>> / bon choix » : la slide Calyra, sans numéro, dans le style
+   de ses « bons choix », après sa 3e paire ; 12 slides, le maximum).
+   **Un dépôt trop lourd** (12 slides × 7 langues) est refusé en HTTP 546 :
+   livre d'abord `--langues en,sr,hu`, puis le reste avec `--complement`.
+   **@fit.zone86 « The 3-Day Military Diet »** (32,7 k, 7397913914522045701) :
+   pas refait le 17/12. Tout le post enfreint CALYRA.md (« Lose 10 lbs in 3
+   days » = promesse chiffrée ; ses menus de 3 jours sous 1 200 kcal = régime
+   extrême) : le remplacer item par item n'en laisse rien. Signalé au chef des
+   podz, décision d'Adrien ou de Max attendue (l'écarter, ou le refaire
+   autrement).
    **Ses polices ajoutées le 15/12** (style `blocs`) : `main` (Patrick Hand,
    sa main), `pochoir` (Allerta Stencil), `bd` (Bangers, ses légendes en
    capitales penchées), `plume` (Mountains of Christmas, son titre à la plume),

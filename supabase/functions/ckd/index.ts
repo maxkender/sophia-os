@@ -671,6 +671,23 @@ async function doublesJeudiLabels(supabase: Supabase, jeudi: string, executer: b
   const slugApp = new Map((apps ?? []).map((a) => [a.id as string, a.slug as string]));
   const changes: { id: string; avant: string | null; apres: string | null }[] = [];
   const erreurs: string[] = [];
+  // Les lots passent l'un après l'autre (ordre des id) : les lignes d'avant ce lot, et celles validées OUI,
+  // comptent comme des comptes déjà donnés.
+  const premier = (lignes ?? [])[0]?.id as string | undefined;
+  const { data: autres } = await supabase.from("doubles_jeudi")
+    .select("id, compte_id, decision, label_propose_id, label_choisi_id")
+    .eq("jeudi", jeudi).not("statut", "in", "(refuse,annule)");
+  const { data: lp } = await supabase.from("comptes").select("id, langue, pays")
+    .in("id", [...new Set((autres ?? []).map((a) => a.compte_id as string))]);
+  const lieu = new Map((lp ?? []).map((c) => [c.id as string, c as { langue: string | null; pays: string | null }]));
+  const ajouts: AjoutPrevu[] = [];
+  for (const a of autres ?? []) {
+    const avantLot = premier ? String(a.id) < premier : true;
+    const label = (a.label_choisi_id ?? a.label_propose_id) as string | null;
+    if (!label || !(a.decision === "oui" || (a.decision == null && avantLot))) continue;
+    const c = lieu.get(a.compte_id as string);
+    ajouts.push({ label, langue: c?.langue?.toLowerCase() ?? null, pays: c?.pays?.toUpperCase() ?? null });
+  }
   for (const l of lignes ?? []) {
     try {
       const avant = (l.label_propose_id as string | null) ?? null;
@@ -678,7 +695,8 @@ async function doublesJeudiLabels(supabase: Supabase, jeudi: string, executer: b
       if (!slug) continue;
       const { data: c } = await supabase.from("comptes").select("langue, pays").eq("id", l.compte_id).maybeSingle();
       if (!c) continue;
-      const apres = await labelDuDeuxieme(supabase, String(l.poster_id), slug, String(c.langue ?? ""), (c.pays as string | null) ?? null);
+      const apres = await labelDuDeuxieme(supabase, String(l.poster_id), slug, String(c.langue ?? ""), (c.pays as string | null) ?? null, ajouts);
+      if (apres) ajouts.push({ label: apres, langue: String(c.langue ?? "").toLowerCase() || null, pays: (c.pays as string | null)?.toUpperCase() ?? null });
       if (!apres || apres === avant) continue;
       changes.push({ id: String(l.id), avant: avant ? nom.get(avant) ?? avant : null, apres: nom.get(apres) ?? apres });
       if (executer) {
@@ -885,12 +903,16 @@ async function prevenirRecreation(
  * labels des comptes actifs du posteur. La File des créateurs n'est pas lue :
  * elle pourrait imposer le label du 1ᵉʳ compte.
  */
+/** Un 2e compte déjà proposé (pas encore créé) : son label, sa langue, son pays. */
+interface AjoutPrevu { label: string; langue: string | null; pays: string | null }
+
 async function labelDuDeuxieme(
   supabase: Supabase,
   posterId: string,
   slug: string,
   langue: string,
   pays: string | null,
+  ajouts: AjoutPrevu[] = [],
 ): Promise<string | null> {
   const { data: app, error: errApp } = await supabase.from("applications").select("id").eq("slug", slug).single();
   if (errApp) throw errApp;
@@ -924,7 +946,23 @@ async function labelDuDeuxieme(
     }),
     chargerReglagesChoixLabel(supabase),
   ]);
-  return choisirLabel(stats.filter((s) => pool.includes(s.label_id)), reglages, {
+  // 17/12 : les 2es comptes déjà proposés le même jeudi comptent comme créés (sinon les 40 vont au même label).
+  const lg = langue?.toLowerCase() || null;
+  const py = pays?.toUpperCase() || null;
+  const ajuste = stats.map((st) => {
+    const a = ajouts.filter((x) => x.label === st.label_id);
+    if (a.length === 0) return st;
+    const nLangue = a.filter((x) => x.langue === lg).length;
+    return {
+      ...st,
+      comptes_total: st.comptes_total + a.length,
+      comptes_langue: st.comptes_langue + nLangue,
+      comptes_pays: st.comptes_pays + (py ? a.filter((x) => x.pays === py).length : 0),
+      demande_jour: st.demande_jour + 2 * a.length,
+      recents_langue: st.recents_langue + nLangue,
+    };
+  });
+  return choisirLabel(ajuste.filter((s) => pool.includes(s.label_id)), reglages, {
     applicationId: app.id,
     jamaisSansLabel: true,
   }) ?? pool[0];

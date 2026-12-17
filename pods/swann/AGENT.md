@@ -141,8 +141,11 @@ ids : `sw-001`, `sw-002`…
    post. Déjà pris : 343404 (Boilly, Les Grimaces), 360119 (Boilly, Les
    Amateurs de tableaux), 401496 (Boilly, trois têtes), 355825 (Daumier, Le
    Public du Salon), 388094 (Daumier, L'Orchestre), 396793 (Hogarth, The
-   Sleeping Congregation) ; varie d'un post à l'autre (343404 et 360119 sont
-   aussi chez elle).
+   Sleeping Congregation) ; le 17/12 aussi : 392595, 686298, 394901, 388773,
+   625297, 390187 (sw-002), 436325, 394905, 394904, 394903, 394898, 394786
+   (sw-003), 388772, 394897, 394895, 394896, 394899, 810867 (sw-004), 390188,
+   392701, 788315, 394900, 625296, 394902 (sw-005) ; varie d'un post à
+   l'autre (343404 et 360119 sont aussi chez elle).
 3. Écris le post : `format: "remake"`, `source` (url `…/@swannapp/photo/<id>`,
    vues, date, accroche), `titre` (sa couverture, d'une ligne) et `legendes`
    par langue (sa question « Tu en connaissais combien sur 5 ? Dis ton score
@@ -175,6 +178,15 @@ lignes). Sa pub : icône 128 px en 113, titre Cormorant 500 100,5 px pas 104
 centré sur 477, bouton crème #FCF6F1 de 97 px en 642 (Montserrat ExtraBold
 60,2 px #002B6B, ligne 708), texte Nunito 800 40,2 px pas 52 dès 811, badge
 519 × 143 sous le texte.
+
+**Son format « carte »** (ses « Les 5 plus beaux mots… » et sa série depuis
+le 03/12 : une carte crème liserée de bleu sur l'œuvre en couleur adoucie)
+est dans le moteur depuis le 17/12 : `{ type: "carte", fond, <langue>: { mot,
+nature, def, cit } }` (le label « MOT » est traduit par le moteur, `cit` avec
+le mot entre crochets, plus foncé chez elle) ; sa couverture prend
+`traitement: "clair"` (couleur adoucie) quand le fond reste lisible, sinon le
+sépia de la série ; sa pub de ce format est `{ type: "app", mise: "serree" }`
+(« Alors, combien sur 5 ? », « Tu veux découvrir plus de cartes ? »).
 
 Son format « 5 façons de dire … sans être vulgaire » (son 380 k) n'est pas
 encore dans le moteur : ajoute un type de slide (le tableau en couleur plein
@@ -213,12 +225,14 @@ plus long, avant de livrer.
 2. **Ses posts**, tous, dans l'ordre de la boîte (Adrien, 09/12 : on refait
    tout ce que la boîte donne) : fait, **sw-001** « Seuls les gens cultivés
    connaissent ces 5 mots » (97 k, `7714467133802990887`, 17/12, le pilote).
-   Suivants : la même série à 103 k (`7718461169496771879` : Catharsis,
-   Éristique, Népotisme, Sophisme, Hubris ; sans pub : ajoute la slide
-   Bovary), 44 k (`7715041664468798753`), 39 k (`7705755047258279200`),
-   27 k (`7713548721119677735`) ; son 380 k « 5 façons de dire « t'es con »
-   sans être vulgaire » (`7710205143660252448`) dès que son format est dans
-   le moteur ; puis la liste de `npm run boite`. Jamais deux fois le même
+   Faits le 17/12 : **sw-002** (série à 103 k, `7718461169496771879`),
+   **sw-003** (« Les 5 plus beaux mots », 40 k, `7719922400560827687`, format
+   carte), **sw-004** (série à 21 k, `7719658305789889831`, carte), **sw-005**
+   (série à 44 k, `7715041664468798753`, carte). **En premier le 18/12** : son
+   380 k « 5 façons de dire « t'es con » sans être vulgaire »
+   (`7710205143660252448`), sauté le 17/12 faute de son format dans le moteur
+   (à monter d'abord), puis son 40 k « 5 façons de dire à ton manager… »
+   (`7714865126528060711`, même format) ; puis la liste de `npm run boite`. Jamais deux fois le même
    post. Seuls ses diaporamas comptent.
 3. **Le lundi et le jeudi**, le relevé des comptes modèles fait entrer ses
    nouveaux posts dans la liste (`pods/manifestes.mjs`).

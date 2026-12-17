@@ -62,6 +62,17 @@ export const POLICE = {
   notoGras: "IK Noto Sans Bold",
   notoItalNoir: "IK Noto Sans Black Italic",
   gelasio: "IK Gelasio Bold",
+  // Le grec (palier 2, 17/12) : aucune de ses polices latines ne l'a ; ces polices le prennent en relais, glyphe par glyphe.
+  grecSans: "IK Grec Sans",
+  grecSans600: "IK Grec Sans SemiBold",
+  grecSansGras: "IK Grec Sans Bold",
+  grecSans800: "IK Grec Sans ExtraBold",
+  grecSansNoirItal: "IK Grec Sans Black Italic",
+  grecSerif: "IK Grec Serif",
+  grecSerifGras: "IK Grec Serif Bold",
+  grecSerifNoir: "IK Grec Serif Black",
+  grecSerifItal: "IK Grec Serif Bold Italic",
+  grecTexteGras: "IK Grec Serif Text Bold",
 } as const;
 
 const fichiers: Record<string, string> = {
@@ -104,5 +115,15 @@ const fichiers: Record<string, string> = {
   [POLICE.notoGras]: "NotoSans-700.ttf",
   [POLICE.notoItalNoir]: "NotoSans-900i.ttf",
   [POLICE.gelasio]: "Gelasio-700.ttf",
+  [POLICE.grecSans]: "Grec-noto-sans-greek-400-normal.ttf",
+  [POLICE.grecSans600]: "Grec-noto-sans-greek-600-normal.ttf",
+  [POLICE.grecSansGras]: "Grec-noto-sans-greek-700-normal.ttf",
+  [POLICE.grecSans800]: "Grec-noto-sans-greek-800-normal.ttf",
+  [POLICE.grecSansNoirItal]: "Grec-noto-sans-greek-900-italic.ttf",
+  [POLICE.grecSerif]: "Grec-noto-serif-display-greek-400-normal.ttf",
+  [POLICE.grecSerifGras]: "Grec-noto-serif-display-greek-700-normal.ttf",
+  [POLICE.grecSerifNoir]: "Grec-noto-serif-display-greek-900-normal.ttf",
+  [POLICE.grecSerifItal]: "Grec-noto-serif-display-greek-700-italic.ttf",
+  [POLICE.grecTexteGras]: "Grec-noto-serif-greek-700-normal.ttf",
 };
 for (const [nom, f] of Object.entries(fichiers)) GlobalFonts.registerFromPath(join(DOSSIER, f), nom);

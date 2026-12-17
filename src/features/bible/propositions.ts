@@ -213,6 +213,14 @@ export function parSujet(propositions: Proposition[]): { sujets: { id: string; s
 }
 
 /**
+ * 17/12 (Max) : « mets toutes les nouvelles trouvailles dans un carré tout en haut qui s'appelle Recherche spéciale ».
+ * Une recherche spéciale : un sujet demandé exprès (run ADHD + éloquence, sujet écrit à la main), pas un des sujets
+ * automatiques du matin « Sources pour le label … ».
+ */
+export const estRechercheSpeciale = (p: Pick<Proposition, "sujetId" | "sujetNom">): boolean =>
+  !!p.sujetId && !!p.sujetNom?.trim() && !/^\s*sources pour le label\b/i.test(p.sujetNom);
+
+/**
  * 11/12 (Max) : « comment avoir une meilleure vision sur le tri ». On décide par label (« de quoi a besoin History ? »),
  * pas par jour de dépôt : les propositions se rangent aussi par label, le label le plus en manque d'abord, avec ce
  * dont il a besoin à côté de ses cartes.

@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 
 import {
+  estRechercheSpeciale,
   type BesoinLabel, blocAutreIdees, CLE_CONCEPTS, compterPropositions, conseilImport, estEnManque, type FileTestLabel, filesTestParLabel,
   filtrerPropositions, jourCourtDe, jourDe, jourEnLettres, labelsDesPropositions, manquesDuLabel, parSujet, phraseBesoin, phraseReference,
   prioriteDuLabel, type Proposition, RAISONS_REFUS, rangerParLabel, rangerPropositions, referencesParHandle,
@@ -287,5 +288,13 @@ describe("faut-il importer sur ce label ? (16/12)", () => {
     });
     expect(m.get("L1")).toEqual({ rythme: 18, jours: 28.1, imports: 261, importsFrais: 84, acceptes14j: 119, passagesTest: 2, fraisJours: 10 });
     expect(m.get("L2")).toBeUndefined();
+  });
+});
+
+describe("estRechercheSpeciale (17/12)", () => {
+  it("garde les sujets demandés exprès, pas les sujets automatiques du matin ni la recherche libre", () => {
+    expect(estRechercheSpeciale({ sujetId: "a", sujetNom: "ADHD (Artura) — voisins des meilleures sources adhd" })).toBe(true);
+    expect(estRechercheSpeciale({ sujetId: "b", sujetNom: "Sources pour le label History (history)" })).toBe(false);
+    expect(estRechercheSpeciale({ sujetId: null, sujetNom: null })).toBe(false);
   });
 });

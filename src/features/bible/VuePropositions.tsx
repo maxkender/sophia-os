@@ -39,7 +39,7 @@ import { MenuActions } from "./MenuActions";
 import { type EtapeManuelle, type Section, SECTIONS } from "./moodboard";
 import { NoticeImport, PastilleImport } from "./PastilleImport";
 import {
-  appsDAbord, type BesoinLabel, CLE_CONCEPTS, type ConseilImport, compterPropositions, conseilImport, estEnManque, filtrerPropositions, type GroupeLabel,
+  appsDAbord, type BesoinLabel, CLE_CONCEPTS, type ConseilImport, compterPropositions, conseilImport, estEnManque, estRechercheSpeciale, filtrerPropositions, type GroupeLabel,
   jourCourtDe, jourDe, jourEnLettres, labelsDesPropositions, ligneChiffres, lireCartesDecideesDuSujet, manquesDuLabel, parSujet, phraseBesoin,
   phraseReference, type Proposition, RAISONS_REFUS, rangerParLabel, rangerPropositions, type ReferenceCompte, type VerdictImport,
 } from "./propositions";
@@ -492,6 +492,28 @@ function resumeChoix(labels: readonly LabelACocher[], choisis: readonly string[]
   return `${choisis.length} labels`;
 }
 
+/** 17/12 (Max) : les trouvailles des recherches spéciales, dans un carré tout en haut, rangées par sujet. */
+function RechercheSpeciale({ ps, tuile }: { ps: Proposition[]; tuile: (p: Proposition) => React.ReactNode }) {
+  if (ps.length === 0) return null;
+  const { sujets } = parSujet(ps);
+  return (
+    <section className="space-y-3 rounded-xl border-2 border-amber-300 bg-amber-50/70 p-4 dark:border-amber-800 dark:bg-amber-950/20" data-testid="recherche-speciale">
+      <h2 className="flex items-baseline gap-2.5">
+        <span className="text-base font-semibold tracking-tight text-stone-900 dark:text-white">Recherche spéciale</span>
+        <span className="text-xs tabular-nums text-stone-500">· {ps.length} trouvaille{ps.length > 1 ? "s" : ""} à décider</span>
+      </h2>
+      {sujets.map((s) => (
+        <div key={s.id} className="space-y-2" data-cadre-speciale={s.id}>
+          <h3 className="text-[13px] font-semibold text-stone-800 dark:text-stone-100">
+            {s.sujet} <span className="text-xs font-normal tabular-nums text-stone-500">· {s.propositions.length}</span>
+          </h3>
+          <div className="flex flex-wrap gap-3">{s.propositions.map(tuile)}</div>
+        </div>
+      ))}
+    </section>
+  );
+}
+
 export function VuePropositions({ propositions, mise = "a_decider", recherche, section, sectionDe, besoins, handlesBible, references, actions, occupes, sujet, onFermerSujet }: {
   propositions: Proposition[];
   /** À décider (l'onglet « Propositions ») ou mises à plus tard (Sorties → Plus tard). */
@@ -532,8 +554,13 @@ export function VuePropositions({ propositions, mise = "a_decider", recherche, s
   const enManque = labelsACocher.filter((l) => l.enManque).map((l) => l.cle);
   const surEnManque = enManque.length > 0 && memesCles(choisis, enManque);
   const conseils = new Map(labelsACocher.filter((l) => l.conseil).map((l) => [l.cle, l.conseil as ConseilImport]));
-  const jours = rangement === "jour" ? rangerPropositions(propositions, filtre, sectionDe) : [];
-  const groupes = rangement !== "jour" ? rangerParLabel(propositions, filtre, sectionDe, besoins ?? new Map()) : [];
+  // 17/12 (Max) : les trouvailles des recherches spéciales vont dans leur carré, tout en haut, et pas une 2e fois dessous.
+  const voitSpeciale = mise === "a_decider" && !sujet;
+  const speciales = voitSpeciale ? filtrerPropositions(propositions, filtre, sectionDe).filter(estRechercheSpeciale) : [];
+  const idsSpeciales = new Set(speciales.map((p) => p.id));
+  const restantes = idsSpeciales.size > 0 && rangement !== "une" ? propositions.filter((p) => !idsSpeciales.has(p.id)) : propositions;
+  const jours = rangement === "jour" ? rangerPropositions(restantes, filtre, sectionDe) : [];
+  const groupes = rangement !== "jour" ? rangerParLabel(restantes, filtre, sectionDe, besoins ?? new Map()) : [];
   const appDeCarte = (p: Proposition) => (p.sorte === "label" && p.labelId ? sectionDe(p.labelId) : null);
   const tuile = (p: Proposition) => (
     <TuileProposition
@@ -612,6 +639,8 @@ export function VuePropositions({ propositions, mise = "a_decider", recherche, s
       </div>
 
       {sujet && <ResultatRecherche sujet={sujet} aDecider={propositions.filter((p) => p.sujetId === sujet.id).length} onFermer={onFermerSujet} />}
+
+      {voitSpeciale && rangement !== "une" && <RechercheSpeciale ps={speciales} tuile={tuile} />}
 
       {rangement === "une" ? (
         <TriUneParUne

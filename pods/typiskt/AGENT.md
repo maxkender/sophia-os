@@ -162,11 +162,26 @@ plus long, avant de livrer.
    langues « à PRÉPARER », puis ses posts prouvés à refaire, dans l'ordre.
 2. **Ses posts**, tous, dans l'ordre de la boîte (Adrien, 09/12 : on refait
    tout ce que la boîte donne) : fait, **ty-001** « 5 småsaker som känns stora
-   med ADHD » (383 k, `7490121166485589270`, 15/12, le pilote). Suivants :
-   « 5 tecken på att du har ADHD » (357 k, `7494937566144187670` : sa
-   dernière slide est son e-book), « Känner du också att enkla saker ibland
-   känns som att bestiga ett berg? » (319 k, `7435625435897072928`, ADHD vs
-   icke-ADHD en 9:16), puis la liste de `npm run boite`. Un post sans sa slide
+   med ADHD » (383 k, `7490121166485589270`, 15/12, le pilote) ; le 16/12,
+   ty-002 (`7636813565583691030`), ty-003 (`7641252370562714903`), ty-004
+   (`7499773955021032726`, son e-book remplacé par sa slide bleue du pilote),
+   ty-005 (`7435625435897072928`, ADHD vs icke-ADHD en 9:16 : pastilles,
+   colonnes) et ty-006 (`7438627663100546336`, 9:16). `7494937566144187670`
+   (357 k) a les mêmes six slides que ty-002 (son repost) : pas refait, à
+   faire écarter par Adrien ou Max. Ses posts 9:16 portent son
+   « @typisktadhd » bleu en bas à gauche (`effacer [118, 1530, 420, 92]`), ses
+   4:5 récents un « @Typisktadhd » en haut à droite (`[830, 55, 245, 50]`).
+   Le 17/12 : ty-007 (`7637614328388029718`), ty-008 (`7480261056615468310`,
+   9:16 « titre souligné + paragraphe »), ty-009 (`7491342904506518806`),
+   ty-010 (`7465745304088759574`, 9:16) et ty-011 (`7489878006278655254`).
+   **Ses reposts** : plusieurs de ses posts reprennent au pixel près les
+   slides d'un autre (souvent avec son e-book en dernier). Comparés le 17/12,
+   pas refaits, à faire écarter : `7494937566144187670` (= ty-002),
+   `7514369227839622422` (= ty-007), `7651265672760085782` (= ty-009),
+   `7508810359680158998` (= ty-003), et `7637155278969965846` (les textes de
+   ty-001 avec d'autres dessins). Avant d'en refaire un, compare ses slides
+   aux posts déjà faits.
+   Puis la liste de `npm run boite`. Un post sans sa slide
    de pub en dernier : ajoute la slide Artura à la fin, sur le modèle de sa
    slide bleue d'un autre post (sa provenance dans `images`). Jamais deux
    fois le même post. Seuls ses diaporamas comptent.

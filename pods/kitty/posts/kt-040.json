@@ -1,0 +1,538 @@
+{
+  "id": "kt-040",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@kittyglows.skin/photo/7701855385015094558",
+    "vues": 8793,
+    "publie_le": "2026-10-28",
+    "accroche": "top 4 reasons your face keeps getting uglier: (backed by actual research & studies)"
+  },
+  "titre": {
+    "en": "4 reasons your skin keeps looking worse",
+    "hu": "4 ok, amiért egyre rosszabbul néz ki a bőröd",
+    "sr": "4 razloga zašto ti koža izgleda sve gore",
+    "it": "4 motivi per cui la pelle sembra sempre peggio",
+    "ro": "4 motive pentru care pielea arată tot mai rău",
+    "pt-BR": "4 motivos pra sua pele parecer cada vez pior",
+    "tr": "cildinin gittikçe kötü görünmesinin 4 nedeni"
+  },
+  "legendes": {
+    "en": "4 reasons, with the studies ✨\n\n#skincare #skintok #skincaretips #glowup #selfcare",
+    "hu": "4 ok, tanulmányokkal ✨\n\n#bőrápolás #skincare #szépség #glowup #tippek",
+    "sr": "4 razloga, sa studijama ✨\n\n#negakoze #skincare #lepota #glowup #saveti",
+    "it": "4 motivi, con gli studi ✨\n\n#skincare #skincaretips #bellezza #glowup #consigli",
+    "ro": "4 motive, cu studii ✨\n\n#ingrijireapielii #skincare #frumusete #glowup #sfaturi",
+    "pt-BR": "4 motivos, com os estudos ✨\n\n#skincare #cuidadoscomapele #beleza #glowup #dicas",
+    "tr": "4 neden, çalışmalarıyla ✨\n\n#ciltbakımı #skincare #güzellik #glowup #tavsiye"
+  },
+  "musique": {
+    "titre": "Moi...",
+    "url": "https://www.tiktok.com/music/moi-7674214738565352210"
+  },
+  "notes": "Remake de son post à 8,8 k (28/10, « top 4 reasons your face keeps getting uglier: (backed by actual research & studies) », 6 slides), en tête de « Posts prouvés à refaire ». SANS IA : ses slides au pixel près. Textes neufs, écrits pour ce remake, rien de ses phrases. Ses études, déjà vérifiées : Choi et al. 2006 (une fois par jour, plus de points noirs), Draelos & DiNardo 2006 (la formule finie compte, pas l'ingrédient ni l'étiquette), Plewig 1980 (le noir des points noirs est de la mélanine), Lynde et al. 2014 (sécheresse et irritation, grande raison d'abandonner ; hydratant conseillé). Slide 3 (sa slide Acnera, au milieu) devenue la slide Calyra : « same goes for food: i use the Calyra app to see what's actually on my plate… », rien sur la peau ; carte et logo ; une fille au visage visible et un rayon de marques → des légumes dans un évier, une salade à l'avocat. Gardés : son ventre et sa célébrité (couverture), l'eau aux pétales (slide 2), son gros plan du nez (slide 4), la terre craquelée et la joue sans visage (slide 5), son chaton. Remplacé : slide 2 (une fille au lavabo entourée de flacons de marque) → de la vaisselle dans la mousse. Son @ effacé, « follow for more! ».",
+  "images": {
+    "images/source/7701855385015094558/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7701855385015094558",
+      "slide": 1
+    },
+    "images/source/7701855385015094558/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7701855385015094558",
+      "slide": 2
+    },
+    "images/source/7701855385015094558/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7701855385015094558",
+      "slide": 3
+    },
+    "images/source/7701855385015094558/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7701855385015094558",
+      "slide": 4
+    },
+    "images/source/7701855385015094558/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7701855385015094558",
+      "slide": 5
+    },
+    "images/source/7701855385015094558/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7701855385015094558",
+      "slide": 6
+    },
+    "images/banque/evier-vaisselle-mousse.jpg": {
+      "source": "banque",
+      "banque": "10162c5c-b0a5-4aae-89d6-36760baa96e2"
+    },
+    "images/banque/legumes-evier.jpg": {
+      "source": "banque",
+      "banque": "0ef34d39-3441-47b3-8538-6cafe0b99458"
+    },
+    "images/banque/salade-avocat-bol.jpg": {
+      "source": "banque",
+      "banque": "0f6480b4-0a1a-4018-b4e7-d47f73083ac1"
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7701855385015094558/1.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "couverture",
+          "box": [
+            60,
+            562,
+            960,
+            206
+          ],
+          "taille": 59,
+          "pas": 1.5
+        },
+        {
+          "id": "arobase",
+          "type": "efface",
+          "box": [
+            395,
+            798,
+            290,
+            52
+          ]
+        },
+        {
+          "id": "s",
+          "type": "petit",
+          "box": [
+            60,
+            1372,
+            960,
+            62
+          ],
+          "taille": 42
+        }
+      ],
+      "en": {
+        "t": "4 reasons your skin\nkeeps looking worse:",
+        "s": "(backed by actual research & studies)"
+      },
+      "hu": {
+        "t": "4 ok, amiért egyre\nrosszabbul néz ki a bőröd:",
+        "s": "(valódi kutatások és tanulmányok alapján)"
+      },
+      "sr": {
+        "t": "4 razloga zašto ti koža\nizgleda sve gore:",
+        "s": "(potkrepljeno pravim istraživanjima i studijama)"
+      },
+      "it": {
+        "t": "4 motivi per cui la pelle\nsembra sempre peggio:",
+        "s": "(basato su vere ricerche e studi)"
+      },
+      "ro": {
+        "t": "4 motive pentru care pielea\narată tot mai rău:",
+        "s": "(susținut de cercetări și studii reale)"
+      },
+      "pt-BR": {
+        "t": "4 motivos pra sua pele\nparecer cada vez pior:",
+        "s": "(com base em pesquisas e estudos de verdade)"
+      },
+      "tr": {
+        "t": "cildinin gittikçe kötü\ngörünmesinin 4 nedeni:",
+        "s": "(gerçek araştırmalara ve çalışmalara dayalı)"
+      }
+    },
+    {
+      "image": "images/source/7701855385015094558/2.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            471,
+            226,
+            445,
+            330
+          ],
+          "taille": 56,
+          "pas": 1.2
+        },
+        {
+          "id": "g",
+          "type": "image",
+          "box": [
+            64,
+            585,
+            485,
+            408
+          ],
+          "src": "images/banque/evier-vaisselle-mousse.jpg",
+          "cadre": [
+            81,
+            0,
+            1237,
+            1041
+          ]
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            1035,
+            857,
+            520
+          ]
+        }
+      ],
+      "en": {
+        "t": "you think washing once a day is enough",
+        "c": "researchers had people wash once, twice or 4 times a day for weeks. **the once a day group was the one whose blackheads went up**.\n\n**morning and night is the rhythm that held up.**\n\n[[(Choi et al., 2006, Pediatric Dermatology)]]"
+      },
+      "hu": {
+        "t": "azt hiszed, elég naponta egyszer arcot mosni",
+        "c": "kutatók hetekig napi egyszer, kétszer vagy négyszer mosatták az arcot. **épp a napi egyszer mosóknál szaporodtak a mitesszerek**.\n\n**a reggel-este ritmus vált be.**\n\n[[(Choi et al., 2006, Pediatric Dermatology)]]"
+      },
+      "sr": {
+        "t": "misliš da je dovoljno da se umiješ jednom dnevno",
+        "c": "istraživači su ljude nedeljama umivali jednom, dva ili 4 puta dnevno. **baš grupi koja se umivala jednom dnevno porastao je broj mitisera**.\n\n**ujutru i uveče je ritam koji se pokazao.**\n\n[[(Choi et al., 2006, Pediatric Dermatology)]]"
+      },
+      "it": {
+        "t": "pensi che lavarti una volta al giorno basti",
+        "c": "dei ricercatori hanno fatto lavare il viso una, due o 4 volte al giorno per settimane. **proprio nel gruppo da una volta al giorno i punti neri sono aumentati**.\n\n**mattina e sera è il ritmo che ha retto.**\n\n[[(Choi et al., 2006, Pediatric Dermatology)]]"
+      },
+      "ro": {
+        "t": "crezi că e de ajuns să te speli o dată pe zi",
+        "c": "cercetătorii au pus oameni să se spele o dată, de două ori sau de 4 ori pe zi, timp de câteva săptămâni. **tocmai la grupul de o dată pe zi au crescut punctele negre**.\n\n**dimineața și seara e ritmul care a funcționat.**\n\n[[(Choi et al., 2006, Pediatric Dermatology)]]"
+      },
+      "pt-BR": {
+        "t": "você acha que lavar o rosto uma vez por dia basta",
+        "c": "pesquisadores fizeram pessoas lavarem o rosto uma, duas ou 4 vezes por dia durante semanas. **justamente no grupo de uma vez por dia os cravos aumentaram**.\n\n**manhã e noite foi o ritmo que funcionou.**\n\n[[(Choi et al., 2006, Pediatric Dermatology)]]"
+      },
+      "tr": {
+        "t": "günde bir kez yüz yıkamanın yettiğini sanıyorsun",
+        "c": "araştırmacılar insanlara haftalarca günde bir, iki ya da 4 kez yüz yıkattı. **siyah noktaları artan grup tam da günde bir kez yıkayanlardı**.\n\n**sabah ve akşam, işe yarayan ritim oldu.**\n\n[[(Choi et al., 2006, Pediatric Dermatology)]]"
+      }
+    },
+    {
+      "image": "images/source/7701855385015094558/3.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            471,
+            226,
+            445,
+            270
+          ],
+          "taille": 50,
+          "pas": 1.2
+        },
+        {
+          "id": "g",
+          "type": "image",
+          "box": [
+            63,
+            513,
+            450,
+            408
+          ],
+          "src": "images/banque/legumes-evier.jpg",
+          "cadre": [
+            125,
+            0,
+            1148,
+            1041
+          ]
+        },
+        {
+          "id": "d",
+          "type": "image",
+          "box": [
+            531,
+            513,
+            486,
+            404
+          ],
+          "src": "images/banque/salade-avocat-bol.jpg",
+          "cadre": [
+            0,
+            385,
+            756,
+            628
+          ]
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            960,
+            860,
+            452
+          ]
+        },
+        {
+          "id": "app",
+          "type": "calyra",
+          "box": [
+            60,
+            1414,
+            960,
+            270
+          ]
+        },
+        {
+          "id": "src",
+          "type": "texte",
+          "box": [
+            62,
+            1700,
+            856,
+            90
+          ]
+        }
+      ],
+      "en": {
+        "t": "you trust the front of the bottle",
+        "c": "words like \"non comedogenic\" on the front aren't a test result. a review of pore clogging tests showed **it's the whole finished formula that counts**, not one ingredient or a label.\n\n**same goes for food: i use the Calyra app to see what's actually on my plate. one photo and it estimates the calories and macros.**",
+        "src": "[[(Draelos & DiNardo, 2006, Journal of the American Academy of Dermatology)]]",
+        "carte": {
+          "calories": "Calories",
+          "proteines": "Protein",
+          "lipides": "Fat",
+          "glucides": "Carbs"
+        }
+      },
+      "hu": {
+        "t": "megbízol az üveg elején lévő feliratban",
+        "c": "az olyan szavak az elején, mint a „nem komedogén”, nem teszteredmények. a pórustömítési tesztek áttekintése megmutatta, hogy **a teljes, kész formula számít**, nem egy összetevő vagy egy címke.\n\n**ugyanez igaz az ételre: én a Calyra alkalmazással nézem meg, mi van valójában a tányéromon. egy fotó, és megbecsüli a kalóriát és a makrókat.**",
+        "src": "[[(Draelos & DiNardo, 2006, Journal of the American Academy of Dermatology)]]",
+        "carte": {
+          "calories": "Kalória",
+          "proteines": "Fehérje",
+          "lipides": "Zsír",
+          "glucides": "Szénhidrát"
+        }
+      },
+      "sr": {
+        "t": "veruješ prednjoj strani bočice",
+        "c": "reči poput „nekomedogeno” na prednjoj strani nisu rezultat testa. pregled testova zapušavanja pora pokazao je da **se računa cela gotova formula**, ne jedan sastojak ili etiketa.\n\n**isto važi i za hranu: ja koristim aplikaciju Calyra da vidim šta je zaista na mom tanjiru. jedna fotografija i ona proceni kalorije i makroe.**",
+        "src": "[[(Draelos & DiNardo, 2006, Journal of the American Academy of Dermatology)]]",
+        "carte": {
+          "calories": "Kalorije",
+          "proteines": "Proteini",
+          "lipides": "Masti",
+          "glucides": "Ugljeni hidrati"
+        }
+      },
+      "it": {
+        "t": "ti fidi del fronte della bottiglia",
+        "c": "parole come \"non comedogenico\" sul fronte non sono un risultato di test. una revisione dei test sui pori ha mostrato che **conta l'intera formula finita**, non un singolo ingrediente o un'etichetta.\n\n**lo stesso vale per il cibo: io uso l'app Calyra per vedere cosa c'è davvero nel mio piatto. una foto e stima le calorie e i macro.**",
+        "src": "[[(Draelos & DiNardo, 2006, Journal of the American Academy of Dermatology)]]",
+        "carte": {
+          "calories": "Calorie",
+          "proteines": "Proteine",
+          "lipides": "Grassi",
+          "glucides": "Carboidrati"
+        }
+      },
+      "ro": {
+        "t": "ai încredere în fața sticluței",
+        "c": "cuvinte ca „non-comedogen” pe față nu sunt un rezultat de test. o analiză a testelor de înfundare a porilor a arătat că **contează toată formula finală**, nu un ingredient sau o etichetă.\n\n**la fel e și cu mâncarea: eu folosesc aplicația Calyra ca să văd ce am de fapt în farfurie. o poză și îmi estimează caloriile și macro-urile.**",
+        "src": "[[(Draelos & DiNardo, 2006, Journal of the American Academy of Dermatology)]]",
+        "carte": {
+          "calories": "Calorii",
+          "proteines": "Proteine",
+          "lipides": "Grăsimi",
+          "glucides": "Carbohidrați"
+        }
+      },
+      "pt-BR": {
+        "t": "você confia na frente do frasco",
+        "c": "palavras como \"não comedogênico\" na frente não são resultado de teste. uma revisão dos testes de entupimento de poros mostrou que **o que conta é a fórmula final inteira**, não um ingrediente ou um rótulo.\n\n**com comida é igual: eu uso o app Calyra pra ver o que realmente tem no meu prato. uma foto e ele estima as calorias e os macros.**",
+        "src": "[[(Draelos & DiNardo, 2006, Journal of the American Academy of Dermatology)]]",
+        "carte": {
+          "calories": "Calorias",
+          "proteines": "Proteínas",
+          "lipides": "Gorduras",
+          "glucides": "Carboidratos"
+        }
+      },
+      "tr": {
+        "t": "şişenin önündeki yazıya güveniyorsun",
+        "c": "öndeki \"komedojenik değil\" gibi sözler bir test sonucu değil. gözenek tıkama testlerini inceleyen bir derleme, **önemli olanın bitmiş formülün tamamı olduğunu** gösterdi; tek bir içerik ya da etiket değil.\n\n**yemekte de aynısı geçerli: tabağımda gerçekte ne olduğunu görmek için Calyra uygulamasını kullanıyorum. bir fotoğraf yeterli, kalorileri ve makroları tahmin ediyor.**",
+        "src": "[[(Draelos & DiNardo, 2006, Journal of the American Academy of Dermatology)]]",
+        "carte": {
+          "calories": "Kalori",
+          "proteines": "Protein",
+          "lipides": "Yağ",
+          "glucides": "Karbonhidrat"
+        }
+      }
+    },
+    {
+      "image": "images/source/7701855385015094558/4.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            66,
+            322,
+            850,
+            150
+          ],
+          "taille": 55,
+          "pas": 1.23
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            975,
+            857,
+            620
+          ]
+        }
+      ],
+      "en": {
+        "t": "you scrub off dirt that isn't there",
+        "c": "blackheads look like grime, but when they were studied under the microscope, **the dark tip turned out to be melanin**, the pigment your skin already makes.\n\n**scrubbing harder only adds redness.**\n\n[[(Plewig, 1980, Acta Dermato-Venereologica)]]"
+      },
+      "hu": {
+        "t": "olyan koszt dörzsölsz le, ami ott sincs",
+        "c": "a mitesszer koszosnak tűnik, de mikroszkóp alatt **a sötét csúcsáról kiderült, hogy melanin**, az a pigment, amit a bőröd amúgy is termel.\n\n**az erősebb dörzsölés csak pirosságot ad hozzá.**\n\n[[(Plewig, 1980, Acta Dermato-Venereologica)]]"
+      },
+      "sr": {
+        "t": "ribaš prljavštinu koje nema",
+        "c": "mitiseri liče na prljavštinu, ali kad su ih proučili pod mikroskopom, **tamni vrh se pokazao kao melanin**, pigment koji ti koža ionako stvara.\n\n**jače ribanje dodaje samo crvenilo.**\n\n[[(Plewig, 1980, Acta Dermato-Venereologica)]]"
+      },
+      "it": {
+        "t": "strofini via uno sporco che non c'è",
+        "c": "i punti neri sembrano sporco, ma quando sono stati studiati al microscopio **la punta scura si è rivelata melanina**, il pigmento che la tua pelle produce già.\n\n**strofinare più forte aggiunge solo rossore.**\n\n[[(Plewig, 1980, Acta Dermato-Venereologica)]]"
+      },
+      "ro": {
+        "t": "freci o murdărie care nu există",
+        "c": "punctele negre arată a murdărie, dar când au fost studiate la microscop, **vârful închis s-a dovedit a fi melanină**, pigmentul pe care pielea ta îl produce oricum.\n\n**frecatul mai tare adaugă doar roșeață.**\n\n[[(Plewig, 1980, Acta Dermato-Venereologica)]]"
+      },
+      "pt-BR": {
+        "t": "você esfrega uma sujeira que nem existe",
+        "c": "cravos parecem sujeira, mas quando foram estudados no microscópio, **a ponta escura se revelou melanina**, o pigmento que sua pele já produz.\n\n**esfregar mais forte só traz vermelhidão.**\n\n[[(Plewig, 1980, Acta Dermato-Venereologica)]]"
+      },
+      "tr": {
+        "t": "orada olmayan bir kiri ovuyorsun",
+        "c": "siyah noktalar kir gibi görünür ama mikroskop altında incelendiğinde **koyu ucunun melanin olduğu** ortaya çıktı; cildinin zaten ürettiği pigment.\n\n**daha sert ovmak sadece kızarıklık ekler.**\n\n[[(Plewig, 1980, Acta Dermato-Venereologica)]]"
+      }
+    },
+    {
+      "image": "images/source/7701855385015094558/5.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            66,
+            322,
+            850,
+            150
+          ],
+          "taille": 55,
+          "pas": 1.23
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            975,
+            857,
+            620
+          ]
+        }
+      ],
+      "en": {
+        "t": "you dry your skin out and call it results",
+        "c": "peeling can feel like proof it's working. but dermatologists list **dryness and irritation among the main reasons people abandon acne treatment**.\n\n**a moisturizer next to it can help you stick with it.**\n\n[[(Lynde et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]"
+      },
+      "hu": {
+        "t": "kiszárítod a bőröd, és eredménynek hívod",
+        "c": "a hámlás olyan érzés lehet, mintha hatna. de a bőrgyógyászok szerint **a szárazság és az irritáció a fő okai között van, amiért sokan feladják a pattanáskezelést**.\n\n**egy hidratáló mellette segíthet kitartani.**\n\n[[(Lynde et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]"
+      },
+      "sr": {
+        "t": "isušiš kožu i to zoveš rezultatom",
+        "c": "ljuštenje može da deluje kao dokaz da radi. ali dermatolozi navode **suvoću i iritaciju među glavnim razlozima zbog kojih ljudi odustanu od lečenja akni**.\n\n**hidratantna krema uz to može da ti pomogne da istraješ.**\n\n[[(Lynde et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]"
+      },
+      "it": {
+        "t": "secchi la pelle e lo chiami risultato",
+        "c": "la pelle che si squama può sembrare la prova che funziona. ma i dermatologi mettono **secchezza e irritazione tra i motivi principali per cui si abbandona il trattamento dell'acne**.\n\n**una crema idratante accanto può aiutarti a continuare.**\n\n[[(Lynde et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]"
+      },
+      "ro": {
+        "t": "îți usuci pielea și-i spui rezultat",
+        "c": "descuamarea poate părea dovada că funcționează. dar dermatologii pun **uscăciunea și iritația printre principalele motive pentru care oamenii renunță la tratamentul acneei**.\n\n**o cremă hidratantă alături te poate ajuta să continui.**\n\n[[(Lynde et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]"
+      },
+      "pt-BR": {
+        "t": "você resseca a pele e chama isso de resultado",
+        "c": "descascar pode parecer prova de que está funcionando. mas dermatologistas colocam **ressecamento e irritação entre os principais motivos pra desistir do tratamento da acne**.\n\n**um hidratante junto pode te ajudar a continuar.**\n\n[[(Lynde et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]"
+      },
+      "tr": {
+        "t": "cildini kurutup buna sonuç diyorsun",
+        "c": "soyulmak işe yaradığının kanıtı gibi gelebilir. ama dermatologlar **kuruluk ve tahrişi insanların akne tedavisini bırakmasının başlıca nedenleri arasında** sayıyor.\n\n**yanında bir nemlendirici devam etmene yardım edebilir.**\n\n[[(Lynde et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]"
+      }
+    },
+    {
+      "image": "images/source/7701855385015094558/6.jpg",
+      "zones": [
+        {
+          "id": "merci",
+          "type": "italique",
+          "box": [
+            100,
+            1026,
+            880,
+            90
+          ]
+        },
+        {
+          "id": "suis",
+          "type": "italique",
+          "box": [
+            132,
+            1178,
+            900,
+            90
+          ]
+        }
+      ],
+      "en": {
+        "merci": "thanks for reading.",
+        "suis": "follow for more!"
+      },
+      "hu": {
+        "merci": "köszi, hogy elolvastad.",
+        "suis": "kövess még többért!"
+      },
+      "sr": {
+        "merci": "hvala na čitanju.",
+        "suis": "zaprati za još!"
+      },
+      "it": {
+        "merci": "grazie per aver letto.",
+        "suis": "seguimi per altri consigli!"
+      },
+      "ro": {
+        "merci": "mersi că ai citit.",
+        "suis": "urmărește-mă pentru mai multe!"
+      },
+      "pt-BR": {
+        "merci": "obrigada por ler.",
+        "suis": "me segue pra mais!"
+      },
+      "tr": {
+        "merci": "okuduğun için teşekkürler.",
+        "suis": "daha fazlası için takip et!"
+      }
+    }
+  ]
+}

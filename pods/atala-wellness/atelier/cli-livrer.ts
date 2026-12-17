@@ -73,6 +73,9 @@ if (enLegende.length) throw new Error(`${id} : pas de Calyra dans le titre ni la
 const MOT_APPLI: Record<string, RegExp> = {
   en: /calyra app/i, fr: /appli calyra/i, de: /calyra-app/i, it: /app calyra/i,
   hu: /calyra alkalmaz[áa]s/i, ro: /aplica[țt]i[ae] calyra/i, el: /εφαρμογή calyra/i,
+  // palier 2 (17/12) : tr, pt-BR, sr (latin), pl, sk, es-419, cs.
+  tr: /calyra uygulama/i, "pt-BR": /app calyra/i, sr: /aplikacij\w* calyra/i, pl: /aplikacj\w* calyra/i,
+  sk: /aplikáci\w* calyra/i, "es-419": /app calyra/i, cs: /aplikac\w* calyra/i,
 };
 const sansMot = langues.filter((l) => !(MOT_APPLI[l] ?? /app/i).test(textesSlide(post.slides[atala[0]], l)));
 if (sansMot.length) throw new Error(`${id} : sur sa slide, Calyra va avec le mot « appli » de la langue (${sansMot.join(", ")})`);

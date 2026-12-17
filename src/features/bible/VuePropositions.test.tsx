@@ -158,20 +158,61 @@ describe("onglet « Propositions » : chercher par label, résultat d'une recher
     expect(screen.queryByTestId("choix-labels")).not.toBeInTheDocument();
   });
 
+  it("17/12 : une carte « Label podz à créer (Calyra) » se range sous Calyra (groupe, filtre, menu « Podz à créer »), pas dans les concepts", () => {
+    const apps = [{ cle: "sophia", libelle: "Sophia" }, { cle: "artura", libelle: "Artura" }, { cle: "calyra", libelle: "Calyra" }];
+    const plus: ActionsProposition = { ...actions, onPodzACreer: vi.fn(), appsPodz: apps };
+    const podz = proposition({ id: "f", handle: "grille.food", score: 88, concept: "Label podz à créer (Calyra)" });
+    rendre([...ps, podz], { actions: plus });
+
+    const groupe = document.querySelector<HTMLElement>('[data-groupe-label="podz_a_creer:calyra"]')!;
+    expect(within(groupe).getByRole("heading")).toHaveTextContent("Label podz à créer (Calyra)");
+    expect(groupe).toHaveTextContent("Calyra");
+    expect(within(groupe).getByTestId("besoin-podz_a_creer:calyra")).toHaveTextContent("au format podz");
+    expect(within(groupe).queryByText("concept nouveau")).toBeNull();
+    const concepts = document.querySelector<HTMLElement>('[data-groupe-label="concepts"]')!;
+    expect(concepts.querySelector('[data-proposition="grille.food"]')).toBeNull();
+    // L'ordre des groupes : les labels, puis les « Label podz à créer », les concepts nouveaux à la fin.
+    expect([...document.querySelectorAll<HTMLElement>("[data-groupe-label]")].map((g) => g.dataset.groupeLabel)).toEqual(["L1", "L2", "podz_a_creer:calyra", "concepts"]);
+
+    // « Podz à créer » propose Calyra d'abord.
+    fireEvent.click(within(groupe).getByRole("button", { name: /Podz à créer/ }));
+    expect(within(screen.getByRole("menu", { name: "Podz à créer : l'application de @grille.food" })).getAllByRole("menuitem").map((b) => b.textContent))
+      .toEqual(["Calyra (son app)", "Sophia", "Artura"]);
+
+    // Dans la liste des labels à cocher : avant les concepts, avec son application.
+    fireEvent.click(screen.getByRole("button", { name: "Choisir les labels : Tous les labels" }));
+    const liste = screen.getByTestId("choix-labels");
+    expect(within(liste).getAllByRole("checkbox").map((c) => c.closest("label")?.textContent)).toEqual([
+      "dailyfit_calyraSophia(2)", "radiant_calyraSophia(1)", "Label podz à créer (Calyra)Calyra(1)", "Concepts nouveaux(1)",
+    ]);
+  });
+
+  it("17/12 : le filtre par application garde les cartes « Label podz à créer » de cette application ; « Sans label » ne les montre pas", () => {
+    const podz = proposition({ id: "f", handle: "grille.food", concept: "Label podz à créer (Calyra)" });
+    const affichees = () => [...document.querySelectorAll<HTMLElement>("[data-proposition]")].map((t) => t.dataset.proposition).sort();
+    const vue = rendre([...ps, podz], { section: "calyra" });
+    expect(affichees()).toEqual(["grille.food"]);
+    vue.unmount();
+    rendre([...ps, podz], { section: "sans" });
+    expect(affichees()).toEqual(["noxstrip"]);
+  });
+
   it("16/12 : « Labels en manque » coche les labels où importer sert ; sous chaque label, s'il faut importer ou pas", () => {
     const file = (o: Partial<FileTestLabel>): FileTestLabel => ({ rythme: 18, jours: 3, imports: 20, importsFrais: 2, acceptes14j: 10, passagesTest: 2, fraisJours: 10, ...o });
     const besoin = (o: Partial<BesoinLabel>): BesoinLabel => ({ demandeJour: 100, reserveJours: 2, sources: 4, enRoute: 0, fileTest: file({}), ...o });
     const avecTrois = [...ps, proposition({ id: "f", handle: "psycho.compte", score: 70, ...enLabel("L3", "psychologiefaits") })];
     const besoins = new Map<string, BesoinLabel>([
       ["L1", besoin({})],
-      ["L2", besoin({ centPodz: true })],
+      ["L2", besoin({ centPodz: true, reservePodz: { pod: "remakes_corpse", podNom: "Remakes @corpseprize (Sophia + Artura)", actif: true, restants: 769, parJour: 1.43 } })],
       ["L3", besoin({ reserveJours: 9, fileTest: file({ jours: 28.1, imports: 261, importsFrais: 84, acceptes14j: 119 }) })],
     ]);
     rendre(avecTrois, { besoins });
     expect(screen.getByTestId("import-L3")).toHaveTextContent("Pas besoin d'importer");
     expect(screen.getByTestId("import-L3")).toHaveTextContent("Un nouvel import a peu de chance d'être testé à temps : 28 j de tests déjà en attente (261 imports)");
     expect(screen.getByTestId("import-L1")).toHaveTextContent(/^À importer/);
-    expect(screen.getByTestId("import-L2")).toHaveTextContent("Pas d'import");
+    // 17/12 : un label 100 % podz suit les remakes qu'il reste à son podz.
+    expect(screen.getByTestId("import-L2")).toHaveTextContent("Pas besoin d'importer");
+    expect(screen.getByTestId("import-L2")).toHaveTextContent("Le podz « Remakes @corpseprize (Sophia + Artura) » a encore 769 posts prouvés à refaire, soit ~538 j");
     expect(screen.queryByTestId("import-concepts")).not.toBeInTheDocument();
 
     const enManque = screen.getByRole("button", { name: "Labels en manque (1)" });
@@ -427,5 +468,55 @@ describe("onglet « Propositions » : « Une par une » (15/12)", () => {
     fenetre.remove();
     fireEvent.keyDown(window, { key: "1" });
     expect(actions.onDecider).toHaveBeenCalledWith(cartes[0], "refuse", RAISONS_REFUS[0].raison);
+  });
+});
+
+describe("carré « Recherche spéciale » : trier une par une (17/12)", () => {
+  beforeEach(() => {
+    vi.clearAllMocks();
+    tw.lireTweets.mockResolvedValue([]);
+  });
+  const ouverte = () => screen.getByTestId("une-par-une").getAttribute("data-proposition-ouverte");
+  const cartes = [
+    proposition({ id: "l1", handle: "en.libre", score: 99 }),
+    proposition({ id: "m1", handle: "du.matin", score: 98, sujetId: "M", sujetNom: "Sources pour le label History" }),
+    proposition({ id: "a1", handle: "adhd.un", score: 50, sujetId: "S1", sujetNom: "ADHD + éloquence" }),
+    proposition({ id: "r1", handle: "run.un", score: 90, sujetId: "S2", sujetNom: "running" }),
+    proposition({ id: "a2", handle: "adhd.deux", score: 40, sujetId: "S1", sujetNom: "ADHD + éloquence" }),
+  ];
+
+  it("ouvre les seules trouvailles du carré, sujet par sujet, puis « Retour au carré »", () => {
+    rendre(cartes);
+    const carre = screen.getByTestId("recherche-speciale");
+    expect(carre).toHaveTextContent("3 trouvailles à décider");
+    fireEvent.click(within(carre).getByRole("button", { name: /Trier une par une/ }));
+
+    expect(screen.queryByTestId("recherche-speciale")).toBeNull();
+    expect(screen.getByTestId("tri-speciale")).toHaveTextContent("une par une · 3 trouvailles à décider");
+    expect(screen.getByTestId("une-par-une-compte")).toHaveTextContent("3 cartes à voir");
+    // L'ordre du carré : le 1er sujet en entier, puis le suivant ; ni la recherche libre ni les sources du matin.
+    expect(ouverte()).toBe("adhd.un");
+    fireEvent.keyDown(window, { key: "ArrowDown" });
+    expect(actions.onDecider).toHaveBeenCalledWith(cartes[2], "plus_tard");
+    expect(ouverte()).toBe("adhd.deux");
+    fireEvent.keyDown(window, { key: "1" });
+    expect(actions.onDecider).toHaveBeenCalledWith(cartes[4], "refuse", RAISONS_REFUS[0].raison);
+    expect(ouverte()).toBe("run.un");
+    fireEvent.keyDown(window, { key: " " });
+
+    const fin = screen.getByTestId("une-par-une");
+    expect(fin).toHaveTextContent("Toutes les cartes sont vues : 2 décidées ici, 1 passée (toujours à décider).");
+    fireEvent.click(within(fin).getByRole("button", { name: "Retour au carré" }));
+    expect(screen.queryByTestId("tri-speciale")).toBeNull();
+    expect(screen.getByTestId("recherche-speciale")).toBeInTheDocument();
+  });
+
+  it("le choix d'un rangement (Par label…) referme le tri du carré", () => {
+    rendre(cartes);
+    fireEvent.click(within(screen.getByTestId("recherche-speciale")).getByRole("button", { name: /Trier une par une/ }));
+    expect(screen.getByTestId("tri-speciale")).toBeInTheDocument();
+    fireEvent.click(screen.getByRole("button", { name: "Par jour" }));
+    expect(screen.queryByTestId("tri-speciale")).toBeNull();
+    expect(screen.getByTestId("recherche-speciale")).toBeInTheDocument();
   });
 });

@@ -1,0 +1,217 @@
+{
+  "id": "ak-025",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@arkutstudios/photo/7712193284436806942",
+    "vues": 56200,
+    "publie_le": "2026-11-25",
+    "accroche": "don't follow crowds"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@arkutstudios/photo/7712193284436806942",
+  "titre": {
+    "en": "don’t follow crowds",
+    "sr": "ne prati mase",
+    "hu": "ne kövesd a tömeget",
+    "it": "non seguire la massa",
+    "pt-BR": "não siga a multidão",
+    "ro": "nu urma mulțimea",
+    "el": "μην ακολουθείς το πλήθος"
+  },
+  "legendes": {
+    "en": "#niche #targetaudience #nyc #lamborghini #moodboard",
+    "sr": "#niche #targetaudience #nyc #lamborghini #moodboard",
+    "hu": "#niche #targetaudience #nyc #lamborghini #moodboard",
+    "it": "#niche #targetaudience #nyc #lamborghini #moodboard",
+    "pt-BR": "#niche #targetaudience #nyc #lamborghini #moodboard",
+    "ro": "#niche #targetaudience #nyc #lamborghini #moodboard",
+    "el": "#niche #targetaudience #nyc #lamborghini #moodboard"
+  },
+  "musique": {
+    "titre": "Free",
+    "url": "https://www.tiktok.com/music/free-243468673670098944"
+  },
+  "images": {
+    "images/source/7712193284436806942/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7712193284436806942",
+      "slide": 1
+    },
+    "images/source/7712193284436806942/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7712193284436806942",
+      "slide": 2
+    },
+    "images/source/7712193284436806942/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7712193284436806942",
+      "slide": 3
+    },
+    "images/source/7712193284436806942/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7712193284436806942",
+      "slide": 4
+    },
+    "images/source/7712193284436806942/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7712193284436806942",
+      "slide": 5
+    },
+    "images/source/7712193284436806942/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7712193284436806942",
+      "slide": 6
+    },
+    "images/source/7712193284436806942/7.jpg": {
+      "source": "sa slide 7",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7712193284436806942",
+      "slide": 7
+    },
+    "images/source/7712193284436806942/8.jpg": {
+      "source": "sa slide 8",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7712193284436806942",
+      "slide": 8
+    },
+    "images/tableaux/homer-maine-coast.jpg": {
+      "source": "Maine Coast, Winslow Homer (1896), The Met, domaine public",
+      "met": "https://www.metmuseum.org/art/collection/search/11126"
+    }
+  },
+  "notes": "Remake de son post à 56 k vues (25/11), ses 8 slides au pixel près. Sa carte bleue (slide 1, lettres blanches à la main) : son texte et le tampon « MUSEUM OF » (une signature d'œuvre) retirés sans IA (npm run fond) et réécrits en Mynerve capitales blanches. Son tweet (slide 5) devient une carte de citation : nom, @ et avatar retirés par un aplat blanc, la phrase réécrite en Arimo noir. Sa slide 3 (un plongeon depuis un yacht) devient la slide Artura : « Maine Coast » de Winslow Homer (le Met, domaine public) avec « Follow what you feel: today it's Winslow Homer on Artura. ». Federer en 8 (célébrité permise).",
+  "slides": [
+    {
+      "image": "images/source/7712193284436806942/1.jpg",
+      "effacer": [
+        {
+          "zone": [
+            120,
+            780,
+            900,
+            240
+          ],
+          "seuil": 150,
+          "dilate": 6
+        },
+        {
+          "zone": [
+            50,
+            1210,
+            175,
+            125
+          ],
+          "seuil": 46,
+          "dilate": 4
+        }
+      ],
+      "texte": {
+        "style": "libre",
+        "police": "Mynerve",
+        "couleur": "#ffffff",
+        "x": 146,
+        "taille": 80,
+        "largeur": 860,
+        "interligne": 2.2,
+        "capitales": true,
+        "textes": {
+          "en": "You become\nwhat you think",
+          "sr": "Postaješ\nono što misliš",
+          "hu": "Azzá válsz,\namit gondolsz",
+          "it": "Diventi\nciò che pensi",
+          "pt-BR": "Você se torna\no que pensa",
+          "ro": "Devii\nceea ce gândești",
+          "el": "Γίνεσαι\nαυτό που σκέφτεσαι"
+        }
+      },
+      "fond": "images/fond/7712193284436806942/1.jpg"
+    },
+    {
+      "image": "images/source/7712193284436806942/2.jpg"
+    },
+    {
+      "image": "images/source/7712193284436806942/3.jpg",
+      "artura": true,
+      "tableau": {
+        "src": "images/tableaux/homer-maine-coast.jpg",
+        "cadre": [
+          0.5,
+          0.5,
+          0.82
+        ]
+      },
+      "texte": {
+        "style": "sous-titre",
+        "textes": {
+          "en": "Follow what you feel: today it's Winslow Homer on Artura.",
+          "sr": "Prati ono što osećaš: danas Vinslou Homer na Arturi.",
+          "hu": "Kövesd, amit érzel: ma Winslow Homer az Arturán.",
+          "it": "Segui ciò che senti: oggi Winslow Homer su Artura.",
+          "pt-BR": "Siga o que você sente: hoje é Winslow Homer no Artura.",
+          "ro": "Urmează ce simți: azi, Winslow Homer pe Artura.",
+          "el": "Ακολούθα ό,τι νιώθεις: σήμερα Γουίνσλοου Χόμερ στο Artura."
+        }
+      }
+    },
+    {
+      "image": "images/source/7712193284436806942/4.jpg"
+    },
+    {
+      "image": "images/source/7712193284436806942/5.jpg",
+      "aplat": {
+        "couleur": "#fcfefe",
+        "zone": [
+          0,
+          557,
+          1080,
+          806
+        ]
+      },
+      "texte": {
+        "style": "libre",
+        "police": "Arimo",
+        "couleur": "#0f1419",
+        "x": 32,
+        "taille": 64,
+        "largeur": 998,
+        "interligne": 1.28,
+        "textes": {
+          "en": "Don't follow crowds. Follow the innate feelings inside of you. Do what you feel not what you think. Thoughts have been placed in our heads to make everyone assimilate. Follow what you feel.",
+          "sr": "Ne prati mase. Prati osećaje koji su u tebi. Radi ono što osećaš, a ne ono što misliš. Misli su nam stavljene u glavu da bismo svi postali isti. Prati ono što osećaš.",
+          "hu": "Ne kövesd a tömeget. Kövesd a benned élő érzéseket. Azt tedd, amit érzel, ne azt, amit gondolsz. A gondolatokat azért ültették a fejünkbe, hogy mindenki egyforma legyen. Kövesd, amit érzel.",
+          "it": "Non seguire la massa. Segui le sensazioni che hai dentro. Fai ciò che senti, non ciò che pensi. I pensieri ci sono stati messi in testa per farci diventare tutti uguali. Segui ciò che senti.",
+          "pt-BR": "Não siga a multidão. Siga os sentimentos que existem dentro de você. Faça o que você sente, não o que você pensa. Os pensamentos foram colocados na nossa cabeça para todo mundo ficar igual. Siga o que você sente.",
+          "ro": "Nu urma mulțimea. Urmează sentimentele dinăuntrul tău. Fă ce simți, nu ce gândești. Gândurile ne-au fost puse în cap ca să devenim toți la fel. Urmează ce simți.",
+          "el": "Μην ακολουθείς το πλήθος. Ακολούθα τα συναισθήματα που έχεις μέσα σου. Κάνε ό,τι νιώθεις, όχι ό,τι σκέφτεσαι. Οι σκέψεις μπήκαν στο μυαλό μας για να γίνουμε όλοι ίδιοι. Ακολούθα ό,τι νιώθεις."
+        }
+      }
+    },
+    {
+      "image": "images/source/7712193284436806942/6.jpg"
+    },
+    {
+      "image": "images/source/7712193284436806942/7.jpg",
+      "flous": [
+        [
+          898,
+          1028,
+          72,
+          52
+        ],
+        [
+          898,
+          1028,
+          72,
+          52
+        ],
+        [
+          898,
+          1028,
+          72,
+          52
+        ]
+      ]
+    },
+    {
+      "image": "images/source/7712193284436806942/8.jpg"
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+ "id": "fa-175",
+ "source": {
+  "url": "https://www.tiktok.com/@fathom0g/photo/7665648068234054934",
+  "vues": 1000000
+ },
+ "titre": {
+  "en": "10/10 Skills You Can Learn In A Month"
+ },
+ "legendes": {
+  "en": "10/10 Skills You Can Learn In A Month #learning #learnontiktok #selfmastery #goviral"
+ },
+ "musique": {
+  "titre": "borderline",
+  "url": "https://www.tiktok.com/music/borderline-7001048662105492230"
+ },
+ "notes": "cta B, Sophia en 3e étape ; le temps en chiffres colorés sous la carte (`grand`) (« 10/10 skills you can learn in a month », 1 M vues, 23/07). Remake (voie 2, sans type_bleo) d'un post prouvé de @fathom0g. Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "SKILLS YOU CAN",
+     "LEARN IN",
+     [
+      {
+       "t": "A MONTH",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "BUILD",
+     "IRON MAN STYLE",
+     "GADGETS."
+    ],
+    "grand": [
+     [
+      {
+       "t": "5 HOURS",
+       "couleur": "#2a62a8"
+      }
+     ],
+     "A DAY.",
+     [
+      {
+       "t": "150 HOURS",
+       "couleur": "#2a62a8"
+      }
+     ],
+     "A MONTH."
+    ],
+    "grandTailles": [
+     100,
+     80,
+     100,
+     80
+    ],
+    "video": {
+     "id": "NWctSMXQU90",
+     "titre": "20 Homemade Superhero Gadgets! (Web Shooters, Thor Hammer, Iron Man and More)",
+     "chaine": "JLaservideo",
+     "vues": "5.8M views",
+     "date": "8 years ago",
+     "duree": "10:47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_njSRCDwMyJZK9eN9W3dV_qgf-QgyTaQSN3EPV126yqlP4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "tailles": [
+     125,
+     125,
+     125
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "LEARN TO",
+     "LUCID DREAM."
+    ],
+    "grand": [
+     [
+      {
+       "t": "4 HOURS",
+       "couleur": "#7aa3d4"
+      }
+     ],
+     "A DAY.",
+     [
+      {
+       "t": "120 HOURS",
+       "couleur": "#7aa3d4"
+      }
+     ],
+     "A MONTH."
+    ],
+    "grandTailles": [
+     100,
+     80,
+     100,
+     80
+    ],
+    "video": {
+     "id": "gbGZOA33sqA",
+     "titre": "How To Lucid Dream In 4 Easy Steps!",
+     "chaine": "Explore Lucid Dreaming",
+     "vues": "2.4M views",
+     "date": "3 years ago",
+     "duree": "6:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mkaOvHn_S29m6zFfNCosJD8Y-Y5tqE7ZOI8stViYOBtx4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "tailles": [
+     125,
+     125
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "LEARN",
+     "SOMETHING NEW."
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutes a day",
+      "to know a bit about everything."
+     ]
+    },
+    "tailles": [
+     125,
+     125
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "GET GOOD",
+     "AT ROCK",
+     "CLIMBING."
+    ],
+    "grand": [
+     [
+      {
+       "t": "6 HOURS",
+       "couleur": "#3f9a3a"
+      }
+     ],
+     "A DAY.",
+     [
+      {
+       "t": "180 HOURS",
+       "couleur": "#3f9a3a"
+      }
+     ],
+     "A MONTH."
+    ],
+    "grandTailles": [
+     100,
+     80,
+     100,
+     80
+    ],
+    "video": {
+     "id": "kR1buRTIKhk",
+     "titre": "20 Pro Tips EVERY Climber should know...",
+     "chaine": "Magnus Midtbø",
+     "vues": "4M views",
+     "date": "5 years ago",
+     "duree": "16:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nFajjTpM6nDKH9jKp6k8Ru_dxNZPBKYbZ1mOgwtzYZOA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "tailles": [
+     125,
+     125,
+     125
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOLD A",
+     "1 MINUTE",
+     "HANDSTAND."
+    ],
+    "grand": [
+     [
+      {
+       "t": "1 HOUR",
+       "couleur": "#c42a2a"
+      }
+     ],
+     "A DAY.",
+     [
+      {
+       "t": "30 HOURS",
+       "couleur": "#c42a2a"
+      }
+     ],
+     "A MONTH."
+    ],
+    "grandTailles": [
+     100,
+     80,
+     100,
+     80
+    ],
+    "video": {
+     "id": "Rfy6z9S2cM0",
+     "titre": "How to Hold Handstands for TIME | 1 Minute Advanced Handstand Training Tips",
+     "chaine": "Justin Bauer",
+     "vues": "8.9K views",
+     "date": "8 years ago",
+     "duree": "5:21",
+     "avatar": "https://yt3.ggpht.com/w3qPz1VYb0ZFDxVcDi6B4u73oloTv9NwlTfahA-aVYIHL7YA2OvIvNVmz26RlO9dppQcbt-7hw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "tailles": [
+     125,
+     125,
+     125
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "GET GOOD",
+     "AT MUAY THAI."
+    ],
+    "grand": [
+     [
+      {
+       "t": "8 HOURS",
+       "couleur": "#c42a2a"
+      }
+     ],
+     "A DAY.",
+     [
+      {
+       "t": "240 HOURS",
+       "couleur": "#c42a2a"
+      }
+     ],
+     "A MONTH."
+    ],
+    "grandTailles": [
+     100,
+     80,
+     100,
+     80
+    ],
+    "video": {
+     "id": "r-rFgGxxMBw",
+     "titre": "3 Form Tips that Changed my Muay Thai",
+     "chaine": "fightTIPS",
+     "vues": "200K views",
+     "date": "4 years ago",
+     "duree": "9:25",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nYKfkgaERvCmOGSjDDHXmK7oRdEVmfup14dGDWK5KmY1w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "tailles": [
+     125,
+     125
+    ]
+   }
+  }
+ ]
+}

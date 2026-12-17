@@ -47,11 +47,15 @@ GlobalFonts.registerFromPath(join(RACINE, "polices", "Inter-Bold.otf"), "InterGr
 GlobalFonts.registerFromPath(join(RACINE, "polices", "Inter-ExtraBold.otf"), "InterTresGras");
 // Sa carte tamponnée en grotesque très étroite (« CAN'T RUSH GREATNESS ») : Fira Sans Extra Condensed Black (SIL OFL 1.1).
 GlobalFonts.registerFromPath(join(RACINE, "polices", "FiraSansExtraCondensed-Black.ttf"), "FiraEtroite");
+// Sa carte sur mur bleu en capitales à empattements (« EVERYTHING YOU WANT… ») : Liberation Serif Bold (SIL OFL 1.1).
+GlobalFonts.registerFromPath(join(RACINE, "polices", "LiberationSerif-Bold.ttf"), "SerifGras");
 
 export type Texte = {
   style: "carte" | "sous-titre" | "libre";
   /** « libre » : police, couleur (#fff par défaut), alignement, x (gauche, ou centre si « centre »), largeur, interligne (× taille), etroit (échelle horizontale), capitales ; y = ligne de base de la 1re ligne, ou le bloc centré dans la bande sans y. */
-  police?: "Arimo" | "Mynerve" | "InterGras" | "InterTresGras" | "FiraEtroite";
+  police?: "Arimo" | "Mynerve" | "InterGras" | "InterTresGras" | "FiraEtroite" | "SerifGras";
+  /** « libre », justifié : la dernière ligne aussi (sa carte en bloc, « OF          FEAR »). */
+  justifierTout?: boolean;
   /** « libre » : l'encre usée d'un tampon (0 à 1) : bords granuleux et trous, sur un bruit fixe (sans IA). */
   usure?: number;
   /** « libre » : étire les lettres en hauteur (1 = normal). */
@@ -206,7 +210,9 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       for (;;) {
         ctx.font = `${taille}px ${t.police ?? "Arimo"}`;
         ls = lignes(ctx, brut, (t.largeur ?? 900) / e);
-        const tropLarge = ls.some((l) => ctx.measureText(l).width > (t.largeur ?? 900) / e);
+        // Une ligne forcée (« \n ») trop large ne se recoupe pas : la taille baisse.
+        const tropLarge = brut.split("\n").some((l) => brut.includes("\n") && ctx.measureText(l).width > (t.largeur ?? 900) / e) ||
+          ls.some((l) => ctx.measureText(l).width > (t.largeur ?? 900) / e);
         // La hauteur réelle du bloc compte l'étirement vertical (`hauteur`) et la marge des accents.
         if ((ls.length * taille * (t.interligne ?? 1.25) * v + taille * 0.25 <= BANDE.h * 0.88 && !tropLarge) || taille < 20) break;
         taille *= 0.96;
@@ -233,7 +239,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       ls.forEach((ligne, i) => {
         const mots = ligne.split(" ");
         // Justifié comme sa carte : l'espace réparti entre les mots, sauf la dernière ligne.
-        if (t.alignement === "justifie" && i < ls.length - 1 && mots.length > 1) {
+        if (t.alignement === "justifie" && (i < ls.length - 1 || t.justifierTout) && mots.length > 1) {
           const plein = mots.reduce((s, m) => s + ctx.measureText(m).width, 0);
           const blanc = (large - plein) / (mots.length - 1);
           let x = x0;

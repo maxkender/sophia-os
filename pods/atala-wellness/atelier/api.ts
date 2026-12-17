@@ -9,10 +9,10 @@ export const COMPTES_SOURCE = ["healthy_with_emma6"] as const;
 export const APPLICATION = { slug: "calyra", id: "00000000-0000-4000-8000-000000000006", nom: "Calyra" } as const;
 /**
  * Les langues livrées : anglais (19/11), puis fr, de, it, hu, ro et el (ordre d'Adrien du 24/11), lancement
- * du 19/11. Cette liste est déclarée à l'OS à chaque `npm run boite` (0654) et
+ * du 19/11 ; palier 2 le 17/12 : tr, pt-BR, sr (latin), pl, sk, es-419, cs. Cette liste est déclarée à l'OS à chaque `npm run boite` (0654) et
  * remplace `pods.langues` : l'attribution des comptes la lit.
  */
-export const LANGUES = ["en", "fr", "de", "it", "hu", "ro", "el"] as const;
+export const LANGUES = ["en", "fr", "de", "it", "hu", "ro", "el", "tr", "pt-BR", "sr", "pl", "sk", "es-419", "cs"] as const;
 /** La langue du deck de base déposé (l'OS l'exige dans `decks`). */
 export const LANGUE_SOURCE = "en";
 

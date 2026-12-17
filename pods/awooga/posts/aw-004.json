@@ -1,0 +1,859 @@
+{
+ "id": "aw-004",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@awoogaworld/photo/7493614543600405782",
+  "vues": 7800000,
+  "publie_le": "2025-04-15",
+  "accroche": "get a haircut that suit you."
+ },
+ "titre": {
+  "en": "Get a haircut that suits you.",
+  "tr": "Sana yakışan bir saç kesimi seç.",
+  "hu": "Válassz olyan frizurát, ami illik hozzád.",
+  "pt-BR": "Escolha um corte que combine com você.",
+  "sr": "Izaberi frizuru koja ti pristaje.",
+  "it": "Scegli un taglio che ti stia bene.",
+  "pl": "Wybierz fryzurę, która do ciebie pasuje."
+ },
+ "legendes": {
+  "en": "Get a haircut that suits you. #glowup #glowuptips #menshair #faceshape #faceshapehairstyle #selfimprovementmen",
+  "tr": "Sana yakışan bir saç kesimi seç. #glowup #glowuptips #menshair #faceshape #faceshapehairstyle #selfimprovementmen",
+  "hu": "Válassz olyan frizurát, ami illik hozzád. #glowup #glowuptips #menshair #faceshape #faceshapehairstyle #selfimprovementmen",
+  "pt-BR": "Escolha um corte que combine com você. #glowup #glowuptips #menshair #faceshape #faceshapehairstyle #selfimprovementmen",
+  "sr": "Izaberi frizuru koja ti pristaje. #glowup #glowuptips #menshair #faceshape #faceshapehairstyle #selfimprovementmen",
+  "it": "Scegli un taglio che ti stia bene. #glowup #glowuptips #menshair #faceshape #faceshapehairstyle #selfimprovementmen",
+  "pl": "Wybierz fryzurę, która do ciebie pasuje. #glowup #glowuptips #menshair #faceshape #faceshapehairstyle #selfimprovementmen"
+ },
+ "musique": {
+  "titre": "son original",
+  "url": "https://www.tiktok.com/music/-7467237769200831249"
+ },
+ "notes": "Remake du 17/12. « get a haircut that suit you. » (7,8 M) : ses podiums de coupes par forme de visage, sur son gris en dégradé (effacé par un dégradé interpolé de son pourtour, nouveau dans l’atelier). Sa slide 5 entière est sa pub Based Bodyworks (une marque, « on amazon ») : elle devient la slide Calyra entière sur son gris (« THE CALYRA APP », « TO KNOW WHAT’S ON YOUR PLATE », une vraie photo de repas de la banque, la vraie carte de l’appli). Sa slide 3 (sa carte de filtre MyFaceShape) gardée, sa phrase traduite en blanc cerclé de noir comme la sienne. Les noms de coupes de barbier (messy flow, taper fade, french crop, the duke…) restent en anglais, comme on les cherche ; les noms descriptifs sont traduits. cta A (protéines entourées, phrase « savoir ce qu’il y a dans l’assiette »).",
+ "images": {
+  "images/source/7493614543600405782/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7493614543600405782",
+   "slide": 1
+  },
+  "images/source/7493614543600405782/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7493614543600405782",
+   "slide": 2
+  },
+  "images/source/7493614543600405782/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7493614543600405782",
+   "slide": 3
+  },
+  "images/source/7493614543600405782/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7493614543600405782",
+   "slide": 4
+  },
+  "images/banque/steak-riz-brocoli-poele.jpg": {
+   "source": "banque",
+   "banque": "9db08aea-7212-4240-b92f-3dc48e77362f"
+  },
+  "images/source/7493614543600405782/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7493614543600405782",
+   "slide": 6
+  },
+  "images/source/7493614543600405782/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7493614543600405782",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7493614543600405782/1.jpg",
+   "degrade": true,
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 79,
+     "pas": 92,
+     "couleur": "#0F0F0F",
+     "cx": 542,
+     "largeur": 980,
+     "base": 261,
+     "ancre": "bas",
+     "min": 100,
+     "max": 290,
+     "zone": [
+      50,
+      190,
+      980,
+      86
+     ]
+    },
+    {
+     "id": "un",
+     "taille": 39,
+     "pas": 56,
+     "couleur": "#0F0F0F",
+     "cx": 540,
+     "largeur": 305,
+     "base": 770,
+     "ancre": "bas",
+     "min": 700,
+     "max": 785,
+     "zone": [
+      384,
+      728,
+      312,
+      52
+     ]
+    },
+    {
+     "id": "deux",
+     "taille": 39,
+     "pas": 56,
+     "couleur": "#0F0F0F",
+     "cx": 242,
+     "largeur": 205,
+     "base": 861,
+     "ancre": "haut",
+     "min": 800,
+     "max": 952,
+     "zone": [
+      139,
+      820,
+      214,
+      108
+     ]
+    },
+    {
+     "id": "trois",
+     "taille": 39,
+     "pas": 56,
+     "couleur": "#0F0F0F",
+     "cx": 837,
+     "largeur": 235,
+     "base": 889,
+     "ancre": "haut",
+     "min": 830,
+     "max": 982,
+     "zone": [
+      747,
+      848,
+      186,
+      110
+     ]
+    }
+   ],
+   "en": {
+    "titre": "TRIANGLE FACE SHAPE",
+    "un": "MESSY FLOW",
+    "deux": "FLUFFY\nHAIR",
+    "trois": "TAPER\nFRINGE"
+   },
+   "tr": {
+    "titre": "ÜÇGEN YÜZ ŞEKLİ",
+    "un": "MESSY FLOW",
+    "deux": "KABARIK\nSAÇ",
+    "trois": "TAPER\nFRINGE"
+   },
+   "hu": {
+    "titre": "HÁROMSZÖG ARCFORMA",
+    "un": "MESSY FLOW",
+    "deux": "DÚS\nHAJ",
+    "trois": "TAPER\nFRINGE"
+   },
+   "pt-BR": {
+    "titre": "ROSTO TRIANGULAR",
+    "un": "MESSY FLOW",
+    "deux": "CABELO\nVOLUMOSO",
+    "trois": "TAPER\nFRINGE"
+   },
+   "sr": {
+    "titre": "TROUGLASTO LICE",
+    "un": "MESSY FLOW",
+    "deux": "BUJNA\nKOSA",
+    "trois": "TAPER\nFRINGE"
+   },
+   "it": {
+    "titre": "VISO TRIANGOLARE",
+    "un": "MESSY FLOW",
+    "deux": "CAPELLI\nVAPOROSI",
+    "trois": "TAPER\nFRINGE"
+   },
+   "pl": {
+    "titre": "TRÓJKĄTNA TWARZ",
+    "un": "MESSY FLOW",
+    "deux": "PUSZYSTE\nWŁOSY",
+    "trois": "TAPER\nFRINGE"
+   }
+  },
+  {
+   "image": "images/source/7493614543600405782/2.jpg",
+   "degrade": true,
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 79,
+     "pas": 92,
+     "couleur": "#0F0F0F",
+     "cx": 542,
+     "largeur": 980,
+     "base": 261,
+     "ancre": "bas",
+     "min": 100,
+     "max": 290,
+     "zone": [
+      50,
+      190,
+      980,
+      86
+     ]
+    },
+    {
+     "id": "un",
+     "taille": 39,
+     "pas": 56,
+     "couleur": "#0F0F0F",
+     "cx": 540,
+     "largeur": 305,
+     "base": 770,
+     "ancre": "bas",
+     "min": 700,
+     "max": 785,
+     "zone": [
+      384,
+      728,
+      312,
+      52
+     ]
+    },
+    {
+     "id": "deux",
+     "taille": 39,
+     "pas": 56,
+     "couleur": "#0F0F0F",
+     "cx": 242,
+     "largeur": 205,
+     "base": 861,
+     "ancre": "haut",
+     "min": 800,
+     "max": 952,
+     "zone": [
+      139,
+      820,
+      214,
+      108
+     ]
+    },
+    {
+     "id": "trois",
+     "taille": 39,
+     "pas": 56,
+     "couleur": "#0F0F0F",
+     "cx": 837,
+     "largeur": 235,
+     "base": 889,
+     "ancre": "haut",
+     "min": 830,
+     "max": 982,
+     "zone": [
+      747,
+      848,
+      186,
+      110
+     ]
+    }
+   ],
+   "en": {
+    "titre": "ROUND FACE SHAPE",
+    "un": "SIDE PART",
+    "deux": "THE\nDUKE",
+    "trois": "DREAM\nFLOW"
+   },
+   "tr": {
+    "titre": "YUVARLAK YÜZ ŞEKLİ",
+    "un": "YANDAN AYRIK",
+    "deux": "THE\nDUKE",
+    "trois": "DREAM\nFLOW"
+   },
+   "hu": {
+    "titre": "KEREK ARCFORMA",
+    "un": "OLDALVÁLASZ",
+    "deux": "THE\nDUKE",
+    "trois": "DREAM\nFLOW"
+   },
+   "pt-BR": {
+    "titre": "ROSTO REDONDO",
+    "un": "RISCA DE LADO",
+    "deux": "THE\nDUKE",
+    "trois": "DREAM\nFLOW"
+   },
+   "sr": {
+    "titre": "OKRUGLO LICE",
+    "un": "SIDE PART",
+    "deux": "THE\nDUKE",
+    "trois": "DREAM\nFLOW"
+   },
+   "it": {
+    "titre": "VISO ROTONDO",
+    "un": "RIGA DI LATO",
+    "deux": "THE\nDUKE",
+    "trois": "DREAM\nFLOW"
+   },
+   "pl": {
+    "titre": "OKRĄGŁA TWARZ",
+    "un": "SIDE PART",
+    "deux": "THE\nDUKE",
+    "trois": "DREAM\nFLOW"
+   }
+  },
+  {
+   "image": "images/source/7493614543600405782/3.jpg",
+   "degrade": true,
+   "blocs": [
+    {
+     "id": "phrase",
+     "taille": 68,
+     "pas": 92,
+     "couleur": "#FFFFFF",
+     "contour": [
+      "#000000",
+      5
+     ],
+     "cx": 541,
+     "largeur": 960,
+     "base": 309,
+     "ancre": "haut",
+     "min": 225,
+     "max": 470,
+     "zone": [
+      80,
+      238,
+      920,
+      198
+     ]
+    }
+   ],
+   "en": {
+    "phrase": "Use this filter if you want\nto find your face shape"
+   },
+   "tr": {
+    "phrase": "Yüz şeklini bulmak\nistiyorsan bu filtreyi kullan"
+   },
+   "hu": {
+    "phrase": "Ezzel a filterrel\nmegtudod az arcformád"
+   },
+   "pt-BR": {
+    "phrase": "Usa esse filtro se quiser\ndescobrir seu formato de rosto"
+   },
+   "sr": {
+    "phrase": "Koristi ovaj filter ako želiš\nda saznaš oblik svog lica"
+   },
+   "it": {
+    "phrase": "Usa questo filtro se vuoi\nscoprire la forma del tuo viso"
+   },
+   "pl": {
+    "phrase": "Użyj tego filtra, jeśli chcesz\npoznać kształt swojej twarzy"
+   }
+  },
+  {
+   "image": "images/source/7493614543600405782/4.jpg",
+   "degrade": true,
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 79,
+     "pas": 92,
+     "couleur": "#0F0F0F",
+     "cx": 542,
+     "largeur": 980,
+     "base": 261,
+     "ancre": "bas",
+     "min": 100,
+     "max": 290,
+     "zone": [
+      50,
+      190,
+      980,
+      86
+     ]
+    },
+    {
+     "id": "un",
+     "taille": 39,
+     "pas": 56,
+     "couleur": "#0F0F0F",
+     "cx": 540,
+     "largeur": 305,
+     "base": 770,
+     "ancre": "bas",
+     "min": 700,
+     "max": 785,
+     "zone": [
+      384,
+      728,
+      312,
+      52
+     ]
+    },
+    {
+     "id": "deux",
+     "taille": 39,
+     "pas": 56,
+     "couleur": "#0F0F0F",
+     "cx": 242,
+     "largeur": 205,
+     "base": 861,
+     "ancre": "haut",
+     "min": 800,
+     "max": 952,
+     "zone": [
+      139,
+      820,
+      214,
+      108
+     ]
+    },
+    {
+     "id": "trois",
+     "taille": 39,
+     "pas": 56,
+     "couleur": "#0F0F0F",
+     "cx": 837,
+     "largeur": 235,
+     "base": 889,
+     "ancre": "haut",
+     "min": 830,
+     "max": 982,
+     "zone": [
+      747,
+      848,
+      186,
+      110
+     ]
+    }
+   ],
+   "en": {
+    "titre": "DIAMOND FACE SHAPE",
+    "un": "MIDDLE PART",
+    "deux": "SURFER\nCURTAINS",
+    "trois": "TAPER\nFADE"
+   },
+   "tr": {
+    "titre": "ELMAS YÜZ ŞEKLİ",
+    "un": "ORTADAN AYRIK",
+    "deux": "SURFER\nCURTAINS",
+    "trois": "TAPER\nFADE"
+   },
+   "hu": {
+    "titre": "GYÉMÁNT ARCFORMA",
+    "un": "KÖZÉPVÁLASZ",
+    "deux": "SURFER\nCURTAINS",
+    "trois": "TAPER\nFADE"
+   },
+   "pt-BR": {
+    "titre": "ROSTO DIAMANTE",
+    "un": "RISCA NO MEIO",
+    "deux": "SURFER\nCURTAINS",
+    "trois": "TAPER\nFADE"
+   },
+   "sr": {
+    "titre": "DIJAMANTSKO LICE",
+    "un": "MIDDLE PART",
+    "deux": "SURFER\nCURTAINS",
+    "trois": "TAPER\nFADE"
+   },
+   "it": {
+    "titre": "VISO A DIAMANTE",
+    "un": "RIGA IN MEZZO",
+    "deux": "SURFER\nCURTAINS",
+    "trois": "TAPER\nFADE"
+   },
+   "pl": {
+    "titre": "DIAMENTOWA TWARZ",
+    "un": "MIDDLE PART",
+    "deux": "SURFER\nCURTAINS",
+    "trois": "TAPER\nFADE"
+   }
+  },
+  {
+   "image": "blanc",
+   "fond": "#E3E2E3",
+   "app": true,
+   "blocs": [
+    {
+     "id": "app",
+     "taille": 79,
+     "pas": 92,
+     "couleur": "#0F0F0F",
+     "cx": 540,
+     "largeur": 980,
+     "base": 261,
+     "ancre": "bas",
+     "min": 100,
+     "max": 290,
+     "zone": [
+      200,
+      190,
+      680,
+      60
+     ]
+    },
+    {
+     "id": "pour",
+     "taille": 39,
+     "pas": 50,
+     "couleur": "#0F0F0F",
+     "cx": 540,
+     "largeur": 960,
+     "base": 336,
+     "ancre": "haut",
+     "min": 290,
+     "max": 360,
+     "zone": [
+      200,
+      300,
+      680,
+      40
+     ]
+    }
+   ],
+   "photos": [
+    {
+     "src": "images/banque/steak-riz-brocoli-poele.jpg",
+     "cadre": [
+      190,
+      392,
+      700,
+      540
+     ],
+     "recadrage": [
+      0,
+      420,
+      756,
+      583
+     ],
+     "rayon": 28
+    }
+   ],
+   "calyra": {
+    "x": 240,
+    "y": 1000,
+    "largeur": 600,
+    "colonne": "proteines",
+    "carte": {
+     "tr": {
+      "calories": "Kalori",
+      "proteines": "Protein",
+      "lipides": "Yağ",
+      "glucides": "Karbonhidrat"
+     },
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pl": {
+      "calories": "Kalorie",
+      "proteines": "Białko",
+      "lipides": "Tłuszcze",
+      "glucides": "Węglowodany"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     }
+    }
+   },
+   "en": {
+    "app": "THE CALYRA APP",
+    "pour": "TO KNOW WHAT’S ON YOUR PLATE"
+   },
+   "tr": {
+    "app": "CALYRA UYGULAMASI",
+    "pour": "TABAĞINDA NE OLDUĞUNU BİLMEK İÇİN"
+   },
+   "hu": {
+    "app": "A CALYRA ALKALMAZÁS",
+    "pour": "HOGY TUDD, MI VAN A TÁNYÉRODON"
+   },
+   "pt-BR": {
+    "app": "O APP CALYRA",
+    "pour": "PRA SABER O QUE TEM NO SEU PRATO"
+   },
+   "sr": {
+    "app": "APLIKACIJA CALYRA",
+    "pour": "DA ZNAŠ ŠTA JE NA TVOM TANJIRU"
+   },
+   "it": {
+    "app": "L’APP CALYRA",
+    "pour": "PER SAPERE COSA C’È NEL TUO PIATTO"
+   },
+   "pl": {
+    "app": "APLIKACJA CALYRA",
+    "pour": "ŻEBY WIEDZIEĆ, CO MASZ NA TALERZU"
+   }
+  },
+  {
+   "image": "images/source/7493614543600405782/6.jpg",
+   "degrade": true,
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 79,
+     "pas": 92,
+     "couleur": "#0F0F0F",
+     "cx": 542,
+     "largeur": 980,
+     "base": 261,
+     "ancre": "bas",
+     "min": 100,
+     "max": 290,
+     "zone": [
+      50,
+      190,
+      980,
+      86
+     ]
+    },
+    {
+     "id": "un",
+     "taille": 39,
+     "pas": 56,
+     "couleur": "#0F0F0F",
+     "cx": 540,
+     "largeur": 305,
+     "base": 770,
+     "ancre": "bas",
+     "min": 700,
+     "max": 785,
+     "zone": [
+      384,
+      728,
+      312,
+      52
+     ]
+    },
+    {
+     "id": "deux",
+     "taille": 39,
+     "pas": 56,
+     "couleur": "#0F0F0F",
+     "cx": 242,
+     "largeur": 205,
+     "base": 861,
+     "ancre": "haut",
+     "min": 800,
+     "max": 952,
+     "zone": [
+      139,
+      820,
+      214,
+      108
+     ]
+    },
+    {
+     "id": "trois",
+     "taille": 39,
+     "pas": 56,
+     "couleur": "#0F0F0F",
+     "cx": 837,
+     "largeur": 235,
+     "base": 889,
+     "ancre": "haut",
+     "min": 830,
+     "max": 982,
+     "zone": [
+      747,
+      848,
+      186,
+      110
+     ]
+    }
+   ],
+   "en": {
+    "titre": "SQUARE FACE SHAPE",
+    "un": "FRENCH CROP",
+    "deux": "SLICK\nBACK",
+    "trois": "FLUFFY\nHAIR"
+   },
+   "tr": {
+    "titre": "KARE YÜZ ŞEKLİ",
+    "un": "FRENCH CROP",
+    "deux": "GERİYE\nTARANMIŞ",
+    "trois": "KABARIK\nSAÇ"
+   },
+   "hu": {
+    "titre": "SZÖGLETES ARCFORMA",
+    "un": "FRENCH CROP",
+    "deux": "HÁTRA-\nFÉSÜLT",
+    "trois": "DÚS\nHAJ"
+   },
+   "pt-BR": {
+    "titre": "ROSTO QUADRADO",
+    "un": "FRENCH CROP",
+    "deux": "PENTEADO\nPRA TRÁS",
+    "trois": "CABELO\nVOLUMOSO"
+   },
+   "sr": {
+    "titre": "KVADRATNO LICE",
+    "un": "FRENCH CROP",
+    "deux": "ZALIZANA\nKOSA",
+    "trois": "BUJNA\nKOSA"
+   },
+   "it": {
+    "titre": "VISO QUADRATO",
+    "un": "FRENCH CROP",
+    "deux": "TIRATI\nINDIETRO",
+    "trois": "CAPELLI\nVAPOROSI"
+   },
+   "pl": {
+    "titre": "KWADRATOWA TWARZ",
+    "un": "FRENCH CROP",
+    "deux": "ZACZESANE\nDO TYŁU",
+    "trois": "PUSZYSTE\nWŁOSY"
+   }
+  },
+  {
+   "image": "images/source/7493614543600405782/7.jpg",
+   "degrade": true,
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 79,
+     "pas": 92,
+     "couleur": "#0F0F0F",
+     "cx": 542,
+     "largeur": 980,
+     "base": 261,
+     "ancre": "bas",
+     "min": 100,
+     "max": 290,
+     "zone": [
+      50,
+      190,
+      980,
+      86
+     ]
+    },
+    {
+     "id": "un",
+     "taille": 39,
+     "pas": 56,
+     "couleur": "#0F0F0F",
+     "cx": 540,
+     "largeur": 305,
+     "base": 770,
+     "ancre": "bas",
+     "min": 700,
+     "max": 785,
+     "zone": [
+      384,
+      728,
+      312,
+      52
+     ]
+    },
+    {
+     "id": "deux",
+     "taille": 39,
+     "pas": 56,
+     "couleur": "#0F0F0F",
+     "cx": 242,
+     "largeur": 205,
+     "base": 861,
+     "ancre": "haut",
+     "min": 800,
+     "max": 952,
+     "zone": [
+      139,
+      820,
+      214,
+      108
+     ]
+    },
+    {
+     "id": "trois",
+     "taille": 39,
+     "pas": 56,
+     "couleur": "#0F0F0F",
+     "cx": 837,
+     "largeur": 235,
+     "base": 889,
+     "ancre": "haut",
+     "min": 830,
+     "max": 982,
+     "zone": [
+      747,
+      848,
+      186,
+      110
+     ]
+    }
+   ],
+   "en": {
+    "titre": "OVAL FACE SHAPE",
+    "un": "MESSY FRINGE",
+    "deux": "TEXTURED\nQUIFF",
+    "trois": "MIDDLE\nPART"
+   },
+   "tr": {
+    "titre": "OVAL YÜZ ŞEKLİ",
+    "un": "DAĞINIK KAKÜL",
+    "deux": "TEXTURED\nQUIFF",
+    "trois": "ORTADAN\nAYRIK"
+   },
+   "hu": {
+    "titre": "OVÁLIS ARCFORMA",
+    "un": "KÓCOS FRUFRU",
+    "deux": "TEXTURED\nQUIFF",
+    "trois": "KÖZÉP-\nVÁLASZ"
+   },
+   "pt-BR": {
+    "titre": "ROSTO OVAL",
+    "un": "MESSY FRINGE",
+    "deux": "TEXTURED\nQUIFF",
+    "trois": "RISCA\nNO MEIO"
+   },
+   "sr": {
+    "titre": "OVALNO LICE",
+    "un": "RAŠČUPANE ŠIŠKE",
+    "deux": "TEXTURED\nQUIFF",
+    "trois": "RAZDELJAK\nNA SREDINI"
+   },
+   "it": {
+    "titre": "VISO OVALE",
+    "un": "MESSY FRINGE",
+    "deux": "TEXTURED\nQUIFF",
+    "trois": "RIGA\nIN MEZZO"
+   },
+   "pl": {
+    "titre": "OWALNA TWARZ",
+    "un": "MESSY FRINGE",
+    "deux": "TEXTURED\nQUIFF",
+    "trois": "PRZEDZIAŁEK\nNA ŚRODKU"
+   }
+  }
+ ]
+}

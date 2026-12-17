@@ -1,0 +1,305 @@
+{
+ "post_id": "7715183600538275080",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 140,
+      "y": 120,
+      "l": 232,
+      "h": 232,
+      "source": "sources/os_00bde499.jpg"
+     },
+     {
+      "t": "image",
+      "x": 419,
+      "y": 120,
+      "l": 232,
+      "h": 232,
+      "source": "sources/os_33bc5688.jpg"
+     },
+     {
+      "t": "image",
+      "x": 707,
+      "y": 120,
+      "l": 232,
+      "h": 232,
+      "source": "sources/os_11aafc4a.jpg"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 415,
+      "l": 960,
+      "taille": 62,
+      "texte": "10/10 måder at blive vildt god til fysik",
+      "align": "centre",
+      "interligne": 1.18
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 600,
+      "l": 960,
+      "taille": 28,
+      "texte": "(gem den her)",
+      "align": "centre"
+     },
+     {
+      "t": "image",
+      "x": 258,
+      "y": 722,
+      "l": 562,
+      "h": 628,
+      "source": "sources/os_598805a2.jpg"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Understand concepts",
+      "before formulas"
+     ],
+     "texte": "Forstå begreberne før formlerne"
+    },
+    "T2": {
+     "en": [
+      "Let's use the formula for",
+      "force (f = ma) as an",
+      "example.  Don't just",
+      "memorize what mass and",
+      "acceleration mean. Say a",
+      "paper pellet and an SUV",
+      "both hit you at 30 mph.",
+      "One gives you a bruise; the",
+      "other gives you a very",
+      "expensive hospital visit,",
+      "because the SUV has",
+      "vastly more mass, so it"
+     ],
+     "texte": "Tag formlen for kraft (f = ma). Lær ikke bare, hvad masse og acceleration betyder. En papirkugle og en SUV rammer dig begge i 50 km/t. Den ene giver et blåt mærke, den anden en tur på hospitalet, fordi SUV'en har [[langt mere masse]] og derfor rammer dig med langt mere kraft."
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_2b3d4c4b.jpg",
+      "boite": [
+       0,
+       0,
+       2048,
+       2048
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Learn to derive equations"
+     ],
+     "texte": "Lær at udlede ligninger"
+    },
+    "T2": {
+     "en": [
+      "Formulas aren't random",
+      "letters. Find out where",
+      "they come from and how",
+      "they connect to other",
+      "principles. Once you can",
+      "derive an equation, you",
+      "don't need to memorise it.",
+      "A cool and easy way to",
+      "start is with the",
+      "dimensional analysis table."
+     ],
+     "texte": "Formler er ikke tilfældige bogstaver. Find ud af, hvor de kommer fra, og hvordan de hænger sammen med andre principper. Når du kan udlede en ligning, [[behøver du ikke huske den udenad.]] En nem måde at starte på er tabellen over dimensionsanalyse."
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_380e8f85.jpg",
+      "boite": [
+       0,
+       0,
+       2656,
+       1600
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 180,
+      "l": 960,
+      "taille": 62,
+      "texte": "Lær historien bag",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 380,
+      "l": 520,
+      "taille": 29,
+      "texte": "Fysik bliver lettere, når du ved, hvor den kommer fra: hvem opdagede hvad, og hvorfor det ændrede alt."
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 640,
+      "l": 520,
+      "taille": 29,
+      "texte": "Jeg lærer én ting om dagen på 5 min i [[Sophia-appen]]: historie, videnskab, filosofi. I dag: hvorfor renæssancen begyndte i Italien."
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 900,
+      "l": 520,
+      "taille": 29,
+      "texte": "Det er ikke en lærebog, det er baggrunden, der får resten til at sidde fast."
+     },
+     {
+      "t": "image",
+      "x": 630,
+      "y": 420,
+      "l": 370,
+      "h": 710,
+      "source": "assets/sophia/en/lecon.jpg"
+     },
+     {
+      "t": "image",
+      "x": 640,
+      "y": 1160,
+      "l": 350,
+      "h": 140,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Experiment whenever",
+      "you can"
+     ],
+     "texte": "Lav forsøg, når du kan"
+    },
+    "T2": {
+     "en": [
+      "Build a simple circuit, drop different things off a table,",
+      "play with magnets and annoy whoever you live with.",
+      "Watching a principle happen in front of you makes it a",
+      "whole lot easier to understand than reading about it.",
+      "My first one was applying the method Eratosthenes",
+      "used to calculate Earth's circumference. It didn't work"
+     ],
+     "texte": "Byg et simpelt kredsløb, tab ting fra bordet, leg med magneter og irriter dem, du bor med. At se et princip ske foran dig er [[meget lettere at forstå]] end at læse om det. Mit første var Eratosthenes' metode til at måle Jordens omkreds. Det gik galt, men jeg husker stadig, hvordan han gjorde."
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_20924fa6.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Keep an error log"
+     ],
+     "texte": "Før en fejllog"
+    },
+    "T2": {
+     "en": [
+      "Every time you get a question wrong, write down what",
+      "went wrong and why. Was it the concept, a maths",
+      "mistake or a bad assumption? Review the list regularly"
+     ],
+     "texte": "Hver gang du svarer forkert, så skriv ned, hvad der gik galt og hvorfor: begrebet, en regnefejl eller en forkert antagelse? Gå listen igennem jævnligt, og du [[laver ikke den samme fejl to gange.]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_04454a82.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  },
+  "7": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Draw what's happening"
+     ],
+     "texte": "Tegn, hvad der sker"
+    },
+    "T2": {
+     "en": [
+      "Sketch the forces, draw the",
+      "diagram, plot the graph and",
+      "picture how things move.",
+      "It's much easier to see",
+      "what's going on than to",
+      "stare at equations and",
+      "hope."
+     ],
+     "texte": "Skitsér kræfterne, tegn diagrammet, lav grafen og forestil dig, hvordan tingene bevæger sig. Det er [[meget lettere]] at se, hvad der sker, end at stirre på ligninger og håbe."
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_7ee43c19.jpg",
+      "boite": [
+       0,
+       0,
+       1888,
+       2208
+      ]
+     }
+    }
+   }
+  }
+ }
+}

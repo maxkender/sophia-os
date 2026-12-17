@@ -8,7 +8,7 @@ import { type CandidatSource, deciderCandidatSource, versCandidat, vuesCourtes }
 import { supabase } from "@/lib/supabase/client";
 
 import type { FicheStyle } from "./ficheStyle";
-import type { EtapeManuelle, Section } from "./moodboard";
+import { type EtapeManuelle, type Section, SECTIONS, TITRE_PODZ_A_CREER } from "./moodboard";
 
 export interface Proposition extends CandidatSource {
   /** Quand l'agent l'a déposée. */
@@ -130,13 +130,49 @@ export interface FiltrePropositions {
   sujetId?: string;
 }
 
-/** La clé de label d'une proposition : l'id de son label, ou « concepts » pour un concept nouveau. */
-export const cleLabelDe = (p: Proposition): string => (p.sorte === "label" && p.labelId ? p.labelId : CLE_CONCEPTS);
+/**
+ * 17/12 (Max, 1120) : une carte « Label podz à créer (Calyra) » n'est pas un concept nouveau : c'est un compte au
+ * format podz (texte au design spécial, pas retapable dans TikTok), rangé sous son application. Rend la section de
+ * cette application (« calyra »), ou `null` pour une autre carte.
+ */
+export function sectionPodzDe(p: Pick<Proposition, "sorte" | "labelId" | "concept">): Section | null {
+  if (p.sorte === "label" && p.labelId) return null;
+  const m = /^Label podz à créer \((.+)\)$/i.exec((p.concept ?? "").trim());
+  if (!m) return null;
+  const nom = m[1]!.trim().toLowerCase();
+  return SECTIONS.find((s) => s.applicationId && (s.cle === nom || s.libelle.toLowerCase() === nom))?.cle ?? nom;
+}
+
+/** La clé du groupe « Label podz à créer » d'une application. */
+export const clePodzACreer = (section: Section): string => `${PREFIXE_CLE_PODZ}${section}`;
+const PREFIXE_CLE_PODZ = "podz_a_creer:";
+/** La section d'une clé « Label podz à créer », ou `null` pour un label ou les concepts. */
+export const sectionDeClePodz = (cle: string): Section | null => (cle.startsWith(PREFIXE_CLE_PODZ) ? cle.slice(PREFIXE_CLE_PODZ.length) : null);
+/** « Label podz à créer (Calyra) ». */
+export const nomPodzACreer = (section: Section): string =>
+  `${TITRE_PODZ_A_CREER} (${SECTIONS.find((s) => s.cle === section)?.libelle ?? section})`;
+
+/**
+ * La clé de label d'une proposition : l'id de son label, « podz_a_creer:<app> » pour une carte « Label podz à créer »
+ * (17/12), ou « concepts » pour un concept nouveau.
+ */
+export const cleLabelDe = (p: Proposition): string => {
+  if (p.sorte === "label" && p.labelId) return p.labelId;
+  const podz = sectionPodzDe(p);
+  return podz ? clePodzACreer(podz) : CLE_CONCEPTS;
+};
+
+/** Le nom d'une clé de label : « Concepts nouveaux », « Label podz à créer (Calyra) », ou celui du label. */
+const nomDeCle = (cle: string, labelNom: string | null | undefined, sinon: string): string => {
+  if (cle === CLE_CONCEPTS) return "Concepts nouveaux";
+  const podz = sectionDeClePodz(cle);
+  return podz ? nomPodzACreer(podz) : labelNom ?? sinon;
+};
 
 /** Les propositions que les filtres laissent voir (statut, recherche, app du label proposé, label, recherche d'origine). */
 export function filtrerPropositions(tous: Proposition[], filtre: FiltrePropositions, sectionDe: (labelId: string) => Section): Proposition[] {
   const q = filtre.recherche.trim().toLowerCase().replace(/^@/, "");
-  const sectionDeLa = (p: Proposition): Section | "sans" => (p.sorte === "label" && p.labelId ? sectionDe(p.labelId) : "sans");
+  const sectionDeLa = (p: Proposition): Section | "sans" => (p.sorte === "label" && p.labelId ? sectionDe(p.labelId) : sectionPodzDe(p) ?? "sans");
   return tous.filter((p) =>
     (filtre.sujetId
       ? p.sujetId === filtre.sujetId
@@ -146,23 +182,26 @@ export function filtrerPropositions(tous: Proposition[], filtre: FiltrePropositi
     && (!q || p.handle.includes(q) || (p.labelNom ?? "").toLowerCase().includes(q) || (p.concept ?? "").toLowerCase().includes(q)));
 }
 
+/** Les labels d'abord, puis les « Label podz à créer » des applications, les concepts nouveaux à la fin. */
+const rangCle = (cle: string): number => (cle === CLE_CONCEPTS ? 2 : sectionDeClePodz(cle) ? 1 : 0);
+
 /**
  * 14/12 (Max) : les labels qu'on peut choisir dans l'onglet, avec leur nombre de cartes, par ordre alphabétique ; les
- * concepts nouveaux à la fin. Un label choisi reste dans la liste même quand il n'a plus de carte.
+ * « Label podz à créer » de chaque application ensuite (17/12), les concepts nouveaux à la fin. Un label choisi reste
+ * dans la liste même quand il n'a plus de carte.
  */
 export function labelsDesPropositions(ps: readonly Proposition[], choisis: readonly string[] = []): { cle: string; nom: string; n: number }[] {
   const m = new Map<string, { cle: string; nom: string; n: number }>();
   for (const p of ps) {
     const cle = cleLabelDe(p);
-    const x = m.get(cle) ?? { cle, nom: cle === CLE_CONCEPTS ? "Concepts nouveaux" : p.labelNom ?? "Label", n: 0 };
+    const x = m.get(cle) ?? { cle, nom: nomDeCle(cle, p.labelNom, "Label"), n: 0 };
     x.n += 1;
     m.set(cle, x);
   }
   for (const choisi of choisis) {
-    if (choisi && !m.has(choisi)) m.set(choisi, { cle: choisi, nom: choisi === CLE_CONCEPTS ? "Concepts nouveaux" : "Label choisi", n: 0 });
+    if (choisi && !m.has(choisi)) m.set(choisi, { cle: choisi, nom: nomDeCle(choisi, null, "Label choisi"), n: 0 });
   }
-  return [...m.values()].sort((a, b) =>
-    (a.cle === CLE_CONCEPTS ? 1 : 0) - (b.cle === CLE_CONCEPTS ? 1 : 0) || a.nom.localeCompare(b.nom, "fr", { sensitivity: "base" }));
+  return [...m.values()].sort((a, b) => rangCle(a.cle) - rangCle(b.cle) || a.nom.localeCompare(b.nom, "fr", { sensitivity: "base" }));
 }
 
 /** 14/12 : les cartes d'une recherche déjà décidées (validées ou refusées), qui ne sont plus dans l'onglet. */
@@ -213,6 +252,14 @@ export function parSujet(propositions: Proposition[]): { sujets: { id: string; s
 }
 
 /**
+ * 17/12 (Max) : « mets toutes les nouvelles trouvailles dans un carré tout en haut qui s'appelle Recherche spéciale ».
+ * Une recherche spéciale : un sujet demandé exprès (run ADHD + éloquence, sujet écrit à la main), pas un des sujets
+ * automatiques du matin « Sources pour le label … ».
+ */
+export const estRechercheSpeciale = (p: Pick<Proposition, "sujetId" | "sujetNom">): boolean =>
+  !!p.sujetId && !!p.sujetNom?.trim() && !/^\s*sources pour le label\b/i.test(p.sujetNom);
+
+/**
  * 11/12 (Max) : « comment avoir une meilleure vision sur le tri ». On décide par label (« de quoi a besoin History ? »),
  * pas par jour de dépôt : les propositions se rangent aussi par label, le label le plus en manque d'abord, avec ce
  * dont il a besoin à côté de ses cartes.
@@ -231,8 +278,28 @@ export interface BesoinLabel {
    * lui au dernier tirage ; absente : pas encore lue.
    */
   fileTest?: FileTestLabel | null;
-  /** 16/12 : un label qui ne fait que du podz (`labels_100_podz`) : on n'y importe rien. */
+  /** 16/12 : un label qui ne fait que du podz (`labels_100_podz`) : « Importer » y ajoute un compte modèle au podz. */
   centPodz?: boolean;
+  /**
+   * 17/12 (Max) : la réserve du podz d'un label 100 % podz (`podz_reserve_modeles`, 1118) ; `null` : pas lue (pas
+   * d'accès, ou le podz n'a pas de ligne) ; absente : pas encore lue.
+   */
+  reservePodz?: ReservePodz | null;
+}
+
+/**
+ * 17/12 (Max) : « ça dépend du nombre de remakes à faire ». La réserve du podz d'un label 100 % podz : les posts
+ * prouvés de ses modèles qu'il n'a pas encore refaits, et son rythme de remakes réel.
+ */
+export interface ReservePodz {
+  /** Le slug du podz (`remakes_kai`) et son nom (« Remakes @kai.maxed (Calyra) »). */
+  pod: string;
+  podNom: string | null;
+  actif: boolean;
+  /** Posts prouvés de ses comptes modèles, pas encore refaits (`podz_posts_prouves.restants`). */
+  restants: number;
+  /** Remakes livrés par jour : sur 7 jours, ou depuis sa première livraison s'il est plus jeune. */
+  parJour: number;
 }
 
 /** 16/12 (Max) : la file de test des imports d'un label, telle que la compte `bleo_imports_manquants()`. */
@@ -285,8 +352,8 @@ export function manquesDuLabel(b: BesoinLabel | null | undefined): string[] {
  *    testé à temps ;
  *  - pas urgent : ses sources remplissent déjà 70 % de ses places de test, ou ses imports récents attendent 5 jours ;
  *  - à importer : le reste (ses places de test partent ailleurs).
- * Un label 100 % podz n'importe rien ; un label sur lequel aucun compte ne publie, ou sans place de test, n'en a pas
- * besoin pour l'instant.
+ * Un label 100 % podz suit la réserve de son podz (`conseilPodz`, 17/12) ; un label sur lequel aucun compte ne publie,
+ * ou sans place de test, n'en a pas besoin pour l'instant.
  */
 export type VerdictImport = "importer" | "pas_urgent" | "pas_besoin";
 
@@ -303,12 +370,18 @@ export const CHARGE_PLEINE = 1;
 export const CHARGE_PAS_URGENTE = 0.7;
 /** Jours de tests en attente au-delà desquels un import de plus n'a plus sa chance. */
 export const FILE_LONGUE_JOURS = 14;
+/**
+ * 17/12 : un label 100 % podz. Sous 7 jours de remakes restants, un nouveau modèle sert (« À importer ») ; de 7 à 14
+ * jours, pas urgent ; au-delà, pas besoin.
+ */
+export const PODZ_A_SEC_JOURS = 7;
+export const PODZ_RESERVE_JOURS = 14;
 
 const pluriel = (n: number, mot: string) => `${mot}${n > 1 ? "s" : ""}`;
 
 export function conseilImport(b: BesoinLabel | null | undefined): ConseilImport | null {
   if (!b) return null;
-  if (b.centPodz) return { verdict: "pas_besoin", titre: "Pas d'import", raison: "Label 100 % podz : un compte n'y sert que de modèle au podz, rien ne s'importe." };
+  if (b.centPodz) return conseilPodz(b.reservePodz);
   if (b.demandeJour <= 0) return { verdict: "pas_besoin", titre: "Pas besoin pour l'instant", raison: "Aucun compte ne publie sur ce label : un import n'y servirait à personne." };
   const f = b.fileTest;
   if (f === undefined) return null;
@@ -353,6 +426,40 @@ export function conseilImport(b: BesoinLabel | null | undefined): ConseilImport 
 }
 
 /**
+ * 17/12 (Max) : « mais ça dépend du nombre de remakes à faire, non ? ». Sur un label 100 % podz, « Importer » n'importe
+ * rien : le compte devient un modèle du podz, qui refait ses posts qui ont marché. Un modèle de plus ne sert que si le
+ * podz arrive au bout des posts prouvés qu'il lui reste à refaire : jours restants = posts prouvés pas encore refaits ÷
+ * remakes livrés par jour.
+ *  - à importer : moins de 7 jours, ou plus aucun post prouvé à refaire ;
+ *  - pas urgent : de 7 à 14 jours ;
+ *  - pas besoin : 14 jours ou plus, podz en pause, ou podz qui n'a rien refait en 7 jours (un modèle de plus n'y
+ *    changerait rien).
+ */
+export function conseilPodz(r: ReservePodz | null | undefined): ConseilImport | null {
+  if (r === undefined) return null;
+  const ajout = "Importer = ajouter ce compte à ses modèles.";
+  if (r === null) {
+    return { verdict: "pas_besoin", titre: "Modèle du podz", raison: `Label 100 % podz : rien ne s'importe, « Importer » ajoute le compte aux modèles du podz. Sa réserve de posts à refaire n'a pas pu être lue.` };
+  }
+  const podz = `Le podz « ${r.podNom ?? r.pod} »`;
+  if (!r.actif) {
+    return { verdict: "pas_besoin", titre: "Pas besoin (podz en pause)", raison: `${podz} est en pause : un nouveau modèle n'y serait pas refait.` };
+  }
+  const posts = `${r.restants} ${pluriel(r.restants, "post")} ${r.restants > 1 ? "prouvés" : "prouvé"} à refaire`;
+  if (r.restants <= 0) {
+    return { verdict: "importer", titre: "À importer", raison: `${podz} n'a plus aucun post prouvé à refaire. ${ajout}` };
+  }
+  if (r.parJour <= 0) {
+    return { verdict: "pas_besoin", titre: "Pas besoin d'importer", raison: `${podz} n'a rien refait ces 7 derniers jours et a encore ${posts} : un modèle de plus n'y changerait rien.` };
+  }
+  const jours = r.restants / r.parJour;
+  const reste = `${podz} a encore ${posts}, soit ~${nombreFr(jours, jours < 10 ? 1 : 0)} j au rythme de ${nombreFr(r.parJour, 1)} remake${r.parJour >= 2 ? "s" : ""} par jour (7 derniers jours).`;
+  if (jours < PODZ_A_SEC_JOURS) return { verdict: "importer", titre: "À importer", raison: `${reste} ${ajout}` };
+  if (jours < PODZ_RESERVE_JOURS) return { verdict: "pas_urgent", titre: "Pas urgent", raison: `${reste} Seulement un très bon modèle.` };
+  return { verdict: "pas_besoin", titre: "Pas besoin d'importer", raison: reste };
+}
+
+/**
  * 16/12 (Max) : « Labels en manque » coche les labels où importer sert (conseil « À importer ») ; tant que la file de
  * test n'est pas lue, ceux à réserve basse ou à peu de sources.
  */
@@ -382,9 +489,11 @@ export function filesTestParLabel(r: {
 }
 
 export interface GroupeLabel {
-  /** L'id du label, ou « concepts » pour les concepts nouveaux (sans label). */
+  /** L'id du label, « podz_a_creer:<app> » (17/12), ou « concepts » pour les concepts nouveaux (sans label). */
   cle: string;
   labelId: string | null;
+  /** 17/12 : la section de l'application d'un groupe « Label podz à créer » ; `null` sinon. */
+  podz: Section | null;
   nom: string;
   besoin: BesoinLabel | null;
   priorite: number;
@@ -395,7 +504,8 @@ export const CLE_CONCEPTS = "concepts";
 
 /**
  * Les propositions rangées par label : le plus en manque d'abord (à besoin égal, celui qui a le plus de cartes), et
- * dans un label la meilleure carte d'abord, puis la plus récente. Les concepts nouveaux ferment la liste.
+ * dans un label la meilleure carte d'abord, puis la plus récente. Les « Label podz à créer » de chaque application
+ * suivent (17/12), les concepts nouveaux ferment la liste.
  */
 export function rangerParLabel(
   tous: Proposition[],
@@ -406,11 +516,11 @@ export function rangerParLabel(
   const parLabel = new Map<string, GroupeLabel>();
   for (const p of filtrerPropositions(tous, filtre, sectionDe)) {
     const labelId = p.sorte === "label" && p.labelId ? p.labelId : null;
-    const cle = labelId ?? CLE_CONCEPTS;
+    const cle = cleLabelDe(p);
     let g = parLabel.get(cle);
     if (!g) {
       const besoin = labelId ? besoins.get(labelId) ?? null : null;
-      g = { cle, labelId, nom: labelId ? p.labelNom ?? "Label" : "Concepts nouveaux", besoin, priorite: labelId ? prioriteDuLabel(besoin) : -1, propositions: [] };
+      g = { cle, labelId, podz: sectionDeClePodz(cle), nom: nomDeCle(cle, p.labelNom, "Label"), besoin, priorite: labelId ? prioriteDuLabel(besoin) : -1, propositions: [] };
       parLabel.set(cle, g);
     }
     g.propositions.push(p);
@@ -419,7 +529,7 @@ export function rangerParLabel(
     g.propositions.sort((a, b) => b.score - a.score || b.creeLe.localeCompare(a.creeLe) || a.handle.localeCompare(b.handle));
   }
   return [...parLabel.values()].sort((a, b) =>
-    (a.labelId ? 0 : 1) - (b.labelId ? 0 : 1)
+    rangCle(a.cle) - rangCle(b.cle)
     || b.priorite - a.priorite
     || b.propositions.length - a.propositions.length
     || a.nom.localeCompare(b.nom));

@@ -43,6 +43,16 @@ def mesurer(chemin):
             xs = np.where(sombre[s:y].any(0))[0]
             lignes.append((s, y, int(xs.min()), int(xs.max())))
             dedans = False
+    # Une photo aux bords clairs (salle, ring blanc) trompe les colonnes du
+    # bord : le bandeau s'arrête aussi à la première ligne, sous son texte,
+    # dont moins de la moitié des pixels sont de son fond.
+    if lignes:
+        part = (np.abs(a - fond).sum(2) < 30).mean(1)
+        y = lignes[-1][1]
+        while y < bas and part[y] > 0.5:
+            y += 1
+        bas = min(bas, y)
+        lignes = [l for l in lignes if l[0] < bas]
     hexa = "#%02X%02X%02X" % tuple(int(v) for v in fond)
     return hexa, bas, lignes
 
@@ -82,3 +92,19 @@ def blocs(chemin, specs, cx=720, marge_largeur=24):
         out.append(b)
         precedent = (id_, bases[-1])
     return fond, bas, out
+
+
+def equilibre(texte, police, taille, larg):
+    """Coupe en deux lignes de largeurs proches chaque phrase trop large pour `larg` à `taille`
+    (comme elle : « Learn how to speak so you / can learn how to think. »), jamais un mot seul."""
+    out = []
+    for p in texte.split("\n"):
+        mots = p.split(" ")
+        if largeur(police, p, taille) <= larg or len(mots) < 4:
+            out.append(p)
+            continue
+        # Coupe de préférence après une ponctuation (« Clear words. / Clear mind. »).
+        cout = lambda i: max(largeur(police, " ".join(mots[:i]), taille), largeur(police, " ".join(mots[i:]), taille)) * (0.8 if mots[i - 1][-1] in ".,;:" else 1)  # noqa: E731
+        meilleur = min(range(2, len(mots) - 1), key=cout)
+        out += [" ".join(mots[:meilleur]), " ".join(mots[meilleur:])]
+    return "\n".join(out)

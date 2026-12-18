@@ -78,6 +78,13 @@ def masque_de(s):
     # sous la nôtre).
     for x, y, l, h in e.get("garder", []):
         large[y : y + h, x : x + l] = cv2.dilate(lettres, np.ones((5, 5), np.uint8))[y : y + h, x : x + l]
+    # `proteger_violet` : [[x, y, l, h]] : là, rien à moins de 5 px de son personnage violet n'est
+    # retiré (le trait noir de sa tête, juste sous son texte, reste le sien).
+    for x, y, l, h in e.get("proteger_violet", []):
+        part = img[y : y + h, x : x + l].astype(np.int32)
+        violet = ((part[..., 2] > 90) & (part[..., 0] > 140) & (part[..., 1] < 90)).astype(np.uint8)
+        pres = cv2.dilate(violet, np.ones((11, 11), np.uint8)) > 0
+        large[y : y + h, x : x + l][pres] = 0
     return img, large
 
 

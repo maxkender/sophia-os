@@ -1,0 +1,298 @@
+{
+ "post_id": "7711978905749540148",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 230,
+      "l": 968,
+      "taille": 46,
+      "texte": "alle sagen, in deiner Stadt gibt's so viel zu tun. [[nenn 3 Dinge, die du letzten Monat gemacht hast.]]",
+      "interligne": 1.2
+     },
+     {
+      "t": "image",
+      "x": 56,
+      "y": 472,
+      "l": 815,
+      "h": 699,
+      "source": "sources/7711978905749540148_1.jpg",
+      "boite": [
+       56,
+       472,
+       815,
+       699
+      ]
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 230,
+      "l": 968,
+      "taille": 46,
+      "texte": "„Brunch, Kneipe, Geburtstag“ [[zählt nicht.]]",
+      "interligne": 1.2
+     },
+     {
+      "t": "image",
+      "x": 56,
+      "y": 406,
+      "l": 815,
+      "h": 609,
+      "source": "sources/7711978905749540148_2.jpg",
+      "boite": [
+       56,
+       406,
+       815,
+       609
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 230,
+      "l": 968,
+      "taille": 46,
+      "texte": "wir leben in einer der besten Städte der Welt",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 356,
+      "l": 968,
+      "taille": 29,
+      "texte": "und [[nutzen 1 % davon.]]",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 56,
+      "y": 471,
+      "l": 815,
+      "h": 609,
+      "source": "sources/7711978905749540148_3.jpg",
+      "boite": [
+       56,
+       471,
+       815,
+       609
+      ]
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 230,
+      "l": 968,
+      "taille": 46,
+      "texte": "es ist nicht so, dass es nichts zu tun gibt.",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 356,
+      "l": 968,
+      "taille": 29,
+      "texte": "es gibt [[zu viel,]] also machen wir nichts.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 56,
+      "y": 427,
+      "l": 815,
+      "h": 609,
+      "source": "sources/7711978905749540148_4.jpg",
+      "boite": [
+       56,
+       405,
+       815,
+       609
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 230,
+      "l": 968,
+      "taille": 46,
+      "texte": "also gehen wir zurück an die [[gleichen 4 Orte.]]",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 356,
+      "l": 968,
+      "taille": 29,
+      "texte": "weil's einfach ist.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 56,
+      "y": 471,
+      "l": 815,
+      "h": 609,
+      "source": "sources/7711978905749540148_5.jpg",
+      "boite": [
+       56,
+       471,
+       815,
+       609
+      ]
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 230,
+      "l": 968,
+      "taille": 46,
+      "texte": "stell dir vor, dir würde einfach jemand sagen,",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 356,
+      "l": 968,
+      "taille": 29,
+      "texte": "[[wohin du diese Woche gehst.]]",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 56,
+      "y": 427,
+      "l": 815,
+      "h": 609,
+      "source": "sources/7711978905749540148_6.jpg",
+      "boite": [
+       56,
+       405,
+       815,
+       609
+      ]
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 230,
+      "l": 968,
+      "taille": 46,
+      "texte": "schick das dem Freund, der [[wirklich mitkommen]] würde.",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 356,
+      "l": 968,
+      "taille": 29,
+      "texte": "und damit ihr dort immer Gesprächsstoff habt: 5 Minuten am Tag in [[der Sophia-App.]] heute: wie der Urknall ablief",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 56,
+      "y": 462,
+      "l": 450,
+      "h": 560,
+      "source": "sources/7711978905749540148_7.jpg",
+      "boite": [
+       176,
+       471,
+       470,
+       609
+      ]
+     },
+     {
+      "t": "image",
+      "x": 526,
+      "y": 462,
+      "l": 440,
+      "h": 530,
+      "source": "assets/sophia/de/lecon.jpg",
+      "boite": [
+       0,
+       150,
+       924,
+       1113
+      ]
+     },
+     {
+      "t": "image",
+      "x": 56,
+      "y": 1042,
+      "l": 336,
+      "h": 136,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  }
+ }
+}

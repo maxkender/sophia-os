@@ -1,0 +1,392 @@
+{
+ "post_id": "7704247443000560916",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 230,
+      "l": 956,
+      "taille": 46,
+      "texte": "10/10 habitudes pour devenir indécemment magnétique",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 356,
+      "l": 956,
+      "taille": 29,
+      "texte": "(version niche)",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 62,
+      "y": 427,
+      "l": 805,
+      "h": 779,
+      "source": "sources/7704247443000560916_1.jpg",
+      "boite": [
+       62,
+       404,
+       805,
+       779
+      ]
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 230,
+      "l": 956,
+      "taille": 46,
+      "texte": "1. cuisine un super dîner",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 301,
+      "l": 956,
+      "taille": 29,
+      "texte": "apprends un plat que tu peux faire pour 6",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 62,
+      "y": 400,
+      "l": 805,
+      "h": 689,
+      "source": "sources/7704247443000560916_2.jpg",
+      "boite": [
+       62,
+       400,
+       805,
+       689
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 230,
+      "l": 956,
+      "taille": 46,
+      "texte": "2. raconte bien une histoire",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 301,
+      "l": 956,
+      "taille": 29,
+      "texte": "commence au moment où tout a dérapé",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 62,
+      "y": 400,
+      "l": 805,
+      "h": 689,
+      "source": "sources/7704247443000560916_3.jpg",
+      "boite": [
+       62,
+       400,
+       805,
+       689
+      ]
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 230,
+      "l": 956,
+      "taille": 46,
+      "texte": "3. retiens les prénoms",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 301,
+      "l": 956,
+      "taille": 29,
+      "texte": "répète-le direct : « enchanté, sam »",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 62,
+      "y": 453,
+      "l": 805,
+      "h": 689,
+      "source": "sources/7704247443000560916_4.jpg",
+      "boite": [
+       62,
+       453,
+       805,
+       689
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 230,
+      "l": 956,
+      "taille": 46,
+      "texte": "4. joue un morceau",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 301,
+      "l": 956,
+      "taille": 29,
+      "texte": "un seul, sur n'importe quoi, du début à la fin",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 62,
+      "y": 453,
+      "l": 805,
+      "h": 689,
+      "source": "sources/7704247443000560916_5.jpg",
+      "boite": [
+       62,
+       453,
+       805,
+       689
+      ]
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 230,
+      "l": 956,
+      "taille": 46,
+      "texte": "5. connais les bons endroits",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 301,
+      "l": 956,
+      "taille": 29,
+      "texte": "garde une liste d'endroits où emmener les gens",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 62,
+      "y": 400,
+      "l": 805,
+      "h": 689,
+      "source": "sources/7704247443000560916_6.jpg",
+      "boite": [
+       62,
+       400,
+       805,
+       689
+      ]
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 230,
+      "l": 956,
+      "taille": 46,
+      "texte": "6. organise une soirée",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 301,
+      "l": 956,
+      "taille": 29,
+      "texte": "invite 4 personnes. des cartes et des chips suffisent",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 62,
+      "y": 453,
+      "l": 805,
+      "h": 689,
+      "source": "sources/7704247443000560916_7.jpg",
+      "boite": [
+       62,
+       453,
+       805,
+       689
+      ]
+     }
+    ]
+   }
+  },
+  "8": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 230,
+      "l": 956,
+      "taille": 46,
+      "texte": "7. parle à tout le monde",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 301,
+      "l": 956,
+      "taille": 29,
+      "texte": "demande : « comment t'as atterri ici ? »",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 62,
+      "y": 400,
+      "l": 805,
+      "h": 689,
+      "source": "sources/7704247443000560916_8.jpg",
+      "boite": [
+       62,
+       400,
+       805,
+       689
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 1113,
+      "l": 956,
+      "taille": 29,
+      "texte": "enregistre ça. envoie-le à qui en apprendrait un avec toi"
+     }
+    ]
+   }
+  },
+  "9": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 90,
+      "l": 960,
+      "taille": 54,
+      "texte": "une chose nouvelle par jour.",
+      "align": "centre"
+     },
+     {
+      "t": "image",
+      "x": 290,
+      "y": 260,
+      "l": 500,
+      "h": 603,
+      "source": "assets/sophia/fr/lecon.jpg",
+      "boite": [
+       0,
+       120,
+       739,
+       890
+      ]
+     },
+     {
+      "t": "image",
+      "x": 330,
+      "y": 900,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     },
+     {
+      "t": "texte",
+      "x": 90,
+      "y": 1100,
+      "l": 900,
+      "taille": 32,
+      "texte": "5 min sur [[l'appli Sophia.]] aujourd'hui : pourquoi camus imagine sisyphe heureux",
+      "align": "centre"
+     }
+    ]
+   }
+  }
+ }
+}

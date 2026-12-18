@@ -241,3 +241,7 @@ Ce qui marche chez lui : titres « 10/10 … (neuroscience backed / niche editio
 - @studybuddy893 (nouveau compte modèle, 1er remake le 17/12) : pages blanches, titre + phrase soulignée + une gravure ancienne par slide, pas de slide d'appli. Tout en schéma, gravures gardées ; Sophia posée sur la slide la plus proche du sujet (« ils posent une bonne question »). Modèle `posts/remakes-17-12.schema.py`.
 - @detourdares en 2160 × 2880 : la géométrie échoue (textes vus comme des images) ; tout en schéma dans ces coordonnées (titre 92, sous-titre 64).
 - Rattrapage d'un post à slides schéma (physique @thaddeus.octo) : `posts/7715183600538275080.langues.py` copie l'anglais et remplace les textes, capture de, it à part.
+
+### Notes de routine (18/12)
+- Langues du label au 18/12 : fr, en, es, de, it, tr, hr, el, fi, da, lt, lv (pl, sk, pt-BR ne sont plus dans la liste de `npm run boite`).
+- Posts @detourdares / @trydetour en 1080 × 1440 : gabarit générique `page()` de `posts/remakes-18-12.schema.py` (titre, sous-titres, photo d'origine recadrée sous le texte) ; la boîte de la photo se trouve avec `photobox` (lignes à plus de 600 pixels non blancs). Les lieux de Melbourne sont rendus génériques (« ta ville », « le quartier chinois », « la jetée »).

@@ -1,0 +1,539 @@
+{
+ "id": "bm-045",
+ "source": {
+  "url": "https://www.tiktok.com/@evofaceprime/photo/7707536114994892052",
+  "vues": 82100,
+  "publie_le": "2026-11-13",
+  "accroche": "“Why is he so respected?”"
+ },
+ "titre": {
+  "en": "respect tierlist for optimal health",
+  "de": "respekt tierlist für deine gesundheit",
+  "tr": "sağlık için saygı tier listesi",
+  "it": "tierlist rispetto per la salute",
+  "hu": "tisztelet tierlist az egészségért",
+  "sr": "tierlista poštovanja za zdravlje",
+  "ro": "tierlist respect pentru sănătate"
+ },
+ "legendes": {
+  "en": "why is he so respected? 🤝 #selfimprovement #discipline #confidence #mindset #gym",
+  "de": "warum wird er so respektiert? 🤝 #selbstverbesserung #disziplin #selbstbewusstsein #mindset #gym",
+  "tr": "neden bu kadar saygı görüyor? 🤝 #kişiselgelişim #disiplin #özgüven #mindset #spor",
+  "it": "perché è così rispettato? 🤝 #crescitapersonale #disciplina #autostima #mindset #palestra",
+  "hu": "miért tisztelik ennyire? 🤝 #önfejlesztés #fegyelem #önbizalom #mindset #edzés",
+  "sr": "zašto ga toliko poštuju? 🤝 #samorazvoj #disciplina #samopouzdanje #mindset #teretana",
+  "ro": "de ce e atât de respectat? 🤝 #dezvoltarepersonala #disciplina #incredere #mindset #sala"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "notes": "Remake du 18/12 du post prouvé de @evofaceprime 7707536114994892052 (82,1 k vues, 13/11, « “Why is he so respected?” »), 2e de la boîte. Son collage d'habitudes (parler moins, poser des limites, écouter, s'entraîner, assumer, tenir parole) est refait au gabarit exact de @thebiomechanic, en tier list F→S d'habitudes sourcées. Écrit dans les 7 langues du label (`npm run livrer` l'exige). Sources : F téléphone sur la table — Przybylski & Weinstein, J Soc Pers Relat 2013 ; D fausse modestie — Sezer, Gino & Norton, J Pers Soc Psychol 2018 ; C se mettre en avant — Scopelliti, Loewenstein & Vosgerau, Psychol Sci 2015 ; B assumer ses erreurs — Lee, Peterson & Tiedens, Pers Soc Psychol Bull 2004 (entreprises qui s'attribuent leurs échecs, cours plus haut l'année suivante) ; A questions de relance — Huang et al., J Pers Soc Psychol 2017 (plus de questions, plus de sympathie, y compris en speed dating) ; A Calyra protéines pour l'entraînement — Morton et al., Br J Sports Med 2018 (49 études, jusqu'à ~1,6 g/kg/j), chiffres estimés par l'app ; S s'entraîner — Sell, Lukaszewski & Townsley, Proc R Soc B 2017 (la force perçue explique ~70 % de l'attrait jugé).",
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/stress.jpg",
+   "en": {
+    "lignes": [
+     "Respect Tierlist",
+     "For *Optimal* Health"
+    ],
+    "note": "(Science based)"
+   },
+   "de": {
+    "lignes": [
+     "Respekt Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Saygı Tierlist",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
+   },
+   "it": {
+    "lignes": [
+     "Tierlist Rispetto",
+     "Salute *Ottimale*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "Tisztelet Tierlist",
+     "*Optimális* Egészség"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "Tierlista Poštovanja",
+     "*Optimalno* Zdravlje"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Respect",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/rs-telephone.jpg",
+   "cadrage": {
+    "y": 0.0
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Phone On The Table",
+    "paragraphes": [
+     "In a study, just having a phone on the table during a talk made strangers feel less close and trust each other less.",
+     "Put it away and people notice."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Handy Auf Dem Tisch",
+    "paragraphes": [
+     "In einer Studie fühlten sich Fremde allein durch ein Handy auf dem Tisch während eines Gesprächs weniger verbunden und vertrauten einander weniger.",
+     "Leg es weg, und die Leute merken es."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Masada Telefon",
+    "paragraphes": [
+     "Bir çalışmada konuşma sırasında masada sadece bir telefon durması bile yabancıların birbirine daha az yakın hissetmesine ve daha az güvenmesine yol açtı.",
+     "Kaldır, insanlar fark eder."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Telefono sul Tavolo",
+    "paragraphes": [
+     "In uno studio, bastava un telefono sul tavolo durante una conversazione perché due sconosciuti si sentissero meno vicini e si fidassero meno.",
+     "Mettilo via e la gente se ne accorge."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Telefon az Asztalon",
+    "paragraphes": [
+     "Egy vizsgálatban már az is elég volt, hogy beszélgetés közben telefon legyen az asztalon, és az idegenek kevésbé érezték közel egymást, kevésbé bíztak egymásban.",
+     "Tedd el, és az emberek észreveszik."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Telefon na Stolu",
+    "paragraphes": [
+     "U jednoj studiji, sam telefon na stolu tokom razgovora učinio je da se stranci osećaju manje bliski i manje veruju jedni drugima.",
+     "Skloni ga i ljudi će primetiti."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Telefonul pe Masă",
+    "paragraphes": [
+     "Într-un studiu, simpla prezență a unui telefon pe masă în timpul unei discuții i-a făcut pe străini să se simtă mai puțin apropiați și să aibă mai puțină încredere unul în altul.",
+     "Pune-l deoparte și oamenii observă."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/rs-selfie.jpg",
+   "cadrage": {
+    "y": 0.3
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Humblebragging",
+    "paragraphes": [
+     "In Harvard studies, people liked humblebraggers less than people who simply bragged, because they came across as fake.",
+     "If you're proud of something, just say it."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Tiefstapelndes Prahlen",
+    "paragraphes": [
+     "In Harvard-Studien mochte man Leute, die mit falscher Bescheidenheit prahlten, weniger als offene Angeber, weil sie unecht wirkten.",
+     "Wenn du auf etwas stolz bist, sag es einfach."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Alçakgönüllü Övünme",
+    "paragraphes": [
+     "Harvard çalışmalarında alçakgönüllü görünerek övünenler, açıkça övünenlerden daha az sevildi çünkü samimiyetsiz göründüler.",
+     "Bir şeyle gurur duyuyorsan, düzce söyle."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Falsa Modestia",
+    "paragraphes": [
+     "In studi di Harvard, chi si vantava fingendo modestia piaceva meno di chi si vantava apertamente, perché sembrava falso.",
+     "Se sei fiero di qualcosa, dillo e basta."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Álszerény Dicsekvés",
+    "paragraphes": [
+     "Harvardi vizsgálatokban az álszerényen dicsekvőket kevésbé kedvelték, mint a nyíltan dicsekvőket, mert hiteltelennek tűntek.",
+     "Ha büszke vagy valamire, egyszerűen mondd ki."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Lažna Skromnost",
+    "paragraphes": [
+     "U studijama sa Harvarda, ljudi koji su se hvalili uz lažnu skromnost bili su manje omiljeni od onih koji su se otvoreno hvalili, jer su delovali neiskreno.",
+     "Ako si ponosan na nešto, samo to reci."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Falsa Modestie",
+    "paragraphes": [
+     "În studii de la Harvard, cei care se lăudau cu falsă modestie au plăcut mai puțin decât cei care se lăudau deschis, pentru că păreau nesinceri.",
+     "Dacă ești mândru de ceva, spune-o pur și simplu."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/rs-photo.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Talking About Your Wins",
+    "paragraphes": [
+     "Studies show people who promote themselves overestimate how happy others are for them, and come across as less likable.",
+     "Let your results speak; share them when asked."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Über Eigene Erfolge Reden",
+    "paragraphes": [
+     "Studien zeigen: Wer sich selbst anpreist, überschätzt, wie sehr sich andere für ihn freuen, und wirkt weniger sympathisch.",
+     "Lass deine Ergebnisse sprechen; teile sie, wenn man fragt."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Başarılarını Anlatmak",
+    "paragraphes": [
+     "Araştırmalar, kendini öne çıkaranların başkalarının onlar adına ne kadar sevindiğini abarttığını ve daha az sevimli göründüğünü gösteriyor.",
+     "Bırak sonuçların konuşsun; sorulunca paylaş."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Parlare dei Propri Successi",
+    "paragraphes": [
+     "Gli studi mostrano che chi si mette in mostra sopravvaluta quanto gli altri siano felici per lui, e risulta meno simpatico.",
+     "Lascia parlare i risultati; raccontali quando te lo chiedono."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "A Sikereidről Beszélni",
+    "paragraphes": [
+     "Vizsgálatok szerint aki magát reklámozza, túlbecsüli, mennyire örülnek neki mások, és kevésbé tűnik szimpatikusnak.",
+     "Hagyd, hogy az eredményeid beszéljenek; mondd el, ha kérdeznek."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Pričanje o Svojim Uspesima",
+    "paragraphes": [
+     "Studije pokazuju da ljudi koji se hvale precenjuju koliko se drugi raduju zbog njih i deluju manje simpatično.",
+     "Pusti rezultate da govore; podeli ih kad te pitaju."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Vorbitul Despre Succesele Tale",
+    "paragraphes": [
+     "Studiile arată că cei care se laudă supraestimează cât de bucuroși sunt alții pentru ei și par mai puțin simpatici.",
+     "Lasă rezultatele să vorbească; povestește-le când ești întrebat."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/rs-bureau.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Owning Your Mistakes",
+    "paragraphes": [
+     "Companies that blamed bad years on their own choices, not on bad luck, had higher share prices the next year than those that made excuses.",
+     "Saying \"that was on me\" builds trust."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Fehler Zugeben",
+    "paragraphes": [
+     "Firmen, die schlechte Jahre auf eigene Entscheidungen statt auf Pech schoben, hatten im Jahr darauf höhere Aktienkurse als jene mit Ausreden.",
+     "\"Das war mein Fehler\" schafft Vertrauen."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Yanlışlarını Üstlenmek",
+    "paragraphes": [
+     "Kötü yılları şanssızlığa değil kendi kararlarına bağlayan şirketlerin hisseleri, bahane uyduranlara göre ertesi yıl daha yüksekti.",
+     "\"Benim yanlışımdı\" demek güven kazandırır."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Ammettere i Propri Errori",
+    "paragraphes": [
+     "Le aziende che attribuivano gli anni negativi alle proprie scelte, non alla sfortuna, l'anno dopo avevano quotazioni più alte di quelle che cercavano scuse.",
+     "Dire \"è stata colpa mia\" crea fiducia."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Vállalni a Hibáidat",
+    "paragraphes": [
+     "Azoknak a cégeknek, amelyek a rossz éveket a saját döntéseiknek tulajdonították, nem a balszerencsének, a következő évben magasabb volt az árfolyamuk, mint a kifogásokat keresőknek.",
+     "Az, hogy \"ez az én hibám volt\", bizalmat épít."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Priznavanje Grešaka",
+    "paragraphes": [
+     "Kompanije koje su loše godine pripisivale svojim odlukama, a ne lošoj sreći, sledeće godine su imale više cene akcija od onih koje su tražile izgovore.",
+     "Reći \"to je bila moja greška\" gradi poverenje."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Să-ți Asumi Greșelile",
+    "paragraphes": [
+     "Companiile care au pus anii proști pe seama propriilor decizii, nu a ghinionului, au avut anul următor acțiuni mai scumpe decât cele care și-au căutat scuze.",
+     "Să spui \"a fost vina mea\" construiește încredere."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/rs-amis.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "A",
+    "nom": "Asking Follow-Up Questions",
+    "paragraphes": [
+     "In Harvard studies, people who asked more questions, especially follow-up ones, were liked more, even on speed dates.",
+     "Listen, then ask one more question."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Nachfragen Stellen",
+    "paragraphes": [
+     "In Harvard-Studien wurden Menschen, die mehr Fragen stellten, vor allem Nachfragen, mehr gemocht, sogar beim Speed-Dating.",
+     "Hör zu, dann stell noch eine Frage."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Takip Soruları Sormak",
+    "paragraphes": [
+     "Harvard çalışmalarında daha çok soru soranlar, özellikle takip soruları, daha çok sevildi; hızlı flört buluşmalarında bile.",
+     "Dinle, sonra bir soru daha sor."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Fare Domande di Approfondimento",
+    "paragraphes": [
+     "In studi di Harvard, chi faceva più domande, soprattutto di approfondimento, piaceva di più, anche negli speed date.",
+     "Ascolta, poi fai un'altra domanda."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Visszakérdezni",
+    "paragraphes": [
+     "Harvardi vizsgálatokban azokat, akik több kérdést tettek fel, főleg visszakérdezéseket, jobban kedvelték, még a gyorsrandikon is.",
+     "Figyelj, aztán kérdezz még egyet."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Postavljanje Dodatnih Pitanja",
+    "paragraphes": [
+     "U studijama sa Harvarda, ljudi koji su postavljali više pitanja, posebno dodatnih, bili su omiljeniji, čak i na brzim sastancima.",
+     "Slušaj, pa postavi još jedno pitanje."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Întrebări de Aprofundare",
+    "paragraphes": [
+     "În studii de la Harvard, cei care puneau mai multe întrebări, mai ales de aprofundare, plăceau mai mult, chiar și la speed dating.",
+     "Ascultă, apoi mai pune o întrebare."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/rs-repas.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "format": "carre",
+   "en": {
+    "tier": "A",
+    "nom": "Protein To Fuel Training",
+    "paragraphes": [
+     "In a review of 49 studies, people who ate more protein while lifting gained more strength and muscle, up to about 1.6 g per kg a day.",
+     "I snap my meals with the Calyra app: it estimates around 40 g of protein for steak and potatoes, so I know my training is fed."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Eiweiß Fürs Training",
+    "paragraphes": [
+     "In einer Auswertung von 49 Studien gewannen Menschen, die beim Krafttraining mehr Eiweiß aßen, mehr Kraft und Muskeln, bis etwa 1,6 g pro kg am Tag.",
+     "Ich fotografiere meine Mahlzeiten mit der Calyra-App: Sie schätzt etwa 40 g Eiweiß für Steak mit Kartoffeln, so weiß ich, dass mein Training versorgt ist."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Antrenman İçin Protein",
+    "paragraphes": [
+     "49 çalışmayı inceleyen bir derlemede ağırlık çalışırken daha fazla protein yiyenler, günde kilo başına yaklaşık 1,6 g'a kadar daha çok güç ve kas kazandı.",
+     "Öğünlerimi Calyra uygulamasıyla fotoğraflarım: biftek ve patates için yaklaşık 40 g protein tahmin eder, böylece antrenmanımın beslendiğini bilirim."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Proteine per l'Allenamento",
+    "paragraphes": [
+     "In una revisione di 49 studi, chi mangiava più proteine mentre si allenava con i pesi ha guadagnato più forza e muscoli, fino a circa 1,6 g per kg al giorno.",
+     "Fotografo i miei pasti con l'app Calyra: stima circa 40 g di proteine per bistecca e patate, così so che il mio allenamento è nutrito."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Fehérje az Edzéshez",
+    "paragraphes": [
+     "49 vizsgálat áttekintése szerint akik súlyzós edzés mellett több fehérjét ettek, több erőt és izmot szereztek, napi kb. 1,6 g/testsúlykilogrammig.",
+     "Az étkezéseimet a Calyra alkalmazással fotózom le: a steakre és a krumplira kb. 40 g fehérjét becsül, így tudom, hogy az edzésem megkapja, ami kell."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Proteini za Trening",
+    "paragraphes": [
+     "U pregledu 49 studija, ljudi koji su uz tegove jeli više proteina dobili su više snage i mišića, do oko 1,6 g po kg dnevno.",
+     "Slikam obroke aplikacijom Calyra: za biftek i krompir proceni oko 40 g proteina, pa znam da je moj trening nahranjen."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Proteine Pentru Antrenament",
+    "paragraphes": [
+     "Într-o analiză a 49 de studii, cei care au mâncat mai multe proteine în timp ce făceau sală au câștigat mai multă forță și mușchi, până la circa 1,6 g pe kg pe zi.",
+     "Îmi fotografiez mesele cu aplicația Calyra: estimează cam 40 g de proteine pentru friptură cu cartofi, așa știu că antrenamentul meu are combustibil."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/rs-muscu.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "S",
+    "nom": "Training Your Body",
+    "paragraphes": [
+     "In a study, how strong a man's body looked explained about 70 % of how attractive women rated him.",
+     "Lift, and carry yourself like it."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Krafttraining",
+    "paragraphes": [
+     "In einer Studie erklärte, wie stark ein Männerkörper wirkte, etwa 70 % davon, wie attraktiv Frauen ihn fanden.",
+     "Trainier, und tritt auch so auf."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Vücudunu Çalıştırmak",
+    "paragraphes": [
+     "Bir çalışmada bir erkeğin vücudunun ne kadar güçlü göründüğü, kadınların onu ne kadar çekici bulduğunun yaklaşık %70'ini açıkladı.",
+     "Ağırlık çalış ve öyle dur."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Allenare il Corpo",
+    "paragraphes": [
+     "In uno studio, quanto sembrava forte il corpo di un uomo spiegava circa il 70 % di quanto le donne lo trovassero attraente.",
+     "Allenati, e comportati di conseguenza."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Edzeni a Tested",
+    "paragraphes": [
+     "Egy vizsgálatban az, hogy egy férfi teste mennyire tűnt erősnek, nagyjából 70 %-ban megmagyarázta, mennyire találták vonzónak a nők.",
+     "Edzz, és tartsd is magad úgy."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Treniranje Tela",
+    "paragraphes": [
+     "U jednoj studiji, koliko je muško telo izgledalo snažno objasnilo je oko 70 % toga koliko su ga žene smatrale privlačnim.",
+     "Treniraj i drži se tako."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Să-ți Antrenezi Corpul",
+    "paragraphes": [
+     "Într-un studiu, cât de puternic arăta corpul unui bărbat explica aproximativ 70 % din cât de atrăgător îl găseau femeile.",
+     "Antrenează-te și poartă-te pe măsură."
+    ]
+   }
+  }
+ ],
+ "banque": {
+  "images/banque/rs-telephone.jpg": "1edc657b-fa47-4323-b04c-73d180c13174",
+  "images/banque/rs-selfie.jpg": "12090370-097c-466d-b889-984f43920e1f",
+  "images/banque/rs-photo.jpg": "b86b6eaa-0bda-4ebe-a4ea-7f185fc12d09",
+  "images/banque/rs-bureau.jpg": "19169225-f1d8-4e4b-8937-2c046d883584",
+  "images/banque/rs-amis.jpg": "440ccdbb-1a3a-4d6f-b803-f0bfe4133f12",
+  "images/banque/rs-repas.jpg": "644716bb-4674-4798-8aba-e7720a7cfe50",
+  "images/banque/rs-muscu.jpg": "4134053b-df78-49d6-9b87-c4f9f859c426"
+ }
+}

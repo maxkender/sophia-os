@@ -1,0 +1,830 @@
+{
+  "id": "mv-005",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@myvocab/photo/7713239300430712095",
+    "vues": 107300,
+    "publie_le": "2026-11-28",
+    "accroche": "smarter ways to say what you really mean."
+  },
+  "titre": {
+    "en": "smarter ways to say what you really mean.",
+    "tr": "Gerçekten demek istediğini söylemenin daha akıllıca yolları.",
+    "hu": "Okosabb módok arra, hogy kimondd, amit valójában gondolsz.",
+    "pt-BR": "Jeitos mais inteligentes de dizer o que você realmente quer dizer.",
+    "sr": "Pametniji načini da kažeš ono što zaista misliš.",
+    "it": "Modi più intelligenti per dire ciò che intendi davvero.",
+    "pl": "Mądrzejsze sposoby, by powiedzieć to, co naprawdę masz na myśli."
+  },
+  "legendes": {
+    "en": "smarter ways to say what you really mean. #vocabulary #advancedwords #englishwords #learnenglish",
+    "tr": "Gerçekten demek istediğini söylemenin daha akıllıca yolları. #vocabulary #advancedwords #englishwords #learnenglish",
+    "hu": "Okosabb módok arra, hogy kimondd, amit valójában gondolsz. #vocabulary #advancedwords #englishwords #learnenglish",
+    "pt-BR": "Jeitos mais inteligentes de dizer o que você realmente quer dizer. #vocabulary #advancedwords #englishwords #learnenglish",
+    "sr": "Pametniji načini da kažeš ono što zaista misliš. #vocabulary #advancedwords #englishwords #learnenglish",
+    "it": "Modi più intelligenti per dire ciò che intendi davvero. #vocabulary #advancedwords #englishwords #learnenglish",
+    "pl": "Mądrzejsze sposoby, by powiedzieć to, co naprawdę masz na myśli. #vocabulary #advancedwords #englishwords #learnenglish"
+  },
+  "musique": {
+    "titre": "Solitary Reflections",
+    "url": "https://www.tiktok.com/music/solitary-reflections-7603331320467605513"
+  },
+  "notes": "Remake de son 106 k (« Words that make you sound instantly SMARTER », format « Instead of saying… », carte lavande, gabarit « lavande » d'atelier/cli-dire.ts). En anglais, ses slides 1 à 4 telles quelles ; ailleurs, un mot soutenu DE la langue par carte. Sa slide 5 (pub « Expand your vocabulary with MyVocab! Link in bio. ») devient LA slide Bovary : son texte exact sans « Link in bio. », une capture de Bovary (03_word-detail) dans son premier téléphone, le widget de Bovary (05_widget) dans le second, sa carte App Store refaite.",
+  "images": {
+    "images/source/7713239300430712095/1.jpg": {
+      "source": "@myvocab",
+      "url": "https://www.tiktok.com/@myvocab/photo/7713239300430712095",
+      "slide": 1
+    },
+    "images/source/7713239300430712095/2.jpg": {
+      "source": "@myvocab",
+      "url": "https://www.tiktok.com/@myvocab/photo/7713239300430712095",
+      "slide": 2
+    },
+    "images/source/7713239300430712095/3.jpg": {
+      "source": "@myvocab",
+      "url": "https://www.tiktok.com/@myvocab/photo/7713239300430712095",
+      "slide": 3
+    },
+    "images/source/7713239300430712095/4.jpg": {
+      "source": "@myvocab",
+      "url": "https://www.tiktok.com/@myvocab/photo/7713239300430712095",
+      "slide": 4
+    },
+    "images/source/7713239300430712095/5.jpg": {
+      "source": "@myvocab",
+      "url": "https://www.tiktok.com/@myvocab/photo/7713239300430712095",
+      "slide": 5
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7713239300430712095/1.jpg",
+      "garder": [
+        "en"
+      ],
+      "blocs": [
+        {
+          "id": "lignes",
+          "police": "couverture",
+          "taille": 77,
+          "pas": 116,
+          "couleur": "#050505",
+          "cx": 540,
+          "largeur": 900,
+          "base": 660,
+          "ancre": "bas",
+          "min": 300,
+          "max": 700,
+          "zone": [
+            100,
+            470,
+            880,
+            225
+          ]
+        },
+        {
+          "id": "mot",
+          "police": "couvertureMot",
+          "taille": 111,
+          "pas": 110,
+          "couleur": "#8ea2d2",
+          "cx": 541,
+          "largeur": 960,
+          "base": 859,
+          "min": 720,
+          "max": 900,
+          "zone": [
+            150,
+            768,
+            780,
+            104
+          ]
+        }
+      ],
+      "en": {
+        "lignes": "Words that make\nyou sound instantly",
+        "mot": "SMARTER"
+      },
+      "tr": {
+        "lignes": "Seni anında\ndaha zeki gösteren",
+        "mot": "KELİMELER"
+      },
+      "hu": {
+        "lignes": "Szavak, amelyekkel\nazonnal úgy hangzol,\nmint egy",
+        "mot": "ZSENI"
+      },
+      "pt-BR": {
+        "lignes": "Palavras que te fazem\nparecer na hora",
+        "mot": "INTELIGENTE"
+      },
+      "sr": {
+        "lignes": "Reči zbog kojih\nodmah zvučiš",
+        "mot": "PAMETNIJE"
+      },
+      "it": {
+        "lignes": "Parole che ti fanno\nsembrare subito più",
+        "mot": "INTELLIGENTE"
+      },
+      "pl": {
+        "lignes": "Słowa, dzięki którym\nod razu brzmisz",
+        "mot": "MĄDRZEJ"
+      }
+    },
+    {
+      "image": "images/source/7713239300430712095/2.jpg",
+      "garder": [
+        "en"
+      ],
+      "effacer": [
+        [
+          40,
+          170,
+          1000,
+          1000
+        ]
+      ],
+      "cartes": [
+        {
+          "x": 86,
+          "l": 908,
+          "rayon": 22,
+          "couleur": "#fffefa",
+          "haut": 396,
+          "bas": {
+            "bloc": "banale",
+            "ecart": 81
+          }
+        },
+        {
+          "x": 87,
+          "l": 906,
+          "rayon": 22,
+          "couleur": "#aab8dd",
+          "haut": {
+            "bloc": "banale",
+            "ecart": 123
+          },
+          "bas": {
+            "bloc": "prononciation",
+            "ecart": 34
+          }
+        }
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "police": "fraunces",
+          "taille": 80.5,
+          "pas": 92,
+          "couleur": "#060504",
+          "x": 87,
+          "largeur": 900,
+          "base": 275,
+          "min": 160,
+          "max": 345
+        },
+        {
+          "id": "banale",
+          "police": "banale",
+          "taille": 54,
+          "pas": 65,
+          "espacement": -0.02,
+          "couleur": "#232723",
+          "x": 125,
+          "largeur": 830,
+          "base": 513,
+          "min": 420,
+          "max": 650
+        },
+        {
+          "id": "essai",
+          "police": "essai",
+          "taille": 20,
+          "pas": 24,
+          "espacement": 0.06,
+          "couleur": "#104a3a",
+          "x": 127,
+          "largeur": 830,
+          "suit": "banale",
+          "ecart": 188,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "soutenue",
+          "police": "soutenue",
+          "taille": 58.2,
+          "pas": 84,
+          "espacement": -0.02,
+          "couleur": "#030403",
+          "x": 126,
+          "largeur": 830,
+          "suit": "essai",
+          "ecart": 99,
+          "remonte": 18,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "prononciation",
+          "police": "prononciation",
+          "taille": 27.4,
+          "pas": 34,
+          "espacement": 0.03,
+          "couleur": "#2b3245",
+          "x": 127,
+          "largeur": 830,
+          "suit": "soutenue",
+          "ecart": 86,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "definition",
+          "police": "banale",
+          "taille": 37,
+          "pas": 45,
+          "espacement": -0.02,
+          "couleur": "#030100",
+          "x": 90,
+          "largeur": 790,
+          "suit": "prononciation",
+          "ecart": 159,
+          "base": 0,
+          "min": 900,
+          "max": 1290
+        }
+      ],
+      "en": {
+        "titre": "Instead of saying...",
+        "banale": "“You’re mixing things up.”",
+        "essai": "TRY THIS",
+        "soutenue": "“You’re conflating two issues.”",
+        "prononciation": "kun-FLAYT",
+        "definition": "To mistakenly treat two different things as the same."
+      },
+      "tr": {
+        "titre": "Bunu söylemek yerine...",
+        "banale": "“Her şeyi birbirine karıştırıyorsun.”",
+        "essai": "ŞUNU DENE",
+        "soutenue": "“İki ayrı meseleyi özdeşleştiriyorsun.”",
+        "prononciation": "öz-deş-leş-ti-Rİ-yor-sun",
+        "definition": "Farklı iki şeyi yanlışlıkla aynıymış gibi görmek."
+      },
+      "hu": {
+        "titre": "Ne azt mondd...",
+        "banale": "„Összekevered a dolgokat.”",
+        "essai": "MONDD INKÁBB",
+        "soutenue": "„Két kérdést mosol össze.”",
+        "prononciation": "MO-sol",
+        "definition": "Két különböző dolgot tévesen egynek tekint."
+      },
+      "pt-BR": {
+        "titre": "Em vez de dizer...",
+        "banale": "“Você está misturando as coisas.”",
+        "essai": "TENTE ISTO",
+        "soutenue": "“Você está confundindo duas questões.”",
+        "prononciation": "con-fun-DIN-do",
+        "definition": "Tratar por engano duas coisas diferentes como iguais."
+      },
+      "sr": {
+        "titre": "Umesto da kažeš...",
+        "banale": "„Mešaš stvari.“",
+        "essai": "PROBAJ OVO",
+        "soutenue": "„Poistovećuješ dva pitanja.“",
+        "prononciation": "po-is-to-VE-ću-ješ",
+        "definition": "Pogrešno smatra dve različite stvari istim."
+      },
+      "it": {
+        "titre": "Invece di dire...",
+        "banale": "«Stai facendo confusione.»",
+        "essai": "PROVA QUESTO",
+        "soutenue": "«Stai confondendo due questioni.»",
+        "prononciation": "con-fon-DEN-do",
+        "definition": "Trattare per errore due cose diverse come se fossero uguali."
+      },
+      "pl": {
+        "titre": "Zamiast mówić...",
+        "banale": "„Mieszasz wszystko ze sobą.”",
+        "essai": "SPRÓBUJ TEGO",
+        "soutenue": "„Utożsamiasz dwie różne kwestie.”",
+        "prononciation": "u-to-ŻSA-miasz",
+        "definition": "Błędnie traktować dwie różne rzeczy jak jedną."
+      }
+    },
+    {
+      "image": "images/source/7713239300430712095/3.jpg",
+      "garder": [
+        "en"
+      ],
+      "effacer": [
+        [
+          40,
+          170,
+          1000,
+          1000
+        ]
+      ],
+      "cartes": [
+        {
+          "x": 86,
+          "l": 908,
+          "rayon": 22,
+          "couleur": "#fffefa",
+          "haut": 396,
+          "bas": {
+            "bloc": "banale",
+            "ecart": 81
+          }
+        },
+        {
+          "x": 87,
+          "l": 906,
+          "rayon": 22,
+          "couleur": "#aab8dd",
+          "haut": {
+            "bloc": "banale",
+            "ecart": 123
+          },
+          "bas": {
+            "bloc": "prononciation",
+            "ecart": 34
+          }
+        }
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "police": "fraunces",
+          "taille": 80.5,
+          "pas": 92,
+          "couleur": "#060504",
+          "x": 87,
+          "largeur": 900,
+          "base": 275,
+          "min": 160,
+          "max": 345
+        },
+        {
+          "id": "banale",
+          "police": "banale",
+          "taille": 54,
+          "pas": 65,
+          "espacement": -0.02,
+          "couleur": "#232723",
+          "x": 125,
+          "largeur": 830,
+          "base": 513,
+          "min": 420,
+          "max": 650
+        },
+        {
+          "id": "essai",
+          "police": "essai",
+          "taille": 20,
+          "pas": 24,
+          "espacement": 0.06,
+          "couleur": "#104a3a",
+          "x": 127,
+          "largeur": 830,
+          "suit": "banale",
+          "ecart": 188,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "soutenue",
+          "police": "soutenue",
+          "taille": 58.2,
+          "pas": 84,
+          "espacement": -0.02,
+          "couleur": "#030403",
+          "x": 126,
+          "largeur": 830,
+          "suit": "essai",
+          "ecart": 99,
+          "remonte": 18,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "prononciation",
+          "police": "prononciation",
+          "taille": 27.4,
+          "pas": 34,
+          "espacement": 0.03,
+          "couleur": "#2b3245",
+          "x": 127,
+          "largeur": 830,
+          "suit": "soutenue",
+          "ecart": 86,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "definition",
+          "police": "banale",
+          "taille": 37,
+          "pas": 45,
+          "espacement": -0.02,
+          "couleur": "#030100",
+          "x": 90,
+          "largeur": 790,
+          "suit": "prononciation",
+          "ecart": 159,
+          "base": 0,
+          "min": 900,
+          "max": 1290
+        }
+      ],
+      "en": {
+        "titre": "Instead of saying...",
+        "banale": "“You’re assuming too much.”",
+        "essai": "TRY THIS",
+        "soutenue": "“That’s presumptuous of you.”",
+        "prononciation": "prih-ZUMP-choo-us",
+        "definition": "Too confident in assuming what is appropriate or acceptable."
+      },
+      "tr": {
+        "titre": "Bunu söylemek yerine...",
+        "banale": "“Çok fazla şey varsayıyorsun.”",
+        "essai": "ŞUNU DENE",
+        "soutenue": "“Bu senin için fazla cüretkâr.”",
+        "prononciation": "cü-ret-KÂR",
+        "definition": "Neyin uygun ya da kabul edilebilir olduğunu varsaymakta aşırı emin."
+      },
+      "hu": {
+        "titre": "Ne azt mondd...",
+        "banale": "„Túl sokat feltételezel.”",
+        "essai": "MONDD INKÁBB",
+        "soutenue": "„Ez elbizakodott tőled.”",
+        "prononciation": "EL-bi-za-ko-dott",
+        "definition": "Túl magabiztosan dönti el, mi helyénvaló vagy elfogadható."
+      },
+      "pt-BR": {
+        "titre": "Em vez de dizer...",
+        "banale": "“Você está supondo demais.”",
+        "essai": "TENTE ISTO",
+        "soutenue": "“Isso é presunçoso da sua parte.”",
+        "prononciation": "pre-sun-ÇO-so",
+        "definition": "Confiante demais ao supor o que é adequado ou aceitável."
+      },
+      "sr": {
+        "titre": "Umesto da kažeš...",
+        "banale": "„Previše pretpostavljaš.“",
+        "essai": "PROBAJ OVO",
+        "soutenue": "„To je drsko od tebe.“",
+        "prononciation": "DRS-ko",
+        "definition": "Previše slobodno, bez osećaja za granice."
+      },
+      "it": {
+        "titre": "Invece di dire...",
+        "banale": "«Stai dando troppo per scontato.»",
+        "essai": "PROVA QUESTO",
+        "soutenue": "«È presuntuoso da parte tua.»",
+        "prononciation": "pre-sun-tu-O-so",
+        "definition": "Troppo sicuro nel decidere cosa sia appropriato o accettabile."
+      },
+      "pl": {
+        "titre": "Zamiast mówić...",
+        "banale": "„Za dużo zakładasz.”",
+        "essai": "SPRÓBUJ TEGO",
+        "soutenue": "„To zuchwałe z twojej strony.”",
+        "prononciation": "zu-CHWA-łe",
+        "definition": "Zbyt pewny siebie w ocenie, co jest stosowne lub dopuszczalne."
+      }
+    },
+    {
+      "image": "images/source/7713239300430712095/4.jpg",
+      "garder": [
+        "en"
+      ],
+      "effacer": [
+        [
+          40,
+          170,
+          1000,
+          1000
+        ]
+      ],
+      "cartes": [
+        {
+          "x": 86,
+          "l": 908,
+          "rayon": 22,
+          "couleur": "#fffefa",
+          "haut": 396,
+          "bas": {
+            "bloc": "banale",
+            "ecart": 81
+          }
+        },
+        {
+          "x": 87,
+          "l": 906,
+          "rayon": 22,
+          "couleur": "#aab8dd",
+          "haut": {
+            "bloc": "banale",
+            "ecart": 123
+          },
+          "bas": {
+            "bloc": "prononciation",
+            "ecart": 34
+          }
+        }
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "police": "fraunces",
+          "taille": 80.5,
+          "pas": 92,
+          "couleur": "#060504",
+          "x": 87,
+          "largeur": 900,
+          "base": 275,
+          "min": 160,
+          "max": 345
+        },
+        {
+          "id": "banale",
+          "police": "banale",
+          "taille": 54,
+          "pas": 65,
+          "espacement": -0.02,
+          "couleur": "#232723",
+          "x": 125,
+          "largeur": 830,
+          "base": 513,
+          "min": 420,
+          "max": 650
+        },
+        {
+          "id": "essai",
+          "police": "essai",
+          "taille": 20,
+          "pas": 24,
+          "espacement": 0.06,
+          "couleur": "#104a3a",
+          "x": 127,
+          "largeur": 830,
+          "suit": "banale",
+          "ecart": 188,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "soutenue",
+          "police": "soutenue",
+          "taille": 58.2,
+          "pas": 84,
+          "espacement": -0.02,
+          "couleur": "#030403",
+          "x": 126,
+          "largeur": 830,
+          "suit": "essai",
+          "ecart": 99,
+          "remonte": 18,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "prononciation",
+          "police": "prononciation",
+          "taille": 27.4,
+          "pas": 34,
+          "espacement": 0.03,
+          "couleur": "#2b3245",
+          "x": 127,
+          "largeur": 830,
+          "suit": "soutenue",
+          "ecart": 86,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "definition",
+          "police": "banale",
+          "taille": 37,
+          "pas": 45,
+          "espacement": -0.02,
+          "couleur": "#030100",
+          "x": 90,
+          "largeur": 790,
+          "suit": "prononciation",
+          "ecart": 159,
+          "base": 0,
+          "min": 900,
+          "max": 1290
+        }
+      ],
+      "en": {
+        "titre": "Instead of saying...",
+        "banale": "“It’s not worth arguing about.”",
+        "essai": "TRY THIS",
+        "soutenue": "“It’s inconsequential.”",
+        "prononciation": "in-kon-sih-KWEN-shul",
+        "definition": "Having little or no importance."
+      },
+      "tr": {
+        "titre": "Bunu söylemek yerine...",
+        "banale": "“Tartışmaya değmez.”",
+        "essai": "ŞUNU DENE",
+        "soutenue": "“Bu tamamen önemsiz.”",
+        "prononciation": "ö-nem-SİZ",
+        "definition": "Çok az önemi olan ya da hiç önemi olmayan."
+      },
+      "hu": {
+        "titre": "Ne azt mondd...",
+        "banale": "„Nem éri meg vitatkozni rajta.”",
+        "essai": "MONDD INKÁBB",
+        "soutenue": "„Ez jelentéktelen.”",
+        "prononciation": "JE-len-ték-te-len",
+        "definition": "Alig vagy egyáltalán nem fontos."
+      },
+      "pt-BR": {
+        "titre": "Em vez de dizer...",
+        "banale": "“Não vale a pena discutir.”",
+        "essai": "TENTE ISTO",
+        "soutenue": "“Isso é irrelevante.”",
+        "prononciation": "ir-re-le-VAN-te",
+        "definition": "Que tem pouca ou nenhuma importância."
+      },
+      "sr": {
+        "titre": "Umesto da kažeš...",
+        "banale": "„Ne vredi se raspravljati.“",
+        "essai": "PROBAJ OVO",
+        "soutenue": "„To je nebitno.“",
+        "prononciation": "NE-bit-no",
+        "definition": "Od malog ili nikakvog značaja."
+      },
+      "it": {
+        "titre": "Invece di dire...",
+        "banale": "«Non vale la pena discuterne.»",
+        "essai": "PROVA QUESTO",
+        "soutenue": "«È irrilevante.»",
+        "prononciation": "ir-ri-le-VAN-te",
+        "definition": "Di poca o nessuna importanza."
+      },
+      "pl": {
+        "titre": "Zamiast mówić...",
+        "banale": "„Nie warto się o to kłócić.”",
+        "essai": "SPRÓBUJ TEGO",
+        "soutenue": "„To bez znaczenia.”",
+        "prononciation": "bez zna-CZE-nia",
+        "definition": "Mający niewielkie znaczenie albo żadne."
+      }
+    },
+    {
+      "image": "images/source/7713239300430712095/5.jpg",
+      "app": true,
+      "blocs": [
+        {
+          "id": "pub",
+          "police": "fraunces",
+          "taille": 54.7,
+          "pas": 65,
+          "couleur": "#050505",
+          "cx": 540,
+          "largeur": 940,
+          "base": 186,
+          "min": 80,
+          "max": 342,
+          "zone": [
+            60,
+            100,
+            960,
+            175
+          ],
+          "lignesSiennes": 2
+        }
+      ],
+      "centrer": true,
+      "effacer": [
+        [
+          73,
+          350,
+          416,
+          889
+        ],
+        [
+          551,
+          532,
+          128,
+          130
+        ],
+        [
+          685,
+          540,
+          236,
+          76
+        ]
+      ],
+      "evite": [
+        [
+          77,
+          354,
+          408,
+          881
+        ],
+        [
+          540,
+          526,
+          385,
+          148
+        ]
+      ],
+      "capture": [
+        {
+          "ecran": "03_word-detail.jpg",
+          "cadre": [
+            77,
+            354,
+            408,
+            881
+          ],
+          "recadrage": [
+            69,
+            382,
+            506,
+            1016
+          ],
+          "rayon": 50,
+          "fond": "#FFF8F5"
+        },
+        {
+          "ecran": "05_widget.jpg",
+          "cadre": [
+            546,
+            712,
+            379,
+            770
+          ],
+          "recadrage": [
+            69,
+            382,
+            506,
+            1016
+          ],
+          "rayon": 40,
+          "fond": "#FFF8F5"
+        }
+      ],
+      "magasin": {
+        "icone": [
+          557,
+          538,
+          117,
+          117
+        ],
+        "x": 691,
+        "baseNom": 560.5,
+        "pasNom": 26,
+        "tailleNom": 20.5,
+        "largeurNom": 185,
+        "couleurNom": "#040404",
+        "lignesNom": [
+          2,
+          1
+        ],
+        "baseSous": 582.5,
+        "tailleSous": 14.2,
+        "couleurSous": "#767676",
+        "largeur": 226,
+        "basMax": 622
+      },
+      "en": {
+        "pub": "Expand your vocabulary with Bovary!"
+      },
+      "tr": {
+        "pub": "Bovary ile kelime hazineni genişlet!"
+      },
+      "hu": {
+        "pub": "Bővítsd a szókincsed a Bovaryvel!"
+      },
+      "pt-BR": {
+        "pub": "Amplie seu vocabulário com o Bovary!"
+      },
+      "sr": {
+        "pub": "Proširi svoj rečnik uz Bovary!"
+      },
+      "it": {
+        "pub": "Amplia il tuo vocabolario con Bovary!"
+      },
+      "pl": {
+        "pub": "Poszerz swoje słownictwo z Bovary!"
+      }
+    }
+  ]
+}

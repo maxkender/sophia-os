@@ -13,7 +13,8 @@
   "it": "abitudini prese dalle ragazze sempre perfette",
   "hu": "szokások, amiket a mindig tökéletes lányoktól vettem át",
   "ro": "obiceiuri preluate de la fetele mereu perfecte",
-  "el": "συνήθειες που πήρα από κορίτσια που δείχνουν πάντα τέλεια"
+  "el": "συνήθειες που πήρα από κορίτσια που δείχνουν πάντα τέλεια",
+  "pt-BR": "hábitos que peguei das meninas que estão sempre impecáveis"
  },
  "legendes": {
   "en": "save it so you don't forget <3 #wellness #healthyhabits #thatgirl #selfcare #parisiangirl",
@@ -22,7 +23,8 @@
   "it": "salvalo per non dimenticarlo <3 #wellness #healthyhabits #thatgirl #selfcare #parisiangirl",
   "hu": "mentsd el, hogy ne felejtsd el <3 #wellness #healthyhabits #thatgirl #selfcare #parisiangirl",
   "ro": "salvează ca să nu uiți <3 #wellness #healthyhabits #thatgirl #selfcare #parisiangirl",
-  "el": "κάνε save για να μην το ξεχάσεις <3 #wellness #healthyhabits #thatgirl #selfcare #parisiangirl"
+  "el": "κάνε save για να μην το ξεχάσεις <3 #wellness #healthyhabits #thatgirl #selfcare #parisiangirl",
+  "pt-BR": "salva pra não esquecer <3 #wellness #healthyhabits #thatgirl #selfcare #parisiangirl"
  },
  "musique": {
   "titre": "save a prayer",
@@ -72,6 +74,10 @@
    "el": {
     "titre": "συνήθειες που πήρα από κορίτσια που δείχνουν πάντα τέλεια",
     "note": "(που πραγματικά δουλεύουν)"
+   },
+   "pt-BR": {
+    "titre": "hábitos que peguei das meninas que estão sempre impecáveis",
+    "note": "(que funcionam de verdade)"
    }
   },
   {
@@ -139,6 +145,15 @@
      "χωρίς γυμναστήριο _μετά_"
     ],
     "chute": "πρώτα με τα πόδια, _μετά μετρό_"
+   },
+   "pt-BR": {
+    "titre": "1. elas _andam a pé pra tudo_",
+    "intro": "metrô só se for _mais de 25 minutos_",
+    "paragraphes": [
+     "os passos se somam no caminho _sem elas perceberem_",
+     "nem precisam de academia _depois disso_"
+    ],
+    "chute": "primeiro a pé, _depois o metrô_"
    }
   },
   {
@@ -206,6 +221,15 @@
      "λιγότερες κηλίδες, _ομοιόμορφη επιδερμίδα_"
     ],
     "chute": "spf, _μετά τα υπόλοιπα_"
+   },
+   "pt-BR": {
+    "titre": "2. fps, _toda manhã_",
+    "intro": "inverno, chuva, _tudo_",
+    "paragraphes": [
+     "num estudo, quem usava protetor todo dia teve _menos envelhecimento da pele_ em 4 anos",
+     "menos manchas, _tom uniforme_"
+    ],
+    "chute": "fps, _depois o resto_"
    }
   },
   {
@@ -273,6 +297,15 @@
      "και νιώθεις ξύπνια _όλη μέρα_"
     ],
     "chute": "πρώτα φως, _μετά scroll_"
+   },
+   "pt-BR": {
+    "titre": "3. luz do dia _em até 30 minutos_",
+    "intro": "uma janela, _ou a ida à padaria_",
+    "paragraphes": [
+     "a luz da manhã avisa o relógio do corpo _que é dia_",
+     "e você se sente acordada _o dia inteiro_"
+    ],
+    "chute": "primeiro a luz, _celular depois_"
    }
   },
   {
@@ -396,6 +429,23 @@
      "lipides": "Λιπαρά",
      "glucides": "Υδατάνθρακες"
     }
+   },
+   "pt-BR": {
+    "titre": "4. elas conhecem _os lugares bons_",
+    "intro": "comer fora, _sem chutar_",
+    "paragraphes": [
+     "bife, batata-doce e verdes me deixam saciada _a tarde toda_",
+     "minha dica: uma foto no app Calyra me mostra _as calorias e os macros_ do meu prato"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "o app:",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteína",
+     "lipides": "Gordura",
+     "glucides": "Carboidratos"
+    }
    }
   },
   {
@@ -463,6 +513,15 @@
      "ένα βιβλίο _αντί για οθόνη_"
     ],
     "chute": "αργή κυριακή, _εύκολη δευτέρα_"
+   },
+   "pt-BR": {
+    "titre": "5. um _banho de banheira no domingo_",
+    "intro": "velas acesas, _celular desligado_",
+    "paragraphes": [
+     "um banho morno à noite é o jeito delas _de começar a semana calma_",
+     "um livro _em vez de tela_"
+    ],
+    "chute": "domingo lento, _segunda leve_"
    }
   }
  ]

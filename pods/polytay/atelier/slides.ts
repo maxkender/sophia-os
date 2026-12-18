@@ -23,7 +23,7 @@ export const H = 1440;
 const ENCRE = "#111111";
 const ICONE_SOPHIA = "assets/sophia/icone.jpg";
 
-export type TypeSlide = "couverture" | "element" | "sophia" | "liste" | "point" | "etude" | "piste" | "fin";
+export type TypeSlide = "couverture" | "element" | "sophia" | "liste" | "point" | "etude" | "piste" | "reset" | "fin";
 export type Cadrage = { x?: number; y?: number };
 /** Une photo d'élément : `format` paysage (4:3, par défaut), carre, portrait (3:4). */
 export type Photo = { image: string; format?: "paysage" | "carre" | "portrait"; cadrage?: Cadrage };
@@ -37,7 +37,7 @@ export type Slide = {
   titre?: { cx?: number; base?: number };
   /** « liste » : la mise en page des listes de 50 de @growing.diaries (couverture à une photo,
    * slide Sophia centrée sur son logo). Absent : le style @polytay. */
-  mise?: "liste" | "point" | "piste";
+  mise?: "liste" | "point" | "piste" | "reset";
   /** Une liste : des cases rondes devant chaque point (ses listes « 50 things… instead of scrolling »). */
   cases?: boolean;
   [langue: string]: unknown;
@@ -52,6 +52,10 @@ export type TextePoint = { titre: string; sous: string; puces: string[]; chute: 
  * une phrase d'intro, la photo à gauche, deux ou trois paragraphes à droite, la source en petit.
  * `_mots_` : souligné, comme chez elle. */
 export type TexteEtude = { titre: string; intro: string; paragraphes: string[]; source: string };
+/** Un point de ses « resets » (@growing.diaries, relevé du 18/12) : « the november 1st reset · 1/6 »,
+ * « 1. start the gift list _now_ », la photo, une carte « this week » à trois cases (cochées ou non),
+ * « why: … » en bas. */
+export type TexteReset = { entete: string; titre: string; etiquette: string; cases: { t: string; fait?: boolean }[]; pourquoi: string; mot_pourquoi: string };
 export type TexteListe = { titre: string; plage: string; points: { t: string; s?: string }[] };
 export type TexteElement = { titre: string; paragraphes: string[] };
 export type TexteFin = { lignes?: [string, string] };
@@ -96,6 +100,10 @@ export function textesSlide(s: Slide, langue: string): string {
   if (s.type === "liste") {
     const t = c as TexteListe;
     return [t.titre, ...t.points.map((p) => (p.s ? `${p.t} (${p.s})` : p.t))].join(" — ");
+  }
+  if (s.type === "reset") {
+    const t = c as TexteReset;
+    return [t.entete, t.titre, t.etiquette, ...t.cases.map((x) => x.t), `${t.mot_pourquoi} ${t.pourquoi}`].join(" — ").replace(/_/g, "");
   }
   if (s.type === "piste") return [(c as TexteElement).titre, ...(c as TexteElement).paragraphes].join(" — ");
   if (s.type === "etude") {
@@ -533,6 +541,88 @@ async function couverturePiste(ctx: Ctx, s: Slide, c: TexteCouverture) {
   if (y > H - 40) throw new Error("couverture (piste) : trop bas");
 }
 
+// --- Ses « resets » (@growing.diaries, relevé du 18/12) ------------------------------
+// En haut, petit et gris, « the november 1st reset · 1/6 » ; le titre numéroté, un mot souligné ;
+// la photo à gauche, à droite une carte beige « this week » à trois cases (roses cochées, ou vides) ;
+// en bas « why: » souligné et une ou deux lignes. La couverture : titre, sous-titre gris, une photo,
+// une petite ligne grise.
+
+const RESET = { x: 51, entete: { base: 191, taille: 21 }, titre: { base: 290, taille: 46, pas: 58 }, photo: { y: 394, l: 464, h: 604 }, carte: { x: 547, l: 483, rayon: 30, fond: "#f4f2ef", etiquette: 62, taille: 22 }, case: { premiere: 160, pas: 148, r: 19, taille: 30, pasLigne: 40, largeur: 330 }, pourquoi: { base: 1068, taille: 28, pas: 40 }, rose: "#ea8fb0", clair: "#9a9a9a" } as const;
+
+async function reset(ctx: Ctx, s: Slide, c: TexteReset) {
+  const R = RESET;
+  const photos = (s.photos ?? []) as Photo[];
+  if (photos.length !== 1) throw new Error(`reset « ${c.titre} » : une photo`);
+  if (c.cases.length !== 3) throw new Error(`reset « ${c.titre} » : trois cases`);
+  ctx.textAlign = "left";
+  ctx.fillStyle = GRIS;
+  ctx.font = `${R.entete.taille}px "${POLICE.texte}"`;
+  ctx.fillText(c.entete, R.x, R.entete.base);
+  ctx.fillStyle = ENCRE;
+  ctx.font = `${R.titre.taille}px "${POLICE.texte}"`;
+  const tl = couperSouligne(ctx, c.titre, L - 2 * R.x);
+  if (tl.length > 2) throw new Error(`reset « ${c.titre} » : titre en deux lignes au plus`);
+  let decal = 0;
+  for (const [i, l] of tl.entries()) ecrireSouligne(ctx, l, R.x, R.titre.base + i * R.titre.pas, R.titre.taille);
+  decal = (tl.length - 1) * R.titre.pas;
+  const py = R.photo.y + decal;
+  remplir(ctx, await image(photos[0].image), R.x, py, R.photo.l, R.photo.h, photos[0].cadrage);
+  ctx.save();
+  ctx.fillStyle = R.carte.fond;
+  rectArrondi(ctx, R.carte.x, py, R.carte.l, R.photo.h, R.carte.rayon);
+  ctx.fill();
+  ctx.restore();
+  ctx.fillStyle = GRIS;
+  ctx.font = `${R.carte.taille}px "${POLICE.texte}"`;
+  ctx.fillText(c.etiquette, R.carte.x + 40, py + R.carte.etiquette);
+  ctx.font = `${R.case.taille}px "${POLICE.texte}"`;
+  for (const [i, k] of c.cases.entries()) {
+    const cy = py + R.case.premiere + i * R.case.pas;
+    const cx = R.carte.x + 60;
+    ctx.beginPath();
+    ctx.arc(cx, cy - R.case.taille * 0.33, R.case.r, 0, Math.PI * 2);
+    if (k.fait) {
+      ctx.fillStyle = R.rose; ctx.fill();
+      ctx.strokeStyle = "#ffffff"; ctx.lineWidth = 3.5;
+      ctx.beginPath();
+      const oy = cy - R.case.taille * 0.33;
+      ctx.moveTo(cx - 8, oy); ctx.lineTo(cx - 2, oy + 6); ctx.lineTo(cx + 9, oy - 6); ctx.stroke();
+    } else { ctx.strokeStyle = "#bdbdbd"; ctx.lineWidth = 2.5; ctx.stroke(); }
+    ctx.fillStyle = k.fait ? R.clair : ENCRE;
+    const ll = couper(ctx, k.t, R.case.largeur);
+    if (ll.length > 2) throw new Error(`reset « ${c.titre} » : « ${k.t} » en deux lignes au plus`);
+    for (const [j, l] of ll.entries()) ctx.fillText(l, cx + 45, cy + j * R.case.pasLigne);
+  }
+  ctx.fillStyle = "#555555";
+  ctx.font = `${R.pourquoi.taille}px "${POLICE.texte}"`;
+  const pl = couperSouligne(ctx, `_${c.mot_pourquoi}_ ${c.pourquoi}`, L - 2 * R.x);
+  if (pl.length > 3) throw new Error(`reset « ${c.titre} » : « why » en trois lignes au plus`);
+  for (const [i, l] of pl.entries()) ecrireSouligne(ctx, l, R.x, R.pourquoi.base + decal + i * R.pourquoi.pas, R.pourquoi.taille);
+}
+
+async function couvertureReset(ctx: Ctx, s: Slide, c: TexteCouverture) {
+  const photos = (s.photos ?? []) as Photo[];
+  if (photos.length !== 1) throw new Error("couverture (reset) : une photo");
+  const [titre, sousTitre] = c.titre.split("\n");
+  ctx.textAlign = "left";
+  ctx.fillStyle = ENCRE;
+  ctx.font = `52px "${POLICE.texte}"`;
+  if (ctx.measureText(titre).width > 960) throw new Error(`couverture (reset) : « ${titre} » déborde`);
+  ctx.fillText(titre, 108, 216);
+  ctx.fillStyle = "#555555";
+  ctx.font = `29px "${POLICE.texte}"`;
+  const sl = couper(ctx, sousTitre ?? "", 900);
+  if (sl.length > 2) throw new Error("couverture (reset) : sous-titre en deux lignes au plus");
+  for (const [i, l] of sl.entries()) ctx.fillText(l, 108, 290 + i * 40);
+  const py = 290 + (sl.length - 1) * 40 + 110;
+  remplir(ctx, await image(photos[0].image), 108, py, 722, 547, photos[0].cadrage);
+  if (c.sous) {
+    ctx.fillStyle = GRIS;
+    ctx.font = `27px "${POLICE.texte}"`;
+    ctx.fillText(c.sous, 108, py + 547 + 75);
+  }
+}
+
 // --- La couverture et la fin -------------------------------------------------------
 
 /** Ses mesures (« hobbies that make you / impossible to bore ») : la grande photo à
@@ -596,11 +686,12 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
   ctx.textBaseline = "alphabetic";
   const c = contenu<Record<string, unknown>>(s, langue);
   if (!c) throw new Error(`${post.id} : slide ${s.type} sans texte en ${langue}`);
-  if (s.type === "couverture") await (s.mise === "liste" ? couvertureListe(ctx, s, c as TexteCouverture) : s.mise === "point" ? couverturePoint(ctx, s, c as TexteCouverture) : s.mise === "piste" ? couverturePiste(ctx, s, c as TexteCouverture) : couverture(ctx, s, c as TexteCouverture));
+  if (s.type === "couverture") await (s.mise === "liste" ? couvertureListe(ctx, s, c as TexteCouverture) : s.mise === "point" ? couverturePoint(ctx, s, c as TexteCouverture) : s.mise === "piste" ? couverturePiste(ctx, s, c as TexteCouverture) : s.mise === "reset" ? couvertureReset(ctx, s, c as TexteCouverture) : couverture(ctx, s, c as TexteCouverture));
   else if (s.type === "element") await element(ctx, s, c as TexteElement, false);
   else if (s.type === "point") await point(ctx, s, c as TextePoint);
   else if (s.type === "etude") await etude(ctx, s, c as TexteEtude);
   else if (s.type === "piste") await piste(ctx, s, c as TexteElement, false);
+  else if (s.type === "reset") await reset(ctx, s, c as TexteReset);
   else if (s.type === "sophia" && s.mise === "piste") await piste(ctx, s, c as TexteElement, true);
   else if (s.type === "sophia") await (s.mise === "liste" || s.mise === "point" ? sophiaListe(ctx, s, c as TexteElement) : element(ctx, s, c as TexteElement, true));
   else if (s.type === "liste") await liste(ctx, s, c as TexteListe);

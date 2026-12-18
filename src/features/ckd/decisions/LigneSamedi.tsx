@@ -10,6 +10,7 @@ import { cn } from "@/lib/utils";
 import { BadgeProblemesPosteur } from "@/features/problemes/BadgeProblemesPosteur";
 import { alerteMemoire, texteMemoire } from "@/features/doubles/memoire";
 import { BadgePosteur } from "@/features/ruul/BadgePlateforme";
+import { CLASSE_FANTOME, useFantomes } from "@/features/fantomes/api";
 
 import { CelluleAway, CelluleContexte } from "./ColonnesContexte";
 import { FicheSamedi } from "./FicheSamedi";
@@ -53,9 +54,15 @@ export function LigneSamedi({ c, s }: { c: CompteSemaine; s: EtatSamedi }) {
   const ouvert = ouverts[c.compte_id];
   const autre = AUTRES.includes(k);
   const contratUrl = ex?.contrat_id ? `https://www.upwork.com/nx/wm/workroom/${ex.contrat_id}/overview` : null;
+  // 1132 : un fantôme (1129) : ligne grisée, l'icône fantôme est à côté du @ (CelluleCompte).
+  const fantome = useFantomes().has(c.compte_id);
   return (
     <React.Fragment key={c.compte_id}>
-      <TRow className={cn("border-b border-border/40", ev.statut === "rouge" && "bg-destructive/5")} data-compte={c.handle ?? c.compte_id}>
+      <TRow
+        className={cn("border-b border-border/40", ev.statut === "rouge" && "bg-destructive/5", fantome && CLASSE_FANTOME)}
+        data-compte={c.handle ?? c.compte_id}
+        data-fantome={fantome || undefined}
+      >
         <TCell className={TD}>
           <Choix
             valeur={autre ? "keep" : k}

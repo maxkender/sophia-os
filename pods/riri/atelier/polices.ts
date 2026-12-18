@@ -17,8 +17,11 @@ export const POLICE = {
   texte: "RI Serif",
   carte: "Carte",
   carteGras: "CarteGras",
+  ios: "RI Ios",
 } as const;
 
 GlobalFonts.registerFromPath(join(DOSSIER, "SourceSerif4-Black.ttf"), POLICE.texte);
 GlobalFonts.registerFromPath(join(DOSSIER, "Inter-500.ttf"), POLICE.carte);
+// Ses captures de checklist iOS (texte blanc sur noir, en SF Pro) : Inter Regular (polices/OFL-Inter.txt).
+GlobalFonts.registerFromPath(join(DOSSIER, "Inter-Regular.otf"), POLICE.ios);
 GlobalFonts.registerFromPath(join(DOSSIER, "Inter-700.ttf"), POLICE.carteGras);

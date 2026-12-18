@@ -1,0 +1,393 @@
+{
+ "post_id": "7711168882563730708",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 230,
+      "l": 912,
+      "taille": 46,
+      "texte": "10/10 Dates in der Stadt, die [[dir wirklich ein zweites Date bringen]]",
+      "interligne": 1.2
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 380,
+      "l": 739,
+      "h": 819,
+      "source": "sources/7711168882563730708_1.jpg",
+      "boite": [
+       84,
+       372,
+       739,
+       819
+      ]
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 230,
+      "l": 912,
+      "taille": 46,
+      "texte": "1. ein [[Open-Air-Kino]] im Sommer.",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 301,
+      "l": 912,
+      "taille": 28,
+      "texte": "Liegestühle, ein Film und die Lichter der Stadt.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 347,
+      "l": 912,
+      "taille": 28,
+      "texte": "nimm die letzte Reihe.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 504,
+      "l": 739,
+      "h": 599,
+      "source": "sources/7711168882563730708_2.jpg",
+      "boite": [
+       84,
+       504,
+       739,
+       599
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 230,
+      "l": 912,
+      "taille": 46,
+      "texte": "2. Dumplings im [[Asia-Viertel.]]",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 301,
+      "l": 912,
+      "taille": 28,
+      "texte": "günstig, immer voll.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 347,
+      "l": 912,
+      "taille": 28,
+      "texte": "setz dich an den Gemeinschaftstisch und bestell zu viel.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 431,
+      "l": 739,
+      "h": 599,
+      "source": "sources/7711168882563730708_3.jpg",
+      "boite": [
+       84,
+       431,
+       739,
+       599
+      ]
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 230,
+      "l": 912,
+      "taille": 46,
+      "texte": "3. der [[Steg]] nach Sonnenuntergang.",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 301,
+      "l": 912,
+      "taille": 28,
+      "texte": "lauf bis ans Ende und wart.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 347,
+      "l": 912,
+      "taille": 28,
+      "texte": "die Lichter der Stadt gehen eins nach dem anderen an. gratis.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 431,
+      "l": 739,
+      "h": 599,
+      "source": "sources/7711168882563730708_4.jpg",
+      "boite": [
+       84,
+       431,
+       739,
+       599
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 230,
+      "l": 912,
+      "taille": 46,
+      "texte": "4. Jazz in [[einer winzigen Bar.]]",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 301,
+      "l": 912,
+      "taille": 28,
+      "texte": "22 Uhr, winziger Raum, Liveband.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 347,
+      "l": 912,
+      "taille": 28,
+      "texte": "aber es gibt ein Problem mit jeder Liste wie dieser…",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 481,
+      "l": 739,
+      "h": 599,
+      "source": "sources/7711168882563730708_5.jpg",
+      "boite": [
+       84,
+       481,
+       739,
+       599
+      ]
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 230,
+      "l": 912,
+      "taille": 46,
+      "texte": "hier ist das [[Problem.]]",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 301,
+      "l": 912,
+      "taille": 28,
+      "texte": "du speicherst das. du schickst es weiter. und ihr landet trotzdem beim Essen und auf einen Drink.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 383,
+      "l": 912,
+      "taille": 28,
+      "texte": "dir fehlen nicht die Ideen. dir fehlt etwas, das dich wirklich hingehen lässt…",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 531,
+      "l": 739,
+      "h": 599,
+      "source": "sources/7711168882563730708_6.jpg",
+      "boite": [
+       84,
+       531,
+       739,
+       599
+      ]
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 230,
+      "l": 912,
+      "taille": 46,
+      "texte": "also hier meine [[Lösung.]]",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 301,
+      "l": 912,
+      "taille": 29,
+      "texte": "5 Minuten am Tag in [[der Sophia-App,]] dann such ich ein Date, das dazu passt. heute: wie der Urknall ablief",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 407,
+      "l": 450,
+      "h": 560,
+      "source": "sources/7711168882563730708_8.jpg",
+      "boite": [
+       204,
+       482,
+       470,
+       599
+      ]
+     },
+     {
+      "t": "image",
+      "x": 554,
+      "y": 407,
+      "l": 440,
+      "h": 530,
+      "source": "assets/sophia/de/lecon.jpg",
+      "boite": [
+       0,
+       150,
+       924,
+       1113
+      ]
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 987,
+      "l": 336,
+      "h": 136,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  },
+  "8": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 230,
+      "l": 912,
+      "taille": 46,
+      "texte": "schick das [[deinem Date.]]",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 301,
+      "l": 912,
+      "taille": 28,
+      "texte": "für Dates, Freunde oder nur dich xx",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 482,
+      "l": 739,
+      "h": 599,
+      "source": "sources/7711168882563730708_8.jpg",
+      "boite": [
+       84,
+       482,
+       739,
+       599
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

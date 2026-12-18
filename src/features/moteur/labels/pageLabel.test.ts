@@ -1,14 +1,18 @@
 import { describe, expect, it } from "vitest";
 
+import { lireReglagesChoixLabel } from "@/features/moteur/repartition/scoreLabel";
+
 import {
   aTester,
   dureeRemakes,
   estLabelInactif,
   jourDeParis,
   labelsEnPause,
+  labelsFermes,
   languesDesExemples,
   languesDuStock,
   lireForme,
+  motifLabelFerme,
   recoltesRestantes,
   serieJours,
   versCartes,
@@ -102,6 +106,40 @@ describe("labelsEnPause", () => {
     );
     // « mixte » a encore un podz actif ; « sources » a des sources (pas 100 % podz) ; « seul » n'a aucun podz.
     expect([...enPause.keys()]).toEqual([]);
+  });
+});
+
+describe("les labels fermés dans les réglages (17/12)", () => {
+  // Mêmes clés que `reglages.choix_labels` : « application:label ».
+  const reglages = (v: Record<string, unknown>) => lireReglagesChoixLabel(v);
+  it("fermé pour sa seule application : fermé, avec le motif de la fermeture", () => {
+    expect(motifLabelFerme("yellow", ["sophia"], reglages({ labels_fermes_app: ["sophia:yellow"] }))).toBe("manuelle_app");
+    expect(motifLabelFerme("yellow", ["sophia"], reglages({ labels_fermes: ["yellow"] }))).toBe("manuelle");
+    expect(
+      motifLabelFerme("film", ["sophia"], reglages({ fermes_auto: { "sophia:film": { depuis: "2026-10-16", perf: 0.4, posts: 300 } } })),
+    ).toBe("auto");
+  });
+  it("une application le garde ouvert, une réouverture pour l'application, ou aucune application : pas fermé", () => {
+    // RH sert Sophia et Unswipe : fermé pour Sophia seulement, il poste encore sur Unswipe.
+    expect(motifLabelFerme("rh", ["sophia", "unswipe"], reglages({ labels_fermes_app: ["sophia:rh"] }))).toBeNull();
+    // La réouverture pour une application gagne sur la fermeture globale (le plus précis l'emporte).
+    expect(motifLabelFerme("rh", ["sophia"], reglages({ labels_fermes: ["rh"], labels_ouverts_app: ["sophia:rh"] }))).toBeNull();
+    expect(motifLabelFerme("orphelin", [], reglages({ labels_fermes: ["orphelin"] }))).toBeNull();
+    expect(motifLabelFerme("yellow", ["sophia"], reglages({}))).toBeNull();
+  });
+  it("labelsFermes : seulement les labels fermés partout, d'après leurs liens aux applications", () => {
+    const liens = [
+      { label_id: "yellow", application_id: "sophia" },
+      { label_id: "rh", application_id: "sophia" },
+      { label_id: "rh", application_id: "unswipe" },
+      { label_id: "alpha", application_id: "sophia" },
+    ];
+    const fermes = labelsFermes(
+      [{ id: "yellow" }, { id: "rh" }, { id: "alpha" }, { id: "orphelin" }],
+      liens,
+      reglages({ labels_fermes_app: ["sophia:yellow", "sophia:rh"], labels_fermes: ["orphelin"] }),
+    );
+    expect([...fermes.entries()]).toEqual([["yellow", "manuelle_app"]]);
   });
 });
 

@@ -1,0 +1,790 @@
+{
+  "id": "pe-029",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@quiet_claire/photo/7719175461992959246",
+    "vues": 14800,
+    "publie_le": "2026-12-14",
+    "accroche": "10/10 solo dates to get weirdly good at being alone"
+  },
+  "titre": {
+    "en": "10/10 solo dates to get weirdly good at being alone",
+    "hu": "10/10 egyedüli randi, hogy furcsán jó légy az egyedüllétben",
+    "sr": "10/10 solo izlazaka da budeš čudno dobra u samoći",
+    "it": "10/10 appuntamenti da sola per diventare brava a stare sola",
+    "pt-BR": "10/10 encontros sozinha para ficar boa em estar só",
+    "ro": "10/10 întâlniri cu tine însăți",
+    "el": "10/10 ραντεβού με τον εαυτό σου"
+  },
+  "legendes": {
+    "en": "took myself out for pancakes and the waiter asked if anyone was joining. i said no, proudly #solodate #slowliving",
+    "hu": "elvittem magam palacsintázni, és a pincér megkérdezte, jön-e még valaki. büszkén mondtam, hogy nem\n\n#egyedülirandi #lassúélet",
+    "sr": "izvela sam sebe na palačinke i konobar je pitao da li neko dolazi. rekla sam ne, ponosno\n\n#solo #sporiživot",
+    "it": "mi sono portata fuori a mangiare pancake e il cameriere ha chiesto se arrivava qualcuno. ho detto di no, con orgoglio\n\n#appuntamentodasola #slowliving",
+    "pt-BR": "me levei para comer panqueca e o garçom perguntou se alguém ia chegar. eu disse que não, com orgulho\n\n#encontrosozinha #vidadevagar",
+    "ro": "m-am scos la clătite și chelnerul a întrebat dacă mai vine cineva. am zis nu, mândră\n\n#singură #viațălentă",
+    "el": "έβγαλα τον εαυτό μου για τηγανίτες και ο σερβιτόρος ρώτησε αν θα έρθει κανείς. είπα όχι, με περηφάνια\n\n#ραντεβούμόνη #αργήζωή"
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7491355853849627435"
+  },
+  "notes": "@quiet_claire, 4:5 posé sur le 3:4 ; sa police étroite (Arial Narrow) en Arimo resserré",
+  "images": {
+    "images/source/7719175461992959246/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7719175461992959246",
+      "slide": 1
+    },
+    "images/source/7719175461992959246/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7719175461992959246",
+      "slide": 2
+    },
+    "images/source/7719175461992959246/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7719175461992959246",
+      "slide": 3
+    },
+    "images/source/7719175461992959246/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7719175461992959246",
+      "slide": 4
+    },
+    "images/source/7719175461992959246/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7719175461992959246",
+      "slide": 5
+    },
+    "images/source/7719175461992959246/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7719175461992959246",
+      "slide": 6
+    }
+  },
+  "oeuvres": {
+    "images/oeuvres/corot-liseuse.jpg": {
+      "musee": "The Met",
+      "id": "435991",
+      "titre": "A Woman Reading",
+      "artiste": "Camille Corot",
+      "date": "1869 and 1870",
+      "url": "https://www.metmuseum.org/art/collection/search/435991"
+    }
+  },
+  "slides": [
+    {
+      "efface": [
+        [
+          70,
+          405,
+          850,
+          200
+        ]
+      ],
+      "obstacles": [
+        [
+          89,
+          625,
+          546,
+          409
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 90,
+          "base": 480,
+          "taille": 78,
+          "pas": 92,
+          "largeur": 950,
+          "approche": 0,
+          "etroit": 0.845,
+          "lignesFixes": true,
+          "min": 0.75
+        }
+      ],
+      "image": "images/source/7719175461992959246/1.jpg",
+      "en": {
+        "t": "10/10 solo dates to get\nweirdly good at being alone"
+      },
+      "hu": {
+        "t": "10/10 egyedüli randi, hogy\nfurcsán jó légy az egyedüllétben"
+      },
+      "sr": {
+        "t": "10/10 solo izlazaka da budeš\nčudno dobra u samoći"
+      },
+      "it": {
+        "t": "10/10 uscite da sola per\ndiventare brava a stare sola"
+      },
+      "pt-BR": {
+        "t": "10/10 encontros sozinha para\nficar boa em estar só"
+      },
+      "ro": {
+        "t": "10/10 întâlniri cu tine ca\nsă devii bună la singurătate"
+      },
+      "el": {
+        "t": "10/10 ραντεβού μόνη σου για\nνα γίνεις καλή στη μοναξιά"
+      }
+    },
+    {
+      "efface": [
+        [
+          60,
+          298,
+          880,
+          335
+        ],
+        [
+          535,
+          715,
+          420,
+          235
+        ],
+        [
+          60,
+          1030,
+          880,
+          125
+        ]
+      ],
+      "obstacles": [
+        [
+          74,
+          666,
+          442,
+          332
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 74,
+          "base": 371,
+          "taille": 78,
+          "pas": 92,
+          "largeur": 930,
+          "approche": 0,
+          "etroit": 0.845,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 76,
+          "base": 561,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 800,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "s",
+          "x": 551,
+          "base": 770,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 372,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "d",
+          "x": 76,
+          "base": 1082,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 830,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        }
+      ],
+      "image": "images/source/7719175461992959246/2.jpg",
+      "en": {
+        "t": "i. take yourself out for\nbreakfast",
+        "c": "a diner booth, pancakes and a coffee that keeps getting refilled.",
+        "s": "nobody asks what the plan is after. _you stay as long as you like._",
+        "d": "bring nothing to read the first time. _people-_\n_watching is the whole show._"
+      },
+      "hu": {
+        "t": "i. vidd el magad\nreggelizni",
+        "c": "egy box egy kisbüfében, palacsinta és egy kávé, amit folyton újratöltenek.",
+        "s": "senki sem kérdezi, mi a terv utána. _addig maradsz, ameddig csak akarsz._",
+        "d": "elsőre ne vigyél semmit olvasni. _az emberek figyelése maga a műsor._"
+      },
+      "sr": {
+        "t": "i. izvedi sebe\nna doručak",
+        "c": "separe u bistrou, palačinke i kafa koju stalno dopunjavaju.",
+        "s": "niko ne pita šta je plan posle. _ostaješ koliko god želiš._",
+        "d": "prvi put ne nosi ništa za čitanje. _posmatranje ljudi je cela predstava._"
+      },
+      "it": {
+        "t": "i. portati fuori\na colazione",
+        "c": "un tavolino in una tavola calda, pancake e un caffè che continuano a riempirti.",
+        "s": "nessuno chiede cosa si fa dopo. _resti quanto vuoi._",
+        "d": "la prima volta non portare niente da leggere. _guardare la gente è tutto lo spettacolo._"
+      },
+      "pt-BR": {
+        "t": "i. leve você mesma\npara tomar café",
+        "c": "uma mesinha na lanchonete, panquecas e um café que nunca acaba.",
+        "s": "ninguém pergunta qual é o plano depois. _você fica o quanto quiser._",
+        "d": "na primeira vez, não leve nada para ler. _observar as pessoas é o show inteiro._"
+      },
+      "ro": {
+        "t": "i. scoate-te singură\nla micul dejun",
+        "c": "o masă într-un bistro, clătite și o cafea pe care ți-o tot reumplu.",
+        "s": "nimeni nu te întreabă ce urmează. _stai cât vrei._",
+        "d": "prima dată nu lua nimic de citit. _să privești oamenii e tot spectacolul._"
+      },
+      "el": {
+        "t": "i. βγάλε τον εαυτό σου\nγια πρωινό",
+        "c": "ένα τραπεζάκι σε μαγαζάκι, τηγανίτες και ένας καφές που ξαναγεμίζει συνέχεια.",
+        "s": "κανείς δεν ρωτά τι γίνεται μετά. _μένεις όσο θέλεις._",
+        "d": "την πρώτη φορά μην πάρεις τίποτα να διαβάσεις. _το να κοιτάς τον κόσμο είναι όλη η παράσταση._"
+      }
+    },
+    {
+      "efface": [
+        [
+          60,
+          298,
+          880,
+          335
+        ],
+        [
+          535,
+          715,
+          420,
+          235
+        ],
+        [
+          60,
+          1030,
+          880,
+          125
+        ]
+      ],
+      "obstacles": [
+        [
+          73,
+          665,
+          444,
+          334
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 74,
+          "base": 371,
+          "taille": 78,
+          "pas": 92,
+          "largeur": 930,
+          "approche": 0,
+          "etroit": 0.845,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 76,
+          "base": 561,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 760,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "s",
+          "x": 551,
+          "base": 770,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 360,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "d",
+          "x": 76,
+          "base": 1082,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 830,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        }
+      ],
+      "image": "images/source/7719175461992959246/3.jpg",
+      "en": {
+        "t": "ii. spend an hour in a\nbookstore",
+        "c": "no list. wander every aisle and read first pages like you're speed dating.",
+        "s": "an hour with no goal feels long, _and that's the nice part._",
+        "d": "leave with one book you'd never have searched for. _that's the souvenir._"
+      },
+      "hu": {
+        "t": "ii. tölts egy órát egy\nkönyvesboltban",
+        "c": "nincs lista. járd be a sorokat, olvasd az első oldalakat, mint egy villámrandin.",
+        "s": "egy óra cél nélkül hosszúnak tűnik, _és pont ez a jó benne._",
+        "d": "vigyél haza egy könyvet, amit sosem kerestél volna. _ez az emléktárgy._"
+      },
+      "sr": {
+        "t": "ii. provedi sat vremena\nu knjižari",
+        "c": "bez spiska. prođi svaki red i čitaj prve strane kao na brzom upoznavanju.",
+        "s": "sat bez cilja deluje dugo, _i baš je to lepo._",
+        "d": "izađi sa jednom knjigom koju nikad ne bi tražila. _to je suvenir._"
+      },
+      "it": {
+        "t": "ii. passa un'ora in una\nlibreria",
+        "c": "niente lista. gira ogni corsia e leggi le prime pagine come a uno speed date.",
+        "s": "un'ora senza obiettivo sembra lunga, _ed è proprio il bello._",
+        "d": "esci con un libro che non avresti mai cercato. _è il tuo souvenir._"
+      },
+      "pt-BR": {
+        "t": "ii. passe uma hora numa\nlivraria",
+        "c": "sem lista. passe pelos corredores e leia primeiras páginas às cegas.",
+        "s": "uma hora sem objetivo parece longa, _e essa é a parte boa._",
+        "d": "saia com um livro que você nunca teria procurado. _esse é o souvenir._"
+      },
+      "ro": {
+        "t": "ii. petrece o oră într-o\nlibrărie",
+        "c": "fără listă. plimbă-te pe fiecare culoar și citește primele pagini ca la speed dating.",
+        "s": "o oră fără scop pare lungă, _și asta e partea frumoasă._",
+        "d": "pleacă cu o carte pe care n-ai fi căutat-o niciodată. _ăsta e suvenirul._"
+      },
+      "el": {
+        "t": "ii. πέρνα μια ώρα σε ένα\nβιβλιοπωλείο",
+        "c": "χωρίς λίστα. γύρνα τους διαδρόμους και διάβασε πρώτες σελίδες στα τυφλά.",
+        "s": "μια ώρα χωρίς στόχο μοιάζει μεγάλη, _κι αυτό είναι το ωραίο._",
+        "d": "φύγε με ένα βιβλίο που δεν θα έψαχνες ποτέ. _αυτό είναι το σουβενίρ._"
+      }
+    },
+    {
+      "efface": [
+        [
+          65,
+          222,
+          880,
+          180
+        ],
+        [
+          65,
+          437,
+          880,
+          170
+        ],
+        [
+          56,
+          637,
+          620,
+          375
+        ],
+        [
+          65,
+          1058,
+          880,
+          170
+        ]
+      ],
+      "obstacles": [
+        [
+          64,
+          645,
+          603,
+          358
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 86,
+          "base": 293,
+          "taille": 78,
+          "pas": 92,
+          "largeur": 930,
+          "approche": 0,
+          "etroit": 0.845,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 84,
+          "base": 487,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 780,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "d",
+          "x": 86,
+          "base": 1107,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 780,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        }
+      ],
+      "app": true,
+      "oeuvre": {
+        "de": "images/oeuvres/corot-liseuse.jpg",
+        "a": [
+          64,
+          645,
+          603,
+          358
+        ],
+        "cadrage": [
+          0.5,
+          0.38
+        ],
+        "rogne": 0.015
+      },
+      "image": "images/source/7719175461992959246/4.jpg",
+      "en": {
+        "t": "iii. keep one night a week\nfor yourself",
+        "c": "_a solo night only counts if you're there for it._ i used to spend mine watching everyone else's plans from the couch.",
+        "d": "now i open the Artura app on friday nights and learn one painting at a time. _slowly i'm becoming an expert in something that's only mine._"
+      },
+      "hu": {
+        "t": "iii. tarts meg egy estét\nhetente magadnak",
+        "c": "_egy egyedüli este csak akkor számít, ha jelen is vagy._ régen a kanapéról néztem végig mindenki más terveit.",
+        "d": "most péntek esténként megnyitom az Artura appot, és egyszerre egy festményt tanulok meg. _lassan szakértője leszek valaminek, ami csak az enyém._"
+      },
+      "sr": {
+        "t": "iii. zadrži jedno veče\nnedeljno za sebe",
+        "c": "_veče nasamo se računa samo ako si stvarno prisutna._ ranije sam svoje provodila gledajući tuđe planove sa kauča.",
+        "d": "sad petkom uveče otvorim aplikaciju Artura i učim jednu po jednu sliku. _polako postajem stručnjakinja za nešto što je samo moje._"
+      },
+      "it": {
+        "t": "iii. tieni una sera a settimana\nper te",
+        "c": "_una serata da sola conta solo se ci sei davvero._ passavo le mie a guardare dal divano i programmi di tutti gli altri.",
+        "d": "ora il venerdì sera apro l'app Artura e imparo un dipinto alla volta. _piano piano sto diventando esperta di qualcosa che è solo mio._"
+      },
+      "pt-BR": {
+        "t": "iii. tenha uma noite por semana\nsó sua",
+        "c": "_uma noite sozinha só conta se você estiver presente._ eu passava as minhas vendo do sofá os planos de todo mundo.",
+        "d": "agora, nas sextas à noite, abro o app Artura e aprendo uma pintura de cada vez. _aos poucos estou virando especialista em algo que é só meu._"
+      },
+      "ro": {
+        "t": "iii. păstrează o seară pe\nsăptămână pentru tine",
+        "c": "_o seară singură contează doar dacă ești cu adevărat acolo._ înainte le petreceam privind de pe canapea planurile tuturor.",
+        "d": "acum vinerea seara deschid aplicația Artura și învăț câte un tablou. _încet devin expertă în ceva ce e doar al meu._"
+      },
+      "el": {
+        "t": "iii. κράτα ένα βράδυ την\nεβδομάδα για σένα",
+        "c": "_ένα βράδυ μόνη μετράει μόνο αν είσαι εκεί._ παλιά έβλεπα από τον καναπέ τα σχέδια των άλλων.",
+        "d": "τώρα τις παρασκευές το βράδυ ανοίγω την εφαρμογή Artura και μαθαίνω έναν πίνακα τη φορά. _σιγά σιγά γίνομαι ειδική σε κάτι μόνο δικό μου._"
+      }
+    },
+    {
+      "efface": [
+        [
+          60,
+          298,
+          880,
+          335
+        ],
+        [
+          535,
+          690,
+          420,
+          280
+        ],
+        [
+          60,
+          1030,
+          880,
+          125
+        ]
+      ],
+      "obstacles": [
+        [
+          75,
+          667,
+          441,
+          330
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 74,
+          "base": 371,
+          "taille": 78,
+          "pas": 92,
+          "largeur": 930,
+          "approche": 0,
+          "etroit": 0.845,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 76,
+          "base": 561,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 760,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "s",
+          "x": 551,
+          "base": 743,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 340,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "d",
+          "x": 76,
+          "base": 1082,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 830,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        }
+      ],
+      "image": "images/source/7719175461992959246/5.jpg",
+      "en": {
+        "t": "iv. go to a museum on a\nweekday",
+        "c": "a quiet afternoon, three rooms, zero pressure to see everything.",
+        "s": "alone, you can stare at one painting for ten minutes _or skip a whole floor._",
+        "d": "pick a favorite before you leave. _you'll want to tell someone about it._"
+      },
+      "hu": {
+        "t": "iv. menj múzeumba egy\nhétköznap",
+        "c": "egy csendes délután, három terem, semmi kényszer, hogy mindent láss.",
+        "s": "egyedül tíz percig nézhetsz egy festményt, _vagy kihagyhatsz egy egész emeletet._",
+        "d": "válassz egy kedvencet, mielőtt elmész. _szeretnél majd mesélni róla valakinek._"
+      },
+      "sr": {
+        "t": "iv. idi u muzej radnim\ndanom",
+        "c": "mirno popodne, tri sale, nula pritiska da vidiš sve.",
+        "s": "sama možeš deset minuta da gledaš jednu sliku _ili da preskočiš ceo sprat._",
+        "d": "izaberi omiljenu pre nego što odeš. _poželećeš da nekome ispričaš._"
+      },
+      "it": {
+        "t": "iv. vai in un museo in un\ngiorno feriale",
+        "c": "un pomeriggio tranquillo, tre sale, zero pressione di vedere tutto.",
+        "s": "da sola puoi fissare un dipinto per dieci minuti _o saltare un piano intero._",
+        "d": "scegli un preferito prima di uscire. _vorrai raccontarlo a qualcuno._"
+      },
+      "pt-BR": {
+        "t": "iv. vá a um museu num\ndia de semana",
+        "c": "uma tarde tranquila, três salas, zero pressão para ver tudo.",
+        "s": "sozinha, você pode olhar uma pintura por dez minutos _ou pular um andar inteiro._",
+        "d": "escolha uma favorita antes de sair. _você vai querer contar para alguém._"
+      },
+      "ro": {
+        "t": "iv. mergi la muzeu într-o\nzi lucrătoare",
+        "c": "o după-amiază liniștită, trei săli, zero presiune să vezi tot.",
+        "s": "singură, poți privi un tablou zece minute _sau poți sări un etaj întreg._",
+        "d": "alege-ți un preferat înainte să pleci. _o să vrei să-i povestești cuiva._"
+      },
+      "el": {
+        "t": "iv. πήγαινε σε μουσείο\nκαθημερινή",
+        "c": "ένα ήσυχο απόγευμα, τρεις αίθουσες, καμία πίεση να δεις τα πάντα.",
+        "s": "μόνη, μπορείς να κοιτάς έναν πίνακα δέκα λεπτά _ή να προσπεράσεις έναν όροφο._",
+        "d": "διάλεξε ένα αγαπημένο πριν φύγεις. _θα θέλεις να το πεις σε κάποιον._"
+      }
+    },
+    {
+      "efface": [
+        [
+          60,
+          298,
+          880,
+          335
+        ],
+        [
+          535,
+          745,
+          420,
+          175
+        ],
+        [
+          60,
+          1030,
+          880,
+          125
+        ]
+      ],
+      "obstacles": [
+        [
+          74,
+          666,
+          442,
+          332
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 74,
+          "base": 371,
+          "taille": 78,
+          "pas": 92,
+          "largeur": 930,
+          "approche": 0,
+          "etroit": 0.845,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 76,
+          "base": 561,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 830,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "s",
+          "x": 550,
+          "base": 796,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 330,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "d",
+          "x": 76,
+          "base": 1082,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 830,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        }
+      ],
+      "image": "images/source/7719175461992959246/6.jpg",
+      "en": {
+        "t": "v. cook the fancy dinner for\none",
+        "c": "the good pasta, a candle, an actual plate at an actual table.",
+        "s": "you'd do it for a guest. _you count as a guest._",
+        "d": "playlist on, phone in the other room. _tip yourself well._"
+      },
+      "hu": {
+        "t": "v. főzd meg az ünnepi vacsorát\negy főre",
+        "c": "a jó tészta, egy gyertya, egy igazi tányér egy igazi asztalon.",
+        "s": "egy vendégért megtennéd. _te is vendég vagy._",
+        "d": "szól a zene, a telefon a másik szobában. _adj magadnak bőkezű borravalót._"
+      },
+      "sr": {
+        "t": "v. skuvaj svečanu večeru\nza jednu",
+        "c": "dobra pasta, sveća, pravi tanjir za pravim stolom.",
+        "s": "za gosta bi to uradila. _i ti si gost._",
+        "d": "plejlista uključena, telefon u drugoj sobi. _ostavi sebi dobar bakšiš._"
+      },
+      "it": {
+        "t": "v. cucina la cena elegante\nper una",
+        "c": "la pasta buona, una candela, un vero piatto a un vero tavolo.",
+        "s": "lo faresti per un ospite. _anche tu sei un'ospite._",
+        "d": "playlist accesa, telefono nell'altra stanza. _lasciati una bella mancia._"
+      },
+      "pt-BR": {
+        "t": "v. faça o jantar chique\npara uma",
+        "c": "a massa boa, uma vela, um prato de verdade numa mesa de verdade.",
+        "s": "você faria isso por uma visita. _você conta como visita._",
+        "d": "playlist ligada, celular no outro cômodo. _dê uma boa gorjeta a si mesma._"
+      },
+      "ro": {
+        "t": "v. gătește cina elegantă\npentru una",
+        "c": "pastele bune, o lumânare, o farfurie adevărată la o masă adevărată.",
+        "s": "ai face asta pentru un musafir. _și tu ești un musafir._",
+        "d": "playlist pornit, telefonul în cealaltă cameră. _lasă-ți un bacșiș bun._"
+      },
+      "el": {
+        "t": "v. μαγείρεψε το καλό δείπνο\nγια μία",
+        "c": "τα καλά ζυμαρικά, ένα κερί, ένα κανονικό πιάτο σε ένα κανονικό τραπέζι.",
+        "s": "θα το έκανες για έναν καλεσμένο. _κι εσύ είσαι καλεσμένη._",
+        "d": "μουσική ανοιχτή, κινητό στο άλλο δωμάτιο. _άφησε στον εαυτό σου γενναίο φιλοδώρημα._"
+      }
+    }
+  ]
+}

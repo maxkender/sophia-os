@@ -12,7 +12,8 @@
   "cs": "jak se naučit cokoli rychleji, seřazeno #uceni #mentalmaxxing #tierlist #studijnitipy",
   "lt": "kaip greičiau išmokti bet ką, surikiuota #mokymasis #mentalmaxxing #tierlist #studijupatarimai",
   "fi": "näin opit mitä tahansa nopeammin, järjestyksessä #oppiminen #mentalmaxxing #tierlist #opiskeluvinkit",
-  "el": "πώς να μαθαίνεις οτιδήποτε πιο γρήγορα, σε κατάταξη #μάθηση #mentalmaxxing #tierlist #διάβασμα"
+  "el": "πώς να μαθαίνεις οτιδήποτε πιο γρήγορα, σε κατάταξη #μάθηση #mentalmaxxing #tierlist #διάβασμα",
+  "nl": "hoe je alles sneller leert, gerankt #leren #mentalmaxxing #tierlist #studietips"
  },
  "couverture": {
   "mise": "classique",
@@ -34,7 +35,8 @@
    "cs": "jak se naučit",
    "lt": "kaip greičiau",
    "fi": "näin opit",
-   "el": "πώς να μάθεις"
+   "el": "πώς να μάθεις",
+   "nl": "hoe je alles"
   },
   "gros": {
    "en": "anything",
@@ -45,7 +47,8 @@
    "cs": "cokoli",
    "lt": "išmokti",
    "fi": "mitä tahansa",
-   "el": "οτιδήποτε"
+   "el": "οτιδήποτε",
+   "nl": "sneller"
   },
   "bas": {
    "en": "faster",
@@ -56,7 +59,8 @@
    "cs": "rychleji",
    "lt": "bet ką",
    "fi": "nopeammin",
-   "el": "πιο γρήγορα"
+   "el": "πιο γρήγορα",
+   "nl": "leert"
   },
   "edition": {
    "en": "speedrun edition",
@@ -67,7 +71,8 @@
    "cs": "speedrun edice",
    "lt": "speedrun leidimas",
    "fi": "speedrun-versio",
-   "el": "έκδοση speedrun"
+   "el": "έκδοση speedrun",
+   "nl": "speedrun-editie"
   },
   "par_langue": {
    "pl": {
@@ -165,6 +170,18 @@
      ]
     },
     "mise": "classique"
+   },
+   "nl": {
+    "image": {
+     "src": "7686887215430896904/1",
+     "boite": [
+      300,
+      280,
+      420,
+      560
+     ]
+    },
+    "mise": "collage"
    }
   }
  },
@@ -177,7 +194,8 @@
   "cs": "ohodnoť moje triky",
   "lt": "įvertink mano gudrybes",
   "fi": "arvioi kikkani",
-  "el": "βαθμολόγησε τα κόλπα μου"
+  "el": "βαθμολόγησε τα κόλπα μου",
+  "nl": "beoordeel mijn hacks"
  },
  "pied": {
   "en": "what are you learning right now?",
@@ -188,7 +206,8 @@
   "cs": "co se právě učíš?",
   "lt": "ko dabar mokaisi?",
   "fi": "mitä opettelet juuri nyt?",
-  "el": "τι μαθαίνεις αυτή τη στιγμή;"
+  "el": "τι μαθαίνεις αυτή τη στιγμή;",
+  "nl": "wat leer jij nu?"
  },
  "rangs": [
   {
@@ -204,7 +223,8 @@
     "cs": "2× rychlejší učení",
     "lt": "mokaisi 2× greičiau",
     "fi": "opit 2× nopeammin",
-    "el": "μαθαίνεις 2× πιο γρήγορα"
+    "el": "μαθαίνεις 2× πιο γρήγορα",
+    "nl": "2× sneller leren"
    },
    "cases": [
     {
@@ -227,7 +247,8 @@
       "cs": "učit se|těžké věci",
       "lt": "mokytis|sunkių dalykų",
       "fi": "vaikeiden asioiden|opettelu",
-      "el": "δύσκολα|πράγματα"
+      "el": "δύσκολα|πράγματα",
+      "nl": "moeilijke dingen|leren"
      }
     },
     {
@@ -247,7 +268,8 @@
       "cs": "8 h spánku",
       "lt": "8 val. miego",
       "fi": "8 h unta",
-      "el": "8 ώρες ύπνου"
+      "el": "8 ώρες ύπνου",
+      "nl": "8 uur slaap"
      }
     },
     {
@@ -267,7 +289,8 @@
       "cs": "mobil v jiné|místnosti",
       "lt": "telefonas kitame|kambaryje",
       "fi": "puhelin toisessa|huoneessa",
-      "el": "κινητό σε άλλο|δωμάτιο"
+      "el": "κινητό σε άλλο|δωμάτιο",
+      "nl": "telefoon in een|andere kamer"
      }
     }
    ]
@@ -285,7 +308,8 @@
     "cs": "funguje",
     "lt": "veikia",
     "fi": "toimii",
-    "el": "δουλεύει"
+    "el": "δουλεύει",
+    "nl": "werkt"
    },
    "cases": [
     {
@@ -305,7 +329,8 @@
       "cs": "pomodoro",
       "lt": "pomodoro",
       "fi": "pomodoro",
-      "el": "pomodoro"
+      "el": "pomodoro",
+      "nl": "pomodoro"
      }
     },
     {
@@ -325,7 +350,8 @@
       "cs": "hluboká|práce",
       "lt": "gilus|darbas",
       "fi": "syvätyö",
-      "el": "βαθιά|δουλειά"
+      "el": "βαθιά|δουλειά",
+      "nl": "deep work"
      }
     },
     {
@@ -345,7 +371,8 @@
       "cs": "krátká|procházka",
       "lt": "trumpas|pasivaikščiojimas",
       "fi": "lyhyt|kävely",
-      "el": "σύντομη|βόλτα"
+      "el": "σύντομη|βόλτα",
+      "nl": "korte|wandeling"
      }
     },
     {
@@ -365,7 +392,8 @@
       "cs": "meditace",
       "lt": "meditacija",
       "fi": "meditaatio",
-      "el": "διαλογισμός"
+      "el": "διαλογισμός",
+      "nl": "meditatie"
      }
     }
    ]
@@ -383,7 +411,8 @@
     "cs": "pomáhá",
     "lt": "padeda",
     "fi": "auttaa",
-    "el": "βοηθάει"
+    "el": "βοηθάει",
+    "nl": "helpt"
    },
    "cases": [
     {
@@ -403,7 +432,8 @@
       "cs": "voda",
       "lt": "vanduo",
       "fi": "vesi",
-      "el": "νερό"
+      "el": "νερό",
+      "nl": "water"
      }
     },
     {
@@ -423,7 +453,8 @@
       "cs": "čaj",
       "lt": "arbata",
       "fi": "tee",
-      "el": "τσάι"
+      "el": "τσάι",
+      "nl": "thee"
      }
     },
     {
@@ -443,7 +474,8 @@
       "cs": "tichá|místnost",
       "lt": "tylus|kambarys",
       "fi": "hiljainen|huone",
-      "el": "ήσυχο|δωμάτιο"
+      "el": "ήσυχο|δωμάτιο",
+      "nl": "stille|kamer"
      }
     },
     {
@@ -463,7 +495,8 @@
       "cs": "jeden jasný|cíl",
       "lt": "vienas aiškus|tikslas",
       "fi": "yksi selkeä|tavoite",
-      "el": "ένας σαφής|στόχος"
+      "el": "ένας σαφής|στόχος",
+      "nl": "één duidelijk|doel"
      }
     }
    ]
@@ -481,7 +514,8 @@
     "cs": "nic moc",
     "lt": "taip sau",
     "fi": "niin ja näin",
-    "el": "έτσι κι έτσι"
+    "el": "έτσι κι έτσι",
+    "nl": "meh"
    },
    "cases": [
     {
@@ -501,7 +535,8 @@
       "cs": "hudba|s textem",
       "lt": "muzika|su žodžiais",
       "fi": "musiikki|sanoilla",
-      "el": "μουσική|με στίχους"
+      "el": "μουσική|με στίχους",
+      "nl": "muziek|met tekst"
      }
     },
     {
@@ -521,7 +556,8 @@
       "cs": "study-with-me|videa",
       "lt": "study-with-me|vaizdo įrašai",
       "fi": "study with me|-videot",
-      "el": "βίντεο|study with me"
+      "el": "βίντεο|study with me",
+      "nl": "study-with-me|video’s"
      }
     },
     {
@@ -541,7 +577,8 @@
       "cs": "hezké poznámky|na insta",
       "lt": "gražūs užrašai|instagramui",
       "fi": "kauniit muistiinpanot|instaan",
-      "el": "σημειώσεις|για insta"
+      "el": "σημειώσεις|για insta",
+      "nl": "mooie notities|voor insta"
      }
     },
     {
@@ -561,7 +598,8 @@
       "cs": "třetí káva",
       "lt": "trečia kava",
       "fi": "kolmas kahvi",
-      "el": "τρίτος καφές"
+      "el": "τρίτος καφές",
+      "nl": "derde koffie"
      }
     }
    ]
@@ -579,7 +617,8 @@
     "cs": "zpomaluje",
     "lt": "lėtina",
     "fi": "hidastaa",
-    "el": "σε φρενάρει"
+    "el": "σε φρενάρει",
+    "nl": "remt je af"
    },
    "cases": [
     {
@@ -599,7 +638,8 @@
       "cs": "cukrový|nával",
       "lt": "cukraus|šuolis",
       "fi": "sokeri-|piikki",
-      "el": "έκρηξη|ζάχαρης"
+      "el": "έκρηξη|ζάχαρης",
+      "nl": "suikerpiek"
      }
     },
     {
@@ -619,7 +659,8 @@
       "cs": "hraní|celou noc",
       "lt": "žaidimai|visą naktį",
       "fi": "pelaaminen|koko yön",
-      "el": "gaming|όλη νύχτα"
+      "el": "gaming|όλη νύχτα",
+      "nl": "de hele nacht|gamen"
      }
     },
     {
@@ -639,7 +680,8 @@
       "cs": "ponocování",
       "lt": "vėlyvos naktys",
       "fi": "myöhäiset|illat",
-      "el": "ξενύχτια"
+      "el": "ξενύχτια",
+      "nl": "late nachten"
      }
     },
     {
@@ -659,7 +701,8 @@
       "cs": "skupinové|chaty",
       "lt": "grupiniai|pokalbiai",
       "fi": "ryhmächatit",
-      "el": "ομαδικά|chat"
+      "el": "ομαδικά|chat",
+      "nl": "groepschats"
      }
     }
    ]
@@ -678,7 +721,8 @@
    "cs": "nenaučíš se nic",
    "lt": "nieko neišmoksi",
    "fi": "et opi mitään",
-   "el": "δεν μαθαίνεις τίποτα"
+   "el": "δεν μαθαίνεις τίποτα",
+   "nl": "leert niks"
   },
   "cases": [
    {
@@ -698,7 +742,8 @@
      "cs": "doomscrolling",
      "lt": "doomscrolling",
      "fi": "doomscrollaus",
-     "el": "doomscrolling"
+     "el": "doomscrolling",
+     "nl": "doomscrollen"
     }
    },
    {
@@ -718,7 +763,8 @@
      "cs": "reels|v posteli",
      "lt": "reels|lovoje",
      "fi": "reelsit|sängyssä",
-     "el": "reels|στο κρεβάτι"
+     "el": "reels|στο κρεβάτι",
+     "nl": "reels|in bed"
     }
    },
    {
@@ -738,7 +784,8 @@
      "cs": "nekonečné|reels",
      "lt": "begaliniai|reels",
      "fi": "loputtomat|reelsit",
-     "el": "ατελείωτα|reels"
+     "el": "ατελείωτα|reels",
+     "nl": "eindeloze|reels"
     }
    },
    {
@@ -758,7 +805,8 @@
      "cs": "tvoje volba|(komentář)",
      "lt": "tavo variantas|(komentaras)",
      "fi": "sinun valintasi|(kommentoi)",
-     "el": "η επιλογή σου|(σχόλιο)"
+     "el": "η επιλογή σου|(σχόλιο)",
+     "nl": "jouw optie|(comment)"
     }
    }
   ]

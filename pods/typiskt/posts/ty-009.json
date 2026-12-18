@@ -1,0 +1,457 @@
+{
+ "id": "ty-009",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@typisktadhd/photo/7491342904506518806",
+  "vues": 159100,
+  "publie_le": "2025-04-09",
+  "accroche": "5 saker som verkar lata men som faktiskt är ADHD"
+ },
+ "titre": {
+  "sv": "5 saker som verkar lata men som faktiskt är ADHD",
+  "en": "5 things that look lazy but are actually ADHD",
+  "hu": "5 dolog, ami lustának tűnik, de valójában ADHD",
+  "tr": "Tembellik sanılan 5 şey: aslında hepsi DEHB",
+  "sr": "5 stvari koje deluju kao lenjost, a to je ADHD",
+  "it": "5 cose che sembrano pigrizia, ma sono ADHD",
+  "pt-BR": "5 coisas que parecem preguiça, mas são TDAH"
+ },
+ "legendes": {
+  "sv": "Brukar din ADHD ibland göra så att du känner dig som lataste människan på jorden? 🤔😔 #adhd #adhdcheck #adhdsvenska #fyp",
+  "en": "Does your ADHD sometimes make you feel like the laziest person on earth? 🤔😔 #adhd #adhdcheck #adhdtiktok #fyp",
+  "hu": "Az ADHD-d néha úgy érezteti veled, hogy te vagy a föld leglustább embere? 🤔😔 #adhd #adhdcheck #fyp #magyar",
+  "tr": "DEHB bazen sana dünyanın en tembel insanıymışsın gibi hissettiriyor mu? 🤔😔 #dehb #adhd #keşfet #fyp",
+  "sr": "Da li se zbog ADHD-a ponekad osećaš kao najlenja osoba na svetu? 🤔😔 #adhd #adhdcheck #fyp #srbija",
+  "it": "L'ADHD a volte ti fa sentire la persona più pigra del mondo? 🤔😔 #adhd #adhdcheck #perte #fyp",
+  "pt-BR": "O TDAH às vezes faz você se sentir a pessoa mais preguiçosa do mundo? 🤔😔 #tdah #adhd #fyp #paravoce"
+ },
+ "musique": {
+  "titre": "Little Things",
+  "url": "https://www.tiktok.com/music/little-things-6981828410792216577"
+ },
+ "notes": "Son post du 09/04/2025 (159 k) : couverture (son « ADHD » manuscrit gardé sauf tr « DEHB », pt-BR « TDAH »), 5 points. Sa slide bleue « Om du vill veta mer… Finns i vår bio! » devient la slide Artura, sur sa slide bleue du pilote (7490121166485589270, slide 7, même modèle). NB : 7651265672760085782 (49 k) a les mêmes six slides (son repost) : pas refait.",
+ "images": {
+  "images/source/7491342904506518806/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7491342904506518806",
+   "slide": 1
+  },
+  "images/source/7491342904506518806/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7491342904506518806",
+   "slide": 2
+  },
+  "images/source/7491342904506518806/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7491342904506518806",
+   "slide": 3
+  },
+  "images/source/7491342904506518806/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7491342904506518806",
+   "slide": 4
+  },
+  "images/source/7491342904506518806/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7491342904506518806",
+   "slide": 5
+  },
+  "images/source/7491342904506518806/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7491342904506518806",
+   "slide": 6
+  },
+  "images/source/7490121166485589270/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7490121166485589270",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7491342904506518806/1.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 99.4,
+     "pas": 137,
+     "couleur": "#6c96a0",
+     "cx": 537,
+     "largeur": 1075,
+     "base": 419,
+     "ancre": "bas",
+     "min": 40,
+     "max": 470,
+     "zone": [
+      10,
+      195,
+      1060,
+      240
+     ]
+    },
+    {
+     "id": "m",
+     "taille": 181,
+     "pas": 181,
+     "couleur": "#6a959c",
+     "cx": 567,
+     "largeur": 980,
+     "base": 653,
+     "ancre": "haut",
+     "min": 480,
+     "max": 700,
+     "zone": [
+      320,
+      480,
+      490,
+      190
+     ],
+     "police": "main",
+     "garder": "ADHD"
+    }
+   ],
+   "sv": {
+    "t": "5 saker som verkar lata\nmen som faktiskt är",
+    "m": "ADHD"
+   },
+   "en": {
+    "t": "5 things that look lazy\nbut are actually",
+    "m": "ADHD"
+   },
+   "hu": {
+    "t": "5 dolog, ami lustának\ntűnik, de valójában",
+    "m": "ADHD"
+   },
+   "tr": {
+    "t": "Tembellik sanılan 5 şey:\naslında hepsi",
+    "m": "DEHB"
+   },
+   "sr": {
+    "t": "5 stvari koje deluju\nkao lenjost, a to je",
+    "m": "ADHD"
+   },
+   "it": {
+    "t": "5 cose che sembrano\npigrizia, ma sono",
+    "m": "ADHD"
+   },
+   "pt-BR": {
+    "t": "5 coisas que parecem\npreguiça, mas são",
+    "m": "TDAH"
+   }
+  },
+  {
+   "image": "images/source/7491342904506518806/2.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 102,
+     "couleur": "#fefcf6",
+     "cx": 539,
+     "largeur": 1010,
+     "base": 278,
+     "ancre": "haut",
+     "min": 150,
+     "max": 636,
+     "zone": [
+      30,
+      212,
+      1020,
+      400
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Att skjuta upp att ta en dusch, inte för att du inte bryr dig utan för att det känns extremt jobbigt."
+   },
+   "en": {
+    "t": "Putting off taking a shower, not because you don't care but because it feels extremely hard."
+   },
+   "hu": {
+    "t": "Halogatni a zuhanyzást, nem mert nem érdekel, hanem mert rettenetesen nehéznek tűnik."
+   },
+   "tr": {
+    "t": "Duş almayı ertelemek; umursamadığın için değil, çok zor geldiği için."
+   },
+   "sr": {
+    "t": "Odlagati tuširanje, ne zato što te nije briga, nego zato što deluje strašno teško."
+   },
+   "it": {
+    "t": "Rimandare la doccia, non perché non ti importi ma perché sembra pesantissimo."
+   },
+   "pt-BR": {
+    "t": "Adiar o banho, não porque você não liga, mas porque parece difícil demais."
+   }
+  },
+  {
+   "image": "images/source/7491342904506518806/3.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 102,
+     "couleur": "#fefcf6",
+     "cx": 539,
+     "largeur": 1010,
+     "base": 292,
+     "ancre": "haut",
+     "min": 150,
+     "max": 600,
+     "zone": [
+      25,
+      226,
+      1030,
+      285
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Att komma för sent – även när du gick upp i tid och verkligen försökte."
+   },
+   "en": {
+    "t": "Being late – even when you got up on time and really tried."
+   },
+   "hu": {
+    "t": "Elkésni – még akkor is, ha időben keltél, és tényleg igyekeztél."
+   },
+   "tr": {
+    "t": "Geç kalmak – zamanında kalkıp gerçekten uğraştığın halde."
+   },
+   "sr": {
+    "t": "Kasniti – čak i kad ustaneš na vreme i stvarno se trudiš."
+   },
+   "it": {
+    "t": "Arrivare in ritardo – anche quando ti svegli in tempo e ci provi davvero."
+   },
+   "pt-BR": {
+    "t": "Se atrasar – mesmo acordando na hora e tentando de verdade."
+   }
+  },
+  {
+   "image": "images/source/7491342904506518806/4.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 102,
+     "couleur": "#fefcf6",
+     "cx": 539,
+     "largeur": 1010,
+     "base": 299,
+     "ancre": "haut",
+     "min": 150,
+     "max": 535,
+     "zone": [
+      40,
+      233,
+      1000,
+      197
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Att ha disk i flera dagar – fast du hatar när det är stökigt."
+   },
+   "en": {
+    "t": "Leaving dishes for days – even though you hate it when it's messy."
+   },
+   "hu": {
+    "t": "Napokig ott hagyni a mosatlant – pedig utálod a rendetlenséget."
+   },
+   "tr": {
+    "t": "Bulaşıkları günlerce bekletmek – oysa dağınıklıktan nefret ediyorsun."
+   },
+   "sr": {
+    "t": "Ostaviti sudove danima – iako mrziš kad je nered."
+   },
+   "it": {
+    "t": "Lasciare i piatti per giorni – anche se odi il disordine."
+   },
+   "pt-BR": {
+    "t": "Deixar a louça por dias – mesmo odiando bagunça."
+   }
+  },
+  {
+   "image": "images/source/7491342904506518806/5.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 103,
+     "couleur": "#fefcf6",
+     "cx": 539,
+     "largeur": 1030,
+     "base": 285,
+     "ancre": "haut",
+     "min": 150,
+     "max": 635,
+     "zone": [
+      20,
+      219,
+      1040,
+      300
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Att inte börja med något, trots att du vill – för att hjärnan inte hittar startknappen."
+   },
+   "en": {
+    "t": "Not starting something, even though you want to – because your brain can't find the start button."
+   },
+   "hu": {
+    "t": "Nem belekezdeni valamibe, pedig szeretnél – mert az agyad nem találja az indítógombot."
+   },
+   "tr": {
+    "t": "İstediğin halde bir şeye başlayamamak – çünkü beynin başlat düğmesini bulamıyor."
+   },
+   "sr": {
+    "t": "Ne početi nešto iako želiš – jer mozak ne može da nađe dugme za start."
+   },
+   "it": {
+    "t": "Non iniziare qualcosa anche se lo vuoi – perché il cervello non trova il tasto di avvio."
+   },
+   "pt-BR": {
+    "t": "Não começar algo, mesmo querendo – porque o cérebro não acha o botão de começar."
+   }
+  },
+  {
+   "image": "images/source/7491342904506518806/6.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 102,
+     "couleur": "#fefcf6",
+     "cx": 539,
+     "largeur": 1020,
+     "base": 290,
+     "ancre": "haut",
+     "min": 150,
+     "max": 667,
+     "zone": [
+      25,
+      224,
+      1030,
+      300
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Att inte svara på ett sms på flera dagar – trots att du tänkt på det varje dag."
+   },
+   "en": {
+    "t": "Not replying to a text for days – even though you've thought about it every day."
+   },
+   "hu": {
+    "t": "Napokig nem válaszolni egy üzenetre – pedig minden nap eszedbe jut."
+   },
+   "tr": {
+    "t": "Bir mesaja günlerce cevap vermemek – her gün aklına gelse bile."
+   },
+   "sr": {
+    "t": "Danima ne odgovoriti na poruku – iako svaki dan misliš na to."
+   },
+   "it": {
+    "t": "Non rispondere a un messaggio per giorni – anche se ci pensi ogni giorno."
+   },
+   "pt-BR": {
+    "t": "Passar dias sem responder uma mensagem – mesmo pensando nisso todo dia."
+   }
+  },
+  {
+   "image": "images/source/7490121166485589270/7.jpg",
+   "app": true,
+   "effacer": [
+    [
+     300,
+     676,
+     540,
+     84
+    ],
+    [
+     118,
+     798,
+     190,
+     84
+    ]
+   ],
+   "logo": {
+    "x": 96,
+    "y": 880,
+    "taille": 210
+   },
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 109,
+     "pas": 130,
+     "couleur": "#f8fdfe",
+     "cx": 555,
+     "largeur": 1000,
+     "base": 263,
+     "ancre": "haut",
+     "min": 100,
+     "max": 330,
+     "souligne": [
+      4,
+      10
+     ],
+     "zone": [
+      50,
+      168,
+      1010,
+      118
+     ]
+    },
+    {
+     "id": "x",
+     "taille": 76,
+     "pas": 105,
+     "couleur": "#f8fdfe",
+     "accent": "#3db3fe",
+     "cx": 551,
+     "largeur": 940,
+     "base": 412,
+     "ancre": "haut",
+     "min": 330,
+     "max": 800,
+     "zone": [
+      60,
+      340,
+      980,
+      300
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Det som hjälpte mig",
+    "x": "Att lära mig om *konst* hjälpte\nmig att minska min *ångest*.\nJag använder appen *Artura*:\nvarje dag en målning\noch dess historia."
+   },
+   "en": {
+    "t": "What helped me",
+    "x": "Learning about *art* helped me reduce my *anxiety*. I use the *Artura* app: one painting and its story a day."
+   },
+   "hu": {
+    "t": "Ami nekem segített",
+    "x": "A *művészetről* tanulni segített\ncsökkenteni a *szorongásomat*.\nAz *Artura* appot használom:\nminden nap egy festmény\nés a története."
+   },
+   "tr": {
+    "t": "Bana iyi gelen şey",
+    "x": "*Sanat* hakkında öğrenmek *kaygımı* azaltmama yardımcı oldu. *Artura* uygulamasını kullanıyorum: her gün bir tablo ve hikâyesi."
+   },
+   "sr": {
+    "t": "Šta mi je pomoglo",
+    "x": "Učenje o *umetnosti* mi je pomoglo da smanjim *anksioznost*. Koristim aplikaciju *Artura*: jedna slika i njena priča svaki dan."
+   },
+   "it": {
+    "t": "Cosa mi ha aiutato",
+    "x": "Imparare a conoscere l'*arte*\nmi ha aiutato a ridurre\nla mia *ansia*. Uso l'app *Artura*:\nogni giorno un dipinto\ne la sua storia."
+   },
+   "pt-BR": {
+    "t": "O que me ajudou",
+    "x": "Aprender sobre *arte* me ajudou a diminuir minha *ansiedade*. Uso o app *Artura*: uma pintura e a história dela por dia."
+   }
+  }
+ ]
+}

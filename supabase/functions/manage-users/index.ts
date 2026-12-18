@@ -57,6 +57,7 @@ import { lireTout } from "../_shared/lots.ts";
 import { ID_SOPHIA, type PartsApplications } from "../_shared/multi_app.ts";
 import { appliquerIdentiteInstantanee } from "../_shared/persona.ts";
 import { cibleComptePapier, motDePasseComptePapier } from "../_shared/papier_cm_compte.ts";
+import { applicationImposeeParMarche } from "../_shared/application_par_marche.ts";
 import {
   creationPosteurCoupee,
   estRoleManager,
@@ -284,6 +285,16 @@ async function gererRequete(request: Request): Promise<Response> {
       })
       .eq("id", compteId);
     if (updErr) return json({ error: updErr.message }, 400);
+
+    // 1136 : un compte FANTÔME (1129, passé inactif le mercredi) qui lance enfin son warm-up revient : sans
+    // ça, le warm-up tournerait sur un compte inactif, que le tirage et minuit sautent. Sans fantôme ouvert
+    // (le cas courant), la fonction ne fait rien. Jamais bloquant : le warm-up est lancé quoi qu'il arrive.
+    try {
+      const { error: errF } = await supabase.rpc("fantome_revenir", { p_compte: compteId, p_raison: "warmup_lance" });
+      if (errF) console.warn(`[start_warmup] fantome_revenir : ${errF.message}`);
+    } catch (e) {
+      console.warn(`[start_warmup] fantome_revenir : ${e instanceof Error ? e.message : String(e)}`);
+    }
 
     return json({
       ok: true,
@@ -1535,6 +1546,18 @@ async function choisirApplicationPourCompte(
   const rien = { application: args.defaut, parts: null };
 
   try {
+    // 17/12 (Max) : un marché réservé à une application (Corée → Sophia seule) passe avant tout le reste.
+    const imposee = applicationImposeeParMarche(
+      await lireValeurReglage(supabase, "application_par_marche"),
+      args.langue,
+      args.pays,
+    );
+    if (imposee) {
+      const { data: app } = await supabase.from("applications").select("id").eq("slug", imposee).maybeSingle();
+      const row = app?.id ? await applicationParId(supabase, app.id as string) : null;
+      if (row) return { application: row, parts: partsPourApplication(row.slug, SLUG_SOPHIA) };
+    }
+
     if (!(await choixApplicationAutoActif(supabase))) return rien;
 
     // 26/11 (Max) : jamais une application gelée ou coupée (même définition que le contrôle du lundi, 0859) :

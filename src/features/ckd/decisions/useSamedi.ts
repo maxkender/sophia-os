@@ -45,6 +45,7 @@ import {
 import {
   evaluerCompte,
   lireExtras,
+  lireFantomes,
   lireSeuilsConfiance,
   type Onglet,
   ongletDe,
@@ -71,6 +72,8 @@ export function useSamedi(maintenant: Date) {
   const jusqu = aujourdhui < samedi ? aujourdhui : samedi;
   const lu = useQuery({ queryKey: ["semaine-comptes", lundi, jusqu], queryFn: () => lireSemaineComptes(lundi, jusqu) });
   const extras = useQuery({ queryKey: ["semaine-extras", lundi], queryFn: () => lireExtras(lundi) });
+  // 1131 : les fantômes (comptes mis de côté le mercredi, 1129), une fois le contrôle du samedi calculé.
+  const fantomes = useQuery({ queryKey: ["ckd-fantomes", lundi], queryFn: () => lireFantomes(lundi) });
   const seuils = useQuery({ queryKey: ["masterlist-seuils"], queryFn: lireSeuilsConfiance });
   const demandes = useQuery({ queryKey: ["demandes-arret"], queryFn: lireDemandesArret });
   // 0464 : la couverture, les posteurs toujours montrés, le mode de Full stop (Test : Validate simule).
@@ -190,8 +193,8 @@ export function useSamedi(maintenant: Date) {
   }, [extras.data, idsRuul]);
   const x = extraDe;
   const evals = React.useMemo(() => new Map(liste.map((c) => [c.compte_id, evaluerCompte(c, extraDe(c), {
-    lundi, aujourdhui, maintenant, page: "samedi", seuils: seuils.data,
-  })])), [liste, extraDe, seuils.data, lundi, aujourdhui, maintenant]);
+    lundi, aujourdhui, maintenant, page: "samedi", seuils: seuils.data, fantome: fantomes.data?.get(c.compte_id),
+  })])), [liste, extraDe, seuils.data, lundi, aujourdhui, maintenant, fantomes.data]);
   const e = (c: CompteSemaine) => evals.get(c.compte_id)!;
   const demandeDe = new Map((demandes.data ?? []).map((d) => [d.poster_id, d]));
   // 0464 : quelle que soit la cohorte.
@@ -228,7 +231,7 @@ export function useSamedi(maintenant: Date) {
     return propose;
   };
   const filtres_ = filtrerComptes(liste, filtres);
-  const duOnglet = (o: Onglet) => filtres_.filter((c) => o === "tous" || ongletDe(c, lundi) === o);
+  const duOnglet = (o: Onglet) => filtres_.filter((c) => o === "tous" || ongletDe(c, lundi, fantomes.data) === o);
   // 0464 : un posteur « toujours montré » (demande d'arrêt, reporté 2 fois, Kill Saturday, No channel) est à traiter.
   const force = (c: CompteSemaine) => forcesDe(c.poster_id).length > 0 || Boolean(demandeCompte(c));
   // 0492 : une décision préparée (fiche Posters, ou un choix déjà noté) autre que Keep : « To handle ».

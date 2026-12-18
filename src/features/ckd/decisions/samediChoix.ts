@@ -4,7 +4,8 @@ import type { EvaluationCompte, Onglet } from "./statutCompte";
 export const CHOIX: readonly ChoixSamedi[] = ["kill", "kill_np", "double", "keep", "repondre"];
 // Lundi 2/11 : le samedi ne reporte plus personne (les reports se décident le dimanche soir).
 export const AUTRES: readonly ChoixSamedi[] = ["recreate", "pause"];
-export const ONGLETS: readonly Onglet[] = ["tous", "recrues", "premiere", "anciens"];
+// 1131 : les fantômes (comptes mis de côté le mercredi, 1129) dans leur onglet.
+export const ONGLETS: readonly Onglet[] = ["tous", "recrues", "premiere", "anciens", "fantomes"];
 /** 0492 : filtrer la liste par décision (celle qui est cochée), ou les décisions préparées. */
 export const FILTRES_DECISION: readonly ChoixSamedi[] = ["kill", "kill_np", "double", "keep", "repondre", "recreate", "pause"];
 export type FiltreDecision = "" | "preparee" | "jamais" | ChoixSamedi;

@@ -52,7 +52,7 @@ export type Retouche =
   | { type: "efface"; box: Box; couleur?: "auto" | "fond" | string }
   | { type: "flou"; box: Box; rayon?: number; pas?: number }
   /** Ses lettres sombres posées sur un fond clair varié (le bec d'une théière) : seuls les pixels sombres prennent la couleur claire voisine. */
-  | { type: "encre"; box: Box; seuil?: number; rose?: number };
+  | { type: "encre"; box: Box; seuil?: number; rose?: number; vert?: number };
 /** Une de SES images reprise d'une de ses slides (`de`, provenance dans `images` du post), posée en `a`. */
 export type Colle = { de: string; box: Box; a: [number, number]; echelle?: number };
 /** Un tableau du domaine public (images/oeuvres/<nom>.jpg, fiche dans `oeuvres` du post), recadré pour remplir `a`, penché de `angle` degrés. */
@@ -260,8 +260,10 @@ function flouter(c: Canvas, ctx: Ctx, [x, y, l, h]: Box, rayon?: number, pas?: n
 
 /** Remplace, de proche en proche, chaque pixel sombre (luminance < seuil) par la moyenne de ses voisins clairs. */
 const dist = (d: Uint8ClampedArray, i: number, c: number[]) => (d[i] - c[0]) ** 2 + (d[i + 1] - c[1]) ** 2 + (d[i + 2] - c[2]) ** 2;
-/** `rose` : efface aussi les pixels dont le rouge dépasse le vert de plus de `rose` (son texte rose posé sur un motif clair), ses franges vertes ou bleues de JPEG, plus deux pixels autour. */
-function effacerEncre(ctx: Ctx, [x, y, l, h]: Box, seuil = 140, rose?: number) {
+/** `vert` : efface les pixels dont le vert dépasse le bleu de plus de `vert` (son titre olive posé contre son gribouillis rose), même traitement que `rose`.
+ * `rose` : efface aussi les pixels dont le rouge dépasse le vert de plus de `rose` (son texte rose posé sur un motif clair), ses franges vertes ou bleues de JPEG, plus deux pixels autour. */
+function effacerEncre(ctx: Ctx, [x, y, l, h]: Box, seuil = 140, rose?: number, vert?: number) {
+  const teinte = rose !== undefined || vert !== undefined;
   const m = 4;
   const x0 = Math.max(0, x - m), y0 = Math.max(0, y - m), W = Math.min(L, x + l + m) - x0, Hh = Math.min(H, y + h + m) - y0;
   const img = ctx.getImageData(x0, y0, W, Hh);
@@ -270,9 +272,9 @@ function effacerEncre(ctx: Ctx, [x, y, l, h]: Box, seuil = 140, rose?: number) {
   const sombre = new Uint8Array(W * Hh);
   for (let yy = y - y0; yy < y - y0 + h; yy++) for (let xx = x - x0; xx < x - x0 + l; xx++) {
     const i = (yy * W + xx) * 4;
-    if (lum(i) < seuil || (rose !== undefined && (d[i] - d[i + 1] > rose || d[i] - d[i + 1] < -4 || d[i + 2] - d[i] > 6))) sombre[yy * W + xx] = 1;
+    if (lum(i) < seuil || (rose !== undefined && (d[i] - d[i + 1] > rose || d[i] - d[i + 1] < -4 || d[i + 2] - d[i] > 6)) || (vert !== undefined && d[i + 1] - d[i + 2] > vert)) sombre[yy * W + xx] = 1;
   }
-  if (rose !== undefined) {
+  if (teinte) {
     const avant = sombre.slice();
     for (let yy = y - y0; yy < y - y0 + h; yy++) for (let xx = x - x0; xx < x - x0 + l; xx++) {
       if (avant[yy * W + xx]) continue;
@@ -280,7 +282,7 @@ function effacerEncre(ctx: Ctx, [x, y, l, h]: Box, seuil = 140, rose?: number) {
     }
   }
   const rebouche = sombre.slice();
-  if (rose !== undefined) {
+  if (teinte) {
     // Chaque pixel de lettre reprend le motif d'à côté dans le sens où son trait est le plus court (ses lettres sont fines).
     const src = d.slice();
     for (let k = 0; k < W * Hh; k++) {
@@ -312,7 +314,7 @@ function effacerEncre(ctx: Ctx, [x, y, l, h]: Box, seuil = 140, rose?: number) {
     if (!faits.length) break;
     for (const [k, r, g, b] of faits) { d[k * 4] = r; d[k * 4 + 1] = g; d[k * 4 + 2] = b; sombre[k] = 0; }
   }
-  if (rose !== undefined) {
+  if (teinte) {
     // Son motif n'a que deux couleurs (son fond, le blanc de son motif) : chaque pixel rebouché prend la plus proche, sans le grain gris.
     let c: number[][] = [[0, 0, 0], [255, 255, 255]];
     for (let it = 0; it < 8; it++) {
@@ -541,7 +543,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
   for (const r of s.retouches ?? []) {
     dansLaSlide(r.box, `${ou} ${r.type}`);
     if (r.type === "flou") flouter(c, ctx, r.box, r.rayon, r.pas);
-    else if (r.type === "encre") effacerEncre(ctx, r.box, r.seuil, r.rose);
+    else if (r.type === "encre") effacerEncre(ctx, r.box, r.seuil, r.rose, r.vert);
     else {
       ctx.fillStyle = !r.couleur || r.couleur === "auto" ? couleurPourtour(ctx, r.box) : r.couleur === "fond" ? fond : r.couleur;
       ctx.fillRect(...r.box);

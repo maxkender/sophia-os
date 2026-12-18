@@ -10,10 +10,20 @@
     "accroche": "Beating a chess grandmaster in 1 week"
   },
   "titre": {
-    "en": "beating a chess grandmaster in 1 week"
+    "en": "beating a chess grandmaster in 1 week",
+    "sv": "att slå en stormästare i schack på 1 vecka",
+    "fr": "Battre un grand maître d'échecs en 1 semaine",
+    "de": "Einen Schach-Großmeister in 1 Woche schlagen",
+    "tr": "Bir Haftada Satranç Ustasını Yenmek",
+    "it": "Battere un grande maestro di scacchi in 1 settimana"
   },
   "legendes": {
-    "en": "you won't beat a grandmaster in a week, but here's how the brain gets good at chess and how to practice.\n\nsave this and try one of these this week.\n\n#chess #learning #focus #neuroscience #studytok"
+    "en": "you won't beat a grandmaster in a week, but here's how the brain gets good at chess and how to practice.\n\nsave this and try one of these this week.\n\n#chess #learning #focus #neuroscience #studytok",
+    "sv": "du slår inte en stormästare på en vecka, men här är hur hjärnan blir bra på schack och hur du övar.\n\nspara det här och testa ett av tipsen den här veckan.\n\n#schack #lärande #fokus #neurovetenskap #studytok",
+    "fr": "Tu ne battras pas un grand maître en une semaine, mais voici comment le cerveau devient bon aux échecs et comment t'entraîner.\n\nEnregistre ça et essaie l'un de ces conseils cette semaine.\n\n#échecs #apprentissage #concentration #neurosciences #studytok",
+    "de": "Einen Großmeister schlägst du nicht in einer Woche, aber so wird das Gehirn gut im Schach und so übst du.\n\nSpeicher dir das und probier diese Woche eine dieser Methoden aus.\n\n#schach #lernen #fokus #neurowissenschaft #studytok",
+    "tr": "Bir haftada bir satranç ustasını yenemezsin, ama beynin satrançta nasıl iyileştiği ve nasıl çalışacağın burada.\n\nBunu kaydet ve bu hafta bunlardan birini dene.\n\n#satranç #öğrenme #odak #nörobilim #studytok",
+    "it": "Non batterai un grande maestro in una settimana, ma ecco come il cervello diventa bravo a scacchi e come esercitarti.\n\nSalvalo e prova una di queste idee questa settimana.\n\n#scacchi #apprendimento #concentrazione #neuroscienze #studytok"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -36,6 +46,46 @@
           "grandmaster",
           "in 1 week"
         ]
+      },
+      "sv": {
+        "lignes": [
+          "Att slå en",
+          "stormästare",
+          "i schack",
+          "på 1 vecka"
+        ]
+      },
+      "fr": {
+        "lignes": [
+          "Battre un",
+          "grand maître",
+          "d'échecs",
+          "en 1 semaine"
+        ]
+      },
+      "de": {
+        "lignes": [
+          "In 1 Woche",
+          "einen Schach-",
+          "Großmeister",
+          "schlagen"
+        ]
+      },
+      "tr": {
+        "lignes": [
+          "Bir haftada",
+          "satranç",
+          "ustasını",
+          "yenmek"
+        ]
+      },
+      "it": {
+        "lignes": [
+          "Battere un",
+          "grande maestro",
+          "di scacchi",
+          "in 1 settimana"
+        ]
       }
     },
     {
@@ -52,7 +102,32 @@
         {
           "image": "images/source/gris-schema.jpg"
         }
-      ]
+      ],
+      "sv": {
+        "titre": "Mönsterigenkänning",
+        "intro": "Starka schackspelare känner igen tusentals brädpositioner. De använder chunking: de ser grupper av pjäser som en enda taktisk idé i stället för som enskilda pjäser. Mönstren ligger i långtidsminnet och dyker upp direkt i snabba partier.",
+        "suite": "Studera mästarpartier noggrant. Varje position du förstår läggs till i ditt bibliotek och för dig närmare hur erfarna spelare ser brädet."
+      },
+      "fr": {
+        "titre": "Profondeur de Reconnaissance",
+        "intro": "Les bons joueurs d'échecs reconnaissent des milliers de positions. Ils utilisent le regroupement : ils voient des groupes de pièces comme une seule idée tactique plutôt que des pièces séparées. Ces schémas vivent dans la mémoire à long terme et reviennent instantanément dans les parties rapides.",
+        "suite": "Étudie les parties de maîtres avec soin. Chaque position que tu comprends enrichit ta bibliothèque et te rapproche de la façon dont les joueurs expérimentés voient l'échiquier."
+      },
+      "de": {
+        "titre": "Mustererkennung",
+        "intro": "Starke Schachspieler erkennen Tausende von Stellungen. Sie nutzen Chunking: Sie sehen Gruppen von Figuren als eine taktische Idee statt als einzelne Figuren. Diese Muster liegen im Langzeitgedächtnis und kommen in schnellen Partien sofort zurück.",
+        "suite": "Studiere Meisterpartien sorgfältig. Jede Stellung, die du verstehst, erweitert deine Bibliothek und bringt dich näher an den Blick erfahrener Spieler."
+      },
+      "tr": {
+        "titre": "Örüntü Tanıma Derinliği",
+        "intro": "Güçlü satranç oyuncuları binlerce tahta konumunu tanır. Öbekleme kullanırlar: taş gruplarını ayrı ayrı taşlar yerine tek bir taktik fikir olarak görürler. Bu örüntüler uzun süreli hafızada durur ve hızlı oyunlarda anında geri gelir.",
+        "suite": "Usta oyunlarını dikkatle çalış. Anladığın her konum kütüphaneni büyütür ve seni deneyimli oyuncuların tahtayı görme biçimine yaklaştırır."
+      },
+      "it": {
+        "titre": "Riconoscimento di Schemi",
+        "intro": "I bravi scacchisti riconoscono migliaia di posizioni sulla scacchiera. Usano il chunking: vedono gruppi di pezzi come un'unica idea tattica invece che come pezzi separati. Questi schemi risiedono nella memoria a lungo termine e tornano all'istante nelle partite veloci.",
+        "suite": "Studia le partite dei maestri con attenzione. Ogni posizione che capisci si aggiunge alla tua libreria e ti avvicina al modo in cui i giocatori esperti vedono la scacchiera."
+      }
     },
     {
       "type": "point",
@@ -68,7 +143,32 @@
         {
           "image": "images/source/gris-reseaux.jpg"
         }
-      ]
+      ],
+      "sv": {
+        "titre": "Räkna taktiska varianter",
+        "intro": "Bra beslut under press bygger på beskärning: du granskar bara de få viktigaste kandidatdragen och släpper de svagare innan du rör en pjäs.",
+        "suite": "Öva på slutspelspussel med tvingande varianter. Att se flera drag framåt är en muskel, och regelbunden träning bygger mental uthållighet för långa analyser."
+      },
+      "fr": {
+        "titre": "Calculer les Variantes",
+        "intro": "Les bonnes décisions sous pression viennent de l'élagage : ne vérifier que les quelques coups candidats les plus critiques et écarter les plus faibles avant même de toucher une pièce.",
+        "suite": "Entraîne-toi sur des problèmes de finale avec des variantes forcées. Voir plusieurs coups à l'avance est un muscle, et la pratique régulière construit l'endurance mentale pour les longues analyses."
+      },
+      "de": {
+        "titre": "Taktische Varianten",
+        "intro": "Gute Entscheidungen unter Druck entstehen durch Beschneiden: Man prüft nur die wenigen wichtigsten Kandidatenzüge und verwirft die schwächeren, bevor man eine Figur anfasst.",
+        "suite": "Übe Endspielaufgaben mit forcierten Varianten. Mehrere Züge vorauszusehen ist wie ein Muskel, und regelmäßiges Training baut die geistige Ausdauer für lange Analysen auf."
+      },
+      "tr": {
+        "titre": "Taktik Varyantları Hesaplamak",
+        "intro": "Baskı altında iyi kararlar budamadan gelir: bir taşa dokunmadan önce yalnızca en kritik birkaç aday hamleyi kontrol etmek ve zayıf olanları elemek.",
+        "suite": "Zorlayıcı varyantlar içeren oyun sonu bulmacaları çöz. Birkaç hamle ilerisini görmek bir kas gibidir; düzenli çalışma uzun analizler için zihinsel dayanıklılık kazandırır."
+      },
+      "it": {
+        "titre": "Calcolare le Linee Tattiche",
+        "intro": "Le buone decisioni sotto pressione nascono dalla potatura: controllare solo le poche mosse candidate più critiche e scartare quelle più deboli prima di toccare un pezzo.",
+        "suite": "Esercitati con problemi di finale a linee forzate. Vedere diverse mosse in anticipo è un muscolo, e la pratica regolare costruisce la resistenza mentale per le analisi lunghe."
+      }
     },
     {
       "type": "sophia",
@@ -76,6 +176,31 @@
         "titre": "A Lesson a Day",
         "intro": "Sophia gives me one lesson a day, written by actual professors, with a little quiz after. history, philosophy, science, geopolitics, literature, economics.",
         "suite": "10 minutes a day, and my head feels clearer when I do it."
+      },
+      "sv": {
+        "titre": "En lektion om dagen",
+        "intro": "Sophia ger mig en lektion om dagen, skriven av riktiga professorer, med ett litet quiz efteråt. Historia, filosofi, vetenskap, geopolitik, litteratur, ekonomi.",
+        "suite": "Tio minuter om dagen, och huvudet känns klarare när jag gör det."
+      },
+      "fr": {
+        "titre": "Une Leçon par Jour",
+        "intro": "Sophia me donne une leçon par jour, écrite par de vrais professeurs, avec un petit quiz ensuite. Histoire, philosophie, science, géopolitique, littérature, économie.",
+        "suite": "10 minutes par jour, et j'ai la tête plus claire quand je le fais."
+      },
+      "de": {
+        "titre": "Eine Lektion am Tag",
+        "intro": "Sophia gibt mir eine Lektion am Tag, geschrieben von echten Professoren, danach ein kleines Quiz. Geschichte, Philosophie, Wissenschaft, Geopolitik, Literatur, Wirtschaft.",
+        "suite": "10 Minuten am Tag, und mein Kopf fühlt sich klarer an, wenn ich es tue."
+      },
+      "tr": {
+        "titre": "Günde Bir Ders",
+        "intro": "Sophia bana günde bir ders veriyor; gerçek profesörler yazıyor ve sonunda küçük bir quiz var. Tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+        "suite": "Günde 10 dakika, ve yaptığımda kafam daha berrak hissediyor."
+      },
+      "it": {
+        "titre": "Una Lezione al Giorno",
+        "intro": "Su Sophia ho una lezione al giorno, scritta da veri professori, con un piccolo quiz alla fine. Storia, filosofia, scienza, geopolitica, letteratura, economia.",
+        "suite": "10 minuti al giorno, e quando lo faccio ho la testa più chiara."
       }
     },
     {
@@ -89,7 +214,32 @@
         {
           "image": "images/source/gris-cerveaux.jpg"
         }
-      ]
+      ],
+      "sv": {
+        "titre": "Realistiska tävlingsmål",
+        "intro": "Att slå en stormästare på en vecka är nästan omöjligt för en nybörjare. Deras årtionden av övning ger reflexer som inte går att kopiera på sju dagar.",
+        "suite": "Använd utmaningen som en knuff att lära dig strategi och logik. Mät dig mot din egen startnivå, inte mot eliten."
+      },
+      "fr": {
+        "titre": "Des Objectifs Réalistes",
+        "intro": "Battre un grand maître en une semaine est presque impossible pour un débutant. Ses décennies de pratique lui donnent des réflexes qu'on ne peut pas copier en sept jours.",
+        "suite": "Utilise le défi comme un élan pour apprendre la stratégie et la logique. Mesure-toi à ton propre niveau de départ, pas à celui des joueurs d'élite."
+      },
+      "de": {
+        "titre": "Realistische Ziele",
+        "intro": "Einen Großmeister in einer Woche zu schlagen ist für Anfänger fast unmöglich. Seine jahrzehntelange Praxis schenkt ihm Reflexe, die sich in sieben Tagen nicht kopieren lassen.",
+        "suite": "Nutze die Herausforderung als Anstoß, Strategie und Logik zu lernen. Miss dich an deinem eigenen Ausgangsniveau, nicht an Spitzenspielern."
+      },
+      "tr": {
+        "titre": "Gerçekçi Rekabet Hedefleri",
+        "intro": "Bir haftada bir satranç ustasını yenmek, bir acemi için neredeyse imkânsızdır. Onların onlarca yıllık pratiği, yedi günde kopyalanamayacak refleksler kazandırır.",
+        "suite": "Bu meydan okumayı strateji ve mantık öğrenmek için bir itici güç olarak kullan. Kendini elit oyuncularla değil, kendi başlangıç seviyenle karşılaştır."
+      },
+      "it": {
+        "titre": "Obiettivi Competitivi Realistici",
+        "intro": "Battere un grande maestro in una settimana è quasi impossibile per un principiante. Decenni di pratica gli hanno dato riflessi che non si copiano in sette giorni.",
+        "suite": "Usa la sfida come spinta per imparare strategia e logica. Misurati con il tuo livello di partenza, non con i giocatori d'élite."
+      }
     },
     {
       "type": "point",
@@ -97,6 +247,31 @@
         "titre": "Learning From Losses",
         "intro": "Every lost game shows a pattern u missed. Reviewing it afterwards teaches more than the next game played on autopilot.",
         "suite": "After each game, find the one move where it turned. Write it down and look for the same idea next time."
+      },
+      "sv": {
+        "titre": "Lär dig av förlusterna",
+        "intro": "Varje förlorat parti visar ett mönster du missade. Att gå igenom det efteråt lär dig mer än nästa parti som spelas på autopilot.",
+        "suite": "Hitta efter varje parti det enda draget där det vände. Skriv ner det och leta efter samma idé nästa gång."
+      },
+      "fr": {
+        "titre": "Apprendre de Ses Défaites",
+        "intro": "Chaque partie perdue révèle un schéma que tu as manqué. La revoir ensuite apprend plus que la partie suivante jouée en pilote automatique.",
+        "suite": "Après chaque partie, trouve le coup où elle a basculé. Note-le et cherche la même idée la fois suivante."
+      },
+      "de": {
+        "titre": "Aus Niederlagen lernen",
+        "intro": "Jede verlorene Partie zeigt ein Muster, das du übersehen hast. Sie danach zu analysieren lehrt mehr als die nächste Partie auf Autopilot.",
+        "suite": "Such nach jeder Partie den einen Zug, an dem es gekippt ist. Schreib ihn auf und halte beim nächsten Mal nach derselben Idee Ausschau."
+      },
+      "tr": {
+        "titre": "Yenilgilerden Öğrenmek",
+        "intro": "Kaybedilen her oyun, gözünden kaçan bir örüntüyü gösterir. Sonradan incelemek, otomatik pilotta oynanan bir sonraki oyundan daha çok şey öğretir.",
+        "suite": "Her oyundan sonra işin döndüğü tek hamleyi bul. Not et ve bir dahaki sefere aynı fikri ara."
+      },
+      "it": {
+        "titre": "Imparare dalle Sconfitte",
+        "intro": "Ogni partita persa mostra uno schema che ti è sfuggito. Rivederla dopo insegna più della partita successiva giocata in automatico.",
+        "suite": "Dopo ogni partita, trova la mossa in cui tutto è cambiato. Scrivila e cerca la stessa idea la prossima volta."
       }
     },
     {
@@ -105,6 +280,31 @@
         "titre": "Short Daily Sessions",
         "intro": "Twenty focused minutes a day beat one long weekend session. The brain stores patterns better when practice is spread out.",
         "suite": "Mix puzzles, one reviewed game and a little time with the basics. Keep the routine small enough to repeat."
+      },
+      "sv": {
+        "titre": "Korta dagliga pass",
+        "intro": "Tjugo fokuserade minuter om dagen slår ett långt helgpass. Hjärnan lagrar mönster bättre när övningen är utspridd.",
+        "suite": "Blanda pussel, ett genomgånget parti och lite tid med grunderna. Håll rutinen så liten att du kan upprepa den."
+      },
+      "fr": {
+        "titre": "Courtes Séances Quotidiennes",
+        "intro": "Vingt minutes concentrées par jour valent mieux qu'une longue séance le week-end. Le cerveau retient mieux les schémas quand la pratique est espacée.",
+        "suite": "Mélange problèmes, une partie revue et un peu de bases. Garde une routine assez petite pour la répéter."
+      },
+      "de": {
+        "titre": "Kurze tägliche Einheiten",
+        "intro": "Zwanzig konzentrierte Minuten am Tag schlagen eine lange Einheit am Wochenende. Das Gehirn speichert Muster besser, wenn das Üben verteilt ist.",
+        "suite": "Mische Aufgaben, eine analysierte Partie und etwas Zeit für die Grundlagen. Halte die Routine klein genug, um sie zu wiederholen."
+      },
+      "tr": {
+        "titre": "Kısa Günlük Seanslar",
+        "intro": "Günde yirmi dakikalık odaklı çalışma, tek uzun bir hafta sonu seansından üstündür. Beyin, pratik zamana yayıldığında örüntüleri daha iyi depolar.",
+        "suite": "Bulmacaları, incelenmiş bir oyunu ve temel bilgilerle biraz zamanı karıştır. Rutini tekrarlanabilecek kadar küçük tut."
+      },
+      "it": {
+        "titre": "Brevi Sessioni Quotidiane",
+        "intro": "Venti minuti concentrati al giorno battono una lunga sessione nel weekend. Il cervello conserva meglio gli schemi quando la pratica è distribuita nel tempo.",
+        "suite": "Alterna problemi, una partita rivista e un po' di tempo sui fondamentali. Tieni la routine abbastanza piccola da poterla ripetere."
       }
     }
   ]

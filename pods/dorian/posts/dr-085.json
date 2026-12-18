@@ -14,7 +14,12 @@
   "hu": "5 matekprobléma, amit még senki sem tudott megoldani",
   "it": "5 problemi di matematica che nessuno ha mai risolto",
   "nl": "5 wiskundeproblemen die nog nooit iemand heeft opgelost",
-  "pt-BR": "5 problemas de matemática que ninguém resolveu"
+  "pt-BR": "5 problemas de matemática que ninguém resolveu",
+  "es-419": "5 problemas de matemáticas que nadie ha podido resolver",
+  "hr": "5 matematičkih problema koje nitko nikad nije riješio",
+  "lt": "5 matematikos uždaviniai, kurių niekas neišsprendė",
+  "lv": "5 matemātikas problēmas, ko neviens nekad nav atrisinājis",
+  "sr": "5 matematičkih problema koje niko nikad nije rešio"
  },
  "legendes": {
   "en": "#niche #math #smarttok #lockedin",
@@ -23,7 +28,12 @@
   "hu": "#matek #tudomány #tudás #érdekességek",
   "it": "#matematica #scienza #curiosità #nicchia",
   "nl": "#wiskunde #wetenschap #weetjes #leren",
-  "pt-BR": "#matemática #ciência #curiosidades #nicho"
+  "pt-BR": "#matemática #ciência #curiosidades #nicho",
+  "es-419": "#nicho #matemáticas #smarttok #lockedin",
+  "hr": "#niša #matematika #smarttok #lockedin",
+  "lt": "#niša #matematika #smarttok #lockedin",
+  "lv": "#niša #matemātika #smarttok #lockedin",
+  "sr": "#niša #matematika #smarttok #lockedin"
  },
  "musique": {
   "titre": "original sound - Spëāķèř",
@@ -67,6 +77,31 @@
     "titre": "5 problemas de matemática que ninguém resolveu",
     "image": "images/cerveau-12.jpg",
     "legende": "(ainda em aberto)"
+   },
+   "es-419": {
+    "titre": "5 problemas de matemáticas que nadie ha podido resolver",
+    "image": "images/cerveau-29.jpg",
+    "legende": "(siguen abiertos)"
+   },
+   "hr": {
+    "titre": "5 matematičkih problema koje nitko nikad nije riješio",
+    "image": "images/cerveau-30.jpg",
+    "legende": "(još otvoreni)"
+   },
+   "lt": {
+    "titre": "5 matematikos uždaviniai, kurių niekas neišsprendė",
+    "image": "images/cerveau-31.jpg",
+    "legende": "(vis dar atviri)"
+   },
+   "lv": {
+    "titre": "5 matemātikas problēmas, ko neviens nekad nav atrisinājis",
+    "image": "images/cerveau-32.jpg",
+    "legende": "(joprojām atvērtas)"
+   },
+   "sr": {
+    "titre": "5 matematičkih problema koje niko nikad nije rešio",
+    "image": "images/cerveau-33.jpg",
+    "legende": "(i dalje otvoreni)"
    }
   },
   {
@@ -112,6 +147,36 @@
     "difficulte": "38/50",
     "texte": "6 é perfeito: 1 + 2 + 3 = 6, a soma dos seus divisores. todo número perfeito que conhecemos é par. existe um ímpar? ninguém sabe, há mais de 2.000 anos",
     "image": "images/boulier.jpg"
+   },
+   "es-419": {
+    "titre": "Números perfectos impares",
+    "difficulte": "38/50",
+    "texte": "el 6 es perfecto: 1 + 2 + 3 = 6, la suma de sus divisores. todos los números perfectos que conocemos son pares. ¿existe uno impar? nadie lo sabe, después de más de 2.000 años",
+    "image": "images/boulier.jpg"
+   },
+   "hr": {
+    "titre": "Neparni savršeni brojevi",
+    "difficulte": "38/50",
+    "texte": "6 je savršen: 1 + 2 + 3 = 6, zbroj njegovih djelitelja. svi savršeni brojevi koje znamo su parni. postoji li neparan? nitko ne zna, nakon više od 2000 godina",
+    "image": "images/boulier.jpg"
+   },
+   "lt": {
+    "titre": "Nelyginiai tobulieji skaičiai",
+    "difficulte": "38/50",
+    "texte": "6 yra tobulas: 1 + 2 + 3 = 6, jo daliklių suma. visi žinomi tobulieji skaičiai yra lyginiai. ar yra nelyginis? niekas nežino jau daugiau nei 2000 metų",
+    "image": "images/boulier.jpg"
+   },
+   "lv": {
+    "titre": "Nepāra pilnīgie skaitļi",
+    "difficulte": "38/50",
+    "texte": "6 ir pilnīgs: 1 + 2 + 3 = 6, tā dalītāju summa. visi zināmie pilnīgie skaitļi ir pāra. vai pastāv nepāra? neviens nezina jau vairāk nekā 2000 gadus",
+    "image": "images/boulier.jpg"
+   },
+   "sr": {
+    "titre": "Neparni savršeni brojevi",
+    "difficulte": "38/50",
+    "texte": "6 je savršen: 1 + 2 + 3 = 6, zbir njegovih delilaca. svi savršeni brojevi koje znamo su parni. postoji li neparan? niko ne zna, posle više od 2000 godina",
+    "image": "images/boulier.jpg"
    }
   },
   {
@@ -156,6 +221,36 @@
     "titre": "Pi é normal?",
     "difficulte": "41/50",
     "texte": "toda sequência de dígitos, tipo o seu aniversário, aparece em pi com a mesma frequência? computadores checaram trilhões de dígitos. ninguém consegue provar",
+    "image": "images/tarte.jpg"
+   },
+   "es-419": {
+    "titre": "¿Pi es normal?",
+    "difficulte": "41/50",
+    "texte": "¿cada cadena de dígitos, como tu cumpleaños, aparece en pi con la misma frecuencia? las computadoras revisaron billones de dígitos. nadie puede demostrarlo",
+    "image": "images/tarte.jpg"
+   },
+   "hr": {
+    "titre": "Je li pi normalan?",
+    "difficulte": "41/50",
+    "texte": "pojavljuje li se svaki niz znamenki, poput tvog rođendana, u broju pi jednako često? računala su provjerila bilijune znamenki. nitko to ne može dokazati",
+    "image": "images/tarte.jpg"
+   },
+   "lt": {
+    "titre": "Ar pi normalus?",
+    "difficulte": "41/50",
+    "texte": "ar kiekviena skaitmenų seka, pavyzdžiui, tavo gimtadienis, pi skaičiuje pasitaiko vienodai dažnai? kompiuteriai patikrino trilijonus skaitmenų. niekas negali to įrodyti",
+    "image": "images/tarte.jpg"
+   },
+   "lv": {
+    "titre": "Vai pi ir normāls?",
+    "difficulte": "41/50",
+    "texte": "vai katra ciparu virkne, piemēram, tava dzimšanas diena, pi parādās vienlīdz bieži? datori pārbaudījuši triljonus ciparu. neviens to nevar pierādīt",
+    "image": "images/tarte.jpg"
+   },
+   "sr": {
+    "titre": "Da li je pi normalan?",
+    "difficulte": "41/50",
+    "texte": "da li se svaki niz cifara, kao tvoj rođendan, javlja u broju pi podjednako često? računari su proverili bilione cifara. niko to ne može da dokaže",
     "image": "images/tarte.jpg"
    }
   },
@@ -203,6 +298,36 @@
     "difficulte": "4/50",
     "texte": "o que eu abro em vez de rolar o feed: uma lição, um quiz, pronto. matemática e ciência fazem parte",
     "telephone": "quiz"
+   },
+   "es-419": {
+    "titre": "Una lección al día en Sophia",
+    "difficulte": "4/50",
+    "texte": "lo que abro en vez de scrollear: una lección, un quiz, listo. las matemáticas y la ciencia son parte",
+    "telephone": "quiz"
+   },
+   "hr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "difficulte": "4/50",
+    "texte": "ovo otvaram umjesto skrolanja: jedna lekcija, jedan kviz, gotovo. matematika i znanost su dio toga",
+    "telephone": "quiz"
+   },
+   "lt": {
+    "titre": "Viena pamoka per dieną su Sophia",
+    "difficulte": "4/50",
+    "texte": "tai atsidarau vietoj naršymo: viena pamoka, viena viktorina, ir viskas. matematika ir mokslas taip pat",
+    "telephone": "quiz"
+   },
+   "lv": {
+    "titre": "Viena nodarbība dienā ar Sophia",
+    "difficulte": "4/50",
+    "texte": "to atveru skrollēšanas vietā: viena nodarbība, viens tests, gatavs. matemātika un zinātne arī ir tur",
+    "telephone": "quiz"
+   },
+   "sr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "difficulte": "4/50",
+    "texte": "ovo otvaram umesto skrolovanja: jedna lekcija, jedan kviz, gotovo. matematika i nauka su deo toga",
+    "telephone": "quiz"
    }
   },
   {
@@ -247,6 +372,36 @@
     "titre": "A conjectura de Legendre",
     "difficulte": "44/50",
     "texte": "sempre existe um primo entre dois quadrados? entre 25 e 36 tem 29 e 31. em 1912, edmund landau a listou entre quatro problemas de primos que chamou de inatacáveis",
+    "image": "images/carreaux.jpg"
+   },
+   "es-419": {
+    "titre": "La conjetura de Legendre",
+    "difficulte": "44/50",
+    "texte": "¿siempre hay un primo entre dos cuadrados? entre 25 y 36 están el 29 y el 31. en 1912 edmund landau la puso entre cuatro problemas de primos que llamó inatacables",
+    "image": "images/carreaux.jpg"
+   },
+   "hr": {
+    "titre": "Legendreova slutnja",
+    "difficulte": "44/50",
+    "texte": "postoji li uvijek prost broj između dva kvadrata? između 25 i 36 su 29 i 31. 1912. edmund landau stavio ju je među četiri problema prostih brojeva koje je nazvao nenapadivima",
+    "image": "images/carreaux.jpg"
+   },
+   "lt": {
+    "titre": "Legendre'o hipotezė",
+    "difficulte": "44/50",
+    "texte": "ar tarp dviejų kvadratų visada yra pirminis skaičius? tarp 25 ir 36 yra 29 ir 31. 1912 m. edmundas landau ją įtraukė tarp keturių pirminių skaičių uždavinių, kuriuos pavadino neįveikiamais",
+    "image": "images/carreaux.jpg"
+   },
+   "lv": {
+    "titre": "Ležandra hipotēze",
+    "difficulte": "44/50",
+    "texte": "vai starp diviem kvadrātiem vienmēr ir pirmskaitlis? starp 25 un 36 ir 29 un 31. 1912. gadā edmunds landau to ierindoja starp četrām pirmskaitļu problēmām, ko nosauca par neuzbrūkamām",
+    "image": "images/carreaux.jpg"
+   },
+   "sr": {
+    "titre": "Ležandrova hipoteza",
+    "difficulte": "44/50",
+    "texte": "da li između dva kvadrata uvek postoji prost broj? između 25 i 36 su 29 i 31. 1912. edmund landau ju je svrstao među četiri problema prostih brojeva koje je nazvao nenapadivim",
     "image": "images/carreaux.jpg"
    }
   },
@@ -293,6 +448,36 @@
     "difficulte": "47/50",
     "texte": "quantas cores você precisa pra que dois pontos a exatamente 1 cm de distância nunca tenham a mesma cor? desde 2018 sabemos: 5, 6 ou 7. só isso",
     "image": "images/pots-peinture.jpg"
+   },
+   "es-419": {
+    "titre": "Colorear el plano",
+    "difficulte": "47/50",
+    "texte": "¿cuántos colores necesitas para que dos puntos a exactamente 1 cm nunca compartan color? desde 2018 sabemos que la respuesta es 5, 6 o 7. nada más",
+    "image": "images/pots-peinture.jpg"
+   },
+   "hr": {
+    "titre": "Bojenje ravnine",
+    "difficulte": "47/50",
+    "texte": "koliko boja treba da nikoje dvije točke udaljene točno 1 cm nemaju istu boju? od 2018. znamo da je odgovor 5, 6 ili 7. i to je sve",
+    "image": "images/pots-peinture.jpg"
+   },
+   "lt": {
+    "titre": "Plokštumos dažymas",
+    "difficulte": "47/50",
+    "texte": "kiek spalvų reikia, kad jokie du taškai, nutolę lygiai 1 cm, nebūtų tos pačios spalvos? nuo 2018 m. žinome, kad atsakymas yra 5, 6 arba 7. ir tiek",
+    "image": "images/pots-peinture.jpg"
+   },
+   "lv": {
+    "titre": "Plaknes krāsošana",
+    "difficulte": "47/50",
+    "texte": "cik krāsu vajag, lai nekādi divi punkti tieši 1 cm attālumā nebūtu vienā krāsā? kopš 2018. gada zinām, ka atbilde ir 5, 6 vai 7. un viss",
+    "image": "images/pots-peinture.jpg"
+   },
+   "sr": {
+    "titre": "Bojenje ravni",
+    "difficulte": "47/50",
+    "texte": "koliko boja treba da nijedne dve tačke na tačno 1 cm nemaju istu boju? od 2018. znamo da je odgovor 5, 6 ili 7. i to je to",
+    "image": "images/pots-peinture.jpg"
    }
   },
   {
@@ -337,6 +522,36 @@
     "titre": "e + π",
     "difficulte": "49/50",
     "texte": "e e π são irracionais: os dígitos nunca acabam nem se repetem. mas e + π é irracional? quase com certeza. ninguém provou",
+    "image": "images/nautile.jpg"
+   },
+   "es-419": {
+    "titre": "e + π",
+    "difficulte": "49/50",
+    "texte": "e y π son irracionales: sus dígitos nunca terminan ni se repiten. ¿pero e + π es irracional? casi seguro que sí. nadie lo ha demostrado",
+    "image": "images/nautile.jpg"
+   },
+   "hr": {
+    "titre": "e + π",
+    "difficulte": "49/50",
+    "texte": "e i π su iracionalni: znamenke im nikad ne završavaju niti se ponavljaju. ali je li e + π iracionalan? gotovo sigurno jest. nitko to nije dokazao",
+    "image": "images/nautile.jpg"
+   },
+   "lt": {
+    "titre": "e + π",
+    "difficulte": "49/50",
+    "texte": "e ir π yra iracionalūs: jų skaitmenys niekada nesibaigia ir nesikartoja. bet ar e + π iracionalus? beveik tikrai taip. niekas to neįrodė",
+    "image": "images/nautile.jpg"
+   },
+   "lv": {
+    "titre": "e + π",
+    "difficulte": "49/50",
+    "texte": "e un π ir iracionāli: to cipari nekad nebeidzas un neatkārtojas. bet vai e + π ir iracionāls? gandrīz noteikti jā. neviens to nav pierādījis",
+    "image": "images/nautile.jpg"
+   },
+   "sr": {
+    "titre": "e + π",
+    "difficulte": "49/50",
+    "texte": "e i π su iracionalni: cifre im se nikad ne završavaju niti ponavljaju. ali da li je e + π iracionalan? skoro sigurno jeste. niko to nije dokazao",
     "image": "images/nautile.jpg"
    }
   }

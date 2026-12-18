@@ -1,0 +1,295 @@
+{
+ "id": "bn-056",
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@basarc.fr/photo/7719880769245842721",
+ "source": {
+  "url": "https://www.tiktok.com/@basarc.fr/photo/7719880769245842721",
+  "vues": 6400,
+  "publie_le": "2026-12-16",
+  "accroche": "Les habitudes bizarres qui te rendent attirant."
+ },
+ "titre": {
+  "en": "weird habits that make you more attractive pt. 2",
+  "hu": "fura szokások, amik vonzóbbá tesznek 2. rész",
+  "it": "abitudini strane che ti rendono più attraente pt. 2",
+  "de": "seltsame gewohnheiten, die dich attraktiver machen teil 2",
+  "el": "περίεργες συνήθειες που σε κάνουν πιο ελκυστικό μέρος 2",
+  "ro": "obiceiuri ciudate care te fac mai atrăgător pt. 2",
+  "tr": "seni daha çekici yapan tuhaf alışkanlıklar 2",
+  "es-419": "hábitos raros que te hacen más atractivo pt. 2",
+  "pl": "dziwne nawyki, które czynią cię atrakcyjniejszym 2",
+  "sr": "čudne navike koje te čine privlačnijim 2. deo"
+ },
+ "legendes": {
+  "en": "what are your habits? #glowupformen #habits #selfimprovement #tipsformen #attractive",
+  "hu": "neked mik a szokásaid? #glowupformen #habits #selfimprovement #tipsformen #attractive",
+  "it": "quali sono le tue abitudini? #glowupformen #habits #selfimprovement #tipsformen #attractive",
+  "de": "was sind deine gewohnheiten? #glowupformen #habits #selfimprovement #tipsformen #attractive",
+  "el": "ποιες είναι οι δικές σου συνήθειες; #glowupformen #habits #selfimprovement #tipsformen #attractive",
+  "ro": "care sunt obiceiurile tale? #glowupformen #habits #selfimprovement #tipsformen #attractive",
+  "tr": "senin alışkanlıkların neler? #glowupformen #habits #selfimprovement #tipsformen #attractive",
+  "es-419": "¿cuáles son tus hábitos? #glowupformen #habits #selfimprovement #tipsformen #attractive",
+  "pl": "jakie są twoje nawyki? #glowupformen #habits #selfimprovement #tipsformen #attractive",
+  "sr": "koje su tvoje navike? #glowupformen #habits #selfimprovement #tipsformen #attractive"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7648719034372508433"
+ },
+ "notes": "Remake (0986, règle du 6/12) du post prouvé « Les habitudes bizarres qui te rendent attirant. » de @basarc.fr (6,4 k vues, 2026-12-16), en anglais d'abord dans notre gabarit : ses 3 habitudes (dormir sur le dos, marche matinale, lire avant de dormir), son son, nos images (Seedream, aucune célébrité) et nos mots. Même famille que bn-055 (« weird habits »), d'où « PT. 2 ». La slide Calyra s'ajoute en 3e (pods/CALYRA.md). En 10 langues, traduites à la main.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/detoures/couverture-56.png",
+   "en": {
+    "titre": "WEIRD HABITS THAT\nMAKE YOU MORE\nATTRACTIVE PT. 2"
+   },
+   "hu": {
+    "titre": "FURA SZOKÁSOK,\nAMIK VONZÓBBÁ\nTESZNEK 2. RÉSZ"
+   },
+   "it": {
+    "titre": "ABITUDINI STRANE\nCHE TI RENDONO\nPIÙ ATTRAENTE PT. 2"
+   },
+   "de": {
+    "titre": "SELTSAME GEWOHNHEITEN,\nDIE DICH ATTRAKTIVER\nMACHEN TEIL 2"
+   },
+   "el": {
+    "titre": "ΠΕΡΙΕΡΓΕΣ ΣΥΝΗΘΕΙΕΣ\nΠΟΥ ΣΕ ΚΑΝΟΥΝ ΠΙΟ\nΕΛΚΥΣΤΙΚΟ ΜΕΡΟΣ 2"
+   },
+   "ro": {
+    "titre": "OBICEIURI CIUDATE\nCARE TE FAC MAI\nATRĂGĂTOR PT. 2"
+   },
+   "tr": {
+    "titre": "SENİ DAHA ÇEKİCİ\nYAPAN TUHAF\nALIŞKANLIKLAR 2"
+   },
+   "es-419": {
+    "titre": "HÁBITOS RAROS\nQUE TE HACEN MÁS\nATRACTIVO PT. 2"
+   },
+   "pl": {
+    "titre": "DZIWNE NAWYKI,\nKTÓRE CZYNIĄ CIĘ\nATRAKCYJNIEJSZYM 2"
+   },
+   "sr": {
+    "titre": "ČUDNE NAVIKE\nKOJE TE ČINE\nPRIVLAČNIJIM 2. DEO"
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/oreiller.png",
+   "mode": "objet",
+   "taille": 400,
+   "en": {
+    "titre": "1. Sleep on your back",
+    "texte": "Less friction and pressure between your face and the pillow, so your face looks more rested."
+   },
+   "hu": {
+    "titre": "1. Aludj a hátadon",
+    "texte": "Kevesebb súrlódás és nyomás az arcod és a párna között, így kipihentebbnek tűnik az arcod."
+   },
+   "it": {
+    "titre": "1. Dormi sulla schiena",
+    "texte": "Meno attrito e pressione tra viso e cuscino, così il viso sembra più riposato."
+   },
+   "de": {
+    "titre": "1. Schlaf auf dem Rücken",
+    "texte": "Weniger Reibung und Druck zwischen Gesicht und Kissen, so wirkt dein Gesicht erholter."
+   },
+   "el": {
+    "titre": "1. Κοιμήσου ανάσκελα",
+    "texte": "Λιγότερη τριβή και πίεση ανάμεσα στο πρόσωπο και το μαξιλάρι, ώστε το πρόσωπό σου να δείχνει πιο ξεκούραστο."
+   },
+   "ro": {
+    "titre": "1. Dormi pe spate",
+    "texte": "Mai puțină frecare și presiune între față și pernă, așa că fața arată mai odihnită."
+   },
+   "tr": {
+    "titre": "1. Sırt üstü uyu",
+    "texte": "Yüzünle yastık arasında daha az sürtünme ve baskı olur, yüzün daha dinlenmiş görünür."
+   },
+   "es-419": {
+    "titre": "1. Duerme boca arriba",
+    "texte": "Menos fricción y presión entre tu cara y la almohada, así tu cara se ve más descansada."
+   },
+   "pl": {
+    "titre": "1. Śpij na plecach",
+    "texte": "Mniej tarcia i nacisku między twarzą a poduszką, więc twarz wygląda na bardziej wypoczętą."
+   },
+   "sr": {
+    "titre": "1. Spavaj na leđima",
+    "texte": "Manje trenja i pritiska između lica i jastuka, pa lice izgleda odmornije."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/homme-marche-matin.png",
+   "mode": "objet",
+   "taille": 540,
+   "en": {
+    "titre": "2. Walk every morning",
+    "texte": "Morning light helps set your body clock, so you sleep better. Plus easy cardio for a leaner body."
+   },
+   "hu": {
+    "titre": "2. Sétálj minden reggel",
+    "texte": "A reggeli fény beállítja a belső órádat, így jobban alszol. Ráadásul könnyű kardió a szálkásabb testért."
+   },
+   "it": {
+    "titre": "2. Cammina ogni mattina",
+    "texte": "La luce del mattino regola l'orologio biologico, così dormi meglio. In più è cardio facile per un fisico più asciutto."
+   },
+   "de": {
+    "titre": "2. Geh jeden Morgen spazieren",
+    "texte": "Morgenlicht stellt deine innere Uhr, so schläfst du besser. Dazu leichtes Cardio für einen schlankeren Körper."
+   },
+   "el": {
+    "titre": "2. Περπάτα κάθε πρωί",
+    "texte": "Το πρωινό φως ρυθμίζει το βιολογικό σου ρολόι, οπότε κοιμάσαι καλύτερα. Και εύκολο cardio για πιο λιτό σώμα."
+   },
+   "ro": {
+    "titre": "2. Plimbă-te în fiecare dimineață",
+    "texte": "Lumina de dimineață îți reglează ceasul biologic, așa că dormi mai bine. Plus cardio ușor pentru un corp mai suplu."
+   },
+   "tr": {
+    "titre": "2. Her sabah yürü",
+    "texte": "Sabah ışığı biyolojik saatini ayarlar, böylece daha iyi uyursun. Üstelik daha fit bir vücut için kolay kardiyo."
+   },
+   "es-419": {
+    "titre": "2. Camina cada mañana",
+    "texte": "La luz de la mañana ajusta tu reloj interno y duermes mejor. Además es cardio fácil para un cuerpo más marcado."
+   },
+   "pl": {
+    "titre": "2. Spaceruj każdego ranka",
+    "texte": "Poranne światło ustawia zegar biologiczny, więc lepiej śpisz. Do tego łatwe cardio dla szczuplejszej sylwetki."
+   },
+   "sr": {
+    "titre": "2. Šetaj svako jutro",
+    "texte": "Jutarnje svetlo podešava tvoj unutrašnji sat, pa bolje spavaš. Plus lak kardio za suvlje telo."
+   }
+  },
+  {
+   "type": "conseil",
+   "calyra": true,
+   "image": "images/detoures/repas-prep.png",
+   "mode": "objet",
+   "taille": 440,
+   "en": {
+    "titre": "3. Photograph your meals",
+    "texte": "Weird, but it works. Snap your meals on the Calyra app and see their calories and protein."
+   },
+   "hu": {
+    "titre": "3. Fotózd le az ételeidet",
+    "texte": "Fura, de működik. Fotózd le az étkezéseidet a Calyra alkalmazásban, és lásd a kalóriát és a fehérjét."
+   },
+   "it": {
+    "titre": "3. Fotografa i tuoi pasti",
+    "texte": "Strano, ma funziona. Fotografa i pasti nell'app Calyra e guarda calorie e proteine."
+   },
+   "de": {
+    "titre": "3. Fotografier dein Essen",
+    "texte": "Seltsam, aber es wirkt. Fotografier deine Mahlzeiten in der Calyra-App und sieh Kalorien und Protein."
+   },
+   "el": {
+    "titre": "3. Φωτογράφιζε τα γεύματά σου",
+    "texte": "Περίεργο, αλλά πιάνει. Φωτογράφισε τα γεύματά σου στην εφαρμογή Calyra και δες θερμίδες και πρωτεΐνη."
+   },
+   "ro": {
+    "titre": "3. Fotografiază-ți mesele",
+    "texte": "Ciudat, dar merge. Fotografiază-ți mesele în aplicația Calyra și vezi caloriile și proteinele."
+   },
+   "tr": {
+    "titre": "3. Yemeklerinin fotoğrafını çek",
+    "texte": "Tuhaf ama işe yarıyor. Öğünlerinin fotoğrafını Calyra uygulaması ile çek, kalori ve proteinini gör."
+   },
+   "es-419": {
+    "titre": "3. Tómale foto a tu comida",
+    "texte": "Raro, pero funciona. Tómale foto a tus comidas en la app Calyra y mira calorías y proteína."
+   },
+   "pl": {
+    "titre": "3. Fotografuj posiłki",
+    "texte": "Dziwne, ale działa. Rób zdjęcia posiłków w aplikacji Calyra i sprawdzaj kalorie i białko."
+   },
+   "sr": {
+    "titre": "3. Slikaj svoje obroke",
+    "texte": "Čudno, ali radi. Slikaj obroke u aplikaciji Calyra i vidi kalorije i proteine."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/homme-lit-livre.png",
+   "mode": "objet",
+   "taille": 540,
+   "en": {
+    "titre": "4. Read before bed",
+    "texte": "A calm way to wind down before sleep. It lowers stress and gives you more to talk about."
+   },
+   "hu": {
+    "titre": "4. Olvass lefekvés előtt",
+    "texte": "Nyugodt átmenet az alvás előtt. Csökkenti a stresszt, és több témád lesz."
+   },
+   "it": {
+    "titre": "4. Leggi prima di dormire",
+    "texte": "Un modo calmo per rilassarti prima di dormire. Riduce lo stress e ti dà più cose di cui parlare."
+   },
+   "de": {
+    "titre": "4. Lies vor dem Schlafen",
+    "texte": "Ein ruhiger Übergang in den Schlaf. Es senkt Stress und gibt dir mehr Gesprächsstoff."
+   },
+   "el": {
+    "titre": "4. Διάβαζε πριν τον ύπνο",
+    "texte": "Ήρεμη μετάβαση προς τον ύπνο. Μειώνει το άγχος και σου δίνει περισσότερα να πεις."
+   },
+   "ro": {
+    "titre": "4. Citește înainte de culcare",
+    "texte": "O trecere calmă spre somn. Reduce stresul și îți dă mai multe subiecte de discuție."
+   },
+   "tr": {
+    "titre": "4. Yatmadan önce oku",
+    "texte": "Uykuya sakin bir geçiş. Stresi azaltır ve konuşacak daha çok şeyin olur."
+   },
+   "es-419": {
+    "titre": "4. Lee antes de dormir",
+    "texte": "Una forma tranquila de relajarte antes de dormir. Baja el estrés y te da más de qué hablar."
+   },
+   "pl": {
+    "titre": "4. Czytaj przed snem",
+    "texte": "Spokojne przejście do snu. Obniża stres i daje ci więcej tematów do rozmowy."
+   },
+   "sr": {
+    "titre": "4. Čitaj pre spavanja",
+    "texte": "Miran prelaz ka snu. Smanjuje stres i daje ti više tema za razgovor."
+   }
+  },
+  {
+   "type": "fin",
+   "image": "images/detoures/fin-24.png",
+   "en": {
+    "texte": "Follow for more"
+   },
+   "hu": {
+    "texte": "Kövess még többért"
+   },
+   "it": {
+    "texte": "Seguimi per altro"
+   },
+   "de": {
+    "texte": "Folge für mehr"
+   },
+   "el": {
+    "texte": "Ακολούθησε για άλλα"
+   },
+   "ro": {
+    "texte": "Urmărește pentru mai mult"
+   },
+   "tr": {
+    "texte": "Daha fazlası için takip et"
+   },
+   "es-419": {
+    "texte": "Sígueme para más"
+   },
+   "pl": {
+    "texte": "Obserwuj po więcej"
+   },
+   "sr": {
+    "texte": "Zaprati za još"
+   }
+  }
+ ]
+}

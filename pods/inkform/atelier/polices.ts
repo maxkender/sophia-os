@@ -66,6 +66,10 @@ export const POLICE = {
   tinosGras: "IK Tinos Bold",
   // Le grec (palier 2, 17/12) : aucune de ses polices latines ne l'a ; ces polices le prennent en relais, glyphe par glyphe.
   grecSans: "IK Grec Sans",
+  // Le grec de ses polices condensées (Barlow Condensed, Oswald…) : Noto Sans à 62,5 % de largeur (18/12).
+  grecCond: "IK Grec Sans Condensed Bold",
+  grecCond800: "IK Grec Sans Condensed ExtraBold",
+  grecCondNoir: "IK Grec Sans Condensed Black",
   grecSans600: "IK Grec Sans SemiBold",
   grecSansGras: "IK Grec Sans Bold",
   grecSans800: "IK Grec Sans ExtraBold",
@@ -120,6 +124,9 @@ const fichiers: Record<string, string> = {
   [POLICE.tinos]: "Tinos-400.ttf",
   [POLICE.tinosGras]: "Tinos-700.ttf",
   [POLICE.grecSans]: "Grec-noto-sans-greek-400-normal.ttf",
+  [POLICE.grecCond]: "Grec-noto-sans-greek-cond-700.ttf",
+  [POLICE.grecCond800]: "Grec-noto-sans-greek-cond-800.ttf",
+  [POLICE.grecCondNoir]: "Grec-noto-sans-greek-cond-900.ttf",
   [POLICE.grecSans600]: "Grec-noto-sans-greek-600-normal.ttf",
   [POLICE.grecSansGras]: "Grec-noto-sans-greek-700-normal.ttf",
   [POLICE.grecSans800]: "Grec-noto-sans-greek-800-normal.ttf",

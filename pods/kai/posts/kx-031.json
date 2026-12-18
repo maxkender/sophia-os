@@ -1,0 +1,1432 @@
+{
+ "id": "kx-031",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@kai.maxed/photo/7687619316224658696",
+  "vues": 67400,
+  "publie_le": "2026-09-20",
+  "accroche": "2026 TRENDING HAIRCUTS THAT SUIT YOUR FACE SHAPE"
+ },
+ "titre": {
+  "en": "2026 trending haircuts for your face shape",
+  "sr": "Trend frizure 2026 za tvoj oblik lica",
+  "hu": "2026 trendi frizurái az arcformádhoz",
+  "it": "Tagli di tendenza 2026 per la forma del tuo viso",
+  "ro": "Tunsorile în trend 2026 pentru forma feței tale",
+  "de": "Trendfrisuren 2026 für deine Gesichtsform",
+  "tr": "Yüz şekline göre 2026 trend saç kesimleri"
+ },
+ "legendes": {
+  "en": "2026 trending haircuts that suit your face shape ✂️ #menshair #hairstyle #hairinspo #glowup #tierlist",
+  "sr": "Trend frizure 2026 za tvoj oblik lica ✂️ #muskefrizure #frizura #glowup #nega #tierlist",
+  "hu": "2026 trendi frizurái az arcformádhoz ✂️ #ferfifrizura #frizura #glowup #apolas #tierlist",
+  "it": "Tagli di tendenza 2026 per la forma del tuo viso ✂️ #tagliuomo #capelli #glowup #curapersonale #tierlist",
+  "ro": "Tunsorile în trend 2026 pentru forma feței tale ✂️ #tunsoribarbati #par #glowup #ingrijire #tierlist",
+  "de": "Trendfrisuren 2026 für deine Gesichtsform ✂️ #männerfrisur #frisur #glowup #pflege #tierlist",
+  "tr": "Yüz şekline göre 2026 trend saç kesimleri ✂️ #erkeksaç #saçmodeli #glowup #bakım #tierlist"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7408940152602856225"
+ },
+ "notes": "Remake de son post « 2026 trending haircuts that suit your face shape » (20/09, 67,4 k vues, tier lists par forme de visage), sauté le 13/12 et refait le 18/12 (règle du 14/12 : rien ne s'écarte). SES slides au pixel près (photos de célébrités, permises depuis le 8/12, jamais sur la slide Calyra), et sa case du haut de chaque tier list, une silhouette de femme, gardée telle quelle (signalée au compte rendu). Fond sombre uni (`uni: 19`) : en-têtes, noms de coupe et étiquettes de l'icône en `texte` Arimo 700 sur `fond` uni ; « Great / Mid / Trash » sur leur dégradé avec `fondColonne` (ajouté à l'atelier le 18/12). Sa slide 4 (« use trimr ») devient la slide Calyra de kx-025. Textes traduits à la main dans les 7 langues (18/12).",
+ "images": {
+  "images/source/7687619316224658696/1.jpg": {
+   "source": "sa slide 1 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7687619316224658696",
+   "slide": 1
+  },
+  "images/source/7687619316224658696/2.jpg": {
+   "source": "sa slide 2 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7687619316224658696",
+   "slide": 2
+  },
+  "images/source/7687619316224658696/3.jpg": {
+   "source": "sa slide 3 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7687619316224658696",
+   "slide": 3
+  },
+  "images/source/7687619316224658696/4.jpg": {
+   "source": "sa slide 4 (@kai.maxed), textes effacés et réécrits au rendu ; ses quatre cases blanchies",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7687619316224658696",
+   "slide": 4
+  },
+  "images/source/7687619316224658696/5.jpg": {
+   "source": "sa slide 5 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7687619316224658696",
+   "slide": 5
+  },
+  "images/source/7687619316224658696/6.jpg": {
+   "source": "sa slide 6 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7687619316224658696",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7687619316224658696/1.jpg",
+   "uni": 19,
+   "zones": [
+    {
+     "id": "h",
+     "type": "texte",
+     "box": [
+      576,
+      93,
+      854,
+      162
+     ],
+     "taille": 134,
+     "police": "arimo",
+     "couleur": "#FFFFFF",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 24,
+     "lignes": 1,
+     "fond": "#131313"
+    },
+    {
+     "id": "i",
+     "type": "texte",
+     "box": [
+      326,
+      264,
+      212,
+      36
+     ],
+     "taille": 36,
+     "police": "arimo",
+     "couleur": "#C8262B",
+     "gras": 1,
+     "align": "centre",
+     "marge": 0,
+     "lignes": 1,
+     "fond": "#F1EDE1"
+    },
+    {
+     "id": "g0",
+     "type": "texte",
+     "box": [
+      22,
+      850,
+      396,
+      98
+     ],
+     "taille": 88,
+     "police": "arimo",
+     "couleur": "#000000",
+     "gras": 3,
+     "align": "centre",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1,
+     "fondColonne": 12
+    },
+    {
+     "id": "g1",
+     "type": "texte",
+     "box": [
+      22,
+      1211,
+      396,
+      98
+     ],
+     "taille": 88,
+     "police": "arimo",
+     "couleur": "#000000",
+     "gras": 3,
+     "align": "centre",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1,
+     "fondColonne": 12
+    },
+    {
+     "id": "g2",
+     "type": "texte",
+     "box": [
+      22,
+      1559,
+      396,
+      98
+     ],
+     "taille": 88,
+     "police": "arimo",
+     "couleur": "#000000",
+     "gras": 3,
+     "align": "centre",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1,
+     "fondColonne": 12
+    },
+    {
+     "id": "c0",
+     "type": "texte",
+     "box": [
+      460,
+      340,
+      960,
+      46
+     ],
+     "taille": 42,
+     "police": "arimo",
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "marge": 0,
+     "lignes": 1,
+     "fond": "#131313"
+    },
+    {
+     "id": "c1",
+     "type": "texte",
+     "box": [
+      460,
+      705,
+      960,
+      46
+     ],
+     "taille": 42,
+     "police": "arimo",
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "marge": 0,
+     "lignes": 1,
+     "fond": "#131313"
+    },
+    {
+     "id": "c2",
+     "type": "texte",
+     "box": [
+      460,
+      1069,
+      960,
+      46
+     ],
+     "taille": 42,
+     "police": "arimo",
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "marge": 0,
+     "lignes": 1,
+     "fond": "#131313"
+    },
+    {
+     "id": "c3",
+     "type": "texte",
+     "box": [
+      460,
+      1428,
+      960,
+      46
+     ],
+     "taille": 42,
+     "police": "arimo",
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "marge": 0,
+     "lignes": 1,
+     "fond": "#131313"
+    }
+   ],
+   "en": {
+    "h": "Diamond",
+    "i": "Diamond",
+    "g0": "Great",
+    "g1": "Mid",
+    "g2": "Trash",
+    "c0": "8 guard cut",
+    "c1": "Messy slickback",
+    "c2": "French crop",
+    "c3": "Caesar cut"
+   },
+   "sr": {
+    "h": "Dijamant",
+    "i": "Dijamant",
+    "g0": "Odlično",
+    "g1": "Prosečno",
+    "g2": "Loše",
+    "c0": "Mašinica br. 8",
+    "c1": "Raščupano zalizano",
+    "c2": "French crop",
+    "c3": "Cezar frizura"
+   },
+   "hu": {
+    "h": "Gyémánt",
+    "i": "Gyémánt",
+    "g0": "Kiváló",
+    "g1": "Közepes",
+    "g2": "Gyenge",
+    "c0": "8-as gépi vágás",
+    "c1": "Kócos hátrafésülés",
+    "c2": "French crop",
+    "c3": "Caesar frizura"
+   },
+   "it": {
+    "h": "Diamante",
+    "i": "Diamante",
+    "g0": "Ottimo",
+    "g1": "Medio",
+    "g2": "Pessimo",
+    "c0": "Rasato col 8",
+    "c1": "Slick back spettinato",
+    "c2": "French crop",
+    "c3": "Taglio Cesare"
+   },
+   "ro": {
+    "h": "Romb",
+    "i": "Romb",
+    "g0": "Super",
+    "g1": "Mediu",
+    "g2": "Varză",
+    "c0": "Tuns cu pieptenul 8",
+    "c1": "Pieptănat lejer pe spate",
+    "c2": "French crop",
+    "c3": "Tunsoare Caesar"
+   },
+   "de": {
+    "h": "Raute",
+    "i": "Raute",
+    "g0": "Top",
+    "g1": "Mittel",
+    "g2": "Müll",
+    "c0": "8er-Buzzcut",
+    "c1": "Lockerer Slick Back",
+    "c2": "French Crop",
+    "c3": "Caesar-Schnitt"
+   },
+   "tr": {
+    "h": "Elmas",
+    "i": "Elmas",
+    "g0": "Harika",
+    "g1": "Orta",
+    "g2": "Berbat",
+    "c0": "8 numara tıraş",
+    "c1": "Dağınık geriye tarama",
+    "c2": "French crop",
+    "c3": "Sezar kesim"
+   }
+  },
+  {
+   "image": "images/source/7687619316224658696/2.jpg",
+   "uni": 19,
+   "zones": [
+    {
+     "id": "h",
+     "type": "texte",
+     "box": [
+      572,
+      76,
+      858,
+      192
+     ],
+     "taille": 160,
+     "police": "arimo",
+     "couleur": "#FFFFFF",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 16,
+     "lignes": 1,
+     "fond": "#131313"
+    },
+    {
+     "id": "i",
+     "type": "texte",
+     "box": [
+      334,
+      264,
+      200,
+      36
+     ],
+     "taille": 36,
+     "police": "arimo",
+     "couleur": "#C8262B",
+     "gras": 1,
+     "align": "centre",
+     "marge": 0,
+     "lignes": 1,
+     "fond": "#F1EDE1"
+    },
+    {
+     "id": "g0",
+     "type": "texte",
+     "box": [
+      22,
+      850,
+      396,
+      98
+     ],
+     "taille": 88,
+     "police": "arimo",
+     "couleur": "#000000",
+     "gras": 3,
+     "align": "centre",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1,
+     "fondColonne": 12
+    },
+    {
+     "id": "g1",
+     "type": "texte",
+     "box": [
+      22,
+      1211,
+      396,
+      98
+     ],
+     "taille": 88,
+     "police": "arimo",
+     "couleur": "#000000",
+     "gras": 3,
+     "align": "centre",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1,
+     "fondColonne": 12
+    },
+    {
+     "id": "g2",
+     "type": "texte",
+     "box": [
+      22,
+      1559,
+      396,
+      98
+     ],
+     "taille": 88,
+     "police": "arimo",
+     "couleur": "#000000",
+     "gras": 3,
+     "align": "centre",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1,
+     "fondColonne": 12
+    },
+    {
+     "id": "c0",
+     "type": "texte",
+     "box": [
+      460,
+      340,
+      960,
+      46
+     ],
+     "taille": 42,
+     "police": "arimo",
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "marge": 0,
+     "lignes": 1,
+     "fond": "#131313"
+    },
+    {
+     "id": "c1",
+     "type": "texte",
+     "box": [
+      460,
+      705,
+      960,
+      46
+     ],
+     "taille": 42,
+     "police": "arimo",
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "marge": 0,
+     "lignes": 1,
+     "fond": "#131313"
+    },
+    {
+     "id": "c2",
+     "type": "texte",
+     "box": [
+      460,
+      1069,
+      960,
+      46
+     ],
+     "taille": 42,
+     "police": "arimo",
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "marge": 0,
+     "lignes": 1,
+     "fond": "#131313"
+    },
+    {
+     "id": "c3",
+     "type": "texte",
+     "box": [
+      460,
+      1428,
+      960,
+      46
+     ],
+     "taille": 42,
+     "police": "arimo",
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "marge": 0,
+     "lignes": 1,
+     "fond": "#131313"
+    }
+   ],
+   "en": {
+    "h": "Oblong",
+    "i": "Oblong",
+    "g0": "Great",
+    "g1": "Mid",
+    "g2": "Trash",
+    "c0": "Shag cut",
+    "c1": "Mod cut",
+    "c2": "Buzz cut",
+    "c3": "Caesar cut"
+   },
+   "sr": {
+    "h": "Izduženo",
+    "i": "Izduženo",
+    "g0": "Odlično",
+    "g1": "Prosečno",
+    "g2": "Loše",
+    "c0": "Shag frizura",
+    "c1": "Mod frizura",
+    "c2": "Buzz frizura",
+    "c3": "Cezar frizura"
+   },
+   "hu": {
+    "h": "Hosszúkás",
+    "i": "Hosszúkás",
+    "g0": "Kiváló",
+    "g1": "Közepes",
+    "g2": "Gyenge",
+    "c0": "Shag frizura",
+    "c1": "Mod frizura",
+    "c2": "Gépi vágás",
+    "c3": "Caesar frizura"
+   },
+   "it": {
+    "h": "Allungato",
+    "i": "Allungato",
+    "g0": "Ottimo",
+    "g1": "Medio",
+    "g2": "Pessimo",
+    "c0": "Taglio shag",
+    "c1": "Mod cut",
+    "c2": "Buzz cut",
+    "c3": "Taglio Cesare"
+   },
+   "ro": {
+    "h": "Alungit",
+    "i": "Alungit",
+    "g0": "Super",
+    "g1": "Mediu",
+    "g2": "Varză",
+    "c0": "Tunsoare shag",
+    "c1": "Tunsoare Mod",
+    "c2": "Tuns scurt",
+    "c3": "Tunsoare Caesar"
+   },
+   "de": {
+    "h": "Länglich",
+    "i": "Länglich",
+    "g0": "Top",
+    "g1": "Mittel",
+    "g2": "Müll",
+    "c0": "Shag-Schnitt",
+    "c1": "Mod-Schnitt",
+    "c2": "Buzzcut",
+    "c3": "Caesar-Schnitt"
+   },
+   "tr": {
+    "h": "Uzun",
+    "i": "Uzun",
+    "g0": "Harika",
+    "g1": "Orta",
+    "g2": "Berbat",
+    "c0": "Shag kesim",
+    "c1": "Mod kesim",
+    "c2": "Asker tıraşı",
+    "c3": "Sezar kesim"
+   }
+  },
+  {
+   "image": "images/source/7687619316224658696/3.jpg",
+   "uni": 19,
+   "zones": [
+    {
+     "id": "h",
+     "type": "texte",
+     "box": [
+      704,
+      99,
+      726,
+      162
+     ],
+     "taille": 134,
+     "police": "arimo",
+     "couleur": "#FFFFFF",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 16,
+     "lignes": 1,
+     "fond": "#131313"
+    },
+    {
+     "id": "i",
+     "type": "texte",
+     "box": [
+      462,
+      268,
+      204,
+      36
+     ],
+     "taille": 36,
+     "police": "arimo",
+     "couleur": "#C8262B",
+     "gras": 1,
+     "align": "centre",
+     "marge": 0,
+     "lignes": 1,
+     "fond": "#F1EDE1"
+    },
+    {
+     "id": "g0",
+     "type": "texte",
+     "box": [
+      22,
+      850,
+      396,
+      98
+     ],
+     "taille": 88,
+     "police": "arimo",
+     "couleur": "#000000",
+     "gras": 3,
+     "align": "centre",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1,
+     "fondColonne": 12
+    },
+    {
+     "id": "g1",
+     "type": "texte",
+     "box": [
+      22,
+      1211,
+      396,
+      98
+     ],
+     "taille": 88,
+     "police": "arimo",
+     "couleur": "#000000",
+     "gras": 3,
+     "align": "centre",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1,
+     "fondColonne": 12
+    },
+    {
+     "id": "g2",
+     "type": "texte",
+     "box": [
+      22,
+      1559,
+      396,
+      98
+     ],
+     "taille": 88,
+     "police": "arimo",
+     "couleur": "#000000",
+     "gras": 3,
+     "align": "centre",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1,
+     "fondColonne": 12
+    },
+    {
+     "id": "c0",
+     "type": "texte",
+     "box": [
+      460,
+      340,
+      960,
+      46
+     ],
+     "taille": 42,
+     "police": "arimo",
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "marge": 0,
+     "lignes": 1,
+     "fond": "#131313"
+    },
+    {
+     "id": "c1",
+     "type": "texte",
+     "box": [
+      460,
+      705,
+      960,
+      46
+     ],
+     "taille": 42,
+     "police": "arimo",
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "marge": 0,
+     "lignes": 1,
+     "fond": "#131313"
+    },
+    {
+     "id": "c2",
+     "type": "texte",
+     "box": [
+      460,
+      1069,
+      960,
+      46
+     ],
+     "taille": 42,
+     "police": "arimo",
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "marge": 0,
+     "lignes": 1,
+     "fond": "#131313"
+    },
+    {
+     "id": "o",
+     "type": "texte",
+     "box": [
+      470,
+      1515,
+      930,
+      215
+     ],
+     "taille": 62,
+     "police": "arimo",
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 2,
+     "pleine": true,
+     "interligne": 1.52,
+     "fond": "#131313"
+    }
+   ],
+   "en": {
+    "h": "Oval",
+    "i": "Oval",
+    "g0": "Great",
+    "g1": "Mid",
+    "g2": "Trash",
+    "c0": "Richard Rio cut",
+    "c1": "Crew cut",
+    "c2": "Side part",
+    "o": "Oval suits almost\nany hairstyle."
+   },
+   "sr": {
+    "h": "Ovalno",
+    "i": "Ovalno",
+    "g0": "Odlično",
+    "g1": "Prosečno",
+    "g2": "Loše",
+    "c0": "Richard Rio frizura",
+    "c1": "Crew frizura",
+    "c2": "Bočni razdeljak",
+    "o": "Ovalnom licu pristaje\nskoro svaka frizura."
+   },
+   "hu": {
+    "h": "Ovális",
+    "i": "Ovális",
+    "g0": "Kiváló",
+    "g1": "Közepes",
+    "g2": "Gyenge",
+    "c0": "Richard Rio frizura",
+    "c1": "Crew frizura",
+    "c2": "Oldalválasztás",
+    "o": "Az ovális archoz szinte\nminden frizura illik."
+   },
+   "it": {
+    "h": "Ovale",
+    "i": "Ovale",
+    "g0": "Ottimo",
+    "g1": "Medio",
+    "g2": "Pessimo",
+    "c0": "Taglio Richard Rio",
+    "c1": "Crew cut",
+    "c2": "Riga laterale",
+    "o": "Al viso ovale sta bene\nquasi ogni taglio."
+   },
+   "ro": {
+    "h": "Oval",
+    "i": "Oval",
+    "g0": "Super",
+    "g1": "Mediu",
+    "g2": "Varză",
+    "c0": "Tunsoare Richard Rio",
+    "c1": "Tunsoare crew",
+    "c2": "Cărare laterală",
+    "o": "Fața ovală merge cu\naproape orice tunsoare."
+   },
+   "de": {
+    "h": "Oval",
+    "i": "Oval",
+    "g0": "Top",
+    "g1": "Mittel",
+    "g2": "Müll",
+    "c0": "Richard-Rio-Schnitt",
+    "c1": "Crew-Cut",
+    "c2": "Seitenscheitel",
+    "o": "Zu ovalen Gesichtern\npasst fast jede Frisur."
+   },
+   "tr": {
+    "h": "Oval",
+    "i": "Oval",
+    "g0": "Harika",
+    "g1": "Orta",
+    "g2": "Berbat",
+    "c0": "Richard Rio kesim",
+    "c1": "Crew kesim",
+    "c2": "Yandan ayrık",
+    "o": "Oval yüze neredeyse\nher saç modeli yakışır."
+   }
+  },
+  {
+   "image": "images/source/7687619316224658696/4.jpg",
+   "uni": 253,
+   "zones": [
+    {
+     "id": "x",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1440,
+      1800
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      80,
+      110,
+      1280,
+      150
+     ],
+     "taille": 120,
+     "police": "gelasio"
+    },
+    {
+     "id": "t2",
+     "type": "titre",
+     "box": [
+      80,
+      270,
+      1280,
+      150
+     ],
+     "taille": 120,
+     "police": "gelasio"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      170,
+      560,
+      1100,
+      620
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      120,
+      1290,
+      1200,
+      330
+     ],
+     "taille": 56,
+     "police": "fin",
+     "lignes": 4,
+     "pleine": true,
+     "interligne": 1.25
+    }
+   ],
+   "en": {
+    "t": "Strong hair",
+    "t2": "starts with protein",
+    "c": "Hair is made of keratin, a protein. I check the protein on my plate with the Calyra app.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "t": "Jaka kosa",
+    "t2": "počinje od proteina",
+    "c": "Kosa je od keratina, a to je protein. Proteine u tanjiru proveravam aplikacijom Calyra.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "t": "Az erős haj",
+    "t2": "fehérjével kezdődik",
+    "c": "A haj keratinból, azaz fehérjéből áll. A tányérom fehérjetartalmát a Calyra alkalmazással nézem meg.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "t": "I capelli forti",
+    "t2": "partono dalle proteine",
+    "c": "I capelli sono fatti di cheratina, una proteina. Controllo le proteine nel piatto con l'app Calyra.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "Părul puternic",
+    "t2": "începe cu proteinele",
+    "c": "Părul e făcut din keratină, o proteină. Verific proteinele din farfurie cu aplicația Calyra.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "t": "Starkes Haar",
+    "t2": "beginnt mit Protein",
+    "c": "Haare bestehen aus Keratin, einem Protein. Das Protein auf meinem Teller checke ich mit der Calyra-App.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "tr": {
+    "t": "Güçlü saç",
+    "t2": "proteinle başlar",
+    "c": "Saç, bir protein olan keratinden oluşur. Tabağımdaki proteini Calyra uygulamasıyla kontrol ediyorum.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7687619316224658696/5.jpg",
+   "uni": 19,
+   "zones": [
+    {
+     "id": "h",
+     "type": "texte",
+     "box": [
+      576,
+      93,
+      854,
+      162
+     ],
+     "taille": 134,
+     "police": "arimo",
+     "couleur": "#FFFFFF",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 98,
+     "lignes": 1,
+     "fond": "#131313"
+    },
+    {
+     "id": "i",
+     "type": "texte",
+     "box": [
+      326,
+      264,
+      212,
+      36
+     ],
+     "taille": 36,
+     "police": "arimo",
+     "couleur": "#C8262B",
+     "gras": 1,
+     "align": "centre",
+     "marge": 0,
+     "lignes": 1,
+     "fond": "#F1EDE1"
+    },
+    {
+     "id": "g0",
+     "type": "texte",
+     "box": [
+      22,
+      850,
+      396,
+      98
+     ],
+     "taille": 88,
+     "police": "arimo",
+     "couleur": "#000000",
+     "gras": 3,
+     "align": "centre",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1,
+     "fondColonne": 12
+    },
+    {
+     "id": "g1",
+     "type": "texte",
+     "box": [
+      22,
+      1211,
+      396,
+      98
+     ],
+     "taille": 88,
+     "police": "arimo",
+     "couleur": "#000000",
+     "gras": 3,
+     "align": "centre",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1,
+     "fondColonne": 12
+    },
+    {
+     "id": "g2",
+     "type": "texte",
+     "box": [
+      22,
+      1559,
+      396,
+      98
+     ],
+     "taille": 88,
+     "police": "arimo",
+     "couleur": "#000000",
+     "gras": 3,
+     "align": "centre",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1,
+     "fondColonne": 12
+    },
+    {
+     "id": "c0",
+     "type": "texte",
+     "box": [
+      460,
+      340,
+      960,
+      46
+     ],
+     "taille": 42,
+     "police": "arimo",
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "marge": 0,
+     "lignes": 1,
+     "fond": "#131313"
+    },
+    {
+     "id": "c1",
+     "type": "texte",
+     "box": [
+      460,
+      705,
+      960,
+      46
+     ],
+     "taille": 42,
+     "police": "arimo",
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "marge": 0,
+     "lignes": 1,
+     "fond": "#131313"
+    },
+    {
+     "id": "c2",
+     "type": "texte",
+     "box": [
+      460,
+      1069,
+      960,
+      46
+     ],
+     "taille": 42,
+     "police": "arimo",
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "marge": 0,
+     "lignes": 1,
+     "fond": "#131313"
+    },
+    {
+     "id": "c3",
+     "type": "texte",
+     "box": [
+      460,
+      1428,
+      960,
+      46
+     ],
+     "taille": 42,
+     "police": "arimo",
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "marge": 0,
+     "lignes": 1,
+     "fond": "#131313"
+    }
+   ],
+   "en": {
+    "h": "Round",
+    "i": "Diamond",
+    "g0": "Great",
+    "g1": "Mid",
+    "g2": "Trash",
+    "c0": "Modern side part",
+    "c1": "Short mullet",
+    "c2": "Buzz cut",
+    "c3": "Mod cut"
+   },
+   "sr": {
+    "h": "Okruglo",
+    "i": "Dijamant",
+    "g0": "Odlično",
+    "g1": "Prosečno",
+    "g2": "Loše",
+    "c0": "Moderni bočni razdeljak",
+    "c1": "Kratki maler",
+    "c2": "Buzz frizura",
+    "c3": "Mod frizura"
+   },
+   "hu": {
+    "h": "Kerek",
+    "i": "Gyémánt",
+    "g0": "Kiváló",
+    "g1": "Közepes",
+    "g2": "Gyenge",
+    "c0": "Modern oldalválasztás",
+    "c1": "Rövid vokuhila",
+    "c2": "Gépi vágás",
+    "c3": "Mod frizura"
+   },
+   "it": {
+    "h": "Tondo",
+    "i": "Diamante",
+    "g0": "Ottimo",
+    "g1": "Medio",
+    "g2": "Pessimo",
+    "c0": "Riga laterale moderna",
+    "c1": "Mullet corto",
+    "c2": "Buzz cut",
+    "c3": "Mod cut"
+   },
+   "ro": {
+    "h": "Rotund",
+    "i": "Romb",
+    "g0": "Super",
+    "g1": "Mediu",
+    "g2": "Varză",
+    "c0": "Cărare laterală modernă",
+    "c1": "Mullet scurt",
+    "c2": "Tuns scurt",
+    "c3": "Tunsoare Mod"
+   },
+   "de": {
+    "h": "Rund",
+    "i": "Raute",
+    "g0": "Top",
+    "g1": "Mittel",
+    "g2": "Müll",
+    "c0": "Moderner Seitenscheitel",
+    "c1": "Kurzer Vokuhila",
+    "c2": "Buzzcut",
+    "c3": "Mod-Schnitt"
+   },
+   "tr": {
+    "h": "Yuvarlak",
+    "i": "Elmas",
+    "g0": "Harika",
+    "g1": "Orta",
+    "g2": "Berbat",
+    "c0": "Modern yandan ayrık",
+    "c1": "Kısa mullet",
+    "c2": "Asker tıraşı",
+    "c3": "Mod kesim"
+   }
+  },
+  {
+   "image": "images/source/7687619316224658696/6.jpg",
+   "uni": 19,
+   "zones": [
+    {
+     "id": "h",
+     "type": "texte",
+     "box": [
+      640,
+      107,
+      790,
+      162
+     ],
+     "taille": 134,
+     "police": "arimo",
+     "couleur": "#FFFFFF",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 1,
+     "lignes": 1,
+     "fond": "#131313"
+    },
+    {
+     "id": "i",
+     "type": "texte",
+     "box": [
+      386,
+      272,
+      216,
+      36
+     ],
+     "taille": 36,
+     "police": "arimo",
+     "couleur": "#C8262B",
+     "gras": 1,
+     "align": "centre",
+     "marge": 0,
+     "lignes": 1,
+     "fond": "#F1EDE1"
+    },
+    {
+     "id": "g0",
+     "type": "texte",
+     "box": [
+      22,
+      850,
+      396,
+      98
+     ],
+     "taille": 88,
+     "police": "arimo",
+     "couleur": "#000000",
+     "gras": 3,
+     "align": "centre",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1,
+     "fondColonne": 12
+    },
+    {
+     "id": "g1",
+     "type": "texte",
+     "box": [
+      22,
+      1211,
+      396,
+      98
+     ],
+     "taille": 88,
+     "police": "arimo",
+     "couleur": "#000000",
+     "gras": 3,
+     "align": "centre",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1,
+     "fondColonne": 12
+    },
+    {
+     "id": "g2",
+     "type": "texte",
+     "box": [
+      22,
+      1559,
+      396,
+      98
+     ],
+     "taille": 88,
+     "police": "arimo",
+     "couleur": "#000000",
+     "gras": 3,
+     "align": "centre",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1,
+     "fondColonne": 12
+    },
+    {
+     "id": "c0",
+     "type": "texte",
+     "box": [
+      460,
+      340,
+      960,
+      46
+     ],
+     "taille": 42,
+     "police": "arimo",
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "marge": 0,
+     "lignes": 1,
+     "fond": "#131313"
+    },
+    {
+     "id": "c1",
+     "type": "texte",
+     "box": [
+      460,
+      705,
+      960,
+      46
+     ],
+     "taille": 42,
+     "police": "arimo",
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "marge": 0,
+     "lignes": 1,
+     "fond": "#131313"
+    },
+    {
+     "id": "c2",
+     "type": "texte",
+     "box": [
+      460,
+      1069,
+      960,
+      46
+     ],
+     "taille": 42,
+     "police": "arimo",
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "marge": 0,
+     "lignes": 1,
+     "fond": "#131313"
+    },
+    {
+     "id": "c3",
+     "type": "texte",
+     "box": [
+      460,
+      1428,
+      960,
+      46
+     ],
+     "taille": 42,
+     "police": "arimo",
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "marge": 0,
+     "lignes": 1,
+     "fond": "#131313"
+    }
+   ],
+   "en": {
+    "h": "Square",
+    "i": "Square",
+    "g0": "Great",
+    "g1": "Mid",
+    "g2": "Trash",
+    "c0": "Warrior cut",
+    "c1": "Short mullet",
+    "c2": "Textured fringe",
+    "c3": "Buzz cut"
+   },
+   "sr": {
+    "h": "Kvadratno",
+    "i": "Kvadratno",
+    "g0": "Odlično",
+    "g1": "Prosečno",
+    "g2": "Loše",
+    "c0": "Warrior frizura",
+    "c1": "Kratki maler",
+    "c2": "Teksturisane šiške",
+    "c3": "Buzz frizura"
+   },
+   "hu": {
+    "h": "Szögletes",
+    "i": "Szögletes",
+    "g0": "Kiváló",
+    "g1": "Közepes",
+    "g2": "Gyenge",
+    "c0": "Warrior frizura",
+    "c1": "Rövid vokuhila",
+    "c2": "Texturált frufru",
+    "c3": "Gépi vágás"
+   },
+   "it": {
+    "h": "Quadrato",
+    "i": "Quadrato",
+    "g0": "Ottimo",
+    "g1": "Medio",
+    "g2": "Pessimo",
+    "c0": "Warrior cut",
+    "c1": "Mullet corto",
+    "c2": "Frangia texturizzata",
+    "c3": "Buzz cut"
+   },
+   "ro": {
+    "h": "Pătrat",
+    "i": "Pătrat",
+    "g0": "Super",
+    "g1": "Mediu",
+    "g2": "Varză",
+    "c0": "Tunsoare warrior",
+    "c1": "Mullet scurt",
+    "c2": "Breton texturat",
+    "c3": "Tuns scurt"
+   },
+   "de": {
+    "h": "Eckig",
+    "i": "Eckig",
+    "g0": "Top",
+    "g1": "Mittel",
+    "g2": "Müll",
+    "c0": "Warrior-Schnitt",
+    "c1": "Kurzer Vokuhila",
+    "c2": "Texturierter Pony",
+    "c3": "Buzzcut"
+   },
+   "tr": {
+    "h": "Kare",
+    "i": "Kare",
+    "g0": "Harika",
+    "g1": "Orta",
+    "g2": "Berbat",
+    "c0": "Warrior kesim",
+    "c1": "Kısa mullet",
+    "c2": "Dokulu kakül",
+    "c3": "Asker tıraşı"
+   }
+  }
+ ]
+}

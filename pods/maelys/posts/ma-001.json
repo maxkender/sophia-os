@@ -19,7 +19,8 @@
     "de": "die seltsamen angstsymptome, die dir niemand erklärt",
     "el": "τα περίεργα συμπτώματα του άγχους που κανείς δεν σου εξηγεί",
     "es-419": "los síntomas raros de la ansiedad que nadie te explica",
-    "sk": "zvláštne príznaky úzkosti, ktoré ti nikto nevysvetlí"
+    "sk": "zvláštne príznaky úzkosti, ktoré ti nikto nevysvetlí",
+    "cs": "divné příznaky úzkosti, které ti nikdo nevysvětlí"
   },
   "legendes": {
     "fr": "t'es pas folle, c'est ton anxiété <3\n\n#santementale #anxiete #pourtoi",
@@ -33,7 +34,8 @@
     "de": "du bist nicht verrückt, das ist deine angst <3\n\n#mentalegesundheit #angst #fyp",
     "el": "δεν είσαι τρελή, είναι το άγχος σου <3\n\n#ψυχικήυγεία #άγχος #fyp",
     "es-419": "no estás loca, es tu ansiedad <3\n\n#saludmental #ansiedad #parati",
-    "sk": "nie si blázon, to je tvoja úzkosť <3\n\n#dusevnezdravie #uzkost #fyp"
+    "sk": "nie si blázon, to je tvoja úzkosť <3\n\n#dusevnezdravie #uzkost #fyp",
+    "cs": "nejsi blázen, to je tvoje úzkost <3\n\n#dusevnizdravi #uzkost #fyp"
   },
   "musique": {
     "titre": "original sound - susi",
@@ -159,15 +161,19 @@
       },
       "el": {
         "t": "τα περίεργα συμπτώματα του άγχους που κανείς δεν σου εξηγεί",
-        "s": "από ένα κορίτσι που έχει ζήσει πάνω\nαπό ένα"
+        "s": "από ένα κορίτσι που έχει ζήσει πάνω από ένα"
       },
       "es-419": {
-        "t": "los síntomas raros de la ansiedad que nadie\nte explica",
+        "t": "los síntomas raros de la ansiedad que nadie te explica",
         "s": "de una chica que ha vivido más de uno"
       },
       "sk": {
         "t": "zvláštne príznaky úzkosti, ktoré ti nikto nevysvetlí",
         "s": "od dievčaťa, ktoré ich zažilo viac"
+      },
+      "cs": {
+        "t": "divné příznaky úzkosti, které ti nikdo nevysvětlí",
+        "s": "od holky, která jich zažila víc"
       }
     },
     {
@@ -232,6 +238,10 @@
       "sk": {
         "t": "1.ustavičné zívanie",
         "c": "zívaš, aj keď nie si unavená: tvoje telo _hľadá vzduch_ bez toho, aby si o tom vedela."
+      },
+      "cs": {
+        "t": "1.neustálé zívání",
+        "c": "zíváš, i když nejsi unavená: tvoje tělo _hledá vzduch_, aniž bys to věděla."
       }
     },
     {
@@ -296,6 +306,10 @@
       "sk": {
         "t": "2.zľaknutie",
         "c": "buchnú dvere, niekto zakričí tvoje meno a tvoje srdce _sa hneď rozbúši_."
+      },
+      "cs": {
+        "t": "2.leknutí",
+        "c": "bouchnou dveře, někdo zakřičí tvoje jméno a tvoje srdce _se hned rozbuší_."
       }
     },
     {
@@ -347,7 +361,7 @@
       },
       "de": {
         "t": "3.müde beim aufwachen",
-        "c": "du schläfst acht stunden und stehst _schon erschöpft_ auf, als wärst du die ganze\nnacht gerannt."
+        "c": "du schläfst acht stunden und stehst _schon erschöpft_ auf, als wärst du die ganze nacht gerannt."
       },
       "el": {
         "t": "3.η κούραση όταν ξυπνάς",
@@ -360,6 +374,10 @@
       "sk": {
         "t": "3.únava po prebudení",
         "c": "spíš osem hodín a vstávaš _už vyčerpaná_, akoby si celú noc behala."
+      },
+      "cs": {
+        "t": "3.únava po probuzení",
+        "c": "spíš osm hodin a vstáváš _už vyčerpaná_, jako bys celou noc běžela."
       }
     },
     {
@@ -417,19 +435,23 @@
       },
       "de": {
         "t": "4.gedanken, die dir ständig angst machen",
-        "c": "dieselbe sorge kommt den ganzen tag zurück, _selbst wenn alles gut ist_.\n\nich nutze, um meinen kopf freizukriegen, die app Artura: sie wurde entwickelt, um angst durch das kennenlernen von kunst zu reduzieren, ein gemälde nach dem anderen. und bei mir\nhat’s funktioniert."
+        "c": "dieselbe sorge kommt den ganzen tag zurück, _selbst wenn alles gut ist_.\n\nich nutze, um meinen kopf freizukriegen, die app Artura: sie wurde entwickelt, um angst durch das kennenlernen von kunst zu reduzieren, ein gemälde nach dem anderen. und bei mir hat’s funktioniert."
       },
       "el": {
-        "t": "4.σκέψεις που σε\nαγχώνουν συνέχεια",
+        "t": "4.σκέψεις που σε αγχώνουν συνέχεια",
         "c": "η ίδια ανησυχία γυρίζει όλη μέρα, _ακόμα κι όταν όλα πάνε καλά_.\n\nγια να αδειάζω το μυαλό μου, χρησιμοποιώ την εφαρμογή Artura: δημιουργήθηκε για να μειώνει το άγχος μαθαίνοντας για την τέχνη, έναν πίνακα τη φορά. και σε μένα έπιασε."
       },
       "es-419": {
         "t": "4.los pensamientos que te angustian sin parar",
-        "c": "la misma preocupación vuelve todo el día, _aunque todo esté bien_.\n\npara vaciar mi cabeza, uso la app Artura: fue creada para reducir la ansiedad aprendiendo sobre arte, una pintura a la vez. y a mí\nme funcionó."
+        "c": "la misma preocupación vuelve todo el día, _aunque todo esté bien_.\n\npara vaciar mi cabeza, uso la app Artura: fue creada para reducir la ansiedad aprendiendo sobre arte, una pintura a la vez. y a mí me funcionó."
       },
       "sk": {
-        "t": "4.myšlienky, ktoré ťa\nstále trápia",
+        "t": "4.myšlienky, ktoré ťa stále trápia",
         "c": "tá istá starosť sa vracia celý deň, _aj keď je všetko v poriadku_.\n\naby som si vyčistila hlavu, používam aplikáciu Artura: vznikla na to, aby znižovala úzkosť cez učenie o umení, jeden obraz po druhom. a u mňa to zabralo."
+      },
+      "cs": {
+        "t": "4.myšlenky, které tě\npořád trápí",
+        "c": "ta samá starost se vrací celý den, _i když je všechno v pořádku_.\n\nabych si vyčistila hlavu, používám aplikaci Artura: vznikla, aby snižovala úzkost díky poznávání umění, jeden obraz po druhém. a u mě\nto fungovalo."
       }
     },
     {
@@ -489,11 +511,15 @@
       },
       "es-419": {
         "t": "5.los lapsus de memoria",
-        "c": "olvidas una palabra, un nombre, lo que ibas a decir. tu cabeza está _demasiado_\n_ocupada preocupándose_."
+        "c": "olvidas una palabra, un nombre, lo que ibas a decir. tu cabeza está _demasiado ocupada preocupándose_."
       },
       "sk": {
         "t": "5.výpadky pamäti",
         "c": "zabudneš slovo, meno, čo si chcela povedať. tvoja hlava je _príliš zaneprázdnená obavami_."
+      },
+      "cs": {
+        "t": "5.výpadky paměti",
+        "c": "zapomeneš slovo, jméno, co jsi chtěla říct. tvoje hlava je _moc zaměstnaná obavami_."
       }
     },
     {
@@ -558,6 +584,10 @@
       "sk": {
         "t": "6.neznesiteľné zvuky",
         "c": "hudba, ľudia, čo mľaskajú, telka: všetko je _zrazu príliš hlasné_."
+      },
+      "cs": {
+        "t": "6.nesnesitelné zvuky",
+        "c": "hudba, lidi, co mlaskají, televize: všechno je _najednou moc nahlas_."
       }
     },
     {
@@ -613,7 +643,7 @@
       },
       "el": {
         "t": "7.τα κρύα χέρια",
-        "c": "ακόμα και στη ζέστη, τα χέρια σου είναι παγωμένα: το σώμα σου _κρατάει το αίμα για_\n_τα βασικά_."
+        "c": "ακόμα και στη ζέστη, τα χέρια σου είναι παγωμένα: το σώμα σου _κρατάει το αίμα για τα βασικά_."
       },
       "es-419": {
         "t": "7.las manos frías",
@@ -622,6 +652,10 @@
       "sk": {
         "t": "7.studené ruky",
         "c": "aj v teple máš ľadové ruky: tvoje telo _šetrí krv na to podstatné_."
+      },
+      "cs": {
+        "t": "7.studené ruce",
+        "c": "i v teple máš ledové ruce: tvoje tělo _šetří krev na to podstatné_."
       }
     },
     {
@@ -686,6 +720,10 @@
       "sk": {
         "t": "8.stuhnutý krk",
         "c": "od ramien po spánky je všetko napäté a často to skončí _bolesťou hlavy_."
+      },
+      "cs": {
+        "t": "8.ztuhlý krk",
+        "c": "od ramen po spánky je všechno napjaté a často to skončí _bolestí hlavy_."
       }
     },
     {
@@ -750,6 +788,10 @@
       "sk": {
         "t": "9.stratená chuť do jedla",
         "c": "vynechávaš jedlá a ani si to nevšimneš, _žalúdok máš stiahnutý_."
+      },
+      "cs": {
+        "t": "9.ztracená chuť k jídlu",
+        "c": "vynecháváš jídla a ani si toho nevšimneš, _žaludek máš stažený_."
       }
     },
     {
@@ -799,7 +841,7 @@
         "c": "deli değilsin, bu senin kaygın\nkaydet ve takip et <3"
       },
       "de": {
-        "c": "du bist nicht verrückt, das ist\ndeine angst\nspeichern und folgen <3"
+        "c": "du bist nicht verrückt, das ist deine angst\nspeichern und folgen <3"
       },
       "el": {
         "c": "δεν είσαι τρελή, είναι το άγχος σου\nαποθήκευσε και κάνε follow <3"
@@ -809,6 +851,9 @@
       },
       "sk": {
         "c": "nie si blázon, to je tvoja úzkosť\nulož si to a sleduj ma <3"
+      },
+      "cs": {
+        "c": "nejsi blázen, to je tvoje úzkost\nulož si to a sleduj mě <3"
       }
     }
   ]

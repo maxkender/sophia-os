@@ -10,7 +10,9 @@
  *
  * « Stopped » : arrêté pour de bon (ne pas renouveler, arrêt de Check, Kill or
  * Double). « Dormant » : désactivé autrement, en veille et réactivable — le mot
- * que la page Posters employait déjà.
+ * que la page Posters employait déjà. « Ghost » (fantôme, 1129) : passé inactif le
+ * mercredi soir faute d'avoir jamais publié ; mis de côté, il peut revenir ou être
+ * coupé au Kill du samedi. Grisé avec l'icône fantôme, jamais dans l'Archive.
  *
  * et, à part, un tag de qualité pour les comptes qui postent : GOOD /
  * POOR VIEWS / SHADOWBAN (Check, Kill or Double → Shadowban, 0362).
@@ -24,6 +26,7 @@ export type Etape =
   | "ready"
   | "posting"
   | "inactive"
+  | "ghost"
   | "dormant"
   | "stopped";
 
@@ -35,6 +38,7 @@ export const ETAPES: readonly Etape[] = [
   "ready",
   "posting",
   "inactive",
+  "ghost",
   "dormant",
   "stopped",
 ];
@@ -52,6 +56,8 @@ export interface EtatEtape {
   dernierPost?: string | null;
   /** « Warming up » : la fin du warm-up, pour le temps restant. */
   warmupFin?: string | null;
+  /** « Ghost » : le mercredi où le compte est passé fantôme (AAAA-MM-JJ). */
+  fantomeDepuis?: string | null;
 }
 
 export interface EntreeEtape {
@@ -60,6 +66,8 @@ export interface EntreeEtape {
   isActive?: boolean | null;
   /** Arrêté pour de bon (ne pas renouveler, arrêt fait) : « Stopped ». */
   arrete?: boolean | null;
+  /** Fantôme ouvert (1129) : le mercredi du passage (AAAA-MM-JJ), « Ghost ». Un coupé n'en est plus un. */
+  fantomeDepuis?: string | null;
   warmupStartedAt?: string | null;
   warmupEndsAt?: string | null;
   /** Le compte TikTok existe (relevé, profil lu ou post publié) ; null : inconnu. */
@@ -80,7 +88,11 @@ function jours(de: string, a: string): number {
 export function etapeCompte(e: EntreeEtape, aujourdhui: string, maintenant: Date = new Date()): EtatEtape {
   const rien = { semaine: null };
   if (!e.compteId) return { etape: "not_created", ...rien };
-  if (e.isActive === false) return { etape: e.arrete ? "stopped" : "dormant", ...rien };
+  if (e.isActive === false) {
+    // Un fantôme n'est jamais « arrêté » : un fantôme coupé au Kill du samedi n'est plus dans la liste des fantômes.
+    if (e.fantomeDepuis) return { etape: "ghost", ...rien, fantomeDepuis: e.fantomeDepuis };
+    return { etape: e.arrete ? "stopped" : "dormant", ...rien };
+  }
   if (!e.warmupStartedAt || !e.warmupEndsAt) {
     return { etape: e.tiktokExiste ? "not_warming_up" : "not_created", ...rien };
   }

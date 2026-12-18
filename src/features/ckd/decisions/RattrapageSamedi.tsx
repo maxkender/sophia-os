@@ -64,6 +64,7 @@ const LIBELLE_REGLE: Record<string, string> = {
   absent: "0 post / absent",
   premiere_semaine: "1re semaine",
   anciens: "ancien",
+  fantome: "fantôme",
 };
 
 const OPTIONS: { v: ChoixRattrapage; l: string }[] = [

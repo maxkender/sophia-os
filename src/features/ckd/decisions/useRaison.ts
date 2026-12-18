@@ -16,6 +16,8 @@ export function useRaison() {
     switch (r.cle) {
       case "inactif":
         return r.mercredi ? t("decisions.raison.inactif", { date: jour.format(new Date(r.mercredi)) }) : t("decisions.raison.inactifSansMessage");
+      case "fantome":
+        return t("decisions.raison.fantome", { date: r.depuis ? jour.format(new Date(`${r.depuis}T12:00:00Z`)) : "—" });
       case "absent":
         return t("decisions.raison.absent", { manques: r.manques, attendus: r.attendus });
       case "premiere_semaine":

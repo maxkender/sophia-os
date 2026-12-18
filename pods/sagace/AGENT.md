@@ -97,6 +97,17 @@ rejette est validée toute seule 5 h après son dépôt.
   - **Prochain cta : C.**
   - **18/12, en premier** : les @s_tier_escapes suivants de la boîte (43,9 k, 65,6 k, 53,8 k). Pour vérifier une vidéo douteuse, lance `chk.mjs` (details() en en et dans la langue). Le titre DANS LA LANGUE doit être natif : un créateur qui ajoute une traduction anglaise reste valable (KI:NO, Sudehy, Okiem Chemika) ; un titre anglais dans la langue est refusé (Praxis et psyché, Novos Clássicos).
 - **17/12, rattrapages** : sg-001 → el, sk ; sg-086 → pl (pas de vidéo native ro, hu ou nl pour « grandir » ou « sentir bon ») ; sg-057 → et (tiramisu de Miele Eesti). sg-082 da/sv attend encore : pas de vidéo native « apprendre l'anglais ».
+- **18/12, remakes** : les 3 @s_tier_escapes reportés du 17/12 sont faits en premier, en fr et en.
+  - sg-099 refait le post à 43,9 k (cta C). Ses deux cartes sur l'absurde sont devenues « l'absurde selon Camus » puis « le mythe de Sisyphe ».
+  - sg-100 refait le post à 65,6 k (cta A).
+  - sg-101 refait le post à 53,8 k (cta B). « Win or Die Trying » est devenu Cortés et ses navires brûlés.
+  - Générateur commun : `mkgen.py <id> fr,en` dans le scratchpad (il faut le recréer si le scratchpad est vidé).
+  - **Prochain cta : C.**
+  - **19/12, en premier** : les @s_tier_escapes suivants (43,4 k, 13 k).
+  - Un id YouTube qui commence par « - » ou « 2_ » peut être « introuvable » : prends-en un autre.
+- **18/12, rattrapages** : sg-060 → da, nl ; sg-001 → fi ; sg-082 → da (EF Language Abroad pour l'anglais, Fortuna Kurser pour la gestion du temps).
+  - **19/12, en premier** : sg-086 (cs, hr, sr…) et sg-056 da. Les sujets de sg-086 n'ont que des vidéos douteuses ; sg-056 n'a pas de « palais de mémoire » en danois.
+  - sg-001 lt attend : pas de vidéo native en lituanien sur l'argent.
 - **Chaînes à titres traduits (17/12)** : All Day Fresh (pl), Wiem (pl), Read2Succeed (pl), Mad Over Marketing (fr), Praxis et psyché (fr). Jamais aucune de ces chaînes.
 - **Chaînes à titres traduits (16/12)** : Novos Clássicos (pt-BR), The School of Life en français, Kirsche (tiramisu, toutes langues), Into the Ether (fr). MundosOlvidados, IL LATO POSITIVO, OLUMLU BAK, JASNA STRONA et Orbinéa / Modysee sont des doublages. Jamais aucune de ces chaînes.
 - **Chaînes à titres traduits ou doublées (15/12)** : Noisulli Fécond, Madame Intentionnelle, Estranha História, JouwWeb (nl), Sprouts (toutes langues), Philosophy Origins, Sadhguru Français. Le réseau Histoire et Mythologie (La Minute d'Histoire et Mythologie, Storia e Mitologia, Geschichte und Mythologie) est doublé. Jamais aucune de ces chaînes.

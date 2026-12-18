@@ -8,7 +8,9 @@
  * y a 3 à 10 jours) contre celle des 7 jours d'avant. Avec les vues du jour, tout label serait « en baisse » : un
  * post d'hier n'a pas fini de monter.
  */
+import { applicationsDuLabel, type LienLabelApplication } from "@/features/moteur/multiApp";
 import { estLabelNeuf } from "@/features/moteur/multiapp/angles";
+import { motifFermeture, type MotifFermeture, type ReglagesChoixLabel } from "@/features/moteur/repartition/scoreLabel";
 import { supabase } from "@/lib/supabase/client";
 
 export const FENETRE_JOURS = 30;
@@ -164,6 +166,42 @@ export function labelsEnPause(
     if (!l.actif && sansSource.has(labelId)) enPause.set(labelId, l.noms);
   }
   return enPause;
+}
+
+/**
+ * 17/12 : un label fermé pour TOUTES les applications qu'il sert, dans `reglages.choix_labels` (même lecture que le
+ * moteur, `motifFermeture`) : plus aucun compte ne le reçoit, et la nuit le retire à ceux qui le portent encore. Un
+ * label avec des sources n'est jamais « en pause » et garde des posts récents quelques jours après sa fermeture :
+ * sans ça, la page montrait alpha_male_yellow (fermé par 1120) comme un label ouvert. Rend le motif de la première
+ * application (« auto » : fermé par la nuit), ou nul si une de ses applications le garde ouvert ou s'il n'en sert
+ * aucune. Sans les chiffres du label : la fermeture « chiffres » n'est pas lue ici.
+ */
+export function motifLabelFerme(
+  labelId: string,
+  applications: readonly string[],
+  reglages: ReglagesChoixLabel,
+): MotifFermeture | null {
+  let motif: MotifFermeture | null = null;
+  for (const applicationId of applications) {
+    const m = motifFermeture(labelId, applicationId, reglages);
+    if (!m) return null;
+    motif ??= m;
+  }
+  return motif;
+}
+
+/** 17/12 : les labels fermés pour toutes leurs applications (`motifLabelFerme`), avec leur motif. */
+export function labelsFermes(
+  labels: readonly { id: string }[],
+  liens: readonly LienLabelApplication[],
+  reglages: ReglagesChoixLabel,
+): Map<string, MotifFermeture> {
+  const fermes = new Map<string, MotifFermeture>();
+  for (const l of labels) {
+    const motif = motifLabelFerme(l.id, applicationsDuLabel(l.id, liens), reglages);
+    if (motif) fermes.set(l.id, motif);
+  }
+  return fermes;
 }
 
 export function versCartes(brut: unknown): Map<string, CarteLabel> {

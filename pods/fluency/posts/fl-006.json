@@ -1,0 +1,832 @@
+{
+ "id": "fl-006",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@fluencytok/photo/7717967517460942102",
+  "vues": 178400,
+  "publie_le": "2026-12-11",
+  "accroche": "The hardest speeches ever delivered in history, ranked."
+ },
+ "titre": {
+  "en": "The hardest speeches ever delivered in history, ranked.",
+  "tr": "Tarihte yapılmış en sert konuşmalar, sıralı.",
+  "hu": "A történelem legkeményebb beszédei, rangsorolva.",
+  "pt-BR": "Os discursos mais duros já feitos na história, ranqueados.",
+  "sr": "Najoštriji govori ikada održani u istoriji, rangirani.",
+  "it": "I discorsi più duri mai pronunciati nella storia, in classifica.",
+  "pl": "Najostrzejsze przemówienia w historii – ranking."
+ },
+ "legendes": {
+  "en": "The hardest speeches ever delivered in history, ranked. #intelligence #presenting #speeches #persuasion #socialskills",
+  "tr": "Tarihte yapılmış en sert konuşmalar, sıralı. #intelligence #presenting #speeches #persuasion #socialskills",
+  "hu": "A történelem legkeményebb beszédei, rangsorolva. #intelligence #presenting #speeches #persuasion #socialskills",
+  "pt-BR": "Os discursos mais duros já feitos na história, ranqueados. #intelligence #presenting #speeches #persuasion #socialskills",
+  "sr": "Najoštriji govori ikada održani u istoriji, rangirani. #intelligence #presenting #speeches #persuasion #socialskills",
+  "it": "I discorsi più duri mai pronunciati nella storia, in classifica. #intelligence #presenting #speeches #persuasion #socialskills",
+  "pl": "Najostrzejsze przemówienia w historii – ranking. #intelligence #presenting #speeches #persuasion #socialskills"
+ },
+ "musique": {
+  "titre": "son original",
+  "url": "https://www.tiktok.com/music/son-original-7203432977001368326"
+ },
+ "notes": "Remake de son post du 11/12 (178 k). Ses 7 slides gardées, ses textes réécrits ; sa slide 5 (pub Rhetoric) devient LA slide Bovary : son texte exact (« with Bovary »), une capture de Bovary (« topics », l'écran seul, dans la langue), sa carte App Store refaite.",
+ "images": {
+  "images/source/7717967517460942102/1.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717967517460942102",
+   "slide": 1
+  },
+  "images/source/7717967517460942102/2.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717967517460942102",
+   "slide": 2
+  },
+  "images/source/7717967517460942102/3.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717967517460942102",
+   "slide": 3
+  },
+  "images/source/7717967517460942102/4.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717967517460942102",
+   "slide": 4
+  },
+  "images/source/7717967517460942102/5.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717967517460942102",
+   "slide": 5
+  },
+  "images/source/7717967517460942102/6.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717967517460942102",
+   "slide": 6
+  },
+  "images/source/7717967517460942102/7.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717967517460942102",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7717967517460942102/1.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58,
+     "pas": 61,
+     "espacement": -0.05,
+     "couleur": "#1f1f1f",
+     "cx": 538.5,
+     "largeur": 860,
+     "base": 379.5,
+     "min": 280,
+     "max": 512,
+     "zone": [
+      207,
+      329,
+      663,
+      133
+     ]
+    }
+   ],
+   "evite": [
+    [
+     168,
+     520,
+     747,
+     444
+    ]
+   ],
+   "en": {
+    "titre": "The hardest speeches ever\ndelivered in history, ranked."
+   },
+   "tr": {
+    "titre": "Tarihte yapılmış en sert konuşmalar, sıralı."
+   },
+   "hu": {
+    "titre": "A történelem legkeményebb beszédei, rangsorolva."
+   },
+   "pt-BR": {
+    "titre": "Os discursos mais duros já feitos na história, ranqueados."
+   },
+   "sr": {
+    "titre": "Najoštriji govori ikada održani u istoriji, rangirani."
+   },
+   "it": {
+    "titre": "I discorsi più duri mai pronunciati nella storia, in classifica."
+   },
+   "pl": {
+    "titre": "Najostrzejsze przemówienia w historii – ranking."
+   }
+  },
+  {
+   "image": "images/source/7717967517460942102/2.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 287.8,
+     "min": 178,
+     "max": 1265,
+     "zone": [
+      98,
+      237,
+      930,
+      133
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 600,
+     "base": 420.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      386,
+      611,
+      147
+     ],
+     "suit": "titre",
+     "ecart": 71.3
+    },
+    {
+     "id": "b2",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 600,
+     "base": 608.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      574,
+      593,
+      100
+     ],
+     "gras": true,
+     "suit": "b1",
+     "ecart": 93.4
+    }
+   ],
+   "evite": [
+    [
+     354,
+     761,
+     622,
+     452
+    ]
+   ],
+   "en": {
+    "titre": "5 - Boudica Speech before her final battle, 60–61 AD",
+    "b1": "Before confronting the Roman army, the warrior queen reportedly addressed her followers:",
+    "b2": "“This is a woman's resolve; as for men, they may live and be slaves.”"
+   },
+   "tr": {
+    "titre": "5 - Boudika, son savaşından önceki konuşması, MS 60–61",
+    "b1": "Roma ordusuyla karşılaşmadan önce savaşçı kraliçenin taraftarlarına şöyle seslendiği anlatılır:",
+    "b2": "“Bu bir kadının kararlılığıdır; erkeklere gelince, yaşasınlar ve köle olsunlar.”"
+   },
+   "hu": {
+    "titre": "5 - Boudica beszéde az utolsó csatája előtt, i. sz. 60–61",
+    "b1": "Mielőtt szembeszállt a római sereggel, a harcos királynő állítólag így szólt követőihez:",
+    "b2": "„Ez egy asszony elszántsága; a férfiak pedig éljenek csak, és legyenek rabszolgák.”"
+   },
+   "pt-BR": {
+    "titre": "5 - Boudica, discurso antes de sua última batalha, 60–61 d.C.",
+    "b1": "Antes de enfrentar o exército romano, a rainha guerreira teria se dirigido a seus seguidores:",
+    "b2": "“Esta é a resolução de uma mulher; quanto aos homens, que vivam e sejam escravos.”"
+   },
+   "sr": {
+    "titre": "5 - Budika, govor pred poslednju bitku, 60–61. n. e.",
+    "b1": "Pre nego što se suočila s rimskom vojskom, kraljica ratnica se navodno ovako obratila svojim sledbenicima:",
+    "b2": "„Ovo je odlučnost jedne žene; a muškarci, neka žive i budu robovi.“"
+   },
+   "it": {
+    "titre": "5 - Boudicca, discorso prima della sua ultima battaglia, 60–61 d.C.",
+    "b1": "Prima di affrontare l’esercito romano, la regina guerriera si sarebbe rivolta ai suoi seguaci:",
+    "b2": "“Questa è la risolutezza di una donna; quanto agli uomini, vivano pure e siano schiavi.”"
+   },
+   "pl": {
+    "titre": "5 - Boudika, mowa przed ostatnią bitwą, 60–61 n.e.",
+    "b1": "Przed starciem z rzymską armią królowa wojowniczka miała zwrócić się do swoich zwolenników:",
+    "b2": "„Takie jest postanowienie kobiety; mężczyźni niech sobie żyją i będą niewolnikami.”"
+   }
+  },
+  {
+   "image": "images/source/7717967517460942102/3.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 289.8,
+     "min": 180,
+     "max": 1265,
+     "zone": [
+      98,
+      239,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 640,
+     "base": 377.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      343,
+      652,
+      100
+     ],
+     "suit": "titre",
+     "ecart": 87.3
+    },
+    {
+     "id": "b2",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 640,
+     "base": 518.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      484,
+      589,
+      100
+     ],
+     "gras": true,
+     "suit": "b1",
+     "ecart": 93.7
+    },
+    {
+     "id": "b3",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 640,
+     "base": 659.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      625,
+      540,
+      91
+     ],
+     "suit": "b2",
+     "ecart": 93.7
+    }
+   ],
+   "evite": [
+    [
+     569,
+     716,
+     403,
+     556
+    ]
+   ],
+   "en": {
+    "titre": "4 - Elizabeth I Speech at Tilbury, 1588",
+    "b1": "Facing the threat of a Spanish invasion, Elizabeth declared:",
+    "b2": "“I have the heart and stomach of a king.”",
+    "b3": "She refused to let her gender be perceived as a weakness."
+   },
+   "tr": {
+    "titre": "4 - I. Elizabeth, Tilbury Konuşması, 1588",
+    "b1": "İspanyol işgali tehdidi karşısında Elizabeth şöyle dedi:",
+    "b2": "“Bende bir kralın yüreği ve cesareti var.”",
+    "b3": "Kadın olmasının bir zayıflık sayılmasına izin vermedi."
+   },
+   "hu": {
+    "titre": "4 - I. Erzsébet tilburyi beszéde, 1588",
+    "b1": "A spanyol invázió fenyegetésével szemben Erzsébet kijelentette:",
+    "b2": "„Nekem egy király szíve és bátorsága van.”",
+    "b3": "Nem engedte, hogy a nemét gyengeségnek lássák."
+   },
+   "pt-BR": {
+    "titre": "4 - Elizabeth I, discurso em Tilbury, 1588",
+    "b1": "Diante da ameaça de uma invasão espanhola, Elizabeth declarou:",
+    "b2": "“Tenho o coração e a coragem de um rei.”",
+    "b3": "Ela não deixou que ser mulher fosse visto como fraqueza."
+   },
+   "sr": {
+    "titre": "4 - Elizabeta I, govor u Tilberiju, 1588",
+    "b1": "Suočena s pretnjom španske invazije, Elizabeta je izjavila:",
+    "b2": "„Imam srce i hrabrost kralja.“",
+    "b3": "Nije dozvolila da se njen pol vidi kao slabost."
+   },
+   "it": {
+    "titre": "4 - Elisabetta I, discorso di Tilbury, 1588",
+    "b1": "Di fronte alla minaccia di un’invasione spagnola, Elisabetta dichiarò:",
+    "b2": "“Ho il cuore e il coraggio di un re.”",
+    "b3": "Non permise che l’essere donna fosse visto come una debolezza."
+   },
+   "pl": {
+    "titre": "4 - Elżbieta I, mowa w Tilbury, 1588",
+    "b1": "W obliczu groźby hiszpańskiej inwazji Elżbieta oświadczyła:",
+    "b2": "„Mam serce i odwagę króla.”",
+    "b3": "Nie pozwoliła, by jej płeć uznano za słabość."
+   }
+  },
+  {
+   "image": "images/source/7717967517460942102/4.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 333.8,
+     "min": 224,
+     "max": 1265,
+     "zone": [
+      98,
+      283,
+      930,
+      133
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 525,
+     "base": 464.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      430,
+      540,
+      194
+     ],
+     "suit": "titre",
+     "ecart": 69.3
+    },
+    {
+     "id": "b2",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 560,
+     "base": 699.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      665,
+      561,
+      100
+     ],
+     "gras": true,
+     "suit": "b1",
+     "ecart": 93.1
+    }
+   ],
+   "evite": [
+    [
+     264,
+     842,
+     712,
+     400
+    ]
+   ],
+   "en": {
+    "titre": "3 - Nelson Mandela\nSpeech from the Dock, 1964",
+    "b1": "Facing a potential death sentence, Mandela defended his vision of a free and democratic society.",
+    "b2": "“But if needs be, it is an ideal for which I am prepared to die.”"
+   },
+   "tr": {
+    "titre": "3 - Nelson Mandela\nSanık Sandalyesinden Konuşma, 1964",
+    "b1": "Olası bir idam cezasıyla karşı karşıyayken Mandela, özgür ve demokratik bir toplum vizyonunu savundu.",
+    "b2": "“Ama gerekirse, uğruna ölmeye hazır olduğum bir idealdir.”"
+   },
+   "hu": {
+    "titre": "3 - Nelson Mandela\nBeszéd a vádlottak padjáról, 1964",
+    "b1": "Mandela a halálbüntetés lehetőségével szembenézve a szabad és demokratikus társadalom eszméje mellett állt ki.",
+    "b2": "„De ha kell, ez olyan eszmény, amelyért kész vagyok meghalni.”"
+   },
+   "pt-BR": {
+    "titre": "3 - Nelson Mandela\nDiscurso do banco dos réus, 1964",
+    "b1": "Diante de uma possível pena de morte, Mandela defendeu sua visão de uma sociedade livre e democrática.",
+    "b2": "“Mas, se for preciso, é um ideal pelo qual estou preparado para morrer.”"
+   },
+   "sr": {
+    "titre": "3 - Nelson Mandela\nGovor sa optuženičke klupe, 1964",
+    "b1": "Suočen sa mogućom smrtnom kaznom, Mandela je branio svoju viziju slobodnog i demokratskog društva.",
+    "b2": "„Ali ako bude potrebno, to je ideal za koji sam spreman da umrem.“"
+   },
+   "it": {
+    "titre": "3 - Nelson Mandela\nDiscorso dal banco degli imputati, 1964",
+    "b1": "Di fronte a una possibile condanna a morte, Mandela difese la sua visione di una società libera e democratica.",
+    "b2": "“Ma, se necessario, è un ideale per il quale sono pronto a morire.”"
+   },
+   "pl": {
+    "titre": "3 - Nelson Mandela\nMowa z ławy oskarżonych, 1964",
+    "b1": "W obliczu możliwego wyroku śmierci Mandela bronił wizji wolnego i demokratycznego społeczeństwa.",
+    "b2": "„Ale jeśli trzeba, jest to ideał, za który jestem gotów umrzeć.”"
+   }
+  },
+  {
+   "image": "images/source/7717967517460942102/5.jpg",
+   "app": true,
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 319.8,
+     "min": 210,
+     "max": 452,
+     "zone": [
+      98,
+      269,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 527,
+     "largeur": 430,
+     "base": 489.1,
+     "min": 150,
+     "max": 749,
+     "zone": [
+      517,
+      455,
+      428,
+      194
+     ]
+    }
+   ],
+   "evite": [
+    [
+     108,
+     399,
+     366,
+     749
+    ],
+    [
+     510,
+     759,
+     462,
+     169
+    ]
+   ],
+   "effacer": [
+    [
+     100,
+     391,
+     382,
+     765
+    ],
+    [
+     529,
+     774,
+     144,
+     144
+    ],
+    [
+     680,
+     776,
+     282,
+     62
+    ]
+   ],
+   "capture": {
+    "ecran": "07_topics.jpg",
+    "cadre": [
+     108,
+     399,
+     366,
+     677
+    ],
+    "recadrage": [
+     67,
+     452,
+     510,
+     944
+    ]
+   },
+   "magasin": {
+    "icone": [
+     533.5,
+     777.8,
+     135.2,
+     135.2
+    ],
+    "x": 688.4,
+    "baseNom": 801.7,
+    "baseSous": 827.5,
+    "tailleNom": 24.9,
+    "tailleSous": 16.9,
+    "largeur": 266.6,
+    "basMax": 873.5
+   },
+   "en": {
+    "titre": "Practice your debating skills with Bovary",
+    "b1": "Practise speaking, improvisation, presenting and persuasion with Bovary."
+   },
+   "tr": {
+    "titre": "Münazara becerilerini Bovary ile çalış",
+    "b1": "Konuşmayı, doğaçlamayı, sunum yapmayı ve ikna etmeyi Bovary ile çalış."
+   },
+   "hu": {
+    "titre": "Fejleszd vitakészséged a Bovaryval",
+    "b1": "Gyakorold a beszédet, az improvizációt, a prezentálást és a meggyőzést a Bovaryval."
+   },
+   "pt-BR": {
+    "titre": "Pratique o debate com o Bovary",
+    "b1": "Pratique fala, improvisação, apresentações e persuasão com o Bovary."
+   },
+   "sr": {
+    "titre": "Vežbaj veštine debatovanja uz Bovary",
+    "b1": "Vežbaj govor, improvizaciju, prezentovanje i ubeđivanje uz Bovary."
+   },
+   "it": {
+    "titre": "Allena le tue doti di dibattito con Bovary",
+    "b1": "Esercitati a parlare, improvvisare, presentare e persuadere con Bovary."
+   },
+   "pl": {
+    "titre": "Ćwicz debatowanie z Bovary",
+    "b1": "Ćwicz mówienie, improwizację, prezentowanie i perswazję z Bovary."
+   }
+  },
+  {
+   "image": "images/source/7717967517460942102/6.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 333.8,
+     "min": 224,
+     "max": 1265,
+     "zone": [
+      98,
+      283,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 560,
+     "base": 412.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      378,
+      565,
+      194
+     ],
+     "suit": "titre",
+     "ecart": 78.3
+    },
+    {
+     "id": "b2",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 560,
+     "base": 647.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      613,
+      568,
+      147
+     ],
+     "gras": true,
+     "suit": "b1",
+     "ecart": 93.1
+    }
+   ],
+   "evite": [
+    [
+     341,
+     770,
+     631,
+     473
+    ]
+   ],
+   "en": {
+    "titre": "2 - Socrates The Apology, 399 BC",
+    "b1": "Facing trial in Athens, Socrates explained that even if his freedom depended on abandoning philosophy, he would refuse.",
+    "b2": "“Men of Athens, I honor and love you; but I shall obey God rather than you.”"
+   },
+   "tr": {
+    "titre": "2 - Sokrates, Savunma, MÖ 399",
+    "b1": "Atina’da yargılanan Sokrates, özgürlüğü felsefeyi bırakmasına bağlı olsa bile bunu reddedeceğini söyledi.",
+    "b2": "“Atinalılar, sizi sayar ve severim; ama size değil, Tanrı’ya itaat edeceğim.”"
+   },
+   "hu": {
+    "titre": "2 - Szókratész védőbeszéde, i. e. 399",
+    "b1": "Szókratész a perén kijelentette: a szabadságáért sem hagyna fel a filozófiával.",
+    "b2": "„Athéniak, tisztellek és szeretlek titeket, de az istennek engedelmeskedem, nem nektek.”"
+   },
+   "pt-BR": {
+    "titre": "2 - Sócrates, Apologia, 399 a.C.",
+    "b1": "Julgado em Atenas, Sócrates disse que se recusaria a abandonar a filosofia, mesmo que sua liberdade dependesse disso.",
+    "b2": "“Atenienses, eu vos honro e vos amo; mas obedecerei antes a Deus que a vós.”"
+   },
+   "sr": {
+    "titre": "2 - Sokrat, Odbrana, 399. p. n. e.",
+    "b1": "Na suđenju u Atini Sokrat je objasnio da ne bi napustio filozofiju čak ni kada bi od toga zavisila njegova sloboda.",
+    "b2": "„Atinjani, poštujem vas i volim, ali pre ću slušati boga nego vas.“"
+   },
+   "it": {
+    "titre": "2 - Socrate, Apologia, 399 a.C.",
+    "b1": "Processato ad Atene, Socrate spiegò che, anche se la sua libertà fosse dipesa dall’abbandonare la filosofia, avrebbe rifiutato.",
+    "b2": "“Ateniesi, io vi onoro e vi amo; ma obbedirò al dio piuttosto che a voi.”"
+   },
+   "pl": {
+    "titre": "2 - Sokrates, Apologia, 399 r. p.n.e.",
+    "b1": "Na procesie w Atenach Sokrates oświadczył, że nie porzuci filozofii, nawet za cenę wolności.",
+    "b2": "„Ateńczycy, szanuję was i kocham, lecz będę słuchał boga, nie was.”"
+   }
+  },
+  {
+   "image": "images/source/7717967517460942102/7.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 333.8,
+     "min": 224,
+     "max": 1265,
+     "zone": [
+      98,
+      283,
+      930,
+      133
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 425,
+     "base": 465.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      431,
+      438,
+      241
+     ],
+     "suit": "titre",
+     "ecart": 70.3
+    },
+    {
+     "id": "b2",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 425,
+     "base": 747.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      713,
+      439,
+      194
+     ],
+     "gras": true,
+     "suit": "b1",
+     "ecart": 92.8
+    }
+   ],
+   "evite": [
+    [
+     549,
+     675,
+     423,
+     567
+    ]
+   ],
+   "en": {
+    "titre": "1 - Alexander the Great The Opis Mutiny, 324 BC",
+    "b1": "When his own soldiers turned against him, Alexander reminded them that he had endured the same hardships as them.",
+    "b2": "“Whoever of you has wounds, let him strip and show them, and I will show mine in turn.”"
+   },
+   "tr": {
+    "titre": "1 - Büyük İskender, Opis İsyanı, MÖ 324",
+    "b1": "Kendi askerleri ona karşı ayaklandığında İskender, onlarla aynı zorluklara katlandığını hatırlattı.",
+    "b2": "“Aranızda yarası olan soyunup göstersin; ben de sırayla benimkileri göstereyim.”"
+   },
+   "hu": {
+    "titre": "1 - Nagy Sándor, az opiszi lázadás, i. e. 324",
+    "b1": "Amikor saját katonái fellázadtak ellene, Sándor emlékeztette őket, hogy ugyanazokat a megpróbáltatásokat viselte el, mint ők.",
+    "b2": "„Akinek közületek sebei vannak, vetkőzzön le és mutassa meg, én pedig megmutatom a magamét.”"
+   },
+   "pt-BR": {
+    "titre": "1 - Alexandre, o Grande, o motim de Ópis, 324 a.C.",
+    "b1": "Quando seus próprios soldados se voltaram contra ele, Alexandre lembrou que havia sofrido as mesmas privações que eles.",
+    "b2": "“Quem de vós tiver feridas, que se dispa e as mostre, e eu mostrarei as minhas.”"
+   },
+   "sr": {
+    "titre": "1 - Aleksandar Veliki, pobuna u Opisu, 324. p. n. e.",
+    "b1": "Kada su se njegovi vojnici okrenuli protiv njega, Aleksandar ih je podsetio da je podneo iste nedaće kao i oni.",
+    "b2": "„Ko od vas ima rane, neka se svuče i pokaže ih, a ja ću pokazati svoje.“"
+   },
+   "it": {
+    "titre": "1 - Alessandro Magno, l’ammutinamento di Opis, 324 a.C.",
+    "b1": "Quando i suoi stessi soldati gli si rivoltarono contro, Alessandro ricordò loro di aver patito le loro stesse fatiche.",
+    "b2": "“Chi di voi ha ferite si spogli e le mostri, e io mostrerò a mia volta le mie.”"
+   },
+   "pl": {
+    "titre": "1 - Aleksander Wielki, bunt w Opis, 324 r. p.n.e.",
+    "b1": "Gdy własni żołnierze zwrócili się przeciwko niemu, Aleksander przypomniał im, że znosił te same trudy co oni.",
+    "b2": "„Kto z was ma rany, niech się rozbierze i je pokaże, a ja pokażę swoje.”"
+   }
+  }
+ ]
+}

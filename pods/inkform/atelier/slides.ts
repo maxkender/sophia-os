@@ -189,7 +189,8 @@ export function relaisGrec(nom: string): string {
   const serif = /Playfair|DM Serif|Gelasio|Abril|Caslon|Bodoni/.test(nom);
   const italique = /Ital/.test(nom);
   if (/Gelasio/.test(nom)) return POLICE.grecTexteGras;
-  if (serif) return italique ? POLICE.grecSerifItal : /Black|900/.test(nom) ? POLICE.grecSerifNoir : /Bold|700|DM Serif|Abril/.test(nom) ? POLICE.grecSerifGras : POLICE.grecSerif;
+  if (serif) return italique ? POLICE.grecSerifItal : /Black|900|Abril/.test(nom) ? POLICE.grecSerifNoir : /Bold|700|DM Serif|Abril/.test(nom) ? POLICE.grecSerifGras : POLICE.grecSerif;
+  if (/Condensed|Oswald/.test(nom)) return /Black|900/.test(nom) ? POLICE.grecCondNoir : /ExtraBold|800/.test(nom) ? POLICE.grecCond800 : POLICE.grecCond;
   if (/Black/.test(nom) && italique) return POLICE.grecSansNoirItal;
   if (/ExtraBold|Black|800|900/.test(nom)) return POLICE.grecSans800;
   if (/Bold|700/.test(nom)) return POLICE.grecSansGras;

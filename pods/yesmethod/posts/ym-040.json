@@ -1,0 +1,570 @@
+{
+ "id": "ym-040",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@theyesmethod/photo/7598848037766630678",
+  "vues": 102500,
+  "publie_le": "2026-01-24",
+  "accroche": "I've f*cked up breakfast, so I might as well not calorie count for the rest of the day."
+ },
+ "titre": {
+  "en": "I’ve messed up breakfast",
+  "hu": "Elrontottam a reggelit",
+  "sr": "Uprskala sam doručak",
+  "it": "Ho rovinato la colazione",
+  "ro": "Am stricat micul dejun",
+  "pt-BR": "Estraguei o café da manhã",
+  "tr": "Kahvaltıyı mahvettim"
+ },
+ "legendes": {
+  "en": "one meal doesn’t ruin your day 🥓\n\n#caloriedeficit #weightloss #mindset #healthyhabits #breakfast",
+  "hu": "egy étkezés nem rontja el a napot 🥓\n\n#kaloriadeficit #fogyas #szemlelet #egeszsegesszokasok #reggeli",
+  "sr": "jedan obrok ne kvari dan 🥓\n\n#kalorijskideficit #mrsavljenje #mindset #zdravenavike #dorucak",
+  "it": "un pasto non rovina la giornata 🥓\n\n#deficitcalorico #dimagrire #mindset #abitudinisane #colazione",
+  "ro": "o masă nu-ți strică ziua 🥓\n\n#deficitcaloric #slabire #mindset #obiceiurisanatoase #micdejun",
+  "pt-BR": "uma refeição não estraga o seu dia 🥓\n\n#deficitcalorico #emagrecimento #mentalidade #habitossaudaveis #cafedamanha",
+  "tr": "bir öğün günü mahvetmez 🥓\n\n#kaloriaçığı #zayıflama #zihniyet #sağlıklıyaşam #kahvaltı"
+ },
+ "musique": {
+  "titre": "Bitch",
+  "url": "https://www.tiktok.com/music/bitch-6929714552432560130"
+ },
+ "notes": "Post prouvé (règle du 9/12 : tous les posts, marques comprises) : « I've f*cked up breakfast… » (102,5 k, 24/01/2026), ses 4 slides. Remake SANS IA : ses slides gardées, le gobelet à marque flouté, ses textes repeints à son rose uni et réécrits dans chaque langue (son juron adouci, « messed up »), ses calories gardées (321 + 71 = 392 ; 1800 − 392 = 1408). Slide Calyra en 3e (images/source/7588124463682604310/3.jpg, comme ym-021).",
+ "images": {
+  "images/source/7598848037766630678/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7598848037766630678",
+   "slide": 1
+  },
+  "images/source/7598848037766630678/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7598848037766630678",
+   "slide": 2
+  },
+  "images/source/7598848037766630678/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7598848037766630678",
+   "slide": 3
+  },
+  "images/source/7598848037766630678/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7598848037766630678",
+   "slide": 4
+  },
+  "images/source/7588124463682604310/3.jpg": {
+   "source": "sa slide (fond rose uni, sous la slide Calyra)",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7588124463682604310",
+   "slide": 3
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7598848037766630678/1.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      595,
+      515,
+      430,
+      625
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      595,
+      515,
+      430,
+      625
+     ]
+    },
+    {
+     "id": "e",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      40,
+      160,
+      1000,
+      290
+     ]
+    },
+    {
+     "id": "eb",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      230,
+      1045,
+      420,
+      80
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      50,
+      170,
+      980,
+      270
+     ],
+     "taille": 64,
+     "pas": 1.28,
+     "largeur": 980
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      220,
+      1052,
+      380,
+      64
+     ],
+     "taille": 36,
+     "pas": 1.0,
+     "largeur": 420
+    }
+   ],
+   "en": {
+    "t": "I’ve messed up breakfast, so I might as well not count calories for the rest of the day.",
+    "b": "The breakfast"
+   },
+   "hu": {
+    "t": "Elrontottam a reggelit, úgyhogy a nap hátralévő részében már nem is számolom a kalóriát.",
+    "b": "A reggeli"
+   },
+   "sr": {
+    "t": "Uprskala sam doručak, pa bolje da ne brojim kalorije do kraja dana.",
+    "b": "Doručak"
+   },
+   "it": {
+    "t": "Ho rovinato la colazione, quindi tanto vale non contare le calorie per il resto della giornata.",
+    "b": "La colazione"
+   },
+   "ro": {
+    "t": "Am stricat micul dejun, așa că nu mai număr caloriile tot restul zilei.",
+    "b": "Micul dejun"
+   },
+   "pt-BR": {
+    "t": "Estraguei o café da manhã, então nem vou contar calorias pelo resto do dia.",
+    "b": "O café da manhã"
+   },
+   "tr": {
+    "t": "Kahvaltıyı mahvettim, o yüzden günün geri kalanında kalori saymasam da olur.",
+    "b": "Kahvaltı"
+   }
+  },
+  {
+   "image": "images/source/7598848037766630678/2.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      595,
+      515,
+      430,
+      625
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      595,
+      515,
+      430,
+      625
+     ]
+    },
+    {
+     "id": "e",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      40,
+      150,
+      1000,
+      185
+     ]
+    },
+    {
+     "id": "ea",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      95,
+      970,
+      290,
+      120
+     ]
+    },
+    {
+     "id": "eb",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      465,
+      1140,
+      270,
+      120
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      50,
+      155,
+      980,
+      175
+     ],
+     "taille": 62,
+     "pas": 1.22,
+     "largeur": 980
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      60,
+      972,
+      360,
+      115
+     ],
+     "taille": 36,
+     "pas": 1.2,
+     "largeur": 380
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      440,
+      1142,
+      330,
+      115
+     ],
+     "taille": 36,
+     "pas": 1.2,
+     "largeur": 360
+    }
+   ],
+   "en": {
+    "t": "This is 392 kcal.\nYou haven’t ruined anything.",
+    "a": "Bacon roll\n321 kcal",
+    "b": "Flat white\n71 kcal"
+   },
+   "hu": {
+    "t": "Ez 392 kcal.\nSemmit sem rontottál el.",
+    "a": "Baconös zsemle\n321 kcal",
+    "b": "Flat white\n71 kcal"
+   },
+   "sr": {
+    "t": "Ovo je 392 kcal.\nNisi ništa upropastila.",
+    "a": "Zemička sa slaninom\n321 kcal",
+    "b": "Flat white\n71 kcal"
+   },
+   "it": {
+    "t": "Sono 392 kcal.\nNon hai rovinato niente.",
+    "a": "Panino al bacon\n321 kcal",
+    "b": "Flat white\n71 kcal"
+   },
+   "ro": {
+    "t": "Asta are 392 kcal.\nNu ai stricat nimic.",
+    "a": "Chiflă cu bacon\n321 kcal",
+    "b": "Flat white\n71 kcal"
+   },
+   "pt-BR": {
+    "t": "Isso tem 392 kcal.\nVocê não estragou nada.",
+    "a": "Pão com bacon\n321 kcal",
+    "b": "Flat white\n71 kcal"
+   },
+   "tr": {
+    "t": "Bu 392 kcal.\nHiçbir şeyi mahvetmedin.",
+    "a": "Baconlı sandviç\n321 kcal",
+    "b": "Flat white\n71 kcal"
+   }
+  },
+  {
+   "image": "images/source/7588124463682604310/3.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      16,
+      330,
+      1048,
+      700
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      120,
+      1048,
+      240
+     ],
+     "taille": 82,
+     "pas": 1.2,
+     "largeur": 1040
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      90,
+      420,
+      900,
+      390
+     ]
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      16,
+      880,
+      1048,
+      250
+     ],
+     "taille": 58,
+     "pas": 1.36,
+     "largeur": 1000
+    }
+   ],
+   "en": {
+    "t": "How I check my day:\nmy plates",
+    "b": "I snap my plate in the Calyra app: it estimates the calories, protein, carbs and fat for me.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "hu": {
+    "t": "Így ellenőrzöm a napom: a tányéraimmal",
+    "b": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "sr": {
+    "t": "Ovako proveravam svoj dan: tanjirima",
+    "b": "Slikam tanjir u aplikaciji Calyra: ona mi proceni kalorije, proteine, ugljene hidrate i masti.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "it": {
+    "t": "Così controllo la mia giornata: i miei piatti",
+    "b": "Fotografo il piatto con l'app Calyra: stima per me calorie, proteine, carboidrati e grassi.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "Așa îmi verific ziua: farfuriile mele",
+    "b": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile, proteinele, carbohidrații și grăsimile.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "pt-BR": {
+    "t": "Assim eu confiro meu dia: meus pratos",
+    "b": "Tiro foto do prato no app Calyra: ele estima as calorias, proteínas, carboidratos e gorduras pra mim.",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos"
+    }
+   },
+   "tr": {
+    "t": "Günümü böyle kontrol ediyorum: tabaklarım",
+    "b": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kaloriyi, proteini, karbonhidratı ve yağı benim için tahmin ediyor.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7598848037766630678/3.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      690,
+      160,
+      390,
+      830
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      690,
+      160,
+      390,
+      830
+     ]
+    },
+    {
+     "id": "e",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      60,
+      965,
+      960,
+      250
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      60,
+      970,
+      960,
+      240
+     ],
+     "taille": 58,
+     "pas": 1.28,
+     "largeur": 940
+    }
+   ],
+   "en": {
+    "t": "Giving up your day because of 1 ‘bad’ meal keeps you in the same weight-gain cycle."
+   },
+   "hu": {
+    "t": "Ha 1 „rossz” étkezés miatt feladod az egész napot, ugyanabban a hízós körforgásban maradsz."
+   },
+   "sr": {
+    "t": "Kad zbog 1 „lošeg” obroka odustaneš od celog dana, ostaješ u istom krugu gojenja."
+   },
+   "it": {
+    "t": "Mollare la giornata per 1 pasto “sbagliato” ti tiene nello stesso circolo dell’aumento di peso."
+   },
+   "ro": {
+    "t": "Să renunți la toată ziua din cauza unei mese „proaste” te ține în același cerc al îngrășatului."
+   },
+   "pt-BR": {
+    "t": "Desistir do dia por causa de 1 refeição “ruim” te prende no mesmo ciclo de ganho de peso."
+   },
+   "tr": {
+    "t": "1 “kötü” öğün yüzünden günü bırakmak seni aynı kilo alma döngüsünde tutar."
+   }
+  },
+  {
+   "image": "images/source/7598848037766630678/4.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      690,
+      160,
+      390,
+      830
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      690,
+      160,
+      390,
+      830
+     ]
+    },
+    {
+     "id": "e",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      60,
+      965,
+      960,
+      250
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      60,
+      970,
+      960,
+      240
+     ],
+     "taille": 58,
+     "pas": 1.28,
+     "largeur": 940
+    }
+   ],
+   "en": {
+    "t": "If you’re on 1800 calories per day, you still have 1408 for the rest of the day."
+   },
+   "hu": {
+    "t": "Ha napi 1800 kalóriád van, még 1408 marad a nap hátralévő részére."
+   },
+   "sr": {
+    "t": "Ako ti je cilj 1800 kalorija dnevno, ostaje ti još 1408 za ostatak dana."
+   },
+   "it": {
+    "t": "Se segui 1800 calorie al giorno, te ne restano ancora 1408 per il resto della giornata."
+   },
+   "ro": {
+    "t": "Dacă ai 1800 de calorii pe zi, îți mai rămân 1408 pentru restul zilei."
+   },
+   "pt-BR": {
+    "t": "Se você está com 1800 calorias por dia, ainda sobram 1408 pro resto do dia."
+   },
+   "tr": {
+    "t": "Günde 1800 kaloriyle gidiyorsan, günün geri kalanı için hâlâ 1408 kalorin var."
+   }
+  }
+ ]
+}

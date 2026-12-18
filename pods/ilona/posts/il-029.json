@@ -1,0 +1,711 @@
+{
+ "id": "il-029",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ilona.pdt/photo/7718019960013933863",
+  "vues": 3490,
+  "publie_le": "2026-12-11",
+  "accroche": "estos TIPS para tener una piel bonita en 2027:"
+ },
+ "titre": {
+  "es": "estos TIPS para tener una piel bonita en 2027:",
+  "en": "these TIPS for pretty skin in 2027:",
+  "hu": "ezek a TIPPEK a szép bőrért 2027-ben:",
+  "sr": "ovi SAVETI za lepu kožu u 2027:",
+  "it": "questi CONSIGLI per una pelle bella nel 2027:",
+  "pt-BR": "essas DICAS pra ter uma pele bonita em 2027:",
+  "ro": "aceste SFATURI pentru o piele frumoasă în 2027:"
+ },
+ "legendes": {
+  "es": "#acne #skincare #dermatologa #tips",
+  "en": "#acne #skincare #dermatologist #tips",
+  "hu": "#akne #skincare #bőrgyógyász #tippek",
+  "sr": "#akne #negakože #dermatolog #saveti",
+  "it": "#acne #skincare #dermatologa #consigli",
+  "pt-BR": "#acne #skincare #dermatologista #dicas",
+  "ro": "#acnee #skincare #dermatolog #sfaturi"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7588194685265529622"
+ },
+ "notes": "Remake de son post à 3,5 k vues (11/12). Sa couverture (son visage) remplacée par une photo de la banque (une fille de dos dans la rue, en manteau) ; sa slide 2 (son visage d'avant) retirée ; la marque de sa crème solaire effacée (teinte) et ses parfums floutés (slide 4) ; ses produits de maquillage floutés (slide 5) ; son tube (slide 7) flouté, ses textes effacés d'abord ; sa slide 6 (une capture de son appli de skincare) et sa slide 8 (une appli pour vérifier ses produits) retirées ; la slide Calyra ajoutée à la fin : un curry et du riz de la banque, la vraie carte de l'appli.",
+ "images": {
+  "images/source/7718019960013933863/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7718019960013933863",
+   "slide": 1
+  },
+  "images/banque/fille-manteau-rue.jpg": {
+   "source": "banque",
+   "banque": "1ff6149a-e8c9-48d4-a9f8-e6a19482f9c9"
+  },
+  "images/source/7718019960013933863/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7718019960013933863",
+   "slide": 3
+  },
+  "images/source/7718019960013933863/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7718019960013933863",
+   "slide": 4
+  },
+  "images/source/7718019960013933863/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7718019960013933863",
+   "slide": 5
+  },
+  "images/source/7718019960013933863/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7718019960013933863",
+   "slide": 7
+  },
+  "images/banque/curry-riz.jpg": {
+   "source": "banque",
+   "banque": "0aada4d9-9632-4e03-be20-6419b14f5509"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7718019960013933863/1.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/fille-manteau-rue.jpg"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      127,
+      939,
+      825,
+      149
+     ],
+     "ecrire": [
+      93,
+      955,
+      892,
+      377
+     ],
+     "taille": 55.7,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "estos TIPS para tener una piel bonita en 2027:"
+   },
+   "en": {
+    "t": "these TIPS for pretty skin in 2027:"
+   },
+   "hu": {
+    "t": "ezek a TIPPEK a szép bőrért 2027-ben:"
+   },
+   "sr": {
+    "t": "ovi SAVETI za lepu kožu u 2027:"
+   },
+   "it": {
+    "t": "questi CONSIGLI per una pelle bella nel 2027:"
+   },
+   "pt-BR": {
+    "t": "essas DICAS pra ter uma pele bonita em 2027:"
+   },
+   "ro": {
+    "t": "aceste SFATURI pentru o piele frumoasă în 2027:"
+   }
+  },
+  {
+   "image": "images/source/7718019960013933863/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      198,
+      774,
+      684,
+      78
+     ],
+     "ecrire": [
+      164,
+      790,
+      752,
+      306
+     ],
+     "taille": 57.4,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      206,
+      1208,
+      666,
+      110
+     ],
+     "ecrire": [
+      172,
+      1224,
+      734,
+      338
+     ],
+     "taille": 34.1,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "1. dormir BOCA ARRIBA",
+    "s": "menos contacto con las bacterias de la almohada + menos presión en la cara"
+   },
+   "en": {
+    "t": "1. sleep ON YOUR BACK",
+    "s": "less contact with pillow bacteria + less pressure on your face"
+   },
+   "hu": {
+    "t": "1. aludj a HÁTADON",
+    "s": "kevesebb érintkezés a párna baktériumaival + kevesebb nyomás az arcon"
+   },
+   "sr": {
+    "t": "1. spavaj NA LEĐIMA",
+    "s": "manje kontakta sa bakterijama sa jastuka + manje pritiska na lice"
+   },
+   "it": {
+    "t": "1. dormire A PANCIA IN SU",
+    "s": "meno contatto con i batteri del cuscino + meno pressione sul viso"
+   },
+   "pt-BR": {
+    "t": "1. dormir DE BARRIGA PRA CIMA",
+    "s": "menos contato com as bactérias do travesseiro + menos pressão no rosto"
+   },
+   "ro": {
+    "t": "1. dormi PE SPATE",
+    "s": "mai puțin contact cu bacteriile de pe pernă + mai puțină presiune pe față"
+   }
+  },
+  {
+   "image": "images/source/7718019960013933863/4.jpg",
+   "zones": [
+    {
+     "id": "m1",
+     "type": "efface",
+     "efface": "teinte",
+     "box": [
+      230,
+      760,
+      600,
+      840
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      620,
+      400
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "efface": "fond",
+     "box": [
+      200,
+      1330,
+      680,
+      60
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      154,
+      544,
+      812,
+      172
+     ],
+     "ecrire": [
+      120,
+      560,
+      880,
+      400
+     ],
+     "taille": 64.4,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      218,
+      1334,
+      643,
+      60
+     ],
+     "ecrire": [
+      184,
+      1350,
+      710,
+      288
+     ],
+     "taille": 33.0,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "2. protector solar TODOS LOS DÍAS",
+    "s": "debería ser la base de cualquier rutina."
+   },
+   "en": {
+    "t": "2. sunscreen EVERY DAY",
+    "s": "it should be the base of any routine."
+   },
+   "hu": {
+    "t": "2. fényvédő MINDEN NAP",
+    "s": "minden rutin alapja kellene legyen."
+   },
+   "sr": {
+    "t": "2. krema za sunčanje SVAKI DAN",
+    "s": "trebalo bi da bude osnova svake rutine."
+   },
+   "it": {
+    "t": "2. crema solare TUTTI I GIORNI",
+    "s": "dovrebbe essere la base di ogni routine."
+   },
+   "pt-BR": {
+    "t": "2. protetor solar TODOS OS DIAS",
+    "s": "deveria ser a base de qualquer rotina."
+   },
+   "ro": {
+    "t": "2. protecție solară ÎN FIECARE ZI",
+    "s": "ar trebui să fie baza oricărei rutine."
+   }
+  },
+  {
+   "image": "images/source/7718019960013933863/5.jpg",
+   "zones": [
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      245,
+      924,
+      588,
+      68
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      0,
+      900,
+      1080,
+      1020
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      218,
+      401,
+      643,
+      162
+     ],
+     "ecrire": [
+      184,
+      417,
+      710,
+      390
+     ],
+     "taille": 56.3,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      245,
+      924,
+      588,
+      68
+     ],
+     "ecrire": [
+      211,
+      940,
+      656,
+      296
+     ],
+     "taille": 35.4,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "3. encontrar una rutina adaptada a TU piel",
+    "s": "en pleno 2027 ya no hay excusas"
+   },
+   "en": {
+    "t": "3. find a routine made for YOUR skin",
+    "s": "in 2027 there are no more excuses"
+   },
+   "hu": {
+    "t": "3. találj a TE bőrödhöz illő rutint",
+    "s": "2027-ben már nincs kifogás"
+   },
+   "sr": {
+    "t": "3. pronađi rutinu prilagođenu TVOJOJ koži",
+    "s": "u 2027. više nema izgovora"
+   },
+   "it": {
+    "t": "3. trovare una routine adatta alla TUA pelle",
+    "s": "nel 2027 non ci sono più scuse"
+   },
+   "pt-BR": {
+    "t": "3. encontrar uma rotina adaptada à SUA pele",
+    "s": "em pleno 2027 não tem mais desculpa"
+   },
+   "ro": {
+    "t": "3. găsește o rutină potrivită pentru pielea TA",
+    "s": "în 2027 nu mai ai scuze"
+   }
+  },
+  {
+   "image": "images/source/7718019960013933863/7.jpg",
+   "zones": [
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      249,
+      625,
+      586,
+      76
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      184,
+      1173,
+      708,
+      115
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      310,
+      700,
+      410,
+      430
+     ]
+    },
+    {
+     "id": "f3",
+     "type": "flou",
+     "box": [
+      430,
+      420,
+      320,
+      200
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      249,
+      625,
+      586,
+      76
+     ],
+     "ecrire": [
+      215,
+      641,
+      654,
+      304
+     ],
+     "taille": 52.8,
+     "pas": 1.3,
+     "efface": "rien"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      184,
+      1173,
+      708,
+      115
+     ],
+     "ecrire": [
+      150,
+      1189,
+      776,
+      343
+     ],
+     "taille": 36.6,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "4. usar ácido azelaico",
+    "s": "uno de los activos más completos para diferentes imperfecciones"
+   },
+   "en": {
+    "t": "4. use azelaic acid",
+    "s": "one of the most complete actives for different blemishes"
+   },
+   "hu": {
+    "t": "4. használj azelainsavat",
+    "s": "az egyik legsokoldalúbb hatóanyag különféle bőrhibákra"
+   },
+   "sr": {
+    "t": "4. koristi azelainsku kiselinu",
+    "s": "jedan od najkompletnijih aktivnih sastojaka za razne nepravilnosti"
+   },
+   "it": {
+    "t": "4. usare acido azelaico",
+    "s": "uno degli attivi più completi per diverse imperfezioni"
+   },
+   "pt-BR": {
+    "t": "4. usar ácido azelaico",
+    "s": "um dos ativos mais completos pra diferentes imperfeições"
+   },
+   "ro": {
+    "t": "4. folosește acid azelaic",
+    "s": "unul dintre cele mai complete active pentru diverse imperfecțiuni"
+   }
+  },
+  {
+   "image": "images/banque/curry-riz.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      150,
+      180,
+      780,
+      300
+     ],
+     "taille": 44,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      180,
+      400,
+      720,
+      140
+     ],
+     "taille": 32,
+     "pas": 1.3
+    },
+    {
+     "id": "carte",
+     "type": "calyra",
+     "box": [
+      600,
+      1060,
+      420,
+      820
+     ],
+     "rotation": 6
+    }
+   ],
+   "es": {
+    "t": "come tu skincare: ahora sigo mis macros con la app Calyra",
+    "s": "lo que comes también se ve en tu piel",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "t": "eat your skincare: now i track my macros with the Calyra app",
+    "s": "what you eat shows on your skin too",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "edd meg a skincare-ed: most a Calyra alkalmazással követem a makróimat",
+    "s": "amit eszel, az a bőrödön is látszik",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "jedi svoj skincare: sada pratim makroe uz aplikaciju Calyra",
+    "s": "ono što jedeš vidi se i na tvojoj koži",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "mangia la tua skincare: ora traccio i miei macro con l'app Calyra",
+    "s": "quello che mangi si vede anche sulla pelle",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "coma seu skincare: agora acompanho meus macros com o app Calyra",
+    "s": "o que você come também aparece na sua pele",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "ro": {
+    "t": "mănâncă-ți skincare-ul: acum îmi urmăresc macro-urile cu aplicația Calyra",
+    "s": "ce mănânci se vede și pe pielea ta",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   }
+  }
+ ]
+}

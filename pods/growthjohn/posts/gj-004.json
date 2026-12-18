@@ -1,0 +1,480 @@
+{
+  "id": "gj-004",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@growthwithjohn2/photo/7714797593963810062",
+    "vues": 142700,
+    "publie_le": "2026-12-02",
+    "accroche": "5 niche things that make you instantly likeable"
+  },
+  "titre": {
+    "en": "5 niche things that make you instantly likeable",
+    "tr": "seni anında sevilen biri yapan 5 niş şey",
+    "hu": "5 apróság, amitől azonnal szerethető leszel",
+    "pt-BR": "5 coisas de nicho que te deixam simpático na hora",
+    "sr": "5 sitnica zbog kojih si odmah simpatičan",
+    "it": "5 cose di nicchia che ti rendono subito simpatico",
+    "pl": "5 drobiazgów, dzięki którym od razu cię lubią"
+  },
+  "legendes": {
+    "en": "#socialskills #selfimprovement #confidence",
+    "tr": "#sosyalbeceriler #kişiselgelişim #özgüven",
+    "hu": "#szociáliskészségek #önfejlesztés #magabiztosság",
+    "pt-BR": "#habilidadessociais #autodesenvolvimento #confiança",
+    "sr": "#socijalneveštine #samorazvoj #samopouzdanje",
+    "it": "#abilitàsociali #crescitapersonale #autostima",
+    "pl": "#umiejętnościspołeczne #samorozwój #pewnośćsiebie"
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7669527290321767181"
+  },
+  "notes": "Son 142,7 k. Ses 6 slides et ses photos gardées, ses textes dans les 7 langues ; sa slide de pub (« 4.don't scroll while you wait for friends », son app blocker et sa capture) devient la slide Bovary « 4.say a real hello », dans sa voix, avec l'écran d'un mot de Bovary dans la langue dans le cadre de sa capture.",
+  "images": {
+    "images/source/7714797593963810062/1.jpg": {
+      "source": "@growthwithjohn2",
+      "url": "https://www.tiktok.com/@growthwithjohn2/photo/7714797593963810062",
+      "slide": 1
+    },
+    "images/source/7714797593963810062/2.jpg": {
+      "source": "@growthwithjohn2",
+      "url": "https://www.tiktok.com/@growthwithjohn2/photo/7714797593963810062",
+      "slide": 2
+    },
+    "images/source/7714797593963810062/3.jpg": {
+      "source": "@growthwithjohn2",
+      "url": "https://www.tiktok.com/@growthwithjohn2/photo/7714797593963810062",
+      "slide": 3
+    },
+    "images/source/7714797593963810062/4.jpg": {
+      "source": "@growthwithjohn2",
+      "url": "https://www.tiktok.com/@growthwithjohn2/photo/7714797593963810062",
+      "slide": 4
+    },
+    "images/source/7714797593963810062/5.jpg": {
+      "source": "@growthwithjohn2",
+      "url": "https://www.tiktok.com/@growthwithjohn2/photo/7714797593963810062",
+      "slide": 5
+    },
+    "images/source/7714797593963810062/6.jpg": {
+      "source": "@growthwithjohn2",
+      "url": "https://www.tiktok.com/@growthwithjohn2/photo/7714797593963810062",
+      "slide": 6
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7714797593963810062/1.jpg",
+      "garder": [
+        [
+          492,
+          588,
+          480,
+          359
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "taille": 82,
+          "pas": 89,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 570,
+          "max": 592,
+          "ancre": "bas",
+          "lignesMax": 3
+        },
+        {
+          "id": "sous",
+          "taille": 48.6,
+          "pas": 53,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 0,
+          "suit": "titre",
+          "ecart": 65,
+          "autour": true,
+          "marge": 18,
+          "max": 1250
+        }
+      ],
+      "en": {
+        "titre": "5 niche things that make you instantly likeable",
+        "sous": "(as someone who used to overthink every hello)"
+      },
+      "tr": {
+        "titre": "seni anında sevilen biri yapan 5 niş şey",
+        "sous": "(her merhabayı fazla düşünen biri olarak)"
+      },
+      "hu": {
+        "titre": "5 apróság, amitől azonnal szerethető leszel",
+        "sous": "(valakiként, aki régen minden köszönést túlgondolt)"
+      },
+      "pt-BR": {
+        "titre": "5 coisas de nicho que te deixam simpático na hora",
+        "sous": "(de alguém que pensava demais em cada oi)"
+      },
+      "sr": {
+        "titre": "5 sitnica zbog kojih si odmah simpatičan",
+        "sous": "(kao neko ko je previše razmišljao o svakom zdravo)"
+      },
+      "it": {
+        "titre": "5 cose di nicchia che ti rendono subito simpatico",
+        "sous": "(da uno che ci pensava troppo prima di ogni ciao)"
+      },
+      "pl": {
+        "titre": "5 drobiazgów, dzięki którym od razu cię lubią",
+        "sous": "(jako ktoś, kto za bardzo analizował każde cześć)"
+      }
+    },
+    {
+      "image": "images/source/7714797593963810062/2.jpg",
+      "garder": [
+        [
+          108,
+          484,
+          444,
+          332
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "taille": 82,
+          "pas": 89,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 465,
+          "max": 488,
+          "ancre": "bas",
+          "lignesMax": 2
+        },
+        {
+          "id": "texte",
+          "taille": 48.6,
+          "pas": 53,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 0,
+          "suit": "titre",
+          "ecart": 66,
+          "autour": true,
+          "marge": 18,
+          "max": 1250
+        }
+      ],
+      "en": {
+        "titre": "1.notice who's gone quiet",
+        "texte": "the friend who hasn't said much tonight, the new person at the edge of the group. i used to be so busy worrying about myself i never saw them. a quiet \"you alright?\" makes people feel _looked after_."
+      },
+      "tr": {
+        "titre": "1.kimin sessizleştiğini fark et",
+        "texte": "bu akşam pek konuşmayan arkadaş, grubun kenarındaki yeni kişi. eskiden kendimi dert etmekten onları hiç görmezdim. sessizce sorulan bir \"iyi misin?\" insanlara _önemsendiklerini_ hissettirir."
+      },
+      "hu": {
+        "titre": "1.vedd észre, ki csendesedett el",
+        "texte": "a barát, aki ma este alig szólt, az új ember a társaság szélén. régen annyira magammal voltam elfoglalva, hogy észre sem vettem őket. egy halk „minden oké?” után az emberek úgy érzik, _törődnek velük_."
+      },
+      "pt-BR": {
+        "titre": "1.repare em quem ficou quieto",
+        "texte": "o amigo que quase não falou hoje, a pessoa nova no canto do grupo. eu vivia tão preocupado comigo que nunca via essas pessoas. um \"tá tudo bem?\" baixinho faz a pessoa se sentir _cuidada_."
+      },
+      "sr": {
+        "titre": "1.primeti ko je utihnuo",
+        "texte": "drug koji večeras skoro ništa nije rekao, nova osoba na ivici društva. toliko sam bio zauzet brigom o sebi da ih nikad nisam video. tiho „jesi li dobro?” učini da se ljudi osećaju _zbrinuto_."
+      },
+      "it": {
+        "titre": "1.nota chi è diventato silenzioso",
+        "texte": "l'amico che stasera ha parlato poco, la persona nuova ai margini del gruppo. ero così preso da me stesso che non li vedevo mai. un \"tutto bene?\" detto piano fa sentire le persone _considerate_."
+      },
+      "pl": {
+        "titre": "1.zauważ, kto ucichł",
+        "texte": "znajomy, który dziś prawie nic nie mówi, nowa osoba na skraju grupy. tak bardzo martwiłem się o siebie, że w ogóle ich nie widziałem. ciche „wszystko okej?” sprawia, że ludzie czują się _zaopiekowani_."
+      }
+    },
+    {
+      "image": "images/source/7714797593963810062/3.jpg",
+      "garder": [
+        [
+          108,
+          511,
+          444,
+          329
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "taille": 82,
+          "pas": 89,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 491,
+          "max": 515,
+          "ancre": "bas",
+          "lignesMax": 2
+        },
+        {
+          "id": "texte",
+          "taille": 48.6,
+          "pas": 53,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 0,
+          "suit": "titre",
+          "ecart": 66,
+          "autour": true,
+          "marge": 18,
+          "max": 1250
+        }
+      ],
+      "en": {
+        "titre": "2.share the credit",
+        "texte": "say \"we\" when it went well and \"i\" when it didn't. i used to take every compliment for the group project as mine. people like the ones who make them _look good_."
+      },
+      "tr": {
+        "titre": "2.başarıyı paylaş",
+        "texte": "iyi gittiğinde \"biz\", gitmediğinde \"ben\" de. eskiden grup projesine gelen her iltifatı kendime mal ederdim. insanlar onları _iyi gösterenleri_ sever."
+      },
+      "hu": {
+        "titre": "2.oszd meg az elismerést",
+        "texte": "mondd, hogy „mi”, ha jól sikerült, és „én”, ha nem. régen a csoportmunkáért kapott minden dicséretet magamnak tartottam meg. az emberek azokat kedvelik, akik mellett _jól néznek ki_."
+      },
+      "pt-BR": {
+        "titre": "2.divida o mérito",
+        "texte": "diga \"nós\" quando deu certo e \"eu\" quando não deu. eu pegava todo elogio do trabalho em grupo pra mim. as pessoas gostam de quem faz elas _ficarem bem na fita_."
+      },
+      "sr": {
+        "titre": "2.podeli zasluge",
+        "texte": "reci „mi” kad je dobro prošlo i „ja” kad nije. svaki kompliment za grupni projekat uzimao sam kao svoj. ljudi vole one zbog kojih _izgledaju dobro_."
+      },
+      "it": {
+        "titre": "2.condividi il merito",
+        "texte": "di' \"noi\" quando è andata bene e \"io\" quando no. mi prendevo ogni complimento per il progetto di gruppo. la gente ama chi la fa _fare bella figura_."
+      },
+      "pl": {
+        "titre": "2.dziel się zasługami",
+        "texte": "mów „my”, kiedy poszło dobrze, i „ja”, kiedy nie. każdy komplement za projekt grupowy brałem do siebie. ludzie lubią tych, przy których _dobrze wypadają_."
+      }
+    },
+    {
+      "image": "images/source/7714797593963810062/4.jpg",
+      "garder": [
+        [
+          107,
+          484,
+          445,
+          332
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "taille": 82,
+          "pas": 89,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 465,
+          "max": 488,
+          "ancre": "bas",
+          "lignesMax": 2
+        },
+        {
+          "id": "texte",
+          "taille": 48.6,
+          "pas": 53,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 0,
+          "suit": "titre",
+          "ecart": 66,
+          "autour": true,
+          "marge": 18,
+          "max": 1250
+        }
+      ],
+      "en": {
+        "titre": "3.be curious, not impressive",
+        "texte": "you don't need the best story at the table. i used to top everyone's story with a bigger one and wondered why it felt like a competition. asking about theirs is what makes people _leave liking you_."
+      },
+      "tr": {
+        "titre": "3.etkileyici değil, meraklı ol",
+        "texte": "masadaki en iyi hikâyeye ihtiyacın yok. eskiden herkesin hikâyesini daha büyüğüyle ezer, neden yarışma gibi hissettirdiğini merak ederdim. onlarınkini sormak, insanların _senden hoşlanarak ayrılmasını_ sağlar."
+      },
+      "hu": {
+        "titre": "3.légy kíváncsi, ne lenyűgöző",
+        "texte": "nem kell, hogy nálad legyen a legjobb sztori az asztalnál. régen mindenki történetét túllicitáltam egy nagyobbal, és nem értettem, miért érződik versenynek. ha az övékről kérdezel, úgy _mennek el, hogy kedvelnek_."
+      },
+      "pt-BR": {
+        "titre": "3.seja curioso, não impressionante",
+        "texte": "você não precisa da melhor história da mesa. eu sempre superava a história dos outros com uma maior e não entendia por que parecia uma competição. perguntar sobre a deles é o que faz as pessoas _saírem gostando de você_."
+      },
+      "sr": {
+        "titre": "3.budi radoznao, ne impresivan",
+        "texte": "ne treba ti najbolja priča za stolom. svačiju priču sam nadmašivao većom i pitao se zašto sve liči na takmičenje. kad pitaš za njihovu, ljudi _odu i vole te_."
+      },
+      "it": {
+        "titre": "3.sii curioso, non impressionante",
+        "texte": "non ti serve la storia migliore del tavolo. superavo la storia di tutti con una più grande e mi chiedevo perché sembrasse una gara. chiedere della loro è ciò che fa sì che la gente _ti trovi simpatico_."
+      },
+      "pl": {
+        "titre": "3.bądź ciekawy, nie imponujący",
+        "texte": "nie potrzebujesz najlepszej historii przy stole. przebijałem każdą historię większą i dziwiłem się, czemu to przypomina zawody. pytanie o ich historie sprawia, że ludzie _wychodzą, lubiąc cię_."
+      }
+    },
+    {
+      "image": "images/source/7714797593963810062/5.jpg",
+      "garder": [],
+      "blocs": [
+        {
+          "id": "titre",
+          "taille": 82,
+          "pas": 89,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 377,
+          "max": 401,
+          "ancre": "bas",
+          "lignesMax": 3
+        },
+        {
+          "id": "texte",
+          "taille": 48.6,
+          "pas": 53,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 0,
+          "suit": "titre",
+          "ecart": 66,
+          "autour": true,
+          "marge": 18,
+          "max": 1250
+        }
+      ],
+      "app": true,
+      "capture": {
+        "ecran": "03_word-detail.jpg",
+        "cadre": [
+          617,
+          397,
+          355,
+          700
+        ],
+        "recadrage": [
+          80,
+          446,
+          483,
+          952
+        ],
+        "rayon": 30,
+        "bord": "#E6E0DA"
+      },
+      "en": {
+        "titre": "4.say a real hello",
+        "texte": "the first ten seconds when a friend walks in set the whole mood. i used to mumble \"hey\" without looking up, and they'd have to _tap my shoulder_.\n\npro tip: learn one new word a day with bovary. now i always have something warm to say the second they walk in."
+      },
+      "tr": {
+        "titre": "4.gerçek bir merhaba de",
+        "texte": "bir arkadaş içeri girdiğinde ilk on saniye tüm havayı belirler. eskiden başımı kaldırmadan \"selam\" diye mırıldanırdım ve _omzuma dokunmak_ zorunda kalırlardı.\n\nküçük bir tavsiye: bovary ile her gün yeni bir kelime öğren. artık içeri girdikleri an söyleyecek sıcak bir şeyim hep var."
+      },
+      "hu": {
+        "titre": "4.köszönj rendesen",
+        "texte": "amikor egy barátod belép, az első tíz másodperc adja meg az egész hangulatot. régen fel sem nézve motyogtam egy „szia”-t, és _meg kellett böknie a vállam_.\n\ntipp: tanulj minden nap egy új szót a bovaryval. most mindig van valami kedves mondanivalóm, amint belépnek."
+      },
+      "pt-BR": {
+        "titre": "4.dê um oi de verdade",
+        "texte": "os primeiros dez segundos quando um amigo chega definem o clima todo. eu murmurava um \"oi\" sem levantar o olhar, e eles tinham que _cutucar meu ombro_.\n\ndica: aprenda uma palavra nova por dia com o bovary. agora sempre tenho algo caloroso pra dizer assim que eles chegam."
+      },
+      "sr": {
+        "titre": "4.reci pravo zdravo",
+        "texte": "prvih deset sekundi kad prijatelj uđe određuje celu atmosferu. mrmljao sam „ćao” ne podižući pogled, i morali su da me _tapšu po ramenu_.\n\nsavet: uči jednu novu reč dnevno uz bovary. sad uvek imam nešto toplo da kažem čim uđu."
+      },
+      "it": {
+        "titre": "4.saluta davvero",
+        "texte": "i primi dieci secondi in cui arriva un amico decidono l'atmosfera. borbottavo \"ciao\" senza alzare lo sguardo, e dovevano _toccarmi la spalla_.\n\nconsiglio: impara una parola nuova al giorno con bovary. ora ho sempre qualcosa di caloroso da dire appena entrano."
+      },
+      "pl": {
+        "titre": "4.przywitaj się naprawdę",
+        "texte": "pierwsze dziesięć sekund, kiedy wchodzi przyjaciel, ustawia cały nastrój. mruczałem „hej”, nie podnosząc wzroku, i musieli _stukać mnie w ramię_.\n\nrada: ucz się jednego nowego słowa dziennie z bovary. teraz zawsze mam coś ciepłego do powiedzenia, gdy tylko wchodzą."
+      }
+    },
+    {
+      "image": "images/source/7714797593963810062/6.jpg",
+      "garder": [
+        [
+          528,
+          538,
+          444,
+          329
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "taille": 82,
+          "pas": 89,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 519,
+          "max": 542,
+          "ancre": "bas",
+          "lignesMax": 2
+        },
+        {
+          "id": "texte",
+          "taille": 48.6,
+          "pas": 53,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 0,
+          "suit": "titre",
+          "ecart": 65,
+          "autour": true,
+          "marge": 18,
+          "max": 1250
+        }
+      ],
+      "en": {
+        "titre": "5.keep the small promises",
+        "texte": "if you said you'd send the link, send it. i used to say \"i'll let you know\" and never did. people like you for the little things you _actually do_."
+      },
+      "tr": {
+        "titre": "5.küçük sözlerini tut",
+        "texte": "linki göndereceğini söylediysen gönder. eskiden \"sana haber veririm\" der, hiç vermezdim. insanlar seni _gerçekten yaptığın_ küçük şeyler için sever."
+      },
+      "hu": {
+        "titre": "5.tartsd be a kis ígéreteket",
+        "texte": "ha mondtad, hogy elküldöd a linket, küldd el. régen azt mondtam, „majd szólok”, és sosem szóltam. az emberek azokért az apróságokért kedvelnek, amiket _tényleg megteszel_."
+      },
+      "pt-BR": {
+        "titre": "5.cumpra as pequenas promessas",
+        "texte": "se disse que ia mandar o link, mande. eu dizia \"depois te falo\" e nunca falava. as pessoas gostam de você pelas coisinhas que você _realmente faz_."
+      },
+      "sr": {
+        "titre": "5.drži mala obećanja",
+        "texte": "ako si rekao da ćeš poslati link, pošalji ga. govorio sam „javiću ti” i nikad nisam. ljudi te vole zbog sitnica koje _stvarno uradiš_."
+      },
+      "it": {
+        "titre": "5.mantieni le piccole promesse",
+        "texte": "se hai detto che mandavi il link, mandalo. dicevo \"ti faccio sapere\" e non lo facevo mai. la gente ti apprezza per le piccole cose che _fai davvero_."
+      },
+      "pl": {
+        "titre": "5.dotrzymuj małych obietnic",
+        "texte": "jeśli mówiłeś, że wyślesz link, wyślij. mówiłem „dam znać” i nigdy nie dawałem. ludzie lubią cię za drobiazgi, które _naprawdę robisz_."
+      }
+    }
+  ]
+}

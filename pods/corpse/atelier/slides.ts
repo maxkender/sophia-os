@@ -52,7 +52,7 @@ export type Retouche =
   | { type: "efface"; box: Box; couleur?: "auto" | "fond" | string }
   | { type: "flou"; box: Box; rayon?: number; pas?: number }
   /** Ses lettres sombres posées sur un fond clair varié (le bec d'une théière) : seuls les pixels sombres prennent la couleur claire voisine. */
-  | { type: "encre"; box: Box; seuil?: number };
+  | { type: "encre"; box: Box; seuil?: number; rose?: number };
 /** Une de SES images reprise d'une de ses slides (`de`, provenance dans `images` du post), posée en `a`. */
 export type Colle = { de: string; box: Box; a: [number, number]; echelle?: number };
 /** Un tableau du domaine public (images/oeuvres/<nom>.jpg, fiche dans `oeuvres` du post), recadré pour remplir `a`, penché de `angle` degrés. */
@@ -259,15 +259,44 @@ function flouter(c: Canvas, ctx: Ctx, [x, y, l, h]: Box, rayon?: number, pas?: n
 }
 
 /** Remplace, de proche en proche, chaque pixel sombre (luminance < seuil) par la moyenne de ses voisins clairs. */
-function effacerEncre(ctx: Ctx, [x, y, l, h]: Box, seuil = 140) {
+const dist = (d: Uint8ClampedArray, i: number, c: number[]) => (d[i] - c[0]) ** 2 + (d[i + 1] - c[1]) ** 2 + (d[i + 2] - c[2]) ** 2;
+/** `rose` : efface aussi les pixels dont le rouge dépasse le vert de plus de `rose` (son texte rose posé sur un motif clair), ses franges vertes ou bleues de JPEG, plus deux pixels autour. */
+function effacerEncre(ctx: Ctx, [x, y, l, h]: Box, seuil = 140, rose?: number) {
   const m = 4;
   const x0 = Math.max(0, x - m), y0 = Math.max(0, y - m), W = Math.min(L, x + l + m) - x0, Hh = Math.min(H, y + h + m) - y0;
   const img = ctx.getImageData(x0, y0, W, Hh);
   const d = img.data;
   const lum = (i: number) => 0.299 * d[i] + 0.587 * d[i + 1] + 0.114 * d[i + 2];
   const sombre = new Uint8Array(W * Hh);
-  for (let yy = y - y0; yy < y - y0 + h; yy++) for (let xx = x - x0; xx < x - x0 + l; xx++) if (lum((yy * W + xx) * 4) < seuil) sombre[yy * W + xx] = 1;
-  for (let passe = 0; passe < 40; passe++) {
+  for (let yy = y - y0; yy < y - y0 + h; yy++) for (let xx = x - x0; xx < x - x0 + l; xx++) {
+    const i = (yy * W + xx) * 4;
+    if (lum(i) < seuil || (rose !== undefined && (d[i] - d[i + 1] > rose || d[i] - d[i + 1] < -4 || d[i + 2] - d[i] > 6))) sombre[yy * W + xx] = 1;
+  }
+  if (rose !== undefined) {
+    const avant = sombre.slice();
+    for (let yy = y - y0; yy < y - y0 + h; yy++) for (let xx = x - x0; xx < x - x0 + l; xx++) {
+      if (avant[yy * W + xx]) continue;
+      for (let dy = -2; dy <= 2; dy++) for (let dx = -2; dx <= 2; dx++) if (avant[(yy + dy) * W + xx + dx]) sombre[yy * W + xx] = 1;
+    }
+  }
+  const rebouche = sombre.slice();
+  if (rose !== undefined) {
+    // Chaque pixel de lettre reprend le motif d'à côté dans le sens où son trait est le plus court (ses lettres sont fines).
+    const src = d.slice();
+    for (let k = 0; k < W * Hh; k++) {
+      if (!sombre[k]) continue;
+      const xx = k % W, yy = (k / W) | 0;
+      let a = xx, b = xx; while (a >= 0 && rebouche[yy * W + a]) a--; while (b < W && rebouche[yy * W + b]) b++;
+      let c = yy, e = yy; while (c >= 0 && rebouche[c * W + xx]) c--; while (e < Hh && rebouche[e * W + xx]) e++;
+      const hOk = a >= 0 && b < W, vOk = c >= 0 && e < Hh;
+      if (!hOk && !vOk) continue;
+      const horiz = hOk && (!vOk || b - a <= e - c);
+      const [i0, i1, t] = horiz ? [(yy * W + a) * 4, (yy * W + b) * 4, (xx - a) / (b - a)] : [(c * W + xx) * 4, (e * W + xx) * 4, (yy - c) / (e - c)];
+      for (let q = 0; q < 3; q++) d[k * 4 + q] = src[i0 + q] * (1 - t) + src[i1 + q] * t;
+      sombre[k] = 0;
+    }
+  }
+  for (let passe = 0; passe < 80; passe++) {
     const faits: [number, number, number, number][] = [];
     for (let k = 0; k < W * Hh; k++) {
       if (!sombre[k]) continue;
@@ -282,6 +311,25 @@ function effacerEncre(ctx: Ctx, [x, y, l, h]: Box, seuil = 140) {
     }
     if (!faits.length) break;
     for (const [k, r, g, b] of faits) { d[k * 4] = r; d[k * 4 + 1] = g; d[k * 4 + 2] = b; sombre[k] = 0; }
+  }
+  if (rose !== undefined) {
+    // Son motif n'a que deux couleurs (son fond, le blanc de son motif) : chaque pixel rebouché prend la plus proche, sans le grain gris.
+    let c: number[][] = [[0, 0, 0], [255, 255, 255]];
+    for (let it = 0; it < 8; it++) {
+      const somme = [[0, 0, 0, 0], [0, 0, 0, 0]];
+      for (let k = 0; k < W * Hh; k++) {
+        if (rebouche[k]) continue;
+        const i = k * 4, j = dist(d, i, c[0]) <= dist(d, i, c[1]) ? 0 : 1;
+        for (let q = 0; q < 3; q++) somme[j][q] += d[i + q];
+        somme[j][3]++;
+      }
+      c = somme.map((t, j) => (t[3] ? t.slice(0, 3).map((v) => v / t[3]) : c[j]));
+    }
+    for (let k = 0; k < W * Hh; k++) {
+      if (!rebouche[k]) continue;
+      const i = k * 4, j = dist(d, i, c[0]) <= dist(d, i, c[1]) ? 0 : 1;
+      for (let q = 0; q < 3; q++) d[i + q] = c[j][q];
+    }
   }
   ctx.putImageData(img, x0, y0);
 }
@@ -493,7 +541,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
   for (const r of s.retouches ?? []) {
     dansLaSlide(r.box, `${ou} ${r.type}`);
     if (r.type === "flou") flouter(c, ctx, r.box, r.rayon, r.pas);
-    else if (r.type === "encre") effacerEncre(ctx, r.box, r.seuil);
+    else if (r.type === "encre") effacerEncre(ctx, r.box, r.seuil, r.rose);
     else {
       ctx.fillStyle = !r.couleur || r.couleur === "auto" ? couleurPourtour(ctx, r.box) : r.couleur === "fond" ? fond : r.couleur;
       ctx.fillRect(...r.box);

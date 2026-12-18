@@ -188,7 +188,18 @@ le mot entre crochets, plus foncé chez elle) ; sa couverture prend
 sépia de la série ; sa pub de ce format est `{ type: "app", mise: "serree" }`
 (« Alors, combien sur 5 ? », « Tu veux découvrir plus de cartes ? »).
 
-Son format « 5 façons de dire … sans être vulgaire » (son 380 k) n'est pas
+**Ses formats « pique » et « consigne »** sont dans le moteur depuis le 18/12
+(voir l'en-tête de `atelier/slides.ts`) : `pique` (tableau en couleur plein
+cadre, la pique en grand, `y` = sa dernière ligne de base ; `avecNote` et
+`traitement: "sombre"` pour sa variante « manager »), la couverture
+`traitement: "couleur"`, `bandeau: "corail"`, `haut`, `etiquettes`, `y` ; `mot`
+avec `consigne: true` (« Au lieu de « … », dis : ») ou `traitement: "sombre"` ;
+la pub `mise: "dispo"` (« Swann est disponible »). Fonds du 18/12 : 436628,
+437873, 437465, 436627, 437397, 436621 (sw-006), 435809, 437837, 435981,
+437878, 437747, 437926 (sw-007), 436656, 437875, 437874, 436617, 436620,
+436623 (sw-008), 437749, 436579, 435887, 437464, 437748, 436626 (sw-009).
+
+(Historique) Son format « 5 façons de dire … sans être vulgaire » (son 380 k) n'était pas
 encore dans le moteur : ajoute un type de slide (le tableau en couleur plein
 cadre, sans sépia, la pique en grand Montserrat ExtraBold blanc centré avec
 une ombre, la couverture avec un bandeau corail) en mesurant ses slides au
@@ -225,14 +236,22 @@ plus long, avant de livrer.
 2. **Ses posts**, tous, dans l'ordre de la boîte (Adrien, 09/12 : on refait
    tout ce que la boîte donne) : fait, **sw-001** « Seuls les gens cultivés
    connaissent ces 5 mots » (97 k, `7714467133802990887`, 17/12, le pilote).
-   Faits le 17/12 : **sw-002** (série à 103 k, `7718461169496771879`),
-   **sw-003** (« Les 5 plus beaux mots », 40 k, `7719922400560827687`, format
-   carte), **sw-004** (série à 21 k, `7719658305789889831`, carte), **sw-005**
-   (série à 44 k, `7715041664468798753`, carte). **En premier le 18/12** : son
-   380 k « 5 façons de dire « t'es con » sans être vulgaire »
-   (`7710205143660252448`), sauté le 17/12 faute de son format dans le moteur
-   (à monter d'abord), puis son 40 k « 5 façons de dire à ton manager… »
-   (`7714865126528060711`, même format) ; puis la liste de `npm run boite`. Jamais deux fois le même
+   Faits le 17/12 : sw-002 (103 k, `7718461169496771879`), sw-003 (40 k,
+   `7719922400560827687`, carte), sw-004 (21 k, `7719658305789889831`,
+   carte), sw-005 (44 k, `7715041664468798753`, carte). Faits le 18/12 :
+   **sw-006** (son 380 k, `7710205143660252448`, format pique), **sw-007**
+   (« manager », 40 k, `7714865126528060711`, pique avec note), **sw-008**
+   (« du coup », 34 k, `7713948605358411047`, mot à consigne), **sw-009**
+   (série à 27 k, `7713548721119677735`, mot sur tableaux assombris).
+   **En premier le 19/12**, trois gabarits à monter (sautés le 18/12) : son
+   14 k (`7716693760071028007` : cartes inclinées en **3:4** (1080 × 1440)
+   avec l'étiquette « MOT N° x », numéros dans le désordre ; il faut que le
+   moteur et `npm run fond` sachent le 3:4) ; son 21 k « Le langage TikTok
+   traduit en français de Molière » (`7714239411298241825` : étiquette
+   rouge « EN LANGAGE TIKTOK », la phrase, une flèche, étiquette bleue « EN
+   FRANÇAIS DE MOLIÈRE », la phrase en Cormorant sur un bloc bleu, la note) ;
+   son 39 k (`7705755047258279200` : cartes sur fonds de couleur, le mot en
+   lettres découpées façon collage). Puis la liste de `npm run boite`. Jamais deux fois le même
    post. Seuls ses diaporamas comptent.
 3. **Le lundi et le jeudi**, le relevé des comptes modèles fait entrer ses
    nouveaux posts dans la liste (`pods/manifestes.mjs`).

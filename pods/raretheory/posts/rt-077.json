@@ -1,0 +1,111 @@
+{
+  "id": "rt-077",
+  "format": "neuro",
+  "fond": "#D2691E",
+  "encre": "#000000",
+  "source": {
+    "url": "https://www.tiktok.com/@bdnf.milly/photo/7704962921670954270",
+    "vues": 46400,
+    "publie_le": "2026-11-09",
+    "accroche": "Beating a chess grandmaster in 1 week"
+  },
+  "titre": {
+    "en": "beating a chess grandmaster in 1 week"
+  },
+  "legendes": {
+    "en": "you won't beat a grandmaster in a week, but here's how the brain gets good at chess and how to practice.\n\nsave this and try one of these this week.\n\n#chess #learning #focus #neuroscience #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {},
+  "notes": "Remake du post prouvé de @bdnf.milly (46,4 k vues, 09/11, « 2200 elo btw » : « Beating a chess grandmaster in 1 week », fond orange) : même accroche, mêmes trois pages dans le même ordre (Pattern Recognition Depth, Calculating Tactical Lines, Realistic Competitive Goals), réécrites ; deux pages ajoutées et la slide Sophia (4, cta C, LOGO). Format neuro.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/source/gris-tete.jpg"
+        }
+      ],
+      "en": {
+        "lignes": [
+          "Beating a",
+          "chess",
+          "grandmaster",
+          "in 1 week"
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Pattern Recognition Depth",
+        "intro": "Strong chess players recognize thousands of board positions. They use chunking: they see groups of pieces as one tactical idea instead of separate pieces. These patterns live in long-term memory and come back instantly in fast games.",
+        "suite": "Study master games with care. Each position u understand adds to ur library and gets u closer to how experienced players see the board."
+      },
+      "photos": [
+        {
+          "image": "images/source/gris-irm.jpg"
+        },
+        {
+          "image": "images/source/gris-schema.jpg"
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Calculating Tactical Lines",
+        "intro": "Good decisions under pressure come from pruning: checking only the few most critical candidate moves and dropping the weaker ones before touching a piece.",
+        "suite": "Practice endgame puzzles with forcing lines. Seeing several moves ahead is a muscle, and regular practice builds the mental stamina for long analysis."
+      },
+      "photos": [
+        {
+          "image": "images/source/gris-synapse.jpg"
+        },
+        {
+          "image": "images/source/gris-reseaux.jpg"
+        }
+      ]
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "A Lesson a Day",
+        "intro": "Sophia gives me one lesson a day, written by actual professors, with a little quiz after. history, philosophy, science, geopolitics, literature, economics.",
+        "suite": "10 minutes a day, and my head feels clearer when I do it."
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Realistic Competitive Goals",
+        "intro": "Beating a grandmaster in one week is almost impossible for a beginner. Their decades of practice give them reflexes that can't be copied in seven days.",
+        "suite": "Use the challenge as a push to learn strategy and logic. Measure yourself against ur own starting level, not against elite players."
+      },
+      "photos": [
+        {
+          "image": "images/source/gris-cerveaux.jpg"
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Learning From Losses",
+        "intro": "Every lost game shows a pattern u missed. Reviewing it afterwards teaches more than the next game played on autopilot.",
+        "suite": "After each game, find the one move where it turned. Write it down and look for the same idea next time."
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Short Daily Sessions",
+        "intro": "Twenty focused minutes a day beat one long weekend session. The brain stores patterns better when practice is spread out.",
+        "suite": "Mix puzzles, one reviewed game and a little time with the basics. Keep the routine small enough to repeat."
+      }
+    }
+  ]
+}

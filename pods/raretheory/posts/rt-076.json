@@ -1,0 +1,111 @@
+{
+  "id": "rt-076",
+  "format": "neuro",
+  "fond": "#FA8072",
+  "encre": "#000000",
+  "source": {
+    "url": "https://www.tiktok.com/@bdnf.milly/photo/7704963447028600094",
+    "vues": 50600,
+    "publie_le": "2026-11-12",
+    "accroche": "How to become limitless"
+  },
+  "titre": {
+    "en": "how to become limitless"
+  },
+  "legendes": {
+    "en": "nobody is truly limitless, but the brain is more adaptable than most people think. here's how to use that.\n\nsave this and try one of these this week.\n\n#limitless #focus #learning #neuroscience #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {},
+  "notes": "Remake du post prouvé de @bdnf.milly (50,6 k vues, 12/11, « limitless pill incoming » : « How to become limitless », fond saumon) : même accroche, mêmes trois pages dans le même ordre (Defining Cognitive Potential, Neural Efficiency Mechanisms, Realistic Human Limits), réécrites en langage courant, sans pilule ni complément ; deux pages ajoutées et la slide Sophia (4, cta B, LOGO). Format neuro.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/source/stud-cover.jpg"
+        }
+      ],
+      "en": {
+        "lignes": [
+          "How to",
+          "become",
+          "almost",
+          "limitless"
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Defining Cognitive Potential",
+        "intro": "Becoming limitless doesn't mean having no limits. It means making the brain more adaptable: stronger connections between neurons and a prefrontal cortex that plans, remembers and holds back impulses more efficiently.",
+        "suite": "The goal is to improve the whole system, not one skill. A brain that is well rested and well fed copes better with stress and with problems it has never seen."
+      },
+      "photos": [
+        {
+          "image": "images/source/stud-irm-a.jpg"
+        },
+        {
+          "image": "images/source/stud-irm-b.jpg"
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Neural Efficiency Mechanisms",
+        "intro": "Learning something hard strengthens the connections that were used, so they work faster next time. Challenging tasks, repeated over weeks, keep the memory areas of the brain healthy.",
+        "suite": "As a skill gets familiar, the brain spends less energy on it. That is why experts look calm: their circuits do the same job with less effort."
+      },
+      "photos": [
+        {
+          "image": "images/source/stud-neurone.jpg"
+        },
+        {
+          "image": "images/source/stud-profil.jpg"
+        }
+      ]
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "What I Do First",
+        "intro": "Before I go down a rabbit hole, I do the 10-minute lesson on Sophia. One short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
+        "suite": "Each one is written by actual professors and ends with a little quiz. It also gives me things worth talking about."
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Realistic Human Limits",
+        "intro": "The brain keeps changing for life, but it has limits too: energy, sleep and recovery. Pushing for non-stop peak performance leads to tiredness, not to more progress.",
+        "suite": "Aim for steady steps instead of sudden jumps. Real potential is a process of learning, good habits and rest."
+      },
+      "photos": [
+        {
+          "image": "images/source/rose-struct.jpg"
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Learning Something Hard",
+        "intro": "Pick one demanding skill, like a language, an instrument or a new kind of math. Difficulty that stays just within reach is what makes the brain adapt.",
+        "suite": "Study in short focused blocks and test yourself. Retrieval beats rereading, and progress becomes easy to see."
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Protecting Recovery",
+        "intro": "Sleep is when the brain sorts what it learned. Cutting it short works against everything else u do to improve.",
+        "suite": "Keep a regular bedtime, step away from screens before sleeping, and take real breaks between study blocks."
+      }
+    }
+  ]
+}

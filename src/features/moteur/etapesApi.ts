@@ -1,3 +1,4 @@
+import { lireFantomes } from "@/features/fantomes/api";
 import { supabase } from "@/lib/supabase/client";
 
 import type { Qualite } from "./etapes";
@@ -9,6 +10,8 @@ export interface DonneesEtape {
   dernierPublie: string | null;
   arrete: boolean;
   qualite: Qualite | null;
+  /** Fantôme ouvert (1129) : le mercredi du passage ; null sinon. */
+  fantomeDepuis: string | null;
 }
 
 /** Par compte. La base ne rend à une HM que les comptes de ses posteurs. */
@@ -31,7 +34,7 @@ export async function lireEtapesComptes(): Promise<Map<string, DonneesEtape>> {
     arrete: boolean | null;
     qualite: Qualite | null;
   };
-  return new Map(
+  const parCompte = new Map<string, DonneesEtape>(
     ((data ?? []) as Ligne[]).map((l) => [
       l.compte_id,
       {
@@ -40,9 +43,26 @@ export async function lireEtapesComptes(): Promise<Map<string, DonneesEtape>> {
         dernierPublie: l.dernier_publie,
         arrete: Boolean(l.arrete),
         qualite: l.qualite,
+        fantomeDepuis: null,
       },
     ]),
   );
+  // 1132 : les fantômes (étape « Ghost »). Sans la liste (droits, migration absente) : comme avant.
+  const fantomes = await lireFantomes().catch(() => new Map());
+  for (const f of fantomes.values()) {
+    const d = parCompte.get(f.compteId);
+    if (d) d.fantomeDepuis = f.depuis;
+    else
+      parCompte.set(f.compteId, {
+        tiktokExiste: null,
+        premierJour: null,
+        dernierPublie: null,
+        arrete: false,
+        qualite: null,
+        fantomeDepuis: f.depuis,
+      });
+  }
+  return parCompte;
 }
 
 /**

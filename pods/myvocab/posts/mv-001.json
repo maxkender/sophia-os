@@ -1,0 +1,990 @@
+{
+ "id": "mv-001",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@myvocab/photo/7694611752939523359",
+  "vues": 919700,
+  "publie_le": "2026-10-09",
+  "accroche": "if you know 4 out of 5, your vocabulary is seriously impressive"
+ },
+ "titre": {
+  "en": "5 words to test how strong your vocabulary really is",
+  "tr": "Kelime hazinenin gerçekten ne kadar güçlü olduğunu test eden 5 kelime",
+  "hu": "5 szó, amiből kiderül, mennyire erős valójában a szókincsed",
+  "pt-BR": "5 palavras para testar o quanto seu vocabulário é forte de verdade",
+  "sr": "5 reči koje pokazuju koliko je tvoj rečnik zaista bogat",
+  "it": "5 parole per scoprire quanto è forte davvero il tuo vocabolario",
+  "pl": "5 słów, które sprawdzą, jak bogate jest naprawdę twoje słownictwo"
+ },
+ "legendes": {
+  "en": "5 words to test how strong your vocabulary really is #vocabulary #booktok #vocab #writing #learnontiktok",
+  "tr": "Kelime hazinenin gerçekten ne kadar güçlü olduğunu test eden 5 kelime #vocabulary #booktok #vocab #writing #learnontiktok",
+  "hu": "5 szó, amiből kiderül, mennyire erős valójában a szókincsed #vocabulary #booktok #vocab #writing #learnontiktok",
+  "pt-BR": "5 palavras para testar o quanto seu vocabulário é forte de verdade #vocabulary #booktok #vocab #writing #learnontiktok",
+  "sr": "5 reči koje pokazuju koliko je tvoj rečnik zaista bogat #vocabulary #booktok #vocab #writing #learnontiktok",
+  "it": "5 parole per scoprire quanto è forte davvero il tuo vocabolario #vocabulary #booktok #vocab #writing #learnontiktok",
+  "pl": "5 słów, które sprawdzą, jak bogate jest naprawdę twoje słownictwo #vocabulary #booktok #vocab #writing #learnontiktok"
+ },
+ "musique": {
+  "titre": "Recitals · Angelpoise",
+  "url": "https://www.tiktok.com/music/Recitals-7101234135301097474"
+ },
+ "notes": "Pilote du podz 72 : son meilleur post (920 k). Ses 7 slides gardées ; ses textes réécrits (Cormorant Garamond, Inter) ; dans chaque langue, cinq mots soutenus DE la langue (comme Bovary, qui apprend les mots de sa langue), prononciation en syllabes, syllabe accentuée en capitales ; sa slide 7 (pub MyVocab) devient LA slide Bovary : son texte exact, une capture de Bovary (fiche App Store, « Meet each word in great literature », l'écran seul, dans la langue) dans son téléphone, sa carte App Store refaite.",
+ "images": {
+  "images/source/7694611752939523359/1.jpg": {
+   "source": "@myvocab",
+   "url": "https://www.tiktok.com/@myvocab/photo/7694611752939523359",
+   "slide": 1
+  },
+  "images/source/7694611752939523359/2.jpg": {
+   "source": "@myvocab",
+   "url": "https://www.tiktok.com/@myvocab/photo/7694611752939523359",
+   "slide": 2
+  },
+  "images/source/7694611752939523359/3.jpg": {
+   "source": "@myvocab",
+   "url": "https://www.tiktok.com/@myvocab/photo/7694611752939523359",
+   "slide": 3
+  },
+  "images/source/7694611752939523359/4.jpg": {
+   "source": "@myvocab",
+   "url": "https://www.tiktok.com/@myvocab/photo/7694611752939523359",
+   "slide": 4
+  },
+  "images/source/7694611752939523359/5.jpg": {
+   "source": "@myvocab",
+   "url": "https://www.tiktok.com/@myvocab/photo/7694611752939523359",
+   "slide": 5
+  },
+  "images/source/7694611752939523359/6.jpg": {
+   "source": "@myvocab",
+   "url": "https://www.tiktok.com/@myvocab/photo/7694611752939523359",
+   "slide": 6
+  },
+  "images/source/7694611752939523359/7.jpg": {
+   "source": "@myvocab",
+   "url": "https://www.tiktok.com/@myvocab/photo/7694611752939523359",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7694611752939523359/1.jpg",
+   "centrer": true,
+   "blocs": [
+    {
+     "id": "haut",
+     "police": "mot",
+     "taille": 108,
+     "pas": 108,
+     "espacement": 0,
+     "couleur": "#2E251C",
+     "x": 109,
+     "largeur": 870,
+     "base": 543,
+     "min": 200,
+     "max": 1150,
+     "lignesSiennes": 2,
+     "zone": [
+      104,
+      455,
+      519,
+      232
+     ]
+    },
+    {
+     "id": "bas",
+     "police": "italique",
+     "taille": 98,
+     "pas": 96,
+     "espacement": 0,
+     "couleur": "#8F7155",
+     "x": 110,
+     "largeur": 870,
+     "suit": "haut",
+     "ecart": 132,
+     "min": 200,
+     "max": 1200,
+     "lignesSiennes": 2,
+     "zone": [
+      95,
+      701,
+      710,
+      212
+     ]
+    }
+   ],
+   "effacer": [],
+   "evite": [],
+   "en": {
+    "haut": "if you know\n4 out of 5,",
+    "bas": "your vocabulary is\nseriously impressive"
+   },
+   "tr": {
+    "haut": "5 kelimeden\n4’ünü biliyorsan,",
+    "bas": "kelime hazinen\ngerçekten etkileyici"
+   },
+   "hu": {
+    "haut": "ha 5-ből 4-et\nismersz,",
+    "bas": "a szókincsed\ntényleg lenyűgöző"
+   },
+   "pt-BR": {
+    "haut": "se você conhece\n4 de 5,",
+    "bas": "seu vocabulário é\nmuito impressionante"
+   },
+   "sr": {
+    "haut": "ako znaš\n4 od 5,",
+    "bas": "tvoj rečnik je\nzaista impresivan"
+   },
+   "it": {
+    "haut": "se ne conosci\n4 su 5,",
+    "bas": "il tuo vocabolario è\ndavvero notevole"
+   },
+   "pl": {
+    "haut": "jeśli znasz\n4 z 5,",
+    "bas": "twoje słownictwo jest\nnaprawdę imponujące"
+   }
+  },
+  {
+   "image": "images/source/7694611752939523359/2.jpg",
+   "centrer": true,
+   "blocs": [
+    {
+     "id": "mot",
+     "police": "mot",
+     "taille": 124,
+     "pas": 124,
+     "espacement": -0.006,
+     "couleur": "#2E251C",
+     "x": 110,
+     "largeur": 860,
+     "min": 300,
+     "max": 1080,
+     "lignesSiennes": 1,
+     "base": 543.0,
+     "zone": [
+      102,
+      446,
+      494,
+      138
+     ]
+    },
+    {
+     "id": "pron",
+     "police": "prononciation",
+     "taille": 32,
+     "pas": 40,
+     "espacement": 0.022,
+     "couleur": "#8B7158",
+     "x": 111,
+     "largeur": 860,
+     "suit": "mot",
+     "ecart": 87,
+     "min": 360,
+     "max": 1080,
+     "lignesSiennes": 1,
+     "zone": [
+      103,
+      598,
+      251,
+      46
+     ]
+    },
+    {
+     "id": "def",
+     "police": "texte",
+     "taille": 53,
+     "pas": 69,
+     "espacement": -0.007,
+     "couleur": "#2E251C",
+     "x": 111,
+     "largeur": 800,
+     "suit": "pron",
+     "ecart": 95,
+     "min": 360,
+     "max": 1090,
+     "lignesSiennes": 2,
+     "zone": [
+      103,
+      679,
+      771,
+      123
+     ]
+    },
+    {
+     "id": "cit",
+     "police": "italique",
+     "taille": 43,
+     "pas": 55,
+     "espacement": -0.004,
+     "couleur": "#6B5E4E",
+     "x": 109,
+     "largeur": 860,
+     "suit": "def",
+     "ecart": 95,
+     "min": 360,
+     "max": 1100,
+     "lignesSiennes": 1,
+     "zone": [
+      104,
+      850,
+      777,
+      58
+     ]
+    }
+   ],
+   "effacer": [],
+   "evite": [
+    [
+     344,
+     1118,
+     392,
+     118
+    ]
+   ],
+   "en": {
+    "mot": "Apathetic",
+    "pron": "ap-uh-THET-ik",
+    "def": "(adj.) not really caring one way or the other.",
+    "cit": "“He seemed completely apathetic about the result.”"
+   },
+   "tr": {
+    "mot": "Lakayt",
+    "pron": "la-KAYT",
+    "def": "(sıf.) bir şeye karşı ilgisiz, umursamaz.",
+    "cit": "“Sonuç karşısında tamamen lakayt görünüyordu.”"
+   },
+   "hu": {
+    "mot": "Közönyös",
+    "pron": "KÖ-zö-nyös",
+    "def": "(mn.) akit nem igazán érdekel sem ez, sem az.",
+    "cit": "„Teljesen közönyösnek tűnt az eredmény iránt.”"
+   },
+   "pt-BR": {
+    "mot": "Apático",
+    "pron": "a-PÁ-ti-co",
+    "def": "(adj.) que não se importa nem com uma coisa nem com outra.",
+    "cit": "“Ele parecia completamente apático com o resultado.”"
+   },
+   "sr": {
+    "mot": "Apatičan",
+    "pron": "a-PA-ti-čan",
+    "def": "(prid.) kome ni do čega nije posebno stalo.",
+    "cit": "„Bio je potpuno apatičan prema rezultatu.“"
+   },
+   "it": {
+    "mot": "Apatico",
+    "pron": "a-PA-ti-co",
+    "def": "(agg.) a cui non importa davvero né una cosa né l’altra.",
+    "cit": "«Sembrava del tutto apatico riguardo al risultato.»"
+   },
+   "pl": {
+    "mot": "Apatyczny",
+    "pron": "a-pa-TYCZ-ny",
+    "def": "(przym.) taki, któremu na niczym specjalnie nie zależy.",
+    "cit": "„Wydawał się zupełnie apatyczny wobec wyniku.”"
+   }
+  },
+  {
+   "image": "images/source/7694611752939523359/3.jpg",
+   "centrer": true,
+   "blocs": [
+    {
+     "id": "mot",
+     "police": "mot",
+     "taille": 124,
+     "pas": 124,
+     "espacement": -0.006,
+     "couleur": "#2E251C",
+     "x": 110,
+     "largeur": 860,
+     "min": 300,
+     "max": 1080,
+     "lignesSiennes": 1,
+     "base": 543.0,
+     "zone": [
+      106,
+      446,
+      349,
+      106
+     ]
+    },
+    {
+     "id": "pron",
+     "police": "prononciation",
+     "taille": 32,
+     "pas": 40,
+     "espacement": 0.022,
+     "couleur": "#8B7158",
+     "x": 111,
+     "largeur": 860,
+     "suit": "mot",
+     "ecart": 87,
+     "min": 360,
+     "max": 1080,
+     "lignesSiennes": 1,
+     "zone": [
+      104,
+      598,
+      191,
+      41
+     ]
+    },
+    {
+     "id": "def",
+     "police": "texte",
+     "taille": 53,
+     "pas": 69,
+     "espacement": -0.007,
+     "couleur": "#2E251C",
+     "x": 111,
+     "largeur": 800,
+     "suit": "pron",
+     "ecart": 95,
+     "min": 360,
+     "max": 1090,
+     "lignesSiennes": 2,
+     "zone": [
+      105,
+      679,
+      766,
+      123
+     ]
+    },
+    {
+     "id": "cit",
+     "police": "italique",
+     "taille": 43,
+     "pas": 55,
+     "espacement": -0.004,
+     "couleur": "#6B5E4E",
+     "x": 109,
+     "largeur": 860,
+     "suit": "def",
+     "ecart": 95,
+     "min": 360,
+     "max": 1100,
+     "lignesSiennes": 1,
+     "zone": [
+      104,
+      850,
+      538,
+      47
+     ]
+    }
+   ],
+   "effacer": [],
+   "evite": [
+    [
+     344,
+     1118,
+     392,
+     118
+    ]
+   ],
+   "en": {
+    "mot": "Elusive",
+    "pron": "ih-LOO-siv",
+    "def": "(adj.) difficult to find, understand, or achieve.",
+    "cit": "“A clear answer remained elusive.”"
+   },
+   "tr": {
+    "mot": "Müphem",
+    "pron": "müp-HEM",
+    "def": "(sıf.) anlaşılması güç, belirsiz.",
+    "cit": "“Net bir cevap hâlâ müphemdi.”"
+   },
+   "hu": {
+    "mot": "Megfoghatatlan",
+    "pron": "MEG-fog-ha-tat-lan",
+    "def": "(mn.) nehezen megtalálható, megérthető vagy elérhető.",
+    "cit": "„A világos válasz továbbra is megfoghatatlan maradt.”"
+   },
+   "pt-BR": {
+    "mot": "Fugidio",
+    "pron": "fu-gi-DI-o",
+    "def": "(adj.) difícil de encontrar, entender ou alcançar.",
+    "cit": "“Uma resposta clara continuava fugidia.”"
+   },
+   "sr": {
+    "mot": "Neuhvatljiv",
+    "pron": "ne-UH-vat-ljiv",
+    "def": "(prid.) težak za pronalaženje, razumevanje ili dostizanje.",
+    "cit": "„Jasan odgovor je i dalje bio neuhvatljiv.“"
+   },
+   "it": {
+    "mot": "Sfuggente",
+    "pron": "sfug-GEN-te",
+    "def": "(agg.) difficile da trovare, capire o raggiungere.",
+    "cit": "«Una risposta chiara restava sfuggente.»"
+   },
+   "pl": {
+    "mot": "Nieuchwytny",
+    "pron": "nie-uch-WYT-ny",
+    "def": "(przym.) trudny do znalezienia, zrozumienia lub osiągnięcia.",
+    "cit": "„Jasna odpowiedź wciąż pozostawała nieuchwytna.”"
+   }
+  },
+  {
+   "image": "images/source/7694611752939523359/4.jpg",
+   "centrer": true,
+   "blocs": [
+    {
+     "id": "mot",
+     "police": "mot",
+     "taille": 124,
+     "pas": 124,
+     "espacement": -0.006,
+     "couleur": "#2E251C",
+     "x": 110,
+     "largeur": 860,
+     "min": 300,
+     "max": 1080,
+     "lignesSiennes": 1,
+     "base": 543.0,
+     "zone": [
+      107,
+      446,
+      578,
+      106
+     ]
+    },
+    {
+     "id": "pron",
+     "police": "prononciation",
+     "taille": 32,
+     "pas": 40,
+     "espacement": 0.022,
+     "couleur": "#8B7158",
+     "x": 111,
+     "largeur": 860,
+     "suit": "mot",
+     "ecart": 87,
+     "min": 360,
+     "max": 1080,
+     "lignesSiennes": 1,
+     "zone": [
+      104,
+      598,
+      285,
+      41
+     ]
+    },
+    {
+     "id": "def",
+     "police": "texte",
+     "taille": 53,
+     "pas": 69,
+     "espacement": -0.007,
+     "couleur": "#2E251C",
+     "x": 111,
+     "largeur": 800,
+     "suit": "pron",
+     "ecart": 95,
+     "min": 360,
+     "max": 1090,
+     "lignesSiennes": 2,
+     "zone": [
+      104,
+      679,
+      735,
+      137
+     ]
+    },
+    {
+     "id": "cit",
+     "police": "italique",
+     "taille": 43,
+     "pas": 55,
+     "espacement": -0.004,
+     "couleur": "#6B5E4E",
+     "x": 109,
+     "largeur": 860,
+     "suit": "def",
+     "ecart": 95,
+     "min": 360,
+     "max": 1100,
+     "lignesSiennes": 1,
+     "zone": [
+      104,
+      850,
+      556,
+      58
+     ]
+    }
+   ],
+   "effacer": [],
+   "evite": [
+    [
+     344,
+     1118,
+     392,
+     118
+    ]
+   ],
+   "en": {
+    "mot": "Incredulous",
+    "pron": "in-KREJ-uh-luhs",
+    "def": "(adj.) unable or unwilling to believe something.",
+    "cit": "“She gave him an incredulous look.”"
+   },
+   "tr": {
+    "mot": "Mütereddit",
+    "pron": "mü-te-red-DİT",
+    "def": "(sıf.) kararsız, duraksayan.",
+    "cit": "“Ona mütereddit bir bakış attı.”"
+   },
+   "hu": {
+    "mot": "Hitetlenkedő",
+    "pron": "HI-tet-len-ke-dő",
+    "def": "(mn.) aki nem tud vagy nem akar elhinni valamit.",
+    "cit": "„Hitetlenkedő pillantást vetett rá.”"
+   },
+   "pt-BR": {
+    "mot": "Incrédulo",
+    "pron": "in-CRÉ-du-lo",
+    "def": "(adj.) incapaz ou relutante em acreditar em algo.",
+    "cit": "“Ela lançou a ele um olhar incrédulo.”"
+   },
+   "sr": {
+    "mot": "Nepoverljiv",
+    "pron": "ne-PO-ver-ljiv",
+    "def": "(prid.) koji ne može ili ne želi da poveruje.",
+    "cit": "„Uputila mu je nepoverljiv pogled.“"
+   },
+   "it": {
+    "mot": "Incredulo",
+    "pron": "in-CRE-du-lo",
+    "def": "(agg.) incapace o restio a credere a qualcosa.",
+    "cit": "«Gli rivolse uno sguardo incredulo.»"
+   },
+   "pl": {
+    "mot": "Niedowierzający",
+    "pron": "nie-do-wie-rza-JĄ-cy",
+    "def": "(przym.) niezdolny lub niechętny, by w coś uwierzyć.",
+    "cit": "„Rzuciła mu niedowierzające spojrzenie.”"
+   }
+  },
+  {
+   "image": "images/source/7694611752939523359/5.jpg",
+   "centrer": true,
+   "blocs": [
+    {
+     "id": "mot",
+     "police": "mot",
+     "taille": 124,
+     "pas": 124,
+     "espacement": -0.006,
+     "couleur": "#2E251C",
+     "x": 110,
+     "largeur": 860,
+     "min": 300,
+     "max": 1080,
+     "lignesSiennes": 1,
+     "base": 543.0,
+     "zone": [
+      106,
+      446,
+      589,
+      139
+     ]
+    },
+    {
+     "id": "pron",
+     "police": "prononciation",
+     "taille": 32,
+     "pas": 40,
+     "espacement": 0.022,
+     "couleur": "#8B7158",
+     "x": 111,
+     "largeur": 860,
+     "suit": "mot",
+     "ecart": 87,
+     "min": 360,
+     "max": 1080,
+     "lignesSiennes": 1,
+     "zone": [
+      104,
+      598,
+      312,
+      46
+     ]
+    },
+    {
+     "id": "def",
+     "police": "texte",
+     "taille": 53,
+     "pas": 69,
+     "espacement": -0.007,
+     "couleur": "#2E251C",
+     "x": 111,
+     "largeur": 800,
+     "suit": "pron",
+     "ecart": 95,
+     "min": 360,
+     "max": 1090,
+     "lignesSiennes": 2,
+     "zone": [
+      103,
+      679,
+      758,
+      123
+     ]
+    },
+    {
+     "id": "cit",
+     "police": "italique",
+     "taille": 43,
+     "pas": 55,
+     "espacement": -0.004,
+     "couleur": "#6B5E4E",
+     "x": 109,
+     "largeur": 860,
+     "suit": "def",
+     "ecart": 95,
+     "min": 360,
+     "max": 1100,
+     "lignesSiennes": 1,
+     "zone": [
+      104,
+      850,
+      633,
+      58
+     ]
+    }
+   ],
+   "effacer": [],
+   "evite": [
+    [
+     344,
+     1118,
+     392,
+     118
+    ]
+   ],
+   "en": {
+    "mot": "Perfunctory",
+    "pron": "per-FUNK-tuh-ree",
+    "def": "(adj.) done quickly with little care or interest.",
+    "cit": "“She gave the email a perfunctory reply.”"
+   },
+   "tr": {
+    "mot": "Sathi",
+    "pron": "sat-Hİ",
+    "def": "(sıf.) derinliğine inmeyen, üstünkörü.",
+    "cit": "“E-postaya sathi bir cevap verdi.”"
+   },
+   "hu": {
+    "mot": "Felületes",
+    "pron": "FE-lü-le-tes",
+    "def": "(mn.) gyorsan, kevés gonddal vagy érdeklődéssel végzett.",
+    "cit": "„Felületes választ adott az e-mailre.”"
+   },
+   "pt-BR": {
+    "mot": "Perfunctório",
+    "pron": "per-func-TÓ-ri-o",
+    "def": "(adj.) feito às pressas, com pouco cuidado ou interesse.",
+    "cit": "“Ela deu uma resposta perfunctória ao e-mail.”"
+   },
+   "sr": {
+    "mot": "Površan",
+    "pron": "PO-vr-šan",
+    "def": "(prid.) urađen brzo, bez mnogo pažnje i interesovanja.",
+    "cit": "„Na imejl je poslala površan odgovor.“"
+   },
+   "it": {
+    "mot": "Sbrigativo",
+    "pron": "sbri-ga-TI-vo",
+    "def": "(agg.) fatto in fretta, con poca cura o interesse.",
+    "cit": "«Diede all’email una risposta sbrigativa.»"
+   },
+   "pl": {
+    "mot": "Zdawkowy",
+    "pron": "zdaw-KO-wy",
+    "def": "(przym.) zrobiony szybko, bez staranności i zainteresowania.",
+    "cit": "„Udzieliła zdawkowej odpowiedzi na maila.”"
+   }
+  },
+  {
+   "image": "images/source/7694611752939523359/6.jpg",
+   "centrer": true,
+   "blocs": [
+    {
+     "id": "mot",
+     "police": "mot",
+     "taille": 124,
+     "pas": 124,
+     "espacement": -0.006,
+     "couleur": "#2E251C",
+     "x": 110,
+     "largeur": 860,
+     "min": 300,
+     "max": 1080,
+     "lignesSiennes": 1,
+     "base": 577.5,
+     "zone": [
+      108,
+      491,
+      625,
+      127
+     ]
+    },
+    {
+     "id": "pron",
+     "police": "prononciation",
+     "taille": 32,
+     "pas": 40,
+     "espacement": 0.022,
+     "couleur": "#8B7158",
+     "x": 111,
+     "largeur": 860,
+     "suit": "mot",
+     "ecart": 87,
+     "min": 360,
+     "max": 1080,
+     "lignesSiennes": 1,
+     "zone": [
+      104,
+      632,
+      313,
+      46
+     ]
+    },
+    {
+     "id": "def",
+     "police": "texte",
+     "taille": 53,
+     "pas": 69,
+     "espacement": -0.007,
+     "couleur": "#2E251C",
+     "x": 111,
+     "largeur": 800,
+     "suit": "pron",
+     "ecart": 95,
+     "min": 360,
+     "max": 1090,
+     "lignesSiennes": 1,
+     "zone": [
+      105,
+      713,
+      513,
+      68
+     ]
+    },
+    {
+     "id": "cit",
+     "police": "italique",
+     "taille": 43,
+     "pas": 55,
+     "espacement": -0.004,
+     "couleur": "#6B5E4E",
+     "x": 109,
+     "largeur": 860,
+     "suit": "def",
+     "ecart": 95,
+     "min": 360,
+     "max": 1100,
+     "lignesSiennes": 1,
+     "zone": [
+      104,
+      815,
+      822,
+      58
+     ]
+    }
+   ],
+   "effacer": [],
+   "evite": [
+    [
+     344,
+     1118,
+     392,
+     118
+    ]
+   ],
+   "en": {
+    "mot": "Conspicuous",
+    "pron": "kuhn-SPIK-yoo-us",
+    "def": "(adj.) very easy to notice.",
+    "cit": "“His bright coat made him conspicuous in the crowd.”"
+   },
+   "tr": {
+    "mot": "Bariz",
+    "pron": "ba-RİZ",
+    "def": "(sıf.) çok kolay fark edilen, apaçık.",
+    "cit": "“Aradaki fark çok barizdi.”"
+   },
+   "hu": {
+    "mot": "Szembeötlő",
+    "pron": "SZEM-be-öt-lő",
+    "def": "(mn.) nagyon könnyen észrevehető.",
+    "cit": "„Élénk kabátja szembeötlővé tette a tömegben.”"
+   },
+   "pt-BR": {
+    "mot": "Conspícuo",
+    "pron": "cons-PÍ-cu-o",
+    "def": "(adj.) que se nota com muita facilidade.",
+    "cit": "“O casaco vibrante o deixava conspícuo na multidão.”"
+   },
+   "sr": {
+    "mot": "Upadljiv",
+    "pron": "U-pad-ljiv",
+    "def": "(prid.) koji se vrlo lako primećuje.",
+    "cit": "„Jarki kaput ga je činio upadljivim u gužvi.“"
+   },
+   "it": {
+    "mot": "Vistoso",
+    "pron": "vi-STO-so",
+    "def": "(agg.) che si nota molto facilmente.",
+    "cit": "«Il cappotto vistoso lo faceva notare tra la folla.»"
+   },
+   "pl": {
+    "mot": "Krzykliwy",
+    "pron": "krzy-KLI-wy",
+    "def": "(przym.) bardzo łatwo zwracający uwagę.",
+    "cit": "„Krzykliwy płaszcz wyróżniał go w tłumie.”"
+   }
+  },
+  {
+   "image": "images/source/7694611752939523359/7.jpg",
+   "app": true,
+   "blocs": [
+    {
+     "id": "titre",
+     "police": "titre",
+     "taille": 65.5,
+     "pas": 67,
+     "espacement": 0,
+     "couleur": "#312821",
+     "x": 87,
+     "largeur": 430,
+     "base": 317,
+     "min": 240,
+     "max": 560,
+     "zone": [
+      78,
+      263,
+      428,
+      213
+     ]
+    },
+    {
+     "id": "suite",
+     "police": "italique",
+     "taille": 59,
+     "pas": 61,
+     "espacement": 0,
+     "couleur": "#887660",
+     "x": 88,
+     "largeur": 430,
+     "suit": "titre",
+     "ecart": 145,
+     "min": 380,
+     "max": 712,
+     "zone": [
+      80,
+      544,
+      355,
+      121
+     ]
+    }
+   ],
+   "effacer": [
+    [
+     100,
+     732,
+     128,
+     130
+    ],
+    [
+     234,
+     740,
+     236,
+     76
+    ]
+   ],
+   "evite": [
+    [
+     535,
+     259,
+     416,
+     890
+    ],
+    [
+     87,
+     725,
+     387,
+     150
+    ]
+   ],
+   "capture": {
+    "ecran": "03_word-detail.jpg",
+    "cadre": [
+     539,
+     263,
+     408,
+     882
+    ],
+    "recadrage": [
+     69,
+     382,
+     506,
+     1016
+    ],
+    "rayon": 59,
+    "fond": "#FFF8F5"
+   },
+   "magasin": {
+    "icone": [
+     106,
+     738,
+     117,
+     117
+    ],
+    "x": 240,
+    "baseNom": 760.5,
+    "pasNom": 26,
+    "tailleNom": 20.5,
+    "largeurNom": 185,
+    "couleurNom": "#040404",
+    "lignesNom": [
+     2,
+     1
+    ],
+    "baseSous": 782.5,
+    "tailleSous": 14.2,
+    "couleurSous": "#767676",
+    "largeur": 226,
+    "basMax": 822
+   },
+   "en": {
+    "titre": "expand your vocabulary with Bovary",
+    "suite": "and learn more words like these"
+   },
+   "tr": {
+    "titre": "Bovary ile kelime hazineni genişlet",
+    "suite": "ve bunlar gibi daha fazla kelime öğren"
+   },
+   "hu": {
+    "titre": "bővítsd\na szókincsed\na Bovaryval",
+    "suite": "és tanulj még több ilyen szót"
+   },
+   "pt-BR": {
+    "titre": "amplie seu vocabulário com o Bovary",
+    "suite": "e aprenda mais palavras como estas"
+   },
+   "sr": {
+    "titre": "proširi svoj rečnik uz Bovary",
+    "suite": "i nauči još ovakvih reči"
+   },
+   "it": {
+    "titre": "amplia il tuo vocabolario con Bovary",
+    "suite": "e impara altre parole come queste"
+   },
+   "pl": {
+    "titre": "poszerz swoje słownictwo z Bovary",
+    "suite": "i poznaj więcej takich słów"
+   }
+  }
+ ]
+}

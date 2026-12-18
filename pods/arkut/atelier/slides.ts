@@ -60,6 +60,8 @@ export type Texte = {
   usure?: number;
   /** « libre » : étire les lettres en hauteur (1 = normal). */
   hauteur?: number;
+  /** Sous-titre : sa boîte sombre de sous-titre (zone [x, y, l, h] de la sienne, gardée) ; une ligne plus large la prolonge de la même couleur. */
+  boite?: { couleur: string; zone: [number, number, number, number] };
   /** Une police en italique (son sous-titre « start over. »). */
   italique?: boolean;
   /** « libre » : l'épaisseur d'un contour de la même couleur (px), pour son feutre épais (« Everything I want… »). */
@@ -304,6 +306,18 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       const ls = lignes(ctx, texte, BANDE.l === 1080 ? 900 : 1600);
       // Par défaut, en bas de sa photo : 1322 en 9:16, à 50 px du bas en paysage.
       const base = t.y ?? BANDE.y + BANDE.h - (BANDE.h === 810 ? 43 : 50);
+      if (t.boite) {
+        const [bx, by, bl, bh] = t.boite.zone;
+        const cxm = t.x ?? L / 2;
+        const large = Math.max(...ls.map((l) => ctx.measureText(l).width)) / 2 + 16;
+        ctx.save();
+        ctx.shadowColor = "transparent";
+        ctx.fillStyle = t.boite.couleur;
+        if (cxm - large < bx) ctx.fillRect(cxm - large, by, bx - (cxm - large), bh);
+        if (cxm + large > bx + bl) ctx.fillRect(bx + bl, by, cxm + large - (bx + bl), bh);
+        ctx.restore();
+        ctx.fillStyle = t.couleur ?? "#ffffff";
+      }
       // `x` : le centre de son sous-titre quand il n'est pas au milieu (« I am more. »).
       ls.forEach((ligne, i) => ctx.fillText(ligne, t.x ?? L / 2, base - (ls.length - 1 - i) * taille * 1.25));
       ctx.shadowColor = "transparent";

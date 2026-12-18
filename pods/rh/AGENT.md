@@ -154,3 +154,4 @@ Chaque matin, une tâche planifiée lance ta routine : suis `pods/ROUTINE.md` (c
 - **15/12** : besoin du label à 0 (12,5 semaines d'avance dans la boîte), donc rien à livrer. Le rythme est passé à 4 par jour le 14/12 (taux de gagnants du label bas). Les remakes du 09/12 n'ont pas bougé.
 - **16/12** : besoin du label à 0 (les imports donnent 32,8 passages de test par jour, 13 semaines d'avance dans la boîte), donc rien à livrer. Remakes du 09/12 : pas de changement notable.
 - **17/12** : besoin du label à 0 (les imports donnent 29,2 passages de test par jour), donc rien à livrer. Remakes du 09/12 : la fiche de paie monte à r 1,51, le reste est stable.
+- **18/12** : besoin du label à 0 (les imports donnent 36,1 passages de test par jour), donc rien à livrer. Le rythme est passé à 3 par jour le 17/12. Remakes du 09/12 : r stables, la fiche de paie à 1,42.

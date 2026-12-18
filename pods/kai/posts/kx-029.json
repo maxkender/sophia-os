@@ -1,0 +1,888 @@
+{
+ "id": "kx-029",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@toji.gym1/photo/7670947275354410270",
+  "vues": 174200,
+  "publie_le": "2026-08-06",
+  "accroche": "PEAK HUMAN NIGHT ROUTINE"
+ },
+ "titre": {
+  "en": "Peak human night routine",
+  "sr": "Vrhunska večernja rutina",
+  "hu": "Csúcs esti rutin",
+  "it": "Routine serale da campione",
+  "ro": "Rutina de seară perfectă",
+  "de": "Die perfekte Abendroutine",
+  "tr": "Zirve gece rutini"
+ },
+ "legendes": {
+  "en": "Peak human night routine 🌙 #nightroutine #gym #selfimprovement #discipline #sleep",
+  "sr": "Vrhunska večernja rutina 🌙 #vecernjarutina #teretana #samorazvoj #disciplina #san",
+  "hu": "Csúcs esti rutin 🌙 #estirutin #edzes #onfejlesztes #fegyelem #alvas",
+  "it": "Routine serale da campione 🌙 #routineserale #palestra #crescitapersonale #disciplina #sonno",
+  "ro": "Rutina de seară perfectă 🌙 #rutinadeseara #sala #dezvoltarepersonala #disciplina #somn",
+  "de": "Die perfekte Abendroutine 🌙 #abendroutine #gym #selbstverbesserung #disziplin #schlaf",
+  "tr": "Zirve gece rutini 🌙 #gecerutini #spor #kişiselgelişim #disiplin #uyku"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7591767208532003606"
+ },
+ "notes": "Remake du post « PEAK HUMAN NIGHT ROUTINE » de @toji.gym1 (06/08, 174,2 k vues, 2e de « Posts prouvés à refaire »), gabarit de kx-028 (3:4, `uni: 216`, DM Sans et `*gras*`, Archivo Narrow). Une slide Calyra ajoutée au milieu (3e point, « Eat a balanced dinner », sur son fond gris uni), la carte de l'appli, libellés traduits, et son logo ; les points suivants renumérotés. « Cut off food 3 hours before bed / Stop eating » → « Finish dinner 3 hours before bed » (un horaire, pas une restriction) ; « suppressing melatonin by up to 50% » → « can delay melatonin » ; « drop 2°F » → « drop slightly » ; « Take magnesium: magnesium glycinate relaxes your nervous system » (un complément, une promesse de santé) → « Get your magnesium: nuts, seeds and dark leafy greens », la même slide. Textes traduits à la main dans les 7 langues (16/12).",
+ "images": {
+  "images/source/7670947275354410270/1.jpg": {
+   "source": "sa slide 1 (@toji.gym1), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@toji.gym1/photo/7670947275354410270",
+   "slide": 1
+  },
+  "images/source/7670947275354410270/2.jpg": {
+   "source": "sa slide 2 (@toji.gym1), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@toji.gym1/photo/7670947275354410270",
+   "slide": 2
+  },
+  "images/source/7670947275354410270/3.jpg": {
+   "source": "sa slide 3 (@toji.gym1), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@toji.gym1/photo/7670947275354410270",
+   "slide": 3
+  },
+  "images/source/7670947275354410270/fond-calyra.jpg": {
+   "source": "son fond gris uni (216), pour la slide Calyra ajoutée",
+   "url": "https://www.tiktok.com/@toji.gym1/photo/7670947275354410270"
+  },
+  "images/source/7670947275354410270/4.jpg": {
+   "source": "sa slide 4 (@toji.gym1), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@toji.gym1/photo/7670947275354410270",
+   "slide": 4
+  },
+  "images/source/7670947275354410270/5.jpg": {
+   "source": "sa slide 5 (@toji.gym1), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@toji.gym1/photo/7670947275354410270",
+   "slide": 5
+  },
+  "images/source/7670947275354410270/6.jpg": {
+   "source": "sa slide 6 (@toji.gym1), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@toji.gym1/photo/7670947275354410270",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7670947275354410270/1.jpg",
+   "uni": 216,
+   "zones": [
+    {
+     "id": "p",
+     "type": "texte",
+     "box": [
+      90,
+      96,
+      800,
+      170
+     ],
+     "taille": 184,
+     "police": "archivo",
+     "couleur": "#292929",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1,
+     "espace": 3
+    },
+    {
+     "id": "r",
+     "type": "texte",
+     "box": [
+      90,
+      281,
+      740,
+      532
+     ],
+     "taille": 184,
+     "police": "archivo",
+     "couleur": "#545454",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 3,
+     "pleine": true,
+     "interligne": 0.995,
+     "espace": 3
+    }
+   ],
+   "en": {
+    "p": "PEAK",
+    "r": "HUMAN\nNIGHT\nROUTINE"
+   },
+   "sr": {
+    "p": "VRHUNSKA",
+    "r": "VEČERNJA\nRUTINA"
+   },
+   "hu": {
+    "p": "CSÚCS",
+    "r": "ESTI\nRUTIN"
+   },
+   "it": {
+    "p": "ROUTINE",
+    "r": "SERALE\nDA CAMPIONE"
+   },
+   "ro": {
+    "p": "RUTINA DE",
+    "r": "SEARĂ\nPERFECTĂ"
+   },
+   "de": {
+    "p": "PERFEKTE",
+    "r": "ABEND-\nROUTINE"
+   },
+   "tr": {
+    "p": "ZİRVE",
+    "r": "GECE\nRUTİNİ"
+   }
+  },
+  {
+   "image": "images/source/7670947275354410270/2.jpg",
+   "uni": 216,
+   "zones": [
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      128,
+      157,
+      82,
+      100
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      208,
+      157,
+      860,
+      218
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 2,
+     "pleine": true,
+     "interligne": 1.436
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "box": [
+      217,
+      499,
+      823,
+      400
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 5,
+     "pleine": true,
+     "interligne": 1.36
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "box": [
+      217,
+      968,
+      703,
+      335
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 4,
+     "pleine": true,
+     "interligne": 1.36
+    }
+   ],
+   "en": {
+    "n": "1.",
+    "t": "Finish *dinner* 3 hours before bed",
+    "p1": "Heavy meals late at night keep your stomach *working all night* and can disturb your sleep.",
+    "p2": "Finishing dinner *3 hours* before sleep lets your body focus on rest and recovery."
+   },
+   "sr": {
+    "n": "1.",
+    "t": "Završi *večeru* 3 sata pre spavanja",
+    "p1": "Teški obroci kasno uveče teraju stomak da *radi celu noć* i mogu da poremete san.",
+    "p2": "Kad večeraš *3 sata* pre spavanja, telo se može posvetiti odmoru i oporavku."
+   },
+   "hu": {
+    "n": "1.",
+    "t": "Vacsorázz *3 órával* lefekvés előtt",
+    "p1": "A késői nehéz étel miatt a gyomrod *egész éjjel dolgozik*, és ez ronthatja az alvásod.",
+    "p2": "Ha *3 órával* lefekvés előtt befejezed a vacsorát, a tested pihenhet."
+   },
+   "it": {
+    "n": "1.",
+    "t": "Finisci la *cena* 3 ore prima di dormire",
+    "p1": "I pasti pesanti a tarda sera fanno *lavorare lo stomaco tutta la notte* e possono disturbare il sonno.",
+    "p2": "Finire la cena *3 ore* prima di dormire lascia al corpo il tempo di riposare e recuperare."
+   },
+   "ro": {
+    "n": "1.",
+    "t": "Termină *cina* cu 3 ore înainte de culcare",
+    "p1": "Mesele grele târziu îți țin stomacul *la lucru toată noaptea* și îți pot strica somnul.",
+    "p2": "Cina cu *3 ore* înainte de somn îi lasă corpului timp de odihnă."
+   },
+   "de": {
+    "n": "1.",
+    "t": "Iss *zu Abend* 3 Stunden vor dem Schlafen",
+    "p1": "Schwere Mahlzeiten spät am Abend lassen deinen Magen *die ganze Nacht arbeiten* und können deinen Schlaf stören.",
+    "p2": "*3 Stunden* vor dem Schlafen fertig essen: So kann sich dein Körper erholen."
+   },
+   "tr": {
+    "n": "1.",
+    "t": "*Akşam yemeğini* yatmadan 3 saat önce bitir",
+    "p1": "Gece geç saatte yenen ağır yemekler mideni *bütün gece çalıştırır* ve uykunu bozabilir.",
+    "p2": "Yemeği uykudan *3 saat* önce bitirmek vücudunun dinlenmesini sağlar."
+   }
+  },
+  {
+   "image": "images/source/7670947275354410270/3.jpg",
+   "uni": 216,
+   "zones": [
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      128,
+      157,
+      82,
+      100
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      208,
+      157,
+      860,
+      218
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 2,
+     "pleine": true,
+     "interligne": 1.436
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "box": [
+      239,
+      520,
+      881,
+      340
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 4,
+     "pleine": true,
+     "interligne": 1.36
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "box": [
+      239,
+      892,
+      691,
+      415
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 5,
+     "pleine": true,
+     "interligne": 1.36
+    }
+   ],
+   "en": {
+    "n": "2.",
+    "t": "Kill the *screens* 60 mins early",
+    "p1": "Blue light tricks your brain into thinking it's still daytime and can *delay melatonin*.",
+    "p2": "Dim your lights and put your screens away *an hour* before bed to feel naturally sleepy."
+   },
+   "sr": {
+    "n": "2.",
+    "t": "Ugasi *ekrane* 60 minuta ranije",
+    "p1": "Plavo svetlo zavarava mozak da je još dan i može da *odloži melatonin*.",
+    "p2": "Priguši svetla i skloni ekrane *sat vremena* pre spavanja da bi ti se prirodno spavalo."
+   },
+   "hu": {
+    "n": "2.",
+    "t": "Kapcsold ki a *képernyőket* 60 perccel előbb",
+    "p1": "A kék fény elhiteti az agyaddal, hogy még nappal van, és *késleltetheti a melatonint*.",
+    "p2": "Tompítsd a fényeket, és *egy órával* lefekvés előtt tedd el a képernyőket, hogy természetesen elálmosodj."
+   },
+   "it": {
+    "n": "2.",
+    "t": "Spegni gli *schermi* 60 minuti prima",
+    "p1": "La luce blu fa credere al cervello che sia ancora giorno e può *ritardare la melatonina*.",
+    "p2": "Abbassa le luci e metti via gli schermi *un'ora* prima di dormire per sentirti naturalmente assonnato."
+   },
+   "ro": {
+    "n": "2.",
+    "t": "Închide *ecranele* cu 60 de minute înainte",
+    "p1": "Lumina albastră îți păcălește creierul că e încă zi și poate *întârzia melatonina*.",
+    "p2": "Redu luminile și lasă ecranele deoparte cu *o oră* înainte de culcare ca să-ți vină somnul natural."
+   },
+   "de": {
+    "n": "2.",
+    "t": "*Bildschirme* aus, 60 Minuten vorher",
+    "p1": "Blaues Licht lässt dein Gehirn glauben, es sei noch Tag, und kann *Melatonin verzögern*.",
+    "p2": "Dimm das Licht und leg die Bildschirme *eine Stunde* vorher weg, um natürlich müde zu werden."
+   },
+   "tr": {
+    "n": "2.",
+    "t": "*Ekranları* 60 dakika önce kapat",
+    "p1": "Mavi ışık beynini hâlâ gündüz olduğuna inandırır ve *melatonini geciktirebilir*.",
+    "p2": "Işıkları kıs ve yatmadan *bir saat* önce ekranları bırak; uykun doğal olarak gelsin."
+   }
+  },
+  {
+   "image": "images/source/7670947275354410270/fond-calyra.jpg",
+   "uni": 216,
+   "zones": [
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      128,
+      157,
+      82,
+      100
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      208,
+      157,
+      860,
+      218
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 2,
+     "pleine": true,
+     "interligne": 1.436
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "box": [
+      214,
+      414,
+      1016,
+      330
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 4,
+     "pleine": true,
+     "interligne": 1.36
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "box": [
+      214,
+      760,
+      1016,
+      250
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 3,
+     "pleine": true,
+     "interligne": 1.36
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      180,
+      1080,
+      1080,
+      640
+     ]
+    },
+    {
+     "id": "b1",
+     "type": "texte",
+     "box": [
+      158,
+      414,
+      60,
+      90
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1
+    },
+    {
+     "id": "b2",
+     "type": "texte",
+     "box": [
+      158,
+      760,
+      60,
+      90
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1
+    }
+   ],
+   "en": {
+    "n": "3.",
+    "t": "Eat a *balanced* dinner",
+    "p1": "*Protein*, vegetables and some carbs keep you full until morning without a heavy stomach.",
+    "p2": "I check what's on my plate with the *Calyra app*.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    },
+    "b1": "•",
+    "b2": "•"
+   },
+   "sr": {
+    "n": "3.",
+    "t": "Pojedi *uravnoteženu* večeru",
+    "p1": "*Proteini*, povrće i malo ugljenih hidrata drže te sitim do jutra, bez teškog stomaka.",
+    "p2": "Šta mi je u tanjiru proveravam *aplikacijom Calyra*.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    },
+    "b1": "•",
+    "b2": "•"
+   },
+   "hu": {
+    "n": "3.",
+    "t": "Egyél *kiegyensúlyozott* vacsorát",
+    "p1": "A *fehérje*, a zöldség és egy kis szénhidrát reggelig jóllakottan tart, nehéz gyomor nélkül.",
+    "p2": "Hogy mi van a tányéromon, azt a *Calyra alkalmazással* nézem meg.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    },
+    "b1": "•",
+    "b2": "•"
+   },
+   "it": {
+    "n": "3.",
+    "t": "Fai una cena *equilibrata*",
+    "p1": "*Proteine*, verdure e un po' di carboidrati ti saziano fino al mattino senza appesantirti.",
+    "p2": "Controllo cosa c'è nel piatto con *l'app Calyra*.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    },
+    "b1": "•",
+    "b2": "•"
+   },
+   "ro": {
+    "n": "3.",
+    "t": "Mănâncă o cină *echilibrată*",
+    "p1": "*Proteinele*, legumele și puțini carbohidrați te țin sătul până dimineața, fără stomac greu.",
+    "p2": "Verific ce am în farfurie cu *aplicația Calyra*.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    },
+    "b1": "•",
+    "b2": "•"
+   },
+   "de": {
+    "n": "3.",
+    "t": "Iss ein *ausgewogenes* Abendessen",
+    "p1": "*Protein*, Gemüse und etwas Kohlenhydrate halten dich bis morgens satt.",
+    "p2": "Was auf meinem Teller ist, checke ich mit der *Calyra-App*.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    },
+    "b1": "•",
+    "b2": "•"
+   },
+   "tr": {
+    "n": "3.",
+    "t": "*Dengeli* bir akşam yemeği ye",
+    "p1": "*Protein*, sebze ve biraz karbonhidrat seni ağır bir mide olmadan sabaha kadar tok tutar.",
+    "p2": "Tabağımda ne olduğunu *Calyra uygulamasıyla* kontrol ediyorum.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    },
+    "b1": "•",
+    "b2": "•"
+   }
+  },
+  {
+   "image": "images/source/7670947275354410270/4.jpg",
+   "uni": 216,
+   "zones": [
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      128,
+      157,
+      82,
+      100
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      208,
+      157,
+      885,
+      218
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 2,
+     "pleine": true,
+     "interligne": 1.436
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "box": [
+      273,
+      517,
+      657,
+      345
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 4,
+     "pleine": true,
+     "interligne": 1.36
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "box": [
+      273,
+      901,
+      612,
+      410
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 5,
+     "pleine": true,
+     "interligne": 1.36
+    }
+   ],
+   "en": {
+    "n": "4.",
+    "t": "Cool your room to *65°F (18°C)*",
+    "p1": "Your core body temperature needs to *drop slightly* to fall and stay asleep.",
+    "p2": "A *cold room* tells your body it's time to rest and helps you avoid waking up at night."
+   },
+   "sr": {
+    "n": "4.",
+    "t": "Rashladi sobu na *18 °C*",
+    "p1": "Telesna temperatura treba *malo da padne* da bi zaspao i ostao u snu.",
+    "p2": "*Hladna soba* govori telu da je vreme za odmor i pomaže da se ne budiš noću."
+   },
+   "hu": {
+    "n": "4.",
+    "t": "Hűtsd le a szobát *18 °C*-ra",
+    "p1": "Alváshoz a tested hőmérsékletének *kicsit csökkennie kell*.",
+    "p2": "A *hűvös szoba* jelzi a testednek, hogy ideje pihenni, és segít, hogy ne ébredj fel éjjel."
+   },
+   "it": {
+    "n": "4.",
+    "t": "Rinfresca la stanza a *18 °C*",
+    "p1": "La temperatura corporea deve *scendere un po'* per dormire bene.",
+    "p2": "Una *stanza fresca* dice al corpo che è ora di riposare e ti aiuta a non svegliarti di notte."
+   },
+   "ro": {
+    "n": "4.",
+    "t": "Răcește camera la *18 °C*",
+    "p1": "Temperatura corpului trebuie *să scadă puțin* ca să adormi și să dormi neîntrerupt.",
+    "p2": "O *cameră răcoroasă* te ajută să dormi fără să te trezești noaptea."
+   },
+   "de": {
+    "n": "4.",
+    "t": "Kühl dein Zimmer auf *18 °C*",
+    "p1": "Deine Körpertemperatur muss zum Schlafen *leicht sinken*.",
+    "p2": "Ein *kühles Zimmer* signalisiert deinem Körper Ruhe und hilft dir, nachts nicht aufzuwachen."
+   },
+   "tr": {
+    "n": "4.",
+    "t": "Odanı *18 °C*'ye soğut",
+    "p1": "Uykuya dalıp uyumaya devam etmek için vücut ısının *biraz düşmesi* gerekir.",
+    "p2": "*Serin bir oda* vücuduna dinlenme zamanı olduğunu söyler ve gece uyanmanı önler."
+   }
+  },
+  {
+   "image": "images/source/7670947275354410270/5.jpg",
+   "uni": 216,
+   "zones": [
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      128,
+      157,
+      82,
+      100
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      208,
+      157,
+      860,
+      218
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 2,
+     "pleine": true,
+     "interligne": 1.436
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "box": [
+      239,
+      397,
+      861,
+      250
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 3,
+     "pleine": true,
+     "interligne": 1.36
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "box": [
+      239,
+      703,
+      656,
+      395
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 5,
+     "pleine": true,
+     "interligne": 1.36
+    },
+    {
+     "id": "x",
+     "type": "efface",
+     "box": [
+      895,
+      703,
+      35,
+      330
+     ]
+    }
+   ],
+   "en": {
+    "n": "5.",
+    "t": "Get your *magnesium*",
+    "p1": "*Nuts, seeds* and dark leafy greens are rich in magnesium.",
+    "p2": "Pair it with writing down tomorrow's to-do list so your brain doesn't race when your head hits the pillow."
+   },
+   "sr": {
+    "n": "5.",
+    "t": "Unosi dovoljno *magnezijuma*",
+    "p1": "*Orašasti plodovi, semenke* i tamnozeleno lisnato povrće bogati su magnezijumom.",
+    "p2": "Uz to zapiši listu obaveza za sutra, da ti misli ne jure kad legneš na jastuk."
+   },
+   "hu": {
+    "n": "5.",
+    "t": "Vigyél be elég *magnéziumot*",
+    "p1": "A *diófélék, a magvak* és a sötétzöld leveles zöldségek gazdagok magnéziumban.",
+    "p2": "Közben írd le a holnapi teendőidet, hogy ne pörögjön az agyad, amikor a párnára hajtod a fejed."
+   },
+   "it": {
+    "n": "5.",
+    "t": "Assumi abbastanza *magnesio*",
+    "p1": "*Frutta secca, semi* e verdure a foglia verde scuro sono ricchi di magnesio.",
+    "p2": "Scrivi anche la lista delle cose da fare per domani: la mente si calma prima di dormire."
+   },
+   "ro": {
+    "n": "5.",
+    "t": "Ia destul *magneziu*",
+    "p1": "*Nucile, semințele* și legumele cu frunze verde-închis sunt bogate în magneziu.",
+    "p2": "Combină asta cu lista de sarcini pentru mâine, ca mintea să nu alerge când pui capul pe pernă."
+   },
+   "de": {
+    "n": "5.",
+    "t": "Achte auf *Magnesium*",
+    "p1": "*Nüsse, Samen* und dunkles Blattgemüse sind reich an Magnesium.",
+    "p2": "Schreib dazu deine To-do-Liste für morgen auf, damit dein Kopf nicht rast, wenn du dich hinlegst."
+   },
+   "tr": {
+    "n": "5.",
+    "t": "Yeterince *magnezyum* al",
+    "p1": "*Kuruyemiş, tohum* ve yeşil yapraklılar magnezyumdan zengindir.",
+    "p2": "Yarının yapılacaklar listesini de yaz; böylece yatınca zihnin koşturmaz."
+   }
+  },
+  {
+   "image": "images/source/7670947275354410270/6.jpg",
+   "uni": 216,
+   "zones": [
+    {
+     "id": "f",
+     "type": "texte",
+     "box": [
+      150,
+      234,
+      1140,
+      522
+     ],
+     "taille": 184,
+     "police": "archivo",
+     "couleur": "#545454",
+     "align": "centre",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 3,
+     "pleine": true,
+     "interligne": 0.99,
+     "espace": 3
+    }
+   ],
+   "en": {
+    "f": "FOLLOW\nFOR\nMORE"
+   },
+   "sr": {
+    "f": "ZAPRATI\nZA\nVIŠE"
+   },
+   "hu": {
+    "f": "KÖVESS\nTOVÁBBI\nTIPPEKÉRT"
+   },
+   "it": {
+    "f": "SEGUI\nPER\nALTRO"
+   },
+   "ro": {
+    "f": "URMĂREȘTE\nPENTRU\nMAI MULT"
+   },
+   "de": {
+    "f": "FOLGE\nFÜR\nMEHR"
+   },
+   "tr": {
+    "f": "DAHA FAZLASI\nİÇİN\nTAKİP ET"
+   }
+  }
+ ]
+}

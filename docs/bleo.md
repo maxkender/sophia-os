@@ -149,7 +149,7 @@ Tout s'ajoute à côté de l'existant, par migrations numérotées à la suite d
 | `contenus` | `famille_id` | uuid → `bleo_familles` | Sa famille d'accroche (A2) |
 | `contenus` | `generation` | smallint 0 à 2 | A2 |
 | `contenus` | `parent_bleo_id` | uuid → `contenus` | Le contenu décliné. Ne pas réutiliser `parent_id`, pris par les variations |
-| `contenus` | `type_bleo` | text | `import`, `reprise`, `full_test`, `declinaison`, `remake`, `historique` |
+| `contenus` | `type_bleo` | text | `import`, `reprise`, `full_test`, `declinaison`, `remake`, `historique`. Depuis 1141 (18/12), sur un label 100 % podz, un remake de podz déposé en `full_test` avec `remake_de` est rangé `remake` (155 contenus rattrapés) ; sa `classe_defaut` reste `podz`. Les labels mixtes gardent `full_test` (leur quota de full tests en dépend) |
 | `contenus` | `classe_defaut` | text | Classe de valeur par défaut (A5) |
 | `contenus` | `etat_bleo` | text | `a_juger`, `en_test`, `juge` (A4) |
 | `contenus` | `juge_le` | timestamptz | Passage à `juge` |

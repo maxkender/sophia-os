@@ -1,0 +1,605 @@
+{
+ "id": "cp-022",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@corpseprize/photo/7706271105148800278",
+  "vues": 256400,
+  "publie_le": "2026-11-09",
+  "accroche": "fun activities you can do alone from the comfort of your bedroom"
+ },
+ "titre": {
+  "en": "fun activities you can do alone from the comfort of your bedroom",
+  "hu": "szórakoztató programok, amiket egyedül csinálhatsz a szobádban",
+  "sr": "zabavne aktivnosti koje možeš da radiš sama u svojoj sobi",
+  "it": "attività divertenti da fare da sola in camera tua",
+  "pt-BR": "atividades divertidas pra fazer sozinha no seu quarto",
+  "ro": "activități distractive pe care le poți face singură în camera ta",
+  "tr": "odanda tek başına yapabileceğin eğlenceli aktiviteler"
+ },
+ "legendes": {
+  "en": "for the days you don’t want to leave your room\n\n#activity #activities #hobby #creativity #craftideas",
+  "hu": "azokra a napokra, amikor ki sem akarsz mozdulni a szobádból\n\n#hobbi #ötletek #kreativitás #egyedül #inspiráció",
+  "sr": "za dane kad ne želiš da izađeš iz sobe\n\n#hobi #aktivnosti #kreativnost #ideje #inspiracija",
+  "it": "per i giorni in cui non vuoi uscire dalla tua stanza\n\n#hobby #attività #creatività #idee #ispirazione",
+  "pt-BR": "pros dias em que você não quer sair do quarto\n\n#hobby #atividades #criatividade #ideias #inspiracao",
+  "ro": "pentru zilele în care nu vrei să ieși din cameră\n\n#hobby #activitati #creativitate #idei #inspiratie",
+  "tr": "odandan çıkmak istemediğin günler için\n\n#hobi #aktivite #yaratıcılık #fikirler #ilham"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7703699239313918734"
+ },
+ "couleurs": {
+  "fond": "#FAFAFA",
+  "titre": "#020202",
+  "sous": "#020202"
+ },
+ "notes": "Preuve : « fun activities you can do alone from the comfort of your bedroom » (256,4 k vues, publié le 09/11, 7706271105148800278), 3e des posts prouvés de la boîte du 18/12 (écarté le 03/12 pour ses textes sur ses images, refait depuis la règle du 14/12). Remake SANS IA de ses 6 slides, ses textes effacés et réécrits à ses tailles (superposées), titres en gras sauf la couverture, ses « made by » effacés. Couverture : ses livres retirés (couverture de Trainspotting au visage d’acteur, portrait d’auteur), sa photo de mains rognée à leur bord ; son « zzz » gardé. Slide 2 : sa photo de sculpture estompée rognée au-dessus du titre, sa photo de lit rognée sous son « made by ». Slide 3 : ses dessins de châteaux rognés au-dessus du titre, son plan rogné sous le texte. Slide 5 (son 4) : son cadre rogné au-dessus du titre, son arbre estompé rogné sous son « made by ». Slide 6 (son 5) : ses deux dessins à textes anglais (mèmes) retirés, le dessin classique gardé. Slide 7 (son 6) : sa capture d’un article (autre appli, visage) retirée, « substack » devenu « blog ». Slide d’appli en 4 : Sophia avec SA photo de mains qui écrivent (slide 1), « take a ten minute lesson from your bed » ; Artura sur « A Bedroom in Bernstorff Palace near Copenhagen » de Johan Vilhelm Gertner (vers 1845, The Met 782305), « study one painting from your bed ». Traduit à la main ; couvertures raccourcies dans les langues longues. Déposé le 18/12 avec, en hu, pt-BR et tr, un jambage du titre de couverture qui touche le sous-titre (« programok », « legais », « uğraşlar ») : corrigé ici après le dépôt (titres sans jambage), le guichet refusant un second dépôt du même post.",
+ "images": {
+  "images/source/7706271105148800278/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7706271105148800278",
+   "slide": 1
+  },
+  "images/source/7706271105148800278/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7706271105148800278",
+   "slide": 2
+  },
+  "images/source/7706271105148800278/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7706271105148800278",
+   "slide": 3
+  },
+  "images/source/7706271105148800278/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7706271105148800278",
+   "slide": 4
+  },
+  "images/source/7706271105148800278/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7706271105148800278",
+   "slide": 5
+  },
+  "images/source/7706271105148800278/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7706271105148800278",
+   "slide": 6
+  }
+ },
+ "oeuvres": {
+  "images/oeuvres/gertner-chambre-bernstorff.jpg": {
+   "musee": "The Met",
+   "id": "782305",
+   "titre": "A Bedroom in Bernstorff Palace near Copenhagen",
+   "artiste": "Johan Vilhelm Gertner",
+   "date": "ca. 1845",
+   "url": "https://www.metmuseum.org/art/collection/search/782305"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7706271105148800278/1.jpg",
+   "efface": [
+    [
+     35,
+     598,
+     780,
+     262
+    ],
+    [
+     455,
+     40,
+     300,
+     545
+    ],
+    [
+     388,
+     40,
+     72,
+     455
+    ]
+   ],
+   "obstacles": [
+    [
+     750,
+     60,
+     270,
+     520
+    ],
+    [
+     60,
+     885,
+     730,
+     400
+    ]
+   ],
+   "bloc": {
+    "x": 40.7,
+    "base": 704,
+    "titre": 144.3,
+    "pas": 140,
+    "sous": 60.7,
+    "pasSous": 60,
+    "xSous": 52,
+    "ecart": 61,
+    "bas": 880,
+    "droiteSous": 1000,
+    "sousMin": 44,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "fun activities",
+    "sous": "you can do alone from the\ncomfort of your bedroom"
+   },
+   "hu": {
+    "titre": "vidám ötletek",
+    "sous": "egyedül, a szobád kényelméből"
+   },
+   "sr": {
+    "titre": "zabavne aktivnosti",
+    "sous": "za tebe samu, iz udobnosti sobe"
+   },
+   "it": {
+    "titre": "attività divertenti",
+    "sous": "da fare da sola comodamente in camera tua"
+   },
+   "pt-BR": {
+    "titre": "atividades leves",
+    "sous": "pra fazer sozinha no seu quarto"
+   },
+   "ro": {
+    "titre": "idei distractive",
+    "sous": "de făcut singură, în camera ta"
+   },
+   "tr": {
+    "titre": "hobi fikirleri",
+    "sous": "odanda tek başına yapabileceğin"
+   }
+  },
+  {
+   "image": "images/source/7706271105148800278/2.jpg",
+   "efface": [
+    [
+     22,
+     492,
+     1058,
+     170
+    ],
+    [
+     22,
+     662,
+     908,
+     322
+    ],
+    [
+     30,
+     980,
+     560,
+     134
+    ]
+   ],
+   "obstacles": [
+    [
+     40,
+     1114,
+     540,
+     190
+    ]
+   ],
+   "bloc": {
+    "x": 50.6,
+    "base": 568,
+    "titre": 86.4,
+    "pas": 92,
+    "sous": 54.3,
+    "pasSous": 54.3,
+    "xSous": 51.7,
+    "ecart": 52,
+    "droite": 1000,
+    "droiteSous": 1000,
+    "bas": 982,
+    "sousMin": 40,
+    "titreGras": true,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "turn your bedroom\ninto a museum\nexhibit about you",
+    "sous": "leave everything as it is right now.\nwrite labels for objects in your room,\nthink of items to sell in the gift\nshop, pick a name for the exhibit, etc"
+   },
+   "hu": {
+    "titre": "változtasd a szobádat egy rólad szóló kiállítássá",
+    "sous": "hagyj mindent úgy, ahogy most van. írj címkéket a szobád tárgyaihoz, találd ki, mit árulnának az ajándékboltban, adj nevet a kiállításnak, stb."
+   },
+   "sr": {
+    "titre": "pretvori svoju sobu u izložbu o sebi",
+    "sous": "ostavi sve kako je sada. napiši etikete za predmete u sobi, smisli šta bi se prodavalo u suvenirnici, izaberi ime izložbe, itd."
+   },
+   "it": {
+    "titre": "trasforma la tua camera in una mostra su di te",
+    "sous": "lascia tutto com’è adesso. scrivi le didascalie per gli oggetti della stanza, pensa a cosa vendere al bookshop, scegli un nome per la mostra, ecc."
+   },
+   "pt-BR": {
+    "titre": "transforme seu quarto numa exposição sobre você",
+    "sous": "deixe tudo como está agora. escreva etiquetas pros objetos do quarto, pense no que venderia na lojinha, escolha um nome pra exposição, etc."
+   },
+   "ro": {
+    "titre": "transformă-ți camera într-o expoziție despre tine",
+    "sous": "lasă totul exact cum e acum. scrie etichete pentru obiectele din cameră, gândește-te ce s-ar vinde la magazinul de suveniruri, alege un nume pentru expoziție etc."
+   },
+   "tr": {
+    "titre": "odanı senin hakkında bir sergiye dönüştür",
+    "sous": "her şeyi şu an olduğu gibi bırak. odandaki eşyalar için etiketler yaz, hediyelik eşya dükkânında ne satılacağını düşün, sergiye bir isim bul vb."
+   }
+  },
+  {
+   "image": "images/source/7706271105148800278/3.jpg",
+   "efface": [
+    [
+     22,
+     538,
+     1058,
+     412
+    ]
+   ],
+   "obstacles": [
+    [
+     30,
+     950,
+     1050,
+     370
+    ]
+   ],
+   "bloc": {
+    "x": 57.7,
+    "base": 608,
+    "titre": 79,
+    "pas": 82,
+    "sous": 60.6,
+    "pasSous": 60.6,
+    "xSous": 57.6,
+    "ecart": 53,
+    "droite": 1000,
+    "droiteSous": 1000,
+    "bas": 948,
+    "sousMin": 42,
+    "titreGras": true,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "design a board game\nabout your life",
+    "sous": "consider the places you often visit,\nthe people in your life, things you\nlike, your biggest problems,\nyour aesthetic, etc"
+   },
+   "hu": {
+    "titre": "tervezz egy társasjátékot az életedről",
+    "sous": "gondolj a helyekre, ahová gyakran jársz, az emberekre az életedben, a dolgokra, amiket szeretsz, a legnagyobb gondjaidra, a stílusodra, stb."
+   },
+   "sr": {
+    "titre": "osmisli društvenu igru o svom životu",
+    "sous": "seti se mesta koja često posećuješ, ljudi u svom životu, stvari koje voliš, svojih najvećih problema, svog stila, itd."
+   },
+   "it": {
+    "titre": "inventa un gioco da tavolo sulla tua vita",
+    "sous": "pensa ai posti dove vai spesso, alle persone della tua vita, alle cose che ti piacciono, ai tuoi problemi più grandi, alla tua estetica, ecc."
+   },
+   "pt-BR": {
+    "titre": "crie um jogo de tabuleiro sobre a sua vida",
+    "sous": "pense nos lugares que você frequenta, nas pessoas da sua vida, nas coisas que você curte, nos seus maiores problemas, na sua estética, etc."
+   },
+   "ro": {
+    "titre": "inventează un joc de societate despre viața ta",
+    "sous": "gândește-te la locurile unde mergi des, la oamenii din viața ta, la lucrurile care îți plac, la cele mai mari probleme ale tale, la stilul tău etc."
+   },
+   "tr": {
+    "titre": "hayatın hakkında bir kutu oyunu tasarla",
+    "sous": "sık gittiğin yerleri, hayatındaki insanları, sevdiğin şeyleri, en büyük dertlerini, tarzını vb. düşün"
+   }
+  },
+  {
+   "image": "fond",
+   "colle": [
+    {
+     "de": "images/source/7706271105148800278/1.jpg",
+     "box": [
+      756,
+      76,
+      249,
+      494
+     ],
+     "a": [
+      640,
+      70
+     ],
+     "echelle": 1.1
+    }
+   ],
+   "oeuvre": {
+    "artura": {
+     "de": "images/oeuvres/gertner-chambre-bernstorff.jpg",
+     "a": [
+      600,
+      60,
+      430,
+      530
+     ],
+     "angle": 2
+    }
+   },
+   "appli": {
+    "box": [
+     90,
+     150,
+     260,
+     340
+    ]
+   },
+   "obstacles": [],
+   "bloc": {
+    "x": 47,
+    "base": 760,
+    "titre": 86,
+    "pas": 87,
+    "sous": 54.3,
+    "pasSous": 54.3,
+    "xSous": 51.7,
+    "ecart": 60,
+    "droite": 1040,
+    "droiteSous": 1045,
+    "sousMin": 40,
+    "titreGras": true,
+    "min": 0.6,
+    "bas": 1300
+   },
+   "en": {
+    "sophia": {
+     "titre": "take a ten minute lesson from your bed",
+     "sous": "pick any topic you’re curious about. i use the Sophia app for it: short lessons written by teachers, a quiz after each one, ten minutes a day"
+    },
+    "artura": {
+     "titre": "study one painting from your bed",
+     "sous": "then sketch your own version of it. i use the Artura app: one masterpiece a day and the story behind it, in a few minutes"
+    }
+   },
+   "hu": {
+    "sophia": {
+     "titre": "vegyél egy tízperces leckét az ágyadból",
+     "sous": "válassz bármilyen témát, ami érdekel. én a Sophia appot használom hozzá: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc"
+    },
+    "artura": {
+     "titre": "tanulmányozz egy festményt az ágyadból",
+     "sous": "aztán rajzold le a saját változatodat. én az Artura appot használom: napi egy remekmű és a története, pár perc alatt"
+    }
+   },
+   "sr": {
+    "sophia": {
+     "titre": "odradi lekciju od deset minuta iz kreveta",
+     "sous": "izaberi bilo koju temu koja te zanima. ja za to koristim aplikaciju Sophia: kratke lekcije koje pišu nastavnici, kviz posle svake, deset minuta dnevno"
+    },
+    "artura": {
+     "titre": "prouči jednu sliku iz kreveta",
+     "sous": "pa nacrtaj svoju verziju. ja koristim aplikaciju Artura: jedno remek-delo dnevno i priča iza njega, za nekoliko minuta"
+    }
+   },
+   "it": {
+    "sophia": {
+     "titre": "fai una lezione di dieci minuti dal letto",
+     "sous": "scegli un argomento che ti incuriosisce. io uso l'app Sophia: brevi lezioni scritte da insegnanti, un quiz dopo ognuna, dieci minuti al giorno"
+    },
+    "artura": {
+     "titre": "studia un quadro dal letto",
+     "sous": "poi disegnane la tua versione. io uso l'app Artura: un capolavoro al giorno e la storia che c'è dietro, in pochi minuti"
+    }
+   },
+   "pt-BR": {
+    "sophia": {
+     "titre": "faça uma aula de dez minutos da cama",
+     "sous": "escolha qualquer assunto que te dê curiosidade. eu uso o app Sophia pra isso: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia"
+    },
+    "artura": {
+     "titre": "estude uma pintura da sua cama",
+     "sous": "depois desenhe a sua versão dela. eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos"
+    }
+   },
+   "ro": {
+    "sophia": {
+     "titre": "fă o lecție de zece minute din pat",
+     "sous": "alege orice subiect care te intrigă. eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi"
+    },
+    "artura": {
+     "titre": "studiază o pictură din pat",
+     "sous": "apoi desenează-ți propria versiune. eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute"
+    }
+   },
+   "tr": {
+    "sophia": {
+     "titre": "yatağından on dakikalık bir ders al",
+     "sous": "merak ettiğin herhangi bir konuyu seç. ben Sophia uygulamasını kullanıyorum: öğretmenlerin yazdığı kısa dersler, her dersten sonra bir test, günde on dakika"
+    },
+    "artura": {
+     "titre": "yatağından bir tabloyu incele",
+     "sous": "sonra kendi versiyonunu çiz. ben Artura uygulamasını kullanıyorum: her gün bir başyapıt ve arkasındaki hikâye, birkaç dakikada"
+    }
+   }
+  },
+  {
+   "image": "images/source/7706271105148800278/4.jpg",
+   "efface": [
+    [
+     40,
+     592,
+     1010,
+     130
+    ],
+    [
+     40,
+     722,
+     740,
+     54
+    ],
+    [
+     30,
+     770,
+     450,
+     68
+    ]
+   ],
+   "obstacles": [
+    [
+     40,
+     838,
+     430,
+     470
+    ]
+   ],
+   "bloc": {
+    "x": 42.6,
+    "base": 665,
+    "titre": 86,
+    "pas": 87,
+    "droite": 1000,
+    "bas": 776,
+    "titreGras": true,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "create an art piece\nof your family tree"
+   },
+   "hu": {
+    "titre": "készíts egy műalkotást a családfádról"
+   },
+   "sr": {
+    "titre": "napravi umetničko delo od svog porodičnog stabla"
+   },
+   "it": {
+    "titre": "crea un’opera d’arte con il tuo albero genealogico"
+   },
+   "pt-BR": {
+    "titre": "faça uma obra de arte da sua árvore genealógica"
+   },
+   "ro": {
+    "titre": "fă o operă de artă din arborele tău genealogic"
+   },
+   "tr": {
+    "titre": "soy ağacından bir sanat eseri yap"
+   }
+  },
+  {
+   "image": "images/source/7706271105148800278/5.jpg",
+   "efface": [
+    [
+     40,
+     600,
+     880,
+     162
+    ],
+    [
+     40,
+     762,
+     1040,
+     548
+    ]
+   ],
+   "obstacles": [
+    [
+     40,
+     50,
+     980,
+     540
+    ]
+   ],
+   "bloc": {
+    "x": 51.3,
+    "base": 662,
+    "titre": 74,
+    "pas": 79,
+    "droite": 1000,
+    "bas": 1300,
+    "titreGras": true,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "make your own version\nof the trolley problem"
+   },
+   "hu": {
+    "titre": "készítsd el a saját változatodat a villamosdilemmáról"
+   },
+   "sr": {
+    "titre": "napravi svoju verziju problema tramvaja"
+   },
+   "it": {
+    "titre": "crea la tua versione del dilemma del carrello"
+   },
+   "pt-BR": {
+    "titre": "crie a sua versão do dilema do bonde"
+   },
+   "ro": {
+    "titre": "fă-ți propria versiune a dilemei tramvaiului"
+   },
+   "tr": {
+    "titre": "tramvay ikileminin kendi versiyonunu yap"
+   }
+  },
+  {
+   "image": "images/source/7706271105148800278/6.jpg",
+   "efface": [
+    [
+     400,
+     15,
+     680,
+     515
+    ],
+    [
+     35,
+     545,
+     840,
+     240
+    ],
+    [
+     35,
+     785,
+     440,
+     75
+    ]
+   ],
+   "obstacles": [
+    [
+     455,
+     874,
+     625,
+     476
+    ]
+   ],
+   "bloc": {
+    "x": 40.3,
+    "base": 614,
+    "titre": 74.3,
+    "pas": 78,
+    "droite": 1000,
+    "bas": 1300,
+    "titreGras": true,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "write a blog article\nabout something you’re\nan expert in, no matter\nhow random"
+   },
+   "hu": {
+    "titre": "írj egy blogcikket valamiről, amihez nagyon értesz, akármilyen fura téma is"
+   },
+   "sr": {
+    "titre": "napiši članak za blog o nečemu u čemu si stručnjak, ma koliko čudno bilo"
+   },
+   "it": {
+    "titre": "scrivi un articolo per un blog su qualcosa in cui sei esperta, anche se è stranissimo"
+   },
+   "pt-BR": {
+    "titre": "escreva um artigo de blog sobre algo que você manja muito, por mais aleatório que seja"
+   },
+   "ro": {
+    "titre": "scrie un articol de blog despre ceva la care te pricepi, oricât de random ar fi"
+   },
+   "tr": {
+    "titre": "ne kadar tuhaf olursa olsun, uzmanı olduğun bir konuda blog yazısı yaz"
+   }
+  }
+ ]
+}

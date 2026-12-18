@@ -1,0 +1,663 @@
+{
+ "id": "tg-118",
+ "source": {
+  "url": "https://www.tiktok.com/@thementalhealthmouse/photo/7698735953157885216",
+  "vues": 438000,
+  "publie_le": "2026-10-20",
+  "accroche": "5 anxiety habits you didn't know had names"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @thementalhealthmouse (gabarit carte, ses illustrations remplacées, sa souris jamais reprise) : « 5 Anxiety Habits You Didn't Know Had Names », 438000 vues (18/12). Slide Calyra (repas 06a3cc66, sans logo ni « pro tip ») et slide Artura (tableau a-corbeaux) ajoutées ; ses items gardés.",
+ "titre": {
+  "en": "5 Anxiety Habits You Didn't Know Had Names",
+  "bg": "5 навика при тревожност, за които не знаеш, че имат имена",
+  "cs": "5 návyků při úzkosti, o kterých jsi nevěděl, že mají názvy",
+  "de": "5 Angstgewohnheiten, von denen du nicht wusstest, dass sie Namen haben",
+  "es-419": "5 hábitos de ansiedad que no sabías que tenían nombre",
+  "hu": "5 szorongásos szokás, amiről nem tudtad, hogy neve van",
+  "it": "5 abitudini d'ansia che non sapevi avessero un nome",
+  "lv": "5 trauksmes ieradumi, kuriem nezināji, ka ir nosaukumi",
+  "tr": "Adı olduğunu bilmediğin 5 kaygı alışkanlığı"
+ },
+ "legendes": {
+  "en": "#anxiety #habits #mentalhealth #psychology #brain",
+  "bg": "#тревожност #навици #психичноздраве #психология #мозък",
+  "cs": "#úzkost #návyky #duševnízdraví #psychologie #mozek",
+  "de": "#angst #gewohnheiten #psychischegesundheit #psychologie #gehirn",
+  "es-419": "#ansiedad #habitos #saludmental #psicologia #cerebro",
+  "hu": "#szorongás #szokások #mentálishigiéné #pszichológia #agy",
+  "it": "#ansia #abitudini #salutementale #psicologia #cervello",
+  "lv": "#trauksme #ieradumi #garīgāveselība #psiholoģija #smadzenes",
+  "tr": "#kaygı #alışkanlıklar #ruhsağlığı #psikoloji #beyin"
+ },
+ "banque": {
+  "images/banque/repas-118.jpg": "06a3cc66-34c5-467d-9a25-f668ded06924",
+  "images/banque/a-corbeaux.jpg": "0cb24573-604c-4fff-96f6-b16e5ef35706"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/ic118-0.jpg",
+   "en": {
+    "titre": "5 Anxiety Habits You Didn't Know Had Names"
+   },
+   "bg": {
+    "titre": "5 навика при тревожност, за които не знаеш, че имат имена"
+   },
+   "cs": {
+    "titre": "5 návyků při úzkosti, o kterých jsi nevěděl, že mají názvy"
+   },
+   "de": {
+    "titre": "5 Angstgewohnheiten, von denen du nicht wusstest, dass sie Namen haben"
+   },
+   "es-419": {
+    "titre": "5 hábitos de ansiedad que no sabías que tenían nombre"
+   },
+   "hu": {
+    "titre": "5 szorongásos szokás, amiről nem tudtad, hogy neve van"
+   },
+   "it": {
+    "titre": "5 abitudini d'ansia che non sapevi avessero un nome"
+   },
+   "lv": {
+    "titre": "5 trauksmes ieradumi, kuriem nezināji, ka ir nosaukumi"
+   },
+   "tr": {
+    "titre": "Adı olduğunu bilmediğin 5 kaygı alışkanlığı"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic118-1.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Dermatillomania (Skin Picking)",
+    "accroche": "",
+    "colonne": [
+     "¶ Repeatedly picking at the skin around your fingers, nails or lips.",
+     "Why it happens: it may temporarily relieve tension or provide sensory stimulation."
+    ]
+   },
+   "bg": {
+    "nom": "Дерматиломания (късане на кожата)",
+    "accroche": "",
+    "colonne": [
+     "¶ Многократно късаш кожата около пръстите, ноктите или устните.",
+     "Защо се случва: може временно да облекчава напрежението или да дава сетивна стимулация."
+    ]
+   },
+   "cs": {
+    "nom": "Dermatilomanie (škrábání kůže)",
+    "accroche": "",
+    "colonne": [
+     "¶ Opakovaně si škrábeš kůži kolem prstů, nehtů nebo rtů.",
+     "Proč se to děje: může to dočasně uvolnit napětí nebo dát smyslovou stimulaci."
+    ]
+   },
+   "de": {
+    "nom": "Dermatillomanie (Hautzupfen)",
+    "accroche": "",
+    "colonne": [
+     "¶ Immer wieder an der Haut um Finger, Nägel oder Lippen zupfen.",
+     "Warum das passiert: Es kann kurz Anspannung lösen oder sensorisch stimulieren."
+    ]
+   },
+   "es-419": {
+    "nom": "Dermatilomanía (rascarse la piel)",
+    "accroche": "",
+    "colonne": [
+     "¶ Rascarte o pellizcarte la piel de los dedos, las uñas o los labios una y otra vez.",
+     "Por qué pasa: puede aliviar la tensión un rato o dar estimulación sensorial."
+    ]
+   },
+   "hu": {
+    "nom": "Dermatillománia (bőrpiszkálás)",
+    "accroche": "",
+    "colonne": [
+     "¶ Ismételten piszkálod az ujjad, körmöd vagy ajkad bőrét.",
+     "Miért van: átmenetileg oldhatja a feszültséget vagy ingert adhat."
+    ]
+   },
+   "it": {
+    "nom": "Dermatillomania (grattarsi la pelle)",
+    "accroche": "",
+    "colonne": [
+     "¶ Grattarsi o pizzicarsi ripetutamente la pelle intorno a dita, unghie o labbra.",
+     "Perché succede: può alleviare la tensione per un po' o dare stimolazione sensoriale."
+    ]
+   },
+   "lv": {
+    "nom": "Dermatilomānija (ādas plēšana)",
+    "accroche": "",
+    "colonne": [
+     "¶ Atkārtoti plēsi ādu ap pirkstiem, nagiem vai lūpām.",
+     "Kāpēc tā notiek: tas var īslaicīgi mazināt spriedzi vai dot sensoru stimulāciju."
+    ]
+   },
+   "tr": {
+    "nom": "Dermatillomani (deri yolma)",
+    "accroche": "",
+    "colonne": [
+     "¶ Parmak, tırnak ya da dudak çevresindeki deriyi tekrar tekrar yolmak.",
+     "Neden olur: gerginliği geçici olarak azaltabilir ya da duyusal uyarı verebilir."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-118.jpg",
+   "cadrage": {
+    "y": 0.08
+   },
+   "en": {
+    "nom": "Eating Under Stress",
+    "accroche": "",
+    "colonne": [
+     "¶ Stress can change what and how fast we eat.",
+     "Eating slowly gives your body a calmer signal.",
+     "I look at my plate with the calyra app, to notice when i eat on autopilot."
+    ],
+    "chute": "Notice it first, change it later."
+   },
+   "bg": {
+    "nom": "Храна под стрес",
+    "accroche": "",
+    "colonne": [
+     "¶ Стресът променя какво и колко бързо ядем.",
+     "Бавното хранене дава по-спокоен сигнал на тялото.",
+     "Гледам чинията си с приложението calyra, за да забелязвам кога ям на автопилот."
+    ],
+    "chute": "Първо забележи, после променяй."
+   },
+   "cs": {
+    "nom": "Jídlo ve stresu",
+    "accroche": "",
+    "colonne": [
+     "¶ Stres mění, co a jak rychle jíme.",
+     "Pomalé jezení dává tělu klidnější signál.",
+     "V aplikaci calyra se dívám na svůj talíř, abych si všiml, kdy jím na autopilota."
+    ],
+    "chute": "Nejdřív si toho všimni, pak to změň."
+   },
+   "de": {
+    "nom": "Essen unter Stress",
+    "accroche": "",
+    "colonne": [
+     "¶ Stress kann verändern, was und wie schnell wir essen.",
+     "Langsam zu essen gibt deinem Körper ein ruhigeres Signal.",
+     "Ich schaue mir meinen Teller mit der calyra-App an, um zu merken, wann ich auf Autopilot esse."
+    ],
+    "chute": "Erst bemerken, später ändern."
+   },
+   "es-419": {
+    "nom": "Comer bajo estrés",
+    "accroche": "",
+    "colonne": [
+     "¶ El estrés puede cambiar qué comemos y qué tan rápido.",
+     "Comer despacio le da a tu cuerpo una señal más tranquila.",
+     "Miro mi plato con la app calyra para notar cuándo como en piloto automático."
+    ],
+    "chute": "Primero notarlo, cambiarlo después."
+   },
+   "hu": {
+    "nom": "Evés stressz alatt",
+    "accroche": "",
+    "colonne": [
+     "¶ A stressz megváltoztathatja, mit és milyen gyorsan eszünk.",
+     "A lassú evés nyugodtabb jelet ad a testnek.",
+     "A calyra alkalmazással nézem a tányéromat, hogy észrevegyem, mikor eszem gondolkodás nélkül."
+    ],
+    "chute": "Előbb vedd észre, később változtass."
+   },
+   "it": {
+    "nom": "Mangiare sotto stress",
+    "accroche": "",
+    "colonne": [
+     "¶ Lo stress può cambiare cosa e quanto in fretta mangiamo.",
+     "Mangiare lentamente dà al corpo un segnale più calmo.",
+     "Guardo il mio piatto con l'app calyra per accorgermi di quando mangio col pilota automatico."
+    ],
+    "chute": "Prima accorgertene, poi cambiare."
+   },
+   "lv": {
+    "nom": "Ēšana stresā",
+    "accroche": "",
+    "colonne": [
+     "¶ Stress maina, ko un cik ātri ēdam.",
+     "Lēna ēšana dod ķermenim mierīgāku signālu.",
+     "Lietotnē calyra skatos savu šķīvi, lai pamanītu, kad ēdu uz autopilota."
+    ],
+    "chute": "Vispirms pamani, tad maini."
+   },
+   "tr": {
+    "nom": "Stres altında yemek",
+    "accroche": "",
+    "colonne": [
+     "¶ Stres ne yediğimizi ve ne kadar hızlı yediğimizi değiştirebilir.",
+     "Yavaş yemek bedene daha sakin bir sinyal verir.",
+     "Tabağıma calyra uygulamasıyla bakıyorum, otomatik pilotta yediğimi fark etmek için."
+    ],
+    "chute": "Önce fark et, sonra değiştir."
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic118-2.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Hypervigilance",
+    "accroche": "",
+    "colonne": [
+     "¶ Constantly scanning people's expressions, tone of voice or surroundings for signs that something is wrong.",
+     "Why it happens: your brain stays on alert, even when you're safe."
+    ]
+   },
+   "bg": {
+    "nom": "Хипербдителност",
+    "accroche": "",
+    "colonne": [
+     "¶ Постоянно оглеждаш изражения, тон и обстановка за знаци, че нещо не е наред.",
+     "Защо се случва: мозъкът остава нащрек дори когато си в безопасност."
+    ]
+   },
+   "cs": {
+    "nom": "Hypervigilance",
+    "accroche": "",
+    "colonne": [
+     "¶ Neustále sleduješ výrazy tváří, tón hlasu nebo okolí kvůli znakům, že něco není v pořádku.",
+     "Proč se to děje: mozek zůstává ve střehu, i když jsi v bezpečí."
+    ]
+   },
+   "de": {
+    "nom": "Hypervigilanz",
+    "accroche": "",
+    "colonne": [
+     "¶ Ständig Mimik, Tonfall oder Umgebung nach Zeichen absuchen, dass etwas nicht stimmt.",
+     "Warum das passiert: Dein Gehirn bleibt in Alarmbereitschaft, auch wenn du sicher bist."
+    ]
+   },
+   "es-419": {
+    "nom": "Hipervigilancia",
+    "accroche": "",
+    "colonne": [
+     "¶ Revisar sin parar las expresiones, el tono de voz o el entorno en busca de señales de que algo va mal.",
+     "Por qué pasa: tu cerebro se mantiene en alerta, incluso cuando estás a salvo."
+    ]
+   },
+   "hu": {
+    "nom": "Hiperéberség",
+    "accroche": "",
+    "colonne": [
+     "¶ Folyton figyeled mások arckifejezését, hangját vagy a környezetet, hogy nincs-e baj.",
+     "Miért van: az agyad készenlétben marad, akkor is, ha biztonságban vagy."
+    ]
+   },
+   "it": {
+    "nom": "Ipervigilanza",
+    "accroche": "",
+    "colonne": [
+     "¶ Scrutare di continuo espressioni, tono di voce o ambiente in cerca di segnali che qualcosa non va.",
+     "Perché succede: il cervello resta in allerta anche quando sei al sicuro."
+    ]
+   },
+   "lv": {
+    "nom": "Hiperpiesardzība",
+    "accroche": "",
+    "colonne": [
+     "¶ Nemitīgi skenē sejas izteiksmes, balss toni vai apkārtni, meklējot pazīmes, ka kaut kas nav kārtībā.",
+     "Kāpēc tā notiek: smadzenes paliek modrībā pat tad, kad esi drošībā."
+    ]
+   },
+   "tr": {
+    "nom": "Aşırı tetikte olma",
+    "accroche": "",
+    "colonne": [
+     "¶ İnsanların yüz ifadelerini, ses tonunu ya da çevreyi sürekli taramak.",
+     "Neden olur: güvende olsan bile beynin tetikte kalır."
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic118-4.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Mental Rumination",
+    "accroche": "",
+    "colonne": [
+     "¶ Replaying conversations, mistakes or embarrassing moments over and over in your head.",
+     "Why it happens: your brain tries to solve uncertainty but gets trapped in repetitive thinking."
+    ]
+   },
+   "bg": {
+    "nom": "Мислено преповтаряне",
+    "accroche": "",
+    "colonne": [
+     "¶ Въртиш разговори, грешки и неловки моменти отново и отново в главата си.",
+     "Защо се случва: мозъкът търси решение на несигурността, но се заклещва в повторение."
+    ]
+   },
+   "cs": {
+    "nom": "Myšlenkové přežvykování",
+    "accroche": "",
+    "colonne": [
+     "¶ Pořád dokola v hlavě přehráváš rozhovory, chyby nebo trapné chvíle.",
+     "Proč se to děje: mozek se snaží vyřešit nejistotu, ale uvízne v opakovaném myšlení."
+    ]
+   },
+   "de": {
+    "nom": "Gedankenkreisen",
+    "accroche": "",
+    "colonne": [
+     "¶ Gespräche, Fehler oder peinliche Momente im Kopf immer wieder abspielen.",
+     "Warum das passiert: Dein Gehirn will Unsicherheit lösen, bleibt aber in Wiederholungen hängen."
+    ]
+   },
+   "es-419": {
+    "nom": "Rumiación mental",
+    "accroche": "",
+    "colonne": [
+     "¶ Repetir en tu cabeza conversaciones, errores o momentos vergonzosos una y otra vez.",
+     "Por qué pasa: tu cerebro intenta resolver la incertidumbre y se atrapa en pensamientos repetitivos."
+    ]
+   },
+   "hu": {
+    "nom": "Gondolati rágódás",
+    "accroche": "",
+    "colonne": [
+     "¶ Beszélgetések, hibák vagy kínos pillanatok újra meg újra a fejedben.",
+     "Miért van: az agyad megoldaná a bizonytalanságot, de beragad az ismétlésbe."
+    ]
+   },
+   "it": {
+    "nom": "Ruminazione mentale",
+    "accroche": "",
+    "colonne": [
+     "¶ Rivivere nella testa conversazioni, errori o momenti imbarazzanti, ancora e ancora.",
+     "Perché succede: il cervello cerca di risolvere l'incertezza ma resta intrappolato in pensieri ripetitivi."
+    ]
+   },
+   "lv": {
+    "nom": "Domu dzirnavas",
+    "accroche": "",
+    "colonne": [
+     "¶ Atkal un atkal galvā pārspēlē sarunas, kļūdas vai neveiklus brīžus.",
+     "Kāpēc tā notiek: smadzenes mēģina atrisināt nenoteiktību, bet iestrēgst atkārtotā domāšanā."
+    ]
+   },
+   "tr": {
+    "nom": "Zihinsel geviş getirme",
+    "accroche": "",
+    "colonne": [
+     "¶ Konuşmaları, hataları ya da utanç anlarını kafanda tekrar tekrar oynatmak.",
+     "Neden olur: beynin belirsizliği çözmeye çalışır ama tekrarlayan düşüncede takılır."
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-corbeaux.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Slow Looking Calms the Mind",
+    "accroche": "",
+    "colonne": [
+     "¶ A painting gives restless thoughts one calm place to land.",
+     "Five minutes with one artwork is a small break from rumination.",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ]
+   },
+   "bg": {
+    "nom": "Бавното гледане успокоява ума",
+    "accroche": "",
+    "colonne": [
+     "¶ Картината дава на неспокойните мисли едно тихо място.",
+     "Пет минути с едно произведение са малка почивка от въртенето на мисли.",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за броени минути"
+    ]
+   },
+   "cs": {
+    "nom": "Pomalé koukání uklidňuje mysl",
+    "accroche": "",
+    "colonne": [
+     "¶ Obraz dá neklidným myšlenkám jedno klidné místo.",
+     "Pět minut s jedním dílem je malá pauza od přežvykování.",
+     "_tip_: artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ]
+   },
+   "de": {
+    "nom": "Langsames Hinschauen beruhigt den Geist",
+    "accroche": "",
+    "colonne": [
+     "¶ Ein Gemälde gibt unruhigen Gedanken einen ruhigen Landeplatz.",
+     "Fünf Minuten mit einem Kunstwerk sind eine kleine Pause vom Grübeln.",
+     "_pro tipp_: artura gibt mir jeden tag ein gemälde und die geschichte dahinter, in wenigen minuten"
+    ]
+   },
+   "es-419": {
+    "nom": "Mirar despacio calma la mente",
+    "accroche": "",
+    "colonne": [
+     "¶ Un cuadro le da a los pensamientos inquietos un lugar tranquilo donde posarse.",
+     "Cinco minutos con una obra son una pausa pequeña de la rumiación.",
+     "_tip extra_: artura me da un cuadro al día y la historia detrás, en pocos minutos"
+    ]
+   },
+   "hu": {
+    "nom": "A lassú nézés megnyugtat",
+    "accroche": "",
+    "colonne": [
+     "¶ Egy festmény nyugodt helyet ad a nyugtalan gondolatoknak.",
+     "Öt perc egy műalkotással kis szünet a rágódásból.",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte álló történetet, pár perc alatt"
+    ]
+   },
+   "it": {
+    "nom": "Guardare lentamente calma la mente",
+    "accroche": "",
+    "colonne": [
+     "¶ Un quadro dà ai pensieri inquieti un posto calmo dove posarsi.",
+     "Cinque minuti con un'opera sono una piccola pausa dalla ruminazione.",
+     "_piccolo consiglio_: artura mi dà un quadro al giorno e la storia dietro, in pochi minuti"
+    ]
+   },
+   "lv": {
+    "nom": "Lēna skatīšanās nomierina",
+    "accroche": "",
+    "colonne": [
+     "¶ Glezna dod nemierīgām domām vienu mierīgu vietu.",
+     "Piecas minūtes ar vienu darbu ir neliels pārtraukums no domu dzirnavām.",
+     "_padoms_: artura katru dienu dod man vienu gleznu un stāstu aiz tās, dažās minūtēs"
+    ]
+   },
+   "tr": {
+    "nom": "Yavaş bakmak zihni sakinleştirir",
+    "accroche": "",
+    "colonne": [
+     "¶ Bir tablo, huzursuz düşüncelere sakin bir durak verir.",
+     "Bir eserle beş dakika, ruminasyondan küçük bir mola.",
+     "_ipucu_: artura bana her gün bir tablo ve arkasındaki hikayeyi, birkaç dakikada veriyor"
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic118-6.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Body-Focused Repetitive Behaviors",
+    "accroche": "",
+    "colonne": [
+     "¶ Biting the inside of your cheeks or repeatedly pulling at your hair.",
+     "Why it happens: these habits can become automatic responses to stress, tension or boredom."
+    ]
+   },
+   "bg": {
+    "nom": "Повтарящи се навици с тялото",
+    "accroche": "",
+    "colonne": [
+     "¶ Хапеш вътрешната страна на бузите или скубеш косата си.",
+     "Защо се случва: тези навици стават автоматична реакция на стрес, напрежение или скука."
+    ]
+   },
+   "cs": {
+    "nom": "Opakované návyky s tělem",
+    "accroche": "",
+    "colonne": [
+     "¶ Kousáš si vnitřek tváří nebo si opakovaně trháš vlasy.",
+     "Proč se to děje: tyto návyky se mohou stát automatickou reakcí na stres, napětí nebo nudu."
+    ]
+   },
+   "de": {
+    "nom": "Körperfokussierte Wiederholungen",
+    "accroche": "",
+    "colonne": [
+     "¶ Sich auf die Wangeninnenseite beißen oder wiederholt an den Haaren ziehen.",
+     "Warum das passiert: Solche Gewohnheiten können zu automatischen Reaktionen auf Stress, Anspannung oder Langeweile werden."
+    ]
+   },
+   "es-419": {
+    "nom": "Conductas repetitivas con el cuerpo",
+    "accroche": "",
+    "colonne": [
+     "¶ Morderte por dentro las mejillas o tirarte del pelo una y otra vez.",
+     "Por qué pasa: estos hábitos pueden volverse respuestas automáticas al estrés, la tensión o el aburrimiento."
+    ]
+   },
+   "hu": {
+    "nom": "Testközpontú ismétlődő viselkedések",
+    "accroche": "",
+    "colonne": [
+     "¶ Az arcod belsejének harapdálása vagy a hajad húzogatása.",
+     "Miért van: automatikus válasz lehet stresszre, feszültségre vagy unalomra."
+    ]
+   },
+   "it": {
+    "nom": "Comportamenti ripetitivi sul corpo",
+    "accroche": "",
+    "colonne": [
+     "¶ Mordersi l'interno delle guance o tirarsi i capelli ripetutamente.",
+     "Perché succede: queste abitudini possono diventare risposte automatiche a stress, tensione o noia."
+    ]
+   },
+   "lv": {
+    "nom": "Atkārtoti ķermeņa ieradumi",
+    "accroche": "",
+    "colonne": [
+     "¶ Kodi vaigu iekšpusi vai atkārtoti raujī matus.",
+     "Kāpēc tā notiek: šie ieradumi var kļūt par automātisku atbildi uz stresu, spriedzi vai garlaicību."
+    ]
+   },
+   "tr": {
+    "nom": "Bedene odaklı tekrarlayıcı davranışlar",
+    "accroche": "",
+    "colonne": [
+     "¶ Yanağının içini ısırmak ya da saçını tekrar tekrar çekmek.",
+     "Neden olur: bu alışkanlıklar strese, gerginliğe ya da can sıkıntısına otomatik tepki olabilir."
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic118-7.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Reassurance-Seeking Behavior",
+    "accroche": "",
+    "colonne": [
+     "¶ Constantly asking 'Are you mad at me?' or 'Are you sure everything is okay?'",
+     "Why it happens: reassurance briefly reduces anxiety, but the relief may not last."
+    ],
+    "chute": "If these habits get in the way of life, a professional can help."
+   },
+   "bg": {
+    "nom": "Търсене на успокоение",
+    "accroche": "",
+    "colonne": [
+     "¶ Постоянно питаш „Ядосан ли си ми?“ или „Сигурен ли си, че всичко е наред?“",
+     "Защо се случва: успокоението за кратко намалява тревогата, но облекчението може да не трае."
+    ],
+    "chute": "Ако тези навици пречат на живота, специалист може да помогне."
+   },
+   "cs": {
+    "nom": "Hledání ujištění",
+    "accroche": "",
+    "colonne": [
+     "¶ Neustále se ptáš „Zlobíš se na mě?“ nebo „Jsi si jistý, že je všechno v pořádku?“",
+     "Proč se to děje: ujištění krátce sníží úzkost, ale úleva nemusí vydržet."
+    ],
+    "chute": "Pokud tyto návyky brání životu, může pomoci odborník."
+   },
+   "de": {
+    "nom": "Ständig Bestätigung suchen",
+    "accroche": "",
+    "colonne": [
+     "¶ Immer wieder fragen: „Bist du sauer auf mich?“ oder „Ist wirklich alles okay?“",
+     "Warum das passiert: Beruhigung senkt die Angst kurz, aber die Erleichterung hält oft nicht an."
+    ],
+    "chute": "Wenn diese Gewohnheiten dein Leben behindern, kann eine Fachperson helfen."
+   },
+   "es-419": {
+    "nom": "Buscar tranquilización constante",
+    "accroche": "",
+    "colonne": [
+     "¶ Preguntar sin parar «¿Estás enojado conmigo?» o «¿Seguro que todo está bien?»",
+     "Por qué pasa: que te tranquilicen baja la ansiedad un momento, pero el alivio puede no durar."
+    ],
+    "chute": "Si estos hábitos estorban tu vida, un profesional puede ayudar."
+   },
+   "hu": {
+    "nom": "Megerősítés keresése",
+    "accroche": "",
+    "colonne": [
+     "¶ Folyton kérdezed: „Haragszol rám?” vagy „Biztos minden rendben?”",
+     "Miért van: a megerősítés röviden csökkenti a szorongást, de a megkönnyebbülés nem tart."
+    ],
+    "chute": "Ha ezek akadályozzák az életed, szakember segíthet."
+   },
+   "it": {
+    "nom": "Cercare continue rassicurazioni",
+    "accroche": "",
+    "colonne": [
+     "¶ Chiedere di continuo «Sei arrabbiato con me?» o «Sei sicuro che vada tutto bene?»",
+     "Perché succede: la rassicurazione calma l'ansia per un attimo, ma il sollievo può non durare."
+    ],
+    "chute": "Se queste abitudini ti intralciano la vita, un professionista può aiutare."
+   },
+   "lv": {
+    "nom": "Pārliecināšanās meklēšana",
+    "accroche": "",
+    "colonne": [
+     "¶ Nemitīgi jautā „Vai tu uz mani dusmojies?” vai „Vai tiešām viss kārtībā?”",
+     "Kāpēc tā notiek: pārliecinājums uz brīdi mazina trauksmi, bet atvieglojums var nepastāvēt."
+    ],
+    "chute": "Ja šie ieradumi traucē dzīvot, speciālists var palīdzēt."
+   },
+   "tr": {
+    "nom": "Sürekli güvence arama",
+    "accroche": "",
+    "colonne": [
+     "¶ Sürekli „Bana kızgın mısın?” ya da „Her şeyin yolunda olduğundan emin misin?” diye sormak.",
+     "Neden olur: güvence kaygıyı kısa süre azaltır ama rahatlama kalıcı olmayabilir."
+    ],
+    "chute": "Bu alışkanlıklar hayatına engel oluyorsa bir uzman yardımcı olabilir."
+   }
+  }
+ ],
+ "gabarit": "carte"
+}

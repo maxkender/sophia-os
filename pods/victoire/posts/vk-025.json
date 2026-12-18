@@ -1,0 +1,278 @@
+{
+ "id": "vk-025",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@victoire.km24/photo/7719072026081660199",
+  "vues": 45300,
+  "publie_le": "2026-12-14",
+  "accroche": "10 règles que ma mère m'a données à 16 ans (j'ai compris la 7e à 30 ans) :"
+ },
+ "titre": {
+  "fr": "10 règles que ma mère m’a données à 16 ans (j’ai compris la 7e à 30 ans)",
+  "en": "10 rules my mom gave me at 16 (I understood number 7 at 30)",
+  "sr": "10 pravila koja mi je mama dala sa 16 godina (sedmo sam shvatila sa 30)",
+  "hu": "10 szabály, amit anyám 16 évesen adott nekem (a 7.-et 30 évesen értettem meg)",
+  "it": "10 regole che mia madre mi ha dato a 16 anni (la 7ª l’ho capita a 30)",
+  "pt-BR": "10 regras que minha mãe me deu aos 16 (entendi a 7ª aos 30)",
+  "el": "10 κανόνες που μου έδωσε η μητέρα μου στα 16 (τον 7ο τον κατάλαβα στα 30)"
+ },
+ "legendes": {
+  "fr": "les règles de ma mère que je trouvais injustes à 16 ans 🤍 laquelle tu trouves injuste ? #conseilsdemere #conseils #regles #maman",
+  "en": "my mom’s rules I thought were unfair at 16 🤍 which one do you find unfair? #momadvice #advice #rules #mom",
+  "sr": "mamina pravila koja su mi sa 16 bila nepravedna 🤍 koje ti je nepravedno? #maminsavet #saveti #pravila #mama",
+  "hu": "anyám szabályai, amiket 16 évesen igazságtalannak tartottam 🤍 melyiket tartod igazságtalannak? #anyatanácsai #tanácsok #szabályok #anya",
+  "it": "le regole di mia madre che a 16 anni trovavo ingiuste 🤍 quale trovi ingiusta? #consiglidimamma #consigli #regole #mamma",
+  "pt-BR": "as regras da minha mãe que eu achava injustas aos 16 🤍 qual você acha injusta? #conselhosdemae #conselhos #regras #mae",
+  "el": "οι κανόνες της μητέρας μου που έβρισκα άδικους στα 16 🤍 ποιον βρίσκεις άδικο; #συμβουλέςμαμάς #συμβουλές #κανόνες #μαμά"
+ },
+ "musique": {
+  "titre": "See You Then",
+  "url": "https://www.tiktok.com/music/see-you-then-7169996005289494530"
+ },
+ "notes": "Remake de son post « les règles de ma mère que je trouvais injustes à 16 ans » (45,3 k vues, 14/12), 7 slides sur son papier gris, le gabarit de vk-017 (une règle en gras et sa ligne d'explication juste dessous, 49,7 px, interligne 1,21 ; couverture 46 px ; fin surlignée comme la sienne). Sans IA : ses 7 slides à leur taille, son texte effacé (son papier refait) et réécrit en Liberation Serif. Sa règle 3 (« Debout à 6 h, même en vacances », l'appli BedOut Now et son icône) devient la slide Sophia : « 3. Lis UN cours par jour, même en vacances », un mot de sa mère dans sa voix, puis la phrase vraie, sans logo ni capture ; l'icône BedOut est effacée avec son texte. Ses autres règles gardées (marcher 30 minutes est une habitude, pas un conseil de santé). Les euros en dollars, dinars, forints et reais.",
+ "images": {
+  "images/source/7719072026081660199/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7719072026081660199",
+   "slide": 1
+  },
+  "images/source/7719072026081660199/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7719072026081660199",
+   "slide": 2
+  },
+  "images/source/7719072026081660199/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7719072026081660199",
+   "slide": 3
+  },
+  "images/source/7719072026081660199/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7719072026081660199",
+   "slide": 4
+  },
+  "images/source/7719072026081660199/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7719072026081660199",
+   "slide": 5
+  },
+  "images/source/7719072026081660199/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7719072026081660199",
+   "slide": 6
+  },
+  "images/source/7719072026081660199/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7719072026081660199",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7719072026081660199/1.jpg",
+   "efface": [
+    [
+     92,
+     642,
+     740,
+     173
+    ]
+   ],
+   "bloc": {
+    "x": 110,
+    "y": 660,
+    "bas": 797,
+    "largeur": 720,
+    "taille": 46,
+    "pas": 1.11,
+    "para": 0,
+    "ancre": "centre"
+   },
+   "fr": "**10 règles que ma mère m’a\ndonnées à 16 ans (j’ai compris la\n7e à 30 ans) :**",
+   "en": "**10 rules my mom gave me at 16 (I understood number 7 at 30):**",
+   "sr": "**10 pravila koja mi je mama dala sa 16 godina (sedmo sam shvatila sa 30):**",
+   "hu": "**10 szabály, amit anyám 16 évesen adott nekem (a 7.-et 30 évesen értettem meg):**",
+   "it": "**10 regole che mia madre mi ha dato a 16 anni (la 7ª l’ho capita a 30):**",
+   "pt-BR": "**10 regras que minha mãe me deu aos 16 (entendi a 7ª aos 30):**",
+   "el": "**10 κανόνες που μου έδωσε η μητέρα μου στα 16 (τον 7ο τον κατάλαβα στα 30):**"
+  },
+  {
+   "image": "images/source/7719072026081660199/2.jpg",
+   "efface": [
+    [
+     85,
+     113,
+     960,
+     496
+    ]
+   ],
+   "bloc": {
+    "x": 103,
+    "y": 131,
+    "bas": 591,
+    "largeur": 937,
+    "taille": 49.7,
+    "pas": 1.21,
+    "para": 55,
+    "ancre": "haut"
+   },
+   "fr": "**1. Ne prête jamais d’argent à une amie.**\nDonne-le ou dis non. Elle disait qu’avec un\nprêt, tu perds l’argent et l’amie.\n\n**2. Ne te marie pas avant 30 ans.**\nElle, elle s’est mariée à 21. Elle voulait\nque je vive ma vie d’abord, et celle\nd’un autre après.",
+   "en": "**1. Never lend money to a friend.**\nGive it or say no. She used to say that with a loan, you lose the money and the friend.\n\n**2. Don’t get married before 30.**\nShe got married at 21. She wanted me to live my own life first, and someone else’s after.",
+   "sr": "**1. Nikad ne pozajmljuj novac drugarici.**\nPokloni ga ili reci ne. Govorila je da sa pozajmicom gubiš i novac i drugaricu.\n\n**2. Ne udaj se pre 30.**\nOna se udala sa 21. Htela je da prvo živim svoj život, a tek posle tuđi.",
+   "hu": "**1. Soha ne adj kölcsön pénzt egy barátnődnek.**\nAdd oda, vagy mondj nemet. Azt mondta, egy kölcsönnel a pénzt és a barátnőt is elveszíted.\n\n**2. Ne menj férjhez 30 előtt.**\nŐ 21 évesen ment férjhez. Azt akarta, hogy előbb a saját életemet éljem, és csak utána valaki másét.",
+   "it": "**1. Non prestare mai soldi a un’amica.**\nRegalali o di’ di no. Diceva che con un prestito perdi i soldi e l’amica.\n\n**2. Non sposarti prima dei 30 anni.**\nLei si è sposata a 21. Voleva che vivessi prima la mia vita, e poi quella di un altro.",
+   "pt-BR": "**1. Nunca empreste dinheiro para uma amiga.**\nDê ou diga não. Ela dizia que, com um empréstimo, você perde o dinheiro e a amiga.\n\n**2. Não se case antes dos 30.**\nEla se casou aos 21. Queria que eu vivesse a minha vida primeiro, e a de outra pessoa depois.",
+   "el": "**1. Μη δανείζεις ποτέ χρήματα σε φίλη.**\nΔώσ’ τα ή πες όχι. Έλεγε ότι με ένα δάνειο χάνεις και τα λεφτά και τη φίλη.\n\n**2. Μην παντρευτείς πριν τα 30.**\nΕκείνη παντρεύτηκε στα 21. Ήθελε να ζήσω πρώτα τη δική μου ζωή, και μετά κάποιου άλλου."
+  },
+  {
+   "image": "images/source/7719072026081660199/3.jpg",
+   "efface": [
+    [
+     83,
+     280,
+     962,
+     730
+    ]
+   ],
+   "bloc": {
+    "x": 104,
+    "y": 298,
+    "bas": 948,
+    "largeur": 936,
+    "taille": 54.5,
+    "tailleTitre": 54.5,
+    "pas": 1.21,
+    "pasTitre": 1.19,
+    "para": 50,
+    "ancre": "haut"
+   },
+   "sophia": {
+    "logo": [
+     0,
+     0,
+     0
+    ],
+    "nom": 0
+   },
+   "fr": "## **3. Lis UN cours par jour, même\nen vacances.**\n\nElle disait qu’une tête qui n’apprend plus s’ennuie vite. Moi j’y arrive seulement depuis que j’ai l’appli Sophia : dix minutes par jour, de courtes leçons écrites par des profs, **un quiz après chacune.**",
+   "en": "## **3. Read ONE lesson a day, even on vacation.**\n\nShe used to say a mind that stops learning gets bored fast. I’ve only managed it since I got the Sophia app: ten minutes a day, short lessons written by teachers, **a quiz after each one.**",
+   "sr": "## **3. Čitaj JEDNU lekciju dnevno, čak i na odmoru.**\n\nGovorila je da se glava koja više ne uči brzo dosađuje. Ja to uspevam tek otkad imam aplikaciju Sophia: deset minuta dnevno, kratke lekcije koje pišu profesori, **kviz posle svake.**",
+   "hu": "## **3. Olvass el napi EGY leckét, nyaraláskor is.**\n\nAzt mondta, az a fej, amelyik már nem tanul, hamar unatkozik. Nekem csak azóta sikerül, mióta megvan a Sophia app: napi tíz perc, tanárok által írt rövid leckék, **mindegyik után egy kvíz.**",
+   "it": "## **3. Leggi UNA lezione al giorno, anche in vacanza.**\n\nDiceva che una testa che smette di imparare si annoia in fretta. Io ci riesco solo da quando ho l’app Sophia: dieci minuti al giorno, brevi lezioni scritte da professori, **un quiz dopo ognuna.**",
+   "pt-BR": "## **3. Leia UMA aula por dia, até nas férias.**\n\nEla dizia que cabeça que para de aprender fica entediada rápido. Eu só consigo desde que tenho o app Sophia: dez minutos por dia, aulas curtas escritas por professores, **um quiz depois de cada uma.**",
+   "el": "## **3. Διάβαζε ΕΝΑ μάθημα την ημέρα, ακόμα και στις διακοπές.**\n\nΈλεγε ότι ένα μυαλό που σταματά να μαθαίνει βαριέται γρήγορα. Εγώ τα καταφέρνω μόνο από τότε που έχω την εφαρμογή Sophia: δέκα λεπτά την ημέρα, σύντομα μαθήματα γραμμένα από καθηγητές, **ένα κουίζ μετά από το καθένα.**"
+  },
+  {
+   "image": "images/source/7719072026081660199/4.jpg",
+   "efface": [
+    [
+     88,
+     114,
+     957,
+     780
+    ]
+   ],
+   "bloc": {
+    "x": 106,
+    "y": 132,
+    "bas": 876,
+    "largeur": 934,
+    "taille": 49.7,
+    "pas": 1.21,
+    "para": 55,
+    "ancre": "haut"
+   },
+   "fr": "**4. Ne dis jamais à ta famille\ncombien tu gagnes.**\nNi à tes oncles, ni à tes cousins. Le jour où\nils savent, ils comptent sur toi.\n\n**5. Garde toujours 500 € que\npersonne ne connaît.**\nMême pas ton mari. C’est l’argent pour\npartir, si un jour il le faut.\n\n**6. Un garçon qui te fait pleurer deux\nfois, c’est fini.**\nPas trois. Deux.",
+   "en": "**4. Never tell your family how much you earn.**\nNot your uncles, not your cousins. The day they know, they count on you.\n\n**5. Always keep $500 nobody knows about.**\nNot even your husband. It’s the money for leaving, if one day you have to.\n\n**6. A boy who makes you cry twice, it’s over.**\nNot three times. Two.",
+   "sr": "**4. Nikad ne govori porodici koliko zarađuješ.**\nNi ujacima, ni rođacima. Onog dana kad saznaju, računaju na tebe.\n\n**5. Uvek drži 60 000 dinara za koje niko ne zna.**\nČak ni muž. To je novac za odlazak, ako jednog dana zatreba.\n\n**6. Momak zbog kog si plakala dvaput, gotovo je.**\nNe triput. Dvaput.",
+   "hu": "**4. Soha ne mondd el a családodnak, mennyit keresel.**\nSe a nagybátyáidnak, se az unokatestvéreidnek. Amikor megtudják, számítanak rád.\n\n**5. Mindig legyen 200 000 forintod, amiről senki sem tud.**\nMég a férjed sem. Ez a pénz a távozásra, ha egyszer muszáj.\n\n**6. Egy fiú, aki kétszer megríkat: vége.**\nNem háromszor. Kétszer.",
+   "it": "**4. Non dire mai alla tua famiglia quanto guadagni.**\nNé agli zii, né ai cugini. Il giorno in cui lo sanno, contano su di te.\n\n**5. Tieni sempre 500 € di cui nessuno sa nulla.**\nNemmeno tuo marito. Sono i soldi per andartene, se un giorno serve.\n\n**6. Un ragazzo che ti fa piangere due volte, è finita.**\nNon tre. Due.",
+   "pt-BR": "**4. Nunca diga para a sua família quanto você ganha.**\nNem para os tios, nem para os primos. No dia em que souberem, vão contar com você.\n\n**5. Tenha sempre R$ 2.000 que ninguém conhece.**\nNem o seu marido. É o dinheiro para ir embora, se um dia for preciso.\n\n**6. Um garoto que te faz chorar duas vezes, acabou.**\nNão três. Duas.",
+   "el": "**4. Μην πεις ποτέ στην οικογένειά σου πόσα βγάζεις.**\nΟύτε στους θείους, ούτε στα ξαδέρφια. Τη μέρα που θα το μάθουν, θα υπολογίζουν σε σένα.\n\n**5. Κράτα πάντα 500 € που δεν τα ξέρει κανείς.**\nΟύτε ο άντρας σου. Είναι τα λεφτά για να φύγεις, αν χρειαστεί μια μέρα.\n\n**6. Ένα αγόρι που σε κάνει να κλάψεις δύο φορές, τέλος.**\nΌχι τρεις. Δύο."
+  },
+  {
+   "image": "images/source/7719072026081660199/5.jpg",
+   "efface": [
+    [
+     60,
+     114,
+     985,
+     615
+    ]
+   ],
+   "bloc": {
+    "x": 78,
+    "y": 132,
+    "bas": 711,
+    "largeur": 962,
+    "taille": 49.7,
+    "pas": 1.21,
+    "para": 55,
+    "ancre": "haut"
+   },
+   "fr": "**7. Appelle ta grand-mère tous\nles dimanches.**\nJe trouvais ça pénible. Je l’ai compris à 30\nans, l’année où elle est partie. J’aurais tout\ndonné pour un dernier appel.\n\n**8. Ne sors jamais sans 20 € et un\ntéléphone chargé.**\nDe quoi rentrer seule en taxi, sans\ndépendre de personne.",
+   "en": "**7. Call your grandma every Sunday.**\nI found it annoying. I understood at 30, the year she passed away. I would have given anything for one last call.\n\n**8. Never go out without $20 and a charged phone.**\nEnough to get home alone by taxi, without depending on anyone.",
+   "sr": "**7. Zovi baku svake nedelje.**\nBilo mi je to naporno. Shvatila sam sa 30, godine kad je otišla. Dala bih sve za još jedan poziv.\n\n**8. Nikad ne izlazi bez 2 000 dinara i napunjenog telefona.**\nDovoljno da se sama vratiš taksijem, a da ne zavisiš ni od koga.",
+   "hu": "**7. Hívd fel a nagymamádat minden vasárnap.**\nTehernek éreztem. 30 évesen értettem meg, abban az évben, amikor elment. Mindent odaadtam volna egy utolsó hívásért.\n\n**8. Soha ne indulj el 8 000 forint és feltöltött telefon nélkül.**\nAnnyi, hogy egyedül hazajuss taxival, senkitől sem függve.",
+   "it": "**7. Chiama tua nonna ogni domenica.**\nLo trovavo pesante. L’ho capito a 30 anni, l’anno in cui se n’è andata. Avrei dato tutto per un’ultima telefonata.\n\n**8. Non uscire mai senza 20 € e il telefono carico.**\nAbbastanza per tornare da sola in taxi, senza dipendere da nessuno.",
+   "pt-BR": "**7. Ligue para a sua avó todo domingo.**\nEu achava chato. Entendi aos 30, no ano em que ela partiu. Eu daria tudo por uma última ligação.\n\n**8. Nunca saia sem R$ 100 e o celular carregado.**\nO suficiente para voltar sozinha de táxi, sem depender de ninguém.",
+   "el": "**7. Πάρε τη γιαγιά σου τηλέφωνο κάθε Κυριακή.**\nΤο έβρισκα κουραστικό. Το κατάλαβα στα 30, τη χρονιά που έφυγε. Θα έδινα τα πάντα για ένα τελευταίο τηλεφώνημα.\n\n**8. Μη βγαίνεις ποτέ χωρίς 20 € και φορτισμένο κινητό.**\nΑρκετά για να γυρίσεις μόνη με ταξί, χωρίς να εξαρτάσαι από κανέναν."
+  },
+  {
+   "image": "images/source/7719072026081660199/6.jpg",
+   "efface": [
+    [
+     74,
+     113,
+     971,
+     546
+    ]
+   ],
+   "bloc": {
+    "x": 92,
+    "y": 131,
+    "bas": 641,
+    "largeur": 948,
+    "taille": 49.7,
+    "pas": 1.21,
+    "para": 55,
+    "ancre": "haut"
+   },
+   "fr": "**9. Marche 30 minutes par jour, même\nquand il pleut.**\nElle disait que la moitié des soucis se\nrèglent en marchant.\n\n**10. Apprends à conduire et à changer une\nroue avant 18 ans.**\nPour ne jamais attendre qu’un garçon\nvienne te chercher.",
+   "en": "**9. Walk 30 minutes a day, even when it rains.**\nShe used to say half of your worries get sorted out while walking.\n\n**10. Learn to drive and change a tire before 18.**\nSo you never wait for a boy to come pick you up.",
+   "sr": "**9. Šetaj 30 minuta dnevno, čak i kad pada kiša.**\nGovorila je da se pola briga reši u hodu.\n\n**10. Nauči da voziš i da promeniš gumu pre 18.**\nDa nikad ne čekaš da neki momak dođe po tebe.",
+   "hu": "**9. Sétálj napi 30 percet, akkor is, ha esik.**\nAzt mondta, a gondok fele séta közben megoldódik.\n\n**10. Tanulj meg vezetni és kereket cserélni 18 előtt.**\nHogy soha ne várd, hogy egy fiú érted jöjjön.",
+   "it": "**9. Cammina 30 minuti al giorno, anche quando piove.**\nDiceva che metà dei problemi si risolve camminando.\n\n**10. Impara a guidare e a cambiare una gomma prima dei 18 anni.**\nPer non aspettare mai che un ragazzo venga a prenderti.",
+   "pt-BR": "**9. Caminhe 30 minutos por dia, mesmo quando chove.**\nEla dizia que metade dos problemas se resolve caminhando.\n\n**10. Aprenda a dirigir e a trocar um pneu antes dos 18.**\nPara nunca esperar um garoto vir te buscar.",
+   "el": "**9. Περπάτα 30 λεπτά την ημέρα, ακόμα κι όταν βρέχει.**\nΈλεγε ότι οι μισές έγνοιες λύνονται περπατώντας.\n\n**10. Μάθε να οδηγείς και να αλλάζεις λάστιχο πριν τα 18.**\nΓια να μην περιμένεις ποτέ ένα αγόρι να έρθει να σε πάρει."
+  },
+  {
+   "image": "images/source/7719072026081660199/7.jpg",
+   "efface": [
+    [
+     38,
+     41,
+     1000,
+     310
+    ]
+   ],
+   "bloc": {
+    "x": 56,
+    "y": 59,
+    "bas": 333,
+    "largeur": 960,
+    "taille": 49.7,
+    "pas": 1.22,
+    "para": 45,
+    "ancre": "haut"
+   },
+   "fr": "Elle avait raison sur presque tout. J’ai juste\nmis 14 ans à l’admettre.\n\n!! Enregistre-le, et dis-moi laquelle tu\ntrouves injuste.",
+   "en": "She was right about almost everything. It just took me 14 years to admit it.\n\n!! Save this, and tell me which one you find unfair.",
+   "sr": "Bila je u pravu skoro za sve. Meni je samo trebalo 14 godina da to priznam.\n\n!! Sačuvaj, i reci mi koje ti je nepravedno.",
+   "hu": "Szinte mindenben igaza volt. Nekem csak 14 év kellett, hogy beismerjem.\n\n!! Mentsd el, és mondd meg, melyiket tartod igazságtalannak.",
+   "it": "Aveva ragione quasi su tutto. Io ci ho messo solo 14 anni ad ammetterlo.\n\n!! Salvalo, e dimmi quale trovi ingiusta.",
+   "pt-BR": "Ela tinha razão em quase tudo. Eu só levei 14 anos para admitir.\n\n!! Salve, e me diz qual você acha injusta.",
+   "el": "Είχε δίκιο σχεδόν σε όλα. Εμένα απλώς μου πήρε 14 χρόνια να το παραδεχτώ.\n\n!! Αποθήκευσέ το και πες μου ποιον βρίσκεις άδικο."
+  }
+ ]
+}

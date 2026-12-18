@@ -1,0 +1,808 @@
+{
+  "id": "mv-003",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@myvocab/photo/7709034872899194143",
+    "vues": 296800,
+    "publie_le": "2026-11-17",
+    "accroche": "3 simple ways to express yourself better"
+  },
+  "titre": {
+    "en": "3 simple ways to express yourself better",
+    "tr": "Kendini daha iyi ifade etmenin 3 basit yolu",
+    "hu": "3 egyszerű módszer, hogy jobban fejezd ki magad",
+    "pt-BR": "3 jeitos simples de se expressar melhor",
+    "sr": "3 jednostavna načina da se bolje izraziš",
+    "it": "3 modi semplici per esprimerti meglio",
+    "pl": "3 proste sposoby, by lepiej się wyrażać"
+  },
+  "legendes": {
+    "en": "3 simple ways to express yourself better #vocabulary #writing #englishvocabulary #booktok #vocab",
+    "tr": "Kendini daha iyi ifade etmenin 3 basit yolu #vocabulary #writing #englishvocabulary #booktok #vocab",
+    "hu": "3 egyszerű módszer, hogy jobban fejezd ki magad #vocabulary #writing #englishvocabulary #booktok #vocab",
+    "pt-BR": "3 jeitos simples de se expressar melhor #vocabulary #writing #englishvocabulary #booktok #vocab",
+    "sr": "3 jednostavna načina da se bolje izraziš #vocabulary #writing #englishvocabulary #booktok #vocab",
+    "it": "3 modi semplici per esprimerti meglio #vocabulary #writing #englishvocabulary #booktok #vocab",
+    "pl": "3 proste sposoby, by lepiej się wyrażać #vocabulary #writing #englishvocabulary #booktok #vocab"
+  },
+  "musique": {
+    "titre": "Open",
+    "url": "https://www.tiktok.com/music/open-7657677538592294928"
+  },
+  "notes": "Remake de son 296 k (« Words that make you sound INTELLIGENT », format « Instead of saying… », carte verte), même gabarit que mv-002 (atelier/cli-dire.ts). En anglais, ses slides 1 à 4 telles quelles ; ailleurs, un mot soutenu DE la langue par carte. Sa slide 5 (pub MyVocab) devient LA slide Bovary : son texte exact, une capture de Bovary (03_word-detail) dans son téléphone, sa carte App Store refaite.",
+  "images": {
+    "images/source/7709034872899194143/1.jpg": {
+      "source": "@myvocab",
+      "url": "https://www.tiktok.com/@myvocab/photo/7709034872899194143",
+      "slide": 1
+    },
+    "images/source/7709034872899194143/2.jpg": {
+      "source": "@myvocab",
+      "url": "https://www.tiktok.com/@myvocab/photo/7709034872899194143",
+      "slide": 2
+    },
+    "images/source/7709034872899194143/3.jpg": {
+      "source": "@myvocab",
+      "url": "https://www.tiktok.com/@myvocab/photo/7709034872899194143",
+      "slide": 3
+    },
+    "images/source/7709034872899194143/4.jpg": {
+      "source": "@myvocab",
+      "url": "https://www.tiktok.com/@myvocab/photo/7709034872899194143",
+      "slide": 4
+    },
+    "images/source/7709034872899194143/5.jpg": {
+      "source": "@myvocab",
+      "url": "https://www.tiktok.com/@myvocab/photo/7709034872899194143",
+      "slide": 5
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7709034872899194143/1.jpg",
+      "garder": [
+        "en"
+      ],
+      "blocs": [
+        {
+          "id": "lignes",
+          "police": "couverture",
+          "taille": 77,
+          "pas": 116,
+          "couleur": "#050505",
+          "cx": 540,
+          "largeur": 900,
+          "base": 660,
+          "ancre": "bas",
+          "min": 300,
+          "max": 700
+        },
+        {
+          "id": "mot",
+          "police": "couvertureMot",
+          "taille": 99,
+          "pas": 110,
+          "couleur": "#07a13e",
+          "cx": 541,
+          "largeur": 960,
+          "base": 854,
+          "min": 720,
+          "max": 900
+        }
+      ],
+      "recopier": [
+        {
+          "zone": [
+            0,
+            470,
+            1080,
+            410
+          ],
+          "dy": -428
+        }
+      ],
+      "en": {
+        "lignes": "Words that make\nyou sound",
+        "mot": "INTELLIGENT"
+      },
+      "tr": {
+        "lignes": "Seni daha\nzeki gösteren",
+        "mot": "KELİMELER"
+      },
+      "hu": {
+        "lignes": "Szavak, amelyektől\núgy hangzol, mint egy",
+        "mot": "ZSENI"
+      },
+      "pt-BR": {
+        "lignes": "Palavras que fazem\nvocê parecer",
+        "mot": "INTELIGENTE"
+      },
+      "sr": {
+        "lignes": "Reči zbog kojih\nzvučiš",
+        "mot": "PAMETNO"
+      },
+      "it": {
+        "lignes": "Parole che ti fanno\nsembrare",
+        "mot": "INTELLIGENTE"
+      },
+      "pl": {
+        "lignes": "Słowa, dzięki którym\nbrzmisz",
+        "mot": "INTELIGENTNIE"
+      }
+    },
+    {
+      "image": "images/source/7709034872899194143/2.jpg",
+      "garder": [
+        "en"
+      ],
+      "effacer": [
+        [
+          40,
+          170,
+          1000,
+          1000
+        ]
+      ],
+      "cartes": [
+        {
+          "x": 86,
+          "l": 908,
+          "rayon": 22,
+          "couleur": "#fffefa",
+          "haut": 396,
+          "bas": {
+            "bloc": "banale",
+            "ecart": 79
+          }
+        },
+        {
+          "x": 87,
+          "l": 906,
+          "rayon": 22,
+          "couleur": "#93cb95",
+          "haut": {
+            "bloc": "banale",
+            "ecart": 125
+          },
+          "bas": {
+            "bloc": "prononciation",
+            "ecart": 36
+          }
+        }
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "police": "fraunces",
+          "taille": 80.5,
+          "pas": 92,
+          "couleur": "#060504",
+          "x": 87,
+          "largeur": 900,
+          "base": 275,
+          "min": 160,
+          "max": 345
+        },
+        {
+          "id": "banale",
+          "police": "banale",
+          "taille": 49.6,
+          "pas": 60,
+          "espacement": -0.02,
+          "couleur": "#232723",
+          "x": 125,
+          "largeur": 830,
+          "base": 515,
+          "min": 420,
+          "max": 640
+        },
+        {
+          "id": "essai",
+          "police": "essai",
+          "taille": 20,
+          "pas": 24,
+          "espacement": 0.06,
+          "couleur": "#114b2d",
+          "x": 127,
+          "largeur": 830,
+          "suit": "banale",
+          "ecart": 190,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "soutenue",
+          "police": "soutenue",
+          "taille": 56.6,
+          "pas": 82,
+          "espacement": -0.02,
+          "couleur": "#030403",
+          "x": 126,
+          "largeur": 810,
+          "suit": "essai",
+          "ecart": 108,
+          "remonte": 18,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "prononciation",
+          "police": "prononciation",
+          "taille": 27.2,
+          "pas": 34,
+          "espacement": 0.03,
+          "couleur": "#193a1a",
+          "x": 127,
+          "largeur": 830,
+          "suit": "soutenue",
+          "ecart": 73,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "definition",
+          "police": "banale",
+          "taille": 34.5,
+          "pas": 40,
+          "espacement": -0.02,
+          "couleur": "#282823",
+          "x": 90,
+          "largeur": 880,
+          "suit": "prononciation",
+          "ecart": 150,
+          "base": 0,
+          "min": 900,
+          "max": 1290
+        }
+      ],
+      "en": {
+        "titre": "Instead of saying...",
+        "banale": "“You keep avoiding the question.”",
+        "essai": "TRY THIS",
+        "soutenue": "“You’re being evasive.”",
+        "prononciation": "ih-VAY-siv",
+        "definition": "Avoiding clear or direct answers."
+      },
+      "tr": {
+        "titre": "Bunu söylemek yerine...",
+        "banale": "“Sorudan kaçıp duruyorsun.”",
+        "essai": "ŞUNU DENE",
+        "soutenue": "“Çok kaçamak davranıyorsun.”",
+        "prononciation": "ka-ça-MAK",
+        "definition": "Açık ve doğrudan cevap vermekten kaçınan."
+      },
+      "hu": {
+        "titre": "Ne azt mondd...",
+        "banale": "„Folyton kerülöd a kérdést.”",
+        "essai": "MONDD INKÁBB",
+        "soutenue": "„Kitérő vagy.”",
+        "prononciation": "KI-té-rő",
+        "definition": "Kerüli a világos, egyenes válaszokat."
+      },
+      "pt-BR": {
+        "titre": "Em vez de dizer...",
+        "banale": "“Você fica fugindo da pergunta.”",
+        "essai": "TENTE ISTO",
+        "soutenue": "“Você está sendo evasivo.”",
+        "prononciation": "e-va-SI-vo",
+        "definition": "Que evita respostas claras ou diretas."
+      },
+      "sr": {
+        "titre": "Umesto da kažeš...",
+        "banale": "„Stalno izbegavaš pitanje.“",
+        "essai": "PROBAJ OVO",
+        "soutenue": "„Odgovaraš uvijeno.“",
+        "prononciation": "U-vi-je-no",
+        "definition": "Izbegava jasne i direktne odgovore."
+      },
+      "it": {
+        "titre": "Invece di dire...",
+        "banale": "«Continui a evitare la domanda.»",
+        "essai": "PROVA QUESTO",
+        "soutenue": "«Sei evasivo.»",
+        "prononciation": "e-va-SI-vo",
+        "definition": "Che evita risposte chiare o dirette."
+      },
+      "pl": {
+        "titre": "Zamiast mówić...",
+        "banale": "„Ciągle unikasz pytania.”",
+        "essai": "SPRÓBUJ TEGO",
+        "soutenue": "„Jesteś wymijający.”",
+        "prononciation": "wy-mi-ja-JĄ-cy",
+        "definition": "Unikający jasnych, bezpośrednich odpowiedzi."
+      }
+    },
+    {
+      "image": "images/source/7709034872899194143/3.jpg",
+      "garder": [
+        "en"
+      ],
+      "effacer": [
+        [
+          40,
+          170,
+          1000,
+          1000
+        ]
+      ],
+      "cartes": [
+        {
+          "x": 86,
+          "l": 908,
+          "rayon": 22,
+          "couleur": "#fffefa",
+          "haut": 396,
+          "bas": {
+            "bloc": "banale",
+            "ecart": 79
+          }
+        },
+        {
+          "x": 87,
+          "l": 906,
+          "rayon": 22,
+          "couleur": "#93cb95",
+          "haut": {
+            "bloc": "banale",
+            "ecart": 125
+          },
+          "bas": {
+            "bloc": "prononciation",
+            "ecart": 36
+          }
+        }
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "police": "fraunces",
+          "taille": 80.5,
+          "pas": 92,
+          "couleur": "#060504",
+          "x": 87,
+          "largeur": 900,
+          "base": 275,
+          "min": 160,
+          "max": 345
+        },
+        {
+          "id": "banale",
+          "police": "banale",
+          "taille": 49.6,
+          "pas": 60,
+          "espacement": -0.02,
+          "couleur": "#232723",
+          "x": 125,
+          "largeur": 830,
+          "base": 515,
+          "min": 420,
+          "max": 640
+        },
+        {
+          "id": "essai",
+          "police": "essai",
+          "taille": 20,
+          "pas": 24,
+          "espacement": 0.06,
+          "couleur": "#114b2d",
+          "x": 127,
+          "largeur": 830,
+          "suit": "banale",
+          "ecart": 190,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "soutenue",
+          "police": "soutenue",
+          "taille": 56.6,
+          "pas": 82,
+          "espacement": -0.02,
+          "couleur": "#030403",
+          "x": 126,
+          "largeur": 810,
+          "suit": "essai",
+          "ecart": 108,
+          "remonte": 18,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "prononciation",
+          "police": "prononciation",
+          "taille": 27.2,
+          "pas": 34,
+          "espacement": 0.03,
+          "couleur": "#193a1a",
+          "x": 127,
+          "largeur": 830,
+          "suit": "soutenue",
+          "ecart": 73,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "definition",
+          "police": "banale",
+          "taille": 34.5,
+          "pas": 40,
+          "espacement": -0.02,
+          "couleur": "#282823",
+          "x": 90,
+          "largeur": 880,
+          "suit": "prononciation",
+          "ecart": 150,
+          "base": 0,
+          "min": 900,
+          "max": 1290
+        }
+      ],
+      "en": {
+        "titre": "Instead of saying...",
+        "banale": "“That sounds right, but it isn’t.”",
+        "essai": "TRY THIS",
+        "soutenue": "“That argument is specious.”",
+        "prononciation": "SPEE-shus",
+        "definition": "Sounds convincing, but isn’t true."
+      },
+      "tr": {
+        "titre": "Bunu söylemek yerine...",
+        "banale": "“Kulağa doğru geliyor ama değil.”",
+        "essai": "ŞUNU DENE",
+        "soutenue": "“Bu argüman bir safsata.”",
+        "prononciation": "saf-sa-TA",
+        "definition": "İkna edici görünen ama doğru olmayan akıl yürütme."
+      },
+      "hu": {
+        "titre": "Ne azt mondd...",
+        "banale": "„Jól hangzik, de nem igaz.”",
+        "essai": "MONDD INKÁBB",
+        "soutenue": "„Ez az érv csalóka.”",
+        "prononciation": "CSA-ló-ka",
+        "definition": "Meggyőzőnek tűnik, de nem igaz."
+      },
+      "pt-BR": {
+        "titre": "Em vez de dizer...",
+        "banale": "“Parece certo, mas não é.”",
+        "essai": "TENTE ISTO",
+        "soutenue": "“Esse argumento é especioso.”",
+        "prononciation": "es-pe-ci-O-so",
+        "definition": "Parece convincente, mas não é verdadeiro."
+      },
+      "sr": {
+        "titre": "Umesto da kažeš...",
+        "banale": "„Zvuči tačno, ali nije.“",
+        "essai": "PROBAJ OVO",
+        "soutenue": "„Taj argument je varljiv.“",
+        "prononciation": "VAR-ljiv",
+        "definition": "Deluje uverljivo, ali nije istinit."
+      },
+      "it": {
+        "titre": "Invece di dire...",
+        "banale": "«Sembra giusto, ma non lo è.»",
+        "essai": "PROVA QUESTO",
+        "soutenue": "«Questo argomento è specioso.»",
+        "prononciation": "spe-CIO-so",
+        "definition": "Sembra convincente, ma non è vero."
+      },
+      "pl": {
+        "titre": "Zamiast mówić...",
+        "banale": "„Brzmi dobrze, ale to nieprawda.”",
+        "essai": "SPRÓBUJ TEGO",
+        "soutenue": "„Ten argument jest pozorny.”",
+        "prononciation": "po-ZOR-ny",
+        "definition": "Wydaje się przekonujący, ale nie jest prawdziwy."
+      }
+    },
+    {
+      "image": "images/source/7709034872899194143/4.jpg",
+      "garder": [
+        "en"
+      ],
+      "effacer": [
+        [
+          40,
+          170,
+          1000,
+          1000
+        ]
+      ],
+      "cartes": [
+        {
+          "x": 86,
+          "l": 908,
+          "rayon": 22,
+          "couleur": "#fffefa",
+          "haut": 396,
+          "bas": {
+            "bloc": "banale",
+            "ecart": 79
+          }
+        },
+        {
+          "x": 87,
+          "l": 906,
+          "rayon": 22,
+          "couleur": "#93cb95",
+          "haut": {
+            "bloc": "banale",
+            "ecart": 125
+          },
+          "bas": {
+            "bloc": "prononciation",
+            "ecart": 36
+          }
+        }
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "police": "fraunces",
+          "taille": 80.5,
+          "pas": 92,
+          "couleur": "#060504",
+          "x": 87,
+          "largeur": 900,
+          "base": 275,
+          "min": 160,
+          "max": 345
+        },
+        {
+          "id": "banale",
+          "police": "banale",
+          "taille": 49.6,
+          "pas": 60,
+          "espacement": -0.02,
+          "couleur": "#232723",
+          "x": 125,
+          "largeur": 830,
+          "base": 515,
+          "min": 420,
+          "max": 640
+        },
+        {
+          "id": "essai",
+          "police": "essai",
+          "taille": 20,
+          "pas": 24,
+          "espacement": 0.06,
+          "couleur": "#114b2d",
+          "x": 127,
+          "largeur": 830,
+          "suit": "banale",
+          "ecart": 190,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "soutenue",
+          "police": "soutenue",
+          "taille": 56.6,
+          "pas": 82,
+          "espacement": -0.02,
+          "couleur": "#030403",
+          "x": 126,
+          "largeur": 810,
+          "suit": "essai",
+          "ecart": 108,
+          "remonte": 18,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "prononciation",
+          "police": "prononciation",
+          "taille": 27.2,
+          "pas": 34,
+          "espacement": 0.03,
+          "couleur": "#193a1a",
+          "x": 127,
+          "largeur": 830,
+          "suit": "soutenue",
+          "ecart": 73,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "definition",
+          "police": "banale",
+          "taille": 34.5,
+          "pas": 40,
+          "espacement": -0.02,
+          "couleur": "#282823",
+          "x": 90,
+          "largeur": 880,
+          "suit": "prononciation",
+          "ecart": 150,
+          "base": 0,
+          "min": 900,
+          "max": 1290
+        }
+      ],
+      "en": {
+        "titre": "Instead of saying...",
+        "banale": "“That answer is too simplistic.”",
+        "essai": "TRY THIS",
+        "soutenue": "“That’s a glib response.”",
+        "prononciation": "GLIB",
+        "definition": "Sounds clever, but lacks thought."
+      },
+      "tr": {
+        "titre": "Bunu söylemek yerine...",
+        "banale": "“Bu cevap fazla basit.”",
+        "essai": "ŞUNU DENE",
+        "soutenue": "“Bu, yüzeysel bir cevap.”",
+        "prononciation": "yü-zey-SEL",
+        "definition": "Zekice görünür ama derinlikten yoksundur."
+      },
+      "hu": {
+        "titre": "Ne azt mondd...",
+        "banale": "„Ez a válasz túl egyszerű.”",
+        "essai": "MONDD INKÁBB",
+        "soutenue": "„Ez felszínes válasz.”",
+        "prononciation": "FEL-szí-nes",
+        "definition": "Okosan hangzik, de nincs mögötte gondolat."
+      },
+      "pt-BR": {
+        "titre": "Em vez de dizer...",
+        "banale": "“Essa resposta é simplista demais.”",
+        "essai": "TENTE ISTO",
+        "soutenue": "“Essa é uma resposta leviana.”",
+        "prononciation": "le-vi-A-na",
+        "definition": "Soa esperta, mas falta reflexão."
+      },
+      "sr": {
+        "titre": "Umesto da kažeš...",
+        "banale": "„Taj odgovor je previše jednostavan.“",
+        "essai": "PROBAJ OVO",
+        "soutenue": "„To je površan odgovor.“",
+        "prononciation": "PO-vr-šan",
+        "definition": "Zvuči pametno, ali mu nedostaje promišljenosti."
+      },
+      "it": {
+        "titre": "Invece di dire...",
+        "banale": "«Questa risposta è troppo semplicistica.»",
+        "essai": "PROVA QUESTO",
+        "soutenue": "«È una risposta superficiale.»",
+        "prononciation": "su-per-fi-CIA-le",
+        "definition": "Sembra brillante, ma manca di riflessione."
+      },
+      "pl": {
+        "titre": "Zamiast mówić...",
+        "banale": "„Ta odpowiedź jest zbyt uproszczona.”",
+        "essai": "SPRÓBUJ TEGO",
+        "soutenue": "„To płytka odpowiedź.”",
+        "prononciation": "PŁYT-ka",
+        "definition": "Brzmi błyskotliwie, ale brak w niej przemyślenia."
+      }
+    },
+    {
+      "image": "images/source/7709034872899194143/5.jpg",
+      "app": true,
+      "blocs": [
+        {
+          "id": "pub",
+          "police": "fraunces",
+          "taille": 55.3,
+          "pas": 65,
+          "couleur": "#312921",
+          "cx": 540,
+          "largeur": 940,
+          "base": 184,
+          "min": 100,
+          "max": 342,
+          "zone": [
+            70,
+            125,
+            940,
+            150
+          ]
+        }
+      ],
+      "effacer": [
+        [
+          73,
+          350,
+          416,
+          889
+        ],
+        [
+          551,
+          532,
+          128,
+          130
+        ],
+        [
+          685,
+          540,
+          236,
+          76
+        ]
+      ],
+      "evite": [
+        [
+          77,
+          354,
+          408,
+          881
+        ],
+        [
+          540,
+          526,
+          385,
+          148
+        ]
+      ],
+      "capture": {
+        "ecran": "03_word-detail.jpg",
+        "cadre": [
+          77,
+          354,
+          408,
+          881
+        ],
+        "recadrage": [
+          69,
+          382,
+          506,
+          1016
+        ],
+        "rayon": 59,
+        "fond": "#FFF8F5"
+      },
+      "magasin": {
+        "icone": [
+          557,
+          538,
+          117,
+          117
+        ],
+        "x": 691,
+        "baseNom": 560.5,
+        "pasNom": 26,
+        "tailleNom": 20.5,
+        "largeurNom": 185,
+        "couleurNom": "#040404",
+        "lignesNom": [
+          2,
+          1
+        ],
+        "baseSous": 582.5,
+        "tailleSous": 14.2,
+        "couleurSous": "#767676",
+        "largeur": 226,
+        "basMax": 622
+      },
+      "en": {
+        "pub": "Search “Bovary: Learn New Words”\non the App Store for more!"
+      },
+      "tr": {
+        "pub": "Daha fazlası için App Store’da\n“Bovary: Learn New Words” diye arat!"
+      },
+      "hu": {
+        "pub": "Keresd a „Bovary: Learn New Words”\nappot az App Store-ban még többért!"
+      },
+      "pt-BR": {
+        "pub": "Pesquise “Bovary: Learn New Words”\nna App Store para ver mais!"
+      },
+      "sr": {
+        "pub": "Potraži „Bovary: Learn New Words“\nna App Store-u za još više!"
+      },
+      "it": {
+        "pub": "Cerca «Bovary: Learn New Words»\nsull’App Store per scoprirne di più!"
+      },
+      "pl": {
+        "pub": "Wyszukaj „Bovary: Learn New Words”\nw App Store, by poznać więcej!"
+      }
+    }
+  ]
+}

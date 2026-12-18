@@ -64,8 +64,12 @@ export type Bloc = {
   max: number;
   /** Ses lignes soulignées (le titre de sa slide bleue) : `[écart sous la ligne de base, épaisseur]`. */
   souligne?: [number, number];
-  /** La zone de SON texte, effacée (repeinte de son fond) avant d'écrire le nôtre. */
-  zone: Box;
+  /** La zone de SON texte, effacée (repeinte de son fond) avant d'écrire le nôtre ; absente quand la slide la repeint avec `peindre` (son texte sur deux fonds). */
+  zone?: Box;
+  /** Sa police : « serif » (défaut, son Serif TikTok en Source Serif 4 Black) ou « inter » (ses captures iOS : Inter Regular). */
+  police?: "serif" | "inter";
+  /** « centre » (défaut, centré sur `cx`) ou « gauche » (ses listes iOS : chaque ligne commence à `cx`). */
+  aligne?: "centre" | "gauche";
 };
 export type Slide = {
   /** Sa slide (images/source/<son post>/<n>.jpg) : gardée entière, seuls ses textes changent ; « blanc » : la slide Calyra, sur son blanc uni. */
@@ -73,6 +77,12 @@ export type Slide = {
   blocs: Bloc[];
   /** D'autres zones à elle, effacées de la même façon (son pseudo « ♡ ririlvrx ♡ », toujours). */
   effacer?: Box[];
+  /** Des aplats de SES couleurs posés après l'effacement, là où son texte chevauche deux fonds (le bas gris d'une de ses photos et son blanc) : [x, y, l, h, "#rrggbb"]. */
+  peindre?: [number, number, number, number, string][];
+  /** Un dessin à elle (la flèche rose de sa checklist) recollé au bout de la première ligne d'un bloc, sa traduction pouvant être plus longue : `src` [x, y, l, h] pris sur SA slide intacte (puis effacé), `apres` l'id du bloc, `ecart` px. */
+  coller?: { src: Box; apres: string; ecart: number };
+  /** Sa capture de checklist iOS (noire, posée au centre) : elle ne porte pas son pseudo. */
+  sans_pseudo?: boolean;
   /** La slide Calyra : de vraies photos de la banque de l'OS (cadre [x, y, l, h], recadrage, coins arrondis). */
   photos?: Photo[];
   /** La slide Calyra : la carte (x, y de son coin, largeur), la colonne entourée, ses libellés par langue. */
@@ -164,7 +174,7 @@ function lireMarques(t: string): Car[] {
   return out;
 }
 
-const fonte = (_b: Bloc, taille: number) => `${taille}px "${POLICE.texte}"`;
+const fonte = (b: Bloc, taille: number) => `${taille}px "${b.police === "inter" ? POLICE.ios : POLICE.texte}"`;
 function mesure(ctx: SKRSContext2D, s: string, b: Bloc, taille: number): number {
   ctx.font = fonte(b, taille);
   return ctx.measureText(s).width;
@@ -207,7 +217,7 @@ function ecrire(ctx: SKRSContext2D, ligne: Ligne, b: Bloc, base: number, taille:
   if (!ligne.length) return;
   const s = chaine(ligne);
   const largeur = mesure(ctx, s, b, taille);
-  const x0 = b.cx - largeur / 2;
+  const x0 = b.aligne === "gauche" ? b.cx : b.cx - largeur / 2;
   ctx.save();
   ctx.font = fonte(b, taille);
   ctx.textBaseline = "alphabetic";
@@ -350,12 +360,17 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, qualite 
   ctx.fillRect(0, 0, L, H);
   if (sienne) ctx.drawImage(sienne, 0, 0);
   // D'abord tout effacer (sur SA slide intacte), puis poser et écrire.
-  const zones = [...(s.effacer ?? []), ...s.blocs.map((b) => b.zone)];
+  const colle = s.coller ? ctx.getImageData(...s.coller.src) : null;
+  const zones = [...(s.effacer ?? []), ...s.blocs.flatMap((b) => (b.zone ? [b.zone] : []))];
   const couleurs = zones.map((z) => fondAutour(ctx, z));
   zones.forEach((z, i) => {
     ctx.fillStyle = couleurs[i];
     ctx.fillRect(z[0], z[1], z[2], z[3]);
   });
+  for (const [x, y, l, h, c] of s.peindre ?? []) {
+    ctx.fillStyle = c;
+    ctx.fillRect(x, y, l, h);
+  }
   for (const p of s.photos ?? []) {
     const img = await loadImage(readFileSync(join(RACINE, p.src)));
     const [sx, sy, sl, sh] = p.recadrage ?? [0, 0, img.width, img.height];
@@ -370,6 +385,11 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, qualite 
   for (const b of s.blocs) {
     const p = placer(ctx, s, b, langue, post.id);
     p.lignes.forEach((l, i) => ecrire(ctx, l, b, p.base0 + i * p.pas, p.taille));
+    if (colle && s.coller?.apres === b.id) {
+      const l0 = mesure(ctx, chaine(p.lignes[0]), b, p.taille);
+      const x0 = b.aligne === "gauche" ? b.cx : b.cx - l0 / 2;
+      ctx.putImageData(colle, Math.round(x0 + l0 + s.coller.ecart), s.coller.src[1]);
+    }
   }
   if (s.calyra) await carteCalyra(ctx, s.calyra, langue);
   return retirerMetadonnees(c.toBuffer("image/jpeg", qualite));

@@ -1,0 +1,660 @@
+{
+ "id": "ty-008",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@typisktadhd/photo/7480261056615468310",
+  "vues": 215500,
+  "publie_le": "2025-03-10",
+  "accroche": "5 SAKER PERSONER MED ADHD STÖR SIG PÅ"
+ },
+ "titre": {
+  "sv": "5 saker personer med ADHD stör sig på",
+  "en": "5 things people with ADHD can't stand",
+  "hu": "5 dolog, ami zavar, ha van ADHD neked is",
+  "tr": "5 şey var ki her DEHB olanı kızdırır",
+  "sr": "5 stvari koje osobe sa ADHD ne podnose",
+  "it": "5 cose che chi ha ADHD non sopporta",
+  "pt-BR": "5 coisas que quem tem TDAH não suporta"
+ },
+ "legendes": {
+  "sv": "Hatar du också dessa saker? 🤔😡 #adhd #adhdcheck #adhdproblems #adhdsvenska",
+  "en": "Do you hate these things too? 🤔😡 #adhd #adhdcheck #adhdproblems #fyp",
+  "hu": "Te is utálod ezeket? 🤔😡 #adhd #adhdcheck #fyp #magyar",
+  "tr": "Sen de bunlardan nefret ediyor musun? 🤔😡 #dehb #adhd #keşfet #fyp",
+  "sr": "Da li i ti mrziš ove stvari? 🤔😡 #adhd #adhdcheck #fyp #srbija",
+  "it": "Anche tu odi queste cose? 🤔😡 #adhd #adhdcheck #perte #fyp",
+  "pt-BR": "Você também odeia essas coisas? 🤔😡 #tdah #adhd #fyp #paravoce"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7296627417131633441"
+ },
+ "notes": "Son post du 10/03/2025 (216 k), en 1080 × 1920 : couverture (ses capitales manuscrites gardées en sv, réécrites en Fredoka penchée ailleurs ; son « ADHD » souligné en Bree gardé sauf tr « DEHB », pt-BR « TDAH »), 5 points « titre souligné + paragraphe », son « @typisktadhd » bleu effacé. Sa slide bleu clair « Om du vill veta mer… hemsida ! Finns i bion! » devient la slide Artura (comme ty-005), « Finns i bion! » effacé.",
+ "images": {
+  "images/source/7480261056615468310/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7480261056615468310",
+   "slide": 1
+  },
+  "images/source/7480261056615468310/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7480261056615468310",
+   "slide": 2
+  },
+  "images/source/7480261056615468310/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7480261056615468310",
+   "slide": 3
+  },
+  "images/source/7480261056615468310/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7480261056615468310",
+   "slide": 4
+  },
+  "images/source/7480261056615468310/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7480261056615468310",
+   "slide": 5
+  },
+  "images/source/7480261056615468310/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7480261056615468310",
+   "slide": 6
+  },
+  "images/source/7480261056615468310/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7480261056615468310",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7480261056615468310/1.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 105,
+     "pas": 156,
+     "couleur": "#6a969d",
+     "cx": 539,
+     "largeur": 860,
+     "base": 536,
+     "ancre": "bas",
+     "min": 230,
+     "max": 580,
+     "zone": [
+      110,
+      262,
+      860,
+      290
+     ],
+     "police": "main",
+     "garder": "5 SAKER\nPERSONER MED"
+    },
+    {
+     "id": "m",
+     "taille": 142,
+     "pas": 142,
+     "couleur": "#6a969e",
+     "cx": 548,
+     "largeur": 860,
+     "base": 701,
+     "ancre": "haut",
+     "min": 570,
+     "max": 760,
+     "zone": [
+      330,
+      590,
+      440,
+      145
+     ],
+     "souligne": [
+      8,
+      15
+     ],
+     "garder": "ADHD"
+    },
+    {
+     "id": "b",
+     "taille": 105,
+     "pas": 105,
+     "couleur": "#6a969d",
+     "cx": 539,
+     "largeur": 760,
+     "base": 882,
+     "ancre": "haut",
+     "min": 760,
+     "max": 920,
+     "zone": [
+      180,
+      768,
+      720,
+      130
+     ],
+     "police": "main",
+     "garder": "STÖR SIG PÅ"
+    }
+   ],
+   "sv": {
+    "t": "5 SAKER\nPERSONER MED",
+    "m": "ADHD",
+    "b": "STÖR SIG PÅ"
+   },
+   "en": {
+    "t": "5 THINGS\nPEOPLE WITH",
+    "m": "ADHD",
+    "b": "CAN'T STAND"
+   },
+   "hu": {
+    "t": "5 DOLOG, AMI\nZAVAR, HA VAN",
+    "m": "ADHD",
+    "b": "NEKED IS"
+   },
+   "tr": {
+    "t": "5 ŞEY VAR Kİ\nHER",
+    "m": "DEHB",
+    "b": "OLANI KIZDIRIR"
+   },
+   "sr": {
+    "t": "5 STVARI KOJE\nOSOBE SA",
+    "m": "ADHD",
+    "b": "NE PODNOSE"
+   },
+   "it": {
+    "t": "5 COSE CHE\nCHI HA",
+    "m": "ADHD",
+    "b": "NON SOPPORTA"
+   },
+   "pt-BR": {
+    "t": "5 COISAS QUE\nQUEM TEM",
+    "m": "TDAH",
+    "b": "NÃO SUPORTA"
+   }
+  },
+  {
+   "image": "images/source/7480261056615468310/2.jpg",
+   "effacer": [
+    [
+     100,
+     1590,
+     440,
+     92
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "h",
+     "taille": 80,
+     "pas": 112,
+     "couleur": "#fefcf7",
+     "cx": 540,
+     "largeur": 900,
+     "base": 366,
+     "ancre": "haut",
+     "min": 200,
+     "max": 473,
+     "zone": [
+      100,
+      290,
+      880,
+      105
+     ],
+     "souligne": [
+      3,
+      8
+     ]
+    },
+    {
+     "id": "p",
+     "taille": 68.5,
+     "pas": 94.3,
+     "couleur": "#fdfbf5",
+     "cx": 540,
+     "largeur": 840,
+     "base": 542,
+     "ancre": "haut",
+     "min": 468,
+     "max": 961,
+     "zone": [
+      80,
+      478,
+      920,
+      380
+     ]
+    }
+   ],
+   "sv": {
+    "h": "Långsamma personer",
+    "p": "Det är frustrerande och jobbigt när personer går långsamt, speciellt när du ska någonstans."
+   },
+   "en": {
+    "h": "Slow people",
+    "p": "It's frustrating and exhausting when people walk slowly, especially when you need to get somewhere."
+   },
+   "hu": {
+    "h": "Lassú emberek",
+    "p": "Frusztráló és fárasztó, ha valaki lassan megy, főleg, ha sietsz valahová."
+   },
+   "tr": {
+    "h": "Yavaş insanlar",
+    "p": "İnsanlar yavaş yürüyünce sinir bozucu ve yorucu oluyor, özellikle bir yere yetişmen gerekiyorsa."
+   },
+   "sr": {
+    "h": "Spori ljudi",
+    "p": "Frustrirajuće je i naporno kad ljudi hodaju sporo, naročito kad negde žuriš."
+   },
+   "it": {
+    "h": "Persone lente",
+    "p": "È frustrante e pesante quando la gente cammina piano, soprattutto quando devi andare da qualche parte."
+   },
+   "pt-BR": {
+    "h": "Pessoas lentas",
+    "p": "É frustrante e cansativo quando as pessoas andam devagar, principalmente quando você precisa chegar a algum lugar."
+   }
+  },
+  {
+   "image": "images/source/7480261056615468310/3.jpg",
+   "effacer": [
+    [
+     100,
+     1590,
+     440,
+     92
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "h",
+     "taille": 80,
+     "pas": 112,
+     "couleur": "#fefcf7",
+     "cx": 540,
+     "largeur": 900,
+     "base": 342,
+     "ancre": "haut",
+     "min": 200,
+     "max": 553,
+     "zone": [
+      100,
+      266,
+      880,
+      220
+     ],
+     "souligne": [
+      3,
+      8
+     ]
+    },
+    {
+     "id": "p",
+     "taille": 68.5,
+     "pas": 94.3,
+     "couleur": "#fdfbf5",
+     "cx": 540,
+     "largeur": 905,
+     "base": 623,
+     "ancre": "haut",
+     "min": 548,
+     "max": 997,
+     "zone": [
+      60,
+      558,
+      960,
+      380
+     ]
+    }
+   ],
+   "sv": {
+    "h": "När man måste läsa långa instruktioner",
+    "p": "Att öppna en manual eller ett mejl kan kännas långt, och att behöva läsa allt för att förstå känns väldigt jobbigt."
+   },
+   "en": {
+    "h": "Having to read long instructions",
+    "p": "Opening a manual or an email can feel endless, and having to read everything to understand it feels really exhausting."
+   },
+   "hu": {
+    "h": "Hosszú útmutatót olvasni",
+    "p": "Egy útmutatót vagy e-mailt megnyitni is végtelennek tűnhet, és mindent elolvasni, hogy megértsd, nagyon megterhelő."
+   },
+   "tr": {
+    "h": "Uzun talimatları okumak zorunda kalmak",
+    "p": "Bir kılavuzu ya da e-postayı açmak bile uzun gelebilir; anlamak için her şeyi okumak çok yorucu."
+   },
+   "sr": {
+    "h": "Kad moraš da čitaš duga uputstva",
+    "p": "Otvoriti uputstvo ili mejl može da deluje beskrajno, a čitati sve dok ne bude jasno je baš naporno."
+   },
+   "it": {
+    "h": "Dover leggere istruzioni lunghe",
+    "p": "Aprire un manuale o una mail può sembrare infinito, e dover leggere tutto per capire è davvero pesante."
+   },
+   "pt-BR": {
+    "h": "Ter que ler instruções longas",
+    "p": "Abrir um manual ou um e-mail pode parecer infinito, e ter que ler tudo pra entender é muito cansativo."
+   }
+  },
+  {
+   "image": "images/source/7480261056615468310/4.jpg",
+   "effacer": [
+    [
+     100,
+     1590,
+     440,
+     92
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "h",
+     "taille": 80,
+     "pas": 113,
+     "couleur": "#fefcf7",
+     "cx": 540,
+     "largeur": 845,
+     "base": 344,
+     "ancre": "haut",
+     "min": 200,
+     "max": 535,
+     "zone": [
+      80,
+      270,
+      920,
+      205
+     ],
+     "souligne": [
+      3,
+      8
+     ]
+    },
+    {
+     "id": "p",
+     "taille": 68.5,
+     "pas": 95.5,
+     "couleur": "#fdfbf5",
+     "cx": 540,
+     "largeur": 905,
+     "base": 605,
+     "ancre": "haut",
+     "min": 530,
+     "max": 1032,
+     "zone": [
+      60,
+      540,
+      960,
+      462
+     ]
+    }
+   ],
+   "sv": {
+    "h": "När folk ändrar planer i sista sekund",
+    "p": "Att ha ställt in sig på något och sedan få veta att det blir något helt annat kan vara sjukt frustrerande och svårt att hantera."
+   },
+   "en": {
+    "h": "When people change plans at the last second",
+    "p": "Getting ready for something and then finding out it'll be something completely different can be insanely frustrating and hard to handle."
+   },
+   "hu": {
+    "h": "Ha az utolsó pillanatban változik a terv",
+    "p": "Ha felkészültél valamire, aztán kiderül, hogy egészen más lesz, az iszonyúan frusztráló és nehéz kezelni."
+   },
+   "tr": {
+    "h": "Planlar son saniyede değişince",
+    "p": "Bir şeye hazırlanıp sonra bambaşka bir şey olacağını öğrenmek çok sinir bozucu ve baş etmesi zor olabilir."
+   },
+   "sr": {
+    "h": "Kad ljudi menjaju planove u poslednjoj sekundi",
+    "p": "Kad se pripremiš za nešto, a onda saznaš da će biti nešto sasvim drugo, to ume da bude užasno frustrirajuće i teško."
+   },
+   "it": {
+    "h": "Quando la gente cambia piani all'ultimo secondo",
+    "p": "Prepararsi per una cosa e poi scoprire che sarà tutt'altro può essere frustrante da morire e difficile da gestire."
+   },
+   "pt-BR": {
+    "h": "Quando mudam os planos no último segundo",
+    "p": "Se preparar para uma coisa e depois descobrir que vai ser algo totalmente diferente pode ser muito frustrante e difícil de lidar."
+   }
+  },
+  {
+   "image": "images/source/7480261056615468310/5.jpg",
+   "effacer": [
+    [
+     100,
+     1590,
+     440,
+     92
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "h",
+     "taille": 80,
+     "pas": 112,
+     "couleur": "#fefcf7",
+     "cx": 540,
+     "largeur": 900,
+     "base": 366,
+     "ancre": "haut",
+     "min": 200,
+     "max": 447,
+     "zone": [
+      100,
+      290,
+      880,
+      105
+     ],
+     "souligne": [
+      3,
+      8
+     ]
+    },
+    {
+     "id": "p",
+     "taille": 68.5,
+     "pas": 94.5,
+     "couleur": "#fdfbf5",
+     "cx": 540,
+     "largeur": 880,
+     "base": 517,
+     "ancre": "haut",
+     "min": 442,
+     "max": 997,
+     "zone": [
+      60,
+      452,
+      960,
+      475
+     ]
+    }
+   ],
+   "sv": {
+    "h": "Tråkiga uppgifter",
+    "p": "Att tvingas göra monotona saker som att diska eller göra något annat tråkigt känns ofta som att all energi sugs ur en på en sekund."
+   },
+   "en": {
+    "h": "Boring tasks",
+    "p": "Being forced to do monotonous things like the dishes or something else boring often feels like all your energy gets sucked out in a second."
+   },
+   "hu": {
+    "h": "Unalmas feladatok",
+    "p": "Ha monoton dolgokat kell csinálnod, mint a mosogatás, gyakran úgy érzed, egy pillanat alatt elszáll belőled minden energia."
+   },
+   "tr": {
+    "h": "Sıkıcı işler",
+    "p": "Bulaşık yıkamak gibi tekdüze ya da sıkıcı şeyler yapmak zorunda kalınca, sanki bir anda bütün enerjin çekiliyor."
+   },
+   "sr": {
+    "h": "Dosadni zadaci",
+    "p": "Kad moraš da radiš monotone stvari, kao što je pranje sudova, često ti se čini da ti sva energija nestane u sekundi."
+   },
+   "it": {
+    "h": "Compiti noiosi",
+    "p": "Essere costretti a fare cose monotone come lavare i piatti spesso ti fa sentire come se tutta l'energia sparisse in un secondo."
+   },
+   "pt-BR": {
+    "h": "Tarefas chatas",
+    "p": "Ter que fazer coisas monótonas, como lavar a louça, muitas vezes parece sugar toda a sua energia num segundo."
+   }
+  },
+  {
+   "image": "images/source/7480261056615468310/6.jpg",
+   "effacer": [
+    [
+     100,
+     1590,
+     440,
+     92
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "h",
+     "taille": 80,
+     "pas": 114,
+     "couleur": "#fefcf7",
+     "cx": 540,
+     "largeur": 800,
+     "base": 342,
+     "ancre": "haut",
+     "min": 200,
+     "max": 527,
+     "zone": [
+      100,
+      270,
+      880,
+      215
+     ],
+     "souligne": [
+      3,
+      8
+     ]
+    },
+    {
+     "id": "p",
+     "taille": 68.5,
+     "pas": 95.5,
+     "couleur": "#fdfbf5",
+     "cx": 540,
+     "largeur": 905,
+     "base": 596,
+     "ancre": "haut",
+     "min": 522,
+     "max": 1037,
+     "zone": [
+      60,
+      532,
+      960,
+      475
+     ]
+    }
+   ],
+   "sv": {
+    "h": "Att behöva sitta still för länge",
+    "p": "Att sitta på en lång lektion eller ett möte utan att få röra på sig kan kännas påfrestande, speciellt när man känner sig rastlös."
+   },
+   "en": {
+    "h": "Having to sit still for too long",
+    "p": "Sitting through a long class or a meeting without being able to move can feel exhausting, especially when you feel restless."
+   },
+   "hu": {
+    "h": "Túl sokáig egy helyben ülni",
+    "p": "Végigülni egy hosszú órát vagy megbeszélést mozgás nélkül nagyon megterhelő lehet, főleg, ha nyugtalan vagy."
+   },
+   "tr": {
+    "h": "Uzun süre kıpırdamadan oturmak",
+    "p": "Uzun bir dersi ya da toplantıyı hiç kıpırdamadan geçirmek yorucu olabilir, özellikle de içinde bir huzursuzluk varsa."
+   },
+   "sr": {
+    "h": "Kad moraš predugo da sediš mirno",
+    "p": "Prosedeti dug čas ili sastanak bez pomeranja ume da bude iscrpljujuće, naročito kad te hvata nemir."
+   },
+   "it": {
+    "h": "Dover stare fermi troppo a lungo",
+    "p": "Stare seduti a una lunga lezione o a una riunione senza potersi muovere può essere stancante, soprattutto quando ti prende l'irrequietezza."
+   },
+   "pt-BR": {
+    "h": "Ter que ficar parado por muito tempo",
+    "p": "Ficar numa aula longa ou numa reunião sem poder se mexer pode ser cansativo, principalmente quando bate a inquietação."
+   }
+  },
+  {
+   "image": "images/source/7480261056615468310/7.jpg",
+   "app": true,
+   "logo": {
+    "x": 18,
+    "y": 1330,
+    "taille": 200
+   },
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 126,
+     "pas": 170,
+     "couleur": "#f7fdfd",
+     "cx": 525,
+     "largeur": 900,
+     "base": 373,
+     "ancre": "haut",
+     "min": 240,
+     "max": 600,
+     "zone": [
+      80,
+      265,
+      920,
+      310
+     ],
+     "souligne": [
+      3,
+      14
+     ]
+    },
+    {
+     "id": "x",
+     "taille": 73,
+     "pas": 96,
+     "couleur": "#f8fdfe",
+     "cx": 523,
+     "largeur": 960,
+     "base": 700,
+     "ancre": "haut",
+     "min": 625,
+     "max": 1132,
+     "zone": [
+      60,
+      630,
+      960,
+      395
+     ],
+     "accent": "#024eaa"
+    }
+   ],
+   "sv": {
+    "t": "Det som hjälpte mig",
+    "x": "Att lära mig om *konst* hjälpte mig att minska min *ångest*. Jag använder appen *Artura*: varje dag en målning och dess historia."
+   },
+   "en": {
+    "t": "What helped me",
+    "x": "Learning about *art* helped me reduce my *anxiety*. I use the *Artura* app: one painting and its story a day."
+   },
+   "hu": {
+    "t": "Ami nekem segített",
+    "x": "A *művészetről* tanulni segített csökkenteni a *szorongásomat*. Az *Artura* appot használom: minden nap egy festmény és a története."
+   },
+   "tr": {
+    "t": "Bana iyi gelen şey",
+    "x": "*Sanat* hakkında öğrenmek *kaygımı* azaltmama yardımcı oldu. *Artura* uygulamasını kullanıyorum: her gün bir tablo ve hikâyesi."
+   },
+   "sr": {
+    "t": "Šta mi je pomoglo",
+    "x": "Učenje o *umetnosti* mi je pomoglo da smanjim *anksioznost*. Koristim aplikaciju *Artura*: jedna slika i njena priča svaki dan."
+   },
+   "it": {
+    "t": "Cosa mi ha aiutato",
+    "x": "Imparare a conoscere l'*arte* mi ha aiutato a ridurre la mia *ansia*. Uso l'app *Artura*: ogni giorno un dipinto e la sua storia."
+   },
+   "pt-BR": {
+    "t": "O que me ajudou",
+    "x": "Aprender sobre *arte* me ajudou a diminuir minha *ansiedade*. Uso o app *Artura*: uma pintura e a história dela por dia."
+   }
+  }
+ ]
+}

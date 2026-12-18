@@ -5,7 +5,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Chargement, ErreurChargement } from "@/components/ui/etats";
 import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
 
-import { changerPaysParrainage, inviterAmi, lireMonParrainage, lirePaysParrainage, lireSuiviParrainage, nomPays } from "./api";
+import { changerPaysParrainage, inviterAmi, lireMonParrainage, lireMonParrainageUpwork, lirePaysParrainage, lireSuiviParrainage, nomPays, refererAmi } from "./api";
 import { BlocParrainer } from "./BlocParrainer";
 import { PaysParrainage } from "./PaysParrainage";
 import { lireMonEmailRuul } from "@/features/ruul/api";
@@ -20,7 +20,10 @@ export function ParrainerDashboard() {
   const ruul = useQuery({ queryKey: ["ruul-mon-email"], queryFn: lireMonEmailRuul, staleTime: 5 * 60_000 });
   // 03/12 : payé par Mellow : son bonus part avec son paiement Mellow du lundi.
   const mellow = useMonMellow();
+  // 1130 : le parrainage via Upwork (éteint : visible seulement pour l'admin et les testeurs du réglage).
+  const up = useQuery({ queryKey: ["mon-parrainage-upwork"], queryFn: lireMonParrainageUpwork, staleTime: 60_000 });
   if (!q.data?.actif) return null;
+  const u = up.data?.visible ? up.data : null;
   const pays = q.data.pays
     .map((p) => ({ code: p.code, nom: nomPays(p.code), ouvert: p.ouvert }))
     .sort((a, b) => a.nom.localeCompare(b.nom));
@@ -30,6 +33,7 @@ export function ParrainerDashboard() {
       pays={pays}
       filleuls={filleuls}
       ceMois={q.data.ce_mois}
+      bonus={q.data.bonus ?? undefined}
       ruul={Boolean(ruul.data?.ruul)}
       mellow={mellow.data?.canal === "mellow"}
       envoyer={async (f) => {
@@ -37,6 +41,21 @@ export function ParrainerDashboard() {
         await qc.invalidateQueries({ queryKey: ["mon-parrainage"] });
         return r;
       }}
+      upwork={u ? {
+        pays: u.pays
+          .filter((p) => p.ouvert || p.attente)
+          .map((p) => ({ code: p.code, nom: nomPays(p.code), ouvert: p.ouvert, attente: p.attente, langue: p.langue }))
+          .sort((a, b) => a.nom.localeCompare(b.nom)),
+        filleuls: u.filleuls.map((f) => ({ id: f.id, prenom: f.prenom, pays: nomPays(f.pays), statut: f.statut, raison: f.raison })),
+        ceMois: u.ce_mois,
+        maxMois: u.max_mois,
+        bonus: u.bonus,
+        envoyer: async (f) => {
+          const r = await refererAmi({ aUpwork: true, lien: f.lien, email: f.email, prenom: f.prenom, pays: f.pays, langue: f.langue, accord: f.accord });
+          await qc.invalidateQueries({ queryKey: ["mon-parrainage-upwork"] });
+          return r;
+        },
+      } : undefined}
     />
   );
 }

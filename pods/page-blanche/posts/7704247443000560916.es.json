@@ -1,0 +1,392 @@
+{
+ "post_id": "7704247443000560916",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 230,
+      "l": 956,
+      "taille": 46,
+      "texte": "10/10 hábitos para volverte descaradamente magnético",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 356,
+      "l": 956,
+      "taille": 29,
+      "texte": "(edición nicho)",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 62,
+      "y": 427,
+      "l": 805,
+      "h": 779,
+      "source": "sources/7704247443000560916_1.jpg",
+      "boite": [
+       62,
+       404,
+       805,
+       779
+      ]
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 230,
+      "l": 956,
+      "taille": 46,
+      "texte": "1. cocina una cena increíble",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 301,
+      "l": 956,
+      "taille": 29,
+      "texte": "aprende un plato que puedas hacer para 6",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 62,
+      "y": 400,
+      "l": 805,
+      "h": 689,
+      "source": "sources/7704247443000560916_2.jpg",
+      "boite": [
+       62,
+       400,
+       805,
+       689
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 230,
+      "l": 956,
+      "taille": 46,
+      "texte": "2. cuenta bien una historia",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 301,
+      "l": 956,
+      "taille": 29,
+      "texte": "empieza en el momento en que todo salió mal",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 62,
+      "y": 400,
+      "l": 805,
+      "h": 689,
+      "source": "sources/7704247443000560916_3.jpg",
+      "boite": [
+       62,
+       400,
+       805,
+       689
+      ]
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 230,
+      "l": 956,
+      "taille": 46,
+      "texte": "3. recuerda los nombres",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 301,
+      "l": 956,
+      "taille": 29,
+      "texte": "repítelo enseguida: “encantado, sam”",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 62,
+      "y": 453,
+      "l": 805,
+      "h": 689,
+      "source": "sources/7704247443000560916_4.jpg",
+      "boite": [
+       62,
+       453,
+       805,
+       689
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 230,
+      "l": 956,
+      "taille": 46,
+      "texte": "4. toca una canción",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 301,
+      "l": 956,
+      "taille": 29,
+      "texte": "solo una, con lo que sea, de principio a fin",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 62,
+      "y": 453,
+      "l": 805,
+      "h": 689,
+      "source": "sources/7704247443000560916_5.jpg",
+      "boite": [
+       62,
+       453,
+       805,
+       689
+      ]
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 230,
+      "l": 956,
+      "taille": 46,
+      "texte": "5. conoce los buenos sitios",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 301,
+      "l": 956,
+      "taille": 29,
+      "texte": "ten una lista de lugares a los que llevar a la gente",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 62,
+      "y": 400,
+      "l": 805,
+      "h": 689,
+      "source": "sources/7704247443000560916_6.jpg",
+      "boite": [
+       62,
+       400,
+       805,
+       689
+      ]
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 230,
+      "l": 956,
+      "taille": 46,
+      "texte": "6. organiza una noche",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 301,
+      "l": 956,
+      "taille": 29,
+      "texte": "invita a 4 personas. cartas y picoteo es suficiente",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 62,
+      "y": 453,
+      "l": 805,
+      "h": 689,
+      "source": "sources/7704247443000560916_7.jpg",
+      "boite": [
+       62,
+       453,
+       805,
+       689
+      ]
+     }
+    ]
+   }
+  },
+  "8": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 230,
+      "l": 956,
+      "taille": 46,
+      "texte": "7. habla con cualquiera",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 301,
+      "l": 956,
+      "taille": 29,
+      "texte": "pregunta: “¿cómo acabaste aquí?”",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 62,
+      "y": 400,
+      "l": 805,
+      "h": 689,
+      "source": "sources/7704247443000560916_8.jpg",
+      "boite": [
+       62,
+       400,
+       805,
+       689
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 1113,
+      "l": 956,
+      "taille": 29,
+      "texte": "guarda esto. mándalo a quien aprendería uno contigo"
+     }
+    ]
+   }
+  },
+  "9": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 90,
+      "l": 960,
+      "taille": 54,
+      "texte": "una cosa nueva al día.",
+      "align": "centre"
+     },
+     {
+      "t": "image",
+      "x": 290,
+      "y": 260,
+      "l": 500,
+      "h": 603,
+      "source": "assets/sophia/es/accueil.jpg",
+      "boite": [
+       0,
+       120,
+       739,
+       890
+      ]
+     },
+     {
+      "t": "image",
+      "x": 330,
+      "y": 900,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     },
+     {
+      "t": "texte",
+      "x": 90,
+      "y": 1100,
+      "l": 900,
+      "taille": 32,
+      "texte": "5 min en [[la app Sophia.]] hoy: por qué el cielo es azul",
+      "align": "centre"
+     }
+    ]
+   }
+  }
+ }
+}

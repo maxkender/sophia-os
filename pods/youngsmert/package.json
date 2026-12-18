@@ -1,0 +1,25 @@
+{
+  "name": "pod-youngsmert",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Podz 75 — remakes de @youngsmertoo (« hopecore » de boxe en anglais, en carré : un bandeau de texte en Archivo au-dessus d'une photo de champion) pour Bovary, au palier 1 (7 langues) : SES slides au pixel près, son bandeau réécrit ; une étape Bovary ajoutée dans son style (« Learn how to speak so you can learn how to think »).",
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.65"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.4",
+    "typescript": "^7.0.2"
+  },
+  "scripts": {
+    "typecheck": "tsc -p .",
+    "veille": "NODE_USE_ENV_PROXY=1 node atelier/cli-veille.ts",
+    "rendu": "NODE_USE_ENV_PROXY=1 node atelier/cli-rendu.ts",
+    "apercu": "NODE_USE_ENV_PROXY=1 node atelier/cli-rendu.ts",
+    "livrer": "NODE_USE_ENV_PROXY=1 node atelier/cli-livrer.ts",
+    "etat": "NODE_USE_ENV_PROXY=1 node atelier/cli-etat.ts",
+    "boite": "NODE_USE_ENV_PROXY=1 node atelier/cli-boite.ts",
+    "zones": "node atelier/cli-zones.ts",
+    "source": "node atelier/cli-source.ts"
+  }
+}

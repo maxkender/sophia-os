@@ -1,0 +1,202 @@
+{
+  "id": "ak-027",
+  "format": "remake",
+  "cadre": "16:9",
+  "source": {
+    "url": "https://www.tiktok.com/@futureunreleased/photo/7719561624683646247",
+    "vues": 18200,
+    "publie_le": "2026-12-15",
+    "accroche": "You know me, you know my flaws"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@futureunreleased/photo/7719561624683646247",
+  "titre": {
+    "en": "you know my flaws",
+    "sr": "znaš moje mane",
+    "hu": "ismered a hibáimat",
+    "it": "conosci i miei difetti",
+    "pt-BR": "você conhece meus defeitos",
+    "ro": "îmi știi defectele",
+    "el": "ξέρεις τα ελαττώματά μου"
+  },
+  "legendes": {
+    "en": "#niche #targetaudience #moodboard #ferrari #lifestyle",
+    "sr": "#niche #targetaudience #moodboard #ferrari #lifestyle",
+    "hu": "#niche #targetaudience #moodboard #ferrari #lifestyle",
+    "it": "#niche #targetaudience #moodboard #ferrari #lifestyle",
+    "pt-BR": "#niche #targetaudience #moodboard #ferrari #lifestyle",
+    "ro": "#niche #targetaudience #moodboard #ferrari #lifestyle",
+    "el": "#niche #targetaudience #moodboard #ferrari #lifestyle"
+  },
+  "musique": {
+    "titre": "Flexion",
+    "url": "https://www.tiktok.com/music/flexion-7709206895043479604"
+  },
+  "images": {
+    "images/source/7719561624683646247/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@futureunreleased/photo/7719561624683646247",
+      "slide": 1
+    },
+    "images/source/7719561624683646247/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@futureunreleased/photo/7719561624683646247",
+      "slide": 2
+    },
+    "images/source/7719561624683646247/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@futureunreleased/photo/7719561624683646247",
+      "slide": 3
+    },
+    "images/source/7719561624683646247/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@futureunreleased/photo/7719561624683646247",
+      "slide": 4
+    },
+    "images/source/7719561624683646247/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@futureunreleased/photo/7719561624683646247",
+      "slide": 5
+    },
+    "images/tableaux/dahl-copenhagen-moonlight.jpg": {
+      "source": "Copenhagen Harbor by Moonlight, Johan Christian Dahl (1846), The Met, domaine public",
+      "met": "https://www.metmuseum.org/art/collection/search/439343"
+    }
+  },
+  "notes": "Remake du post de @futureunreleased du 15/12 (18 k vues en deux jours), ses 5 slides au pixel près, en paysage 16:9 (`cadre`). Son plan de Succession (slide 1, plus large que 16:9, célébrité permise) posé entre deux bandes noires comme TikTok l'affiche ; son sous-titre retiré sans IA et réécrit. Sa slide 3 (deux flacons de parfum de marque) devient la slide Artura : « Copenhagen Harbor by Moonlight » de Dahl (le Met, domaine public) avec « Late nights by the water: one painting on Artura before bed. ». La plaque et le badge de l'Audi (slide 5) floutés.",
+  "slides": [
+    {
+      "image": "images/source/7719561624683646247/1.jpg",
+      "effacer": {
+        "zone": [
+          535,
+          915,
+          850,
+          75
+        ],
+        "seuil": 190,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "sous-titre",
+        "taille": 50,
+        "y": 965,
+        "textes": {
+          "en": "You know me, you know my flaws.",
+          "sr": "Znaš me, znaš moje mane.",
+          "hu": "Ismersz, ismered a hibáimat.",
+          "it": "Mi conosci, conosci i miei difetti.",
+          "pt-BR": "Você me conhece, conhece meus defeitos.",
+          "ro": "Mă cunoști, îmi știi defectele.",
+          "el": "Με ξέρεις, ξέρεις τα ελαττώματά μου."
+        },
+        "boite": {
+          "couleur": "rgba(0,0,0,0.55)",
+          "zone": [
+            545,
+            908,
+            833,
+            78
+          ]
+        }
+      },
+      "fond": "images/fond/7719561624683646247/1.jpg"
+    },
+    {
+      "image": "images/source/7719561624683646247/2.jpg",
+      "flous": []
+    },
+    {
+      "image": "images/source/7719561624683646247/3.jpg",
+      "artura": true,
+      "tableau": {
+        "src": "images/tableaux/dahl-copenhagen-moonlight.jpg",
+        "cadre": [
+          0.5,
+          0.55,
+          0.92
+        ]
+      },
+      "texte": {
+        "style": "sous-titre",
+        "textes": {
+          "en": "Late nights by the water: one painting on Artura before bed.",
+          "sr": "Kasne noći kraj vode: jedna slika na Arturi pre spavanja.",
+          "hu": "Késő esték a víz mellett: egy festmény az Arturán lefekvés előtt.",
+          "it": "Notti tarde sull'acqua: un quadro su Artura prima di dormire.",
+          "pt-BR": "Noites à beira da água: uma pintura no Artura antes de dormir.",
+          "ro": "Nopți târzii lângă apă: un tablou pe Artura înainte de culcare.",
+          "el": "Αργά βράδια δίπλα στο νερό: ένας πίνακας στο Artura πριν τον ύπνο."
+        }
+      }
+    },
+    {
+      "image": "images/source/7719561624683646247/4.jpg"
+    },
+    {
+      "image": "images/source/7719561624683646247/5.jpg",
+      "flous": [
+        [
+          660,
+          410,
+          270,
+          250
+        ],
+        [
+          660,
+          410,
+          270,
+          250
+        ],
+        [
+          660,
+          410,
+          270,
+          250
+        ],
+        [
+          455,
+          690,
+          165,
+          95
+        ],
+        [
+          455,
+          690,
+          165,
+          95
+        ],
+        [
+          455,
+          690,
+          165,
+          95
+        ],
+        [
+          1075,
+          195,
+          80,
+          80
+        ],
+        [
+          1075,
+          195,
+          80,
+          80
+        ],
+        [
+          1845,
+          650,
+          75,
+          90
+        ],
+        [
+          1845,
+          650,
+          75,
+          90
+        ]
+      ]
+    }
+  ]
+}

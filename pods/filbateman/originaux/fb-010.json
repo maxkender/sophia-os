@@ -1,0 +1,326 @@
+{
+  "source_id": "fb-010",
+  "compte": "filbateman",
+  "source": {
+    "url": "https://www.tiktok.com/@filbateman/photo/7718881957353884967",
+    "vues": 24600,
+    "publie_le": "2026-12-13",
+    "accroche": "Day 33 Lock-in maxxing"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@filbateman/photo/7718881957353884967",
+  "titre": "Day 33 #lockin #productivity #studentlife #finance #selfimprovement",
+  "langue_source": "en",
+  "musique_titre": "original sound - biz.does.edits",
+  "musique_url": "https://www.tiktok.com/music/original-sound-biz-does-edits-7687720936656751373",
+  "inspirations": [],
+  "notes": "Son Day 33 (24,6 k, 13/12, 8 slides), en MODE TEXTE. Ses photos recadrées en 9:16, son texte jaune effacé (masque jaune). Sa couverture (Roger Federer et un trophée) reprise (célébrités permises) ; floutés : l inscription gravée du trophée, les logos des baskets (gym), le titre et l éditeur de son livre (lecture). Ne sont pas reprises : sa capture Zetamac et sa partie chess.com. Sa fin (deux acteurs de série) n est pas reprise : son long texte laissait des contours sur le costume sombre ; son « All for day 33 » passe sur la dernière slide, sans point-virgule. Slide 4, juste après la gym : la slide Calyra (slide_app), une activité de sa journée, sur une planche steak, oeuf au plat et avocat de la banque (2c30253f), SANS logo ni capture ; « Tracked my macros! » est réécrit par l OS dans chaque langue avec l angle actif du label.",
+  "images": {
+    "images/source/7718881957353884967/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7718881957353884967",
+      "slide": 1
+    },
+    "images/source/7718881957353884967/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7718881957353884967",
+      "slide": 2
+    },
+    "images/source/7718881957353884967/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7718881957353884967",
+      "slide": 3
+    },
+    "images/source/7718881957353884967/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7718881957353884967",
+      "slide": 5
+    },
+    "images/source/7718881957353884967/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7718881957353884967",
+      "slide": 6
+    },
+    "images/banque/planche-steak-oeuf-avocat.jpg": {
+      "source": "banque",
+      "banque": "2c30253f-dd40-4afc-bf67-df6e191ed61e"
+    }
+  },
+  "slides": [
+    {
+      "position": 1,
+      "image": "images/source/7718881957353884967/1.jpg",
+      "zones": [
+        {
+          "id": "jour",
+          "type": "masque",
+          "box": [
+            60,
+            640,
+            200,
+            75
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "titre",
+          "type": "masque",
+          "box": [
+            0,
+            670,
+            1080,
+            195
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "sous-titre",
+          "type": "masque",
+          "box": [
+            340,
+            850,
+            630,
+            70
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "jour-semaine",
+          "type": "masque",
+          "box": [
+            810,
+            1825,
+            250,
+            70
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "trophee",
+          "type": "flou",
+          "box": [
+            0,
+            1380,
+            440,
+            260
+          ],
+          "doux": 10
+        }
+      ],
+      "texte_overlay": "Day 33\nLock-in maxxing\nAs a 19 yo student targeting finance\nFinals session",
+      "legende_banque": "a tennis player in a striped sweater sitting in the back seat of a car next to a big silver trophy",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-010/1.jpg",
+      "media_id": "22708424-70b7-43b3-84ba-c72ecd406283"
+    },
+    {
+      "position": 2,
+      "image": "images/source/7718881957353884967/2.jpg",
+      "zones": [
+        {
+          "id": "texte",
+          "type": "masque",
+          "box": [
+            350,
+            900,
+            370,
+            100
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "Breakfast",
+      "legende_banque": "a glass of orange juice and two toasts with peanut butter and jam on a wooden board",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-010/2.jpg",
+      "media_id": "ac2d84b8-bdf3-4995-8f8c-03a7b68c6ba9"
+    },
+    {
+      "position": 3,
+      "image": "images/source/7718881957353884967/3.jpg",
+      "zones": [
+        {
+          "id": "gym",
+          "type": "masque",
+          "box": [
+            440,
+            780,
+            170,
+            90
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "seance",
+          "type": "masque",
+          "box": [
+            370,
+            910,
+            320,
+            90
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "duree",
+          "type": "masque",
+          "box": [
+            460,
+            1000,
+            230,
+            90
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "baskets",
+          "type": "flou",
+          "box": [
+            60,
+            1720,
+            900,
+            200
+          ],
+          "doux": 8
+        },
+        {
+          "id": "reste",
+          "type": "efface",
+          "box": [
+            420,
+            770,
+            300,
+            330
+          ],
+          "efface": "motif",
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "Gym\nArms + core\n+ 1.5 hrs",
+      "legende_banque": "a pink exercise mat and a kettlebell on a wooden gym floor, sneakers at the bottom",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-010/3.jpg",
+      "media_id": "ca0184f1-4b3b-4488-bc83-58e9a77e618f"
+    },
+    {
+      "position": 4,
+      "image": "images/banque/planche-steak-oeuf-avocat.jpg",
+      "zones": [],
+      "slide_app": true,
+      "texte_overlay": "Tracked my macros!",
+      "legende_banque": "a wooden board with a sliced steak, a fried egg and avocado slices",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-010/4.jpg",
+      "media_id": "d23855d5-cac3-4bae-8de6-0b8d956c8d9c"
+    },
+    {
+      "position": 5,
+      "image": "images/source/7718881957353884967/5.jpg",
+      "zones": [
+        {
+          "id": "titre",
+          "type": "masque",
+          "box": [
+            240,
+            820,
+            580,
+            90
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "duree",
+          "type": "masque",
+          "box": [
+            500,
+            910,
+            260,
+            90
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "Studying for finals\n+ 2.5 hrs",
+      "legende_banque": "a black notebook and a bamboo pen on a closed laptop on a dark desk mat",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-010/5.jpg",
+      "media_id": "a50a0815-8257-4b9d-916c-538a69a666ff"
+    },
+    {
+      "position": 6,
+      "image": "images/source/7718881957353884967/6.jpg",
+      "zones": [
+        {
+          "id": "titre",
+          "type": "masque",
+          "box": [
+            340,
+            290,
+            370,
+            110
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "duree",
+          "type": "masque",
+          "box": [
+            500,
+            410,
+            260,
+            75
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "livre",
+          "type": "flou",
+          "box": [
+            160,
+            540,
+            760,
+            1150
+          ],
+          "doux": 14
+        }
+      ],
+      "texte_overlay": "Reading\n+ 30 mins\nAll for day 33\nFinals are close and days are pretty much the same. Thanks for the support, see you later!",
+      "legende_banque": "a pale green paperback leaning on a white wall with a pen on top, on a dark desk",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-010/6.jpg",
+      "media_id": "033e4a62-ff7d-4b62-a1c5-3a84a2168626"
+    }
+  ]
+}

@@ -79,6 +79,10 @@ export type Zone = {
   contour?: number;
   /** Un halo flou sous ses lettres : sa couleur, son flou en px (son titre noir sur un halo brun). */
   halo?: { couleur: string; flou: number };
+  /** Son surligneur sous chaque ligne, à la largeur du texte : sa couleur, ses marges gauche / droite (px), sa hauteur au-dessus et au-dessous de la ligne de base (en tailles). */
+  surligneur?: { couleur: string; g: number; d: number; haut: number; bas: number };
+  /** Le retrait de chaque ligne (px, aligné à gauche) : sa 2e ligne qui repart sous son numéro. */
+  decalages?: number[];
   /** Effacer seulement son encre (luminance sous ce seuil, élargie de 3 px) en la bouchant depuis les pixels voisins : sa bande rose et son papier restent. */
   encre?: number;
   /** Comme `encre`, pour un texte CLAIR sur un fond foncé (son texte blanc sur un bandeau) : les pixels au-dessus de ce seuil sont bouchés depuis leurs voisins. */
@@ -189,7 +193,8 @@ export function relaisGrec(nom: string): string {
   const serif = /Playfair|DM Serif|Gelasio|Abril|Caslon|Bodoni/.test(nom);
   const italique = /Ital/.test(nom);
   if (/Gelasio/.test(nom)) return POLICE.grecTexteGras;
-  if (serif) return italique ? POLICE.grecSerifItal : /Black|900/.test(nom) ? POLICE.grecSerifNoir : /Bold|700|DM Serif|Abril/.test(nom) ? POLICE.grecSerifGras : POLICE.grecSerif;
+  if (serif) return italique ? POLICE.grecSerifItal : /Black|900|Abril/.test(nom) ? POLICE.grecSerifNoir : /Bold|700|DM Serif|Abril/.test(nom) ? POLICE.grecSerifGras : POLICE.grecSerif;
+  if (/Condensed|Oswald/.test(nom)) return /Black|900/.test(nom) ? POLICE.grecCondNoir : /ExtraBold|800/.test(nom) ? POLICE.grecCond800 : POLICE.grecCond;
   if (/Black/.test(nom) && italique) return POLICE.grecSansNoirItal;
   if (/ExtraBold|Black|800|900/.test(nom)) return POLICE.grecSans800;
   if (/Bold|700/.test(nom)) return POLICE.grecSansGras;
@@ -584,7 +589,15 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     for (const [i, ln] of r.lignes.entries()) {
       const largeur = ctx.measureText(nu(ln)).width * k;
       let lx = z.align === "centre" ? x + (l - largeur) / 2 : z.align === "droite" ? x + l - largeur : x;
+      if (z.decalages && z.align !== "centre" && z.align !== "droite") lx += z.decalages[i] ?? 0;
       const ly = base0 + i * pasL;
+      if (z.surligneur) {
+        const sl = z.surligneur;
+        ctx.save();
+        ctx.fillStyle = sl.couleur;
+        ctx.fillRect(lx - sl.g, ly - r.taille * sl.haut, largeur + sl.g + sl.d, r.taille * (sl.haut + sl.bas));
+        ctx.restore();
+      }
       // `{…}` : l'autre couleur du titre ; `**…**` : en gras bordeaux dans un texte.
       const parts = z.type === "texte" ? morceaux(ln.replace(/[{}]/g, ""), "**", "**") : morceaux(ln.replace(/\*\*/g, ""), "{", "}");
       for (const p of parts) {

@@ -14,7 +14,13 @@
     "de": "so stärkst du deinen mut (laut neurowissenschaft)",
     "ro": "cum să câștigi încredere (după neuroștiință)",
     "hu": "hogyan szerezz önbizalmat (az idegtudomány szerint)",
-    "es-419": "cómo ganar confianza (según la neurociencia)"
+    "es-419": "cómo ganar confianza (según la neurociencia)",
+    "hr": "kako steći samopouzdanje (prema neuroznanosti)",
+    "sk": "ako získať sebavedomie (podľa neurovedy)",
+    "fi": "miten saada varmuutta (neurotieteen mukaan)",
+    "lt": "kaip įgyti pasitikėjimo (pagal neuromokslą)",
+    "lv": "kā iegūt pašpaudzību (pēc neirozinātnes)",
+    "en": "how to gain confidence (according to neuroscience)"
   },
   "legendes": {
     "es": "#confianza #inseguridad #mentalidad #disciplina #exito",
@@ -24,7 +30,13 @@
     "de": "#selbstvertrauen #selbstbewusstsein #mindset #disziplin #erfolg",
     "ro": "#incredere #increderedesine #mentalitate #disciplina #succes",
     "hu": "#onbizalom #magabiztossag #gondolkodas #fegyelem #siker",
-    "es-419": "#confianza #inseguridad #mentalidad #disciplina #exito"
+    "es-419": "#confianza #inseguridad #mentalidad #disciplina #exito",
+    "hr": "#samopouzdanje #nesigurnost #mentalitet #disciplina #uspjeh",
+    "sk": "#sebavedomie #neistota #mentalita #disciplina #uspech",
+    "fi": "#itseluottamus #epavarmuus #ajattelutapa #kuri #menestys",
+    "lt": "#pasitikejimas #netikrumas #mastymas #disciplina #sekme",
+    "lv": "#pasapzina #nedrosiba #domasana #disciplina #panakumi",
+    "en": "#confidence #insecurity #mindset #discipline #success"
   },
   "musique": {
     "titre": "original sound - star3d",
@@ -93,6 +105,36 @@
         "haut": "cómo ganar",
         "mot": "CONFIANZA",
         "note": "(según la neurociencia)"
+      },
+      "hr": {
+        "haut": "kako steći",
+        "mot": "SAMOPOUZDANJE",
+        "note": "(prema neuroznanosti)"
+      },
+      "sk": {
+        "haut": "ako získať",
+        "mot": "SEBAVEDOMIE",
+        "note": "(podľa neurovedy)"
+      },
+      "fi": {
+        "haut": "miten saada",
+        "mot": "VARMUUTTA",
+        "note": "(neurotieteen mukaan)"
+      },
+      "lt": {
+        "haut": "kaip įgyti",
+        "mot": "PASITIKĖJIMO",
+        "note": "(pagal neuromokslą)"
+      },
+      "lv": {
+        "haut": "kā iegūt",
+        "mot": "PAŠPAUDZĪBU",
+        "note": "(pēc neirozinātnes)"
+      },
+      "en": {
+        "haut": "how to gain",
+        "mot": "CONFIDENCE",
+        "note": "(according to neuroscience)"
       }
     },
     {
@@ -169,6 +211,54 @@
           "el psicólogo **albert bandura**, de stanford, explicó que la confianza viene sobre todo de **haberlo conseguido antes**, aunque sea en pequeño.",
           "no se piensa: **se acumula**."
         ]
+      },
+      "hr": {
+        "titre": "ne posjeduje se.",
+        "paragraphes": [
+          "čekaš da se osjećaš sigurno da bi govorio, pokušao, počeo. i **nikad ne dođe**.",
+          "psiholog **albert bandura** sa stanforda objasnio je da povjerenje dolazi najviše od **toga da si već uspio**, makar u malome.",
+          "ne misli se: **nakuplja se**."
+        ]
+      },
+      "sk": {
+        "titre": "nemá sa.",
+        "paragraphes": [
+          "čakáš, kým sa budeš cítiť istý, aby si prehovoril, skúsil, začal. a **nikdy nepríde**.",
+          "psychológ **albert bandura** zo stanfordu vysvetlil, že dôvera prichádza najmä z toho, že **si už uspel**, hoci v malom.",
+          "nemyslí sa: **hromadí sa**."
+        ]
+      },
+      "fi": {
+        "titre": "sitä ei omisteta.",
+        "paragraphes": [
+          "odotat, että tunnet olosi varmaksi ennen kuin puhut, yrität, aloitat. ja se **ei tule koskaan**.",
+          "stanfordin psykologi **albert bandura** selitti, että luottamus tulee ennen kaikkea **siitä, että on onnistunut jo aiemmin**, vaikka pienessä.",
+          "sitä ei ajatella: **se kertyy**."
+        ]
+      },
+      "lt": {
+        "titre": "jo neturi.",
+        "paragraphes": [
+          "lauki, kol jausiesi užtikrintas, kad prabiltum, pabandytum, pradėtum. ir jis **niekada neateina**.",
+          "stanfordo psichologas **albertas bandūra** paaiškino, kad pasitikėjimas daugiausia ateina iš to, **kad jau esi pasiekęs**, nors ir mažai.",
+          "jo negalvoji: **jis kaupiasi**."
+        ]
+      },
+      "lv": {
+        "titre": "tā nav iegūstama.",
+        "paragraphes": [
+          "tu gaidi, kamēr jutīsies drošs, lai runātu, mēģinātu, sāktu. un tā **neatnāk nekad**.",
+          "stenfordas psihologs **alberts bandūra** paskaidroja, ka paļāvība galvenokārt rodas no tā, **ka jau esi panācis**, kaut vai mazumiņu.",
+          "tā netiek domāta: **tā krājas**."
+        ]
+      },
+      "en": {
+        "titre": "you don't have it.",
+        "paragraphes": [
+          "you wait to feel sure before you speak, try, start. and it **never comes**.",
+          "stanford psychologist **albert bandura** explained that confidence comes mostly from **having achieved it before**, even in a small way.",
+          "it isn't thought: **it builds up**."
+        ]
       }
     },
     {
@@ -244,6 +334,54 @@
           "se pusieron **menos nerviosas** y lo hicieron mejor que las que se decían «yo».",
           "antes de algo difícil: **«venga, tú puedes»**, como a un amigo."
         ]
+      },
+      "hr": {
+        "titre": "obraćaj se svojim imenom",
+        "paragraphes": [
+          "na sveučilištu michigan **ethan kross** zamolio je ljude da pripreme govor obraćajući se sebi **svojim imenom**, kao drugoj osobi.",
+          "bili su **manje nervozni** i bolje su prošli od onih koji su govorili „ja“.",
+          "prije nečeg teškog: **„hajde, možeš“**, kao prijatelju."
+        ]
+      },
+      "sk": {
+        "titre": "oslovuj sa menom",
+        "paragraphes": [
+          "na michiganskej univerzite **ethan kross** požiadal ľudí, aby si pripravili prejav a oslovovali sa **svojím menom**, ako inú osobu.",
+          "boli **menej nervózni** a dopadli lepšie než tí, čo si hovorili „ja“.",
+          "pred niečím ťažkým: **„no tak, zvládneš to“**, ako priateľovi."
+        ]
+      },
+      "fi": {
+        "titre": "puhuttele itseäsi nimellä",
+        "paragraphes": [
+          "michiganin yliopistossa **ethan kross** pyysi ihmisiä valmistelemaan puheen puhutellen itseään **omalla nimellään**, kuin toista ihmistä.",
+          "he olivat **vähemmän hermostuneita** ja onnistuivat paremmin kuin ne, jotka sanoivat «minä».",
+          "ennen jotain vaikeaa: **«no niin, sinä pystyt siihen»**, kuin ystävälle."
+        ]
+      },
+      "lt": {
+        "titre": "kreipkis į save vardu",
+        "paragraphes": [
+          "mičigano universitete **ethan kross** paprašė žmonių pasiruošti kalbą kreipiantis į save **savo vardu**, tarsi į kitą žmogų.",
+          "jie buvo **mažiau nervingi** ir pasirodė geriau nei tie, kurie sakė «aš».",
+          "prieš kažką sunkaus: **«nagi, tu gali»**, kaip draugui."
+        ]
+      },
+      "lv": {
+        "titre": "uzrunā sevi vārdā",
+        "paragraphes": [
+          "mičiganas universitātē **ethan kross** lūdza cilvēkus sagatavot runu, uzrunājot sevi **savā vārdā**, kā citu cilvēku.",
+          "viņi bija **mazāk nervozi** un tika galā labāk nekā tie, kas teica «es».",
+          "pirms kaut kā grūta: **«nu, tu vari»**, kā draugam."
+        ]
+      },
+      "en": {
+        "titre": "call yourself by your name",
+        "paragraphes": [
+          "at the university of michigan, **ethan kross** asked people to prepare a speech addressing themselves **by their own name**, like another person.",
+          "they got **less nervous** and did better than those who said \"i\".",
+          "before something hard: **\"come on, you can do it\"**, like to a friend."
+        ]
       }
     },
     {
@@ -315,6 +453,54 @@
           "la confianza crece con **pequeñas victorias** que se repiten.",
           "en el metro hago **una lección de 10 minutos en Sophia**, con un quiz al final.",
           "acertar el quiz es poco, pero **es mío**. y cada día suma."
+        ]
+      },
+      "hr": {
+        "titre": "pobijedi svaki dan",
+        "paragraphes": [
+          "povjerenje raste uz **male pobjede** koje se ponavljaju.",
+          "u metrou radim **lekciju od 10 minuta u aplikaciji Sophia** s kvizom na kraju.",
+          "pogoditi kviz je malo, ali **moje je**. i svaki dan se zbraja."
+        ]
+      },
+      "sk": {
+        "titre": "vyhraj niečo každý deň",
+        "paragraphes": [
+          "sebavedomie rastie s **malými víťazstvami**, ktoré sa opakujú.",
+          "v metre robím **desaťminútovú lekciu v aplikácii Sophia** s kvízom na konci.",
+          "trafiť kvíz je málo, ale **je moje**. a každý deň sa to sčíta."
+        ]
+      },
+      "fi": {
+        "titre": "voita jotain joka päivä",
+        "paragraphes": [
+          "luottamus kasvaa **pienistä voitoista**, jotka toistuvat.",
+          "metrossa teen **10 minuutin oppitunnin Sophia-sovelluksessa**, lopussa tietovisa.",
+          "tietovisan osuminen on pientä, mutta **se on minun**. ja joka päivä se kertyy."
+        ]
+      },
+      "lt": {
+        "titre": "laimėk ką nors kasdien",
+        "paragraphes": [
+          "pasitikėjimas auga iš **mažų pergalių**, kurios kartojasi.",
+          "metro atlieku **10 minučių pamoką Sophia programėlėje**, pabaigoje viktorina.",
+          "pataikyti viktorinoje – nedaug, bet **tai mano**. ir kasdien susideda."
+        ]
+      },
+      "lv": {
+        "titre": "uzvari katru dienu",
+        "paragraphes": [
+          "paļāvība aug no **maziem panākumiem**, kas atkārtojas.",
+          "metro es veicu **10 minūšu nodarbību Sophia lietotnē** ar viktorīnu beigās.",
+          "trāpīt viktorīnā ir maz, bet **tas ir mans**. un katru dienu summējas."
+        ]
+      },
+      "en": {
+        "titre": "win something every day",
+        "paragraphes": [
+          "confidence grows with **small wins** that repeat.",
+          "on the subway i do **a 10-minute lesson in the Sophia app**, with a quiz at the end.",
+          "getting the quiz right is small, but **it's mine**. and it adds up every day."
         ]
       }
     },
@@ -391,6 +577,54 @@
           "en harvard, **alison wood brooks** pidió a unas personas que antes de cantar o hablar en público dijeran **«estoy emocionado»** en vez de intentar calmarse.",
           "lo hicieron **mejor** que los que se decían «tranquilo».",
           "los nervios y la emoción **se sienten igual**. elige cómo llamarlos."
+        ]
+      },
+      "hr": {
+        "titre": "reci to drukčije.",
+        "paragraphes": [
+          "na harvardu je **alison wood brooks** zamolila ljude da prije pjevanja ili javnog govora kažu **„uzbuđen sam“** umjesto da se pokušaju smiriti.",
+          "prošli su **bolje** od onih koji su si govorili „smiri se“.",
+          "nervoza i uzbuđenje **osjećaju se jednako**. odaberi kako ćeš ih nazvati."
+        ]
+      },
+      "sk": {
+        "titre": "povedz to inak.",
+        "paragraphes": [
+          "na harvarde **alison wood brooks** požiadala ľudí, aby pred spevom alebo verejným prejavom povedali **„som nadšený“** namiesto snahy upokojiť sa.",
+          "dopadli **lepšie** než tí, čo si hovorili „pokoj“.",
+          "nervozita a nadšenie **sa cítia rovnako**. vyber si, ako ich nazveš."
+        ]
+      },
+      "fi": {
+        "titre": "sano se toisin.",
+        "paragraphes": [
+          "harvardissa **alison wood brooks** pyysi ihmisiä sanomaan ennen laulamista tai julkista puhumista **«olen innoissani»** yrittämisen sijaan rauhoittua.",
+          "he onnistuivat **paremmin** kuin ne, jotka sanoivat itselleen «rauhoitu».",
+          "jännitys ja innostus **tuntuvat samalta**. valitse, minkä nimen niille annat."
+        ]
+      },
+      "lt": {
+        "titre": "pasakyk kitaip.",
+        "paragraphes": [
+          "harvarde **alison wood brooks** paprašė žmonių prieš dainuojant ar viešai kalbant pasakyti **«esu susijaudinęs»**, užuot bandžius nusiraminti.",
+          "jiems sekėsi **geriau** nei tiems, kurie sakė «nusiramink».",
+          "nerimas ir jaudulys **jaučiami vienodai**. pasirink, kaip juos pavadinti."
+        ]
+      },
+      "lv": {
+        "titre": "pasaki to citādi.",
+        "paragraphes": [
+          "hārvardā **alison wood brooks** lūdza cilvēkus pirms dziedāšanas vai publiskas runas teikt **«esmu sajūsmā»**, nevis mēģināt nomierināties.",
+          "viņiem gāja **labāk** nekā tiem, kas teica «nomierinies».",
+          "nervozitāte un sajūsma **jūtas vienādi**. izvēlies, kā tās nosaukt."
+        ]
+      },
+      "en": {
+        "titre": "say it another way.",
+        "paragraphes": [
+          "at harvard, **alison wood brooks** asked people to say **\"i'm excited\"** before singing or speaking in public, instead of trying to calm down.",
+          "they did **better** than those who told themselves \"calm down\".",
+          "nerves and excitement **feel the same**. choose what to call them."
         ]
       }
     },
@@ -471,6 +705,60 @@
           "cada cosa pequeña que consigues **te demuestra que puedes**.",
           "¿cuál vas a probar primero? comenta el número.",
           "guárdalo para antes de **tu próximo reto**."
+        ]
+      },
+      "hr": {
+        "titre": "samopouzdanje se trenira.",
+        "paragraphes": [
+          "ne čekaj da ga osjetiš: **učini i doći će**.",
+          "svaka mala stvar koju postigneš **pokazuje ti da možeš**.",
+          "koju ćeš prvu isprobati? napiši broj u komentaru.",
+          "spremi za prije **sljedećeg izazova**."
+        ]
+      },
+      "sk": {
+        "titre": "sebavedomie sa trénuje.",
+        "paragraphes": [
+          "nečakaj, kým ho pocítiš: **urob to a príde**.",
+          "každá malá vec, ktorú dosiahneš, **ti ukáže, že to dokážeš**.",
+          "ktorú vyskúšaš ako prvú? napíš číslo do komentára.",
+          "ulož si to pred **svojou ďalšou výzvou**."
+        ]
+      },
+      "fi": {
+        "titre": "itseluottamusta harjoitellaan.",
+        "paragraphes": [
+          "älä odota tunteen tulemista: **tee se, niin se tulee**.",
+          "jokainen pieni asia, jonka saavutat, **osoittaa, että pystyt siihen**.",
+          "minkä kokeilet ensin? kommentoi numero.",
+          "tallenna **seuraavaa haastettasi** varten."
+        ]
+      },
+      "lt": {
+        "titre": "pasitikėjimas lavinamas.",
+        "paragraphes": [
+          "nelauk, kol pajusi: **daryk ir jis ateis**.",
+          "kiekvienas mažas dalykas, kurį pasieki, **parodo, kad gali**.",
+          "kurį išbandysi pirmą? parašyk numerį komentaruose.",
+          "išsaugok prieš **kitą iššūkį**."
+        ]
+      },
+      "lv": {
+        "titre": "paļāvību var trenēt.",
+        "paragraphes": [
+          "negaidi, kamēr to sajutīsi: **dari, un tā nāks**.",
+          "katra maza lieta, ko panāc, **parāda, ka tu vari**.",
+          "kuru izmēģināsi pirmo? uzraksti numuru komentāros.",
+          "saglabā pirms **nākamā izaicinājuma**."
+        ]
+      },
+      "en": {
+        "titre": "confidence is trained.",
+        "paragraphes": [
+          "don't wait to feel it: **do it and it will come**.",
+          "every small thing you achieve **shows you that you can**.",
+          "which one will you try first? comment the number.",
+          "save it for before **your next challenge**."
         ]
       }
     }

@@ -1,0 +1,378 @@
+{
+ "id": "sw-002",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@swannapp/photo/7718461169496771879",
+  "vues": 103000,
+  "publie_le": "2026-12-12",
+  "accroche": "Seuls les gens cultivés connaissent ces 5 mots"
+ },
+ "titre": {
+  "en": "Only cultured people know these 5 words.",
+  "tr": "Bu 5 kelimeyi sadece kültürlü insanlar bilir.",
+  "hu": "Ezt az 5 szót csak a művelt emberek ismerik.",
+  "pt-BR": "Só pessoas cultas conhecem estas 5 palavras.",
+  "sr": "Samo obrazovani ljudi znaju ovih 5 reči.",
+  "it": "Solo le persone colte conoscono queste 5 parole.",
+  "pl": "Tylko oczytani ludzie znają tych 5 słów."
+ },
+ "legendes": {
+  "en": "How many did you know out of 5? Drop your score in the comments and save the post. Public domain artworks (The Met). #vocabulary #englishwords #wordsoftheday #booktok",
+  "tr": "Kaç tanesini biliyordun? Puanını yorumlara yaz ve gönderiyi kaydet. Kamu malı eserler (The Met). #kelime #türkçe #kelimedağarcığı #genelkültür",
+  "hu": "Hányat ismertél az 5-ből? Írd meg kommentben, és mentsd el a posztot. Közkincs műalkotások (The Met). #szókincs #magyarnyelv #műveltség #szavak",
+  "pt-BR": "Quantas você conhecia das 5? Diga sua nota nos comentários e salve o post. Obras em domínio público (The Met). #vocabulário #portugues #culturageral #palavras",
+  "sr": "Koliko si ih znao od 5? Napiši rezultat u komentaru i sačuvaj objavu. Dela u javnom domenu (The Met). #rečnik #srpskijezik #opštakultura #reči",
+  "it": "Quante ne conoscevi su 5? Scrivi il tuo punteggio nei commenti e salva il post. Opere di pubblico dominio (The Met). #vocabolario #linguaitaliana #culturagenerale #parole",
+  "pl": "Ile z 5 znałeś? Napisz wynik w komentarzu i zapisz post. Dzieła z domeny publicznej (The Met). #słownictwo #językpolski #wiedzaogólna #słowa"
+ },
+ "musique": {
+  "titre": "The Final Act of a Divided Mind · edivieira",
+  "url": "https://www.tiktok.com/music/The-Final-Act-of-a-Divided-Mind-7604943082875996177"
+ },
+ "notes": "Sa série « Seuls les gens cultivés connaissent ces 5 mots », son post à 103 k du 12/12 (Catharsis, Éristique, Népotisme, Sophisme, Hubris ; 6 slides, sans pub). Dans chaque langue, cinq mots DE la langue sur les mêmes idées (placer sa famille, libérer ses émotions, l'orgueil puni, le raisonnement piégé, discuter pour gagner), du moins rare au plus rare. Fonds du Met (Hogarth, Clément, Boilly, Rowlandson, Daumier). Pas de pub chez elle : la slide Bovary ajoutée en dernière, avec le texte de SA pub de sw-001. Musique : la sienne sur ce post.",
+ "images": {
+  "images/fonds/met-392595.jpg": {
+   "source": "met",
+   "objet": 392595,
+   "titre": "The Laughing Audience",
+   "artiste": "William Hogarth",
+   "date": "December 1733",
+   "url": "https://www.metmuseum.org/art/collection/search/392595"
+  },
+  "images/fonds/met-686298.jpg": {
+   "source": "met",
+   "objet": 686298,
+   "titre": "Réunion d’Artistes (Reunion of Artists)",
+   "artiste": "Alexandre Clément",
+   "date": "1804",
+   "url": "https://www.metmuseum.org/art/collection/search/686298"
+  },
+  "images/fonds/met-394901.jpg": {
+   "source": "met",
+   "objet": 394901,
+   "titre": "The Smokers",
+   "artiste": "Louis Léopold Boilly",
+   "date": "1822",
+   "url": "https://www.metmuseum.org/art/collection/search/394901"
+  },
+  "images/fonds/met-388773.jpg": {
+   "source": "met",
+   "objet": 388773,
+   "titre": "Odd Characters",
+   "artiste": "Thomas Rowlandson",
+   "date": "February 16, 1801",
+   "url": "https://www.metmuseum.org/art/collection/search/388773"
+  },
+  "images/fonds/met-625297.jpg": {
+   "source": "met",
+   "objet": 625297,
+   "titre": "\"Une péroraison à la Démosthène,\" plate 33 from Les Gens de Justice",
+   "artiste": "Honoré Daumier",
+   "date": "November 1, 1847",
+   "url": "https://www.metmuseum.org/art/collection/search/625297"
+  },
+  "images/fonds/met-390187.jpg": {
+   "source": "met",
+   "objet": 390187,
+   "titre": "A Literary Discussion in the Second Tier, from \"Le Charivari\"",
+   "artiste": "Honoré Daumier",
+   "date": "February 27, 1864",
+   "url": "https://www.metmuseum.org/art/collection/search/390187"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "fond": "images/fonds/met-392595.jpg",
+   "en": {
+    "titre": "Only\n[cultured]\npeople know\nthese 5 words"
+   },
+   "tr": {
+    "titre": "Bu 5 kelimeyi\nsadece\n[kültürlü]\ninsanlar\nbilir"
+   },
+   "hu": {
+    "titre": "Ezt az 5 szót\ncsak a\n[művelt]\nemberek\nismerik"
+   },
+   "pt-BR": {
+    "titre": "Só pessoas\n[cultas]\nconhecem\nestas 5\npalavras"
+   },
+   "sr": {
+    "titre": "Samo\n[obrazovani]\nljudi znaju\novih 5 reči"
+   },
+   "it": {
+    "titre": "Solo le\npersone\n[colte]\nconoscono\nqueste 5 parole"
+   },
+   "pl": {
+    "titre": "Tylko\n[oczytani]\nludzie znają\ntych 5 słów"
+   }
+  },
+  {
+   "type": "mot",
+   "fond": "images/fonds/met-686298.jpg",
+   "en": {
+    "mot": "Nepotism",
+    "nature": "noun",
+    "cit": "“Her nephew: intern in March, director by September. Nepotism.”",
+    "def": "Handing out jobs [to your own family], wherever you have the [power to choose]."
+   },
+   "tr": {
+    "mot": "Kayırmacılık",
+    "nature": "isim",
+    "cit": "“Martta stajyer, eylülde müdür: yeğeni. Kayırmacılık.”",
+    "def": "Dağıtma [yetkin olan] makamlara [akrabalarını] yerleştirmek."
+   },
+   "hu": {
+    "mot": "Nepotizmus",
+    "nature": "főnév",
+    "cit": "„Márciusban gyakornok, szeptemberben igazgató: az unokaöccse. Nepotizmus.”",
+    "def": "[Rokonok] juttatása olyan állásokba, amelyekről [mi döntünk]."
+   },
+   "pt-BR": {
+    "mot": "Nepotismo",
+    "nature": "substantivo masculino",
+    "cit": "“Estagiário em março, diretor em setembro: o sobrinho. Nepotismo.”",
+    "def": "Dar [à própria família] os cargos que se tem o [poder de distribuir]."
+   },
+   "sr": {
+    "mot": "Nepotizam",
+    "nature": "imenica",
+    "cit": "„U martu pripravnik, u septembru direktor: sestrić. Nepotizam.”",
+    "def": "Postavljanje [svoje rodbine] na položaje o kojima [sami odlučujete]."
+   },
+   "it": {
+    "mot": "Nepotismo",
+    "nature": "sostantivo maschile",
+    "cit": "«Stagista a marzo, direttore a settembre: è il nipote. Nepotismo.»",
+    "def": "Sistemare [i propri parenti] nei posti che si ha il [potere di assegnare]."
+   },
+   "pl": {
+    "mot": "Nepotyzm",
+    "nature": "rzeczownik",
+    "cit": "„W marcu stażysta, we wrześniu dyrektor: siostrzeniec. Nepotyzm.”",
+    "def": "Rozdawanie [krewnym] posad, o których ma się [prawo decydować]."
+   }
+  },
+  {
+   "type": "mot",
+   "fond": "images/fonds/met-394901.jpg",
+   "en": {
+    "mot": "Catharsis",
+    "nature": "noun",
+    "cit": "“Screaming alone in the car after the meeting: Monday catharsis.”",
+    "def": "Release of [pent-up emotions], first through [tragic theatre]."
+   },
+   "tr": {
+    "mot": "Katarsis",
+    "nature": "isim",
+    "cit": "“Toplantıdan sonra arabada tek başına bağırmak: pazartesi katarsisi.”",
+    "def": "[Bastırılmış duyguların] boşalması; önce [trajedi] yoluyla."
+   },
+   "hu": {
+    "mot": "Katarzis",
+    "nature": "főnév",
+    "cit": "„Az értekezlet után egyedül ordítani az autóban: hétfői katarzis.”",
+    "def": "[Elfojtott érzelmek] felszabadulása, eredetileg a [tragédia] által."
+   },
+   "pt-BR": {
+    "mot": "Catarse",
+    "nature": "substantivo feminino",
+    "cit": "“Gritar sozinho no carro depois da reunião: a catarse da segunda.”",
+    "def": "Libertação de [emoções reprimidas], primeiro pela [tragédia no teatro]."
+   },
+   "sr": {
+    "mot": "Katarza",
+    "nature": "imenica",
+    "cit": "„Vrisak u kolima posle sastanka: katarza za ponedeljak.”",
+    "def": "Oslobađanje od [potisnutih emocija], izvorno kroz [tragediju]."
+   },
+   "it": {
+    "mot": "Catarsi",
+    "nature": "sostantivo femminile",
+    "cit": "«Urlare da solo in macchina dopo la riunione: la catarsi del lunedì.»",
+    "def": "Liberazione da [emozioni represse], in origine grazie alla [tragedia]."
+   },
+   "pl": {
+    "mot": "Katharsis",
+    "nature": "rzeczownik",
+    "cit": "„Krzyk w samochodzie po zebraniu: poniedziałkowe katharsis.”",
+    "def": "Oczyszczenie z [tłumionych emocji], pierwotnie dzięki [tragedii]."
+   }
+  },
+  {
+   "type": "mot",
+   "fond": "images/fonds/met-388773.jpg",
+   "en": {
+    "mot": "Hubris",
+    "nature": "noun",
+    "cit": "“Three good quarters, and hubris made him promise the impossible.”",
+    "def": "[Overweening pride], the kind the Greek gods [always punish]."
+   },
+   "tr": {
+    "mot": "Kibir",
+    "nature": "isim",
+    "cit": "“Üç iyi çeyrek geçti, kibir ona imkânsızı vaat ettirdi.”",
+    "def": "Yunan tanrılarının [hep cezalandırdığı] [ölçüsüz gurur]."
+   },
+   "hu": {
+    "mot": "Gőg",
+    "nature": "főnév",
+    "cit": "„Három jó negyedév, és a gőg lehetetlent ígértetett vele.”",
+    "def": "[Mértéktelen önhittség], amelyet a görög istenek [mindig megbüntettek]."
+   },
+   "pt-BR": {
+    "mot": "Húbris",
+    "nature": "substantivo feminino",
+    "cit": "“Três bons trimestres, e a húbris o fez prometer o impossível.”",
+    "def": "[Orgulho desmedido], que os deuses gregos [sempre castigam]."
+   },
+   "sr": {
+    "mot": "Oholost",
+    "nature": "imenica",
+    "cit": "„Tri dobra kvartala, i oholost ga je navela da obeća nemoguće.”",
+    "def": "[Preterana gordost] koju su grčki bogovi [uvek kažnjavali]."
+   },
+   "it": {
+    "mot": "Tracotanza",
+    "nature": "sostantivo femminile",
+    "cit": "«Tre buoni trimestri, e la tracotanza gli ha fatto promettere l'impossibile.»",
+    "def": "[Arroganza smisurata] di chi si crede [al di sopra di tutto]."
+   },
+   "pl": {
+    "mot": "Buta",
+    "nature": "rzeczownik",
+    "cit": "„Trzy dobre kwartały i buta kazała mu obiecać niemożliwe.”",
+    "def": "[Zarozumiała pycha], którą greccy bogowie [zawsze karali]."
+   }
+  },
+  {
+   "type": "mot",
+   "fond": "images/fonds/met-625297.jpg",
+   "en": {
+    "mot": "Sophistry",
+    "nature": "noun",
+    "cit": "“He thinks anything pricey must be good: sophistry that cost him dearly.”",
+    "def": "Reasoning that sounds rigorous but [hides a flaw], often [to deceive]."
+   },
+   "tr": {
+    "mot": "Safsata",
+    "nature": "isim",
+    "cit": "“Pahalı olan her şey iyidir: bu safsata ona pahalıya patladı.”",
+    "def": "[Doğru gibi görünen] ama [yanıltmak için] kurulan akıl yürütme."
+   },
+   "hu": {
+    "mot": "Szofizma",
+    "nature": "főnév",
+    "cit": "„Ami drága, az biztos jó: ez a szofizma sokba került neki.”",
+    "def": "[Látszólag helyes] okoskodás, amely [megtévesztésre] szolgál."
+   },
+   "pt-BR": {
+    "mot": "Sofisma",
+    "nature": "substantivo masculino",
+    "cit": "“Achar que tudo que é caro é bom: um sofisma que lhe saiu caro.”",
+    "def": "Raciocínio que parece rigoroso, mas [esconde uma falha], muitas vezes [para enganar]."
+   },
+   "sr": {
+    "mot": "Sofizam",
+    "nature": "imenica",
+    "cit": "„Skupo znači dobro? Taj sofizam ga je skupo koštao.”",
+    "def": "Zaključivanje koje [izgleda ispravno], a služi [obmani]."
+   },
+   "it": {
+    "mot": "Sofisma",
+    "nature": "sostantivo maschile",
+    "cit": "«Pensa che tutto ciò che è caro sia buono: un sofisma che ha pagato caro.»",
+    "def": "Ragionamento in apparenza rigoroso ma [fallace], spesso [per ingannare]."
+   },
+   "pl": {
+    "mot": "Sofizmat",
+    "nature": "rzeczownik",
+    "cit": "„Drogie znaczy dobre? Ten sofizmat drogo go kosztował.”",
+    "def": "Rozumowanie [pozornie poprawne], które kryje [celowy błąd]."
+   }
+  },
+  {
+   "type": "mot",
+   "fond": "images/fonds/met-390187.jpg",
+   "en": {
+    "mot": "Eristic",
+    "nature": "adjective",
+    "cit": "“His eristic replies: winning the thread matters more than being right.”",
+    "def": "Arguing [to win the debate], not to [find the truth]."
+   },
+   "tr": {
+    "mot": "Eristik",
+    "nature": "sıfat",
+    "cit": "“Eristik bir tartışmacı: haklı olmak değil, kazanmak istiyor.”",
+    "def": "Doğruyu aramak için değil, [tartışmayı kazanmak] için [yapılan]."
+   },
+   "hu": {
+    "mot": "Erisztika",
+    "nature": "főnév",
+    "cit": "„Erisztikát űz: a vitát akarja megnyerni, nem az igazát.”",
+    "def": "A vita művészete, ahol [a győzelem] számít, [nem az igazság]."
+   },
+   "pt-BR": {
+    "mot": "Erística",
+    "nature": "substantivo feminino",
+    "cit": "“Ele pratica a erística: quer ganhar a discussão, não ter razão.”",
+    "def": "Arte de discutir [para vencer], e não para [achar a verdade]."
+   },
+   "sr": {
+    "mot": "Eristika",
+    "nature": "imenica",
+    "cit": "„Bavi se eristikom: hoće da pobedi u raspravi, ne da bude u pravu.”",
+    "def": "Veština raspravljanja radi [pobede], a ne radi [istine]."
+   },
+   "it": {
+    "mot": "Eristica",
+    "nature": "sostantivo femminile",
+    "cit": "«Pratica l'eristica: vuole vincere la discussione, non avere ragione.»",
+    "def": "Arte di discutere [per vincere], non per [cercare la verità]."
+   },
+   "pl": {
+    "mot": "Erystyka",
+    "nature": "rzeczownik",
+    "cit": "„Uprawia erystykę: chce wygrać kłótnię, a nie mieć racji.”",
+    "def": "Sztuka prowadzenia sporów, by [wygrać], a nie [dojść prawdy]."
+   }
+  },
+  {
+   "type": "app",
+   "en": {
+    "titre": "Want to know more words like these?",
+    "bouton": "Download Bovary",
+    "corps": "Bovary is the app that teaches you words and quotes as cards to collect."
+   },
+   "tr": {
+    "titre": "Bunlar gibi daha fazla kelime bilmek ister misin?",
+    "bouton": "Bovary'yi indir",
+    "corps": "Bovary, sana kelimeleri ve alıntıları koleksiyon kartları hâlinde öğreten uygulama."
+   },
+   "hu": {
+    "titre": "Szeretnél még több ilyen szót ismerni?",
+    "bouton": "Töltsd le a Bovaryt",
+    "corps": "A Bovary az app, amely gyűjthető kártyákon tanít szavakat és idézeteket."
+   },
+   "pt-BR": {
+    "titre": "Quer conhecer mais palavras como essas?",
+    "bouton": "Baixe o Bovary",
+    "corps": "O Bovary é o app que te ensina palavras e citações em forma de cartas colecionáveis."
+   },
+   "sr": {
+    "titre": "Želiš da znaš još ovakvih reči?",
+    "bouton": "Preuzmi Bovary",
+    "corps": "Bovary je aplikacija koja te uči rečima i citatima u obliku kartica za sakupljanje."
+   },
+   "it": {
+    "titre": "Vuoi conoscere altre parole come queste?",
+    "bouton": "Scarica Bovary",
+    "corps": "Bovary è l'app che ti insegna parole e citazioni sotto forma di carte da collezionare."
+   },
+   "pl": {
+    "titre": "Chcesz poznać więcej takich słów?",
+    "bouton": "Pobierz Bovary",
+    "corps": "Bovary to aplikacja, która uczy słów i cytatów w formie kart do kolekcjonowania."
+   }
+  }
+ ]
+}

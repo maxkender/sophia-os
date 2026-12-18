@@ -152,7 +152,18 @@ plus long, avant de livrer.
    LooksLab devient la case Calyra), « Mens glow up tips » (5,5 M,
    `7583411406779763990` : sa slide Depuff entière), « good habits = having a
    glow up » (3,5 M, `7503996955333250326` : sa slide Looksmax AI entière),
-   puis la liste de `npm run boite`. Un post sans pub : ajoute une case ou une
+   puis la liste de `npm run boite`. **Fait le 17/12** : aw-002 (9,7 M, sa
+   slide LooksLab à visage de célébrité devenue une slide Calyra entière),
+   aw-003 (1,8 M, même gabarit), aw-004 (7,8 M, ses podiums par forme de
+   visage sur son gris en dégradé : `degrade: true` sur la slide, et
+   `contour` d'un bloc pour son texte blanc cerclé de noir), aw-005 (7,5 M,
+   ses podiums par type de cheveux). **Chantiers, à faire en premier le
+   18/12** : 7452451317273971990 (23,2 M, deux colonnes blanc/noir, marques
+   Based, Kirkland, Armani et minoxidil, qui est un médicament : à remplacer par
+   la slide Calyra), 7285433291493100832 (21,2 M), 7472107539912477974
+   (10,7 M) et 7583411406779763990 (5,5 M) (ses textes posés sur des photos,
+   à effacer sur un fond qui n'est pas uni), 7469541334509178134 (8,1 M,
+   tableau de produits de marque). Un post sans pub : ajoute une case ou une
    slide Calyra au milieu, dans son style. Jamais deux fois le même post. Seuls
    ses diaporamas comptent.
 3. **Le lundi et le jeudi**, le relevé des comptes modèles fait entrer ses

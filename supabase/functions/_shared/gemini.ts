@@ -1124,6 +1124,82 @@ export interface StickerEfface {
 }
 
 /**
+ * Deux slides du même post, chacune avec un sticker pub : est-ce le même logo, où est-il, et quelles lignes de texte
+ * ne servent qu'à lui ? 17/12 : @proustapp et @vocabmistress collent leur logo sous chaque carte de mot.
+ */
+export const CONSIGNE_LOGO_REPETE = `Image 1 and image 2 are two slides of the same TikTok slideshow. Each one carries a ` +
+  `pasted advertising sticker: an app icon or logo, an App Store / Google Play card, or an app widget.
+Answer ONLY with JSON, no text around it:
+{"meme_logo": true or false, "boite_1": [ymin, xmin, ymax, xmax], "boite_2": [ymin, xmin, ymax, xmax], "lignes_pub": ["..."]}
+- "meme_logo": both slides show the SAME advertising sticker: same app, same icon, same design.
+- "boite_1", "boite_2": the box of that sticker on image 1 and on image 2, in 0-1000 coordinates (ymin, xmin, ymax, ` +
+  `xmax). Include the text printed inside or right under the sticker (the app name).
+- "lignes_pub": every line of overlaid text, on either slide, that belongs to the sticker or only sends the viewer ` +
+  `to it or to the app (for example "find more words here:", "download the app", the app name under its icon). ` +
+  `Copy each line exactly as written. Never list a line that carries the content of the slide (a word, its ` +
+  `definition, an example, a tip). [] if there is none.`;
+
+/** Une boîte de la comparaison, en fractions 0..1. */
+export interface BoiteComparaison {
+  x0: number;
+  y0: number;
+  x1: number;
+  y1: number;
+}
+
+export interface ComparaisonLogo {
+  memeLogo: boolean;
+  boite1: BoiteComparaison;
+  boite2: BoiteComparaison;
+  lignesPub: string[];
+}
+
+function lireBoite2d(v: unknown): BoiteComparaison | null {
+  if (!Array.isArray(v) || v.length !== 4 || v.some((n) => typeof n !== "number" || !Number.isFinite(n))) return null;
+  const [ymin, xmin, ymax, xmax] = (v as number[]).map((n) => Math.min(1, Math.max(0, n / 1000)));
+  if (xmax <= xmin || ymax <= ymin) return null;
+  return { x0: xmin, y0: ymin, x1: xmax, y1: ymax };
+}
+
+/** La réponse de la comparaison, ou null si elle est illisible. */
+export function lireComparaisonLogo(reponse: string): ComparaisonLogo | null {
+  const debut = reponse.indexOf("{");
+  const fin = reponse.lastIndexOf("}");
+  if (debut < 0 || fin <= debut) return null;
+  try {
+    const o = JSON.parse(reponse.slice(debut, fin + 1)) as Record<string, unknown>;
+    if (typeof o.meme_logo !== "boolean") return null;
+    const boite1 = lireBoite2d(o.boite_1);
+    const boite2 = lireBoite2d(o.boite_2);
+    if (!boite1 || !boite2) return null;
+    const lignesPub = Array.isArray(o.lignes_pub)
+      ? o.lignes_pub.filter((l): l is string => typeof l === "string" && l.trim().length > 0)
+      : [];
+    return { memeLogo: o.meme_logo, boite1, boite2, lignesPub };
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Compare les stickers pub de deux slides (`CONSIGNE_LOGO_REPETE`) : le flash d'abord, le lite s'il échoue. `null` :
+ * aucune réponse lisible, l'appelant garde la règle d'avant (deuxième slide promo : rejet).
+ */
+export async function comparerLogosPub(imageUrl1: string, imageUrl2: string): Promise<ComparaisonLogo | null> {
+  const [image1, image2] = await Promise.all([fetchImageAsInline(imageUrl1), fetchImageAsInline(imageUrl2)]);
+  for (const modele of MODELES_VERIF_EFFACEMENT) {
+    try {
+      const reponse = await call(modele, [{ text: CONSIGNE_LOGO_REPETE }, image1, image2], { temperature: 0 });
+      const comparaison = lireComparaisonLogo(textOf(reponse));
+      if (comparaison) return comparaison;
+    } catch {
+      // modèle suivant
+    }
+  }
+  return null;
+}
+
+/**
  * Efface le sticker pub d'une slide. Chaque modèle est contrôlé : image vide ou noire, pub encore là, autre image :
  * le suivant prend la main. `null` : aucun n'a réussi, l'appelant prend une autre photo. `journal` reçoit le déroulé.
  */

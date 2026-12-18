@@ -60,7 +60,7 @@ export type Zone = {
   /** `entete` : écart entre la ligne de base et le soulignement (10 par défaut ; 39 sur ses « HOW TO BECOME FINE »). */
   ecart?: number;
   /** `pastille` : « bebas » (capitales condensées) ; `titre` : « oswald » (« Healthy hair ») ; `texte` / `legende` : « fin » (Poppins 400). */
-  police?: "bebas" | "oswald" | "fin" | "gelasio" | "questrial";
+  police?: "bebas" | "oswald" | "fin" | "gelasio" | "questrial" | "gothique" | "dm" | "archivo" | "arimo";
   /** `texte` : couleur du texte (noir par défaut), espacement des lettres (px, repère 1440), épaissi (contour), interligne (× taille, 1,12 par défaut). */
   couleur?: string;
   espace?: number;
@@ -79,6 +79,12 @@ export type Zone = {
   contour?: number;
   /** `texte` / `legende` : texte incliné (degrés, négatif = monte vers la droite), comme ses annotations « patchy & messy » ; la boîte est effacée droite, le texte tourne autour de son centre. */
   angle?: number;
+  /** Toute zone : la boîte rendue à cette couleur unie au lieu de son quadrillage (ses cartons gris « SQUARE / OVAL »). */
+  fond?: string;
+  /** Toute zone : la boîte rendue, rangée par rangée, à la couleur de sa slide dans cette colonne (x) : un fond en dégradé vertical. */
+  fondColonne?: number;
+  /** `texte` : jusqu'à `lignes` lignes à sa taille avant de réduire (2 d'abord sinon). */
+  pleine?: boolean;
   /** `titre` : sans ombre. */
   ombre?: boolean;
   /** `entete` : ligne de base imposée (repère 1440), sur une ligne. */
@@ -96,7 +102,7 @@ export type Zone = {
   traits?: [number, number, number, number][];
 };
 export type TexteCalyra = { calories: string; proteines: string; lipides: string; glucides: string };
-export type Slide = { image: string; zones: Zone[]; [langue: string]: unknown };
+export type Slide = { image: string; zones: Zone[]; grille?: [number, number, number, number]; uni?: number; [langue: string]: unknown };
 export type Source = { source: string; url?: string; slide?: number };
 export type Post = {
   id: string;
@@ -193,7 +199,9 @@ function lignes(profil: number[], taille: number): number[] {
   for (let v = ph; v < taille; v += per) out.push(v);
   return out;
 }
-function grilleDe(img: Image): Grille {
+/** `grille` (sur la slide) : la case blanche [x0, y0, x1, y1] où mesurer son quadrillage, quand ses marges
+ * du haut et de droite sont des photos (ses coupes de cheveux : la case en haut à droite). */
+function grilleDe(img: Image, zone?: [number, number, number, number]): Grille {
   const c = createCanvas(img.width, img.height);
   const x = c.getContext("2d");
   x.drawImage(img, 0, 0);
@@ -203,19 +211,28 @@ function grilleDe(img: Image): Grille {
     const i = (Y * W + X) * 4;
     return (d[i] + d[i + 1] + d[i + 2]) / 3;
   };
+  const [gx0, gy0, gx1, gy1] = zone ?? [0, 0, W, img.height];
+  const ya = zone ? gy0 + 5 : 20, yb = zone ? gy0 + 55 : 100;
   const cols: number[] = [];
   for (let X = 0; X < W; X++) {
     let s = 0;
-    for (let Y = 20; Y < 100; Y++) s += px(X, Y);
-    cols.push(s / 80);
+    for (let Y = ya; Y < yb; Y++) s += px(X, Y);
+    cols.push(s / (yb - ya));
   }
   const rows: number[] = [];
   for (let Y = 0; Y < img.height; Y++) {
     let s = 0;
-    for (let X = W - 45; X < W - 5; X++) s += px(X, Y);
+    for (let X = gx1 - 45; X < gx1 - 5; X++) s += px(X, Y);
     rows.push(s / 40);
   }
-  const tri = [...cols].sort((a, b) => a - b);
+  if (zone) {
+    // Hors de sa case, le profil prend la valeur médiane de la case : pas de ligne inventée sur ses photos.
+    const med = (v: number[]) => [...v].sort((a, b) => a - b)[Math.floor(v.length / 2)];
+    const mc = med(cols.slice(gx0, gx1)), mr = med(rows.slice(gy0, gy1));
+    for (let X = 0; X < W; X++) if (X < gx0 || X >= gx1) cols[X] = mc;
+    for (let Y = 0; Y < img.height; Y++) if (Y < gy0 || Y >= gy1) rows[Y] = mr;
+  }
+  const tri = zone ? cols.slice(gx0, gx1).sort((a, b) => a - b) : [...cols].sort((a, b) => a - b);
   return { xs: lignes(cols, W), ys: lignes(rows, img.height), fond: Math.round(tri[Math.floor(tri.length * 0.7)]) };
 }
 /** Rend une zone au fond : son blanc, ses lignes grises (3 px, plus sombres au centre). */
@@ -245,24 +262,41 @@ function effacer(ctx: Ctx, g: Grille, [x, y, l, h]: Zone["box"]) {
 
 // --- Le texte : {rouge}, coupure en lignes, taille qui tient ---------------
 
-type Morceau = { t: string; rouge: boolean };
+type Morceau = { t: string; rouge: boolean; gras: boolean };
+// `{mot}` en rouge ; `*mot*` en gras (la graisse de la police de la zone, voir GRAS) :
+// les mots en gras de @toji.gym1 (« You lose nearly *a liter* of… »).
 function morceaux(s: string): Morceau[] {
   const out: Morceau[] = [];
   let rouge = false;
+  let gras = false;
   let cur = "";
   for (const ch of s) {
-    if (ch === "{" || ch === "}") {
-      if (cur) out.push({ t: cur, rouge });
+    if (ch === "{" || ch === "}" || ch === "*") {
+      if (cur) out.push({ t: cur, rouge, gras });
       cur = "";
-      rouge = ch === "{";
+      if (ch === "*") gras = !gras;
+      else rouge = ch === "{";
       continue;
     }
     cur += ch;
   }
-  if (cur) out.push({ t: cur, rouge });
+  if (cur) out.push({ t: cur, rouge, gras });
   return out;
 }
-const largeurLigne = (ctx: Ctx, m: Morceau[]) => m.reduce((a, p) => a + ctx.measureText(p.t).width, 0);
+/** Les polices qui ont une graisse pour `*mot*`. */
+const GRAS: Record<string, string> = { [POLICE.dm]: POLICE.dmGras };
+/** Mesure (ou prépare l'écriture d') un morceau : passe à la graisse le temps du morceau. */
+function avecGraisse<T>(ctx: Ctx, p: Morceau, f: () => T): T {
+  if (!p.gras) return f();
+  const avant = ctx.font;
+  for (const [reg, gr] of Object.entries(GRAS)) if (avant.includes(`"${reg}"`)) ctx.font = avant.replace(`"${reg}"`, `"${gr}"`);
+  const r = f();
+  ctx.font = avant;
+  return r;
+}
+const largeurMorceau = (ctx: Ctx, p: Morceau) => avecGraisse(ctx, p, () => ctx.measureText(p.t).width);
+const largeurLigne = (ctx: Ctx, m: Morceau[]) => m.reduce((a, p) => a + largeurMorceau(ctx, p), 0);
+const largeurTexte = (ctx: Ctx, l: string) => largeurLigne(ctx, morceaux(l));
 function coupe(ctx: Ctx, texte: string, max: number): string[] {
   const out: string[] = [];
   for (const para of texte.split("\n")) {
@@ -270,18 +304,20 @@ function coupe(ctx: Ctx, texte: string, max: number): string[] {
     // Seulement les espaces ordinaires : l'espace insécable garde la ponctuation avec son mot.
     for (const mot of para.split(" ").filter(Boolean)) {
       const essai = cur ? `${cur} ${mot}` : mot;
-      if (ctx.measureText(essai.replace(/[{}]/g, "")).width > max && cur) {
+      if (largeurTexte(ctx, essai) > max && cur) {
         out.push(cur);
         cur = mot;
       } else cur = essai;
     }
     out.push(cur);
   }
-  // Le rouge ouvert sur une ligne continue sur la suivante.
+  // Le rouge (et le gras) ouvert sur une ligne continue sur la suivante.
   let ouvert = false;
+  let grasOuvert = false;
   return out.map((l) => {
-    const r = (ouvert ? "{" : "") + l;
-    for (const ch of l) if (ch === "{") ouvert = true; else if (ch === "}") ouvert = false;
+    let r = (ouvert ? "{" : "") + (grasOuvert ? "*" : "") + l;
+    for (const ch of l) if (ch === "{") ouvert = true; else if (ch === "}") ouvert = false; else if (ch === "*") grasOuvert = !grasOuvert;
+    if (grasOuvert) r += "*";
     return ouvert ? `${r}}` : r;
   });
 }
@@ -290,8 +326,8 @@ function ecrireLigne(ctx: Ctx, l: string, cx: number, y: number, couleur: string
   let x = align === "centre" ? cx - largeurLigne(ctx, m) / 2 : x0;
   for (const p of m) {
     ctx.fillStyle = p.rouge ? ROUGE : couleur;
-    ctx.fillText(p.t, x, y);
-    x += ctx.measureText(p.t).width;
+    avecGraisse(ctx, p, () => ctx.fillText(p.t, x, y));
+    x += largeurMorceau(ctx, p);
   }
 }
 /** La plus grande taille (de `depart` à 70 %) où le texte tient dans la boîte en `maxLignes` lignes. */
@@ -299,7 +335,7 @@ function ajuste(ctx: Ctx, nom: string, texte: string, depart: number, l: number,
   for (let t = depart; t >= depart * min; t -= Math.max(1, depart * 0.02)) {
     police(ctx, nom, t);
     const ls = coupe(ctx, texte, l);
-    const trop = ls.some((x) => ctx.measureText(x.replace(/[{}]/g, "")).width > l);
+    const trop = ls.some((x) => largeurTexte(ctx, x) > l);
     if (!trop && ls.length <= maxLignes && ls.length * t * pas <= h + t * (pas - 0.75)) return { taille: t, lignes: ls };
   }
   throw new Error(`${ou} : « ${texte} » ne tient pas dans sa zone (${l} × ${h}), même réduit à 70 %`);
@@ -506,22 +542,37 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
   const n = post.slides.indexOf(s) + 1;
   const ou = `${post.id} ${langue} #${n}`;
   const src = await image(s.image);
-  if (src.width !== SW || src.height !== SH) throw new Error(`${ou} : ${s.image} fait ${src.width} × ${src.height}, ses slides font ${SW} × ${SH}`);
-  const c = createCanvas(SW, SH);
+  // Ses slides en 4:5 (1440 × 1800) ; celles de @toji.gym1 en 3:4 (1440 × 1920 après `npm run source`).
+  const HS = src.height;
+  if (src.width !== SW || (HS !== SH && HS !== (SW * 4) / 3)) throw new Error(`${ou} : ${s.image} fait ${src.width} × ${src.height}, ses slides font ${SW} × ${SH} (ou ${SW} × ${(SW * 4) / 3} en 3:4)`);
+  const c = createCanvas(SW, HS);
   const ctx = c.getContext("2d");
   ctx.drawImage(src, 0, 0);
-  const g = grilleDe(src);
-  if (g.xs.length < 5 || g.ys.length < 5) throw new Error(`${ou} : quadrillage introuvable (marges du haut et de droite)`);
+  // `uni` : un fond gris uni (sa valeur, 0-255), sans quadrillage (@toji.gym1).
+  const g: Grille = s.uni !== undefined ? { xs: [], ys: [], fond: s.uni } : grilleDe(src, s.grille);
+  if (s.uni === undefined && (g.xs.length < 5 || g.ys.length < 5)) throw new Error(`${ou} : quadrillage introuvable (marges du haut et de droite)`);
   const t = textes(s, langue) ?? {};
   for (const z of s.zones) {
     const [x, y, l, h] = z.box;
-    if (x < 0 || y < 0 || x + l > SW || y + h > SH) throw new Error(`${ou} : la zone ${z.id} sort de la slide`);
+    if (x < 0 || y < 0 || x + l > SW || y + h > HS) throw new Error(`${ou} : la zone ${z.id} sort de la slide`);
     if (z.type === "flou") {
       flouter(ctx, z.box);
       continue;
     }
     if (z.retouche) retoucher(ctx, g, z.box, z.retoucheHaut);
-    else effacer(ctx, g, z.box);
+    else if (z.fondColonne !== undefined) {
+      // Un fond en dégradé (ses étiquettes « Great / Mid / Trash » de tier list) : chaque rangée de la
+      // boîte reprend la couleur de sa slide dans la colonne `fondColonne`, prise hors du texte.
+      const col = ctx.getImageData(z.fondColonne, y, 1, h).data;
+      for (let r = 0; r < h; r++) {
+        ctx.fillStyle = `rgb(${col[r * 4]},${col[r * 4 + 1]},${col[r * 4 + 2]})`;
+        ctx.fillRect(x, y + r, l, 1);
+      }
+    } else if (z.fond) {
+      // Un fond uni (ses petits cartons gris des formes de visage), pas son quadrillage.
+      ctx.fillStyle = z.fond;
+      ctx.fillRect(x, y, l, h);
+    } else effacer(ctx, g, z.box);
     for (const [tx, ty, tl, th] of z.traits ?? []) {
       ctx.fillStyle = NOIR;
       ctx.fillRect(tx, ty, tl, th);
@@ -614,10 +665,20 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       ctx.fillText(r.lignes[0], cx - tw / 2, py + ph / 2 + r.taille * 0.35);
     } else if (z.type === "titre") {
       // Une ligne, le haut des capitales à 12 px du haut de la boîte, comme les siennes.
-      const nomT = z.police === "oswald" ? POLICE.manchette : z.police === "gelasio" ? POLICE.serif : POLICE.titre;
+      // `police: "gothique"` (League Gothic) : ses titres soulignés et ses « 01 / {Mewing} » ;
+      // `align: "gauche"` les cale à gauche, `espace` les espace, `souligne: true` redessine
+      // son trait noir sous le titre (`ecart` sous la ligne de base, `epais`).
+      const nomT = z.police === "oswald" ? POLICE.manchette : z.police === "gelasio" ? POLICE.serif : z.police === "gothique" ? POLICE.gothique : POLICE.titre;
+      ctx.letterSpacing = `${z.espace ?? 0}px`;
       const r = ajuste(ctx, nomT, texte, z.taille ?? 130, l, h, 1, 1, `${ou} ${z.id}`);
       police(ctx, nomT, r.taille);
       const capH = ctx.measureText("H").actualBoundingBoxAscent;
+      if (z.souligne === true) {
+        const lw = largeurLigne(ctx, morceaux(r.lignes[0])) - (z.espace ?? 0);
+        const ux = z.align === "gauche" ? x : cx - lw / 2;
+        ctx.fillStyle = NOIR;
+        ctx.fillRect(ux - 3, y + 12 + capH + (z.ecart ?? 41), lw + 6, z.epais ?? 11);
+      }
       ctx.save();
       if (z.ombre !== false) {
         ctx.shadowColor = "rgba(0,0,0,0.30)";
@@ -625,8 +686,9 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
         ctx.shadowOffsetX = 3;
         ctx.shadowOffsetY = 4;
       }
-      ecrireLigne(ctx, r.lignes[0], cx, y + 12 + capH, NOIR, "centre", x);
+      ecrireLigne(ctx, r.lignes[0], cx, y + 12 + capH, NOIR, z.align === "gauche" ? "gauche" : "centre", x);
       ctx.restore();
+      ctx.letterSpacing = "0px";
     } else if (z.type === "gras") {
       // Une ligne d'abord (jusqu'à 75 %), comme ses légendes ; deux sinon.
       let r: { taille: number; lignes: string[] };
@@ -660,7 +722,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     } else {
       // legende, texte
       const align = z.align ?? "centre";
-      const nomL = z.police === "fin" ? POLICE.fin : z.police === "questrial" ? POLICE.geo : z.police === "bebas" ? POLICE.entete : POLICE.legende;
+      const nomL = z.police === "fin" ? POLICE.fin : z.police === "questrial" ? POLICE.geo : z.police === "bebas" ? POLICE.entete : z.police === "gelasio" ? POLICE.serif : z.police === "dm" ? POLICE.dm : z.police === "archivo" ? POLICE.archivo : z.police === "arimo" ? POLICE.arimo : POLICE.legende;
       const pas = z.interligne ?? 1.12;
       // `marge` : retrait du texte de chaque côté (25 par défaut) ; 0 pour ses petites annotations.
       const mg = z.marge ?? 25;
@@ -669,7 +731,8 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       let r: { taille: number; lignes: string[] };
       try {
         // `lignes: 1` : une seule ligne, réduite jusqu'à 70 % (ses points numérotés).
-        r = z.lignes === 1 ? ajuste(ctx, nomL, texte, z.taille ?? 36, l - 2 * mg, h, pas, 1, `${ou} ${z.id}`, 0.7) : ajuste(ctx, nomL, texte, z.taille ?? 36, l - 2 * mg, h, pas, 2, `${ou} ${z.id}`, 0.78);
+        // `pleine: true` : jusqu'à `lignes` lignes à sa taille avant de réduire (ses légendes de trois lignes).
+        r = z.lignes === 1 ? ajuste(ctx, nomL, texte, z.taille ?? 36, l - 2 * mg, h, pas, 1, `${ou} ${z.id}`, 0.7) : z.pleine ? ajuste(ctx, nomL, texte, z.taille ?? 36, l - 2 * mg, h, pas, z.lignes ?? 3, `${ou} ${z.id}`, 0.8) : ajuste(ctx, nomL, texte, z.taille ?? 36, l - 2 * mg, h, pas, 2, `${ou} ${z.id}`, 0.78);
       } catch {
         r = ajuste(ctx, nomL, texte, z.taille ?? 36, l - 2 * mg, h, pas, Math.max(4, z.lignes ?? 4), `${ou} ${z.id}`);
       }
@@ -703,9 +766,10 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       ctx.letterSpacing = "0px";
     }
   }
-  const out = createCanvas(L, H);
+  const HO = Math.round((L * HS) / SW);
+  const out = createCanvas(L, HO);
   const o = out.getContext("2d");
   o.imageSmoothingQuality = "high";
-  o.drawImage(c, 0, 0, L, H);
+  o.drawImage(c, 0, 0, L, HO);
   return retirerMetadonnees(out.toBuffer("image/jpeg", 92));
 }

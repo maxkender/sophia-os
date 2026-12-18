@@ -5,6 +5,8 @@ import { Badge } from "@/components/ui/badge";
 import { Input } from "@/components/ui/input";
 import { TCell, TH } from "@/components/ui/tableau";
 import { HandleTiktok } from "@/features/ckd/cohorte/liens";
+import { useFantomes } from "@/features/fantomes/api";
+import { IconeFantome } from "@/features/fantomes/BadgeFantome";
 import { cn } from "@/lib/utils";
 import { localeDate } from "@/locales/localeDate";
 
@@ -99,9 +101,14 @@ export function BarreFiltres({
 
 /** Le compte : handle cliquable (TikTok, nouvel onglet), posteur, HM, pays. */
 export function CelluleCompte({ c }: { c: CompteSemaine }) {
+  // 1132 : un fantôme (passé inactif le mercredi, 1129) garde l'icône fantôme à côté de son @.
+  const fantome = useFantomes().get(c.compte_id);
   return (
     <div className="min-w-40 space-y-0.5">
-      <HandleTiktok handle={c.handle} pays={c.pays} className="font-medium" />
+      <span className="inline-flex items-center gap-1">
+        {fantome && <IconeFantome fantome={fantome} />}
+        <HandleTiktok handle={c.handle} pays={c.pays} className="font-medium" />
+      </span>
       <p className="text-xs text-muted-foreground">
         {[c.poster_nom, c.hm_nom ? `HM ${c.hm_nom}` : null, c.cohorte_lundi ? `${c.cohorte_lundi.slice(8, 10)}/${c.cohorte_lundi.slice(5, 7)}` : null].filter(Boolean).join(" · ")}
       </p>

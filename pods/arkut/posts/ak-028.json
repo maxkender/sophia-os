@@ -1,0 +1,183 @@
+{
+  "id": "ak-028",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@aleo.g/photo/7715181477893360929",
+    "vues": 30200,
+    "publie_le": "2026-12-03",
+    "accroche": "Nothing is impossible if you decide it isn't"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@aleo.g/photo/7715181477893360929",
+  "titre": {
+    "en": "nothing is impossible",
+    "sr": "ništa nije nemoguće",
+    "hu": "semmi sem lehetetlen",
+    "it": "niente è impossibile",
+    "pt-BR": "nada é impossível",
+    "ro": "nimic nu e imposibil",
+    "el": "τίποτα δεν είναι αδύνατο"
+  },
+  "legendes": {
+    "en": "#niche #targetaudience #moodboard #lifestyle #mindset",
+    "sr": "#niche #targetaudience #moodboard #lifestyle #mindset",
+    "hu": "#niche #targetaudience #moodboard #lifestyle #mindset",
+    "it": "#niche #targetaudience #moodboard #lifestyle #mindset",
+    "pt-BR": "#niche #targetaudience #moodboard #lifestyle #mindset",
+    "ro": "#niche #targetaudience #moodboard #lifestyle #mindset",
+    "el": "#niche #targetaudience #moodboard #lifestyle #mindset"
+  },
+  "musique": {
+    "titre": "Deep in the Bottom (of Africa)",
+    "url": "https://www.tiktok.com/music/deep-in-the-bottom-of-africa-6715845419793909761"
+  },
+  "images": {
+    "images/source/7715181477893360929/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@aleo.g/photo/7715181477893360929",
+      "slide": 1
+    },
+    "images/source/7715181477893360929/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@aleo.g/photo/7715181477893360929",
+      "slide": 2
+    },
+    "images/source/7715181477893360929/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@aleo.g/photo/7715181477893360929",
+      "slide": 3
+    },
+    "images/source/7715181477893360929/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@aleo.g/photo/7715181477893360929",
+      "slide": 4
+    },
+    "images/source/7715181477893360929/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@aleo.g/photo/7715181477893360929",
+      "slide": 5
+    },
+    "images/source/7715181477893360929/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@aleo.g/photo/7715181477893360929",
+      "slide": 6
+    },
+    "images/source/7715181477893360929/7.jpg": {
+      "source": "sa slide 7",
+      "url": "https://www.tiktok.com/@aleo.g/photo/7715181477893360929",
+      "slide": 7
+    },
+    "images/source/7715181477893360929/8.jpg": {
+      "source": "sa slide 8",
+      "url": "https://www.tiktok.com/@aleo.g/photo/7715181477893360929",
+      "slide": 8
+    },
+    "images/tableaux/bierstadt-matterhorn.jpg": {
+      "source": "Sunrise on the Matterhorn, Albert Bierstadt (after 1875), The Met, domaine public",
+      "met": "https://www.metmuseum.org/art/collection/search/10158"
+    }
+  },
+  "notes": "Remake du post de @aleo.g à 30 k vues (03/12), ses 8 slides au pixel près. Sa carte manuscrite (slide 1, encre noire sur papier) : son texte retiré sans IA (npm run fond, texte sombre) et réécrit en Mynerve. Son sous-titre de Succession (slide 4, célébrité permise) retiré et réécrit. Sa slide 3 (les Alpes depuis un hélicoptère) devient la slide Artura : « Sunrise on the Matterhorn » de Bierstadt (le Met, domaine public) avec « Same mountains, painted in 1875: learning art on Artura. ».",
+  "slides": [
+    {
+      "image": "images/source/7715181477893360929/1.jpg",
+      "effacer": {
+        "zone": [
+          120,
+          790,
+          840,
+          290
+        ],
+        "seuil": 120,
+        "dilate": 4,
+        "sombre": true
+      },
+      "texte": {
+        "style": "libre",
+        "police": "Mynerve",
+        "couleur": "#1f2329",
+        "x": 137,
+        "taille": 82,
+        "largeur": 830,
+        "interligne": 1.55,
+        "textes": {
+          "en": "Nothing is impossible\nif you decide it isn't.",
+          "sr": "Ništa nije nemoguće\nako odlučiš da nije.",
+          "hu": "Semmi sem lehetetlen,\nha úgy döntesz, hogy nem az.",
+          "it": "Niente è impossibile\nse decidi che non lo è.",
+          "pt-BR": "Nada é impossível\nse você decidir que não é.",
+          "ro": "Nimic nu e imposibil\ndacă decizi că nu e.",
+          "el": "Τίποτα δεν είναι αδύνατο\nαν αποφασίσεις ότι δεν είναι."
+        }
+      },
+      "fond": "images/fond/7715181477893360929/1.jpg"
+    },
+    {
+      "image": "images/source/7715181477893360929/2.jpg"
+    },
+    {
+      "image": "images/source/7715181477893360929/3.jpg",
+      "artura": true,
+      "tableau": {
+        "src": "images/tableaux/bierstadt-matterhorn.jpg",
+        "cadre": [
+          0.5,
+          0.3,
+          0.92
+        ]
+      },
+      "texte": {
+        "style": "sous-titre",
+        "textes": {
+          "en": "Same mountains, painted in 1875: learning art on Artura.",
+          "sr": "Iste planine, naslikane 1875: učim umetnost na Arturi.",
+          "hu": "Ugyanezek a hegyek, 1875-ben festve: művészetet tanulok az Arturán.",
+          "it": "Le stesse montagne, dipinte nel 1875: imparo l'arte su Artura.",
+          "pt-BR": "As mesmas montanhas, pintadas em 1875: aprendendo arte no Artura.",
+          "ro": "Aceiași munți, pictați în 1875: învăț artă pe Artura.",
+          "el": "Τα ίδια βουνά, ζωγραφισμένα το 1875: μαθαίνω τέχνη στο Artura."
+        }
+      }
+    },
+    {
+      "image": "images/source/7715181477893360929/4.jpg",
+      "effacer": {
+        "zone": [
+          180,
+          1150,
+          740,
+          85
+        ],
+        "seuil": 140,
+        "dilate": 6
+      },
+      "texte": {
+        "style": "sous-titre",
+        "taille": 31,
+        "y": 1218,
+        "textes": {
+          "en": "Sometimes the only progress you make\nis not giving up.",
+          "sr": "Ponekad je jedini napredak\nto što ne odustaješ.",
+          "hu": "Néha az egyetlen előrelépés,\nhogy nem adod fel.",
+          "it": "A volte l'unico progresso\nè non arrendersi.",
+          "pt-BR": "Às vezes o único progresso\né não desistir.",
+          "ro": "Uneori singurul progres\ne să nu renunți.",
+          "el": "Μερικές φορές η μόνη πρόοδος\nείναι να μην τα παρατάς."
+        }
+      },
+      "fond": "images/fond/7715181477893360929/4.jpg"
+    },
+    {
+      "image": "images/source/7715181477893360929/5.jpg"
+    },
+    {
+      "image": "images/source/7715181477893360929/6.jpg"
+    },
+    {
+      "image": "images/source/7715181477893360929/7.jpg"
+    },
+    {
+      "image": "images/source/7715181477893360929/8.jpg"
+    }
+  ]
+}

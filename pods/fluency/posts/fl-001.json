@@ -1,0 +1,887 @@
+{
+ "id": "fl-001",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@fluencytok/photo/7716967855970880790",
+  "vues": 1400000,
+  "publie_le": "2026-12-08",
+  "accroche": "The hardest lines ever spoken in history ranked."
+ },
+ "titre": {
+  "en": "The hardest lines ever spoken in history ranked.",
+  "tr": "Tarihte söylenmiş en sert sözler, sıralı.",
+  "hu": "A történelem legkeményebb mondatai rangsorolva.",
+  "pt-BR": "As frases mais duras já ditas na história, ranqueadas.",
+  "sr": "Najoštrije rečenice ikada izgovorene u istoriji, rangirane.",
+  "it": "Le frasi più dure mai pronunciate nella storia, in classifica.",
+  "pl": "Najostrzejsze słowa w historii – ranking."
+ },
+ "legendes": {
+  "en": "The hardest lines ever spoken in history ranked. #history #speeches #persuasion #intelligence #confidence",
+  "tr": "Tarihte söylenmiş en sert sözler, sıralı. #history #speeches #persuasion #intelligence #confidence",
+  "hu": "A történelem legkeményebb mondatai rangsorolva. #history #speeches #persuasion #intelligence #confidence",
+  "pt-BR": "As frases mais duras já ditas na história, ranqueadas. #history #speeches #persuasion #intelligence #confidence",
+  "sr": "Najoštrije rečenice ikada izgovorene u istoriji, rangirane. #history #speeches #persuasion #intelligence #confidence",
+  "it": "Le frasi più dure mai pronunciate nella storia, in classifica. #history #speeches #persuasion #intelligence #confidence",
+  "pl": "Najostrzejsze słowa w historii – ranking. #history #speeches #persuasion #intelligence #confidence"
+ },
+ "musique": {
+  "titre": "son original",
+  "url": "https://www.tiktok.com/music/original-sound-7203432977001368326"
+ },
+ "notes": "Pilote du podz 71 : son meilleur post (1,4 M). Ses 7 slides gardées ; ses textes réécrits en Hanken Grotesk ; sa slide 6 (pub Rhetoric) devient LA slide Bovary : son texte exact, une capture de Bovary (fiche App Store, « Quick games make words stick », l'écran seul, dans la langue) à la place de la sienne, sa carte App Store refaite.",
+ "images": {
+  "images/source/7716967855970880790/1.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7716967855970880790",
+   "slide": 1
+  },
+  "images/source/7716967855970880790/2.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7716967855970880790",
+   "slide": 2
+  },
+  "images/source/7716967855970880790/3.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7716967855970880790",
+   "slide": 3
+  },
+  "images/source/7716967855970880790/4.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7716967855970880790",
+   "slide": 4
+  },
+  "images/source/7716967855970880790/5.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7716967855970880790",
+   "slide": 5
+  },
+  "images/source/7716967855970880790/6.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7716967855970880790",
+   "slide": 6
+  },
+  "images/source/7716967855970880790/7.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7716967855970880790",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7716967855970880790/1.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58,
+     "pas": 61,
+     "espacement": -0.05,
+     "couleur": "#1f1f1f",
+     "cx": 551,
+     "largeur": 640,
+     "base": 325.4,
+     "min": 230,
+     "max": 440,
+     "zone": [
+      250,
+      276,
+      604,
+      134
+     ]
+    }
+   ],
+   "effacer": [],
+   "evite": [
+    [
+     212,
+     467,
+     656,
+     656
+    ]
+   ],
+   "en": {
+    "titre": "The hardest lines ever spoken in history ranked."
+   },
+   "tr": {
+    "titre": "Tarihte söylenmiş en sert sözler, sıralı."
+   },
+   "hu": {
+    "titre": "A történelem legkeményebb mondatai rangsorolva."
+   },
+   "pt-BR": {
+    "titre": "As frases mais duras já ditas na história, ranqueadas."
+   },
+   "sr": {
+    "titre": "Najoštrije rečenice ikada izgovorene u istoriji, rangirane."
+   },
+   "it": {
+    "titre": "Le frasi più dure mai pronunciate nella storia, in classifica."
+   },
+   "pl": {
+    "titre": "Najostrzejsze słowa w historii – ranking."
+   }
+  },
+  {
+   "image": "images/source/7716967855970880790/2.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 900,
+     "base": 323.8,
+     "min": 243,
+     "max": 375,
+     "zone": [
+      98,
+      273,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "corps",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 640,
+     "base": 412.1,
+     "min": 356,
+     "max": 1260,
+     "zone": [
+      98,
+      379,
+      612,
+      53
+     ]
+    },
+    {
+     "id": "citation",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 640,
+     "base": 600.1,
+     "min": 360,
+     "max": 1260,
+     "zone": [
+      98,
+      567,
+      555,
+      50
+     ],
+     "suit": "corps",
+     "ecart": 93.4
+    }
+   ],
+   "effacer": [
+    [
+     98,
+     426,
+     620,
+     50
+    ],
+    [
+     98,
+     474,
+     311,
+     43
+    ],
+    [
+     98,
+     614,
+     244,
+     51
+    ]
+   ],
+   "evite": [
+    [
+     482,
+     636,
+     490,
+     606
+    ]
+   ],
+   "en": {
+    "titre": "5 - Julius Caesar",
+    "corps": "After defeating King Pharnaces in 47 BC, Caesar summarised his victory in three Latin words.",
+    "citation": "“Veni, vidi, vici.” *“I came, I saw, I conquered.”*"
+   },
+   "tr": {
+    "titre": "5 - Jül Sezar",
+    "corps": "MÖ 47’de Kral Farnakes’i yendikten sonra Sezar, zaferini üç Latince kelimeyle özetledi.",
+    "citation": "“Veni, vidi, vici.” *“Geldim, gördüm, yendim.”*"
+   },
+   "hu": {
+    "titre": "5 - Julius Caesar",
+    "corps": "Miután i. e. 47-ben legyőzte Pharnakész királyt, Caesar három latin szóban foglalta össze győzelmét.",
+    "citation": "„Veni, vidi, vici.” *„Jöttem, láttam, győztem.”*"
+   },
+   "pt-BR": {
+    "titre": "5 - Júlio César",
+    "corps": "Depois de derrotar o rei Fárnaces em 47 a.C., César resumiu sua vitória em três palavras em latim.",
+    "citation": "“Veni, vidi, vici.” *“Vim, vi, venci.”*"
+   },
+   "sr": {
+    "titre": "5 - Julije Cezar",
+    "corps": "Pošto je 47. godine pre nove ere porazio kralja Farnaka, Cezar je svoju pobedu sažeo u tri latinske reči.",
+    "citation": "„Veni, vidi, vici.“ *„Dođoh, videh, pobedih.“*"
+   },
+   "it": {
+    "titre": "5 - Giulio Cesare",
+    "corps": "Dopo aver sconfitto il re Farnace nel 47 a.C., Cesare riassunse la sua vittoria in tre parole latine.",
+    "citation": "“Veni, vidi, vici.” *“Venni, vidi, vinsi.”*"
+   },
+   "pl": {
+    "titre": "5 - Juliusz Cezar",
+    "corps": "Po pokonaniu króla Farnakesa w 47 r. p.n.e. Cezar podsumował swoje zwycięstwo trzema łacińskimi słowami.",
+    "citation": "„Veni, vidi, vici.” *„Przybyłem, zobaczyłem, zwyciężyłem.”*"
+   }
+  },
+  {
+   "image": "images/source/7716967855970880790/3.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 900,
+     "base": 340.8,
+     "min": 260,
+     "max": 420,
+     "zone": [
+      98,
+      290,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "corps",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 660,
+     "base": 467.1,
+     "min": 411,
+     "max": 1260,
+     "zone": [
+      98,
+      434,
+      631,
+      52
+     ]
+    },
+    {
+     "id": "citation",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 660,
+     "base": 607.1,
+     "min": 360,
+     "max": 1260,
+     "zone": [
+      98,
+      574,
+      512,
+      52
+     ],
+     "gras": true,
+     "suit": "corps",
+     "ecart": 92.7
+    }
+   ],
+   "effacer": [
+    [
+     98,
+     481,
+     581,
+     52
+    ]
+   ],
+   "evite": [
+    [
+     286,
+     680,
+     686,
+     562
+    ]
+   ],
+   "en": {
+    "titre": "4 - Diogenes",
+    "corps": "Alexander the Great offered Diogenes anything he desired. His response?",
+    "citation": "“Stand a little out of my sun.”"
+   },
+   "tr": {
+    "titre": "4 - Diyojen",
+    "corps": "Büyük İskender, Diyojen’e ne dilerse vermeyi teklif etti. Cevabı mı?",
+    "citation": "“Biraz çekil, güneşimi kesiyorsun.”"
+   },
+   "hu": {
+    "titre": "4 - Diogenész",
+    "corps": "Nagy Sándor bármit felajánlott Diogenésznek, amire csak vágyott. A válasza?",
+    "citation": "„Állj egy kicsit odébb a napomból.”"
+   },
+   "pt-BR": {
+    "titre": "4 - Diógenes",
+    "corps": "Alexandre, o Grande, ofereceu a Diógenes tudo o que ele desejasse. A resposta?",
+    "citation": "“Saia um pouco da frente do meu sol.”"
+   },
+   "sr": {
+    "titre": "4 - Diogen",
+    "corps": "Aleksandar Veliki ponudio je Diogenu šta god poželi. Njegov odgovor?",
+    "citation": "„Skloni mi se malo sa sunca.“"
+   },
+   "it": {
+    "titre": "4 - Diogene",
+    "corps": "Alessandro Magno offrì a Diogene tutto ciò che desiderava. La sua risposta?",
+    "citation": "“Spostati un po’, mi togli il sole.”"
+   },
+   "pl": {
+    "titre": "4 - Diogenes",
+    "corps": "Aleksander Wielki zaproponował Diogenesowi wszystko, czego zapragnie. Jego odpowiedź?",
+    "citation": "„Odsuń się, zasłaniasz mi słońce.”"
+   }
+  },
+  {
+   "image": "images/source/7716967855970880790/4.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 900,
+     "base": 337.8,
+     "min": 257,
+     "max": 372,
+     "zone": [
+      98,
+      287,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "corps",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 740,
+     "base": 412.1,
+     "min": 356,
+     "max": 1260,
+     "zone": [
+      98,
+      379,
+      685,
+      46
+     ]
+    },
+    {
+     "id": "citation",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 740,
+     "base": 648.1,
+     "min": 360,
+     "max": 1260,
+     "zone": [
+      98,
+      615,
+      94,
+      43
+     ],
+     "gras": true,
+     "suit": "corps",
+     "ecart": 94.0
+    }
+   ],
+   "effacer": [
+    [
+     98,
+     426,
+     749,
+     52
+    ],
+    [
+     98,
+     473,
+     745,
+     52
+    ],
+    [
+     98,
+     521,
+     111,
+     43
+    ]
+   ],
+   "evite": [
+    [
+     376,
+     605,
+     596,
+     637
+    ]
+   ],
+   "en": {
+    "titre": "3 - The Spartans",
+    "corps": "Philip II of Macedon threatened to invade Sparta and drive its people from their homes. Their reported response consisted of a single word.",
+    "citation": "“If.”"
+   },
+   "tr": {
+    "titre": "3 - Spartalılar",
+    "corps": "Makedonyalı II. Filip, Sparta’yı işgal edip halkını evlerinden sürmekle tehdit etti. Anlatılana göre cevapları tek bir kelimeydi.",
+    "citation": "“Eğer.”"
+   },
+   "hu": {
+    "titre": "3 - A spártaiak",
+    "corps": "II. Philipposz makedón király azzal fenyegetőzött, hogy lerohanja Spártát, és elűzi lakóit otthonaikból. A válaszuk a hagyomány szerint egyetlen szó volt.",
+    "citation": "„Ha.”"
+   },
+   "pt-BR": {
+    "titre": "3 - Os espartanos",
+    "corps": "Filipe II da Macedônia ameaçou invadir Esparta e expulsar seu povo de suas casas. Segundo os relatos, a resposta deles foi uma única palavra.",
+    "citation": "“Se.”"
+   },
+   "sr": {
+    "titre": "3 - Spartanci",
+    "corps": "Filip II Makedonski pretio je da će napasti Spartu i oterati njen narod iz domova. Njihov odgovor, kako se priča, bio je jedna jedina reč.",
+    "citation": "„Ako.“"
+   },
+   "it": {
+    "titre": "3 - Gli spartani",
+    "corps": "Filippo II di Macedonia minacciò di invadere Sparta e di cacciare il suo popolo dalle case. La loro risposta, si racconta, fu una sola parola.",
+    "citation": "“Se.”"
+   },
+   "pl": {
+    "titre": "3 - Spartanie",
+    "corps": "Filip II Macedoński zagroził, że najedzie Spartę i wypędzi jej mieszkańców z domów. Ich odpowiedź podobno składała się z jednego słowa.",
+    "citation": "„Jeśli.”"
+   }
+  },
+  {
+   "image": "images/source/7716967855970880790/5.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 900,
+     "base": 320.8,
+     "min": 240,
+     "max": 375,
+     "zone": [
+      98,
+      270,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "corps",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 680,
+     "base": 412.1,
+     "min": 356,
+     "max": 1260,
+     "zone": [
+      98,
+      379,
+      656,
+      53
+     ]
+    },
+    {
+     "id": "citation",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 680,
+     "base": 600.1,
+     "min": 360,
+     "max": 1260,
+     "zone": [
+      98,
+      567,
+      638,
+      52
+     ],
+     "gras": true,
+     "suit": "corps",
+     "ecart": 93.4
+    }
+   ],
+   "effacer": [
+    [
+     98,
+     427,
+     662,
+     51
+    ],
+    [
+     98,
+     474,
+     591,
+     44
+    ],
+    [
+     98,
+     614,
+     621,
+     51
+    ],
+    [
+     98,
+     661,
+     252,
+     45
+    ]
+   ],
+   "evite": [
+    [
+     430,
+     700,
+     542,
+     542
+    ]
+   ],
+   "en": {
+    "titre": "2 - Alexander the Great",
+    "corps": "When his own soldiers mutinied against him at Opis, Alexander challenged them to compare their sacrifices with his.",
+    "citation": "“Whoever of you has wounds, let him strip and show them, and I will show mine in turn.”"
+   },
+   "tr": {
+    "titre": "2 - Büyük İskender",
+    "corps": "Opis’te kendi askerleri ona isyan edince İskender, fedakârlıklarını kendisininkiyle karşılaştırmaları için onlara meydan okudu.",
+    "citation": "“Kimin yarası varsa soyunsun ve göstersin, ben de sonra benimkileri göstereyim.”"
+   },
+   "hu": {
+    "titre": "2 - Nagy Sándor",
+    "corps": "Amikor Opisznál saját katonái fellázadtak ellene, Sándor arra hívta ki őket, hogy vessék össze áldozataikat az övével.",
+    "citation": "„Akinek közületek sebei vannak, vetkőzzön le és mutassa meg, én pedig megmutatom a sajátjaimat.”"
+   },
+   "pt-BR": {
+    "titre": "2 - Alexandre, o Grande",
+    "corps": "Quando os próprios soldados se amotinaram contra ele em Ópis, Alexandre os desafiou a comparar os sacrifícios deles com os seus.",
+    "citation": "“Quem de vocês tiver feridas, que tire a roupa e as mostre, e eu mostrarei as minhas.”"
+   },
+   "sr": {
+    "titre": "2 - Aleksandar Veliki",
+    "corps": "Kada su se njegovi vojnici pobunili protiv njega kod Opisa, Aleksandar ih je izazvao da uporede svoje žrtve s njegovim.",
+    "citation": "„Ko od vas ima rane, neka se svuče i pokaže ih, a ja ću zauzvrat pokazati svoje.“"
+   },
+   "it": {
+    "titre": "2 - Alessandro Magno",
+    "corps": "Quando i suoi stessi soldati si ammutinarono contro di lui a Opis, Alessandro li sfidò a confrontare i loro sacrifici con i suoi.",
+    "citation": "“Chi di voi ha ferite si spogli e le mostri, e io a mia volta mostrerò le mie.”"
+   },
+   "pl": {
+    "titre": "2 - Aleksander Wielki",
+    "corps": "Gdy w Opis zbuntowali się przeciw niemu jego właśni żołnierze, Aleksander wezwał ich, by porównali swoje poświęcenia z jego.",
+    "citation": "„Kto z was ma rany, niech się rozbierze i je pokaże, a ja pokażę swoje.”"
+   }
+  },
+  {
+   "image": "images/source/7716967855970880790/6.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 57.5,
+     "pas": 61,
+     "espacement": -0.07,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 900,
+     "base": 320.1,
+     "min": 240,
+     "max": 372,
+     "zone": [
+      98,
+      270,
+      930,
+      74
+     ]
+    },
+    {
+     "id": "corps",
+     "taille": 38,
+     "pas": 47.5,
+     "espacement": -0.02,
+     "couleur": "#1f1f1f",
+     "x": 560,
+     "largeur": 430,
+     "base": 412.5,
+     "min": 370,
+     "max": 716,
+     "zone": [
+      550,
+      376,
+      495,
+      246
+     ]
+    }
+   ],
+   "effacer": [
+    [
+     105,
+     378,
+     401,
+     821
+    ],
+    [
+     561,
+     744,
+     153,
+     153
+    ],
+    [
+     722,
+     747,
+     300,
+     66
+    ]
+   ],
+   "evite": [
+    [
+     108,
+     381,
+     395,
+     731
+    ],
+    [
+     540,
+     729,
+     491,
+     178
+    ]
+   ],
+   "app": true,
+   "capture": {
+    "ecran": "04_games.jpg",
+    "cadre": [
+     108,
+     381,
+     395,
+     731
+    ],
+    "recadrage": [
+     67,
+     452,
+     510,
+     944
+    ]
+   },
+   "magasin": {
+    "icone": [
+     565,
+     748,
+     144,
+     144
+    ],
+    "x": 730,
+    "baseNom": 773.5,
+    "baseSous": 801,
+    "tailleNom": 26.5,
+    "tailleSous": 18,
+    "largeur": 285,
+    "basMax": 850
+   },
+   "en": {
+    "titre": "Get better at speaking in 30 days",
+    "corps": "Your communication can be trained like a muscle. Play fun speaking games that improve your speaking skills"
+   },
+   "tr": {
+    "titre": "30 günde daha iyi konuş",
+    "corps": "İletişimin bir kas gibi çalıştırılabilir. Konuşma becerilerini geliştiren eğlenceli konuşma oyunları oyna"
+   },
+   "hu": {
+    "titre": "Beszélj jobban 30 nap alatt",
+    "corps": "A kommunikációd edzhető, mint egy izom. Játssz szórakoztató beszédjátékokat, amelyek fejlesztik a beszédkészségedet"
+   },
+   "pt-BR": {
+    "titre": "Fale melhor em 30 dias",
+    "corps": "Sua comunicação pode ser treinada como um músculo. Jogue jogos divertidos de fala que melhoram suas habilidades de fala"
+   },
+   "sr": {
+    "titre": "Govori bolje za 30 dana",
+    "corps": "Tvoja komunikacija može da se trenira kao mišić. Igraj zabavne govorne igre koje poboljšavaju tvoje govorne veštine"
+   },
+   "it": {
+    "titre": "Parla meglio in 30 giorni",
+    "corps": "La tua comunicazione si può allenare come un muscolo. Gioca a giochi divertenti che migliorano le tue capacità di parlare"
+   },
+   "pl": {
+    "titre": "Mów lepiej w 30 dni",
+    "corps": "Komunikację można trenować jak mięsień. Graj w zabawne gry, które poprawiają twoje umiejętności mówienia"
+   }
+  },
+  {
+   "image": "images/source/7716967855970880790/7.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 900,
+     "base": 291.8,
+     "min": 211,
+     "max": 345,
+     "zone": [
+      98,
+      241,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "corps",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 820,
+     "base": 386.1,
+     "min": 330,
+     "max": 1260,
+     "zone": [
+      98,
+      353,
+      830,
+      52
+     ]
+    },
+    {
+     "id": "citation",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 820,
+     "base": 573.1,
+     "min": 360,
+     "max": 1260,
+     "zone": [
+      98,
+      540,
+      813,
+      53
+     ],
+     "gras": true,
+     "suit": "corps",
+     "ecart": 92.4
+    }
+   ],
+   "effacer": [
+    [
+     98,
+     399,
+     655,
+     52
+    ],
+    [
+     98,
+     447,
+     445,
+     43
+    ],
+    [
+     98,
+     587,
+     398,
+     52
+    ]
+   ],
+   "evite": [
+    [
+     382,
+     652,
+     590,
+     590
+    ]
+   ],
+   "en": {
+    "titre": "1 - Khalid ibn al-Walid",
+    "corps": "In a letter attributed to the legendary commander, he warned his Persian opponents of the determination of his army.",
+    "citation": "“I will march against you with a people who love death as you love life.”"
+   },
+   "tr": {
+    "titre": "1 - Halid bin Velid",
+    "corps": "Efsanevi komutana atfedilen bir mektupta, Pers düşmanlarını ordusunun kararlılığına karşı uyardı.",
+    "citation": "“Size, sizin hayatı sevdiğiniz kadar ölümü seven bir halkla yürüyeceğim.”"
+   },
+   "hu": {
+    "titre": "1 - Hálid ibn al-Valíd",
+    "corps": "A legendás hadvezérnek tulajdonított levélben perzsa ellenfeleit serege elszántságára figyelmeztette.",
+    "citation": "„Olyan néppel vonulok ellenetek, amely úgy szereti a halált, ahogy ti az életet.”"
+   },
+   "pt-BR": {
+    "titre": "1 - Khalid ibn al-Walid",
+    "corps": "Numa carta atribuída ao lendário comandante, ele alertou seus adversários persas sobre a determinação de seu exército.",
+    "citation": "“Marcharei contra vocês com um povo que ama a morte como vocês amam a vida.”"
+   },
+   "sr": {
+    "titre": "1 - Halid ibn el-Velid",
+    "corps": "U pismu koje se pripisuje legendarnom vojskovođi upozorio je svoje persijske protivnike na odlučnost svoje vojske.",
+    "citation": "„Krenuću na vas s narodom koji voli smrt kao što vi volite život.“"
+   },
+   "it": {
+    "titre": "1 - Khalid ibn al-Walid",
+    "corps": "In una lettera attribuita al leggendario comandante, avvertì i suoi avversari persiani della determinazione del suo esercito.",
+    "citation": "“Marcerò contro di voi con un popolo che ama la morte come voi amate la vita.”"
+   },
+   "pl": {
+    "titre": "1 - Chalid ibn al-Walid",
+    "corps": "W liście przypisywanym legendarnemu dowódcy ostrzegł swoich perskich przeciwników przed determinacją swojej armii.",
+    "citation": "„Ruszę na was z ludem, który kocha śmierć tak, jak wy kochacie życie.”"
+   }
+  }
+ ]
+}

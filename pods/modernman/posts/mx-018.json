@@ -1,0 +1,1440 @@
+{
+ "id": "mx-018",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@the.modern.man/photo/7705864134553881878",
+  "vues": 50800,
+  "publie_le": "2026-11-08",
+  "accroche": "HOW TO GET THICKER HAIR (Most men only notice it once already going)"
+ },
+ "papier": "images/source/7705864134553881878/papier.jpg",
+ "titre": {
+  "en": "How to get thicker hair",
+  "hu": "Így lesz dúsabb a hajad",
+  "sr": "Kako da dobiješ gušću kosu",
+  "it": "Come avere capelli più folti",
+  "pt-BR": "Como engrossar o cabelo",
+  "tr": "Daha gür saç nasıl olur",
+  "de": "So bekommst du dichteres Haar"
+ },
+ "legendes": {
+  "en": "Easier to keep than to regrow 🗿 #hair #thinninghair #mensgrooming #glowup #selfimprovement",
+  "hu": "Könnyebb megtartani, mint visszanöveszteni 🗿 #haj #ritkulohaj #ferfiapolas #glowup #onfejlesztes",
+  "sr": "Lakše je sačuvati nego vratiti 🗿 #kosa #proredjenakosa #muskanega #glowup #samorazvoj",
+  "it": "Più facile tenerli che farli ricrescere 🗿 #capelli #diradamento #curauomo #glowup #crescitapersonale",
+  "pt-BR": "Mais fácil manter do que recuperar 🗿 #cabelo #queda #cuidadosmasculinos #glowup #autocuidado",
+  "tr": "Korumak, yeniden çıkarmaktan kolay 🗿 #saç #seyreksaç #erkekbakımı #glowup #kişiselgelişim",
+  "de": "Leichter zu halten als zurückzuholen 🗿 #haare #duennehaare #maennerpflege #glowup #selbstverbesserung"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7692539579185908502"
+ },
+ "notes": "Son post du 08/11 (50,8 k vues), 5 slides. Ses points 01 « Minoxidil foam » et 02 « Ketoconazole wash » sont des médicaments (pods/CALYRA.md) : remplacés, le 01 par le point Calyra « Feed your hair » (la vraie capture à la place de son flacon de marque, SANS logo), le 02 par « Gentle wash » (son carton de marque effacé) ; « minoxidil off that day » retiré du 04, « can still be reversed » (promesse) devenu « are still worth protecting ». L'étiquette du derma stamp floutée, son @ de couverture effacé.",
+ "images": {
+  "images/source/7705864134553881878/1.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7705864134553881878",
+   "slide": 1
+  },
+  "images/source/7705864134553881878/2.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7705864134553881878",
+   "slide": 2
+  },
+  "images/source/7705864134553881878/3.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7705864134553881878",
+   "slide": 3
+  },
+  "images/source/7705864134553881878/4.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7705864134553881878",
+   "slide": 4
+  },
+  "images/source/7705864134553881878/5.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7705864134553881878",
+   "slide": 5
+  },
+  "images/source/7705864134553881878/papier.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7705864134553881878",
+   "slides": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7705864134553881878/1.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      150,
+      268,
+      780,
+      128
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      150,
+      459,
+      780,
+      130
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      120,
+      636,
+      840,
+      60
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      330,
+      694,
+      415,
+      60
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      28,
+      1495,
+      325,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      275,
+      1000,
+      400
+     ],
+     "taille": 163,
+     "espace": 0.045,
+     "pas": 1.172,
+     "lignes": 2,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      60,
+      643,
+      960,
+      120
+     ],
+     "taille": 47,
+     "espace": 0.07,
+     "pas": 1.213,
+     "lignes": 2,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "HOW TO GET\n*THICKER HAIR*",
+    "s": "(Most men only notice it once\nalready going)",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍGY LESZ\n*DÚSABB A HAJAD*",
+    "s": "(A legtöbb férfi csak akkor\nveszi észre, amikor már megy)",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO DA DOBIJEŠ\n*GUŠĆU KOSU*",
+    "s": "(Većina muškaraca primeti tek\nkad već krene)",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME AVERE\n*CAPELLI PIÙ FOLTI*",
+    "s": "(Quasi tutti se ne accorgono\nsolo quando è già iniziato)",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO ENGROSSAR\n*O CABELO*",
+    "s": "(A maioria só percebe quando\njá está caindo)",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "DAHA *GÜR SAÇ*\nNASIL OLUR",
+    "s": "(Çoğu erkek ancak dökülmeye\nbaşlayınca fark eder)",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SO BEKOMMST DU\n*DICHTERES HAAR*",
+    "s": "(Die meisten merken es erst,\nwenn es schon losgeht)",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7705864134553881878/2.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      35,
+      380,
+      500,
+      150
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      570,
+      390,
+      400,
+      145
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      280,
+      1532,
+      378,
+      56
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "w",
+     "type": "titre",
+     "box": [
+      40,
+      398,
+      480,
+      135
+     ],
+     "taille": 190,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "rouge"
+    },
+    {
+     "id": "r",
+     "type": "titre",
+     "box": [
+      578,
+      398,
+      480,
+      135
+     ],
+     "taille": 190,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      60,
+      1544,
+      592,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.03,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "droite",
+     "couleur": "grisfonce"
+    }
+   ],
+   "en": {
+    "w": "BEFORE",
+    "r": "AFTER",
+    "f": "SLIDE TO LEARN",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "w": "ELŐTTE",
+    "r": "UTÁNA",
+    "f": "LAPOZZ A MEGOLDÁSÉRT",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "w": "PRE",
+    "r": "POSLE",
+    "f": "PREVUCI DA SAZNAŠ",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "w": "PRIMA",
+    "r": "DOPO",
+    "f": "SCORRI PER SCOPRIRLO",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "w": "ANTES",
+    "r": "DEPOIS",
+    "f": "ARRASTE PARA APRENDER",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "w": "ÖNCE",
+    "r": "SONRA",
+    "f": "ÖĞRENMEK İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "w": "VORHER",
+    "r": "NACHHER",
+    "f": "WISCH WEITER ZUM LERNEN",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7705864134553881878/3.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      160,
+      277,
+      760,
+      108
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      310,
+      435,
+      455,
+      110
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      75,
+      1062,
+      930,
+      475
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      180,
+      1572,
+      520,
+      104
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      283,
+      960,
+      300
+     ],
+     "taille": 136,
+     "espace": 0.055,
+     "pas": 1.16,
+     "lignes": 2,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "p",
+     "type": "sous",
+     "box": [
+      60,
+      1068,
+      960,
+      480
+     ],
+     "taille": 47,
+     "espace": 0.1,
+     "pas": 1.277,
+     "lignes": 8,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false,
+     "accent2": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      190,
+      1583,
+      500,
+      115
+     ],
+     "taille": 47,
+     "espace": 0.025,
+     "pas": 1.17,
+     "lignes": 2,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "encre"
+    }
+   ],
+   "en": {
+    "t": "WHAT ACTUALLY\n*THINS* IT?",
+    "p": "Your hair isn't falling out, your\nfollicles are shrinking. *DHT*\nbinds scalp receptors and\nshortens each *growth cycle*, so\nregrowth comes back finer\nuntil it can't break the surface.\nFollicles not yet ~fully closed~\nare still *worth protecting*.",
+    "f": "SLIDE TO SEE HOW TO\nTHICKEN YOURS",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "MI RITKÍTJA\n*VALÓJÁBAN*?",
+    "p": "A hajad nem hullik, a tüszőid zsugorodnak. A *DHT* a fejbőr receptoraihoz kötődik, és lerövidíti minden *növekedési ciklusát*, így a haj egyre vékonyabban nő vissza, míg át sem tör a bőrön. A még ~nem teljesen bezárult~ tüszők *megérik a védelmet*.",
+    "f": "LAPOZZ, ÍGY LESZ\nDÚSABB A TIÉD",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "ŠTA JE ZAPRAVO\n*PROREĐUJE*?",
+    "p": "Kosa ti ne opada, folikuli ti se smanjuju. *DHT* se vezuje za receptore temena i skraćuje svaki *ciklus rasta*, pa kosa izrasta sve tanja dok ne može da probije kožu. Folikule koji ~nisu potpuno zatvoreni~ *vredi čuvati*.",
+    "f": "PREVUCI DA VIDIŠ\nKAKO DA JE ZGUSNEŠ",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COSA LI\n*DIRADA* DAVVERO?",
+    "p": "I capelli non cadono, i follicoli si restringono. Il *DHT* si lega ai recettori del cuoio capelluto e accorcia ogni *ciclo di crescita*, così ricrescono sempre più sottili finché non bucano più la pelle. I follicoli ~non ancora chiusi~ *vale la pena proteggerli*.",
+    "f": "SCORRI PER VEDERE\nCOME INFOLTIRLI",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "O QUE REALMENTE\n*AFINA* O CABELO?",
+    "p": "Seu cabelo não está caindo, seus folículos estão encolhendo. O *DHT* se liga aos receptores do couro cabeludo e encurta cada *ciclo de crescimento*, então ele volta cada vez mais fino até não romper a pele. Folículos ~ainda não fechados~ *valem a pena proteger*.",
+    "f": "DESLIZE PARA VER\nCOMO ENGROSSAR",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "ASIL NE\n*SEYRELTİYOR*?",
+    "p": "Saçın dökülmüyor, foliküllerin küçülüyor. *DHT* saç derisindeki reseptörlere bağlanır ve her *büyüme döngüsünü* kısaltır; saç gittikçe incelir, sonunda deriyi delemez. ~Tamamen kapanmamış~ foliküller *korunmaya değer*.",
+    "f": "NASIL GÜRLEŞİR,\nGÖRMEK İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "WAS ES WIRKLICH\n*AUSDÜNNT*",
+    "p": "Deine Haare fallen nicht aus, deine Follikel schrumpfen. *DHT* bindet an Rezeptoren der Kopfhaut und verkürzt jeden *Wachstumszyklus*, also wachsen sie immer feiner nach, bis sie die Haut nicht mehr durchbrechen. Follikel, die ~noch nicht zu~ sind, *lohnt es zu schützen*.",
+    "f": "WISCHE, SO WIRD\nDEINS DICHTER",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7705864134553881878/4.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      180,
+      272,
+      720,
+      125
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      30,
+      462,
+      745,
+      58
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      30,
+      541,
+      745,
+      160
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      30,
+      777,
+      745,
+      58
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      30,
+      854,
+      745,
+      160
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      30,
+      1090,
+      735,
+      64
+     ]
+    },
+    {
+     "id": "e8",
+     "type": "efface",
+     "box": [
+      30,
+      1168,
+      735,
+      160
+     ]
+    },
+    {
+     "id": "e9",
+     "type": "efface",
+     "box": [
+      30,
+      1403,
+      735,
+      62
+     ]
+    },
+    {
+     "id": "e10",
+     "type": "efface",
+     "box": [
+      30,
+      1482,
+      735,
+      106
+     ]
+    },
+    {
+     "id": "e11",
+     "type": "efface",
+     "box": [
+      812,
+      425,
+      104,
+      285
+     ]
+    },
+    {
+     "id": "e12",
+     "type": "efface",
+     "box": [
+      768,
+      760,
+      252,
+      255
+     ]
+    },
+    {
+     "id": "e13",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      283,
+      960,
+      120
+     ],
+     "taille": 150,
+     "espace": 0.045,
+     "lignes": 1,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "fl1",
+     "type": "flou",
+     "box": [
+      745,
+      1360,
+      120,
+      260
+     ]
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      43,
+      476,
+      720,
+      66
+     ],
+     "taille": 49,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b1",
+     "type": "liste",
+     "box": [
+      42,
+      550,
+      730,
+      219
+     ],
+     "taille": 36.6,
+     "espace": 0,
+     "pas": 1.475,
+     "lignes": 4,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      43,
+      791,
+      720,
+      66
+     ],
+     "taille": 49,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b2",
+     "type": "liste",
+     "box": [
+      42,
+      863,
+      730,
+      165
+     ],
+     "taille": 36.6,
+     "espace": 0,
+     "pas": 1.475,
+     "lignes": 3,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "noir"
+    },
+    {
+     "id": "h3",
+     "type": "sous",
+     "box": [
+      43,
+      1104,
+      720,
+      66
+     ],
+     "taille": 49,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b3",
+     "type": "liste",
+     "box": [
+      42,
+      1177,
+      715,
+      165
+     ],
+     "taille": 36.6,
+     "espace": 0,
+     "pas": 1.475,
+     "lignes": 3,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "noir"
+    },
+    {
+     "id": "h4",
+     "type": "sous",
+     "box": [
+      43,
+      1417,
+      720,
+      66
+     ],
+     "taille": 49,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b4",
+     "type": "liste",
+     "box": [
+      42,
+      1491,
+      700,
+      165
+     ],
+     "taille": 36.6,
+     "espace": 0,
+     "pas": 1.475,
+     "lignes": 3,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "noir"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      795,
+      420,
+      265,
+      575
+     ],
+     "rotation": -3
+    }
+   ],
+   "en": {
+    "t": "HOW TO *FIX* IT",
+    "h1": "01 / *Feed your hair*",
+    "h2": "02 / *Gentle wash*",
+    "h3": "03 / *Scalp massage*",
+    "h4": "04 / *Derma stamp*",
+    "b1": "Hair is protein first. I snap my meals in the Calyra app: it estimates the calories, protein, carbs and fat from the photo.",
+    "b2": "Mild shampoo 2-3 times a week, lukewarm water, fingertips not nails. Harsh daily washing dries the scalp.",
+    "b3": "4 minutes daily with firm pressure. Stretching the skin may thicken follicles (small studies, modest effect)",
+    "b4": "0.5mm once a week, gently, on a clean scalp. Never on irritated skin.",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "ÍGY *JAVÍTSD*",
+    "h1": "01 / *Tápláld a hajad*",
+    "h2": "02 / *Kíméletes mosás*",
+    "h3": "03 / *Fejbőrmasszázs*",
+    "h4": "04 / *Dermastamp*",
+    "b1": "A haj elsősorban fehérje. Lefotózom az ételeimet a Calyra alkalmazásban: a fotóból megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "b2": "Enyhe sampon heti 2-3-szor, langyos víz, ujjbegy, nem köröm. A napi erős mosás kiszárítja a fejbőrt.",
+    "b3": "Napi 4 perc erős nyomással. A bőr nyújtása vastagíthatja a tüszőket (kis vizsgálatok, mérsékelt hatás)",
+    "b4": "0,5 mm hetente egyszer, finoman, tiszta fejbőrön. Irritált bőrön soha.",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "KAKO DA *POPRAVIŠ*",
+    "h1": "01 / *Hrani kosu*",
+    "h2": "02 / *Blago pranje*",
+    "h3": "03 / *Masaža temena*",
+    "h4": "04 / *Derma stamp*",
+    "b1": "Kosa je pre svega protein. Slikam obroke u aplikaciji Calyra: sa fotografije procenjuje kalorije, proteine, ugljene hidrate i masti.",
+    "b2": "Blag šampon 2-3 puta nedeljno, mlaka voda, jagodice a ne nokti. Grubo svakodnevno pranje isušuje teme.",
+    "b3": "4 minuta dnevno uz jak pritisak. Istezanje kože može da ojača folikule (male studije, skroman efekat)",
+    "b4": "0,5 mm jednom nedeljno, nežno, na čisto teme. Nikad na nadraženu kožu.",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "COME *SISTEMARLI*",
+    "h1": "01 / *Nutri i capelli*",
+    "h2": "02 / *Lavaggio delicato*",
+    "h3": "03 / *Massaggio alla cute*",
+    "h4": "04 / *Derma stamp*",
+    "b1": "I capelli sono prima di tutto proteine. Fotografo i miei pasti con l'app Calyra: dalla foto stima calorie, proteine, carboidrati e grassi.",
+    "b2": "Shampoo delicato 2-3 volte a settimana, acqua tiepida, polpastrelli e non unghie. Lavaggi aggressivi seccano la cute.",
+    "b3": "4 minuti al giorno con pressione decisa. Tendere la pelle può ispessire i follicoli (piccoli studi, effetto modesto)",
+    "b4": "0,5 mm una volta a settimana, con delicatezza, sulla cute pulita. Mai su pelle irritata.",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "COMO *MELHORAR*",
+    "h1": "01 / *Alimente o cabelo*",
+    "h2": "02 / *Lavagem suave*",
+    "h3": "03 / *Massagem no couro*",
+    "h4": "04 / *Derma stamp*",
+    "b1": "Cabelo é proteína, antes de tudo. Fotografo minhas refeições no app Calyra: pela foto, ele estima as calorias, proteínas, carboidratos e gorduras.",
+    "b2": "Xampu suave 2-3 vezes por semana, água morna, ponta dos dedos e não unhas. Lavar forte todo dia resseca o couro.",
+    "b3": "4 minutos por dia com pressão firme. Esticar a pele pode engrossar os folículos (estudos pequenos, efeito modesto)",
+    "b4": "0,5 mm uma vez por semana, com cuidado, no couro limpo. Nunca na pele irritada.",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "t": "NASIL *DÜZELTİLİR*",
+    "h1": "01 / *Saçını besle*",
+    "h2": "02 / *Nazik yıkama*",
+    "h3": "03 / *Saç derisi masajı*",
+    "h4": "04 / *Derma stamp*",
+    "b1": "Saç her şeyden önce proteindir. Öğünlerimi Calyra uygulamasıyla fotoğraflıyorum: fotoğraftan kaloriyi, proteini, karbonhidratı ve yağı tahmin ediyor.",
+    "b2": "Haftada 2-3 kez hafif şampuan, ılık su, tırnak değil parmak ucu. Her gün sert yıkamak saç derisini kurutur.",
+    "b3": "Her gün 4 dakika, sıkı baskıyla. Deriyi germek folikülleri kalınlaştırabilir (küçük çalışmalar, ılımlı etki)",
+    "b4": "Haftada bir 0,5 mm, nazikçe, temiz saç derisine. Tahriş olmuş deriye asla.",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   },
+   "de": {
+    "t": "SO *PACKST* DU ES AN",
+    "h1": "01 / *Füttere dein Haar*",
+    "h2": "02 / *Sanft waschen*",
+    "h3": "03 / *Kopfhautmassage*",
+    "h4": "04 / *Derma-Stamp*",
+    "b1": "Haare sind vor allem Eiweiß. Ich fotografiere meine Mahlzeiten mit der Calyra-App: Sie schätzt anhand des Fotos Kalorien, Protein, Kohlenhydrate und Fett.",
+    "b2": "Mildes Shampoo 2-3x pro Woche, lauwarmes Wasser, Fingerkuppen statt Nägel. Tägliches Schrubben trocknet aus.",
+    "b3": "Täglich 4 Minuten mit festem Druck. Dehnen der Haut kann Follikel verdicken (kleine Studien, mäßiger Effekt)",
+    "b4": "0,5 mm einmal pro Woche, sanft, auf sauberer Kopfhaut. Nie auf gereizter Haut.",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER",
+    "carte": {
+     "mois": "Februar 2026",
+     "jours": [
+      "MO",
+      "DI",
+      "MI",
+      "DO",
+      "FR",
+      "SA",
+      "SO"
+     ],
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate",
+     "micronutriments": "Mikronährstoffe",
+     "voir_tout": "Alle",
+     "calcium": "Calcium"
+    }
+   }
+  },
+  {
+   "image": "images/source/7705864134553881878/5.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      155,
+      616,
+      770,
+      108
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      235,
+      775,
+      605,
+      108
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      355,
+      934,
+      365,
+      108
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      150,
+      1174,
+      765,
+      125
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      130,
+      1421,
+      818,
+      250
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "e_o",
+     "type": "efface",
+     "box": [
+      780,
+      770,
+      75,
+      120
+     ],
+     "efface": [
+      160,
+      0
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      622,
+      960,
+      480
+     ],
+     "taille": 136,
+     "espace": 0.01,
+     "pas": 1.17,
+     "lignes": 3,
+     "valign": "haut"
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      80,
+      1180,
+      920,
+      130
+     ],
+     "taille": 40,
+     "espace": 0.08,
+     "pas": 1.75,
+     "lignes": 2,
+     "couleur": "rouge",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "fo",
+     "type": "sous",
+     "box": [
+      100,
+      1475,
+      880,
+      200
+     ],
+     "taille": 56,
+     "espace": 0.07,
+     "pas": 1.7,
+     "lignes": 2,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "HAIR IS EASIER TO\nKEEP THAN TO\nREGROW",
+    "r": "(COMMENT IF YOU'VE NOTICED\nYOURS THINNING)",
+    "fo": "FOLLOW\n*FOR MORE*",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "A HAJAT KÖNNYEBB\nMEGTARTANI, MINT\nVISSZANÖVESZTENI",
+    "r": "(ÍRD MEG KOMMENTBEN, HA\nÉSZREVETTED, HOGY RITKUL)",
+    "fo": "KÖVESS\n*TÖBBÉRT*",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KOSU JE LAKŠE\nSAČUVATI NEGO\nVRATITI",
+    "r": "(NAPIŠI U KOMENTARU AKO SI\nPRIMETIO DA SE PROREĐUJE)",
+    "fo": "ZAPRATI\n*ZA JOŠ*",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "È PIÙ FACILE\nTENERLI CHE\nFARLI RICRESCERE",
+    "r": "(SCRIVI NEI COMMENTI SE HAI\nNOTATO CHE SI DIRADANO)",
+    "fo": "SEGUI\n*PER ALTRO*",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "É MAIS FÁCIL\nMANTER O CABELO\nDO QUE RECUPERAR",
+    "r": "(COMENTE SE VOCÊ JÁ\nNOTOU O SEU AFINANDO)",
+    "fo": "SIGA\n*PARA MAIS*",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "SAÇI KORUMAK\nYENİDEN ÇIKARMAKTAN\nKOLAYDIR",
+    "r": "(SEYRELDİĞİNİ FARK\nETTİYSEN YORUM YAZ)",
+    "fo": "DAHA FAZLASI İÇİN\n*TAKİP ET*",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "HAARE HÄLT MAN\nLEICHTER, ALS MAN\nSIE ZURÜCKHOLT",
+    "r": "(KOMMENTIERE, WENN DEINE\nSCHON DÜNNER WERDEN)",
+    "fo": "FOLG MIR\n*FÜR MEHR*",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  }
+ ]
+}

@@ -15,3 +15,14 @@ Le gabarit (`sharp_skincare.cjs`, qui écrit `posts/sx-0xx.json`) :
   - formes en boîte, en tube incliné ou en polygone.
 
   Les cases nettoyées vont dans `images/source/<post>/cellule-*.jpg`, puis entrent dans le post par une zone `image` (`sharp_skincare.cellules.json`).
+
+### Variante « texte sur noir » (`sharp_skincare_texte_noir.cjs`, sx-017)
+
+Certains de ses posts ont une autre mise en page : sa photo en haut à gauche, son paragraphe sur fond noir en haut à droite, deux photos en bas et son titre au milieu (vers y 700–780).
+
+- On garde sa photo du haut, coupée au-dessus de son titre.
+- On prend ses photos du bas recadrées sous son titre (`rec`, `y0` vers 760–810).
+- **`tri`** : 3 photos, celle du haut répétée en diagonale.
+- **`deux`** : 2 photos du bas, en diagonale.
+
+Les filigranes de comptes tiers (un nom d'utilisateur écrit sur la photo) sont effacés avec `nettoie.py`.

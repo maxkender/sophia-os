@@ -177,6 +177,7 @@ export function lignesResume(
         compteId: c.compte_id,
         isActive: c.is_active,
         arrete: d?.arrete ?? false,
+        fantomeDepuis: d?.fantomeDepuis ?? null,
         warmupStartedAt: c.warmup_started_at,
         warmupEndsAt: c.warmup_ends_at,
         tiktokExiste: d?.tiktokExiste ?? c.tiktok_existe,

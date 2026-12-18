@@ -20,7 +20,8 @@
   "cs": "zdroje dopaminu, tier list, poslední díl #dopamin #mentalmaxxing #tierlist #seberozvoj",
   "lt": "dopamino šaltiniai, tier list, paskutinė dalis #dopaminas #mentalmaxxing #tierlist #savitobulejimas",
   "fi": "dopamiinin lähteet, tier list, viimeinen osa #dopamiini #mentalmaxxing #tierlist #itsensakehittaminen",
-  "el": "πηγές ντοπαμίνης, tier list, τελευταίο μέρος #ντοπαμίνη #mentalmaxxing #tierlist #αυτοβελτίωση"
+  "el": "πηγές ντοπαμίνης, tier list, τελευταίο μέρος #ντοπαμίνη #mentalmaxxing #tierlist #αυτοβελτίωση",
+  "nl": "bronnen van dopamine, tier list, laatste deel #dopamine #mentalmaxxing #tierlist #zelfontwikkeling"
  },
  "couverture": {
   "image": {
@@ -48,7 +49,8 @@
    "cs": "tier list:",
    "lt": "tier list:",
    "fi": "tier list:",
-   "el": "tier list:"
+   "el": "tier list:",
+   "nl": "tier list:"
   },
   "gros": {
    "en": "Dopamine",
@@ -66,7 +68,8 @@
    "cs": "Zdroje",
    "lt": "Dopamino",
    "fi": "Dopamiinin",
-   "el": "Πηγές"
+   "el": "Πηγές",
+   "nl": "Dopamine-"
   },
   "bas": {
    "en": "sources pt3 (final)",
@@ -84,7 +87,8 @@
    "cs": "dopaminu 3 (finále)",
    "lt": "šaltiniai 3 (finalas)",
    "fi": "lähteet 3 (finaali)",
-   "el": "ντοπαμίνης 3 (τέλος)"
+   "el": "ντοπαμίνης 3 (τέλος)",
+   "nl": "bronnen 3 (finale)"
   },
   "mise": "collage",
   "par_langue": {
@@ -266,6 +270,18 @@
      ]
     },
     "mise": "collage"
+   },
+   "nl": {
+    "image": {
+     "src": "7699644186470976786/5",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
    }
   }
  },
@@ -285,7 +301,8 @@
   "cs": "ohodnoť můj žebříček",
   "lt": "įvertink mano reitingą",
   "fi": "arvioi rankingini",
-  "el": "βαθμολόγησε την κατάταξή μου"
+  "el": "βαθμολόγησε την κατάταξή μου",
+  "nl": "beoordeel mijn ranking"
  },
  "pied": {
   "en": "what’s missing from all 3 parts?",
@@ -303,7 +320,8 @@
   "cs": "co chybí ve všech 3 dílech?",
   "lt": "ko trūksta visose 3 dalyse?",
   "fi": "mitä kaikista 3 osasta puuttuu?",
-  "el": "τι λείπει και από τα 3 μέρη;"
+  "el": "τι λείπει και από τα 3 μέρη;",
+  "nl": "wat mist er in alle 3 delen?"
  },
  "rangs": [
   {
@@ -326,7 +344,8 @@
     "cs": "skutečné, zasloužené",
     "lt": "tikra, užsitarnauta",
     "fi": "aito, ansaittu",
-    "el": "αληθινό, κερδισμένο"
+    "el": "αληθινό, κερδισμένο",
+    "nl": "echt, verdiend"
    },
    "cases": [
     {
@@ -353,7 +372,8 @@
       "cs": "nový osobák",
       "lt": "naujas|rekordas",
       "fi": "uusi|ennätys",
-      "el": "νέο|ρεκόρ"
+      "el": "νέο|ρεκόρ",
+      "nl": "een nieuw|record"
      }
     },
     {
@@ -380,7 +400,8 @@
       "cs": "den|v přírodě",
       "lt": "diena|gamtoje",
       "fi": "päivä|luonnossa",
-      "el": "μια μέρα|στη φύση"
+      "el": "μια μέρα|στη φύση",
+      "nl": "een dag|in de natuur"
      }
     },
     {
@@ -407,7 +428,8 @@
       "cs": "zvládnout|dovednost",
       "lt": "įvaldyti|įgūdį",
       "fi": "taidon|hallitseminen",
-      "el": "να κατακτάς|μια δεξιότητα"
+      "el": "να κατακτάς|μια δεξιότητα",
+      "nl": "een skill|beheersen"
      }
     },
     {
@@ -435,7 +457,8 @@
     "cs": "silné",
     "lt": "stipru",
     "fi": "vahva",
-    "el": "δυνατό"
+    "el": "δυνατό",
+    "nl": "sterk"
    },
    "cases": [
     {
@@ -462,7 +485,8 @@
       "cs": "chůze",
       "lt": "vaikščiojimas",
       "fi": "kävely",
-      "el": "περπάτημα"
+      "el": "περπάτημα",
+      "nl": "wandelen"
      }
     },
     {
@@ -489,7 +513,8 @@
       "cs": "hluboký|spánek",
       "lt": "gilus|miegas",
       "fi": "syvä uni",
-      "el": "βαθύς|ύπνος"
+      "el": "βαθύς|ύπνος",
+      "nl": "diepe slaap"
      }
     },
     {
@@ -516,7 +541,8 @@
       "cs": "meditace",
       "lt": "meditacija",
       "fi": "meditaatio",
-      "el": "διαλογισμός"
+      "el": "διαλογισμός",
+      "nl": "meditatie"
      }
     },
     {
@@ -543,7 +569,8 @@
       "cs": "studená|sprcha",
       "lt": "šaltas|dušas",
       "fi": "kylmä|suihku",
-      "el": "κρύο|ντους"
+      "el": "κρύο|ντους",
+      "nl": "koude|douche"
      }
     }
    ]
@@ -568,7 +595,8 @@
     "cs": "solidní",
     "lt": "solidu",
     "fi": "hyvä",
-    "el": "σταθερό"
+    "el": "σταθερό",
+    "nl": "solide"
    },
    "cases": [
     {
@@ -595,7 +623,8 @@
       "cs": "čas|s mazlíčkem",
       "lt": "laikas|su augintiniu",
       "fi": "aikaa|lemmikin kanssa",
-      "el": "χρόνος|με κατοικίδιο"
+      "el": "χρόνος|με κατοικίδιο",
+      "nl": "tijd met|je huisdier"
      }
     },
     {
@@ -622,7 +651,8 @@
       "cs": "dobré jídlo",
       "lt": "geras maistas",
       "fi": "hyvä ruoka",
-      "el": "καλό φαγητό"
+      "el": "καλό φαγητό",
+      "nl": "goed eten"
      }
     },
     {
@@ -649,7 +679,8 @@
       "cs": "vaření",
       "lt": "gaminimas",
       "fi": "kokkaus",
-      "el": "μαγείρεμα"
+      "el": "μαγείρεμα",
+      "nl": "koken"
      }
     },
     {
@@ -676,7 +707,8 @@
       "cs": "vinyl",
       "lt": "vinilas",
       "fi": "vinyyli",
-      "el": "βινύλιο"
+      "el": "βινύλιο",
+      "nl": "vinyl"
      }
     }
    ]
@@ -701,7 +733,8 @@
     "cs": "neutrální",
     "lt": "neutralu",
     "fi": "neutraali",
-    "el": "ουδέτερο"
+    "el": "ουδέτερο",
+    "nl": "neutraal"
    },
    "cases": [
     {
@@ -728,7 +761,8 @@
       "cs": "káva",
       "lt": "kava",
       "fi": "kahvi",
-      "el": "καφές"
+      "el": "καφές",
+      "nl": "koffie"
      }
     },
     {
@@ -755,7 +789,8 @@
       "cs": "filmy",
       "lt": "filmai",
       "fi": "elokuvat",
-      "el": "ταινίες"
+      "el": "ταινίες",
+      "nl": "films"
      }
     },
     {
@@ -782,7 +817,8 @@
       "cs": "espresso",
       "lt": "espresas",
       "fi": "espresso",
-      "el": "εσπρέσο"
+      "el": "εσπρέσο",
+      "nl": "espresso"
      }
     },
     {
@@ -809,7 +845,8 @@
       "cs": "nakupování",
       "lt": "apsipirkimas",
       "fi": "shoppailu",
-      "el": "ψώνια"
+      "el": "ψώνια",
+      "nl": "shoppen"
      }
     }
    ]
@@ -834,7 +871,8 @@
     "cs": "levné",
     "lt": "pigu",
     "fi": "halpa",
-    "el": "φτηνό"
+    "el": "φτηνό",
+    "nl": "goedkoop"
    },
    "cases": [
     {
@@ -861,7 +899,8 @@
       "cs": "nezdravé|jídlo",
       "lt": "greitas|maistas",
       "fi": "roskaruoka",
-      "el": "πρόχειρο|φαγητό"
+      "el": "πρόχειρο|φαγητό",
+      "nl": "junkfood"
      }
     },
     {
@@ -888,7 +927,8 @@
       "cs": "hraní her",
       "lt": "žaidimai",
       "fi": "pelaaminen",
-      "el": "gaming"
+      "el": "gaming",
+      "nl": "gamen"
      }
     },
     {
@@ -915,7 +955,8 @@
       "cs": "lajky",
       "lt": "patiktukai",
       "fi": "tykkäykset",
-      "el": "likes"
+      "el": "likes",
+      "nl": "likes"
      }
     },
     {
@@ -942,7 +983,8 @@
       "cs": "youtube",
       "lt": "youtube",
       "fi": "youtube",
-      "el": "youtube"
+      "el": "youtube",
+      "nl": "youtube"
      }
     }
    ]
@@ -968,7 +1010,8 @@
    "cs": "k ničemu",
    "lt": "beprasmiška",
    "fi": "hyödytön",
-   "el": "άχρηστο"
+   "el": "άχρηστο",
+   "nl": "nutteloos"
   },
   "cases": [
    {
@@ -995,7 +1038,8 @@
      "cs": "nekonečné|reels",
      "lt": "begaliniai|reels",
      "fi": "loputtomat|reelsit",
-     "el": "ατελείωτα|reels"
+     "el": "ατελείωτα|reels",
+     "nl": "eindeloze|reels"
     }
    },
    {
@@ -1022,7 +1066,8 @@
      "cs": "sázkové|aplikace",
      "lt": "lažybų|programėlės",
      "fi": "vedonlyönti-|sovellukset",
-     "el": "εφαρμογές|στοιχημάτων"
+     "el": "εφαρμογές|στοιχημάτων",
+     "nl": "gok-|apps"
     }
    },
    {
@@ -1049,7 +1094,8 @@
      "cs": "scrollování|ve 3 ráno",
      "lt": "naršymas|3 nakties",
      "fi": "selaus|klo 3 yöllä",
-     "el": "σκρολ|στις 3 π.μ."
+     "el": "σκρολ|στις 3 π.μ.",
+     "nl": "scrollen|om 3 uur"
     }
    },
    {
@@ -1076,7 +1122,8 @@
      "cs": "tvoje volba|(komentář)",
      "lt": "tavo variantas|(komentaras)",
      "fi": "sinun valintasi|(kommentoi)",
-     "el": "η επιλογή σου|(σχόλιο)"
+     "el": "η επιλογή σου|(σχόλιο)",
+     "nl": "jouw optie|(comment)"
     }
    }
   ]

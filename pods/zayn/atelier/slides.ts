@@ -87,7 +87,7 @@ export type Zone = {
   /** Comment effacer son texte (voir plus haut). */
   efface?: Effacement;
   /** Le texte : noir (« sombre », défaut), « bleu » (sa slide d'appli) ; « clair » ou « cerne » ne servent qu'à la retouche d'un texte clair. */
-  couleur?: "sombre" | "clair" | "cerne" | "gris" | "bleu" | "rouge" | "vert";
+  couleur?: "sombre" | "clair" | "cerne" | "gris" | "bleu" | "rouge" | "vert" | "seulrouge" | "fond";
   /** La couleur de ses mots entre accolades (sinon son rouge). */
   accent?: string;
   /** La couleur exacte de son texte (« #F10B0C »), mesurée sur sa slide ; prime sur `couleur` pour le tracé. */
@@ -203,7 +203,7 @@ function police(ctx: Ctx, nom: string, taille: number, espace = 0) {
 // --- Effacer un texte, sans IA ------------------------------------------------
 
 /** Retouche par diffusion : les pixels du texte (plus clairs, ou plus sombres, que le fond de la zone), élargis, refaits de leurs voisins. */
-function retoucher(ctx: Ctx, [x, y, l, h]: Zone["box"], teinte: "clair" | "sombre" | "cerne" | "gris" = "clair", coupes?: [number, number], remplissage: "diffusion" | "miroir" = "diffusion") {
+function retoucher(ctx: Ctx, [x, y, l, h]: Zone["box"], teinte: "clair" | "sombre" | "cerne" | "gris" | "rouge" | "fond" = "clair", coupes?: [number, number], remplissage: "diffusion" | "miroir" = "diffusion") {
   // (En miroir, on refait le texte de la photo au-dessus et en dessous : on lit plus haut et plus bas.)
   const m = 8, mv = remplissage === "miroir" ? 130 : 8;
   const X = Math.max(0, x - m), Y = Math.max(0, y - mv);
@@ -223,7 +223,15 @@ function retoucher(ctx: Ctx, [x, y, l, h]: Zone["box"], teinte: "clair" | "sombr
   for (let j = y - Y; j < y - Y + h; j++)
     for (let i = x - X; i < x - X + l; i++) {
       const k = (j * W + i) * 4;
-      if (teinte === "gris") {
+      if (teinte === "fond") {
+        // « fond » : tout sauf ses cheveux noirs et sa peau (la bande sous son titre, entre les têtes : ses lettres, leur ombre).
+        const peau = d[k] > 120 && d[k + 1] > 70 && d[k] - d[k + 2] > 30 && d[k + 1] - d[k + 2] > 10 && d[k] - d[k + 1] < 75;
+        const cheveu = lum(k) < 45 && Math.abs(d[k] - d[k + 1]) < 40;
+        if (!(cheveu || peau)) masque[j * W + i] = 1;
+      } else if (teinte === "rouge") {
+        // « rouge » : ses lettres rouges seulement (son titre passe derrière des cheveux noirs, gardés).
+        if (d[k] > 140 && d[k + 1] < 120 && d[k + 2] < 120 && d[k] - d[k + 1] > 70) masque[j * W + i] = 1;
+      } else if (teinte === "gris") {
         // « gris » : un logo gris moyen (la virgule de ses baskets, l'emblème gris de son short, 11/12) :
         // sur une surface claire, ses gris seulement, entre les traits noirs du dessin (gardés) et la
         // surface ; sur un tissu noir, ce qui s'en détache.
@@ -232,19 +240,20 @@ function retoucher(ctx: Ctx, [x, y, l, h]: Zone["box"], teinte: "clair" | "sombr
     }
   // Élargi de 3 px (le liseré clair et l'ombre douce autour des lettres) ; de 6 px pour le
   // texte TikTok (« cerne » : ses lettres blanches cernées de noir, le cerne compris).
-  for (let pass = 0; pass < (teinte === "cerne" ? 6 : teinte === "gris" ? 2 : 3); pass++) {
+  for (let pass = 0; pass < (teinte === "cerne" ? 6 : teinte === "gris" ? 2 : teinte === "rouge" ? 8 : teinte === "fond" ? 0 : 3); pass++) {
     const avant = masque.slice();
     for (let j = 1; j < Hh - 1; j++)
       for (let i = 1; i < W - 1; i++)
         if (!avant[j * W + i] && (avant[j * W + i - 1] || avant[j * W + i + 1] || avant[(j - 1) * W + i] || avant[(j + 1) * W + i])) {
           // (« gris » : le liseré du logo est pris, pas les traits noirs du dessin.)
           if (teinte === "gris" && med >= 100 && lum((j * W + i) * 4) < 55) continue;
+          if (teinte === "rouge" && lum((j * W + i) * 4) < 60 && d[(j * W + i) * 4] < 120) continue;
           masque[j * W + i] = 1;
         }
   }
   // Son ombre et ses franges : les pixels qui s'écartent du fond, à 4 px au plus des lettres.
   const proche = masque.slice();
-  for (let pass = 0; pass < (teinte === "gris" ? 0 : 4); pass++) {
+  for (let pass = 0; pass < (teinte === "gris" ? 0 : teinte === "rouge" ? 10 : teinte === "fond" ? 0 : 4); pass++) {
     const avant = proche.slice();
     for (let j = 1; j < Hh - 1; j++)
       for (let i = 1; i < W - 1; i++)
@@ -255,8 +264,51 @@ function retoucher(ctx: Ctx, [x, y, l, h]: Zone["box"], teinte: "clair" | "sombr
     for (let i = 0; i < W; i++) {
       if (!proche[j * W + i] || masque[j * W + i]) continue;
       const v = lum((j * W + i) * 4);
+      if (teinte === "rouge" && v < 60 && d[(j * W + i) * 4] < 120) continue;
       if (teinte === "cerne" ? v < Math.max(60, med - 40) : Math.abs(v - med) > 12) masque[j * W + i] = 1;
     }
+  if (teinte === "fond") {
+    // (Son fond est un blanc uni : la bande est repeinte de son blanc. Gardés : ses têtes, c.-à-d. les
+    // grandes taches noires de la bande — reflets des cheveux compris, à 5 px au plus —, pas les points isolés de l'ombre.)
+    const noir = new Uint8Array(W * Hh);
+    for (let q = 0; q < W * Hh; q++) {
+      const i = q % W, j = (q - i) / W, k = q * 4;
+      if (i < x - X || i >= x - X + l || j < y - Y || j >= y - Y + h) continue;
+      const peau = d[k] > 120 && d[k + 1] > 70 && d[k] - d[k + 2] > 30 && d[k + 1] - d[k + 2] > 10 && d[k] - d[k + 1] < 75;
+      noir[q] = (lum(k) < 60 && Math.abs(d[k] - d[k + 1]) < 40) || peau ? 1 : 0;
+    }
+    const garde = new Uint8Array(W * Hh), vu = new Uint8Array(W * Hh);
+    for (let q0 = 0; q0 < W * Hh; q0++) {
+      if (!noir[q0] || vu[q0]) continue;
+      const pile = [q0], comp: number[] = [];
+      vu[q0] = 1;
+      while (pile.length) {
+        const q = pile.pop()!; comp.push(q);
+        const i = q % W, j = (q - i) / W;
+        for (const [di, dj] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {
+          const ii = i + di, jj = j + dj;
+          if (ii < 0 || jj < 0 || ii >= W || jj >= Hh) continue;
+          const r = jj * W + ii;
+          if (noir[r] && !vu[r]) { vu[r] = 1; pile.push(r); }
+        }
+      }
+      if (comp.length >= 300) for (const q of comp) garde[q] = 1;
+    }
+    for (let pass = 0; pass < 5; pass++) {
+      const avant = garde.slice();
+      for (let j = 1; j < Hh - 1; j++)
+        for (let i = 1; i < W - 1; i++)
+          if (!avant[j * W + i] && (avant[j * W + i - 1] || avant[j * W + i + 1] || avant[(j - 1) * W + i] || avant[(j + 1) * W + i])) garde[j * W + i] = 1;
+    }
+    for (let q = 0; q < W * Hh; q++) {
+      const i = q % W, j = (q - i) / W;
+      if (i < x - X || i >= x - X + l || j < y - Y || j >= y - Y + h) continue;
+      if (garde[q] && !(d[q * 4] - d[q * 4 + 1] > 60 && d[q * 4] > 120)) continue;
+      d[q * 4] = 253; d[q * 4 + 1] = 253; d[q * 4 + 2] = 253;
+    }
+    ctx.putImageData(img, X, Y);
+    return;
+  }
   // Un collage : chaque pixel n'est refait que de pixels de sa photo.
   const cellule = (i: number, j: number) => (coupes ? (X + i >= coupes[0] ? 1 : 0) + (Y + j >= coupes[1] ? 2 : 0) : 0);
   const rempli = masque.slice();
@@ -777,7 +829,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       ctx.fillRect(fx, fy, fl, fh);
     } else if (z.type !== "calyra" && src && z.efface !== "aucun") {
       const methode: Effacement = z.efface ?? (z.type === "efface" ? "rangs" : "masque");
-      const teinte = couleur === "bleu" || couleur === "rouge" || couleur === "vert" ? "sombre" : couleur;
+      const teinte = couleur === "bleu" || couleur === "rouge" || couleur === "vert" ? "sombre" : couleur === "seulrouge" ? "rouge" : couleur === "fond" ? "fond" : couleur;
       if (methode === "masque" || methode === "miroir") retoucher(ctx, z.box, teinte, z.coupes, methode === "miroir" ? "miroir" : "diffusion");
       else if (methode === "rangs") rangs(ctx, z.box);
       else if (methode === "grain") grain(ctx, z.box);
@@ -787,7 +839,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     if (z.type === "masque" || z.type === "efface") continue;
     if (z.type === "calyra") {
       if (!carteComplete(t.carte)) throw new Error(`${ou} : la capture de Calyra sans ses libellés (carte)`);
-      await caseCalyra(ctx, z.box, t.carte!, z.rotation ?? 0);
+      await caseCalyra(ctx, [x, y, l, h], t.carte!, z.rotation ?? 0);
       continue;
     }
     let texte = t[z.id];

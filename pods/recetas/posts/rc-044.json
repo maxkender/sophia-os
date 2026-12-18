@@ -1,0 +1,411 @@
+{
+ "id": "rc-044",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7605376468901727509",
+  "vues": 154000,
+  "publie_le": "2026-02-19",
+  "accroche": "çekemiyorlar bizi tuzak kuruyorlar"
+ },
+ "titre": {
+  "es": "lo que te dicen cuando comes sano",
+  "en": "what people say when you eat healthy",
+  "hu": "amit mondanak, amikor egészségesen eszel",
+  "sr": "šta ti kažu kad jedeš zdravo",
+  "it": "cosa ti dicono quando mangi sano",
+  "ro": "ce ți se spune când mănânci sănătos",
+  "pt-BR": "o que te dizem quando você come saudável"
+ },
+ "legendes": {
+  "es": "¿te suena? 😅\n\n#dieta #comidasaludable #bajardepeso #recetassanas #habitossaludables",
+  "en": "sound familiar? 😅\n\n#healthyeating #weightloss #mealideas #healthyhabits #healthyswaps",
+  "hu": "ismerős? 😅\n\n#dieta #egeszseges #fogyas #etelotletek #egeszsegeseletmod",
+  "sr": "zvuči poznato? 😅\n\n#dijeta #zdravahrana #mrsavljenje #idejezaobrok #zdravenavike",
+  "it": "ti suona familiare? 😅\n\n#dieta #mangiaresano #dimagrire #ideepasti #abitudinisane",
+  "ro": "îți sună cunoscut? 😅\n\n#dieta #mancaresanatoasa #slabire #ideidemancare #obiceiurisanatoase",
+  "pt-BR": "te soa familiar? 😅\n\n#dieta #comidasaudavel #emagrecimento #ideiasderefeicao #habitossaudaveis"
+ },
+ "musique": {
+  "titre": "orijinal ses",
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7605376468901727509"
+ },
+ "notes": "Remake de son post à 154 k vues (@diyetteyz, 2 collages de quatre photos : ses repas sains, puis les plats qu'on lui propose), SANS IA : ses photos au pixel près, ses phrases en étiquettes blanches de TikTok qui couvrent chacune de ses lignes. « çekemiyorlar bizi tuzak kuruyorlar » devient « nos ponen tentaciones por todos lados » ; ses quatre phrases d'entourage réécrites. Aucune marque lisible. Slide Calyra AJOUTÉE à la fin (des tartines d'avocat de la banque, la vraie capture, libellés traduits). Musique : pas relevée, le lien du post en tient lieu. (Slides prises dans le cache.)",
+ "images": {
+  "images/source/7605376468901727509/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7605376468901727509",
+   "slide": 1
+  },
+  "images/source/7605376468901727509/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7605376468901727509",
+   "slide": 2
+  },
+  "images/banque/tostadas-aguacate.jpg": {
+   "source": "banque",
+   "banque": "057c98e4-c7ce-431b-9252-c5fa011bdb50"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7605376468901727509/1.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      310,
+      898,
+      460,
+      62
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      310,
+      954,
+      460,
+      62
+     ],
+     "taille": 32
+    }
+   ],
+   "es": {
+    "t1": "nos ponen tentaciones",
+    "t2": "por todos lados"
+   },
+   "en": {
+    "t1": "they put temptations",
+    "t2": "everywhere"
+   },
+   "hu": {
+    "t1": "mindenhol",
+    "t2": "kísértést tesznek elénk"
+   },
+   "sr": {
+    "t1": "svuda nam",
+    "t2": "postavljaju iskušenja"
+   },
+   "it": {
+    "t1": "ci mettono tentazioni",
+    "t2": "ovunque"
+   },
+   "ro": {
+    "t1": "ne pun tentații",
+    "t2": "peste tot"
+   },
+   "pt-BR": {
+    "t1": "colocam tentações",
+    "t2": "em todo lugar"
+   }
+  },
+  {
+   "image": "images/source/7605376468901727509/2.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      250,
+      852,
+      580,
+      52
+     ],
+     "taille": 30
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      250,
+      902,
+      580,
+      52
+     ],
+     "taille": 30
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      250,
+      952,
+      580,
+      52
+     ],
+     "taille": 30
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      250,
+      1002,
+      580,
+      56
+     ],
+     "taille": 30
+    }
+   ],
+   "es": {
+    "t1": "“solo por esta vez”",
+    "t2": "“hoy no pasa nada”",
+    "t3": "“¿para qué tanta dieta?”",
+    "t4": "“mañana empiezas, come”"
+   },
+   "en": {
+    "t1": "“just this once”",
+    "t2": "“today doesn't count”",
+    "t3": "“why bother with a diet?”",
+    "t4": "“start tomorrow, just eat”"
+   },
+   "hu": {
+    "t1": "„csak most az egyszer”",
+    "t2": "„ma nem számít”",
+    "t3": "„minek ez a diéta?”",
+    "t4": "„holnap kezded, egyél”"
+   },
+   "sr": {
+    "t1": "„samo ovaj put”",
+    "t2": "„danas se ne računa”",
+    "t3": "„čemu ta dijeta?”",
+    "t4": "„počećeš sutra, jedi”"
+   },
+   "it": {
+    "t1": "“solo per questa volta”",
+    "t2": "“oggi non conta”",
+    "t3": "“ma che dieta e dieta?”",
+    "t4": "“inizi domani, mangia”"
+   },
+   "ro": {
+    "t1": "„doar de data asta”",
+    "t2": "„azi nu se pune”",
+    "t3": "„ce-ți trebuie dietă?”",
+    "t4": "„începi mâine, mănâncă”"
+   },
+   "pt-BR": {
+    "t1": "“só dessa vez”",
+    "t2": "“hoje não conta”",
+    "t3": "“pra que tanta dieta?”",
+    "t4": "“começa amanhã, come”"
+   }
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1918
+   ],
+   "zones": [
+    {
+     "id": "fond",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1918
+     ],
+     "src": "images/banque/tostadas-aguacate.jpg"
+    },
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      80,
+      140,
+      920,
+      200
+     ],
+     "taille": 50
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      560,
+      420,
+      460,
+      950
+     ],
+     "rotation": 5
+    },
+    {
+     "id": "s",
+     "type": "etiquette",
+     "box": [
+      70,
+      1480,
+      940,
+      300
+     ],
+     "taille": 46
+    }
+   ],
+   "es": {
+    "j": "mi primer paso: saber qué hay en mi plato",
+    "s": "la app Calyra estima las calorías y los macros con una sola foto del plato",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "j": "my first step: knowing what's on my plate",
+    "s": "the Calyra app estimates the calories and macros from one photo of the plate",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "j": "az első lépésem: tudni, mi van a tányéromon",
+    "s": "a Calyra alkalmazás egyetlen fotóból megbecsüli a tányér kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "j": "moj prvi korak: da znam šta mi je u tanjiru",
+    "s": "aplikacija Calyra procenjuje kalorije i makroe iz jedne slike tanjira",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "j": "il mio primo passo: sapere cosa c'è nel piatto",
+    "s": "l’app Calyra stima calorie e macro da una sola foto del piatto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "j": "primul meu pas: să știu ce am în farfurie",
+    "s": "aplicația Calyra estimează caloriile și macronutrienții dintr-o singură poză a farfuriei",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "j": "meu primeiro passo: saber o que tem no meu prato",
+    "s": "o app Calyra estima as calorias e os macros com uma só foto do prato",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

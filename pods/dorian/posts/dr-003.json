@@ -26,7 +26,8 @@
   "lt": "5 knygos, kurios tikrai prakeiktai sunkios",
   "lv": "5 grāmatas, kas tiešām ir sasodīti grūtas",
   "pl": "5 książek, które są naprawdę k*rewsko trudne",
-  "sk": "5 kníh, ktoré sú fakt k*rva ťažké"
+  "sk": "5 kníh, ktoré sú fakt k*rva ťažké",
+  "es-419": "5 libros que son de verdad jodidamente difíciles"
  },
  "legendes": {
   "en": "#niche #booktok #books #lockedin #selfimprovement",
@@ -47,7 +48,8 @@
   "lt": "#knygos #skaitymas #klasika #žinios",
   "lv": "#grāmatas #lasīšana #klasika #zināšanas",
   "pl": "#książki #czytanie #klasyka #wiedza",
-  "sk": "#knihy #čítanie #klasika #nika"
+  "sk": "#knihy #čítanie #klasika #nika",
+  "es-419": "#libros #lectura #clásicos #nicho"
  },
  "musique": {
   "titre": "original sound - Spëāķèř",
@@ -151,6 +153,11 @@
     "titre": "5 kníh, ktoré sú fakt k*rva ťažké",
     "image": "images/cerveau-20.jpg",
     "legende": "(veľa šťastia)"
+   },
+   "es-419": {
+    "titre": "5 libros que son de verdad jodidamente difíciles",
+    "image": "images/cerveau-43.jpg",
+    "legende": "(suerte)"
    }
   },
   {
@@ -287,6 +294,13 @@
     "citation": "500+ postáv. väčšina má tri mená.",
     "texte": "tolstoj sleduje päť rodín počas napoleonovho vpádu do ruska. vyše 1 200 strán a každá postava má meno, otcovské meno a prezývku. rob si zoznam",
     "image": "images/champ-bataille.jpg"
+   },
+   "es-419": {
+    "titre": "La guerra y la paz",
+    "difficulte": "22/50",
+    "citation": "más de 500 personajes. casi todos tienen tres nombres.",
+    "texte": "tolstói sigue a cinco familias durante la invasión de napoleón a rusia. más de 1.200 páginas, y cada personaje tiene nombre, patronímico y apodo. haz una lista",
+    "image": "images/champ-bataille.jpg"
    }
   },
   {
@@ -422,6 +436,13 @@
     "difficulte": "27/50",
     "citation": "týždeň sa budeš hádať s vymysleným mníchom.",
     "texte": "posledný dostojevského román: vražda, traja bratia a otázka, či existuje boh. samotná kapitola „veľký inkvizítor“ je celý kurz filozofie",
+    "image": "images/deux-moines.jpg"
+   },
+   "es-419": {
+    "titre": "Los hermanos Karamázov",
+    "difficulte": "27/50",
+    "citation": "vas a discutir con un monje ficticio una semana.",
+    "texte": "la última novela de dostoievski: un asesinato, tres hermanos y la pregunta de si dios existe. el capítulo «el gran inquisidor» ya es todo un curso de filosofía",
     "image": "images/deux-moines.jpg"
    }
   },
@@ -560,6 +581,13 @@
     "citation": "moja rozcvička pred ktoroukoľvek z nich.",
     "texte": "10 minút denne. ako malá prednáška každé ráno: dejiny, filozofia, veda, ekonómia, potom kvíz",
     "telephone": "cours"
+   },
+   "es-419": {
+    "titre": "Una lección al día en Sophia",
+    "difficulte": "4/50",
+    "citation": "mi calentamiento antes de cualquiera de estos.",
+    "texte": "10 minutos al día. como una mini clase cada mañana: historia, filosofía, ciencia, economía, y luego un quiz",
+    "telephone": "cours"
    }
   },
   {
@@ -695,6 +723,13 @@
     "difficulte": "38/50",
     "citation": "jednu vetu budeš čítať päťkrát.",
     "texte": "kant, 1781. pýta sa, čo môžeme vedieť ešte pred akoukoľvek skúsenosťou. obrovské vety, vlastný slovník. najprv si prečítaj zhrnutie, potom knihu",
+    "image": "images/philosophe-manet.jpg"
+   },
+   "es-419": {
+    "titre": "Crítica de la razón pura",
+    "difficulte": "38/50",
+    "citation": "vas a leer la misma frase cinco veces.",
+    "texte": "kant, 1781. se pregunta qué podemos saber antes de cualquier experiencia. frases enormes, un vocabulario propio. primero lee un resumen, luego el libro",
     "image": "images/philosophe-manet.jpg"
    }
   },
@@ -832,6 +867,13 @@
     "citation": "dostala pulitzera. je o rekurzii.",
     "texte": "hofstadter spája matematiku, umenie a hudbu do jednej otázky: ako vzniká zmysel z nezmyselných symbolov? vyše 700 strán hádaniek, dialógov a hovoriaca korytnačka",
     "image": "images/escalier-infini.jpg"
+   },
+   "es-419": {
+    "titre": "Gödel, Escher, Bach",
+    "difficulte": "41/50",
+    "citation": "ganó un pulitzer. trata sobre la recursión.",
+    "texte": "hofstadter une matemáticas, arte y música en una pregunta: ¿cómo nace el significado de símbolos sin significado? más de 700 páginas de acertijos, diálogos y una tortuga que habla",
+    "image": "images/escalier-infini.jpg"
    }
   },
   {
@@ -967,6 +1009,13 @@
     "difficulte": "48/50",
     "citation": "posledná kapitola je skoro len osem viet.",
     "texte": "joyce, 1922. jeden obyčajný deň v dubline, 16. júna 1904, každá kapitola iným štýlom. ľudia ten dátum oslavujú každý rok. budeš potrebovať sprievodcu",
+    "image": "images/vague-renoir.jpg"
+   },
+   "es-419": {
+    "titre": "Ulises",
+    "difficulte": "48/50",
+    "citation": "el último capítulo son casi ocho oraciones.",
+    "texte": "joyce, 1922. un día cualquiera en dublín, el 16 de junio de 1904, contado con un estilo nuevo en cada capítulo. la gente celebra esa fecha cada año. vas a necesitar una guía",
     "image": "images/vague-renoir.jpg"
    }
   }

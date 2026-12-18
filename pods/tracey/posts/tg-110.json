@@ -1,0 +1,688 @@
+{
+ "id": "tg-110",
+ "gabarit": "carte",
+ "source": {
+  "url": "https://www.tiktok.com/@thementalhealthmouse/photo/7718376040816594215",
+  "vues": 16300,
+  "publie_le": "2026-12-12",
+  "accroche": "5 things you shouldn't do around someone with ptsd"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @thementalhealthmouse (2e compte modèle, règle du 14/12) : « 5 Things You Shouldn't Do Around Someone With PTSD », 16300 vues. Gabarit « carte » (illustration à plat, titre gras, puces) ; ses illustrations remplacées par les nôtres, son logo jamais repris ; deux de ses items remplacés par la slide Calyra (repas 4fb6a825, sans logo ni « pro tip ») et la slide Artura (tableau a-riviere).",
+ "titre": {
+  "en": "5 Things You Shouldn't Do Around Someone With PTSD",
+  "bg": "5 неща, които не бива да правиш около човек с PTSD",
+  "cs": "5 věcí, které nedělat kolem člověka s PTSD",
+  "de": "5 Dinge, die man bei jemandem mit PTBS nicht tun sollte",
+  "es-419": "5 cosas que no debes hacer con alguien con TEPT",
+  "fr": "5 choses à ne pas faire avec quelqu'un qui a un TSPT",
+  "hu": "5 dolog, amit ne tegyél PTSD-s ember közelében",
+  "it": "5 cose da non fare con qualcuno che ha il PTSD",
+  "lv": "5 lietas, ko nedarīt pie cilvēka ar PTSD",
+  "pt-BR": "5 coisas que você não deve fazer perto de alguém com TEPT",
+  "sr": "5 stvari koje ne treba da radiš pored osobe sa PTSP-om",
+  "tr": "TSSB'li biriyle birlikteyken yapmaman gereken 5 şey"
+ },
+ "legendes": {
+  "en": "#ptsd #trauma #support #mentalhealth #psychology",
+  "bg": "#ptsd #травма #подкрепа #психичноздраве #психология",
+  "cs": "#ptsd #trauma #podpora #duševnízdraví #psychologie",
+  "de": "#ptbs #trauma #unterstuetzung #psychischegesundheit #psychologie",
+  "es-419": "#tept #trauma #apoyo #saludmental #psicologia",
+  "fr": "#tspt #trauma #soutien #santementale #psychologie",
+  "hu": "#ptsd #trauma #support #mentalhealth #psychology",
+  "it": "#ptsd #trauma #supporto #salutementale #psicologia",
+  "lv": "#ptsd #trauma #atbalsts #garīgāveselība #psiholoģija",
+  "pt-BR": "#ptsd #trauma #support #mentalhealth #psychology",
+  "sr": "#ptsd #trauma #support #mentalhealth #psychology",
+  "tr": "#ptsd #trauma #support #mentalhealth #psychology"
+ },
+ "banque": {
+  "images/banque/repas-110.jpg": "4fb6a825-8366-4c53-8a81-058355696966",
+  "images/banque/a-riviere.jpg": "09180745-9f10-42a7-b420-fc6a7294aefc"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/ic110-0.jpg",
+   "en": {
+    "titre": "5 Things You Shouldn't Do Around Someone With PTSD"
+   },
+   "bg": {
+    "titre": "5 неща, които не бива да правиш около човек с PTSD"
+   },
+   "cs": {
+    "titre": "5 věcí, které nedělat kolem člověka s PTSD"
+   },
+   "de": {
+    "titre": "5 Dinge, die man bei jemandem mit PTBS nicht tun sollte"
+   },
+   "es-419": {
+    "titre": "5 cosas que no debes hacer con alguien con TEPT"
+   },
+   "fr": {
+    "titre": "5 choses à ne pas faire avec quelqu'un qui a un TSPT"
+   },
+   "hu": {
+    "titre": "5 dolog, amit ne tegyél PTSD-s ember közelében"
+   },
+   "it": {
+    "titre": "5 cose da non fare con qualcuno che ha il PTSD"
+   },
+   "lv": {
+    "titre": "5 lietas, ko nedarīt pie cilvēka ar PTSD"
+   },
+   "pt-BR": {
+    "titre": "5 coisas que você não deve fazer perto de alguém com TEPT"
+   },
+   "sr": {
+    "titre": "5 stvari koje ne treba da radiš pored osobe sa PTSP-om"
+   },
+   "tr": {
+    "titre": "TSSB'li biriyle birlikteyken yapmaman gereken 5 şey"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic110-1.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Don't Sneak Up on Them or Startle Them",
+    "accroche": "",
+    "colonne": [
+     "¶ Sudden movements and unexpected contact can trigger intense fear.",
+     "Don't approach them from behind.",
+     "Don't slam doors or shout suddenly."
+    ]
+   },
+   "bg": {
+    "nom": "Не се промъквай и не стряскай",
+    "accroche": "",
+    "colonne": [
+     "¶ Рязкото движение и неочакваният допир могат да предизвикат силен страх.",
+     "Не се приближавай отзад.",
+     "Не тряскай врати, не крещи внезапно."
+    ]
+   },
+   "cs": {
+    "nom": "Nepodkrádej se a nelekej",
+    "accroche": "",
+    "colonne": [
+     "¶ Náhlé pohyby a nečekaný dotek mohou vyvolat silný strach.",
+     "Nepřibližuj se zezadu.",
+     "Nebouchej dveřmi, nekřič z ničeho nic."
+    ]
+   },
+   "de": {
+    "nom": "Nicht anschleichen oder erschrecken",
+    "accroche": "",
+    "colonne": [
+     "¶ Plötzliche Bewegungen und unerwartete Berührung können starke Angst auslösen.",
+     "Nicht von hinten nähern.",
+     "Keine Türen knallen, nicht plötzlich schreien."
+    ]
+   },
+   "es-419": {
+    "nom": "No te acerques de sorpresa ni lo asustes",
+    "accroche": "",
+    "colonne": [
+     "¶ Los movimientos bruscos y el contacto inesperado pueden causar un miedo intenso.",
+     "No te acerques por detrás.",
+     "No azotes puertas ni grites de pronto."
+    ]
+   },
+   "fr": {
+    "nom": "Ne l'approche pas par surprise, ne le fais pas sursauter",
+    "accroche": "",
+    "colonne": [
+     "¶ Les gestes brusques et les contacts inattendus peuvent déclencher une peur intense.",
+     "Ne l'aborde pas par derrière.",
+     "Ne claque pas les portes, ne crie pas soudain."
+    ]
+   },
+   "hu": {
+    "nom": "Ne lopózz mögé, ne ijesztgesd",
+    "accroche": "",
+    "colonne": [
+     "¶ A hirtelen mozdulat és váratlan érintés heves félelmet válthat ki.",
+     "Ne közelíts hátulról.",
+     "Ne csapkodd az ajtót, ne kiabálj hirtelen."
+    ]
+   },
+   "it": {
+    "nom": "Non sorprenderlo e non farlo sobbalzare",
+    "accroche": "",
+    "colonne": [
+     "¶ Movimenti bruschi e contatti inattesi possono scatenare una paura intensa.",
+     "Non avvicinarti da dietro.",
+     "Non sbattere porte né urlare all'improvviso."
+    ]
+   },
+   "lv": {
+    "nom": "Nepieskries slepeni un nebiedē",
+    "accroche": "",
+    "colonne": [
+     "¶ Pēkšņas kustības un negaidīts pieskāriens var izraisīt spēcīgas bailes.",
+     "Nepieej no mugurpuses.",
+     "Nesaduri durvis un nekliedz pēkšņi."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Não chegue de surpresa nem assuste",
+    "accroche": "",
+    "colonne": [
+     "¶ Movimentos bruscos e contato inesperado podem causar medo intenso.",
+     "Não se aproxime por trás.",
+     "Não bata portas nem grite de repente."
+    ]
+   },
+   "sr": {
+    "nom": "Ne prilazi neprimetno i ne plaši",
+    "accroche": "",
+    "colonne": [
+     "¶ Nagli pokreti i neočekivan dodir mogu izazvati jak strah.",
+     "Ne prilazi s leđa.",
+     "Ne lupaj vratima i ne viči iznenada."
+    ]
+   },
+   "tr": {
+    "nom": "Sessizce yaklaşma, ürkütme",
+    "accroche": "",
+    "colonne": [
+     "¶ Ani hareketler ve beklenmedik dokunuş yoğun korku yaratabilir.",
+     "Arkadan yaklaşma.",
+     "Kapıları çarpma, ani bağırma."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-110.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Do Share a Meal, Without Comments",
+    "accroche": "",
+    "colonne": [
+     "¶ A shared meal can feel safe when no one comments on what or how much they eat.",
+     "Offer food without pressure.",
+     "I look at my own plate with the calyra app, so i never need to comment on someone else's."
+    ],
+    "chute": "Care can be as simple as a quiet meal together."
+   },
+   "bg": {
+    "nom": "Споделяй храна, без коментари",
+    "accroche": "",
+    "colonne": [
+     "¶ Общото хранене е безопасно, когато никой не коментира какво и колко се яде.",
+     "Предлагай храна без натиск.",
+     "Гледам собствената си чиния в приложението calyra, за да не коментирам чужда."
+    ],
+    "chute": "Грижата може да е тиха вечеря заедно."
+   },
+   "cs": {
+    "nom": "Sdílej jídlo bez komentářů",
+    "accroche": "",
+    "colonne": [
+     "¶ Společné jídlo působí bezpečně, když nikdo nekomentuje, co a kolik se jí.",
+     "Nabídni jídlo bez nátlaku.",
+     "V aplikaci calyra se dívám na svůj talíř, abych nikdy nekomentoval ten cizí."
+    ],
+    "chute": "Péče může být tichá společná večeře."
+   },
+   "de": {
+    "nom": "Gemeinsam essen, ohne Kommentare",
+    "accroche": "",
+    "colonne": [
+     "¶ Ein gemeinsames Essen fühlt sich sicher an, wenn niemand kommentiert.",
+     "Essen ohne Druck anbieten.",
+     "Ich schaue nur auf meinen eigenen Teller mit der calyra-app, um nie den anderer zu kommentieren."
+    ],
+    "chute": "Fürsorge kann ein ruhiges gemeinsames Essen sein."
+   },
+   "es-419": {
+    "nom": "Compartir una comida, sin comentarios",
+    "accroche": "",
+    "colonne": [
+     "¶ Una comida compartida da seguridad cuando nadie comenta lo que se come.",
+     "Ofrece comida sin presión.",
+     "Miro mi propio plato con la app calyra, así nunca comento el de otra persona."
+    ],
+    "chute": "Cuidar puede ser una comida tranquila en compañía."
+   },
+   "fr": {
+    "nom": "Partager un repas, sans commentaire",
+    "accroche": "",
+    "colonne": [
+     "¶ Un repas partagé rassure quand personne ne commente ce qu'on mange.",
+     "Propose à manger sans pression.",
+     "Je regarde ma propre assiette avec l'appli calyra, pour ne jamais commenter celle d'un autre."
+    ],
+    "chute": "Prendre soin, ça peut être un repas tranquille ensemble."
+   },
+   "hu": {
+    "nom": "Egyetek együtt, megjegyzések nélkül",
+    "accroche": "",
+    "colonne": [
+     "¶ A közös étkezés biztonságos, ha senki nem kommentálja, mit és mennyit eszik.",
+     "Kínálj ételt nyomás nélkül.",
+     "A calyra alkalmazással nézem a saját tányéromat, hogy másét ne kommentáljam."
+    ],
+    "chute": "A törődés lehet egy csendes közös étkezés."
+   },
+   "it": {
+    "nom": "Condividere un pasto, senza commenti",
+    "accroche": "",
+    "colonne": [
+     "¶ Un pasto insieme dà sicurezza quando nessuno commenta cosa o quanto si mangia.",
+     "Offri da mangiare senza pressione.",
+     "Guardo il mio piatto con l'app calyra, così non devo mai commentare quello di un altro."
+    ],
+    "chute": "Prendersi cura può essere un pasto tranquillo insieme."
+   },
+   "lv": {
+    "nom": "Dalies ēdienā bez komentāriem",
+    "accroche": "",
+    "colonne": [
+     "¶ Kopīga maltīte šķiet droša, ja neviens nekomentē, ko un cik ēd.",
+     "Piedāvā ēdienu bez spiediena.",
+     "Lietotnē calyra skatos savu šķīvi, lai nekad nekomentētu cita ēdienu."
+    ],
+    "chute": "Rūpes var būt klusa vakariņa kopā."
+   },
+   "pt-BR": {
+    "nom": "Compartilhe uma refeição, sem comentários",
+    "accroche": "",
+    "colonne": [
+     "¶ Uma refeição junta pode ser segura quando ninguém comenta o que ou quanto se come.",
+     "Ofereça comida sem pressão.",
+     "Olho meu prato com o app calyra, para nunca comentar o prato dos outros."
+    ],
+    "chute": "Cuidar pode ser só uma refeição tranquila juntos."
+   },
+   "sr": {
+    "nom": "Podeli obrok, bez komentara",
+    "accroche": "",
+    "colonne": [
+     "¶ Zajednički obrok je siguran kad niko ne komentariše šta i koliko jede.",
+     "Ponudi hranu bez pritiska.",
+     "Gledam svoj tanjir aplikacijom calyra, da nikad ne komentarišem tuđi."
+    ],
+    "chute": "Briga može biti miran zajednički obrok."
+   },
+   "tr": {
+    "nom": "Yorumsuz birlikte yemek ye",
+    "accroche": "",
+    "colonne": [
+     "¶ Kimse ne ve ne kadar yediğini yorumlamıyorsa ortak yemek güvenli hissettirir.",
+     "Baskı yapmadan yemek ikram et.",
+     "Başkasının tabağını yorumlamamak için kendi tabağıma calyra uygulamasıyla bakıyorum."
+    ],
+    "chute": "İlgi, sessiz bir ortak yemek kadar basit olabilir."
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic110-3.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Don't Pressure Them to Talk About What Happened",
+    "accroche": "",
+    "colonne": [
+     "Don't repeatedly ask what happened.",
+     "Don't demand details about their trauma.",
+     "Let them choose when and whether they talk."
+    ]
+   },
+   "bg": {
+    "nom": "Не принуждавай да говорят",
+    "accroche": "",
+    "colonne": [
+     "Не питай постоянно какво се е случило.",
+     "Не искай подробности за травмата.",
+     "Нека те решат кога и дали да говорят."
+    ]
+   },
+   "cs": {
+    "nom": "Netlač, ať mluví o tom, co se stalo",
+    "accroche": "",
+    "colonne": [
+     "Neptej se pořád, co se stalo.",
+     "Nevyžaduj podrobnosti o traumatu.",
+     "Nech je rozhodnout, kdy a zda budou mluvit."
+    ]
+   },
+   "de": {
+    "nom": "Nicht drängen, über das Erlebte zu reden",
+    "accroche": "",
+    "colonne": [
+     "Nicht ständig fragen, was passiert ist.",
+     "Keine Details über das Trauma verlangen.",
+     "Er oder sie entscheidet, wann und ob geredet wird."
+    ]
+   },
+   "es-419": {
+    "nom": "No lo presiones a hablar de lo que pasó",
+    "accroche": "",
+    "colonne": [
+     "No preguntes una y otra vez qué pasó.",
+     "No exijas detalles de su trauma.",
+     "Deja que decida cuándo y si quiere hablar."
+    ]
+   },
+   "fr": {
+    "nom": "Ne le pousse pas à raconter ce qui s'est passé",
+    "accroche": "",
+    "colonne": [
+     "Ne répète pas « qu'est-ce qui s'est passé ? ».",
+     "N'exige pas de détails sur son traumatisme.",
+     "Laisse-le choisir quand et si elle ou il en parle."
+    ]
+   },
+   "hu": {
+    "nom": "Ne erőltesd, hogy beszéljen a történtekről",
+    "accroche": "",
+    "colonne": [
+     "Ne kérdezd újra meg újra, mi történt.",
+     "Ne követelj részleteket a traumáról.",
+     "Hagyd, hogy ő döntse el, mikor és beszél-e."
+    ]
+   },
+   "it": {
+    "nom": "Non insistere perché parli di quello che è successo",
+    "accroche": "",
+    "colonne": [
+     "Non chiedere di continuo cosa è successo.",
+     "Non pretendere dettagli sul trauma.",
+     "Lascia che scelga quando e se parlarne."
+    ]
+   },
+   "lv": {
+    "nom": "Nespied runāt par notikušo",
+    "accroche": "",
+    "colonne": [
+     "Nejautā atkal un atkal, kas notika.",
+     "Neprasi traumas detaļas.",
+     "Ļauj pašam izvēlēties, kad un vai runāt."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Não pressione para contar o que houve",
+    "accroche": "",
+    "colonne": [
+     "Não pergunte várias vezes o que aconteceu.",
+     "Não exija detalhes do trauma.",
+     "Deixe a pessoa escolher quando e se vai falar."
+    ]
+   },
+   "sr": {
+    "nom": "Ne teraj na razgovor o onome što se desilo",
+    "accroche": "",
+    "colonne": [
+     "Ne pitaj stalno šta se desilo.",
+     "Ne traži detalje o traumi.",
+     "Neka sama izabere kad i da li će pričati."
+    ]
+   },
+   "tr": {
+    "nom": "Olanları anlatması için zorlama",
+    "accroche": "",
+    "colonne": [
+     "Olanları defalarca sorma.",
+     "Travmasının ayrıntılarını isteme.",
+     "Ne zaman ve anlatıp anlatmayacağına o karar versin."
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-riviere.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Do Offer a Calm Activity Together",
+    "accroche": "",
+    "colonne": [
+     "¶ Quiet, low-pressure things help: a walk, a museum, a painting.",
+     "Sit with a painting and say nothing at all.",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ]
+   },
+   "bg": {
+    "nom": "Предложи спокойно занимание",
+    "accroche": "",
+    "colonne": [
+     "¶ Помагат тихи неща без натиск: разходка, музей, картина.",
+     "Седнете пред картина и мълчете.",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за броени минути"
+    ]
+   },
+   "cs": {
+    "nom": "Nabídni klidnou společnou činnost",
+    "accroche": "",
+    "colonne": [
+     "¶ Pomáhají klidné věci bez tlaku: procházka, muzeum, obraz.",
+     "Sedněte si před obraz a mlčte.",
+     "_tip_: artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ]
+   },
+   "de": {
+    "nom": "Eine ruhige Aktivität anbieten",
+    "accroche": "",
+    "colonne": [
+     "¶ Ruhige Dinge ohne Druck helfen: ein Spaziergang, ein Museum, ein Gemälde.",
+     "Zusammen vor einem Gemälde sitzen, ohne zu reden.",
+     "_pro tipp_: artura gibt mir jeden tag ein gemälde und die geschichte dahinter, in ein paar minuten"
+    ]
+   },
+   "es-419": {
+    "nom": "Ofrecer una actividad tranquila juntos",
+    "accroche": "",
+    "colonne": [
+     "¶ Ayudan las cosas calmadas y sin presión: un paseo, un museo, un cuadro.",
+     "Siéntense frente a un cuadro sin decir nada.",
+     "_tip extra_: artura me da una pintura al día y su historia, en pocos minutos"
+    ]
+   },
+   "fr": {
+    "nom": "Proposer une activité calme à deux",
+    "accroche": "",
+    "colonne": [
+     "¶ Les choses tranquilles, sans pression, aident : une balade, un musée, un tableau.",
+     "Asseyez-vous devant un tableau sans rien dire.",
+     "_petite astuce_: artura me donne un tableau par jour et son histoire, en quelques minutes"
+    ]
+   },
+   "hu": {
+    "nom": "Ajánlj egy nyugodt közös tevékenységet",
+    "accroche": "",
+    "colonne": [
+     "¶ A csendes, nyomásmentes dolgok segítenek: séta, múzeum, festmény.",
+     "Ülj le egy festmény elé szó nélkül.",
+     "_pro tip_: az artura alkalmazás napi egy festményt ad a mögötte álló történettel, pár perc alatt"
+    ]
+   },
+   "it": {
+    "nom": "Proporre un'attività calma insieme",
+    "accroche": "",
+    "colonne": [
+     "¶ Aiutano le cose tranquille e senza pressione: una passeggiata, un museo, un quadro.",
+     "Sedetevi davanti a un quadro senza dire nulla.",
+     "_piccolo consiglio_: artura mi dà un quadro al giorno e la sua storia, in pochi minuti"
+    ]
+   },
+   "lv": {
+    "nom": "Piedāvā mierīgu nodarbi kopā",
+    "accroche": "",
+    "colonne": [
+     "¶ Palīdz klusas lietas bez spiediena: pastaiga, muzejs, glezna.",
+     "Pasēdiet pie gleznas un klusējiet.",
+     "_padoms_: artura katru dienu dod man vienu gleznu un stāstu aiz tās, dažās minūtēs"
+    ]
+   },
+   "pt-BR": {
+    "nom": "Ofereça uma atividade calma juntos",
+    "accroche": "",
+    "colonne": [
+     "¶ Coisas tranquilas e sem pressão ajudam: um passeio, um museu, um quadro.",
+     "Sentar diante de um quadro sem dizer nada.",
+     "_dica_: o artura me dá uma obra por dia e a história por trás dela, em poucos minutos"
+    ]
+   },
+   "sr": {
+    "nom": "Ponudi mirnu zajedničku aktivnost",
+    "accroche": "",
+    "colonne": [
+     "¶ Pomažu tihe stvari bez pritiska: šetnja, muzej, slika.",
+     "Sedi uz sliku i ne govori ništa.",
+     "_pro tip_: aplikacija artura mi daje jednu sliku dnevno i priču iza nje, za nekoliko minuta"
+    ]
+   },
+   "tr": {
+    "nom": "Birlikte sakin bir etkinlik öner",
+    "accroche": "",
+    "colonne": [
+     "¶ Sakin, baskısız şeyler iyi gelir: yürüyüş, müze, bir tablo.",
+     "Hiç konuşmadan bir tablonun önünde otur.",
+     "_ipucu_: artura bana her gün bir tablo ve arkasındaki hikayeyi, birkaç dakikada veriyor"
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic110-5.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Don't Dismiss or Make Fun of Their Triggers",
+    "accroche": "",
+    "colonne": [
+     "Don't laugh at their fears.",
+     "Don't tell them they should be over it by now.",
+     "What seems small to you may feel frightening to them."
+    ],
+    "chute": "Patience and warmth help more than advice."
+   },
+   "bg": {
+    "nom": "Не омаловажавай и не се подигравай",
+    "accroche": "",
+    "colonne": [
+     "Не се смей на страховете им.",
+     "Не казвай, че вече трябва да са го преживели.",
+     "Малкото за теб може да ги плаши."
+    ],
+    "chute": "Търпението и топлотата помагат повече от съвети."
+   },
+   "cs": {
+    "nom": "Nezlehčuj a nesměj se",
+    "accroche": "",
+    "colonne": [
+     "Nesměj se jejich strachům.",
+     "Neříkej, že by to už měli mít za sebou.",
+     "Co ti připadá malé, může být děsivé."
+    ],
+    "chute": "Trpělivost a vřelost pomáhají víc než rady."
+   },
+   "de": {
+    "nom": "Auslöser nicht abtun oder verspotten",
+    "accroche": "",
+    "colonne": [
+     "Nicht über Ängste lachen.",
+     "Nicht sagen, man solle längst drüber weg sein.",
+     "Was dir klein erscheint, kann ihm große Angst machen."
+    ],
+    "chute": "Geduld und Wärme helfen mehr als Ratschläge."
+   },
+   "es-419": {
+    "nom": "No minimices ni te burles de lo que lo afecta",
+    "accroche": "",
+    "colonne": [
+     "No te rías de sus miedos.",
+     "No le digas que ya debería haberlo superado.",
+     "Lo que a ti te parece poco puede darle mucho miedo."
+    ],
+    "chute": "La paciencia y la calidez ayudan más que los consejos."
+   },
+   "fr": {
+    "nom": "Ne minimise pas et ne te moque pas de ses déclencheurs",
+    "accroche": "",
+    "colonne": [
+     "Ne ris pas de ses peurs.",
+     "Ne dis pas qu'il devrait être passé à autre chose.",
+     "Ce qui te semble petit peut lui faire très peur."
+    ],
+    "chute": "La patience et la chaleur aident plus que les conseils."
+   },
+   "hu": {
+    "nom": "Ne bagatellizáld a kiváltó okokat",
+    "accroche": "",
+    "colonne": [
+     "Ne nevess a félelmein.",
+     "Ne mondd, hogy már túl kellene lennie rajta.",
+     "Ami neked kicsi, neki ijesztő lehet."
+    ],
+    "chute": "A türelem és melegség többet segít a tanácsnál."
+   },
+   "it": {
+    "nom": "Non sminuire né deridere i suoi inneschi",
+    "accroche": "",
+    "colonne": [
+     "Non ridere delle sue paure.",
+     "Non dirgli che dovrebbe averlo già superato.",
+     "Ciò che per te è poco può fargli molta paura."
+    ],
+    "chute": "Pazienza e calore aiutano più dei consigli."
+   },
+   "lv": {
+    "nom": "Nenoniecini un nesmejies",
+    "accroche": "",
+    "colonne": [
+     "Nesmejies par viņu bailēm.",
+     "Neteic, ka jau sen jābūt pārvarētam.",
+     "Kas tev šķiet niecīgs, viņam var būt biedējošs."
+    ],
+    "chute": "Pacietība un siltums palīdz vairāk nekā padomi."
+   },
+   "pt-BR": {
+    "nom": "Não ridicularize nem minimize os gatilhos",
+    "accroche": "",
+    "colonne": [
+     "Não ria dos medos da pessoa.",
+     "Não diga que ela já devia ter superado.",
+     "O que parece pequeno para você pode ser assustador para ela."
+    ],
+    "chute": "Paciência e carinho ajudam mais que conselhos."
+   },
+   "sr": {
+    "nom": "Ne omalovažavaj okidače",
+    "accroche": "",
+    "colonne": [
+     "Ne smej se njihovim strahovima.",
+     "Ne govori da je trebalo da to već prebole.",
+     "Ono što tebi deluje sitno, njima može biti zastrašujuće."
+    ],
+    "chute": "Strpljenje i toplina pomažu više od saveta."
+   },
+   "tr": {
+    "nom": "Tetikleyicilerini küçümseme",
+    "accroche": "",
+    "colonne": [
+     "Korkularına gülme.",
+     "Artık atlatmış olması gerektiğini söyleme.",
+     "Sana küçük görünen, ona korkutucu gelebilir."
+    ],
+    "chute": "Sabır ve sıcaklık öğütten çok yardım eder."
+   }
+  }
+ ]
+}

@@ -21,7 +21,13 @@
     "cs": "jak posílit svůj mozek (za 10 minut denně)",
     "sr": "kako da ojačaš svoj mozak (za 10 minuta dnevno)",
     "tr": "beynini güçlendir (günde 10 dakikayla)",
-    "es-419": "cómo fortalecer tu cerebro (en 10 minutos al día)"
+    "es-419": "cómo fortalecer tu cerebro (en 10 minutos al día)",
+    "el": "πώς να δυναμώσεις τον εγκεφαλο (σε 10 λεπτά τη μέρα)",
+    "hr": "kako ojačati svoj mozak (u 10 minuta dnevno)",
+    "sk": "ako posilniť svoj mozog (za 10 minút denne)",
+    "fi": "miten vahvistaa aivojaan (10 minuutissa päivässä)",
+    "lt": "kaip sustiprinti savo smegenis (per 10 minučių per dieną)",
+    "lv": "kā nostiprināt savas smadzenes (10 minūtēs dienā)"
   },
   "legendes": {
     "es": "#cerebro #neurociencia #aprender #habitos #concentracion",
@@ -36,7 +42,13 @@
     "cs": "#mozek #neurovedy #uceni #navyky #soustredeni",
     "sr": "#mozak #neuronauka #ucenje #navike #koncentracija",
     "tr": "#beyin #norobilim #ogrenme #aliskanliklar #odaklanma",
-    "es-419": "#cerebro #neurociencia #aprender #habitos #concentracion"
+    "es-419": "#cerebro #neurociencia #aprender #habitos #concentracion",
+    "el": "#εγκέφαλος #νευροεπιστήμη #μάθηση #συνήθειες #συγκέντρωση",
+    "hr": "#mozak #neuroznanost #ucenje #navike #koncentracija",
+    "sk": "#mozog #neurovedy #ucenie #navyky #sustredenie",
+    "fi": "#aivot #neurotiede #oppiminen #tavat #keskittyminen",
+    "lt": "#smegenys #neuromokslas #mokymasis #iprociai #susikaupimas",
+    "lv": "#smadzenes #neirozinatne #macisanas #ieradumi #koncentracija"
   },
   "musique": {
     "titre": "sonido original",
@@ -130,6 +142,36 @@
         "haut": "cómo fortalecer tu",
         "mot": "CEREBRO",
         "note": "(en 10 minutos al día)"
+      },
+      "el": {
+        "haut": "πώς να δυναμώσεις τον",
+        "mot": "ΕΓΚΕΦΑΛΟ",
+        "note": "(σε 10 λεπτά τη μέρα)"
+      },
+      "hr": {
+        "haut": "kako ojačati svoj",
+        "mot": "MOZAK",
+        "note": "(u 10 minuta dnevno)"
+      },
+      "sk": {
+        "haut": "ako posilniť svoj",
+        "mot": "MOZOG",
+        "note": "(za 10 minút denne)"
+      },
+      "fi": {
+        "haut": "miten vahvistaa",
+        "mot": "AIVOJAAN",
+        "note": "(10 minuutissa päivässä)"
+      },
+      "lt": {
+        "haut": "kaip sustiprinti savo",
+        "mot": "SMEGENIS",
+        "note": "(per 10 minučių per dieną)"
+      },
+      "lv": {
+        "haut": "kā nostiprināt savas",
+        "mot": "SMADZENES",
+        "note": "(10 minūtēs dienā)"
       }
     },
     {
@@ -246,6 +288,54 @@
           "en un estudio de 2014 en texas, unos adultos mayores **aprendieron fotografía digital o costura** durante tres meses. otros hacían solo **actividades sociales o fáciles**.",
           "los que aprendieron algo difícil **mejoraron su memoria**. los demás, **no**."
         ]
+      },
+      "el": {
+        "titre": "μάθε κάτι δύσκολο",
+        "paragraphes": [
+          "για να **ενεργοποιηθεί πραγματικά** ο εγκέφαλός σου, πρέπει να σου κοστίσει λίγο.",
+          "σε μια μελέτη του 2014 στο τέξας, ηλικιωμένοι **έμαθαν ψηφιακή φωτογραφία ή ραπτική** για τρεις μήνες. άλλοι έκαναν μόνο **κοινωνικές ή εύκολες δραστηριότητες**.",
+          "όσοι έμαθαν κάτι δύσκολο **βελτίωσαν τη μνήμη τους**. οι υπόλοιποι, **όχι**."
+        ]
+      },
+      "hr": {
+        "titre": "nauči nešto teško",
+        "paragraphes": [
+          "da bi se tvoj mozak **stvarno aktivirao**, mora te malo koštati.",
+          "u studiji iz 2014. u teksasu stariji odrasli **učili su digitalnu fotografiju ili šivanje** tri mjeseca. drugi su radili samo **društvene ili lagane aktivnosti**.",
+          "oni koji su naučili nešto teško **poboljšali su pamćenje**. ostali, **ne**."
+        ]
+      },
+      "sk": {
+        "titre": "nauč sa niečo ťažké",
+        "paragraphes": [
+          "aby sa tvoj mozog **naozaj zapol**, musí ťa to trochu stáť.",
+          "v štúdii z roku 2014 v texase sa starší dospelí tri mesiace **učili digitálnu fotografiu alebo šitie**. iní robili iba **spoločenské alebo ľahké aktivity**.",
+          "tí, čo sa naučili niečo ťažké, **zlepšili pamäť**. ostatní **nie**."
+        ]
+      },
+      "fi": {
+        "titre": "opi jotain vaikeaa",
+        "paragraphes": [
+          "jotta aivosi **todella aktivoituvat**, sen pitää vaatia vähän.",
+          "texasissa vuonna 2014 tehdyssä tutkimuksessa iäkkäät aikuiset **opiskelivat digitaalista valokuvausta tai ompelua** kolme kuukautta. toiset tekivät vain **sosiaalisia tai helppoja asioita**.",
+          "ne, jotka oppivat jotain vaikeaa, **paransivat muistiaan**. muut **eivät**."
+        ]
+      },
+      "lt": {
+        "titre": "išmok ko sunkaus",
+        "paragraphes": [
+          "kad tavo smegenys **tikrai įsijungtų**, tai turi šiek tiek kainuoti.",
+          "2014 metų teksaso tyrime vyresni suaugusieji tris mėnesius **mokėsi skaitmeninės fotografijos ar siuvimo**. kiti darė tik **socialinius ar lengvus dalykus**.",
+          "tie, kurie išmoko ko nors sunkaus, **pagerino atmintį**. kiti **ne**."
+        ]
+      },
+      "lv": {
+        "titre": "apgūsti ko grūtu",
+        "paragraphes": [
+          "lai tavas smadzenes **patiešām ieslēgtos**, tam jākaļt mazliet pūļu.",
+          "2014. gada teksasas pētījumā vecāka gadagājuma cilvēki trīs mēnešus **mācījās digitālo fotogrāfiju vai šūšanu**. citi darīja tikai **sociālas vai vieglas lietas**.",
+          "tie, kas apguva ko grūtu, **uzlaboja atmiņu**. pārējie **ne**."
+        ]
       }
     },
     {
@@ -361,6 +451,54 @@
           "tras **quince meses**, los que tocaban tenían **cambios en el cerebro**, en zonas del oído y del movimiento de las manos.",
           "no hace falta ser un genio: **practicar cada día** ya cambia cosas."
         ]
+      },
+      "el": {
+        "titre": "παίξε ένα όργανο",
+        "paragraphes": [
+          "στη βοστώνη, παιδιά έξι ετών ξεκίνησαν **μαθήματα μουσικής**. άλλα όχι.",
+          "μετά από **δεκαπέντε μήνες**, όσα έπαιζαν είχαν **αλλαγές στον εγκέφαλο**, σε περιοχές της ακοής και της κίνησης των χεριών.",
+          "δεν χρειάζεται να είσαι ιδιοφυΐα: **η καθημερινή εξάσκηση** αλλάζει ήδη πράγματα."
+        ]
+      },
+      "hr": {
+        "titre": "sviraj instrument",
+        "paragraphes": [
+          "u bostonu su šestogodišnjaci krenuli na **sate glazbe**. drugi nisu.",
+          "nakon **petnaest mjeseci** oni koji su svirali imali su **promjene u mozgu**, u područjima sluha i kretanja ruku.",
+          "ne moraš biti genij: **svakodnevna vježba** već mijenja stvari."
+        ]
+      },
+      "sk": {
+        "titre": "hraj na nástroj",
+        "paragraphes": [
+          "v bostone šesťroční začali **hodiny hudby**. iní nie.",
+          "po **pätnástich mesiacoch** mali tí, čo hrali, **zmeny v mozgu**, v oblastiach sluchu a pohybu rúk.",
+          "nemusíš byť génius: **každodenné cvičenie** už mení veci."
+        ]
+      },
+      "fi": {
+        "titre": "soita jotain soitinta",
+        "paragraphes": [
+          "bostonissa kuusivuotiaat aloittivat **musiikkitunnit**. toiset eivät.",
+          "**viidentoista kuukauden** jälkeen soittaneilla oli **muutoksia aivoissa**, kuulon ja käsien liikkeen alueilla.",
+          "ei tarvitse olla nero: **päivittäinen harjoittelu** muuttaa jo asioita."
+        ]
+      },
+      "lt": {
+        "titre": "groki instrumentu",
+        "paragraphes": [
+          "bostone šešiamečiai pradėjo **muzikos pamokas**. kiti ne.",
+          "po **penkiolikos mėnesių** grojusių smegenyse **įvyko pokyčių** klausos ir rankų judesių srityse.",
+          "nebūtina būti genijumi: **kasdienė praktika** jau keičia dalykus."
+        ]
+      },
+      "lv": {
+        "titre": "spēlē instrumentu",
+        "paragraphes": [
+          "bostonā sešgadnieki sāka **mūzikas stundas**. citi ne.",
+          "pēc **piecpadsmit mēnešiem** tiem, kas spēlēja, bija **izmaiņas smadzenēs**, dzirdes un roku kustību zonās.",
+          "nav jābūt ģēnijam: **ikdienas prakse** jau maina lietas."
+        ]
       }
     },
     {
@@ -472,6 +610,54 @@
           "tu cerebro se despierta con **lo que no conoce**.",
           "por la noche, en vez de abrir tiktok, elijo un tema que no sé en **la app Sophia**: historia, filosofía, geopolítica. **un curso corto cada vez**.",
           "**10 minutos y un quiz**: así entreno la curiosidad."
+        ]
+      },
+      "el": {
+        "titre": "ένα νέο θέμα κάθε μέρα",
+        "paragraphes": [
+          "ο εγκέφαλός σου ξυπνά με **ό,τι δεν γνωρίζει**.",
+          "το βράδυ, αντί να ανοίξω το tiktok, διαλέγω ένα θέμα που δεν ξέρω στην **εφαρμογή Sophia**: ιστορία, φιλοσοφία, γεωπολιτική. **ένα σύντομο μάθημα τη φορά**.",
+          "**10 λεπτά και ένα κουίζ**: έτσι εκπαιδεύω την περιέργεια."
+        ]
+      },
+      "hr": {
+        "titre": "svaki dan nova tema",
+        "paragraphes": [
+          "tvoj mozak se budi uz **ono što ne poznaje**.",
+          "navečer umjesto da otvorim tiktok biram temu koju ne znam u **aplikaciji Sophia**: povijest, filozofija, geopolitika. **jedan kratki tečaj odjednom**.",
+          "**10 minuta i kviz**: tako treniram znatiželju."
+        ]
+      },
+      "sk": {
+        "titre": "každý deň nová téma",
+        "paragraphes": [
+          "tvoj mozog sa prebúdza z **toho, čo nepozná**.",
+          "večer namiesto otvárania tiktoku si vyberám tému, ktorú nepoznám, v **aplikácii Sophia**: história, filozofia, geopolitika. **jeden krátky kurz naraz**.",
+          "**10 minút a kvíz**: tak trénujem zvedavosť."
+        ]
+      },
+      "fi": {
+        "titre": "joka päivä uusi aihe",
+        "paragraphes": [
+          "aivosi heräävät **siihen, mitä ne eivät tunne**.",
+          "iltaisin tiktokin avaamisen sijaan valitsen aiheen, jota en tunne, **Sophia-sovelluksessa**: historiaa, filosofiaa, geopolitiikkaa. **yksi lyhyt kurssi kerrallaan**.",
+          "**10 minuuttia ja tietovisa**: näin harjoitan uteliaisuutta."
+        ]
+      },
+      "lt": {
+        "titre": "kasdien nauja tema",
+        "paragraphes": [
+          "tavo smegenys pabunda nuo **to, ko nepažįsta**.",
+          "vakare užuot atsidaręs tiktok pasirenku temą, kurios nežinau, **Sophia programėlėje**: istorija, filosofija, geopolitika. **vienas trumpas kursas kartą**.",
+          "**10 minučių ir viktorina**: taip lavinu smalsumą."
+        ]
+      },
+      "lv": {
+        "titre": "katru dienu jauna tēma",
+        "paragraphes": [
+          "tavas smadzenes modinās no **tā, ko tās nepazīst**.",
+          "vakarā tiktok vietā izvēlos tēmu, ko nezinu, **Sophia lietotnē**: vēsture, filozofija, ģeopolitika. **viens īss kurss reizē**.",
+          "**10 minūtes un viktorīna**: tā trenēju zinātkāri."
         ]
       }
     },
@@ -588,6 +774,54 @@
           "en un estudio de 2011, unos estudiantes que creían que **la inteligencia se puede desarrollar** prestaron **más atención a sus errores**.",
           "y después de equivocarse, **acertaban más**.",
           "un error es **cuando más aprendes**: no huyas de él."
+        ]
+      },
+      "el": {
+        "titre": "κάνε λάθος.",
+        "paragraphes": [
+          "σε μια μελέτη του 2011, φοιτητές που πίστευαν ότι **η νοημοσύνη μπορεί να αναπτυχθεί** πρόσεχαν **περισσότερο τα λάθη τους**.",
+          "και μετά το λάθος, **απαντούσαν σωστά πιο συχνά**.",
+          "ένα λάθος είναι **όταν μαθαίνεις περισσότερο**: μην το αποφεύγεις."
+        ]
+      },
+      "hr": {
+        "titre": "griješi.",
+        "paragraphes": [
+          "u studiji iz 2011. studenti koji su vjerovali da se **inteligencija može razviti** posvećivali su **više pažnje svojim pogreškama**.",
+          "a nakon pogreške **češće bi pogodili**.",
+          "pogreška je **kad najviše učiš**: ne bježi od nje."
+        ]
+      },
+      "sk": {
+        "titre": "pomýľ sa.",
+        "paragraphes": [
+          "v štúdii z roku 2011 študenti, ktorí verili, že **inteligenciu možno rozvíjať**, venovali **viac pozornosti svojim chybám**.",
+          "a po chybe **trafili častejšie**.",
+          "chyba je **keď sa učíš najviac**: neutekaj pred ňou."
+        ]
+      },
+      "fi": {
+        "titre": "tee virheitä.",
+        "paragraphes": [
+          "vuoden 2011 tutkimuksessa opiskelijat, jotka uskoivat **älykkyyden olevan kehitettävissä**, kiinnittivät **enemmän huomiota virheisiinsä**.",
+          "ja virheen jälkeen he **onnistuivat useammin**.",
+          "virhe on **silloin kun opit eniten**: älä pakene sitä."
+        ]
+      },
+      "lt": {
+        "titre": "klysk.",
+        "paragraphes": [
+          "2011 metų tyrime studentai, tikėję, kad **intelektą galima ugdyti**, skyrė **daugiau dėmesio savo klaidoms**.",
+          "o po klaidos **dažniau pataikydavo**.",
+          "klaida – tai **kai daugiausia išmokstama**: nebėk nuo jos."
+        ]
+      },
+      "lv": {
+        "titre": "kļūdies.",
+        "paragraphes": [
+          "2011. gada pētījumā studenti, kas ticēja, ka **intelektu var attīstīt**, pievērsa **vairāk uzmanības savām kļūdām**.",
+          "un pēc kļūdas viņi **trāpīja biežāk**.",
+          "kļūda ir **brīdis, kad mācies visvairāk**: nebēdz no tās."
         ]
       }
     },
@@ -713,6 +947,60 @@
           "aprende algo difícil, **practica cada día** y equivócate sin miedo.",
           "¿cuál vas a probar primero? comenta el número.",
           "guárdalo y **aprende algo difícil hoy**."
+        ]
+      },
+      "el": {
+        "titre": "ο εγκέφαλος εκπαιδεύεται.",
+        "paragraphes": [
+          "δεν είναι σταθερός: **αλλάζει με ό,τι κάνεις**.",
+          "μάθε κάτι δύσκολο, **εξασκήσου κάθε μέρα** και κάνε λάθη χωρίς φόβο.",
+          "ποιο θα δοκιμάσεις πρώτο; γράψε τον αριθμό στα σχόλια.",
+          "αποθήκευσέ το και **μάθε κάτι δύσκολο σήμερα**."
+        ]
+      },
+      "hr": {
+        "titre": "mozak se trenira.",
+        "paragraphes": [
+          "nije nepromjenjiv: **mijenja se s onim što radiš**.",
+          "nauči nešto teško, **vježbaj svaki dan** i griješi bez straha.",
+          "koju ćeš prvu isprobati? napiši broj u komentaru.",
+          "spremi i **nauči nešto teško danas**."
+        ]
+      },
+      "sk": {
+        "titre": "mozog sa trénuje.",
+        "paragraphes": [
+          "nie je pevný: **mení sa s tým, čo robíš**.",
+          "nauč sa niečo ťažké, **cvič každý deň** a mýľ sa bez strachu.",
+          "ktorú vyskúšaš ako prvú? napíš číslo do komentára.",
+          "ulož si to a **nauč sa dnes niečo ťažké**."
+        ]
+      },
+      "fi": {
+        "titre": "aivoja harjoitetaan.",
+        "paragraphes": [
+          "ne eivät ole muuttumattomat: **ne muuttuvat sen mukaan, mitä teet**.",
+          "opi jotain vaikeaa, **harjoittele joka päivä** ja tee virheitä pelkäämättä.",
+          "minkä kokeilet ensin? kommentoi numero.",
+          "tallenna ja **opi tänään jotain vaikeaa**."
+        ]
+      },
+      "lt": {
+        "titre": "smegenys lavinamos.",
+        "paragraphes": [
+          "jos nėra pastovios: **keičiasi pagal tai, ką darai**.",
+          "išmok ko nors sunkaus, **treniruokis kasdien** ir klysk be baimės.",
+          "kurį išbandysi pirmą? parašyk numerį komentaruose.",
+          "išsaugok ir **išmok šiandien ko nors sunkaus**."
+        ]
+      },
+      "lv": {
+        "titre": "smadzenes trenējas.",
+        "paragraphes": [
+          "tās nav nemainīgas: **tās mainās ar to, ko dari**.",
+          "apgūsti ko grūtu, **trenējies katru dienu** un kļūdies bez bailēm.",
+          "kuru izmēģināsi pirmo? uzraksti numuru komentāros.",
+          "saglabā un **apgūsti šodien ko grūtu**."
         ]
       }
     }

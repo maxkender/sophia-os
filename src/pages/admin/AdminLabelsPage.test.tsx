@@ -3,6 +3,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { MemoryRouter } from "react-router-dom";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
+import { lireReglagesChoixLabel } from "@/features/moteur/repartition/scoreLabel";
 import i18n from "@/locales";
 import { TooltipProvider } from "@/components/ui/tooltip";
 
@@ -89,6 +90,11 @@ vi.mock("@/features/moteur/multiapp/useLabelsApplications", () => ({
     ]),
   }),
 }));
+const reglages = vi.hoisted(() => ({ lireReglagesRepartition: vi.fn() }));
+vi.mock("@/features/moteur/repartition/apiRepartition", async (orig) => ({
+  ...(await orig<typeof import("@/features/moteur/repartition/apiRepartition")>()),
+  lireReglagesRepartition: () => reglages.lireReglagesRepartition(),
+}));
 const remakes = vi.hoisted(() => ({ lireRemakesLabels: vi.fn() }));
 vi.mock("@/features/moteur/labels/pageLabel", async (orig) => ({
   ...(await orig<typeof import("@/features/moteur/labels/pageLabel")>()),
@@ -135,6 +141,8 @@ describe("AdminLabelsPage", () => {
     bible.lireCartes.mockResolvedValue([]);
     remakes.lireRemakesLabels.mockReset();
     remakes.lireRemakesLabels.mockResolvedValue([]);
+    reglages.lireReglagesRepartition.mockReset();
+    reglages.lireReglagesRepartition.mockResolvedValue(lireReglagesChoixLabel({}));
     Object.values(api).forEach((f) => f.mockReset());
     api.listerLabels.mockResolvedValue(LABELS);
     api.majLabel.mockResolvedValue(undefined);
@@ -381,6 +389,30 @@ describe("AdminLabelsPage", () => {
     expect(ligne("RH")).not.toHaveAttribute("data-en-pause");
   });
 
+  it("17/12 : « fermé » sur un label fermé dans les réglages pour toutes ses applications ; la fermeture passe avant la pause", async () => {
+    // white_bg ne sert que Sophia, fermé pour elle ; RH sert Sophia et Unswipe, fermé pour Sophia seulement.
+    reglages.lireReglagesRepartition.mockResolvedValue(
+      lireReglagesChoixLabel({ labels_fermes_app: [`${ID_SOPHIA}:l2`, `${ID_SOPHIA}:l1`] }),
+    );
+    angles.listerLabels100Podz.mockResolvedValue([{ label_id: "l2", voie: 1 }]);
+    angles.listerPodzDesLabels.mockResolvedValue([{ label_id: "l2", nom: "Originaux @bdnf.milly (Sophia)", actif: false }]);
+    renderPage();
+    await screen.findByTestId("groupe-labels-sophia");
+    const badge = await within(ligne("white_bg")).findByText("fermé");
+    expect(badge).toHaveAttribute(
+      "title",
+      "Label fermé dans les réglages : plus aucun compte ne le reçoit, et la nuit le retire à ceux qui le portent encore. Ses contenus restent en base.",
+    );
+    expect(ligne("white_bg")).toHaveAttribute("data-ferme");
+    expect(ligne("white_bg").className).toContain("opacity-60");
+    expect(within(ligne("white_bg")).queryByText("en pause")).toBeNull();
+    expect(ligne("white_bg")).not.toHaveAttribute("data-en-pause");
+    // RH poste encore sur Unswipe : il n'est fermé dans aucun de ses deux groupes.
+    expect(within(ligne("RH")).queryByText("fermé")).toBeNull();
+    expect(ligne("RH")).not.toHaveAttribute("data-ferme");
+    expect(ligne("RH", "unswipe")).not.toHaveAttribute("data-ferme");
+  });
+
   it("0888 : un label sans source nourri par un podz montre le contenu du podz et ses comptes modèles", async () => {
     podzApercu.lireApercuPodz.mockImplementation(async (id: string) =>
       id === "l2"
@@ -456,7 +488,7 @@ describe("AdminLabelsPage", () => {
     // « male_run » : genre homme proposé, et des @ tous différents (plus de « prenom.mot123 »).
     expect(groupe("unswipe").getByTestId("identite-label")).toHaveTextContent("homme");
     expect(groupe("unswipe").getByTestId("identite-label")).toHaveTextContent("des @ tous différents");
-    expect(groupe("unswipe").getByTestId("identite-label")).toHaveTextContent("Ex. @lenaaa, @magda.k");
+    expect(groupe("unswipe").getByTestId("identite-label")).toHaveTextContent("Ex. @lenaaa.k482, @magda.kwiat27");
     fireEvent.click(groupe("unswipe").getByRole("button", { name: "Créer pour Unswipe" }));
     await waitFor(() => expect(api.creerLabel).toHaveBeenCalledWith("male_run", "#2f6f4e", { genre: "homme" }));
     await waitFor(() => expect(api.definirApplicationsLabel).toHaveBeenCalledWith("l4", [ID_UNSWIPE]));

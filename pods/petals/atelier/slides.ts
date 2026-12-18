@@ -20,6 +20,12 @@
 //   effacée) laisse la place à un VRAI tableau du domaine public (`oeuvre`,
 //   le Met, `npm run oeuvre`), posé droit comme ses photos. Jamais de logo ni
 //   de capture de l'appli (Adrien, 08/12 : « sans logo artura »).
+// Ses posts sur photo pleine page (15/12 : « the power of being unbothered »,
+// « rules of emotional sobriety », « the art of not needing them back ») : son
+// texte blanc en TikTok Sans (le texte « Classique » de TikTok) est effacé sur
+// sa photo (`effaceBlanc` : ses lettres, plus claires que la photo, élargies,
+// refaites par retouche par exemples, `retouche.ts`, aucun modèle), puis
+// réécrit en blanc (`couleur`) dans sa police (`police: "tiktok"`).
 // Les coordonnées sont celles de sa slide (1080 × 1440), la sortie aussi.
 
 import { createCanvas, loadImage, type Canvas, type Image } from "@napi-rs/canvas";
@@ -27,6 +33,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { retirerMetadonnees } from "./metadonnees.ts";
 import { POLICE } from "./polices.ts";
+import { inpainter } from "./retouche.ts";
 
 export const RACINE = join(import.meta.dirname, "..");
 export const L = 1080;
@@ -47,7 +54,7 @@ export type Retouche =
 /** Une de SES images reprise d'une de ses slides (`de`, provenance dans `images` du post), posée en `a`. */
 export type Colle = { de: string; box: Box; a: [number, number]; echelle?: number };
 /** Un tableau du domaine public (images/oeuvres/<nom>.jpg, fiche dans `oeuvres` du post), recadré pour remplir `a`. `cadrage` : 0 à 1, où garder le tableau quand on le recadre (0,5 : le centre). */
-export type Oeuvre = { de: string; a: Box; cadrage?: [number, number] };
+export type Oeuvre = { de: string; a: Box; cadrage?: [number, number]; rogne?: number };
 export type Bloc = {
   /** L'id du texte dans les langues de la slide (`t`, `c`…). */
   id: string;
@@ -69,11 +76,27 @@ export type Bloc = {
   min?: number;
   /** Ses lignes à elle : on ne coupe qu'aux \n, et le bloc rétrécit jusqu'à ce que chaque ligne tienne. */
   lignesFixes?: boolean;
+  /** Une de SES légendes, posée à sa place exacte sous sa photo (souvent à moins de 14 px d'elle) : pas de contrôle contre ses images, seulement contre les autres textes et les bords. Sa largeur borne la traduction. */
+  libre?: boolean;
+  /** Sa police étroite (Arial Narrow chez certains modèles) : Arimo resserré à l'horizontale par ce facteur (0,82 : celui d'Arial Narrow). */
+  etroit?: number;
+  /** Son soulignement, en em : écart sous la ligne de base et épaisseur (défaut [0,11 ; 0,055]). */
+  souligne?: [number, number];
+  /** Sa police : Arimo (défaut), Arimo Medium (`medium`, ses titres en Helvetica Medium) ou Archivo Narrow (`archivo`, ses posts en grotesque étroite ; le grec en Fira Sans Condensed). */
+  police?: "arimo" | "archivo" | "medium" | "tiktok" | "tiktokDemi";
+  /** Sa couleur (défaut noir ; blanc sur ses photos pleine page). */
+  couleur?: string;
 };
 export type Slide = {
   /** Une de ses slides (images/source/<son post>/<n>.jpg). */
   image: string;
   efface?: Box[];
+  /** Ses textes blancs sur sa photo : seules leurs lettres (plus claires que `seuilBlanc`, défaut 200), élargies, sont refaites à partir de la photo autour. */
+  effaceBlanc?: Box[];
+  seuilBlanc?: number;
+  /** Ses textes noirs sur sa photo (un ciel clair) : les pixels plus sombres que `seuilNoir` (défaut 80), même retouche. */
+  effaceNoir?: Box[];
+  seuilNoir?: number;
   retouches?: Retouche[];
   colle?: Colle[];
   oeuvre?: Oeuvre;
@@ -135,10 +158,20 @@ async function image(chemin: string): Promise<Image> {
   if (!cache.has(f)) cache.set(f, await loadImage(f));
   return cache.get(f)!;
 }
-function police(ctx: Ctx, taille: number, approche = 0, gras = false) {
-  ctx.font = `${taille}px "${gras ? POLICE.gras : POLICE.texte}"`;
+/** Le resserrement horizontal de la police en cours (1 : Arimo tel quel). */
+let etroit = 1;
+function police(ctx: Ctx, taille: number, approche = 0, gras = false, et = 1, famille: Bloc["police"] = "arimo") {
+  ctx.font =
+    famille === "archivo" ? `${taille}px "${POLICE.archivo}", "${POLICE.archivoGrec}"`
+    : famille === "medium" ? `${taille}px "${POLICE.medium}"`
+    : famille === "tiktok" ? `${taille}px "${POLICE.tiktok}"`
+    : famille === "tiktokDemi" ? `${taille}px "${POLICE.tiktokDemi}"`
+    : `${taille}px "${gras ? POLICE.gras : POLICE.texte}"`;
   ctx.letterSpacing = `${approche * taille}px`;
+  etroit = et;
 }
+/** Largeur d'un texte dans la police en cours, resserrement compris. */
+const largeur = (ctx: Ctx, t: string) => ctx.measureText(t).width * etroit;
 function dansLaSlide([x, y, l, h]: Box, ou: string) {
   if (x < 0 || y < 0 || l <= 0 || h <= 0 || x + l > L || y + h > H) throw new Error(`${ou} : la zone [${x}, ${y}, ${l}, ${h}] sort de la slide`);
 }
@@ -187,6 +220,31 @@ function flouter(c: Canvas, ctx: Ctx, [x, y, l, h]: Box, rayon?: number, pas?: n
   ctx.filter = "none";
 }
 
+const RETOUCHEES = new Map<string, ReturnType<Ctx["getImageData"]>>();
+/** Ses lettres blanches sur sa photo : masque des pixels clairs de la zone, élargi de 4 px (leur liseré), refait par exemples pris autour (marge de 90 px). */
+function effacerBlanc(ctx: Ctx, [x, y, l, h]: Box, seuil: number, sombre = false) {
+  const M = 90;
+  const X = Math.max(0, x - M), Y = Math.max(0, y - M);
+  const W = Math.min(L, x + l + M) - X, Hh = Math.min(H, y + h + M) - Y;
+  const img = ctx.getImageData(X, Y, W, Hh);
+  const d = img.data;
+  const masque = new Uint8Array(W * Hh);
+  for (let j = y - Y; j < y - Y + h; j++)
+    for (let i = x - X; i < x - X + l; i++) {
+      const k = (j * W + i) * 4;
+      const lu = 0.299 * d[k] + 0.587 * d[k + 1] + 0.114 * d[k + 2];
+      if (sombre ? lu < seuil : lu > seuil && Math.min(d[k], d[k + 1], d[k + 2]) > seuil - 40) masque[j * W + i] = 1;
+    }
+  for (let pass = 0; pass < 4; pass++) {
+    const avant = masque.slice();
+    for (let j = 1; j < Hh - 1; j++)
+      for (let i = 1; i < W - 1; i++)
+        if (!avant[j * W + i] && (avant[j * W + i - 1] || avant[j * W + i + 1] || avant[(j - 1) * W + i] || avant[(j + 1) * W + i])) masque[j * W + i] = 1;
+  }
+  inpainter(d, masque, W, Hh);
+  ctx.putImageData(img, X, Y);
+}
+
 // --- Les blocs de texte ------------------------------------------------------
 
 /** Un mot et s'il est souligné (`_mots_` chez elle). */
@@ -211,14 +269,14 @@ function mots(para: string): Mot[] {
 const texteLigne = (ms: Mot[]) => ms.map((x) => x.m).join(" ");
 
 /** Coupe un bloc ligne à ligne à sa largeur ; `null` si un mot seul ne tient pas. */
-function couper(ctx: Ctx, texte: string, largeur: number, base0: number, pas: number, fixes = false): Ligne[] | null {
+function couper(ctx: Ctx, texte: string, lg: number, base0: number, pas: number, fixes = false): Ligne[] | null {
   const out: Ligne[] = [];
   let base = base0;
   for (const para of texte.split("\n")) {
     if (!para.trim()) { base += pas; continue; }
     if (fixes) {
       const ms = mots(para);
-      if (ctx.measureText(texteLigne(ms)).width > largeur) return null;
+      if (largeur(ctx, texteLigne(ms)) > lg) return null;
       out.push({ mots: ms, base });
       base += pas;
       continue;
@@ -226,12 +284,12 @@ function couper(ctx: Ctx, texte: string, largeur: number, base0: number, pas: nu
     let cur: Mot[] = [];
     for (const mot of mots(para)) {
       const essai = [...cur, mot];
-      if (ctx.measureText(texteLigne(essai)).width <= largeur) { cur = essai; continue; }
+      if (largeur(ctx, texteLigne(essai)) <= lg) { cur = essai; continue; }
       if (!cur.length) return null;
       out.push({ mots: cur, base });
       base += pas;
       cur = [mot];
-      if (ctx.measureText(mot.m).width > largeur) return null;
+      if (largeur(ctx, mot.m) > lg) return null;
     }
     if (cur.length) { out.push({ mots: cur, base }); base += pas; }
   }
@@ -239,9 +297,9 @@ function couper(ctx: Ctx, texte: string, largeur: number, base0: number, pas: nu
 }
 
 function boiteLignes(ctx: Ctx, p: Pose): Box {
-  police(ctx, p.bloc.taille * p.k, p.bloc.approche ?? 0, p.bloc.gras);
+  police(ctx, p.bloc.taille * p.k, p.bloc.approche ?? 0, p.bloc.gras, p.bloc.etroit, p.bloc.police);
   const ls = p.lignes;
-  const largeurs = ls.map((l) => ctx.measureText(texteLigne(l.mots)).width);
+  const largeurs = ls.map((l) => largeur(ctx, texteLigne(l.mots)));
   const lmax = Math.max(...largeurs);
   const x0 = p.bloc.align === "centre" ? p.x - lmax / 2 : p.x;
   const t = p.bloc.taille * p.k;
@@ -258,7 +316,7 @@ function poser(ctx: Ctx, s: Slide, t: Record<string, string>, ou: string): Pose[
     let ok: Pose | null = null;
     for (let k = 1; k >= (b.min ?? 0.82) - 1e-9; k -= 0.01) {
       const taille = b.taille * k;
-      police(ctx, taille, b.approche ?? 0, b.gras);
+      police(ctx, taille, b.approche ?? 0, b.gras, b.etroit, b.police);
       let base: number;
       if (b.apres) {
         const prec = poses.find((p) => p.bloc.id === b.apres);
@@ -272,7 +330,7 @@ function poser(ctx: Ctx, s: Slide, t: Record<string, string>, ou: string): Pose[
       const bx = boiteLignes(ctx, p);
       if (process.env.PE_DEBUG) console.error(ou, b.id, k.toFixed(2), bx.map(Math.round).join(","));
       if (bx[1] + bx[3] > bas || bx[0] < 0 || bx[0] + bx[2] > L) continue;
-      if (s.obstacles.some((o) => touche(bx, o, MARGE_IMAGE))) continue;
+      if (!b.libre && s.obstacles.some((o) => touche(bx, o, MARGE_IMAGE))) continue;
       if (poses.some((q) => touche(bx, boiteLignes(ctx, q), 4))) continue;
       ok = p;
       break;
@@ -287,11 +345,14 @@ function poser(ctx: Ctx, s: Slide, t: Record<string, string>, ou: string): Pose[
 async function poserOeuvre(ctx: Ctx, o: Oeuvre) {
   const im = await image(o.de);
   const [x, y, l, h] = o.a;
-  const k = Math.max(l / im.width, h / im.height);
+  // `rogne` : la part du tableau ôtée sur chaque bord avant de recadrer (le liseré de son cadre sur la photo du musée).
+  const r = o.rogne ?? 0;
+  const iw = im.width * (1 - 2 * r), ih = im.height * (1 - 2 * r);
+  const k = Math.max(l / iw, h / ih);
   const sl = l / k;
   const sh = h / k;
   const [cx, cy] = o.cadrage ?? [0.5, 0.5];
-  ctx.drawImage(im, (im.width - sl) * cx, (im.height - sh) * cy, sl, sh, x, y, l, h);
+  ctx.drawImage(im, im.width * r + (iw - sl) * cx, im.height * r + (ih - sh) * cy, sl, sh, x, y, l, h);
 }
 
 // ---------------------------------------------------------------------------
@@ -317,6 +378,23 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, qualite 
     ctx.fillStyle = FOND;
     ctx.fillRect(...e);
   }
+  if (s.effaceBlanc?.length || s.effaceNoir?.length) {
+    // La retouche est longue (quelques secondes par zone) et la même dans chaque langue : gardée par slide.
+    const cle = JSON.stringify([s.image, s.retouches, s.efface, s.effaceBlanc, s.seuilBlanc, s.effaceNoir, s.seuilNoir]);
+    const deja = RETOUCHEES.get(cle);
+    if (deja) ctx.putImageData(deja, 0, 0);
+    else {
+      for (const e of s.effaceBlanc ?? []) {
+        dansLaSlide(e, `${ou} effaceBlanc`);
+        effacerBlanc(ctx, e, s.seuilBlanc ?? 200);
+      }
+      for (const e of s.effaceNoir ?? []) {
+        dansLaSlide(e, `${ou} effaceNoir`);
+        effacerBlanc(ctx, e, s.seuilNoir ?? 80, true);
+      }
+      RETOUCHEES.set(cle, ctx.getImageData(0, 0, L, H));
+    }
+  }
   if (s.oeuvre) {
     dansLaSlide(s.oeuvre.a, `${ou} oeuvre`);
     await poserOeuvre(ctx, s.oeuvre);
@@ -330,21 +408,26 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, qualite 
   }
   const t = textes(s, langue);
   if (!t) throw new Error(`${ou} : textes manquants`);
-  ctx.fillStyle = NOIR;
   for (const p of poser(ctx, s, t, ou)) {
+    ctx.fillStyle = p.bloc.couleur ?? NOIR;
     const taille = p.bloc.taille * p.k;
-    police(ctx, taille, p.bloc.approche ?? 0, p.bloc.gras);
+    police(ctx, taille, p.bloc.approche ?? 0, p.bloc.gras, p.bloc.etroit, p.bloc.police);
     for (const ln of p.lignes) {
-      const w = ctx.measureText(texteLigne(ln.mots)).width;
+      const w = largeur(ctx, texteLigne(ln.mots));
       let x = p.bloc.align === "centre" ? p.x - w / 2 : p.x;
-      ctx.fillText(texteLigne(ln.mots), x, ln.base);
+      ctx.save();
+      ctx.translate(x, ln.base);
+      ctx.scale(etroit, 1);
+      ctx.fillText(texteLigne(ln.mots), 0, 0);
+      ctx.restore();
       // Ses soulignés : un trait fin sous les mots marqués, espaces compris entre deux mots soulignés.
-      const esp = ctx.measureText(" ").width;
+      const esp = largeur(ctx, " ");
       for (const [i, m] of ln.mots.entries()) {
-        const lm = ctx.measureText(m.m).width;
+        const lm = largeur(ctx, m.m);
         if (m.sl) {
           const suite = ln.mots[i + 1]?.sl ? esp : 0;
-          ctx.fillRect(x, ln.base + taille * 0.11, lm + suite, Math.max(1.5, taille * 0.055));
+          const [dec, ep] = p.bloc.souligne ?? [0.11, 0.055];
+          ctx.fillRect(x, ln.base + taille * dec, lm + suite, Math.max(1.5, taille * ep));
         }
         x += lm + esp;
       }

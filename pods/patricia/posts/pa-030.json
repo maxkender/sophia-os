@@ -1,0 +1,669 @@
+{
+ "id": "pa-030",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@gymbratzzzz/photo/7712127391962778893",
+  "vues": 116400,
+  "publie_le": "2026-11-25",
+  "accroche": "Once I understand THIS my GLUTES finally started to grow"
+ },
+ "titre": {
+  "fr": "Quand j’ai compris ÇA, mes FESSIERS ont enfin poussé",
+  "en": "Once I understood THIS my GLUTES finally started to grow",
+  "hu": "Amikor EZT megértettem, végre nőni kezdett a fenekem",
+  "sr": "Kad sam shvatila OVO, GLUTEUSI su konačno krenuli da rastu",
+  "it": "Quando ho capito QUESTO i miei GLUTEI sono finalmente cresciuti",
+  "ro": "Când am înțeles ASTA, FESIERII mei au crescut în sfârșit",
+  "pt-BR": "Quando entendi ISSO, meus GLÚTEOS finalmente cresceram"
+ },
+ "legendes": {
+  "fr": "enregistre pour ta prochaine séance fessiers 🍑\n\n#fessiers #muscu #gymgirl #fessierbombé #pourtoi",
+  "en": "save it for your next glute day 🍑\n\n#gymgirl #girlswholift #glutesworkout #glutegrowth #gymtok",
+  "hu": "mentsd el a következő fenékedzésedre 🍑\n\n#fenékedzés #edzés #gymgirl #fitness #fyp",
+  "sr": "sačuvaj za sledeći trening zadnjice 🍑\n\n#gluteus #trening #teretana #fitnes #fyp",
+  "it": "salvalo per il tuo prossimo allenamento glutei 🍑\n\n#glutei #palestra #gymgirl #fitness #perte",
+  "ro": "salvează-l pentru următorul antrenament de fesieri 🍑\n\n#fesieri #sala #gymgirl #fitness #pentrutine",
+  "pt-BR": "salva pro seu próximo treino de glúteo 🍑\n\n#gluteo #academia #gymgirl #fitness #fyp"
+ },
+ "musique": {
+  "titre": "Model Walk",
+  "url": "https://www.tiktok.com/music/model-walk-7580101961619785745"
+ },
+ "notes": "Remake de @gymbratzzzz (compte modèle) : « Once I understand THIS my GLUTES finally started to grow » (116 k vues, 3,9 k enregistrements, 25/11/2026). SANS IA : ses 5 premières slides au pixel près, son texte blanc de couverture retiré par retouche FSR (npm run fond), ses textes noirs effacés et réécrits dans les 7 langues (TikTok Sans en page 2 ; en pages 3 à 5, Albert Sans OFL, la plus proche de sa police payante) ; ses étiquettes latines GLUTEUS MAXIMUS / MEDIUS / MINIMUS gardées. Sa 6e slide (la pub d’une autre appli) n’est pas reprise. Page Calyra ajoutée en 4e, au milieu, dans son style (fond blanc, texte noir) : assez de protéines, et l’appli Calyra estime les calories et les macros d’une photo de l’assiette ; la vraie capture, libellés traduits.",
+ "images": {
+  "images/source/7712127391962778893/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7712127391962778893",
+   "slide": 1
+  },
+  "images/source/7712127391962778893/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7712127391962778893",
+   "slide": 2
+  },
+  "images/source/7712127391962778893/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7712127391962778893",
+   "slide": 3
+  },
+  "images/source/7712127391962778893/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7712127391962778893",
+   "slide": 4
+  },
+  "images/source/7712127391962778893/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7712127391962778893",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7712127391962778893/1.jpg",
+   "effacer": [
+    {
+     "zone": [
+      130,
+      662,
+      820,
+      275
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "retouche": "images/retouche/7712127391962778893/1.jpg",
+   "zones": [
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      140,
+      640,
+      800,
+      320
+     ],
+     "taille": 60
+    }
+   ],
+   "fr": {
+    "q": "Quand j’ai compris ÇA, mes FESSIERS ont enfin commencé à pousser"
+   },
+   "en": {
+    "q": "Once I understood THIS my GLUTES finally started to grow"
+   },
+   "hu": {
+    "q": "Amikor EZT megértettem, a FENEKEM végre elkezdett nőni"
+   },
+   "sr": {
+    "q": "Kad sam shvatila OVO, moji GLUTEUSI su konačno počeli da rastu"
+   },
+   "it": {
+    "q": "Quando ho capito QUESTO i miei GLUTEI hanno finalmente iniziato a crescere"
+   },
+   "ro": {
+    "q": "Când am înțeles ASTA, FESIERII mei au început în sfârșit să crească"
+   },
+   "pt-BR": {
+    "q": "Quando eu entendi ISSO, meus GLÚTEOS finalmente começaram a crescer"
+   }
+  },
+  {
+   "image": "images/source/7712127391962778893/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      170,
+      285,
+      740,
+      190
+     ],
+     "taille": 76,
+     "police": "fort",
+     "espace": 0,
+     "pas": 1.21
+    },
+    {
+     "id": "u",
+     "type": "texte",
+     "box": [
+      100,
+      520,
+      880,
+      132
+     ],
+     "taille": 49,
+     "police": "fort",
+     "espace": 0,
+     "pas": 1.3
+    },
+    {
+     "id": "a",
+     "type": "titre",
+     "box": [
+      20,
+      1312,
+      340,
+      82
+     ],
+     "taille": 58,
+     "police": "fort",
+     "espace": 0
+    },
+    {
+     "id": "b",
+     "type": "titre",
+     "box": [
+      370,
+      1312,
+      340,
+      82
+     ],
+     "taille": 58,
+     "police": "fort",
+     "espace": 0
+    },
+    {
+     "id": "c",
+     "type": "titre",
+     "box": [
+      720,
+      1312,
+      345,
+      82
+     ],
+     "taille": 58,
+     "police": "fort",
+     "espace": 0
+    }
+   ],
+   "fr": {
+    "t": "Tes fessiers ne sont PAS qu’un seul muscle...",
+    "u": "Ils sont trois, et chacun doit être entraîné et isolé différemment.",
+    "a": "Volume",
+    "b": "Rondeur",
+    "c": "Stabilité"
+   },
+   "en": {
+    "t": "Your glutes are NOT just one muscle...",
+    "u": "They are three, and all of them need to be trained and isolated differently.",
+    "a": "Volume",
+    "b": "P-shape",
+    "c": "Stability"
+   },
+   "hu": {
+    "t": "A farizmod NEM csak egy izom...",
+    "u": "Három van belőlük, és mindegyiket máshogy kell edzeni és izolálni.",
+    "a": "Volumen",
+    "b": "Kerekség",
+    "c": "Stabilitás"
+   },
+   "sr": {
+    "t": "Tvoji gluteusi NISU samo jedan mišić...",
+    "u": "Ima ih tri, i svaki treba trenirati i izolovati drugačije.",
+    "a": "Volumen",
+    "b": "Oblina",
+    "c": "Stabilnost"
+   },
+   "it": {
+    "t": "I tuoi glutei NON sono un solo muscolo...",
+    "u": "Sono tre, e ognuno va allenato e isolato in modo diverso.",
+    "a": "Volume",
+    "b": "Rotondità",
+    "c": "Stabilità"
+   },
+   "ro": {
+    "t": "Fesierii tăi NU sunt un singur mușchi...",
+    "u": "Sunt trei și fiecare trebuie antrenat și izolat altfel.",
+    "a": "Volum",
+    "b": "Rotunjime",
+    "c": "Stabilitate"
+   },
+   "pt-BR": {
+    "t": "Seu glúteo NÃO é um músculo só...",
+    "u": "São três, e cada um precisa ser treinado e isolado de um jeito diferente.",
+    "a": "Volume",
+    "b": "Formato",
+    "c": "Estabilidade"
+   }
+  },
+  {
+   "image": "images/source/7712127391962778893/3.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "titre",
+     "box": [
+      40,
+      322,
+      1000,
+      163
+     ],
+     "taille": 116,
+     "police": "albert_lourd"
+    },
+    {
+     "id": "b",
+     "type": "texte",
+     "box": [
+      170,
+      1035,
+      740,
+      260
+     ],
+     "taille": 60,
+     "police": "albert",
+     "pas": 1.17
+    },
+    {
+     "id": "l",
+     "type": "texte",
+     "box": [
+      80,
+      1320,
+      920,
+      320
+     ],
+     "taille": 60,
+     "police": "albert",
+     "pas": 1.28
+    }
+   ],
+   "fr": {
+    "h": "grand FESSIER",
+    "b": "c’est le plus gros muscle du fessier + il donne l’essentiel du volume.",
+    "l": "meilleurs choix :\n• hip thrusts\n• soulevés de terre roumains\n• fentes bulgares"
+   },
+   "en": {
+    "h": "glute MAX",
+    "b": "this is the biggest glute muscle + gives most of the overall size.",
+    "l": "best choices:\n• hip thrusts\n• rdls\n• Bulgarians"
+   },
+   "hu": {
+    "h": "nagy FARIZOM",
+    "b": "ez a legnagyobb farizom + ez adja a méret nagy részét.",
+    "l": "a legjobbak:\n• hip thrust\n• román felhúzás\n• bolgár guggolás"
+   },
+   "sr": {
+    "h": "veliki GLUTEUS",
+    "b": "ovo je najveći mišić zadnjice + daje najveći deo volumena.",
+    "l": "najbolji izbor:\n• hip thrust\n• rumunsko mrtvo dizanje\n• bugarski čučanj"
+   },
+   "it": {
+    "h": "grande GLUTEO",
+    "b": "è il muscolo più grande del gluteo + dà quasi tutto il volume.",
+    "l": "le scelte migliori:\n• hip thrust\n• stacco rumeno\n• affondi bulgari"
+   },
+   "ro": {
+    "h": "fesierul MARE",
+    "b": "e cel mai mare mușchi fesier + dă cea mai mare parte din volum.",
+    "l": "cele mai bune alegeri:\n• hip thrust\n• îndreptări românești\n• fandări bulgărești"
+   },
+   "pt-BR": {
+    "h": "glúteo MÁXIMO",
+    "b": "é o maior músculo do glúteo + dá a maior parte do volume.",
+    "l": "melhores escolhas:\n• elevação pélvica\n• stiff\n• agachamento búlgaro"
+   }
+  },
+  {
+   "fond": "#FFFFFF",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      240,
+      960,
+      190
+     ],
+     "taille": 80,
+     "police": "albert_lourd",
+     "pas": 1.1
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      90,
+      440,
+      900,
+      220
+     ],
+     "taille": 50,
+     "police": "albert",
+     "pas": 1.2
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      260,
+      700,
+      560,
+      1090
+     ]
+    }
+   ],
+   "fr": {
+    "t": "Et pour qu’ils poussent : assez de protéines",
+    "c": "je prends mon assiette en photo dans l’appli Calyra, elle estime les calories et les macros",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Voir tout",
+     "calcium": "Calcium"
+    }
+   },
+   "en": {
+    "t": "And to make them grow: enough protein",
+    "c": "I snap my plate in the Calyra app and it estimates the calories and macros",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "És hogy nőjenek: elég fehérje",
+    "c": "lefotózom a tányérom a Calyra alkalmazásban, és megbecsüli a kalóriákat és a makrókat",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "A da bi rasli: dovoljno proteina",
+    "c": "slikam tanjir u aplikaciji Calyra i ona proceni kalorije i makroe",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "E per farli crescere: abbastanza proteine",
+    "c": "fotografo il piatto con l’app Calyra e lei stima calorie e macro",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t": "Iar ca să crească: destule proteine",
+    "c": "îmi fotografiez farfuria în aplicația Calyra și ea estimează caloriile și macro-urile",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t": "E pra eles crescerem: proteína suficiente",
+    "c": "tiro foto do prato no app Calyra e ele estima as calorias e os macros",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  },
+  {
+   "image": "images/source/7712127391962778893/4.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "titre",
+     "box": [
+      40,
+      342,
+      1000,
+      140
+     ],
+     "taille": 116,
+     "police": "albert_lourd"
+    },
+    {
+     "id": "b",
+     "type": "texte",
+     "box": [
+      170,
+      975,
+      740,
+      255
+     ],
+     "taille": 60,
+     "police": "albert",
+     "pas": 1.17
+    },
+    {
+     "id": "l",
+     "type": "texte",
+     "box": [
+      80,
+      1238,
+      920,
+      320
+     ],
+     "taille": 60,
+     "police": "albert",
+     "pas": 1.28
+    }
+   ],
+   "fr": {
+    "h": "petit FESSIER",
+    "b": "ce muscle aide à la stabilité des hanches, à l’équilibre et à éviter les blessures.",
+    "l": "meilleurs choix :\n• clamshells\n• fire hydrants\n• pont fessier sur une jambe"
+   },
+   "en": {
+    "h": "glute MINIMUS",
+    "b": "this muscle helps with hip stability, balance and injury prevention.",
+    "l": "best choices:\n• clamshells\n• fire hydrants\n• single-leg glute bridge"
+   },
+   "hu": {
+    "h": "kis FARIZOM",
+    "b": "ez az izom segíti a csípő stabilitását, az egyensúlyt és a sérülések megelőzését.",
+    "l": "a legjobbak:\n• kagylónyitás\n• tűzcsap\n• egylábas csípőemelés"
+   },
+   "sr": {
+    "h": "mali GLUTEUS",
+    "b": "ovaj mišić pomaže stabilnosti kukova, ravnoteži i sprečavanju povreda.",
+    "l": "najbolji izbor:\n• školjka\n• fire hydrant\n• glute most na jednoj nozi"
+   },
+   "it": {
+    "h": "piccolo GLUTEO",
+    "b": "questo muscolo aiuta la stabilità dell’anca e l’equilibrio, e previene gli infortuni.",
+    "l": "le scelte migliori:\n• clamshell\n• fire hydrant\n• ponte glutei a una gamba"
+   },
+   "ro": {
+    "h": "fesierul MIC",
+    "b": "acest mușchi ajută la stabilitatea șoldului, la echilibru și previne accidentările.",
+    "l": "cele mai bune alegeri:\n• clamshells\n• fire hydrants\n• pod fesier pe un picior"
+   },
+   "pt-BR": {
+    "h": "glúteo MÍNIMO",
+    "b": "esse músculo ajuda na estabilidade do quadril e no equilíbrio, e evita lesões.",
+    "l": "melhores escolhas:\n• concha\n• hidrante\n• elevação pélvica unilateral"
+   }
+  },
+  {
+   "image": "images/source/7712127391962778893/5.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "titre",
+     "box": [
+      40,
+      380,
+      1000,
+      138
+     ],
+     "taille": 116,
+     "police": "albert_lourd"
+    },
+    {
+     "id": "b",
+     "type": "texte",
+     "box": [
+      170,
+      950,
+      740,
+      255
+     ],
+     "taille": 60,
+     "police": "albert",
+     "pas": 1.17
+    },
+    {
+     "id": "l",
+     "type": "texte",
+     "box": [
+      80,
+      1222,
+      920,
+      320
+     ],
+     "taille": 60,
+     "police": "albert",
+     "pas": 1.28
+    }
+   ],
+   "fr": {
+    "h": "moyen FESSIER",
+    "b": "ce muscle donne à tes fessiers une forme plus ronde et plus pleine.",
+    "l": "meilleurs choix :\n• marche latérale à l’élastique\n• abductions de hanche\n• relevés de jambe sur le côté"
+   },
+   "en": {
+    "h": "glute MEDIUS",
+    "b": "this muscle gives your glutes a rounder, fuller P-shape.",
+    "l": "best choices:\n• lateral band walks\n• hip abductions\n• side-lying leg raises"
+   },
+   "hu": {
+    "h": "középső FARIZOM",
+    "b": "ez az izom kerekebb, teltebb formát ad a fenekednek.",
+    "l": "a legjobbak:\n• oldalazás gumiszalaggal\n• csípőabdukció\n• oldalfekvéses lábemelés"
+   },
+   "sr": {
+    "h": "srednji GLUTEUS",
+    "b": "ovaj mišić daje zadnjici okrugliji i puniji oblik.",
+    "l": "najbolji izbor:\n• bočni hod sa trakom\n• abdukcija kuka\n• podizanje noge u bočnom ležanju"
+   },
+   "it": {
+    "h": "medio GLUTEO",
+    "b": "questo muscolo dà ai tuoi glutei una forma più rotonda e piena.",
+    "l": "le scelte migliori:\n• camminata laterale con elastico\n• abduzioni dell’anca\n• slanci laterali da sdraiata"
+   },
+   "ro": {
+    "h": "fesierul MIJLOCIU",
+    "b": "acest mușchi dă fesierilor o formă mai rotundă și mai plină.",
+    "l": "cele mai bune alegeri:\n• mers lateral cu banda\n• abducții de șold\n• ridicări laterale de picior"
+   },
+   "pt-BR": {
+    "h": "glúteo MÉDIO",
+    "b": "esse músculo deixa seu glúteo mais redondo e cheio.",
+    "l": "melhores escolhas:\n• caminhada lateral com elástico\n• abdução de quadril\n• elevação lateral de perna deitada"
+   }
+  }
+ ]
+}

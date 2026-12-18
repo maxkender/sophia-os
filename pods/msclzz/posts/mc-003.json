@@ -14,7 +14,12 @@
   "pt-BR": "Como fazer qualquer pessoa gostar de você",
   "es-419": "Cómo caerle bien a cualquiera",
   "pl": "Jak sprawić, żeby każdy cię polubił",
-  "cs": "Jak zařídit, aby tě měl každý rád"
+  "cs": "Jak zařídit, aby tě měl každý rád",
+  "tr": "Herkesin Seni Sevmesini Nasıl Sağlarsın",
+  "hu": "Hogyan szeressen meg bárki",
+  "sr": "Kako učiniti da te svako zavoli",
+  "el": "Πώς να σε συμπαθήσει οποιοσδήποτε",
+  "sk": "Ako docieliť, aby ťa mal rád ktokoľvek"
  },
  "legendes": {
   "en": "People love who they help.\n\n#psychology #charisma #socialskills #persuasion #humanbehavior",
@@ -24,7 +29,12 @@
   "pt-BR": "As pessoas amam quem elas ajudam.\n\n#psicologia #carisma #habilidadessociais #comportamentohumano #comunicacao",
   "es-419": "La gente quiere a quien ayuda.\n\n#psicologia #carisma #habilidadessociales #comportamientohumano #comunicacion",
   "pl": "Lubimy tych, którym pomagamy.\n\n#psychologia #charyzma #umiejetnoscispoleczne #komunikacja #rozwojosobisty",
-  "cs": "Lidé mají rádi ty, kterým pomáhají.\n\n#psychologie #charisma #socialniinteligence #komunikace #osobnirozvoj"
+  "cs": "Lidé mají rádi ty, kterým pomáhají.\n\n#psychologie #charisma #socialniinteligence #komunikace #osobnirozvoj",
+  "tr": "İnsanlar yardım ettikleri kişiyi sever.\n\n#psikoloji #karizma #sosyalbecerilar #ikna #insandavranisi",
+  "hu": "Az emberek azt szeretik, akinek segítenek.\n\n#pszichologia #karizma #tarsasagikeszsegek #meggyozes #emberiviselkedes",
+  "sr": "Ljudi vole one kojima pomažu.\n\n#psihologija #harizma #socijalnevestine #ubedjivanje #ljudskoponasanje",
+  "el": "Οι άνθρωποι αγαπούν αυτούς που βοηθούν.\n\n#ψυχολογία #χάρισμα #κοινωνικεςδεξιοτητες #πειθώ #ανθρώπινηςυμπεριφορά",
+  "sk": "Ľudia majú radi tých, ktorým pomáhajú.\n\n#psychologia #charizma #socialnezrucnosti #presviedcanie #ludskespravanie"
  },
  "musique": {
   "titre": "mafios_4 - super slowed - 77yolan",
@@ -84,6 +94,21 @@
    },
    "cs": {
     "titre": "Jak zařídit, aby tě {měl každý rád}"
+   },
+   "tr": {
+    "titre": "Herkesin {Seni Sevmesini} Nasıl Sağlarsın"
+   },
+   "hu": {
+    "titre": "Hogyan {szeressen meg} bárki"
+   },
+   "sr": {
+    "titre": "Kako učiniti da te {svako zavoli}"
+   },
+   "el": {
+    "titre": "Πώς να σε {συμπαθήσει} οποιοσδήποτε"
+   },
+   "sk": {
+    "titre": "Ako docieliť, aby ťa {mal rád} ktokoľvek"
    }
   },
   {
@@ -159,6 +184,51 @@
      "Skoro všechno, co tě naučili o tom, jak si získat lidi, je [obráceně.]",
      "Funguje to tak, že uděláš přesně to, co [působí špatně,] a [zkoumá se to od 60. let.]",
      "[Zkus to na člověka, o kterém sis myslel, že ho nikdy nezískáš.]"
+    ]
+   },
+   "tr": {
+    "surtitre": "UYARI",
+    "titre": "KULLANMADAN ÖNCE BUNU OKU",
+    "avant": [
+     "İnsanlara kendini sevdirmek hakkında öğrendiğin hemen her şey [tersine.]",
+     "Bu yöntem, [yanlış hissettiren] şeyi yapmaya dayanıyor ve [60'lardan beri araştırılıyor.]",
+     "[Asla kazanamayacağını düşündüğün o tek kişide dene.]"
+    ]
+   },
+   "hu": {
+    "surtitre": "FIGYELEM",
+    "titre": "OLVASD EL, MIELŐTT HASZNÁLOD",
+    "avant": [
+     "Majdnem minden, amit arról tanítottak, hogyan szeressenek meg az emberek, [fordítva van.]",
+     "Ez attól működik, hogy pont azt csinálod, ami [rossznak tűnik,] és [a 60-as évek óta kutatják.]",
+     "[Próbáld ki azon az egy emberen, akiről azt hitted, sosem nyerheted meg.]"
+    ]
+   },
+   "sr": {
+    "surtitre": "PAŽNJA",
+    "titre": "PROČITAJ OVO PRE NEGO ŠTO GA KORISTIŠ",
+    "avant": [
+     "Skoro sve što su te učili o tome kako da te ljudi zavole je [naopako.]",
+     "Ovo funkcioniše tako što radiš baš ono što [deluje pogrešno,] a [proučava se od 60-ih.]",
+     "[Iskoristi to na jednoj osobi za koju si mislio da je nikad nećeš pridobiti.]"
+    ]
+   },
+   "el": {
+    "surtitre": "ΠΡΟΣΟΧΗ",
+    "titre": "ΔΙΑΒΑΣΕ ΑΥΤΟ ΠΡΙΝ ΤΟ ΧΡΗΣΙΜΟΠΟΙΗΣΕΙΣ",
+    "avant": [
+     "Σχεδόν όσα σου έμαθαν για το πώς να σε συμπαθούν οι άνθρωποι είναι [ανάποδα.]",
+     "Αυτό δουλεύει κάνοντας ακριβώς αυτό που [φαίνεται λάθος] και [μελετάται από τη δεκαετία του '60.]",
+     "[Δοκίμασέ το στον έναν άνθρωπο που νόμιζες ότι δεν θα κερδίσεις ποτέ.]"
+    ]
+   },
+   "sk": {
+    "surtitre": "UPOZORNENIE",
+    "titre": "PREČÍTAJ SI TO, KÝM TO POUŽIJEŠ",
+    "avant": [
+     "Takmer všetko, čo ťa naučili o tom, ako si získať sympatie, je [naopak.]",
+     "Funguje to tak, že robíš presne to, čo [pôsobí zle,] a [skúma sa to od 60. rokov.]",
+     "[Použi to na tom jedinom človeku, o ktorom si myslel, že ho nikdy nezískaš.]"
     ]
    }
   },
@@ -251,6 +321,61 @@
     "apres": [
      "{Dělat lidem laskavosti nezpůsobí, že tě budou mít rádi.}",
      "To, co opravdu funguje, bude {znít špatně.}"
+    ]
+   },
+   "tr": {
+    "titre": "{NEZAKET} NEDEN İŞE YARAMIYOR",
+    "avant": [
+     "Birinin seni sevmesini istediğinde sürekli {onun için bir şeyler yapıyorsun.}",
+     "{Pek bir şey değiştirmiyor.} Bazen {ters bile tepiyor,} çünkü artık sana {borçlu} hissediyor ve bu rahatsız edici."
+    ],
+    "apres": [
+     "{İnsanlara iyilik yapmak seni sevmelerini sağlamaz.}",
+     "Gerçekten işe yarayan şey {yanlış gelecek.}"
+    ]
+   },
+   "hu": {
+    "titre": "MIÉRT NEM MŰKÖDIK {A KEDVESSÉG}",
+    "avant": [
+     "Amikor azt akarod, hogy valaki megszeressen, folyton {tesz-veszel érte.}",
+     "{Alig számít.} Néha {vissza is üt,} mert most már úgy érzi, {tartozik neked,} és ez kellemetlen."
+    ],
+    "apres": [
+     "{Szívességet tenni nem tesz szerethetővé.}",
+     "Ami tényleg működik, az {rosszul fog hangzani.}"
+    ]
+   },
+   "sr": {
+    "titre": "ZAŠTO {BITI LJUBAZAN} NE RADI",
+    "avant": [
+     "Kad želiš da te neko zavoli, stalno {činiš stvari za njega.}",
+     "{Jedva da išta menja.} Ponekad {i odbije,} jer sada oseća da ti {duguje,} a to je neprijatno."
+    ],
+    "apres": [
+     "{Činjenje usluga ljudima ne čini da te vole.}",
+     "Ono što zaista radi {zvučaće pogrešno.}"
+    ]
+   },
+   "el": {
+    "titre": "ΓΙΑΤΙ ΔΕΝ ΔΟΥΛΕΥΕΙ {Η ΚΑΛΟΣΥΝΗ}",
+    "avant": [
+     "Όταν θες κάποιος να σε συμπαθήσει, συνεχίζεις να {κάνεις πράγματα για εκείνον.}",
+     "{Μετά βίας αλλάζει κάτι.} Μερικές φορές {γυρνάει μπούμερανγκ,} γιατί τώρα νιώθει ότι {σου χρωστάει} και αυτό είναι άβολο."
+    ],
+    "apres": [
+     "{Το να κάνεις χάρες στους ανθρώπους δεν τους κάνει να σε συμπαθούν.}",
+     "Αυτό που πραγματικά δουλεύει θα {ακούγεται λάθος.}"
+    ]
+   },
+   "sk": {
+    "titre": "PREČO {BYŤ MILÝ} NEFUNGUJE",
+    "avant": [
+     "Keď chceš, aby ťa niekto mal rád, stále {robíš veci pre neho.}",
+     "{Sotva to niečo zmení.} Niekedy sa to {vráti ako bumerang,} lebo sa teraz cíti, že ti {dlhuje,} a to je nepríjemné."
+    ],
+    "apres": [
+     "{Robiť ľuďom láskavosti nespôsobí, že ťa budú mať radi.}",
+     "To, čo naozaj funguje, bude {znieť zle.}"
     ]
    }
   },
@@ -369,7 +494,77 @@
      "Požádej ale o {špatnou věc} a vymstí se to."
     ]
    },
-   "hauteur": 420
+   "hauteur": 300,
+   "tr": {
+    "titre": "ONDAN {BİR İYİLİK} İSTE",
+    "avant": [
+     "İş yerinde adeta {hiç yokmuşsun} gibi davranan biri var.",
+     "Ona dalkavukluk yapma.",
+     "Yanına git ve sor: “sen {Excel bilirsin} değil mi, şuna bir bakar mısın hemen?”",
+     "{İki dakika} sana yardım eder."
+    ],
+    "apres": [
+     "Ertesi gün {ilk selam veren} onun olduğunu izle.",
+     "{Birinin sana yardım etmesi, onlara yardım etmenden daha çok işe yarar.}",
+     "Ama {yanlış şey} istersen sert şekilde ters teper."
+    ]
+   },
+   "hu": {
+    "titre": "KÉRJ TŐLE {SZÍVESSÉGET}",
+    "avant": [
+     "Van valaki a munkahelyen, aki úgy tesz, mintha {nem is léteznél.}",
+     "Ne nyalizz neki.",
+     "Menj oda és kérdezd: „te {értesz az Excelhez,} ugye, megmutatnád ezt gyorsan?”",
+     "{Két percig} segít neked."
+    ],
+    "apres": [
+     "Nézd meg, másnap ő köszön {először.}",
+     "{Az, hogy valaki segít neked, többet tesz, mint amennyit te valaha tehetsz érte.}",
+     "De ha {rossz dolgot} kérsz, keményen visszaüt."
+    ]
+   },
+   "sr": {
+    "titre": "ZATRAŽI OD NJEGA {USLUGU}",
+    "avant": [
+     "Na poslu postoji neko ko se ponaša kao da {ne postojiš.}",
+     "Nemoj mu se uvlačiti.",
+     "Priđi i pitaj: „ti si {dobar u Excelu,} zar ne, možeš li da mi brzo pokažeš ovo?“",
+     "Pomaže ti {dva minuta.}"
+    ],
+    "apres": [
+     "Gledaj kako sutradan {prvi on} kaže zdravo.",
+     "{Kad ti neko pomogne, to učini više nego što bi ti ikad mogao za njega.}",
+     "Ali ako zatražiš {pogrešnu stvar,} jako se obije o glavu."
+    ]
+   },
+   "el": {
+    "titre": "ΖΗΤΑ ΤΟΥ {ΜΙΑ ΧΑΡΗ}",
+    "avant": [
+     "Υπάρχει κάποιος στη δουλειά που φέρεται σαν να {μην υπάρχεις.}",
+     "Μην τον καλοπιάνεις.",
+     "Πήγαινε και ρώτα: «είσαι {καλός στο Excel,} σωστά, μπορείς να μου δείξεις αυτό γρήγορα;»",
+     "Σε βοηθάει για {δύο λεπτά.}"
+    ],
+    "apres": [
+     "Δες πώς την επόμενη μέρα είναι εκείνος που λέει {πρώτος} γεια.",
+     "{Το να σε βοηθήσει κάποιος κάνει περισσότερα από όσα θα μπορούσες ποτέ να κάνεις εσύ γι' αυτόν.}",
+     "Αν όμως ζητήσεις {λάθος πράγμα,} γυρίζει άσχημα μπούμερανγκ."
+    ]
+   },
+   "sk": {
+    "titre": "POŽIADAJ HO O {SLUŽBU}",
+    "avant": [
+     "V práci je niekto, kto sa správa, akoby {ani neexistoval.}",
+     "Nepodlizuj sa mu.",
+     "Choď a spýtaj sa: „ty sa {vyznáš v Exceli,} však, ukážeš mi toto rýchlo?“",
+     "Pomáha ti {dve minúty.}"
+    ],
+    "apres": [
+     "Pozoruj, ako ťa na druhý deň {pozdraví prvý.}",
+     "{Keď ti niekto pomôže, urobí to viac, ako by si pre neho mohol urobiť ty.}",
+     "Ak však požiadaš o {nesprávnu vec,} tvrdo sa to obráti proti tebe."
+    ]
+   }
   },
   {
    "type": "etape",
@@ -469,6 +664,66 @@
      "„Tohle ti jde, zkontroluješ mi rychle popisek?“",
      "{Nežádáš o pomoc. Dáváš mu šanci cítit se užitečný.}"
     ]
+   },
+   "tr": {
+    "titre": "AMA {KÜÇÜK} TUT",
+    "avant": [
+     "Birinden taşınmana yardım etmesini iste, sadece bir {yüke} dönüşürsün.",
+     "İstek {küçük} olmalı ve onun {iyi olduğu} bir konuda olmalı ki evet demek onu {akıllı hissettirsin.}"
+    ],
+    "apres": [
+     "“Kahveden anlıyorsun, hangi çekirdeği almalıyım?”",
+     "“Bu işlerde iyisin, şu altyazıya hızlıca bakar mısın?”",
+     "{Yardım istemiyorsun. Ona kendini işe yarar hissetme şansı veriyorsun.}"
+    ]
+   },
+   "hu": {
+    "titre": "DE {TARTSD KICSIN}",
+    "avant": [
+     "Ha azt kéred valakitől, hogy segítsen költözni, csak {teher} vagy.",
+     "A kérésnek {kicsinek} kell lennie, és olyasmiről szólnia, amiben a másik {jó,} hogy az igen {okosnak érezteti.}"
+    ],
+    "apres": [
+     "„Értesz a kávéhoz, melyik babot vegyem?”",
+     "„Jó vagy ebben, megnéznéd gyorsan a feliratomat?”",
+     "{Nem segítséget kérsz. Esélyt adsz neki, hogy hasznosnak érezze magát.}"
+    ]
+   },
+   "sr": {
+    "titre": "ALI {NEKA BUDE MALA}",
+    "avant": [
+     "Zamoli nekoga da ti pomogne oko selidbe i samo si {teret.}",
+     "Molba mora biti {mala} i o nečemu u čemu je on {dobar,} da bi mu pristanak dao da se {oseća pametno.}"
+    ],
+    "apres": [
+     "„Ti se razumeš u kafu, koje zrno da uzmem?“",
+     "„Dobar si u ovome, možeš li brzo da proveriš moj opis?“",
+     "{Ne tražiš pomoć. Daješ mu priliku da se oseti korisnim.}"
+    ]
+   },
+   "el": {
+    "titre": "ΑΛΛΑ {ΚΡΑΤΑ ΤΟ ΜΙΚΡΟ}",
+    "avant": [
+     "Ζήτα από κάποιον να σε βοηθήσει να μετακομίσεις και είσαι απλώς ένα {βάρος.}",
+     "Το αίτημα πρέπει να είναι {μικρό} και για κάτι στο οποίο είναι {καλός,} ώστε το ναι να τον κάνει να νιώθει {έξυπνος.}"
+    ],
+    "apres": [
+     "«Ξέρεις από καφέ, ποια κόκκους να πάρω;»",
+     "«Είσαι καλός σε αυτά, μπορείς να δεις γρήγορα την λεζάντα μου;»",
+     "{Δεν ζητάς βοήθεια. Του δίνεις την ευκαιρία να νιώσει χρήσιμος.}"
+    ]
+   },
+   "sk": {
+    "titre": "ALE {NECH JE TO MALÉ}",
+    "avant": [
+     "Požiadaj niekoho, aby ti pomohol s sťahovaním, a si len {príťaž.}",
+     "Prosba musí byť {malá} a týkať sa niečoho, v čom je {dobrý,} aby sa vďaka súhlasu {cítil múdro.}"
+    ],
+    "apres": [
+     "„Ty sa vyznáš v káve, ktoré zrná mám kúpiť?“",
+     "„Si v tom dobrý, pozrieš mi rýchlo popis?“",
+     "{Nežiadaš o pomoc. Dávaš mu šancu cítiť sa užitočne.}"
+    ]
    }
   },
   {
@@ -559,6 +814,61 @@
     "apres": [
      "Každý den si přečtu jednu lekci na {Sophia.} Zvědaví lidé se snadno pamatují.",
      "{Teď ta prosba působí jako zájem, ne jako laskavost.}"
+    ]
+   },
+   "tr": {
+    "titre": "ONUN DÜNYASINA {MERAK SAL}",
+    "avant": [
+     "En iyi küçük istekler, sevdikleri şey hakkında biraz bilgi sahibi olmaktan gelir.",
+     "İşi. Hobisi. Takıntılı olduğu tuhaf şey. Tek bir iyi soru ve gözleri parlar."
+    ],
+    "apres": [
+     "Her gün {Sophia'da} bir ders okuyorum. Meraklı insanlar akılda kalır.",
+     "{Şimdi bu istek bir iyilik gibi değil, ilgi gibi hissettirir.}"
+    ]
+   },
+   "hu": {
+    "titre": "{LEGYÉL KÍVÁNCSI} A VILÁGÁRA",
+    "avant": [
+     "A legjobb apró kérések abból jönnek, hogy tudsz valamit arról, amit szeret.",
+     "A munkája. A hobbija. A furcsa dolog, amiért rajong. Egy jó kérdés és felragyog."
+    ],
+    "apres": [
+     "Minden nap elolvasok egy leckét a {Sophia} appon. A kíváncsi embereket könnyű megjegyezni.",
+     "{Így a kérés nem szívességnek, hanem érdeklődésnek tűnik.}"
+    ]
+   },
+   "sr": {
+    "titre": "{BUDI RADOZNAO} O NJEGOVOM SVETU",
+    "avant": [
+     "Najbolje male molbe dolaze iz toga da znaš ponešto o onome što voli.",
+     "Njegov posao. Hobi. Čudna stvar koja ga zanima. Jedno dobro pitanje i zasija."
+    ],
+    "apres": [
+     "Svaki dan pročitam po jednu lekciju na {Sophia.} Radoznale ljude je lako zapamtiti.",
+     "{Sada molba deluje kao interesovanje, a ne kao usluga.}"
+    ]
+   },
+   "el": {
+    "titre": "{ΓΙΝΕ ΠΕΡΙΕΡΓΟΣ} ΓΙΑ ΤΟΝ ΚΟΣΜΟ ΤΟΥ",
+    "avant": [
+     "Τα καλύτερα μικρά αιτήματα βγαίνουν από το να ξέρεις λίγα για αυτό που αγαπά.",
+     "Η δουλειά του. Το χόμπι του. Το περίεργο πράγμα που τον ενθουσιάζει. Μία καλή ερώτηση και φωτίζεται."
+    ],
+    "apres": [
+     "Κάθε μέρα διαβάζω ένα μάθημα στο {Sophia.} Οι περίεργοι άνθρωποι θυμούνται εύκολα.",
+     "{Τώρα το αίτημα μοιάζει με ενδιαφέρον, όχι με χάρη.}"
+    ]
+   },
+   "sk": {
+    "titre": "{BUĎ ZVEDAVÝ} NA JEHO SVET",
+    "avant": [
+     "Najlepšie malé prosby vychádzajú z toho, že vieš niečo o tom, čo miluje.",
+     "Jeho práca. Jeho koníček. Zvláštna vec, ktorá ho baví. Jedna dobrá otázka a rozžiari sa."
+    ],
+    "apres": [
+     "Každý deň si prečítam jednu lekciu na {Sophia.} Zvedaví ľudia sa ľahko zapamätajú.",
+     "{Teraz prosba pôsobí ako záujem, nie ako láskavosť.}"
     ]
    }
   },
@@ -651,6 +961,61 @@
     "apres": [
      "{Lidé nemilují ty, kdo jim pomohli. Milují ty, kterým pomohli.}",
      "Vzpomeň si na člověka, který tě pořád prosí o {drobnosti.} Všimni si, jak moc ho {máš rád.}"
+    ]
+   },
+   "tr": {
+    "titre": "{BUNU KAYDET,} SONRAYA KALSIN",
+    "avant": [
+     "Bir dahaki sefere birini yanına çekmek istediğinde, {iyi olduğu küçük bir şey} iste, sonra sadece {teşekkür et} ve bırak.",
+     "Sevmediğin birine yardım etmek beynine {anlamsız} gelir, o da bunu düzeltmek için {onu sevmen gerektiğine} karar verir."
+    ],
+    "apres": [
+     "{İnsanlar kendilerine yardım edeni sevmez. Yardım ettiklerini sever.}",
+     "Şimdi sana hep {küçük şeyler} soran kişiyi düşün. Onu ne kadar {sevdiğini} fark ediyor musun?"
+    ]
+   },
+   "hu": {
+    "titre": "{MENTSD EL} KÉSŐBBRE",
+    "avant": [
+     "Legközelebb, ha valakit a pártodra akarsz állítani, kérj tőle valamit, {amiben jó,} aztán csak {köszönd meg} és hagyd.",
+     "Ha segítesz valakinek, akit nem kedvelsz, az agyadnak {nincs értelme,} ezért úgy oldja meg, hogy eldönti: {biztos kedveled.}"
+    ],
+    "apres": [
+     "{Az emberek nem azt szeretik, aki segített nekik. Azt szeretik, akinek ők segítettek.}",
+     "Gondolj arra, aki mindig {apróságokat} kér tőled. Észreveszed, mennyire {kedveled?}"
+    ]
+   },
+   "sr": {
+    "titre": "{SAČUVAJ OVO} ZA KASNIJE",
+    "avant": [
+     "Sledeći put kad želiš nekoga na svojoj strani, zatraži nešto {malo u čemu je dobar,} pa samo {reci hvala} i ostavi.",
+     "Pomaganje nekome koga ne voliš nema {smisla} tvom mozgu, pa to ispravlja odlukom da ga {sigurno voliš.}"
+    ],
+    "apres": [
+     "{Ljudi ne vole onoga ko im je pomogao. Vole onoga kome su pomogli.}",
+     "Pomisli na osobu koja te uvek traži {sitnice.} Primećuješ li koliko je {voliš?}"
+    ]
+   },
+   "el": {
+    "titre": "{ΚΡΑΤΑ ΑΥΤΟ} ΓΙΑ ΑΡΓΟΤΕΡΑ",
+    "avant": [
+     "Την επόμενη φορά που θες κάποιον με το μέρος σου, ζήτα κάτι {μικρό στο οποίο είναι καλός,} μετά απλώς {πες ευχαριστώ} και άφησέ το.",
+     "Το να βοηθάς κάποιον που δεν συμπαθείς δεν βγάζει {νόημα} στον εγκέφαλό σου, οπότε το διορθώνει αποφασίζοντας ότι {μάλλον τον συμπαθείς.}"
+    ],
+    "apres": [
+     "{Οι άνθρωποι δεν αγαπούν αυτόν που τους βοήθησε. Αγαπούν αυτόν που βοήθησαν.}",
+     "Σκέψου εκείνον που σου ζητά πάντα {μικροπράγματα.} Προσέχεις πόσο τον {συμπαθείς;}"
+    ]
+   },
+   "sk": {
+    "titre": "{ULOŽ SI TO} NA NESKÔR",
+    "avant": [
+     "Keď budeš nabudúce chcieť niekoho na svoju stranu, požiadaj o {malú vec, v ktorej je dobrý,} potom len {poďakuj} a nechaj to tak.",
+     "Pomáhať niekomu, koho nemáš rád, nedáva tvojmu mozgu {zmysel,} a tak to opraví rozhodnutím, že ho {musíš mať rád.}"
+    ],
+    "apres": [
+     "{Ľudia nemajú radi toho, kto im pomohol. Majú radi toho, komu pomohli.}",
+     "Pomysli na človeka, ktorý ťa vždy žiada o {drobnosti.} Všimol si, ako veľmi ho {máš rád?}"
     ]
    }
   }

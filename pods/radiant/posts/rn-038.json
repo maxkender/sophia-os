@@ -1,0 +1,1432 @@
+{
+ "id": "rn-038",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@radiantnova7/photo/7717454278897487143",
+  "vues": 57500,
+  "publie_le": "2026-12-09",
+  "accroche": "healthy meals ideas"
+ },
+ "titre": {
+  "en": "healthy meals ideas",
+  "hu": "egészséges étel ötletek",
+  "sr": "ideje za zdrave obroke",
+  "it": "idee pasti sani",
+  "ro": "idei de mese sănătoase",
+  "pt-BR": "ideias de refeições saudáveis",
+  "tr": "sağlıklı yemek fikirleri"
+ },
+ "legendes": {
+  "en": "#healthyfoodinspo #foodies #cleanfood #cleaneating #healthylife",
+  "hu": "#ételinspiráció #gasztro #tisztaétel #tisztaétkezés #egészségeséletmód",
+  "sr": "#inspiracijazahranu #hrana #čistahrana #čistaishrana #zdravživot",
+  "it": "#ispirazionecibo #foodie #cibopulito #mangiaresano #vitasana",
+  "ro": "#inspiratiemancare #foodie #mancarecurata #mancatcurat #viatasanatoasa",
+  "pt-BR": "#inspiracaodecomida #comida #comidadeverdade #alimentacaolimpa #vidasaudavel",
+  "tr": "#yemekilhamı #yemek #temizyemek #temizbeslenme #sağlıklıyaşam"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/@radiantnova7/photo/7717454278897487143"
+ },
+ "notes": "Remake de son post « healthy meals ideas » (57,5 k vues, 09/12, posts prouvés de l'OS) : la couverture en trois photos (tapis de course, ventre sous un haut blanc, fruits et yaourt) puis Breakfast, Lunch, Snack, Dinner sur fond de marbre : le nom du repas, une phrase, ses ingrédients en vignettes légendées. SANS IA : ses 5 slides au pixel près, ses textes effacés par retouche (la première ligne de la couverture sous l'ourlet de son haut, sans le toucher) et réécrits en Figtree / TikTok Sans dans les 7 langues ; la petite marque verticale du tapis de course du milieu effacée. Slide 6 AJOUTÉE : la page Calyra de rn-001.",
+ "images": {
+  "images/source/7717454278897487143/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7717454278897487143",
+   "slide": 1
+  },
+  "images/source/7717454278897487143/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7717454278897487143",
+   "slide": 2
+  },
+  "images/source/7717454278897487143/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7717454278897487143",
+   "slide": 3
+  },
+  "images/source/7717454278897487143/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7717454278897487143",
+   "slide": 4
+  },
+  "images/source/7717454278897487143/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7717454278897487143",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7717454278897487143/1.jpg",
+   "zones": [
+    {
+     "id": "marque",
+     "type": "efface",
+     "box": [
+      457,
+      456,
+      20,
+      26
+     ],
+     "efface": "plein"
+    },
+    {
+     "id": "couv_efface",
+     "type": "masque",
+     "box": [
+      439,
+      861,
+      200,
+      65
+     ],
+     "efface": "masque"
+    },
+    {
+     "id": "couv_efface2",
+     "type": "masque",
+     "box": [
+      439,
+      924,
+      162,
+      58
+     ],
+     "efface": "masque"
+    },
+    {
+     "id": "couv_efface3",
+     "type": "masque",
+     "box": [
+      439,
+      990,
+      148,
+      58
+     ],
+     "efface": "masque"
+    },
+    {
+     "id": "couv",
+     "type": "couverture",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      449,
+      865,
+      600,
+      300
+     ],
+     "align": "gauche",
+     "taille": 55,
+     "pas": 1.24,
+     "trait": 0.015
+    }
+   ],
+   "en": {
+    "couv": "healthy\nmeals\nideas"
+   },
+   "hu": {
+    "couv": "egészséges\nétel\nötletek"
+   },
+   "sr": {
+    "couv": "ideje za\nzdrave\nobroke"
+   },
+   "it": {
+    "couv": "idee\npasti\nsani"
+   },
+   "ro": {
+    "couv": "idei de\nmese\nsănătoase"
+   },
+   "pt-BR": {
+    "couv": "ideias de\nrefeições\nsaudáveis"
+   },
+   "tr": {
+    "couv": "sağlıklı\nyemek\nfikirleri"
+   }
+  },
+  {
+   "image": "images/source/7717454278897487143/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      300,
+      1062,
+      489,
+      105
+     ],
+     "ecrire": [
+      44,
+      1073,
+      1000,
+      137
+     ],
+     "taille": 113,
+     "graisse": 500,
+     "espace": -0.003,
+     "couleur": "#2a2a2a",
+     "trait": 0.025
+    },
+    {
+     "id": "s",
+     "type": "phrase",
+     "box": [
+      189,
+      1176,
+      702,
+      111
+     ],
+     "ecrire": [
+      170,
+      1187,
+      740,
+      116
+     ],
+     "taille": 48,
+     "pas": 1.12,
+     "graisse": 500,
+     "trait": 0.02
+    },
+    {
+     "id": "e1",
+     "type": "etiquette",
+     "box": [
+      134,
+      1517,
+      172,
+      46
+     ],
+     "ecrire": [
+      95,
+      1516,
+      250,
+      91
+     ],
+     "taille": 38,
+     "pas": 1.05,
+     "graisse": 500,
+     "trait": 0.02
+    },
+    {
+     "id": "e2",
+     "type": "etiquette",
+     "box": [
+      457,
+      1508,
+      162,
+      47
+     ],
+     "ecrire": [
+      413,
+      1516,
+      250,
+      91
+     ],
+     "taille": 38,
+     "pas": 1.05,
+     "graisse": 500,
+     "trait": 0.02
+    },
+    {
+     "id": "e3",
+     "type": "etiquette",
+     "box": [
+      800,
+      1517,
+      98,
+      46
+     ],
+     "ecrire": [
+      724,
+      1516,
+      250,
+      91
+     ],
+     "taille": 38,
+     "pas": 1.05,
+     "graisse": 500,
+     "trait": 0.02
+    },
+    {
+     "id": "e4",
+     "type": "etiquette",
+     "box": [
+      121,
+      1774,
+      198,
+      47
+     ],
+     "ecrire": [
+      95,
+      1782,
+      250,
+      91
+     ],
+     "taille": 38,
+     "pas": 1.05,
+     "graisse": 500,
+     "trait": 0.02
+    },
+    {
+     "id": "e5",
+     "type": "etiquette",
+     "box": [
+      443,
+      1775,
+      184,
+      46
+     ],
+     "ecrire": [
+      410,
+      1782,
+      250,
+      91
+     ],
+     "taille": 38,
+     "pas": 1.05,
+     "graisse": 500,
+     "trait": 0.02
+    },
+    {
+     "id": "e6",
+     "type": "etiquette",
+     "box": [
+      771,
+      1752,
+      143,
+      95
+     ],
+     "ecrire": [
+      717,
+      1760,
+      250,
+      91
+     ],
+     "taille": 38,
+     "pas": 1.05,
+     "graisse": 500,
+     "trait": 0.02
+    }
+   ],
+   "en": {
+    "t": "Breakfast",
+    "s": "Sausages, soft-boiled eggs, and\navocado with chili flakes.",
+    "e1": "sausages",
+    "e2": "avocado",
+    "e3": "eggs",
+    "e4": "chili flakes",
+    "e5": "hot sauce",
+    "e6": "salt &\npepper"
+   },
+   "hu": {
+    "t": "Reggeli",
+    "s": "Kolbász, lágy tojás és avokádó chilipehellyel.",
+    "e1": "kolbász",
+    "e2": "avokádó",
+    "e3": "tojás",
+    "e4": "chilipehely",
+    "e5": "csípős szósz",
+    "e6": "só és\nbors"
+   },
+   "sr": {
+    "t": "Doručak",
+    "s": "Kobasice, meko kuvana jaja i avokado sa ljuspicama čilija.",
+    "e1": "kobasice",
+    "e2": "avokado",
+    "e3": "jaja",
+    "e4": "ljuspice\nčilija",
+    "e5": "ljuti sos",
+    "e6": "so i\nbiber"
+   },
+   "it": {
+    "t": "Colazione",
+    "s": "Salsicce, uova alla coque e avocado con peperoncino in fiocchi.",
+    "e1": "salsicce",
+    "e2": "avocado",
+    "e3": "uova",
+    "e4": "peperoncino\nin fiocchi",
+    "e5": "salsa\npiccante",
+    "e6": "sale e\npepe"
+   },
+   "ro": {
+    "t": "Mic dejun",
+    "s": "Cârnați, ouă fierte moi și avocado cu fulgi de chili.",
+    "e1": "cârnați",
+    "e2": "avocado",
+    "e3": "ouă",
+    "e4": "fulgi\nde chili",
+    "e5": "sos iute",
+    "e6": "sare și\npiper"
+   },
+   "pt-BR": {
+    "t": "Café da manhã",
+    "s": "Linguiça, ovos cozidos moles e abacate com pimenta calabresa.",
+    "e1": "linguiça",
+    "e2": "abacate",
+    "e3": "ovos",
+    "e4": "pimenta\ncalabresa",
+    "e5": "molho\npicante",
+    "e6": "sal e\npimenta"
+   },
+   "tr": {
+    "t": "Kahvaltı",
+    "s": "Sosis, rafadan yumurta ve pul biberli avokado.",
+    "e1": "sosis",
+    "e2": "avokado",
+    "e3": "yumurta",
+    "e4": "pul biber",
+    "e5": "acı sos",
+    "e6": "tuz ve\nkarabiber"
+   }
+  },
+  {
+   "image": "images/source/7717454278897487143/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      380,
+      1015,
+      326,
+      105
+     ],
+     "ecrire": [
+      43,
+      1026,
+      1000,
+      137
+     ],
+     "taille": 119,
+     "graisse": 700,
+     "espace": -0.024,
+     "couleur": "#2f3a2d",
+     "trait": 0
+    },
+    {
+     "id": "s",
+     "type": "phrase",
+     "box": [
+      177,
+      1128,
+      734,
+      120
+     ],
+     "ecrire": [
+      174,
+      1139,
+      740,
+      116
+     ],
+     "taille": 48,
+     "pas": 1.12,
+     "graisse": 500,
+     "trait": 0.02
+    },
+    {
+     "id": "e1",
+     "type": "etiquette",
+     "box": [
+      85,
+      1476,
+      133,
+      43
+     ],
+     "ecrire": [
+      26,
+      1480,
+      250,
+      91
+     ],
+     "taille": 35.5,
+     "pas": 0.95,
+     "graisse": 500,
+     "trait": 0.02
+    },
+    {
+     "id": "e2",
+     "type": "etiquette",
+     "box": [
+      320,
+      1483,
+      183,
+      44
+     ],
+     "ecrire": [
+      286,
+      1480,
+      250,
+      91
+     ],
+     "taille": 35.5,
+     "pas": 0.95,
+     "graisse": 500,
+     "trait": 0.02
+    },
+    {
+     "id": "e3",
+     "type": "etiquette",
+     "box": [
+      605,
+      1473,
+      149,
+      44
+     ],
+     "ecrire": [
+      554,
+      1480,
+      250,
+      91
+     ],
+     "taille": 35.5,
+     "pas": 0.95,
+     "graisse": 500,
+     "trait": 0.02
+    },
+    {
+     "id": "e4",
+     "type": "etiquette",
+     "box": [
+      862,
+      1471,
+      141,
+      52
+     ],
+     "ecrire": [
+      807,
+      1480,
+      250,
+      91
+     ],
+     "taille": 35.5,
+     "pas": 0.95,
+     "graisse": 500,
+     "trait": 0.02
+    },
+    {
+     "id": "e5",
+     "type": "etiquette",
+     "box": [
+      81,
+      1748,
+      147,
+      44
+     ],
+     "ecrire": [
+      29,
+      1756,
+      250,
+      91
+     ],
+     "taille": 35.5,
+     "pas": 0.95,
+     "graisse": 500,
+     "trait": 0.02
+    },
+    {
+     "id": "e6",
+     "type": "etiquette",
+     "box": [
+      335,
+      1748,
+      159,
+      52
+     ],
+     "ecrire": [
+      289,
+      1756,
+      250,
+      91
+     ],
+     "taille": 35.5,
+     "pas": 0.95,
+     "graisse": 500,
+     "trait": 0.02
+    },
+    {
+     "id": "e7",
+     "type": "etiquette",
+     "box": [
+      598,
+      1745,
+      154,
+      83
+     ],
+     "ecrire": [
+      550,
+      1753,
+      250,
+      91
+     ],
+     "taille": 35.5,
+     "pas": 0.95,
+     "graisse": 500,
+     "trait": 0.02
+    },
+    {
+     "id": "e8",
+     "type": "etiquette",
+     "box": [
+      865,
+      1730,
+      135,
+      87
+     ],
+     "ecrire": [
+      807,
+      1740,
+      250,
+      91
+     ],
+     "taille": 35.5,
+     "pas": 0.95,
+     "graisse": 500,
+     "trait": 0.02
+    }
+   ],
+   "en": {
+    "t": "Lunch",
+    "s": "Salmon with asparagus, zucchini,\nand a fresh green salad.",
+    "e1": "salmon",
+    "e2": "asparagus",
+    "e3": "zucchini",
+    "e4": "spinach",
+    "e5": "broccoli",
+    "e6": "cabbage",
+    "e7": "yogurt\ndressing",
+    "e8": "salt &\npepper"
+   },
+   "hu": {
+    "t": "Ebéd",
+    "s": "Lazac spárgával, cukkinivel és friss zöldsalátával.",
+    "e1": "lazac",
+    "e2": "spárga",
+    "e3": "cukkini",
+    "e4": "spenót",
+    "e5": "brokkoli",
+    "e6": "káposzta",
+    "e7": "joghurtos\nöntet",
+    "e8": "só és\nbors"
+   },
+   "sr": {
+    "t": "Ručak",
+    "s": "Losos sa šparglama, tikvicama i svežom zelenom salatom.",
+    "e1": "losos",
+    "e2": "špargla",
+    "e3": "tikvica",
+    "e4": "spanać",
+    "e5": "brokoli",
+    "e6": "kupus",
+    "e7": "jogurt\npreliv",
+    "e8": "so i\nbiber"
+   },
+   "it": {
+    "t": "Pranzo",
+    "s": "Salmone con asparagi, zucchine e insalata verde fresca.",
+    "e1": "salmone",
+    "e2": "asparagi",
+    "e3": "zucchine",
+    "e4": "spinaci",
+    "e5": "broccoli",
+    "e6": "cavolo",
+    "e7": "salsa\nallo yogurt",
+    "e8": "sale e\npepe"
+   },
+   "ro": {
+    "t": "Prânz",
+    "s": "Somon cu sparanghel, dovlecei și salată verde proaspătă.",
+    "e1": "somon",
+    "e2": "sparanghel",
+    "e3": "dovlecei",
+    "e4": "spanac",
+    "e5": "broccoli",
+    "e6": "varză",
+    "e7": "sos de\niaurt",
+    "e8": "sare și\npiper"
+   },
+   "pt-BR": {
+    "t": "Almoço",
+    "s": "Salmão com aspargos, abobrinha e salada verde fresca.",
+    "e1": "salmão",
+    "e2": "aspargos",
+    "e3": "abobrinha",
+    "e4": "espinafre",
+    "e5": "brócolis",
+    "e6": "repolho",
+    "e7": "molho de\niogurte",
+    "e8": "sal e\npimenta"
+   },
+   "tr": {
+    "t": "Öğle yemeği",
+    "s": "Kuşkonmazlı, kabaklı somon ve taze yeşil salata.",
+    "e1": "somon",
+    "e2": "kuşkonmaz",
+    "e3": "kabak",
+    "e4": "ıspanak",
+    "e5": "brokoli",
+    "e6": "lahana",
+    "e7": "yoğurtlu\nsos",
+    "e8": "tuz ve\nkarabiber"
+   }
+  },
+  {
+   "image": "images/source/7717454278897487143/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      386,
+      1071,
+      312,
+      97
+     ],
+     "ecrire": [
+      42,
+      1082,
+      1000,
+      137
+     ],
+     "taille": 113,
+     "graisse": 500,
+     "espace": -0.01,
+     "couleur": "#2a2a2a",
+     "trait": 0.025
+    },
+    {
+     "id": "s",
+     "type": "phrase",
+     "box": [
+      184,
+      1173,
+      714,
+      121
+     ],
+     "ecrire": [
+      171,
+      1184,
+      740,
+      118
+     ],
+     "taille": 48.7,
+     "pas": 1.12,
+     "graisse": 500,
+     "trait": 0.02
+    },
+    {
+     "id": "e1",
+     "type": "etiquette",
+     "box": [
+      91,
+      1501,
+      144,
+      78
+     ],
+     "ecrire": [
+      38,
+      1508,
+      250,
+      91
+     ],
+     "taille": 35.5,
+     "pas": 0.95,
+     "graisse": 500,
+     "trait": 0.02
+    },
+    {
+     "id": "e2",
+     "type": "etiquette",
+     "box": [
+      322,
+      1498,
+      198,
+      51
+     ],
+     "ecrire": [
+      296,
+      1506,
+      250,
+      91
+     ],
+     "taille": 35.5,
+     "pas": 0.95,
+     "graisse": 500,
+     "trait": 0.02
+    },
+    {
+     "id": "e3",
+     "type": "etiquette",
+     "box": [
+      582,
+      1498,
+      184,
+      81
+     ],
+     "ecrire": [
+      549,
+      1506,
+      250,
+      91
+     ],
+     "taille": 35.5,
+     "pas": 0.95,
+     "graisse": 500,
+     "trait": 0.02
+    },
+    {
+     "id": "e4",
+     "type": "etiquette",
+     "box": [
+      823,
+      1498,
+      221,
+      44
+     ],
+     "ecrire": [
+      808,
+      1506,
+      250,
+      91
+     ],
+     "taille": 35.5,
+     "pas": 0.95,
+     "graisse": 500,
+     "trait": 0.02
+    },
+    {
+     "id": "e5",
+     "type": "etiquette",
+     "box": [
+      143,
+      1766,
+      206,
+      45
+     ],
+     "ecrire": [
+      121,
+      1774,
+      250,
+      91
+     ],
+     "taille": 37,
+     "pas": 0.95,
+     "graisse": 500,
+     "trait": 0.02
+    },
+    {
+     "id": "e6",
+     "type": "etiquette",
+     "box": [
+      471,
+      1766,
+      148,
+      45
+     ],
+     "ecrire": [
+      420,
+      1774,
+      250,
+      91
+     ],
+     "taille": 37,
+     "pas": 0.95,
+     "graisse": 500,
+     "trait": 0.02
+    },
+    {
+     "id": "e7",
+     "type": "etiquette",
+     "box": [
+      775,
+      1766,
+      118,
+      52
+     ],
+     "ecrire": [
+      709,
+      1774,
+      250,
+      91
+     ],
+     "taille": 37,
+     "pas": 0.95,
+     "graisse": 500,
+     "trait": 0.02
+    }
+   ],
+   "en": {
+    "t": "Snack",
+    "s": "Cottage cheese with fresh fruit,\nwalnuts, and a drizzle of honey.",
+    "e1": "cottage\ncheese",
+    "e2": "cantaloupe",
+    "e3": "honeydew\nmelon",
+    "e4": "strawberries",
+    "e5": "blueberries",
+    "e6": "walnuts",
+    "e7": "honey"
+   },
+   "hu": {
+    "t": "Nasi",
+    "s": "Cottage cheese friss gyümölccsel, dióval és egy kis mézzel.",
+    "e1": "cottage\ncheese",
+    "e2": "sárgadinnye",
+    "e3": "mézdinnye",
+    "e4": "eper",
+    "e5": "áfonya",
+    "e6": "dió",
+    "e7": "méz"
+   },
+   "sr": {
+    "t": "Užina",
+    "s": "Mladi sir sa svežim voćem, orasima i malo meda.",
+    "e1": "mladi sir",
+    "e2": "dinja",
+    "e3": "medena\ndinja",
+    "e4": "jagode",
+    "e5": "borovnice",
+    "e6": "orasi",
+    "e7": "med"
+   },
+   "it": {
+    "t": "Spuntino",
+    "s": "Fiocchi di latte con frutta fresca, noci e un filo di miele.",
+    "e1": "fiocchi\ndi latte",
+    "e2": "melone",
+    "e3": "melone\nbianco",
+    "e4": "fragole",
+    "e5": "mirtilli",
+    "e6": "noci",
+    "e7": "miele"
+   },
+   "ro": {
+    "t": "Gustare",
+    "s": "Brânză de vaci cu fructe proaspete, nuci și puțină miere.",
+    "e1": "brânză\nde vaci",
+    "e2": "cantalup",
+    "e3": "pepene\ngalben",
+    "e4": "căpșuni",
+    "e5": "afine",
+    "e6": "nuci",
+    "e7": "miere"
+   },
+   "pt-BR": {
+    "t": "Lanche",
+    "s": "Cottage com frutas frescas, nozes e um fio de mel.",
+    "e1": "cottage",
+    "e2": "melão\ncantalupo",
+    "e3": "melão\nbranco",
+    "e4": "morangos",
+    "e5": "mirtilos",
+    "e6": "nozes",
+    "e7": "mel"
+   },
+   "tr": {
+    "t": "Ara öğün",
+    "s": "Taze meyveli, cevizli ve biraz ballı lor peyniri.",
+    "e1": "lor\npeyniri",
+    "e2": "kavun",
+    "e3": "kış\nkavunu",
+    "e4": "çilek",
+    "e5": "yaban\nmersini",
+    "e6": "ceviz",
+    "e7": "bal"
+   }
+  },
+  {
+   "image": "images/source/7717454278897487143/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      365,
+      1050,
+      355,
+      103
+     ],
+     "ecrire": [
+      42,
+      1061,
+      1000,
+      137
+     ],
+     "taille": 113,
+     "graisse": 500,
+     "espace": 0.015,
+     "couleur": "#2a2a2a",
+     "trait": 0.025
+    },
+    {
+     "id": "s",
+     "type": "phrase",
+     "box": [
+      230,
+      1169,
+      621,
+      120
+     ],
+     "ecrire": [
+      170,
+      1180,
+      740,
+      116
+     ],
+     "taille": 48,
+     "pas": 1.12,
+     "graisse": 500,
+     "trait": 0.02
+    },
+    {
+     "id": "e1",
+     "type": "etiquette",
+     "box": [
+      145,
+      1500,
+      141,
+      82
+     ],
+     "ecrire": [
+      90,
+      1508,
+      250,
+      91
+     ],
+     "taille": 35.5,
+     "pas": 0.95,
+     "graisse": 500,
+     "trait": 0.02
+    },
+    {
+     "id": "e2",
+     "type": "etiquette",
+     "box": [
+      459,
+      1511,
+      164,
+      48
+     ],
+     "ecrire": [
+      416,
+      1517,
+      250,
+      91
+     ],
+     "taille": 35.5,
+     "pas": 0.95,
+     "graisse": 500,
+     "trait": 0.02
+    },
+    {
+     "id": "e3",
+     "type": "etiquette",
+     "box": [
+      816,
+      1509,
+      116,
+      73
+     ],
+     "ecrire": [
+      749,
+      1517,
+      250,
+      91
+     ],
+     "taille": 35.5,
+     "pas": 0.95,
+     "graisse": 500,
+     "trait": 0.02
+    },
+    {
+     "id": "e4",
+     "type": "etiquette",
+     "box": [
+      107,
+      1772,
+      84,
+      45
+     ],
+     "ecrire": [
+      24,
+      1780,
+      250,
+      91
+     ],
+     "taille": 35.5,
+     "pas": 0.95,
+     "graisse": 500,
+     "trait": 0.02
+    },
+    {
+     "id": "e5",
+     "type": "etiquette",
+     "box": [
+      346,
+      1772,
+      120,
+      45
+     ],
+     "ecrire": [
+      281,
+      1780,
+      250,
+      91
+     ],
+     "taille": 35.5,
+     "pas": 0.95,
+     "graisse": 500,
+     "trait": 0.02
+    },
+    {
+     "id": "e6",
+     "type": "etiquette",
+     "box": [
+      584,
+      1772,
+      142,
+      45
+     ],
+     "ecrire": [
+      530,
+      1780,
+      250,
+      91
+     ],
+     "taille": 35.5,
+     "pas": 0.95,
+     "graisse": 500,
+     "trait": 0.02
+    },
+    {
+     "id": "e7",
+     "type": "etiquette",
+     "box": [
+      852,
+      1758,
+      138,
+      87
+     ],
+     "ecrire": [
+      796,
+      1766,
+      250,
+      91
+     ],
+     "taille": 35.5,
+     "pas": 0.95,
+     "graisse": 500,
+     "trait": 0.02
+    }
+   ],
+   "en": {
+    "t": "Dinner",
+    "s": "Grilled chicken with mashed\npotatoes and green beans.",
+    "e1": "chicken\nbreast",
+    "e2": "potatoes",
+    "e3": "green\nbeans",
+    "e4": "milk",
+    "e5": "butter",
+    "e6": "olive oil",
+    "e7": "salt &\npepper"
+   },
+   "hu": {
+    "t": "Vacsora",
+    "s": "Grillezett csirke burgonyapürével és zöldbabbal.",
+    "e1": "csirke-\nmell",
+    "e2": "burgonya",
+    "e3": "zöldbab",
+    "e4": "tej",
+    "e5": "vaj",
+    "e6": "olívaolaj",
+    "e7": "só és\nbors"
+   },
+   "sr": {
+    "t": "Večera",
+    "s": "Piletina sa roštilja sa pireom od krompira i boranijom.",
+    "e1": "pileće\nbelo meso",
+    "e2": "krompir",
+    "e3": "boranija",
+    "e4": "mleko",
+    "e5": "puter",
+    "e6": "maslinovo\nulje",
+    "e7": "so i\nbiber"
+   },
+   "it": {
+    "t": "Cena",
+    "s": "Pollo alla griglia con purè di patate e fagiolini.",
+    "e1": "petto\ndi pollo",
+    "e2": "patate",
+    "e3": "fagiolini",
+    "e4": "latte",
+    "e5": "burro",
+    "e6": "olio\nd’oliva",
+    "e7": "sale e\npepe"
+   },
+   "ro": {
+    "t": "Cină",
+    "s": "Pui la grătar cu piure de cartofi și fasole verde.",
+    "e1": "piept\nde pui",
+    "e2": "cartofi",
+    "e3": "fasole\nverde",
+    "e4": "lapte",
+    "e5": "unt",
+    "e6": "ulei de\nmăsline",
+    "e7": "sare și\npiper"
+   },
+   "pt-BR": {
+    "t": "Jantar",
+    "s": "Frango grelhado com purê de batata e vagem.",
+    "e1": "peito de\nfrango",
+    "e2": "batatas",
+    "e3": "vagem",
+    "e4": "leite",
+    "e5": "manteiga",
+    "e6": "azeite",
+    "e7": "sal e\npimenta"
+   },
+   "tr": {
+    "t": "Akşam yemeği",
+    "s": "Patates püresi ve taze fasulyeli ızgara tavuk.",
+    "e1": "tavuk\ngöğsü",
+    "e2": "patates",
+    "e3": "taze\nfasulye",
+    "e4": "süt",
+    "e5": "tereyağı",
+    "e6": "zeytinyağı",
+    "e7": "tuz ve\nkarabiber"
+   }
+  },
+  {
+   "image": "page",
+   "zones": [
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      245,
+      36,
+      590,
+      1020
+     ],
+     "rotation": -4
+    },
+    {
+     "id": "c_t",
+     "type": "titre",
+     "box": [
+      60,
+      1112,
+      960,
+      140
+     ],
+     "taille": 108
+    },
+    {
+     "id": "c_p",
+     "type": "phrase",
+     "box": [
+      100,
+      1234,
+      880,
+      250
+     ],
+     "taille": 50,
+     "pas": 1.12
+    },
+    {
+     "id": "logo",
+     "type": "logo",
+     "box": [
+      462,
+      1560,
+      156,
+      156
+     ]
+    },
+    {
+     "id": "c_n",
+     "type": "etiquette",
+     "box": [
+      290,
+      1760,
+      500,
+      80
+     ],
+     "taille": 38
+    }
+   ],
+   "en": {
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    },
+    "c_t": "How I track it",
+    "c_p": "I snap my plate in the Calyra app: it estimates the calories and macros for me.",
+    "c_n": "Calyra"
+   },
+   "hu": {
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    },
+    "c_t": "Így követem",
+    "c_p": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli helyettem a kalóriákat és a makrókat.",
+    "c_n": "Calyra"
+   },
+   "sr": {
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    },
+    "c_t": "Kako to pratim",
+    "c_p": "Slikam tanjir u aplikaciji Calyra: ona umesto mene proceni kalorije i makroe.",
+    "c_n": "Calyra"
+   },
+   "it": {
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    },
+    "c_t": "Come tengo il conto",
+    "c_p": "Fotografo il piatto nell’app Calyra: stima per me calorie e macro.",
+    "c_n": "Calyra"
+   },
+   "ro": {
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    },
+    "c_t": "Cum țin evidența",
+    "c_p": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile și macronutrienții.",
+    "c_n": "Calyra"
+   },
+   "pt-BR": {
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    },
+    "c_t": "Como eu acompanho",
+    "c_p": "Tiro uma foto do meu prato no app Calyra: ele estima as calorias e os macros pra mim.",
+    "c_n": "Calyra"
+   },
+   "tr": {
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    },
+    "c_t": "Nasıl takip ediyorum",
+    "c_p": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kalorileri ve makroları benim için tahmin ediyor.",
+    "c_n": "Calyra"
+   }
+  }
+ ]
+}

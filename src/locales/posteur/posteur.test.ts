@@ -30,7 +30,8 @@ function cleAnglaise(cle: string): string | null {
 const variables = (s: string) => [...new Set([...s.matchAll(/\{\{\s*([\w.]+)\s*\}\}/g)].map((m) => m[1]))].sort();
 // Ni bot, ni IA, ni « automatique » (sauf si l'anglais le dit déjà).
 // Bornes Unicode : « botão » (bouton, en portugais) n'est pas « bot ».
-const INTERDIT_MOTS = /(?<!\p{L})(bot|бот)(?!\p{L})|automat|automaat|αυτόματ|автомат/iu;
+// Coréen et chinois (17/12) : pas d'espaces entre les mots, donc sans bornes (봇 couvre aussi 로봇, « robot »).
+const INTERDIT_MOTS = /(?<!\p{L})(bot|бот)(?!\p{L})|automat|automaat|αυτόματ|автомат|봇|인공지능|자동|机器人|人工智能|自动/iu;
 const INTERDIT_SIGLES = /(?<!\p{L})(AI|A\.I\.|IA|KI|YZ|ΤΝ|ИИ)(?!\p{L})/u;
 const interdit = (s: string) => INTERDIT_MOTS.test(s) || INTERDIT_SIGLES.test(s);
 
@@ -91,6 +92,9 @@ describe("écrans posteur dans la langue des posteurs Mellow (08/12)", () => {
     expect(langueEcransPosteur("sr")).toBe("sr");
     expect(langueEcransPosteur("fr")).toBe("fr");
     expect(langueEcransPosteur("en")).toBeNull();
+    expect(langueEcransPosteur("ko")).toBe("ko");
+    expect(langueEcransPosteur("ko-KR")).toBe("ko");
+    for (const z of ["zh", "zh-cn", "zh-hans", "zh-TW", "zh_CN"]) expect(langueEcransPosteur(z), z).toBe("zh");
     expect(langueEcransPosteur("nl")).toBeNull();
     expect(langueEcransPosteur(null)).toBeNull();
   });

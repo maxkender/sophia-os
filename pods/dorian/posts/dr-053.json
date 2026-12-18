@@ -9,7 +9,12 @@
   "hu": "5 filozófiai gondolat, ami átírja az agyad",
   "nl": "5 filosofische ideeën die je brein herbedraden",
   "pt-BR": "5 ideias da filosofia que reprogramam seu cérebro",
-  "sv": "5 filosofiska idéer som programmerar om din hjärna"
+  "sv": "5 filosofiska idéer som programmerar om din hjärna",
+  "es-419": "5 ideas filosóficas que te reprograman el cerebro",
+  "hr": "5 filozofskih ideja koje ti stvarno preslože mozak",
+  "lt": "5 filosofijos idėjos, kurios tikrai perjungia smegenis",
+  "lv": "5 filozofijas idejas, kas tiešām pārprogrammē smadzenes",
+  "sr": "5 filozofskih ideja koje ti stvarno preslože mozak"
  },
  "legendes": {
   "en": "#philosophy #niche #smarttok #lockedin",
@@ -19,7 +24,12 @@
   "hu": "#filozófia #gondolkodás #tudás #tanulás",
   "nl": "#filosofie #denken #kennis #leren",
   "pt-BR": "#filosofia #pensamento #conhecimento #aprender",
-  "sv": "#filosofi #tänkande #kunskap #lärande"
+  "sv": "#filosofi #tänkande #kunskap #lärande",
+  "es-419": "#filosofía #nicho #smarttok #lockedin",
+  "hr": "#filozofija #niša #smarttok #lockedin",
+  "lt": "#filosofija #niša #smarttok #lockedin",
+  "lv": "#filozofija #niša #smarttok #lockedin",
+  "sr": "#filozofija #niša #smarttok #lockedin"
  },
  "musique": {
   "titre": "оригинальный звук - butazer",
@@ -68,6 +78,31 @@
     "titre": "5 filosofiska idéer som programmerar om din hjärna",
     "image": "images/cerveau-32.jpg",
     "legende": "(del två)"
+   },
+   "es-419": {
+    "titre": "5 ideas filosóficas que te reprograman el cerebro",
+    "image": "images/cerveau-34.jpg",
+    "legende": "(parte dos)"
+   },
+   "hr": {
+    "titre": "5 filozofskih ideja koje ti stvarno preslože mozak",
+    "image": "images/cerveau-35.jpg",
+    "legende": "(drugi dio)"
+   },
+   "lt": {
+    "titre": "5 filosofijos idėjos, kurios tikrai perjungia smegenis",
+    "image": "images/cerveau-36.jpg",
+    "legende": "(antra dalis)"
+   },
+   "lv": {
+    "titre": "5 filozofijas idejas, kas tiešām pārprogrammē smadzenes",
+    "image": "images/cerveau-37.jpg",
+    "legende": "(otrā daļa)"
+   },
+   "sr": {
+    "titre": "5 filozofskih ideja koje ti stvarno preslože mozak",
+    "image": "images/cerveau-38.jpg",
+    "legende": "(drugi deo)"
    }
   },
   {
@@ -111,6 +146,31 @@
     "titre": "Platons grotta",
     "texte": "fångar som bara har sett skuggor på en vägg tror att skuggorna är verkligheten. tänk om du också tittar på skuggor?",
     "image": "images/caverne.jpg"
+   },
+   "es-419": {
+    "titre": "La caverna de Platón",
+    "texte": "unos prisioneros que solo han visto sombras en una pared creen que las sombras son la realidad. ¿y si tú también estás mirando sombras?",
+    "image": "images/caverne.jpg"
+   },
+   "hr": {
+    "titre": "Platonova špilja",
+    "texte": "zatvorenici koji su cijeli život vidjeli samo sjene na zidu misle da su sjene stvarnost. što ako i ti gledaš sjene?",
+    "image": "images/caverne.jpg"
+   },
+   "lt": {
+    "titre": "Platono ola",
+    "texte": "kaliniai, kurie visą gyvenimą matė tik šešėlius ant sienos, mano, kad šešėliai yra tikrovė. o jei ir tu žiūri į šešėlius?",
+    "image": "images/caverne.jpg"
+   },
+   "lv": {
+    "titre": "Platona ala",
+    "texte": "gūstekņi, kas visu mūžu redzējuši tikai ēnas uz sienas, domā, ka ēnas ir realitāte. bet ja nu arī tu skaties uz ēnām?",
+    "image": "images/caverne.jpg"
+   },
+   "sr": {
+    "titre": "Platonova pećina",
+    "texte": "zatvorenici koji su ceo život videli samo senke na zidu misle da su senke stvarnost. šta ako i ti gledaš senke?",
+    "image": "images/caverne.jpg"
    }
   },
   {
@@ -153,6 +213,31 @@
    "sv": {
     "titre": "Induktionsproblemet",
     "texte": "david hume: att solen gått upp varje dag bevisar inte att den går upp i morgon. européer var säkra på att alla svanar var vita, tills man hittade svarta svanar i australien",
+    "image": "images/cygne-noir.jpg"
+   },
+   "es-419": {
+    "titre": "El problema de la inducción",
+    "texte": "david hume: ver salir el sol todos los días no prueba que saldrá mañana. los europeos estaban seguros de que todos los cisnes eran blancos, hasta que hallaron cisnes negros en australia",
+    "image": "images/cygne-noir.jpg"
+   },
+   "hr": {
+    "titre": "Problem indukcije",
+    "texte": "david hume: to što sunce izlazi svaki dan ne dokazuje da će izaći i sutra. europljani su bili sigurni da su svi labudovi bijeli, dok u australiji nisu našli crne",
+    "image": "images/cygne-noir.jpg"
+   },
+   "lt": {
+    "titre": "Indukcijos problema",
+    "texte": "deividas hjumas: tai, kad saulė teka kasdien, neįrodo, kad ji patekės rytoj. europiečiai buvo tikri, kad visos gulbės baltos, kol australijoje rado juodų",
+    "image": "images/cygne-noir.jpg"
+   },
+   "lv": {
+    "titre": "Indukcijas problēma",
+    "texte": "deivids hjūms: tas, ka saule lec katru dienu, nepierāda, ka tā uzlēks rīt. eiropieši bija pārliecināti, ka visi gulbji ir balti, līdz austrālijā atrada melnos",
+    "image": "images/cygne-noir.jpg"
+   },
+   "sr": {
+    "titre": "Problem indukcije",
+    "texte": "dejvid hjum: to što sunce izlazi svaki dan ne dokazuje da će izaći i sutra. evropljani su bili sigurni da su svi labudovi beli, dok u australiji nisu našli crne",
     "image": "images/cygne-noir.jpg"
    }
   },
@@ -198,6 +283,31 @@
     "titre": "En lektion om dagen på Sophia",
     "texte": "10 minuter, en lektion skriven av en riktig professor, sen ett quiz så att det fastnar. filosofi utan 800-sidorsböckerna",
     "telephone": "cours"
+   },
+   "es-419": {
+    "titre": "Una lección al día en Sophia",
+    "texte": "10 minutos, una lección escrita por un profesor de verdad y luego un quiz para que se quede. filosofía sin libros de 800 páginas",
+    "telephone": "cours"
+   },
+   "hr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "10 minuta, lekcija koju je napisao pravi profesor, pa kviz da ostane. filozofija bez knjiga od 800 stranica",
+    "telephone": "cours"
+   },
+   "lt": {
+    "titre": "Viena pamoka per dieną su Sophia",
+    "texte": "10 minučių, tikro profesoriaus parašyta pamoka, tada viktorina, kad įsimintų. filosofija be 800 puslapių knygų",
+    "telephone": "cours"
+   },
+   "lv": {
+    "titre": "Viena nodarbība dienā ar Sophia",
+    "texte": "10 minūtes, īsta profesora rakstīta nodarbība, tad tests, lai paliek prātā. filozofija bez 800 lappušu grāmatām",
+    "telephone": "cours"
+   },
+   "sr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "10 minuta, lekcija koju je napisao pravi profesor, pa kviz da se zapamti. filozofija bez knjiga od 800 strana",
+    "telephone": "cours"
    }
   },
   {
@@ -241,6 +351,31 @@
     "titre": "Existensen föregår essensen",
     "texte": "jean-paul sartre: ingen ger dig ett syfte när du föds. först finns du, sen blir du den du är genom det du väljer",
     "image": "images/philosophe-manet.jpg"
+   },
+   "es-419": {
+    "titre": "La existencia precede a la esencia",
+    "texte": "jean-paul sartre: nadie te da un propósito al nacer. primero existes, y luego te vuelves quien eres por lo que eliges",
+    "image": "images/philosophe-manet.jpg"
+   },
+   "hr": {
+    "titre": "Egzistencija prethodi esenciji",
+    "texte": "jean-paul sartre: nitko ti ne da svrhu pri rođenju. prvo postojiš, a onda postaješ ono što jesi kroz ono što biraš",
+    "image": "images/philosophe-manet.jpg"
+   },
+   "lt": {
+    "titre": "Egzistencija pirmesnė už esmę",
+    "texte": "žanas polis sartras: niekas tau neduoda paskirties gimus. pirma egzistuoji, o paskui tampi tuo, kas esi, per savo pasirinkimus",
+    "image": "images/philosophe-manet.jpg"
+   },
+   "lv": {
+    "titre": "Eksistence ir pirms būtības",
+    "texte": "žans pols sartrs: neviens tev nedod mērķi dzimstot. vispirms tu eksistē, un tad kļūsti par to, kas esi, ar savām izvēlēm",
+    "image": "images/philosophe-manet.jpg"
+   },
+   "sr": {
+    "titre": "Egzistencija prethodi suštini",
+    "texte": "žan-pol sartr: niko ti ne daje svrhu pri rođenju. prvo postojiš, a onda postaješ ono što jesi kroz ono što biraš",
+    "image": "images/philosophe-manet.jpg"
    }
   },
   {
@@ -283,6 +418,31 @@
    "sv": {
     "titre": "Den lycklige Sisyfos",
     "texte": "sisyfos rullar sin sten uppför berget för evigt. albert camus avslutar sin essä med: \"man måste föreställa sig sisyfos lycklig\"",
+    "image": "images/sisyphe.jpg"
+   },
+   "es-419": {
+    "titre": "El Sísifo feliz",
+    "texte": "sísifo empuja su roca cuesta arriba para siempre. albert camus termina su ensayo con: \"hay que imaginar a sísifo feliz\"",
+    "image": "images/sisyphe.jpg"
+   },
+   "hr": {
+    "titre": "Sretni Sizif",
+    "texte": "sizif zauvijek gura svoj kamen uzbrdo. albert camus završava esej riječima: „sizifa treba zamisliti sretnim“",
+    "image": "images/sisyphe.jpg"
+   },
+   "lt": {
+    "titre": "Laimingas Sizifas",
+    "texte": "sizifas amžinai rita savo akmenį į kalną. albert'as kamiu baigia esė žodžiais: „sizifą reikia įsivaizduoti laimingą“",
+    "image": "images/sisyphe.jpg"
+   },
+   "lv": {
+    "titre": "Laimīgais Sīzifs",
+    "texte": "sīzifs mūžīgi stumj savu akmeni kalnā. alberts kamī beidz savu eseju ar vārdiem: „sīzifs jāiedomājas laimīgs“",
+    "image": "images/sisyphe.jpg"
+   },
+   "sr": {
+    "titre": "Srećni Sizif",
+    "texte": "sizif zauvek gura svoj kamen uzbrdo. alber kami završava esej rečima: „sizifa treba zamisliti srećnim“",
     "image": "images/sisyphe.jpg"
    }
   }

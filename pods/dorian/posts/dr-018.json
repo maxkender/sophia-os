@@ -26,7 +26,8 @@
   "fr": "5 langues vraiment p*tain de difficiles à apprendre",
   "hr": "5 jezika koje je stvarno j*beno teško naučiti",
   "lt": "5 kalbos, kurias tikrai prakeiktai sunku išmokti",
-  "lv": "5 valodas, kuras ir tiešām sasodīti grūti iemācīties"
+  "lv": "5 valodas, kuras ir tiešām sasodīti grūti iemācīties",
+  "es-419": "5 idiomas jodidamente difíciles de aprender"
  },
  "legendes": {
   "en": "#niche #languagelearning #polyglot #lockedin",
@@ -47,7 +48,8 @@
   "fr": "#langues #apprendre #polyglotte #niche",
   "hr": "#jezici #učenje #poliglot #znanje",
   "lt": "#kalbos #mokymasis #poliglotas #žinios",
-  "lv": "#valodas #mācīšanās #poliglots #zināšanas"
+  "lv": "#valodas #mācīšanās #poliglots #zināšanas",
+  "es-419": "#idiomas #aprender #políglota #nicho"
  },
  "musique": {
   "titre": "Room Full of Strangers - Danny Bluestone",
@@ -151,6 +153,11 @@
     "titre": "5 valodas, kuras ir tiešām sasodīti grūti iemācīties",
     "image": "images/cerveau-43.jpg",
     "legende": "(mācību stundās)"
+   },
+   "es-419": {
+    "titre": "5 idiomas jodidamente difíciles de aprender",
+    "image": "images/cerveau-11.jpg",
+    "legende": "(en horas de clase)"
    }
   },
   {
@@ -268,6 +275,12 @@
     "difficulte": "28/50",
     "texte": "15 locījumi. vienam lietvārdam var būt desmitiem formu. asv foreign service institute rēķina ap 1100 mācību stundām. latviešu valoda ir tajā pašā kategorijā",
     "image": "images/neige-nordique.jpg"
+   },
+   "es-419": {
+    "titre": "Finés",
+    "difficulte": "28/50",
+    "texte": "15 casos gramaticales. un sustantivo puede tener decenas de formas. el foreign service institute de ee. uu. calcula unas 1.100 horas de clase. el español: unas 600 a 750",
+    "image": "images/neige-nordique.jpg"
    }
   },
   {
@@ -384,6 +397,12 @@
     "titre": "Korejiešu",
     "difficulte": "40/50",
     "texte": "alfabētu iemācies nedēļas nogalē: karalis sedžons 15. gadsimtā lika to izveidot vieglu. gramatika un pieklājības līmeņi prasa gadus. ap 2200 stundām",
+    "image": "images/flasque-coreenne.jpg"
+   },
+   "es-419": {
+    "titre": "Coreano",
+    "difficulte": "40/50",
+    "texte": "el alfabeto se aprende en un fin de semana: el rey sejong lo mandó crear en el siglo xv para que fuera fácil. la gramática y los niveles de cortesía toman años. unas 2.200 horas",
     "image": "images/flasque-coreenne.jpg"
    }
   },
@@ -503,6 +522,12 @@
     "difficulte": "4/50",
     "texte": "ko atveru ritināšanas vietā: viena nodarbība, viens tests, gatavs. iesildīšanās smadzenēm pirms grūtajām lietām",
     "telephone": "cours"
+   },
+   "es-419": {
+    "titre": "Una lección al día en Sophia",
+    "difficulte": "4/50",
+    "texte": "lo que abro en vez de scrollear: una lección, un quiz, listo. un calentamiento para el cerebro antes de lo difícil",
+    "telephone": "cours"
    }
   },
   {
@@ -619,6 +644,12 @@
     "titre": "Arābu",
     "difficulte": "44/50",
     "texte": "raksta no labās uz kreiso, īsos patskaņus parasti izlaiž, un runātie dialekti stipri atšķiras no rakstu valodas. ap 2200 stundām",
+    "image": "images/bol-calligraphie.jpg"
+   },
+   "es-419": {
+    "titre": "Árabe",
+    "difficulte": "44/50",
+    "texte": "se escribe de derecha a izquierda, las vocales cortas casi nunca se escriben y los dialectos hablados cambian mucho de la lengua escrita. unas 2.200 horas",
     "image": "images/bol-calligraphie.jpg"
    }
   },
@@ -737,6 +768,12 @@
     "difficulte": "46/50",
     "texte": "trīs rakstības sistēmas reizē: hiragana, katakana un ap 2000 ikdienas kandži. ap 2200 stundām",
     "image": "images/grues-neige.jpg"
+   },
+   "es-419": {
+    "titre": "Japonés",
+    "difficulte": "46/50",
+    "texte": "tres sistemas de escritura a la vez: hiragana, katakana y unos 2.000 kanji del día a día. unas 2.200 horas",
+    "image": "images/grues-neige.jpg"
    }
   },
   {
@@ -853,6 +890,12 @@
     "titre": "Ķīniešu (mandarīnu)",
     "difficulte": "48/50",
     "texte": "četri toņi, tāpēc viena zilbe var nozīmēt četras dažādas lietas. un tūkstošiem rakstzīmju, lai izlasītu avīzi. ap 2200 stundām",
+    "image": "images/bambous-encre.jpg"
+   },
+   "es-419": {
+    "titre": "Mandarín",
+    "difficulte": "48/50",
+    "texte": "cuatro tonos, así que una sílaba puede significar cuatro cosas distintas. y miles de caracteres para leer un periódico. unas 2.200 horas",
     "image": "images/bambous-encre.jpg"
    }
   }

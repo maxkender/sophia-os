@@ -14,7 +14,18 @@
     "de": "so bist du nicht mehr handysüchtig (ohne alles zu löschen)",
     "ro": "cum să nu mai fii dependent (de telefon)",
     "hu": "hogyan ne légy többé telefonfüggő (törlés nélkül)",
-    "es-419": "cómo dejar de ser adicto (al móvil)"
+    "es-419": "cómo dejar de ser adicto (al móvil)",
+    "en": "how to stop being addicted (to your phone)",
+    "cs": "jak přestat být závislý (na telefonu)",
+    "pl": "jak przestać być uzależnionym (od telefonu)",
+    "sr": "kako da prestaneš da budeš zavisan (od telefona)",
+    "el": "πώς να σταματήσεις να είσαι εθισμενος (στο κινητό)",
+    "tr": "telefona bağimli olmayi (bırakmak)",
+    "fi": "miten lakata olemasta koukussa (puhelimeen)",
+    "lt": "kaip nustoti būti priklausomas (nuo telefono)",
+    "lv": "kā pārstāt būt atkarīgam (no telefona)",
+    "hr": "kako prestati biti ovisan (o mobitelu)",
+    "sk": "ako prestať byť závislý (od mobilu)"
   },
   "legendes": {
     "es": "#phoneaddiction #detox #productividad #habitos #focus",
@@ -24,7 +35,18 @@
     "de": "#handy #detox #produktivitaet #gewohnheiten #fokus",
     "ro": "#telefon #detox #productivitate #obiceiuri #focus",
     "hu": "#telefon #detox #produktivitas #szokasok #fokusz",
-    "es-419": "#phoneaddiction #detox #productividad #habitos #focus"
+    "es-419": "#phoneaddiction #detox #productividad #habitos #focus",
+    "en": "#phoneaddiction #detox #productivity #habits #focus",
+    "cs": "#phoneaddiction #detox #produktivita #navyky #soustredeni",
+    "pl": "#phoneaddiction #detoks #produktywnosc #nawyki #skupienie",
+    "sr": "#phoneaddiction #detoks #produktivnost #navike #fokus",
+    "el": "#phoneaddiction #detox #παραγωγικότητα #συνήθειες #συγκέντρωση",
+    "tr": "#phoneaddiction #detoks #verimlilik #aliskanlik #odak",
+    "fi": "#phoneaddiction #detox #tuottavuus #tavat #keskittyminen",
+    "lt": "#phoneaddiction #detoksas #produktyvumas #iprociai #susikaupimas",
+    "lv": "#phoneaddiction #detokss #produktivitate #ieradumi #fokuss",
+    "hr": "#phoneaddiction #detoks #produktivnost #navike #fokus",
+    "sk": "#phoneaddiction #detox #produktivita #navyky #sustredenie"
   },
   "musique": {
     "titre": "original sound",
@@ -93,6 +115,61 @@
         "haut": "cómo dejar de ser",
         "mot": "ADICTO",
         "note": "(al celular)"
+      },
+      "en": {
+        "haut": "how to stop being",
+        "mot": "ADDICTED",
+        "note": "(to your phone)"
+      },
+      "cs": {
+        "haut": "jak přestat být",
+        "mot": "ZÁVISLÝ",
+        "note": "(na telefonu)"
+      },
+      "pl": {
+        "haut": "jak przestać być",
+        "mot": "UZALEŻNIONYM",
+        "note": "(od telefonu)"
+      },
+      "sr": {
+        "haut": "kako da prestaneš da budeš",
+        "mot": "ZAVISAN",
+        "note": "(od telefona)"
+      },
+      "el": {
+        "haut": "πώς να σταματήσεις να είσαι",
+        "mot": "ΕΘΙΣΜΕΝΟΣ",
+        "note": "(στο κινητό)"
+      },
+      "tr": {
+        "haut": "telefona",
+        "mot": "BAĞIMLI OLMAYI",
+        "note": "(bırakmak)"
+      },
+      "fi": {
+        "haut": "miten lakata olemasta",
+        "mot": "KOUKUSSA",
+        "note": "(puhelimeen)"
+      },
+      "lt": {
+        "haut": "kaip nustoti būti",
+        "mot": "PRIKLAUSOMAS",
+        "note": "(nuo telefono)"
+      },
+      "lv": {
+        "haut": "kā pārstāt būt",
+        "mot": "ATKARĪGAM",
+        "note": "(no telefona)"
+      },
+      "hr": {
+        "haut": "kako prestati biti",
+        "mot": "OVISAN",
+        "note": "(o mobitelu)"
+      },
+      "sk": {
+        "haut": "ako prestať byť",
+        "mot": "ZÁVISLÝ",
+        "note": "(od mobilu)"
       }
     },
     {
@@ -169,6 +246,94 @@
           "en estados unidos, unos investigadores pagaron a miles de personas por **desactivar facebook cuatro semanas**: ganaron **casi una hora libre al día**.",
           "y al volver, **lo usaban menos que antes**."
         ]
+      },
+      "en": {
+        "titre": "don't delete them.",
+        "paragraphes": [
+          "you delete instagram on a sunday and by wednesday **it's back**.",
+          "in the united states, researchers paid thousands of people to **deactivate facebook for four weeks**: they gained **almost an hour a day**.",
+          "and when they came back, **they used it less than before**."
+        ]
+      },
+      "cs": {
+        "titre": "nemaž je.",
+        "paragraphes": [
+          "smažeš v neděli instagram a ve středu **už je zase tam**.",
+          "ve spojených státech vědci zaplatili tisícům lidí za **deaktivaci facebooku na čtyři týdny**: získali **skoro hodinu volna denně**.",
+          "a po návratu **ho používali méně než předtím**."
+        ]
+      },
+      "pl": {
+        "titre": "nie usuwaj ich.",
+        "paragraphes": [
+          "usuwasz instagram w niedzielę, a w środę **już jest z powrotem**.",
+          "w stanach zjednoczonych badacze zapłacili tysiącom ludzi za **dezaktywację facebooka na cztery tygodnie**: zyskali **prawie godzinę dziennie**.",
+          "a po powrocie **używali go mniej niż wcześniej**."
+        ]
+      },
+      "sr": {
+        "titre": "ne briši ih.",
+        "paragraphes": [
+          "obrišeš instagram u nedelju, a u sredu **već je opet tu**.",
+          "u sjedinjenim državama su istraživači platili hiljadama ljudi da **deaktiviraju fejsbuk na četiri nedelje**: dobili su **skoro sat vremena dnevno**.",
+          "a kad su se vratili, **koristili su ga manje nego pre**."
+        ]
+      },
+      "el": {
+        "titre": "μην τις σβήνεις.",
+        "paragraphes": [
+          "σβήνεις το instagram μια κυριακή και την τετάρτη **είναι πάλι εκεί**.",
+          "στις ηπα, ερευνητές πλήρωσαν χιλιάδες ανθρώπους για να **απενεργοποιήσουν το facebook για τέσσερις εβδομάδες**: κέρδισαν **σχεδόν μία ώρα τη μέρα**.",
+          "και όταν γύρισαν, **το χρησιμοποιούσαν λιγότερο από πριν**."
+        ]
+      },
+      "tr": {
+        "titre": "silme onları.",
+        "paragraphes": [
+          "pazar günü instagram'ı siliyorsun, çarşambaya **yine geri gelmiş**.",
+          "amerika birleşik devletleri'nde araştırmacılar binlerce kişiye **facebook'u dört hafta kapatmaları** için ödeme yaptı: **günde neredeyse bir saat** kazandılar.",
+          "ve geri döndüklerinde **eskisinden daha az kullandılar**."
+        ]
+      },
+      "fi": {
+        "titre": "älä poista niitä.",
+        "paragraphes": [
+          "poistat instagramin sunnuntaina ja keskiviikkona **se on taas siellä**.",
+          "yhdysvalloissa tutkijat maksoivat tuhansille ihmisille siitä, että he **poistivat facebookin käytöstä neljäksi viikoksi**: he saivat **lähes tunnin päivässä**.",
+          "ja kun he palasivat, **he käyttivät sitä vähemmän kuin ennen**."
+        ]
+      },
+      "lt": {
+        "titre": "netrink jų.",
+        "paragraphes": [
+          "sekmadienį ištrini instagram, o trečiadienį **jis vėl čia**.",
+          "jungtinėse valstijose tyrėjai sumokėjo tūkstančiams žmonių, kad **keturias savaites išjungtų facebook**: jie laimėjo **beveik valandą per dieną**.",
+          "o grįžę **juo naudojosi mažiau nei anksčiau**."
+        ]
+      },
+      "lv": {
+        "titre": "neizdzēs tās.",
+        "paragraphes": [
+          "svētdien izdzēs instagram, bet trešdien **tas atkal ir tur**.",
+          "amerikas savienotajās valstīs pētnieki samaksāja tūkstošiem cilvēku, lai viņi **uz četrām nedēļām deaktivizētu facebook**: viņi ieguva **gandrīz stundu dienā**.",
+          "un, atgriežoties, **viņi to lietoja mazāk nekā agrāk**."
+        ]
+      },
+      "hr": {
+        "titre": "ne briši ih.",
+        "paragraphes": [
+          "obrišeš instagram u nedjelju, a u srijedu **već je opet tu**.",
+          "u sjedinjenim državama istraživači su platili tisućama ljudi da **deaktiviraju facebook na četiri tjedna**: dobili su **gotovo sat vremena dnevno**.",
+          "a kad su se vratili, **koristili su ga manje nego prije**."
+        ]
+      },
+      "sk": {
+        "titre": "nemaž ich.",
+        "paragraphes": [
+          "zmažeš v nedeľu instagram a v stredu **je tam zasa**.",
+          "v spojených štátoch výskumníci zaplatili tisíckam ľudí za **deaktiváciu facebooku na štyri týždne**: získali **takmer hodinu denne**.",
+          "a po návrate **ho používali menej ako predtým**."
+        ]
       }
     },
     {
@@ -244,6 +409,94 @@
           "con el celular a la vista, **disfrutaron menos de la cena** y se distrajeron más.",
           "cuando estés con gente, **que el celular no esté**."
         ]
+      },
+      "en": {
+        "titre": "off the table",
+        "paragraphes": [
+          "in vancouver, friends had dinner together: some **with their phone on the table**, others **put away**.",
+          "with the phone in sight, **they enjoyed dinner less** and got more distracted.",
+          "when you're with people, **keep the phone out of sight**."
+        ]
+      },
+      "cs": {
+        "titre": "pryč ze stolu",
+        "paragraphes": [
+          "ve vancouveru spolu přátelé večeřeli: jedni **s telefonem na stole**, druzí **schovaným**.",
+          "s telefonem na očích **si večeři užili méně** a víc se rozptylovali.",
+          "když jsi mezi lidmi, **ať telefon není na očích**."
+        ]
+      },
+      "pl": {
+        "titre": "z dala od stołu",
+        "paragraphes": [
+          "w vancouver przyjaciele jedli razem kolację: jedni **z telefonem na stole**, inni **schowanym**.",
+          "z telefonem na widoku **mniej się cieszyli kolacją** i bardziej się rozpraszali.",
+          "gdy jesteś z ludźmi, **niech telefonu nie będzie na widoku**."
+        ]
+      },
+      "sr": {
+        "titre": "sklonjen sa stola",
+        "paragraphes": [
+          "u vankuveru su prijatelji zajedno večerali: neki **sa telefonom na stolu**, drugi **sklonjenim**.",
+          "kad im je telefon bio na vidiku, **manje su uživali u večeri** i više se ometali.",
+          "kad si sa ljudima, **neka telefon ne bude na vidiku**."
+        ]
+      },
+      "el": {
+        "titre": "έξω από το τραπέζι",
+        "paragraphes": [
+          "στο βανκούβερ, φίλοι έφαγαν μαζί: κάποιοι **με το κινητό στο τραπέζι**, άλλοι **φυλαγμένο**.",
+          "με το κινητό σε κοινή θέα, **απόλαυσαν λιγότερο το δείπνο** και αποσπάστηκαν περισσότερο.",
+          "όταν είσαι με κόσμο, **μην έχεις το κινητό στη θέα**."
+        ]
+      },
+      "tr": {
+        "titre": "masadan kaldır",
+        "paragraphes": [
+          "vancouver'da arkadaşlar birlikte yemek yedi: bazıları **telefon masadayken**, bazıları **kaldırılmışken**.",
+          "telefon görünürken **yemekten daha az keyif aldılar** ve daha çok dağıldılar.",
+          "insanlarla birlikteyken **telefon görünmesin**."
+        ]
+      },
+      "fi": {
+        "titre": "pois pöydältä",
+        "paragraphes": [
+          "vancouverissa ystävät söivät yhdessä illallista: jotkut **puhelin pöydällä**, toiset **piilossa**.",
+          "kun puhelin oli näkyvillä, **he nauttivat illallisesta vähemmän** ja hajaantuivat enemmän.",
+          "kun olet ihmisten kanssa, **pidä puhelin pois näkyvistä**."
+        ]
+      },
+      "lt": {
+        "titre": "nuo stalo",
+        "paragraphes": [
+          "vankuveryje draugai kartu vakarieniavo: vieni **su telefonu ant stalo**, kiti **paslėpę**.",
+          "kai telefonas buvo matomas, **vakarienė jiems patiko mažiau** ir jie labiau blaškėsi.",
+          "kai esi su žmonėmis, **telefono nelaikyk matomoje vietoje**."
+        ]
+      },
+      "lv": {
+        "titre": "prom no galda",
+        "paragraphes": [
+          "vankūverā draugi kopā vakariņoja: daži **ar telefonu uz galda**, citi **noslēptu**.",
+          "kad telefons bija redzams, **vakariņas viņiem patika mazāk** un viņi vairāk novērsās.",
+          "kad esi kopā ar cilvēkiem, **telefonu neturi redzamā vietā**."
+        ]
+      },
+      "hr": {
+        "titre": "makni sa stola",
+        "paragraphes": [
+          "u vancouveru su prijatelji zajedno večerali: neki **s mobitelom na stolu**, drugi **sklonjenim**.",
+          "kad im je mobitel bio na vidiku, **manje su uživali u večeri** i više se ometali.",
+          "kad si s ljudima, **neka mobitel ne bude na vidiku**."
+        ]
+      },
+      "sk": {
+        "titre": "preč zo stola",
+        "paragraphes": [
+          "vo vancouveri spolu priatelia večerali: jedni **s mobilom na stole**, druhí **schovaným**.",
+          "s mobilom na očiach **menej si užili večeru** a viac sa rozptyľovali.",
+          "keď si medzi ľuďmi, **nech mobil nie je na očiach**."
+        ]
       }
     },
     {
@@ -315,6 +568,94 @@
           "el problema no es la app: es **el gesto automático**.",
           "por la noche, en vez de abrir tiktok, hago **la lección del día en Sophia**: historia, filosofía, ciencia, economía.",
           "**10 minutos y un quiz**, y luego **dejo el celular fuera del cuarto**."
+        ]
+      },
+      "en": {
+        "titre": "change the gesture",
+        "paragraphes": [
+          "the problem isn't the app: it's **the automatic gesture**.",
+          "at night, instead of opening tiktok, i do **the lesson of the day in the Sophia app**: history, philosophy, science, economics.",
+          "**10 minutes and a quiz**, and then **i leave the phone outside the bedroom**."
+        ]
+      },
+      "cs": {
+        "titre": "změň návyk",
+        "paragraphes": [
+          "problém není aplikace: je to **automatické gesto**.",
+          "večer místo tiktoku dělám **lekci dne v aplikaci Sophia**: historie, filozofie, věda, ekonomie.",
+          "**10 minut a kvíz** a pak **nechám telefon mimo ložnici**."
+        ]
+      },
+      "pl": {
+        "titre": "zmień nawyk",
+        "paragraphes": [
+          "problemem nie jest aplikacja: to **automatyczny gest**.",
+          "wieczorem zamiast otwierać tiktoka robię **lekcję dnia w aplikacji Sophia**: historia, filozofia, nauka, ekonomia.",
+          "**10 minut i quiz**, a potem **zostawiam telefon poza sypialnią**."
+        ]
+      },
+      "sr": {
+        "titre": "promeni naviku",
+        "paragraphes": [
+          "problem nije aplikacija: to je **automatski pokret**.",
+          "uveče umesto da otvorim tiktok radim **lekciju dana u aplikaciji Sophia**: istorija, filozofija, nauka, ekonomija.",
+          "**10 minuta i kviz**, a posle toga **ostavljam telefon van spavaće sobe**."
+        ]
+      },
+      "el": {
+        "titre": "άλλαξε τη συνήθεια",
+        "paragraphes": [
+          "το πρόβλημα δεν είναι η εφαρμογή: είναι **η αυτόματη κίνηση**.",
+          "το βράδυ, αντί να ανοίξω το tiktok, κάνω **το μάθημα της ημέρας στην εφαρμογή Sophia**: ιστορία, φιλοσοφία, επιστήμη, οικονομία.",
+          "**10 λεπτά και ένα κουίζ**, και μετά **αφήνω το κινητό έξω από την κρεβατοκάμαρα**."
+        ]
+      },
+      "tr": {
+        "titre": "alışkanlığı değiştir",
+        "paragraphes": [
+          "sorun uygulama değil: **otomatik hareket**.",
+          "akşamları tiktok açmak yerine **Sophia uygulamasında günün dersini** yapıyorum: tarih, felsefe, bilim, ekonomi.",
+          "**10 dakika ve bir test**, sonra **telefonu yatak odasının dışında bırakıyorum**."
+        ]
+      },
+      "fi": {
+        "titre": "vaihda tapa",
+        "paragraphes": [
+          "ongelma ei ole sovellus: se on **automaattinen liike**.",
+          "iltaisin tiktokin avaamisen sijaan teen **päivän oppitunnin Sophia-sovelluksessa**: historiaa, filosofiaa, tiedettä, taloutta.",
+          "**10 minuuttia ja tietovisa**, ja sitten **jätän puhelimen makuuhuoneen ulkopuolelle**."
+        ]
+      },
+      "lt": {
+        "titre": "pakeisk įprotį",
+        "paragraphes": [
+          "problema ne programėlė: tai **automatinis judesys**.",
+          "vakare užuot atsidaręs tiktok atlieku **dienos pamoką Sophia programėlėje**: istorija, filosofija, mokslas, ekonomika.",
+          "**10 minučių ir viktorina**, o paskui **telefoną palieku už miegamojo ribų**."
+        ]
+      },
+      "lv": {
+        "titre": "nomaini ieradumu",
+        "paragraphes": [
+          "problēma nav lietotne: tā ir **automātiska kustība**.",
+          "vakarā tiktok vietā es veicu **dienas nodarbību Sophia lietotnē**: vēsture, filozofija, zinātne, ekonomika.",
+          "**10 minūtes un viktorīna**, un tad **telefonu atstāju ārpus guļamistabas**."
+        ]
+      },
+      "hr": {
+        "titre": "promijeni naviku",
+        "paragraphes": [
+          "problem nije aplikacija: to je **automatski pokret**.",
+          "navečer umjesto da otvorim tiktok radim **lekciju dana u aplikaciji Sophia**: povijest, filozofija, znanost, ekonomija.",
+          "**10 minuta i kviz**, a poslije toga **ostavljam mobitel izvan spavaće sobe**."
+        ]
+      },
+      "sk": {
+        "titre": "zmeň návyk",
+        "paragraphes": [
+          "problém nie je aplikácia: je to **automatický pohyb**.",
+          "večer namiesto otvárania tiktoku robím **lekciu dňa v aplikácii Sophia**: história, filozofia, veda, ekonómia.",
+          "**10 minút a kvíz** a potom **nechám mobil mimo spálne**."
         ]
       }
     },
@@ -391,6 +732,94 @@
           "en dinamarca, más de mil personas **dejaron facebook una semana**.",
           "al final estaban **más satisfechas con su vida** que las que siguieron igual.",
           "prueba **siete días** sin una app: luego decides."
+        ]
+      },
+      "en": {
+        "titre": "a week is enough.",
+        "paragraphes": [
+          "in denmark, more than a thousand people **quit facebook for a week**.",
+          "at the end they were **more satisfied with their lives** than those who carried on as before.",
+          "try **seven days** without an app: then you decide."
+        ]
+      },
+      "cs": {
+        "titre": "stačí týden.",
+        "paragraphes": [
+          "v dánsku více než tisíc lidí **opustilo facebook na týden**.",
+          "nakonec byli **spokojenější se svým životem** než ti, kdo pokračovali jako dřív.",
+          "zkus **sedm dní** bez aplikace: pak se rozhodneš."
+        ]
+      },
+      "pl": {
+        "titre": "wystarczy tydzień.",
+        "paragraphes": [
+          "w danii ponad tysiąc osób **zrezygnowało z facebooka na tydzień**.",
+          "na koniec były **bardziej zadowolone ze swojego życia** niż te, które nic nie zmieniły.",
+          "spróbuj **siedmiu dni** bez aplikacji: potem zdecydujesz."
+        ]
+      },
+      "sr": {
+        "titre": "dovoljna je nedelja.",
+        "paragraphes": [
+          "u danskoj je više od hiljadu ljudi **napustilo fejsbuk na nedelju dana**.",
+          "na kraju su bili **zadovoljniji svojim životom** od onih koji su nastavili kao pre.",
+          "probaj **sedam dana** bez aplikacije: pa odluči."
+        ]
+      },
+      "el": {
+        "titre": "αρκεί μία εβδομάδα.",
+        "paragraphes": [
+          "στη δανία, πάνω από χίλιοι άνθρωποι **άφησαν το facebook για μία εβδομάδα**.",
+          "στο τέλος ήταν **πιο ικανοποιημένοι με τη ζωή τους** από όσους συνέχισαν όπως πριν.",
+          "δοκίμασε **επτά μέρες** χωρίς μια εφαρμογή: μετά αποφασίζεις."
+        ]
+      },
+      "tr": {
+        "titre": "bir hafta yeter.",
+        "paragraphes": [
+          "danimarka'da bin kişiden fazlası **bir haftalığına facebook'u bıraktı**.",
+          "sonunda hayatlarından **daha memnundular**, eskisi gibi devam edenlere göre.",
+          "bir uygulamasız **yedi gün** dene: sonra karar verirsin."
+        ]
+      },
+      "fi": {
+        "titre": "viikko riittää.",
+        "paragraphes": [
+          "tanskassa yli tuhat ihmistä **jätti facebookin viikoksi**.",
+          "lopuksi he olivat **tyytyväisempiä elämäänsä** kuin ne, jotka jatkoivat entiseen malliin.",
+          "kokeile **seitsemää päivää** ilman sovellusta: sitten päätät."
+        ]
+      },
+      "lt": {
+        "titre": "užtenka savaitės.",
+        "paragraphes": [
+          "danijoje daugiau nei tūkstantis žmonių **savaitei atsisakė facebook**.",
+          "pabaigoje jie buvo **labiau patenkinti savo gyvenimu** nei tie, kurie tęsė kaip anksčiau.",
+          "išbandyk **septynias dienas** be programėlės: tada nuspręsi."
+        ]
+      },
+      "lv": {
+        "titre": "pietiek ar nedēļu.",
+        "paragraphes": [
+          "dānijā vairāk nekā tūkstoš cilvēku **uz nedēļu pameta facebook**.",
+          "beigās viņi bija **apmierinātāki ar savu dzīvi** nekā tie, kas turpināja kā agrāk.",
+          "izmēģini **septiņas dienas** bez lietotnes: tad izlem."
+        ]
+      },
+      "hr": {
+        "titre": "dovoljan je tjedan.",
+        "paragraphes": [
+          "u danskoj je više od tisuću ljudi **napustilo facebook na tjedan dana**.",
+          "na kraju su bili **zadovoljniji svojim životom** od onih koji su nastavili kao prije.",
+          "probaj **sedam dana** bez aplikacije: pa odluči."
+        ]
+      },
+      "sk": {
+        "titre": "stačí týždeň.",
+        "paragraphes": [
+          "v dánsku viac ako tisíc ľudí **opustilo facebook na týždeň**.",
+          "na konci boli **spokojnejší so životom** než tí, čo pokračovali ako predtým.",
+          "skús **sedem dní** bez aplikácie: potom sa rozhodneš."
         ]
       }
     },
@@ -471,6 +900,105 @@
           "tómate un descanso, **saca el celular de la mesa** y cambia el gesto.",
           "¿cuál vas a probar primero? comenta el número.",
           "guárdalo y **deja hoy el celular fuera de la cena**."
+        ]
+      },
+      "en": {
+        "titre": "you don't have to disappear.",
+        "paragraphes": [
+          "you have to **stop using it on autopilot**.",
+          "take a break, **take the phone off the table** and change the gesture.",
+          "which one will you try first? comment the number.",
+          "save it and **keep your phone out of dinner today**."
+        ]
+      },
+      "cs": {
+        "titre": "nemusíš zmizet.",
+        "paragraphes": [
+          "musíš **přestat ho používat automaticky**.",
+          "dej si pauzu, **dej telefon ze stolu** a změň gesto.",
+          "kterou zkusíš první? napiš číslo do komentáře.",
+          "ulož si to a **nech dnes telefon mimo večeři**."
+        ]
+      },
+      "pl": {
+        "titre": "nie musisz znikać.",
+        "paragraphes": [
+          "musisz **przestać używać go automatycznie**.",
+          "zrób przerwę, **zabierz telefon ze stołu** i zmień nawyk.",
+          "którą spróbujesz najpierw? napisz numer w komentarzu.",
+          "zapisz to i **zostaw dziś telefon poza kolacją**."
+        ]
+      },
+      "sr": {
+        "titre": "ne moraš da nestaneš.",
+        "paragraphes": [
+          "moraš da **prestaneš da ga koristiš automatski**.",
+          "uzmi pauzu, **skloni telefon sa stola** i promeni naviku.",
+          "koju ćeš prvu da probaš? napiši broj u komentaru.",
+          "sačuvaj i **ostavi danas telefon van večere**."
+        ]
+      },
+      "el": {
+        "titre": "μην εξαφανιστείς.",
+        "paragraphes": [
+          "πρέπει να **σταματήσεις να το χρησιμοποιείς αυτόματα**.",
+          "κάνε ένα διάλειμμα, **βγάλε το κινητό από το τραπέζι** και άλλαξε τη συνήθεια.",
+          "ποιο θα δοκιμάσεις πρώτο; γράψε τον αριθμό στα σχόλια.",
+          "αποθήκευσέ το και **άφησε σήμερα το κινητό έξω από το δείπνο**."
+        ]
+      },
+      "tr": {
+        "titre": "kaybolman gerekmiyor.",
+        "paragraphes": [
+          "**otomatik kullanmayı bırakman** gerekiyor.",
+          "bir mola ver, **telefonu masadan kaldır** ve alışkanlığı değiştir.",
+          "hangisini önce deneyeceksin? yorumlara numarasını yaz.",
+          "kaydet ve **bugün telefonu yemeğin dışında bırak**."
+        ]
+      },
+      "fi": {
+        "titre": "sinun ei tarvitse kadota.",
+        "paragraphes": [
+          "sinun tarvitsee **lopettaa sen käyttö automaattisesti**.",
+          "pidä tauko, **ota puhelin pois pöydältä** ja vaihda tapa.",
+          "minkä kokeilet ensin? kommentoi numero.",
+          "tallenna ja **jätä puhelin tänään pois illallisen ääreltä**."
+        ]
+      },
+      "lt": {
+        "titre": "tau nereikia dingti.",
+        "paragraphes": [
+          "tau reikia **nustoti juo naudotis automatiškai**.",
+          "pailsėk, **nuimk telefoną nuo stalo** ir pakeisk įprotį.",
+          "kurį išbandysi pirmą? parašyk numerį komentaruose.",
+          "išsaugok ir **šiandien palik telefoną už vakarienės ribų**."
+        ]
+      },
+      "lv": {
+        "titre": "tev nav jāpazūd.",
+        "paragraphes": [
+          "tev jāpārstāj **to lietot automātiski**.",
+          "paņem pauzi, **noņem telefonu no galda** un nomaini ieradumu.",
+          "kuru izmēģināsi pirmo? uzraksti numuru komentāros.",
+          "saglabā un **atstāj šodien telefonu ārpus vakariņām**."
+        ]
+      },
+      "hr": {
+        "titre": "ne moraš nestati.",
+        "paragraphes": [
+          "moraš **prestati ga koristiti automatski**.",
+          "uzmi stanku, **makni mobitel sa stola** i promijeni naviku.",
+          "koju ćeš prvu isprobati? napiši broj u komentaru.",
+          "spremi i **ostavi danas mobitel izvan večere**."
+        ]
+      },
+      "sk": {
+        "titre": "nemusíš zmiznúť.",
+        "paragraphes": [
+          "musíš **prestať ho používať automaticky**.",
+          "daj si pauzu, **daj mobil zo stola** a zmeň návyk.",
+          "ktorú vyskúšaš ako prvú? napíš číslo do komentára.",
+          "ulož si to a **nechaj dnes mobil mimo večere**."
         ]
       }
     }

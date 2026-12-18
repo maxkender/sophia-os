@@ -1,0 +1,610 @@
+{
+ "id": "il-022",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ilona.pdt/photo/7698750066751704352",
+  "vues": 4755,
+  "publie_le": "2026-10-20",
+  "accroche": "cómo tener un GLOW UP en 1 mes:"
+ },
+ "titre": {
+  "es": "cómo tener un GLOW UP en 1 mes:",
+  "en": "how to have a GLOW UP in 1 month:",
+  "hu": "hogyan legyen GLOW UPod 1 hónap alatt:",
+  "sr": "kako da imaš GLOW UP za 1 mesec:",
+  "it": "come avere un GLOW UP in 1 mese:",
+  "pt-BR": "como ter um GLOW UP em 1 mês:",
+  "ro": "cum să ai un GLOW UP în 1 lună:"
+ },
+ "legendes": {
+  "es": "#glowup #skincare #habitos #rutina",
+  "en": "#glowup #skincare #habits #routine",
+  "hu": "#glowup #skincare #szokások #rutin",
+  "sr": "#glowup #negakože #navike #rutina",
+  "it": "#glowup #skincare #abitudini #routine",
+  "pt-BR": "#glowup #skincare #habitos #rotina",
+  "ro": "#glowup #skincare #obiceiuri #rutina"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7591555052457822994"
+ },
+ "notes": "Remake de son post à 4,8 k vues (20/10). Sa couverture (son visage) remplacée par une photo de la banque (une fille sur une plage au coucher du soleil, floue) ; la marque de son tube de crème solaire effacée (teinte) ; ses slides 5 et 6 (des captures de son appli de skincare) retirées ; la slide Calyra ajoutée à la fin : un bol de riz, brocoli et poulet de la banque, la vraie carte de l'appli.",
+ "images": {
+  "images/source/7698750066751704352/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7698750066751704352",
+   "slide": 1
+  },
+  "images/banque/fille-plage-soir.jpg": {
+   "source": "banque",
+   "banque": "0e3d1c7e-026b-4eb4-ad20-241be430e75a"
+  },
+  "images/source/7698750066751704352/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7698750066751704352",
+   "slide": 2
+  },
+  "images/source/7698750066751704352/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7698750066751704352",
+   "slide": 3
+  },
+  "images/source/7698750066751704352/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7698750066751704352",
+   "slide": 4
+  },
+  "images/source/7698750066751704352/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7698750066751704352",
+   "slide": 7
+  },
+  "images/source/7698750066751704352/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7698750066751704352",
+   "slide": 8
+  },
+  "images/banque/riz-brocoli-poulet.jpg": {
+   "source": "banque",
+   "banque": "41800364-e997-4fd9-bf60-6ed8f9cea40e"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7698750066751704352/1.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/fille-plage-soir.jpg"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      109,
+      1004,
+      785,
+      148
+     ],
+     "ecrire": [
+      75,
+      1020,
+      852,
+      376
+     ],
+     "taille": 62.8,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "cómo tener un GLOW UP en 1 mes:"
+   },
+   "en": {
+    "t": "how to have a GLOW UP in 1 month:"
+   },
+   "hu": {
+    "t": "hogyan legyen GLOW UPod 1 hónap alatt:"
+   },
+   "sr": {
+    "t": "kako da imaš GLOW UP za 1 mesec:"
+   },
+   "it": {
+    "t": "come avere un GLOW UP in 1 mese:"
+   },
+   "pt-BR": {
+    "t": "como ter um GLOW UP em 1 mês:"
+   },
+   "ro": {
+    "t": "cum să ai un GLOW UP în 1 lună:"
+   }
+  },
+  {
+   "image": "images/source/7698750066751704352/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      214,
+      890,
+      651,
+      134
+     ],
+     "ecrire": [
+      180,
+      906,
+      718,
+      362
+     ],
+     "taille": 48.5,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      295,
+      1351,
+      490,
+      92
+     ],
+     "ecrire": [
+      261,
+      1367,
+      558,
+      320
+     ],
+     "taille": 28.4,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "gua sha y masajes faciales todas las mañanas",
+    "s": "¡mi cara está mucho más simétrica desde entonces!"
+   },
+   "en": {
+    "t": "gua sha and face massages every morning",
+    "s": "my face is way more symmetrical since then!"
+   },
+   "hu": {
+    "t": "gua sha és arcmasszázs minden reggel",
+    "s": "azóta sokkal szimmetrikusabb az arcom!"
+   },
+   "sr": {
+    "t": "gua sha i masaža lica svako jutro",
+    "s": "od tada mi je lice mnogo simetričnije!"
+   },
+   "it": {
+    "t": "gua sha e massaggi al viso ogni mattina",
+    "s": "da allora il mio viso è molto più simmetrico!"
+   },
+   "pt-BR": {
+    "t": "gua sha e massagem facial toda manhã",
+    "s": "desde então meu rosto tá muito mais simétrico!"
+   },
+   "ro": {
+    "t": "gua sha și masaj facial în fiecare dimineață",
+    "s": "de atunci fața mea e mult mai simetrică!"
+   }
+  },
+  {
+   "image": "images/source/7698750066751704352/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      82,
+      544,
+      604,
+      138
+     ],
+     "ecrire": [
+      48,
+      560,
+      672,
+      366
+     ],
+     "taille": 49.7,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "el truco de la toalla para afinar la cintura"
+   },
+   "en": {
+    "t": "the towel trick for a snatched waist"
+   },
+   "hu": {
+    "t": "a törölközős trükk a karcsúbb derékért"
+   },
+   "sr": {
+    "t": "trik sa peškirom za uži struk"
+   },
+   "it": {
+    "t": "il trucco dell'asciugamano per un punto vita più sottile"
+   },
+   "pt-BR": {
+    "t": "o truque da toalha pra afinar a cintura"
+   },
+   "ro": {
+    "t": "trucul cu prosopul pentru o talie mai subțire"
+   }
+  },
+  {
+   "image": "images/source/7698750066751704352/4.jpg",
+   "zones": [
+    {
+     "id": "m1",
+     "type": "efface",
+     "efface": "teinte",
+     "box": [
+      250,
+      740,
+      480,
+      620
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      232,
+      290,
+      120,
+      160
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      137,
+      517,
+      804,
+      129
+     ],
+     "ecrire": [
+      103,
+      533,
+      872,
+      357
+     ],
+     "taille": 46.7,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "protector solar todas las mañanas, incluso en invierno"
+   },
+   "en": {
+    "t": "sunscreen every morning, even in winter"
+   },
+   "hu": {
+    "t": "fényvédő minden reggel, még télen is"
+   },
+   "sr": {
+    "t": "krema za sunčanje svako jutro, čak i zimi"
+   },
+   "it": {
+    "t": "crema solare ogni mattina, anche d'inverno"
+   },
+   "pt-BR": {
+    "t": "protetor solar toda manhã, até no inverno"
+   },
+   "ro": {
+    "t": "protecție solară în fiecare dimineață, chiar și iarna"
+   }
+  },
+  {
+   "image": "images/source/7698750066751704352/7.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      229,
+      890,
+      621,
+      134
+     ],
+     "ecrire": [
+      195,
+      906,
+      688,
+      362
+     ],
+     "taille": 48.9,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "hacer vacuum abdominal TODOS los días"
+   },
+   "en": {
+    "t": "doing stomach vacuums EVERY day"
+   },
+   "hu": {
+    "t": "hasvákuum MINDEN nap"
+   },
+   "sr": {
+    "t": "vakuum stomaka SVAKI dan"
+   },
+   "it": {
+    "t": "fare il vacuum addominale TUTTI i giorni"
+   },
+   "pt-BR": {
+    "t": "fazer vacuum abdominal TODO dia"
+   },
+   "ro": {
+    "t": "vacuum abdominal ÎN FIECARE zi"
+   }
+  },
+  {
+   "image": "images/source/7698750066751704352/8.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      116,
+      892,
+      846,
+      139
+     ],
+     "ecrire": [
+      82,
+      908,
+      914,
+      367
+     ],
+     "taille": 46.7,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "500 ml de agua de coco al despertar para reducir la hinchazón"
+   },
+   "en": {
+    "t": "500 ml of coconut water when i wake up to reduce bloating"
+   },
+   "hu": {
+    "t": "500 ml kókuszvíz ébredés után a puffadás ellen"
+   },
+   "sr": {
+    "t": "500 ml kokosove vode čim se probudim, protiv nadutosti"
+   },
+   "it": {
+    "t": "500 ml di acqua di cocco appena sveglia per ridurre il gonfiore"
+   },
+   "pt-BR": {
+    "t": "500 ml de água de coco ao acordar pra desinchar"
+   },
+   "ro": {
+    "t": "500 ml de apă de cocos la trezire ca să reduc balonarea"
+   }
+  },
+  {
+   "image": "images/banque/riz-brocoli-poulet.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      150,
+      180,
+      780,
+      300
+     ],
+     "taille": 44,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      180,
+      400,
+      720,
+      140
+     ],
+     "taille": 32,
+     "pas": 1.3
+    },
+    {
+     "id": "carte",
+     "type": "calyra",
+     "box": [
+      600,
+      1060,
+      420,
+      820
+     ],
+     "rotation": 6
+    }
+   ],
+   "es": {
+    "t": "come tu skincare: ahora sigo mis macros con la app Calyra",
+    "s": "lo que comes también se ve en tu piel",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "t": "eat your skincare: now i track my macros with the Calyra app",
+    "s": "what you eat shows on your skin too",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "edd meg a skincare-ed: most a Calyra alkalmazással követem a makróimat",
+    "s": "amit eszel, az a bőrödön is látszik",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "jedi svoj skincare: sada pratim makroe uz aplikaciju Calyra",
+    "s": "ono što jedeš vidi se i na tvojoj koži",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "mangia la tua skincare: ora traccio i miei macro con l'app Calyra",
+    "s": "quello che mangi si vede anche sulla pelle",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "coma seu skincare: agora acompanho meus macros com o app Calyra",
+    "s": "o que você come também aparece na sua pele",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "ro": {
+    "t": "mănâncă-ți skincare-ul: acum îmi urmăresc macro-urile cu aplicația Calyra",
+    "s": "ce mănânci se vede și pe pielea ta",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   }
+  }
+ ]
+}

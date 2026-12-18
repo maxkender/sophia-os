@@ -10,14 +10,28 @@
   "de": "5 Wege zu maximaler Intelligenz",
   "pt-BR": "5 maneiras de turbinar sua inteligência",
   "es": "5 formas de potenciar tu inteligencia",
-  "es-419": "5 formas de potenciar tu inteligencia"
+  "es-419": "5 formas de potenciar tu inteligencia",
+  "nl": "5 manieren om je intelligentie op te krikken",
+  "no": "5 måter å bygge toppintelligens på",
+  "pl": "5 sposobów na szczytową inteligencję",
+  "pt": "5 formas de levar a tua inteligência ao máximo",
+  "sl": "5 načinov za vrhunsko inteligenco",
+  "tr": "Zekânı zirveye taşımanın 5 yolu",
+  "et": "5 viisi, kuidas oma intelligents tippu viia"
  },
  "legendes": {
   "en": "5 Ways to Build Peak Intelligence #intelligence #learnontiktok #selfimprovement",
   "de": "5 Wege zu maximaler Intelligenz #intelligenz #lernenmittiktok #selbstverbesserung",
   "pt-BR": "5 maneiras de turbinar sua inteligência #inteligencia #aprendanotiktok #autodesenvolvimento",
   "es": "5 formas de potenciar tu inteligencia #aprendeentiktok #desarrollopersonal #habilidades",
-  "es-419": "5 formas de potenciar tu inteligencia #aprendeentiktok #desarrollopersonal #habilidades"
+  "es-419": "5 formas de potenciar tu inteligencia #aprendeentiktok #desarrollopersonal #habilidades",
+  "nl": "5 manieren om je intelligentie op te krikken #intelligence #learnontiktok #selfimprovement",
+  "no": "5 måter å bygge toppintelligens på #intelligence #learnontiktok #selfimprovement",
+  "pl": "5 sposobów na szczytową inteligencję #intelligence #learnontiktok #selfimprovement",
+  "pt": "5 formas de levar a tua inteligência ao máximo #intelligence #learnontiktok #selfimprovement",
+  "sl": "5 načinov za vrhunsko inteligenco #intelligence #learnontiktok #selfimprovement",
+  "tr": "Zekânı zirveye taşımanın 5 yolu #intelligence #learnontiktok #selfimprovement",
+  "et": "5 viisi, kuidas oma intelligents tippu viia #intelligence #learnontiktok #selfimprovement"
  },
  "musique": {
   "titre": "audio originale",
@@ -111,6 +125,90 @@
       }
      ]
     ]
+   },
+   "nl": {
+    "lignes": [
+     [
+      {
+       "t": "5 MANIEREN",
+       "bronze": true
+      }
+     ],
+     "OM JE INTELLIGENTIE",
+     "OP TE KRIKKEN"
+    ]
+   },
+   "no": {
+    "lignes": [
+     [
+      {
+       "t": "5 MÅTER",
+       "bronze": true
+      }
+     ],
+     "Å BYGGE",
+     "TOPPINTELLIGENS"
+    ]
+   },
+   "pl": {
+    "lignes": [
+     [
+      {
+       "t": "5 SPOSOBÓW",
+       "bronze": true
+      }
+     ],
+     "NA SZCZYTOWĄ",
+     "INTELIGENCJĘ"
+    ]
+   },
+   "pt": {
+    "lignes": [
+     [
+      {
+       "t": "5 FORMAS",
+       "bronze": true
+      }
+     ],
+     "DE LEVAR A TUA",
+     "INTELIGÊNCIA AO MÁXIMO"
+    ]
+   },
+   "sl": {
+    "lignes": [
+     [
+      {
+       "t": "5 NAČINOV",
+       "bronze": true
+      }
+     ],
+     "ZA VRHUNSKO",
+     "INTELIGENCO"
+    ]
+   },
+   "tr": {
+    "lignes": [
+     "ZEKÂNI ZİRVEYE",
+     "TAŞIMANIN",
+     [
+      {
+       "t": "5 YOLU",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "et": {
+    "lignes": [
+     [
+      {
+       "t": "5 VIISI",
+       "bronze": true
+      }
+     ],
+     "KUIDAS OMA INTELLIGENTS",
+     "TIPPU VIIA"
+    ]
    }
   },
   {
@@ -190,6 +288,111 @@
      "duree": "8:07",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_k32kCEaGNJCSs-4JqYSmasRpE4Hl-p6ykdFEmUv_a6ww=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "nl": {
+    "titre": [
+     "LEER IETS",
+     "MOEILIJKS"
+    ],
+    "video": {
+     "id": "uEi9nPkK7uQ",
+     "titre": "Het GEHEIM Van EFFECTIEF Leren In De Middelbare School",
+     "chaine": "Yari de Koning",
+     "vues": "13K weergaven",
+     "date": "11 maanden geleden",
+     "duree": "8:28",
+     "avatar": "https://yt3.ggpht.com/9YYk8agRAfpti4N0xWmSuyujg9TLNS4hs1y07X9dD-U7MIfSLN4PISge5lIMjcql0E1AHwp7Gg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "LÆR NOE",
+     "VANSKELIG"
+    ],
+    "video": {
+     "id": "bNv8asxZc6U",
+     "titre": "Week 32 - How to Learn Really Hard Subjects",
+     "chaine": "Scott Young",
+     "vues": "1.7M views",
+     "date": "14 years ago",
+     "duree": "7:38",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mLsnkSphcfZZrlfsYvxQ1WvGekCnnQV1AqWn30qnw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "NAUCZ SIĘ",
+     "CZEGOŚ TRUDNEGO"
+    ],
+    "video": {
+     "id": "hUDUxUuLnGk",
+     "titre": "Jak się uczyć? Jak zwiększyć efektywność mózgu? Dr med. Maciej Klimarczyk",
+     "chaine": "Maciej Klimarczyk",
+     "vues": "212 tys. wyświetleń",
+     "date": "9 lat temu",
+     "duree": "13:42",
+     "avatar": "https://yt3.ggpht.com/CR97vPvHH5SyButHnVi0sFWrwGCLnJp-a2nyIzsv7g5MYHs64I_XHB2vbpBil3KVrjWgl2MehA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt": {
+    "titre": [
+     "APRENDE ALGO",
+     "DIFÍCIL"
+    ],
+    "video": {
+     "id": "cwn_1glH9fU",
+     "titre": "Como Aprender Qualquer Coisa RÁPIDO",
+     "chaine": "André Arcas",
+     "vues": "2,7 mi visualizações",
+     "date": "há 3 anos",
+     "duree": "7:47",
+     "avatar": "https://yt3.ggpht.com/4_Q4rMGzJYmDURMvbZ2OkMMK_mj4eWQkPQO2C3slDfL-xu1wE-9og572dd6tpGIvYfv2DoyJc_0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "NAUČI SE",
+     "NEKAJ TEŽKEGA"
+    ],
+    "video": {
+     "id": "bNv8asxZc6U",
+     "titre": "Week 32 - How to Learn Really Hard Subjects",
+     "chaine": "Scott Young",
+     "vues": "1.7M views",
+     "date": "14 years ago",
+     "duree": "7:38",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mLsnkSphcfZZrlfsYvxQ1WvGekCnnQV1AqWn30qnw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "ZOR BİR ŞEY",
+     "ÖĞREN"
+    ],
+    "video": {
+     "id": "bNv8asxZc6U",
+     "titre": "Week 32 - How to Learn Really Hard Subjects",
+     "chaine": "Scott Young",
+     "vues": "1.7M views",
+     "date": "14 years ago",
+     "duree": "7:38",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mLsnkSphcfZZrlfsYvxQ1WvGekCnnQV1AqWn30qnw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "ÕPI MIDAGI",
+     "RASKET"
+    ],
+    "video": {
+     "id": "bNv8asxZc6U",
+     "titre": "Week 32 - How to Learn Really Hard Subjects",
+     "chaine": "Scott Young",
+     "vues": "1.6M views",
+     "date": "14 years ago",
+     "duree": "7:38",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mLsnkSphcfZZrlfsYvxQ1WvGekCnnQV1AqWn30qnw=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -267,6 +470,111 @@
      "date": "hace 5 años",
      "duree": "12:18",
      "avatar": "https://yt3.ggpht.com/4XzGgPmez1JUP6EhJPtAYim9gQ6UdFEnbTmV0OOXdEDqi0IERRz1MDyefq9A-CLz7g0NFnrN=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "BESCHERM JE",
+     "AANDACHT"
+    ],
+    "video": {
+     "id": "N2uQWfV6Jr4",
+     "titre": "4 ways to fix your attention span - Shannon Odell",
+     "chaine": "TED-Ed",
+     "vues": "4.9M views",
+     "date": "2 months ago",
+     "duree": "5:26",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "BESKYTT",
+     "OPPMERKSOMHETEN"
+    ],
+    "video": {
+     "id": "N2uQWfV6Jr4",
+     "titre": "4 ways to fix your attention span - Shannon Odell",
+     "chaine": "TED-Ed",
+     "vues": "4.9M views",
+     "date": "2 months ago",
+     "duree": "5:26",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "CHROŃ SWOJĄ",
+     "UWAGĘ"
+    ],
+    "video": {
+     "id": "sy4CQzFup0I",
+     "titre": "Jak Poprawić Koncentrację - Jak Działa Uwaga",
+     "chaine": "Selfmastery.pl",
+     "vues": "144 tys. wyświetleń",
+     "date": "9 lat temu",
+     "duree": "22:53",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nl2hNUIy4TXrg4RV78UMdAc3PNEGP3Pn6UOtIFzImODfA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt": {
+    "titre": [
+     "PROTEGE A TUA",
+     "ATENÇÃO"
+    ],
+    "video": {
+     "id": "0BYBTkaRh8M",
+     "titre": "Faça estes 7 exercícios para AFIAR sua MENTE e MELHORAR seu FOCO | Tudo Explicadim",
+     "chaine": "Tudo Explicadim",
+     "vues": "1,7 mi visualizações",
+     "date": "há 9 meses",
+     "duree": "6:48",
+     "avatar": "https://yt3.ggpht.com/R33ooYpWeu-Ewu_H0wQK-Vth6MpYeQ47NWN2a1VWDaXlaGN1J3JHhi8Sobvr34Iw7CAYpKYlgA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "ZAŠČITI SVOJO",
+     "POZORNOST"
+    ],
+    "video": {
+     "id": "N2uQWfV6Jr4",
+     "titre": "4 ways to fix your attention span - Shannon Odell",
+     "chaine": "TED-Ed",
+     "vues": "4.9M views",
+     "date": "2 months ago",
+     "duree": "5:26",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "DİKKATİNİ",
+     "KORU"
+    ],
+    "video": {
+     "id": "qji-iQHeaRA",
+     "titre": "Odağını Kaybetmeden Saatlerce Nasıl Çalışabilirsin?",
+     "chaine": "Barış Özcan",
+     "vues": "2 Mn görüntüleme",
+     "date": "2 yıl önce",
+     "duree": "15:25",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mdtLLPQnErbtjn6tO4tKFLvOEE-jYjYRbhNvzrcFJZh8xd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "KAITSE OMA",
+     "TÄHELEPANU"
+    ],
+    "video": {
+     "id": "N2uQWfV6Jr4",
+     "titre": "4 ways to fix your attention span - Shannon Odell",
+     "chaine": "TED-Ed",
+     "vues": "4.6M views",
+     "date": "1 month ago",
+     "duree": "5:26",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -346,6 +654,111 @@
      "duree": "10:41",
      "avatar": "https://yt3.ggpht.com/e5_aiyFJOrQM4jp3md1MPNcrXGDpKQ6X9FdwaQvZhOKRIzLuM3S1npHSSOCKBduT4yUxD-5y=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "nl": {
+    "titre": [
+     "LEES",
+     "MOEILIJKE BOEKEN"
+    ],
+    "video": {
+     "id": "L28OLYtxXjs",
+     "titre": "How To Read Difficult Books",
+     "chaine": "Philosophy Tube",
+     "vues": "179K views",
+     "date": "9 years ago",
+     "duree": "5:19",
+     "avatar": "https://yt3.ggpht.com/s5g3Zjsm4yoWa39CucvIq7GtV_BNCOMyNR4xSPPvlv7vf1LVd40_XqdWhnEwPXSpgMEGizDAeJo=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "LES",
+     "VANSKELIGE BØKER"
+    ],
+    "video": {
+     "id": "L28OLYtxXjs",
+     "titre": "How To Read Difficult Books",
+     "chaine": "Philosophy Tube",
+     "vues": "179K views",
+     "date": "9 years ago",
+     "duree": "5:19",
+     "avatar": "https://yt3.ggpht.com/s5g3Zjsm4yoWa39CucvIq7GtV_BNCOMyNR4xSPPvlv7vf1LVd40_XqdWhnEwPXSpgMEGizDAeJo=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "CZYTAJ",
+     "TRUDNE KSIĄŻKI"
+    ],
+    "video": {
+     "id": "L28OLYtxXjs",
+     "titre": "How To Read Difficult Books",
+     "chaine": "Philosophy Tube",
+     "vues": "179K views",
+     "date": "9 years ago",
+     "duree": "5:19",
+     "avatar": "https://yt3.ggpht.com/s5g3Zjsm4yoWa39CucvIq7GtV_BNCOMyNR4xSPPvlv7vf1LVd40_XqdWhnEwPXSpgMEGizDAeJo=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt": {
+    "titre": [
+     "LÊ LIVROS",
+     "DIFÍCEIS"
+    ],
+    "video": {
+     "id": "3JOqa3ZXsL0",
+     "titre": "Como Ler Livros Difíceis (e não desistir)",
+     "chaine": "Corre de PhD",
+     "vues": "75 mil visualizações",
+     "date": "há 2 anos",
+     "duree": "22:27",
+     "avatar": "https://yt3.ggpht.com/tWWhDWilU1B5nONPfpoVwZVTLvT_zNbAGagzPmt0Xakyoop-2NlCCTMH5y40q35oaKLg5KKdO5Q=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "BERI",
+     "ZAHTEVNE KNJIGE"
+    ],
+    "video": {
+     "id": "L28OLYtxXjs",
+     "titre": "How To Read Difficult Books",
+     "chaine": "Philosophy Tube",
+     "vues": "179K views",
+     "date": "9 years ago",
+     "duree": "5:19",
+     "avatar": "https://yt3.ggpht.com/s5g3Zjsm4yoWa39CucvIq7GtV_BNCOMyNR4xSPPvlv7vf1LVd40_XqdWhnEwPXSpgMEGizDAeJo=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "ZOR KİTAPLAR",
+     "OKU"
+    ],
+    "video": {
+     "id": "9TKOLZHkils",
+     "titre": "Zor Kitaplar Nasıl Okunmalı | Okuma Rehberi ve Kitap Listesi",
+     "chaine": "Cenker Ekiztaş",
+     "vues": "10 B görüntüleme",
+     "date": "11 ay önce",
+     "duree": "24:11",
+     "avatar": "https://yt3.ggpht.com/P_FJ8E-EOLV9wCReEGUxHlM_9g799nFtJsSUjdd2EAQK2L9NcCtyARBag6veT8BuAly3GBsEyGM=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "LOE",
+     "RASKEID RAAMATUID"
+    ],
+    "video": {
+     "id": "L28OLYtxXjs",
+     "titre": "How To Read Difficult Books",
+     "chaine": "Philosophy Tube",
+     "vues": "179K views",
+     "date": "9 years ago",
+     "duree": "5:19",
+     "avatar": "https://yt3.ggpht.com/s5g3Zjsm4yoWa39CucvIq7GtV_BNCOMyNR4xSPPvlv7vf1LVd40_XqdWhnEwPXSpgMEGizDAeJo=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -413,6 +826,97 @@
      "texte": [
       "aprende algo nuevo cada día,",
       "en 5 minutos."
+     ]
+    }
+   },
+   "nl": {
+    "titre": [
+     "VOED JE",
+     "NIEUWSGIERIGHEID"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "leer elke dag iets nieuws,",
+      "in 5 minuten."
+     ]
+    }
+   },
+   "no": {
+    "titre": [
+     "MAT",
+     "NYSGJERRIGHETEN"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lær noe nytt hver dag,",
+      "på 5 minutter."
+     ]
+    }
+   },
+   "pl": {
+    "titre": [
+     "KARM SWOJĄ",
+     "CIEKAWOŚĆ"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ucz się codziennie czegoś nowego,",
+      "w 5 minut."
+     ]
+    }
+   },
+   "pt": {
+    "titre": [
+     "ALIMENTA A TUA",
+     "CURIOSIDADE"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprenda algo novo todo dia,",
+      "em 5 minutos."
+     ]
+    }
+   },
+   "sl": {
+    "titre": [
+     "HRANI SVOJO",
+     "RADOVEDNOST"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "vsak dan se nauči nekaj novega,",
+      "v 5 minutah."
+     ]
+    }
+   },
+   "tr": {
+    "titre": [
+     "MERAKINI",
+     "BESLE"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "her gün yeni bir şey öğren,",
+      "5 dakikada."
+     ]
+    }
+   },
+   "et": {
+    "titre": [
+     "TOIDA OMA",
+     "UUDISHIMU"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "õpi iga päev midagi uut,",
+      "5 minutiga."
      ]
     }
    }
@@ -492,6 +996,111 @@
      "date": "hace 1 año",
      "duree": "7:56",
      "avatar": "https://yt3.ggpht.com/P3VvY1o8Gv3-maXnVrfmLvtk3C6MPr_KHG85a2Wi-NiOYfQTP3BksrMxrKjTFl-NbIKW-rVn=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "GEEF DIEPE SLAAP",
+     "VOORRANG"
+    ],
+    "video": {
+     "id": "t0kACis_dJE",
+     "titre": "6 tips for better sleep | Sleeping with Science, a TED series",
+     "chaine": "TED",
+     "vues": "2.9M views",
+     "date": "6 years ago",
+     "duree": "5:29",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_koIFcCOrvh0KThLNOiazAIDu6hcs8bjkGNwe1f6A_OYm8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "PRIORITER",
+     "DYP SØVN"
+    ],
+    "video": {
+     "id": "0LSKw2k3ZzQ",
+     "titre": "Min MIRAKELKUR mot dårlig søvn",
+     "chaine": "Dr Wasim Zahid",
+     "vues": "27k avspillinger",
+     "date": "for 1 år siden",
+     "duree": "14:25",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mbN5KNPUeUsNtAfw-pWQiNfXOjKSY_TFiT6ooOP8H2pEjk=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "POSTAW NA",
+     "GŁĘBOKI SEN"
+    ],
+    "video": {
+     "id": "jMXQig1MKV4",
+     "titre": "Nie rób tego przed snem! 14 nawyków, które niszczą zdrowy sen | Dr Bartek Kulczyński",
+     "chaine": "dr Bartek Kulczyński",
+     "vues": "219 tys. wyświetleń",
+     "date": "4 lata temu",
+     "duree": "12:45",
+     "avatar": "https://yt3.ggpht.com/fGiSk8pOmMQE1PSMw78hSWG-CtzBtT7LXfdMZDQ2hqADX_r-27NkZWzGeQbjWSG12q22zhjdZA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt": {
+    "titre": [
+     "DÁ PRIORIDADE",
+     "AO SONO PROFUNDO"
+    ],
+    "video": {
+     "id": "xSYkc9J8UjU",
+     "titre": "Como dormir melhor... de acordo com a ciência",
+     "chaine": "Ciência Todo Dia",
+     "vues": "2,3 mi visualizações",
+     "date": "há 2 anos",
+     "duree": "12:45",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lQoeh3pIl35H0tiDQ6fG3YeSrn2hWxKKCIxN11NQvnDdg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "DAJ PREDNOST",
+     "GLOBOKEMU SPANCU"
+    ],
+    "video": {
+     "id": "t0kACis_dJE",
+     "titre": "6 tips for better sleep | Sleeping with Science, a TED series",
+     "chaine": "TED",
+     "vues": "2.9M views",
+     "date": "6 years ago",
+     "duree": "5:29",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_koIFcCOrvh0KThLNOiazAIDu6hcs8bjkGNwe1f6A_OYm8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "DERİN UYKUYA",
+     "ÖNCELİK VER"
+    ],
+    "video": {
+     "id": "t0kACis_dJE",
+     "titre": "6 tips for better sleep | Sleeping with Science, a TED series",
+     "chaine": "TED",
+     "vues": "2.9M views",
+     "date": "6 years ago",
+     "duree": "5:29",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_koIFcCOrvh0KThLNOiazAIDu6hcs8bjkGNwe1f6A_OYm8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "SEA SÜGAV UNI",
+     "ESIKOHALE"
+    ],
+    "video": {
+     "id": "t0kACis_dJE",
+     "titre": "6 tips for better sleep | Sleeping with Science, a TED series",
+     "chaine": "TED",
+     "vues": "2.8M views",
+     "date": "6 years ago",
+     "duree": "5:29",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_koIFcCOrvh0KThLNOiazAIDu6hcs8bjkGNwe1f6A_OYm8=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

@@ -14,7 +14,12 @@
   "pt-BR": "Como fazer qualquer pessoa se apegar a você",
   "es-419": "Cómo hacer que cualquiera se apegue a ti",
   "pl": "Jak sprawić, żeby ktoś się do ciebie przywiązał",
-  "cs": "Jak zařídit, aby si k tobě kdokoli vytvořil pouto"
+  "cs": "Jak zařídit, aby si k tobě kdokoli vytvořil pouto",
+  "tr": "Herkesin Sana Bağlanmasını Nasıl Sağlarsın",
+  "hu": "Hogyan ragaszkodjon hozzád bárki",
+  "sr": "Kako učiniti da se svako veže za tebe",
+  "el": "Πώς να κάνεις οποιονδήποτε να δεθεί μαζί σου",
+  "sk": "Ako docieliť, aby sa k tebe ktokoľvek pripútal"
  },
  "legendes": {
   "en": "Nobody gets attached to a compliment.\n\n#psychology #socialskills #friendship #relationships #connection",
@@ -24,7 +29,12 @@
   "pt-BR": "Ninguém se apega a um elogio.\n\n#psicologia #habilidadessociais #amizade #relacionamentos #comportamentohumano",
   "es-419": "Nadie se apega a un cumplido.\n\n#psicologia #habilidadessociales #amistad #relaciones #comportamientohumano",
   "pl": "Nikt nie przywiązuje się do komplementu.\n\n#psychologia #umiejetnoscispoleczne #przyjazn #relacje #rozwojosobisty",
-  "cs": "Nikdo si nevytvoří pouto ke komplimentu.\n\n#psychologie #socialniinteligence #pratelstvi #vztahy #osobnirozvoj"
+  "cs": "Nikdo si nevytvoří pouto ke komplimentu.\n\n#psychologie #socialniinteligence #pratelstvi #vztahy #osobnirozvoj",
+  "tr": "Kimse bir iltifata bağlanmaz.\n\n#psikoloji #sosyalbecerilar #arkadaslik #iliskiler #baglanti",
+  "hu": "Senki sem ragaszkodik egy bókhoz.\n\n#pszichologia #tarsasagikeszsegek #baratsag #kapcsolatok #kotodes",
+  "sr": "Niko se ne vezuje za kompliment.\n\n#psihologija #socijalnevestine #prijateljstvo #odnosi #povezanost",
+  "el": "Κανείς δεν δένεται με ένα κομπλιμέντο.\n\n#ψυχολογία #κοινωνικεςδεξιοτητες #φιλία #σχέσεις #σύνδεση",
+  "sk": "K komplimentu sa nikto nepripúta.\n\n#psychologia #socialnezrucnosti #priatelstvo #vztahy #prepojenie"
  },
  "musique": {
   "titre": "original sound - Georgie",
@@ -84,6 +94,21 @@
    },
    "cs": {
     "titre": "Jak zařídit, aby si k tobě {kdokoli vytvořil pouto}"
+   },
+   "tr": {
+    "titre": "Herkesin {Sana Bağlanmasını} Nasıl Sağlarsın"
+   },
+   "hu": {
+    "titre": "Hogyan {ragaszkodjon hozzád} bárki"
+   },
+   "sr": {
+    "titre": "Kako učiniti da se {svako veže} za tebe"
+   },
+   "el": {
+    "titre": "Πώς να κάνεις οποιονδήποτε να {δεθεί μαζί σου}"
+   },
+   "sk": {
+    "titre": "Ako docieliť, aby sa k tebe {ktokoľvek pripútal}"
    }
   },
   {
@@ -168,6 +193,57 @@
      "Prostě bude mít pocit, že [patří] k tobě... a nebude vědět, odkud se to vzalo.",
      "[Je to jedna věta. Zní jako nic... a přesně proto to nikdo nevidí přicházet.]"
     ]
+   },
+   "tr": {
+    "surtitre": "UYARI",
+    "titre": "KULLANMADAN ÖNCE BUNU OKU",
+    "avant": [
+     "Birkaç hafta önce tanıştığın biri sana İLK o yazmaya başlıyor... bir şeyleri “senin için” saklıyor... adeta yıllardır tanışıyormuşsunuz gibi davranıyor.",
+     "Ona bir kez bile iltifat etmedin.",
+     "Sadece yanında olması [gerektiğini] hissedecek... ve bunun nereden geldiğini bilmeyecek.",
+     "[Tek bir cümle. Hiçbir şey gibi duyuluyor... kimsenin görmemesinin sebebi tam da bu.]"
+    ]
+   },
+   "hu": {
+    "surtitre": "FIGYELEM",
+    "titre": "OLVASD EL, MIELŐTT HASZNÁLOD",
+    "avant": [
+     "Valaki, akivel pár hete találkoztál, ELŐSZÖR ír neked... dolgokat tartogat „neked”... úgy viselkedik, mintha régóta ismernétek egymást.",
+     "Egyszer sem bókoltál neki.",
+     "Csak úgy érzi majd, hogy [oda kell] lennie melletted... és nem tudja, honnan jön ez.",
+     "[Egyetlen mondat. Semminek hangzik... pont ezért nem látja senki előre.]"
+    ]
+   },
+   "sr": {
+    "surtitre": "PAŽNJA",
+    "titre": "PROČITAJ OVO PRE NEGO ŠTO GA KORISTIŠ",
+    "avant": [
+     "Neko koga si upoznao pre nekoliko nedelja počne da ti piše PRVI... čuva stvari „za tebe“... ponaša se kao da se znate odavno.",
+     "Nijednom ga nisi pohvalio.",
+     "Samo će osećati da [treba] da bude pored tebe... a neće znati odakle to.",
+     "[Samo jedna rečenica. Zvuči kao ništa... upravo zato niko ne vidi da dolazi.]"
+    ]
+   },
+   "el": {
+    "surtitre": "ΠΡΟΣΟΧΗ",
+    "titre": "ΔΙΑΒΑΣΕ ΑΥΤΟ ΠΡΙΝ ΤΟ ΧΡΗΣΙΜΟΠΟΙΗΣΕΙΣ",
+    "avant": [
+     "Κάποιος που γνώρισες πριν από μερικές εβδομάδες αρχίζει να σου στέλνει ΠΡΩΤΟΣ... φυλάει πράγματα «για σένα»... φέρεται σαν να γνωρίζεστε από χρόνια.",
+     "Δεν του έκανες ούτε μία φορά κομπλιμέντο.",
+     "Απλώς θα νιώθει ότι [πρέπει] να είναι κοντά σου... και δεν θα ξέρει από πού προήλθε αυτό.",
+     "[Είναι μία πρόταση. Ακούγεται σαν τίποτα... ακριβώς γι' αυτό κανείς δεν το βλέπει να έρχεται.]"
+    ]
+   },
+   "hauteur": 300,
+   "sk": {
+    "surtitre": "UPOZORNENIE",
+    "titre": "PREČÍTAJ SI TO, KÝM TO POUŽIJEŠ",
+    "avant": [
+     "Niekto, koho si spoznal pred pár týždňami, ti začne písať PRVÝ... schováva veci „pre teba“... správa sa, akoby ste sa poznali odjakživa.",
+     "Ani raz si mu nespravil kompliment.",
+     "Bude mať len pocit, že [má] byť pri tebe... a nebude vedieť, odkiaľ sa to vzalo.",
+     "[Je to jedna veta. Znie ako nič... práve preto to nikto nevidí prichádzať.]"
+    ]
    }
   },
   {
@@ -186,7 +262,7 @@
     ]
    },
    "image": "images/compte/mannequins.jpg",
-   "hauteur": 515,
+   "hauteur": 300,
    "de": {
     "titre": "KOMPLIMENTE {HALTEN NIEMANDEN}",
     "avant": [
@@ -276,6 +352,71 @@
     "apres": [
      "{Kompliment je dárek a dárky se zapomínají.}",
      "To, co lidi opravdu drží, je mnohem {jednodušší...}"
+    ]
+   },
+   "tr": {
+    "titre": "İLTİFATLAR {KİMSEYİ TUTMAZ}",
+    "avant": [
+     "Yaklaşmak için onu göklere çıkarıyorsun.",
+     "{“çok komiksin.” “gerçekten en iyisisin.”}",
+     "Beş saniye güzel hissettiriyor... sonra GİDİYOR.",
+     "İltifat, seni onu nasıl gördüğünle ilgili. Kalması için tek bir sebep vermiyor."
+    ],
+    "apres": [
+     "{İltifat bir hediyedir ve hediyeler unutulur.}",
+     "İnsanları gerçekten tutan şey çok daha {basit...}"
+    ]
+   },
+   "hu": {
+    "titre": "A BÓKOK {NEM TARTANAK MEG SENKIT}",
+    "avant": [
+     "Úgy próbálsz közel kerülni, hogy magasztalod.",
+     "{„annyira vicces vagy.” „te vagy a legjobb.”}",
+     "Öt másodpercig jólesik... aztán ELMEGY.",
+     "A bók arról szól, hogyan látod őt. Egyetlen okot sem ad a maradásra."
+    ],
+    "apres": [
+     "{A bók ajándék, az ajándékokat pedig elfelejtik.}",
+     "Ami igazán megtart embereket, az sokkal {egyszerűbb...}"
+    ]
+   },
+   "sr": {
+    "titre": "KOMPLIMENTI {NIKOGA NE ZADRŽAVAJU}",
+    "avant": [
+     "Pokušavaš da se približiš hvaleći ga.",
+     "{„tako si duhovit.“ „bukvalno si najbolji.“}",
+     "Lepo je pet sekundi... pa ODE.",
+     "Kompliment govori kako ga ti vidiš. Ne daje mu nijedan razlog da ostane."
+    ],
+    "apres": [
+     "{Kompliment je poklon, a poklone zaboravljamo.}",
+     "Ono što ljude zaista zadržava je mnogo {jednostavnije...}"
+    ]
+   },
+   "el": {
+    "titre": "ΤΑ ΚΟΜΠΛΙΜΕΝΤΑ {ΔΕΝ ΚΡΑΤΟΥΝ ΚΑΝΕΝΑΝ}",
+    "avant": [
+     "Προσπαθείς να πλησιάσεις υμνώντας τον.",
+     "{«είσαι τόσο αστείος.» «κυριολεκτικά είσαι ο καλύτερος.»}",
+     "Νιώθεις ωραία για πέντε δευτερόλεπτα... μετά ΧΑΝΕΤΑΙ.",
+     "Ένα κομπλιμέντο αφορά το πώς τον βλέπεις. Δεν του δίνει ούτε έναν λόγο να μείνει."
+    ],
+    "apres": [
+     "{Ένα κομπλιμέντο είναι δώρο, και τα δώρα ξεχνιούνται.}",
+     "Αυτό που κρατά πραγματικά τους ανθρώπους είναι πολύ πιο {απλό...}"
+    ]
+   },
+   "sk": {
+    "titre": "KOMPLIMENTY {NIKOHO NEUDRŽIA}",
+    "avant": [
+     "Snažíš sa priblížiť tým, že ho vychvaľuješ.",
+     "{„si taký vtipný.“ „doslova si najlepší.“}",
+     "Päť sekúnd je to príjemné... potom je to PREČ.",
+     "Kompliment je o tom, ako ho vidíš ty. Nedáva mu jediný dôvod zostať."
+    ],
+    "apres": [
+     "{Kompliment je darček a darčeky sa zabúdajú.}",
+     "To, čo ľudí naozaj drží, je oveľa {jednoduchšie...}"
     ]
    }
   },
@@ -385,6 +526,71 @@
      "{Kompliment jim říká, kdo jsou.}",
      "{Role jim říká, kam PATŘÍ... k tobě.}"
     ]
+   },
+   "tr": {
+    "titre": "ONA BİR {ROL} VER",
+    "avant": [
+     "Ona ne OLDUĞUNU söyleme. Senin İÇİN ne olduğunu söyle.",
+     "{“tamam, sen sonsuza kadar müziğin başındasın. kimse dokunamaz.”}",
+     "{“resmen yemek mekânı sorumlusu sensin, sana sormadan hiçbir yerde yemek yemiyorum.”}",
+     "Ne olduğuna bak. Önümüzdeki hafta kimsenin istemediği bir şarkı yolluyor. {İŞİNİ} yapıyor."
+    ],
+    "apres": [
+     "{İltifat ona kim olduğunu söyler.}",
+     "{Rol ise nereye AİT olduğunu söyler... seninle.}"
+    ]
+   },
+   "hu": {
+    "titre": "ADJ NEKIK {SZEREPET}",
+    "avant": [
+     "Ne azt mondd, MI ő. Azt mondd, mi ő NEKED.",
+     "{„oké, te vagy a zenéért felelős. örökre. senki más nem nyúlhat hozzá.”}",
+     "{„hivatalosan te vagy az étterem-emberem, nem eszem sehol anélkül, hogy megkérdeznélek.”}",
+     "Nézd, mi történik. Jövő héten küld egy dalt, amit senki sem kért. Végzi a {MUNKÁJÁT.}"
+    ],
+    "apres": [
+     "{A bók megmondja, ki ő.}",
+     "{A szerep megmondja, hová TARTOZIK... veled.}"
+    ]
+   },
+   "sr": {
+    "titre": "DAJ IM {ULOGU}",
+    "avant": [
+     "Ne govori im šta SU. Reci šta su TEBI.",
+     "{„dobro, ti si zadužen za muziku. zauvek. niko drugi ne sme da je dira.“}",
+     "{„zvanično si moj čovek za mesta za jelo, ne jedem nigde a da te ne pitam.“}",
+     "Gledaj šta će se desiti. Sledeće nedelje ti pošalje pesmu koju niko nije tražio. Radi svoj {POSAO.}"
+    ],
+    "apres": [
+     "{Kompliment im kaže ko su.}",
+     "{Uloga im kaže gde PRIPADAJU... s tobom.}"
+    ]
+   },
+   "el": {
+    "titre": "ΔΩΣΕ ΤΟΥΣ {ΕΝΑΝ ΡΟΛΟ}",
+    "avant": [
+     "Μην τους λες τι ΕΙΝΑΙ. Πες τους τι είναι ΓΙΑ ΣΕΝΑ.",
+     "{«οκ, εσύ είσαι στη μουσική. για πάντα. κανείς άλλος δεν την αγγίζει.»}",
+     "{«επίσημα είσαι ο άνθρωπός μου για φαγητό, δεν τρώω πουθενά χωρίς να σε ρωτήσω.»}",
+     "Δες τι γίνεται. Την επόμενη εβδομάδα σου στέλνει ένα τραγούδι που κανείς δεν ζήτησε. Κάνει τη {ΔΟΥΛΕΙΑ} του."
+    ],
+    "apres": [
+     "{Ένα κομπλιμέντο του λέει ποιος είναι.}",
+     "{Ένας ρόλος του λέει πού ΑΝΗΚΕΙ... μαζί σου.}"
+    ]
+   },
+   "sk": {
+    "titre": "DAJ IM {ROLU}",
+    "avant": [
+     "Nehovor im, čo SÚ. Povedz im, čo sú PRE TEBA.",
+     "{„dobre, ty máš na starosti hudbu. navždy. nikto iný sa jej nedotkne.“}",
+     "{„oficiálne si môj človek na jedlo, nejem nikde bez toho, aby som sa ťa spýtal.“}",
+     "Sleduj, čo sa stane. Budúci týždeň ti pošle pieseň, ktorú nikto nechcel. Robí svoju {PRÁCU.}"
+    ],
+    "apres": [
+     "{Kompliment im povie, kým sú.}",
+     "{Rola im povie, kam PATRIA... s tebou.}"
+    ]
    }
   },
   {
@@ -476,6 +682,61 @@
      "Deset minut na {Sophia} každé ráno a nikdy mi nedojdou témata k hovoru.",
      "{Teď jsi jeho člověk na „věděl jsi, že“.}"
     ]
+   },
+   "tr": {
+    "titre": "{SEN DE BİR ROL AL}",
+    "avant": [
+     "Roller iki yönlü çalışır.",
+     "Hep tuhaf bir bilgiyle ya da kimsenin duymadığı bir hikâyeyle gelen arkadaş ol."
+    ],
+    "apres": [
+     "Her sabah {Sophia'da} on dakika, ve konuşacak şey hiç bitmiyor.",
+     "{Artık onların “biliyor muydun” kişisisin.}"
+    ]
+   },
+   "hu": {
+    "titre": "{VEDD FEL TE IS} EGY SZEREPET",
+    "avant": [
+     "A szerepek mindkét irányban működnek.",
+     "Légy a barát, aki mindig egy furcsa ténnyel vagy valami még nem hallott történettel érkezik."
+    ],
+    "apres": [
+     "Minden reggel tíz perc a {Sophia} appon, és sosem fogynak ki a beszélgetéstémák.",
+     "{Most te vagy a „tudtad?” embere.}"
+    ]
+   },
+   "sr": {
+    "titre": "{PREUZMI I TI} NEKU ULOGU",
+    "avant": [
+     "Uloge rade u oba smera.",
+     "Budi prijatelj koji uvek dođe sa čudnom činjenicom ili pričom koju niko nije čuo."
+    ],
+    "apres": [
+     "Deset minuta na {Sophia} svakog jutra, i nikad mi ne ponestane tema za razgovor.",
+     "{Sada si njihov „jesi li znao“ čovek.}"
+    ]
+   },
+   "el": {
+    "titre": "{ΠΑΡΕ ΚΙ ΕΣΥ} ΕΝΑΝ ΡΟΛΟ",
+    "avant": [
+     "Οι ρόλοι δουλεύουν και προς τις δύο κατευθύνσεις.",
+     "Γίνε ο φίλος που πάντα εμφανίζεται με ένα παράξενο στοιχείο ή μια ιστορία που κανείς δεν έχει ακούσει."
+    ],
+    "apres": [
+     "Δέκα λεπτά στο {Sophia} κάθε πρωί, και δεν μου τελειώνουν ποτέ τα θέματα συζήτησης.",
+     "{Τώρα είσαι ο άνθρωπος του «το ήξερες;».}"
+    ]
+   },
+   "sk": {
+    "titre": "{PREVEZMI ROLU} AJ TY",
+    "avant": [
+     "Roly fungujú oboma smermi.",
+     "Buď priateľ, ktorý vždy príde so zvláštnym faktom alebo s príbehom, ktorý nikto nepočul."
+    ],
+    "apres": [
+     "Desať minút na {Sophia} každé ráno a nikdy mi nedôjdu témy na rozhovor.",
+     "{Teraz si ich človek „vedel si?“.}"
+    ]
    }
   },
   {
@@ -493,7 +754,7 @@
     ]
    },
    "image": "images/compte/tete-gribouillis.jpg",
-   "hauteur": 520,
+   "hauteur": 300,
    "de": {
     "titre": "MACH ES {ZU SEINEM DING,} NIE ZUM GEFALLEN",
     "avant": [
@@ -576,6 +837,66 @@
     ],
     "apres": [
      "{Správná role je kompliment, který může pořád dokazovat.}"
+    ]
+   },
+   "tr": {
+    "titre": "{ONUN İŞİ} OLSUN, ASLA BİR İYİLİK DEĞİL",
+    "avant": [
+     "“sen benim bilgisayarcımsın, laptopumu düzelt” bir rol değil. Maaşsız çalışan bu... ve bunu hissederler.",
+     "Rol, gurur duydukları bir şey olmalı. Zevkleri, mizahları, fikirleri.",
+     "İşini yaptığında, önemliymiş gibi tepki ver.",
+     "{“yok bu şarkı gerçekten çılgın... işte bu yüzden bu senin işin.”}"
+    ],
+    "apres": [
+     "{Doğru rol, durmadan kanıtlayabilecekleri bir iltifattır.}"
+    ]
+   },
+   "hu": {
+    "titre": "LEGYEN {AZ Ő DOLGA,} SOHA NE SZÍVESSÉG",
+    "avant": [
+     "„te vagy az informatikusom, javítsd meg a laptopom” nem szerep. Ez fizetetlen munkavállaló... és érzik.",
+     "A szerepnek olyasminek kell lennie, amire BÜSZKÉK. Az ízlésük, a humoruk, a véleményük.",
+     "Amikor teljesít, reagálj úgy, mintha számítana.",
+     "{„nem, ez a szám tényleg őrület... látod, ezért ez a te dolgod.”}"
+    ],
+    "apres": [
+     "{A jó szerep egy bók, amit újra és újra bizonyíthatnak.}"
+    ]
+   },
+   "sr": {
+    "titre": "NEKA BUDE {NJIHOVA STVAR,} NIKAD USLUGA",
+    "avant": [
+     "„ti si moj IT čovek, popravi mi laptop“ nije uloga. To je neplaćeni radnik... i osete to.",
+     "Uloga mora biti nešto na šta su PONOSNI. Njihov ukus, humor, mišljenje.",
+     "Kad ispune, reaguj kao da je važno.",
+     "{„ne, ova pesma je stvarno luda... eto zato je to tvoj posao.“}"
+    ],
+    "apres": [
+     "{Prava uloga je kompliment koji mogu stalno da dokazuju.}"
+    ]
+   },
+   "el": {
+    "titre": "ΚΑΝΕ ΤΟ {ΔΙΚΗ ΤΟΥΣ ΔΟΥΛΕΙΑ,} ΠΟΤΕ ΧΑΡΗ",
+    "avant": [
+     "«είσαι ο άνθρωπός μου για τα IT, φτιάξε το λάπτοπ μου» δεν είναι ρόλος. Είναι απλήρωτος υπάλληλος... και το νιώθουν.",
+     "Ο ρόλος πρέπει να είναι κάτι για το οποίο είναι ΥΠΕΡΗΦΑΝΟΙ. Το γούστο τους, το χιούμορ τους, η γνώμη τους.",
+     "Όταν αποδώσουν, αντέδρασε σαν να έχει σημασία.",
+     "{«όχι, αυτό το τραγούδι είναι όντως τρελό... να γιατί αυτή είναι η δουλειά σου.»}"
+    ],
+    "apres": [
+     "{Ο σωστός ρόλος είναι ένα κομπλιμέντο που μπορούν να αποδεικνύουν συνεχώς.}"
+    ]
+   },
+   "sk": {
+    "titre": "NECH JE TO {ICH VEC,} NIKDY NIE SLUŽBA",
+    "avant": [
+     "„ty si môj IT človek, oprav mi notebook“ nie je rola. To je neplatený zamestnanec... a cítia to.",
+     "Rola musí byť niečo, na čo sú HRDÍ. Ich vkus, humor, názor.",
+     "Keď to odovzdajú, reaguj, akoby na tom záležalo.",
+     "{„nie, táto pieseň je fakt šialená... vidíš, preto je to tvoja práca.“}"
+    ],
+    "apres": [
+     "{Správna rola je kompliment, ktorý môžu neustále dokazovať.}"
     ]
    }
   },
@@ -677,6 +998,66 @@
     "apres": [
      "{Lidé, které nikdy neztratíš, jsou ti, se kterými máš ROLI.}",
      "Máš někoho, koho si chceš udržet? Dej mu práci, kterou umí jen {on.}"
+    ]
+   },
+   "tr": {
+    "titre": "{BUNU KAYDET,} SONRAYA KALSIN",
+    "avant": [
+     "İyi olduğu şeyi seç ve hayatındaki işi yap.",
+     "{“artık müzik sende. kimse dokunamaz.”}",
+     "Gurur duyacağı bir şey olsun, asla angarya değil. İşini yaptığında coşkuyla karşıla."
+    ],
+    "apres": [
+     "{Hiç bırakmadığın insanlar, seninle bir ROLÜ olan insanlardır.}",
+     "Yanında tutmak istediğin biri mi var? Ona sadece {onun} yapabileceği bir iş ver."
+    ]
+   },
+   "hu": {
+    "titre": "{MENTSD EL} KÉSŐBBRE",
+    "avant": [
+     "Válaszd ki, miben jó, és tedd az életed egyik feladatává.",
+     "{„mostantól te vagy a zenéért felelős. senki más nem nyúlhat hozzá.”}",
+     "Legyen olyasmi, amire büszke, soha ne teher. Amikor teljesít, dicsérd."
+    ],
+    "apres": [
+     "{Azokat az embereket nem engeded el, akikkel SZEREPED van.}",
+     "Van valaki, akit meg akarsz tartani? Adj neki feladatot, amit csak {ő} tud megcsinálni."
+    ]
+   },
+   "sr": {
+    "titre": "{SAČUVAJ OVO} ZA KASNIJE",
+    "avant": [
+     "Izaberi u čemu su dobri i učini to njihovim poslom u svom životu.",
+     "{„od sada ti si zadužen za muziku. niko drugi ne sme da je dira.“}",
+     "Neka bude nešto na šta su ponosni, nikad obaveza. Kad ispune, pohvali."
+    ],
+    "apres": [
+     "{Ljude koje nikad ne ispustiš su oni s kojima imaš ULOGU.}",
+     "Imaš nekoga koga želiš da zadržiš? Daj mu posao koji može da radi samo {on.}"
+    ]
+   },
+   "el": {
+    "titre": "{ΚΡΑΤΑ ΑΥΤΟ} ΓΙΑ ΑΡΓΟΤΕΡΑ",
+    "avant": [
+     "Διάλεξε αυτό στο οποίο είναι καλοί και κάν' το δουλειά τους στη ζωή σου.",
+     "{«από δω και πέρα είσαι στη μουσική. κανείς άλλος δεν την αγγίζει.»}",
+     "Κάν' το κάτι για το οποίο είναι περήφανοι, ποτέ αγγαρεία. Όταν αποδώσουν, επαίνεσέ τους."
+    ],
+    "apres": [
+     "{Οι άνθρωποι που δεν αφήνεις ποτέ είναι αυτοί με τους οποίους έχεις ΡΟΛΟ.}",
+     "Έχεις κάποιον που θες να κρατήσεις; Δώσ' του μια δουλειά που μόνο {αυτός} μπορεί να κάνει."
+    ]
+   },
+   "sk": {
+    "titre": "{ULOŽ SI TO} NA NESKÔR",
+    "avant": [
+     "Vyber, v čom sú dobrí, a urob z toho ich prácu v tvojom živote.",
+     "{„odteraz máš na starosti hudbu ty. nikto iný sa jej nedotkne.“}",
+     "Nech je to niečo, na čo sú hrdí, nikdy povinnosť. Keď to odovzdajú, pochváľ."
+    ],
+    "apres": [
+     "{Ľudia, ktorých nikdy nepustíš, sú tí, s ktorými máš ROLU.}",
+     "Máš niekoho, koho chceš udržať pri sebe? Daj mu prácu, ktorú dokáže len {on.}"
     ]
    }
   }

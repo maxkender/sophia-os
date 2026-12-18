@@ -1,0 +1,309 @@
+{
+ "post_id": "7712951007180868872",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 140,
+      "y": 120,
+      "l": 232,
+      "h": 232,
+      "source": "sources/os_14165ea4.jpg"
+     },
+     {
+      "t": "image",
+      "x": 419,
+      "y": 120,
+      "l": 232,
+      "h": 232,
+      "source": "sources/os_032e018c.jpg"
+     },
+     {
+      "t": "image",
+      "x": 707,
+      "y": 120,
+      "l": 232,
+      "h": 232,
+      "source": "sources/os_03a46d36.jpg"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 415,
+      "l": 960,
+      "taille": 62,
+      "texte": "10/10 vaner, der gør dig klog igen",
+      "align": "centre",
+      "interligne": 1.18
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 600,
+      "l": 960,
+      "taille": 28,
+      "texte": "(niche-udgave #2)",
+      "align": "centre"
+     },
+     {
+      "t": "image",
+      "x": 258,
+      "y": 722,
+      "l": 562,
+      "h": 628,
+      "source": "sources/os_027656c7.jpg"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Study a painting for 10",
+      "minutes each week."
+     ],
+     "texte": "Et maleri, 10 minutter om ugen"
+    },
+    "T2": {
+     "en": [
+      "Pick a painting and stare at",
+      "it for 10 minutes. Examine",
+      "the colours, composition,",
+      "tiny details, symbolism, and",
+      "the things you probably",
+      "would've missed if you",
+      "glanced at it for three",
+      "seconds."
+     ],
+     "texte": "Vælg et maleri og stir på det i 10 minutter. Farverne, kompositionen, de små detaljer, symbolikken og alt det, du ville have overset, hvis du kun kiggede i [[tre sekunder.]]"
+    },
+    "T3": {
+     "en": [
+      "It teaches you to observe."
+     ],
+     "texte": "Det lærer dig at observere."
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_25e6cba4.jpg",
+      "boite": [
+       0,
+       0,
+       2880,
+       3840
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Keep a “stupid things”",
+      "journal"
+     ],
+     "texte": "Før en „dumme spørgsmål“-dagbog"
+    },
+    "T2": {
+     "en": [
+      "Whenever you come across something",
+      "you don't understand, write it down. Could",
+      "be a weird fact, an unfamiliar word, or why",
+      "elephants can't fly. Write em all down and",
+      "investigate at least one question every",
+      "week."
+     ],
+     "texte": "Hver gang du støder på noget, du ikke forstår, så skriv det ned: et mærkeligt faktum, et ukendt ord, hvorfor elefanter ikke kan hoppe. Skriv det hele ned og [[undersøg mindst ét spørgsmål om ugen.]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_00b3be1d.jpg",
+      "boite": [
+       0,
+       0,
+       1184,
+       880
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Read scientific papers",
+      "occasionally"
+     ],
+     "texte": "Læs videnskabelige artikler en gang imellem"
+    },
+    "T2": {
+     "en": [
+      "Yeah, you probably won't",
+      "know what homeostasis or",
+      "morphogenesis means, but",
+      "that's the point. Pay attention",
+      "to the research question,",
+      "methodology, findings, and",
+      "whether the conclusions",
+      "make sense. And make sure",
+      "you get your thumbs ready"
+     ],
+     "texte": "Ja, du ved nok ikke, hvad homeostase betyder, og det er pointen. Læg mærke til forskningsspørgsmålet, metoden, resultaterne og om konklusionerne giver mening. Og gør tommelfingrene klar, for [[du kommer til at google løs.]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_341721da.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Read hard books"
+     ],
+     "texte": "Læs svære bøger"
+    },
+    "T2": {
+     "en": [
+      "Pick up books that introduce unfamiliar concepts,",
+      "challenge your assumptions, or make you pause",
+      "every three paragraphs to figure out what the hell",
+      "you just read. The Communist Manifesto was the",
+      "first hard book I read, and I had to Google what",
+      "bourgeoisie meant every 5 minutes, lol."
+     ],
+     "texte": "Vælg bøger, der introducerer nye begreber, udfordrer dine antagelser eller får dig til at stoppe hvert tredje afsnit for at forstå, hvad du lige har læst. Min første var Det Kommunistiske Manifest, og jeg googlede, hvad bourgeoisi betød, [[hvert 5. minut.]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_04f592c7.jpg",
+      "boite": [
+       0,
+       0,
+       832,
+       1248
+      ]
+     }
+    }
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Play strategy games"
+     ],
+     "texte": "Spil strategispil"
+    },
+    "T2": {
+     "en": [
+      "If you're gonna have fun, at least get smarter when",
+      "you're at it. Play more chess, Go, bridge, or anything",
+      "that forces you to think several moves ahead. They",
+      "teach you to anticipate consequences, recognise",
+      "patterns, and consider possibilities before making",
+      "decisions."
+     ],
+     "texte": "Hvis du alligevel skal hygge dig, så bliv i det mindste klogere imens. Skak, go, bridge eller alt, der tvinger dig til at tænke flere træk frem. Det lærer dig at [[forudse konsekvenser]], se mønstre og overveje muligheder, før du beslutter dig."
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_1098d754.jpg",
+      "boite": [
+       0,
+       0,
+       1504,
+       2784
+      ]
+     }
+    }
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 180,
+      "l": 960,
+      "taille": 62,
+      "texte": "Viden i små doser",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 352,
+      "l": 520,
+      "taille": 29,
+      "texte": "Du har sikkert snesevis af ting, du er nysgerrig på, men aldrig har fået lært: oldtidens civilisationer, kvantefysik, hvordan blæksprutter tænker."
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 700,
+      "l": 520,
+      "taille": 29,
+      "texte": "Problemet er, at det at lære noget normalt betyder timevis af videoer og artikler."
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 960,
+      "l": 520,
+      "taille": 29,
+      "texte": "Min er en 5-minutters lektion om dagen i [[Sophia-appen.]] I dag: hvorfor renæssancen begyndte i Italien."
+     },
+     {
+      "t": "image",
+      "x": 630,
+      "y": 420,
+      "l": 370,
+      "h": 710,
+      "source": "assets/sophia/en/lecon.jpg"
+     },
+     {
+      "t": "image",
+      "x": 640,
+      "y": 1160,
+      "l": 350,
+      "h": 140,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  }
+ }
+}

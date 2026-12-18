@@ -1,0 +1,641 @@
+{
+ "id": "tg-098",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7709230643372166413",
+  "vues": 152700,
+  "publie_le": "2026-11-17",
+  "accroche": "5 signs your brain is finally unrotting"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "ad4fd187-9056-40c0-9e32-5f26d5d4b797",
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G2 de tg-051 (famille gagnante de la boîte du 14/12), accroche reformulée, même promesse. Couverture : IRM neuve (irm-098). Slide Calyra (repas 3739e18e, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-nuit-bleue). Les autres : images existantes.",
+ "titre": {
+  "en": "5 signs you're getting your attention back",
+  "bg": "5 знака, че вниманието ти се връща",
+  "cs": "5 znamení, že se ti vrací pozornost",
+  "de": "5 zeichen, dass deine aufmerksamkeit zurückkommt",
+  "es-419": "5 señales de que tu atención está volviendo",
+  "fr": "5 signes que ton attention revient",
+  "hu": "5 jel, hogy visszatér a figyelmed",
+  "it": "5 segnali che la tua attenzione sta tornando",
+  "lv": "5 pazīmes, ka uzmanība atgriežas",
+  "pt-BR": "5 sinais de que sua atenção está voltando",
+  "sr": "5 znakova da ti se pažnja vraća",
+  "tr": "dikkatinin geri geldiğinin 5 işareti"
+ },
+ "legendes": {
+  "en": "#attention #focus #brain #selfimprovement #neuroscience",
+  "bg": "#внимание #фокус #мозък #саморазвитие #невронаука",
+  "cs": "#pozornost #soustředění #mozek #sebezlepseni #neuroveda",
+  "de": "#aufmerksamkeit #fokus #gehirn #selbstverbesserung #neurowissenschaft",
+  "es-419": "#atencion #enfoque #cerebro #crecimientopersonal #neurociencia",
+  "fr": "#attention #concentration #cerveau #developpementpersonnel #neurosciences",
+  "hu": "#figyelem #fókusz #agy #önfejlesztés #idegtudomány",
+  "it": "#attenzione #concentrazione #cervello #crescitapersonale #neuroscienze",
+  "lv": "#uzmanība #fokuss #smadzenes #pašattīstība #neirozinatne",
+  "pt-BR": "#atencao #foco #cerebro #desenvolvimentopessoal #neurociencia",
+  "sr": "#paznja #fokus #mozak #samorazvoj #neuronauka",
+  "tr": "#dikkat #odak #beyin #kendinigeliştir #nörobilim"
+ },
+ "banque": {
+  "images/banque/repas-098.jpg": "3739e18e-5da9-4700-bab1-d9a2118f4e7d",
+  "images/banque/a-nuit-bleue.jpg": "04d8273e-151e-4558-bc6b-acdfeffbb44a"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-098.jpg",
+   "en": {
+    "titre": "5 signs you're getting your\nattention back",
+    "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "5 знака, че вниманието\nти се връща",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "5 znamení, že se ti\nvrací pozornost",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "5 zeichen, dass deine\naufmerksamkeit zurückkommt",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "es-419": {
+    "titre": "5 señales de que tu atención\nestá volviendo",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "5 signes que ton attention\nrevient",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "5 jel, hogy visszatér\na figyelmed",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "5 segnali che la tua\nattenzione sta tornando",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "5 pazīmes, ka\nuzmanība atgriežas",
+    "note": "(neirozinātnes pamatots)"
+   },
+   "pt-BR": {
+    "titre": "5 sinais de que sua\natenção está voltando",
+    "note": "(baseado em neurociência)"
+   },
+   "sr": {
+    "titre": "5 znakova da ti se\npažnja vraća",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "dikkatinin geri\ngeldiğinin 5 işareti",
+    "note": "(nörobilim destekli)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/jeux.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you play one game for an hour",
+    "accroche": "a whole _level_, no _tab switching_",
+    "colonne": [
+     "staying with one game without opening another tab shows your focus muscle is warming up"
+    ],
+    "chute": "choose one and stay"
+   },
+   "bg": {
+    "nom": "играеш една игра цял час",
+    "accroche": "цяло _ниво_, без _смяна на табове_",
+    "colonne": [
+     "оставането в една игра без да отваряш друг таб показва, че мускулът на фокуса се загрява"
+    ],
+    "chute": "избери една и остани"
+   },
+   "cs": {
+    "nom": "hodinu hraješ jednu hru",
+    "accroche": "celá _úroveň_, bez _přepínání karet_",
+    "colonne": [
+     "zůstat u jedné hry bez otevírání další karty ukazuje, že se tvůj sval soustředění rozehřívá"
+    ],
+    "chute": "vyber jednu a zůstaň"
+   },
+   "de": {
+    "nom": "du spielst stundenlang ein spi",
+    "accroche": "ein ganzes _level_, ohne _tab-wechsel_",
+    "colonne": [
+     "bei einem spiel zu bleiben, ohne einen anderen tab zu öffnen, zeigt, dass dein fokusmuskel warm wird"
+    ],
+    "chute": "such dir eins aus und bleib dabei"
+   },
+   "es-419": {
+    "nom": "juegas un solo juego una hora",
+    "accroche": "un _nivel_ completo, sin cambiar de _pestaña_",
+    "colonne": [
+     "quedarte en un solo juego sin abrir otra pestaña muestra que tu músculo del enfoque se está calentando"
+    ],
+    "chute": "elige uno y quédate"
+   },
+   "fr": {
+    "nom": "tu joues à un jeu une heure",
+    "accroche": "un _niveau_ entier, sans changer d'_onglet_",
+    "colonne": [
+     "rester sur un seul jeu sans ouvrir un autre onglet montre que ton muscle de la concentration se réchauffe"
+    ],
+    "chute": "choisis-en un et reste dessus"
+   },
+   "hu": {
+    "nom": "egy órán át egy játék",
+    "accroche": "egy egész _pálya_, _fülváltás_ nélkül",
+    "colonne": [
+     "ha egy játéknál maradsz, és nem nyitsz meg másik lapot, az a fókuszizmod melegedését mutatja"
+    ],
+    "chute": "válassz egyet, és maradj"
+   },
+   "it": {
+    "nom": "giochi a un gioco per un'ora",
+    "accroche": "un _livello_ intero, senza cambiare _scheda_",
+    "colonne": [
+     "restare su un solo gioco senza aprire un'altra scheda mostra che il muscolo della concentrazione si sta scaldando"
+    ],
+    "chute": "scegline uno e resta lì"
+   },
+   "lv": {
+    "nom": "stundu spēlē vienu spēli",
+    "accroche": "vesels _līmenis_, bez _cilņu mainīšanas_",
+    "colonne": [
+     "palikt pie vienas spēles, neatverot citu cilni, rāda, ka koncentrēšanās muskulis iesilst"
+    ],
+    "chute": "izvēlies vienu un paliec"
+   },
+   "pt-BR": {
+    "nom": "jogar um jogo por uma hora",
+    "accroche": "uma _fase_ inteira, sem _trocar de aba_",
+    "colonne": [
+     "ficar em um só jogo sem abrir outra aba mostra que seu músculo do foco está esquentando"
+    ],
+    "chute": "escolha um e fique"
+   },
+   "sr": {
+    "nom": "sat vremena igraš jednu igru",
+    "accroche": "ceo _nivo_, bez _menjanja kartica_",
+    "colonne": [
+     "ostati u jednoj igri bez otvaranja druge kartice pokazuje da se tvoj mišić fokusa zagreva"
+    ],
+    "chute": "izaberi jednu i ostani"
+   },
+   "tr": {
+    "nom": "bir saat tek oyun oynarsın",
+    "accroche": "tam bir _seviye_, _sekme değiştirmeden_",
+    "colonne": [
+     "başka sekme açmadan tek oyunda kalmak odak kasının ısındığını gösterir"
+    ],
+    "chute": "birini seç ve kal"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-098.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you notice when you're full",
+    "accroche": "you _stop_ when you're _full_",
+    "colonne": [
+     "eating without a screen lets you feel what your body says, and that's something attention gives back",
+     "i check my plate with the calyra app and compare it with how full i feel"
+    ],
+    "chute": "two small homemade pizzas, no phone at the table"
+   },
+   "bg": {
+    "nom": "усещаш кога си сит",
+    "accroche": "_спираш_, когато си _сит_",
+    "colonne": [
+     "яденето без екран ти позволява да усетиш какво казва тялото, а това връща вниманието",
+     "сравнявам чинията си в приложението calyra с това колко съм сит"
+    ],
+    "chute": "две малки домашни пици, без телефон на масата"
+   },
+   "cs": {
+    "nom": "poznáš, kdy jsi plný",
+    "accroche": "_přestaneš_, když jsi _plný_",
+    "colonne": [
+     "jíst bez obrazovky ti dovolí cítit, co říká tělo, a to ti pozornost vrací",
+     "v aplikaci calyra porovnávám svůj talíř s tím, jak jsem najedený"
+    ],
+    "chute": "dvě malé domácí pizzy, u stolu bez telefonu"
+   },
+   "de": {
+    "nom": "du merkst, wann du satt bist",
+    "accroche": "du _hörst auf_, wenn du _satt_ bist",
+    "colonne": [
+     "essen ohne bildschirm lässt dich spüren, was dein körper sagt, und das gibt dir die aufmerksamkeit zurück",
+     "ich schaue mit der calyra-app auf meinen teller und vergleiche es damit, wie satt ich mich fühle"
+    ],
+    "chute": "zwei kleine selbstgemachte pizzen, kein handy am tisch"
+   },
+   "es-419": {
+    "nom": "notas cuándo estás lleno",
+    "accroche": "_paras_ cuando estás _lleno_",
+    "colonne": [
+     "comer sin pantalla te deja sentir lo que dice tu cuerpo, y eso es algo que la atención te devuelve",
+     "miro mi plato con la app calyra y lo comparo con qué tan lleno me siento"
+    ],
+    "chute": "dos pizzas pequeñas caseras, sin celular en la mesa"
+   },
+   "fr": {
+    "nom": "tu sens quand tu es rassasié",
+    "accroche": "tu _t'arrêtes_ quand tu es _rassasié_",
+    "colonne": [
+     "manger sans écran te laisse sentir ce que dit ton corps, et c'est ce que l'attention te rend",
+     "je regarde mon assiette avec l'appli calyra et je compare avec ma sensation de satiété"
+    ],
+    "chute": "deux petites pizzas maison, sans téléphone à table"
+   },
+   "hu": {
+    "nom": "észreveszed a jóllakást",
+    "accroche": "_megállsz_, ha _jóllaktál_",
+    "colonne": [
+     "képernyő nélkül enni azt hozza, hogy érzed, mit mond a tested, és ezt a figyelem adja vissza",
+     "a calyra alkalmazással nézem a tányéromat, és összevetem a jóllakottság érzésével"
+    ],
+    "chute": "két kis házi pizza, telefon nélkül az asztalnál"
+   },
+   "it": {
+    "nom": "senti quando sei sazio",
+    "accroche": "ti _fermi_ quando sei _sazio_",
+    "colonne": [
+     "mangiare senza schermo ti lascia sentire cosa dice il tuo corpo, ed è qualcosa che l'attenzione ti restituisce",
+     "guardo il mio piatto con l'app calyra e lo confronto con quanto mi sento sazio"
+    ],
+    "chute": "due piccole pizze fatte in casa, niente telefono a tavola"
+   },
+   "lv": {
+    "nom": "pamani, kad esi paēdis",
+    "accroche": "tu _apstājies_, kad esi _paēdis_",
+    "colonne": [
+     "ēšana bez ekrāna ļauj sajust, ko saka ķermenis, un to uzmanība atdod",
+     "lietotnē calyra salīdzinu savu šķīvi ar to, cik esmu paēdis"
+    ],
+    "chute": "divas mazas mājas picas, bez telefona pie galda"
+   },
+   "pt-BR": {
+    "nom": "notar que está satisfeito",
+    "accroche": "você _para_ quando está _satisfeito_",
+    "colonne": [
+     "comer sem tela deixa você sentir o que o corpo diz, e isso é algo que a atenção devolve",
+     "olho meu prato com o app calyra e comparo com o quanto me sinto satisfeito"
+    ],
+    "chute": "duas pizzinhas caseiras, sem celular à mesa"
+   },
+   "sr": {
+    "nom": "primetiš kad si sit",
+    "accroche": "_staneš_ kad si _sit_",
+    "colonne": [
+     "jelo bez ekrana dozvoljava da osetiš šta ti telo kaže, a to pažnja vraća",
+     "gledam svoj tanjir aplikacijom calyra i poredim s tim koliko sam sit"
+    ],
+    "chute": "dve male domaće pice, bez telefona za stolom"
+   },
+   "tr": {
+    "nom": "doyduğunu fark edersin",
+    "accroche": "doyunca _durursun_",
+    "colonne": [
+     "ekransız yemek, bedeninin ne söylediğini hissetmeni sağlar ve dikkat bunu geri verir",
+     "tabağıma calyra uygulamasıyla bakıp ne kadar tok olduğumla karşılaştırıyorum"
+    ],
+    "chute": "iki küçük ev yapımı pizza, masada telefon yok"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/fenetre-bus.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you look out the bus window",
+    "accroche": "the _view_ is enough",
+    "colonne": [
+     "watching streets go by without reaching for your phone is a quiet win for your attention"
+    ],
+    "chute": "keep it in your bag for one stop"
+   },
+   "bg": {
+    "nom": "гледаш през прозореца",
+    "accroche": "_гледката_ стига",
+    "colonne": [
+     "да гледаш как минават улиците без да посягаш към телефона е тиха победа за вниманието"
+    ],
+    "chute": "дръж го в чантата една спирка"
+   },
+   "cs": {
+    "nom": "koukáš z okna autobusu",
+    "accroche": "_výhled_ stačí",
+    "colonne": [
+     "dívat se, jak míjejí ulice, bez sáhnutí po telefonu je tiché vítězství pro pozornost"
+    ],
+    "chute": "nech ho v tašce na jednu zastávku"
+   },
+   "de": {
+    "nom": "du schaust aus dem busfenster",
+    "accroche": "die _aussicht_ reicht",
+    "colonne": [
+     "den straßen beim vorbeiziehen zuzusehen, ohne zum handy zu greifen, ist ein leiser sieg für deine aufmerksamkeit"
+    ],
+    "chute": "lass es für eine haltestelle in der tasche"
+   },
+   "es-419": {
+    "nom": "miras por la ventana",
+    "accroche": "la _vista_ basta",
+    "colonne": [
+     "ver pasar las calles sin tomar el celular es una pequeña victoria para tu atención"
+    ],
+    "chute": "déjalo en la mochila por una parada"
+   },
+   "fr": {
+    "nom": "tu regardes par la vitre",
+    "accroche": "la _vue_ suffit",
+    "colonne": [
+     "regarder défiler les rues sans attraper ton téléphone est une petite victoire pour ton attention"
+    ],
+    "chute": "garde-le dans ton sac pour un arrêt"
+   },
+   "hu": {
+    "nom": "kinézel a busz ablakán",
+    "accroche": "a _kilátás_ elég",
+    "colonne": [
+     "úgy nézni az elsuhanó utcákat, hogy nem nyúlsz a telefonért, csendes győzelem a figyelmednek"
+    ],
+    "chute": "hagyd a táskádban egy megállónyira"
+   },
+   "it": {
+    "nom": "guardi fuori dal finestrino",
+    "accroche": "la _vista_ basta",
+    "colonne": [
+     "guardare le strade scorrere senza prendere il telefono è una piccola vittoria per la tua attenzione"
+    ],
+    "chute": "tienilo in borsa per una fermata"
+   },
+   "lv": {
+    "nom": "skaties pa autobusa logu",
+    "accroche": "_skats_ ir pietiekami",
+    "colonne": [
+     "skatīties, kā paiet ielas, neizvelkot telefonu, ir kluss uzvaras brīdis uzmanībai"
+    ],
+    "chute": "paturi to somā vienu pieturu"
+   },
+   "pt-BR": {
+    "nom": "olhar pela janela do ônibus",
+    "accroche": "a _vista_ já basta",
+    "colonne": [
+     "ver as ruas passarem sem pegar o celular é uma vitória silenciosa para a atenção"
+    ],
+    "chute": "deixe na bolsa por um ponto"
+   },
+   "sr": {
+    "nom": "gledaš kroz prozor autobusa",
+    "accroche": "_pogled_ je dovoljan",
+    "colonne": [
+     "gledati kako prolaze ulice, a ne posegnuti za telefonom, tiha je pobeda za pažnju"
+    ],
+    "chute": "ostavi ga u torbi do sledeće stanice"
+   },
+   "tr": {
+    "nom": "pencereden dışarı bakarsın",
+    "accroche": "_manzara_ yeter",
+    "colonne": [
+     "telefona uzanmadan sokakların geçişini izlemek dikkat için sessiz bir zafer"
+    ],
+    "chute": "bir durak boyunca çantada tut"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-nuit-bleue.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you stay with a long painting",
+    "accroche": "the _big_ one in the _room_",
+    "colonne": [
+     "standing in front of a large painting for a full minute is hard for a scrolling brain, and easy again once you recover",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "count to sixty, just looking"
+   },
+   "bg": {
+    "nom": "стоиш пред дълга картина",
+    "accroche": "_голямата_ в _залата_",
+    "colonne": [
+     "цяла минута пред голяма картина е трудна за мозък, свикнал да скролва, и пак лесна, щом се възстановиш",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за броени минути"
+    ],
+    "chute": "брой до шестдесет, само гледай"
+   },
+   "cs": {
+    "nom": "vydržíš u dlouhého obrazu",
+    "accroche": "_velký_ v _místnosti_",
+    "colonne": [
+     "celá minuta před velkým obrazem je pro mozek zvyklý scrollovat těžká a po zotavení zase snadná",
+     "_tip_: artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "počítej do šedesáti, jen se dívej"
+   },
+   "de": {
+    "nom": "du bleibst vor einem gemälde",
+    "accroche": "das _große_ im _raum_",
+    "colonne": [
+     "eine ganze minute vor einem großen gemälde zu stehen ist für ein scrollgewohntes gehirn schwer, und wird wieder leicht, wenn du dich erholst",
+     "_pro tipp_: artura gibt mir jeden tag ein gemälde und die geschichte dahinter, in wenigen minuten"
+    ],
+    "chute": "zähl bis sechzig und schau einfach nur"
+   },
+   "es-419": {
+    "nom": "te quedas ante una pintura",
+    "accroche": "la _grande_ de la _sala_",
+    "colonne": [
+     "quedarte un minuto entero frente a una pintura grande es difícil para un cerebro acostumbrado al scroll, y vuelve a ser fácil cuando te recuperas",
+     "_tip extra_: artura me da un cuadro al día y la historia detrás, en pocos minutos"
+    ],
+    "chute": "cuenta hasta sesenta, solo mirando"
+   },
+   "fr": {
+    "nom": "tu restes devant un tableau",
+    "accroche": "le _grand_ de la _salle_",
+    "colonne": [
+     "rester une minute entière devant un grand tableau est dur pour un cerveau habitué au scroll, et redevient facile quand tu récupères",
+     "_petite astuce_: artura me donne un tableau par jour et l'histoire derrière, en quelques minutes"
+    ],
+    "chute": "compte jusqu'à soixante, en regardant simplement"
+   },
+   "hu": {
+    "nom": "kitartasz egy festmény előtt",
+    "accroche": "a _nagy_ a teremben",
+    "colonne": [
+     "egy nagy festmény előtt állni egy teljes percig nehéz a görgető agynak, és újra könnyű lesz, ha felépülsz",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte álló történetet, pár perc alatt"
+    ],
+    "chute": "számolj hatvanig, csak nézd"
+   },
+   "it": {
+    "nom": "resti davanti a un quadro",
+    "accroche": "il _grande_ della _sala_",
+    "colonne": [
+     "restare un minuto intero davanti a un grande quadro è difficile per un cervello abituato allo scroll, e torna facile quando ti riprendi",
+     "_piccolo consiglio_: artura mi dà un quadro al giorno e la storia dietro, in pochi minuti"
+    ],
+    "chute": "conta fino a sessanta, guardando e basta"
+   },
+   "lv": {
+    "nom": "paliec pie lielas gleznas",
+    "accroche": "_lielā_ telpā",
+    "colonne": [
+     "pilna minūte pie lielas gleznas ir grūta smadzenēm, kas ritina, un atkal viegla, kad atveseļojies",
+     "_padoms_: artura katru dienu dod man vienu gleznu un stāstu aiz tās, dažās minūtēs"
+    ],
+    "chute": "skaiti līdz sešdesmit, tikai skaties"
+   },
+   "pt-BR": {
+    "nom": "ficar diante de um quadro",
+    "accroche": "o _grande_ da _sala_",
+    "colonne": [
+     "ficar um minuto inteiro diante de um quadro grande é difícil para um cérebro de rolagem, e volta a ser fácil quando você se recupera",
+     "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
+    ],
+    "chute": "conte até sessenta, só olhando"
+   },
+   "sr": {
+    "nom": "ostaneš ispred velike slike",
+    "accroche": "_velika_ u _sali_",
+    "colonne": [
+     "stajati ceo minut ispred velike slike teško je mozgu koji skroluje, a opet je lako kad se oporaviš",
+     "_pro tip_: artura mi svaki dan da jednu sliku i priču iza nje, za par minuta"
+    ],
+    "chute": "broji do šezdeset, samo gledaj"
+   },
+   "tr": {
+    "nom": "uzun bir tabloda kalırsın",
+    "accroche": "odadaki _büyük_ olan",
+    "colonne": [
+     "büyük bir tablonun önünde tam bir dakika durmak kaydıran bir beyin için zordur, toparlanınca yine kolaylaşır",
+     "_ipucu_: artura bana her gün bir tablo ve arkasındaki hikayeyi, birkaç dakikada veriyor"
+    ],
+    "chute": "altmışa kadar say, sadece bak"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/livre-lit.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you read before sleep",
+    "accroche": "a _chapter_ instead of _a feed_",
+    "colonne": [
+     "swapping the scroll for a few pages at night is one of the clearest signs your attention is back"
+    ],
+    "chute": "leave the book on your pillow"
+   },
+   "bg": {
+    "nom": "четеш преди сън",
+    "accroche": "_глава_ вместо _лента_",
+    "colonne": [
+     "да замениш скролването с няколко страници вечер е един от най-ясните знаци, че вниманието ти се връща"
+    ],
+    "chute": "остави книгата на възглавницата"
+   },
+   "cs": {
+    "nom": "čteš před spaním",
+    "accroche": "_kapitola_ místo _feedu_",
+    "colonne": [
+     "vyměnit scrollování za pár stran večer je jedno z nejjasnějších znamení, že se pozornost vrací"
+    ],
+    "chute": "nech knihu na polštáři"
+   },
+   "de": {
+    "nom": "du liest vor dem schlafen",
+    "accroche": "ein _kapitel_ statt _eines feeds_",
+    "colonne": [
+     "ein paar seiten am abend statt scrollen sind eines der deutlichsten zeichen, dass deine aufmerksamkeit zurück ist"
+    ],
+    "chute": "leg das buch auf dein kissen"
+   },
+   "es-419": {
+    "nom": "lees antes de dormir",
+    "accroche": "un _capítulo_ en vez de _un feed_",
+    "colonne": [
+     "cambiar el scroll por unas páginas en la noche es una de las señales más claras de que tu atención volvió"
+    ],
+    "chute": "deja el libro sobre tu almohada"
+   },
+   "fr": {
+    "nom": "tu lis avant de dormir",
+    "accroche": "un _chapitre_ au lieu d'_un fil_",
+    "colonne": [
+     "remplacer le scroll par quelques pages le soir est l'un des signes les plus nets que ton attention revient"
+    ],
+    "chute": "laisse le livre sur ton oreiller"
+   },
+   "hu": {
+    "nom": "alvás előtt olvasol",
+    "accroche": "egy _fejezet_ _görgetés_ helyett",
+    "colonne": [
+     "ha este pár oldal váltja a görgetést, az a figyelem visszatérésének egyik legvilágosabb jele"
+    ],
+    "chute": "hagyd a könyvet a párnádon"
+   },
+   "it": {
+    "nom": "leggi prima di dormire",
+    "accroche": "un _capitolo_ invece di _un feed_",
+    "colonne": [
+     "sostituire lo scroll con qualche pagina la sera è uno dei segnali più chiari che la tua attenzione è tornata"
+    ],
+    "chute": "lascia il libro sul cuscino"
+   },
+   "lv": {
+    "nom": "lasi pirms miega",
+    "accroche": "_nodaļa_ _lentes_ vietā",
+    "colonne": [
+     "ritināšanas nomaiņa pret dažām lappusēm vakarā ir viena no skaidrākajām pazīmēm, ka uzmanība ir atgriezusies"
+    ],
+    "chute": "atstāj grāmatu uz spilvena"
+   },
+   "pt-BR": {
+    "nom": "ler antes de dormir",
+    "accroche": "um _capítulo_ no lugar de _um feed_",
+    "colonne": [
+     "trocar a rolagem por algumas páginas à noite é um dos sinais mais claros de que a atenção voltou"
+    ],
+    "chute": "deixe o livro no travesseiro"
+   },
+   "sr": {
+    "nom": "čitaš pre spavanja",
+    "accroche": "_poglavlje_ umesto _skrolovanja_",
+    "colonne": [
+     "zameniti skrolovanje s nekoliko stranica uveče jedan je od najjasnijih znakova da ti se pažnja vratila"
+    ],
+    "chute": "ostavi knjigu na jastuku"
+   },
+   "tr": {
+    "nom": "uyumadan önce okursun",
+    "accroche": "akış yerine bir _bölüm_",
+    "colonne": [
+     "geceleri kaydırmayı birkaç sayfayla değiştirmek dikkatin geri geldiğinin en net işaretlerinden"
+    ],
+    "chute": "kitabı yastığının üstünde bırak"
+   }
+  }
+ ]
+}

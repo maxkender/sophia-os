@@ -28,7 +28,7 @@ let SUFFIXE = "";
 export const NL = 1080;
 export const NH = 1920;
 type Ctx = ReturnType<ReturnType<typeof createCanvas>["getContext"]>;
-const NOIR = "#000000";
+let NOIR = "#000000";
 const BLANC = "#FFFFFF";
 
 export type CouvertureNeuro = { lignes: string[] };
@@ -164,8 +164,9 @@ async function page(ctx: Ctx, s: Slide, c: PageNeuro, sophia: boolean) {
   }
 }
 
-export async function rendreNeuro(post: Post & { fond?: string }, s: Slide, langue: string): Promise<Buffer> {
+export async function rendreNeuro(post: Post & { fond?: string; encre?: string }, s: Slide, langue: string): Promise<Buffer> {
   SUFFIXE = langue === "el" ? " el" : "";
+  NOIR = post.encre ?? "#000000";
   const canvas = createCanvas(NL, NH);
   const ctx = canvas.getContext("2d");
   ctx.fillStyle = post.fond ?? "#FE0000";

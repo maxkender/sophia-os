@@ -20,7 +20,8 @@
   "fr": "5 inventions vraiment découvertes par accident",
   "hr": "5 izuma koji su stvarno otkriveni slučajno",
   "lt": "5 išradimai, kurie tikrai atrasti atsitiktinai",
-  "lv": "5 izgudrojumi, kas tiešām atklāti nejauši"
+  "lv": "5 izgudrojumi, kas tiešām atklāti nejauši",
+  "es-419": "5 inventos que de verdad se descubrieron por accidente"
  },
  "legendes": {
   "en": "#history #science #inventions #smarttok",
@@ -41,7 +42,8 @@
   "fr": "#histoire #science #inventions #culturegénérale",
   "hr": "#povijest #znanost #izumi #znanje",
   "lt": "#istorija #mokslas #išradimai #žinios",
-  "lv": "#vēsture #zinātne #izgudrojumi #zināšanas"
+  "lv": "#vēsture #zinātne #izgudrojumi #zināšanas",
+  "es-419": "#historia #ciencia #inventos #datos"
  },
  "musique": {
   "titre": "original sound - LanguFilms",
@@ -145,6 +147,11 @@
     "titre": "5 izgudrojumi, kas tiešām atklāti nejauši",
     "image": "images/cerveau-19.jpg",
     "legende": "(viss ir patiesība)"
+   },
+   "es-419": {
+    "titre": "5 inventos que de verdad se descubrieron por accidente",
+    "image": "images/cerveau-12.jpg",
+    "legende": "(todo es cierto)"
    }
   },
   {
@@ -243,6 +250,11 @@
     "titre": "Penicilīns",
     "texte": "1928. gadā aleksandrs flemings atgriezās no atvaļinājuma un ieraudzīja, ka pelējums nogalinājis baktērijas vienā no viņa trauciņiem. no šī pelējuma radās penicilīns",
     "image": "images/boite-petri.jpg"
+   },
+   "es-419": {
+    "titre": "La penicilina",
+    "texte": "en 1928 alexander fleming volvió de vacaciones y vio que un moho había matado las bacterias de una de sus placas. ese moho se volvió la penicilina",
+    "image": "images/boite-petri.jpg"
    }
   },
   {
@@ -340,6 +352,11 @@
    "lv": {
     "titre": "Rentgena stari",
     "texte": "1895. gadā vilhelms rentgens pārbaudīja katodstaru lampu un pamanīja, ka laboratorijas otrā galā spīd ekrāns. pēc dažām nedēļām viņš uzņēma sievas rokas attēlu",
+    "image": "images/radiographie.jpg"
+   },
+   "es-419": {
+    "titre": "Los rayos x",
+    "texte": "en 1895 wilhelm röntgen probaba un tubo catódico y vio brillar una pantalla al otro lado del laboratorio. semanas después hizo la radiografía de la mano de su esposa",
     "image": "images/radiographie.jpg"
    }
   },
@@ -440,6 +457,11 @@
     "titre": "Viena nodarbība dienā ar Sophia",
     "texte": "10 minūtes dienā, īsta profesora rakstīta nodarbība, pēc tam tests. zinātnes vēsture ir pilna ar šādiem stāstiem",
     "telephone": "cours"
+   },
+   "es-419": {
+    "titre": "Una lección al día en Sophia",
+    "texte": "10 minutos al día, una lección escrita por un profesor de verdad y luego un quiz. la historia de la ciencia está llena de historias así",
+    "telephone": "cours"
    }
   },
   {
@@ -537,6 +559,11 @@
    "lv": {
     "titre": "Līplente",
     "texte": "1941. gadā žoržs de mestrāls atgriezās no pastaigas ar dadžiem, kas pielipuši sunim. mikroskopā viņš ieraudzīja sīkus āķīšus. līplente patentēta 1955. gadā",
+    "image": "images/bardane.jpg"
+   },
+   "es-419": {
+    "titre": "El velcro",
+    "texte": "en 1941 george de mestral volvió de un paseo con cadillos pegados a su perro. en el microscopio vio ganchitos diminutos. el velcro se patentó en 1955",
     "image": "images/bardane.jpg"
    }
   },
@@ -636,6 +663,11 @@
     "titre": "Mikroviļņu krāsns",
     "texte": "1945. gadā persijs spensers strādāja ar radaru iekārtām un pamanīja, ka kabatā kūst šokolāde. patents iesniegts tajā pašā gadā",
     "image": "images/chocolat-fondu.jpg"
+   },
+   "es-419": {
+    "titre": "El microondas",
+    "texte": "en 1945 percy spencer trabajaba con equipos de radar y notó que se le derretía una barra de chocolate en el bolsillo. la patente se pidió ese mismo año",
+    "image": "images/chocolat-fondu.jpg"
    }
   },
   {
@@ -733,6 +765,11 @@
    "lv": {
     "titre": "Saharīns",
     "texte": "1879. gadā konstantīns fālbergs pēc dienas laboratorijā aizmirsa nomazgāt rokas un pamanīja, ka viņa maize ir salda",
+    "image": "images/objets/pain.png"
+   },
+   "es-419": {
+    "titre": "La sacarina",
+    "texte": "en 1879 constantin fahlberg olvidó lavarse las manos después de un día en el laboratorio y notó que su pan sabía dulce",
     "image": "images/objets/pain.png"
    }
   }

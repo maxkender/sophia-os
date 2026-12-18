@@ -1,0 +1,480 @@
+{
+ "id": "rc-019",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7579303362093419784",
+  "vues": 673300,
+  "publie_le": "2025-12-02",
+  "accroche": "\"obez\" \"naber sisko\""
+ },
+ "titre": {
+  "es": "antes y después de cambiar mi forma de comer",
+  "en": "before and after changing how i eat",
+  "hu": "előtte és utána, hogy máshogy kezdtem enni",
+  "sr": "pre i posle promene ishrane",
+  "it": "prima e dopo aver cambiato alimentazione",
+  "ro": "înainte și după ce mi-am schimbat alimentația",
+  "pt-BR": "antes e depois de mudar minha alimentação"
+ },
+ "legendes": {
+  "es": "lo que me decía antes y lo que me dicen ahora 🤍\n\n#dieta #comidasaludable #bajardepeso #antesydespues #habitossaludables",
+  "en": "what i used to say vs what people say now 🤍\n\n#healthyeating #weightloss #beforeandafter #healthyhabits #mealideas",
+  "hu": "amit régen mondtam, és amit most mondanak 🤍\n\n#dieta #egeszseges #fogyas #elotteutana #egeszsegeseletmod",
+  "sr": "šta sam govorila pre, a šta mi kažu sad 🤍\n\n#dijeta #zdravahrana #mrsavljenje #preiposle #zdravenavike",
+  "it": "cosa dicevo prima e cosa mi dicono adesso 🤍\n\n#dieta #mangiaresano #dimagrire #primaedopo #abitudinisane",
+  "ro": "ce spuneam înainte și ce mi se spune acum 🤍\n\n#dieta #mancaresanatoasa #slabire #inainteșidupă #obiceiurisanatoase",
+  "pt-BR": "o que eu dizia antes e o que me dizem agora 🤍\n\n#dieta #comidasaudavel #emagrecimento #antesedepois #habitossaudaveis"
+ },
+ "musique": {
+  "titre": "Bıkmışım Dünyadan",
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7579303362093419784"
+ },
+ "notes": "Remake de son post à 673,3 k vues (@diyetteyz, 02/12/2025, 2 collages de quatre photos : la balance à 90,4 kg et des fritures, puis la balance à 50,5 kg et des repas sains, ses phrases au centre), SANS IA : ses photos au pixel près, ses phrases en étiquettes blanches de TikTok qui couvrent chacune de ses lignes. Ses phrases étaient des insultes sur le poids (« obez », « naber sisko »…) puis des compliments sur le physique : réécrites SANS honte du corps, ce qu'elle se disait avant (« ¿otra vez fritos? », « mañana empiezo », « no tengo energía ») et ce qu'on lui dit après (« te ves feliz », « pásame la receta »). Marques floutées en doux : la balance (deux fois) et le pot Form Natura. Slide Calyra AJOUTÉE à la fin (une assiette de saumon de la banque, la vraie capture, libellés traduits). Musique : « Bıkmışım Dünyadan » (relevée par la veille), le lien du post en tient lieu.",
+ "images": {
+  "images/source/7579303362093419784/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7579303362093419784",
+   "slide": 1
+  },
+  "images/source/7579303362093419784/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7579303362093419784",
+   "slide": 2
+  },
+  "images/banque/salmon-ensalada.jpg": {
+   "source": "banque",
+   "banque": "234582ad-c356-4600-ad42-15f9c466b990"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7579303362093419784/1.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      80,
+      570,
+      250,
+      80
+     ],
+     "doux": 14
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      444,
+      812,
+      192,
+      72
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      372,
+      884,
+      336,
+      72
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      332,
+      964,
+      416,
+      80
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      230,
+      1036,
+      620,
+      80
+     ],
+     "taille": 38
+    }
+   ],
+   "es": {
+    "t1": "“¿otra vez fritos?”",
+    "t2": "“mañana empiezo”",
+    "t3": "“no tengo energía”",
+    "t4": "“nada me hace sentir bien”"
+   },
+   "en": {
+    "t1": "“fried food again?”",
+    "t2": "“i'll start tomorrow”",
+    "t3": "“i have no energy”",
+    "t4": "“nothing makes me feel good”"
+   },
+   "hu": {
+    "t1": "„már megint olajban sült?”",
+    "t2": "„holnap kezdem”",
+    "t3": "„nincs energiám”",
+    "t4": "„semmitől sem érzem jól magam”"
+   },
+   "sr": {
+    "t1": "„opet prženo?”",
+    "t2": "„počinjem od sutra”",
+    "t3": "„nemam energije”",
+    "t4": "„ništa mi ne prija”"
+   },
+   "it": {
+    "t1": "“di nuovo fritto?”",
+    "t2": "“comincio domani”",
+    "t3": "“non ho energia”",
+    "t4": "“niente mi fa stare bene”"
+   },
+   "ro": {
+    "t1": "„iar prăjeli?”",
+    "t2": "„încep de mâine”",
+    "t3": "„n-am energie”",
+    "t4": "„nimic nu mă face să mă simt bine”"
+   },
+   "pt-BR": {
+    "t1": "“fritura de novo?”",
+    "t2": "“começo amanhã”",
+    "t3": "“tô sem energia”",
+    "t4": "“nada me faz sentir bem”"
+   }
+  },
+  {
+   "image": "images/source/7579303362093419784/2.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      140,
+      600,
+      250,
+      80
+     ],
+     "doux": 14
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      750,
+      490,
+      320,
+      220
+     ],
+     "doux": 14
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      364,
+      812,
+      360,
+      80
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      372,
+      884,
+      336,
+      72
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      308,
+      964,
+      464,
+      80
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      212,
+      1036,
+      656,
+      80
+     ],
+     "taille": 38
+    }
+   ],
+   "es": {
+    "t1": "“te ves feliz”",
+    "t2": "“¿qué comes ahora?”",
+    "t3": "“pásame la receta”",
+    "t4": "“¡cuánta energía tienes!”"
+   },
+   "en": {
+    "t1": "“you look happy”",
+    "t2": "“what do you eat now?”",
+    "t3": "“send me the recipe”",
+    "t4": "“you have so much energy!”"
+   },
+   "hu": {
+    "t1": "„boldognak tűnsz”",
+    "t2": "„mit eszel most?”",
+    "t3": "„küldd át a receptet”",
+    "t4": "„mennyi energiád van!”"
+   },
+   "sr": {
+    "t1": "„deluješ srećno”",
+    "t2": "„šta sad jedeš?”",
+    "t3": "„pošalji mi recept”",
+    "t4": "„koliko energije imaš!”"
+   },
+   "it": {
+    "t1": "“sembri felice”",
+    "t2": "“cosa mangi adesso?”",
+    "t3": "“mandami la ricetta”",
+    "t4": "“quanta energia hai!”"
+   },
+   "ro": {
+    "t1": "„arăți fericită”",
+    "t2": "„ce mănânci acum?”",
+    "t3": "„trimite-mi rețeta”",
+    "t4": "„câtă energie ai!”"
+   },
+   "pt-BR": {
+    "t1": "“você parece feliz”",
+    "t2": "“o que você come agora?”",
+    "t3": "“me passa a receita”",
+    "t4": "“quanta energia você tem!”"
+   }
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1918
+   ],
+   "zones": [
+    {
+     "id": "fond",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1918
+     ],
+     "src": "images/banque/salmon-ensalada.jpg"
+    },
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      80,
+      140,
+      920,
+      200
+     ],
+     "taille": 50
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      560,
+      420,
+      460,
+      950
+     ],
+     "rotation": 5
+    },
+    {
+     "id": "s",
+     "type": "etiquette",
+     "box": [
+      70,
+      1480,
+      940,
+      300
+     ],
+     "taille": 46
+    }
+   ],
+   "es": {
+    "j": "mi primer paso: saber qué hay en mi plato",
+    "s": "la app Calyra estima las calorías y los macros con una sola foto del plato",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "j": "my first step: knowing what's on my plate",
+    "s": "the Calyra app estimates the calories and macros from one photo of the plate",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "j": "az első lépésem: tudni, mi van a tányéromon",
+    "s": "a Calyra alkalmazás egyetlen fotóból megbecsüli a tányér kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "j": "moj prvi korak: da znam šta mi je u tanjiru",
+    "s": "aplikacija Calyra procenjuje kalorije i makroe iz jedne slike tanjira",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "j": "il mio primo passo: sapere cosa c'è nel piatto",
+    "s": "l’app Calyra stima calorie e macro da una sola foto del piatto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "j": "primul meu pas: să știu ce am în farfurie",
+    "s": "aplicația Calyra estimează caloriile și macronutrienții dintr-o singură poză a farfuriei",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "j": "meu primeiro passo: saber o que tem no meu prato",
+    "s": "o app Calyra estima as calorias e os macros com uma só foto do prato",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

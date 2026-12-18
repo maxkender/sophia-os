@@ -57,6 +57,7 @@ import { lireTout } from "../_shared/lots.ts";
 import { ID_SOPHIA, type PartsApplications } from "../_shared/multi_app.ts";
 import { appliquerIdentiteInstantanee } from "../_shared/persona.ts";
 import { cibleComptePapier, motDePasseComptePapier } from "../_shared/papier_cm_compte.ts";
+import { applicationImposeeParMarche } from "../_shared/application_par_marche.ts";
 import {
   creationPosteurCoupee,
   estRoleManager,
@@ -202,6 +203,12 @@ async function gererRequete(request: Request): Promise<Response> {
     return await lienMotDePasse(supabase, body);
   }
 
+  // 14/12 : la page de connexion accepte aussi l'email perso (beaucoup se connectaient avec lui et voyaient
+  // « Incorrect email or password »). Le login @sophia.com n'est jamais renvoyé : seulement la session, si le mot de passe est bon.
+  if (body.action === "connexion_email_perso") {
+    return await connexionEmailPerso(supabase, body);
+  }
+
   // Start warmup : le créateur lui-même (ou admin). Plus le HM.
   if (body.action === "start_warmup") {
     const acces = await assertRole(request, ["admin", "poster"]);
@@ -278,6 +285,16 @@ async function gererRequete(request: Request): Promise<Response> {
       })
       .eq("id", compteId);
     if (updErr) return json({ error: updErr.message }, 400);
+
+    // 1136 : un compte FANTÔME (1129, passé inactif le mercredi) qui lance enfin son warm-up revient : sans
+    // ça, le warm-up tournerait sur un compte inactif, que le tirage et minuit sautent. Sans fantôme ouvert
+    // (le cas courant), la fonction ne fait rien. Jamais bloquant : le warm-up est lancé quoi qu'il arrive.
+    try {
+      const { error: errF } = await supabase.rpc("fantome_revenir", { p_compte: compteId, p_raison: "warmup_lance" });
+      if (errF) console.warn(`[start_warmup] fantome_revenir : ${errF.message}`);
+    } catch (e) {
+      console.warn(`[start_warmup] fantome_revenir : ${e instanceof Error ? e.message : String(e)}`);
+    }
 
     return json({
       ok: true,
@@ -1529,6 +1546,18 @@ async function choisirApplicationPourCompte(
   const rien = { application: args.defaut, parts: null };
 
   try {
+    // 17/12 (Max) : un marché réservé à une application (Corée → Sophia seule) passe avant tout le reste.
+    const imposee = applicationImposeeParMarche(
+      await lireValeurReglage(supabase, "application_par_marche"),
+      args.langue,
+      args.pays,
+    );
+    if (imposee) {
+      const { data: app } = await supabase.from("applications").select("id").eq("slug", imposee).maybeSingle();
+      const row = app?.id ? await applicationParId(supabase, app.id as string) : null;
+      if (row) return { application: row, parts: partsPourApplication(row.slug, SLUG_SOPHIA) };
+    }
+
     if (!(await choixApplicationAutoActif(supabase))) return rien;
 
     // 26/11 (Max) : jamais une application gelée ou coupée (même définition que le contrôle du lundi, 0859) :
@@ -2309,6 +2338,32 @@ async function referenceLibre(
     (a, b) => rang(a) - rang(b) || String(a.created_at).localeCompare(String(b.created_at)),
   );
   return libres[0].id;
+}
+
+/**
+ * 14/12 : connexion avec l'email perso (celui donné sur « Set my password ») : si un seul posteur actif
+ * l'a, on tente son login @sophia.com avec ce mot de passe. Ne rend que la session, jamais le login.
+ */
+// deno-lint-ignore no-explicit-any
+async function connexionEmailPerso(supabase: Supabase, body: any): Promise<Response> {
+  const email = String(body.email ?? "").trim().toLowerCase();
+  const motDePasse = String(body.password ?? "");
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.endsWith(`@${DOMAINE}`) || !motDePasse) return json({ ok: false });
+  const { data } = await supabase.from("profiles").select("email").eq("email_perso", email).eq("is_active", true).limit(2);
+  const lignes = (data ?? []) as { email: string | null }[];
+  if (lignes.length !== 1 || !lignes[0].email) return json({ ok: false });
+  const url = Deno.env.get("SUPABASE_URL");
+  const anon = Deno.env.get("SUPABASE_ANON_KEY");
+  if (!url || !anon) return json({ ok: false });
+  const r = await fetch(`${url}/auth/v1/token?grant_type=password`, {
+    method: "POST",
+    headers: { "content-type": "application/json", apikey: anon },
+    body: JSON.stringify({ email: lignes[0].email, password: motDePasse }),
+  });
+  if (!r.ok) return json({ ok: false });
+  const s = await r.json() as { access_token?: string; refresh_token?: string };
+  if (!s.access_token || !s.refresh_token) return json({ ok: false });
+  return json({ ok: true, access_token: s.access_token, refresh_token: s.refresh_token });
 }
 
 /**

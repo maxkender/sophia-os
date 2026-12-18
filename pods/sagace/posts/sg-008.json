@@ -18,7 +18,10 @@
   "lv": "10/10 prasmes, ko skola tev nemāca",
   "hr": "Vještine 10/10 koje te škola nikad neće naučiti",
   "pl": "Umiejętności 10/10, których nie nauczy cię szkoła",
-  "fi": "10/10-taidot, joita koulu ei sinulle opeta"
+  "fi": "10/10-taidot, joita koulu ei sinulle opeta",
+  "bg": "Умения 10/10, на които училището никога няма да те научи",
+  "es": "Habilidades 10/10 que el colegio no te enseña",
+  "nl": "10/10 vaardigheden die school je nooit leert"
  },
  "legendes": {
   "fr": "Compétences 10/10 que l'école ne t'apprend pas #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -37,7 +40,10 @@
   "lv": "10/10 prasmes, ko skola tev nemāca #mācītiestiktokā #pašattīstība #prasmes",
   "hr": "Vještine 10/10 koje te škola nikad neće naučiti #učinatiktoku #osobnirazvoj #vještine",
   "pl": "Umiejętności 10/10, których nie nauczy cię szkoła #uczsięnatiktoku #rozwójosobisty #umiejętności",
-  "fi": "10/10-taidot, joita koulu ei sinulle opeta #opitiktokissa #itsensäkehittäminen #taidot"
+  "fi": "10/10-taidot, joita koulu ei sinulle opeta #opitiktokissa #itsensäkehittäminen #taidot",
+  "bg": "Умения 10/10, на които училището никога няма да те научи #учисвтикток #саморазвитие #умения",
+  "es": "Habilidades 10/10 que el colegio no te enseña #aprendeentiktok #desarrollopersonal #habilidades",
+  "nl": "10/10 vaardigheden die school je nooit leert #leerioptiktok #persoonlijkegroei #vaardigheden"
  },
  "musique": {
   "titre": "original sound - クリスティーナ",
@@ -412,6 +418,72 @@
      {
       "t": "OPETA",
       "cap": 283,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "bg": {
+    "lignes": [
+     {
+      "t": "УМЕНИЯ,",
+      "cap": 150
+     },
+     {
+      "t": "КОИТО УЧИЛИЩЕТО",
+      "cap": 230,
+      "couleur": "brun"
+     },
+     {
+      "t": "НИКОГА НЯМА",
+      "cap": 130
+     },
+     {
+      "t": "ДА ТЕ НАУЧИ",
+      "cap": 190,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 150
+     },
+     {
+      "t": "QUE EL COLE",
+      "cap": 230,
+      "couleur": "brun"
+     },
+     {
+      "t": "NO TE",
+      "cap": 130
+     },
+     {
+      "t": "ENSEÑA",
+      "cap": 190,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "nl": {
+    "lignes": [
+     {
+      "t": "VAARDIGHEDEN",
+      "cap": 150
+     },
+     {
+      "t": "DIE SCHOOL",
+      "cap": 230,
+      "couleur": "brun"
+     },
+     {
+      "t": "JE NOOIT",
+      "cap": 130
+     },
+     {
+      "t": "LEERT",
+      "cap": 190,
       "couleur": "brun"
      }
     ]
@@ -809,6 +881,75 @@
     "sous": [
      "30 min opetteluun"
     ]
+   },
+   "bg": {
+    "titre": [
+     "СМЕНИ",
+     [
+      {
+       "t": "ГУМА",
+       "couleur": "#3a6ea5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "WlTffJiun-Y",
+     "titre": "GEORGI PS - Смяна на гума без работещ крик | Реална ситуация + полезни съвети",
+     "chaine": "GEORGI PS",
+     "vues": "8,3 хил. показвания",
+     "date": "преди 1 година",
+     "duree": "1:00:18",
+     "avatar": "https://yt3.ggpht.com/MGjyFJlO2Nky295NaiBQALqa2kpKJi3shSIwJ0RB9oakRE49tcROxYZuk-mhnGTCUJAJAeMnRg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 мин за учене"
+    ]
+   },
+   "es": {
+    "titre": [
+     "CAMBIAR",
+     [
+      {
+       "t": "UNA RUEDA",
+       "couleur": "#3a6ea5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "JLFWzsQ5gbM",
+     "titre": "Cómo cambiar una rueda del coche - Guía / Tutorial / Consejo | Carnovo",
+     "chaine": "Carnovo",
+     "vues": "73 K visualizaciones",
+     "date": "hace 8 años",
+     "duree": "2:21",
+     "avatar": "https://yt3.ggpht.com/ii3_cMIibIibK8kuCm17oInKWO8qPQPD8BoBrKihAOEy_Ql3g5axHzGcQbMej4feU6Y65Dcz=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "nl": {
+    "titre": [
+     [
+      {
+       "t": "BAND",
+       "couleur": "#3a6ea5"
+      }
+     ],
+     "VERWISSELEN"
+    ],
+    "video": {
+     "id": "QQ6DK9dQA74",
+     "titre": "Zelf je band vervangen? | Wegenwacht vlog #90",
+     "chaine": "ANWB",
+     "vues": "70K weergaven",
+     "date": "7 jaar geleden",
+     "duree": "5:07",
+     "avatar": "https://yt3.ggpht.com/7yyV_UVCpTq7zaRUVXEGyleiGt1uPkAQjEFMNbqXBI91bAAI95CoFKX_1UTdI0Bn40KkxE19=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min om te leren"
+    ]
    }
   },
   {
@@ -1203,6 +1344,75 @@
     "sous": [
      "2-3 tuntia opetteluun"
     ]
+   },
+   "bg": {
+    "titre": [
+     "СПЕЧЕЛИ",
+     [
+      {
+       "t": "ИНТЕРВЮ ЗА РАБОТА",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cV5qBir70ZE",
+     "titre": "ИНТЕРВЮ ЗА РАБОТА - 5-те най-големи ГРЕШКИ, които да избегнете",
+     "chaine": "Mihaela Leaders",
+     "vues": "9,5 хил. показвания",
+     "date": "преди 5 години",
+     "duree": "7:09",
+     "avatar": "https://yt3.ggpht.com/LEgyc5pVXPbyr636KqK2jCMqEm2S0Rvd7KFtpsBUb5Bl3G1jMihwlXGTS2qdHTE7jv84Sqarxw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 часа за учене"
+    ]
+   },
+   "es": {
+    "titre": [
+     "SUPERAR UNA",
+     [
+      {
+       "t": "ENTREVISTA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7yPw7WoL9zk",
+     "titre": "Cómo Preparar Una Entrevista De Trabajo Y Ser Siempre Contratado? Guía Completa Paso a Paso",
+     "chaine": "Adrià Solà Pastor",
+     "vues": "312 K visualizaciones",
+     "date": "hace 1 año",
+     "duree": "14:27",
+     "avatar": "https://yt3.ggpht.com/teuevM7HuT6ap1FW50v80NmmwmuNJhyKiWhznSEmFleIqPES39v7MksSKi4sLDPTn2C0u87D_g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 horas para aprender"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "SLAAG VOOR",
+     [
+      {
+       "t": "JE SOLLICITATIE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "0Q7n5N1KmEM",
+     "titre": "Sollicitatietips - Tips voor je sollicitatiegesprek. Zo maak je een goede indruk",
+     "chaine": "YoungCapital",
+     "vues": "130K weergaven",
+     "date": "8 jaar geleden",
+     "duree": "4:36",
+     "avatar": "https://yt3.ggpht.com/NfmEchdolujDwlP7c2lbh4xamyp_esz3WlXmjyz7dljmZ7vWni93yhq97C7VBI9teCW6prDLKA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 uur om te leren"
+    ]
    }
   },
   {
@@ -1563,6 +1773,69 @@
     },
     "sous": [
      "5 min päivässä"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ЗАПЪЛНИ",
+     [
+      {
+       "t": "ПРАЗНОТИТЕ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "научи нещо ново",
+      "всеки ден."
+     ]
+    },
+    "sous": [
+     "5 мин на ден"
+    ]
+   },
+   "es": {
+    "titre": [
+     "LLENAR",
+     [
+      {
+       "t": "TUS VACÍOS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprende algo nuevo",
+      "cada día."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "VUL",
+     [
+      {
+       "t": "DE GATEN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "leer elke dag",
+      "iets nieuws."
+     ]
+    },
+    "sous": [
+     "5 min per dag"
     ]
    }
   },
@@ -1958,6 +2231,75 @@
     "sous": [
      "harjoittelua useana päivänä"
     ]
+   },
+   "bg": {
+    "titre": [
+     [
+      {
+       "t": "УПРАВЛЯВАЙ",
+       "couleur": "#4f8a5b"
+      }
+     ],
+     "СТРЕСА СИ"
+    ],
+    "video": {
+     "id": "oEdYAlIpgqk",
+     "titre": "СТРЕС - Как да се справим със стреса и паниката?",
+     "chaine": "Нутризнание",
+     "vues": "13 хил. показвания",
+     "date": "преди 6 години",
+     "duree": "18:11",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mdF0cRNiQRz35ISOAFhBLwVNMiJkGUT5PXwGOMPecNekE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "тренировка няколко дни"
+    ]
+   },
+   "es": {
+    "titre": [
+     [
+      {
+       "t": "MANEJAR",
+       "couleur": "#4f8a5b"
+      }
+     ],
+     "EL ESTRÉS"
+    ],
+    "video": {
+     "id": "mg20jVaAiyQ",
+     "titre": "Cómo reducir el estrés y encontrar calma en un mundo acelerado | Mario Alonso Puig",
+     "chaine": "Mario Alonso Puig - Oficial",
+     "vues": "139 K visualizaciones",
+     "date": "hace 1 año",
+     "duree": "16:16",
+     "avatar": "https://yt3.ggpht.com/W4GBwktr5WB4mB9MQYBbJQkeBB02rPtpzH6pTas6Az5nmrGdlzjCzh0585t11PmlmZVOAiX3tvY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Práctica durante varios días"
+    ]
+   },
+   "nl": {
+    "titre": [
+     [
+      {
+       "t": "BEHEERS",
+       "couleur": "#4f8a5b"
+      }
+     ],
+     "JE STRESS"
+    ],
+    "video": {
+     "id": "E1PH64_wbmY",
+     "titre": "5 tips TEGEN STRESS | Psychologie Magazine",
+     "chaine": "Psychologie Magazine",
+     "vues": "7,5K weergaven",
+     "date": "9 jaar geleden",
+     "duree": "2:21",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nKI49EqzBUx4ViDHvVtVEaSGcHhiK07T_KRaOXAegLZ4o=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "oefenen over meerdere dagen"
+    ]
    }
   },
   {
@@ -2352,6 +2694,75 @@
     "sous": [
      "≈ 10 tuntia opetteluun"
     ]
+   },
+   "bg": {
+    "titre": [
+     "ЧЕТИ",
+     [
+      {
+       "t": "ДВА ПЪТИ ПО-БЪРЗО",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "kQs7EiEVhqk",
+     "titre": "Как да четем по-бързо книги и документи? | Трикове за бързо четене",
+     "chaine": "Ivaylo Kunev",
+     "vues": "3,8 хил. показвания",
+     "date": "преди 4 години",
+     "duree": "5:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kRB04IHNdG4GTJ9tGExXRrz_2q0ZkFyAPKbVsC3VnBhcw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 10 часа за учене"
+    ]
+   },
+   "es": {
+    "titre": [
+     "LEER",
+     [
+      {
+       "t": "EL DOBLE DE RÁPIDO",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "fv-vWkcQ_hc",
+     "titre": "Aumentar la velocidad de lectura - Técnicas de lectura veloz y rápida",
+     "chaine": "Francisco Lorenzo",
+     "vues": "119 K visualizaciones",
+     "date": "hace 9 años",
+     "duree": "3:47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lnBga9w4xrS3AitwR8Z7LsNPw75DNz_wbA9AW5AQGoiA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 10 horas para aprender"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "LEES",
+     [
+      {
+       "t": "TWEE KEER ZO SNEL",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "s9RetFbJzOI",
+     "titre": "3 tips om sneller te lezen zonder begripsverlies | Tijdwinst.com",
+     "chaine": "Tijdwinst.com",
+     "vues": "7,9K weergaven",
+     "date": "5 jaar geleden",
+     "duree": "3:23",
+     "avatar": "https://yt3.ggpht.com/mo54bYq3_GAu8-9PYtMitZGS77HTbOKDRXzFSZqlUD1a4tvN0N4eaXJ_OyYXucC7tDwxAb3-pg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 10 uur om te leren"
+    ]
    }
   },
   {
@@ -2745,6 +3156,75 @@
     },
     "sous": [
      "≈ 100 tuntia opetteluun"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "НАУЧИ СЕ",
+     [
+      {
+       "t": "ДА ПРОГРАМИРАШ",
+       "couleur": "#7a4fb3"
+      }
+     ]
+    ],
+    "video": {
+     "id": "J7Z2KRJAEOY",
+     "titre": "СТАНИ ПРОГРАМИСТ ЗА 15 МИНУТИ - ПРОГРАМИРАНЕ ЗА НАЧИНАЕЩИ!!!",
+     "chaine": "Kristiyan Aleksandrov",
+     "vues": "18 хил. показвания",
+     "date": "преди 7 години",
+     "duree": "18:11",
+     "avatar": "https://yt3.ggpht.com/iyg8ejkHXhYiPD5I7-U3yi4DRhU0HaXsHikWdEbrhNJHLfiRDtxEg7l1z2zA9l5pA5kHaRX8aA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 100 часа за учене"
+    ]
+   },
+   "es": {
+    "titre": [
+     "APRENDER A",
+     [
+      {
+       "t": "PROGRAMAR",
+       "couleur": "#7a4fb3"
+      }
+     ]
+    ],
+    "video": {
+     "id": "IV0Cs5wlycY",
+     "titre": "Aprende Programación desde cero (sin perder años)",
+     "chaine": "MoureDev by Brais Moure",
+     "vues": "768 K visualizaciones",
+     "date": "hace 1 año",
+     "duree": "9:18",
+     "avatar": "https://yt3.ggpht.com/aPuVOhE66m_en_vzdz5SpbytqxUd-xHyAfLyn_lIVcC88dYT85WVhdYKrbZgRz7QMXvF7Ap_4fQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 100 horas para aprender"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "LEER",
+     [
+      {
+       "t": "PROGRAMMEREN",
+       "couleur": "#7a4fb3"
+      }
+     ]
+    ],
+    "video": {
+     "id": "58BON8M6SmQ",
+     "titre": "Programmeren voor Beginners: Deel 1 | De Basis",
+     "chaine": "ICT Zonder Diploma",
+     "vues": "235 weergaven",
+     "date": "1 jaar geleden",
+     "duree": "12:58",
+     "avatar": "https://yt3.ggpht.com/oI4NB6XCSi-9f0YISx5ujQf7YD1NUb7ZQfX5Qlqjbzk7jtMkrru0LtrcQip0VpMOkmfJ-38XafE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 100 uur om te leren"
     ]
    }
   }

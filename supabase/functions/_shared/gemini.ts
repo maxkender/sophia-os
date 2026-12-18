@@ -6,7 +6,9 @@ import { construirePromptModelePlacement, estModelePlacement, lireReponseModeleP
 import { messageErreur } from "./supabase.ts";
 import { dimensionsImage, effacerTexte, type Zone } from "./inpaint.ts";
 import { nettoyerViaFalTextRemoval } from "./fal_text_removal.ts";
-import { nettoyerViaReplicateTextRemoval } from "./replicate_text_removal.ts";
+import { nettoyerViaReplicateTextRemoval, type ReplicateProgress } from "./replicate_text_removal.ts";
+import { nettoyerViaKontextRapide } from "./kontext_rapide.ts";
+import { ecartJpeg, SEUIL_ECART_KONTEXT } from "./ecart_images.ts";
 import { type CheminNettoyage, cheminsPourEssai } from "./chemins_nettoyage.ts";
 import { CONSIGNE_VERIF_TEXTE, CONSIGNE_VERIF_TEXTE_COMPAREE, lireVerdictTexte, MODELES_VERIF_TEXTE, type VerdictTexte } from "./verif_texte.ts";
 import { upscaleViaSeedVr } from "./fal_seedvr_upscale.ts";
@@ -316,7 +318,17 @@ tapé dans le texte, le fond coloré derrière le texte, ni le watermark TikTok
 - PUB : le sticker fait la promotion d'une app, d'une marque ou d'un site —
   carte App Store ou Google Play, icône ou logo d'app, logo de marque, capture
   de l'interface d'une app, bouton GET / Obtenir / Download, carte d'un site.
-  S'il y en a un, ne transcris rien et réponds exactement : (sticker pub)
+  S'il y en a un, ne transcris rien et réponds exactement UNE de ces trois lignes :
+  (slide pub) : la slide n'est QUE de la pub, ajoutée au diaporama. Elle ne porte
+    aucun conseil, aucun point ni aucune idée du post, seulement la promo : page
+    App Store, capture ou écran d'appli, carte de fin « link in bio » ou
+    « download », code promo, appli présentée seule.
+  (sticker pub) : la slide porte le contenu du post (une photo du post, un
+    conseil, un point numéroté, une phrase du post) et la pub n'en occupe qu'une
+    partie, moins de la moitié de l'image : une icône, une carte ou une petite
+    capture collée sur la photo ou sur le dessin.
+  (ecran pub) : la slide porte un conseil ou un point du post, mais l'écran ou
+    la capture de l'appli occupe la plus grande partie de l'image.
 - CONTENU : le sticker porte la recommandation elle-même — couverture de livre,
   capture d'une vidéo YouTube, d'un article ou d'un podcast, note ou liste
   collée. Transcris la slide normalement, puis ajoute une dernière ligne
@@ -343,10 +355,21 @@ export async function ocrFrame(imageUrl: string): Promise<string> {
 /** Sticker vu par l'OCR d'import : pub d'app ou de marque, ou porteur du contenu. */
 export type StickerImport = "pub" | "contenu" | null;
 
+/**
+ * La forme d'une pub lue à l'import (11/12, Max : « quand c'est vraiment juste une slide rajoutée, juste l'enlever ;
+ * sinon enlever le sticker, et si le sticker est trop gros, piocher un autre truc ») :
+ *  - `slide` : la slide n'est que de la pub, ajoutée au post : elle est retirée ;
+ *  - `sticker` : une icône, une carte, une petite capture collée sur une slide du post : le sticker est effacé ;
+ *  - `ecran` : l'écran de l'appli prend presque toute l'image d'une slide qui porte un conseil : l'image est remplacée.
+ */
+export type FormePub = "slide" | "sticker" | "ecran";
+
 export interface LectureImport {
   /** Texte de la slide ("" sans texte, ou pour une slide à sticker pub). */
   texte: string;
   sticker: StickerImport;
+  /** Sticker pub : la forme de la pub. */
+  forme?: FormePub;
 }
 
 /**
@@ -365,17 +388,32 @@ export async function ocrSlideImport(imageUrl: string): Promise<LectureImport> {
   return lireOcrImport(textOf(parts));
 }
 
-const MARQUE_PUB = "(sticker pub)";
 const MARQUE_CONTENU = "(sticker contenu)";
 
 /**
- * Réponse de l'OCR d'import → texte et sticker. Un « (sticker) » sans famille
- * (ancienne consigne) compte comme une pub : dans le doute, la règle rejette.
+ * Les marques d'une pub, et sa forme. « (sticker pub) » seul, ou un « (sticker) » sans famille (ancienne consigne),
+ * compte comme un sticker collé : son effacement est vérifié, et une autre photo prend sa place s'il rate.
  */
+const MARQUES_PUB: ReadonlyArray<[string, FormePub]> = [
+  ["(slide pub)", "slide"],
+  ["(ecran pub)", "ecran"],
+  ["(écran pub)", "ecran"],
+  ["(sticker pub)", "sticker"],
+  ["(sticker)", "sticker"],
+];
+
+/** Réponse de l'OCR d'import → texte, sticker et, pour une pub, sa forme. */
 export function lireOcrImport(reponse: string): LectureImport {
   const lignes = reponse.trim().split("\n");
   const marque = (m: string) => lignes.some((l) => l.trim().toLowerCase() === m);
-  if (marque(MARQUE_PUB) || marque("(sticker)")) return { texte: "", sticker: "pub" };
+  // La marque seule sur sa ligne, ou suivie de son explication (« (slide pub) : page App Store »).
+  const pub = MARQUES_PUB.find(([m]) =>
+    lignes.some((l) => {
+      const t = l.trim().toLowerCase();
+      return t === m || (t.startsWith(m) && /^[\s:—–-]/.test(t.slice(m.length)));
+    })
+  );
+  if (pub) return { texte: "", sticker: "pub", forme: pub[1] };
   const texte = lignes
     .filter((l) => l.trim().toLowerCase() !== MARQUE_CONTENU)
     .join("\n")
@@ -966,12 +1004,13 @@ async function luminanceMoyenne(bytes: Uint8Array): Promise<number | null> {
 }
 
 /** Moteur effectivement utilisé pour un nettoyage réussi. */
-export type MoteurNettoyage = "text_removal" | "replicate_text_removal" | "effaceur_lama";
+export type MoteurNettoyage = "text_removal" | "replicate_text_removal" | "effaceur_lama" | "kontext_rapide";
 
 export type ProviderNettoyage = "fal" | "replicate";
 
 /** Identifiants d'étapes exposés au front (timeline de chargement). */
 export type EtapeNettoyageId =
+  | "kontext_rapide"
   | "text_removal"
   | "replicate_text_removal"
   | "effaceur_lama"
@@ -1041,6 +1080,180 @@ export async function texteRestant(base64: string, mime: string, original?: Part
 }
 
 /**
+ * 11/12 (Max : « pas possible de juste enlever le sticker + texte ? et si le sticker est trop gros, piocher un autre
+ * truc ») : le sticker pub d'une slide du post (icône, carte App Store, petite capture, écran d'appli dans la main)
+ * est effacé par un modèle d'image, la photo d'origine reste. Le flash d'abord (0,067 $), le pro s'il rate (0,134 $) :
+ * test du 11/12 sur 12 slides, 7 effacées au premier, 3 au second, 2 ratées.
+ */
+export const MODELES_EFFACEMENT_PUB = ["gemini-3.1-flash-image", "gemini-3-pro-image"];
+
+const CONSIGNE_EFFACEMENT_PUB = `Remove the advertising from this image: every pasted app screenshot, app icon or logo, ` +
+  `App Store / Google Play card, app widget, and the app shown on any phone screen (keep the phone itself, with a dark ` +
+  `switched-off screen). Remove ALL overlaid caption text as well. Reconstruct what is behind them so the picture ` +
+  `looks natural and untouched. Keep everything else exactly the same: same framing, same people, same objects, same ` +
+  `drawing style, same colors. Output only the edited image.`;
+
+/** Le contrôle d'un effacement : la pub est-elle partie, et l'image est-elle toujours la même ? */
+export const CONSIGNE_VERIF_EFFACEMENT_PUB = `Image 1 is a TikTok slide. Image 2 is the same slide after an edit that ` +
+  `should remove the app advertising (app screenshot, app icon or logo, App Store / Google Play card, app on a phone ` +
+  `screen) and the caption text.
+Answer ONLY with JSON, no text around it: {"pub_restante": true or false, "meme_image": true or false}
+- "pub_restante": image 2 still shows an app screenshot, an app icon or logo, an App Store / Google Play card, or a phone screen displaying an app.
+- "meme_image": image 2 is the same picture as image 1 (same scene, framing, people, objects or drawing), not a blank image or a different picture.`;
+
+/** Le verdict du contrôle, ou null s'il est illisible. Effacé = plus de pub ET même image. */
+export function lireVerifEffacement(reponse: string): { efface: boolean; raison: string } | null {
+  const debut = reponse.indexOf("{");
+  const fin = reponse.lastIndexOf("}");
+  if (debut < 0 || fin <= debut) return null;
+  try {
+    const o = JSON.parse(reponse.slice(debut, fin + 1)) as Record<string, unknown>;
+    if (typeof o.pub_restante !== "boolean" || typeof o.meme_image !== "boolean") return null;
+    if (o.pub_restante) return { efface: false, raison: "la pub est encore là" };
+    if (!o.meme_image) return { efface: false, raison: "image vide ou différente" };
+    return { efface: true, raison: "pub partie, même image" };
+  } catch {
+    return null;
+  }
+}
+
+export interface StickerEfface {
+  base64: string;
+  mime: string;
+  modele: string;
+}
+
+/**
+ * Deux slides du même post, chacune avec un sticker pub : est-ce le même logo, où est-il, et quelles lignes de texte
+ * ne servent qu'à lui ? 17/12 : @proustapp et @vocabmistress collent leur logo sous chaque carte de mot.
+ */
+export const CONSIGNE_LOGO_REPETE = `Image 1 and image 2 are two slides of the same TikTok slideshow. Each one carries a ` +
+  `pasted advertising sticker: an app icon or logo, an App Store / Google Play card, or an app widget.
+Answer ONLY with JSON, no text around it:
+{"meme_logo": true or false, "boite_1": [ymin, xmin, ymax, xmax], "boite_2": [ymin, xmin, ymax, xmax], "lignes_pub": ["..."]}
+- "meme_logo": both slides show the SAME advertising sticker: same app, same icon, same design.
+- "boite_1", "boite_2": the box of that sticker on image 1 and on image 2, in 0-1000 coordinates (ymin, xmin, ymax, ` +
+  `xmax). Include the text printed inside or right under the sticker (the app name).
+- "lignes_pub": every line of overlaid text, on either slide, that belongs to the sticker or only sends the viewer ` +
+  `to it or to the app (for example "find more words here:", "download the app", the app name under its icon). ` +
+  `Copy each line exactly as written. Never list a line that carries the content of the slide (a word, its ` +
+  `definition, an example, a tip). [] if there is none.`;
+
+/** Une boîte de la comparaison, en fractions 0..1. */
+export interface BoiteComparaison {
+  x0: number;
+  y0: number;
+  x1: number;
+  y1: number;
+}
+
+export interface ComparaisonLogo {
+  memeLogo: boolean;
+  boite1: BoiteComparaison;
+  boite2: BoiteComparaison;
+  lignesPub: string[];
+}
+
+function lireBoite2d(v: unknown): BoiteComparaison | null {
+  if (!Array.isArray(v) || v.length !== 4 || v.some((n) => typeof n !== "number" || !Number.isFinite(n))) return null;
+  const [ymin, xmin, ymax, xmax] = (v as number[]).map((n) => Math.min(1, Math.max(0, n / 1000)));
+  if (xmax <= xmin || ymax <= ymin) return null;
+  return { x0: xmin, y0: ymin, x1: xmax, y1: ymax };
+}
+
+/** La réponse de la comparaison, ou null si elle est illisible. */
+export function lireComparaisonLogo(reponse: string): ComparaisonLogo | null {
+  const debut = reponse.indexOf("{");
+  const fin = reponse.lastIndexOf("}");
+  if (debut < 0 || fin <= debut) return null;
+  try {
+    const o = JSON.parse(reponse.slice(debut, fin + 1)) as Record<string, unknown>;
+    if (typeof o.meme_logo !== "boolean") return null;
+    const boite1 = lireBoite2d(o.boite_1);
+    const boite2 = lireBoite2d(o.boite_2);
+    if (!boite1 || !boite2) return null;
+    const lignesPub = Array.isArray(o.lignes_pub)
+      ? o.lignes_pub.filter((l): l is string => typeof l === "string" && l.trim().length > 0)
+      : [];
+    return { memeLogo: o.meme_logo, boite1, boite2, lignesPub };
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Compare les stickers pub de deux slides (`CONSIGNE_LOGO_REPETE`) : le flash d'abord, le lite s'il échoue. `null` :
+ * aucune réponse lisible, l'appelant garde la règle d'avant (deuxième slide promo : rejet).
+ */
+export async function comparerLogosPub(imageUrl1: string, imageUrl2: string): Promise<ComparaisonLogo | null> {
+  const [image1, image2] = await Promise.all([fetchImageAsInline(imageUrl1), fetchImageAsInline(imageUrl2)]);
+  for (const modele of MODELES_VERIF_EFFACEMENT) {
+    try {
+      const reponse = await call(modele, [{ text: CONSIGNE_LOGO_REPETE }, image1, image2], { temperature: 0 });
+      const comparaison = lireComparaisonLogo(textOf(reponse));
+      if (comparaison) return comparaison;
+    } catch {
+      // modèle suivant
+    }
+  }
+  return null;
+}
+
+/**
+ * Efface le sticker pub d'une slide. Chaque modèle est contrôlé : image vide ou noire, pub encore là, autre image :
+ * le suivant prend la main. `null` : aucun n'a réussi, l'appelant prend une autre photo. `journal` reçoit le déroulé.
+ */
+export async function effacerStickerPub(imageUrl: string, journal: string[] = []): Promise<StickerEfface | null> {
+  const original = await fetchImageAsInline(imageUrl);
+  for (const modele of MODELES_EFFACEMENT_PUB) {
+    try {
+      const base64 = imageDataOf(await call(modele, [{ text: CONSIGNE_EFFACEMENT_PUB }, original], {
+        responseModalities: ["IMAGE"],
+      }));
+      if (!base64) {
+        journal.push(`${modele} : aucune image rendue (refus)`);
+        continue;
+      }
+      if (await sembleDegeneree(base64)) {
+        journal.push(`${modele} : image vide ou noire`);
+        continue;
+      }
+      const { mime } = mimeDepuisBase64(base64, "image/png");
+      const verdict = await verifierEffacement(original, { inline_data: { mime_type: mime, data: base64 } });
+      if (!verdict) {
+        journal.push(`${modele} : contrôle illisible`);
+        continue;
+      }
+      if (!verdict.efface) {
+        journal.push(`${modele} : ${verdict.raison}`);
+        continue;
+      }
+      journal.push(`${modele} : effacé (${verdict.raison})`);
+      return { base64, mime, modele };
+    } catch (e) {
+      journal.push(`${modele} : ${messageErreur(e).slice(0, 160)}`);
+    }
+  }
+  return null;
+}
+
+/** Le contrôle compare deux images : le flash d'abord, plus sûr que le lite sur une comparaison. */
+const MODELES_VERIF_EFFACEMENT = ["gemini-3.5-flash", "gemini-3.1-flash-lite"];
+
+async function verifierEffacement(original: Part, efface: Part): Promise<{ efface: boolean; raison: string } | null> {
+  for (const modele of MODELES_VERIF_EFFACEMENT) {
+    try {
+      const reponse = await call(modele, [{ text: CONSIGNE_VERIF_EFFACEMENT_PUB }, original, efface], { temperature: 0 });
+      const verdict = lireVerifEffacement(textOf(reponse));
+      if (verdict) return verdict;
+    } catch {
+      // modèle suivant
+    }
+  }
+  return null;
+}
+
+/**
  * Effaceur : Gemini Flash repère les rectangles de texte (lecture, jamais refusée), LaMa (Replicate, sans
  * modération, ~0,0004 $) efface ces zones. Rien d'inventé : il prolonge le décor autour du masque.
  */
@@ -1056,7 +1269,11 @@ async function nettoyerViaEffaceur(
   return resultat;
 }
 
-async function lireProviderPrincipal(): Promise<ProviderNettoyage> {
+/**
+ * Le réglage `nettoyage` : qui passe en premier (Fal ou Replicate), et Kontext rapide en tête du premier essai
+ * d'import (14/12 ; `kontext_rapide: false` le coupe, absent = actif).
+ */
+async function lireReglageNettoyage(): Promise<{ principal: ProviderNettoyage; kontext: boolean }> {
   try {
     const sb = serviceClient();
     const { data } = await sb
@@ -1064,16 +1281,18 @@ async function lireProviderPrincipal(): Promise<ProviderNettoyage> {
       .select("valeur")
       .eq("cle", "nettoyage")
       .maybeSingle();
-    const v = (data?.valeur ?? {}) as { provider_principal?: string };
-    return v.provider_principal === "replicate" ? "replicate" : "fal";
+    const v = (data?.valeur ?? {}) as { provider_principal?: string; kontext_rapide?: unknown };
+    return { principal: v.provider_principal === "replicate" ? "replicate" : "fal", kontext: v.kontext_rapide !== false };
   } catch {
-    return "fal";
+    return { principal: "fal", kontext: true };
   }
 }
 
 /**
  * Nettoyage : Fal + Replicate (ordre configurable via réglage `nettoyage`),
  * optionnellement SeedVR (import), puis retrait Content Credentials (C2PA).
+ * 14/12 : à l'import, le premier essai passe d'abord par Kontext rapide (≈ 0,01 $ l'image au lieu de 0,04 $), gardé
+ * seulement si son image reste proche de l'original (écart ≤ 25 sur 255, ecart_images.ts).
  *
  * `onEtape` permet au front de tracer le déroulé en direct (stream NDJSON).
  */
@@ -1088,11 +1307,29 @@ export async function cleanImage(
     await onEtape?.(e);
   };
 
-  const premier = await lireProviderPrincipal();
-  const chaine: CheminNettoyage[] = opts?.chemins?.length ? opts.chemins : cheminsPourEssai(premier, opts?.essai);
+  const { principal: premier, kontext } = await lireReglageNettoyage();
+  const chaine: CheminNettoyage[] = opts?.chemins?.length
+    ? opts.chemins
+    : cheminsPourEssai(premier, opts?.essai, undefined, kontext);
   // L'original, pour que le contrôle ne compte que la légende ajoutée (pas le texte de la scène).
   const original: Part | null = opts?.verifierTexte ? await fetchImageAsInline(imageUrl).catch(() => null) : null;
-  const NOMS: Record<CheminNettoyage, string> = { fal: "Fal", replicate: "Replicate", effaceur: "Effaceur (Gemini + LaMa)" };
+  const NOMS: Record<CheminNettoyage, string> = {
+    kontext: "Kontext rapide",
+    fal: "Fal",
+    replicate: "Replicate",
+    effaceur: "Effaceur (Gemini + LaMa)",
+  };
+  // Les octets de l'original, lus une fois, pour le contrôle « même image » de Kontext rapide.
+  let octetsOriginal: Promise<Uint8Array | null> | null = null;
+  const ecartAvecOriginal = async (resultat: string): Promise<number | null> => {
+    octetsOriginal ??= (async () => {
+      const enLigne = original?.inline_data?.data;
+      if (enLigne) return octetsDepuisBase64(enLigne);
+      return await downloadImage(imageUrl).catch(() => null);
+    })();
+    const octets = await octetsOriginal;
+    return octets ? ecartJpeg(octets, octetsDepuisBase64(resultat)) : null;
+  };
 
   let base64: string | null = null;
   let moteur: MoteurNettoyage | null = null;
@@ -1103,8 +1340,13 @@ export async function cleanImage(
     const rang = i + 1;
     const estPremier = i === 0;
     const autre = chaine[i + 1] ? NOMS[chaine[i + 1]!] : "aucun";
-    const etapeId: EtapeNettoyageId =
-      provider === "fal" ? "text_removal" : provider === "replicate" ? "replicate_text_removal" : "effaceur_lama";
+    const etapeId: EtapeNettoyageId = provider === "kontext"
+      ? "kontext_rapide"
+      : provider === "fal"
+      ? "text_removal"
+      : provider === "replicate"
+      ? "replicate_text_removal"
+      : "effaceur_lama";
     const nom = NOMS[provider];
 
     if (base64) {
@@ -1125,6 +1367,20 @@ export async function cleanImage(
     });
 
     let polls = 0;
+    // Suivi d'une prédiction Replicate (text-removal ou Kontext rapide).
+    const suiviReplicate: ReplicateProgress = async (p) => {
+      if (typeof p.polls === "number") polls = p.polls;
+      const prefixe = `${rang === 1 ? "①" : "②"} ${nom}`;
+      if (p.phase === "submit") {
+        await emit({ etape: etapeId, statut: "encours", detail: `${prefixe}: submit (${p.detail ?? "ok"})` });
+      } else if (p.phase === "poll") {
+        await emit({ etape: etapeId, statut: "encours", detail: `${prefixe}: poll #${p.polls} statut=${p.statut ?? "?"}` });
+      } else if (p.phase === "result") {
+        await emit({ etape: etapeId, statut: "encours", detail: `${prefixe}: succeeded après ${polls} polls — fetch` });
+      } else if (p.phase === "download") {
+        await emit({ etape: etapeId, statut: "encours", detail: `${prefixe}: téléchargement résultat` });
+      }
+    };
     try {
       const resultat =
         provider === "effaceur"
@@ -1160,40 +1416,28 @@ export async function cleanImage(
                 });
               }
             })
-          : await nettoyerViaReplicateTextRemoval(imageUrl, async (p) => {
-              if (typeof p.polls === "number") polls = p.polls;
-              if (p.phase === "submit") {
-                await emit({
-                  etape: etapeId,
-                  statut: "encours",
-                  detail: `${rang === 1 ? "①" : "②"} ${nom}: submit (${p.detail ?? "ok"})`,
-                });
-              } else if (p.phase === "poll") {
-                await emit({
-                  etape: etapeId,
-                  statut: "encours",
-                  detail: `${rang === 1 ? "①" : "②"} ${nom}: poll #${p.polls} statut=${p.statut ?? "?"}`,
-                });
-              } else if (p.phase === "result") {
-                await emit({
-                  etape: etapeId,
-                  statut: "encours",
-                  detail: `${rang === 1 ? "①" : "②"} ${nom}: succeeded après ${polls} polls — fetch`,
-                });
-              } else if (p.phase === "download") {
-                await emit({
-                  etape: etapeId,
-                  statut: "encours",
-                  detail: `${rang === 1 ? "①" : "②"} ${nom}: téléchargement résultat`,
-                });
-              }
-            });
+          : provider === "kontext"
+          ? await nettoyerViaKontextRapide(imageUrl, suiviReplicate)
+          : await nettoyerViaReplicateTextRemoval(imageUrl, suiviReplicate);
 
       const degeneree = resultat ? await sembleDegeneree(resultat) : false;
-      const verdict = resultat && !degeneree && opts?.verifierTexte
+      // Kontext rapide redessine toute l'image : trop loin de l'original (recadrée, agrandie, fond repeint, photo
+      // inventée), elle n'est pas gardée et le moteur suivant prend la main. Écart illisible : pas gardée non plus.
+      const ecart = resultat && !degeneree && provider === "kontext" ? await ecartAvecOriginal(resultat) : undefined;
+      const tropLoin = ecart !== undefined && (ecart === null || ecart > SEUIL_ECART_KONTEXT);
+      const verdict = resultat && !degeneree && !tropLoin && opts?.verifierTexte
         ? await texteRestant(resultat, mimeDepuisBase64(resultat, "image/png").mime, original)
         : null;
-      if (verdict?.reste) {
+      if (tropLoin) {
+        const mesure = ecart === null
+          ? "écart avec l'original illisible"
+          : `écart ${ecart.toFixed(1)} sur 255 avec l'original (seuil ${SEUIL_ECART_KONTEXT})`;
+        await emit({
+          etape: etapeId,
+          statut: "echec",
+          detail: `${rang === 1 ? "①" : "②"} ${nom}: ${mesure}${chaine[i + 1] ? ` → ${autre}` : ""}`,
+        });
+      } else if (verdict?.reste) {
         await emit({
           etape: etapeId,
           statut: "echec",
@@ -1201,11 +1445,17 @@ export async function cleanImage(
         });
       } else if (resultat && !degeneree) {
         base64 = resultat;
-        moteur = etapeId === "text_removal" ? "text_removal" : etapeId === "replicate_text_removal" ? "replicate_text_removal" : "effaceur_lama";
+        moteur = etapeId === "text_removal"
+          ? "text_removal"
+          : etapeId === "replicate_text_removal"
+          ? "replicate_text_removal"
+          : etapeId === "kontext_rapide"
+          ? "kontext_rapide"
+          : "effaceur_lama";
         await emit({
           etape: etapeId,
           statut: "ok",
-          detail: `${rang === 1 ? "①" : "②"} ${nom} OK (${polls} polls)`,
+          detail: `${rang === 1 ? "①" : "②"} ${nom} OK (${polls} polls${typeof ecart === "number" ? `, écart ${ecart.toFixed(1)}` : ""})`,
         });
       } else if (resultat) {
         await emit({

@@ -1,0 +1,441 @@
+{
+ "id": "rc-020",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7506561052922973458",
+  "vues": 1000000,
+  "publie_le": "2025-05-20",
+  "accroche": "ya çok güzel görünmüyor mu abi"
+ },
+ "titre": {
+  "es": "cuando estás comiendo sano",
+  "en": "when you're eating healthy",
+  "hu": "amikor épp egészségesen eszel",
+  "sr": "kad jedeš zdravo",
+  "it": "quando stai mangiando sano",
+  "ro": "când mănânci sănătos",
+  "pt-BR": "quando você tá comendo saudável"
+ },
+ "legendes": {
+  "es": "y sí, igual se ve rico 😅\n\n#dieta #comidasaludable #bajardepeso #recetassanas #humor",
+  "en": "and yes, it still looks good 😅\n\n#healthyeating #weightloss #mealideas #healthyhabits #relatable",
+  "hu": "és igen, attól még jól néz ki 😅\n\n#dieta #egeszseges #fogyas #etelotletek #humor",
+  "sr": "i da, i dalje izgleda dobro 😅\n\n#dijeta #zdravahrana #mrsavljenje #idejezaobrok #humor",
+  "it": "e sì, sembra buono lo stesso 😅\n\n#dieta #mangiaresano #dimagrire #ideepasti #humor",
+  "ro": "și da, tot arată bine 😅\n\n#dieta #mancaresanatoasa #slabire #ideidemancare #umor",
+  "pt-BR": "e sim, continua parecendo gostoso 😅\n\n#dieta #comidasaudavel #emagrecimento #ideiasderefeicao #humor"
+ },
+ "musique": {
+  "titre": "ümitsiz yaşamak zor",
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7506561052922973458"
+ },
+ "notes": "Remake de son post à 1 M vues (@diyetteyz, 20/05/2025, 2 collages de quatre photos : gâteaux, börek, spaghetti et burger, puis ses repas sains et son café), SANS IA : ses photos au pixel près, ses phrases en étiquettes blanches de TikTok qui couvrent chacune de ses lignes. « ya çok güzel görünmüyor mu abi » / « bilmem bakmadım ben diyetteyim cocukk » deviennent « ¿a poco no se ve buenísimo? » / « ni lo miré, estoy comiendo sano ». Marques floutées en doux : la bouteille de cola et la canette de thé (slide 1), le paquet et le pot de café « 21 day » et l'étiquette de thé sur l'assiette (slide 2). Slide Calyra AJOUTÉE à la fin (un bol d'œufs et saumon de la banque, la vraie capture, libellés traduits). Musique : « ümitsiz yaşamak zor » (relevée par la veille), le lien du post en tient lieu.",
+ "images": {
+  "images/source/7506561052922973458/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7506561052922973458",
+   "slide": 1
+  },
+  "images/source/7506561052922973458/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7506561052922973458",
+   "slide": 2
+  },
+  "images/banque/bol-huevos-salmon.jpg": {
+   "source": "banque",
+   "banque": "10a001f6-49e3-4711-9f29-77cd7936118b"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7506561052922973458/1.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      236,
+      950,
+      150,
+      280
+     ],
+     "doux": 14
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      340,
+      1000,
+      200,
+      340
+     ],
+     "doux": 14
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      204,
+      884,
+      648,
+      88
+     ],
+     "taille": 40
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      420,
+      964,
+      208,
+      80
+     ],
+     "taille": 40
+    }
+   ],
+   "es": {
+    "t1": "“¿a poco no se ve",
+    "t2": "buenísimo?”"
+   },
+   "en": {
+    "t1": "“doesn't this look",
+    "t2": "so good?”"
+   },
+   "hu": {
+    "t1": "„hát nem néz ki",
+    "t2": "isteni jól?”"
+   },
+   "sr": {
+    "t1": "„zar ovo ne izgleda",
+    "t2": "predobro?”"
+   },
+   "it": {
+    "t1": "“non sembra",
+    "t2": "buonissimo?”"
+   },
+   "ro": {
+    "t1": "„nu arată",
+    "t2": "super bine?”"
+   },
+   "pt-BR": {
+    "t1": "“não parece",
+    "t2": "uma delícia?”"
+   }
+  },
+  {
+   "image": "images/source/7506561052922973458/2.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      504,
+      130,
+      350,
+      440
+     ],
+     "doux": 18
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      1000,
+      100,
+      80,
+      320
+     ],
+     "doux": 14
+    },
+    {
+     "id": "f3",
+     "type": "flou",
+     "box": [
+      425,
+      330,
+      80,
+      70
+     ],
+     "doux": 14
+    },
+    {
+     "id": "f4",
+     "type": "flou",
+     "box": [
+      425,
+      1310,
+      80,
+      70
+     ],
+     "doux": 14
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      306,
+      868,
+      620,
+      84
+     ],
+     "taille": 40
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      262,
+      952,
+      636,
+      80
+     ],
+     "taille": 40
+    }
+   ],
+   "es": {
+    "t1": "“ni lo miré,",
+    "t2": "estoy comiendo sano”"
+   },
+   "en": {
+    "t1": "“didn't even look,",
+    "t2": "i'm eating healthy”"
+   },
+   "hu": {
+    "t1": "„rá se néztem,",
+    "t2": "most egészségesen eszem”"
+   },
+   "sr": {
+    "t1": "„nisam ni pogledala,",
+    "t2": "jedem zdravo”"
+   },
+   "it": {
+    "t1": "“non l'ho neanche guardato,",
+    "t2": "mangio sano”"
+   },
+   "ro": {
+    "t1": "„nici nu m-am uitat,",
+    "t2": "mănânc sănătos”"
+   },
+   "pt-BR": {
+    "t1": "“nem olhei,",
+    "t2": "tô comendo saudável”"
+   }
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1918
+   ],
+   "zones": [
+    {
+     "id": "fond",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1918
+     ],
+     "src": "images/banque/bol-huevos-salmon.jpg"
+    },
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      80,
+      140,
+      920,
+      200
+     ],
+     "taille": 50
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      560,
+      420,
+      460,
+      950
+     ],
+     "rotation": 5
+    },
+    {
+     "id": "s",
+     "type": "etiquette",
+     "box": [
+      70,
+      1480,
+      940,
+      300
+     ],
+     "taille": 46
+    }
+   ],
+   "es": {
+    "j": "mi primer paso: saber qué hay en mi plato",
+    "s": "la app Calyra estima las calorías y los macros con una sola foto del plato",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "j": "my first step: knowing what's on my plate",
+    "s": "the Calyra app estimates the calories and macros from one photo of the plate",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "j": "az első lépésem: tudni, mi van a tányéromon",
+    "s": "a Calyra alkalmazás egyetlen fotóból megbecsüli a tányér kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "j": "moj prvi korak: da znam šta mi je u tanjiru",
+    "s": "aplikacija Calyra procenjuje kalorije i makroe iz jedne slike tanjira",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "j": "il mio primo passo: sapere cosa c'è nel piatto",
+    "s": "l’app Calyra stima calorie e macro da una sola foto del piatto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "j": "primul meu pas: să știu ce am în farfurie",
+    "s": "aplicația Calyra estimează caloriile și macronutrienții dintr-o singură poză a farfuriei",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "j": "meu primeiro passo: saber o que tem no meu prato",
+    "s": "o app Calyra estima as calorias e os macros com uma só foto do prato",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

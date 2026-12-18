@@ -138,14 +138,78 @@ sortie affichée.
    remplacée par son tweet en carte), **ak-003** « make it big », **ak-004**
    « love & inspiration », **ak-005** « everytime I close my eyes » (sa carte
    aux lettres déchiquetées sautée), **ak-006** « believe in u ».
+   Faits le 11/12 : **ak-007** « everything is a win » (@aleo.g, compte
+   modèle ajouté), **ak-008** « don't trade your authenticity », **ak-009**
+   « inspired by the fear of being average », **ak-010** « create it » (sa
+   couverture lettrée remplacée par son tweet en carte).
+   Faits le 12/12 : **ak-011** « in the end » (@aleo.g), **ak-012** « it's
+   your life, remember? » (sa couverture « KEEP BELIEVING » sautée, sa slide 5
+   en couverture), **ak-013** « never satisfied », **ak-014** « idk i just have
+   this crazy faith ». **« you create you »** (7706016684162682125) attend :
+   son lettrage peint épais laisse des fantômes à l'effacement ; à refaire
+   quand l'atelier saura recouvrir son fond peint proprement.
+   Faits le 13/12 : **ak-015** « only dead fish go with the flow », **ak-016**
+   « cause you're free », **ak-017** « just dream » (« you create you » attend
+   toujours).
+   Faits le 14/12 : **ak-018** « I'm lost without your love », **ak-019** « are
+   you still you? », **ak-020** « can't stop thinking » (sa couverture lettrée
+   remplacée par son tweet en carte). En attente : « you create you »
+   (lettrage peint), « can't rush greatness » (7703732200159595789 : sa carte
+   en lettres tamponnées usées), et les posts de **@futureunreleased** (ses
+   slides sont en paysage 16:9 : l'atelier ne sait faire que sa bande 4:3 sur
+   un fond 9:16).
+   Faits le 15/12 : **ak-021**, le premier de **@futureunreleased** (en
+   paysage), **ak-022** « you create you » (son fond peint recopié par motifs),
+   **ak-023** « can't rush greatness » (sa carte tamponnée refaite). Plus rien
+   n'attend.
+   **@futureunreleased** : ses slides sont des photos en **paysage 16:9**
+   (1920 × 1080 après `npm run source`), plein cadre, sans fond blanc ; ses
+   textes sont des sous-titres de film. Le post porte `"cadre": "16:9"` :
+   le rendu se fait en 1920 × 1080, le tableau Artura plein cadre, le
+   sous-titre à 50 px du bas (`taille` 48 à 50).
+   Un fond peint ou texturé sous son texte : `methode: "texture"` dans
+   `effacer` (INPAINT_SHIFTMAP d'OpenCV, recopie de motifs, sans IA).
+   Sa carte tamponnée en grotesque très étroite : `police: "FiraEtroite"`
+   (Fira Sans Extra Condensed Black, SIL OFL 1.1), `hauteur` (étirement
+   vertical), `usure` (encre usée, grain fixe), `interligne` 1,2 au moins pour
+   les accents.
+   Faits le 16/12 : **ak-024** « know ur worth », **ak-025** « don't follow
+   crowds » (son tweet en carte), **ak-026** « living well is the best
+   revenge ».
+   Sa carte sur mur en capitales à empattements justifiées en bloc :
+   `police: "SerifGras"` (Liberation Serif Bold, SIL OFL 1.1),
+   `alignement: "justifie"`, `justifierTout: true` ; une ligne forcée trop
+   large fait baisser la taille.
+   Faits le 17/12 : **ak-027** « you know my flaws » (@futureunreleased),
+   **ak-028** « nothing is impossible » (@aleo.g), **ak-029** « feel the fear
+   & do it anyway » (sa couverture peinte pleine toile sautée, sa slide 5 en
+   couverture).
+   @futureunreleased : un plan de film plus large que 16:9 (1200 × 622) est
+   posé par `npm run source` entre deux bandes noires dans le 1920 × 1080 ;
+   son sous-titre dans une boîte sombre : `boite: { couleur, zone }` sur
+   `sous-titre` (la sienne gardée, prolongée si la traduction est plus large).
    Jamais deux fois le même post. Seuls ses diaporamas comptent.
+   Un sous-titre en italique : `italique: true`.
+   Son feutre épais : `epais` (contour de la même couleur) sur `libre` ; un
+   sous-titre décentré : `x` (son centre) sur `sous-titre`.
+   Un sous-titre à contour sombre : `dilate` 7 à 10 pour emporter le contour ;
+   un sous-titre coloré : `couleur` sur `sous-titre`.
+   Un texte foncé sur fond clair (sa carte manuscrite) : `effacer` avec
+   `sombre: true` ; plusieurs zones ou plusieurs textes sur une slide (ses deux
+   sous-titres de Suits, une carte et son tampon) : des tableaux. Ses
+   sous-titres gras : `police: "InterGras"` ; sa carte grasse en dégradé :
+   `police: "InterTresGras"`, `degrade: [haut, bas]` (Inter, SIL OFL 1.1).
    Ses cartes bleues et ses tweets : `aplat` (son bleu, son blanc ou son noir
    exact sur la bande) puis `texte: { style: "libre", … }` (Arimo, `etroit`,
    `alignement` gauche / centre / justifie, `couleur`, `x`, `taille`,
    `interligne` ; la taille baisse seule quand une langue est plus longue).
    Ses logos de vêtements (Nike, Wilson) et un camion à @ : `flous`, répétés
    deux ou trois fois pour un texte bien lisible.
-3. **Le lundi et le jeudi**, le relevé des comptes modèles fait entrer ses
+3. **@futureunreleased, 3e compte modèle (ajouté le 10/12)** : son gabarit
+   paysage est monté depuis le 15/12 (ak-021, voir plus haut). Ses posts se
+   refont à leur rang dans la liste, comme ceux de @arkutstudios et
+   @aleo.g (`pods/ROUTINE.md`, précisions du 14/12).
+4. **Le lundi et le jeudi**, le relevé des comptes modèles fait entrer ses
    nouveaux posts dans la liste (`pods/manifestes.mjs`).
 
 ## Règles

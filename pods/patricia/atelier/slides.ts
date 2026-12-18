@@ -25,6 +25,7 @@
 // - "sombre" (défaut des titres et des répétitions) : pareil pour un texte noir
 //   (il mord parfois son illustration : seul le texte est refait) ;
 // - "rangs" : chaque rangée reprend la couleur des bords de la zone ;
+// - "aucun" (défaut des textes d'une slide `retouche`) : son texte est déjà retiré par `npm run fond` ;
 // - [dx, dy] : on recopie l'image décalée de (dx, dy), bords fondus.
 // Coordonnées en 1080 × 1920, la sortie aussi.
 
@@ -49,7 +50,7 @@ const STYLE: Record<"couverture" | "titre" | "sous" | "texte", Style> = {
   texte: { police: POLICE.moyen, taille: 40, espace: -0.01, pas: 1.3, min: 0.7, lignes: 8 },
 };
 
-export type Effacement = "clair" | "sombre" | "rangs" | [number, number];
+export type Effacement = "clair" | "sombre" | "rangs" | "aucun" | "uni" | [number, number];
 export type Zone = {
   id: string;
   type: "couverture" | "titre" | "sous" | "texte" | "calyra" | "image" | "masque" | "efface" | "flou";
@@ -60,9 +61,32 @@ export type Zone = {
   /** Comment effacer son texte (voir plus haut). */
   efface?: Effacement;
   /** Alignement (centré par défaut). */
-  align?: "centre" | "gauche";
+  align?: "centre" | "gauche" | "droite";
+  /** Calé en haut de sa zone (centré par défaut) : ses sous-lignes à côté de son tiret. */
+  valign?: "haut";
   /** Couleur du texte noir (« #111111 » par défaut) : son gris d'une page de texte. */
   couleur?: string;
+  /** Une autre police que celle du type (une clé de POLICE : `albert`, `albert_lourd`…). */
+  police?: keyof typeof POLICE;
+  /** Son texte détouré (le style « contour » du texte de TikTok) : blanc détouré de noir par défaut, sinon `couleur` dedans et `contour_couleur` autour. */
+  contour?: boolean;
+  contour_couleur?: string;
+  /** Épaisseur du contour, en tailles (0.14 par défaut). */
+  contour_epais?: number;
+  /** Son étiquette : un cadre arrondi de cette couleur autour du texte, ajusté à sa largeur (son titre d'exercice en noir sur blanc). */
+  pastille?: string;
+  /** Marges de l'étiquette autour du texte (x, y), en pixels ([44, 30] par défaut). */
+  pastille_marge?: [number, number];
+  /** Rayon des coins de l'étiquette, en pixels (20 par défaut). */
+  pastille_rayon?: number;
+  /** Le bord de son étiquette : [couleur, épaisseur sur les côtés et en haut, épaisseur en plus en bas] (son cadre beige). */
+  pastille_bord?: [string, number, number];
+  /** Largeur minimale du texte dans l'étiquette, en pixels : son onglet noir recouvert en entier même par un texte plus court. */
+  pastille_min?: number;
+  /** Un autre espacement des lettres que celui du type (en tailles). */
+  espace?: number;
+  /** Un autre interligne que celui du type (en tailles). */
+  pas?: number;
   /** `calyra` : inclinaison en degrés (0 par défaut). */
   rotation?: number;
   /** `image` : la photo qui remplace la sienne (images/banque/…, id dans `images` du post). */
@@ -81,7 +105,9 @@ export type TexteCalyra = {
   calcium: string;
 };
 /** Une de SES slides (`image`) ; ou la page ajoutée (`fond`, sans image : la page Calyra). */
-export type Slide = { image?: string; fond?: string; zones: Zone[]; [langue: string]: unknown };
+/** `retouche` : la même slide, son texte retiré sans IA (`npm run fond`, retouche FSR d'OpenCV) ; le rendu part d'elle. */
+export type Effacer = { zone: [number, number, number, number]; seuil?: number; dilate?: number };
+export type Slide = { image?: string; fond?: string; retouche?: string; effacer?: Effacer[]; zones: Zone[]; [langue: string]: unknown };
 export type Source = { source: string; url?: string; slide?: number; banque?: string };
 export type Post = {
   id: string;
@@ -94,6 +120,8 @@ export type Post = {
   /** D'où vient chaque image : ses slides (son post, sa slide), la banque de l'OS (id). */
   images?: Record<string, Source>;
   slides: Slide[];
+  /** Qualité JPEG du rendu (85 par défaut) : un post de photos pleine page dans 7 langues demande 72, sinon HTTP 546 au dépôt. */
+  qualite?: number;
   type_bleo?: "full_test" | "declinaison";
   parent_contenu_id?: string;
 };
@@ -149,6 +177,18 @@ function police(ctx: Ctx, nom: string, taille: number, espace = 0) {
 // --- Effacer un texte, sans IA ------------------------------------------------
 
 /** Retouche par diffusion : les pixels du texte (plus clairs, ou plus sombres, que le fond de la zone), élargis, refaits de leurs voisins. */
+/** Son fond uni (une page blanche) : la zone remplie de la couleur médiane de son pourtour. */
+function uni(ctx: Ctx, [x, y, l, h]: Zone["box"]) {
+  const px: number[][] = [];
+  const bord = (X: number, Y: number, W: number, Hh: number) => {
+    const d = ctx.getImageData(Math.max(0, X), Math.max(0, Y), W, Hh).data;
+    for (let i = 0; i < d.length; i += 4) px.push([d[i], d[i + 1], d[i + 2]]);
+  };
+  bord(x, y - 3, l, 2); bord(x, y + h + 1, l, 2); bord(x - 3, y, 2, h); bord(x + l + 1, y, 2, h);
+  const med = (c: number) => px.map((p) => p[c]).sort((a, b) => a - b)[Math.floor(px.length / 2)];
+  ctx.fillStyle = `rgb(${med(0)},${med(1)},${med(2)})`;
+  ctx.fillRect(x, y, l, h);
+}
 function retoucher(ctx: Ctx, [x, y, l, h]: Zone["box"], sombre = false) {
   const m = 8;
   const X = Math.max(0, x - m), Y = Math.max(0, y - m);
@@ -417,7 +457,8 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
   const ctx = c.getContext("2d");
   let src: Image | null = null;
   if (s.image) {
-    src = await image(s.image);
+    if (s.effacer?.length && !s.retouche) throw new Error(`${ou} : son texte n'est pas encore retiré (npm run fond -- ${post.id})`);
+    src = await image(s.retouche ?? s.image);
     if (src.width !== L || src.height !== H) throw new Error(`${ou} : ${s.image} fait ${src.width} × ${src.height}, attendu ${L} × ${H} (npm run source les y ramène)`);
     ctx.drawImage(src, 0, 0);
   } else {
@@ -439,9 +480,11 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       continue;
     }
     if (src) {
-      const methode: Effacement = z.efface ?? (z.type === "couverture" ? "clair" : z.type === "efface" || z.type === "calyra" ? "rangs" : "sombre");
-      if (methode === "clair" || methode === "sombre") retoucher(ctx, z.box, methode === "sombre");
+      const methode: Effacement = z.efface ?? (s.retouche && ["couverture", "titre", "sous", "texte"].includes(z.type) ? "aucun" : z.type === "couverture" ? "clair" : z.type === "efface" || z.type === "calyra" ? "rangs" : "sombre");
+      if (methode === "aucun") { /* son texte déjà retiré (`retouche`, npm run fond) */ }
+      else if (methode === "clair" || methode === "sombre") retoucher(ctx, z.box, methode === "sombre");
       else if (methode === "rangs") rangs(ctx, z.box);
+      else if (methode === "uni") uni(ctx, z.box);
       else rapiecer(ctx, src, z.box, methode);
     }
     if (z.type === "masque" || z.type === "efface") continue;
@@ -452,16 +495,38 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     }
     const texte = t[z.id];
     if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
-    const st = STYLE[z.type];
+    const st0 = STYLE[z.type];
+    const st = { ...st0, police: z.police ? POLICE[z.police] : st0.police, pas: z.pas ?? st0.pas, espace: z.espace ?? st0.espace };
     const r = ajuste(ctx, st, texte, z.taille ?? st.taille, l, h, `${ou} ${z.id}`);
     police(ctx, st.police, r.taille, st.espace);
     const pasL = r.taille * st.pas;
     const bloc = (r.lignes.length - 1) * pasL + r.taille * 0.95;
-    const base0 = y + (h - bloc) / 2 + r.taille * 0.74;
+    const base0 = (z.valign === "haut" ? y : y + (h - bloc) / 2) + r.taille * 0.74;
     const align = z.align ?? "centre";
+    if (z.pastille) {
+      const [mx, my] = z.pastille_marge ?? [44, 30];
+      const cap = ctx.measureText("H").actualBoundingBoxAscent;
+      const larg = Math.max(z.pastille_min ?? 0, ...r.lignes.map((ln) => ctx.measureText(ln).width));
+      const px = align === "centre" ? x + (l - larg) / 2 : align === "droite" ? x + l - larg : x;
+      const haut = base0 - cap - my, bas = base0 + (r.lignes.length - 1) * pasL + my;
+      ctx.save();
+      const rayon = z.pastille_rayon ?? 20;
+      if (z.pastille_bord) {
+        const [cb, e, eb] = z.pastille_bord;
+        ctx.fillStyle = cb;
+        ctx.beginPath();
+        ctx.roundRect(px - mx - e, haut - e, larg + 2 * mx + 2 * e, bas - haut + 2 * e + eb, rayon + e);
+        ctx.fill();
+      }
+      ctx.fillStyle = z.pastille;
+      ctx.beginPath();
+      ctx.roundRect(px - mx, haut, larg + 2 * mx, bas - haut, rayon);
+      ctx.fill();
+      ctx.restore();
+    }
     for (const [i, ln] of r.lignes.entries()) {
       const w = ctx.measureText(ln).width;
-      const lx = align === "centre" ? x + (l - w) / 2 : x;
+      const lx = align === "centre" ? x + (l - w) / 2 : align === "droite" ? x + l - w : x;
       const ly = base0 + i * pasL;
       if (st.blanc) {
         // Son texte blanc sur la photo, avec l'ombre douce du texte de TikTok.
@@ -472,6 +537,15 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
         ctx.fillStyle = "#FFFFFF";
         ctx.fillText(ln, lx, ly);
         ctx.restore();
+      } else if (z.contour) {
+        ctx.save();
+        ctx.lineJoin = "round";
+        ctx.lineWidth = r.taille * (z.contour_epais ?? 0.14);
+        ctx.strokeStyle = z.contour_couleur ?? "#000000";
+        ctx.strokeText(ln, lx, ly);
+        ctx.fillStyle = z.couleur ?? "#FFFFFF";
+        ctx.fillText(ln, lx, ly);
+        ctx.restore();
       } else {
         ctx.fillStyle = z.couleur ?? "#111111";
         ctx.fillText(ln, lx, ly);
@@ -480,5 +554,5 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     ctx.letterSpacing = "0px";
   }
   // Qualité 85 : 7 langues de photos doivent tenir dans un dépôt (la fonction `pods` refuse un corps trop lourd : HTTP 546).
-  return retirerMetadonnees(c.toBuffer("image/jpeg", 85));
+  return retirerMetadonnees(c.toBuffer("image/jpeg", post.qualite ?? 85));
 }

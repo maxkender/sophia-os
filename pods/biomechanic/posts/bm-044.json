@@ -1,0 +1,539 @@
+{
+ "id": "bm-044",
+ "source": {
+  "url": "https://www.tiktok.com/@thebiomechanic/photo/7698756875038231830",
+  "vues": 187500,
+  "publie_le": "2026-10-20",
+  "accroche": "Skincare Tierlist For Optimal Health (Science based)"
+ },
+ "titre": {
+  "en": "skin tierlist for optimal health",
+  "de": "haut tierlist für deine gesundheit",
+  "tr": "sağlık için cilt tier listesi",
+  "it": "tierlist pelle per la salute",
+  "hu": "bőr tierlist az egészségért",
+  "sr": "tierlista za kožu i zdravlje",
+  "ro": "tierlist piele pentru sănătate"
+ },
+ "legendes": {
+  "en": "your skin shows your habits ✨ #skin #glowup #health #sleep #wellness",
+  "de": "deine haut zeigt deine gewohnheiten ✨ #haut #glowup #gesundheit #schlaf #wellness",
+  "tr": "cildin alışkanlıklarını gösterir ✨ #cilt #glowup #sağlık #uyku #wellness",
+  "it": "la tua pelle mostra le tue abitudini ✨ #pelle #glowup #salute #sonno #benessere",
+  "hu": "a bőröd megmutatja a szokásaidat ✨ #bőr #glowup #egészség #alvás #wellness",
+  "sr": "tvoja koža pokazuje tvoje navike ✨ #koža #glowup #zdravlje #san #wellness",
+  "ro": "pielea ta îți arată obiceiurile ✨ #piele #glowup #sănătate #somn #wellness"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "notes": "Remake du 18/12 (pods/ROUTINE.md, précisions du 14/12 : la boîte dans l'ordre, rien ne s'écarte) du post prouvé de @thebiomechanic 7698756875038231830 (187,5 k vues, 20/10, « Skincare Tierlist For Optimal Health (Science based) »), 1er de la boîte. Son gabarit est gardé ; ses produits (crèmes au collagène, rétinol, trétinoïne, GHK-Cu, marques) enfreignent CALYRA.md (rien de médical, aucune marque) et sont remplacés par des habitudes de vie. Sa slide Telegram n'est pas reprise. Écrit dans les 7 langues du label (`npm run livrer` l'exige). Sources : F coups de soleil — les UV causent l'essentiel du vieillissement cutané visible (Flament et al., Clin Cosmet Investig Dermatol 2013) ; D douches très chaudes — recommandations de l'American Academy of Dermatology (eau tiède, 5 à 10 min) ; C se laver le visage 4 fois par jour — Choi et al., Pediatr Dermatol 2006 (2 fois mieux qu'une, 4 fois pas mieux) ; B repas pauvres en sucre — Smith et al., Am J Clin Nutr 2007 (12 semaines, moins de lésions d'acné) ; A 8 h de sommeil — Axelsson et al., BMJ 2010 (visages jugés moins sains et moins attirants après une nuit courte) ; A Calyra légumes colorés — Whitehead et al., PLoS One 2012 (6 semaines, teint plus chaud jugé plus sain), portions estimées par l'app ; S crème solaire chaque jour — Hughes et al., Ann Intern Med 2013 (4,5 ans, pas de vieillissement cutané mesurable chez les utilisateurs quotidiens).",
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/soir.jpg",
+   "en": {
+    "lignes": [
+     "Skin Tierlist",
+     "For *Optimal* Health"
+    ],
+    "note": "(Science based)"
+   },
+   "de": {
+    "lignes": [
+     "Haut Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Cilt Tierlist",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
+   },
+   "it": {
+    "lignes": [
+     "Tierlist Pelle",
+     "Salute *Ottimale*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "Bőr Tierlist",
+     "*Optimális* Egészség"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "Tierlista Za Kožu",
+     "*Optimalno* Zdravlje"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Piele",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sk-plage.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Getting Sunburnt",
+    "paragraphes": [
+     "UV light causes most visible skin aging, and every sunburn adds to it.",
+     "Shade, a hat and sunscreen before you go red."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Sonnenbrand",
+    "paragraphes": [
+     "UV-Licht verursacht den Großteil der sichtbaren Hautalterung, und jeder Sonnenbrand trägt dazu bei.",
+     "Schatten, Hut und Sonnencreme, bevor du rot wirst."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Güneş Yanığı",
+    "paragraphes": [
+     "Cildin görünür yaşlanmasının büyük kısmına UV ışığı yol açar ve her güneş yanığı buna eklenir.",
+     "Kızarmadan önce gölge, şapka ve güneş kremi."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Scottature",
+    "paragraphes": [
+     "La luce UV causa gran parte dell'invecchiamento visibile della pelle, e ogni scottatura ci aggiunge qualcosa.",
+     "Ombra, cappello e crema solare prima di diventare rosso."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Leégés",
+    "paragraphes": [
+     "A látható bőröregedés nagy részét az UV-fény okozza, és minden leégés hozzátesz.",
+     "Árnyék, kalap és naptej, mielőtt kipirosodsz."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Opekotine od Sunca",
+    "paragraphes": [
+     "UV svetlo izaziva najveći deo vidljivog starenja kože, a svaka opekotina tome doprinosi.",
+     "Hlad, šešir i krema za sunčanje pre nego što pocrveniš."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Arsurile de Soare",
+    "paragraphes": [
+     "Lumina UV provoacă cea mai mare parte a îmbătrânirii vizibile a pielii, iar fiecare arsură adaugă la ea.",
+     "Umbră, pălărie și cremă de protecție înainte să te înroșești."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sk-douche.jpg",
+   "cadrage": {
+    "y": 0.15
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Long Hot Showers",
+    "paragraphes": [
+     "Very hot water strips the oils that hold moisture in your skin, which is why dermatologists recommend warm water and short showers.",
+     "5 to 10 minutes, warm, then moisturize."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Lange Heiße Duschen",
+    "paragraphes": [
+     "Sehr heißes Wasser löst die Fette, die Feuchtigkeit in der Haut halten. Darum raten Hautärzte zu warmem Wasser und kurzen Duschen.",
+     "5 bis 10 Minuten, warm, danach eincremen."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Uzun Sıcak Duşlar",
+    "paragraphes": [
+     "Çok sıcak su, cildindeki nemi tutan yağları söker. Bu yüzden dermatologlar ılık su ve kısa duş önerir.",
+     "5-10 dakika, ılık, sonra nemlendir."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Docce Lunghe e Bollenti",
+    "paragraphes": [
+     "L'acqua molto calda porta via gli oli che trattengono l'idratazione nella pelle; per questo i dermatologi consigliano acqua tiepida e docce brevi.",
+     "Da 5 a 10 minuti, tiepida, poi crema idratante."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Hosszú Forró Zuhany",
+    "paragraphes": [
+     "A nagyon forró víz lemossa azokat az olajokat, amelyek a nedvességet a bőrben tartják, ezért a bőrgyógyászok langyos vizet és rövid zuhanyt javasolnak.",
+     "5-10 perc, langyosan, utána hidratálás."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Dugo Vruće Tuširanje",
+    "paragraphes": [
+     "Veoma vruća voda skida ulja koja zadržavaju vlagu u koži, zato dermatolozi preporučuju mlaku vodu i kratko tuširanje.",
+     "5 do 10 minuta, mlaka voda, pa krema."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Dușuri Lungi și Fierbinți",
+    "paragraphes": [
+     "Apa foarte fierbinte îndepărtează uleiurile care țin hidratarea în piele, de aceea dermatologii recomandă apă călduță și dușuri scurte.",
+     "5-10 minute, călduț, apoi cremă hidratantă."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sk-lavabo.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Washing Your Face 4 Times A Day",
+    "paragraphes": [
+     "In a 6-week study, washing twice a day helped acne a little, and washing four times a day did no better.",
+     "Twice is enough: morning and night."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "4 Mal Am Tag Gesicht Waschen",
+    "paragraphes": [
+     "In einer 6-wöchigen Studie half zweimal tägliches Waschen etwas gegen Akne, viermal täglich brachte nicht mehr.",
+     "Zweimal reicht: morgens und abends."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Yüzünü Günde 4 Kez Yıkamak",
+    "paragraphes": [
+     "6 haftalık bir çalışmada günde iki kez yıkamak sivilcelere biraz iyi geldi, dört kez yıkamak ise daha iyi sonuç vermedi.",
+     "İki kez yeter: sabah ve akşam."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Lavarsi il Viso 4 Volte al Giorno",
+    "paragraphes": [
+     "In uno studio di 6 settimane, lavarsi due volte al giorno ha aiutato un po' l'acne, e quattro volte non ha fatto meglio.",
+     "Due volte bastano: mattina e sera."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Napi 4 Arcmosás",
+    "paragraphes": [
+     "Egy 6 hetes vizsgálatban a napi kétszeri arcmosás kicsit javított a pattanásokon, a napi négyszeri nem hozott többet.",
+     "Kétszer elég: reggel és este."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Umivanje 4 Puta Dnevno",
+    "paragraphes": [
+     "U studiji od 6 nedelja, umivanje dva puta dnevno malo je pomoglo kod akni, a četiri puta nije bilo ništa bolje.",
+     "Dva puta je dovoljno: ujutru i uveče."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Spălatul Feței de 4 Ori pe Zi",
+    "paragraphes": [
+     "Într-un studiu de 6 săptămâni, spălatul de două ori pe zi a ajutat puțin acneea, iar de patru ori nu a fost mai bine.",
+     "De două ori e destul: dimineața și seara."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sk-legumes.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Low-Sugar Meals",
+    "paragraphes": [
+     "In a 12-week study, young men on a low-sugar, high-protein diet had fewer acne spots than those eating their usual diet.",
+     "Fewer sweet drinks and white bread, more real food."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Wenig Zucker",
+    "paragraphes": [
+     "In einer 12-wöchigen Studie hatten junge Männer mit zuckerarmer, eiweißreicher Kost weniger Pickel als mit ihrer üblichen Ernährung.",
+     "Weniger süße Getränke und Weißbrot, mehr echtes Essen."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Az Şekerli Öğünler",
+    "paragraphes": [
+     "12 haftalık bir çalışmada az şekerli, proteinli beslenen genç erkeklerin normal beslenenlere göre daha az sivilcesi oldu.",
+     "Daha az şekerli içecek ve beyaz ekmek, daha çok gerçek yemek."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Pasti Poveri di Zuccheri",
+    "paragraphes": [
+     "In uno studio di 12 settimane, ragazzi con una dieta povera di zuccheri e ricca di proteine avevano meno brufoli di chi mangiava come al solito.",
+     "Meno bibite dolci e pane bianco, più cibo vero."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Kevés Cukor",
+    "paragraphes": [
+     "Egy 12 hetes vizsgálatban a cukorszegény, fehérjedús étrenden élő fiatal férfiaknak kevesebb pattanásuk lett, mint a szokásos étrendjüket evőknek.",
+     "Kevesebb édes ital és fehér kenyér, több igazi étel."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Obroci sa Malo Šećera",
+    "paragraphes": [
+     "U studiji od 12 nedelja, mladići na ishrani sa malo šećera i dosta proteina imali su manje bubuljica od onih koji su jeli kao i obično.",
+     "Manje zaslađenih pića i belog hleba, više prave hrane."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Mese cu Puțin Zahăr",
+    "paragraphes": [
+     "Într-un studiu de 12 săptămâni, tinerii cu o dietă săracă în zahăr și bogată în proteine au avut mai puține coșuri decât cei care au mâncat ca de obicei.",
+     "Mai puține băuturi dulci și pâine albă, mai multă mâncare adevărată."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sk-sommeil.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "tier": "A",
+    "nom": "8 Hours Of Sleep",
+    "paragraphes": [
+     "In a study, people photographed after a short night looked less healthy, more tired and less attractive to strangers.",
+     "Beauty sleep is real."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "8 Stunden Schlaf",
+    "paragraphes": [
+     "In einer Studie wirkten Menschen, die nach einer kurzen Nacht fotografiert wurden, auf Fremde weniger gesund, müder und weniger attraktiv.",
+     "Schönheitsschlaf gibt es wirklich."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "8 Saat Uyku",
+    "paragraphes": [
+     "Bir çalışmada kısa bir geceden sonra fotoğrafı çekilen kişiler yabancılara daha az sağlıklı, daha yorgun ve daha az çekici göründü.",
+     "Güzellik uykusu gerçek."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "8 Ore di Sonno",
+    "paragraphes": [
+     "In uno studio, le persone fotografate dopo una notte corta sembravano agli sconosciuti meno sane, più stanche e meno attraenti.",
+     "Il sonno di bellezza esiste davvero."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "8 Óra Alvás",
+    "paragraphes": [
+     "Egy vizsgálatban a rövid éjszaka után lefotózott emberek idegenek szemében kevésbé tűntek egészségesnek, fáradtabbnak és kevésbé vonzónak látszottak.",
+     "A szépítő alvás tényleg létezik."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "8 Sati Sna",
+    "paragraphes": [
+     "U jednoj studiji, ljudi fotografisani posle kratke noći izgledali su strancima manje zdravo, umornije i manje privlačno.",
+     "San za lepotu zaista postoji."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "8 Ore de Somn",
+    "paragraphes": [
+     "Într-un studiu, oamenii fotografiați după o noapte scurtă li s-au părut străinilor mai puțin sănătoși, mai obosiți și mai puțin atrăgători.",
+     "Somnul de frumusețe chiar există."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/sk-repas.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "format": "carre",
+   "en": {
+    "tier": "A",
+    "nom": "Colorful Veg Every Day",
+    "paragraphes": [
+     "In a 6-week study, people who ate more fruit and vegetables got a warmer skin tone that others rated as healthier and more attractive.",
+     "I snap my plates with the Calyra app: it estimates around 3 portions of veg in my lunch, so I know I hit my 5 a day."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Buntes Gemüse Jeden Tag",
+    "paragraphes": [
+     "In einer 6-wöchigen Studie bekamen Menschen, die mehr Obst und Gemüse aßen, einen wärmeren Hautton, den andere als gesünder und attraktiver bewerteten.",
+     "Ich fotografiere meine Teller mit der Calyra-App: Sie schätzt etwa 3 Portionen Gemüse in meinem Mittagessen, so weiß ich, dass ich meine 5 am Tag schaffe."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Her Gün Renkli Sebze",
+    "paragraphes": [
+     "6 haftalık bir çalışmada daha çok meyve ve sebze yiyenlerin cilt tonu daha sıcak bir renge döndü ve başkaları onları daha sağlıklı ve çekici buldu.",
+     "Tabaklarımı Calyra uygulamasıyla fotoğraflarım: öğle yemeğimde yaklaşık 3 porsiyon sebze tahmin eder, böylece günde 5 porsiyonu tamamladığımı bilirim."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Verdure Colorate Ogni Giorno",
+    "paragraphes": [
+     "In uno studio di 6 settimane, chi mangiava più frutta e verdura ha preso un colorito più caldo, giudicato più sano e attraente dagli altri.",
+     "Fotografo i miei piatti con l'app Calyra: stima circa 3 porzioni di verdura nel mio pranzo, così so di arrivare alle mie 5 al giorno."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Színes Zöldség Minden Nap",
+    "paragraphes": [
+     "Egy 6 hetes vizsgálatban a több gyümölcsöt és zöldséget evők bőrszíne melegebb lett, amit mások egészségesebbnek és vonzóbbnak ítéltek.",
+     "A tányéraimat a Calyra alkalmazással fotózom le: az ebédemben kb. 3 adag zöldséget becsül, így tudom, hogy meglesz a napi 5 adag."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Šareno Povrće Svaki Dan",
+    "paragraphes": [
+     "U studiji od 6 nedelja, ljudi koji su jeli više voća i povrća dobili su topliji ten koji su drugi ocenili kao zdraviji i privlačniji.",
+     "Slikam tanjire aplikacijom Calyra: u mom ručku proceni oko 3 porcije povrća, pa znam da stižem do 5 dnevno."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Legume Colorate în Fiecare Zi",
+    "paragraphes": [
+     "Într-un studiu de 6 săptămâni, cei care au mâncat mai multe fructe și legume au căpătat un ten mai cald, pe care alții l-au considerat mai sănătos și mai atrăgător.",
+     "Îmi fotografiez farfuriile cu aplicația Calyra: estimează cam 3 porții de legume în prânzul meu, așa știu că ajung la cele 5 pe zi."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sk-creme.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "S",
+    "nom": "Daily Sunscreen",
+    "paragraphes": [
+     "In a 4-year trial, adults who used sunscreen every day showed no detectable increase in skin aging, unlike those who used it now and then.",
+     "The cheapest anti-aging habit there is."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Täglich Sonnencreme",
+    "paragraphes": [
+     "In einer 4-jährigen Studie zeigten Erwachsene, die täglich Sonnencreme nutzten, keine messbare Zunahme der Hautalterung, anders als die, die sie nur ab und zu nutzten.",
+     "Die günstigste Anti-Aging-Gewohnheit überhaupt."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Her Gün Güneş Kremi",
+    "paragraphes": [
+     "4 yıllık bir çalışmada her gün güneş kremi kullanan yetişkinlerde, ara sıra kullananların aksine, cilt yaşlanmasında ölçülebilir bir artış görülmedi.",
+     "Var olan en ucuz yaşlanma karşıtı alışkanlık."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Crema Solare Ogni Giorno",
+    "paragraphes": [
+     "In uno studio di 4 anni, gli adulti che usavano la crema solare ogni giorno non hanno mostrato aumenti misurabili dell'invecchiamento della pelle, a differenza di chi la usava ogni tanto.",
+     "L'abitudine anti-età più economica che ci sia."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Napi Naptej",
+    "paragraphes": [
+     "Egy 4 éves vizsgálatban a naponta naptejet használó felnőtteknél nem volt mérhető bőröregedés, szemben azokkal, akik csak néha használták.",
+     "A legolcsóbb öregedésgátló szokás."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Krema za Sunčanje Svaki Dan",
+    "paragraphes": [
+     "U studiji od 4 godine, odrasli koji su svaki dan koristili kremu za sunčanje nisu pokazali merljivo starenje kože, za razliku od onih koji su je koristili povremeno.",
+     "Najjeftinija navika protiv starenja."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Cremă de Protecție Zilnic",
+    "paragraphes": [
+     "Într-un studiu de 4 ani, adulții care au folosit zilnic cremă de protecție solară nu au avut o îmbătrânire măsurabilă a pielii, spre deosebire de cei care o foloseau din când în când.",
+     "Cel mai ieftin obicei anti-îmbătrânire."
+    ]
+   }
+  }
+ ],
+ "banque": {
+  "images/banque/sk-plage.jpg": "0b42d0c9-4076-41e4-b38f-d65f22cdb33e",
+  "images/banque/sk-douche.jpg": "5b3107fe-e46f-4e86-aabb-9fba5419ff15",
+  "images/banque/sk-lavabo.jpg": "920592ef-6e73-4f40-a1b8-e68ca6eb4fa5",
+  "images/banque/sk-legumes.jpg": "ccf42e19-24f6-4436-a078-709e72b8c616",
+  "images/banque/sk-sommeil.jpg": "6b621671-62f3-4336-9a14-bd4ed93d7aa6",
+  "images/banque/sk-repas.jpg": "4fb6a825-8366-4c53-8a81-058355696966",
+  "images/banque/sk-creme.jpg": "53f252ea-b63e-4575-91d5-f4ad1d7f972b"
+ }
+}

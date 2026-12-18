@@ -15,13 +15,24 @@
  *
  * 1080 : la vision propose la fin de chaque post (cron fin-app-suggestions) ; sa proposition est pré-sélectionnée,
  * un clic la change. Max valide un compte entier d'un clic.
+ *
+ * 1084 : « Remplacer la slide pub » : la slide qui fait la pub d'une appli, où qu'elle soit dans le post (repérée à
+ * l'import par son texte, sinon par la vision), devient celle de l'application ; l'image de toute autre slide qui
+ * montre une appli est remplacée par une photo du label, du type choisi pour le compte (repas, salle…). Une règle de
+ * compte suffit, même sur un label sans slide de fin allumée : elle se pose aussi depuis la tuile de la source.
  */
 import { supabase } from "@/lib/supabase/client";
 
-export type ChoixFin = "remplacer" | "ajouter" | "rien" | "ecarter";
+export type ChoixFin = "remplacer" | "remplacer_pub" | "ajouter" | "rien" | "ecarter";
 
 export const CHOIX_FIN: { cle: ChoixFin; libelle: string; court: string; aide: string }[] = [
   { cle: "remplacer", libelle: "Remplacer la dernière", court: "Remplacer", aide: "La dernière slide est retirée, la slide de fin prend sa place." },
+  {
+    cle: "remplacer_pub",
+    libelle: "Remplacer la slide pub",
+    court: "Slide pub",
+    aide: "La slide qui fait la pub d'une appli, où qu'elle soit, devient celle de l'application. Les autres images qui montrent une appli sont remplacées par une photo.",
+  },
   { cle: "ajouter", libelle: "Ajouter à la fin", court: "Ajouter", aide: "Toutes les slides restent, la slide de fin s'ajoute après la dernière." },
   { cle: "rien", libelle: "Rien", court: "Rien", aide: "Le post s'importe tel quel, sans slide de fin." },
   { cle: "ecarter", libelle: "Ne pas importer", court: "Ne pas importer", aide: "Le post est écarté : il ne sera pas importé." },
@@ -29,6 +40,20 @@ export const CHOIX_FIN: { cle: ChoixFin; libelle: string; court: string; aide: s
 
 export function libelleChoix(choix: ChoixFin): string {
   return CHOIX_FIN.find((c) => c.cle === choix)?.libelle ?? choix;
+}
+
+/** 1084 : le type de photo du label qui remplace l'image d'une slide montrant une appli. */
+export type TypePhoto = "label" | "bouffe" | "salle" | "nature";
+
+export const TYPES_PHOTO: { cle: TypePhoto; libelle: string }[] = [
+  { cle: "label", libelle: "Toute photo du label" },
+  { cle: "bouffe", libelle: "Repas" },
+  { cle: "salle", libelle: "Salle de sport" },
+  { cle: "nature", libelle: "Nature" },
+];
+
+export function libellePhoto(type: TypePhoto | null | undefined): string {
+  return TYPES_PHOTO.find((t) => t.cle === (type ?? "label"))?.libelle ?? String(type);
 }
 
 export interface SlideACocher {
@@ -47,6 +72,8 @@ export interface PostACocher {
   handle: string | null;
   /** La règle du compte, posée mais pas encore appliquée à ce post (le cron passe chaque minute). */
   regle_compte: ChoixFin | null;
+  /** 1084 : le type de photo de la règle du compte (vide : toute photo du label). */
+  regle_photo?: TypePhoto | null;
   /** 1080 : la fin proposée par la vision (pré-sélectionnée), et pourquoi ; null tant qu'elle n'est pas passée. */
   suggestion?: ChoixFin | null;
   suggestion_raison?: string | null;
@@ -83,9 +110,13 @@ function bilan(data: unknown): BilanCochage {
   return { faits: Number(r.faits ?? 0), echecs: Number(r.echecs ?? 0), replis: Number(r.replis ?? 0) };
 }
 
-/** La règle d'un compte : posée, puis appliquée à tous ses posts à cocher. */
-export async function cocherCompte(compteId: string, choix: ChoixFin): Promise<BilanCochage> {
-  const { data, error } = await supabase.rpc("compte_fin_cocher", { p_compte: compteId, p_choix: choix });
+/** La règle d'un compte (et son type de photo ; absent : celui d'avant) : posée, puis appliquée à ses posts à cocher. */
+export async function cocherCompte(compteId: string, choix: ChoixFin, photo?: TypePhoto): Promise<BilanCochage> {
+  const { data, error } = await supabase.rpc("compte_fin_cocher", {
+    p_compte: compteId,
+    p_choix: choix,
+    ...(photo ? { p_photo: photo } : {}),
+  });
   if (error) throw error;
   return bilan(data);
 }
@@ -102,13 +133,14 @@ export interface RegleFin {
   handle_tiktok: string | null;
   fin_app_choix: ChoixFin;
   fin_app_choisi_le: string | null;
+  fin_app_photo?: TypePhoto | null;
 }
 
 /** Les comptes qui ont leur règle. */
 export async function lireReglesFin(): Promise<RegleFin[]> {
   const { data, error } = await supabase
     .from("comptes_reference")
-    .select("id, handle_tiktok, fin_app_choix, fin_app_choisi_le")
+    .select("id, handle_tiktok, fin_app_choix, fin_app_choisi_le, fin_app_photo")
     .not("fin_app_choix", "is", null)
     .order("handle_tiktok");
   if (error) throw error;
@@ -119,6 +151,19 @@ export async function lireReglesFin(): Promise<RegleFin[]> {
 export async function oublierRegleFin(compteId: string): Promise<void> {
   const { error } = await supabase.rpc("compte_fin_oublier", { p_compte: compteId });
   if (error) throw error;
+}
+
+export const CLE_SOURCES_FIN = ["bible", "sources-fin"] as const;
+
+/**
+ * 1084 : les sources dont un label sert une application qui a une banque de fin (leur tuile montre la règle de
+ * pub), avec le nom de cette application.
+ */
+export async function lireSourcesFinPossibles(): Promise<Map<string, string>> {
+  const { data, error } = await supabase.rpc("fin_app_sources_possibles");
+  if (error) throw error;
+  const lignes = (Array.isArray(data) ? data : []) as { compte_id: string; application: string }[];
+  return new Map(lignes.map((l) => [l.compte_id, l.application]));
 }
 
 /** « Remplacer » refuse un post qui garderait moins de deux slides avant la slide de fin (comme la base). */
@@ -137,6 +182,8 @@ export interface CompteACocher {
   compte_id: string | null;
   handle: string | null;
   regle: ChoixFin | null;
+  /** 1084 : le type de photo de la règle du compte. */
+  photo: TypePhoto | null;
   posts: PostACocher[];
 }
 
@@ -147,7 +194,14 @@ export function grouperParCompte(posts: PostACocher[]): CompteACocher[] {
     const cle = p.compte_id ?? "sans-compte";
     let c = comptes.get(cle);
     if (!c) {
-      c = { cle, compte_id: p.compte_id, handle: p.compte_id ? p.handle : null, regle: p.regle_compte ?? null, posts: [] };
+      c = {
+        cle,
+        compte_id: p.compte_id,
+        handle: p.compte_id ? p.handle : null,
+        regle: p.regle_compte ?? null,
+        photo: p.regle_photo ?? null,
+        posts: [],
+      };
       comptes.set(cle, c);
     }
     c.posts.push(p);

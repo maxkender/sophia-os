@@ -87,6 +87,27 @@ export type Zone = {
   espace?: number;
   /** Contour de la couleur du texte (en em) pour l'épaissir : sa graisse tombe entre deux fichiers de police. */
   trait?: number;
+  /** Couleur du texte propre à la zone (ses titres gris très foncé, #2a2a2a), à la place de celle du type. */
+  couleur?: string;
+  /** Couleur du cerne sous le texte (écriture classique de TikTok, blanc cerné de noir), et son épaisseur totale en em. */
+  contour?: string;
+  epaisseurContour?: number;
+  /** Zone `image` : où couper la photo de la banque qui déborde (0 = le haut, 0,5 = le centre, 1 = le bas). */
+  cadre?: number;
+  /** Rectangle qui borne l'effacement (une photo d'un collage : rien ne déborde sur la voisine). */
+  borne?: Boite;
+  /** Zone `flou` : rayon d'un flou gaussien doux à la place de la pixellisation. */
+  doux?: number;
+  /** Une autre police de ses slides : « opensans » (Open Sans Bold), « archivo » (Archivo Black). */
+  fonte?: "opensans" | "archivo";
+  /** Nombre de lignes au plus (ses paragraphes en ont jusqu'à 7). */
+  lignes?: number;
+  /** Lignes pleines, comme un paragraphe (sans l'équilibrage des titres). */
+  remplir?: boolean;
+  /** Étirement horizontal des lettres (son titre de couverture en Archivo Black élargi : 1,27). */
+  etire?: number;
+  /** Espace entre les mots, en em de la taille de départ (négatif : ses mots plus serrés). */
+  espaceMot?: number;
   /** "arrondie" : sa police arrondie (posts de décembre), à la place de Figtree. */
   police?: "arrondie";
   /** Taille de départ ; sinon celle du type. */
@@ -461,12 +482,13 @@ function coupe(ctx: Ctx, texte: string, max: number): string[] {
 }
 /** La hauteur des ascendantes (le haut de « H », « d », « l », « k ») à la taille courante. */
 const ascendante = (ctx: Ctx) => ctx.measureText("Hdlk").actualBoundingBoxAscent;
-function ajuste(ctx: Ctx, st: Style, texte: string, depart: number, pas: number, l: number, h: number, ou: string): { taille: number; lignes: string[] } {
+function ajuste(ctx: Ctx, st: Style, texte: string, depart: number, pas: number, l: number, h: number, ou: string, remplir = false): { taille: number; lignes: string[] } {
   for (let t = depart; t >= depart * st.min; t -= Math.max(0.5, depart * 0.015)) {
     police(ctx, st.police, t, st.espace);
     const ls = coupe(ctx, texte, l);
     const hauteur = (ls.length - 1) * t * pas + ascendante(ctx) + t * 0.24;
     if (!ls.some((x) => ctx.measureText(x).width > l) && ls.length <= st.lignes && hauteur <= h) {
+      if (remplir) return { taille: t, lignes: ls };
       // Des lignes équilibrées, comme les siennes (jamais un mot seul sur la dernière) : la plus
       // petite largeur qui garde le même nombre de lignes.
       let a = 0, b = l;
@@ -576,6 +598,29 @@ async function logoCalyra(ctx: Ctx, [x, y, l, h]: Boite) {
   ctx.restore();
 }
 
+/** Un flou doux (gaussien, bords fondus) : une petite inscription sur un objet, sans les carrés de la pixellisation. */
+function adoucir(ctx: Ctx, [x, y, l, h]: Boite, r: number) {
+  const m = Math.ceil(r * 3);
+  const X = Math.max(0, x - m), Y = Math.max(0, y - m);
+  const W = Math.min(L, x + l + m) - X, Hh = Math.min(H, y + h + m) - Y;
+  const brut = createCanvas(W, Hh);
+  brut.getContext("2d").putImageData(ctx.getImageData(X, Y, W, Hh), 0, 0);
+  const t = createCanvas(W, Hh);
+  const p = t.getContext("2d");
+  p.filter = `blur(${r}px)`;
+  p.drawImage(brut, 0, 0);
+  p.filter = "none";
+  const k = createCanvas(W, Hh);
+  const q = k.getContext("2d");
+  q.filter = `blur(${Math.max(1, r / 2)}px)`;
+  q.fillStyle = "#000";
+  // Le fondu part du bord de la zone vers l'extérieur : rien de net ne reste dedans.
+  q.fillRect(x - X - r / 2, y - Y - r / 2, l + r, h + r);
+  p.globalCompositeOperation = "destination-in";
+  p.drawImage(k, 0, 0);
+  ctx.drawImage(t, X, Y);
+}
+
 /** Une zone pixellisée : une marque lisible. */
 function flouter(ctx: Ctx, [x, y, l, h]: Boite) {
   const pas = 14;
@@ -592,11 +637,12 @@ function flouter(ctx: Ctx, [x, y, l, h]: Boite) {
       ctx.fillRect(x + bx, y + by, Math.min(pas, l - bx), Math.min(pas, h - by));
     }
 }
-async function remplacer(ctx: Ctx, [x, y, l, h]: Boite, src: string) {
+/** `cadre` : où couper la photo quand elle déborde (0 = garder le haut / la gauche, 0,5 = le centre, 1 = le bas / la droite). */
+async function remplacer(ctx: Ctx, [x, y, l, h]: Boite, src: string, cadre = 0.5) {
   const im = await image(src);
   const k = Math.max(l / im.width, h / im.height);
   const sw = l / k, sh = h / k;
-  ctx.drawImage(im, (im.width - sw) / 2, (im.height - sh) / 2, sw, sh, x, y, l, h);
+  ctx.drawImage(im, (im.width - sw) * cadre, (im.height - sh) * cadre, sw, sh, x, y, l, h);
 }
 
 // ---------------------------------------------------------------------------
@@ -621,12 +667,12 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
     const [x, y, l, h] = z.box;
     if (x < 0 || y < 0 || x + l > L || y + h > H) throw new Error(`${ou} : la zone ${z.id} sort de la slide`);
     if (z.type === "flou") {
-      flouter(ctx, z.box);
+      if (z.doux) adoucir(ctx, z.box, z.doux); else flouter(ctx, z.box);
       continue;
     }
     if (z.type === "image") {
       if (!z.src) throw new Error(`${ou} : la zone image ${z.id} sans \`src\``);
-      await remplacer(ctx, z.box, z.src);
+      await remplacer(ctx, z.box, z.src, z.cadre ?? 0.5);
       continue;
     }
     if (z.type === "calyra") {
@@ -640,6 +686,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
     }
     // Effacer son texte (rien à effacer sur la page ajoutée).
     if (s.image !== PAGE) {
+      if (z.borne) { ctx.save(); ctx.beginPath(); ctx.rect(...z.borne); ctx.clip(); }
       const methode: Effacement = z.efface ?? (z.type === "couverture" ? "masque" : "sombre");
       if (methode === "masque") retoucher(ctx, z.box, "clair", z.horizontal);
       else if (methode === "sombre") retoucher(ctx, z.box, "sombre", z.horizontal);
@@ -648,16 +695,22 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
       else if (methode === "rangs") rangs(ctx, z.box);
       else if (methode === "dessus") dessus(ctx, z.box);
       else rapiecer(ctx, src, z.box, methode);
+      if (z.borne) ctx.restore();
     }
     if (z.type === "masque" || z.type === "efface" || (effaceSeul && s.image !== PAGE)) continue;
     const texte = t[z.id];
     if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
     const st0 = z.police === "arrondie" ? { ...STYLE[z.type], police: POLICE.arrondie, espace: 0 } : z.graisse === 700 ? { ...STYLE[z.type], police: z.type === "couverture" ? POLICE.appli : POLICE.bold } : z.graisse === 500 ? { ...STYLE[z.type], police: POLICE.texte } : STYLE[z.type];
-    const st = z.espace !== undefined ? { ...st0, espace: z.espace } : st0;
+    const st1a = z.fonte ? { ...st0, police: POLICE[z.fonte] } : st0;
+    const st1 = z.espace !== undefined ? { ...st1a, espace: z.espace } : st1a;
+    const st2 = z.couleur ? { ...st1, couleur: z.couleur } : st1;
+    const st = z.lignes ? { ...st2, lignes: z.lignes } : st2;
     const [ex, ey, el, eh] = z.ecrire ?? z.box;
     if (ex < 0 || ey < 0 || ex + el > L || ey + eh > H) throw new Error(`${ou} : la zone d'écriture ${z.id} sort de la slide`);
     const pas = z.pas ?? st.pas;
-    const r = ajuste(ctx, st, texte, z.taille ?? st.taille, pas, el, eh, `${ou} ${z.id}`);
+    const ex2 = z.etire ?? 1;
+    ctx.wordSpacing = `${(z.espaceMot ?? 0) * (z.taille ?? st.taille)}px`;
+    const r = ajuste(ctx, st, texte, z.taille ?? st.taille, pas, el / ex2, eh, `${ou} ${z.id}`, z.remplir);
     police(ctx, st.police, r.taille, st.espace);
     const base0 = ey + ascendante(ctx);
     const align = z.align ?? "centre";
@@ -665,7 +718,15 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
     for (const [i, ln] of r.lignes.entries()) {
       const m = ctx.measureText(ln);
       // Centré sur l'encre, comme ses textes ; à gauche, le bord de l'encre sur x.
-      const lx = align === "centre" ? ex + (el - (m.actualBoundingBoxLeft + m.actualBoundingBoxRight)) / 2 + m.actualBoundingBoxLeft : ex + m.actualBoundingBoxLeft;
+      const lx = align === "centre" ? ex + (el - ex2 * (m.actualBoundingBoxLeft + m.actualBoundingBoxRight)) / 2 + ex2 * m.actualBoundingBoxLeft : ex + ex2 * m.actualBoundingBoxLeft;
+      if (ex2 !== 1) { ctx.save(); ctx.translate(lx, 0); ctx.scale(ex2, 1); ctx.translate(-lx, 0); }
+      // Le cerne de l'écriture classique de TikTok (texte blanc cerné de noir) : tracé sous le texte.
+      if (z.contour) {
+        ctx.strokeStyle = z.contour;
+        ctx.lineWidth = r.taille * (z.epaisseurContour ?? 0.2);
+        ctx.lineJoin = "round";
+        ctx.strokeText(ln, lx, base0 + i * r.taille * pas);
+      }
       ctx.fillText(ln, lx, base0 + i * r.taille * pas);
       // Sa police arrondie est épaissie (gras simulé) : un contour de la même couleur ; `trait` fait de même ailleurs.
       if (z.police === "arrondie" || z.trait) {
@@ -674,8 +735,10 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
         ctx.lineJoin = "round";
         ctx.strokeText(ln, lx, base0 + i * r.taille * pas);
       }
+      if (ex2 !== 1) ctx.restore();
     }
     ctx.letterSpacing = "0px";
+    ctx.wordSpacing = "0px";
   }
   // Qualité 82 : 7 langues × 6 slides plein format doivent tenir dans un dépôt (la fonction `pods`
   // refuse un corps trop lourd : HTTP 546). Un post de vraies photos (ses repas en photo, @jessicas_tt)

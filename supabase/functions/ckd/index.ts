@@ -229,6 +229,10 @@ Deno.serve(async (request) => {
         // 18/11 (Max) : le doublement du jeudi : le 2e compte d'une ligne validée OUI (doubles_jeudi).
         if (acces.role !== "admin") return json({ ok: false, error: "réservé à Max" }, 403);
         return json(await doubleJeudi(supabase, String(body.id ?? "")));
+      case "doubles_jeudi_labels":
+        // 17/12 (Max) : le label du 2e compte selon l'assignation classique (réserve, fermeture, diversité).
+        if (acces.role !== "admin") return json({ ok: false, error: "réservé à Max" }, 403);
+        return json(await doublesJeudiLabels(supabase, String(body.jeudi ?? ""), body.executer === true, Number(body.offset ?? 0) || 0, Number(body.limite ?? 8) || 8));
       case "recrutement":
         return json(await enregistrerRecrutement(supabase, body));
       case "rappel_lundi": {
@@ -647,6 +651,66 @@ async function doubleJeudi(supabase: Supabase, id: string): Promise<{ ok: boolea
   }
 }
 
+/**
+ * 17/12 (Max) : le label proposé pour le 2e compte du jeudi suit l'assignation classique des comptes
+ * (`labelDuDeuxieme` : réserve, fermeture, performance, diversité langue et pays, sans les labels du posteur),
+ * dans l'application déjà proposée (« autre app d'abord » reste). Seules les lignes pas encore décidées et sans
+ * label choisi à la main changent. `executer: false` = simulation, rien n'est écrit.
+ */
+async function doublesJeudiLabels(supabase: Supabase, jeudi: string, executer: boolean, offset = 0, limite = 8) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(jeudi)) return { ok: false, error: "jeudi (AAAA-MM-JJ) requis" };
+  const { data: lignes, error } = await supabase.from("doubles_jeudi")
+    .select("id, compte_id, poster_id, label_propose_id")
+    .eq("jeudi", jeudi).eq("statut", "propose").is("decision", null).is("label_choisi_id", null)
+    .order("id").range(Math.max(0, offset), Math.max(0, offset) + Math.min(Math.max(1, limite), 20) - 1);
+  if (error) throw error;
+  const { data: labels } = await supabase.from("labels").select("id, nom, application_id");
+  const { data: apps } = await supabase.from("applications").select("id, slug");
+  const nom = new Map((labels ?? []).map((l) => [l.id as string, l.nom as string]));
+  const appDuLabel = new Map((labels ?? []).map((l) => [l.id as string, l.application_id as string | null]));
+  const slugApp = new Map((apps ?? []).map((a) => [a.id as string, a.slug as string]));
+  const changes: { id: string; avant: string | null; apres: string | null }[] = [];
+  const erreurs: string[] = [];
+  // Les lots passent l'un après l'autre (ordre des id) : les lignes d'avant ce lot, et celles validées OUI,
+  // comptent comme des comptes déjà donnés.
+  const premier = (lignes ?? [])[0]?.id as string | undefined;
+  const { data: autres } = await supabase.from("doubles_jeudi")
+    .select("id, compte_id, decision, label_propose_id, label_choisi_id")
+    .eq("jeudi", jeudi).not("statut", "in", "(refuse,annule)");
+  const { data: lp } = await supabase.from("comptes").select("id, langue, pays")
+    .in("id", [...new Set((autres ?? []).map((a) => a.compte_id as string))]);
+  const lieu = new Map((lp ?? []).map((c) => [c.id as string, c as { langue: string | null; pays: string | null }]));
+  const ajouts: AjoutPrevu[] = [];
+  for (const a of autres ?? []) {
+    const avantLot = premier ? String(a.id) < premier : true;
+    const label = (a.label_choisi_id ?? a.label_propose_id) as string | null;
+    if (!label || !(a.decision === "oui" || (a.decision == null && avantLot))) continue;
+    const c = lieu.get(a.compte_id as string);
+    ajouts.push({ label, langue: c?.langue?.toLowerCase() ?? null, pays: c?.pays?.toUpperCase() ?? null });
+  }
+  for (const l of lignes ?? []) {
+    try {
+      const avant = (l.label_propose_id as string | null) ?? null;
+      const slug = avant ? slugApp.get(appDuLabel.get(avant) ?? "") : undefined;
+      if (!slug) continue;
+      const { data: c } = await supabase.from("comptes").select("langue, pays").eq("id", l.compte_id).maybeSingle();
+      if (!c) continue;
+      const apres = await labelDuDeuxieme(supabase, String(l.poster_id), slug, String(c.langue ?? ""), (c.pays as string | null) ?? null, ajouts);
+      if (apres) ajouts.push({ label: apres, langue: String(c.langue ?? "").toLowerCase() || null, pays: (c.pays as string | null)?.toUpperCase() ?? null });
+      if (!apres || apres === avant) continue;
+      changes.push({ id: String(l.id), avant: avant ? nom.get(avant) ?? avant : null, apres: nom.get(apres) ?? apres });
+      if (executer) {
+        const { error: e } = await supabase.from("doubles_jeudi").update({ label_propose_id: apres })
+          .eq("id", l.id).eq("statut", "propose").is("decision", null).is("label_choisi_id", null);
+        if (e) erreurs.push(`${l.id} : ${e.message}`);
+      }
+    } catch (e) {
+      erreurs.push(`${l.id} : ${messageErreur(e)}`);
+    }
+  }
+  return { ok: true, jeudi, executer, offset, lignes: lignes?.length ?? 0, changes, erreurs };
+}
+
 async function traduireDouble(texte: string, langue: string | null): Promise<string> {
   const l = (langue ?? "en").toLowerCase();
   if (!l || l.startsWith("en")) return texte;
@@ -717,6 +781,12 @@ async function creerDeuxieme(
   }
 }
 
+/** 11/12 : le moteur d'allocation des applications est allumé (réglage choix_application_auto). */
+async function allocationAuto(supabase: Supabase): Promise<boolean> {
+  const { data } = await supabase.from("reglages").select("valeur").eq("cle", "choix_application_auto").maybeSingle();
+  return (data?.valeur as { actif?: boolean } | null)?.actif === true;
+}
+
 async function recreerShadowban(supabase: Supabase, compteId: string, par: string | null): Promise<Response> {
   if (!compteId) return json({ ok: false, error: "compte_id requis" }, 400);
 
@@ -748,7 +818,9 @@ async function recreerShadowban(supabase: Supabase, compteId: string, par: strin
       langue: ancien.langue,
       ...(ancien.pays ? { pays: ancien.pays } : {}),
       ...(ancien.posts_par_jour ? { posts_par_jour: ancien.posts_par_jour } : {}),
-      parts_applications: { [slug]: 100 },
+      // 11/12 (Max) : « le compte qu'on leur donne selon l'allocation optimale » : pas d'application forcée,
+      // manage-users choisit (repartition_applications, choix_application_auto) ; l'ancienne si le moteur est coupé.
+      ...(await allocationAuto(supabase) ? {} : { parts_applications: { [slug]: 100 } }),
     });
     if (!cree.ok) {
       if (cree.incertain) {
@@ -831,12 +903,16 @@ async function prevenirRecreation(
  * labels des comptes actifs du posteur. La File des créateurs n'est pas lue :
  * elle pourrait imposer le label du 1ᵉʳ compte.
  */
+/** Un 2e compte déjà proposé (pas encore créé) : son label, sa langue, son pays. */
+interface AjoutPrevu { label: string; langue: string | null; pays: string | null }
+
 async function labelDuDeuxieme(
   supabase: Supabase,
   posterId: string,
   slug: string,
   langue: string,
   pays: string | null,
+  ajouts: AjoutPrevu[] = [],
 ): Promise<string | null> {
   const { data: app, error: errApp } = await supabase.from("applications").select("id").eq("slug", slug).single();
   if (errApp) throw errApp;
@@ -870,7 +946,23 @@ async function labelDuDeuxieme(
     }),
     chargerReglagesChoixLabel(supabase),
   ]);
-  return choisirLabel(stats.filter((s) => pool.includes(s.label_id)), reglages, {
+  // 17/12 : les 2es comptes déjà proposés le même jeudi comptent comme créés (sinon les 40 vont au même label).
+  const lg = langue?.toLowerCase() || null;
+  const py = pays?.toUpperCase() || null;
+  const ajuste = stats.map((st) => {
+    const a = ajouts.filter((x) => x.label === st.label_id);
+    if (a.length === 0) return st;
+    const nLangue = a.filter((x) => x.langue === lg).length;
+    return {
+      ...st,
+      comptes_total: st.comptes_total + a.length,
+      comptes_langue: st.comptes_langue + nLangue,
+      comptes_pays: st.comptes_pays + (py ? a.filter((x) => x.pays === py).length : 0),
+      demande_jour: st.demande_jour + 2 * a.length,
+      recents_langue: st.recents_langue + nLangue,
+    };
+  });
+  return choisirLabel(ajuste.filter((s) => pool.includes(s.label_id)), reglages, {
     applicationId: app.id,
     jamaisSansLabel: true,
   }) ?? pool[0];

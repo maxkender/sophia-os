@@ -5,6 +5,7 @@
 
 import { retirerContentCredentialsBytes } from "./c2pa.ts";
 import { upscaleViaSeedVr } from "./fal_seedvr_upscale.ts";
+import { estImageFinie } from "./image_finie.ts";
 import {
   upscaleViaRealEsrgan,
   type UpscaleProgress,
@@ -245,9 +246,10 @@ export async function listerMediasAssignesNonUpscales(
         storage_path?: string | null;
       } | null;
       if (lib?.upscale_le) continue;
-      // Image finie d'un pod : texte en dur, qu'un upscale par diffusion
-      // déformerait (et l'original serait supprimé). Elle part telle quelle.
-      if (lib?.storage_path?.startsWith("pods/")) continue;
+      // Image finie (pod livré, slide de fin d'appli) : texte en dur, qu'un
+      // upscale par diffusion déformerait (et l'original serait supprimé).
+      // Elle part telle quelle.
+      if (estImageFinie(lib?.storage_path)) continue;
       // Swap visage UGC : pas d'upscale SeedVR (déjà « final » + C2PA stripé).
       if (lib?.ugc_face_regen) continue;
       pending.add(mediaId);

@@ -1,0 +1,563 @@
+{
+ "id": "nh-024",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@jeniiii0214/photo/7700230492985101582",
+  "vues": 44200,
+  "publie_le": "2026-10-24",
+  "accroche": "5 weird things that are quietly making you dumber (neuroscience backed)"
+ },
+ "titre": {
+  "en": "5 weird things that are quietly making you dumber (neuroscience backed)",
+  "hu": "5 furcsa dolog, ami csendben butít (az idegtudomány szerint)",
+  "sr": "5 čudnih stvari koje te tiho zaglupljuju (potvrđeno neuronaukom)",
+  "it": "5 cose strane che ti stanno rendendo più stupido in silenzio (lo dicono le neuroscienze)",
+  "ro": "5 lucruri ciudate care te prostesc pe nesimțite (susținut de neuroștiință)",
+  "pt-BR": "5 coisas estranhas que estão te deixando mais burro (com base na neurociência)",
+  "tr": "seni sessizce aptallaştıran 5 tuhaf şey (nörobilime dayalı)"
+ },
+ "legendes": {
+  "en": "your brain is getting trained either way. save this.\n\n#selfimprovement #screentime #dopamine #discipline #lockedin",
+  "hu": "az agyad így is, úgy is edződik. mentsd el.\n\n#önfejlesztés #képernyőidő #dopamin #fegyelem #fókusz",
+  "sr": "mozak se ionako trenira. sačuvaj ovo.\n\n#samorazvoj #vremeekrana #dopamin #disciplina #fokus",
+  "it": "il cervello si allena comunque. salvalo.\n\n#crescitapersonale #tempodischermo #dopamina #disciplina #focus",
+  "ro": "creierul se antrenează oricum. salvează asta.\n\n#dezvoltarepersonala #timpecran #dopamina #disciplina #focus",
+  "pt-BR": "seu cérebro tá sendo treinado de qualquer jeito. salva isso.\n\n#autodesenvolvimento #tempodetela #dopamina #disciplina #foco",
+  "tr": "beynin her türlü eğitiliyor. bunu kaydet.\n\n#kişiselgelişim #ekransüresi #dopamin #disiplin #odak"
+ },
+ "musique": {
+  "titre": "7 tearz 7 doves 7 bunds",
+  "url": "https://www.tiktok.com/music/7-tearz-7-doves-7-bunds-7627761017027709710"
+ },
+ "images": {
+  "images/source/7700230492985101582/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7700230492985101582",
+   "slide": 1
+  },
+  "images/source/7700230492985101582/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7700230492985101582",
+   "slide": 2
+  },
+  "images/source/7700230492985101582/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7700230492985101582",
+   "slide": 3
+  },
+  "images/source/7700230492985101582/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7700230492985101582",
+   "slide": 4
+  },
+  "images/source/7700230492985101582/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7700230492985101582",
+   "slide": 5
+  },
+  "images/source/7700230492985101582/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7700230492985101582",
+   "slide": 6
+  },
+  "images/banque/homme-ordi-coin.jpg": {
+   "source": "banque",
+   "banque": "0636c749-ef3c-4314-bd7f-308dd58a20a4"
+  },
+  "images/banque/homme-livres-sol.jpg": {
+   "source": "banque",
+   "banque": "2eb14c80-daf4-484d-b6e5-09a50e82bd35"
+  },
+  "images/banque/homme-capuche-tel.jpg": {
+   "source": "banque",
+   "banque": "104e3a59-911b-4f7a-b866-06165da085ba"
+  },
+  "images/banque/homme-front-bureau.jpg": {
+   "source": "banque",
+   "banque": "73ae038a-cce2-4d1d-9e42-3c51cd729120"
+  }
+ },
+ "notes": "Remake d'un post prouvé de la liste : @jeniiii0214, « 5 weird things that are quietly making you dumber » (44,2 k vues, 24/10), pris après le post Bruce Wayne de @noah.growth (texte posé sur un collage de photos, costumes et logo Batman : pas faisable sans IA). SANS IA : ses 6 slides au pixel près, ses textes réécrits (titres à gauche, mots soulignés gardés) dans les 7 langues. Label genre homme : ses photos de femmes (couverture, slides 2, 3 et 6) remplacées par des photos d'hommes de la banque (0636c749, 2eb14c80, 104e3a59, 73ae038a) ; le carnet (slide 4) gardé. Sa slide 5 (Brainmaxx, capture et nom) devient la slide Sophia : logo et nom, phrase vraie (une leçon courte, écrite par des profs, un quiz après chaque leçon, 10 minutes par jour).",
+ "slides": [
+  {
+   "image": "images/source/7700230492985101582/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      70,
+      236,
+      960,
+      180
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      92,
+      422,
+      746,
+      572
+     ],
+     "src": "images/banque/homme-ordi-coin.jpg"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "taille": 38,
+     "box": [
+      340,
+      1015,
+      500,
+      72
+     ]
+    }
+   ],
+   "en": {
+    "t": "5 weird things that are\nquietly _making you dumber_",
+    "p": "(neuroscience backed)"
+   },
+   "hu": {
+    "t": "5 furcsa dolog, ami _csendben butít_",
+    "p": "(az idegtudomány szerint)"
+   },
+   "sr": {
+    "t": "5 čudnih stvari koje te _tiho zaglupljuju_",
+    "p": "(potvrđeno neuronaukom)"
+   },
+   "it": {
+    "t": "5 cose strane che ti stanno _rendendo più stupido_ in silenzio",
+    "p": "(lo dicono le neuroscienze)"
+   },
+   "ro": {
+    "t": "5 lucruri ciudate care _te prostesc_ pe nesimțite",
+    "p": "(susținut de neuroștiință)"
+   },
+   "pt-BR": {
+    "t": "5 coisas estranhas que estão _te deixando mais burro_",
+    "p": "(com base na neurociência)"
+   },
+   "tr": {
+    "t": "seni _sessizce aptallaştıran_ 5 tuhaf şey",
+    "p": "(nörobilime dayalı)"
+   }
+  },
+  {
+   "image": "images/source/7700230492985101582/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      430,
+      260
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      470,
+      488,
+      572,
+      422
+     ],
+     "src": "images/banque/homme-livres-sol.jpg"
+    }
+   ],
+   "en": {
+    "t": "1. never _finishing a book_",
+    "s": "you read 20 pages, pick up your phone and _never come back_",
+    "c": "a whole book trains your brain to _hold one idea_ for days"
+   },
+   "hu": {
+    "t": "1. sosem _fejezel be egy könyvet_",
+    "s": "elolvasol 20 oldalt, felveszed a telefont, és _sosem térsz vissza_",
+    "c": "egy egész könyv megtanítja az agyad, hogy napokig _egy gondolatnál maradjon_"
+   },
+   "sr": {
+    "t": "1. nikad _ne završiš knjigu_",
+    "s": "pročitaš 20 strana, uzmeš telefon i _nikad se ne vratiš_",
+    "c": "cela knjiga uči mozak da danima _drži jednu ideju_"
+   },
+   "it": {
+    "t": "1. non _finire mai un libro_",
+    "s": "leggi 20 pagine, prendi il telefono e _non ci torni più_",
+    "c": "un libro intero allena il cervello a _tenere un'idea_ per giorni"
+   },
+   "ro": {
+    "t": "1. să nu _termini niciodată o carte_",
+    "s": "citești 20 de pagini, iei telefonul și _nu te mai întorci_",
+    "c": "o carte întreagă îți antrenează creierul să _țină o idee_ zile la rând"
+   },
+   "pt-BR": {
+    "t": "1. nunca _terminar um livro_",
+    "s": "você lê 20 páginas, pega o celular e _nunca mais volta_",
+    "c": "um livro inteiro treina seu cérebro a _segurar uma ideia_ por dias"
+   },
+   "tr": {
+    "t": "1. hiçbir _kitabı bitirmemek_",
+    "s": "20 sayfa okursun, telefonu alırsın ve _bir daha dönmezsin_",
+    "c": "bütün bir kitap beynini günlerce _tek bir fikri tutmaya_ alıştırır"
+   }
+  },
+  {
+   "image": "images/source/7700230492985101582/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      44,
+      488,
+      566,
+      464
+     ],
+     "src": "images/banque/homme-capuche-tel.jpg"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      626,
+      488,
+      410,
+      260
+     ]
+    }
+   ],
+   "en": {
+    "t": "2. watching _reaction videos_",
+    "s": "you don't watch the thing, you watch someone react to it. your brain gets the opinion _without the thinking_",
+    "c": "form your own take first, _then_ see what others think"
+   },
+   "hu": {
+    "t": "2. _reakcióvideók_ nézése",
+    "s": "nem magát a dolgot nézed, hanem valakit, aki reagál rá. az agyad megkapja a véleményt _gondolkodás nélkül_",
+    "c": "először alakítsd ki a saját véleményed, _utána_ nézd meg, mit gondolnak mások"
+   },
+   "sr": {
+    "t": "2. gledanje _reakcija_ na snimke",
+    "s": "ne gledaš samu stvar, gledaš nekoga ko reaguje na nju. mozak dobije mišljenje _bez razmišljanja_",
+    "c": "prvo formiraj svoje mišljenje, _pa onda_ vidi šta drugi misle"
+   },
+   "it": {
+    "t": "2. guardare _video reaction_",
+    "s": "non guardi la cosa, guardi qualcuno che reagisce. il cervello riceve l'opinione _senza il ragionamento_",
+    "c": "fatti prima la tua idea, _poi_ guarda cosa pensano gli altri"
+   },
+   "ro": {
+    "t": "2. să te uiți la _videoclipuri de reacție_",
+    "s": "nu te uiți la lucrul în sine, ci la cineva care reacționează. creierul primește opinia _fără gândire_",
+    "c": "fă-ți întâi propria părere, _apoi_ vezi ce cred alții"
+   },
+   "pt-BR": {
+    "t": "2. assistir _vídeos de react_",
+    "s": "você não assiste a coisa, assiste alguém reagindo a ela. seu cérebro recebe a opinião _sem pensar_",
+    "c": "forme sua opinião primeiro, _depois_ veja o que os outros acham"
+   },
+   "tr": {
+    "t": "2. _tepki videoları_ izlemek",
+    "s": "olayın kendisini değil, ona tepki veren birini izlersin. beynin fikri _düşünmeden_ alır",
+    "c": "önce kendi fikrini oluştur, _sonra_ başkalarının ne düşündüğüne bak"
+   }
+  },
+  {
+   "image": "images/source/7700230492985101582/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      430,
+      260
+     ]
+    }
+   ],
+   "en": {
+    "t": "3. never _writing anything down_",
+    "s": "you think you'll remember. you won't. writing forces your brain to _organise the thought_",
+    "c": "notes on your phone count. a notebook _counts more_"
+   },
+   "hu": {
+    "t": "3. sosem _írsz le semmit_",
+    "s": "azt hiszed, emlékezni fogsz. nem fogsz. az írás rákényszeríti az agyad, hogy _rendezze a gondolatot_",
+    "c": "a telefonos jegyzet is számít. a füzet _többet számít_"
+   },
+   "sr": {
+    "t": "3. nikad _ništa ne zapisuješ_",
+    "s": "misliš da ćeš zapamtiti. nećeš. pisanje tera mozak da _sredi misao_",
+    "c": "i beleške u telefonu se računaju. sveska _vredi više_"
+   },
+   "it": {
+    "t": "3. non _scrivere mai niente_",
+    "s": "pensi che te lo ricorderai. non succederà. scrivere costringe il cervello a _ordinare il pensiero_",
+    "c": "anche le note sul telefono contano. un quaderno _conta di più_"
+   },
+   "ro": {
+    "t": "3. să nu _notezi niciodată nimic_",
+    "s": "crezi că o să ții minte. n-o să ții. scrisul îți obligă creierul să _pună gândul în ordine_",
+    "c": "și notițele din telefon contează. un caiet _contează mai mult_"
+   },
+   "pt-BR": {
+    "t": "3. nunca _anotar nada_",
+    "s": "você acha que vai lembrar. não vai. escrever obriga seu cérebro a _organizar o pensamento_",
+    "c": "as notas do celular contam. um caderno _conta mais_"
+   },
+   "tr": {
+    "t": "3. hiçbir şeyi _yazmamak_",
+    "s": "hatırlayacağını sanırsın. hatırlamazsın. yazmak beynini _düşünceyi düzenlemeye_ zorlar",
+    "c": "telefondaki notlar da sayılır. bir defter _daha çok sayılır_"
+   }
+  },
+  {
+   "image": "images/source/7700230492985101582/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "s2",
+     "type": "sophia",
+     "box": [
+      38,
+      488,
+      476,
+      626
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      520,
+      488,
+      520,
+      640
+     ]
+    }
+   ],
+   "en": {
+    "t": "4. switching apps _every 30 seconds_",
+    "s": "every switch costs your brain a little focus, and by night you've switched _hundreds of times_",
+    "c": "now i give 10 minutes a day to one thing: a short lesson on the Sophia app, written by teachers, with a quiz after each one\n\none subject, start to finish, _no switching_"
+   },
+   "hu": {
+    "t": "4. _30 másodpercenként_ appot váltasz",
+    "s": "minden váltás egy kis figyelmedbe kerül, és estére _több százszor_ váltottál",
+    "c": "most napi 10 percet egyetlen dologra szánok: egy rövid leckére a Sophia alkalmazásban, tanárok írják, mindegyik után egy kvíz\n\negy téma, az elejétől a végéig, _váltás nélkül_"
+   },
+   "sr": {
+    "t": "4. menjaš aplikacije _svakih 30 sekundi_",
+    "s": "svaka promena košta mozak malo fokusa, a do večeri si promenio _stotine puta_",
+    "c": "sada 10 minuta dnevno dajem jednoj stvari: kratkoj lekciji u aplikaciji Sophia, pišu ih profesori, sa kvizom posle svake\n\njedna tema, od početka do kraja, _bez prebacivanja_"
+   },
+   "it": {
+    "t": "4. cambiare app _ogni 30 secondi_",
+    "s": "ogni cambio costa al cervello un po' di concentrazione, e a fine giornata hai cambiato _centinaia di volte_",
+    "c": "ora dedico 10 minuti al giorno a una cosa sola: una lezione breve sull'app Sophia, scritta da professori, con un quiz dopo ognuna\n\nun argomento, dall'inizio alla fine, _senza cambiare_"
+   },
+   "ro": {
+    "t": "4. schimbi aplicațiile _la 30 de secunde_",
+    "s": "fiecare schimbare îți costă creierul puțină concentrare, iar până seara ai schimbat _de sute de ori_",
+    "c": "acum dau 10 minute pe zi unui singur lucru: o lecție scurtă în aplicația Sophia, scrisă de profesori, cu un quiz după fiecare\n\nun subiect, de la început până la sfârșit, _fără să schimb_"
+   },
+   "pt-BR": {
+    "t": "4. trocar de app _a cada 30 segundos_",
+    "s": "cada troca custa um pouco de foco pro seu cérebro, e até a noite você trocou _centenas de vezes_",
+    "c": "agora eu passo 10 minutos por dia numa coisa só: uma lição curta no app Sophia, escrita por professores, com um quiz depois de cada uma\n\num assunto, do começo ao fim, _sem trocar_"
+   },
+   "tr": {
+    "t": "4. _her 30 saniyede_ uygulama değiştirmek",
+    "s": "her geçiş beynine biraz odak kaybettirir, akşama kadar _yüzlerce kez_ geçiş yapmış olursun",
+    "c": "artık günde 10 dakikayı tek bir şeye ayırıyorum: Sophia uygulamasında öğretmenlerin yazdığı kısa bir ders, her dersin ardından bir test\n\ntek konu, baştan sona, _geçiş yok_"
+   }
+  },
+  {
+   "image": "images/source/7700230492985101582/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      430,
+      260
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      470,
+      488,
+      566,
+      332
+     ],
+     "src": "images/banque/homme-front-bureau.jpg"
+    }
+   ],
+   "en": {
+    "t": "5. avoiding _anything difficult_",
+    "s": "hard books, hard conversations, hard problems. you always pick _the easy option_",
+    "c": "your brain only grows when it's _a little uncomfortable_"
+   },
+   "hu": {
+    "t": "5. kerülsz _mindent, ami nehéz_",
+    "s": "nehéz könyvek, nehéz beszélgetések, nehéz feladatok. mindig _a könnyebb utat_ választod",
+    "c": "az agyad csak akkor fejlődik, ha _egy kicsit kényelmetlen_"
+   },
+   "sr": {
+    "t": "5. izbegavaš _sve što je teško_",
+    "s": "teške knjige, teški razgovori, teški problemi. uvek biraš _lakši put_",
+    "c": "mozak raste samo kad mu je _malo neprijatno_"
+   },
+   "it": {
+    "t": "5. evitare _tutto ciò che è difficile_",
+    "s": "libri difficili, conversazioni difficili, problemi difficili. scegli sempre _la via facile_",
+    "c": "il cervello cresce solo quando è _un po' a disagio_"
+   },
+   "ro": {
+    "t": "5. să eviți _orice e greu_",
+    "s": "cărți grele, conversații grele, probleme grele. alegi mereu _varianta ușoară_",
+    "c": "creierul crește doar când îi e _puțin incomod_"
+   },
+   "pt-BR": {
+    "t": "5. evitar _qualquer coisa difícil_",
+    "s": "livros difíceis, conversas difíceis, problemas difíceis. você sempre escolhe _o caminho fácil_",
+    "c": "seu cérebro só cresce quando está _um pouco desconfortável_"
+   },
+   "tr": {
+    "t": "5. _zor olan her şeyden_ kaçmak",
+    "s": "zor kitaplar, zor konuşmalar, zor problemler. hep _kolay olanı_ seçersin",
+    "c": "beynin ancak _biraz rahatsız olduğunda_ gelişir"
+   }
+  }
+ ]
+}

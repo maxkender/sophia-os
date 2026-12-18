@@ -1,0 +1,450 @@
+{
+ "id": "df-024",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7615556453860003093",
+  "vues": 26600,
+  "publie_le": "2026-03-10",
+  "accroche": "What causes bloating? 5 Common Reasons"
+ },
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@dailyfitfoodies/photo/7615556453860003093",
+ "titre": {
+  "en": "What causes bloating? 5 Common Reasons",
+  "sr": "Šta izaziva nadutost? 5 čestih razloga",
+  "hu": "Mi okozza a puffadást? 5 gyakori ok",
+  "it": "Cosa causa il gonfiore? 5 cause comuni",
+  "pt-BR": "O que causa o inchaço? 5 motivos comuns",
+  "ro": "Ce cauzează balonarea? 5 motive frecvente",
+  "el": "Γιατί φουσκώνεις; 5 συνηθισμένοι λόγοι"
+ },
+ "legendes": {
+  "en": "Always feeling bloated? Here are 5 common causes you should know.\n\n#flatstomach #fitness #health #bloating",
+  "sr": "Stalno se osećaš naduto? Evo 5 čestih uzroka koje treba da znaš.\n\n#ravanstomak #fitnes #zdravlje #nadutost",
+  "hu": "Mindig puffadtnak érzed magad? Íme 5 gyakori ok, amit érdemes tudnod.\n\n#laposhas #fitness #egészség #puffadás",
+  "it": "Ti senti sempre gonfia? Ecco 5 cause comuni da conoscere.\n\n#panciapiatta #fitness #salute #gonfiore",
+  "pt-BR": "Sempre se sentindo inchada? Aqui estão 5 causas comuns que vale a pena conhecer.\n\n#barrigachapada #fitness #saude #inchaço",
+  "ro": "Te simți mereu balonată? Iată 5 cauze frecvente pe care ar trebui să le știi.\n\n#abdomenplat #fitness #sanatate #balonare",
+  "el": "Νιώθεις πάντα φουσκωμένη; Δες 5 συνηθισμένες αιτίες που πρέπει να ξέρεις.\n\n#επίπεδηκοιλιά #fitness #υγεία #φούσκωμα"
+ },
+ "musique": {
+  "titre": "Little Things - Adrián Berenguer",
+  "url": "https://www.tiktok.com/music/little-things-6981828410792216577"
+ },
+ "images": {
+  "images/source/7615556453860003093/1.jpg": {
+   "source": "sa slide 1",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7615556453860003093",
+   "slide": 1
+  },
+  "images/source/7615556453860003093/2.jpg": {
+   "source": "sa slide 2",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7615556453860003093",
+   "slide": 2
+  },
+  "images/source/7615556453860003093/3.jpg": {
+   "source": "sa slide 3",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7615556453860003093",
+   "slide": 3
+  },
+  "images/source/7615556453860003093/4.jpg": {
+   "source": "sa slide 4",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7615556453860003093",
+   "slide": 4
+  },
+  "images/source/7616670308858219796/1.jpg": {
+   "source": "sa couverture « Morning Habits That Prevent Bloating » (son fond nu, sans illustration), vidée de son titre",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7616670308858219796",
+   "slide": 1
+  },
+  "images/source/7615556453860003093/5.jpg": {
+   "source": "sa slide 5",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7615556453860003093",
+   "slide": 5
+  },
+  "images/source/7615556453860003093/6.jpg": {
+   "source": "sa slide 6",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7615556453860003093",
+   "slide": 6
+  }
+ },
+ "notes": "Son « What causes bloating? 5 Common Reasons » (26,6 k vues, 10/03). Ses 6 slides au pixel près, son texte retiré sans IA (FSR) et réécrit à ses polices. Un point ajouté au milieu (04, la slide Calyra, celui de df-001) : « Bloated after carb-heavy meals », suivre ses glucides une semaine pour voir un schéma, « I use the Calyra app », sur son fond nu (sa couverture « Morning Habits », sans illustration, vidée de son titre) avec la vraie carte calories et macros de l’appli, libellés traduits. Ses points 04 et 05 renumérotés 05 et 06. Aucune promesse ni conseil médical. 7 langues traduites à la main (16/12).",
+ "slides": [
+  {
+   "image": "images/source/7615556453860003093/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      100,
+      560,
+      880,
+      330
+     ]
+    ],
+    "seuil": 215,
+    "dilate": 7
+   },
+   "texte": {
+    "style": "couverture",
+    "haut": 579,
+    "bas": 1000,
+    "titre": {
+     "en": "What causes bloating?",
+     "sr": "Šta izaziva nadutost?",
+     "hu": "Mi okozza a puffadást?",
+     "it": "Cosa causa il gonfiore?",
+     "pt-BR": "O que causa o inchaço?",
+     "ro": "Ce cauzează balonarea?",
+     "el": "Γιατί φουσκώνεις;"
+    },
+    "sous_titre": {
+     "en": "5 Common Reasons",
+     "sr": "5 čestih razloga",
+     "hu": "5 gyakori ok",
+     "it": "5 cause comuni",
+     "pt-BR": "5 motivos comuns",
+     "ro": "5 motive frecvente",
+     "el": "5 συνηθισμένοι λόγοι"
+    },
+    "mise": {
+     "taille": 132,
+     "largeur": 820,
+     "pas": 0.9,
+     "approche": -0.045,
+     "sous_droit": true,
+     "taille_sous": 66,
+     "ecart_sous": 0.1,
+     "largeur_sous": 900,
+     "sous_une_ligne": true
+    }
+   },
+   "fond": "images/fond/7615556453860003093/1.jpg"
+  },
+  {
+   "image": "images/source/7615556453860003093/2.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      95,
+      960,
+      494
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 109,
+    "bas": 595,
+    "numero": "01",
+    "titre": {
+     "en": "Eating too fast",
+     "sr": "Prebrzo jedenje",
+     "hu": "Túl gyors evés",
+     "it": "Mangiare troppo in fretta",
+     "pt-BR": "Comer rápido demais",
+     "ro": "Mâncatul prea repede",
+     "el": "Τρως πολύ γρήγορα"
+    },
+    "phrase": {
+     "en": "Eating quickly can make you swallow extra air",
+     "sr": "Kad jedeš brzo, gutaš više vazduha",
+     "hu": "A gyors evéstől több levegőt nyelhetsz",
+     "it": "Mangiare velocemente ti fa ingoiare più aria",
+     "pt-BR": "Comer depressa pode fazer você engolir mais ar",
+     "ro": "Când mănânci repede poți înghiți mai mult aer",
+     "el": "Όταν τρως γρήγορα, μπορεί να καταπίνεις περισσότερο αέρα"
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 780,
+     "pas_phrase": 72,
+     "largeur_titre": 880
+    }
+   },
+   "fond": "images/fond/7615556453860003093/2.jpg"
+  },
+  {
+   "image": "images/source/7615556453860003093/3.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      95,
+      960,
+      539
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 109,
+    "bas": 640,
+    "numero": "02",
+    "titre": {
+     "en": "Too much sodium",
+     "sr": "Previše natrijuma",
+     "hu": "Túl sok nátrium",
+     "it": "Troppo sodio",
+     "pt-BR": "Sódio demais",
+     "ro": "Prea mult sodiu",
+     "el": "Πολύ νάτριο"
+    },
+    "phrase": {
+     "en": "Salty foods can cause water retention",
+     "sr": "Slana hrana može da zadržava vodu",
+     "hu": "A sós ételek vízvisszatartást okozhatnak",
+     "it": "I cibi salati possono causare ritenzione idrica",
+     "pt-BR": "Comidas salgadas podem causar retenção de líquido",
+     "ro": "Mâncarea sărată poate provoca retenție de apă",
+     "el": "Τα αλμυρά φαγητά μπορεί να φέρουν κατακράτηση υγρών"
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 780,
+     "pas_phrase": 72,
+     "largeur_titre": 880
+    }
+   },
+   "fond": "images/fond/7615556453860003093/3.jpg"
+  },
+  {
+   "image": "images/source/7615556453860003093/4.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      95,
+      960,
+      524
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 109,
+    "bas": 625,
+    "numero": "03",
+    "titre": {
+     "en": "Gas producing foods",
+     "sr": "Hrana koja stvara gasove",
+     "hu": "Puffasztó ételek",
+     "it": "Cibi che producono gas",
+     "pt-BR": "Alimentos que produzem gases",
+     "ro": "Alimente care produc gaze",
+     "el": "Τροφές που φέρνουν αέρια"
+    },
+    "phrase": {
+     "en": "Some foods naturally create more gas during digestion",
+     "sr": "Neke namirnice prirodno stvaraju više gasova pri varenju",
+     "hu": "Egyes ételek emésztés közben természetesen több gázt termelnek",
+     "it": "Alcuni cibi creano naturalmente più gas durante la digestione",
+     "pt-BR": "Alguns alimentos naturalmente geram mais gases na digestão",
+     "ro": "Unele alimente creează natural mai multe gaze la digestie",
+     "el": "Κάποιες τροφές φτιάχνουν φυσικά περισσότερα αέρια στην πέψη"
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 780,
+     "pas_phrase": 72,
+     "largeur_titre": 880
+    }
+   },
+   "fond": "images/fond/7615556453860003093/4.jpg"
+  },
+  {
+   "image": "images/source/7616670308858219796/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      120,
+      440,
+      840,
+      580
+     ]
+    ],
+    "seuil": 215,
+    "dilate": 7,
+    "vide": true
+   },
+   "texte": {
+    "style": "point",
+    "haut": 109,
+    "bas": 760,
+    "numero": "04",
+    "titre": {
+     "en": "Bloated after carb-heavy meals",
+     "sr": "Nadutost posle mnogo ugljenih hidrata",
+     "hu": "Puffadás szénhidrátdús étkezés után",
+     "it": "Gonfiore dopo pasti ricchi di carboidrati",
+     "pt-BR": "Inchaço depois de muito carboidrato",
+     "ro": "Balonare după mese bogate în carbohidrați",
+     "el": "Φούσκωμα μετά από πολλούς υδατάνθρακες"
+    },
+    "phrase": {
+     "en": "Track your carbs for a week to spot a pattern. I use the Calyra app.",
+     "sr": "Prati ugljene hidrate nedelju dana da uočiš obrazac. Ja koristim aplikaciju Calyra.",
+     "hu": "Kövesd egy hétig a szénhidrátot, hogy lásd, van-e minta. Én a Calyra alkalmazást használom.",
+     "it": "Traccia i carboidrati per una settimana per capire se c’è uno schema. Io uso l’app Calyra.",
+     "pt-BR": "Registre seus carboidratos por uma semana pra ver se tem um padrão. Eu uso o app Calyra.",
+     "ro": "Notează-ți carbohidrații o săptămână ca să vezi dacă apare un tipar. Eu folosesc aplicația Calyra.",
+     "el": "Κατέγραψε τους υδατάνθρακές σου για μια εβδομάδα για να δεις αν υπάρχει μοτίβο. Εγώ χρησιμοποιώ την εφαρμογή Calyra."
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 880,
+     "pas_phrase": 72,
+     "largeur_titre": 880
+    }
+   },
+   "calyra": {
+    "x": 160,
+    "y": 830,
+    "largeur": 760,
+    "carte": {
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     },
+     "ro": {
+      "calories": "Calorii",
+      "proteines": "Proteine",
+      "lipides": "Grăsimi",
+      "glucides": "Carbohidrați"
+     },
+     "el": {
+      "calories": "Θερμίδες",
+      "proteines": "Πρωτεΐνες",
+      "lipides": "Λιπαρά",
+      "glucides": "Υδατάνθρακες"
+     }
+    }
+   },
+   "fond": "images/fond/7616670308858219796/1-vide.jpg"
+  },
+  {
+   "image": "images/source/7615556453860003093/5.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      96,
+      960,
+      518
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 110,
+    "bas": 620,
+    "numero": "05",
+    "titre": {
+     "en": "Food intolerances",
+     "sr": "Netolerancija na hranu",
+     "hu": "Ételintolerancia",
+     "it": "Intolleranze alimentari",
+     "pt-BR": "Intolerâncias alimentares",
+     "ro": "Intoleranțe alimentare",
+     "el": "Δυσανεξίες σε τροφές"
+    },
+    "phrase": {
+     "en": "Your body may struggle to digest certain foods",
+     "sr": "Telu može biti teško da svari neke namirnice",
+     "hu": "A szervezeted nehezen emészthet meg bizonyos ételeket",
+     "it": "Il tuo corpo può fare fatica a digerire certi cibi",
+     "pt-BR": "Seu corpo pode ter dificuldade para digerir certos alimentos",
+     "ro": "Corpului tău îi poate fi greu să digere anumite alimente",
+     "el": "Ο οργανισμός σου μπορεί να δυσκολεύεται να χωνέψει κάποιες τροφές"
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 780,
+     "pas_phrase": 72,
+     "largeur_titre": 880
+    }
+   },
+   "fond": "images/fond/7615556453860003093/5.jpg"
+  },
+  {
+   "image": "images/source/7615556453860003093/6.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      96,
+      960,
+      488
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 110,
+    "bas": 590,
+    "numero": "06",
+    "titre": {
+     "en": "Slow digestion",
+     "sr": "Sporo varenje",
+     "hu": "Lassú emésztés",
+     "it": "Digestione lenta",
+     "pt-BR": "Digestão lenta",
+     "ro": "Digestie lentă",
+     "el": "Αργή πέψη"
+    },
+    "phrase": {
+     "en": "Low fiber, dehydration, or lack of movement can slow digestion",
+     "sr": "Malo vlakana, vode ili kretanja može da uspori varenje",
+     "hu": "Kevés rost, víz vagy mozgás lassíthatja az emésztést",
+     "it": "Poche fibre, poca acqua o poco moto rallentano la digestione",
+     "pt-BR": "Pouca fibra, pouca água ou pouco movimento atrasam a digestão",
+     "ro": "Puține fibre, apă sau mișcare pot încetini digestia",
+     "el": "Λίγες ίνες, λίγο νερό ή λίγη κίνηση καθυστερούν την πέψη"
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 880,
+     "pas_phrase": 72,
+     "largeur_titre": 880
+    }
+   },
+   "fond": "images/fond/7615556453860003093/6.jpg"
+  }
+ ]
+}

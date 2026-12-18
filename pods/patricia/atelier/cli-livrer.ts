@@ -66,6 +66,8 @@ if (ajoutees.length !== 1 || ajoutees[0] !== app[0]) throw new Error(`${id} : un
 const images = post.slides.flatMap((s) => (s.image ? [s.image] : []));
 for (const [i, s] of post.slides.entries()) {
   if (!s.image) continue;
+  if (s.effacer?.length && !s.retouche) throw new Error(`${id} slide ${i + 1} : son texte n'est pas encore retiré (npm run fond -- ${id})`);
+  if (s.retouche && (s.retouche !== s.image.replace("images/source/", "images/retouche/") || !existsSync(join(RACINE, s.retouche)))) throw new Error(`${id} slide ${i + 1} : retouche introuvable (npm run fond -- ${id})`);
   if (!/^images\/source\/\d+\/\d+\.jpg$/.test(s.image)) throw new Error(`${id} slide ${i + 1} : l'image est une de ses slides (images/source/<son post>/<n>.jpg, npm run source)`);
   const o = post.images?.[s.image];
   if (!o?.source || !o.url || !SON_POST.test(o.url)) throw new Error(`${id} slide ${i + 1} : provenance manquante (\`images\` du post : source, url de son post, slide) pour ${s.image}`);

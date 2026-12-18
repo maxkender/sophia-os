@@ -21,6 +21,7 @@
     "boite": "NODE_USE_ENV_PROXY=1 node atelier/cli-boite.ts",
     "zones": "node atelier/cli-zones.ts",
     "photos": "NODE_USE_ENV_PROXY=1 node atelier/cli-photos.ts",
-    "source": "node atelier/cli-source.ts"
+    "source": "node atelier/cli-source.ts",
+    "fond": "python3 atelier/fond.py"
   }
 }

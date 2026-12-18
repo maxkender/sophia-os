@@ -1,0 +1,818 @@
+{
+ "id": "il-024",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ilona.pdt/photo/7642698411803675936",
+  "vues": 9053,
+  "publie_le": "2026-05-22",
+  "accroche": "estas 5 cosas me ayudaron a tener una piel BONITA todos los días"
+ },
+ "titre": {
+  "es": "estas 5 cosas me ayudaron a tener una piel BONITA todos los días",
+  "en": "these 5 things helped me have PRETTY skin every day",
+  "hu": "ez az 5 dolog segített, hogy minden nap SZÉP legyen a bőröm",
+  "sr": "ovih 5 stvari mi je pomoglo da imam LEPU kožu svaki dan",
+  "it": "queste 5 cose mi hanno aiutata ad avere una pelle BELLA ogni giorno",
+  "pt-BR": "essas 5 coisas me ajudaram a ter uma pele BONITA todo dia",
+  "ro": "aceste 5 lucruri m-au ajutat să am o piele FRUMOASĂ în fiecare zi"
+ },
+ "legendes": {
+  "es": "#acne #skincare #dermatologa #tips",
+  "en": "#acne #skincare #dermatologist #tips",
+  "hu": "#akne #skincare #bőrgyógyász #tippek",
+  "sr": "#akne #negakože #dermatolog #saveti",
+  "it": "#acne #skincare #dermatologa #consigli",
+  "pt-BR": "#acne #skincare #dermatologista #dicas",
+  "ro": "#acnee #skincare #dermatolog #sfaturi"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7315852279827172128"
+ },
+ "notes": "Remake de son post à 9 k vues (22/05). Sa couverture et sa slide 2 (son visage) remplacées par des photos de la banque (des cheveux ondulés de dos ; une fille blonde de dos), sans « (así estaba mi piel hace 4 meses) » ; les marques de son tube (slide 3) et de ses produits (slide 6) floutées ; ses slides 7 et 8 (des captures de son appli de skincare) retirées ; la slide Calyra ajoutée à la fin : une assiette d'œufs et un bol de granola de la banque, la vraie carte de l'appli.",
+ "images": {
+  "images/source/7642698411803675936/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7642698411803675936",
+   "slide": 1
+  },
+  "images/banque/cheveux-ondules-dos.jpg": {
+   "source": "banque",
+   "banque": "15fa562a-8974-4686-841e-84fb1c99f8c9"
+  },
+  "images/source/7642698411803675936/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7642698411803675936",
+   "slide": 2
+  },
+  "images/banque/blonde-dos-porte.jpg": {
+   "source": "banque",
+   "banque": "1ac1bf8f-16ec-49d9-8ba0-fc00441ea7f4"
+  },
+  "images/source/7642698411803675936/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7642698411803675936",
+   "slide": 3
+  },
+  "images/source/7642698411803675936/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7642698411803675936",
+   "slide": 4
+  },
+  "images/source/7642698411803675936/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7642698411803675936",
+   "slide": 5
+  },
+  "images/source/7642698411803675936/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7642698411803675936",
+   "slide": 6
+  },
+  "images/source/7642698411803675936/9.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7642698411803675936",
+   "slide": 9
+  },
+  "images/banque/oeufs-granola.jpg": {
+   "source": "banque",
+   "banque": "0dd73e33-6bf6-4101-8a74-a9b6f10756f2"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7642698411803675936/1.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/cheveux-ondules-dos.jpg"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      144,
+      1124,
+      791,
+      111
+     ],
+     "ecrire": [
+      110,
+      1140,
+      858,
+      339
+     ],
+     "taille": 37.0,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "estas 5 cosas me ayudaron a tener una piel BONITA todos los días"
+   },
+   "en": {
+    "t": "these 5 things helped me have PRETTY skin every day"
+   },
+   "hu": {
+    "t": "ez az 5 dolog segített, hogy minden nap SZÉP legyen a bőröm"
+   },
+   "sr": {
+    "t": "ovih 5 stvari mi je pomoglo da imam LEPU kožu svaki dan"
+   },
+   "it": {
+    "t": "queste 5 cose mi hanno aiutata ad avere una pelle BELLA ogni giorno"
+   },
+   "pt-BR": {
+    "t": "essas 5 coisas me ajudaram a ter uma pele BONITA todo dia"
+   },
+   "ro": {
+    "t": "aceste 5 lucruri m-au ajutat să am o piele FRUMOASĂ în fiecare zi"
+   }
+  },
+  {
+   "image": "images/source/7642698411803675936/2.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/blonde-dos-porte.jpg"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      224,
+      623,
+      452,
+      74
+     ],
+     "ecrire": [
+      190,
+      639,
+      520,
+      302
+     ],
+     "taille": 42.7,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "y sé de lo que hablo:"
+   },
+   "en": {
+    "t": "and i know what i'm talking about:"
+   },
+   "hu": {
+    "t": "és tudom, miről beszélek:"
+   },
+   "sr": {
+    "t": "i znam o čemu pričam:"
+   },
+   "it": {
+    "t": "e so di cosa parlo:"
+   },
+   "pt-BR": {
+    "t": "e eu sei do que tô falando:"
+   },
+   "ro": {
+    "t": "și știu despre ce vorbesc:"
+   }
+  },
+  {
+   "image": "images/source/7642698411803675936/3.jpg",
+   "zones": [
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      173,
+      926,
+      733,
+      71
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      232,
+      1159,
+      606,
+      61
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      330,
+      580,
+      420,
+      560
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      173,
+      926,
+      733,
+      71
+     ],
+     "ecrire": [
+      139,
+      942,
+      800,
+      299
+     ],
+     "taille": 39.8,
+     "pas": 1.3,
+     "efface": "rien"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      232,
+      1159,
+      606,
+      61
+     ],
+     "ecrire": [
+      198,
+      1175,
+      674,
+      289
+     ],
+     "taille": 29.0,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "usa protector solar TODOS LOS DÍAS",
+    "s": "incluso cuando piensas que no vas a salir."
+   },
+   "en": {
+    "t": "wear sunscreen EVERY DAY",
+    "s": "even when you think you're not going out."
+   },
+   "hu": {
+    "t": "használj fényvédőt MINDEN NAP",
+    "s": "akkor is, ha azt hiszed, ki sem mész."
+   },
+   "sr": {
+    "t": "koristi kremu za sunčanje SVAKI DAN",
+    "s": "čak i kad misliš da nećeš izlaziti."
+   },
+   "it": {
+    "t": "usa la crema solare TUTTI I GIORNI",
+    "s": "anche quando pensi di non uscire."
+   },
+   "pt-BR": {
+    "t": "use protetor solar TODOS OS DIAS",
+    "s": "mesmo quando você acha que nem vai sair."
+   },
+   "ro": {
+    "t": "folosește protecție solară ÎN FIECARE ZI",
+    "s": "chiar și când crezi că nu ieși din casă."
+   }
+  },
+  {
+   "image": "images/source/7642698411803675936/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      149,
+      923,
+      781,
+      77
+     ],
+     "ecrire": [
+      115,
+      939,
+      848,
+      305
+     ],
+     "taille": 44.5,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      163,
+      1083,
+      753,
+      61
+     ],
+     "ecrire": [
+      129,
+      1099,
+      820,
+      289
+     ],
+     "taille": 29.3,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "haz un deporte que te haga SUDAR",
+    "s": "mejora la circulación bajo la piel y reduce el cortisol"
+   },
+   "en": {
+    "t": "do a sport that makes you SWEAT",
+    "s": "it improves circulation under the skin and lowers cortisol"
+   },
+   "hu": {
+    "t": "sportolj úgy, hogy IZZADJ",
+    "s": "javítja a bőr alatti keringést és csökkenti a kortizolt"
+   },
+   "sr": {
+    "t": "bavi se sportom od kog se ZNOJIŠ",
+    "s": "poboljšava cirkulaciju ispod kože i smanjuje kortizol"
+   },
+   "it": {
+    "t": "fai uno sport che ti faccia SUDARE",
+    "s": "migliora la circolazione sotto la pelle e riduce il cortisolo"
+   },
+   "pt-BR": {
+    "t": "faça um esporte que te faça SUAR",
+    "s": "melhora a circulação sob a pele e reduz o cortisol"
+   },
+   "ro": {
+    "t": "fă un sport care te face să TRANSPIRI",
+    "s": "îmbunătățește circulația de sub piele și reduce cortizolul"
+   }
+  },
+  {
+   "image": "images/source/7642698411803675936/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      247,
+      1028,
+      584,
+      66
+     ],
+     "ecrire": [
+      213,
+      1044,
+      652,
+      294
+     ],
+     "taille": 43.4,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      249,
+      1185,
+      557,
+      62
+     ],
+     "ecrire": [
+      215,
+      1201,
+      624,
+      290
+     ],
+     "taille": 28.5,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "come ANTIINFLAMATORIO",
+    "s": "lo básico: omega-3, zinc, vitamina A..."
+   },
+   "en": {
+    "t": "eat ANTI-INFLAMMATORY",
+    "s": "the basics: omega-3, zinc, vitamin A..."
+   },
+   "hu": {
+    "t": "egyél GYULLADÁSCSÖKKENTŐEN",
+    "s": "az alapok: omega-3, cink, A-vitamin..."
+   },
+   "sr": {
+    "t": "jedi ANTIINFLAMATORNO",
+    "s": "osnove: omega-3, cink, vitamin A..."
+   },
+   "it": {
+    "t": "mangia ANTINFIAMMATORIO",
+    "s": "le basi: omega-3, zinco, vitamina A..."
+   },
+   "pt-BR": {
+    "t": "coma ANTI-INFLAMATÓRIO",
+    "s": "o básico: ômega-3, zinco, vitamina A..."
+   },
+   "ro": {
+    "t": "mănâncă ANTIINFLAMATOR",
+    "s": "de bază: omega-3, zinc, vitamina A..."
+   }
+  },
+  {
+   "image": "images/source/7642698411803675936/6.jpg",
+   "zones": [
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      168,
+      720,
+      743,
+      119
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      102,
+      954,
+      875,
+      100
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      40,
+      1080,
+      1000,
+      700
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      168,
+      720,
+      743,
+      119
+     ],
+     "ecrire": [
+      134,
+      736,
+      810,
+      347
+     ],
+     "taille": 38.0,
+     "pas": 1.3,
+     "efface": "rien"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      102,
+      954,
+      875,
+      100
+     ],
+     "ecrire": [
+      68,
+      970,
+      942,
+      328
+     ],
+     "taille": 29.8,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "encuentra una rutina que funcione para TU piel",
+    "s": "no una rutina genérica. encuentra los productos adecuados para TU acné."
+   },
+   "en": {
+    "t": "find a routine that works for YOUR skin",
+    "s": "not a generic routine. find the right products for YOUR acne."
+   },
+   "hu": {
+    "t": "találj olyan rutint, ami a TE bőrödnek működik",
+    "s": "ne egy általános rutint. találd meg a TE aknédhoz illő termékeket."
+   },
+   "sr": {
+    "t": "pronađi rutinu koja odgovara TVOJOJ koži",
+    "s": "ne opštu rutinu. pronađi prave proizvode za TVOJE akne."
+   },
+   "it": {
+    "t": "trova una routine che funzioni per la TUA pelle",
+    "s": "non una routine generica. trova i prodotti giusti per la TUA acne."
+   },
+   "pt-BR": {
+    "t": "encontre uma rotina que funcione pra SUA pele",
+    "s": "não uma rotina genérica. encontre os produtos certos pra SUA acne."
+   },
+   "ro": {
+    "t": "găsește o rutină care merge pentru pielea TA",
+    "s": "nu o rutină generică. găsește produsele potrivite pentru acneea TA."
+   }
+  },
+  {
+   "image": "images/source/7642698411803675936/9.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      86,
+      796,
+      907,
+      111
+     ],
+     "ecrire": [
+      52,
+      812,
+      974,
+      339
+     ],
+     "taille": 35.0,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      86,
+      1158,
+      906,
+      93
+     ],
+     "ecrire": [
+      52,
+      1174,
+      974,
+      321
+     ],
+     "taille": 29.4,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "y por último CAMBIA TUS FUNDAS DE ALMOHADA 2 veces por semana",
+    "s": "aunque no lo parezca, son un nido de bacterias. mejor usa una funda de seda."
+   },
+   "en": {
+    "t": "and lastly CHANGE YOUR PILLOWCASES 2 times a week",
+    "s": "they may not look like it, but they're a nest of bacteria. better to use a silk one."
+   },
+   "hu": {
+    "t": "és végül: CSERÉLD A PÁRNAHUZATOT hetente 2-szer",
+    "s": "nem látszik, de baktériumfészek. jobb, ha selyem huzatot használsz."
+   },
+   "sr": {
+    "t": "i na kraju MENJAJ JASTUČNICE 2 puta nedeljno",
+    "s": "iako ne izgleda tako, leglo su bakterija. bolje koristi svilenu jastučnicu."
+   },
+   "it": {
+    "t": "e infine CAMBIA LE FEDERE 2 volte a settimana",
+    "s": "anche se non sembra, sono un nido di batteri. meglio usare una federa di seta."
+   },
+   "pt-BR": {
+    "t": "e por último TROQUE AS FRONHAS 2 vezes por semana",
+    "s": "mesmo não parecendo, são um ninho de bactérias. melhor usar uma fronha de seda."
+   },
+   "ro": {
+    "t": "și în final SCHIMBĂ FEȚELE DE PERNĂ de 2 ori pe săptămână",
+    "s": "deși nu pare, sunt un cuib de bacterii. mai bine folosește o față de pernă din mătase."
+   }
+  },
+  {
+   "image": "images/banque/oeufs-granola.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      150,
+      180,
+      780,
+      300
+     ],
+     "taille": 44,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      180,
+      400,
+      720,
+      140
+     ],
+     "taille": 32,
+     "pas": 1.3
+    },
+    {
+     "id": "carte",
+     "type": "calyra",
+     "box": [
+      600,
+      1060,
+      420,
+      820
+     ],
+     "rotation": 6
+    }
+   ],
+   "es": {
+    "t": "come tu skincare: ahora sigo mis macros con la app Calyra",
+    "s": "lo que comes también se ve en tu piel",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "t": "eat your skincare: now i track my macros with the Calyra app",
+    "s": "what you eat shows on your skin too",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "edd meg a skincare-ed: most a Calyra alkalmazással követem a makróimat",
+    "s": "amit eszel, az a bőrödön is látszik",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "jedi svoj skincare: sada pratim makroe uz aplikaciju Calyra",
+    "s": "ono što jedeš vidi se i na tvojoj koži",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "mangia la tua skincare: ora traccio i miei macro con l'app Calyra",
+    "s": "quello che mangi si vede anche sulla pelle",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "coma seu skincare: agora acompanho meus macros com o app Calyra",
+    "s": "o que você come também aparece na sua pele",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "ro": {
+    "t": "mănâncă-ți skincare-ul: acum îmi urmăresc macro-urile cu aplicația Calyra",
+    "s": "ce mănânci se vede și pe pielea ta",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   }
+  }
+ ]
+}

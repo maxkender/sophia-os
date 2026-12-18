@@ -34,6 +34,10 @@ GlobalFonts.registerFromPath(P("FiraSansExtraCondensed-Black.ttf"), "FiraXC");
 const police = (langue: string, taille: number) => (langue === "el" ? `${taille * 1.234}px FiraXC` : `${taille}px Anton`);
 GlobalFonts.registerFromPath(P("Inter-500.ttf"), "Carte");
 GlobalFonts.registerFromPath(P("Inter-700.ttf"), "CarteGras");
+// Sa deuxième police, celle des valeurs de ses tableaux (« 10 POMPES ») : Poppins (OFL), latin et latin étendu ; le grec en Inter.
+GlobalFonts.registerFromPath(P("Poppins-400-latin.ttf"), "PoppinsL");
+GlobalFonts.registerFromPath(P("Poppins-400-latin-ext.ttf"), "PoppinsX");
+const policeValeur = (langue: string, taille: number) => (langue === "el" ? `${taille}px Carte` : `${taille}px PoppinsL, PoppinsX`);
 
 /** Ses couleurs, relevées sur ses slides. */
 export const COULEURS: Record<string, string> = { noir: "#0B0B0B", corail: "#FA6A4E", vert: "#00BD5E", blanc: "#FFFFFF" };
@@ -42,10 +46,14 @@ const LOGO_CALYRA = "assets/calyra/logo.png";
 
 type ParLangue = Record<string, string>;
 export type Bloc = {
-  /** Centre du texte (px) ; 540 par défaut. */
+  /** Centre du texte (px) ; 540 par défaut. Avec `aligne: "gauche"`, son bord gauche. */
   x?: number;
+  /** « gauche » : ses lignes partent de `x` (sa couverture en drapeau) au lieu d'être centrées. */
+  aligne?: "gauche";
   /** Ligne de base de la 1re ligne (px). */
   y: number;
+  /** Sa ligne de base dans une langue, quand elle diffère (une étiquette sur une ligne là où il en avait deux). */
+  ys?: Record<string, number>;
   /** Taille de la police (px). */
   taille: number;
   /** noir, corail, vert, blanc ou #RRGGBB. */
@@ -56,11 +64,41 @@ export type Bloc = {
   largeur?: number;
   /** Nombre de lignes au plus avant de rapetisser ; 1 par défaut. */
   lignes?: number;
+  /** Largeur (px) que le texte doit atteindre en grandissant (jusqu'à +25 %) : recouvrir toute la bande de son texte. */
+  ajuste?: number;
+  /** Son ombre dure (ses titres sur photo) : le texte redessiné en noir, décalé de [dx, dy] px, sous ses lettres ; un 3e nombre la rend translucide (opacité du noir, ex. 0.38 : son fond assombri). */
+  ombreDure?: [number, number] | [number, number, number];
+  /** Son contour noir autour des lettres (ses titres blancs sur photo), en px d'épaisseur. */
+  contour?: number;
   /** L'ombre douce de ses titres noirs ; par défaut : oui pour le noir, non sinon. */
   ombre?: boolean;
+  /** « texte » : sa police de texte (Poppins, ses étiquettes « Blanc de poulet ») au lieu d'Anton ; « inter » : ses listes en sans humaniste (son planning de la semaine). */
+  police?: "texte" | "inter";
+  /** Interligne, en multiple de la taille ; 1,1 par défaut. */
+  interligne?: number;
   /** En capitales (par défaut), comme ses titres ; false pour ses répétitions (« 3 x 10 », « 3 x 30 sec »). */
   capitales?: boolean;
   textes: ParLangue;
+};
+/**
+ * Son tableau (le défi de 30 jours) : des lignes « libellé (Anton) + valeur (sa police de texte) »
+ * en colonnes, la 1re ligne de base à `y`, `pas` px entre deux lignes, `parColonne` lignes par
+ * colonne, chaque colonne commençant à `colonnes[i]` et large de `largeur`. Dans chaque langue,
+ * une seule taille de libellé et une seule taille de valeur pour tout le tableau (rapetissées
+ * ensemble si la ligne la plus longue ne tient pas), la valeur alignée après le libellé le plus large.
+ */
+export type Tableau = {
+  y: number;
+  pas: number;
+  parColonne: number;
+  colonnes: number[];
+  largeur: number;
+  tailleLibelle: number;
+  tailleValeur: number;
+  couleurLibelle?: string;
+  couleurValeur?: string;
+  ecart?: number;
+  lignes: Record<string, [string, string][]>;
 };
 /** Les libellés de la carte Calyra, dans la langue du compte. */
 export type Carte = { calories: string; proteines: string; lipides: string; glucides: string };
@@ -70,6 +108,7 @@ export type Slide = {
   /** Pour `npm run fond` : les rectangles où retirer son texte ([x, y, l, h]), l'écart à son fond qui fait un pixel de texte, et `tout` : une illustration à vider (sous la carte Calyra). */
   effacer?: { zones: [number, number, number, number][]; seuil?: number; dilate?: number; tout?: number[][] };
   blocs?: Bloc[];
+  tableau?: Tableau;
   /** La slide Calyra : la carte (x, y de son coin, largeur), la colonne entourée, ses libellés par langue. */
   calyra?: { x: number; y: number; largeur: number; colonne?: "proteines" | "glucides" | "lipides"; carte: Record<string, Carte> };
 };
@@ -94,14 +133,15 @@ export function lirePost(id: string): Post {
 }
 export const estSlideApp = (s: Slide) => !!s.calyra;
 /** Tout le texte d'une slide dans une langue (pour les contrôles de la livraison). */
-export const textesSlide = (s: Slide, langue: string) => (s.blocs ?? []).map((b) => b.textes[langue] ?? "").join("\n").replace(/\*/g, "");
+export const textesSlide = (s: Slide, langue: string) =>
+  [...(s.blocs ?? []).map((b) => b.textes[langue] ?? ""), ...(s.tableau?.lignes[langue] ?? []).map((l) => l.join(" "))].join("\n").replace(/\*/g, "");
 /** Les langues où le titre, la légende et chaque texte sont écrits. */
 export function languesCompletes(post: Post): string[] {
   return Object.keys(post.titre).filter(
     (l) =>
       post.titre[l]?.trim() &&
       post.legendes[l]?.trim() &&
-      post.slides.every((s) => (s.blocs ?? []).every((b) => b.textes[l]?.trim()) && (!s.calyra || s.calyra.carte[l])),
+      post.slides.every((s) => (s.blocs ?? []).every((b) => b.textes[l]?.trim()) && (!s.calyra || s.calyra.carte[l]) && (!s.tableau || s.tableau.lignes[l]?.length)),
   );
 }
 
@@ -151,19 +191,26 @@ function bloc(ctx: SKRSContext2D, b: Bloc, langue: string, dy: number): number {
   let taille = b.taille;
   let ls: Morceau[][] = [];
   for (; taille >= b.taille * 0.55; taille -= 1) {
-    ctx.font = police(langue, taille);
+    ctx.font = b.police === "texte" ? policeValeur(langue, taille) : b.police === "inter" ? `${taille}px Carte` : police(langue, taille);
     ls = couper(ctx, ms, largeur);
     if (ls.length <= max && ls.every((l) => ctx.measureText(l.map((m) => m.t).join(" ")).width <= largeur)) break;
   }
-  ctx.font = police(langue, taille);
-  const pas = taille * 1.1;
+  ctx.font = b.police === "texte" ? policeValeur(langue, taille) : b.police === "inter" ? `${taille}px Carte` : police(langue, taille);
+  if (b.ajuste && ls.length === 1) {
+    const larg = () => ctx.measureText(ls[0].map((m) => m.t).join(" ")).width;
+    while (larg() < b.ajuste && taille < b.taille * 1.25 && larg() < largeur) {
+      taille += 1;
+      ctx.font = police(langue, taille);
+    }
+  }
+  const pas = taille * (b.interligne ?? 1.1);
   const cx = b.x ?? L / 2;
   const espace = ctx.measureText(" ").width;
   const ombre = b.ombre ?? b.couleur === "noir";
   ls.forEach((l, i) => {
-    const y = b.y + dy + i * pas;
+    const y = (b.ys ? (b.ys[langue] ?? b.y) : b.y + dy) + i * pas;
     const w = ctx.measureText(l.map((m) => m.t).join(" ")).width;
-    let x = cx - w / 2;
+    let x = b.aligne === "gauche" ? cx : cx - w / 2;
     for (const m of l) {
       ctx.save();
       if (ombre) {
@@ -172,15 +219,25 @@ function bloc(ctx: SKRSContext2D, b: Bloc, langue: string, dy: number): number {
         ctx.shadowOffsetX = taille * 0.035;
         ctx.shadowOffsetY = taille * 0.035;
       }
-      ctx.fillStyle = couleur(m.accent && b.accent ? b.accent : b.couleur);
       ctx.textAlign = "left";
+      if (b.ombreDure) {
+        ctx.fillStyle = b.ombreDure.length > 2 ? `rgba(0,0,0,${b.ombreDure[2]})` : "#0B0B0B";
+        ctx.fillText(m.t, x + b.ombreDure[0], y + b.ombreDure[1]);
+      }
+      if (b.contour) {
+        ctx.strokeStyle = "#0B0B0B";
+        ctx.lineWidth = b.contour * 2;
+        ctx.lineJoin = "round";
+        ctx.strokeText(m.t, x, y);
+      }
+      ctx.fillStyle = couleur(m.accent && b.accent ? b.accent : b.couleur);
       ctx.fillText(m.t, x, y);
       ctx.restore();
       x += ctx.measureText(m.t).width + espace;
     }
   });
-  // Les blocs suivants descendent des lignes ajoutées.
-  return (ls.length - 1) * pas;
+  // Les blocs suivants descendent des lignes ajoutées (sauf un bloc posé à sa ligne de base par langue, `ys`).
+  return b.ys ? 0 : (ls.length - 1) * pas;
 }
 
 function rectArrondi(ctx: SKRSContext2D, x: number, y: number, l: number, h: number, r: number) {
@@ -273,6 +330,35 @@ async function carteCalyra(ctx: SKRSContext2D, c: NonNullable<Slide["calyra"]>, 
   ctx.restore();
 }
 
+/** Son tableau, dans une langue : une taille de libellé et une de valeur pour tout le tableau. */
+function tableau(ctx: SKRSContext2D, t: Tableau, langue: string) {
+  const lignes = t.lignes[langue];
+  if (!lignes?.length) throw new Error(`tableau ${langue} manquant`);
+  const cap = (x: string) => capitales(x, langue);
+  const ecart = t.ecart ?? 27;
+  let k = 1;
+  let wl = 0;
+  for (; k > 0.5; k -= 0.01) {
+    ctx.font = police(langue, t.tailleLibelle * k);
+    wl = Math.max(...lignes.map(([a]) => ctx.measureText(cap(a)).width));
+    ctx.font = policeValeur(langue, t.tailleValeur * k);
+    const wv = Math.max(...lignes.map(([, b]) => ctx.measureText(cap(b)).width));
+    if (wl + ecart * k + wv <= t.largeur) break;
+  }
+  lignes.forEach(([a, b], i) => {
+    const col = Math.floor(i / t.parColonne);
+    const x = t.colonnes[col];
+    const y = t.y + (i % t.parColonne) * t.pas;
+    ctx.textAlign = "left";
+    ctx.font = police(langue, t.tailleLibelle * k);
+    ctx.fillStyle = couleur(t.couleurLibelle ?? "noir");
+    ctx.fillText(cap(a), x, y);
+    ctx.font = policeValeur(langue, t.tailleValeur * k);
+    ctx.fillStyle = couleur(t.couleurValeur ?? "#18100A");
+    ctx.fillText(cap(b), x + wl + ecart * k, y);
+  });
+}
+
 /** Une slide rendue dans une langue : JPEG 1080 de large, à la hauteur de la sienne, sans métadonnées. */
 export async function rendreSlide(_post: Post, s: Slide, langue: string): Promise<Buffer> {
   const img = await loadImage(readFileSync(join(RACINE, s.fond ?? s.image)));
@@ -284,6 +370,7 @@ export async function rendreSlide(_post: Post, s: Slide, langue: string): Promis
   ctx.textBaseline = "alphabetic";
   let dy = 0;
   for (const b of s.blocs ?? []) dy += bloc(ctx, b, langue, dy);
+  if (s.tableau) tableau(ctx, s.tableau, langue);
   if (s.calyra) await carteCalyra(ctx, s.calyra, langue, Math.max(0, dy));
   return retirerMetadonnees(c.toBuffer("image/jpeg", 92));
 }

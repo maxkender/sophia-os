@@ -53,11 +53,15 @@ export type Zone = {
   /** `aligne: "gauche"` : le retrait du texte depuis le bord gauche de la zone (la zone déborde un peu de ses lettres pour toutes les effacer). */
   retrait?: number;
   /** `pastille` : sa police quand ce n'est pas League Spartan (« glacial », « glacialFin ») : ses slides de texte en Glacial Indifference. */
-  police?: "glacial" | "glacialFin";
+  police?: "glacial" | "glacialFin" | "oswald";
   /** `pastille` : la couleur de son texte quand il n'est pas noir (sa ligne crème, « #FFF3B0 ») ; `efface` : un aplat de cette couleur (son rose Canva uni). */
   couleur?: string;
   /** `pastille` : notre texte seul, sans pastille dessous (sur un fond déjà effacé par une zone `efface`). */
   sansFond?: boolean;
+  /** `pastille` : notre bloc centré dans la zone, sans suivre ses rangées (avec sansFond ou rose). */
+  bloc?: boolean;
+  /** `pastille` : sa couleur, quand sa pastille est sous un flou (on peint un bloc de ce rose, centré dans la zone). */
+  rose?: [number, number, number];
   /** `pastille` : la couleur de ses mots surlignés, écrits `*mot*` dans le texte. */
   accent?: string;
   /** `efface` : seulement son encre noire, repeinte au rose du coin haut gauche de la zone ; la photo voisine (son donut) reste intacte. */
@@ -205,6 +209,7 @@ function coupe(ctx: Ctx, texte: string, max: number): string[] {
 const SANS_GLACIAL = new Set(["hu", "sr", "ro", "tr"]);
 function policeDe(z: Zone, langue: string): string {
   if (!z.police) return POLICE.gras;
+  if (z.police === "oswald") return POLICE.oswald;
   if (SANS_GLACIAL.has(langue)) return z.police === "glacialFin" ? POLICE.moyen : POLICE.gras;
   return POLICE[z.police];
 }
@@ -291,7 +296,8 @@ function ecrirePastilles0(ctx: Ctx, z: Zone, texte: string, forme: Forme, ou: st
         if (c < cout[i][k]) { cout[i][k] = c; dernier[i][k] = a; }
       }
   let boites: Boite[] = [];
-  let couvre = cout[n][j1 - j0] < Infinity;
+  // bloc : on centre nos lignes en bloc dans la zone, sans suivre ses rangées (utile avec sansFond).
+  let couvre = !z.bloc && cout[n][j1 - j0] < Infinity;
   if (couvre) {
     const coupes = [j1 - j0];
     for (let i = n; i > 0; i--) coupes.unshift(dernier[i][coupes[0]]);
@@ -325,9 +331,11 @@ function ecrirePastilles0(ctx: Ctx, z: Zone, texte: string, forme: Forme, ou: st
   }
   // 3. Sinon, un seul bloc arrondi qui contient sa forme et tout notre texte : propre, sans reste de la sienne.
   const pas = pasDefaut;
-  const bx0 = Math.max(4, Math.min(...boites.map((q) => q.x0), ...xs.map((e) => e[0] - 1)));
-  const bx1 = Math.min(L - 4, Math.max(...boites.map((q) => q.x1), ...xs.map((e) => e[1] + 1)));
-  const by0 = Math.max(4, Math.min(boites[0].y0 - t * 0.18, haut - 1)), by1 = Math.min(H - 4, Math.max(boites.at(-1)!.y1 + t * 0.18, bas + 1));
+  let bx0 = Math.max(4, Math.min(...boites.map((q) => q.x0), ...xs.map((e) => e[0] - 1)));
+  let bx1 = Math.min(L - 4, Math.max(...boites.map((q) => q.x1), ...xs.map((e) => e[1] + 1)));
+  let by0 = Math.max(4, Math.min(boites[0].y0 - t * 0.18, haut - 1)), by1 = Math.min(H - 4, Math.max(boites.at(-1)!.y1 + t * 0.18, bas + 1));
+  // rose (sa pastille sous un flou) : notre bloc couvre au moins toute la zone, son halo flouté dessous.
+  if (z.rose) { bx0 = Math.min(bx0, x); bx1 = Math.max(bx1, x + l); by0 = Math.min(by0, y); by1 = Math.max(by1, y + h); }
   rectArrondi(ctx, bx0, by0, bx1 - bx0, by1 - by0, Math.min(t * 0.45, 34));
   if (!z.sansFond) ctx.fill();
   ctx.fillStyle = z.couleur ?? NOIR;
@@ -540,7 +548,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       const texte = t[z.id];
       if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
       // sansFond : le fond est déjà propre (zone efface avant) ; on ne repeint rien, on écrit seulement.
-      const forme: Forme = z.sansFond ? { rose: [0, 0, 0], rangs: [] } : viderPastille(ctx, z.box);
+      const forme: Forme = z.sansFond ? { rose: [0, 0, 0], rangs: [] } : z.rose ? { rose: z.rose, rangs: [] } : viderPastille(ctx, z.box);
       ecrirePastilles(ctx, z, texte, forme, `${ou} ${z.id}`, langue);
     }
   }

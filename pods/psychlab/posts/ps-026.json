@@ -1,0 +1,459 @@
+{
+ "id": "ps-026",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@helidoe/photo/7585151527422053654",
+  "vues": 900900,
+  "publie_le": "2025-12-18",
+  "accroche": "how to educate yourself (part 2)"
+ },
+ "titre": {
+  "en": "how to educate yourself (part 2)",
+  "hu": "hogyan képezd magad (2. rész)",
+  "sr": "kako da se obrazuješ (2. deo)",
+  "it": "come farti una cultura (parte 2)",
+  "ro": "cum să te educi (partea a 2-a)",
+  "pt-BR": "como se educar (parte 2)",
+  "tr": "kendini nasıl eğitirsin (2. bölüm)"
+ },
+ "legendes": {
+  "en": "what would you add?\n\n#learning #selfeducation #reading #studytok",
+  "hu": "te mit tennél még hozzá?\n\n#tanulás #önképzés #olvasás #studytok",
+  "sr": "šta bi ti dodao/la?\n\n#učenje #samoobrazovanje #čitanje #studytok",
+  "it": "tu cosa aggiungeresti?\n\n#imparare #cultura #lettura #studytok",
+  "ro": "tu ce ai mai adăuga?\n\n#învățare #educație #lectură #studytok",
+  "pt-BR": "o que você acrescentaria?\n\n#aprender #autodidata #leitura #studytok",
+  "tr": "sen neyi eklerdin?\n\n#öğrenme #kendinigeliştir #okuma #studytok"
+ },
+ "musique": {
+  "titre": "December in Velvet (sa musique)",
+  "url": "https://www.tiktok.com/music/december-in-velvet-7582004822912714769"
+ },
+ "images": {
+  "images/source/7570296051882593558/1.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 1
+  },
+  "images/fond/couverture-oct8.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 1
+  },
+  "images/source/7560793699752348950/2.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 2
+  },
+  "images/fond/livres.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 2
+  },
+  "images/source/7560793699752348950/3.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 3
+  },
+  "images/source/7560793699752348950/4.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 4
+  },
+  "images/source/7560793699752348950/5.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 5
+  },
+  "images/source/7556716656752397590/2.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 2
+  },
+  "images/source/7556716656752397590/3.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 3
+  }
+ },
+ "notes": "Remake d'un post prouvé de @helidoe (second compte modèle du label, ajouté par l'OS) : « how to educate yourself (part 2) » (900,9 k vues, 18/12/2025). Son accroche, sa structure (une idée par slide, une phrase en minuscules) et son nombre de slides ; SANS IA. Ses photos à elle (une photo différente par slide, son texte posé dessus, des marques lisibles : un portable Apple, un sac Prada, un baladeur ; des visages) ne se nettoient pas sans IA : chaque idée est posée sur les fonds propres du podz (ses slides de @psychlab0, son texte effacé par `npm run fond`), une photo par slide comme chez elle. Ses six idées : « research interesting topics » devient la slide Sophia ; « google all the words » devient « look up » (une autre marque). Ses vieux livres du 13/10 (slides 2 à 5) et du 2/10 (slides 2 et 3). Aucune autre appli ni marque citée. Slide Sophia en 4e sur 7 (le LOGO, la phrase vraie).",
+ "slides": [
+  {
+   "image": "images/source/7570296051882593558/1.jpg",
+   "fond": "images/fond/couverture-oct8.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      150,
+      925,
+      790,
+      180
+     ]
+    },
+    {
+     "id": "marque",
+     "type": "flou",
+     "box": [
+      995,
+      95,
+      85,
+      115
+     ]
+    },
+    {
+     "id": "enseigne",
+     "type": "flou",
+     "box": [
+      855,
+      115,
+      70,
+      60
+     ]
+    },
+    {
+     "id": "eleves",
+     "type": "flou",
+     "box": [
+      120,
+      1810,
+      200,
+      110
+     ]
+    }
+   ],
+   "en": {
+    "c": "how to educate yourself\n(part 2)"
+   },
+   "hu": {
+    "c": "hogyan képezd magad\n(2. rész)"
+   },
+   "sr": {
+    "c": "kako da se obrazuješ\n(2. deo)"
+   },
+   "it": {
+    "c": "come farti una cultura\n(parte 2)"
+   },
+   "ro": {
+    "c": "cum să te educi\n(partea a 2-a)"
+   },
+   "pt-BR": {
+    "c": "como se educar\n(parte 2)"
+   },
+   "tr": {
+    "c": "kendini nasıl eğitirsin\n(2. bölüm)"
+   }
+  },
+  {
+   "image": "images/source/7560793699752348950/2.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      520,
+      880,
+      720
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      560,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "learn some basic psychology (argumentation, human behavior, how to read people)"
+   },
+   "hu": {
+    "d": "tanulj egy kis pszichológiát (érvelés, emberi viselkedés, hogyan olvass az emberekben)"
+   },
+   "sr": {
+    "d": "nauči osnove psihologije (argumentacija, ljudsko ponašanje, kako da čitaš ljude)"
+   },
+   "it": {
+    "d": "impara un po' di psicologia (argomentazione, comportamento umano, come leggere le persone)"
+   },
+   "ro": {
+    "d": "învață niște psihologie de bază (argumentare, comportament uman, cum să citești oamenii)"
+   },
+   "pt-BR": {
+    "d": "aprenda o básico de psicologia (argumentação, comportamento humano, como ler as pessoas)"
+   },
+   "tr": {
+    "d": "biraz temel psikoloji öğren (tartışma, insan davranışı, insanları okumak)"
+   }
+  },
+  {
+   "image": "images/source/7560793699752348950/3.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      520,
+      880,
+      720
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      560,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "have conversations with people whose opinions differ from yours"
+   },
+   "hu": {
+    "d": "beszélgess olyanokkal, akiknek más a véleményük, mint neked"
+   },
+   "sr": {
+    "d": "razgovaraj sa ljudima čije se mišljenje razlikuje od tvog"
+   },
+   "it": {
+    "d": "parla con persone che hanno opinioni diverse dalle tue"
+   },
+   "ro": {
+    "d": "stai de vorbă cu oameni care au alte păreri decât tine"
+   },
+   "pt-BR": {
+    "d": "converse com pessoas que pensam diferente de você"
+   },
+   "tr": {
+    "d": "senden farklı düşünen insanlarla sohbet et"
+   }
+  },
+  {
+   "image": "images/source/7560793699752348950/4.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      520,
+      880,
+      720
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      560,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "read the news at least once a week"
+   },
+   "hu": {
+    "d": "olvass híreket legalább hetente egyszer"
+   },
+   "sr": {
+    "d": "čitaj vesti bar jednom nedeljno"
+   },
+   "it": {
+    "d": "leggi le notizie almeno una volta a settimana"
+   },
+   "ro": {
+    "d": "citește știrile măcar o dată pe săptămână"
+   },
+   "pt-BR": {
+    "d": "leia as notícias pelo menos uma vez por semana"
+   },
+   "tr": {
+    "d": "haberleri en az haftada bir oku"
+   }
+  },
+  {
+   "image": "images/source/7560793699752348950/5.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      520,
+      880,
+      720
+     ]
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      455,
+      360,
+      170,
+      170
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      560,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      740,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "research interesting topics",
+    "d": "I find them in the Sophia app: short lessons written by teachers (history, philosophy, science), with a quiz after each one."
+   },
+   "hu": {
+    "t": "kutass érdekes témák után",
+    "d": "A Sophia alkalmazásban találom őket: tanárok által írt rövid leckék (történelem, filozófia, tudomány), mindegyik után egy kvízzel."
+   },
+   "sr": {
+    "t": "istražuj zanimljive teme",
+    "d": "Nalazim ih u aplikaciji Sophia: kratke lekcije koje su napisali nastavnici (istorija, filozofija, nauka), sa kvizom posle svake."
+   },
+   "it": {
+    "t": "approfondisci argomenti interessanti",
+    "d": "Li trovo nell'app Sophia: brevi lezioni scritte da insegnanti (storia, filosofia, scienze), con un quiz dopo ognuna."
+   },
+   "ro": {
+    "t": "caută subiecte interesante",
+    "d": "Le găsesc în aplicația Sophia: lecții scurte scrise de profesori (istorie, filozofie, științe), cu un test scurt după fiecare."
+   },
+   "pt-BR": {
+    "t": "pesquise temas interessantes",
+    "d": "Eu encontro no app Sophia: aulas curtas escritas por professores (história, filosofia, ciências), com um quiz depois de cada uma."
+   },
+   "tr": {
+    "t": "ilginç konuları araştır",
+    "d": "Onları Sophia uygulamasında buluyorum: öğretmenlerin yazdığı kısa dersler (tarih, felsefe, bilim) ve her birinin ardından kısa bir test."
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/2.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "start learning another language (maybe spanish, italian, mandarin)"
+   },
+   "hu": {
+    "d": "kezdj el tanulni egy új nyelvet (talán spanyolt, olaszt, mandarint)"
+   },
+   "sr": {
+    "d": "počni da učiš novi jezik (možda španski, italijanski, mandarinski)"
+   },
+   "it": {
+    "d": "inizia a imparare un'altra lingua (magari spagnolo, francese, mandarino)"
+   },
+   "ro": {
+    "d": "începe să înveți o limbă nouă (poate spaniola, italiana, mandarina)"
+   },
+   "pt-BR": {
+    "d": "comece a aprender outro idioma (talvez espanhol, italiano, mandarim)"
+   },
+   "tr": {
+    "d": "yeni bir dil öğrenmeye başla (belki İspanyolca, İtalyanca, Çince)"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/3.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "read classics and look up all the words you aren't familiar with"
+   },
+   "hu": {
+    "d": "olvass klasszikusokat, és nézz utána minden ismeretlen szónak"
+   },
+   "sr": {
+    "d": "čitaj klasike i potraži značenje svake reči koju ne znaš"
+   },
+   "it": {
+    "d": "leggi i classici e cerca tutte le parole che non conosci"
+   },
+   "ro": {
+    "d": "citește clasici și caută toate cuvintele pe care nu le știi"
+   },
+   "pt-BR": {
+    "d": "leia clássicos e pesquise todas as palavras que você não conhece"
+   },
+   "tr": {
+    "d": "klasikleri oku ve bilmediğin her kelimeye bak"
+   }
+  }
+ ]
+}

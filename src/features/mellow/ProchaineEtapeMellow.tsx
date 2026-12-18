@@ -34,7 +34,7 @@ import {
   etapesParcoursMellow,
   videoEtape,
 } from "./prochaineEtape";
-import { etapeMellowBloquee, etatMellow, jourMoisMellow, lienInscriptionMellow, type MonMellow, numeroFiscal } from "./setup";
+import { etapeMellowBloquee, etatMellow, jourMoisMellow, lienInscriptionMellow, type MonMellow, numeroFiscal, useMonAttente } from "./setup";
 
 /** Le réglage des vidéos par étape (facultatif). */
 async function lireVideosEtapes(): Promise<unknown> {
@@ -81,6 +81,7 @@ function VueProchaineEtape({
   const dimanche = o.cohorte_lundi
     ? jourMoisMellow(new Date(new Date(`${o.cohorte_lundi}T12:00:00Z`).getTime() - 86_400_000).toISOString().slice(0, 10), langue)
     : null;
+  const attente = useMonAttente().data === true;
   const avantDepart = courante === "identite" || courante === "tiktok" || courante === "warmup";
   // 10/12 (Max) : la photo, le nom et la bio en haut des étapes TikTok et Start warmup ; repliés sous les autres.
   const identiteEnHaut = courante === "tiktok" || (courante === "warmup" && !o.warmup_lance);
@@ -95,7 +96,8 @@ function VueProchaineEtape({
         {video && (
           <video className="w-full max-w-sm rounded-lg border" src={video} controls preload="metadata" playsInline data-testid="etape-video" />
         )}
-        {avantDepart && date && dimanche && <p className="text-xs text-muted-foreground">{t("ruulOnboarding.avant", { date, dimanche })}</p>}
+        {avantDepart && attente && <p className="text-xs text-muted-foreground">{t("ruulOnboarding.attente")}</p>}
+        {avantDepart && !attente && date && dimanche && <p className="text-xs text-muted-foreground">{t("ruulOnboarding.avant", { date, dimanche })}</p>}
         {!identiteEnHaut && courante !== "identite" && aUneIdentite(compte) && (
           <details className="rounded-md border px-3 py-2 text-sm" data-testid="identite-tiktok-repliee">
             <summary className="cursor-pointer text-muted-foreground">{t("mellow.etapes.identiteRepliee")}</summary>

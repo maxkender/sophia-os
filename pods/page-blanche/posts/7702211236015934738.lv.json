@@ -1,0 +1,595 @@
+{
+ "post_id": "7702211236015934738",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 0,
+      "y": 0,
+      "l": 538,
+      "h": 648,
+      "source": "sources/os_0e14e78f.jpg"
+     },
+     {
+      "t": "image",
+      "x": 542,
+      "y": 0,
+      "l": 538,
+      "h": 648,
+      "source": "sources/os_0208557a.jpg"
+     },
+     {
+      "t": "texte",
+      "x": 16,
+      "y": 690,
+      "l": 1040,
+      "taille": 62,
+      "texte": "anti-vision board > vision board"
+     },
+     {
+      "t": "texte",
+      "x": 16,
+      "y": 790,
+      "l": 1040,
+      "taille": 34,
+      "texte": "(ja tev palīdz neliels spiediens)"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 108,
+      "y": 232,
+      "l": 400,
+      "taille": 42,
+      "texte": "solis 1"
+     },
+     {
+      "t": "texte",
+      "x": 108,
+      "y": 392,
+      "l": 880,
+      "taille": 38,
+      "texte": "sāc ar 6 lauciņiem: izvēlies 6 dzīves jomas"
+     },
+     {
+      "t": "boite",
+      "x": 115.0,
+      "y": 675,
+      "l": 246.66666666666666,
+      "h": 253,
+      "epaisseur": 2,
+      "texte": "miegs",
+      "taille": 30
+     },
+     {
+      "t": "boite",
+      "x": 361.66666666666663,
+      "y": 675,
+      "l": 246.66666666666666,
+      "h": 253,
+      "epaisseur": 2,
+      "texte": "prāts",
+      "taille": 30
+     },
+     {
+      "t": "boite",
+      "x": 608.3333333333333,
+      "y": 675,
+      "l": 246.66666666666666,
+      "h": 253,
+      "epaisseur": 2,
+      "texte": "cilvēki",
+      "taille": 30
+     },
+     {
+      "t": "boite",
+      "x": 115.0,
+      "y": 928,
+      "l": 246.66666666666666,
+      "h": 253,
+      "epaisseur": 2,
+      "texte": "ķermenis",
+      "taille": 30
+     },
+     {
+      "t": "boite",
+      "x": 361.66666666666663,
+      "y": 928,
+      "l": 246.66666666666666,
+      "h": 253,
+      "epaisseur": 2,
+      "texte": "nauda",
+      "taille": 30
+     },
+     {
+      "t": "boite",
+      "x": 608.3333333333333,
+      "y": 928,
+      "l": 246.66666666666666,
+      "h": 253,
+      "epaisseur": 2,
+      "texte": "darbs",
+      "taille": 30
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 108,
+      "y": 232,
+      "l": 400,
+      "taille": 42,
+      "texte": "solis 2"
+     },
+     {
+      "t": "texte",
+      "x": 108,
+      "y": 440,
+      "l": 880,
+      "taille": 38,
+      "texte": "viens attēls katrai jomai: dzīve, no kuras baidies"
+     },
+     {
+      "t": "image",
+      "x": 115,
+      "y": 675,
+      "l": 245,
+      "h": 253,
+      "source": "sources/os_0392cbc5.jpg"
+     },
+     {
+      "t": "image",
+      "x": 362,
+      "y": 675,
+      "l": 245,
+      "h": 253,
+      "source": "sources/os_001cd438.jpg"
+     },
+     {
+      "t": "image",
+      "x": 608,
+      "y": 675,
+      "l": 245,
+      "h": 253,
+      "source": "sources/os_03f972f0.jpg"
+     },
+     {
+      "t": "image",
+      "x": 115,
+      "y": 930,
+      "l": 245,
+      "h": 253,
+      "source": "sources/os_2d9f540b.jpg"
+     },
+     {
+      "t": "image",
+      "x": 362,
+      "y": 930,
+      "l": 245,
+      "h": 253,
+      "source": "sources/os_4623cc34.jpg"
+     },
+     {
+      "t": "image",
+      "x": 608,
+      "y": 930,
+      "l": 245,
+      "h": 253,
+      "source": "sources/os_024621d9.jpg"
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 108,
+      "y": 232,
+      "l": 400,
+      "taille": 42,
+      "texte": "solis 3"
+     },
+     {
+      "t": "texte",
+      "x": 108,
+      "y": 420,
+      "l": 880,
+      "taille": 38,
+      "texte": "godīga rinda zem katra"
+     },
+     {
+      "t": "texte",
+      "x": 115,
+      "y": 598,
+      "l": 247,
+      "taille": 19,
+      "texte": "5 modinātāji, tik un tā kavē",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 362,
+      "y": 598,
+      "l": 247,
+      "taille": 19,
+      "texte": "skrolēšana līdz 2 naktī, atkal",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 608,
+      "y": 598,
+      "l": 247,
+      "taille": 19,
+      "texte": "joprojām cilvēki, kas tevi nogurdina",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 115,
+      "y": 1194,
+      "l": 247,
+      "taille": 19,
+      "texte": "atkal ēdiens līdzņemšanai pusnaktī",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 362,
+      "y": 1194,
+      "l": 247,
+      "taille": 19,
+      "texte": "nauda pazudusi",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 608,
+      "y": 1194,
+      "l": 247,
+      "taille": 19,
+      "texte": "tu ienīsti savu darbu",
+      "align": "centre"
+     },
+     {
+      "t": "image",
+      "x": 115,
+      "y": 662,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_0392cbc5.jpg"
+     },
+     {
+      "t": "image",
+      "x": 362,
+      "y": 662,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_001cd438.jpg"
+     },
+     {
+      "t": "image",
+      "x": 608,
+      "y": 662,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_03f972f0.jpg"
+     },
+     {
+      "t": "image",
+      "x": 115,
+      "y": 918,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_2d9f540b.jpg"
+     },
+     {
+      "t": "image",
+      "x": 362,
+      "y": 918,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_4623cc34.jpg"
+     },
+     {
+      "t": "image",
+      "x": 608,
+      "y": 918,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_024621d9.jpg"
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 108,
+      "y": 232,
+      "l": 400,
+      "taille": 42,
+      "texte": "solis 4"
+     },
+     {
+      "t": "texte",
+      "x": 108,
+      "y": 328,
+      "l": 880,
+      "taille": 38,
+      "texte": "uztaisi otru dēli:\ndzīve, ko gribi tās vietā"
+     },
+     {
+      "t": "texte",
+      "x": 115,
+      "y": 598,
+      "l": 247,
+      "taille": 19,
+      "texte": "mosties izgulējusies",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 362,
+      "y": 598,
+      "l": 247,
+      "taille": 19,
+      "texte": "mierīgs prāts, daba",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 608,
+      "y": 598,
+      "l": 247,
+      "taille": 19,
+      "texte": "cilvēki, kas tevi padara labāku",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 115,
+      "y": 1194,
+      "l": 247,
+      "taille": 19,
+      "texte": "kustība, jo tā ir patīkama",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 362,
+      "y": 1194,
+      "l": 247,
+      "taille": 19,
+      "texte": "nekāda naudas stresa",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 608,
+      "y": 1194,
+      "l": 247,
+      "taille": 19,
+      "texte": "darbs, ko mīli",
+      "align": "centre"
+     },
+     {
+      "t": "image",
+      "x": 115,
+      "y": 668,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_a5ee0f29.jpg"
+     },
+     {
+      "t": "image",
+      "x": 362,
+      "y": 668,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_02de10d3.jpg"
+     },
+     {
+      "t": "image",
+      "x": 608,
+      "y": 668,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_4058ada5.jpg"
+     },
+     {
+      "t": "image",
+      "x": 115,
+      "y": 924,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_1a70cd64.jpg"
+     },
+     {
+      "t": "image",
+      "x": 362,
+      "y": 924,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_8e47f586.jpg"
+     },
+     {
+      "t": "image",
+      "x": 608,
+      "y": 924,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_0c5fa775.jpg"
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 108,
+      "y": 232,
+      "l": 400,
+      "taille": 42,
+      "texte": "solis 5"
+     },
+     {
+      "t": "texte",
+      "x": 108,
+      "y": 372,
+      "l": 900,
+      "taille": 36,
+      "texte": "apvelc to, no kā visvairāk baidies.\nar to tu sāc šonedēļ"
+     },
+     {
+      "t": "image",
+      "x": 115,
+      "y": 664,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_0392cbc5.jpg"
+     },
+     {
+      "t": "image",
+      "x": 362,
+      "y": 664,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_001cd438.jpg"
+     },
+     {
+      "t": "image",
+      "x": 608,
+      "y": 664,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_03f972f0.jpg"
+     },
+     {
+      "t": "image",
+      "x": 115,
+      "y": 920,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_2d9f540b.jpg"
+     },
+     {
+      "t": "image",
+      "x": 362,
+      "y": 920,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_4623cc34.jpg"
+     },
+     {
+      "t": "image",
+      "x": 608,
+      "y": 920,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_024621d9.jpg"
+     },
+     {
+      "t": "cercle",
+      "x": 731.6666666666666,
+      "y": 792,
+      "r": 150,
+      "epaisseur": 6
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 0,
+      "y": 0,
+      "l": 538,
+      "h": 648,
+      "source": "assets/sophia/en/lecon.jpg",
+      "boite": [
+       0,
+       150,
+       924,
+       1113
+      ]
+     },
+     {
+      "t": "image",
+      "x": 542,
+      "y": 0,
+      "l": 538,
+      "h": 648,
+      "source": "sources/os_7303570c.jpg"
+     },
+     {
+      "t": "texte",
+      "x": 38,
+      "y": 690,
+      "l": 1000,
+      "taille": 40,
+      "texte": "tas arī viss: skaidrs priekšstats par abām nākotnēm"
+     },
+     {
+      "t": "texte",
+      "x": 38,
+      "y": 800,
+      "l": 1000,
+      "taille": 32,
+      "texte": "mans „prāta“ lauciņš jaunajā dēlī: 5 minūtes dienā [[Sophia lietotnē]] skrolēšanas vietā 2 naktī. šodien: kāpēc renesanse sākās Itālijā"
+     },
+     {
+      "t": "image",
+      "x": 38,
+      "y": 1010,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  }
+ }
+}

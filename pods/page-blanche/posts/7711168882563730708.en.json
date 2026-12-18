@@ -1,0 +1,393 @@
+{
+ "post_id": "7711168882563730708",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 230,
+      "l": 912,
+      "taille": 46,
+      "texte": "10/10 city dates that [[actually get you a second date]]",
+      "interligne": 1.2
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 380,
+      "l": 739,
+      "h": 819,
+      "source": "sources/7711168882563730708_1.jpg",
+      "boite": [
+       84,
+       372,
+       739,
+       819
+      ]
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 230,
+      "l": 912,
+      "taille": 46,
+      "texte": "1. a [[rooftop cinema]] in summer.",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 301,
+      "l": 912,
+      "taille": 28,
+      "texte": "deckchairs, a movie and the city lights.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 347,
+      "l": 912,
+      "taille": 28,
+      "texte": "book the back row.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 504,
+      "l": 739,
+      "h": 599,
+      "source": "sources/7711168882563730708_2.jpg",
+      "boite": [
+       84,
+       504,
+       739,
+       599
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 230,
+      "l": 912,
+      "taille": 46,
+      "texte": "2. dumplings in [[chinatown.]]",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 301,
+      "l": 912,
+      "taille": 28,
+      "texte": "cheap, always busy.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 347,
+      "l": 912,
+      "taille": 28,
+      "texte": "sit at the shared table and order too much.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 431,
+      "l": 739,
+      "h": 599,
+      "source": "sources/7711168882563730708_3.jpg",
+      "boite": [
+       84,
+       431,
+       739,
+       599
+      ]
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 230,
+      "l": 912,
+      "taille": 46,
+      "texte": "3. the [[pier]] after sunset.",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 301,
+      "l": 912,
+      "taille": 28,
+      "texte": "walk to the end and wait.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 347,
+      "l": 912,
+      "taille": 28,
+      "texte": "the city lights come on one by one. free.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 431,
+      "l": 739,
+      "h": 599,
+      "source": "sources/7711168882563730708_4.jpg",
+      "boite": [
+       84,
+       431,
+       739,
+       599
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 230,
+      "l": 912,
+      "taille": 46,
+      "texte": "4. jazz in [[a tiny bar.]]",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 301,
+      "l": 912,
+      "taille": 28,
+      "texte": "10pm, tiny room, live band.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 347,
+      "l": 912,
+      "taille": 28,
+      "texte": "but there's one problem with every list like this…",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 481,
+      "l": 739,
+      "h": 599,
+      "source": "sources/7711168882563730708_5.jpg",
+      "boite": [
+       84,
+       481,
+       739,
+       599
+      ]
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 230,
+      "l": 912,
+      "taille": 46,
+      "texte": "here's the [[problem.]]",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 301,
+      "l": 912,
+      "taille": 28,
+      "texte": "you'll save this. you'll send it to them. and you'll still end up at dinner and drinks.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 383,
+      "l": 912,
+      "taille": 28,
+      "texte": "it's not that you need more ideas. it's that nothing makes you actually go…",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 531,
+      "l": 739,
+      "h": 599,
+      "source": "sources/7711168882563730708_6.jpg",
+      "boite": [
+       84,
+       531,
+       739,
+       599
+      ]
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 230,
+      "l": 912,
+      "taille": 46,
+      "texte": "so here's my [[fix.]]",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 301,
+      "l": 912,
+      "taille": 29,
+      "texte": "5 min a day on [[the Sophia app,]] then i pick a date that fits. today: why the renaissance started in italy",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 407,
+      "l": 450,
+      "h": 560,
+      "source": "sources/7711168882563730708_8.jpg",
+      "boite": [
+       204,
+       482,
+       470,
+       599
+      ]
+     },
+     {
+      "t": "image",
+      "x": 554,
+      "y": 407,
+      "l": 440,
+      "h": 530,
+      "source": "assets/sophia/en/lecon.jpg",
+      "boite": [
+       0,
+       150,
+       924,
+       1113
+      ]
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 987,
+      "l": 336,
+      "h": 136,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  },
+  "8": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 230,
+      "l": 912,
+      "taille": 46,
+      "texte": "send this to [[your date.]]",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 301,
+      "l": 912,
+      "taille": 28,
+      "texte": "for dates, mates, or just you xx",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 482,
+      "l": 739,
+      "h": 599,
+      "source": "sources/7711168882563730708_8.jpg",
+      "boite": [
+       84,
+       482,
+       739,
+       599
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

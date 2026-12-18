@@ -1,6 +1,7 @@
 /** 18/11 (Max) : « Bible des comptes ». Lectures et écritures (admin au sens strict, RLS en base). */
 import { supabase } from "@/lib/supabase/client";
 
+import type { ReservePodz } from "./propositions";
 import type { AppBible, CompteImporte, FicheBible, Historique, LabelBible, LabelPropose, PostBible, RegleSujet, StatutBible } from "./types";
 
 export async function lireFiches(): Promise<FicheBible[]> {
@@ -172,6 +173,17 @@ export async function lireModelesPodz(): Promise<PodzModeles[]> {
 }
 
 /**
+ * 11/12 : les comptes modèles de TOUS les podz, actifs ou arrêtés. L'onglet « Propositions » dit d'un compte proposé
+ * qu'il est déjà en référence (ex. @studyingsmiski, modèle d'un podz arrêté).
+ */
+export async function lireModelesTousPodz(): Promise<{ nom: string; actif: boolean; modeles: string[] }[]> {
+  const { data, error } = await supabase.from("pods").select("nom, actif, modeles");
+  if (error) throw new Error(error.message);
+  return ((data ?? []) as { nom: string; actif: boolean | null; modeles: string[] | null }[])
+    .map((p) => ({ nom: p.nom, actif: Boolean(p.actif), modeles: p.modeles ?? [] }));
+}
+
+/**
  * 7/12 (0996) : les labels qui ne font que du podz (`labels_100_podz` : un podz, aucun contenu importé, aucune source
  * d'import active). « Importer » n'y importe rien : le compte devient un compte modèle du podz du label.
  */
@@ -179,6 +191,23 @@ export async function lireLabelsCentPodz(): Promise<string[]> {
   const { data, error } = await supabase.from("labels_100_podz").select("label_id");
   if (error) throw new Error(error.message);
   return ((data ?? []) as { label_id: string }[]).map((l) => l.label_id);
+}
+
+/**
+ * 17/12 (1118) : la réserve du podz de chaque label 100 % podz (posts prouvés pas encore refaits, remakes livrés par
+ * jour sur 7 jours), par id de label. Le conseil d'import de la Bible en dépend (`conseilPodz`).
+ */
+export async function lireReservesPodz(): Promise<Map<string, ReservePodz>> {
+  const { data, error } = await supabase.rpc("podz_reserve_modeles");
+  if (error) throw new Error(error.message);
+  type Ligne = { label_id: string; pod: string; pod_nom: string | null; pod_actif: boolean | null; restants: number | null; par_jour: number | string | null };
+  return new Map(((data ?? []) as Ligne[]).map((l) => [l.label_id, {
+    pod: l.pod,
+    podNom: l.pod_nom,
+    actif: Boolean(l.pod_actif),
+    restants: Number(l.restants ?? 0),
+    parJour: Number(l.par_jour ?? 0),
+  }]));
 }
 
 /**

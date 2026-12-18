@@ -134,15 +134,27 @@ Puis relis ce qui a déjà été essayé, et ce que les humains ont décidé :
 
 ```sql
 select * from public.sources_eclaireur_memoire order by dernier_jour desc nulls last limit 200;
-select handle_tiktok, langue, sorte, statut, raison_refus, note, concept
+select handle_tiktok, langue, sorte, statut, raison_refus, note, concept, rangement_auto_raison
   from public.sources_candidats where statut in ('valide', 'refuse', 'plus_tard') order by decide_le desc limit 100;
 ```
+
+- Depuis le 18/12, le rangeur (`rangeur/AGENT.md`) range chaque matin les
+  cartes nouvelles comme Max les rangerait : une décision avec
+  `rangement_auto_raison` rempli (et `decide_par` vide) est la sienne, pas
+  celle d'un humain. « Plus tard » veut dire « pas adaptée » (Max, 17/12).
 
 - Une requête déjà lancée ne se relance pas avant 30 jours.
 - Une note (`note`) sur une carte mise de côté dit ce que l'humain attend
   avant de trancher : tiens-en compte comme d'une raison de refus.
 - Une raison de refus est une règle : si « trop de citations » revient, ne
   propose plus de comptes de citations.
+- Depuis le 11/12, la Bible refuse en un clic avec des raisons toutes prêtes
+  (« Ne colle pas à l'app du label… », « Trop proche d'une source ou d'un
+  compte qu'on a déjà… », « Images IA, floues… », « Format pas
+  importable… », « Pas assez régulier… », « Thème qu'on ne veut pas… »), et
+  peut refuser d'un coup toutes les cartes restantes d'un label. Lis-les
+  avec le label de la carte (`label_id`) : une raison qui revient sur un
+  label vaut pour ce label, pas pour tous.
 - `r_moyen` est le vrai résultat d'une source validée chez nous (il arrive
   trois à quatre semaines après la validation). Une piste dont les sources
   validées ont un r au-dessus de 1 mérite plus de budget ; en dessous, moins.
@@ -156,6 +168,32 @@ requête » plus bas. La piste à noter est celle que tu suis vraiment : le plus
 souvent `mots_cles`, `voisins` si la consigne cite des comptes modèles. Si le
 sujet vise un label, tes cartes sont des sources pour ce label ; sinon des
 concepts, ou des sources pour le label existant qui s'en approche le plus.
+
+**Jamais une carte sur un label 100 % podz** (17/12, Max : « arrête de proposer
+directement un contenu à un label podz […] propose à chaque fois de mettre dans
+Label podz à créer de l'app »). Un label 100 % podz n'importe rien : ses posts
+sont refaits par son podz. Un compte qui lui ressemble (texte au design
+spécial : polices, cartes, dessins, captures, collages légendés, pas retapable
+dans TikTok) se dépose en **concept**, sans `label_id`, avec pour `concept`
+exactement `Label podz à créer (App)`, l'app étant celle que sert le label
+(`Label podz à créer (Calyra)`) ; `pourquoi` nomme le label le plus proche. Même
+règle pour un compte au format podz trouvé pour un label classique : ses slides
+ne se retapent pas, ce n'est pas une source. La liste des labels 100 % podz et
+de l'app qu'ils servent (built_run sert Calyra, pas Atala) :
+
+```sql
+select v.label,
+       coalesce((select string_agg(a.nom, ', ' order by a.nom) from public.label_applications la
+                  join public.applications a on a.id = la.application_id where la.label_id = v.label_id),
+                (select a.nom from public.labels l join public.applications a on a.id = l.application_id
+                  where l.id = v.label_id)) as app
+  from public.labels_100_podz v
+ order by 2, 1;
+```
+
+Depuis 1120, la base fait de même toute seule : une carte posée sur un label
+100 % podz y est déplacée à l'insertion. Ne compte pas dessus : dépose-la
+directement au bon endroit.
 
 **Un sujet qui a un `label_id` : RÈGLE D'OR, la carte colle à l'app du label**
 (09/12, Max : « pas besoin d'exactement ressembler », « l'idée c'est surtout
@@ -450,6 +488,10 @@ values (
   réserve ; 60 à 69 pour un pari. En dessous de 60, ne propose pas.
 - Un concept qui ne s'importe pas le dit en toutes lettres dans `risques`
   (« un modèle pour un podz, pas une source à importer »).
+- Un compte au format podz pour une app qu'on sert (Calyra, Sophia, Artura,
+  Bovary…) : `sorte = 'concept'`, `label_id` null, `concept` =
+  `Label podz à créer (Calyra)`, jamais un label 100 % podz (« Choisir où
+  chercher »). L'onglet « Propositions » le range sous son app.
 
 #### La fiche de style
 
@@ -630,6 +672,13 @@ les passe dans « À importer » ou « Prochain batch » : la proposition devien
 `valide` tout de suite (c'est un oui), mais sa source n'est créée qu'au
 lancement de l'import (`compte_reference_id` arrive à ce moment-là, et son r
 quelques semaines après).
+
+Depuis le 11/12 (1083), « À importer » demande aussi le label et la langue
+(préremplis de ta proposition) : le `label_id` de la proposition validée est
+celui que l'admin a retenu, relis-le. Une carte peut aussi partir dans
+« À importer », bloc « Autre » des Idées (un format gardé sans label précis).
+Une proposition mise `plus_tard` quitte l'onglet « Propositions » (Sorties →
+Plus tard) : elle n'est ni refusée ni oubliée, ne la repropose pas.
 
 Une source validée entre dans la file d'import, visible sur la page Sources et
 dans la Bible des comptes (onglet « En import ») : une source à la fois,

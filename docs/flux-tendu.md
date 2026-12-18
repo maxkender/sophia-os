@@ -1,6 +1,6 @@
 # BLEO · le flux tendu des posts chauds
 
-Spec du 9/12/2026, décidée par Adrien. **Étape 1 construite et allumée le 9/12 (migration 1046)**, sur go d'Adrien : appliquée à la main au plan du 10/12 le soir même (167 créneaux pour 65 contenus), puis à chaque tirage de 14 h. Étapes 2 et 3 pas encore construites.
+Spec du 9/12/2026, décidée par Adrien. **Étape 1 construite et allumée le 9/12 (migration 1046)**, sur go d'Adrien : appliquée à la main au plan du 10/12 le soir même (167 créneaux pour 65 contenus), puis à chaque tirage de 14 h. **Réservation par paliers (étape A du plan patate chaude) construite et allumée le 14/12 (1103)**, sur go d'Adrien ; premier plan servi : le 15/12 (3.1 bis, 3.5). **Passe des tribus (étape B) construite et allumée le 14/12 (1104, 1105)**, sur go d'Adrien, avec des langues à part pour la tribu (3.5). Le plan du 15/12 a été réservé à nouveau le 14/12 vers 16 h avec les paliers et les tribus : c'est le premier plan servi avec les deux. Les promesses (étape 2) ne sont pas encore construites.
 
 Le principe : **la demande crée l'offre**. Un post qui démarre fort est repéré grâce au relevé de la nuit. Au tirage de 14 h, son contenu réserve des créneaux dans les langues qui lui manquent, avant la loterie ; plus tard (étape 2), même là où sa traduction n'existe pas encore. Chaque créneau ainsi placé devient une commande, fabriquée l'après-midi et livrée avant minuit. Si elle n'est pas livrée, le système de remplacement qui existe déjà met un autre contenu sur le créneau : une promesse ratée ne coûte presque rien.
 
@@ -107,6 +107,34 @@ Pas vérifiés à la réservation : le budget de la famille (20 % des créneaux 
 
 **Essai à blanc sur le plan du 10/12** (tiré le 9/12 à 14 h, 1 772 créneaux), avec les 220 chauds des 10 derniers jours : 166 créneaux réservés pour 64 contenus, dans 32 langues. Créneaux pris : 118 récoltes et 28 gagnants déjà servis, à valeur basse (médiane 1,69), 15 chauds dans une langue déjà publiée, 8 non-gagnants. Le plafond de 25 % du label a joué 41 fois (alpha_male 38 créneaux, smart_girl 31). Sur 2 321 couples (chaud, langue neuve), 998 n'avaient aucun créneau de leur label dans cette langue au plan du lendemain : la réservation ne crée pas de créneaux, elle prend ceux qui existent.
 
+### 3.1 bis La réservation par paliers (étape A du plan patate chaude, construite : 1103)
+
+Mesuré sur les 255 posts réservés publiés les 10 et 11/12 : tout dépend de la patate. Fraîche (servie 1 ou 2 jours après le repérage) et déjà à 25 k au repérage : 39 % de 25 k ; fraîche à 10–25 k : 14 % ; plus vieille à 25 k : 15 % ; plus vieille à 10–25 k : 3,8 % ; sous 10 k : 0 sur 41. Et le créneau pris coûte de plus en plus (valeur médiane 1,72 au plan du 10/12, 2,83 au plan du 14/12). La règle simple ne regarde ni l'un ni l'autre.
+
+`bleo_chauds_reserver_paliers`, même moment, même plan, label de la patate seulement :
+
+- **Palier** (`bleo_chauds_palier`, d'après `bleo_chauds.vues` et les jours entre le repérage et le jour du plan) : A (≤ 2 jours et ≥ 25 k) 39 %, jusqu'à 10 langues neuves par jour ; B (≤ 2 jours à 10–25 k, ou plus vieille à ≥ 25 k) 15 %, 5 langues ; C (le reste) 4 %, 2 langues ; sous 10 k au repérage : exclue (toujours repérée, pour le suivi).
+- **Chance de la patate** = taux du palier, × 0,5 dans une langue où le taux de 25 k de l'OS est sous 3,5 %.
+- **Chance du créneau** = barème de sa valeur (`bleo_chauds_bareme`) : < 1 : 0,5 % ; 1–2 : 1,3 % ; 2–2,5 : 3,5 % ; 2,5–3 : 5,0 % ; 3–4 : 9,2 % ; ≥ 4 : 14,7 %.
+- **Placement par gain décroissant** (chance de la patate − chance du créneau), tant que le gain dépasse 2 points, dans les plafonds : langues du palier (celles que la loterie lui a déjà données comprises), 25 % des créneaux du label, une place par langue et par patate. Une A passe avant une B, et prend d'abord les créneaux les plus faibles. Tout le reste est la règle simple (créneaux possibles, éligibilité, accroche, protégés).
+- Chaque place garde `regle`, `palier`, `chance` et `chance_creneau` dans `bleo_chauds_places`.
+
+`bleo_chauds_reserver` choisit la règle d'après `reservation.regle` (« simple » ou « paliers »). À blanc sur un plan déjà réservé, la règle des paliers relit le plan tel que le tirage l'a laissé : les deux règles se comparent sur le même plan.
+
+**À blanc sur le plan du 15/12** (déjà réservé par la règle simple), avec le modèle (taux des paliers, barème) :
+
+| | Règle simple (servie) | Paliers |
+|---|---|---|
+| Créneaux réservés | 193 (69 contenus) | 135 (42 contenus) |
+| dont A / B / C / exclues | 29 / 124 / 23 / 17 | 53 / 77 / 5 / 0 |
+| Valeur remplacée médiane | 2,86 | 1,96 |
+| 25 k attendus des patates | 25,9 | 28,1 |
+| 25 k attendus des créneaux pris | 14,1 | 6,8 |
+| Gain attendu | +11,8 | +21,2 |
+| Créneaux pris à perte ou sous la marge | 89 | 0 |
+
+Moins de créneaux, plus de 25 k : environ +9 par jour, dans la fourchette du plan (+5 à +10). Le plafond de 25 % du label ne joue presque plus (1 label, contre 109 fois pour la règle simple).
+
 ### 3.2 Les promesses des livrés (tirage de 14 h)
 
 Dans `bleo_chauds_reserver` : un contenu livré chaud peut aussi réserver un créneau d'un compte de son label dans une langue L même sans deck dans L, si :
@@ -136,15 +164,48 @@ Les podz ne changent pas de routine : les commandes de rattrapage restent dans l
 
 Rien à construire. Un créneau promis dont le deck n'est pas prêt n'est pas servable : `bleo_remplacants` (0643, 0989) le remplit. La commande perd `ferme` et reste ouverte comme commande de rattrapage. Le bilan compte la promesse comme ratée.
 
-### 3.5 Les tribus (plus tard)
+### 3.5 Les tribus (étape B du plan patate chaude, construite et allumée : 1104, 1105)
 
-Un contenu chaud de texte + banque devient candidat sur les comptes des autres labels de sa tribu, seulement dans les langues que son label n'a pas (jamais dans une langue déjà servie : 5,1 % de 25 k), avec sa valeur × 0,8 (transfert mesuré entre labels : r × 0,82). Même appli obligatoire : le deck est cuisiné pour l'appli du compte. Il faut d'abord une table des tribus (label → tribu) ; premier découpage dans la proposition du 9/12 (5 tribus). Pour un livré, la même règle vaut dans les langues de son podz que son label n'a pas.
+Une patate de texte + banque part aussi sur les comptes des autres labels de sa tribu, dans les langues neuves pour elle (jamais dans une langue déjà servie : 5,1 % de 25 k). Elle garde l'appli du compte qui la poste : le deck est cuisiné pour cette appli. Une tribu peut être cross-app (1100, décision d'Adrien du 14/12) : le contenu doit alors être éligible pour l'appli du receveur. Les livrés restent dans leur label jusqu'à la porte des livrés.
 
+**Les données et la page (1098, 14/12).** Page `/admin/bleo/tribus` (admin) :
+- `bleo_tribus` : nom, appli (vide = cross-app, 1100 ; avec une appli, seuls les labels qui la servent entrent), emoji (1099), `active` (une tribu non active n'est pas lue). La coupe proposée du 14/12 a été retirée (1100) : Adrien fait les tribus à la main. Ses six tribus sont actives depuis le 14/12 : alpha, female_gym, girly, male_gym, psycologie, white_bg.
+- `bleo_tribu_labels` : un label dans une seule tribu ; `envoie` (ses patates partent vers la tribu) et `recoit` (ses comptes postent celles de la tribu). `recoit` vide = automatique : un label 100 % podz (`labels_100_podz`) ne reçoit pas, ses comptes jugent son podz (règle d'Adrien, 14/12).
+- `bleo_label_fermetures` : un sens fermé, tribu ou pas. (source, receveur) = les comptes du receveur ne postent jamais les contenus de la source ; l'autre sens reste ouvert.
+
+**La passe de la tribu (1104).** Règle d'Adrien (14/12) : les posteurs du label passent avant la tribu. `bleo_chauds_reserver_paliers` fait donc deux passes, juste après le tirage de 14 h :
+1. Passe du label (cercle 1) : la règle des paliers (3.1 bis), inchangée.
+2. Passe de la tribu (cercle 2), sur ce que la passe 1 a laissé : les couples (patate, langue) qu'elle n'a pas placés, sur les créneaux encore libres. Avec un seul calcul par gain, une A de la tribu (39 % × 0,5 ≈ 20 %) passerait devant une B du label (15 %).
+
+La passe 2 suit le même calcul : chance = taux du palier × facteur de la tribu (0,5 : 9,2 % de 25 k contre 19,5 % dans le label dans l'historique) × facteur de la langue ; gain = chance − barème du créneau, pris tant qu'il dépasse 2 points. Elle ne prend que :
+- les patates A, B, C d'un label d'une tribu active qui envoie, en texte + banque ;
+- les créneaux de file valeur d'un autre label de la même tribu qui reçoit ;
+- sans sens fermé (source = label de la patate, receveur = label du créneau) ;
+- dans une tribu limitée à une appli, les créneaux de cette appli ; dans une tribu cross-app, si l'appli du créneau n'est pas une appli du label d'origine, le contenu doit y être éligible (`contenu_pertinences.eligible`), en plus de `bleo_chaud_servable`.
+
+Plafonds : 25 % des créneaux du label receveur, toutes origines confondues, et un créneau par langue et par patate, partagés avec la passe 1. Les langues du palier (A 10, B 5, C 2 par jour) sont à part pour la tribu depuis 1105 (`tribus.langues_a_part`, choix d'Adrien du 14/12) : une B peut aller dans 5 langues neuves par son label et 5 par sa tribu le même jour. Le label ne perd rien : sa passe ne change pas, et la tribu ne prend que ce qu'il a laissé. Avec `langues_a_part = false`, le plafond est partagé (1104). Un compte reçoit au plus une patate d'un autre label par jour (`max_par_compte`). Le reste comme la passe 1 : jamais deux fois le même contenu sur un compte, pas la même accroche dans le plan du compte ni à moins de `meme_famille_jours`.
+
+Chaque place de la passe 2 est notée dans `bleo_chauds_places` avec `cercle = 2`, `label_receveur_id` et `tribu_id` ; les réservations d'avant sont au cercle 1, avec leur label receveur repris du plan. `bleo_chauds_reserver_paliers(run, appliquer, tribus)` : `tribus` vide suit le réglage, `true` force la passe 2 à blanc.
+
+À blanc sur le plan du 15/12 (14/12, tirage de 14 h, règle des paliers, six tribus d'Adrien actives) :
+
+| | Places | Contenus | 25 k attendus | Créneaux pris | Gain |
+|---|---|---|---|---|---|
+| Passe du label seule | 135 | 42 | 28,1 | 6,8 | +21,2 |
+| + passe de la tribu, langues partagées (1104) | +32 | 11 | +2,5 | +0,6 | +1,9 |
+| + passe de la tribu, langues à part (1105, allumée) | +70 | 19 | +5,0 | +1,2 | +3,9 |
+
+Avec les langues partagées, 156 des 208 couples (patate, langue) que la tribu pouvait prendre au-dessus de la marge butaient sur le plafond de langues du palier : la passe du label avait déjà pris les 5 langues de la plupart des B. D'où les langues à part. 16 butent sur un label receveur à 25 % (psychologiefaits et psych_art se prennent leurs propres patates ; weird_alpha est plein). Paires principales : psycho_alpha_male vers alpha_male_yellow (11) et alpha_male (7), classic_female_fit vers faceless_female_fit (4). La tribu white_bg ne fait rien : tous ses labels sont 100 % podz, et ses patates sont des livrés.
+
+**Allumée le 14/12 vers 16 h** (go d'Adrien) : `tribus.actif = true`, `langues_a_part = true`. Le plan du 15/12, réservé à 14 h avec la règle simple (193 créneaux), a été refait à la main avant minuit : chaque créneau a repris son contenu, sa valeur et sa catégorie d'origine (sa relâche, perdue, est vide), puis la réservation paliers + tribus a tourné : 205 créneaux, 135 du label et 70 de la tribu (alpha 49, girly 12, female_gym 4, male_gym 3, psycologie 2), 33,1 posts à 25 k attendus contre 8 pour les créneaux pris. Les 193 réservations annulées sont gardées dans `bleo_runs.resume.reservation_refaite`. Garde-fous vérifiés sur le plan réel : aucun compte à deux patates d'un autre label, aucun label au-delà de 25 %, rien vers un label 100 % podz, aucun livré en tribu, aucune langue déjà servie.
+
+## 4. Dans quel ordre
 ## 4. Dans quel ordre
 
 1. **Le repérage et la réservation (3.1). Construits le 9/12 (1046)** : base seulement, le tirage n'est pas touché. Allumés le 9/12 au soir (`reservation.actif = true`), sur go d'Adrien ; premier plan servi : le 10/12. Gain attendu : environ 166 créneaux le premier jour (les chauds des 10 derniers jours d'un coup), puis sans doute 100 à 150 par jour. Chacun passe d'environ 1,3 % de 25 k (le créneau pris) à 16 à 19 % (une langue neuve d'un chaud) : de l'ordre de +20 posts à 25 k par jour, si le taux des langues neuves tient quand on les sert plus tôt et en plus grand nombre, sur des comptes que la loterie n'aurait pas choisis. La mesure dira le vrai chiffre. La réservation teste aussi les livrés dans les langues où leur deck existe déjà, à plus grande échelle que les 89 posts d'aujourd'hui.
+1 bis. **La réservation par paliers (3.1 bis). Construite et allumée le 14/12 (1103)**, sur go d'Adrien (`reservation.regle = "paliers"`) ; premier plan servi : le 15/12, dont la réservation a été refaite le 14/12 vers 16 h (3.5). Mesurée le 14/12 : les patates réservées font 13,3 % de 25 k, mais 39 % pour une A et 0 % sous 10 k ; à blanc sur le plan du 15/12, environ +9 posts à 25 k par jour attendus de plus que la règle simple, avec 58 créneaux de moins.
 2. **Les promesses et l'agent des commandes (3.2, 3.3).** Ils servent à fabriquer, dans l'après-midi, les langues qu'un livré chaud n'a pas encore. Ça ne vaut le coup que si un livré chaud rapporte vraiment dans une langue neuve. Le test : après l'étape 1, sur au moins 100 posts de livrés chauds dans une langue neuve, il faut au moins deux fois plus de 25 k que la moyenne de la langue (aujourd'hui 5,6 % sur 89 posts, à peine au-dessus). Sinon on n'y investit pas.
-3. **Les tribus (3.5)**, une fois la liste des tribus tranchée par Max et Adrien.
+3. **Les tribus (3.5). Construites et allumées le 14/12 (1104, 1105)**, sur go d'Adrien, avec des langues à part pour la tribu ; six tribus actives, faites par Adrien. Premier plan servi : le 15/12 (réservation refaite le 14/12 vers 16 h) : +70 créneaux, environ +4 posts à 25 k par jour attendus.
 
 ## 5. Réglages
 
@@ -157,16 +218,41 @@ Un contenu chaud de texte + banque devient candidat sur les comptes des autres l
 }
 ```
 
-Plus tard : `promesses` (étape 2 : `actif`, `podz`, `max_jour` 20, `max_par_contenu` 6, `echeance` « 22:00 ») et `tribus` (étape 3 : `actif`, `facteur` 0,8).
+Ajouté par 1103 dans `reservation`, sans toucher aux clés existantes (`bleo_chauds_regle()` les relit avec les valeurs de départ) :
+
+```json
+{
+  "regle": "simple",
+  "vues_min": 10000, "vues_fort": 25000, "jours_frais": 2, "marge": 0.02,
+  "langue_faible": { "seuil": 0.035, "facteur": 0.5 },
+  "paliers": { "A": { "taux": 0.39, "langues": 10 }, "B": { "taux": 0.15, "langues": 5 }, "C": { "taux": 0.04, "langues": 2 } },
+  "bareme": [ { "jusqua": 1, "taux": 0.005 }, { "jusqua": 2, "taux": 0.013 }, { "jusqua": 2.5, "taux": 0.035 },
+              { "jusqua": 3, "taux": 0.05 }, { "jusqua": 4, "taux": 0.092 }, { "jusqua": null, "taux": 0.147 } ]
+}
+```
+
+`regle = "paliers"` allume la règle des paliers, effet au tirage suivant ; `"simple"` la remet. Allumée le 14/12 (go d'Adrien). Les taux des paliers et le barème se recalibrent dans ce réglage, chaque semaine, d'après `bleo_chauds_bilan_paliers`.
+
+Ajouté par 1104 dans `reservation`, éteint :
+
+```json
+{ "tribus": { "actif": false, "facteur": 0.5, "max_par_compte": 1 } }
+```
+
+1105 y ajoute `"langues_a_part": false`. `tribus.actif = true` allume la passe de la tribu (3.5), effet au tirage suivant ; `langues_a_part = true` lui donne son propre plafond de langues. Les deux allumés le 14/12 vers 16 h (go d'Adrien).
+
+Plus tard : `promesses` (étape 2 : `actif`, `podz`, `max_jour` 20, `max_par_contenu` 6, `echeance` « 22:00 »).
 
 ## 6. La mesure
 
-`bleo_chauds_bilan(jours)` (1046), par jour de tirage : contenus chauds repérés (texte + banque, livrés), créneaux réservés pour le lendemain, servis, publiés, mûrs (72 h), à 10 k et à 25 k. À suivre :
+`bleo_chauds_bilan(jours)` (1046, 1081), par jour de tirage : contenus chauds repérés (texte + banque, livrés), créneaux réservés pour le lendemain par le tirage que minuit a suivi (un tirage refait ne compte pas deux fois), servis, publiés, mûrs (72 h), à 10 k et à 25 k. À suivre :
 
 - **Signal** : chauds repérés par jour, et parmi leurs passages chauds devenus mûrs, la part à 25 k et à 10 k (références : 71 % et 99 %).
 - **Couverture** : langues publiées des contenus chauds à J+3 et J+10 (références : 6,2 et 10,0 en texte + banque ; 5,7 et 8,4 en livré).
 - **Rendement** : taux de 25 k des créneaux réservés, une fois mûrs (référence : 19,1 % pour une langue neuve servie par la loterie ; le créneau pris faisait environ 1,3 %), par format (livrés : 5,6 %), et taux de 25 k du tirage entier (il doit monter, pas seulement se déplacer).
 - **Servis** : la part des créneaux réservés vraiment publiée (les autres sont remplis par `bleo_remplacants`).
 - **Promesses** (étape 2) : placées, tenues (deck prêt à minuit), remplacées. Arrêt si moins de la moitié sont tenues sur 7 jours.
+
+`bleo_chauds_bilan_paliers(jours)` (1103) : par palier et format (texte, livré), puis par plan et palier, les créneaux réservés du tirage suivi, servis, publiés, mûrs, à 25 k, les 25 k attendus des patates et des créneaux pris (barème), et le gain net (25 k obtenus − 25 k attendus des créneaux pris). Mûr = après le relevé de la 3e nuit (relevés à 4 h), le dernier, et non plus 72 h. Les réservations d'avant 1103 sont rangées dans leur palier après coup, avec la même règle. Sur les 14 jours au 14/12, en texte + banque : A 37,5 % de 25 k (48 posts mûrs), B 14,4 % (90), C 4,1 % (73), exclues 0 % (40). Depuis 1104, le bilan range aussi par cercle (`par_cercle`, et `cercle` dans `par_palier` et `par_plan`) et suit chaque paire de labels du cercle 2 et plus (`par_paire` : label d'origine, label receveur, places, posts mûrs, à 25 k, chance moyenne des patates et des créneaux pris, gain net) : c'est le compteur qui ouvrira et fermera les paires.
 
 Retour arrière : `flux_tendu.reservation.actif = false`, effet au tirage suivant ; le repérage continue, il n'écrit que dans `bleo_chauds`. Pour tout enlever : reprendre `bleo_tirage_cron` de 0641.

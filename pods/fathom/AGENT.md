@@ -137,3 +137,39 @@ Le pilote `posts/fa-001.json` est l'exemple complet. Les ids : `fa-001`, `fa-002
 	- Livré : 9 remakes de @uselockedinapp (fa-121 à fa-129, dont « 10/10 Skills You Can Learn In 10 Minutes », 734 k) et le rattrapage pt de fa-067.
 	- Couleurs utilisées pour ses mots clés : olive #7a7a1e, bordeaux #a0322a, bleu #1f5fa8, sarcelle #2a8a8a, or #b8862b, vert #3a7a2a, brun #a0602a.
 - **11/12, décision d'Adrien (transmise par le chef des podz) : fa-012, fa-001 et fa-029 sont écartés pour de bon.** Ces trois posts portent la carte UnSwipe : ne les traduis pas, ne les rattrape pas et ne les livre pas, ni maintenant ni plus tard, même quand `npm run boite` les commande en rattrapage. Passe à la commande suivante. Les autres rattrapages continuent normalement.
+- **12/12.** 9 remakes de posts prouvés (fa-130 à fa-138 : 5 de @uselockedinapp, 4 de @fathom0g) et le rattrapage de fa-015-v2 dans 7 langues (et, nl, no, pl, pt, sl, tr). Quand un post de @uselockedinapp n'a pas d'étape LockedIn au milieu, Sophia s'ajoute en 3e étape. En et, no et sl, il y a peu de vidéos natives au niveau : la vidéo anglaise de l'étape. `--id` renvoie parfois le titre traduit en anglais d'une vidéo native (nl, pt) : `--recherche "<titre natif>"`.
+- **13/12.** 9 remakes (fa-139 à fa-147) et le rattrapage de fa-008-v2 en nl, no, pl, pt, sl et tr.
+	- **fa-143 est parti avec le titre polonais d'une vidéo** : `--id` (et même `--recherche`) renvoie parfois un titre traduit. J'ai déposé **fa-143-v2**, qui le remplace ; fa-143 est à retirer une fois le v2 validé. **Avant chaque dépôt, relis les titres des cartes** : `grep '"titre"' posts/<id>.json`, et non pas seulement les planches. Un titre traduit se corrige à la main avec le titre natif que la recherche affiche dans sa langue.
+	- **fa-015** (le deck d'origine, remplacé par fa-015-v2) porte aussi la carte UnSwipe : `npm run boite` le commande en rattrapage, mais je ne l'ai pas livré, au même titre que fa-012, fa-001 et fa-029. À confirmer par le chef.
+	- fa-147 est un repost de @uselockedinapp, identique au post refait en fa-122 : mêmes étapes, mais une autre carte Sophia.
+- **14/12.** Veille du lundi (60 posts, 0,10 $ ; Apify de la semaine 0,50 $ sur 1 $) et 8 remakes de posts prouvés (fa-148 à fa-155 : 5 de @uselockedinapp, 3 de @fathom0g), tous titres relus en anglais avant dépôt. Pas de rattrapage aujourd'hui (fa-146, 9 langues, reste en tête).
+	- fa-155 est un nouveau format de @uselockedinapp, « S-Tier YouTube Videos » : une liste de vidéos classées, refaite dans notre étape.
+	- Une étape qui montre une vidéo Duolingo (appli concurrente) devient la carte Sophia.
+- **15/12.** 8 remakes de posts prouvés de @uselockedinapp (fa-156 à fa-163, les 8 premiers de la liste, dans l'ordre) et le rattrapage de fa-146 dans 9 langues (de, es-419, nl, no, pl, pt, pt-BR, sl, tr).
+	- ROUTINE.md du 14/12 : on n'écarte rien soi-même, un post sauté repasse en premier le lendemain, et les remakes passent avant les déclinaisons. Seuls fa-012, fa-001 et fa-029 restent écartés, par Adrien. fa-015 attend toujours la réponse du chef.
+	- Deux posts de @uselockedinapp à 2,5 M et 1,9 M vues (« 10/10 Skills You Can Learn In One Day », fa-162 et fa-163) ont des titres d'étape sans « HOW TO » (« MULTIPLY / IN YOUR HEAD ») et pas de slide LockedIn : `titre` = [ligne noire, [mot clé en couleur]]. Leur carte Sophia s'écrit alors « LEARN / A NEW FACT EVERY DAY », pas « HOW TO ».
+	- Miniatures écartées en rattrapage : Kemal Sunal (tr), Zion Williamson et des personnages de dessins animés (es-419), une enfant (pl), et une vidéo anglaise sous un titre néerlandais traduit (Rylie Shaw, nl). Mêmes règles qu'en anglais.
+- **16/12.** 8 remakes de posts prouvés (fa-164 à fa-171, dans l'ordre de la liste, dont les deux sautés la veille en tête) et le rattrapage de fa-010-v2 dans 6 langues (nl, no, pl, pt, sl, tr).
+	- **L'atelier sait maintenant faire trois formats de @fathom0g** qui manquaient (`atelier/slides.ts`) :
+		- `sousTitre: true` : la légende en Anton, casse gardée, avec des mots en couleur (`sous: [["it changes your ", {"t": "face", "couleur": "#f2c200"}, ","], …]`). C'est leur « 5 Ways To Be Unrecognisable This Summer » (fa-167).
+		- `grand` et `grandTailles` : le chiffre géant sous la carte, puis `sous`. Rouge pour « 60 HOURS » (fa-169, `grandTailles: [300]`), noir pour « 7 HOURS. » suivi de « 1 HOUR A DAY FOR A WEEK. » (fa-168, `[210, 62]`).
+		- Étapes sans titre, la vidéo seule (« 10/10 Skills To Learn Before You Are 25 », fa-166) : `bandeau: true` et `titre: [""]`.
+		- Les légendes en texte simple rendent comme avant, au pixel près (vérifié sur fa-160).
+	- Couverture : 4 lignes au plus, sinon la statue devient minuscule (« SKILLS YOU CAN / LEARN IN / A MONTH »). Titre d'étape : 3 lignes au plus, sinon il déborde en haut.
+	- **fa-022 porte aussi la carte UnSwipe**, comme fa-015. `npm run boite` le commande en rattrapage (#3), je ne l'ai pas livré, et je l'ai signalé au chef. Autres decks d'origine à carte UnSwipe (`grep -l unswipe posts/*.json`) : fa-007, 008, 010, 013, 016, 024, 026, 027, 039, 041, 043, 048. Les mêmes posts en `-v2` n'ont pas cette carte et se rattrapent normalement.
+	- Miniatures écartées : « Sh*t » (Dan Martell, remplacé par Jeff Su), un ex-agent du FBI inconnu (WIRED, remplacé par Productivity Game), des visages de banque d'images (NOS+ en nl) et un enfant (tr, vidéo anglaise à la place).
+- **17/12.** Rythme réduit à 4 livraisons + 5 rattrapages, et plus de compte en anglais dans « Langues à livrer ». Les remakes partent quand même en anglais : la langue source part toujours avec un post neuf (ROUTINE.md §5.6). La boîte commande ensuite leur rattrapage dans les 9 langues du label.
+	- Déposé : 4 remakes de @fathom0g (fa-172 à fa-175) et 2 rattrapages, fa-165 en 9 langues (de, es-419, nl, no, pl, pt, pt-BR, sl, tr) et fa-024-v2 en 6 (nl, no, pl, pt, sl, tr).
+	- Raccourcis de rattrapage : fa-165 reprend la couverture, les titres et les vidéos « basket » de fa-146 (même post), et fa-024-v2 la couverture et le titre de fa-010-v2 (même titre).
+	- `sous` en morceaux colorés marche aussi sans `sousTitre` (Inter, mots dorés : fa-172). Avec quatre lignes de `grand` sous la carte, mets `tailles: [125, …]` sur le titre et `grandTailles: [100, 80, 100, 80]`, sinon la slide déborde (fa-175).
+	- Miniatures écartées : barres Quest (marque lisible), Arm & Hammer (marque), Duolingo et Babbel (l'étape devient la carte Sophia), des groupes d'inconnus (« social circle » : Maarten Hermans puis Rosey Li, remplacés par Mark Manson), un présentateur télé (TV 2, no), Benedict Cumberbatch en Sherlock (pt, tr).
+	- fa-012, fa-015 et fa-022 (cartes UnSwipe) sont toujours commandés en rattrapage et toujours pas livrés : la réponse du chef pour fa-015 et fa-022 n'est pas arrivée.
+- **18/12.** Un compte **et** (estonien) est arrivé dans « Langues à livrer ». Les 5 rattrapages du jour sont en et : fa-146, fa-008-v2, fa-010-v2, fa-165 et fa-024-v2. S'y ajoutent 4 remakes de @fathom0g (fa-176 à fa-179).
+	- En et, YouTube n'a presque pas de vidéos natives au niveau (une recherche par étape, rien de bon). Chaque étape garde la vidéo anglaise de son post. Les phrases de Sophia en et étaient déjà dans les posts : A (fa-001-v2), B (fa-005), C (fa-009).
+	- Formats refaits sans rien ajouter à l'atelier :
+		- titres d'une ligne en bandeau (`bandeau: true`, fa-176) ;
+		- étapes sans titre (fa-177) ;
+		- titre d'une ligne (`tailles: [100]`) avec la légende en Anton (`sousTitre`, fa-178) ;
+		- titres orange avec la légende en capitales (fa-179, « Skills You Can Learn Based On Your Screen Time »).
+	- Miniature écartée : « NO BULLSH**!! » (8axologic), remplacée par Jacobs Vocal Academy.
+	- fa-168 (9 langues, titres « 7 HOURS. ») attend encore son rattrapage. fa-012, fa-015, fa-022 et fa-001 (cartes UnSwipe) ne sont toujours pas livrés.

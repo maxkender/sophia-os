@@ -22,7 +22,9 @@
   "lt": "kaip atsikratyti smegenų rūko, pagal greitį #brainfog #mentalmaxxing #tierlist #susikaupimas",
   "el": "πώς να διώξεις την ομίχλη του μυαλού, κατά ταχύτητα #brainfog #mentalmaxxing #tierlist #συγκέντρωση",
   "fi": "näin pääset aivosumusta, nopeuden mukaan #aivosumu #mentalmaxxing #tierlist #keskittyminen",
-  "lv": "kā atbrīvoties no smadzeņu miglas, pēc ātruma #brainfog #mentalmaxxing #tierlist #koncentrēšanās"
+  "lv": "kā atbrīvoties no smadzeņu miglas, pēc ātruma #brainfog #mentalmaxxing #tierlist #koncentrēšanās",
+  "sv": "så blir du av med hjärndimman, rankat efter hur snabbt #hjärndimma #mentalmaxxing #tierlist #fokus",
+  "sk": "ako sa zbaviť mozgovej hmly, zoradené podľa rýchlosti #mozgovahmla #mentalmaxxing #tierlist #sustredenie"
  },
  "couverture": {
   "mise": "collage",
@@ -54,7 +56,9 @@
    "lt": "kaip atsikratyti",
    "el": "πώς να διώξεις",
    "fi": "näin korjaat",
-   "lv": "kā atbrīvoties no"
+   "lv": "kā atbrīvoties no",
+   "sv": "så fixar du",
+   "sk": "ako sa zbaviť"
   },
   "gros": {
    "en": "brain fog",
@@ -75,7 +79,9 @@
    "lt": "smegenų rūko",
    "el": "την ομίχλη",
    "fi": "aivosumun",
-   "lv": "smadzeņu"
+   "lv": "smadzeņu",
+   "sv": "hjärndimman",
+   "sk": "mozgovej hmly"
   },
   "bas": {
    "en": "(for good)",
@@ -96,7 +102,9 @@
    "lt": "(visam laikui)",
    "el": "του μυαλού (μόνιμα)",
    "fi": "(lopullisesti)",
-   "lv": "miglas (uz visiem laikiem)"
+   "lv": "miglas (uz visiem laikiem)",
+   "sv": "(för gott)",
+   "sk": "(navždy)"
   },
   "edition": {
    "en": "clear head edition",
@@ -117,7 +125,9 @@
    "lt": "skaidrios galvos leidimas",
    "el": "έκδοση: καθαρό μυαλό",
    "fi": "selkeän pään painos",
-   "lv": "skaidras galvas izdevums"
+   "lv": "skaidras galvas izdevums",
+   "sv": "klart huvud-upplagan",
+   "sk": "čistá hlava"
   },
   "par_langue": {
    "it": {
@@ -335,6 +345,30 @@
      ]
     },
     "mise": "classique"
+   },
+   "sv": {
+    "image": {
+     "src": "7697190481624714518/1",
+     "boite": [
+      216,
+      372,
+      666,
+      438
+     ]
+    },
+    "mise": "collage"
+   },
+   "sk": {
+    "image": {
+     "src": "7690401294120389889/1",
+     "boite": [
+      280,
+      50,
+      520,
+      430
+     ]
+    },
+    "mise": "collage"
    }
   }
  },
@@ -357,7 +391,9 @@
   "lt": "įvertink mano būdus",
   "el": "βαθμολόγησε τις λύσεις μου",
   "fi": "arvioi keinoni",
-  "lv": "novērtē manus veidus"
+  "lv": "novērtē manus veidus",
+  "sv": "ranka mina knep",
+  "sk": "ohodnoť moje triky"
  },
  "pied": {
   "en": "how foggy is your brain today?",
@@ -378,7 +414,9 @@
   "lt": "koks rūkas tavo galvoje šiandien?",
   "el": "πόση ομίχλη έχει το μυαλό σου σήμερα;",
   "fi": "kuinka sumuinen pääsi on tänään?",
-  "lv": "cik miglaina ir tava galva šodien?"
+  "lv": "cik miglaina ir tava galva šodien?",
+  "sv": "hur dimmigt är ditt huvud idag?",
+  "sk": "aká hmla je dnes v tvojej hlave?"
  },
  "rangs": [
   {
@@ -404,7 +442,9 @@
     "lt": "padeda greitai",
     "el": "τη διώχνει γρήγορα",
     "fi": "auttaa nopeasti",
-    "lv": "palīdz ātri"
+    "lv": "palīdz ātri",
+    "sv": "hjälper snabbt",
+    "sk": "rýchlo pomôže"
    },
    "cases": [
     {
@@ -437,7 +477,9 @@
       "lt": "8 val. miego",
       "el": "8 ώρες ύπνος",
       "fi": "8 h unta",
-      "lv": "8 h miega"
+      "lv": "8 h miega",
+      "sv": "8 h sömn",
+      "sk": "8 h spánku"
      }
     },
     {
@@ -467,7 +509,9 @@
       "lt": "vanduo",
       "el": "νερό",
       "fi": "vesi",
-      "lv": "ūdens"
+      "lv": "ūdens",
+      "sv": "vatten",
+      "sk": "voda"
      }
     },
     {
@@ -497,7 +541,9 @@
       "lt": "ilgas pasivaikščiojimas",
       "el": "μεγάλη βόλτα",
       "fi": "pitkä kävely",
-      "lv": "gara pastaiga"
+      "lv": "gara pastaiga",
+      "sv": "lång promenad",
+      "sk": "dlhá|prechádzka"
      }
     }
    ]
@@ -525,7 +571,9 @@
     "lt": "veikia",
     "el": "λειτουργεί",
     "fi": "toimii",
-    "lv": "strādā"
+    "lv": "strādā",
+    "sv": "funkar",
+    "sk": "funguje"
    },
    "cases": [
     {
@@ -555,7 +603,9 @@
       "lt": "šaltas dušas",
       "el": "κρύο ντους",
       "fi": "kylmä suihku",
-      "lv": "auksta duša"
+      "lv": "auksta duša",
+      "sv": "kall dusch",
+      "sk": "studená|sprcha"
      }
     },
     {
@@ -585,7 +635,9 @@
       "lt": "saulės šviesa",
       "el": "ήλιος",
       "fi": "auringonvalo",
-      "lv": "saule"
+      "lv": "saule",
+      "sv": "solljus",
+      "sk": "slnko"
      }
     },
     {
@@ -615,7 +667,9 @@
       "lt": "tikras maistas",
       "el": "αληθινό φαγητό",
       "fi": "oikea ruoka",
-      "lv": "īsts ēdiens"
+      "lv": "īsts ēdiens",
+      "sv": "riktig mat",
+      "sk": "poriadne|jedlo"
      }
     },
     {
@@ -645,7 +699,9 @@
       "lt": "sunki|treniruotė",
       "el": "σκληρή|προπόνηση",
       "fi": "kova|treeni",
-      "lv": "smags|treniņš"
+      "lv": "smags|treniņš",
+      "sv": "ett tufft|pass",
+      "sk": "tvrdý|tréning"
      }
     }
    ]
@@ -673,7 +729,9 @@
     "lt": "padeda",
     "el": "βοηθάει",
     "fi": "auttaa",
-    "lv": "palīdz"
+    "lv": "palīdz",
+    "sv": "hjälper",
+    "sk": "pomáha"
    },
    "cases": [
     {
@@ -703,7 +761,9 @@
       "lt": "arbata",
       "el": "τσάι",
       "fi": "tee",
-      "lv": "tēja"
+      "lv": "tēja",
+      "sv": "te",
+      "sk": "čaj"
      }
     },
     {
@@ -733,7 +793,9 @@
       "lt": "viena kava",
       "el": "ένας καφές",
       "fi": "yksi kahvi",
-      "lv": "viena kafija"
+      "lv": "viena kafija",
+      "sv": "en kaffe",
+      "sk": "jedna káva"
      }
     },
     {
@@ -763,7 +825,9 @@
       "lt": "pirmiausia|pasivaikščiok",
       "el": "πρώτα|μια βόλτα",
       "fi": "ensin|kävely",
-      "lv": "vispirms|pastaiga"
+      "lv": "vispirms|pastaiga",
+      "sv": "en promenad|först",
+      "sk": "najprv|prechádzka"
      }
     },
     {
@@ -793,7 +857,9 @@
       "lt": "meditacija",
       "el": "διαλογισμός",
       "fi": "meditaatio",
-      "lv": "meditācija"
+      "lv": "meditācija",
+      "sv": "meditation",
+      "sk": "meditácia"
      }
     }
    ]
@@ -821,7 +887,9 @@
     "lt": "vos vos",
     "el": "ελάχιστα",
     "fi": "tuskin",
-    "lv": "tik tikko"
+    "lv": "tik tikko",
+    "sv": "knappt",
+    "sk": "sotva"
    },
    "cases": [
     {
@@ -851,7 +919,9 @@
       "lt": "espresas",
       "el": "εσπρέσο",
       "fi": "espresso",
-      "lv": "espresso"
+      "lv": "espresso",
+      "sv": "espresso",
+      "sk": "espresso"
      }
     },
     {
@@ -881,7 +951,9 @@
       "lt": "papildai",
       "el": "συμπληρώματα",
       "fi": "lisäravinteet",
-      "lv": "uztura bagātinātāji"
+      "lv": "uztura bagātinātāji",
+      "sv": "kosttillskott",
+      "sk": "doplnky"
      }
     },
     {
@@ -911,7 +983,9 @@
       "lt": "pogulis",
       "el": "υπνάκος",
       "fi": "päiväunet",
-      "lv": "diendusa"
+      "lv": "diendusa",
+      "sv": "en tupplur",
+      "sk": "šlofík"
      }
     },
     {
@@ -941,7 +1015,9 @@
       "lt": "muzika",
       "el": "μουσική",
       "fi": "musiikki",
-      "lv": "mūzika"
+      "lv": "mūzika",
+      "sv": "musik",
+      "sk": "hudba"
      }
     }
    ]
@@ -969,7 +1045,9 @@
     "lt": "dar blogiau",
     "el": "τη χειροτερεύει",
     "fi": "pahentaa",
-    "lv": "pasliktina"
+    "lv": "pasliktina",
+    "sv": "gör det värre",
+    "sk": "zhoršuje to"
    },
    "cases": [
     {
@@ -999,7 +1077,9 @@
       "lt": "cukrus",
       "el": "ζάχαρη",
       "fi": "sokeri",
-      "lv": "cukurs"
+      "lv": "cukurs",
+      "sv": "socker",
+      "sk": "cukor"
      }
     },
     {
@@ -1029,7 +1109,9 @@
       "lt": "greitas maistas",
       "el": "πρόχειρο φαγητό",
       "fi": "roskaruoka",
-      "lv": "neveselīgs ēdiens"
+      "lv": "neveselīgs ēdiens",
+      "sv": "skräpmat",
+      "sk": "nezdravé|jedlo"
      }
     },
     {
@@ -1059,7 +1141,9 @@
       "lt": "vėlyvas užkandis",
       "el": "βραδινό σνακ",
       "fi": "iltanapostelu",
-      "lv": "vēla uzkoda"
+      "lv": "vēla uzkoda",
+      "sv": "sen snacks",
+      "sk": "neskorá|desiata"
      }
     },
     {
@@ -1089,7 +1173,9 @@
       "lt": "laikai",
       "el": "likes",
       "fi": "tykkäykset",
-      "lv": "laiki"
+      "lv": "laiki",
+      "sv": "likes",
+      "sk": "lajky"
      }
     }
    ]
@@ -1118,7 +1204,9 @@
    "lt": "visiškas rūkas",
    "el": "πλήρης ομίχλη",
    "fi": "täysi sumu",
-   "lv": "pilnīga migla"
+   "lv": "pilnīga migla",
+   "sv": "total dimma",
+   "sk": "úplná hmla"
   },
   "cases": [
    {
@@ -1148,7 +1236,9 @@
      "lt": "skrolinimas|3 nakties",
      "el": "σκρολάρισμα|στις 3 τα ξημερώματα",
      "fi": "skrollaus|kello 3 yöllä",
-     "lv": "skrollēšana|3 naktī"
+     "lv": "skrollēšana|3 naktī",
+     "sv": "scrolla|klockan 3",
+     "sk": "scrollovanie|o 3 ráno"
     }
    },
    {
@@ -1178,7 +1268,9 @@
      "lt": "begaliniai reels",
      "el": "ατελείωτα reels",
      "fi": "loputtomat reelsit",
-     "lv": "bezgalīgi reels"
+     "lv": "bezgalīgi reels",
+     "sv": "oändliga reels",
+     "sk": "nekonečné|reels"
     }
    },
    {
@@ -1208,7 +1300,9 @@
      "lt": "žaidimai|visą naktį",
      "el": "gaming|όλη νύχτα",
      "fi": "pelaamista|koko yön",
-     "lv": "spēlēšana|visu nakti"
+     "lv": "spēlēšana|visu nakti",
+     "sv": "gaming|hela natten",
+     "sk": "hranie|celú noc"
     }
    },
    {
@@ -1238,7 +1332,9 @@
      "lt": "tavo variantas|(komentuok)",
      "el": "η επιλογή σου|(σχόλιο)",
      "fi": "sinun vaihtoehto|(kommentoi)",
-     "lv": "tavs variants|(komentē)"
+     "lv": "tavs variants|(komentē)",
+     "sv": "ditt alternativ|(kommentera)",
+     "sk": "tvoja voľba|(komentár)"
     }
    }
   ]

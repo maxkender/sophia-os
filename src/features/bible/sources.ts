@@ -465,7 +465,9 @@ export const labelNeuf = (r: ReglesSources): string =>
 export function regleDeLaVue(vue: Vue, r: ReglesSources): string {
   switch (vue) {
     case "propositions":
-      return "Les comptes que l'agent éclaireur trouve chaque jour. Passe ceux que tu gardes dans « À importer », ou directement dans « Prochain batch » en choisissant leur label ; mets les autres à plus tard, ou refuse-les avec la raison (l'agent la relit).";
+      return "Les comptes que l'agent éclaireur trouve chaque jour. Passe ceux que tu gardes dans « À importer » ou dans « Prochain batch » (label et langue demandés, préremplis), ou dans « Idées → Autre » d'un clic ; mets les autres à plus tard (ils partent dans Sorties → Plus tard), ou refuse-les avec la raison (l'agent la relit).";
+    case "plus_tard":
+      return "Les propositions mises de côté : elles ne s'affichent plus dans « Propositions ». Passe-les dans la Bible quand tu veux, « Remettre à décider » les y renvoie, ou refuse-les.";
     case "a_importer":
       return "Les comptes repérés. Un compte dont le label existe s'importe d'un clic (« Importer ») ; passe les autres dans « Prochain batch », le temps de régler leur label. Un label à faire en podz se marque « À podzer » sur l'en-tête de son bloc : ses comptes ne sont pas importés.";
     case "prochain_batch":

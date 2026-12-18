@@ -1,0 +1,543 @@
+{
+ "id": "nh-028",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@jeniiii0214/photo/7706620302129630477",
+  "vues": 15000,
+  "publie_le": "2026-11-10",
+  "accroche": "5 hidden things that are making your brain slower (neuroscience backed)"
+ },
+ "titre": {
+  "en": "5 hidden things that are making your brain slower (neuroscience backed)",
+  "hu": "5 rejtett dolog, ami lassítja az agyad (az idegtudomány szerint)",
+  "sr": "5 skrivenih stvari koje usporavaju tvoj mozak (potvrđeno neuronaukom)",
+  "it": "5 cose nascoste che rallentano il tuo cervello (lo dicono le neuroscienze)",
+  "ro": "5 lucruri ascunse care îți încetinesc creierul (susținut de neuroștiință)",
+  "pt-BR": "5 coisas escondidas que deixam seu cérebro lento (com base na neurociência)",
+  "tr": "beynini yavaşlatan 5 gizli şey (nörobilime dayalı)"
+ },
+ "legendes": {
+  "en": "your brain is only as fast as your habits. save this.\n\n#selfimprovement #screentime #dopamine #discipline #lockedin",
+  "hu": "az agyad csak olyan gyors, mint a szokásaid. mentsd el.\n\n#önfejlesztés #képernyőidő #dopamin #fegyelem #fókusz",
+  "sr": "mozak je brz koliko i tvoje navike. sačuvaj ovo.\n\n#samorazvoj #vremeekrana #dopamin #disciplina #fokus",
+  "it": "il cervello è veloce quanto le tue abitudini. salvalo.\n\n#crescitapersonale #tempodischermo #dopamina #disciplina #focus",
+  "ro": "creierul e la fel de rapid ca obiceiurile tale. salvează asta.\n\n#dezvoltarepersonala #timpecran #dopamina #disciplina #focus",
+  "pt-BR": "seu cérebro é tão rápido quanto seus hábitos. salva isso.\n\n#autodesenvolvimento #tempodetela #dopamina #disciplina #foco",
+  "tr": "beynin alışkanlıkların kadar hızlı. bunu kaydet.\n\n#kişiselgelişim #ekransüresi #dopamin #disiplin #odak"
+ },
+ "musique": {
+  "titre": "retire (final)",
+  "url": "https://www.tiktok.com/music/retire-final-6991133033583609857"
+ },
+ "images": {
+  "images/source/7706620302129630477/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7706620302129630477",
+   "slide": 1
+  },
+  "images/source/7706620302129630477/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7706620302129630477",
+   "slide": 2
+  },
+  "images/source/7706620302129630477/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7706620302129630477",
+   "slide": 3
+  },
+  "images/source/7706620302129630477/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7706620302129630477",
+   "slide": 4
+  },
+  "images/source/7706620302129630477/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7706620302129630477",
+   "slide": 5
+  },
+  "images/source/7706620302129630477/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7706620302129630477",
+   "slide": 6
+  },
+  "images/banque/homme-ordi-sombre.jpg": {
+   "source": "banque",
+   "banque": "0883777b-af35-4fb5-87c1-f42ad068fa17"
+  },
+  "images/banque/homme-tasse-nuit.jpg": {
+   "source": "banque",
+   "banque": "0cc56d8a-cf69-40e8-9ac6-8bafa34b3976"
+  }
+ },
+ "notes": "Remake d'un post prouvé de la liste : @jeniiii0214, « 5 hidden things that are making your brain slower » (15 k vues, 10/11), pris après les deux posts de @noah.growth en tête de liste (Bruce Wayne : texte sur un collage de photos, costumes et logo Batman, pas faisable sans IA ; 7711116557686000902 : format 3:4 refusé par l'atelier). SANS IA : ses 6 slides au pixel près, ses textes réécrits (titres à gauche, mots soulignés gardés) dans les 7 langues. Label genre homme : ses photos de femmes (couverture, slide 2) remplacées par des photos d'hommes de la banque (0883777b, 0cc56d8a) ; le plat (slide 3), le bureau (slide 4) et la guitare (slide 6) gardés. Sa slide 5 (Brainmaxx, capture et nom) devient la slide Sophia : logo et nom, phrase vraie (une leçon courte, écrite par des profs, un quiz après chaque leçon, 10 minutes par jour).",
+ "slides": [
+  {
+   "image": "images/source/7706620302129630477/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      70,
+      236,
+      960,
+      180
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      92,
+      422,
+      746,
+      572
+     ],
+     "src": "images/banque/homme-ordi-sombre.jpg"
+    },
+    {
+     "id": "f",
+     "type": "flou",
+     "box": [
+      275,
+      875,
+      70,
+      60
+     ]
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "taille": 38,
+     "box": [
+      340,
+      1017,
+      500,
+      72
+     ]
+    }
+   ],
+   "en": {
+    "t": "5 hidden things that are\nmaking your _brain slower_",
+    "p": "(neuroscience backed)"
+   },
+   "hu": {
+    "t": "5 rejtett dolog, ami _lassítja az agyad_",
+    "p": "(az idegtudomány szerint)"
+   },
+   "sr": {
+    "t": "5 skrivenih stvari koje _usporavaju tvoj mozak_",
+    "p": "(potvrđeno neuronaukom)"
+   },
+   "it": {
+    "t": "5 cose nascoste che _rallentano il tuo cervello_",
+    "p": "(lo dicono le neuroscienze)"
+   },
+   "ro": {
+    "t": "5 lucruri ascunse care _îți încetinesc creierul_",
+    "p": "(susținut de neuroștiință)"
+   },
+   "pt-BR": {
+    "t": "5 coisas escondidas que _deixam seu cérebro lento_",
+    "p": "(com base na neurociência)"
+   },
+   "tr": {
+    "t": "_beynini yavaşlatan_ 5 gizli şey",
+    "p": "(nörobilime dayalı)"
+   }
+  },
+  {
+   "image": "images/source/7706620302129630477/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      560,
+      200
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      596,
+      488,
+      440,
+      626
+     ],
+     "src": "images/banque/homme-tasse-nuit.jpg"
+    }
+   ],
+   "en": {
+    "t": "1. barely _drinking water_",
+    "s": "even being a little dehydrated makes your brain _slower and foggier_",
+    "c": "have a glass of water before your coffee"
+   },
+   "hu": {
+    "t": "1. _alig iszol vizet_",
+    "s": "már egy kis kiszáradás is _lassabbá és ködösebbé_ teszi az agyad",
+    "c": "igyál meg egy pohár vizet a kávé előtt"
+   },
+   "sr": {
+    "t": "1. _jedva piješ vodu_",
+    "s": "i malo dehidracije čini mozak _sporijim i mutnijim_",
+    "c": "popij čašu vode pre kafe"
+   },
+   "it": {
+    "t": "1. _bere pochissima acqua_",
+    "s": "anche una leggera disidratazione rende il cervello _più lento e annebbiato_",
+    "c": "bevi un bicchiere d'acqua prima del caffè"
+   },
+   "ro": {
+    "t": "1. _bei foarte puțină apă_",
+    "s": "chiar și o deshidratare ușoară îți face creierul _mai lent și încețoșat_",
+    "c": "bea un pahar cu apă înainte de cafea"
+   },
+   "pt-BR": {
+    "t": "1. _quase não beber água_",
+    "s": "até uma desidratação leve deixa seu cérebro _mais lento e enevoado_",
+    "c": "tome um copo de água antes do café"
+   },
+   "tr": {
+    "t": "1. _neredeyse hiç su içmemek_",
+    "s": "biraz susuz kalmak bile beynini _daha yavaş ve bulanık_ yapar",
+    "c": "kahveden önce bir bardak su iç"
+   }
+  },
+  {
+   "image": "images/source/7706620302129630477/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      556,
+      488,
+      480,
+      200
+     ]
+    }
+   ],
+   "en": {
+    "t": "2. eating _junk all day_",
+    "s": "your brain runs on what you eat. a sugar high gives you one hour and _a fog for the rest_",
+    "c": "add one real meal a day"
+   },
+   "hu": {
+    "t": "2. _egész nap gyorskaja_",
+    "s": "az agyad abból működik, amit eszel. a cukor egy órára felpörget, aztán _köd a nap többi része_",
+    "c": "egyél naponta egy rendes ételt"
+   },
+   "sr": {
+    "t": "2. _brza hrana ceo dan_",
+    "s": "mozak radi na onome što jedeš. šećer ti da sat vremena, a _maglu za ostatak dana_",
+    "c": "dodaj jedan pravi obrok dnevno"
+   },
+   "it": {
+    "t": "2. _cibo spazzatura tutto il giorno_",
+    "s": "il cervello funziona con quello che mangi. lo zucchero ti dà un'ora e poi _nebbia per il resto_",
+    "c": "aggiungi un pasto vero al giorno"
+   },
+   "ro": {
+    "t": "2. _mâncare proastă toată ziua_",
+    "s": "creierul funcționează cu ce mănânci. zahărul îți dă o oră și apoi _ceață tot restul zilei_",
+    "c": "adaugă o masă adevărată pe zi"
+   },
+   "pt-BR": {
+    "t": "2. _porcaria o dia todo_",
+    "s": "seu cérebro funciona com o que você come. o açúcar te dá uma hora e _névoa no resto do dia_",
+    "c": "inclua uma refeição de verdade por dia"
+   },
+   "tr": {
+    "t": "2. _bütün gün abur cubur_",
+    "s": "beynin ne yediğinle çalışır. şeker sana bir saat verir, sonra _günün geri kalanı sis_",
+    "c": "günde bir gerçek öğün ekle"
+   }
+  },
+  {
+   "image": "images/source/7706620302129630477/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      500,
+      200
+     ]
+    }
+   ],
+   "en": {
+    "t": "3. _sitting_ all day",
+    "s": "your brain runs on blood flow, and hours in a chair _slow it down_",
+    "c": "a 10 minute walk wakes it up again"
+   },
+   "hu": {
+    "t": "3. _egész nap ülsz_",
+    "s": "az agyad a vérkeringésből él, és a sok óra a széken _lelassítja_",
+    "c": "egy 10 perces séta újra felébreszti"
+   },
+   "sr": {
+    "t": "3. _sediš ceo dan_",
+    "s": "mozak radi na protoku krvi, a sati u stolici _ga usporavaju_",
+    "c": "šetnja od 10 minuta ga opet probudi"
+   },
+   "it": {
+    "t": "3. _stare seduto_ tutto il giorno",
+    "s": "il cervello vive di circolazione, e le ore sulla sedia _lo rallentano_",
+    "c": "una camminata di 10 minuti lo risveglia"
+   },
+   "ro": {
+    "t": "3. _stai jos_ toată ziua",
+    "s": "creierul trăiește din circulația sângelui, iar orele pe scaun _îl încetinesc_",
+    "c": "o plimbare de 10 minute îl trezește din nou"
+   },
+   "pt-BR": {
+    "t": "3. _ficar sentado_ o dia todo",
+    "s": "seu cérebro depende do fluxo de sangue, e horas na cadeira _deixam ele lento_",
+    "c": "uma caminhada de 10 minutos acorda ele de novo"
+   },
+   "tr": {
+    "t": "3. bütün gün _oturmak_",
+    "s": "beynin kan akışıyla çalışır ve sandalyede geçen saatler _onu yavaşlatır_",
+    "c": "10 dakikalık bir yürüyüş onu yeniden uyandırır"
+   }
+  },
+  {
+   "image": "images/source/7706620302129630477/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "s2",
+     "type": "sophia",
+     "box": [
+      38,
+      488,
+      476,
+      626
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      520,
+      488,
+      520,
+      640
+     ]
+    }
+   ],
+   "en": {
+    "t": "4. living _on your phone_",
+    "s": "almost 8 hours a day of reacting to clips instead of thinking. by night your brain can barely _hold a thought_",
+    "c": "i moved 10 minutes of that to one short lesson on the Sophia app: written by teachers, with a quiz after each one\n\nsame phone, but i end the day _a lot sharper_"
+   },
+   "hu": {
+    "t": "4. _a telefonodon_ élsz",
+    "s": "majdnem napi 8 óra klipekre reagálás gondolkodás helyett. estére az agyad alig tud _megtartani egy gondolatot_",
+    "c": "ebből 10 percet áttettem egy rövid leckére a Sophia alkalmazásban: tanárok írják, mindegyik után egy kvíz\n\nugyanaz a telefon, de _sokkal élesebb_ fejjel zárom a napot"
+   },
+   "sr": {
+    "t": "4. živiš _na telefonu_",
+    "s": "skoro 8 sati dnevno reaguješ na klipove umesto da misliš. do večeri mozak jedva _drži jednu misao_",
+    "c": "10 minuta od toga prebacio sam na kratku lekciju u aplikaciji Sophia: pišu ih profesori, sa kvizom posle svake\n\nisti telefon, ali dan završavam _mnogo bistriji_"
+   },
+   "it": {
+    "t": "4. vivere _sul telefono_",
+    "s": "quasi 8 ore al giorno a reagire a clip invece di pensare. la sera il cervello riesce a malapena a _tenere un pensiero_",
+    "c": "ho spostato 10 minuti di quel tempo su una lezione breve sull'app Sophia: scritte da professori, con un quiz dopo ognuna\n\nstesso telefono, ma finisco la giornata _molto più lucido_"
+   },
+   "ro": {
+    "t": "4. trăiești _pe telefon_",
+    "s": "aproape 8 ore pe zi reacționezi la clipuri în loc să gândești. seara creierul abia mai _ține un gând_",
+    "c": "am mutat 10 minute din timpul ăsta pe o lecție scurtă în aplicația Sophia: scrise de profesori, cu un quiz după fiecare\n\nacelași telefon, dar termin ziua _mult mai lucid_"
+   },
+   "pt-BR": {
+    "t": "4. viver _no celular_",
+    "s": "quase 8 horas por dia reagindo a vídeos em vez de pensar. à noite seu cérebro mal consegue _segurar um pensamento_",
+    "c": "passei 10 minutos disso pra uma lição curta no app Sophia: escritas por professores, com um quiz depois de cada uma\n\nmesmo celular, mas termino o dia _bem mais afiado_"
+   },
+   "tr": {
+    "t": "4. _telefonunda_ yaşamak",
+    "s": "günde neredeyse 8 saat düşünmek yerine kliplere tepki vermek. akşama beynin _bir düşünceyi zor tutar_",
+    "c": "bunun 10 dakikasını Sophia uygulamasında kısa bir derse kaydırdım: öğretmenlerin yazdığı dersler, her birinin ardından bir test\n\naynı telefon, ama günü _çok daha zinde_ bitiriyorum"
+   }
+  },
+  {
+   "image": "images/source/7706620302129630477/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      436,
+      200
+     ]
+    }
+   ],
+   "en": {
+    "t": "5. never _learning anything new_",
+    "s": "same routes, same shows, same songs. a brain that never gets something new _stops trying_",
+    "c": "learn one small thing a week"
+   },
+   "hu": {
+    "t": "5. sosem _tanulsz semmi újat_",
+    "s": "ugyanazok az utak, sorozatok, dalok. az agy, ami sosem kap újat, _feladja_",
+    "c": "tanulj meg hetente egy apró dolgot"
+   },
+   "sr": {
+    "t": "5. nikad _ne učiš ništa novo_",
+    "s": "iste rute, iste serije, iste pesme. mozak koji nikad ne dobije nešto novo _prestaje da se trudi_",
+    "c": "nauči jednu malu stvar nedeljno"
+   },
+   "it": {
+    "t": "5. non _imparare mai niente di nuovo_",
+    "s": "stessi percorsi, stesse serie, stesse canzoni. un cervello che non riceve mai niente di nuovo _smette di provarci_",
+    "c": "impara una piccola cosa a settimana"
+   },
+   "ro": {
+    "t": "5. să nu _înveți niciodată ceva nou_",
+    "s": "aceleași drumuri, aceleași seriale, aceleași melodii. un creier care nu primește nimic nou _nu mai încearcă_",
+    "c": "învață un lucru mic pe săptămână"
+   },
+   "pt-BR": {
+    "t": "5. nunca _aprender nada novo_",
+    "s": "mesmos caminhos, mesmas séries, mesmas músicas. um cérebro que nunca recebe nada novo _para de tentar_",
+    "c": "aprenda uma coisinha por semana"
+   },
+   "tr": {
+    "t": "5. hiç _yeni bir şey öğrenmemek_",
+    "s": "aynı yollar, aynı diziler, aynı şarkılar. hiç yeni bir şey almayan beyin _denemeyi bırakır_",
+    "c": "haftada küçük bir şey öğren"
+   }
+  }
+ ]
+}

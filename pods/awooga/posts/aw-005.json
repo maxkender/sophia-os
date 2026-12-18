@@ -1,0 +1,776 @@
+{
+ "id": "aw-005",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@awoogaworld/photo/7496946273753238806",
+  "vues": 7500000,
+  "publie_le": "2025-04-24",
+  "accroche": "get a haircut that suits your hair type"
+ },
+ "titre": {
+  "en": "Get a haircut that suits your hair type",
+  "tr": "Saç tipine uyan bir kesim seç",
+  "hu": "Válassz a hajtípusodhoz illő frizurát",
+  "pt-BR": "Escolha um corte que combine com seu tipo de cabelo",
+  "sr": "Izaberi frizuru koja odgovara tvom tipu kose",
+  "it": "Scegli un taglio adatto al tuo tipo di capelli",
+  "pl": "Wybierz fryzurę pasującą do twojego typu włosów"
+ },
+ "legendes": {
+  "en": "Get a haircut that suits your hair type #glowup #menshair #hairstyle #haircut #hairtype #glowuptips",
+  "tr": "Saç tipine uyan bir kesim seç #glowup #menshair #hairstyle #haircut #hairtype #glowuptips",
+  "hu": "Válassz a hajtípusodhoz illő frizurát #glowup #menshair #hairstyle #haircut #hairtype #glowuptips",
+  "pt-BR": "Escolha um corte que combine com seu tipo de cabelo #glowup #menshair #hairstyle #haircut #hairtype #glowuptips",
+  "sr": "Izaberi frizuru koja odgovara tvom tipu kose #glowup #menshair #hairstyle #haircut #hairtype #glowuptips",
+  "it": "Scegli un taglio adatto al tuo tipo di capelli #glowup #menshair #hairstyle #haircut #hairtype #glowuptips",
+  "pl": "Wybierz fryzurę pasującą do twojego typu włosów #glowup #menshair #hairstyle #haircut #hairtype #glowuptips"
+ },
+ "musique": {
+  "titre": "son original",
+  "url": "https://www.tiktok.com/music/-7481647093698824977"
+ },
+ "notes": "Remake du 17/12. « get a haircut that suits your hair type » (7,5 M) : ses podiums de coupes par type de cheveux, sur son crème. Sa slide 3 entière est sa pub Based Bodyworks (une marque, « on amazon ») : elle devient la slide Calyra entière sur son crème (« THE CALYRA APP », « SNAP YOUR PLATE: PROTEIN & CALORIES », une vraie photo de repas de la banque, la vraie carte de l’appli). Ses titres, ses étiquettes de type (WAVY…) et ses noms de coupes traduits ; les noms de barbier (taper fade, the duke, warrior cut, 360 waves) restent en anglais, comme on les cherche. cta B (phrase « photo de l’assiette »).",
+ "images": {
+  "images/source/7496946273753238806/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7496946273753238806",
+   "slide": 1
+  },
+  "images/source/7496946273753238806/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7496946273753238806",
+   "slide": 2
+  },
+  "images/banque/poulet-brocoli-riz-assiette.jpg": {
+   "source": "banque",
+   "banque": "884adcd9-1aab-48a4-87d8-b04f62b1e9e1"
+  },
+  "images/source/7496946273753238806/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7496946273753238806",
+   "slide": 4
+  },
+  "images/source/7496946273753238806/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7496946273753238806",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7496946273753238806/1.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 79,
+     "pas": 92,
+     "couleur": "#0D0D0D",
+     "cx": 540,
+     "largeur": 980,
+     "base": 176,
+     "ancre": "bas",
+     "min": 60,
+     "max": 200,
+     "zone": [
+      90,
+      108,
+      900,
+      80
+     ]
+    },
+    {
+     "id": "type",
+     "taille": 21,
+     "pas": 24,
+     "couleur": "#FFFFFF",
+     "cx": 543,
+     "largeur": 128,
+     "base": 597,
+     "ancre": "bas",
+     "min": 572,
+     "max": 608,
+     "zone": [
+      481,
+      578,
+      124,
+      24
+     ]
+    },
+    {
+     "id": "un",
+     "taille": 39,
+     "pas": 56,
+     "couleur": "#0D0D0D",
+     "cx": 540,
+     "largeur": 300,
+     "base": 740,
+     "ancre": "bas",
+     "min": 680,
+     "max": 752,
+     "zone": [
+      388,
+      700,
+      304,
+      52
+     ]
+    },
+    {
+     "id": "deux",
+     "taille": 39,
+     "pas": 56,
+     "couleur": "#0D0D0D",
+     "cx": 265,
+     "largeur": 240,
+     "base": 839,
+     "ancre": "haut",
+     "min": 790,
+     "max": 922,
+     "zone": [
+      145,
+      798,
+      235,
+      110
+     ]
+    },
+    {
+     "id": "trois",
+     "taille": 39,
+     "pas": 56,
+     "couleur": "#0D0D0D",
+     "cx": 826,
+     "largeur": 230,
+     "base": 876,
+     "ancre": "haut",
+     "min": 820,
+     "max": 960,
+     "zone": [
+      725,
+      835,
+      205,
+      108
+     ]
+    }
+   ],
+   "en": {
+    "titre": "WAVY HAIR",
+    "type": "WAVY",
+    "un": "FRINGE",
+    "deux": "MIDDLE\nPART",
+    "trois": "MODERN\nMULLET"
+   },
+   "tr": {
+    "titre": "DALGALI SAÇ",
+    "type": "DALGALI",
+    "un": "KAKÜL",
+    "deux": "ORTADAN\nAYRIK",
+    "trois": "MODERN\nMULLET"
+   },
+   "hu": {
+    "titre": "HULLÁMOS HAJ",
+    "type": "HULLÁMOS",
+    "un": "FRUFRU",
+    "deux": "KÖZÉP-\nVÁLASZ",
+    "trois": "MODERN\nMULLET"
+   },
+   "pt-BR": {
+    "titre": "CABELO ONDULADO",
+    "type": "ONDULADO",
+    "un": "FRANJA",
+    "deux": "RISCA\nNO MEIO",
+    "trois": "MULLET\nMODERNO"
+   },
+   "sr": {
+    "titre": "TALASASTA KOSA",
+    "type": "TALASASTA",
+    "un": "ŠIŠKE",
+    "deux": "RAZDELJAK\nNA SREDINI",
+    "trois": "MODERNI\nMULLET"
+   },
+   "it": {
+    "titre": "CAPELLI MOSSI",
+    "type": "MOSSI",
+    "un": "FRANGIA",
+    "deux": "RIGA\nIN MEZZO",
+    "trois": "MULLET\nMODERNO"
+   },
+   "pl": {
+    "titre": "FALOWANE WŁOSY",
+    "type": "FALOWANE",
+    "un": "GRZYWKA",
+    "deux": "PRZEDZIAŁEK\nNA ŚRODKU",
+    "trois": "NOWOCZESNY\nMULLET"
+   }
+  },
+  {
+   "image": "images/source/7496946273753238806/2.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 79,
+     "pas": 92,
+     "couleur": "#0D0D0D",
+     "cx": 540,
+     "largeur": 980,
+     "base": 176,
+     "ancre": "bas",
+     "min": 60,
+     "max": 200,
+     "zone": [
+      90,
+      108,
+      900,
+      80
+     ]
+    },
+    {
+     "id": "type",
+     "taille": 21,
+     "pas": 24,
+     "couleur": "#FFFFFF",
+     "cx": 537,
+     "largeur": 128,
+     "base": 594,
+     "ancre": "bas",
+     "min": 569,
+     "max": 605,
+     "zone": [
+      475,
+      575,
+      124,
+      24
+     ]
+    },
+    {
+     "id": "un",
+     "taille": 39,
+     "pas": 56,
+     "couleur": "#0D0D0D",
+     "cx": 540,
+     "largeur": 300,
+     "base": 740,
+     "ancre": "bas",
+     "min": 680,
+     "max": 752,
+     "zone": [
+      388,
+      700,
+      304,
+      52
+     ]
+    },
+    {
+     "id": "deux",
+     "taille": 39,
+     "pas": 56,
+     "couleur": "#0D0D0D",
+     "cx": 265,
+     "largeur": 240,
+     "base": 839,
+     "ancre": "haut",
+     "min": 790,
+     "max": 922,
+     "zone": [
+      145,
+      798,
+      235,
+      110
+     ]
+    },
+    {
+     "id": "trois",
+     "taille": 39,
+     "pas": 56,
+     "couleur": "#0D0D0D",
+     "cx": 826,
+     "largeur": 230,
+     "base": 876,
+     "ancre": "haut",
+     "min": 820,
+     "max": 960,
+     "zone": [
+      725,
+      835,
+      205,
+      108
+     ]
+    }
+   ],
+   "en": {
+    "titre": "STRAIGHT HAIR",
+    "type": "STRAIGHT",
+    "un": "WARRIOR CUT",
+    "deux": "SIDE\nPART",
+    "trois": "BUZZ\nCUT"
+   },
+   "tr": {
+    "titre": "DÜZ SAÇ",
+    "type": "DÜZ",
+    "un": "WARRIOR CUT",
+    "deux": "YANDAN\nAYRIK",
+    "trois": "ASKER\nTIRAŞI"
+   },
+   "hu": {
+    "titre": "EGYENES HAJ",
+    "type": "EGYENES",
+    "un": "WARRIOR CUT",
+    "deux": "OLDAL-\nVÁLASZ",
+    "trois": "GÉPI\nNYÍRÁS"
+   },
+   "pt-BR": {
+    "titre": "CABELO LISO",
+    "type": "LISO",
+    "un": "WARRIOR CUT",
+    "deux": "RISCA\nDE LADO",
+    "trois": "CABELO\nRASPADO"
+   },
+   "sr": {
+    "titre": "RAVNA KOSA",
+    "type": "RAVNA",
+    "un": "WARRIOR CUT",
+    "deux": "RAZDELJAK\nSA STRANE",
+    "trois": "VOJNIČKA\nFRIZURA"
+   },
+   "it": {
+    "titre": "CAPELLI LISCI",
+    "type": "LISCI",
+    "un": "WARRIOR CUT",
+    "deux": "RIGA\nDI LATO",
+    "trois": "TAGLIO\nMILITARE"
+   },
+   "pl": {
+    "titre": "PROSTE WŁOSY",
+    "type": "PROSTE",
+    "un": "WARRIOR CUT",
+    "deux": "PRZEDZIAŁEK\nZ BOKU",
+    "trois": "FRYZURA\nNA JEŻA"
+   }
+  },
+  {
+   "image": "blanc",
+   "fond": "#FEFDF8",
+   "app": true,
+   "blocs": [
+    {
+     "id": "app",
+     "taille": 79,
+     "pas": 92,
+     "couleur": "#0D0D0D",
+     "cx": 540,
+     "largeur": 980,
+     "base": 176,
+     "ancre": "bas",
+     "min": 60,
+     "max": 200,
+     "zone": [
+      200,
+      120,
+      680,
+      50
+     ]
+    },
+    {
+     "id": "pour",
+     "taille": 39,
+     "pas": 50,
+     "couleur": "#0D0D0D",
+     "cx": 540,
+     "largeur": 960,
+     "base": 250,
+     "ancre": "haut",
+     "min": 205,
+     "max": 270,
+     "zone": [
+      200,
+      215,
+      680,
+      40
+     ]
+    }
+   ],
+   "photos": [
+    {
+     "src": "images/banque/poulet-brocoli-riz-assiette.jpg",
+     "cadre": [
+      190,
+      300,
+      700,
+      520
+     ],
+     "recadrage": [
+      0,
+      70,
+      756,
+      562
+     ],
+     "rayon": 28
+    }
+   ],
+   "calyra": {
+    "x": 240,
+    "y": 905,
+    "largeur": 600,
+    "colonne": "proteines",
+    "carte": {
+     "tr": {
+      "calories": "Kalori",
+      "proteines": "Protein",
+      "lipides": "Yağ",
+      "glucides": "Karbonhidrat"
+     },
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pl": {
+      "calories": "Kalorie",
+      "proteines": "Białko",
+      "lipides": "Tłuszcze",
+      "glucides": "Węglowodany"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     }
+    }
+   },
+   "en": {
+    "app": "THE CALYRA APP",
+    "pour": "SNAP YOUR PLATE: PROTEIN & CALORIES"
+   },
+   "tr": {
+    "app": "CALYRA UYGULAMASI",
+    "pour": "TABAĞINI ÇEK: PROTEİN VE KALORİ"
+   },
+   "hu": {
+    "app": "A CALYRA ALKALMAZÁS",
+    "pour": "FOTÓZD LE: FEHÉRJE ÉS KALÓRIA"
+   },
+   "pt-BR": {
+    "app": "O APP CALYRA",
+    "pour": "FOTO DO PRATO: PROTEÍNA E CALORIAS"
+   },
+   "sr": {
+    "app": "APLIKACIJA CALYRA",
+    "pour": "SLIKAJ TANJIR: PROTEINI I KALORIJE"
+   },
+   "it": {
+    "app": "L’APP CALYRA",
+    "pour": "FOTO DEL PIATTO: PROTEINE E CALORIE"
+   },
+   "pl": {
+    "app": "APLIKACJA CALYRA",
+    "pour": "ZDJĘCIE TALERZA: BIAŁKO I KALORIE"
+   }
+  },
+  {
+   "image": "images/source/7496946273753238806/4.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 79,
+     "pas": 92,
+     "couleur": "#0D0D0D",
+     "cx": 540,
+     "largeur": 980,
+     "base": 176,
+     "ancre": "bas",
+     "min": 60,
+     "max": 200,
+     "zone": [
+      90,
+      108,
+      900,
+      80
+     ]
+    },
+    {
+     "id": "type",
+     "taille": 21,
+     "pas": 24,
+     "couleur": "#FFFFFF",
+     "cx": 540,
+     "largeur": 129,
+     "base": 598,
+     "ancre": "bas",
+     "min": 572,
+     "max": 609,
+     "zone": [
+      478,
+      578,
+      125,
+      25
+     ]
+    },
+    {
+     "id": "un",
+     "taille": 39,
+     "pas": 56,
+     "couleur": "#0D0D0D",
+     "cx": 540,
+     "largeur": 300,
+     "base": 740,
+     "ancre": "bas",
+     "min": 680,
+     "max": 752,
+     "zone": [
+      388,
+      700,
+      304,
+      52
+     ]
+    },
+    {
+     "id": "deux",
+     "taille": 39,
+     "pas": 56,
+     "couleur": "#0D0D0D",
+     "cx": 265,
+     "largeur": 240,
+     "base": 839,
+     "ancre": "haut",
+     "min": 790,
+     "max": 922,
+     "zone": [
+      145,
+      798,
+      235,
+      110
+     ]
+    },
+    {
+     "id": "trois",
+     "taille": 39,
+     "pas": 56,
+     "couleur": "#0D0D0D",
+     "cx": 826,
+     "largeur": 230,
+     "base": 876,
+     "ancre": "haut",
+     "min": 820,
+     "max": 960,
+     "zone": [
+      725,
+      835,
+      205,
+      108
+     ]
+    }
+   ],
+   "en": {
+    "titre": "CURLY HAIR",
+    "type": "CURLY",
+    "un": "TAPER FADE",
+    "deux": "GREEK\nCURLS",
+    "trois": "CURLY\nFRINGE"
+   },
+   "tr": {
+    "titre": "KIVIRCIK SAÇ",
+    "type": "KIVIRCIK",
+    "un": "TAPER FADE",
+    "deux": "YUNAN\nBUKLELERİ",
+    "trois": "KIVIRCIK\nKAKÜL"
+   },
+   "hu": {
+    "titre": "GÖNDÖR HAJ",
+    "type": "GÖNDÖR",
+    "un": "TAPER FADE",
+    "deux": "GÖRÖG\nFÜRTÖK",
+    "trois": "GÖNDÖR\nFRUFRU"
+   },
+   "pt-BR": {
+    "titre": "CABELO CACHEADO",
+    "type": "CACHEADO",
+    "un": "TAPER FADE",
+    "deux": "CACHOS\nGREGOS",
+    "trois": "FRANJA\nCACHEADA"
+   },
+   "sr": {
+    "titre": "KOVRDŽAVA KOSA",
+    "type": "KOVRDŽAVA",
+    "un": "TAPER FADE",
+    "deux": "GRČKE\nKOVRDŽE",
+    "trois": "KOVRDŽAVE\nŠIŠKE"
+   },
+   "it": {
+    "titre": "CAPELLI RICCI",
+    "type": "RICCI",
+    "un": "TAPER FADE",
+    "deux": "RICCI\nGRECI",
+    "trois": "FRANGIA\nRICCIA"
+   },
+   "pl": {
+    "titre": "KRĘCONE WŁOSY",
+    "type": "KRĘCONE",
+    "un": "TAPER FADE",
+    "deux": "GRECKIE\nLOKI",
+    "trois": "KRĘCONA\nGRZYWKA"
+   }
+  },
+  {
+   "image": "images/source/7496946273753238806/5.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 79,
+     "pas": 92,
+     "couleur": "#0D0D0D",
+     "cx": 540,
+     "largeur": 980,
+     "base": 176,
+     "ancre": "bas",
+     "min": 60,
+     "max": 200,
+     "zone": [
+      90,
+      108,
+      900,
+      80
+     ]
+    },
+    {
+     "id": "type",
+     "taille": 21,
+     "pas": 24,
+     "couleur": "#FFFFFF",
+     "cx": 542,
+     "largeur": 129,
+     "base": 598,
+     "ancre": "bas",
+     "min": 572,
+     "max": 609,
+     "zone": [
+      480,
+      578,
+      125,
+      25
+     ]
+    },
+    {
+     "id": "un",
+     "taille": 39,
+     "pas": 56,
+     "couleur": "#0D0D0D",
+     "cx": 540,
+     "largeur": 300,
+     "base": 740,
+     "ancre": "bas",
+     "min": 680,
+     "max": 752,
+     "zone": [
+      388,
+      700,
+      304,
+      52
+     ]
+    },
+    {
+     "id": "deux",
+     "taille": 39,
+     "pas": 56,
+     "couleur": "#0D0D0D",
+     "cx": 265,
+     "largeur": 240,
+     "base": 862,
+     "ancre": "haut",
+     "min": 790,
+     "max": 922,
+     "zone": [
+      145,
+      798,
+      235,
+      110
+     ]
+    },
+    {
+     "id": "trois",
+     "taille": 39,
+     "pas": 56,
+     "couleur": "#0D0D0D",
+     "cx": 826,
+     "largeur": 230,
+     "base": 876,
+     "ancre": "haut",
+     "min": 820,
+     "max": 960,
+     "zone": [
+      725,
+      835,
+      205,
+      108
+     ]
+    }
+   ],
+   "en": {
+    "titre": "KINKY HAIR",
+    "type": "KINKY",
+    "un": "THE DUKE",
+    "deux": "COILS",
+    "trois": "360\nWAVES"
+   },
+   "tr": {
+    "titre": "AFRO SAÇ",
+    "type": "AFRO",
+    "un": "THE DUKE",
+    "deux": "BUKLELER",
+    "trois": "360\nWAVES"
+   },
+   "hu": {
+    "titre": "AFRÓ HAJ",
+    "type": "AFRÓ",
+    "un": "THE DUKE",
+    "deux": "FÜRTÖK",
+    "trois": "360\nWAVES"
+   },
+   "pt-BR": {
+    "titre": "CABELO CRESPO",
+    "type": "CRESPO",
+    "un": "THE DUKE",
+    "deux": "CACHOS",
+    "trois": "360\nWAVES"
+   },
+   "sr": {
+    "titre": "AFRO KOSA",
+    "type": "AFRO",
+    "un": "THE DUKE",
+    "deux": "UVOJCI",
+    "trois": "360\nWAVES"
+   },
+   "it": {
+    "titre": "CAPELLI AFRO",
+    "type": "AFRO",
+    "un": "THE DUKE",
+    "deux": "RICCIOLI",
+    "trois": "360\nWAVES"
+   },
+   "pl": {
+    "titre": "WŁOSY AFRO",
+    "type": "AFRO",
+    "un": "THE DUKE",
+    "deux": "LOKI",
+    "trois": "360\nWAVES"
+   }
+  }
+ ]
+}

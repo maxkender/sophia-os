@@ -31,7 +31,17 @@
     "pt-BR": "Mensagens que fazem ela sorrir.",
     "es": "Mensajes que la hacen sonreír.",
     "sr": "Poruke zbog kojih će se nasmejati.",
-    "sk": "Správy, ktoré ju rozosmejú."
+    "sk": "Správy, ktoré ju rozosmejú.",
+    "de": "Nachrichten, die sie zum Lächeln bringen.",
+    "cs": "Zprávy, po kterých se usmívá.",
+    "lv": "Ziņas, kas viņu pamudina pasmaidīt.",
+    "pl": "Wiadomości, które sprawiają, że się uśmiecha.",
+    "hr": "Poruke koje je nasmijavaju.",
+    "lt": "Žinutės, kurios ją prašypsina.",
+    "fr": "Des messages qui la font sourire.",
+    "fi": "Viestit, jotka saavat hänet hymyilemään.",
+    "bg": "Съобщения, които я карат да се усмихне.",
+    "sv": "Sms som får henne att le."
   },
   "legendes": {
     "en": "#textingadvice #datingtips #tipsformen ",
@@ -42,7 +52,17 @@
     "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
     "es": "#consejosdecitas #consejosparahombres #ligar ",
     "sr": "#savetizamuškarce #veze #zavođenje ",
-    "sk": "#vztahy #radyprechlapov #randenie "
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "de": "#datingtipps #tippsfürmänner #beziehung ",
+    "cs": "#vztahy #radyprochlapy #randění ",
+    "lv": "#attiecības #padomivīriešiem #randiņi ",
+    "pl": "#randki #poradydlafacetów #relacje ",
+    "hr": "#spojevi #savjetizamuškarce #izlasci ",
+    "lt": "#pasimatymai #patarimaivyrams #santykiai ",
+    "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
+    "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
+    "bg": "#срещи #съветизамъже #връзки ",
+    "sv": "#dejtingtips #tipsförkillar #relationer "
   },
   "slides": [
     {
@@ -73,6 +93,36 @@
       },
       "sk": {
         "titre": "SPRÁVY, KTORÉ\nJU ROZOSMEJÚ."
+      },
+      "de": {
+        "titre": "SMS, DIE SIE\nZUM LÄCHELN\nBRINGEN."
+      },
+      "cs": {
+        "titre": "ZPRÁVY, PO KTERÝCH\nSE USMĚJE."
+      },
+      "lv": {
+        "titre": "ZIŅAS, KAS VIŅU\nPAMUDINA\nPASMAIDĒT."
+      },
+      "pl": {
+        "titre": "WIADOMOŚCI,\nKTÓRE SPRAWIAJĄ,\nŻE SIĘ UŚMIECHA."
+      },
+      "hr": {
+        "titre": "PORUKE KOJE JU\nNASMIJAVAJU."
+      },
+      "lt": {
+        "titre": "ŽINUTĖS, KURIOS\nJĄ PRAŠYPSINA."
+      },
+      "fr": {
+        "titre": "DES MESSAGES\nQUI LA FONT\nSOURIRE."
+      },
+      "fi": {
+        "titre": "VIESTIT, JOTKA\nSAAVAT HÄNET\nHYMYILEMÄÄN."
+      },
+      "bg": {
+        "titre": "СЪОБЩЕНИЯ,\nКОИТО Я КАРАТ\nДА СЕ УСМИХНЕ."
+      },
+      "sv": {
+        "titre": "SMS SOM FÅR\nHENNE ATT\nLE."
       }
     },
     {
@@ -139,6 +189,76 @@
           "**Namiesto:**\n„dr“",
           "**Napíš:**\n„Dobré ráno. Choď dnes vyhrať.“"
         ]
+      },
+      "de": {
+        "titre": "Guten Morgen.",
+        "paragraphes": [
+          "**Statt:**\n„gm“",
+          "**Schreib:**\n„Morgen. Hol dir den Tag.“"
+        ]
+      },
+      "cs": {
+        "titre": "Dobré ráno.",
+        "paragraphes": [
+          "**Místo:**\n„gm“",
+          "**Napiš:**\n„Ránko. Běž si pro ten den.“"
+        ]
+      },
+      "lv": {
+        "titre": "Labrīt.",
+        "paragraphes": [
+          "**Nevis:**\n„gm”",
+          "**Raksti:**\n„Labrīt. Ej un uzvari šo dienu.”"
+        ]
+      },
+      "pl": {
+        "titre": "Dzień dobry.",
+        "paragraphes": [
+          "**Zamiast:**\n„gm”",
+          "**Napisz:**\n„Dzień dobry. Idź i wygraj ten dzień.”"
+        ]
+      },
+      "hr": {
+        "titre": "Dobro jutro.",
+        "paragraphes": [
+          "**Umjesto:**\n„gm”",
+          "**Napiši:**\n„Jutro. Idi osvoji današnji dan.”"
+        ]
+      },
+      "lt": {
+        "titre": "Labas rytas.",
+        "paragraphes": [
+          "**Vietoj to:**\n„gm”",
+          "**Parašyk:**\n„Labas rytas. Eik laimėk šią dieną.”"
+        ]
+      },
+      "fr": {
+        "titre": "Bonjour.",
+        "paragraphes": [
+          "**Au lieu de :**\n« gm »",
+          "**Écris :**\n« Bonjour. Va gagner ta journée. »"
+        ]
+      },
+      "fi": {
+        "titre": "Huomenta.",
+        "paragraphes": [
+          "**Älä kirjoita:**\n”gm”",
+          "**Kirjoita:**\n”Huomenta. Mene voittamaan päivä.”"
+        ]
+      },
+      "bg": {
+        "titre": "Добро утро.",
+        "paragraphes": [
+          "**Вместо:**\n„gm”",
+          "**Напиши:**\n„Добро утро. Иди и спечели деня.”"
+        ]
+      },
+      "sv": {
+        "titre": "God morgon.",
+        "paragraphes": [
+          "**I stället för:**\n”gm”",
+          "**Säg:**\n”Morgon. Gå och vinn dagen.”"
+        ]
       }
     },
     {
@@ -204,6 +324,76 @@
         "paragraphes": [
           "**Namiesto:**\n„veľa šťastia“",
           "**Napíš:**\n„Pripravila si sa na to. Potom mi zavolaj, chcem detaily.“"
+        ]
+      },
+      "de": {
+        "titre": "Wenn sie einen großen Tag hat.",
+        "paragraphes": [
+          "**Statt:**\n„viel Glück“",
+          "**Schreib:**\n„Du hast dich vorbereitet.\nRuf mich danach an, ich will Details.“"
+        ]
+      },
+      "cs": {
+        "titre": "Když má velký den.",
+        "paragraphes": [
+          "**Místo:**\n„hodně štěstí“",
+          "**Napiš:**\n„Připravila ses.\nZavolej mi potom, chci detaily.“"
+        ]
+      },
+      "lv": {
+        "titre": "Kad viņai ir liela diena.",
+        "paragraphes": [
+          "**Nevis:**\n„veiksmi”",
+          "**Raksti:**\n„Tu esi gatavojusies.\nZvani man pēc tam, gribu detaļas.”"
+        ]
+      },
+      "pl": {
+        "titre": "Gdy ma ważny dzień.",
+        "paragraphes": [
+          "**Zamiast:**\n„powodzenia”",
+          "**Napisz:**\n„Przygotowałaś się.\nZadzwoń po wszystkim, chcę szczegółów.”"
+        ]
+      },
+      "hr": {
+        "titre": "Kad ima velik dan.",
+        "paragraphes": [
+          "**Umjesto:**\n„sretno”",
+          "**Napiši:**\n„Pripremila si se.\nNazovi me poslije, želim detalje.”"
+        ]
+      },
+      "lt": {
+        "titre": "Kai ji turi svarbią dieną.",
+        "paragraphes": [
+          "**Vietoj to:**\n„sėkmės”",
+          "**Parašyk:**\n„Tu pasiruošusi.\nPaskambink man po to, noriu detalių.”"
+        ]
+      },
+      "fr": {
+        "titre": "Quand elle a un grand jour.",
+        "paragraphes": [
+          "**Au lieu de :**\n« bonne chance »",
+          "**Écris :**\n« Tu t'es préparée.\nAppelle-moi après, je veux les détails. »"
+        ]
+      },
+      "fi": {
+        "titre": "Kun hänellä on iso päivä.",
+        "paragraphes": [
+          "**Älä kirjoita:**\n”tsemppiä”",
+          "**Kirjoita:**\n”Olet valmistautunut.\nSoita jälkeenpäin, haluan yksityiskohdat.”"
+        ]
+      },
+      "bg": {
+        "titre": "Когато има голям ден.",
+        "paragraphes": [
+          "**Вместо:**\n„успех”",
+          "**Напиши:**\n„Подготвила си се.\nОбади ми се после, искам подробности.”"
+        ]
+      },
+      "sv": {
+        "titre": "När hon har en stor dag.",
+        "paragraphes": [
+          "**I stället för:**\n”lycka till”",
+          "**Säg:**\n”Du har förberett dig.\nRing mig efteråt, jag vill ha detaljer.”"
         ]
       }
     },
@@ -299,6 +489,106 @@
         "apres": [
           "V aplikácii Artura sa každý deň naučím jeden obraz, takže mám vždy pripravený príbeh."
         ]
+      },
+      "de": {
+        "titre": "Schick ihr etwas Schönes.",
+        "avant": [
+          "**Statt:** „lol“",
+          "**Schreib:** „Seurat hat diese Nacht mit\nwinzigen Farbpunkten gemalt.\nHat mich an dich erinnert.“"
+        ],
+        "apres": [
+          "Ich lerne jeden Tag ein Gemälde mit Artura, deshalb habe ich immer eine Geschichte parat."
+        ]
+      },
+      "cs": {
+        "titre": "Pošli jí něco krásného.",
+        "avant": [
+          "**Místo:** „lol“",
+          "**Napiš:** „Seurat namaloval tuhle noc\nmalými tečkami barev.\nVzpomněl jsem si na tebe.“"
+        ],
+        "apres": [
+          "V aplikaci Artura se každý den naučím jeden obraz, takže mám vždycky připravený příběh."
+        ]
+      },
+      "lv": {
+        "titre": "Nosūti viņai kaut ko skaistu.",
+        "avant": [
+          "**Nevis:** „lol”",
+          "**Raksti:** „Sērā uzgleznoja šo nakti\nar sīkiem krāsu punktiņiem.\nAtgādināja man tevi.”"
+        ],
+        "apres": [
+          "Lietotnē Artura es katru dienu iepazīstu vienu gleznu, tāpēc man vienmēr ir gatavs stāsts."
+        ]
+      },
+      "pl": {
+        "titre": "Wyślij jej coś pięknego.",
+        "avant": [
+          "**Zamiast:** „lol”",
+          "**Napisz:** „Seurat namalował tę noc\ndrobnymi kropkami koloru.\nPomyślałem o tobie.”"
+        ],
+        "apres": [
+          "Codziennie uczę się jednego obrazu w Artura, więc zawsze mam gotową historię."
+        ]
+      },
+      "hr": {
+        "titre": "Pošalji joj nešto lijepo.",
+        "avant": [
+          "**Umjesto:** „lol”",
+          "**Napiši:** „Seurat je naslikao ovu noć\nsitnim točkicama boje.\nPodsjetilo me na tebe.”"
+        ],
+        "apres": [
+          "Svaki dan naučim jednu sliku u aplikaciji Artura, pa uvijek imam spremnu priču."
+        ]
+      },
+      "lt": {
+        "titre": "Nusiųsk jai ką nors gražaus.",
+        "avant": [
+          "**Vietoj to:** „lol”",
+          "**Parašyk:** „Sėra nutapė šią naktį\nmažais spalvų taškeliais.\nPriminė man tave.”"
+        ],
+        "apres": [
+          "Kasdien išmokstu po vieną paveikslą programėlėje Artura, todėl visada turiu paruoštą istoriją."
+        ]
+      },
+      "fr": {
+        "titre": "Envoie-lui quelque chose de beau.",
+        "avant": [
+          "**Au lieu de :** « lol »",
+          "**Écris :** « Seurat a peint cette nuit\navec de minuscules points de couleur.\nÇa m'a fait penser à toi. »"
+        ],
+        "apres": [
+          "J'apprends un tableau par jour sur Artura, donc j'ai toujours une histoire prête."
+        ]
+      },
+      "fi": {
+        "titre": "Lähetä hänelle jotain kaunista.",
+        "avant": [
+          "**Älä kirjoita:** ”lol”",
+          "**Kirjoita:** ”Seurat maalasi tämän yön\npienillä väripisteillä.\nSe sai minut ajattelemaan sinua.”"
+        ],
+        "apres": [
+          "Opin joka päivä yhden maalauksen Artura-sovelluksella, joten minulla on aina tarina valmiina."
+        ]
+      },
+      "bg": {
+        "titre": "Изпрати ѝ нещо красиво.",
+        "avant": [
+          "**Вместо:** „lol”",
+          "**Напиши:** „Сьора нарисувал тази нощ\nс малки точки цвят.\nНапомни ми за теб.”"
+        ],
+        "apres": [
+          "Всеки ден уча по една картина в Artura, така че винаги имам готова история."
+        ]
+      },
+      "sv": {
+        "titre": "Skicka henne något vackert.",
+        "avant": [
+          "**I stället för:** ”lol”",
+          "**Säg:** ”Seurat målade den här natten\nmed små färgpunkter.\nFick mig att tänka på dig.”"
+        ],
+        "apres": [
+          "Jag lär mig en målning om dagen i Artura, så jag har alltid en berättelse redo."
+        ]
       }
     },
     {
@@ -364,6 +654,76 @@
         "paragraphes": [
           "**Namiesto:**\n„to je na nič“",
           "**Napíš:**\n„Chceš sa vyrozprávať, alebo rozptýliť? Viem oboje.“"
+        ]
+      },
+      "de": {
+        "titre": "Wenn sie einen schlechten Tag hatte.",
+        "paragraphes": [
+          "**Statt:**\n„das nervt“",
+          "**Schreib:**\n„Willst du dich auskotzen oder\nabgelenkt werden? Ich kann beides.“"
+        ]
+      },
+      "cs": {
+        "titre": "Když měla špatný den.",
+        "paragraphes": [
+          "**Místo:**\n„to je blbý“",
+          "**Napiš:**\n„Chceš se vypovídat, nebo rozptýlit?\nUmím obojí.“"
+        ]
+      },
+      "lv": {
+        "titre": "Kad viņai bijusi slikta diena.",
+        "paragraphes": [
+          "**Nevis:**\n„tas ir slikti”",
+          "**Raksti:**\n„Vēlies izrunāties vai atslēgties?\nEs protu abus.”"
+        ]
+      },
+      "pl": {
+        "titre": "Gdy miała zły dzień.",
+        "paragraphes": [
+          "**Zamiast:**\n„no słabo”",
+          "**Napisz:**\n„Chcesz się wyżalić czy oderwać?\nUmiem jedno i drugie.”"
+        ]
+      },
+      "hr": {
+        "titre": "Kad je imala loš dan.",
+        "paragraphes": [
+          "**Umjesto:**\n„to je loše”",
+          "**Napiši:**\n„Želiš se izjadati ili odvratiti misli?\nDobar sam u oboje.”"
+        ]
+      },
+      "lt": {
+        "titre": "Kai ji turėjo blogą dieną.",
+        "paragraphes": [
+          "**Vietoj to:**\n„blogai”",
+          "**Parašyk:**\n„Nori išsipasakoti ar atsitraukti?\nMoku abu.”"
+        ]
+      },
+      "fr": {
+        "titre": "Quand elle a passé une mauvaise journée.",
+        "paragraphes": [
+          "**Au lieu de :**\n« c'est nul »",
+          "**Écris :**\n« Tu veux te défouler ou te changer\nles idées ? Je sais faire les deux. »"
+        ]
+      },
+      "fi": {
+        "titre": "Kun hänellä on ollut huono päivä.",
+        "paragraphes": [
+          "**Älä kirjoita:**\n”voi ei”",
+          "**Kirjoita:**\n”Haluatko purkaa vai ajatella muuta?\nOsaan molemmat.”"
+        ]
+      },
+      "bg": {
+        "titre": "Когато е имала лош ден.",
+        "paragraphes": [
+          "**Вместо:**\n„гадно”",
+          "**Напиши:**\n„Искаш ли да се оплачеш или да се разсееш?\nМога и двете.”"
+        ]
+      },
+      "sv": {
+        "titre": "När hon haft en dålig dag.",
+        "paragraphes": [
+          "**I stället för:**\n”det suger”",
+          "**Säg:**\n”Vill du vräka ur dig eller bli\navledd? Jag är bra på båda.”"
         ]
       }
     },
@@ -431,6 +791,76 @@
           "**Namiesto:**\n„dn“",
           "**Napíš:**\n„Dobrú noc. Zajtra v rovnakom čase?“"
         ]
+      },
+      "de": {
+        "titre": "Vor dem Schlafen.",
+        "paragraphes": [
+          "**Statt:**\n„gn“",
+          "**Schreib:**\n„Gute Nacht. Morgen gleiche Zeit?“"
+        ]
+      },
+      "cs": {
+        "titre": "Před spaním.",
+        "paragraphes": [
+          "**Místo:**\n„gn“",
+          "**Napiš:**\n„Dobrou noc. Zítra ve stejný čas?“"
+        ]
+      },
+      "lv": {
+        "titre": "Pirms miega.",
+        "paragraphes": [
+          "**Nevis:**\n„gn”",
+          "**Raksti:**\n„Ar labu nakti. Rīt tajā pašā laikā?”"
+        ]
+      },
+      "pl": {
+        "titre": "Przed snem.",
+        "paragraphes": [
+          "**Zamiast:**\n„gn”",
+          "**Napisz:**\n„Dobranoc. Jutro o tej samej porze?”"
+        ]
+      },
+      "hr": {
+        "titre": "Prije spavanja.",
+        "paragraphes": [
+          "**Umjesto:**\n„gn”",
+          "**Napiši:**\n„Laku noć. Sutra u isto vrijeme?”"
+        ]
+      },
+      "lt": {
+        "titre": "Prieš miegą.",
+        "paragraphes": [
+          "**Vietoj to:**\n„gn”",
+          "**Parašyk:**\n„Labos nakties. Rytoj tuo pačiu laiku?”"
+        ]
+      },
+      "fr": {
+        "titre": "Avant de dormir.",
+        "paragraphes": [
+          "**Au lieu de :**\n« gn »",
+          "**Écris :**\n« Bonne nuit. Même heure demain ? »"
+        ]
+      },
+      "fi": {
+        "titre": "Ennen nukkumaanmenoa.",
+        "paragraphes": [
+          "**Älä kirjoita:**\n”gn”",
+          "**Kirjoita:**\n”Hyvää yötä. Huomenna samaan aikaan?”"
+        ]
+      },
+      "bg": {
+        "titre": "Преди сън.",
+        "paragraphes": [
+          "**Вместо:**\n„gn”",
+          "**Напиши:**\n„Лека нощ. Утре по същото време?”"
+        ]
+      },
+      "sv": {
+        "titre": "Innan du sover.",
+        "paragraphes": [
+          "**I stället för:**\n”gn”",
+          "**Säg:**\n”God natt. Samma tid imorgon?”"
+        ]
       }
     },
     {
@@ -497,6 +927,76 @@
           "Krátke je v poriadku. Lenivé nie.",
           "**Chlapec posiela slová.**\n**Muž posiela pocit.**"
         ]
+      },
+      "de": {
+        "titre": "Die Regel hinter allem",
+        "paragraphes": [
+          "Kurz ist okay. Lieblos nicht.",
+          "**Ein Junge schickt Worte.**\n**Ein Mann schickt ein Gefühl.**"
+        ]
+      },
+      "cs": {
+        "titre": "Pravidlo za tím vším",
+        "paragraphes": [
+          "Krátce je v pořádku. Líně ne.",
+          "**Kluk posílá slova.**\n**Muž posílá pocit.**"
+        ]
+      },
+      "lv": {
+        "titre": "Noteikums aiz visa",
+        "paragraphes": [
+          "Īsi ir labi. Slinki nav.",
+          "**Zēns sūta vārdus.**\n**Vīrs sūta sajūtu.**"
+        ]
+      },
+      "pl": {
+        "titre": "Zasada, która za tym stoi",
+        "paragraphes": [
+          "Krótko jest okej. Byle jak nie.",
+          "**Chłopiec wysyła słowa.**\n**Mężczyzna wysyła uczucie.**"
+        ]
+      },
+      "hr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Kratko je u redu. Aljkavo nije.",
+          "**Dječak šalje riječi.**\n**Muškarac šalje osjećaj.**"
+        ]
+      },
+      "lt": {
+        "titre": "Taisyklė po visu tuo",
+        "paragraphes": [
+          "Trumpai – gerai. Tingiai – ne.",
+          "**Berniukas siunčia žodžius.**\n**Vyras siunčia jausmą.**"
+        ]
+      },
+      "fr": {
+        "titre": "La règle derrière tout ça",
+        "paragraphes": [
+          "Court, c'est bien. Bâclé, non.",
+          "**Un garçon envoie des mots.**\n**Un homme envoie une émotion.**"
+        ]
+      },
+      "fi": {
+        "titre": "Sääntö kaiken takana",
+        "paragraphes": [
+          "Lyhyt on ok. Laiska ei.",
+          "**Poika lähettää sanoja.**\n**Mies lähettää tunteen.**"
+        ]
+      },
+      "bg": {
+        "titre": "Правилото зад всичко",
+        "paragraphes": [
+          "Кратко е добре. Мързеливо не е.",
+          "**Момчето праща думи.**\n**Мъжът праща чувство.**"
+        ]
+      },
+      "sv": {
+        "titre": "Regeln bakom allt",
+        "paragraphes": [
+          "Kort är okej. Slarvigt är det inte.",
+          "**En pojke skickar ord.**\n**En man skickar en känsla.**"
+        ]
       }
     },
     {
@@ -544,6 +1044,56 @@
         "gras": "Sleduj ma,",
         "milieu": " nech ti neujde",
         "suite": "ďalšia časť."
+      },
+      "de": {
+        "gras": "Folge mir",
+        "milieu": ", damit du nichts",
+        "suite": "verpasst."
+      },
+      "cs": {
+        "gras": "Sleduj mě,",
+        "milieu": " ať ti neuteče",
+        "suite": "další díl."
+      },
+      "lv": {
+        "gras": "Seko,",
+        "milieu": " lai nepalaistu garām",
+        "suite": "nākamo."
+      },
+      "pl": {
+        "gras": "Obserwuj,",
+        "milieu": " żeby nie przegapić",
+        "suite": "tego, co dalej."
+      },
+      "hr": {
+        "gras": "Prati me",
+        "milieu": " da ne propustiš",
+        "suite": "što slijedi."
+      },
+      "lt": {
+        "gras": "Sek mane,",
+        "milieu": " kad nepraleistum",
+        "suite": "to, kas toliau."
+      },
+      "fr": {
+        "gras": "Abonne-toi",
+        "milieu": " pour ne pas rater",
+        "suite": "la suite."
+      },
+      "fi": {
+        "gras": "Seuraa,",
+        "milieu": " ettet missaa",
+        "suite": "mitä seuraavaksi tulee."
+      },
+      "bg": {
+        "gras": "Последвай ме,",
+        "milieu": " за да не пропуснеш",
+        "suite": "какво следва."
+      },
+      "sv": {
+        "gras": "Följ mig",
+        "milieu": " så att du inte missar",
+        "suite": "vad som kommer härnäst."
       }
     }
   ]

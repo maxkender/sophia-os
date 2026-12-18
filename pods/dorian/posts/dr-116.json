@@ -1,0 +1,288 @@
+{
+ "id": "dr-116",
+ "format": "liste",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7694779937584205076",
+  "vues": 81000,
+  "publie_le": "2026-10-09",
+  "accroche": "5 niche web-dev projects that are genuinely f*cking hard"
+ },
+ "titre": {
+  "en": "5 niche web-dev projects that are genuinely f*cking hard",
+  "it": "5 progetti web di nicchia davvero difficili da c*zzo",
+  "hu": "5 niche webes projekt, ami tényleg k*rva nehéz",
+  "sv": "5 nischade webbprojekt som är sjukt jävla svåra",
+  "cs": "5 nikových webových projektů, které jsou fakt k*revsky těžké"
+ },
+ "legendes": {
+  "en": "#coding #webdev #niche #lockedin",
+  "it": "#coding #webdev #nicchia #informatica",
+  "hu": "#programozás #webdev #niche #informatika",
+  "sv": "#kodning #webbutveckling #nisch #programmering",
+  "cs": "#programování #webdev #nika #informatika"
+ },
+ "musique": {
+  "titre": "QUANTUM (Slowed) - PHNKR & dnvn & Phonk King",
+  "url": "https://www.tiktok.com/music/quantum-slowed-7550638068775438337"
+ },
+ "notes": "Remake du post prouvé de @dorian.frog (« 5 niche web-dev projects that are genuinely f*cking hard », 81 k vues, 09/10) : ses cinq projets (difficulté /37, phrase en bleu-vert) réécrits, son « local shazam » renommé (pas de marque) ; sa slide d'appli (la dernière) devient l'item Sophia « Knowing more » au milieu (3e), téléphone « quiz ». Images Seedream sans logo. En, it, hu, sv, cs.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 niche web-dev projects that are genuinely f*cking hard",
+    "image": "images/cerveau-41.jpg",
+    "legende": "(good luck)"
+   },
+   "it": {
+    "titre": "5 progetti web di nicchia davvero difficili da c*zzo",
+    "image": "images/cerveau-42.jpg",
+    "legende": "(buona fortuna)"
+   },
+   "hu": {
+    "titre": "5 niche webes projekt, ami tényleg k*rva nehéz",
+    "image": "images/cerveau-43.jpg",
+    "legende": "(sok sikert)"
+   },
+   "sv": {
+    "titre": "5 nischade webbprojekt som är sjukt jävla svåra",
+    "image": "images/cerveau-44.jpg",
+    "legende": "(lycka till)"
+   },
+   "cs": {
+    "titre": "5 nikových webových projektů, které jsou fakt k*revsky těžké",
+    "image": "images/cerveau-01.jpg",
+    "legende": "(hodně štěstí)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "visualize music",
+    "difficulte": "20/37",
+    "citation": "turn a song into something that reacts to the bass, the frequencies and the rhythm.",
+    "texte": "you'll learn: web audio api, fft analysis, canvas, real-time animation",
+    "image": "images/onde-sonore.jpg"
+   },
+   "it": {
+    "titre": "visualizza la musica",
+    "difficulte": "20/37",
+    "citation": "trasforma una canzone in qualcosa che reagisce ai bassi, alle frequenze e al ritmo.",
+    "texte": "imparerai: web audio api, analisi fft, canvas, animazione in tempo reale",
+    "image": "images/onde-sonore.jpg"
+   },
+   "hu": {
+    "titre": "zenevizualizáció",
+    "difficulte": "20/37",
+    "citation": "alakíts egy dalt valamivé, ami reagál a basszusra, a frekvenciákra és a ritmusra.",
+    "texte": "amit tanulsz: web audio api, fft-elemzés, canvas, valós idejű animáció",
+    "image": "images/onde-sonore.jpg"
+   },
+   "sv": {
+    "titre": "visualisera musik",
+    "difficulte": "20/37",
+    "citation": "gör om en låt till något som reagerar på basen, frekvenserna och rytmen.",
+    "texte": "du lär dig: web audio api, fft-analys, canvas, realtidsanimation",
+    "image": "images/onde-sonore.jpg"
+   },
+   "cs": {
+    "titre": "vizualizace hudby",
+    "difficulte": "20/37",
+    "citation": "udělej z písničky něco, co reaguje na basy, frekvence a rytmus.",
+    "texte": "naučíš se: web audio api, fft analýza, canvas, animace v reálném čase",
+    "image": "images/onde-sonore.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "fake os",
+    "difficulte": "24/37",
+    "citation": "a fake desktop in the browser with draggable windows, a terminal, working apps and a file explorer.",
+    "texte": "you'll learn: react, state management, drag and drop, virtual file systems",
+    "image": "images/ecran-crt-fenetres.jpg"
+   },
+   "it": {
+    "titre": "finto sistema operativo",
+    "difficulte": "24/37",
+    "citation": "un finto desktop nel browser con finestre trascinabili, un terminale, app funzionanti e un file explorer.",
+    "texte": "imparerai: react, gestione dello stato, drag and drop, file system virtuali",
+    "image": "images/ecran-crt-fenetres.jpg"
+   },
+   "hu": {
+    "titre": "ál-operációs rendszer",
+    "difficulte": "24/37",
+    "citation": "egy ál-asztal a böngészőben húzható ablakokkal, terminállal, működő appokkal és fájlkezelővel.",
+    "texte": "amit tanulsz: react, állapotkezelés, drag and drop, virtuális fájlrendszer",
+    "image": "images/ecran-crt-fenetres.jpg"
+   },
+   "sv": {
+    "titre": "fejk-os",
+    "difficulte": "24/37",
+    "citation": "ett fejkat skrivbord i webbläsaren med flyttbara fönster, en terminal, fungerande appar och en filhanterare.",
+    "texte": "du lär dig: react, state management, drag and drop, virtuella filsystem",
+    "image": "images/ecran-crt-fenetres.jpg"
+   },
+   "cs": {
+    "titre": "falešný os",
+    "difficulte": "24/37",
+    "citation": "falešná plocha v prohlížeči s přetahovatelnými okny, terminálem, funkčními appkami a průzkumníkem souborů.",
+    "texte": "naučíš se: react, správa stavu, drag and drop, virtuální souborové systémy",
+    "image": "images/ecran-crt-fenetres.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "Knowing more",
+    "difficulte": "4/37",
+    "citation": "the weirdest project ideas come from outside code.",
+    "texte": "i read one short course a day on the sophia app, written by real university professors",
+    "telephone": "quiz"
+   },
+   "it": {
+    "titre": "Sapere di più",
+    "difficulte": "4/37",
+    "citation": "le idee di progetto più strane arrivano da fuori dal codice.",
+    "texte": "leggo un corso breve al giorno sull'app sophia, scritto da veri professori universitari",
+    "telephone": "quiz"
+   },
+   "hu": {
+    "titre": "Többet tudni",
+    "difficulte": "4/37",
+    "citation": "a legfurább projektötletek a kódon kívülről jönnek.",
+    "texte": "naponta elolvasok egy rövid kurzust a sophia appban, valódi egyetemi tanárok írják",
+    "telephone": "quiz"
+   },
+   "sv": {
+    "titre": "Veta mer",
+    "difficulte": "4/37",
+    "citation": "de konstigaste projektidéerna kommer utanför koden.",
+    "texte": "jag läser en kort kurs om dagen i appen sophia, skriven av riktiga universitetsprofessorer",
+    "telephone": "quiz"
+   },
+   "cs": {
+    "titre": "Vědět víc",
+    "difficulte": "4/37",
+    "citation": "nejpodivnější nápady na projekty přicházejí mimo kód.",
+    "texte": "každý den si přečtu jeden krátký kurz v aplikaci sophia, napsaný skutečnými univerzitními profesory",
+    "telephone": "quiz"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "2d infinite world",
+    "difficulte": "26/37",
+    "citation": "generate mountains, forests and rivers without designing every inch of it.",
+    "texte": "you'll learn: procedural generation, perlin noise, seeded randomness, canvas",
+    "image": "images/terrain-genere.jpg"
+   },
+   "it": {
+    "titre": "mondo 2d infinito",
+    "difficulte": "26/37",
+    "citation": "genera montagne, foreste e fiumi senza disegnarne ogni centimetro.",
+    "texte": "imparerai: generazione procedurale, perlin noise, casualità con seed, canvas",
+    "image": "images/terrain-genere.jpg"
+   },
+   "hu": {
+    "titre": "végtelen 2d világ",
+    "difficulte": "26/37",
+    "citation": "generálj hegyeket, erdőket és folyókat anélkül, hogy minden centijét megterveznéd.",
+    "texte": "amit tanulsz: procedurális generálás, perlin-zaj, seedelt véletlen, canvas",
+    "image": "images/terrain-genere.jpg"
+   },
+   "sv": {
+    "titre": "oändlig 2d-värld",
+    "difficulte": "26/37",
+    "citation": "generera berg, skogar och floder utan att designa varje centimeter.",
+    "texte": "du lär dig: procedurell generering, perlin noise, seedad slump, canvas",
+    "image": "images/terrain-genere.jpg"
+   },
+   "cs": {
+    "titre": "nekonečný 2d svět",
+    "difficulte": "26/37",
+    "citation": "generuj hory, lesy a řeky, aniž bys navrhoval každý centimetr.",
+    "texte": "naučíš se: procedurální generování, perlinův šum, náhoda se seedem, canvas",
+    "image": "images/terrain-genere.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "custom solar system",
+    "difficulte": "32/37",
+    "citation": "a 3d solar system where you change planet masses, mess with gravity and watch the orbits shift.",
+    "texte": "you'll learn: three.js, webgl, 3d animation, physics simulation",
+    "image": "images/systeme-solaire.jpg"
+   },
+   "it": {
+    "titre": "sistema solare personalizzato",
+    "difficulte": "32/37",
+    "citation": "un sistema solare 3d dove cambi la massa dei pianeti, giochi con la gravità e guardi le orbite cambiare.",
+    "texte": "imparerai: three.js, webgl, animazione 3d, simulazione fisica",
+    "image": "images/systeme-solaire.jpg"
+   },
+   "hu": {
+    "titre": "saját naprendszer",
+    "difficulte": "32/37",
+    "citation": "egy 3d naprendszer, ahol állítod a bolygók tömegét, piszkálod a gravitációt, és nézed, hogyan változnak a pályák.",
+    "texte": "amit tanulsz: three.js, webgl, 3d animáció, fizikai szimuláció",
+    "image": "images/systeme-solaire.jpg"
+   },
+   "sv": {
+    "titre": "eget solsystem",
+    "difficulte": "32/37",
+    "citation": "ett 3d-solsystem där du ändrar planeternas massa, leker med gravitationen och ser banorna ändras.",
+    "texte": "du lär dig: three.js, webgl, 3d-animation, fysiksimulering",
+    "image": "images/systeme-solaire.jpg"
+   },
+   "cs": {
+    "titre": "vlastní sluneční soustava",
+    "difficulte": "32/37",
+    "citation": "3d sluneční soustava, kde měníš hmotnost planet, hraješ si s gravitací a sleduješ, jak se mění oběžné dráhy.",
+    "texte": "naučíš se: three.js, webgl, 3d animace, fyzikální simulace",
+    "image": "images/systeme-solaire.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "local song recognizer",
+    "difficulte": "36/37",
+    "citation": "a web app that names a song from a few seconds of audio. start with a small library of tracks.",
+    "texte": "you'll learn: web audio api, audio fingerprinting, signal processing, similarity matching",
+    "image": "images/casque-audio-ondes.jpg"
+   },
+   "it": {
+    "titre": "riconoscitore di canzoni locale",
+    "difficulte": "36/37",
+    "citation": "una web app che riconosce una canzone da pochi secondi di audio. parti da una piccola libreria di brani.",
+    "texte": "imparerai: web audio api, impronte audio, elaborazione del segnale, confronto di somiglianza",
+    "image": "images/casque-audio-ondes.jpg"
+   },
+   "hu": {
+    "titre": "helyi dalfelismerő",
+    "difficulte": "36/37",
+    "citation": "egy webapp, ami pár másodpercnyi hangból felismeri a dalt. kezdd egy kis zenetárral.",
+    "texte": "amit tanulsz: web audio api, hang-ujjlenyomat, jelfeldolgozás, hasonlóság-keresés",
+    "image": "images/casque-audio-ondes.jpg"
+   },
+   "sv": {
+    "titre": "lokal låtigenkänning",
+    "difficulte": "36/37",
+    "citation": "en webbapp som känner igen en låt från några sekunders ljud. börja med ett litet bibliotek av låtar.",
+    "texte": "du lär dig: web audio api, ljudfingeravtryck, signalbehandling, likhetsmatchning",
+    "image": "images/casque-audio-ondes.jpg"
+   },
+   "cs": {
+    "titre": "lokální rozpoznávač písní",
+    "difficulte": "36/37",
+    "citation": "webová appka, která pozná písničku z pár sekund zvuku. začni s malou knihovnou skladeb.",
+    "texte": "naučíš se: web audio api, zvukové otisky, zpracování signálu, porovnání podobnosti",
+    "image": "images/casque-audio-ondes.jpg"
+   }
+  }
+ ]
+}

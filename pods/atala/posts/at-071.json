@@ -1,0 +1,430 @@
+{
+ "id": "at-071",
+ "style": "objets",
+ "source": {
+  "url": "https://www.tiktok.com/@hannah.run5/photo/7702421573399039264",
+  "vues": 21800,
+  "publie_le": "2026-10-30",
+  "accroche": "ton 1er 5 km : / les do & don’ts"
+ },
+ "titre": {
+  "en": "your first 5k race do and don’ts",
+  "fr": "ta 1re course de 5 km : les do & don’ts",
+  "de": "dein erstes 5-km-rennen: die do & don’ts",
+  "it": "la tua prima gara di 5 km: i do & don’ts",
+  "es-419": "tu primera carrera de 5 km: los do & don’ts",
+  "hu": "az első 5 km-es versenyed: a do & don’ts",
+  "ro": "primul tău concurs de 5 km: do & don’ts",
+  "tr": "ilk 5 km yarışın: do & don’ts",
+  "el": "ο πρώτος σου αγώνας 5 χλμ: τα do & don’ts"
+ },
+ "legendes": {
+  "en": "#running #5k #firstrace #girlswhorun #runningtips",
+  "fr": "#conseil #courseapied #running #5k #girlswhorun",
+  "de": "#laufen #5k #erstesrennen #girlswhorun #lauftipps",
+  "it": "#corsa #5km #primagara #girlswhorun #consiglirunning",
+  "es-419": "#correr #5k #primeracarrera #girlswhorun #tipsderunning",
+  "hu": "#futás #5km #elsőverseny #girlswhorun #futótippek",
+  "ro": "#alergare #5km #primulconcurs #girlswhorun #sfaturi",
+  "tr": "#koşu #5k #ilkyarış #girlswhorun #koşuipuçları",
+  "el": "#τρέξιμο #5χλμ #πρώτοςαγώνας #girlswhorun #runningtips"
+ },
+ "musique": {
+  "titre": "Housewife",
+  "url": "https://www.tiktok.com/music/housewife-7697010651306838068"
+ },
+ "notes": "Remake de « ton 1er 5 km : les do & don'ts » (@hannah.run5, 21,8 k, 30/10), 2e de la liste du 18/12, slides relevées avec Apify : son gabarit exact (la veille, le matin, la course ; 3 Do et 2 Don't), ses conseils, sa page Pacewell retirée, aucune marque (les siennes : Nike, Red Bull). Proche de at-044 (« first 5k », un autre de ses posts) : refait quand même (règle du 14/12), ici le jour de la course. Carte Calyra au milieu des « Do » du matin (slide 3), à la place de sa bouteille d'eau. Pas d'angle de placement (relevé du 18/12).",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-profil-1.png",
+   "en": {
+    "titre": "your first 5k race\ndo and don’ts"
+   },
+   "fr": {
+    "titre": "ta 1re course de 5 km :\nles do & don’ts"
+   },
+   "de": {
+    "titre": "dein erstes 5-km-rennen:\ndie do & don’ts"
+   },
+   "it": {
+    "titre": "la tua prima gara di 5 km:\ni do & don’ts"
+   },
+   "es-419": {
+    "titre": "tu primera carrera de 5 km:\nlos do & don’ts"
+   },
+   "hu": {
+    "titre": "az első 5 km-es versenyed:\na do & don’ts"
+   },
+   "ro": {
+    "titre": "primul tău concurs de 5 km:\ndo & don’ts"
+   },
+   "tr": {
+    "titre": "ilk 5 km yarışın:\ndo & don’ts"
+   },
+   "el": {
+    "titre": "ο πρώτος σου αγώνας 5 χλμ:\nτα do & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/pates.png",
+    "images/objets/tenue.png",
+    "images/objets/masque.png"
+   ],
+   "dont": [
+    "images/objets/burger.png",
+    "images/objets/boite-chaussures.png"
+   ],
+   "en": {
+    "titre": "the night before",
+    "do": [
+     "pasta for\ndinner",
+     "kit laid\nout",
+     "8 h of\nsleep"
+    ],
+    "dont": [
+     "a big\nburger",
+     "brand-new\nshoes"
+    ]
+   },
+   "fr": {
+    "titre": "la veille",
+    "do": [
+     "un dîner\nde pâtes",
+     "ta tenue\nprête",
+     "8 h de\nsommeil"
+    ],
+    "dont": [
+     "un gros\nburger",
+     "des baskets\nneuves"
+    ]
+   },
+   "de": {
+    "titre": "der abend davor",
+    "do": [
+     "nudeln zum\nabendessen",
+     "outfit\nbereitgelegt",
+     "8 std\nschlaf"
+    ],
+    "dont": [
+     "ein großer\nburger",
+     "brandneue\nschuhe"
+    ]
+   },
+   "it": {
+    "titre": "la sera prima",
+    "do": [
+     "pasta\na cena",
+     "completo\npronto",
+     "8 ore di\nsonno"
+    ],
+    "dont": [
+     "un hamburger\nenorme",
+     "scarpe\nnuove"
+    ]
+   },
+   "es-419": {
+    "titre": "la noche antes",
+    "do": [
+     "pasta en\nla cena",
+     "tu ropa\nlista",
+     "8 h de\nsueño"
+    ],
+    "dont": [
+     "hamburguesa\nenorme",
+     "tenis\nnuevos"
+    ]
+   },
+   "hu": {
+    "titre": "előző este",
+    "do": [
+     "tészta\nvacsorára",
+     "a szerelés\nkikészítve",
+     "8 óra\nalvás"
+    ],
+    "dont": [
+     "nagy\nhamburger",
+     "vadonatúj\ncipő"
+    ]
+   },
+   "ro": {
+    "titre": "seara dinainte",
+    "do": [
+     "paste\nla cină",
+     "echipamentul\npregătit",
+     "8 ore\nde somn"
+    ],
+    "dont": [
+     "un burger\nmare",
+     "pantofi\nnoi"
+    ]
+   },
+   "tr": {
+    "titre": "önceki akşam",
+    "do": [
+     "akşam\nmakarna",
+     "kıyafetin\nhazır",
+     "8 saat\nuyku"
+    ],
+    "dont": [
+     "büyük\nhamburger",
+     "yepyeni\nayakkabı"
+    ]
+   },
+   "el": {
+    "titre": "το βράδυ πριν",
+    "do": [
+     "ζυμαρικά\nγια βραδινό",
+     "τα ρούχα\nέτοιμα",
+     "8 ώρες\nύπνος"
+    ],
+    "dont": [
+     "μεγάλο\nburger",
+     "ολοκαίνουργια\nπαπούτσια"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/banane.png",
+    "calyra",
+    "images/objets/montre.png"
+   ],
+   "dont": [
+    "images/objets/canette.png",
+    "images/objets/oeufs.png"
+   ],
+   "en": {
+    "titre": "race morning",
+    "do": [
+     "a banana\n2 h before",
+     "your macros in\nthe calyra app",
+     "arrive 30 min\nearly"
+    ],
+    "dont": [
+     "energy\ndrinks",
+     "a new\nbreakfast"
+    ]
+   },
+   "fr": {
+    "titre": "le matin",
+    "do": [
+     "une banane\n2 h avant",
+     "tes macros via\nl’appli calyra",
+     "arriver\n30 min avant"
+    ],
+    "dont": [
+     "un energy\ndrink",
+     "un nouveau\npetit-déj"
+    ]
+   },
+   "de": {
+    "titre": "der morgen",
+    "do": [
+     "banane\n2 std vorher",
+     "makros in der\ncalyra-app",
+     "30 min früher\nda sein"
+    ],
+    "dont": [
+     "energy-\ndrinks",
+     "ein neues\nfrühstück"
+    ]
+   },
+   "it": {
+    "titre": "la mattina",
+    "do": [
+     "una banana\n2 h prima",
+     "i tuoi macro\nnell’app calyra",
+     "arriva\n30 min prima"
+    ],
+    "dont": [
+     "energy\ndrink",
+     "una colazione\nnuova"
+    ]
+   },
+   "es-419": {
+    "titre": "la mañana",
+    "do": [
+     "un plátano\n2 h antes",
+     "tus macros en\nla app calyra",
+     "llega\n30 min antes"
+    ],
+    "dont": [
+     "bebidas\nenergéticas",
+     "un desayuno\nnuevo"
+    ]
+   },
+   "hu": {
+    "titre": "reggel",
+    "do": [
+     "banán 2\nórával előtte",
+     "makrók a\ncalyra\nalkalmazásban",
+     "érkezz 30\nperccel előbb"
+    ],
+    "dont": [
+     "energiaital",
+     "új reggeli"
+    ]
+   },
+   "ro": {
+    "titre": "dimineața",
+    "do": [
+     "o banană\ncu 2 h înainte",
+     "macro-urile în\naplicația\ncalyra",
+     "ajungi cu\n30 min înainte"
+    ],
+    "dont": [
+     "energizante",
+     "un mic dejun\nnou"
+    ]
+   },
+   "tr": {
+    "titre": "sabah",
+    "do": [
+     "2 saat önce\nmuz",
+     "makrolar\ncalyra\nuygulamasında",
+     "30 dk önce\norada ol"
+    ],
+    "dont": [
+     "enerji\niçeceği",
+     "yeni bir\nkahvaltı"
+    ]
+   },
+   "el": {
+    "titre": "το πρωί",
+    "do": [
+     "μπανάνα\n2 ώρες πριν",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "έλα 30 λεπτά\nνωρίτερα"
+    ],
+    "dont": [
+     "ενεργειακό\nποτό",
+     "καινούργιο\nπρωινό"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/tortue.png",
+    "images/objets/chaussures.png",
+    "images/objets/medaille.png"
+   ],
+   "dont": [
+    "images/objets/chrono.png",
+    "images/objets/cone.png"
+   ],
+   "en": {
+    "titre": "the race",
+    "do": [
+     "start\nslowly",
+     "walk if you\nneed to",
+     "enjoy the\nfinish"
+    ],
+    "dont": [
+     "sprinting\nthe start",
+     "following the\nfast ones"
+    ]
+   },
+   "fr": {
+    "titre": "la course",
+    "do": [
+     "partir\nlentement",
+     "marcher si\nbesoin",
+     "savourer\nl’arrivée"
+    ],
+    "dont": [
+     "partir\nen sprint",
+     "suivre les\nplus rapides"
+    ]
+   },
+   "de": {
+    "titre": "das rennen",
+    "do": [
+     "langsam\nstarten",
+     "gehen, wenn\nnötig",
+     "das ziel\ngenießen"
+    ],
+    "dont": [
+     "den start\nsprinten",
+     "den schnellen\nfolgen"
+    ]
+   },
+   "it": {
+    "titre": "la gara",
+    "do": [
+     "parti\npiano",
+     "cammina se\nserve",
+     "goditi\nl’arrivo"
+    ],
+    "dont": [
+     "scattare\nalla partenza",
+     "seguire le\npiù veloci"
+    ]
+   },
+   "es-419": {
+    "titre": "la carrera",
+    "do": [
+     "empieza\nlento",
+     "camina si\nlo necesitas",
+     "disfruta\nla meta"
+    ],
+    "dont": [
+     "salir\nesprintando",
+     "seguir a las\nrápidas"
+    ]
+   },
+   "hu": {
+    "titre": "a verseny",
+    "do": [
+     "indulj\nlassan",
+     "sétálj, ha\nkell",
+     "élvezd a\ncélt"
+    ],
+    "dont": [
+     "sprinttel\nindulni",
+     "a gyorsakat\nkövetni"
+    ]
+   },
+   "ro": {
+    "titre": "cursa",
+    "do": [
+     "pornește\nîncet",
+     "mergi dacă\ntrebuie",
+     "bucură-te\nde final"
+    ],
+    "dont": [
+     "să pornești\nîn sprint",
+     "să le urmezi\npe cele rapide"
+    ]
+   },
+   "tr": {
+    "titre": "yarış",
+    "do": [
+     "yavaş\nbaşla",
+     "gerekirse\nyürü",
+     "bitişin\ntadını çıkar"
+    ],
+    "dont": [
+     "depar atarak\nbaşlamak",
+     "hızlıları\ntakip etmek"
+    ]
+   },
+   "el": {
+    "titre": "ο αγώνας",
+    "do": [
+     "ξεκίνα\nαργά",
+     "περπάτα\nαν χρειαστεί",
+     "απόλαυσε\nτον τερματισμό"
+    ],
+    "dont": [
+     "σπριντ\nστην αρχή",
+     "να ακολουθείς\nτις γρήγορες"
+    ]
+   }
+  }
+ ]
+}

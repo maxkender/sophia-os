@@ -1,0 +1,1947 @@
+{
+ "id": "mx-012",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@the.modern.man/photo/7708476879883210006",
+  "vues": 23800,
+  "publie_le": "2026-11-15",
+  "accroche": "HOW TO ACTUALLY GLOW UP OVER WINTER (It's not the cold dulling you)"
+ },
+ "papier": "images/source/7708476879883210006/papier.jpg",
+ "titre": {
+  "en": "How to actually glow up over winter",
+  "hu": "Így ragyogj tényleg egész télen",
+  "sr": "Kako da stvarno zasijaš preko zime",
+  "it": "Come avere davvero un bel colorito in inverno",
+  "pt-BR": "Como ter um glow de verdade no inverno",
+  "tr": "Kışın gerçekten nasıl ışıldarsın",
+  "de": "So strahlst du wirklich durch den Winter"
+ },
+ "legendes": {
+  "en": "It's not the cold dulling you ❄️ #skincare #glowup #mensgrooming #winter #selfimprovement",
+  "hu": "Nem a hideg fakít meg ❄️ #borapolas #glowup #ferfiapolas #tel #onfejlesztes",
+  "sr": "Nije hladnoća ta koja te gasi ❄️ #negakoze #glowup #muskanega #zima #samorazvoj",
+  "it": "Non è il freddo a spegnerti ❄️ #skincare #glowup #curauomo #inverno #crescitapersonale",
+  "pt-BR": "Não é o frio que te apaga ❄️ #skincare #glowup #cuidadosmasculinos #inverno #autocuidado",
+  "tr": "Seni soldaran soğuk değil ❄️ #ciltbakımı #glowup #erkekbakımı #kış #kişiselgelişim",
+  "de": "Nicht die Kälte macht dich fahl ❄️ #hautpflege #glowup #maennerpflege #winter #selbstverbesserung"
+ },
+ "musique": {
+  "titre": "som original",
+  "url": "https://www.tiktok.com/music/som-original-7691707530749872903"
+ },
+ "notes": "Son post du 15/11 (23,8 k vues), 5 slides : couverture, BEFORE | AFTER, WHY YOUR SKIN GOES DULL (son schéma, ses étiquettes traduites), HOW TO FIX IT (3 points), fin. Le point Calyra est AJOUTÉ en 5e, sur son papier recomposé, dans le gabarit de sa slide 4 (« YOUR PLATE », 01 / 02, la vraie capture de l'appli à droite, SANS logo ni nom de l'appli ; sa slide 4 dit « SLIDE FOR YOUR PLATE »). Son @ de couverture retouché (masque). « SAVE THIS BEFORE DECEMBER » devenu « SAVE THIS FOR THE WINTER » ; « Colour builds from week 6 » et « several-fold » retirés (aucune promesse). Ses étiquettes de produits (GLYCERIN, CERAMIDES…) sont des ingrédients, pas des marques.",
+ "images": {
+  "images/source/7708476879883210006/1.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7708476879883210006",
+   "slide": 1
+  },
+  "images/source/7708476879883210006/2.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7708476879883210006",
+   "slide": 2
+  },
+  "images/source/7708476879883210006/3.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7708476879883210006",
+   "slide": 3
+  },
+  "images/source/7708476879883210006/4.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7708476879883210006",
+   "slide": 4
+  },
+  "images/source/7708476879883210006/5.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7708476879883210006",
+   "slide": 5
+  },
+  "images/source/7708476879883210006/papier.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7708476879883210006",
+   "slides": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7708476879883210006/1.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      80,
+      240,
+      925,
+      475
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      120,
+      756,
+      820,
+      62
+     ]
+    },
+    {
+     "id": "e_at",
+     "type": "efface",
+     "box": [
+      378,
+      1798,
+      325,
+      40
+     ],
+     "efface": "masque",
+     "teinte": "clair"
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      247,
+      960,
+      520
+     ],
+     "taille": 150,
+     "espace": 0.045,
+     "pas": 1.173,
+     "lignes": 3,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      40,
+      762,
+      1000,
+      60
+     ],
+     "taille": 47,
+     "espace": 0.07,
+     "pas": 1.25,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "HOW TO ACTUALLY\nGLOW UP\n*OVER WINTER*",
+    "s": "(It's not the cold dulling you)",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍGY RAGYOGJ\nTÉNYLEG\n*EGÉSZ TÉLEN*",
+    "s": "(Nem a hideg fakít meg)",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO DA STVARNO\nZASIJAŠ\n*PREKO ZIME*",
+    "s": "(Nije hladnoća ta koja te gasi)",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME AVERE DAVVERO\nUN BEL COLORITO\n*IN INVERNO*",
+    "s": "(Non è il freddo a spegnerti)",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO TER\nUM GLOW DE VERDADE\n*NO INVERNO*",
+    "s": "(Não é o frio que te apaga)",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "KIŞIN GERÇEKTEN\nNASIL\n*IŞILDARSIN*",
+    "s": "(Seni soldaran soğuk değil)",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SO STRAHLST DU\nWIRKLICH\n*DURCH DEN WINTER*",
+    "s": "(Nicht die Kälte macht dich fahl)",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7708476879883210006/2.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      32,
+      384,
+      498,
+      152
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      550,
+      384,
+      470,
+      152
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      288,
+      1528,
+      394,
+      58
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "w",
+     "type": "titre",
+     "box": [
+      40,
+      398,
+      480,
+      135
+     ],
+     "taille": 190,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "rouge"
+    },
+    {
+     "id": "r",
+     "type": "titre",
+     "box": [
+      578,
+      398,
+      480,
+      135
+     ],
+     "taille": 190,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      60,
+      1540,
+      595,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.03,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "droite",
+     "couleur": "grisfonce"
+    }
+   ],
+   "en": {
+    "w": "BEFORE",
+    "r": "AFTER",
+    "f": "SLIDE FOR WHY",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "w": "ELŐTTE",
+    "r": "UTÁNA",
+    "f": "LAPOZZ: MIÉRT",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "w": "PRE",
+    "r": "POSLE",
+    "f": "PREVUCI ZA RAZLOG",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "w": "PRIMA",
+    "r": "DOPO",
+    "f": "SCORRI PER IL PERCHÉ",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "w": "ANTES",
+    "r": "DEPOIS",
+    "f": "ARRASTE PARA SABER",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "w": "ÖNCE",
+    "r": "SONRA",
+    "f": "NEDENİ İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "w": "VORHER",
+    "r": "NACHHER",
+    "f": "WISCH WEITER ZUM WARUM",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7708476879883210006/3.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      175,
+      272,
+      730,
+      270
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      118,
+      615,
+      178,
+      48
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      136,
+      666,
+      142,
+      20
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      500,
+      615,
+      78,
+      48
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      474,
+      666,
+      132,
+      20
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      804,
+      615,
+      134,
+      48
+     ]
+    },
+    {
+     "id": "e8",
+     "type": "efface",
+     "box": [
+      800,
+      666,
+      144,
+      20
+     ]
+    },
+    {
+     "id": "e9",
+     "type": "efface",
+     "box": [
+      822,
+      744,
+      140,
+      36
+     ]
+    },
+    {
+     "id": "e10",
+     "type": "efface",
+     "box": [
+      822,
+      781,
+      110,
+      20
+     ]
+    },
+    {
+     "id": "e11",
+     "type": "efface",
+     "box": [
+      822,
+      830,
+      135,
+      36
+     ]
+    },
+    {
+     "id": "e12",
+     "type": "efface",
+     "box": [
+      822,
+      867,
+      108,
+      20
+     ]
+    },
+    {
+     "id": "e13",
+     "type": "efface",
+     "box": [
+      822,
+      911,
+      168,
+      36
+     ]
+    },
+    {
+     "id": "e14",
+     "type": "efface",
+     "box": [
+      822,
+      948,
+      120,
+      20
+     ]
+    },
+    {
+     "id": "e15",
+     "type": "efface",
+     "box": [
+      116,
+      991,
+      180,
+      34
+     ]
+    },
+    {
+     "id": "e16",
+     "type": "efface",
+     "box": [
+      480,
+      991,
+      118,
+      34
+     ]
+    },
+    {
+     "id": "e17",
+     "type": "efface",
+     "box": [
+      70,
+      1080,
+      940,
+      486
+     ]
+    },
+    {
+     "id": "e18",
+     "type": "efface",
+     "box": [
+      190,
+      1640,
+      540,
+      62
+     ]
+    },
+    {
+     "id": "e19",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      280,
+      960,
+      300
+     ],
+     "taille": 136,
+     "espace": 0.05,
+     "pas": 1.176,
+     "lignes": 2,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "a1",
+     "type": "titre",
+     "box": [
+      86,
+      621,
+      242,
+      40
+     ],
+     "taille": 49,
+     "espace": 0.01,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "vert"
+    },
+    {
+     "id": "a2",
+     "type": "entete",
+     "box": [
+      86,
+      672,
+      242,
+      12
+     ],
+     "taille": 12,
+     "espace": 0.09,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "gris"
+    },
+    {
+     "id": "b1",
+     "type": "titre",
+     "box": [
+      420,
+      622,
+      240,
+      40
+     ],
+     "taille": 49,
+     "espace": 0.01,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "rouge"
+    },
+    {
+     "id": "b2",
+     "type": "entete",
+     "box": [
+      420,
+      672,
+      240,
+      12
+     ],
+     "taille": 12,
+     "espace": 0.09,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "gris"
+    },
+    {
+     "id": "c1",
+     "type": "titre",
+     "box": [
+      756,
+      622,
+      230,
+      40
+     ],
+     "taille": 49,
+     "espace": 0.01,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "noir"
+    },
+    {
+     "id": "c2",
+     "type": "entete",
+     "box": [
+      756,
+      672,
+      230,
+      12
+     ],
+     "taille": 12,
+     "espace": 0.09,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "gris"
+    },
+    {
+     "id": "d1",
+     "type": "titre",
+     "box": [
+      828,
+      750,
+      240,
+      30
+     ],
+     "taille": 34,
+     "espace": 0.03,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "grisfonce"
+    },
+    {
+     "id": "d2",
+     "type": "titre",
+     "box": [
+      827,
+      786,
+      240,
+      12
+     ],
+     "taille": 13,
+     "espace": 0.1,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "grisfonce"
+    },
+    {
+     "id": "e1",
+     "type": "titre",
+     "box": [
+      828,
+      836,
+      240,
+      30
+     ],
+     "taille": 34,
+     "espace": 0.03,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "grisfonce"
+    },
+    {
+     "id": "e2",
+     "type": "titre",
+     "box": [
+      827,
+      872,
+      240,
+      12
+     ],
+     "taille": 13,
+     "espace": 0.1,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "grisfonce"
+    },
+    {
+     "id": "g1",
+     "type": "titre",
+     "box": [
+      828,
+      917,
+      245,
+      30
+     ],
+     "taille": 34,
+     "espace": 0.03,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "grisfonce"
+    },
+    {
+     "id": "g2",
+     "type": "titre",
+     "box": [
+      827,
+      953,
+      245,
+      12
+     ],
+     "taille": 13,
+     "espace": 0.1,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "grisfonce"
+    },
+    {
+     "id": "h1",
+     "type": "titre",
+     "box": [
+      60,
+      997,
+      290,
+      26
+     ],
+     "taille": 30,
+     "espace": 0.01,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "vert"
+    },
+    {
+     "id": "h2",
+     "type": "titre",
+     "box": [
+      400,
+      997,
+      276,
+      26
+     ],
+     "taille": 30,
+     "espace": 0,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "rouge"
+    },
+    {
+     "id": "p",
+     "type": "sous",
+     "box": [
+      95,
+      1088,
+      890,
+      480
+     ],
+     "taille": 47,
+     "espace": 0.1,
+     "pas": 1.277,
+     "lignes": 8,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": true,
+     "accent2": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      110,
+      1648,
+      692,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.025,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "encre"
+    }
+   ],
+   "en": {
+    "a1": "HYDRATED",
+    "a2": "SMOOTH SURFACE",
+    "b1": "DRY",
+    "b2": "ROUGH SURFACE",
+    "c1": "WINTER",
+    "c2": "BREAKS IT 3 WAYS",
+    "d1": "HEATED AIR",
+    "d2": "DRIES THE SURFACE",
+    "e1": "NO COLOUR",
+    "e2": "CAROTENOIDS DROP",
+    "g1": "HOT SHOWERS",
+    "g2": "STRIP BARRIER LIPIDS",
+    "h1": "ONE CLEAN SHEET",
+    "h2": "SCATTERED",
+    "t": "WHY YOUR SKIN\nGOES *DULL*",
+    "p": "Glow is reflection. Hydrated skin returns light as one clean sheet. Dry skin *scatters* it. Winter dries the air with *heated air*, a colourless diet drops your ~carotenoids~ and hot showers strip your *barrier lipids*. Less light comes back.",
+    "f": "SLIDE FOR THE 3 FIXES",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "a1": "HIDRATÁLT",
+    "a2": "SIMA FELSZÍN",
+    "b1": "SZÁRAZ",
+    "b2": "ÉRDES FELSZÍN",
+    "c1": "TÉL",
+    "c2": "3 MÓDON TÖRI MEG",
+    "d1": "FŰTÖTT LEVEGŐ",
+    "d2": "KISZÁRÍTJA A FELSZÍNT",
+    "e1": "NINCS SZÍN",
+    "e2": "KEVESEBB KAROTINOID",
+    "g1": "FORRÓ ZUHANY",
+    "g2": "LEMOSSA A VÉDŐRÉTEGET",
+    "h1": "EGY TISZTA FELÜLET",
+    "h2": "SZÉTSZÓRT",
+    "t": "MIÉRT FAKUL\n*A BŐRÖD*",
+    "p": "A ragyogás visszaverődés. A hidratált bőr egyenletesen veri vissza a fényt, a száraz *szétszórja*. Télen a *fűtés* szárít, a színtelen étrend csökkenti a ~karotinoidokat~, a forró zuhany lemossa a *védőréteget*.",
+    "f": "LAPOZZ A 3 MEGOLDÁSÉRT",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "a1": "HIDRIRANA",
+    "a2": "GLATKA POVRŠINA",
+    "b1": "SUVA",
+    "b2": "HRAPAVA POVRŠINA",
+    "c1": "ZIMA",
+    "c2": "KVARI JE NA 3 NAČINA",
+    "d1": "GREJANJE",
+    "d2": "SUŠI POVRŠINU",
+    "e1": "BEZ BOJE",
+    "e2": "MANJE KAROTENOIDA",
+    "g1": "VRUĆ TUŠ",
+    "g2": "SKIDA ZAŠTITNI SLOJ",
+    "h1": "JEDNA ČISTA POVRŠINA",
+    "h2": "RASUTO",
+    "t": "ZAŠTO KOŽA\n*GUBI SJAJ*",
+    "p": "Sjaj je odraz. Hidrirana koža vraća svetlo kao jedna čista površina. Suva ga *rasipa*. Zimi *grejanje* suši vazduh, ishrana bez boja smanjuje ~karotenoide~, a vruć tuš skida *zaštitne lipide*. Manje svetla se vraća.",
+    "f": "PREVUCI ZA 3 REŠENJA",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "a1": "IDRATATA",
+    "a2": "SUPERFICIE LISCIA",
+    "b1": "SECCA",
+    "b2": "SUPERFICIE RUVIDA",
+    "c1": "INVERNO",
+    "c2": "LA ROVINA IN 3 MODI",
+    "d1": "RISCALDAMENTO",
+    "d2": "SECCA LA SUPERFICIE",
+    "e1": "NIENTE COLORE",
+    "e2": "MENO CAROTENOIDI",
+    "g1": "DOCCE CALDE",
+    "g2": "TOLGONO LA BARRIERA",
+    "h1": "UN FOGLIO PULITO",
+    "h2": "DISPERSA",
+    "t": "PERCHÉ LA PELLE\nDIVENTA *SPENTA*",
+    "p": "Il colorito è riflesso: la pelle idratata rimanda la luce, quella secca la *disperde*. D'inverno il *riscaldamento* secca l'aria, una dieta senza colore abbassa i ~carotenoidi~ e le docce calde tolgono la *barriera*.",
+    "f": "SCORRI PER LE 3 SOLUZIONI",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "a1": "HIDRATADA",
+    "a2": "SUPERFÍCIE LISA",
+    "b1": "SECA",
+    "b2": "SUPERFÍCIE ÁSPERA",
+    "c1": "INVERNO",
+    "c2": "ESTRAGA DE 3 FORMAS",
+    "d1": "AR AQUECIDO",
+    "d2": "SECA A SUPERFÍCIE",
+    "e1": "SEM COR",
+    "e2": "MENOS CAROTENOIDES",
+    "g1": "BANHO QUENTE",
+    "g2": "TIRA A BARREIRA",
+    "h1": "UMA SUPERFÍCIE LIMPA",
+    "h2": "ESPALHADA",
+    "t": "POR QUE A PELE\nFICA *OPACA*",
+    "p": "Brilho é reflexo. A pele hidratada devolve a luz como uma superfície limpa. A seca a *espalha*. No inverno o *ar aquecido* resseca, uma dieta sem cor baixa os ~carotenoides~ e o banho quente tira os *lipídios da barreira*. Volta menos luz.",
+    "f": "ARRASTE PARA AS 3 SOLUÇÕES",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "a1": "NEMLİ",
+    "a2": "PÜRÜZSÜZ YÜZEY",
+    "b1": "KURU",
+    "b2": "PÜRÜZLÜ YÜZEY",
+    "c1": "KIŞ",
+    "c2": "3 YOLLA BOZAR",
+    "d1": "KALORİFER",
+    "d2": "YÜZEYİ KURUTUR",
+    "e1": "RENK YOK",
+    "e2": "KAROTENOİD DÜŞER",
+    "g1": "SICAK DUŞ",
+    "g2": "BARİYERİ SÖKER",
+    "h1": "TEK TEMİZ YÜZEY",
+    "h2": "DAĞINIK",
+    "t": "CİLDİN NEDEN\n*DONUKLAŞIR*",
+    "p": "Işıltı yansımadır. Nemli cilt ışığı tek temiz bir yüzey gibi yansıtır, kuru cilt onu *dağıtır*. Kışın *kalorifer* havayı kurutur, renksiz beslenme ~karotenoidleri~ düşürür, sıcak duş *bariyer yağlarını* söker. Daha az ışık geri döner.",
+    "f": "3 ÇÖZÜM İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "a1": "HYDRIERT",
+    "a2": "GLATTE OBERFLÄCHE",
+    "b1": "TROCKEN",
+    "b2": "RAUE OBERFLÄCHE",
+    "c1": "WINTER",
+    "c2": "STÖRT SIE 3-FACH",
+    "d1": "HEIZUNGSLUFT",
+    "d2": "TROCKNET DIE OBERFLÄCHE",
+    "e1": "KEINE FARBE",
+    "e2": "WENIGER CAROTINOIDE",
+    "g1": "HEISSE DUSCHEN",
+    "g2": "LÖSEN DIE BARRIERE",
+    "h1": "EINE KLARE FLÄCHE",
+    "h2": "GESTREUT",
+    "t": "WARUM DEINE HAUT\n*FAHL* WIRD",
+    "p": "Glow ist Reflexion. Hydrierte Haut wirft Licht gleichmäßig zurück, trockene *streut* es. Im Winter trocknet *Heizungsluft*, farbloses Essen senkt deine ~Carotinoide~, heiße Duschen lösen die *Barriere*. Weniger Licht kommt zurück.",
+    "f": "WISCH WEITER ZU DEN 3 LÖSUNGEN",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7708476879883210006/4.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      210,
+      272,
+      660,
+      112
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      40,
+      495,
+      680,
+      1025
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      272,
+      960,
+      120
+     ],
+     "taille": 136,
+     "espace": 0.05,
+     "lignes": 1,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      50,
+      508,
+      660,
+      62
+     ],
+     "taille": 49,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "rouge",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      77,
+      587,
+      600,
+      254
+     ],
+     "taille": 39.5,
+     "pas": 1.266,
+     "lignes": 5,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      69,
+      911,
+      660,
+      62
+     ],
+     "taille": 49,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "rouge",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      77,
+      990,
+      600,
+      204
+     ],
+     "taille": 39.5,
+     "pas": 1.266,
+     "lignes": 4,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h3",
+     "type": "sous",
+     "box": [
+      50,
+      1256,
+      660,
+      62
+     ],
+     "taille": 49,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "rouge",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b3",
+     "type": "corps",
+     "box": [
+      77,
+      1335,
+      600,
+      204
+     ],
+     "taille": 39.5,
+     "pas": 1.266,
+     "lignes": 4,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "e_btn",
+     "type": "efface",
+     "box": [
+      243,
+      1590,
+      594,
+      108
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "btn",
+     "type": "sous",
+     "box": [
+      252,
+      1595,
+      576,
+      98
+     ],
+     "taille": 42,
+     "espace": 0.03,
+     "pas": 1.25,
+     "lignes": 2,
+     "couleur": "blanc",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "centre",
+     "remplir": false,
+     "souligne": true
+    }
+   ],
+   "en": {
+    "t": "HOW TO *FIX* IT",
+    "h1": "*01 / Damp-skin sandwich*",
+    "b1": "Moisturiser on damp skin, then seal with a ceramide + cholesterol + fatty acid cream within 60 seconds. Repair needs all three.",
+    "h2": "*02 / Pillow humidity*",
+    "b2": "Hold 45-50% at pillow height, not across the room. Skin rebuilds its barrier overnight, in the air by your face.",
+    "h3": "*03 / Carotenoids + fat*",
+    "b3": "2 tbsp tomato paste or 1 carrot, cooked in butter, daily. The fat helps your body absorb them.",
+    "btn": "SLIDE FOR YOUR PLATE",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍGY *JAVÍTSD*",
+    "h1": "*01 / Nedves bőr szendvics*",
+    "b1": "Hidratáló a nedves bőrre, aztán 60 másodpercen belül zárd le ceramidos, koleszterines, zsírsavas krémmel. A javításhoz mindhárom kell.",
+    "h2": "*02 / Párna melletti pára*",
+    "b2": "Tarts 45-50%-ot a párnád magasságában, ne a szoba túloldalán. A bőr éjjel építi újra a védőrétegét, az arcod mellett.",
+    "h3": "*03 / Karotinoid + zsír*",
+    "b3": "2 ek paradicsompüré vagy 1 répa, vajon párolva, naponta. A zsír segíti a felszívódást.",
+    "btn": "LAPOZZ A TÁNYÉRODÉRT",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO DA *POPRAVIŠ*",
+    "h1": "*01 / Vlažna koža*",
+    "b1": "Hidratantna krema na vlažnu kožu, pa je u roku od 60 sekundi zatvori kremom sa ceramidima, holesterolom i masnim kiselinama. Za obnovu treba sve troje.",
+    "h2": "*02 / Vlažnost kod jastuka*",
+    "b2": "Drži 45-50% u visini jastuka, ne na drugom kraju sobe. Koža noću obnavlja zaštitni sloj, u vazduhu kraj lica.",
+    "h3": "*03 / Karotenoidi + mast*",
+    "b3": "2 kašike paradajz-pirea ili 1 šargarepa, na puteru, svaki dan. Mast pomaže da ih telo upije.",
+    "btn": "PREVUCI ZA SVOJ TANJIR",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME *SISTEMARLO*",
+    "h1": "*01 / Pelle umida*",
+    "b1": "Crema idratante su pelle umida, poi sigilla entro 60 secondi con una crema a ceramidi, colesterolo e acidi grassi. Servono tutti e tre.",
+    "h2": "*02 / Umidità al cuscino*",
+    "b2": "Tieni il 45-50% all'altezza del cuscino, non lontano. La pelle ricostruisce la barriera di notte, nell'aria vicino al viso.",
+    "h3": "*03 / Carotenoidi + grassi*",
+    "b3": "2 cucchiai di concentrato o 1 carota, cotti nel burro, ogni giorno. Il grasso aiuta ad assorbirli.",
+    "btn": "SCORRI PER IL TUO PIATTO",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO *MELHORAR*",
+    "h1": "*01 / Pele úmida*",
+    "b1": "Hidratante na pele úmida e, em até 60 segundos, sele com um creme de ceramidas, colesterol e ácidos graxos. A reparação precisa dos três.",
+    "h2": "*02 / Umidade na cama*",
+    "b2": "Mantenha 45-50% na altura do travesseiro, não do outro lado do quarto. A pele refaz a barreira à noite, no ar perto do rosto.",
+    "h3": "*03 / Carotenoide + gordura*",
+    "b3": "2 colheres de extrato de tomate ou 1 cenoura, na manteiga, todo dia. A gordura ajuda a absorver.",
+    "btn": "ARRASTE PARA O SEU PRATO",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "NASIL *DÜZELTİLİR*",
+    "h1": "*01 / Nemli cilt sandviçi*",
+    "b1": "Nemli cilde nemlendirici sür, 60 saniye içinde seramid, kolesterol ve yağ asitli bir kremle kapat. Onarım için üçü de gerekir.",
+    "h2": "*02 / Yastık nemi*",
+    "b2": "Yastık hizasında %45-50 tut, odanın öbür ucunda değil. Cilt bariyerini gece, yüzünün yanındaki havada yeniler.",
+    "h3": "*03 / Karotenoid + yağ*",
+    "b3": "2 yemek kaşığı salça ya da 1 havuç, tereyağında, her gün. Yağ emilime yardım eder.",
+    "btn": "TABAĞIN İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SO *VERBESSERST* DU ES",
+    "h1": "*01 / Feuchte Haut*",
+    "b1": "Creme auf feuchte Haut, dann binnen 60 Sekunden mit einer Creme aus Ceramiden, Cholesterin und Fettsäuren versiegeln. Reparatur braucht alle drei.",
+    "h2": "*02 / Luftfeuchte am Kissen*",
+    "b2": "Halte 45-50% auf Kissenhöhe, nicht am anderen Ende des Raums. Die Haut baut ihre Barriere nachts auf, in der Luft an deinem Gesicht.",
+    "h3": "*03 / Carotinoide + Fett*",
+    "b3": "2 EL Tomatenmark oder 1 Karotte, in Butter, täglich. Das Fett hilft bei der Aufnahme.",
+    "btn": "WISCH WEITER ZU DEINEM TELLER",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "ajoutee": true,
+   "fond": "images/source/7708476879883210006/papier.jpg",
+   "zones": [
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      272,
+      960,
+      120
+     ],
+     "taille": 136,
+     "espace": 0.05,
+     "lignes": 1,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      50,
+      508,
+      600,
+      62
+     ],
+     "taille": 49,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "rouge",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      77,
+      587,
+      570,
+      154
+     ],
+     "taille": 39.5,
+     "pas": 1.266,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      50,
+      830,
+      600,
+      62
+     ],
+     "taille": 49,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "rouge",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      77,
+      909,
+      570,
+      354
+     ],
+     "taille": 39.5,
+     "pas": 1.266,
+     "lignes": 7,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      650,
+      470,
+      420,
+      1060
+     ],
+     "rotation": -3
+    },
+    {
+     "id": "pbtn",
+     "type": "piece",
+     "box": [
+      243,
+      1590,
+      594,
+      109
+     ],
+     "de": "images/source/7708476879883210006/4.jpg"
+    },
+    {
+     "id": "e_btn",
+     "type": "efface",
+     "box": [
+      243,
+      1590,
+      594,
+      108
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "btn",
+     "type": "sous",
+     "box": [
+      252,
+      1595,
+      576,
+      98
+     ],
+     "taille": 42,
+     "espace": 0.03,
+     "pas": 1.25,
+     "lignes": 2,
+     "couleur": "blanc",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "centre",
+     "remplir": false,
+     "souligne": true
+    }
+   ],
+   "en": {
+    "t": "YOUR *PLATE*",
+    "h1": "*01 / Colour every meal*",
+    "b1": "Orange, red and green on the plate, with a little fat each time.",
+    "h2": "*02 / Know your plate*",
+    "b2": "I snap my meals in the Calyra app: it estimates the calories, protein, carbs and fat from the photo.",
+    "btn": "SAVE THIS FOR THE WINTER",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "A *TÁNYÉROD*",
+    "h1": "*01 / Színes tányér*",
+    "b1": "Narancs, piros és zöld a tányéron, mindig egy kis zsírral.",
+    "h2": "*02 / Tudd, mit eszel*",
+    "b2": "Lefotózom az ételeimet a Calyra alkalmazásban: a fotóból megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "btn": "MENTSD EL A TÉLRE",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "TVOJ *TANJIR*",
+    "h1": "*01 / Jedi u bojama*",
+    "b1": "Narandžasto, crveno i zeleno na tanjiru, svaki put uz malo masti.",
+    "h2": "*02 / Znaj šta jedeš*",
+    "b2": "Slikam obroke u aplikaciji Calyra: sa fotografije procenjuje kalorije, proteine, ugljene hidrate i masti.",
+    "btn": "SAČUVAJ ZA ZIMU",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "IL TUO *PIATTO*",
+    "h1": "*01 / Colore a ogni pasto*",
+    "b1": "Arancione, rosso e verde nel piatto, sempre con un po' di grasso.",
+    "h2": "*02 / Sappi cosa mangi*",
+    "b2": "Fotografo i miei pasti con l'app Calyra: dalla foto stima calorie, proteine, carboidrati e grassi.",
+    "btn": "SALVALO PER L'INVERNO",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "SEU *PRATO*",
+    "h1": "*01 / Prato colorido*",
+    "b1": "Laranja, vermelho e verde no prato, sempre com um pouco de gordura.",
+    "h2": "*02 / Saiba o que come*",
+    "b2": "Fotografo minhas refeições no app Calyra: pela foto, ele estima as calorias, proteínas, carboidratos e gorduras.",
+    "btn": "SALVE PARA O INVERNO",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "t": "*TABAĞIN*",
+    "h1": "*01 / Her öğünde renk*",
+    "b1": "Tabakta turuncu, kırmızı ve yeşil, her seferinde biraz yağla.",
+    "h2": "*02 / Tabağını bil*",
+    "b2": "Öğünlerimi Calyra uygulamasıyla fotoğraflıyorum: fotoğraftan kaloriyi, proteini, karbonhidratı ve yağı tahmin ediyor.",
+    "btn": "KIŞ İÇİN KAYDET",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   },
+   "de": {
+    "t": "DEIN *TELLER*",
+    "h1": "*01 / Bunt essen*",
+    "b1": "Orange, Rot und Grün auf dem Teller, immer mit etwas Fett.",
+    "h2": "*02 / Kenne deinen Teller*",
+    "b2": "Ich fotografiere meine Mahlzeiten mit der Calyra-App: Sie schätzt anhand des Fotos Kalorien, Protein, Kohlenhydrate und Fett.",
+    "btn": "SPEICHERN FÜR DEN WINTER",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER",
+    "carte": {
+     "mois": "Februar 2026",
+     "jours": [
+      "MO",
+      "DI",
+      "MI",
+      "DO",
+      "FR",
+      "SA",
+      "SO"
+     ],
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate",
+     "micronutriments": "Mikronährstoffe",
+     "voir_tout": "Alle",
+     "calcium": "Calcium"
+    }
+   }
+  },
+  {
+   "image": "images/source/7708476879883210006/5.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      130,
+      548,
+      800,
+      590
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      125,
+      1245,
+      830,
+      56
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      128,
+      1420,
+      822,
+      250
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      555,
+      960,
+      640
+     ],
+     "taille": 136,
+     "espace": 0.01,
+     "pas": 1.17,
+     "lignes": 4,
+     "valign": "haut"
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      80,
+      1252,
+      920,
+      110
+     ],
+     "taille": 40,
+     "espace": 0.08,
+     "pas": 1.75,
+     "lignes": 2,
+     "couleur": "rouge",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "fo",
+     "type": "sous",
+     "box": [
+      100,
+      1427,
+      880,
+      260
+     ],
+     "taille": 56,
+     "espace": 0.07,
+     "pas": 1.7,
+     "lignes": 3,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "IT'S NOT THE\nWINTER. IT'S YOUR\nSHOWER, YOUR AIR\nAND YOUR PLATE",
+    "r": "(SAVE THIS AND FIX ONE A WEEK)",
+    "fo": "FOLLOW\n*FOR MORE*",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "NEM A TÉL A HIBÁS.\nHANEM A ZUHANY,\nA LEVEGŐ ÉS\nA TÁNYÉROD",
+    "r": "(MENTSD EL, ÉS JAVÍTS EGYET HETENTE)",
+    "fo": "KÖVESS\n*TÖBBÉRT*",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "NIJE KRIVA ZIMA.\nNEGO TUŠ,\nVAZDUH I\nTVOJ TANJIR",
+    "r": "(SAČUVAJ I POPRAVI JEDNO NEDELJNO)",
+    "fo": "ZAPRATI\n*ZA JOŠ*",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "NON È L'INVERNO.\nÈ LA TUA DOCCIA,\nLA TUA ARIA E\nIL TUO PIATTO",
+    "r": "(SALVALO E SISTEMANE UNA A SETTIMANA)",
+    "fo": "SEGUI\n*PER ALTRO*",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "NÃO É O INVERNO.\nÉ O SEU BANHO,\nO SEU AR E\nO SEU PRATO",
+    "r": "(SALVE E CORRIJA UM POR SEMANA)",
+    "fo": "SIGA\n*PARA MAIS*",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "SUÇ KIŞTA DEĞİL.\nDUŞUNDA,\nHAVANDA VE\nTABAĞINDA",
+    "r": "(KAYDET VE HAFTADA BİRİNİ DÜZELT)",
+    "fo": "DAHA FAZLASI İÇİN\n*TAKİP ET*",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "ES IST NICHT DER\nWINTER. ES IST DEINE\nDUSCHE, DEINE LUFT\nUND DEIN TELLER",
+    "r": "(SPEICHERN UND JEDE WOCHE EINES ÄNDERN)",
+    "fo": "FOLG MIR\n*FÜR MEHR*",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  }
+ ]
+}

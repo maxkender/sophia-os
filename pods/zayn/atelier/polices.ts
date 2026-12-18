@@ -21,7 +21,24 @@ export const POLICE = {
   texte: "ZY TikTok Sans",
   gras: "ZY TikTok Sans SemiBold",
   tiktok: "ZY TikTok Sans Medium",
+  // les légendes de son 2e compte modèle (@guiafitness69, 12/12) : Barlow Bold (OFL-Barlow.txt)
+  barlow: "ZY Barlow Bold",
+  // ses titres d'exercices (@guiafitness69, « MESOMORFO ») : Anton (OFL-Anton.txt)
+  anton: "ZY Anton",
+  // ses noms de morphotypes sous ses trois personnages : Tinos Bold (OFL-Tinos.txt)
+  serif: "ZY Tinos Bold",
 } as const;
+
+/**
+ * Le grec (palier 2, 13/12) : Oswald et Barlow n'ont pas ses lettres. Leurs textes grecs passent
+ * en Fira Sans (OFL-Fira.txt), la plus proche qui les a : Extra Condensed SemiBold pour Oswald,
+ * Bold pour Barlow. Les autres polices (Inter, TikTok Sans) ont le grec.
+ */
+export const SECOURS: Partial<Record<string, string>> = {
+  "ZY Oswald SemiBold": "ZY Fira Sans Extra Condensed SemiBold",
+  "ZY Barlow Bold": "ZY Fira Sans Bold",
+  "ZY Anton": "ZY Fira Sans Extra Condensed SemiBold",
+};
 
 GlobalFonts.registerFromPath(join(DOSSIER, "Inter-Bold.otf"), POLICE.inter);
 GlobalFonts.registerFromPath(join(DOSSIER, "Inter-Black.ttf"), POLICE.noir);
@@ -30,3 +47,8 @@ GlobalFonts.registerFromPath(join(DOSSIER, "Oswald-600.ttf"), POLICE.grand);
 GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-Regular.ttf"), POLICE.texte);
 GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-SemiBold.ttf"), POLICE.gras);
 GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-Medium.ttf"), POLICE.tiktok);
+GlobalFonts.registerFromPath(join(DOSSIER, "Barlow-Bold.ttf"), POLICE.barlow);
+GlobalFonts.registerFromPath(join(DOSSIER, "Anton-Regular.ttf"), POLICE.anton);
+GlobalFonts.registerFromPath(join(DOSSIER, "Tinos-Bold.ttf"), POLICE.serif);
+GlobalFonts.registerFromPath(join(DOSSIER, "FiraSansExtraCondensed-SemiBold.ttf"), "ZY Fira Sans Extra Condensed SemiBold");
+GlobalFonts.registerFromPath(join(DOSSIER, "FiraSans-Bold.ttf"), "ZY Fira Sans Bold");

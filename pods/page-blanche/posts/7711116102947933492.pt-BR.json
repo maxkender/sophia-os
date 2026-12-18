@@ -1,0 +1,269 @@
+{
+ "post_id": "7711116102947933492",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 180,
+      "l": 900,
+      "taille": 64,
+      "texte": "5 traços estranhos de pessoas superinteligentes",
+      "interligne": 1.12
+     },
+     {
+      "t": "image",
+      "x": 86,
+      "y": 405,
+      "l": 886,
+      "h": 554,
+      "source": "sources/7711116102947933492_1.jpg",
+      "boite": [
+       86,
+       405,
+       886,
+       554
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 560,
+      "y": 990,
+      "l": 416,
+      "taille": 32,
+      "texte": "(copie eles)",
+      "align": "droite"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 180,
+      "l": 960,
+      "taille": 62,
+      "texte": "elas sabem o quanto são burras",
+      "interligne": 1.12
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 394,
+      "l": 560,
+      "taille": 33,
+      "texte": "Quanto mais você aprende, mais percebe o quanto não sabe. Você começa a notar lacunas no seu conhecimento que nem sabia que existiam. É um ciclo estranho: ficar mais inteligente te deixa mais consciente da sua própria burrice.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 443,
+      "y": 922,
+      "l": 578,
+      "h": 349,
+      "source": "sources/7711116102947933492_2.jpg",
+      "boite": [
+       443,
+       922,
+       578,
+       349
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 180,
+      "l": 960,
+      "taille": 62,
+      "texte": "consideram ideias das quais discordam",
+      "interligne": 1.12
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 394,
+      "l": 560,
+      "taille": 33,
+      "texte": "Elas não descartam uma ideia só porque ela vai contra o que acreditam. Conseguem deixar a opinião de lado e explorar o argumento oposto só para ver se há algo a aprender. Estar errado não é exatamente uma ameaça à vida.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 443,
+      "y": 940,
+      "l": 578,
+      "h": 348,
+      "source": "sources/7711116102947933492_3.jpg",
+      "boite": [
+       443,
+       940,
+       578,
+       348
+      ]
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 180,
+      "l": 960,
+      "taille": 62,
+      "texte": "falam sozinhas em voz alta",
+      "interligne": 1.12
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 322,
+      "l": 560,
+      "taille": 33,
+      "texte": "Às vezes, o jeito mais fácil de organizar os pensamentos é tirá-los da cabeça. Elas explicam um problema para uma plateia imaginária, discutem os dois lados de uma decisão ou se guiam em voz alta numa tarefa difícil. Basicamente, reuniões grátis consigo mesmas.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 492,
+      "y": 941,
+      "l": 529,
+      "h": 347,
+      "source": "sources/7711116102947933492_4.jpg",
+      "boite": [
+       492,
+       941,
+       529,
+       347
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 180,
+      "l": 960,
+      "taille": 62,
+      "texte": "demoram mais para formar uma opinião",
+      "interligne": 1.12
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 394,
+      "l": 560,
+      "taille": 33,
+      "texte": "Elas não correm para escolher um lado. Consideram explicações diferentes, buscam a informação que falta e pensam no que poderia mudar a opinião delas. Às vezes, \"ainda não decidi\" é sinal de que alguém está pensando com cuidado.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 501,
+      "y": 948,
+      "l": 529,
+      "h": 344,
+      "source": "sources/7711116102947933492_5.jpg",
+      "boite": [
+       501,
+       948,
+       529,
+       344
+      ]
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 200,
+      "l": 960,
+      "taille": 62,
+      "texte": "aprendem em microdoses"
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 380,
+      "l": 470,
+      "taille": 31,
+      "texte": "Elas não estudam 3 horas seguidas e encerram o dia. Dividem o aprendizado em pedaços pequenos ao longo do dia.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 700,
+      "l": 470,
+      "taille": 31,
+      "texte": "O meu é uma lição de 5 minutos no [[app Sophia]] entre as aulas. Hoje: por que o Renascimento começou na Itália.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 570,
+      "y": 380,
+      "l": 440,
+      "h": 530,
+      "source": "assets/sophia/en/lecon.jpg",
+      "boite": [
+       0,
+       150,
+       924,
+       1113
+      ]
+     },
+     {
+      "t": "image",
+      "x": 570,
+      "y": 960,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  }
+ }
+}

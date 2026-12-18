@@ -1,0 +1,573 @@
+{
+  "id": "pe-024",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@petalsofemily/photo/7614710987056270622",
+    "vues": 1400000,
+    "publie_le": "2026-03-08",
+    "accroche": "rules of emotional sobriety for people who feel everything too deeply"
+  },
+  "titre": {
+    "en": "rules of emotional sobriety",
+    "hu": "az érzelmi józanság szabályai",
+    "sr": "pravila emotivne trezvenosti",
+    "it": "regole di sobrietà emotiva",
+    "pt-BR": "regras de sobriedade emocional",
+    "ro": "reguli de sobrietate emoțională",
+    "el": "κανόνες συναισθηματικής νηφαλιότητας"
+  },
+  "legendes": {
+    "en": "#detachment #growth #anxious",
+    "hu": "#elengedés #fejlődés #szorongás",
+    "sr": "#otpuštanje #rast #anksioznost",
+    "it": "#distacco #crescita #ansia",
+    "pt-BR": "#desapego #crescimento #ansiedade",
+    "ro": "#detașare #creștere #anxietate",
+    "el": "#αποστασιοποίηση #εξέλιξη #άγχος"
+  },
+  "musique": {
+    "titre": "Plage Coquillage",
+    "url": "https://www.tiktok.com/music/plage-coquillage-7359401949991897861"
+  },
+  "notes": "@petalsofemily, illustrations pleine page, texte « Classique » de TikTok (TikTok Sans) blanc, effacé par retouche par exemples",
+  "images": {
+    "images/source/7614710987056270622/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7614710987056270622",
+      "slide": 1
+    },
+    "images/source/7614710987056270622/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7614710987056270622",
+      "slide": 2
+    },
+    "images/source/7614710987056270622/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7614710987056270622",
+      "slide": 3
+    },
+    "images/source/7614710987056270622/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7614710987056270622",
+      "slide": 4
+    },
+    "images/source/7614710987056270622/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7614710987056270622",
+      "slide": 5
+    },
+    "images/source/7614710987056270622/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7614710987056270622",
+      "slide": 6
+    },
+    "images/source/7614710987056270622/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7614710987056270622",
+      "slide": 7
+    }
+  },
+  "oeuvres": {
+    "images/oeuvres/shuncho-lune.jpg": {
+      "musee": "The Met",
+      "id": "45791",
+      "titre": "Beauty Looking at the Moon",
+      "artiste": "Katsukawa Shunchō",
+      "date": "18th century",
+      "url": "https://www.metmuseum.org/art/collection/search/45791"
+    }
+  },
+  "slides": [
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 75,
+          "base": 619.1,
+          "taille": 34.85,
+          "pas": 50,
+          "largeur": 470,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 75,
+          "apres": "t",
+          "ecart": 86.5,
+          "taille": 28.9,
+          "pas": 40.9,
+          "largeur": 470,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "effaceBlanc": [
+        [
+          60,
+          575,
+          500,
+          295
+        ]
+      ],
+      "image": "images/source/7614710987056270622/1.jpg",
+      "en": {
+        "t": "rules of emotional sobriety for people who feel everything too deeply",
+        "c": "(the principles that stopped me from drowning in my own depth)"
+      },
+      "hu": {
+        "t": "az érzelmi józanság szabályai azoknak, akik mindent túl mélyen éreznek",
+        "c": "(az elvek, amik megmentettek attól, hogy a saját mélységembe fulladjak)"
+      },
+      "sr": {
+        "t": "pravila emotivne trezvenosti za one koji sve osećaju preduboko",
+        "c": "(principi koji su me sprečili da se udavim u sopstvenoj dubini)"
+      },
+      "it": {
+        "t": "regole di sobrietà emotiva per chi sente tutto troppo a fondo",
+        "c": "(i principi che mi hanno impedito di annegare nella mia stessa profondità)"
+      },
+      "pt-BR": {
+        "t": "regras de sobriedade emocional para quem sente tudo fundo demais",
+        "c": "(os princípios que me impediram de me afogar na minha própria profundidade)"
+      },
+      "ro": {
+        "t": "reguli de sobrietate emoțională pentru cele care simt totul prea profund",
+        "c": "(principiile care m-au oprit să mă înec în propria mea profunzime)"
+      },
+      "el": {
+        "t": "κανόνες συναισθηματικής νηφαλιότητας για όσες νιώθουν τα πάντα πολύ βαθιά",
+        "c": "(οι αρχές που με σταμάτησαν από το να πνιγώ στο ίδιο μου το βάθος)"
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 59,
+          "base": 228.1,
+          "taille": 34.85,
+          "pas": 50,
+          "largeur": 732,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 59,
+          "apres": "t",
+          "ecart": 87.6,
+          "taille": 28.9,
+          "pas": 40.9,
+          "largeur": 732,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "effaceBlanc": [
+        [
+          45,
+          188,
+          755,
+          605
+        ]
+      ],
+      "image": "images/source/7614710987056270622/2.jpg",
+      "en": {
+        "t": "rule 1: your depth is not the problem, your inability to come back up for air is",
+        "c": "you have always been told that feeling deeply is a gift. and it is. but somewhere along the way you confused depth with staying submerged. you sit in the pain long after it has delivered its message. you replay the conversation not to understand it but to re-feel it. you hold sadness like a keepsake because letting it go feels like betrayal. emotional sobriety is not about becoming numb. it is about learning to visit the feeling without moving in. you can honor something and still walk away from it. the ocean does not apologize for having a surface."
+      },
+      "hu": {
+        "t": "1. szabály: nem a mélységed a gond, hanem hogy nem tudsz feljönni levegőért",
+        "c": "mindig azt mondták, hogy a mély érzés ajándék. és az is. de valahol útközben összekeverted a mélységet azzal, hogy a víz alatt maradsz. ott ülsz a fájdalomban akkor is, amikor már rég átadta az üzenetét. visszajátszod a beszélgetést, nem hogy megértsd, hanem hogy újra átéld. úgy őrzöd a szomorúságot, mint egy emléktárgyat, mert az elengedése árulásnak tűnik. az érzelmi józanság nem az eltompulásról szól. arról szól, hogy meglátogatod az érzést, de nem költözöl be hozzá. tisztelhetsz valamit, és mégis továbbléphetsz. az óceán sem kér bocsánatot azért, mert van felszíne."
+      },
+      "sr": {
+        "t": "pravilo 1: tvoja dubina nije problem, problem je što ne umeš da izroniš po vazduh",
+        "c": "oduvek su ti govorili da je duboko osećanje dar. i jeste. ali negde usput pomešala si dubinu sa ostajanjem pod vodom. sediš u bolu dugo nakon što je preneo svoju poruku. vrtiš razgovor ne da bi ga razumela, nego da bi ga ponovo osetila. čuvaš tugu kao uspomenu jer ti puštanje deluje kao izdaja. emotivna trezvenost nije otupelost. to je učenje da posetiš osećanje, a da se u njega ne useliš. možeš nešto da poštuješ i ipak da odeš od toga. okean se ne izvinjava što ima površinu."
+      },
+      "it": {
+        "t": "regola 1: il problema non è la tua profondità, è che non riesci a risalire a prendere aria",
+        "c": "ti hanno sempre detto che sentire profondamente è un dono. ed è così. ma da qualche parte lungo la strada hai confuso la profondità con il restare sott'acqua. resti nel dolore molto dopo che ha consegnato il suo messaggio. riascolti la conversazione non per capirla ma per risentirla. tieni la tristezza come un ricordo perché lasciarla andare sembra un tradimento. la sobrietà emotiva non significa diventare insensibile. significa imparare a visitare l'emozione senza trasferirti lì. puoi onorare qualcosa e comunque andartene. l'oceano non si scusa per avere una superficie."
+      },
+      "pt-BR": {
+        "t": "regra 1: sua profundidade não é o problema, o problema é não conseguir subir para respirar",
+        "c": "sempre te disseram que sentir profundamente é um dom. e é. mas em algum momento você confundiu profundidade com ficar submersa. você fica na dor muito depois de ela entregar a mensagem. repassa a conversa não para entender, mas para sentir de novo. guarda a tristeza como lembrança porque soltá-la parece traição. sobriedade emocional não é ficar anestesiada. é aprender a visitar o sentimento sem se mudar para ele. você pode honrar algo e ainda assim ir embora. o oceano não pede desculpas por ter uma superfície."
+      },
+      "ro": {
+        "t": "regula 1: nu profunzimea ta e problema, ci faptul că nu poți ieși la suprafață după aer",
+        "c": "ți s-a spus mereu că a simți profund e un dar. și este. dar undeva pe drum ai confundat profunzimea cu a rămâne sub apă. stai în durere mult după ce și-a transmis mesajul. reiei conversația nu ca s-o înțelegi, ci ca s-o retrăiești. ții tristețea ca pe o amintire, pentru că a-i da drumul pare trădare. sobrietatea emoțională nu înseamnă să devii amorțită. înseamnă să înveți să vizitezi emoția fără să te muți în ea. poți onora ceva și totuși să pleci. oceanul nu-și cere scuze că are o suprafață."
+      },
+      "el": {
+        "t": "κανόνας 1: το βάθος σου δεν είναι το πρόβλημα, το ότι δεν ανεβαίνεις για αέρα είναι",
+        "c": "πάντα σου έλεγαν ότι το να νιώθεις βαθιά είναι δώρο. και είναι. αλλά κάπου στη διαδρομή μπέρδεψες το βάθος με το να μένεις κάτω από το νερό. κάθεσαι στον πόνο πολύ αφού έχει δώσει το μήνυμά του. ξαναπαίζεις τη συζήτηση όχι για να την καταλάβεις αλλά για να την ξανανιώσεις. κρατάς τη θλίψη σαν ενθύμιο, γιατί το να την αφήσεις μοιάζει με προδοσία. η συναισθηματική νηφαλιότητα δεν είναι να μουδιάσεις. είναι να μάθεις να επισκέπτεσαι το συναίσθημα χωρίς να μετακομίζεις εκεί. μπορείς να τιμάς κάτι και να φεύγεις. ο ωκεανός δεν ζητά συγγνώμη που έχει επιφάνεια."
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 54,
+          "base": 757.1,
+          "taille": 34.85,
+          "pas": 50,
+          "largeur": 729,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 54,
+          "apres": "t",
+          "ecart": 87.6,
+          "taille": 28.9,
+          "pas": 40.9,
+          "largeur": 721.6,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "effaceBlanc": [
+        [
+          40,
+          718,
+          745,
+          640
+        ]
+      ],
+      "image": "images/source/7614710987056270622/3.jpg",
+      "en": {
+        "t": "rule 2: not every emotional reaction is a truth your body is revealing to you",
+        "c": "you have built an entire belief system around the idea that if you feel it then it must be real. someone pulls away slightly and your chest tightens and you treat that tightness like a verdict. your stomach drops during a silence and suddenly the silence means everything you feared. but your body is not a prophet. it is a smoke detector that cannot tell the difference between a house fire and burnt toast. emotional sobriety means learning to feel the reaction fully without immediately building a story to justify it. the sensation is real. the narrative you attach to it is optional."
+      },
+      "hu": {
+        "t": "2. szabály: nem minden érzelmi reakció igazság, amit a tested felfed",
+        "c": "egész hitrendszert építettél arra, hogy ha érzed, akkor igaz. valaki kicsit eltávolodik, összeszorul a mellkasod, és ítéletként kezeled. egy csendnél görcsbe rándul a gyomrod, és hirtelen a csend mindent jelent, amitől féltél. de a tested nem próféta. füstjelző, ami nem tudja megkülönböztetni a házat elnyelő tüzet az odaégett pirítóstól. az érzelmi józanság azt jelenti, hogy teljesen átérzed a reakciót, de nem gyártasz rögtön történetet hozzá. az érzés valódi. a történet, amit hozzáteszel, választható."
+      },
+      "sr": {
+        "t": "pravilo 2: nije svaka emotivna reakcija istina koju ti telo otkriva",
+        "c": "izgradila si ceo sistem verovanja oko ideje da ako nešto osećaš, onda mora biti stvarno. neko se malo povuče, steže te u grudima i to stezanje tretiraš kao presudu. stomak ti se zgrči u tišini i odjednom tišina znači sve čega si se plašila. ali tvoje telo nije prorok. ono je detektor dima koji ne razlikuje požar u kući od zagorelog tosta. emotivna trezvenost znači naučiti da reakciju osetiš do kraja, a da odmah ne gradiš priču da je opravdaš. osećaj je stvaran. priča koju mu dodaješ je opciona."
+      },
+      "it": {
+        "t": "regola 2: non ogni reazione emotiva è una verità che il tuo corpo ti rivela",
+        "c": "hai costruito un intero sistema di credenze sull'idea che se lo senti allora deve essere vero. qualcuno si allontana appena, ti si stringe il petto e tratti quella stretta come un verdetto. ti si chiude lo stomaco in un silenzio e d'un tratto quel silenzio significa tutto ciò che temevi. ma il tuo corpo non è un profeta. è un rilevatore di fumo che non distingue un incendio da un toast bruciato. sobrietà emotiva è sentire la reazione fino in fondo senza costruirci subito una storia. la sensazione è reale. la storia che ci attacchi è facoltativa."
+      },
+      "pt-BR": {
+        "t": "regra 2: nem toda reação emocional é uma verdade que seu corpo está revelando",
+        "c": "você construiu um sistema inteiro de crenças em torno da ideia de que, se você sente, então deve ser real. alguém se afasta um pouco, seu peito aperta e você trata esse aperto como um veredito. seu estômago gela num silêncio e de repente o silêncio significa tudo o que você temia. mas seu corpo não é um profeta. é um detector de fumaça que não diferencia um incêndio de uma torrada queimada. sobriedade emocional é sentir a reação por inteiro sem logo construir uma história para justificá-la. a sensação é real. a narrativa que você cola nela é opcional."
+      },
+      "ro": {
+        "t": "regula 2: nu orice reacție emoțională e un adevăr pe care ți-l dezvăluie corpul",
+        "c": "ți-ai construit un întreg sistem de credințe pe ideea că, dacă simți ceva, atunci trebuie să fie real. cineva se retrage puțin, ți se strânge pieptul și tratezi strânsoarea ca pe o sentință. ți se strânge stomacul într-o tăcere și deodată tăcerea înseamnă tot ce te temeai. dar corpul tău nu e un profet. e un detector de fum care nu face diferența între un incendiu și o pâine prăjită arsă. sobrietatea emoțională înseamnă să simți reacția pe deplin fără să construiești imediat o poveste care s-o justifice. senzația e reală. povestea pe care i-o atașezi e opțională."
+      },
+      "el": {
+        "t": "κανόνας 2: δεν είναι κάθε συναισθηματική αντίδραση μια αλήθεια που σου αποκαλύπτει το σώμα σου",
+        "c": "έχεις χτίσει ένα σύστημα πεποιθήσεων: αν το νιώθεις, είναι αληθινό. κάποιος απομακρύνεται λίγο, σφίγγεται το στήθος σου και το αντιμετωπίζεις σαν ετυμηγορία. σφίγγεται το στομάχι σου σε μια σιωπή και ξαφνικά η σιωπή σημαίνει ό,τι φοβόσουν. όμως το σώμα σου δεν είναι προφήτης. είναι ανιχνευτής καπνού που δεν ξεχωρίζει μια φωτιά στο σπίτι από ένα καμένο τοστ. νηφαλιότητα είναι να νιώθεις την αντίδραση χωρίς να χτίζεις αμέσως μια ιστορία. η αίσθηση είναι αληθινή. η ιστορία που της κολλάς είναι προαιρετική."
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 73,
+          "base": 229.1,
+          "taille": 34.85,
+          "pas": 50,
+          "largeur": 720,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 73,
+          "apres": "t",
+          "ecart": 87.6,
+          "taille": 28.9,
+          "pas": 40.9,
+          "largeur": 720,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "effaceBlanc": [
+        [
+          58,
+          188,
+          740,
+          650
+        ]
+      ],
+      "image": "images/source/7614710987056270622/4.jpg",
+      "en": {
+        "t": "rule 3: you are allowed to feel something without becoming it",
+        "c": "you experience sadness and you become a sad person. you feel jealousy and suddenly you are a terrible one. you have no middle ground between feeling an emotion and being consumed by its identity. every mood becomes a character arc. every bad day becomes evidence of a bad life. but emotions are weather not climate. they pass through you the same way clouds move across a sky that was never actually changing. the most quietly powerful thing you can practice is saying i feel angry without deciding i am an angry person. the feeling gets to exist. it does not get to define."
+      },
+      "hu": {
+        "t": "3. szabály: szabad érezned valamit anélkül, hogy azzá válnál",
+        "c": "szomorúságot élsz át, és szomorú emberré válsz. féltékenységet érzel, és hirtelen szörnyű ember vagy. nincs középút aközött, hogy érzel egy érzelmet, és hogy elnyel a személyisége. minden hangulatból jellemfejlődés lesz. minden rossz napból bizonyíték egy rossz életre. de az érzelmek időjárás, nem éghajlat. úgy vonulnak át rajtad, ahogy a felhők egy égen, ami valójában sosem változott. a legcsendesebb, mégis legerősebb gyakorlat azt mondani: dühös vagyok, anélkül, hogy eldöntenéd: dühös ember vagyok. az érzés létezhet. de nem határozhat meg."
+      },
+      "sr": {
+        "t": "pravilo 3: smeš nešto da osećaš, a da to ne postaneš",
+        "c": "doživiš tugu i postaneš tužna osoba. osetiš ljubomoru i odjednom si užasna. nemaš sredinu između toga da osetiš emociju i da te proguta njen identitet. svako raspoloženje postane razvoj lika. svaki loš dan postane dokaz lošeg života. ali emocije su vreme, ne klima. prolaze kroz tebe kao oblaci preko neba koje se zapravo nikad nije menjalo. najtiše moćna stvar koju možeš da vežbaš je da kažeš ljuta sam, a da ne odlučiš da si ljuta osoba. osećaj sme da postoji. ne sme da te definiše."
+      },
+      "it": {
+        "t": "regola 3: puoi sentire qualcosa senza diventarlo",
+        "c": "provi tristezza e diventi una persona triste. senti gelosia e d'un tratto sei una persona terribile. non hai una via di mezzo tra provare un'emozione ed esserne divorata. ogni stato d'animo diventa l'arco di un personaggio. ogni brutta giornata diventa la prova di una brutta vita. ma le emozioni sono meteo, non clima. ti attraversano come le nuvole attraversano un cielo che in realtà non è mai cambiato. la cosa più silenziosamente potente che puoi allenare è dire sono arrabbiata senza decidere di essere una persona arrabbiata. l'emozione può esistere. non può definirti."
+      },
+      "pt-BR": {
+        "t": "regra 3: você pode sentir algo sem se tornar isso",
+        "c": "você sente tristeza e vira uma pessoa triste. sente ciúme e de repente é uma pessoa horrível. não existe meio-termo entre sentir uma emoção e ser consumida pela identidade dela. todo humor vira arco de personagem. todo dia ruim vira prova de uma vida ruim. mas emoções são tempo, não clima. elas passam por você como nuvens atravessam um céu que nunca mudou de verdade. a coisa mais silenciosamente poderosa que você pode praticar é dizer estou com raiva sem decidir que é uma pessoa raivosa. o sentimento pode existir. não pode te definir."
+      },
+      "ro": {
+        "t": "regula 3: ai voie să simți ceva fără să devii acel lucru",
+        "c": "simți tristețe și devii o persoană tristă. simți gelozie și deodată ești una groaznică. nu ai cale de mijloc între a simți o emoție și a fi înghițită de identitatea ei. orice stare devine arcul unui personaj. orice zi proastă devine dovada unei vieți proaste. dar emoțiile sunt vreme, nu climă. trec prin tine cum trec norii pe un cer care de fapt nu s-a schimbat niciodată. cel mai liniștit de puternic lucru pe care îl poți exersa e să spui sunt furioasă fără să decizi că ești o persoană furioasă. sentimentul are voie să existe. nu are voie să te definească."
+      },
+      "el": {
+        "t": "κανόνας 3: επιτρέπεται να νιώθεις κάτι χωρίς να γίνεσαι αυτό",
+        "c": "νιώθεις λύπη και γίνεσαι λυπημένος άνθρωπος. νιώθεις ζήλια και ξαφνικά είσαι απαίσια. δεν έχεις μέση οδό ανάμεσα στο να νιώθεις ένα συναίσθημα και να σε καταπίνει η ταυτότητά του. κάθε διάθεση γίνεται εξέλιξη χαρακτήρα. κάθε κακή μέρα γίνεται απόδειξη μιας κακής ζωής. όμως τα συναισθήματα είναι καιρός, όχι κλίμα. περνούν από μέσα σου όπως τα σύννεφα από έναν ουρανό που ποτέ δεν άλλαξε. το πιο ήσυχα δυνατό που μπορείς να εξασκήσεις είναι να λες είμαι θυμωμένη χωρίς να αποφασίζεις ότι είσαι θυμωμένος άνθρωπος. το συναίσθημα δικαιούται να υπάρχει. δεν δικαιούται να σε ορίζει."
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 37,
+          "base": 675.1,
+          "taille": 34.85,
+          "pas": 50,
+          "largeur": 790,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 37,
+          "apres": "t",
+          "ecart": 87.6,
+          "taille": 28.9,
+          "pas": 40.9,
+          "largeur": 778,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "effaceBlanc": [
+        [
+          22,
+          636,
+          810,
+          690
+        ]
+      ],
+      "image": "images/source/7614710987056270622/5.jpg",
+      "en": {
+        "t": "rule 4: absorbing other people's emotions is not empathy, it is a loss of self",
+        "c": "you walk into a room and you can feel the tension before anyone speaks. someone you love is hurting and suddenly you are hurting in the exact same way as if their wound transferred into your body through proximity. you call this being empathetic. but real empathy is the ability to witness someone's pain without taking ownership of it. what you are doing is merging. you are losing where they end and you begin and then wondering why you feel so exhausted by every relationship you have. emotional sobriety is learning to stand next to someone in the rain without setting yourself on fire to dry them off. presence does not require absorption."
+      },
+      "hu": {
+        "t": "4. szabály: mások érzelmeinek magadba szívása nem empátia, hanem önmagad elvesztése",
+        "c": "belépsz egy szobába, és érzed a feszültséget, mielőtt bárki megszólalna. valaki, akit szeretsz, szenved, és hirtelen te is pontosan ugyanúgy szenvedsz, mintha a sebe a közelség miatt átköltözött volna a testedbe. ezt empátiának hívod. de az igazi empátia az, hogy tanúja vagy valaki fájdalmának anélkül, hogy a magadévá tennéd. amit te csinálsz, az összeolvadás. elveszíted, hol ér véget ő, és hol kezdődsz te, aztán csodálkozol, miért merít ki minden kapcsolatod. az érzelmi józanság azt jelenti, hogy ott állsz valaki mellett az esőben, de nem gyújtod fel magad, hogy megszárítsd. a jelenléthez nem kell elnyelni semmit."
+      },
+      "sr": {
+        "t": "pravilo 4: upijanje tuđih emocija nije empatija, to je gubitak sebe",
+        "c": "uđeš u sobu i osetiš napetost pre nego što iko progovori. neko koga voliš pati i odjednom patiš na potpuno isti način, kao da je njegova rana blizinom prešla u tvoje telo. to zoveš empatijom. ali prava empatija je sposobnost da budeš svedok nečijeg bola, a da ga ne prisvojiš. ono što ti radiš je stapanje. gubiš granicu gde se oni završavaju a ti počinješ i onda se pitaš zašto te svaki odnos toliko iscrpljuje. emotivna trezvenost je naučiti da stojiš pored nekoga na kiši, a da se ne zapališ da bi ga osušila. prisutnost ne zahteva upijanje."
+      },
+      "it": {
+        "t": "regola 4: assorbire le emozioni degli altri non è empatia, è perdere te stessa",
+        "c": "entri in una stanza e senti la tensione prima che qualcuno parli. qualcuno che ami sta soffrendo e d'un tratto soffri nello stesso identico modo, come se la sua ferita fosse passata nel tuo corpo per vicinanza. la chiami empatia. ma la vera empatia è la capacità di essere testimone del dolore di qualcuno senza farlo tuo. quello che fai tu è fonderti. perdi il confine tra dove finiscono loro e dove inizi tu, e poi ti chiedi perché ogni relazione ti sfinisce così. sobrietà emotiva è imparare a stare accanto a qualcuno sotto la pioggia senza darti fuoco per asciugarlo. la presenza non richiede assorbimento."
+      },
+      "pt-BR": {
+        "t": "regra 4: absorver as emoções dos outros não é empatia, é perder a si mesma",
+        "c": "você entra numa sala e sente a tensão antes de alguém falar. alguém que você ama está sofrendo e de repente você sofre do mesmo jeito, como se a ferida dele tivesse passado para o seu corpo pela proximidade. você chama isso de empatia. mas empatia de verdade é conseguir testemunhar a dor de alguém sem tomá-la para si. o que você faz é se fundir. você perde onde o outro termina e você começa, e depois se pergunta por que toda relação te esgota tanto. sobriedade emocional é aprender a ficar ao lado de alguém na chuva sem atear fogo em si mesma para secá-lo. presença não exige absorção."
+      },
+      "ro": {
+        "t": "regula 4: să absorbi emoțiile altora nu e empatie, e pierderea de sine",
+        "c": "intri într-o cameră și simți tensiunea înainte să vorbească cineva. cineva pe care îl iubești suferă și deodată suferi exact la fel, ca și cum rana lui ți-ar fi trecut în corp prin apropiere. numești asta empatie. dar empatia adevărată e capacitatea de a fi martoră la durerea cuiva fără să ți-o însușești. ce faci tu e să te contopești. pierzi granița dintre unde se termină ei și unde începi tu, apoi te întrebi de ce te epuizează atât fiecare relație. sobrietatea emoțională înseamnă să stai lângă cineva în ploaie fără să-ți dai foc ca să-l usuci. prezența nu cere absorbție."
+      },
+      "el": {
+        "t": "κανόνας 4: το να απορροφάς τα συναισθήματα των άλλων δεν είναι ενσυναίσθηση, είναι απώλεια εαυτού",
+        "c": "μπαίνεις σε ένα δωμάτιο και νιώθεις την ένταση πριν μιλήσει κανείς. κάποιος που αγαπάς πονάει και ξαφνικά πονάς κι εσύ με τον ίδιο ακριβώς τρόπο, σαν η πληγή του να πέρασε στο σώμα σου από την εγγύτητα. το λες ενσυναίσθηση. όμως η αληθινή ενσυναίσθηση είναι να βλέπεις τον πόνο κάποιου χωρίς να τον κάνεις δικό σου. αυτό που κάνεις είναι συγχώνευση. χάνεις το πού τελειώνει ο άλλος και πού αρχίζεις εσύ, και μετά απορείς γιατί σε εξαντλεί κάθε σχέση. νηφαλιότητα είναι να στέκεσαι δίπλα σε κάποιον στη βροχή χωρίς να βάζεις φωτιά στον εαυτό σου για να τον στεγνώσεις. η παρουσία δεν απαιτεί απορρόφηση."
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 43,
+          "base": 338.1,
+          "taille": 34.85,
+          "pas": 50,
+          "largeur": 767,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 43,
+          "apres": "t",
+          "ecart": 87.6,
+          "taille": 28.9,
+          "pas": 40.9,
+          "largeur": 767,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "app": true,
+      "oeuvre": {
+        "de": "images/oeuvres/shuncho-lune.jpg",
+        "a": [
+          0,
+          0,
+          1080,
+          1440
+        ],
+        "cadrage": [
+          0.5,
+          0.81
+        ],
+        "rogne": 0.01
+      },
+      "image": "images/source/7614710987056270622/6.jpg",
+      "en": {
+        "t": "rule 5: the emotions get lighter the moment you stop carrying them silently",
+        "c": "the heaviness does not come from feeling too much. it comes from feeling too much alone. you hold everything internally because you are convinced that expressing it will make you a burden or that no one could possibly sit with the complexity of what is happening inside you. so it compresses. it layers. it calcifies into something heavier than the original feeling ever was. the release is not in figuring it out. it is in getting it out. i started giving my mind somewhere else to go and the weight shifted the moment it had something beautiful to hold instead of just drowning. (i use the Artura app for this, one painting at a time, and slowly i'm becoming an expert in something that's only mine, but anything that gets it out of your chest and onto something external works)"
+      },
+      "hu": {
+        "t": "5. szabály: az érzelmek abban a pillanatban könnyebbek lesznek, amikor már nem cipeled őket csendben",
+        "c": "a súly nem abból fakad, hogy túl sokat érzel. abból, hogy túl sokat érzel egyedül. mindent magadban tartasz, mert meg vagy győződve róla, hogy ha kimondod, teher leszel, vagy hogy senki sem bírná el, ami benned zajlik. így összepréselődik. rétegződik. valami nehezebbé meszesedik, mint amilyen az eredeti érzés valaha volt. a megkönnyebbülés nem a kibogozásban van. hanem a kiengedésben. elkezdtem máshová vinni a gondolataimat, és a súly abban a pillanatban elmozdult, amikor valami szépbe kapaszkodhattam ahelyett, hogy csak fuldokoljak. (én erre az Artura appot használom, egyszerre egy festményt, és lassan szakértője leszek valaminek, ami csak az enyém, de bármi működik, ami kiviszi a mellkasodból valami külső dologra)"
+      },
+      "sr": {
+        "t": "pravilo 5: emocije postanu lakše čim prestaneš da ih nosiš u tišini",
+        "c": "težina ne dolazi od toga što previše osećaš. dolazi od toga što previše osećaš sama. sve držiš u sebi jer si ubeđena da ćeš, ako to izraziš, biti teret ili da niko ne bi mogao da podnese složenost onoga što se dešava u tebi. pa se to sabija. slaže se u slojeve. okameni se u nešto teže nego što je prvobitno osećanje ikada bilo. olakšanje nije u tome da to razrešiš. nego da to izbaciš. počela sam da dajem svom umu drugo mesto da ode i težina se pomerila čim je imao nešto lepo da drži umesto da se samo davi. (ja za to koristim aplikaciju Artura, jednu po jednu sliku, i polako postajem stručnjakinja za nešto što je samo moje, ali radi sve što ti to izvuče iz grudi na nešto spoljašnje)"
+      },
+      "it": {
+        "t": "regola 5: le emozioni diventano più leggere nel momento in cui smetti di portarle in silenzio",
+        "c": "il peso non viene dal sentire troppo. viene dal sentire troppo da sola. tieni tutto dentro perché sei convinta che esprimerlo ti renderà un peso o che nessuno potrebbe reggere la complessità di ciò che ti succede dentro. così si comprime. si stratifica. si calcifica in qualcosa di più pesante di quanto l'emozione originale sia mai stata. il sollievo non sta nel capirla. sta nel tirarla fuori. ho iniziato a dare alla mia mente un altro posto dove andare e il peso si è spostato nel momento in cui aveva qualcosa di bello a cui aggrapparsi invece di annegare. (io uso l'app Artura, un dipinto alla volta, e piano piano divento esperta di qualcosa che è solo mio, ma funziona qualsiasi cosa che te la tolga dal petto e la porti fuori)"
+      },
+      "pt-BR": {
+        "t": "regra 5: as emoções ficam mais leves no momento em que você para de carregá-las em silêncio",
+        "c": "o peso não vem de sentir demais. vem de sentir demais sozinha. você guarda tudo por dentro porque está convencida de que expressar vai te tornar um fardo ou que ninguém aguentaria a complexidade do que acontece dentro de você. então isso se comprime. vira camadas. calcifica em algo mais pesado do que o sentimento original jamais foi. o alívio não está em entender. está em tirar para fora. comecei a dar à minha mente outro lugar para ir e o peso mudou no momento em que ela tinha algo bonito para segurar em vez de só se afogar. (eu uso o app Artura para isso, uma pintura de cada vez, e aos poucos estou virando especialista em algo que é só meu, mas qualquer coisa que tire isso do seu peito e leve para fora funciona)"
+      },
+      "ro": {
+        "t": "regula 5: emoțiile devin mai ușoare din clipa în care nu le mai cari în tăcere",
+        "c": "greutatea nu vine din a simți prea mult. vine din a simți prea mult singură. ții totul înăuntru pentru că ești convinsă că, dacă îl exprimi, vei fi o povară sau că nimeni n-ar putea duce complexitatea a ce se întâmplă în tine. așa că se comprimă. se adună în straturi. se calcifică în ceva mai greu decât a fost vreodată emoția inițială. eliberarea nu e în a o descifra. e în a o scoate afară. am început să-i dau minții mele alt loc în care să meargă și greutatea s-a mutat din clipa în care a avut ceva frumos de ținut în loc să se înece. (eu folosesc aplicația Artura pentru asta, câte un tablou, și încet devin expertă în ceva ce e doar al meu, dar merge orice ți-o scoate din piept spre ceva din afară)"
+      },
+      "el": {
+        "t": "κανόνας 5: τα συναισθήματα ελαφραίνουν τη στιγμή που σταματάς να τα κουβαλάς σιωπηλά",
+        "c": "το βάρος δεν έρχεται από το ότι νιώθεις πολλά. έρχεται από το ότι νιώθεις πολλά μόνη. τα κρατάς όλα μέσα σου γιατί είσαι πεπεισμένη ότι αν τα εκφράσεις θα γίνεις βάρος ή ότι κανείς δεν θα άντεχε την πολυπλοκότητα όσων συμβαίνουν μέσα σου. έτσι συμπιέζεται. γίνεται στρώσεις. πετρώνει σε κάτι πιο βαρύ απ' ό,τι ήταν ποτέ το αρχικό συναίσθημα. η ανακούφιση δεν είναι στο να το λύσεις. είναι στο να το βγάλεις. άρχισα να δίνω στο μυαλό μου κάπου αλλού να πηγαίνει και το βάρος μετακινήθηκε τη στιγμή που είχε κάτι όμορφο να κρατήσει αντί να πνίγεται. (χρησιμοποιώ την εφαρμογή Artura γι' αυτό, έναν πίνακα τη φορά, και σιγά σιγά γίνομαι ειδική σε κάτι μόνο δικό μου, αλλά ό,τι το βγάζει από το στήθος σου προς τα έξω δουλεύει)"
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 375.1,
+          "taille": 34.85,
+          "pas": 50,
+          "largeur": 666,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 40,
+          "apres": "t",
+          "ecart": 87.6,
+          "taille": 28.9,
+          "pas": 40.9,
+          "largeur": 654,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "effaceBlanc": [
+        [
+          25,
+          335,
+          690,
+          780
+        ]
+      ],
+      "seuilBlanc": 215,
+      "image": "images/source/7614710987056270622/7.jpg",
+      "en": {
+        "t": "rule 6: the most emotionally sober thing you can do is let a moment just be a moment",
+        "c": "you turn every interaction into evidence. every goodbye into foreshadowing. every good day into something that will inevitably be taken from you. you cannot let a beautiful thing exist without bracing for its ending. but a moment does not need to be a metaphor. a silence does not need to be interpreted. a good feeling does not need a countdown attached to it. emotional sobriety is the quiet discipline of experiencing something without immediately assigning it meaning, weight, or consequence. let the moment land. let it sit. and then let it leave without writing its eulogy on the way out."
+      },
+      "hu": {
+        "t": "6. szabály: a legjózanabb dolog, amit tehetsz, hogy egy pillanat csak pillanat maradhat",
+        "c": "minden interakcióból bizonyítékot csinálsz. minden búcsúból előjelet. minden jó napból valamit, amit úgyis elvesznek tőled. nem hagyhatod, hogy valami szép létezzen anélkül, hogy felkészülnél a végére. de egy pillanatnak nem kell metaforának lennie. egy csendet nem kell értelmezni. egy jó érzéshez nem kell visszaszámlálás. az érzelmi józanság az a csendes fegyelem, hogy megélsz valamit anélkül, hogy azonnal jelentést, súlyt vagy következményt adnál neki. hagyd, hogy a pillanat megérkezzen. hagyd, hogy ott legyen. aztán hagyd elmenni anélkül, hogy kifelé menet gyászbeszédet írnál neki."
+      },
+      "sr": {
+        "t": "pravilo 6: najtreznije što možeš da uradiš je da pustiš da trenutak bude samo trenutak",
+        "c": "svaku interakciju pretvaraš u dokaz. svaki pozdrav u nagoveštaj. svaki dobar dan u nešto što će ti neizbežno biti oduzeto. ne možeš da pustiš da nešto lepo postoji, a da se ne pripremaš za njegov kraj. ali trenutak ne mora da bude metafora. tišina ne mora da se tumači. lepom osećaju ne treba odbrojavanje. emotivna trezvenost je tiha disciplina da nešto doživiš, a da mu odmah ne dodeliš značenje, težinu ili posledicu. pusti da trenutak sleti. pusti ga da bude. a onda ga pusti da ode, a da mu na izlazu ne pišeš posmrtni govor."
+      },
+      "it": {
+        "t": "regola 6: la cosa emotivamente più sobria che puoi fare è lasciare che un momento sia solo un momento",
+        "c": "trasformi ogni interazione in una prova. ogni saluto in un presagio. ogni bella giornata in qualcosa che inevitabilmente ti verrà tolto. non riesci a lasciar esistere una cosa bella senza prepararti alla sua fine. ma un momento non deve essere una metafora. un silenzio non deve essere interpretato. una bella sensazione non ha bisogno di un conto alla rovescia. la sobrietà emotiva è la disciplina silenziosa di vivere qualcosa senza dargli subito un significato, un peso o una conseguenza. lascia che il momento arrivi. lascia che resti. e poi lascialo andare senza scrivergli l'elogio funebre sull'uscio."
+      },
+      "pt-BR": {
+        "t": "regra 6: a coisa mais emocionalmente sóbria que você pode fazer é deixar um momento ser só um momento",
+        "c": "você transforma cada interação em prova. cada despedida em presságio. cada dia bom em algo que inevitavelmente vai ser tirado de você. você não consegue deixar algo bonito existir sem se preparar para o fim. mas um momento não precisa ser metáfora. um silêncio não precisa ser interpretado. um sentimento bom não precisa de contagem regressiva. sobriedade emocional é a disciplina silenciosa de viver algo sem logo atribuir significado, peso ou consequência. deixe o momento chegar. deixe ele ficar. e depois deixe ele ir sem escrever o elogio fúnebre na saída."
+      },
+      "ro": {
+        "t": "regula 6: cel mai sobru lucru pe care îl poți face e să lași un moment să fie doar un moment",
+        "c": "transformi fiecare interacțiune în dovadă. fiecare rămas-bun în prevestire. fiecare zi bună în ceva ce îți va fi inevitabil luat. nu poți lăsa un lucru frumos să existe fără să te pregătești de sfârșitul lui. dar un moment nu trebuie să fie o metaforă. o tăcere nu trebuie interpretată. un sentiment bun nu are nevoie de numărătoare inversă. sobrietatea emoțională e disciplina tăcută de a trăi ceva fără să-i atribui imediat sens, greutate sau consecință. lasă momentul să aterizeze. lasă-l să stea. apoi lasă-l să plece fără să-i scrii necrologul la ieșire."
+      },
+      "el": {
+        "t": "κανόνας 6: το πιο νηφάλιο που μπορείς να κάνεις είναι να αφήσεις μια στιγμή να είναι απλώς μια στιγμή",
+        "c": "κάνεις κάθε αλληλεπίδραση απόδειξη. κάθε αντίο προοικονομία. κάθε καλή μέρα κάτι που αναπόφευκτα θα σου πάρουν. δεν μπορείς να αφήσεις κάτι όμορφο να υπάρξει χωρίς να προετοιμάζεσαι για το τέλος του. όμως μια στιγμή δεν χρειάζεται να είναι μεταφορά. μια σιωπή δεν χρειάζεται ερμηνεία. ένα ωραίο συναίσθημα δεν χρειάζεται αντίστροφη μέτρηση. νηφαλιότητα είναι η ήσυχη πειθαρχία να ζεις κάτι χωρίς να του δίνεις αμέσως νόημα, βάρος ή συνέπεια. άφησε τη στιγμή να προσγειωθεί. άφησέ τη να μείνει. και μετά άφησέ τη να φύγει χωρίς να της γράφεις επικήδειο στην έξοδο."
+      }
+    }
+  ]
+}

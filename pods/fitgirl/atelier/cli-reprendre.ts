@@ -60,12 +60,24 @@ for (const f of fichiers.sort((a, b) => num(a) - num(b))) {
       void sens;
       return lisse;
     };
-    for (const [haut, yb] of [[true, y0 + 2], [false, y0 + h - 8]] as const) {
+    // Son bas coupé sur une lisière d'une autre couleur (le haut d'une carte lilas, fg-015) : on remonte jusqu'à son papier
+    // (la médiane de la rangée proche de celle du haut, sur 120 px au plus) et le prolongement part de là.
+    // ses marges seules (12 px à gauche et à droite) : ses cartes lilas n'y vont pas, sa lisière si
+    const medRang = (y: number) => { const g = ctx.getImageData(0, y, 12, 1).data, d = ctx.getImageData(L - 12, y, 12, 1).data; return [0, 1, 2].map((q) => [...Array.from({ length: 12 }, (_, x) => g[x * 4 + q]), ...Array.from({ length: 12 }, (_, x) => d[x * 4 + q])].sort((a, b) => a - b)[12]); };
+    const papier = medRang(y0 + 4);
+    let bas = y0 + h - 8;
+    while (bas > y0 + h - 128 && medRang(bas).reduce((t, v, q) => t + Math.abs(v - papier[q]), 0) > 30) bas--;
+    for (const [haut, yb] of [[true, y0 + 2], [false, bas - 6]] as const) {
       const c = bord(yb, haut ? 1 : -1);
-      const ya = haut ? 0 : y0 + h, hh = haut ? y0 : H - (y0 + h);
+      const ya = haut ? 0 : yb + 6, hh = haut ? y0 : H - (yb + 6);
       const zone = ctx.getImageData(0, ya, L, hh);
       // Son fond : la couleur la plus fréquente du bord (son crème). Ses coins décorés s'y fondent en 60 px.
-      const fond = [0, 1, 2].map((q) => c.map((p) => p[q]).sort((u, v) => u - v)[L >> 1]);
+      let fond = [0, 1, 2].map((q) => c.map((p) => p[q]).sort((u, v) => u - v)[L >> 1]);
+      if (!haut) {
+        // Son bas : la couleur de ses marges (son papier) ; une colonne d'une autre couleur (une carte coupée) ne s'y prolonge pas.
+        fond = medRang(yb);
+        for (const p of c) if (p.reduce((t, v, q) => t + Math.abs(v - fond[q]), 0) > 30) p.splice(0, 3, ...fond);
+      }
       for (let j = 0; j < hh; j++) {
         const dist = haut ? hh - 1 - j : j;
         const a = Math.max(0, 1 - dist / 60);

@@ -73,6 +73,8 @@ export type Bloc = {
   /** Espace ajouté entre deux puces d'un même paragraphe (px). */
   ecartPuce?: number;
   couleur?: string;
+  /** La couleur de son surligneur (« !! » en tête de paragraphe). */
+  surligne?: string;
 };
 export type Sophia = {
   /** L'icône : x, y (haut gauche), côté. */
@@ -117,7 +119,7 @@ export function languesCompletes(post: Post): string[] {
 export const estSlideApp = (s: Slide) => !!s.sophia;
 /** Le texte brut d'une slide (sans « ** » ni « ## »), pour les contrôles et la note de pertinence. */
 export function textesSlide(s: Slide, langue: string): string {
-  return (texte(s, langue) ?? "").replace(/\*\*/g, "").replace(/^## /gm, "").replace(/\s*\n+\s*/g, " ").trim();
+  return (texte(s, langue) ?? "").replace(/\*\*/g, "").replace(/^!! /gm, "").replace(/^## /gm, "").replace(/\s*\n+\s*/g, " ").trim();
 }
 
 // ---------------------------------------------------------------------------
@@ -415,7 +417,7 @@ async function fondPropre(s: Slide): Promise<{ data: Uint8ClampedArray; l: numbe
 // --- Le texte ---------------------------------------------------------------
 
 type Mot = { mot: string; gras: boolean; colle?: boolean };
-type Ligne = { mots: Mot[]; taille: number; titre: boolean; finPara: boolean; retrait?: number; puce?: boolean };
+type Ligne = { mots: Mot[]; taille: number; titre: boolean; finPara: boolean; retrait?: number; puce?: boolean; surligne?: boolean };
 
 const fonte = (gras: boolean, taille: number) => `${taille}px "${gras ? POLICE.gras : POLICE.texte}"`;
 
@@ -448,9 +450,12 @@ function mettreEnPage(ctx: Ctx, t: string, bloc: Bloc, k: number, ou: string): L
   const lignes: Ligne[] = [];
   const paras = t.split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean);
   for (const p of paras) {
-    const titre = p.startsWith("## ");
+    // « !! » : un paragraphe surligné, comme sa dernière ligne au feutre jaune (le taxi, 11/12).
+    const surligne = p.startsWith("!! ");
+    const p0 = surligne ? p.slice(3) : p;
+    const titre = p0.startsWith("## ");
     const taille = (titre ? (bloc.tailleTitre ?? bloc.taille) : bloc.taille) * k;
-    const forcees = mots(titre ? p.slice(3) : p);
+    const forcees = mots(titre ? p0.slice(3) : p0);
     for (const [fi, ms0] of forcees.entries()) {
       // Une ligne qui commence par « • » : une puce, ses lignes suivantes en retrait (comme les siennes).
       const puce = ms0[0]?.mot === "•";
@@ -478,7 +483,7 @@ function mettreEnPage(ctx: Ctx, t: string, bloc: Bloc, k: number, ou: string): L
       }
       for (const [ci, c] of coupees.entries()) {
         if (largeurMots(ctx, c, taille) > largeur) throw new Error(`${ou} : « ${c.map((m) => m.mot).join(" ")} » est plus large que sa largeur (${largeur} px)`);
-        lignes.push({ mots: c, taille, titre, finPara: ci === coupees.length - 1 && fi === forcees.length - 1, retrait, puce: puce && ci === 0 });
+        lignes.push({ mots: c, taille, titre, finPara: ci === coupees.length - 1 && fi === forcees.length - 1, retrait, puce: puce && ci === 0, surligne });
       }
     }
   }
@@ -571,6 +576,21 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
         x = b.x + (b.largeur - w) / 2;
       }
       const y = haut + asc0 + pos[i];
+      if (li.surligne) {
+        // Son surligneur : un aplat jaune multiplié sur son papier (son grain reste dessous), mesuré sur sa slide 18.
+        let w = 0;
+        for (const [j, m] of li.mots.entries()) {
+          ctx.font = fonte(m.gras, li.taille);
+          if (j > 0 && !li.mots[j - 1].colle) w += ctx.measureText(" ").width;
+          w += ctx.measureText(m.mot).width;
+        }
+        ctx.save();
+        ctx.globalCompositeOperation = "multiply";
+        ctx.fillStyle = b.surligne ?? "rgb(236,198,112)";
+        ctx.fillRect(x - 0.16 * li.taille, y - 0.93 * li.taille, w + 0.36 * li.taille, 1.21 * li.taille);
+        ctx.restore();
+        ctx.fillStyle = couleur;
+      }
       if (li.puce) {
         ctx.font = fonte(false, li.taille);
         ctx.fillText("•", b.x + (b.decalagePuce ?? 0.8) * li.taille, y);

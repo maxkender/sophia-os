@@ -20,7 +20,8 @@
   "hr": "5 brojeva koji stvarno zvuče izmišljeno",
   "lt": "5 skaičiai, kurie tikrai skamba išgalvotai",
   "lv": "5 skaitļi, kas tiešām izklausās izdomāti",
-  "sv": "5 tal som faktiskt låter påhittade"
+  "sv": "5 tal som faktiskt låter påhittade",
+  "es-419": "5 números que de verdad suenan inventados"
  },
  "legendes": {
   "en": "#math #facts #smarttok #lockedin",
@@ -41,7 +42,8 @@
   "hr": "#matematika #činjenice #znanost #znanje",
   "lt": "#matematika #faktai #mokslas #žinios",
   "lv": "#matemātika #fakti #zinātne #zināšanas",
-  "sv": "#matte #fakta #vetenskap #kunskap"
+  "sv": "#matte #fakta #vetenskap #kunskap",
+  "es-419": "#matemáticas #datos #ciencia #aprender"
  },
  "musique": {
   "titre": "original sound - LanguFilms",
@@ -145,6 +147,11 @@
     "titre": "5 tal som faktiskt låter påhittade",
     "image": "images/cerveau-12.jpg",
     "legende": "(de är sanna)"
+   },
+   "es-419": {
+    "titre": "5 números que de verdad suenan inventados",
+    "image": "images/cerveau-10.jpg",
+    "legende": "(son reales)"
    }
   },
   {
@@ -243,6 +250,11 @@
     "titre": "Fler schackpartier än atomer",
     "texte": "claude shannon uppskattade att det finns ungefär 10¹²⁰ möjliga schackpartier. det observerbara universum har runt 10⁸⁰ atomer",
     "image": "images/echiquier.jpg"
+   },
+   "es-419": {
+    "titre": "Más partidas de ajedrez que átomos",
+    "texte": "claude shannon calculó unas 10¹²⁰ partidas de ajedrez posibles. el universo observable tiene unos 10⁸⁰ átomos",
+    "image": "images/echiquier.jpg"
    }
   },
   {
@@ -340,6 +352,11 @@
    "sv": {
     "titre": "Varje blandning är ny",
     "texte": "en kortlek med 52 kort kan ordnas på ungefär 8 × 10⁶⁷ sätt. en väl blandad kortlek har nästan säkert aldrig funnits förut",
+    "image": "images/objets/cartes.png"
+   },
+   "es-419": {
+    "titre": "Cada barajada es nueva",
+    "texte": "una baraja de 52 cartas se puede ordenar de unas 8 × 10⁶⁷ formas. una baraja bien mezclada casi seguro nunca existió antes",
     "image": "images/objets/cartes.png"
    }
   },
@@ -440,6 +457,11 @@
     "titre": "En lektion om dagen på Sophia",
     "texte": "det jag öppnar i stället för att scrolla: en lektion, ett quiz, klart. sådana fakta, varje dag",
     "telephone": "quiz"
+   },
+   "es-419": {
+    "titre": "Una lección al día en Sophia",
+    "texte": "lo que abro en vez de scrollear: una lección, un quiz, listo. datos así, todos los días",
+    "telephone": "quiz"
    }
   },
   {
@@ -537,6 +559,11 @@
    "sv": {
     "titre": "23 personer, en födelsedag",
     "texte": "i ett rum med 23 personer är chansen ungefär 50 % att två fyller år samma dag. med 70 är den över 99 %",
+    "image": "images/gateau.jpg"
+   },
+   "es-419": {
+    "titre": "23 personas, un cumpleaños",
+    "texte": "en un cuarto con 23 personas hay cerca de un 50 % de probabilidad de que dos cumplan años el mismo día. con 70, más del 99 %",
     "image": "images/gateau.jpg"
    }
   },
@@ -636,6 +663,11 @@
     "titre": "42 vikningar till månen",
     "texte": "i teorin skulle ett papper på 0,1 mm som viks på mitten 42 gånger bli ungefär 440 000 km tjockt. månen ligger ungefär 384 000 km bort",
     "image": "images/papier-lune.jpg"
+   },
+   "es-419": {
+    "titre": "42 dobleces hasta la luna",
+    "texte": "en teoría, una hoja de 0,1 mm doblada a la mitad 42 veces tendría unos 440.000 km de grosor. la luna está a unos 384.000 km",
+    "image": "images/papier-lune.jpg"
    }
   },
   {
@@ -733,6 +765,11 @@
    "sv": {
     "titre": "En dag längre än ett år",
     "texte": "venus behöver ungefär 243 jorddygn för att snurra ett varv runt sig själv, men bara ungefär 225 för att gå runt solen",
+    "image": "images/venus.jpg"
+   },
+   "es-419": {
+    "titre": "Un día más largo que un año",
+    "texte": "venus tarda unos 243 días terrestres en girar sobre sí misma, pero solo unos 225 en darle la vuelta al sol",
     "image": "images/venus.jpg"
    }
   }

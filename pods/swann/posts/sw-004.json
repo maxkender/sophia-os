@@ -1,0 +1,379 @@
+{
+ "id": "sw-004",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@swannapp/photo/7719658305789889831",
+  "vues": 20700,
+  "publie_le": "2026-12-15",
+  "accroche": "Seuls les gens cultivés connaissent ces 5 mots"
+ },
+ "titre": {
+  "en": "Only cultured people know these 5 words.",
+  "tr": "Bu 5 kelimeyi sadece kültürlü insanlar bilir.",
+  "hu": "Ezt az 5 szót csak a művelt emberek ismerik.",
+  "pt-BR": "Só pessoas cultas conhecem estas 5 palavras.",
+  "sr": "Samo obrazovani ljudi znaju ovih 5 reči.",
+  "it": "Solo le persone colte conoscono queste 5 parole.",
+  "pl": "Tylko oczytani ludzie znają tych 5 słów."
+ },
+ "legendes": {
+  "en": "How many did you know out of 5? Drop your score in the comments and save the post. Public domain artworks (The Met). #vocabulary #englishwords #wordsoftheday #booktok",
+  "tr": "Kaç tanesini biliyordun? Puanını yorumlara yaz ve gönderiyi kaydet. Kamu malı eserler (The Met). #kelime #türkçe #kelimedağarcığı #genelkültür",
+  "hu": "Hányat ismertél az 5-ből? Írd meg kommentben, és mentsd el a posztot. Közkincs műalkotások (The Met). #szókincs #magyarnyelv #műveltség #szavak",
+  "pt-BR": "Quantas você conhecia das 5? Diga sua nota nos comentários e salve o post. Obras em domínio público (The Met). #vocabulário #portugues #culturageral #palavras",
+  "sr": "Koliko si ih znao od 5? Napiši rezultat u komentaru i sačuvaj objavu. Dela u javnom domenu (The Met). #rečnik #srpskijezik #opštakultura #reči",
+  "it": "Quante ne conoscevi su 5? Scrivi il tuo punteggio nei commenti e salva il post. Opere di pubblico dominio (The Met). #vocabolario #linguaitaliana #culturagenerale #parole",
+  "pl": "Ile z 5 znałeś? Napisz wynik w komentarzu i zapisz post. Dzieła z domeny publicznej (The Met). #słownictwo #językpolski #wiedzaogólna #słowa"
+ },
+ "musique": {
+  "titre": "The Final Act of a Divided Mind · edivieira",
+  "url": "https://www.tiktok.com/music/The-Final-Act-of-a-Divided-Mind-7604943082875996177"
+ },
+ "notes": "Sa série « Seuls les gens cultivés connaissent ces 5 mots », son post du 15/12 (21 k : Érotomane, Canitie, Dionysiaque, Parangon, Casuistique), à son format « carte ». Dans chaque langue, des mots DE la langue sur ses idées (l'amour imaginé, les cheveux qui blanchissent, la fête débridée, le modèle ironique, les arguments pour sa conscience). Fonds du Met (Rowlandson, Boilly). Sa pub (« Alors, combien sur 5 ? ») devient la slide Bovary, son texte exact. Musique : la sienne sur ce post.",
+ "images": {
+  "images/fonds/met-388772.jpg": {
+   "source": "met",
+   "objet": 388772,
+   "titre": "Public Characters",
+   "artiste": "Thomas Rowlandson",
+   "date": "April 1, 1801",
+   "url": "https://www.metmuseum.org/art/collection/search/388772"
+  },
+  "images/fonds/met-394897.jpg": {
+   "source": "met",
+   "objet": 394897,
+   "titre": "The Card Players",
+   "artiste": "Louis Léopold Boilly",
+   "date": "1822",
+   "url": "https://www.metmuseum.org/art/collection/search/394897"
+  },
+  "images/fonds/met-394895.jpg": {
+   "source": "met",
+   "objet": 394895,
+   "titre": "The Marmot",
+   "artiste": "Louis Léopold Boilly",
+   "date": "1822",
+   "url": "https://www.metmuseum.org/art/collection/search/394895"
+  },
+  "images/fonds/met-394896.jpg": {
+   "source": "met",
+   "objet": 394896,
+   "titre": "Hired Hands",
+   "artiste": "Louis Léopold Boilly",
+   "date": "1822",
+   "url": "https://www.metmuseum.org/art/collection/search/394896"
+  },
+  "images/fonds/met-394899.jpg": {
+   "source": "met",
+   "objet": 394899,
+   "titre": "The Hurdy-Gurdy Player",
+   "artiste": "Louis Léopold Boilly",
+   "date": "1822",
+   "url": "https://www.metmuseum.org/art/collection/search/394899"
+  },
+  "images/fonds/met-810867.jpg": {
+   "source": "met",
+   "objet": 810867,
+   "titre": "The Bassoon with a French Horn Accompaniment",
+   "artiste": "Thomas Rowlandson",
+   "date": "May 16, 1811",
+   "url": "https://www.metmuseum.org/art/collection/search/810867"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "fond": "images/fonds/met-388772.jpg",
+   "en": {
+    "titre": "Only\n[cultured]\npeople know\nthese 5 words"
+   },
+   "tr": {
+    "titre": "Bu 5 kelimeyi\nsadece\n[kültürlü]\ninsanlar\nbilir"
+   },
+   "hu": {
+    "titre": "Ezt az 5 szót\ncsak a\n[művelt]\nemberek\nismerik"
+   },
+   "pt-BR": {
+    "titre": "Só pessoas\n[cultas]\nconhecem\nestas 5\npalavras"
+   },
+   "sr": {
+    "titre": "Samo\n[obrazovani]\nljudi znaju\novih 5 reči"
+   },
+   "it": {
+    "titre": "Solo le\npersone\n[colte]\nconoscono\nqueste 5 parole"
+   },
+   "pl": {
+    "titre": "Tylko\n[oczytani]\nludzie znają\ntych 5 słów"
+   }
+  },
+  {
+   "type": "carte",
+   "fond": "images/fonds/met-394897.jpg",
+   "en": {
+    "mot": "Erotomaniac",
+    "nature": "noun",
+    "def": "Someone deludedly convinced that another person is in love with them.",
+    "cit": "“She said hello, and that [erotomaniac] is already talking about marriage.”"
+   },
+   "tr": {
+    "mot": "Erotomani",
+    "nature": "isim",
+    "def": "Birinin kendisine âşık olduğuna dair sanrılı inanç.",
+    "cit": "“Sadece selam verdi, o şimdiden düğünden bahsediyor: tam bir [erotomani].”"
+   },
+   "hu": {
+    "mot": "Erotománia",
+    "nature": "főnév",
+    "def": "Az a téveszme, hogy valaki szerelmes belénk.",
+    "cit": "„Csak köszönt neki, ő meg már az esküvőt tervezi: [erotománia].”"
+   },
+   "pt-BR": {
+    "mot": "Erotomaníaco",
+    "nature": "substantivo masculino",
+    "def": "Pessoa com a convicção delirante de ser amada por alguém.",
+    "cit": "“Ela só disse oi, e esse [erotomaníaco] já fala em casamento.”"
+   },
+   "sr": {
+    "mot": "Erotomanija",
+    "nature": "imenica",
+    "def": "Sumanuto uverenje da je neko zaljubljen u nas.",
+    "cit": "„Samo mu se javila, a on već priča o venčanju: [erotomanija].”"
+   },
+   "it": {
+    "mot": "Erotomane",
+    "nature": "sostantivo maschile e femminile",
+    "def": "Persona convinta, in modo delirante, di essere amata da qualcuno.",
+    "cit": "«Lei gli ha detto ciao, e quell'[erotomane] parla già di matrimonio.»"
+   },
+   "pl": {
+    "mot": "Erotomania",
+    "nature": "rzeczownik",
+    "def": "Urojone przekonanie, że ktoś jest w nas zakochany.",
+    "cit": "„Ledwie się przywitała, a on już mówi o ślubie: [erotomania].”"
+   }
+  },
+  {
+   "type": "carte",
+   "fond": "images/fonds/met-394895.jpg",
+   "en": {
+    "mot": "Canities",
+    "nature": "noun",
+    "def": "The whitening of the hair, most often with age.",
+    "cit": "“Two years of exam prep, and [canities] was already showing at his temples.”"
+   },
+   "tr": {
+    "mot": "Kırlaşma",
+    "nature": "isim",
+    "def": "Saçların, çoğunlukla yaşla birlikte beyazlaması.",
+    "cit": "“İki yıllık sınav hazırlığı, şakaklarında [kırlaşma] başlamıştı bile.”"
+   },
+   "hu": {
+    "mot": "Őszülés",
+    "nature": "főnév",
+    "def": "A haj fehéredése, többnyire a kor miatt.",
+    "cit": "„Két év egyetem, és a halántékán már megjelent az [őszülés].”"
+   },
+   "pt-BR": {
+    "mot": "Canície",
+    "nature": "substantivo feminino",
+    "def": "Embranquecimento dos cabelos, quase sempre pela idade.",
+    "cit": "“Dois anos de cursinho, e a [canície] já despontava nas têmporas.”"
+   },
+   "sr": {
+    "mot": "Sedina",
+    "nature": "imenica",
+    "def": "Beljenje kose, najčešće s godinama.",
+    "cit": "„Dve godine fakulteta, i [sedina] mu se već videla na slepoočnicama.”"
+   },
+   "it": {
+    "mot": "Canizie",
+    "nature": "sostantivo femminile",
+    "def": "Imbiancamento dei capelli, per lo più dovuto all'età.",
+    "cit": "«Due anni di università, e la [canizie] spuntava già sulle tempie.»"
+   },
+   "pl": {
+    "mot": "Siwizna",
+    "nature": "rzeczownik",
+    "def": "Siwienie włosów, zwykle z wiekiem.",
+    "cit": "„Dwa lata studiów i [siwizna] już przebijała mu na skroniach.”"
+   }
+  },
+  {
+   "type": "carte",
+   "fond": "images/fonds/met-394896.jpg",
+   "en": {
+    "mot": "Bacchanalian",
+    "nature": "adjective",
+    "def": "Given over to wild revelry, like the feasts of Bacchus.",
+    "cit": "“The wedding ended in a [bacchanalian] party, ties around heads.”"
+   },
+   "tr": {
+    "mot": "Dionizyak",
+    "nature": "sıfat",
+    "def": "Dionysos şenliklerindeki gibi coşkulu ve dizginsiz.",
+    "cit": "“Düğün, kravatlar başlarda, [dionizyak] bir eğlenceyle bitti.”"
+   },
+   "hu": {
+    "mot": "Dionüszoszi",
+    "nature": "melléknév",
+    "def": "Mámoros és féktelen, mint Dionüszosz ünnepei.",
+    "cit": "„Az esküvő [dionüszoszi] bulival zárult, nyakkendővel a fejeken.”"
+   },
+   "pt-BR": {
+    "mot": "Dionisíaco",
+    "nature": "adjetivo",
+    "def": "Entregue a um entusiasmo desenfreado, como nas festas de Dioniso.",
+    "cit": "“O casamento acabou numa festa [dionisíaca], gravatas na cabeça.”"
+   },
+   "sr": {
+    "mot": "Dionizijski",
+    "nature": "pridev",
+    "def": "Predan neobuzdanom zanosu, kao na Dionisovim svetkovinama.",
+    "cit": "„Venčanje se završilo [dionizijskom] žurkom, s kravatama na glavi.”"
+   },
+   "it": {
+    "mot": "Dionisiaco",
+    "nature": "aggettivo",
+    "def": "Che si abbandona a un entusiasmo sfrenato, come nelle feste di Dioniso.",
+    "cit": "«Il matrimonio è finito in una festa [dionisiaca], cravatte in testa.»"
+   },
+   "pl": {
+    "mot": "Dionizyjski",
+    "nature": "przymiotnik",
+    "def": "Pełen nieokiełznanego zapału, jak święta Dionizosa.",
+    "cit": "„Wesele skończyło się [dionizyjską] zabawą, krawaty na głowach.”"
+   }
+  },
+  {
+   "type": "carte",
+   "fond": "images/fonds/met-394899.jpg",
+   "en": {
+    "mot": "Paragon",
+    "nature": "noun",
+    "def": "A perfect model of something, often said with irony.",
+    "cit": "“That [paragon] of virtue still kept the change.”"
+   },
+   "tr": {
+    "mot": "Timsal",
+    "nature": "isim",
+    "def": "Bir niteliğin kusursuz örneği; çoğu zaman alayla söylenir.",
+    "cit": "“O fazilet [timsali] yine de para üstünü aldı.”"
+   },
+   "hu": {
+    "mot": "Mintakép",
+    "nature": "főnév",
+    "def": "Valaminek a tökéletes példája, gyakran ironikusan.",
+    "cit": "„Az erény e [mintaképe] azért megtartotta a visszajárót.”"
+   },
+   "pt-BR": {
+    "mot": "Paradigma",
+    "nature": "substantivo masculino",
+    "def": "Modelo perfeito de algo, muitas vezes dito com ironia.",
+    "cit": "“Esse [paradigma] de virtude ficou com o troco mesmo assim.”"
+   },
+   "sr": {
+    "mot": "Uzor",
+    "nature": "imenica",
+    "def": "Savršen primer nečega, često rečeno s ironijom.",
+    "cit": "„Taj [uzor] vrline ipak je zadržao kusur.”"
+   },
+   "it": {
+    "mot": "Specchio",
+    "nature": "sostantivo maschile",
+    "def": "Modello perfetto di una qualità, spesso detto con ironia.",
+    "cit": "«Quello [specchio] di virtù si è comunque tenuto il resto.»"
+   },
+   "pl": {
+    "mot": "Uosobienie",
+    "nature": "rzeczownik",
+    "def": "Doskonały wzór jakiejś cechy, często mówione z ironią.",
+    "cit": "„To [uosobienie] cnoty i tak zatrzymało resztę.”"
+   }
+  },
+  {
+   "type": "carte",
+   "fond": "images/fonds/met-810867.jpg",
+   "en": {
+    "mot": "Casuistry",
+    "nature": "noun",
+    "def": "Pejorative: the art of finding subtle arguments to square things with your conscience.",
+    "cit": "“His [casuistry] is flawless: a shared cake doesn't count.”"
+   },
+   "tr": {
+    "mot": "Hile-i şer'iyye",
+    "nature": "isim",
+    "def": "Kurallara uyuyormuş gibi görünüp vicdanı rahatlatan kurnaz yol.",
+    "cit": "“Onun [hile-i şer'iyyesi] kusursuz: paylaşılan pasta sayılmaz.”"
+   },
+   "hu": {
+    "mot": "Kazuisztika",
+    "nature": "főnév",
+    "def": "Pejoratív: finom érvek keresése, hogy rendben legyen a lelkiismeret.",
+    "cit": "„Tökéletes a [kazuisztikája]: a megosztott süti nem számít.”"
+   },
+   "pt-BR": {
+    "mot": "Casuística",
+    "nature": "substantivo feminino",
+    "def": "Pejorativo: arte de achar argumentos sutis para ficar em paz com a consciência.",
+    "cit": "“A [casuística] dele é impecável: bolo dividido não conta.”"
+   },
+   "sr": {
+    "mot": "Kazuistika",
+    "nature": "imenica",
+    "def": "Pogrdno: veština nalaženja tananih argumenata da bi se umirila savest.",
+    "cit": "„Njegova [kazuistika] je besprekorna: podeljena torta se ne računa.”"
+   },
+   "it": {
+    "mot": "Casistica",
+    "nature": "sostantivo femminile",
+    "def": "Spregiativo: arte di trovare argomenti sottili per mettersi in pace con la coscienza.",
+    "cit": "«La sua [casistica] è perfetta: una torta divisa non conta.»"
+   },
+   "pl": {
+    "mot": "Kazuistyka",
+    "nature": "rzeczownik",
+    "def": "Pejoratywnie: sztuka szukania subtelnych argumentów, by uspokoić sumienie.",
+    "cit": "„Jego [kazuistyka] jest bez zarzutu: dzielone ciasto się nie liczy.”"
+   }
+  },
+  {
+   "type": "app",
+   "mise": "serree",
+   "en": {
+    "titre": "So, how many out of 5?",
+    "bouton": "Download Bovary",
+    "corps": "Bovary, the app to discover words and play with them."
+   },
+   "tr": {
+    "titre": "Peki, 5'te kaç?",
+    "bouton": "Bovary'yi indir",
+    "corps": "Bovary, kelimeleri keşfedip onlarla oynamanı sağlayan uygulama."
+   },
+   "hu": {
+    "titre": "Na, hány az 5-ből?",
+    "bouton": "Töltsd le a Bovaryt",
+    "corps": "Bovary, az app, amellyel szavakat fedezhetsz fel és játszhatsz velük."
+   },
+   "pt-BR": {
+    "titre": "E aí, quantas de 5?",
+    "bouton": "Baixe o Bovary",
+    "corps": "Bovary, o app para descobrir palavras e brincar com elas."
+   },
+   "sr": {
+    "titre": "Pa, koliko od 5?",
+    "bouton": "Preuzmi Bovary",
+    "corps": "Bovary, aplikacija za otkrivanje reči i igru s njima."
+   },
+   "it": {
+    "titre": "Allora, quante su 5?",
+    "bouton": "Scarica Bovary",
+    "corps": "Bovary, l'app per scoprire parole e giocarci."
+   },
+   "pl": {
+    "titre": "No to ile na 5?",
+    "bouton": "Pobierz Bovary",
+    "corps": "Bovary, aplikacja do odkrywania słów i zabawy nimi."
+   }
+  }
+ ]
+}

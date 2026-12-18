@@ -1,0 +1,648 @@
+{
+ "id": "rc-021",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@recetassaludables_3/photo/7688432533930921223",
+  "vues": 117800,
+  "publie_le": "2026-09-22",
+  "accroche": "Así son 6 Kg menos en 30 días comiendo rico"
+ },
+ "titre": {
+  "es": "una semana comiendo rico y sano",
+  "en": "a week of eating tasty and healthy",
+  "hu": "egy hét finom és egészséges evéssel",
+  "sr": "nedelja ukusne i zdrave hrane",
+  "it": "una settimana a mangiare buono e sano",
+  "ro": "o săptămână de mâncat gustos și sănătos",
+  "pt-BR": "uma semana comendo gostoso e saudável"
+ },
+ "legendes": {
+  "es": "de lunes a domingo, comidas sanas que sí dan ganas 🥗\n\n#recetassanas #comidasaludable #ideasdecomida #mealprep #altoenproteina",
+  "en": "monday to sunday, healthy meals you'll actually want 🥗\n\n#healthyrecipes #mealideas #mealprep #highprotein #eatclean",
+  "hu": "hétfőtől vasárnapig, egészséges ételek, amiket tényleg megennél 🥗\n\n#egeszseges #receptek #etelotletek #mealprep #feherje",
+  "sr": "od ponedeljka do nedelje, zdravi obroci koji se stvarno jedu 🥗\n\n#zdravahrana #recepti #idejezaobrok #mealprep #proteini",
+  "it": "dal lunedì alla domenica, pasti sani che fanno venire voglia 🥗\n\n#ricettesane #mangiaresano #ideepasti #mealprep #proteine",
+  "ro": "de luni până duminică, mese sănătoase care chiar îți fac poftă 🥗\n\n#retete #mancaresanatoasa #ideidemancare #mealprep #proteine",
+  "pt-BR": "de segunda a domingo, refeições saudáveis que dão vontade 🥗\n\n#receitas #comidasaudavel #ideiasderefeicao #mealprep #proteina"
+ },
+ "musique": {
+  "titre": "sonido original",
+  "url": "https://www.tiktok.com/@recetassaludables_3/photo/7688432533930921223"
+ },
+ "notes": "Remake de son post à 117,8 k vues (@recetassaludables_3, 22/09/2026, 7 slides : un plat par jour, du lundi au dimanche, le jour dans une étiquette turquoise), SANS IA : ses photos au pixel près, ses jours réécrits dans une étiquette turquoise à texte blanc (`etiquette` avec `fond` et `encre`) qui couvre toute la sienne. Sa couverture « Así son 6 Kg menos en 30 días comiendo rico » (une promesse chiffrée) devient « Una semana comiendo rico y sano » ; sa fin « Escríbenos para obtener nuestro recetario » (son offre) devient « guárdalo para armar tu semana », en étiquettes blanches qui couvrent ses lignes. Slide 5 : le filigrane « @… » d'un autre compte flouté. Slide Calyra AJOUTÉE à la fin (« Mi truco » en étiquette turquoise, un bowl de la banque, la vraie capture, libellés traduits). Musique : pas relevée, le lien du post en tient lieu.",
+ "images": {
+  "images/source/7688432533930921223/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@recetassaludables_3/photo/7688432533930921223",
+   "slide": 1
+  },
+  "images/source/7688432533930921223/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@recetassaludables_3/photo/7688432533930921223",
+   "slide": 2
+  },
+  "images/source/7688432533930921223/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@recetassaludables_3/photo/7688432533930921223",
+   "slide": 3
+  },
+  "images/source/7688432533930921223/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@recetassaludables_3/photo/7688432533930921223",
+   "slide": 4
+  },
+  "images/source/7688432533930921223/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@recetassaludables_3/photo/7688432533930921223",
+   "slide": 5
+  },
+  "images/source/7688432533930921223/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@recetassaludables_3/photo/7688432533930921223",
+   "slide": 6
+  },
+  "images/source/7688432533930921223/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@recetassaludables_3/photo/7688432533930921223",
+   "slide": 7
+  },
+  "images/banque/bowl-pollo-ensalada.jpg": {
+   "source": "banque",
+   "banque": "1af85a53-3be1-4a3d-bed6-c416885daa67"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7688432533930921223/1.jpg",
+   "zones": [
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      419,
+      36,
+      242,
+      98
+     ],
+     "taille": 50,
+     "fond": "#07A6C9",
+     "encre": "#FFFFFF"
+    },
+    {
+     "id": "c1",
+     "type": "etiquette",
+     "box": [
+      124,
+      544,
+      832,
+      96
+     ],
+     "taille": 46
+    },
+    {
+     "id": "c2",
+     "type": "etiquette",
+     "box": [
+      124,
+      640,
+      832,
+      96
+     ],
+     "taille": 46
+    }
+   ],
+   "es": {
+    "j": "Lunes",
+    "c1": "Una semana comiendo",
+    "c2": "rico y sano"
+   },
+   "en": {
+    "j": "Monday",
+    "c1": "A week of eating",
+    "c2": "tasty and healthy"
+   },
+   "hu": {
+    "j": "Hétfő",
+    "c1": "Egy hét finom és",
+    "c2": "egészséges evéssel"
+   },
+   "sr": {
+    "j": "Ponedeljak",
+    "c1": "Nedelja ukusne",
+    "c2": "i zdrave hrane"
+   },
+   "it": {
+    "j": "Lunedì",
+    "c1": "Una settimana a mangiare",
+    "c2": "buono e sano"
+   },
+   "ro": {
+    "j": "Luni",
+    "c1": "O săptămână de mâncat",
+    "c2": "gustos și sănătos"
+   },
+   "pt-BR": {
+    "j": "Segunda",
+    "c1": "Uma semana comendo",
+    "c2": "gostoso e saudável"
+   }
+  },
+  {
+   "image": "images/source/7688432533930921223/2.jpg",
+   "zones": [
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      416,
+      59,
+      248,
+      90
+     ],
+     "taille": 50,
+     "fond": "#07A6C9",
+     "encre": "#FFFFFF"
+    }
+   ],
+   "es": {
+    "j": "Martes"
+   },
+   "en": {
+    "j": "Tuesday"
+   },
+   "hu": {
+    "j": "Kedd"
+   },
+   "sr": {
+    "j": "Utorak"
+   },
+   "it": {
+    "j": "Martedì"
+   },
+   "ro": {
+    "j": "Marți"
+   },
+   "pt-BR": {
+    "j": "Terça"
+   }
+  },
+  {
+   "image": "images/source/7688432533930921223/3.jpg",
+   "zones": [
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      378,
+      64,
+      324,
+      92
+     ],
+     "taille": 50,
+     "fond": "#07A6C9",
+     "encre": "#FFFFFF"
+    }
+   ],
+   "es": {
+    "j": "Miércoles"
+   },
+   "en": {
+    "j": "Wednesday"
+   },
+   "hu": {
+    "j": "Szerda"
+   },
+   "sr": {
+    "j": "Sreda"
+   },
+   "it": {
+    "j": "Mercoledì"
+   },
+   "ro": {
+    "j": "Miercuri"
+   },
+   "pt-BR": {
+    "j": "Quarta"
+   }
+  },
+  {
+   "image": "images/source/7688432533930921223/4.jpg",
+   "zones": [
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      401,
+      42,
+      278,
+      101
+     ],
+     "taille": 50,
+     "fond": "#07A6C9",
+     "encre": "#FFFFFF"
+    }
+   ],
+   "es": {
+    "j": "Jueves"
+   },
+   "en": {
+    "j": "Thursday"
+   },
+   "hu": {
+    "j": "Csütörtök"
+   },
+   "sr": {
+    "j": "Četvrtak"
+   },
+   "it": {
+    "j": "Giovedì"
+   },
+   "ro": {
+    "j": "Joi"
+   },
+   "pt-BR": {
+    "j": "Quinta"
+   }
+  },
+  {
+   "image": "images/source/7688432533930921223/5.jpg",
+   "zones": [
+    {
+     "id": "w",
+     "type": "flou",
+     "box": [
+      770,
+      900,
+      310,
+      90
+     ],
+     "doux": 10
+    },
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      408,
+      31,
+      264,
+      92
+     ],
+     "taille": 50,
+     "fond": "#07A6C9",
+     "encre": "#FFFFFF"
+    }
+   ],
+   "es": {
+    "j": "Viernes"
+   },
+   "en": {
+    "j": "Friday"
+   },
+   "hu": {
+    "j": "Péntek"
+   },
+   "sr": {
+    "j": "Petak"
+   },
+   "it": {
+    "j": "Venerdì"
+   },
+   "ro": {
+    "j": "Vineri"
+   },
+   "pt-BR": {
+    "j": "Sexta"
+   }
+  },
+  {
+   "image": "images/source/7688432533930921223/6.jpg",
+   "zones": [
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      397,
+      44,
+      286,
+      96
+     ],
+     "taille": 50,
+     "fond": "#07A6C9",
+     "encre": "#FFFFFF"
+    }
+   ],
+   "es": {
+    "j": "Sábado"
+   },
+   "en": {
+    "j": "Saturday"
+   },
+   "hu": {
+    "j": "Szombat"
+   },
+   "sr": {
+    "j": "Subota"
+   },
+   "it": {
+    "j": "Sabato"
+   },
+   "ro": {
+    "j": "Sâmbătă"
+   },
+   "pt-BR": {
+    "j": "Sábado"
+   }
+  },
+  {
+   "image": "images/source/7688432533930921223/7.jpg",
+   "zones": [
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      387,
+      57,
+      306,
+      92
+     ],
+     "taille": 50,
+     "fond": "#07A6C9",
+     "encre": "#FFFFFF"
+    },
+    {
+     "id": "c1",
+     "type": "etiquette",
+     "box": [
+      230,
+      1096,
+      620,
+      94
+     ],
+     "taille": 40
+    },
+    {
+     "id": "c2",
+     "type": "etiquette",
+     "box": [
+      310,
+      1160,
+      452,
+      80
+     ],
+     "taille": 40
+    }
+   ],
+   "es": {
+    "j": "Domingo",
+    "c1": "guárdalo para armar",
+    "c2": "tu semana"
+   },
+   "en": {
+    "j": "Sunday",
+    "c1": "save it to plan",
+    "c2": "your week"
+   },
+   "hu": {
+    "j": "Vasárnap",
+    "c1": "mentsd el, és",
+    "c2": "tervezd meg a heted"
+   },
+   "sr": {
+    "j": "Nedelja",
+    "c1": "sačuvaj da isplaniraš",
+    "c2": "svoju nedelju"
+   },
+   "it": {
+    "j": "Domenica",
+    "c1": "salvalo per organizzare",
+    "c2": "la tua settimana"
+   },
+   "ro": {
+    "j": "Duminică",
+    "c1": "salvează-l ca să-ți",
+    "c2": "planifici săptămâna"
+   },
+   "pt-BR": {
+    "j": "Domingo",
+    "c1": "salva pra montar",
+    "c2": "a sua semana"
+   }
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1420
+   ],
+   "zones": [
+    {
+     "id": "fond",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1420
+     ],
+     "src": "images/banque/bowl-pollo-ensalada.jpg"
+    },
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      340,
+      60,
+      400,
+      100
+     ],
+     "taille": 56,
+     "fond": "#07A6C9",
+     "encre": "#FFFFFF"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      600,
+      250,
+      440,
+      880
+     ],
+     "rotation": 5
+    },
+    {
+     "id": "s",
+     "type": "etiquette",
+     "box": [
+      80,
+      1150,
+      920,
+      230
+     ],
+     "taille": 44
+    }
+   ],
+   "es": {
+    "j": "Mi truco",
+    "s": "le saco una foto a lo que como y la app Calyra me estima las calorías y los macros",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "j": "My trick",
+    "s": "i take a photo of what i eat and the Calyra app estimates the calories and macros",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "j": "A trükköm",
+    "s": "lefotózom, amit eszem, és a Calyra alkalmazás megbecsüli a kalóriát és a makrókat",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "j": "Moj trik",
+    "s": "slikam ono što jedem i aplikacija Calyra mi proceni kalorije i makroe",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "j": "Il mio trucco",
+    "s": "faccio una foto a quello che mangio e l’app Calyra mi stima calorie e macro",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "j": "Trucul meu",
+    "s": "fac o poză la ce mănânc și aplicația Calyra îmi estimează caloriile și macronutrienții",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "j": "Meu truque",
+    "s": "tiro uma foto do que eu como e o app Calyra estima as calorias e os macros",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

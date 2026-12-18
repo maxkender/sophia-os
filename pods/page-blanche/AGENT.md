@@ -219,6 +219,29 @@ Ce qui marche chez lui : titres « 10/10 … (neuroscience backed / niche editio
 - **Remakes du 11/12** : @mind.in.motionx (couverture en schéma : la détection hache son titre en morceaux ; sa slide d'appli de planning devenue Sophia) et @thaddeus.octo (couverture en schéma sans son personnage dessiné, sa slide d'appli Wondering redessinée en schéma avec la capture de leçon Sophia et la fiche `assets/sophia/appstore.jpg` ; la marque `"images": {"X": "sophia_capture"}` fait reconnaître la slide de l'app). Générateurs dans `posts/<id>.schema.py`.
 - **Calibrage** : les lignes `en` d'un bloc doivent suivre les lignes VISIBLES, une par ligne détectée ; si la détection en compte moins que l'image, garde les premières lignes telles quelles, ne les fusionne pas (une ligne fusionnée très longue fait rendre le texte minuscule).
 - **Photos absentes** (`sources/os_…` manquantes sur une machine neuve) : `npm run photos` ne cherche que par mots ; pour un rattrapage, remplace-les par d'autres photos de la banque sur le même thème (une couverture différente par langue est de toute façon voulue).
+- **Format @thaddeus.octo (12/12)** : `posts/7712951007180868872.schema.py` est le gabarit réutilisable (fonctions `cover`, `appslide`, `normal`) : couverture en schéma (3 vignettes, titre centré, grande image à la place de son personnage), slides normales, sa slide d'appli Wondering en schéma (textes à gauche, capture Sophia de la langue à droite, fiche App Store dessous). La phrase Sophia cite la leçon de la capture affichée (fr : Camus, de : Urknall, es : cielo azul, it : porpora, autres : Renaissance). Un souligné suivi d'un point ou d'une virgule peut laisser la ponctuation seule en début de ligne : mets-la dans le souligné (`[[… semaine.]]`) ou reformule.
 - **Slovaque (sk)** : un compte du label ; les rattrapages sk se font en copiant `posts/<id>.lt.json` (mêmes images) et en traduisant `texte`. Appli : « aplikácia Sophia ».
 - **`npm run photos`** : chercher par mots simples (« notebook », « window ») ; les expressions rendent souvent 0. Son compteur « utilisée 0× » ne voit pas l'usage dans nos posts : vérifier avec `grep -l os_<id> posts/*.json` avant de prendre une image.
 - **Dépôt en 500** (`bleo_verifier_depot … statement timeout`) : relancer, c'est passager (le 3e essai a répondu).
+
+### Notes de routine (13/12)
+- Schéma : `cercle` (entourer une case) et `boite` avec `"epaisseur": 0` (pas de cadre) pour poser une étiquette traduite PAR-DESSUS un texte incrusté dans une image d'origine (ex. `posts/7715183246430014728.schema.py`, le terrier : image gardée, 16 étiquettes couvertes).
+- Photos d'origine sans personne ni marque (gros plans de thé…) : on peut les garder en les recadrant (`image` avec `boite` = zone de la slide d'origine, trouvée par bbox des pixels non blancs) ; modèle `posts/7699800819348016402.schema.py`.
+
+### Notes de routine (14/12)
+- Rattrapage sur machine neuve : prends comme base (`posts/<id>.<base>.json`) une langue dont toutes les photos `sources/os_…` sont présentes, ou remplace les absentes par thème ; les scripts `apply`/`img` du 14/12 font ça (textes par clé `slide.T`, photo recadrée sur l'image entière).
+- Remake dont le compte modèle cite son appli sur la dernière slide sans slide d'appli (@detourdares, @trydetour) : la dernière slide est refaite en schéma, leur photo à gauche et la capture Sophia à droite, + l'App Store (modèle `posts/remakes-14-12.schema.py`). Lundi : veille légère `npm run sources -- --compte amayareading --max 15`.
+
+### Notes de routine (16/12)
+- @thaddeus.octo depuis le 08/12 (célébrités permises) : tout en schéma, ses photos d'origine recadrées (`image` + `boite`), sa couverture refaite sans son personnage dessiné ; paragraphes placés par `corps()` (plus de contrainte de lignes). Modèle `posts/remakes-16-12.schema.py`. La capture Sophia veut un cadre au ratio ≈ 0,83 (ex. 420 × 506), sinon elle est trop zoomée.
+- Une slide source à une autre taille (couverture @detourdares en 2160 × 2880) : le schéma se dessine dans ses coordonnées à elle (×2).
+- Erreur de stockage passagère (HTTP 520) au dépôt : relancer `npm run livrer` suffit.
+
+### Notes de routine (17/12)
+- @studybuddy893 (nouveau compte modèle, 1er remake le 17/12) : pages blanches, titre + phrase soulignée + une gravure ancienne par slide, pas de slide d'appli. Tout en schéma, gravures gardées ; Sophia posée sur la slide la plus proche du sujet (« ils posent une bonne question »). Modèle `posts/remakes-17-12.schema.py`.
+- @detourdares en 2160 × 2880 : la géométrie échoue (textes vus comme des images) ; tout en schéma dans ces coordonnées (titre 92, sous-titre 64).
+- Rattrapage d'un post à slides schéma (physique @thaddeus.octo) : `posts/7715183600538275080.langues.py` copie l'anglais et remplace les textes, capture de, it à part.
+
+### Notes de routine (18/12)
+- Langues du label au 18/12 : fr, en, es, de, it, tr, hr, el, fi, da, lt, lv (pl, sk, pt-BR ne sont plus dans la liste de `npm run boite`).
+- Posts @detourdares / @trydetour en 1080 × 1440 : gabarit générique `page()` de `posts/remakes-18-12.schema.py` (titre, sous-titres, photo d'origine recadrée sous le texte) ; la boîte de la photo se trouve avec `photobox` (lignes à plus de 600 pixels non blancs). Les lieux de Melbourne sont rendus génériques (« ta ville », « le quartier chinois », « la jetée »).

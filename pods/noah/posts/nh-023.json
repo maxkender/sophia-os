@@ -1,0 +1,533 @@
+{
+ "id": "nh-023",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@jeniiii0214/photo/7714780485469211935",
+  "vues": 10300,
+  "publie_le": "2026-12-02",
+  "accroche": "5 rare habits that make you quietly unforgettable (niche list)"
+ },
+ "titre": {
+  "en": "5 rare habits that make you quietly unforgettable (niche list)",
+  "hu": "5 ritka szokás, amitől csendben felejthetetlen leszel (niche lista)",
+  "sr": "5 retkih navika zbog kojih postaješ tiho nezaboravan (niche lista)",
+  "it": "5 abitudini rare che ti rendono silenziosamente indimenticabile (lista di nicchia)",
+  "ro": "5 obiceiuri rare care te fac discret de neuitat (listă de nișă)",
+  "pt-BR": "5 hábitos raros que te deixam silenciosamente inesquecível (lista de nicho)",
+  "tr": "seni sessizce unutulmaz yapan 5 nadir alışkanlık (niş liste)"
+ },
+ "legendes": {
+  "en": "the little things are the big things. save this.\n\n#selfimprovement #screentime #dopamine #discipline #lockedin",
+  "hu": "az apróságok a nagy dolgok. mentsd el.\n\n#önfejlesztés #képernyőidő #dopamin #fegyelem #fókusz",
+  "sr": "sitnice su velike stvari. sačuvaj ovo.\n\n#samorazvoj #vremeekrana #dopamin #disciplina #fokus",
+  "it": "le piccole cose sono quelle grandi. salvalo.\n\n#crescitapersonale #tempodischermo #dopamina #disciplina #focus",
+  "ro": "lucrurile mărunte sunt cele mari. salvează asta.\n\n#dezvoltarepersonala #timpecran #dopamina #disciplina #focus",
+  "pt-BR": "os pequenos detalhes são o que importa. salva isso.\n\n#autodesenvolvimento #tempodetela #dopamina #disciplina #foco",
+  "tr": "küçük şeyler aslında büyük şeylerdir. bunu kaydet.\n\n#kişiselgelişim #ekransüresi #dopamin #disiplin #odak"
+ },
+ "musique": {
+  "titre": "som original",
+  "url": "https://www.tiktok.com/music/som-original-7679226445285165845"
+ },
+ "images": {
+  "images/source/7714780485469211935/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7714780485469211935",
+   "slide": 1
+  },
+  "images/source/7714780485469211935/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7714780485469211935",
+   "slide": 2
+  },
+  "images/source/7714780485469211935/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7714780485469211935",
+   "slide": 3
+  },
+  "images/source/7714780485469211935/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7714780485469211935",
+   "slide": 4
+  },
+  "images/source/7714780485469211935/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7714780485469211935",
+   "slide": 5
+  },
+  "images/source/7714780485469211935/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7714780485469211935",
+   "slide": 6
+  },
+  "images/banque/amis-rue-nuit.jpg": {
+   "source": "banque",
+   "banque": "01dfd86f-bf3b-4c89-a2fa-f3722900697e"
+  },
+  "images/banque/homme-cafe-veste.jpg": {
+   "source": "banque",
+   "banque": "108b5fb2-8c2e-432f-9513-f9fb79a4579d"
+  }
+ },
+ "notes": "Remake d'un post prouvé de la liste : @jeniiii0214, « 5 rare habits that make you quietly unforgettable » (10,3 k vues, 02/12), pris après le post Bruce Wayne de @noah.growth (sa couverture est un collage de photos avec son texte posé dessus et des costumes et le logo Batman : mon atelier ne sait pas encore effacer un texte sur une photo sans IA). SANS IA : ses 6 slides au pixel près, ses textes réécrits (titres à gauche, mots soulignés gardés) dans les 7 langues. Label genre homme : sa couverture (un groupe mixte) et sa photo de femme (slide 2) remplacées par des photos d'hommes de la banque (01dfd86f, 108b5fb2) ; la main qui écrit, la guitare et la ville de nuit gardées. Sa slide 5 (Brainmaxx, capture et nom) devient la slide Sophia : logo et nom, phrase vraie (une leçon courte, écrite par des profs, un quiz après chaque leçon).",
+ "slides": [
+  {
+   "image": "images/source/7714780485469211935/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      70,
+      236,
+      960,
+      180
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      92,
+      416,
+      680,
+      692
+     ],
+     "src": "images/banque/amis-rue-nuit.jpg"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "taille": 38,
+     "box": [
+      460,
+      1120,
+      320,
+      72
+     ]
+    }
+   ],
+   "en": {
+    "t": "5 rare habits that make you\n_quietly unforgettable_",
+    "p": "(niche list)"
+   },
+   "hu": {
+    "t": "5 ritka szokás, amitől _csendben felejthetetlen_ leszel",
+    "p": "(niche lista)"
+   },
+   "sr": {
+    "t": "5 retkih navika zbog kojih postaješ _tiho nezaboravan_",
+    "p": "(niche lista)"
+   },
+   "it": {
+    "t": "5 abitudini rare che ti rendono _silenziosamente indimenticabile_",
+    "p": "(lista di nicchia)"
+   },
+   "ro": {
+    "t": "5 obiceiuri rare care te fac _discret de neuitat_",
+    "p": "(listă de nișă)"
+   },
+   "pt-BR": {
+    "t": "5 hábitos raros que te deixam _silenciosamente inesquecível_",
+    "p": "(lista de nicho)"
+   },
+   "tr": {
+    "t": "seni _sessizce unutulmaz_ yapan 5 nadir alışkanlık",
+    "p": "(niş liste)"
+   }
+  },
+  {
+   "image": "images/source/7714780485469211935/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      424,
+      260
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      470,
+      488,
+      566,
+      518
+     ],
+     "src": "images/banque/homme-cafe-veste.jpg"
+    }
+   ],
+   "en": {
+    "t": "1. remember _the little things_",
+    "s": "their sister's name, the exam they were nervous about. then ask about it",
+    "c": "people never forget who _remembered them_"
+   },
+   "hu": {
+    "t": "1. emlékezz _az apróságokra_",
+    "s": "a húguk nevét, a vizsgát, ami miatt izgultak. aztán kérdezz rá",
+    "c": "sosem felejtik el, aki _emlékezett rájuk_"
+   },
+   "sr": {
+    "t": "1. pamti _sitnice_",
+    "s": "ime njihove sestre, ispit zbog kog su bili nervozni. pa ih pitaj za to",
+    "c": "ljudi nikad ne zaborave ko ih je _zapamtio_"
+   },
+   "it": {
+    "t": "1. ricorda _le piccole cose_",
+    "s": "il nome di sua sorella, l'esame che lo preoccupava. poi chiediglielo",
+    "c": "la gente non dimentica mai chi _si è ricordato di lei_"
+   },
+   "ro": {
+    "t": "1. ține minte _lucrurile mărunte_",
+    "s": "numele surorii lor, examenul de care aveau emoții. apoi întreabă-i de el",
+    "c": "oamenii nu uită niciodată cine _și-a amintit de ei_"
+   },
+   "pt-BR": {
+    "t": "1. lembre _dos pequenos detalhes_",
+    "s": "o nome da irmã, a prova que deixava a pessoa nervosa. depois pergunte sobre isso",
+    "c": "as pessoas nunca esquecem quem _lembrou delas_"
+   },
+   "tr": {
+    "t": "1. _küçük şeyleri_ hatırla",
+    "s": "kız kardeşinin adı, endişelendiği sınav. sonra sor",
+    "c": "insanlar _onları hatırlayanı_ asla unutmaz"
+   }
+  },
+  {
+   "image": "images/source/7714780485469211935/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      616,
+      488,
+      420,
+      260
+     ]
+    }
+   ],
+   "en": {
+    "t": "2. write _handwritten notes_",
+    "s": "a birthday card, a thank you, a note in a book you lend someone",
+    "c": "in a world of texts, paper _gets kept_"
+   },
+   "hu": {
+    "t": "2. írj _kézzel írt üzeneteket_",
+    "s": "egy születésnapi kártya, egy köszönőlap, egy cetli a könyvben, amit kölcsönadsz",
+    "c": "az üzenetek világában _a papírt megőrzik_"
+   },
+   "sr": {
+    "t": "2. piši _rukom pisane poruke_",
+    "s": "rođendanska čestitka, zahvalnica, poruka u knjizi koju pozajmiš",
+    "c": "u svetu poruka, papir _se čuva_"
+   },
+   "it": {
+    "t": "2. scrivi _biglietti a mano_",
+    "s": "un biglietto di compleanno, un grazie, un appunto nel libro che presti",
+    "c": "in un mondo di messaggi, la carta _si conserva_"
+   },
+   "ro": {
+    "t": "2. scrie _bilețele de mână_",
+    "s": "o felicitare de ziua cuiva, un mulțumesc, un bilet în cartea pe care o împrumuți",
+    "c": "într-o lume de mesaje, hârtia _se păstrează_"
+   },
+   "pt-BR": {
+    "t": "2. escreva _bilhetes à mão_",
+    "s": "um cartão de aniversário, um obrigado, um bilhete no livro que você empresta",
+    "c": "num mundo de mensagens, o papel _é guardado_"
+   },
+   "tr": {
+    "t": "2. _elle not_ yaz",
+    "s": "bir doğum günü kartı, bir teşekkür, ödünç verdiğin kitaba bir not",
+    "c": "mesajlarla dolu bir dünyada kâğıt _saklanır_"
+   }
+  },
+  {
+   "image": "images/source/7714780485469211935/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      436,
+      260
+     ]
+    }
+   ],
+   "en": {
+    "t": "3. have _a weird hobby_",
+    "s": "guitar, pottery, fencing, birdwatching. something you can talk about for an hour",
+    "c": "passion is _magnetic_"
+   },
+   "hu": {
+    "t": "3. legyen _egy fura hobbid_",
+    "s": "gitár, fazekasság, vívás, madárfigyelés. valami, amiről egy órán át tudsz beszélni",
+    "c": "a szenvedély _vonzó_"
+   },
+   "sr": {
+    "t": "3. imaj _neobičan hobi_",
+    "s": "gitara, grnčarstvo, mačevanje, posmatranje ptica. nešto o čemu možeš da pričaš sat vremena",
+    "c": "strast je _privlačna_"
+   },
+   "it": {
+    "t": "3. abbi _un hobby strano_",
+    "s": "chitarra, ceramica, scherma, birdwatching. qualcosa di cui puoi parlare per un'ora",
+    "c": "la passione è _magnetica_"
+   },
+   "ro": {
+    "t": "3. ai _un hobby ciudat_",
+    "s": "chitară, olărit, scrimă, observarea păsărilor. ceva despre care poți vorbi o oră",
+    "c": "pasiunea e _magnetică_"
+   },
+   "pt-BR": {
+    "t": "3. tenha _um hobby estranho_",
+    "s": "violão, cerâmica, esgrima, observar pássaros. algo sobre o que você consegue falar por uma hora",
+    "c": "paixão é _magnética_"
+   },
+   "tr": {
+    "t": "3. _tuhaf bir hobin_ olsun",
+    "s": "gitar, çömlek, eskrim, kuş gözlemi. bir saat boyunca anlatabileceğin bir şey",
+    "c": "tutku _çekicidir_"
+   }
+  },
+  {
+   "image": "images/source/7714780485469211935/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      180
+     ]
+    },
+    {
+     "id": "s2",
+     "type": "sophia",
+     "box": [
+      38,
+      536,
+      476,
+      626
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      520,
+      536,
+      520,
+      620
+     ]
+    }
+   ],
+   "en": {
+    "t": "4. _phone away_ with people",
+    "s": "no checking it at the table, no \"sorry, just answering this\". they get your whole attention, and almost _nobody does that_ anymore",
+    "c": "i still learn something every day, just not at the table: one short lesson on the Sophia app, written by teachers, with a quiz after each one\n\nand i actually _remember what people tell me_ now"
+   },
+   "hu": {
+    "t": "4. _tedd el a telefont_, ha emberekkel vagy",
+    "s": "nem nézed az asztalnál, nincs „bocs, csak erre válaszolok”. a teljes figyelmedet kapják, és ezt ma már _szinte senki nem csinálja_",
+    "c": "minden nap tanulok valamit, csak nem az asztalnál: egy rövid lecke a Sophia alkalmazásban, tanárok írják, mindegyik után egy kvíz\n\nés most tényleg _emlékszem, mit mondanak az emberek_"
+   },
+   "sr": {
+    "t": "4. _telefon u stranu_ kad si s ljudima",
+    "s": "ne gledaš ga za stolom, nema „izvini, samo da odgovorim”. dobijaju svu tvoju pažnju, a to danas _skoro niko ne radi_",
+    "c": "i dalje svaki dan nešto naučim, samo ne za stolom: jedna kratka lekcija u aplikaciji Sophia, pišu ih profesori, sa kvizom posle svake\n\ni sada stvarno _pamtim šta mi ljudi kažu_"
+   },
+   "it": {
+    "t": "4. _via il telefono_ quando sei con gli altri",
+    "s": "niente controlli a tavola, niente \"scusa, rispondo solo a questo\". hanno tutta la tua attenzione, e ormai _non lo fa quasi nessuno_",
+    "c": "imparo ancora qualcosa ogni giorno, solo non a tavola: una lezione breve sull'app Sophia, scritta da professori, con un quiz dopo ognuna\n\ne adesso _ricordo davvero cosa mi dicono_"
+   },
+   "ro": {
+    "t": "4. _telefonul deoparte_ când ești cu oamenii",
+    "s": "nu te uiți la el la masă, fără „scuze, răspund doar la asta”. primesc toată atenția ta, și aproape _nimeni nu mai face asta_",
+    "c": "tot învăț ceva în fiecare zi, doar că nu la masă: o lecție scurtă în aplicația Sophia, scrisă de profesori, cu un quiz după fiecare\n\nși acum chiar _țin minte ce-mi spun oamenii_"
+   },
+   "pt-BR": {
+    "t": "4. _celular de lado_ com as pessoas",
+    "s": "nada de olhar na mesa, nada de \"desculpa, só vou responder isso\". eles têm toda a sua atenção, e quase _ninguém faz isso_ mais",
+    "c": "ainda aprendo algo todo dia, só que não na mesa: uma lição curta no app Sophia, escrita por professores, com um quiz depois de cada uma\n\ne agora eu realmente _lembro o que as pessoas me contam_"
+   },
+   "tr": {
+    "t": "4. insanlarla birlikteyken _telefonu bırak_",
+    "s": "masada bakmak yok, \"pardon, sadece buna cevap veriyorum\" yok. tüm dikkatin onlarda, ve artık _neredeyse kimse bunu yapmıyor_",
+    "c": "her gün yine bir şey öğreniyorum, sadece masada değil: Sophia uygulamasında öğretmenlerin yazdığı kısa bir ders, her dersin ardından bir test\n\nve artık insanların _anlattıklarını gerçekten hatırlıyorum_"
+   }
+  },
+  {
+   "image": "images/source/7714780485469211935/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      436,
+      260
+     ]
+    }
+   ],
+   "en": {
+    "t": "5. _say what you liked_",
+    "s": "\"you explain things really well\", \"that was such a good idea\". out loud, on the spot",
+    "c": "compliments that specific _stay with people_"
+   },
+   "hu": {
+    "t": "5. _mondd ki, mi tetszett_",
+    "s": "„nagyon jól magyarázol”, „ez tényleg jó ötlet volt”. hangosan, ott helyben",
+    "c": "az ilyen konkrét dicséret _megmarad_"
+   },
+   "sr": {
+    "t": "5. _reci šta ti se dopalo_",
+    "s": "„stvarno dobro objašnjavaš”, „to je bila odlična ideja”. naglas, na licu mesta",
+    "c": "tako konkretni komplimenti _ostaju s ljudima_"
+   },
+   "it": {
+    "t": "5. _di' cosa ti è piaciuto_",
+    "s": "\"spieghi le cose benissimo\", \"era proprio una bella idea\". ad alta voce, sul momento",
+    "c": "i complimenti così precisi _restano_"
+   },
+   "ro": {
+    "t": "5. _spune ce ți-a plăcut_",
+    "s": "„explici foarte bine”, „a fost o idee foarte bună”. cu voce tare, pe loc",
+    "c": "complimentele atât de precise _rămân cu oamenii_"
+   },
+   "pt-BR": {
+    "t": "5. _diga o que você curtiu_",
+    "s": "\"você explica muito bem\", \"essa foi uma ideia muito boa\". em voz alta, na hora",
+    "c": "elogios assim tão específicos _ficam com as pessoas_"
+   },
+   "tr": {
+    "t": "5. _neyi beğendiğini söyle_",
+    "s": "\"çok iyi anlatıyorsun\", \"bu gerçekten iyi bir fikirdi\". yüksek sesle, o anda",
+    "c": "bu kadar net iltifatlar _akılda kalır_"
+   }
+  }
+ ]
+}

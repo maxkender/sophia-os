@@ -1,0 +1,391 @@
+{
+ "id": "vk-012",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@victoire.km24/photo/7698302116095380768",
+  "vues": 243000,
+  "publie_le": "2026-10-19",
+  "accroche": "8 défis à faire seule en novembre et à Noël, personne ne te reconnaîtra :"
+ },
+ "titre": {
+  "fr": "8 défis à faire seule en janvier",
+  "en": "8 challenges to do alone in January",
+  "sr": "8 izazova koje da uradiš sama u januaru",
+  "hu": "8 kihívás egyedül januárra",
+  "it": "8 sfide da fare da sola a gennaio",
+  "pt-BR": "8 desafios pra fazer sozinha em janeiro",
+  "el": "8 προκλήσεις να κάνεις μόνη τον Ιανουάριο"
+ },
+ "legendes": {
+  "fr": "8 défis à faire seule en janvier ❄️ lequel tu ne ferais jamais ? #defi #janvier #discipline #habitudes",
+  "en": "8 challenges to do alone in January ❄️ which one would you never do? #challenge #january #discipline #habits",
+  "sr": "8 izazova koje da uradiš sama u januaru ❄️ koji nikad ne bi uradila? #izazov #januar #disciplina #navike",
+  "hu": "8 kihívás egyedül januárra ❄️ melyiket nem csinálnád meg soha? #kihívás #január #fegyelem #szokások",
+  "it": "8 sfide da fare da sola a gennaio ❄️ quale non faresti mai? #sfida #gennaio #disciplina #abitudini",
+  "pt-BR": "8 desafios pra fazer sozinha em janeiro ☀️ qual você nunca faria? #desafio #janeiro #disciplina #hábitos",
+  "el": "8 προκλήσεις να κάνεις μόνη τον Ιανουάριο ❄️ ποια δεν θα έκανες ποτέ; #πρόκληση #ιανουάριος #πειθαρχία #συνήθειες"
+ },
+ "musique": {
+  "titre": "оригинальный звук",
+  "url": "https://www.tiktok.com/music/-7290790746045631234"
+ },
+ "notes": "Remake de son post « 8 défis à faire seule en novembre » (243 k vues, 19/10), 10 slides sur son papier gris : un titre en gras (55,5 px) et un paragraphe serré (45,7 px, interligne 1,17), sa couverture 51,1 px, sa fin 55,5 px. Novembre étant passé, le post est refait pour janvier (comme le podz 54, pg-025) : novembre → janvier, Noël → février, les 120 € pour le prochain voyage. Sans IA : ses 10 slides à leur taille, son texte effacé (son papier refait) et réécrit en Liberation Serif. Sa slide 7 (« Debout à 5 h 30 », l'appli BedOut et son icône) devient la slide Sophia : « UN cours par jour », la phrase vraie, sans logo ni capture ; l'icône BedOut est effacée avec son texte. Points de santé remplacés à la même place et dans la même forme (un titre, un paragraphe) : zéro café → zéro achat inutile ; la planche du matin → le carnet du matin ; 5 ingrédients maximum → 5 pages minimum ; dehors avant 9 h (lumière, blues de l'hiver) → un message avant 9 h. En pt-BR, janvier est l'été : pas de couette ni de froid. Montants dans la monnaie de la langue. Son #bedout retiré de la légende.",
+ "images": {
+  "images/source/7698302116095380768/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7698302116095380768",
+   "slide": 1
+  },
+  "images/source/7698302116095380768/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7698302116095380768",
+   "slide": 2
+  },
+  "images/source/7698302116095380768/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7698302116095380768",
+   "slide": 3
+  },
+  "images/source/7698302116095380768/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7698302116095380768",
+   "slide": 4
+  },
+  "images/source/7698302116095380768/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7698302116095380768",
+   "slide": 5
+  },
+  "images/source/7698302116095380768/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7698302116095380768",
+   "slide": 6
+  },
+  "images/source/7698302116095380768/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7698302116095380768",
+   "slide": 7
+  },
+  "images/source/7698302116095380768/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7698302116095380768",
+   "slide": 8
+  },
+  "images/source/7698302116095380768/9.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7698302116095380768",
+   "slide": 9
+  },
+  "images/source/7698302116095380768/10.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7698302116095380768",
+   "slide": 10
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7698302116095380768/1.jpg",
+   "efface": [
+    [
+     88,
+     610,
+     856,
+     156
+    ]
+   ],
+   "bloc": {
+    "x": 106,
+    "y": 628,
+    "bas": 742,
+    "largeur": 850,
+    "taille": 51.1,
+    "pas": 1.35,
+    "para": 0,
+    "ancre": "centre"
+   },
+   "fr": "**8 défis à faire seule en janvier**\net en février, **personne ne te reconnaîtra :**",
+   "en": "**8 challenges to do alone in January** and by February, **nobody will recognize you:**",
+   "sr": "**8 izazova koje da uradiš sama u januaru** i u februaru **niko te neće prepoznati:**",
+   "hu": "**8 kihívás egyedül januárra,** és februárban **senki sem fog felismerni:**",
+   "it": "**8 sfide da fare da sola a gennaio** e a febbraio **nessuno ti riconoscerà:**",
+   "pt-BR": "**8 desafios pra fazer sozinha em janeiro** e em fevereiro **ninguém vai te reconhecer:**",
+   "el": "**8 προκλήσεις να κάνεις μόνη τον Ιανουάριο** και τον Φεβρουάριο **δεν θα σε αναγνωρίζει κανείς:**"
+  },
+  {
+   "image": "images/source/7698302116095380768/2.jpg",
+   "efface": [
+    [
+     56,
+     455,
+     958,
+     461
+    ]
+   ],
+   "bloc": {
+    "x": 74,
+    "y": 473,
+    "bas": 892,
+    "largeur": 952,
+    "taille": 45.7,
+    "tailleTitre": 55.5,
+    "pas": 1.17,
+    "pasTitre": 1.17,
+    "para": 57.5,
+    "ancre": "centre"
+   },
+   "fr": "## **Zéro achat inutile**\n\nRien d’autre que les courses du 1er au 31 janvier. Ni vêtements, ni maquillage, ni colis. Les 4 premiers jours, le panier se remplit tout seul. Ensuite tu redécouvres ton placard, les soldes ne te font plus rien et le 31, ton compte te dit merci.",
+   "en": "## **Zero pointless shopping**\n\nNothing but groceries from January 1st to the 31st. No clothes, no makeup, no packages. The first 4 days, your cart fills up on its own. Then you rediscover your closet, the sales leave you cold, and on the 31st your bank account thanks you.",
+   "sr": "## **Nula nepotrebnih kupovina**\n\nNišta osim namirnica od 1. do 31. januara. Ni odeća, ni šminka, ni paketi. Prva 4 dana korpa se sama puni. Onda ponovo otkriješ svoj ormar, sniženja ti više ništa ne znače, a 31. ti račun kaže hvala.",
+   "hu": "## **Nulla fölösleges vásárlás**\n\nJanuár 1-jétől 31-ig csak élelmiszert vegyél. Se ruha, se smink, se csomag. Az első 4 napban a kosár magától megtelik. Aztán újra felfedezed a szekrényedet, a leárazások hidegen hagynak, és 31-én a számlád megköszöni.",
+   "it": "## **Zero acquisti inutili**\n\nNient’altro che la spesa dal 1° al 31 gennaio. Niente vestiti, trucchi o pacchi. I primi 4 giorni il carrello si riempie da solo. Poi riscopri il tuo armadio, i saldi non ti fanno più niente e il 31 il tuo conto ti ringrazia.",
+   "pt-BR": "## **Zero compras inúteis**\n\nNada além do mercado de 1º a 31 de janeiro. Nem roupa, nem maquiagem, nem encomenda. Nos 4 primeiros dias, o carrinho se enche sozinho. Depois você redescobre seu guarda-roupa, as liquidações não te dizem mais nada e no dia 31 sua conta te agradece.",
+   "el": "## **Μηδέν άχρηστες αγορές**\n\nΤίποτα πέρα από τα ψώνια του σούπερ μάρκετ από 1 ως 31 Ιανουαρίου. Ούτε ρούχα, ούτε μακιγιάζ, ούτε δέματα. Τις 4 πρώτες μέρες το καλάθι γεμίζει μόνο του. Μετά ξανανακαλύπτεις τη ντουλάπα σου, οι εκπτώσεις δεν σου λένε πια τίποτα και στις 31 ο λογαριασμός σου σε ευχαριστεί."
+  },
+  {
+   "image": "images/source/7698302116095380768/3.jpg",
+   "efface": [
+    [
+     98,
+     485,
+     882,
+     514
+    ]
+   ],
+   "bloc": {
+    "x": 116,
+    "y": 503,
+    "bas": 975,
+    "largeur": 876,
+    "taille": 45.7,
+    "tailleTitre": 55.5,
+    "pas": 1.17,
+    "pasTitre": 1.17,
+    "para": 57.5,
+    "ancre": "centre"
+   },
+   "fr": "## **30 € chaque lundi**\n\nChaque lundi de janvier, avant de dépenser quoi que ce soit, vire 30 € sur un compte à part. Pas « s’il en reste à la fin du mois ». D’abord. Ce que tu ne vois pas, tu ne le dépenses pas. Au bout de 4 lundis, t’as 120 € pour ton prochain voyage, sans paniquer en février.",
+   "en": "## **$30 every Monday**\n\nEvery Monday in January, before you spend anything at all, move $30 into a separate account. Not “if there’s some left at the end of the month”. First. What you don’t see, you don’t spend. After 4 Mondays, you have $120 for your next trip, without pulling out your card in a panic in February.",
+   "sr": "## **3 500 dinara svakog ponedeljka**\n\nSvakog ponedeljka u januaru, pre nego što bilo šta potrošiš, prebaci 3 500 dinara na poseban račun. Ne „ako ostane na kraju meseca”. Prvo to. Ono što ne vidiš, ne trošiš. Posle 4 ponedeljka imaš 14 000 dinara za sledeće putovanje, bez panike sa karticom u februaru.",
+   "hu": "## **12 000 forint minden hétfőn**\n\nJanuár minden hétfőjén, mielőtt bármit elköltenél, utalj 12 000 forintot egy külön számlára. Nem „ha marad a hónap végén”. Hanem először. Amit nem látsz, azt nem költöd el. 4 hétfő után 48 000 forintod van a következő utazásra, pánikszerű kártyahúzás nélkül februárban.",
+   "it": "## **30 € ogni lunedì**\n\nOgni lunedì di gennaio, prima di spendere qualsiasi cosa, sposta 30 € su un conto a parte. Non «se ne avanzano a fine mese». Prima. Quello che non vedi, non lo spendi. Dopo 4 lunedì hai 120 € per il tuo prossimo viaggio, senza tirare fuori la carta in panico a febbraio.",
+   "pt-BR": "## **R$ 100 toda segunda**\n\nToda segunda de janeiro, antes de gastar qualquer coisa, transfira R$ 100 pra uma conta separada. Não “se sobrar no fim do mês”. Primeiro. O que você não vê, você não gasta. Depois de 4 segundas, você tem R$ 400 pra sua próxima viagem, sem sacar o cartão em pânico em fevereiro.",
+   "el": "## **30 € κάθε Δευτέρα**\n\nΚάθε Δευτέρα του Ιανουαρίου, πριν ξοδέψεις οτιδήποτε, μετάφερε 30 € σε έναν χωριστό λογαριασμό. Όχι «αν περισσέψουν στο τέλος του μήνα». Πρώτα. Ό,τι δεν βλέπεις, δεν το ξοδεύεις. Μετά από 4 Δευτέρες έχεις 120 € για το επόμενο ταξίδι σου, χωρίς να βγάζεις την κάρτα πανικόβλητη τον Φεβρουάριο."
+  },
+  {
+   "image": "images/source/7698302116095380768/4.jpg",
+   "efface": [
+    [
+     50,
+     487,
+     983,
+     461
+    ]
+   ],
+   "bloc": {
+    "x": 68,
+    "y": 505,
+    "bas": 924,
+    "largeur": 972,
+    "taille": 45.7,
+    "tailleTitre": 55.5,
+    "pas": 1.17,
+    "pasTitre": 1.17,
+    "para": 57.5,
+    "ancre": "centre"
+   },
+   "fr": "## **Pas de téléphone avant 10 h**\n\nPendant 30 jours, ton téléphone dort dans la cuisine et tu n’y touches pas avant 10 h. Pas de notifications au réveil, pas de stories dans le lit. « Et mon boulot ? » Préviens les gens, ils survivront. Tes matins redeviennent à toi, et à 10 h t’as la tête claire au lieu d’être déjà fatiguée.",
+   "en": "## **No phone before 10 a.m.**\n\nFor 30 days, your phone sleeps in the kitchen and you don’t touch it before 10. No notifications when you wake up, no stories in bed. “What about work?” Warn people, they’ll survive. Your mornings are yours again, and at 10 your head is clear instead of already tired.",
+   "sr": "## **Bez telefona pre 10 h**\n\nTrideset dana telefon ti spava u kuhinji i ne diraš ga pre 10. Bez obaveštenja na buđenju, bez storija u krevetu. „A posao?” Upozori ljude, preživeće. Jutra ti ponovo pripadaju, i u 10 imaš bistru glavu umesto da si već umorna.",
+   "hu": "## **Semmi telefon 10 előtt**\n\n30 napig a telefonod a konyhában alszik, és 10 előtt hozzá sem nyúlsz. Se értesítés ébredéskor, se story az ágyban. „És a munkám?” Szólj előre, túlélik. A reggeleid újra a tieid, és 10-kor tiszta a fejed ahelyett, hogy már fáradt lennél.",
+   "it": "## **Niente telefono prima delle 10**\n\nPer 30 giorni il telefono dorme in cucina e non lo tocchi prima delle 10. Niente notifiche al risveglio, niente storie a letto. «E il lavoro?» Avvisa la gente, sopravviverà. Le tue mattine tornano tue, e alle 10 hai la testa lucida invece di essere già stanca.",
+   "pt-BR": "## **Nada de celular antes das 10h**\n\nDurante 30 dias, o celular dorme na cozinha e você não encosta nele antes das 10h. Nada de notificação ao acordar, nada de stories na cama. “E o meu trabalho?” Avise o pessoal, eles sobrevivem. Suas manhãs voltam a ser suas, e às 10h você está com a cabeça leve em vez de já cansada.",
+   "el": "## **Καθόλου κινητό πριν τις 10**\n\nΓια 30 μέρες, το κινητό σου κοιμάται στην κουζίνα και δεν το αγγίζεις πριν τις 10. Καμία ειδοποίηση με το ξύπνημα, κανένα story στο κρεβάτι. «Και η δουλειά μου;» Προειδοποίησε τους άλλους, θα επιζήσουν. Τα πρωινά σου ξαναγίνονται δικά σου, και στις 10 έχεις καθαρό μυαλό αντί να είσαι ήδη κουρασμένη."
+  },
+  {
+   "image": "images/source/7698302116095380768/5.jpg",
+   "efface": [
+    [
+     52,
+     455,
+     972,
+     460
+    ]
+   ],
+   "bloc": {
+    "x": 70,
+    "y": 473,
+    "bas": 891,
+    "largeur": 966,
+    "taille": 45.7,
+    "tailleTitre": 55.5,
+    "pas": 1.17,
+    "pasTitre": 1.17,
+    "para": 57.5,
+    "ancre": "centre"
+   },
+   "fr": "## **Le carnet du matin**\n\nLe 1er janvier, écris une ligne dans un carnet. Le lendemain, une de plus. Et ainsi de suite chaque matin, sans sauter un seul jour. Le 31 janvier, tu remplis presque une page. Tes idées sont plus claires, tes journées ont un plan, et tu apprends enfin à tenir quand ça te gonfle.",
+   "en": "## **The morning notebook**\n\nOn January 1st, write one line in a notebook. The next day, one more. And so on every morning, without skipping a single day. On January 31st, you fill almost a page. Your ideas are clearer, your days have a plan, and you finally learn to keep going when it bores you.",
+   "sr": "## **Jutarnja sveska**\n\nPrvog januara napiši jedan red u svesku. Sutradan jedan više. I tako svako jutro, bez preskakanja ijednog dana. Tridesetprvog januara popuniš skoro celu stranu. Misli su ti jasnije, dani imaju plan, i konačno naučiš da istraješ kad ti dosadi.",
+   "hu": "## **A reggeli füzet**\n\nJanuár 1-jén írj egy sort egy füzetbe. Másnap eggyel többet. És így tovább minden reggel, egyetlen nap kihagyása nélkül. Január 31-én már majdnem egy oldalt írsz. Tisztábbak a gondolataid, a napjaidnak terve van, és végre megtanulsz kitartani, amikor unod.",
+   "it": "## **Il quaderno del mattino**\n\nIl 1° gennaio scrivi una riga su un quaderno. Il giorno dopo, una in più. E così ogni mattina, senza saltare un solo giorno. Il 31 gennaio riempi quasi una pagina. Le tue idee sono più chiare, le tue giornate hanno un piano, e impari finalmente a tenere duro quando ti annoia.",
+   "pt-BR": "## **O caderno da manhã**\n\nNo dia 1º de janeiro, escreva uma linha num caderno. No dia seguinte, uma a mais. E assim toda manhã, sem pular nenhum dia. No dia 31, você enche quase uma página. Suas ideias ficam mais claras, seus dias ganham um plano, e você finalmente aprende a continuar quando dá preguiça.",
+   "el": "## **Το πρωινό τετράδιο**\n\nΤην 1η Ιανουαρίου γράψε μία γραμμή σε ένα τετράδιο. Την επόμενη μέρα, μία παραπάνω. Και ούτω καθεξής κάθε πρωί, χωρίς να χάσεις ούτε μία μέρα. Στις 31 Ιανουαρίου γεμίζεις σχεδόν μια σελίδα. Οι ιδέες σου είναι πιο καθαρές, οι μέρες σου έχουν σχέδιο, και μαθαίνεις επιτέλους να αντέχεις όταν βαριέσαι."
+  },
+  {
+   "image": "images/source/7698302116095380768/6.jpg",
+   "efface": [
+    [
+     50,
+     474,
+     971,
+     461
+    ]
+   ],
+   "bloc": {
+    "x": 68,
+    "y": 492,
+    "bas": 911,
+    "largeur": 965,
+    "taille": 45.7,
+    "tailleTitre": 55.5,
+    "pas": 1.17,
+    "pasTitre": 1.17,
+    "para": 57.5,
+    "ancre": "centre"
+   },
+   "fr": "## **5 pages minimum**\n\nPendant 30 jours, tu lis au moins 5 pages par jour. Adieu « j’ai pas le temps », scroll du soir et séries en fond. Un livre sur la table de nuit, un dans le sac. La deuxième semaine, l’envie de scroller disparaît, ta tête se calme et les vrais livres retrouvent leur goût.",
+   "en": "## **5 pages minimum**\n\nFor 30 days, you read at least 5 pages a day. Goodbye “I don’t have time”, night-time scrolling and shows on in the background. A book on your nightstand, one in your bag. By the second week, the urge to scroll disappears, your mind calms down and real books get their flavor back.",
+   "sr": "## **Minimum 5 strana**\n\nTrideset dana čitaš bar 5 strana dnevno. Zbogom „nemam vremena”, večernjem skrolovanju i serijama u pozadini. Jedna knjiga na noćnom stočiću, jedna u torbi. Druge nedelje želja za skrolovanjem nestane, glava ti se smiri, a prave knjige ponovo imaju ukus.",
+   "hu": "## **Minimum 5 oldal**\n\n30 napig naponta legalább 5 oldalt olvasol. Viszlát „nincs időm”, esti görgetés és háttérben futó sorozatok. Egy könyv az éjjeliszekrényen, egy a táskádban. A második héten eltűnik a görgetés vágya, megnyugszik a fejed, és az igazi könyvek visszakapják az ízüket.",
+   "it": "## **Minimo 5 pagine**\n\nPer 30 giorni leggi almeno 5 pagine al giorno. Addio «non ho tempo», scroll della sera e serie in sottofondo. Un libro sul comodino, uno in borsa. La seconda settimana la voglia di scrollare sparisce, la testa si calma e i veri libri ritrovano il loro sapore.",
+   "pt-BR": "## **No mínimo 5 páginas**\n\nDurante 30 dias, você lê pelo menos 5 páginas por dia. Adeus “não tenho tempo”, scroll da noite e série de fundo. Um livro na mesa de cabeceira, um na bolsa. Na segunda semana, a vontade de rolar a tela some, sua cabeça se acalma e os livros de verdade voltam a ter graça.",
+   "el": "## **Τουλάχιστον 5 σελίδες**\n\nΓια 30 μέρες, διαβάζεις τουλάχιστον 5 σελίδες την ημέρα. Αντίο «δεν έχω χρόνο», βραδινό σκρολάρισμα και σειρές στο βάθος. Ένα βιβλίο στο κομοδίνο, ένα στην τσάντα. Τη δεύτερη εβδομάδα η όρεξη για σκρολάρισμα χάνεται, το μυαλό σου ηρεμεί και τα αληθινά βιβλία ξαναβρίσκουν τη γεύση τους."
+  },
+  {
+   "image": "images/source/7698302116095380768/7.jpg",
+   "efface": [
+    [
+     48,
+     464,
+     967,
+     632
+    ]
+   ],
+   "bloc": {
+    "x": 66,
+    "y": 482,
+    "bas": 1006,
+    "largeur": 961,
+    "taille": 45.7,
+    "tailleTitre": 55.5,
+    "pas": 1.17,
+    "pasTitre": 1.17,
+    "para": 57.5,
+    "ancre": "haut"
+   },
+   "sophia": {
+    "logo": [
+     0,
+     0,
+     0
+    ],
+    "nom": 0
+   },
+   "fr": "## **UN cours par jour**\n\nTout janvier, lis UN cours par jour, même le samedi, même le dimanche. Histoire, art, sciences, comment marche le monde. Perso l’appli Sophia m’a bien aidée : dix minutes par jour, de courtes leçons écrites par des profs, un quiz après chacune.",
+   "en": "## **ONE lesson a day**\n\nAll January, read ONE lesson a day, even on Saturdays, even on Sundays. History, art, science, how the world works. The Sophia app really helped me: ten minutes a day, short lessons written by teachers, a quiz after each one.",
+   "sr": "## **JEDNA lekcija dnevno**\n\nCeo januar čitaj JEDNU lekciju dnevno, čak i subotom, čak i nedeljom. Istorija, umetnost, nauka, kako svet funkcioniše. Meni je mnogo pomogla aplikacija Sophia: deset minuta dnevno, kratke lekcije koje pišu profesori, kviz posle svake.",
+   "hu": "## **Napi EGY lecke**\n\nEgész januárban olvass el napi EGY leckét, szombaton és vasárnap is. Történelem, művészet, tudomány, hogyan működik a világ. Nekem sokat segített a Sophia app: napi tíz perc, tanárok által írt rövid leckék, mindegyik után egy kvíz.",
+   "it": "## **UNA lezione al giorno**\n\nPer tutto gennaio leggi UNA lezione al giorno, anche il sabato, anche la domenica. Storia, arte, scienze, come funziona il mondo. A me l’app Sophia ha aiutata molto: dieci minuti al giorno, brevi lezioni scritte da professori, un quiz dopo ognuna.",
+   "pt-BR": "## **UMA aula por dia**\n\nJaneiro inteiro, leia UMA aula por dia, até no sábado, até no domingo. História, arte, ciências, como o mundo funciona. O app Sophia me ajudou muito: dez minutos por dia, aulas curtas escritas por professores, um quiz depois de cada uma.",
+   "el": "## **ΕΝΑ μάθημα την ημέρα**\n\nΌλο τον Ιανουάριο, διάβαζε ΕΝΑ μάθημα την ημέρα, ακόμα και το Σάββατο, ακόμα και την Κυριακή. Ιστορία, τέχνη, επιστήμες, πώς λειτουργεί ο κόσμος. Εμένα με βοήθησε πολύ η εφαρμογή Sophia: δέκα λεπτά την ημέρα, σύντομα μαθήματα γραμμένα από καθηγητές, ένα κουίζ μετά από το καθένα."
+  },
+  {
+   "image": "images/source/7698302116095380768/8.jpg",
+   "efface": [
+    [
+     63,
+     446,
+     949,
+     514
+    ]
+   ],
+   "bloc": {
+    "x": 81,
+    "y": 464,
+    "bas": 936,
+    "largeur": 943,
+    "taille": 45.7,
+    "tailleTitre": 55.5,
+    "pas": 1.17,
+    "pasTitre": 1.17,
+    "para": 57.5,
+    "ancre": "centre"
+   },
+   "fr": "## **Un message avant 9 h**\n\nEn janvier, tout le monde se cache sous la couette et plus personne ne s’appelle. Alors chaque matin, avant 9 h, envoie un message à quelqu’un que tu n’as pas vu depuis longtemps. Même un vocal. Même juste « je pensais à toi ». Au bout de 10 jours, ton téléphone sonne plus souvent et janvier te pèse beaucoup moins.",
+   "en": "## **One message before 9 a.m.**\n\nIn January, everyone hides under the covers and nobody calls anyone anymore. So every morning, before 9, text someone you haven’t seen in a long time. Even a voice note. Even just “I was thinking of you”. After 10 days, your phone rings more often and January feels much lighter.",
+   "sr": "## **Jedna poruka pre 9 h**\n\nU januaru se svi kriju ispod jorgana i niko se više nikome ne javlja. Zato svako jutro, pre 9, pošalji poruku nekome koga dugo nisi videla. Čak i glasovnu. Čak i samo „mislila sam na tebe”. Posle 10 dana telefon ti češće zvoni, a januar ti je mnogo lakši.",
+   "hu": "## **Egy üzenet 9 előtt**\n\nJanuárban mindenki a takaró alá bújik, és senki sem hív senkit. Ezért minden reggel, 9 előtt írj valakinek, akit rég nem láttál. Akár egy hangüzenetet. Akár csak annyit: „rád gondoltam”. 10 nap után gyakrabban csörög a telefonod, és a január sokkal könnyebb.",
+   "it": "## **Un messaggio prima delle 9**\n\nA gennaio tutti si nascondono sotto il piumone e nessuno si sente più. Allora ogni mattina, prima delle 9, scrivi a qualcuno che non vedi da tanto. Anche un vocale. Anche solo «pensavo a te». Dopo 10 giorni il telefono squilla più spesso e gennaio ti pesa molto meno.",
+   "pt-BR": "## **Uma mensagem antes das 9h**\n\nEm janeiro, todo mundo some nas férias e ninguém mais se fala. Então toda manhã, antes das 9h, mande mensagem pra alguém que você não vê faz tempo. Nem que seja um áudio. Nem que seja só “pensei em você”. Depois de 10 dias, seu celular toca mais e janeiro fica muito mais leve.",
+   "el": "## **Ένα μήνυμα πριν τις 9**\n\nΤον Ιανουάριο όλοι κρύβονται κάτω από το πάπλωμα και κανείς δεν παίρνει κανέναν. Γι’ αυτό κάθε πρωί, πριν τις 9, στείλε μήνυμα σε κάποιον που έχεις καιρό να δεις. Έστω ένα φωνητικό. Έστω μόνο «σε σκεφτόμουν». Μετά από 10 μέρες το κινητό σου χτυπάει πιο συχνά και ο Ιανουάριος σε βαραίνει πολύ λιγότερο."
+  },
+  {
+   "image": "images/source/7698302116095380768/9.jpg",
+   "efface": [
+    [
+     52,
+     428,
+     969,
+     514
+    ]
+   ],
+   "bloc": {
+    "x": 70,
+    "y": 446,
+    "bas": 918,
+    "largeur": 963,
+    "taille": 45.7,
+    "tailleTitre": 55.5,
+    "pas": 1.17,
+    "pasTitre": 1.17,
+    "para": 57.5,
+    "ancre": "centre"
+   },
+   "fr": "## **Zéro plainte**\n\nPendant 30 jours, plus aucune plainte à voix haute. Ni sur la météo, ni sur ton boulot, ni sur les gens. Mets un élastique au poignet et change-le de bras chaque fois que tu râles. Le premier jour, il change de bras 20 fois. Puis tu te rends compte que te plaindre n’a jamais rien réglé. Tu cherches des solutions, et les gens aiment être avec toi.",
+   "en": "## **Zero complaints**\n\nFor 30 days, no more complaining out loud. Not about the weather, not about your job, not about people. Put a hair tie on your wrist and switch arms every time you grumble. The first day, it switches arms 20 times. Then you realize complaining has never fixed anything. You look for solutions, and people love being around you.",
+   "sr": "## **Nula žaljenja**\n\nTrideset dana nijedna žalba naglas. Ni na vreme, ni na posao, ni na ljude. Stavi gumicu na zglob i prebaci je na drugu ruku svaki put kad se žališ. Prvog dana promeni ruku 20 puta. Onda shvatiš da žaljenje nikad ništa nije rešilo. Tražiš rešenja, a ljudi vole da budu s tobom.",
+   "hu": "## **Nulla panasz**\n\n30 napig egyetlen hangos panasz sem. Se az időjárásra, se a munkádra, se az emberekre. Tegyél egy hajgumit a csuklódra, és tedd át a másik kezedre, valahányszor zsörtölődsz. Az első nap 20-szor vándorol. Aztán rájössz, hogy a panaszkodás soha semmit nem oldott meg. Megoldásokat keresel, és az emberek szeretnek veled lenni.",
+   "it": "## **Zero lamentele**\n\nPer 30 giorni, nessuna lamentela ad alta voce. Né sul meteo, né sul lavoro, né sulla gente. Metti un elastico al polso e cambialo di braccio ogni volta che brontoli. Il primo giorno cambia braccio 20 volte. Poi ti accorgi che lamentarti non ha mai risolto niente. Cerchi soluzioni, e la gente ama stare con te.",
+   "pt-BR": "## **Zero reclamação**\n\nDurante 30 dias, nenhuma reclamação em voz alta. Nem do tempo, nem do trabalho, nem das pessoas. Coloque um elástico no pulso e troque de braço toda vez que reclamar. No primeiro dia, ele troca de braço 20 vezes. Depois você percebe que reclamar nunca resolveu nada. Você procura soluções, e as pessoas adoram ficar perto de você.",
+   "el": "## **Μηδέν παράπονα**\n\nΓια 30 μέρες, κανένα παράπονο φωναχτά. Ούτε για τον καιρό, ούτε για τη δουλειά, ούτε για τους ανθρώπους. Βάλε ένα λαστιχάκι στον καρπό και άλλαζέ το χέρι κάθε φορά που γκρινιάζεις. Την πρώτη μέρα αλλάζει χέρι 20 φορές. Μετά καταλαβαίνεις ότι το παράπονο δεν έλυσε ποτέ τίποτα. Ψάχνεις λύσεις, και οι άλλοι αγαπούν να είναι μαζί σου."
+  },
+  {
+   "image": "images/source/7698302116095380768/10.jpg",
+   "efface": [
+    [
+     60,
+     21,
+     941,
+     477
+    ]
+   ],
+   "bloc": {
+    "x": 78,
+    "y": 39,
+    "bas": 474,
+    "largeur": 935,
+    "taille": 55.5,
+    "pas": 1.19,
+    "para": 56,
+    "ancre": "centre"
+   },
+   "fr": "En février, tu peux être celle qui a 120 € de côté, un cours par jour derrière elle, des matins calmes et un carnet plein. Ou la même qu’en décembre, à te demander où est passé janvier.\n\n**Le 1er janvier, c’est le jour 1.**",
+   "en": "In February, you can be the girl with $120 saved, a lesson a day behind her, calm mornings and a full notebook. Or the same as in December, wondering where January went.\n\n**January 1st is day 1.**",
+   "sr": "U februaru možeš biti ona koja ima 14 000 dinara sa strane, lekciju dnevno iza sebe, mirna jutra i punu svesku. Ili ista kao u decembru, pitajući se gde je nestao januar.\n\n**Prvi januar je dan 1.**",
+   "hu": "Februárban lehetsz az, akinek 48 000 forintja van félretéve, napi egy lecke van mögötte, nyugodtak a reggelei és tele a füzete. Vagy ugyanaz, mint decemberben, aki azon tűnődik, hová tűnt a január.\n\n**Január 1. az első nap.**",
+   "it": "A febbraio puoi essere quella con 120 € da parte, una lezione al giorno alle spalle, mattine calme e un quaderno pieno. O la stessa di dicembre, a chiederti dov’è finito gennaio.\n\n**Il 1° gennaio è il giorno 1.**",
+   "pt-BR": "Em fevereiro, você pode ser a que tem R$ 400 guardados, uma aula por dia na bagagem, manhãs tranquilas e um caderno cheio. Ou a mesma de dezembro, se perguntando onde foi parar janeiro.\n\n**O dia 1º de janeiro é o dia 1.**",
+   "el": "Τον Φεβρουάριο μπορείς να είσαι αυτή που έχει 120 € στην άκρη, ένα μάθημα την ημέρα πίσω της, ήρεμα πρωινά και ένα γεμάτο τετράδιο. Ή η ίδια με τον Δεκέμβριο, να αναρωτιέσαι πού πήγε ο Ιανουάριος.\n\n**Η 1η Ιανουαρίου είναι η μέρα 1.**"
+  }
+ ]
+}

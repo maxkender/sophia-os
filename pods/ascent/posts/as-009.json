@@ -1,0 +1,355 @@
+{
+ "id": "as-009",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ascentialism/photo/7643625804978605343",
+  "vues": 9718,
+  "publie_le": "2026-05-25",
+  "accroche": "The Modern PolyMath's Blueprint"
+ },
+ "titre": {
+  "en": "The Modern PolyMath’s Blueprint",
+  "hu": "A modern polihisztor tervrajza",
+  "sr": "Plan modernog polimate",
+  "it": "Il piano del polimata moderno",
+  "pt-BR": "O plano do polímata moderno",
+  "el": "Το σχέδιο του σύγχρονου πολυμαθούς",
+  "ro": "Planul polimatului modern"
+ },
+ "legendes": {
+  "en": "#polymath #curiosity #darkacademia #learnontiktok #selfimprovement",
+  "hu": "#polihisztor #kíváncsiság #darkacademia #tanulás #önfejlesztés",
+  "sr": "#polimata #radoznalost #darkacademia #učenje #samorazvoj",
+  "it": "#polimata #curiosità #darkacademia #imparare #crescitapersonale",
+  "pt-BR": "#polímata #curiosidade #darkacademia #aprender #autodesenvolvimento",
+  "el": "#πολυμάθεια #περιέργεια #darkacademia #μάθηση #αυτοβελτίωση",
+  "ro": "#polimat #curiozitate #darkacademia #învățare #dezvoltarepersonală"
+ },
+ "musique": {
+  "titre": "Cathedral Incense",
+  "url": "https://www.tiktok.com/music/cathedral-incense-7627431909958305809"
+ },
+ "notes": "Remake de « The Modern PolyMath’s Blueprint » (9,7 k vues), 6 slides : sa couverture (lecteur parmi ses livres, titre blanc en Instrument Serif 172 px, « Modern » en italique), puis 5 conseils sur son fond noir, gabarit « papier » en blanc (titre Instrument Serif 68,6 px ; texte Inter Display 46 px, ses deux dernières slides à 34,4 px avec puces ▪ et gras en Inter Display SemiBold). Les autres applis qu’il cite sont retirées (règle du podz, refusées par npm run livrer) : « Use Notion, Obsidian, or Remnote » → « Use a notes app », « platforms like Coursera, Brilliant or edX » → « online course platforms ». La slide d’appli s’ajoute en 4e (« 3. », ses conseils suivants renumérotés 4 à 6), sur le fond noir de la slide 5 de « 5 Life Lessons Hidden Inside The Odyssey » (tout son texte effacé), SANS LOGO : Sophia « 3. Learn a Little Every Day », Artura « 3. Add Art to Your Disciplines ».",
+ "images": {
+  "images/source/7643625804978605343/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7643625804978605343",
+   "slide": 1
+  },
+  "images/source/7643625804978605343/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7643625804978605343",
+   "slide": 2
+  },
+  "images/source/7643625804978605343/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7643625804978605343",
+   "slide": 3
+  },
+  "images/source/7643625804978605343/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7643625804978605343",
+   "slide": 4
+  },
+  "images/source/7643625804978605343/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7643625804978605343",
+   "slide": 5
+  },
+  "images/source/7643625804978605343/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7643625804978605343",
+   "slide": 6
+  },
+  "images/source/7666992914622401806/5.jpg": {
+   "source": "sa slide (fond noir de son post « 5 Life Lessons Hidden Inside The Odyssey », 22,5 k vues ; tout son texte effacé)",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7666992914622401806",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7643625804978605343/1.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      215,
+      405,
+      270,
+      142
+     ],
+     [
+      210,
+      562,
+      510,
+      142
+     ],
+     [
+      220,
+      715,
+      640,
+      180
+     ],
+     [
+      220,
+      872,
+      645,
+      190
+     ]
+    ],
+    "seuil": 110,
+    "dilate": 3,
+    "local": true
+   },
+   "bloc": {
+    "x": 236,
+    "y": 418,
+    "largeur": 780,
+    "taille": 172,
+    "tailleTitre": 172,
+    "pas": 0.913,
+    "pasTitre": 0.913,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(250,248,244)",
+    "couleurTitre": "rgb(250,248,244)",
+    "ajuste": true,
+    "ombre": true
+   },
+   "en": "## The\n*Modern*\nPolyMath’s\nBlueprint",
+   "hu": "## A\n*modern*\npolihisztor\ntervrajza",
+   "sr": "## Plan\n*modernog*\npolimate",
+   "it": "## Il piano\ndel polimata\n*moderno*",
+   "pt-BR": "## O plano\ndo polímata\n*moderno*",
+   "el": "## Το σχέδιο\nτου *σύγχρονου*\nπολυμαθούς",
+   "ro": "## Planul\npolimatului\n*modern*",
+   "fond": "images/fond/7643625804978605343/1.jpg"
+  },
+  {
+   "image": "images/source/7643625804978605343/2.jpg",
+   "efface": [
+    [
+     205,
+     411,
+     690,
+     629
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 436,
+    "bas": 1010,
+    "largeur": 560,
+    "taille": 46,
+    "tailleTitre": 68.6,
+    "pas": 1.174,
+    "pasTitre": 1.312,
+    "para": 55,
+    "ancre": "centre",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "police": "papier",
+    "limite": 1400,
+    "motSeul": true
+   },
+   "en": "## 1. Establish Your Anchor Skill\n\nChoose one domain to become an expert in to provide a foundation upon which to build a mental framework. Use this as your anchor to integrate all other subjects.",
+   "hu": "## 1. Válaszd ki a horgonykészséged\n\nVálassz egy területet, amelynek szakértője leszel, hogy legyen egy alap, amelyre gondolkodási keretet építhetsz. Ez legyen a horgonyod, amelyhez minden más témát kapcsolsz.",
+   "sr": "## 1. Izgradi svoju sidrenu veštinu\n\nIzaberi jednu oblast u kojoj ćeš postati stručnjak, kako bi imao temelj na kome gradiš mentalni okvir. Neka ti to bude sidro za povezivanje svih ostalih tema.",
+   "it": "## 1. Stabilisci la tua abilità àncora\n\nScegli un ambito in cui diventare esperto, così da avere una base su cui costruire una struttura mentale. Usalo come àncora per integrare tutte le altre materie.",
+   "pt-BR": "## 1. Defina sua habilidade âncora\n\nEscolha uma área para se tornar especialista e ter uma base sobre a qual construir uma estrutura mental. Use isso como âncora para integrar todos os outros assuntos.",
+   "el": "## 1. Όρισε τη δεξιότητα-άγκυρά σου\n\nΔιάλεξε έναν τομέα για να γίνεις ειδικός, ώστε να έχεις μια βάση πάνω στην οποία θα χτίσεις ένα νοητικό πλαίσιο. Χρησιμοποίησέ τον ως άγκυρα για να συνδέσεις όλα τα άλλα θέματα.",
+   "ro": "## 1. Stabilește-ți abilitatea-ancoră\n\nAlege un domeniu în care să devii expert, ca să ai o bază pe care să construiești un cadru mental. Folosește-l ca ancoră pentru a integra toate celelalte subiecte."
+  },
+  {
+   "image": "images/source/7643625804978605343/3.jpg",
+   "efface": [
+    [
+     205,
+     437,
+     690,
+     576
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 462,
+    "bas": 983,
+    "largeur": 622,
+    "taille": 46,
+    "tailleTitre": 68.6,
+    "pas": 1.174,
+    "pasTitre": 1.312,
+    "para": 55,
+    "ancre": "centre",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "police": "papier",
+    "limite": 1400,
+    "motSeul": true
+   },
+   "en": "## 2. Practice Transferable Learning\n\nWhen learning new concepts, try to find ways to apply the same idea to other domains. Find the underlying ideas in the new concept, and apply it to your other disciplines.",
+   "hu": "## 2. Gyakorold az átvihető tanulást\n\nAmikor új fogalmakat tanulsz, keresd a módját, hogyan alkalmazhatod ugyanazt az ötletet más területeken. Találd meg az új fogalom mögötti alapgondolatot, és alkalmazd a többi tudományterületeden.",
+   "sr": "## 2. Vežbaj prenosivo učenje\n\nKad učiš nove pojmove, traži načine da istu ideju primeniš u drugim oblastima. Pronađi osnovne ideje u novom pojmu i primeni ih na svoje druge discipline.",
+   "it": "## 2. Pratica l’apprendimento trasferibile\n\nQuando impari concetti nuovi, cerca modi per applicare la stessa idea ad altri ambiti. Trova le idee di fondo del nuovo concetto e applicale alle tue altre discipline.",
+   "pt-BR": "## 2. Pratique o aprendizado transferível\n\nAo aprender conceitos novos, procure jeitos de aplicar a mesma ideia em outras áreas. Encontre as ideias por trás do novo conceito e aplique-as às suas outras disciplinas.",
+   "el": "## 2. Εξασκήσου στη μεταφερόμενη μάθηση\n\nΌταν μαθαίνεις νέες έννοιες, ψάξε τρόπους να εφαρμόσεις την ίδια ιδέα σε άλλους τομείς. Βρες τις βασικές ιδέες της νέας έννοιας και εφάρμοσέ τες στα άλλα σου πεδία.",
+   "ro": "## 2. Exersează învățarea transferabilă\n\nCând înveți concepte noi, caută moduri de a aplica aceeași idee în alte domenii. Găsește ideile de bază ale conceptului nou și aplică-le în celelalte discipline."
+  },
+  {
+   "image": "images/source/7666992914622401806/5.jpg",
+   "efface": [
+    [
+     205,
+     200,
+     680,
+     1030
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 420,
+    "bas": 1000,
+    "largeur": 622,
+    "taille": 46,
+    "tailleTitre": 68.6,
+    "pas": 1.174,
+    "pasTitre": 1.312,
+    "para": 55,
+    "ancre": "centre",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "police": "papier",
+    "limite": 1400
+   },
+   "app": true,
+   "artura": {
+    "en": "## 3. Add Art to Your Disciplines\n\nArt history connects history, religion, science and culture in one subject. i use the Artura app: one masterpiece a day and the story behind it, in a few minutes.",
+    "hu": "## 3. Vedd fel a művészetet is\n\nA művészettörténet egyetlen tárgyban köti össze a történelmet, a vallást, a tudományt és a kultúrát. Én az Artura appot használom: napi egy remekmű és a mögötte álló történet, pár perc alatt.",
+    "sr": "## 3. Dodaj umetnost svojim disciplinama\n\nIstorija umetnosti u jednom predmetu povezuje istoriju, religiju, nauku i kulturu. Ja koristim aplikaciju Artura: jedno remek-delo dnevno i priču iza njega, za par minuta.",
+    "it": "## 3. Aggiungi l’arte alle tue discipline\n\nLa storia dell’arte unisce storia, religione, scienza e cultura in un’unica materia. Io uso l’app Artura: un capolavoro al giorno e la storia che c’è dietro, in pochi minuti.",
+    "pt-BR": "## 3. Inclua a arte nas suas disciplinas\n\nA história da arte conecta história, religião, ciência e cultura num só assunto. Eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos.",
+    "el": "## 3. Πρόσθεσε την τέχνη στα πεδία σου\n\nΗ ιστορία της τέχνης συνδέει ιστορία, θρησκεία, επιστήμη και πολιτισμό σε ένα μάθημα. Χρησιμοποιώ την εφαρμογή Artura: ένα αριστούργημα την ημέρα και την ιστορία πίσω του, σε λίγα λεπτά.",
+    "ro": "## 3. Adaugă arta printre disciplinele tale\n\nIstoria artei leagă istoria, religia, știința și cultura într-un singur subiect. Eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute."
+   },
+   "en": "## 3. Learn a Little Every Day\n\nShort, regular sessions keep every subject on this list moving. i use the Sophia app: short lessons written by teachers, a quiz after each one, ten minutes a day.",
+   "hu": "## 3. Tanulj egy keveset minden nap\n\nA rövid, rendszeres alkalmak minden témát mozgásban tartanak ezen a listán. Én a Sophia appot használom: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc.",
+   "sr": "## 3. Uči pomalo svaki dan\n\nKratke, redovne sesije drže svaku temu sa ove liste u pokretu. Ja koristim aplikaciju Sophia: kratke lekcije koje pišu profesori, kviz posle svake, deset minuta dnevno.",
+   "it": "## 3. Impara un po’ ogni giorno\n\nSessioni brevi e regolari fanno avanzare ogni materia di questa lista. Io uso l’app Sophia: brevi lezioni scritte da professori, un quiz dopo ognuna, dieci minuti al giorno.",
+   "pt-BR": "## 3. Aprenda um pouco todo dia\n\nSessões curtas e regulares mantêm cada assunto desta lista andando. Eu uso o app Sophia: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia.",
+   "el": "## 3. Μάθαινε λίγο κάθε μέρα\n\nΣύντομες, τακτικές συνεδρίες κρατούν σε κίνηση κάθε θέμα αυτής της λίστας. Χρησιμοποιώ την εφαρμογή Sophia: σύντομα μαθήματα γραμμένα από καθηγητές, ένα κουίζ μετά από καθένα, δέκα λεπτά την ημέρα.",
+   "ro": "## 3. Învață puțin în fiecare zi\n\nSesiunile scurte și regulate țin în mișcare fiecare subiect de pe această listă. Eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi."
+  },
+  {
+   "image": "images/source/7643625804978605343/4.jpg",
+   "efface": [
+    [
+     205,
+     348,
+     690,
+     754
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 373,
+    "bas": 1072,
+    "largeur": 622,
+    "taille": 46,
+    "tailleTitre": 68.6,
+    "pas": 1.174,
+    "pasTitre": 1.312,
+    "para": 55,
+    "ancre": "centre",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "police": "papier",
+    "limite": 1400,
+    "motSeul": true
+   },
+   "en": "## 4. Build a \"Second Brain\"\n\n“Notes aren't a record of my thinking process. They are my thinking process.” – Richard Feynman\n\nUse a notes app to record your findings and connections. Keep your brain focused on synthesis, not rote memorization.",
+   "hu": "## 4. Építs „második agyat”\n\n„A jegyzeteim nem a gondolkodásom lenyomatai. Ők maguk a gondolkodásom.” – Richard Feynman\n\nEgy jegyzetalkalmazásban rögzítsd a felismeréseidet és az összefüggéseket. Az agyad a szintézisre figyeljen, ne a magolásra.",
+   "sr": "## 4. Izgradi „drugi mozak”\n\n„Beleške nisu zapis mog procesa razmišljanja. One jesu moj proces razmišljanja.” – Ričard Fajnman\n\nKoristi aplikaciju za beleške da zapišeš svoja otkrića i veze. Neka ti mozak bude usmeren na sintezu, a ne na bubanje.",
+   "it": "## 4. Costruisci un “secondo cervello”\n\n“Gli appunti non sono una registrazione del mio processo di pensiero. Sono il mio processo di pensiero.” – Richard Feynman\n\nUsa un’app per le note per registrare scoperte e collegamenti. Tieni il cervello concentrato sulla sintesi, non sulla memorizzazione meccanica.",
+   "pt-BR": "## 4. Construa um “segundo cérebro”\n\n“Anotações não são um registro do meu processo de pensamento. Elas são o meu processo de pensamento.” – Richard Feynman\n\nUse um app de notas para registrar suas descobertas e conexões. Mantenha o cérebro focado em síntese, não em decoreba.",
+   "el": "## 4. Χτίσε έναν «δεύτερο εγκέφαλο»\n\n«Οι σημειώσεις δεν είναι καταγραφή της σκέψης μου. Είναι η ίδια η σκέψη μου.» – Ρίτσαρντ Φάινμαν\n\nΧρησιμοποίησε μια εφαρμογή σημειώσεων για να καταγράφεις ευρήματα και συνδέσεις. Κράτα τον εγκέφαλό σου στη σύνθεση, όχι στην αποστήθιση.",
+   "ro": "## 4. Construiește un „al doilea creier”\n\n„Notițele nu sunt o înregistrare a procesului meu de gândire. Ele sunt procesul meu de gândire.” – Richard Feynman\n\nFolosește o aplicație de notițe ca să-ți notezi descoperirile și conexiunile. Ține-ți creierul concentrat pe sinteză, nu pe tocit."
+  },
+  {
+   "image": "images/source/7643625804978605343/5.jpg",
+   "efface": [
+    [
+     205,
+     250,
+     690,
+     953
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 275,
+    "bas": 1173,
+    "largeur": 631,
+    "taille": 34.4,
+    "tailleTitre": 68.6,
+    "pas": 1.134,
+    "pasTitre": 1.312,
+    "para": 53,
+    "ancre": "centre",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "police": "papier",
+    "limite": 1400,
+    "puce": "·",
+    "decalagePuce": 0.6,
+    "retraitPuce": 1.38,
+    "motSeul": true
+   },
+   "en": "## 5. Optimize for \"Desirable Difficulties\"\n\nSome passive reading and watching is okay, but limit it, and instead focus on actively seeking out intellectual discomfort (learning isn’t easy):\n• Interleaving: Practice multiple distinct skills or topics in the same session rather than blocking out hours for just one subject.\n• The Feynman Technique: Try to explain complex topics as if you were teaching them to a beginner. If you stumble, you’ve found a gap in your knowledge.\n• Productive Failure: Attempt to solve advanced problems or answer test questions before you formally learn the material. This primes your brain to absorb information much faster when you finally review it.",
+   "hu": "## 5. Törekedj a „hasznos nehézségekre”\n\nEgy kis passzív olvasás és videózás rendben van, de korlátozd, és inkább tudatosan keresd a szellemi kényelmetlenséget (a tanulás nem könnyű):\n• Váltogatás: gyakorolj több különböző készséget vagy témát ugyanabban az alkalomban, ahelyett hogy órákat szánnál egyetlen tárgyra.\n• A Feynman-technika: próbáld úgy elmagyarázni a bonyolult témákat, mintha egy kezdőt tanítanál. Ha elakadsz, rátaláltál egy hiányra a tudásodban.\n• Produktív kudarc: próbálj megoldani haladó feladatokat vagy megválaszolni vizsgakérdéseket, mielőtt hivatalosan megtanulnád az anyagot. Így az agyad sokkal gyorsabban szívja magába az információt, amikor végül átveszed.",
+   "sr": "## 5. Teži „poželjnim teškoćama”\n\nMalo pasivnog čitanja i gledanja je u redu, ali ga ograniči i radije aktivno traži intelektualnu nelagodu (učenje nije lako):\n• Smenjivanje: vežbaj više različitih veština ili tema u istoj sesiji, umesto da satima radiš samo jedan predmet.\n• Fajnmanova tehnika: pokušaj da složene teme objasniš kao da ih učiš početnika. Ako zapneš, pronašao si rupu u svom znanju.\n• Produktivni neuspeh: pokušaj da rešiš napredne zadatke ili odgovoriš na ispitna pitanja pre nego što formalno naučiš gradivo. Tako tvoj mozak mnogo brže upija informacije kad ih konačno pregledaš.",
+   "it": "## 5. Punta sulle “difficoltà desiderabili”\n\nUn po’ di lettura e visione passiva va bene, ma limitala e concentrati invece sul cercare attivamente il disagio intellettuale (imparare non è facile):\n• Interleaving: allena più abilità o argomenti diversi nella stessa sessione invece di dedicare ore a una sola materia.\n• La tecnica Feynman: prova a spiegare argomenti complessi come se li insegnassi a un principiante. Se inciampi, hai trovato una lacuna nelle tue conoscenze.\n• Fallimento produttivo: prova a risolvere problemi avanzati o a rispondere a domande d’esame prima di studiare formalmente la materia. Così il cervello assorbe le informazioni molto più in fretta quando finalmente le ripassi.",
+   "pt-BR": "## 5. Busque as “dificuldades desejáveis”\n\nUm pouco de leitura e vídeo passivos tudo bem, mas limite isso e foque em buscar ativamente o desconforto intelectual (aprender não é fácil):\n• Intercalação: pratique várias habilidades ou temas diferentes na mesma sessão, em vez de passar horas num só assunto.\n• A técnica de Feynman: tente explicar temas complexos como se estivesse ensinando um iniciante. Se travar, achou uma lacuna no seu conhecimento.\n• Fracasso produtivo: tente resolver problemas avançados ou responder questões de prova antes de estudar o conteúdo formalmente. Isso prepara o cérebro para absorver a informação muito mais rápido quando você finalmente revisar.",
+   "el": "## 5. Επιδίωξε τις «επιθυμητές δυσκολίες»\n\nΛίγο παθητικό διάβασμα και βίντεο είναι εντάξει, αλλά περιόρισέ τα και επικεντρώσου στο να αναζητάς ενεργά τη διανοητική δυσφορία (η μάθηση δεν είναι εύκολη):\n• Εναλλαγή: εξασκήσου σε πολλές διαφορετικές δεξιότητες ή θέματα στην ίδια συνεδρία αντί να αφιερώνεις ώρες σε ένα μόνο αντικείμενο.\n• Η τεχνική Φάινμαν: προσπάθησε να εξηγήσεις σύνθετα θέματα σαν να τα διδάσκεις σε αρχάριο. Αν σκοντάψεις, βρήκες ένα κενό στις γνώσεις σου.\n• Παραγωγική αποτυχία: προσπάθησε να λύσεις προχωρημένα προβλήματα ή να απαντήσεις σε ερωτήσεις εξέτασης πριν μάθεις επίσημα την ύλη. Έτσι ο εγκέφαλός σου απορροφά την πληροφορία πολύ πιο γρήγορα όταν τελικά την επαναλάβεις.",
+   "ro": "## 5. Caută „dificultățile dezirabile”\n\nPuțin cititit și vizionat pasiv e în regulă, dar limitează-le și concentrează-te pe a căuta activ disconfortul intelectual (învățatul nu e ușor):\n• Alternarea: exersează mai multe abilități sau subiecte diferite în aceeași sesiune, în loc să blochezi ore pentru un singur subiect.\n• Tehnica Feynman: încearcă să explici subiecte complexe ca și cum le-ai preda unui începător. Dacă te împotmolești, ai găsit un gol în cunoștințele tale.\n• Eșecul productiv: încearcă să rezolvi probleme avansate sau să răspunzi la întrebări de examen înainte să înveți formal materia. Asta îți pregătește creierul să absoarbă informația mult mai repede când o recapitulezi."
+  },
+  {
+   "image": "images/source/7643625804978605343/6.jpg",
+   "efface": [
+    [
+     205,
+     348,
+     690,
+     757
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 373,
+    "bas": 1075,
+    "largeur": 631,
+    "taille": 34.4,
+    "tailleTitre": 68.6,
+    "pas": 1.134,
+    "pasTitre": 1.312,
+    "para": 53,
+    "ancre": "centre",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "police": "papier",
+    "limite": 1400,
+    "puce": "·",
+    "decalagePuce": 0.6,
+    "retraitPuce": 1.38,
+    "motSeul": true
+   },
+   "en": "## 6. Curate Your Media Consumption\n\nFurther reading for more comprehensive guides on learning everything you can:\n• **Books like:** Polymath: Master Multiple Disciplines, Learn New Skills, Think Flexibly by Peter Hollins or Modern-Day Polymath offer practical roadmaps for autodidacts.\n• **Online Courses:** Broaden your horizons by taking foundational courses across disparate fields (e.g., computer science, philosophy, and behavioral economics) on online course platforms.",
+   "hu": "## 6. Válogasd meg, mit fogyasztasz\n\nTovábbi olvasnivaló, ha minél alaposabban akarsz megtanulni mindent, amit csak lehet:\n• **Könyvek:** a Polymath: Master Multiple Disciplines, Learn New Skills, Think Flexibly Peter Hollinstól vagy a Modern-Day Polymath gyakorlati útitervet ad az autodidaktáknak.\n• **Online kurzusok:** tágítsd a látóköröd egymástól távoli területek alapkurzusaival (pl. informatika, filozófia és viselkedési közgazdaságtan) online kurzusplatformokon.",
+   "sr": "## 6. Biraj šta konzumiraš\n\nDodatno štivo za temeljnije vodiče kroz učenje svega što možeš:\n• **Knjige poput:** Polymath: Master Multiple Disciplines, Learn New Skills, Think Flexibly Pitera Holinsa ili Modern-Day Polymath daju praktične mape puta za samouke.\n• **Onlajn kursevi:** proširi vidike osnovnim kursevima iz različitih oblasti (npr. računarstvo, filozofija i bihejvioralna ekonomija) na platformama za onlajn kurseve.",
+   "it": "## 6. Scegli bene cosa consumi\n\nAltre letture per guide più complete su come imparare tutto il possibile:\n• **Libri come:** Polymath: Master Multiple Disciplines, Learn New Skills, Think Flexibly di Peter Hollins o Modern-Day Polymath offrono percorsi pratici per autodidatti.\n• **Corsi online:** allarga i tuoi orizzonti con corsi di base in campi diversi (es. informatica, filosofia ed economia comportamentale) sulle piattaforme di corsi online.",
+   "pt-BR": "## 6. Escolha bem o que você consome\n\nLeituras extras para guias mais completos sobre como aprender tudo o que puder:\n• **Livros como:** Polymath: Master Multiple Disciplines, Learn New Skills, Think Flexibly, de Peter Hollins, ou Modern-Day Polymath trazem roteiros práticos para autodidatas.\n• **Cursos online:** amplie seus horizontes com cursos básicos em áreas bem diferentes (ex.: ciência da computação, filosofia e economia comportamental) em plataformas de cursos online.",
+   "el": "## 6. Διάλεξε τι καταναλώνεις\n\nΕπιπλέον διάβασμα για πιο ολοκληρωμένους οδηγούς για να μάθεις ό,τι μπορείς:\n• **Βιβλία όπως:** το Polymath: Master Multiple Disciplines, Learn New Skills, Think Flexibly του Πίτερ Χόλινς ή το Modern-Day Polymath δίνουν πρακτικούς οδικούς χάρτες για αυτοδίδακτους.\n• **Διαδικτυακά μαθήματα:** διεύρυνε τους ορίζοντές σου με βασικά μαθήματα σε πολύ διαφορετικά πεδία (π.χ. πληροφορική, φιλοσοφία και συμπεριφορική οικονομία) σε πλατφόρμες διαδικτυακών μαθημάτων.",
+   "ro": "## 6. Alege atent ce consumi\n\nLecturi suplimentare pentru ghiduri mai complete despre cum să înveți tot ce poți:\n• **Cărți precum:** Polymath: Master Multiple Disciplines, Learn New Skills, Think Flexibly de Peter Hollins sau Modern-Day Polymath oferă hărți practice pentru autodidacți.\n• **Cursuri online:** lărgește-ți orizonturile cu cursuri de bază din domenii foarte diferite (de ex. informatică, filosofie și economie comportamentală) pe platforme de cursuri online."
+  }
+ ]
+}

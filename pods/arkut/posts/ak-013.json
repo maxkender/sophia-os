@@ -1,0 +1,227 @@
+{
+  "id": "ak-013",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@arkutstudios/photo/7702667544817175821",
+    "vues": 215800,
+    "publie_le": "2026-10-31",
+    "accroche": "never satisfied"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@arkutstudios/photo/7702667544817175821",
+  "titre": {
+    "en": "never satisfied",
+    "sr": "nikad zadovoljan",
+    "hu": "soha nem elégedett",
+    "it": "mai soddisfatto",
+    "pt-BR": "nunca satisfeito",
+    "ro": "niciodată mulțumit",
+    "el": "ποτέ ικανοποιημένος"
+  },
+  "legendes": {
+    "en": "#niche #targetaudience #ferrari #moodboard #lifestyle",
+    "sr": "#niche #targetaudience #ferrari #moodboard #lifestyle",
+    "hu": "#niche #targetaudience #ferrari #moodboard #lifestyle",
+    "it": "#niche #targetaudience #ferrari #moodboard #lifestyle",
+    "pt-BR": "#niche #targetaudience #ferrari #moodboard #lifestyle",
+    "ro": "#niche #targetaudience #ferrari #moodboard #lifestyle",
+    "el": "#niche #targetaudience #ferrari #moodboard #lifestyle"
+  },
+  "musique": {
+    "titre": "Fade - Slowed Down",
+    "url": "https://www.tiktok.com/music/fade-slowed-down-7451528984162682897"
+  },
+  "images": {
+    "images/source/7702667544817175821/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7702667544817175821",
+      "slide": 1
+    },
+    "images/source/7702667544817175821/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7702667544817175821",
+      "slide": 2
+    },
+    "images/source/7702667544817175821/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7702667544817175821",
+      "slide": 3
+    },
+    "images/source/7702667544817175821/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7702667544817175821",
+      "slide": 4
+    },
+    "images/source/7702667544817175821/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7702667544817175821",
+      "slide": 5
+    },
+    "images/source/7702667544817175821/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7702667544817175821",
+      "slide": 6
+    },
+    "images/source/7702667544817175821/7.jpg": {
+      "source": "sa slide 7",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7702667544817175821",
+      "slide": 7
+    },
+    "images/source/7702667544817175821/8.jpg": {
+      "source": "sa slide 8",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7702667544817175821",
+      "slide": 8
+    },
+    "images/tableaux/kuindzhi-red-sunset.jpg": {
+      "source": "Red Sunset, Arkhyp Kuindzhi (Arkhip Ivanovich Kuindzhi) (1905–8), The Met, domaine public",
+      "met": "https://www.metmuseum.org/art/collection/search/436833"
+    }
+  },
+  "notes": "Remake de son post à 216 k vues (31/10), ses 8 slides au pixel près. Sa carte en dégradé bleu (slide 1) : son texte retiré sans IA (npm run fond) et réécrit en Arimo étroite blanche dans chaque langue. Son sous-titre de Succession (slide 5, célébrité permise) retiré et réécrit. Sa slide 3 (un dîner au coucher du soleil) devient la slide Artura : « Red Sunset » de Kuindzhi (le Met, domaine public) avec « Never satisfied, always learning: one painting a day on Artura. ». Federer en 7 (célébrité permise), son logo flouté.",
+  "slides": [
+    {
+      "image": "images/source/7702667544817175821/1.jpg",
+      "effacer": {
+        "zone": [
+          260,
+          860,
+          570,
+          190
+        ],
+        "seuil": 200,
+        "dilate": 4
+      },
+      "texte": {
+        "style": "libre",
+        "police": "Arimo",
+        "couleur": "#ffffff",
+        "alignement": "centre",
+        "taille": 72,
+        "etroit": 0.72,
+        "largeur": 800,
+        "interligne": 1.18,
+        "textes": {
+          "en": "the fear of being average\nwill take you places.",
+          "sr": "strah od prosečnosti\nće te daleko odvesti.",
+          "hu": "az átlagosságtól való félelem\nmesszire visz.",
+          "it": "la paura di essere nella media\nti porterà lontano.",
+          "pt-BR": "o medo de ser mediano\nvai te levar longe.",
+          "ro": "frica de a fi mediocru\nte va duce departe.",
+          "el": "ο φόβος να είσαι μέτριος\nθα σε πάει μακριά."
+        }
+      },
+      "fond": "images/fond/7702667544817175821/1.jpg"
+    },
+    {
+      "image": "images/source/7702667544817175821/2.jpg"
+    },
+    {
+      "image": "images/source/7702667544817175821/3.jpg",
+      "artura": true,
+      "tableau": {
+        "src": "images/tableaux/kuindzhi-red-sunset.jpg",
+        "cadre": [
+          0.5,
+          0.5,
+          0.85
+        ]
+      },
+      "texte": {
+        "style": "sous-titre",
+        "textes": {
+          "en": "Never satisfied, always learning: one painting a day on Artura.",
+          "sr": "Nikad zadovoljan, uvek učim: jedna slika dnevno na Arturi.",
+          "hu": "Soha nem vagyok elégedett, mindig tanulok: napi egy festmény az Arturán.",
+          "it": "Mai soddisfatto, sempre a imparare: un quadro al giorno su Artura.",
+          "pt-BR": "Nunca satisfeito, sempre aprendendo: uma pintura por dia no Artura.",
+          "ro": "Niciodată mulțumit, mereu învăț: un tablou pe zi pe Artura.",
+          "el": "Ποτέ ικανοποιημένος, πάντα μαθαίνω: ένας πίνακας την ημέρα στο Artura."
+        }
+      }
+    },
+    {
+      "image": "images/source/7702667544817175821/4.jpg"
+    },
+    {
+      "image": "images/source/7702667544817175821/5.jpg",
+      "effacer": {
+        "zone": [
+          330,
+          1222,
+          420,
+          95
+        ],
+        "seuil": 225,
+        "dilate": 7
+      },
+      "texte": {
+        "style": "sous-titre",
+        "taille": 37,
+        "y": 1298,
+        "textes": {
+          "en": "The fact is, I don't want\nanything from anyone.",
+          "sr": "Činjenica je da ne želim\nništa ni od koga.",
+          "hu": "Az a helyzet, hogy nem akarok\nsemmit senkitől.",
+          "it": "Il fatto è che non voglio\nniente da nessuno.",
+          "pt-BR": "O fato é que eu não quero\nnada de ninguém.",
+          "ro": "Adevărul e că nu vreau\nnimic de la nimeni.",
+          "el": "Η αλήθεια είναι ότι δεν θέλω\nτίποτα από κανέναν."
+        }
+      },
+      "fond": "images/fond/7702667544817175821/5.jpg"
+    },
+    {
+      "image": "images/source/7702667544817175821/6.jpg"
+    },
+    {
+      "image": "images/source/7702667544817175821/7.jpg",
+      "flous": [
+        [
+          515,
+          785,
+          90,
+          50
+        ],
+        [
+          515,
+          785,
+          90,
+          50
+        ],
+        [
+          695,
+          965,
+          90,
+          50
+        ],
+        [
+          695,
+          965,
+          90,
+          50
+        ],
+        [
+          826,
+          1022,
+          62,
+          58
+        ],
+        [
+          826,
+          1022,
+          62,
+          58
+        ],
+        [
+          826,
+          1022,
+          62,
+          58
+        ]
+      ]
+    },
+    {
+      "image": "images/source/7702667544817175821/8.jpg"
+    }
+  ]
+}

@@ -21,8 +21,8 @@
  * Un motif PAR APPLICATION (`motifConcurrentApplication`) : les concurrents
  * d'Unswipe sont les applis de temps d'écran, ceux de micabo les applis
  * d'étude, ceux d'Atala les applis de plans de course, ceux
- * d'Artura les applis d'art, ceux de Calyra les compteurs de calories. Sans
- * motif passé,
+ * d'Artura les applis d'art, ceux de Calyra les compteurs de calories, ceux
+ * de Bovary les applis de vocabulaire. Sans motif passé,
  * toutes les fonctions gardent celui de Sophia : les appels Sophia (import,
  * composer) ne changent pas.
  *
@@ -48,9 +48,12 @@
  * « kodi » seul : « cheat kodi » veut dire « codes » en slovène et en croate.
  * « noctua » (« Noctua: Daily Insights », appli de micro-lecture de
  * @smarterhabitsdaily, sur la slide promo de presque tous ses posts, 21/10).
+ * « JournAI » (aussi « Journ AI ») : suivi de salle et de to-do contre
+ * David Goggins, la vitrine de @gymtipswithjournai (male_fit, 11/12), citée
+ * sur une slide de presque chaque post ; jamais « journal » ni « journaling ».
  */
 export const MOTIF_CONCURRENT =
-  /\b(vent[\s-]?now|readup|turbo[\s-]?resume|bycat|unscroll|elqo|noctua|kodi[\s-]+(?:a[il]|app)|(?<!self[\s-])actualize(?!\s+(?:your|my|our|their|his|her|its|the|a|an|yourself|myself|ourselves|themselves|oneself)\b))\b/i;
+  /\b(vent[\s-]?now|readup|turbo[\s-]?resume|bycat|unscroll|elqo|noctua|journ[\s-]?ai|kodi[\s-]+(?:a[il]|app)|(?<!self[\s-])actualize(?!\s+(?:your|my|our|their|his|her|its|the|a|an|yourself|myself|ourselves|themselves|oneself)\b))\b/i;
 
 /**
  * Concurrents d'Unswipe : ceux de Sophia + les applis de temps d'écran.
@@ -296,6 +299,40 @@ export const MOTIF_CONCURRENT_CALYRA = new RegExp(
 );
 
 /**
+ * Concurrents de Bovary (un mot par jour pour enrichir son vocabulaire dans sa
+ * propre langue : définition, exemple, synonymes, origine, prononciation,
+ * quiz) : ceux de Sophia + les applis de vocabulaire. Première liste, écrite
+ * le 14/12 AVANT tout stock : à mesurer sur les slides des premiers labels
+ * importés, comme l'ont été celles d'Unswipe et de micabo.
+ * Conditions, pour ne pas prendre un mot courant :
+ *  - « wordup » collé seulement ; jamais « word up » (« word up! ») ;
+ *  - « vocabulary.com » avec son point ; jamais « vocabulary » seul ;
+ *  - « elevate » suivi de « app », ou « app / appli Elevate » ; jamais le
+ *    verbe (« elevate your vocabulary ») ;
+ *  - l'appli « Vocabulary » (Monkey Taps) par son nom complet de fiche,
+ *    « Vocabulary - Learn words daily ».
+ * PAS les dictionnaires (Merriam-Webster, Dictionary.com, Le Robert, Wordnik)
+ * ni Grammarly : des outils cités dans le conseil (« cherche le mot »). PAS
+ * Duolingo, Babbel, Memrise ni Busuu : ils apprennent une langue étrangère,
+ * Bovary enrichit la sienne ; leurs mentions sont souvent des mèmes (« my
+ * duolingo streak ») qu'il ne faut ni imposer ni retirer.
+ */
+export const MOTIF_CONCURRENT_BOVARY = new RegExp(
+  [
+    MOTIF_CONCURRENT.source,
+    ...[
+      "wordup",
+      String.raw`vocabulary\.com`,
+      "magoosh",
+      String.raw`elevate\s*app`,
+      String.raw`(?:app|appli|application)\s+elevate`,
+      String.raw`vocabulary\s*[-–:]\s*learn\s+words`,
+    ].map(motEntier),
+  ].join("|"),
+  "iu",
+);
+
+/**
  * Le motif de chaque application hors Sophia (qui garde `MOTIF_CONCURRENT`).
  * Une application du catalogue DOIT avoir sa ligne ici, même si elle n'a pour
  * l'instant que les concurrents de Sophia.
@@ -306,6 +343,7 @@ export const MOTIFS_PAR_APPLICATION: Readonly<Record<string, RegExp>> = {
   atala: MOTIF_CONCURRENT_ATALA,
   artura: MOTIF_CONCURRENT_ARTURA,
   calyra: MOTIF_CONCURRENT_CALYRA,
+  bovary: MOTIF_CONCURRENT_BOVARY,
 };
 
 /** Motif des concurrents d'une application ; celui de Sophia par défaut. */

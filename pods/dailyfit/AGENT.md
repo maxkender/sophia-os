@@ -159,8 +159,73 @@ affichée.
    (« Morning Habits That Prevent Bloating », 504 k), **df-004** (« Hidden
    Bloating Habits », 211,8 k), **df-005** (« Debloat Night Drinks », 105,4 k)
    et **df-006** (« Do you wake up like this? », 83,5 k), tous dans les 7
-   langues. Puis la liste de `npm run boite` (« This is why your belly isn't
-   always the same size » 79 k, « Start your morning right » 70,7 k…).
+   langues ; le 11/12 **df-007** à **df-009** (@fit.zone86 : « Gaining
+   weight? » 2,1 M, « 15 days weight loss challenge » 1,2 M, « 30 days, 30
+   weight loss tips — Day 3 » 493 k) et **df-010** (« Signs your Belly isn't
+   Fat », 79 k) ; le 12/12 **df-011** (@fit.zone86 « Best foods to eat for
+   weight loss », 266 k), **df-012** (« Debloat Breakfast Ideas »), **df-013**
+   (« 6 Foods That Reduce Bloating ») et **df-014** (« Post-Meal Debloat
+   Habits ») ; le 13/12 **df-015** (@fit.zone86 « Food Comparison », 201 k ;
+   son beurre à « 218 calories » pour 100 g corrigé à 717), **df-016**
+   (« Why Your Stomach Expands ») et **df-017** (« Night Habits That Cause
+   Bloating ») ; le 14/12 **df-018** (« Types of Bloating »), **df-019**
+   (« Worst Drinks for Bloating », 34,8 k) et **df-020** (« Hormonal Bloating
+   Signs », 32,5 k) ; le 15/12 df-021 à df-023 (ci-dessous). Puis la liste
+   de `npm run boite`.
+   Une zone de `effacer.zones` s'écrit [x, y, largeur, hauteur] (pas x1, y1) :
+   trop haute, elle efface le haut de son illustration (vu sur df-020).
+   **Ses posts à 2 slides** (@fit.zone86 « Reasons why you're not losing
+   weight » 182 k, « Exercises for a Flat Stomach » 139 k) : refaits le 15/12
+   (**df-021**, **df-022**), à 3 slides avec la slide Calyra au milieu
+   (ROUTINE du 14/12 : rien ne s'écarte) ; `npm run livrer` accepte 3 slides
+   quand les siennes sont 2. Le 15/12 aussi **df-023** (« If You Don't Poop
+   Daily… part 2 », 26,5 k). Le 16/12 **df-024** (« What causes bloating?
+   5 Common Reasons »), **df-025** (« If You Don't Poop Daily… part 1 », son
+   point « Toxins hang around longer » gardé : rien dans CALYRA.md ne
+   l'interdit) et **df-026** (« Causes of Gas Bloating (Part 2) », la suite de
+   df-002, numérotée 06 à 10 comme la sienne).
+   Couverture : `mise.sous_droit` (son sous-titre droit, gras, bleu marine,
+   « 5 Common Reasons ») et `mise.approche` (son titre serré, -0.045). Le
+   `bas` d'une couverture se mesure sur CHAQUE post : son illustration peut
+   commencer plus haut (df-025 : 515, pas 600).
+   Le 17/12 **df-027** (« Relaxing Activities to Avoid Bloating »), **df-028**
+   (« Why Your Belly Won't Stay Flat », son logo final non repris) et
+   **df-029** (« Food Swap to Debloat », 11 slides en paires « mauvais choix
+   numéroté >>>>> / bon choix » : la slide Calyra, sans numéro, dans le style
+   de ses « bons choix », après sa 3e paire ; 12 slides, le maximum).
+   **Un dépôt trop lourd** (12 slides × 7 langues) est refusé en HTTP 546 :
+   livre d'abord `--langues en,sr,hu`, puis le reste avec `--complement`.
+   **@fit.zone86 « The 3-Day Military Diet »** (32,7 k, 7397913914522045701) :
+   pas refait le 17/12. Tout le post enfreint CALYRA.md (« Lose 10 lbs in 3
+   days » = promesse chiffrée ; ses menus de 3 jours sous 1 200 kcal = régime
+   extrême) : le remplacer item par item n'en laisse rien. Signalé au chef des
+   podz, décision d'Adrien ou de Max attendue (l'écarter, ou le refaire
+   autrement).
+   **Ses polices ajoutées le 15/12** (style `blocs`) : `main` (Patrick Hand,
+   sa main), `pochoir` (Allerta Stencil), `bd` (Bangers, ses légendes en
+   capitales penchées), `plume` (Mountains of Christmas, son titre à la plume),
+   `zilla` (Zilla Slab Bold), `questrial`, `amatic`, `oswald`, `encre`.
+   `police_lg` : une autre police pour une langue que la sienne n'écrit pas
+   (`{"ro": "amatic"}` : ș ț ă manquent à Mountains of Christmas). La phrase
+   sans-serif d'un point retombe sur Andika pour « → » (Open Sans ne l'a pas).
+   Sur un fond blanc uni, `aplat` plutôt que FSR : le FSR y laisse un fantôme
+   de son texte clair (« Losing weight » orange, df-021).
+   Ses illustrations trop larges pour `effacer.tout` : `effacer.telea`
+   (TELEA d'OpenCV) les vide, la carte Calyra posée par-dessus les couvre
+   (df-011). Un bloc centré qui s'élargit dans une langue longue glisse
+   tout seul pour rester dans la slide.
+   **@fit.zone86** (2e compte modèle, ajouté le 10/12) : ses slides sont
+   carrées, en 4:5 ou en 1080 × 1398 ; `npm run source` garde leur format
+   (1080 de large) et le rendu aussi. Son texte se refait en style `blocs`
+   (chaque bloc dans sa zone mesurée sur SA slide : police `jost` pour sa
+   Futura, `etroit`/`etroit_gras` pour PT Sans Narrow, `itim` pour ses listes,
+   `pinceau` ; `largeur_max`, `ombre`, `surligne`) ou `liste` (ses lignes à
+   gauche, ses icônes découpées dans SA slide recollées après chaque ligne
+   traduite). Sur son fond parfaitement uni, `effacer.aplat` le remet à sa
+   couleur (rapide, sans trace) ; `rects` (FSR plein) est trop lent sur de
+   grandes zones. Les scripts de df-007 à df-009 calent les tailles sur SES
+   largeurs de ligne (Jost Medium mesuré). Sa dernière slide « Daily Fit
+   Foodies » (son logo) ne se reprend jamais.
    Jamais deux fois le même post. Seuls ses diaporamas comptent.
 3. **Le lundi et le jeudi**, le relevé des comptes modèles fait entrer ses
    nouveaux posts dans la liste (`pods/manifestes.mjs`).

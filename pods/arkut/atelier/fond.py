@@ -1,8 +1,9 @@
 """Usage : npm run fond -- <ak-NNN> [--rapide]
 
 Retire SON texte d'une slide, SANS IA : pour chaque slide du post qui a `effacer`
-({ "zone": [x, y, l, h], "seuil": 200, "dilate": 5 } sur 1080 × 1920), un masque des
-pixels clairs de son texte dans la zone (sa carte de citation, son sous-titre),
+({ "zone": [x, y, l, h], "seuil": 200, "dilate": 5 } sur 1080 × 1920 ; "sombre": true pour un
+texte foncé sur fond clair ; "methode": "texture" pour un fond peint, recopié par motifs
+INPAINT_SHIFTMAP au lieu de FSR), un masque des pixels clairs (ou foncés) de son texte dans la zone (sa carte de citation, son sous-titre),
 élargi de `dilate` px, puis la reconstruction FSR d'OpenCV (cv2.xphoto.inpaint,
 INPAINT_FSR_BEST : une méthode de traitement du signal, aucun modèle appris) refait
 la photo dessous. Écrit images/fond/<son post>/<n>.jpg et pose `fond` sur la slide :
@@ -28,15 +29,32 @@ for i, s in enumerate(post["slides"], start=1):
     if not e:
         continue
     img = cv2.imread(os.path.join(racine, s["image"]))
-    x, y, l, h = e["zone"]
     gris = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
     masque = np.zeros(gris.shape, np.uint8)
-    morceau = gris[y : y + h, x : x + l]
-    masque[y : y + h, x : x + l] = (morceau >= e.get("seuil", 200)).astype(np.uint8) * 255
-    d = e.get("dilate", 5)
-    masque = cv2.dilate(masque, np.ones((2 * d + 1, 2 * d + 1), np.uint8))
+    # Plusieurs zones possibles (ses deux sous-titres, une carte et son tampon) : une liste.
+    for z in e if isinstance(e, list) else [e]:
+        x, y, l, h = z["zone"]
+        morceau = gris[y : y + h, x : x + l]
+        # `sombre` : son texte est foncé sur un fond clair (sa carte manuscrite au feutre noir).
+        lettres = morceau <= z.get("seuil", 120) if z.get("sombre") else morceau >= z.get("seuil", 200)
+        m = np.zeros(gris.shape, np.uint8)
+        m[y : y + h, x : x + l] = lettres.astype(np.uint8) * 255
+        d = z.get("dilate", 5)
+        masque |= cv2.dilate(m, np.ones((2 * d + 1, 2 * d + 1), np.uint8))
     sortie = img.copy()
-    cv2.xphoto.inpaint(img, 255 - masque, sortie, mode)
+    zones = e if isinstance(e, list) else [e]
+    if any(z.get("methode") == "texture" for z in zones):
+        # Un fond peint ou texturé (« YOU CREATE YOU » sur sa toile) : la reconstruction par
+        # recopie de motifs (INPAINT_SHIFTMAP, en Lab), sur le rectangle du masque élargi.
+        ys, xs = np.where(masque > 0)
+        x0, x1 = max(0, xs.min() - 120), min(img.shape[1], xs.max() + 120)
+        y0, y1 = max(0, ys.min() - 120), min(img.shape[0], ys.max() + 120)
+        lab = cv2.cvtColor(img[y0:y1, x0:x1], cv2.COLOR_BGR2Lab)
+        res = lab.copy()
+        cv2.xphoto.inpaint(lab, 255 - masque[y0:y1, x0:x1], res, cv2.xphoto.INPAINT_SHIFTMAP)
+        sortie[y0:y1, x0:x1] = cv2.cvtColor(res, cv2.COLOR_Lab2BGR)
+    else:
+        cv2.xphoto.inpaint(img, 255 - masque, sortie, mode)
     dossier = os.path.join(racine, "images", "fond", os.path.basename(os.path.dirname(s["image"])))
     os.makedirs(dossier, exist_ok=True)
     nom = os.path.basename(s["image"])

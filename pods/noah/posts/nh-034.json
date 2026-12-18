@@ -1,0 +1,578 @@
+{
+ "id": "nh-034",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@jeniiii0214/photo/7703962022882331918",
+  "vues": 11700,
+  "publie_le": "2026-11-03",
+  "accroche": "how to rewire your brain to enjoy real life again (neuroscience approved)"
+ },
+ "titre": {
+  "en": "how to rewire your brain to enjoy real life again (neuroscience approved)",
+  "hu": "hogyan programozd át az agyad, hogy újra élvezd a valódi életet (az idegtudomány szerint)",
+  "sr": "kako da preprogramiraš mozak da opet uživaš u stvarnom životu (potvrđeno neuronaukom)",
+  "it": "come riprogrammare il cervello per goderti di nuovo la vita vera (approvato dalle neuroscienze)",
+  "ro": "cum să-ți reprogramezi creierul ca să te bucuri iar de viața reală (aprobat de neuroștiință)",
+  "pt-BR": "como reprogramar seu cérebro pra curtir a vida real de novo (aprovado pela neurociência)",
+  "tr": "beynini gerçek hayattan yeniden keyif alacak şekilde programla (nörobilim onaylı)"
+ },
+ "legendes": {
+  "en": "real life is the good part. save this.\n\n#selfimprovement #screentime #dopamine #discipline #lockedin",
+  "hu": "a valódi élet a jó rész. mentsd el.\n\n#önfejlesztés #képernyőidő #dopamin #fegyelem #fókusz",
+  "sr": "stvarni život je onaj lepši deo. sačuvaj ovo.\n\n#samorazvoj #vremeekrana #dopamin #disciplina #fokus",
+  "it": "la vita vera è la parte bella. salvalo.\n\n#crescitapersonale #tempodischermo #dopamina #disciplina #focus",
+  "ro": "viața reală e partea bună. salvează asta.\n\n#dezvoltarepersonala #timpecran #dopamina #disciplina #focus",
+  "pt-BR": "a vida real é a parte boa. salva isso.\n\n#autodesenvolvimento #tempodetela #dopamina #disciplina #foco",
+  "tr": "asıl güzel kısım gerçek hayat. bunu kaydet.\n\n#kişiselgelişim #ekransüresi #dopamin #disiplin #odak"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7699925215503469330"
+ },
+ "images": {
+  "images/source/7703962022882331918/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7703962022882331918",
+   "slide": 1
+  },
+  "images/source/7703962022882331918/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7703962022882331918",
+   "slide": 2
+  },
+  "images/source/7703962022882331918/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7703962022882331918",
+   "slide": 3
+  },
+  "images/source/7703962022882331918/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7703962022882331918",
+   "slide": 4
+  },
+  "images/source/7703962022882331918/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7703962022882331918",
+   "slide": 5
+  },
+  "images/source/7703962022882331918/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7703962022882331918",
+   "slide": 6
+  },
+  "images/banque/homme-manteau-colline.jpg": {
+   "source": "banque",
+   "banque": "31fcd48a-0f09-4daf-be27-4c2522ca3556"
+  },
+  "images/banque/homme-parc-seul.jpg": {
+   "source": "banque",
+   "banque": "3d1c81fe-f5a3-4b1f-8059-f4fe45da6cfc"
+  },
+  "images/banque/homme-boit-dehors.jpg": {
+   "source": "banque",
+   "banque": "3a293ecd-8d58-4d74-a06a-6719498445cc"
+  }
+ },
+ "notes": "Remake d'un post prouvé de la liste : @jeniiii0214, « how to rewire your brain to enjoy real life again » (11,7 k vues, 03/11). SANS IA : ses 6 slides au pixel près, ses textes réécrits (titres à gauche, mots soulignés gardés) dans les 7 langues. Label genre homme : ses photos de femmes (couverture, slides 2 et 4) remplacées par des photos d'hommes de la banque (31fcd48a, 3d1c81fe, 3a293ecd), recadrées ; la ville de nuit (slide 3) et les cyclistes au loin (slide 6) gardés. Sa slide 5 (Brainmaxx, capture et nom) devient la slide Sophia : logo et nom, phrase vraie (une leçon courte, écrite par des profs, un quiz après chaque leçon, 10 minutes par jour).",
+ "slides": [
+  {
+   "image": "images/source/7703962022882331918/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      70,
+      236,
+      960,
+      180
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      92,
+      422,
+      746,
+      530
+     ],
+     "src": "images/banque/homme-manteau-colline.jpg"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "taille": 38,
+     "box": [
+      340,
+      972,
+      500,
+      72
+     ]
+    }
+   ],
+   "en": {
+    "t": "how to rewire your brain to\n_enjoy real life_ again",
+    "p": "(neuroscience approved)"
+   },
+   "hu": {
+    "t": "hogyan programozd át az agyad, hogy _újra élvezd a valódi életet_",
+    "p": "(az idegtudomány szerint)"
+   },
+   "sr": {
+    "t": "kako da preprogramiraš mozak da _opet uživaš u stvarnom životu_",
+    "p": "(potvrđeno neuronaukom)"
+   },
+   "it": {
+    "t": "come riprogrammare il cervello per _goderti di nuovo la vita vera_",
+    "p": "(approvato dalle neuroscienze)"
+   },
+   "ro": {
+    "t": "cum să-ți reprogramezi creierul ca să _te bucuri iar de viața reală_",
+    "p": "(aprobat de neuroștiință)"
+   },
+   "pt-BR": {
+    "t": "como reprogramar seu cérebro pra _curtir a vida real_ de novo",
+    "p": "(aprovado pela neurociência)"
+   },
+   "tr": {
+    "t": "beynini _gerçek hayattan yeniden keyif alacak_ şekilde programla",
+    "p": "(nörobilim onaylı)"
+   }
+  },
+  {
+   "image": "images/source/7703962022882331918/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      28,
+      440,
+      440,
+      240
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      466,
+      436,
+      240
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      470,
+      440,
+      566,
+      584
+     ],
+     "src": "images/banque/homme-parc-seul.jpg"
+    }
+   ],
+   "en": {
+    "t": "1. do things _with no audience_",
+    "s": "a walk, a meal, a sunset nobody else will ever see",
+    "c": "your brain enjoys it more when it isn't busy _framing it_"
+   },
+   "hu": {
+    "t": "1. csinálj dolgokat _közönség nélkül_",
+    "s": "egy séta, egy étel, egy naplemente, amit soha senki más nem lát",
+    "c": "az agyad jobban élvezi, ha nem azon jár, _hogyan mutasd meg_"
+   },
+   "sr": {
+    "t": "1. radi stvari _bez publike_",
+    "s": "šetnja, obrok, zalazak sunca koji niko drugi nikad neće videti",
+    "c": "mozak više uživa kad nije zauzet _time kako da to prikaže_"
+   },
+   "it": {
+    "t": "1. fai cose _senza pubblico_",
+    "s": "una passeggiata, un pasto, un tramonto che nessun altro vedrà mai",
+    "c": "il cervello se lo gode di più quando non è impegnato _a inquadrarlo_"
+   },
+   "ro": {
+    "t": "1. fă lucruri _fără public_",
+    "s": "o plimbare, o masă, un apus pe care nimeni altcineva nu-l va vedea",
+    "c": "creierul se bucură mai mult când nu e ocupat _să-l încadreze_"
+   },
+   "pt-BR": {
+    "t": "1. faça coisas _sem plateia_",
+    "s": "uma caminhada, uma refeição, um pôr do sol que ninguém mais vai ver",
+    "c": "seu cérebro curte mais quando não está ocupado _enquadrando a cena_"
+   },
+   "tr": {
+    "t": "1. _seyircisiz_ bir şeyler yap",
+    "s": "kimsenin göremeyeceği bir yürüyüş, bir yemek, bir gün batımı",
+    "c": "beynin, onu _nasıl göstereceğiyle_ uğraşmadığında daha çok keyif alır"
+   }
+  },
+  {
+   "image": "images/source/7703962022882331918/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      620,
+      440,
+      420,
+      220
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      626,
+      466,
+      410,
+      220
+     ]
+    }
+   ],
+   "en": {
+    "t": "2. plan something to _look forward to_",
+    "s": "a trip, a dinner, a concert. waiting for it is _half the fun_",
+    "c": "a feed gives you nothing to wait for. real plans do"
+   },
+   "hu": {
+    "t": "2. tervezz valamit, _amit várhatsz_",
+    "s": "egy utazás, egy vacsora, egy koncert. a várakozás _a móka fele_",
+    "c": "a hírfolyam semmit sem ad, amit várhatnál. a valódi tervek igen"
+   },
+   "sr": {
+    "t": "2. isplaniraj nešto _čemu se raduješ_",
+    "s": "putovanje, večera, koncert. čekanje je _pola zabave_",
+    "c": "fid ti ne daje ništa čemu bi se radovao. pravi planovi daju"
+   },
+   "it": {
+    "t": "2. organizza qualcosa _da aspettare_",
+    "s": "un viaggio, una cena, un concerto. aspettarlo è _metà del divertimento_",
+    "c": "un feed non ti dà niente da aspettare. i piani veri sì"
+   },
+   "ro": {
+    "t": "2. plănuiește ceva _de așteptat_",
+    "s": "o călătorie, o cină, un concert. așteptarea e _jumătate din distracție_",
+    "c": "feedul nu-ți dă nimic de așteptat. planurile reale da"
+   },
+   "pt-BR": {
+    "t": "2. planeje algo _pra esperar_",
+    "s": "uma viagem, um jantar, um show. esperar já é _metade da graça_",
+    "c": "um feed não te dá nada pra esperar. planos de verdade dão"
+   },
+   "tr": {
+    "t": "2. _sabırsızlıkla bekleyeceğin_ bir şey planla",
+    "s": "bir yolculuk, bir akşam yemeği, bir konser. beklemek _eğlencenin yarısı_",
+    "c": "akış sana bekleyecek hiçbir şey vermez. gerçek planlar verir"
+   }
+  },
+  {
+   "image": "images/source/7703962022882331918/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      28,
+      440,
+      440,
+      240
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      466,
+      436,
+      240
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      470,
+      440,
+      566,
+      518
+     ],
+     "src": "images/banque/homme-boit-dehors.jpg"
+    }
+   ],
+   "en": {
+    "t": "3. use _all five senses_",
+    "s": "smell the coffee, feel the cold air, taste the food",
+    "c": "a screen only ever gives you two. your brain was built for _the other three_ too"
+   },
+   "hu": {
+    "t": "3. használd _mind az öt érzéked_",
+    "s": "szagold meg a kávét, érezd a hideg levegőt, ízleld az ételt",
+    "c": "a képernyő mindig csak kettőt ad. az agyad _a másik háromra_ is készült"
+   },
+   "sr": {
+    "t": "3. koristi _svih pet čula_",
+    "s": "pomiriši kafu, oseti hladan vazduh, okusi hranu",
+    "c": "ekran ti uvek daje samo dva. mozak je napravljen i za _ostala tri_"
+   },
+   "it": {
+    "t": "3. usa _tutti e cinque i sensi_",
+    "s": "senti l'odore del caffè, l'aria fredda, il sapore del cibo",
+    "c": "uno schermo te ne dà solo due. il cervello è fatto anche per _gli altri tre_"
+   },
+   "ro": {
+    "t": "3. folosește _toate cele cinci simțuri_",
+    "s": "miroase cafeaua, simte aerul rece, gustă mâncarea",
+    "c": "un ecran îți dă mereu doar două. creierul e făcut și pentru _celelalte trei_"
+   },
+   "pt-BR": {
+    "t": "3. use _os cinco sentidos_",
+    "s": "sinta o cheiro do café, o ar frio, o gosto da comida",
+    "c": "uma tela só te dá dois. seu cérebro foi feito pros _outros três_ também"
+   },
+   "tr": {
+    "t": "3. _beş duyunun hepsini_ kullan",
+    "s": "kahvenin kokusunu al, soğuk havayı hisset, yemeğin tadına bak",
+    "c": "ekran sana hep sadece ikisini verir. beynin _diğer üçü_ için de yapıldı"
+   }
+  },
+  {
+   "image": "images/source/7703962022882331918/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "s2",
+     "type": "sophia",
+     "box": [
+      38,
+      488,
+      476,
+      626
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      520,
+      488,
+      520,
+      640
+     ]
+    }
+   ],
+   "en": {
+    "t": "4. stop living _through a screen_",
+    "s": "hours of other people's lives make your own feel _slow and grey_ next to them",
+    "c": "i give my brain one short lesson on the Sophia app instead: written by teachers, with a quiz after each one\n\nten minutes, and normal days _feel good again_"
+   },
+   "hu": {
+    "t": "4. ne _képernyőn keresztül_ élj",
+    "s": "órákig mások életét nézni a sajátodat _lassúnak és szürkének_ mutatja",
+    "c": "inkább egy rövid leckét adok az agyamnak a Sophia alkalmazásban: tanárok írják, mindegyik után egy kvíz\n\ntíz perc, és a hétköznapok _újra jók_"
+   },
+   "sr": {
+    "t": "4. prestani da živiš _kroz ekran_",
+    "s": "sati tuđih života čine da tvoj deluje _spor i siv_ pored njih",
+    "c": "umesto toga, mozgu dajem kratku lekciju u aplikaciji Sophia: pišu ih profesori, sa kvizom posle svake\n\ndeset minuta, i obični dani su _opet lepi_"
+   },
+   "it": {
+    "t": "4. smetti di vivere _attraverso uno schermo_",
+    "s": "ore di vite altrui fanno sembrare la tua _lenta e grigia_",
+    "c": "io invece do al cervello una lezione breve sull'app Sophia: scritte da professori, con un quiz dopo ognuna\n\ndieci minuti, e le giornate normali _tornano belle_"
+   },
+   "ro": {
+    "t": "4. nu mai trăi _printr-un ecran_",
+    "s": "ore din viețile altora o fac pe a ta să pară _lentă și cenușie_",
+    "c": "eu îi dau creierului o lecție scurtă în aplicația Sophia: scrise de profesori, cu un quiz după fiecare\n\nzece minute, și zilele obișnuite _sunt iar bune_"
+   },
+   "pt-BR": {
+    "t": "4. pare de viver _através de uma tela_",
+    "s": "horas da vida dos outros deixam a sua _lenta e sem graça_ do lado delas",
+    "c": "eu dou pro meu cérebro uma lição curta no app Sophia: escritas por professores, com um quiz depois de cada uma\n\ndez minutos, e os dias normais _voltam a ser bons_"
+   },
+   "tr": {
+    "t": "4. _bir ekranın arkasından_ yaşamayı bırak",
+    "s": "saatlerce başkalarının hayatını izlemek seninkini yanında _yavaş ve gri_ gösterir",
+    "c": "bunun yerine beynime Sophia uygulamasında kısa bir ders veriyorum: öğretmenlerin yazdığı dersler, her birinin ardından bir test\n\non dakika ve sıradan günler _yeniden güzel_"
+   }
+  },
+  {
+   "image": "images/source/7703962022882331918/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      430,
+      220
+     ]
+    }
+   ],
+   "en": {
+    "t": "5. spend time with _real people_",
+    "s": "one evening with friends beats a week of watching strangers _live their lives_",
+    "c": "laughing with someone does more for your brain than _any video_"
+   },
+   "hu": {
+    "t": "5. tölts időt _valódi emberekkel_",
+    "s": "egy este a barátokkal többet ér, mint egy hétig nézni idegeneket, _ahogy élik az életüket_",
+    "c": "valakivel nevetni többet tesz az agyadért, mint _bármelyik videó_"
+   },
+   "sr": {
+    "t": "5. provodi vreme sa _stvarnim ljudima_",
+    "s": "jedno veče s prijateljima vredi više od nedelje gledanja stranaca _kako žive_",
+    "c": "smeh s nekim više znači mozgu od _bilo kog snimka_"
+   },
+   "it": {
+    "t": "5. passa tempo con _persone vere_",
+    "s": "una serata con gli amici batte una settimana a guardare sconosciuti _vivere la loro vita_",
+    "c": "ridere con qualcuno fa più bene al cervello di _qualsiasi video_"
+   },
+   "ro": {
+    "t": "5. petrece timp cu _oameni reali_",
+    "s": "o seară cu prietenii bate o săptămână în care privești străini _cum își trăiesc viața_",
+    "c": "să râzi cu cineva face mai mult pentru creier decât _orice videoclip_"
+   },
+   "pt-BR": {
+    "t": "5. passe tempo com _pessoas de verdade_",
+    "s": "uma noite com amigos vale mais que uma semana vendo estranhos _vivendo a vida deles_",
+    "c": "rir com alguém faz mais pelo seu cérebro do que _qualquer vídeo_"
+   },
+   "tr": {
+    "t": "5. _gerçek insanlarla_ vakit geçir",
+    "s": "arkadaşlarla bir akşam, yabancıların _hayatlarını yaşamasını_ izlediğin bir haftadan iyidir",
+    "c": "biriyle gülmek beynine _herhangi bir videodan_ daha iyi gelir"
+   }
+  }
+ ]
+}

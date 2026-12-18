@@ -1,0 +1,200 @@
+{
+ "post_id": "7708044093737225492",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "lecture got cancelled.",
+      "now what?"
+     ],
+     "texte": "se canceló la clase. ¿y ahora qué?"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "1. find a building",
+      "you’ve never been in"
+     ],
+     "texte": "1. entra en un edificio donde nunca has estado"
+    },
+    "T2": {
+     "en": [
+      "every campus has one"
+     ],
+     "texte": "todos los campus tienen uno"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "2. sit in on a",
+      "random lecture"
+     ],
+     "texte": "2. métete en una clase al azar"
+    },
+    "T2": {
+     "en": [
+      "pick the weirdest title"
+     ],
+     "texte": "elige el título más raro"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "3. try the café on the",
+      "other side of campus"
+     ],
+     "texte": "3. prueba la cafetería del otro lado del campus"
+    },
+    "T2": {
+     "en": [
+      "not your usual one"
+     ],
+     "texte": "no la de siempre"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "4. ask a classmate",
+      "to grab lunch"
+     ],
+     "texte": "4. invita a alguien de clase a comer"
+    },
+    "T2": {
+     "en": [
+      "they’re free too"
+     ],
+     "texte": "también tiene hueco"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "5. find the library’s",
+      "top floor"
+     ],
+     "texte": "5. busca la última planta de la biblioteca"
+    },
+    "T2": {
+     "en": [
+      "best view, nobody’s there"
+     ],
+     "texte": "la mejor vista, y no hay nadie"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 64,
+      "y": 200,
+      "l": 960,
+      "taille": 50,
+      "texte": "6. para en el puesto de un club"
+     },
+     {
+      "t": "image",
+      "x": 62,
+      "y": 380,
+      "l": 480,
+      "h": 600,
+      "source": "sources/7708044093737225492_7.jpg",
+      "boite": [
+       190,
+       326,
+       540,
+       690
+      ]
+     },
+     {
+      "t": "image",
+      "x": 562,
+      "y": 380,
+      "l": 456,
+      "h": 600,
+      "source": "assets/sophia/es/accueil.jpg",
+      "boite": [
+       0,
+       120,
+       739,
+       890
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 1000,
+      "l": 480,
+      "taille": 30,
+      "texte": "solo pregunta qué hacen",
+      "couleur": "#555555"
+     },
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 1062,
+      "l": 960,
+      "taille": 36,
+      "texte": "manda esto a tu compi de clase"
+     },
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 1117,
+      "l": 960,
+      "taille": 28,
+      "texte": "(y 5 min al día de algo nuevo en [[la app Sophia]])",
+      "couleur": "#555555"
+     },
+     {
+      "t": "image",
+      "x": 62,
+      "y": 1190,
+      "l": 336,
+      "h": 136,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  }
+ }
+}

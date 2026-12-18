@@ -1,0 +1,387 @@
+{
+ "id": "bn-048",
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@built.not.born61/photo/7716657779338939666",
+ "source": {
+  "url": "https://www.tiktok.com/@built.not.born61/photo/7716657779338939666",
+  "vues": 11100,
+  "publie_le": "2026-12-07",
+  "accroche": "Be a dominant man"
+ },
+ "titre": {
+  "en": "be a dominant man",
+  "hu": "legyél domináns férfi",
+  "it": "sii un uomo dominante",
+  "de": "sei ein dominanter mann",
+  "el": "γίνε ένας κυρίαρχος άντρας",
+  "ro": "fii un bărbat dominant",
+  "tr": "baskın bir erkek ol",
+  "es-419": "sé un hombre dominante",
+  "pl": "bądź dominującym mężczyzną",
+  "sr": "budi dominantan muškarac"
+ },
+ "legendes": {
+  "en": "which one are you working on? #masculinity #selfimprovement #discipline #tipsformen #men",
+  "hu": "te melyiken dolgozol? #masculinity #selfimprovement #discipline #tipsformen #men",
+  "it": "tu su quale stai lavorando? #masculinity #selfimprovement #discipline #tipsformen #men",
+  "de": "woran arbeitest du gerade? #masculinity #selfimprovement #discipline #tipsformen #men",
+  "el": "εσύ σε ποιο δουλεύεις; #masculinity #selfimprovement #discipline #tipsformen #men",
+  "ro": "tu la care lucrezi? #masculinity #selfimprovement #discipline #tipsformen #men",
+  "tr": "sen hangisi üzerinde çalışıyorsun? #masculinity #selfimprovement #discipline #tipsformen #men",
+  "es-419": "¿en cuál estás trabajando? #masculinity #selfimprovement #discipline #tipsformen #men",
+  "pl": "nad czym teraz pracujesz? #masculinity #selfimprovement #discipline #tipsformen #men",
+  "sr": "na čemu ti radiš? #masculinity #selfimprovement #discipline #tipsformen #men"
+ },
+ "musique": {
+  "titre": "son original",
+  "url": "https://www.tiktok.com/music/son-original-7490602158506052374"
+ },
+ "notes": "Remake (0986, la règle du 6/12) du post prouvé « Be a dominant man » de @built.not.born61 (11,1 k vues, 2026-12-07) : même accroche, ses 5 règles (émotions, valeur, limites, parole, responsabilité), nos images (Seedream) dans notre gabarit numéroté et nos mots. Son « Build Value » parlait aussi du physique : ce physique devient la slide Calyra en conseil 3 (pods/CALYRA.md), d'où 6 conseils. En 10 langues, traduites à la main.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/detoures/couverture-48.png",
+   "en": {
+    "titre": "BE A\nDOMINANT MAN."
+   },
+   "hu": {
+    "titre": "LEGYÉL\nDOMINÁNS FÉRFI."
+   },
+   "it": {
+    "titre": "SII UN UOMO\nDOMINANTE."
+   },
+   "de": {
+    "titre": "SEI EIN\nDOMINANTER MANN."
+   },
+   "el": {
+    "titre": "ΓΙΝΕ ΕΝΑΣ\nΚΥΡΙΑΡΧΟΣ ΑΝΤΡΑΣ."
+   },
+   "ro": {
+    "titre": "FII UN BĂRBAT\nDOMINANT."
+   },
+   "tr": {
+    "titre": "BASKIN BİR\nERKEK OL."
+   },
+   "es-419": {
+    "titre": "SÉ UN HOMBRE\nDOMINANTE."
+   },
+   "pl": {
+    "titre": "BĄDŹ\nDOMINUJĄCYM\nMĘŻCZYZNĄ."
+   },
+   "sr": {
+    "titre": "BUDI\nDOMINANTAN\nMUŠKARAC."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/pierres.png",
+   "mode": "objet",
+   "taille": 400,
+   "en": {
+    "titre": "1. Tame your emotions",
+    "texte": "Stay calm, don't overreact, think before you respond. Lead with logic, not with your mood."
+   },
+   "hu": {
+    "titre": "1. Zabolázd meg az érzelmeid",
+    "texte": "Maradj nyugodt, ne reagálj túl, gondolkodj, mielőtt válaszolsz. A logika vezessen, ne a hangulatod."
+   },
+   "it": {
+    "titre": "1. Doma le tue emozioni",
+    "texte": "Resta calmo, non reagire troppo, pensa prima di rispondere. Guida con la logica, non con l'umore."
+   },
+   "de": {
+    "titre": "1. Zähme deine Gefühle",
+    "texte": "Bleib ruhig, reagier nicht über, denk nach, bevor du antwortest. Führe mit Logik, nicht mit Laune."
+   },
+   "el": {
+    "titre": "1. Δάμασε τα συναισθήματά σου",
+    "texte": "Μείνε ήρεμος, μην υπερβάλλεις, σκέψου πριν απαντήσεις. Οδήγησε με λογική, όχι με διάθεση."
+   },
+   "ro": {
+    "titre": "1. Îmblânzește-ți emoțiile",
+    "texte": "Rămâi calm, nu exagera, gândește înainte să răspunzi. Condu cu logica, nu cu starea de moment."
+   },
+   "tr": {
+    "titre": "1. Duygularını dizginle",
+    "texte": "Sakin kal, aşırı tepki verme, cevap vermeden önce düşün. Ruh haline değil, mantığına göre davran."
+   },
+   "es-419": {
+    "titre": "1. Domina tus emociones",
+    "texte": "Mantén la calma, no sobrerreacciones, piensa antes de responder. Guíate por la lógica, no por tu humor."
+   },
+   "pl": {
+    "titre": "1. Okiełznaj emocje",
+    "texte": "Zachowaj spokój, nie przesadzaj z reakcją, pomyśl, zanim odpowiesz. Kieruj się logiką, nie nastrojem."
+   },
+   "sr": {
+    "titre": "1. Ukroti emocije",
+    "texte": "Ostani miran, ne preteruj u reakcijama, razmisli pre nego što odgovoriš. Vodi se logikom, ne raspoloženjem."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/livres.png",
+   "mode": "objet",
+   "taille": 420,
+   "en": {
+    "titre": "2. Build value",
+    "texte": "Improve your skills and your knowledge. The more value you bring, the more people listen."
+   },
+   "hu": {
+    "titre": "2. Építs értéket",
+    "texte": "Fejleszd a készségeidet és a tudásodat. Minél több értéket hozol, annál jobban figyelnek rád."
+   },
+   "it": {
+    "titre": "2. Costruisci valore",
+    "texte": "Migliora competenze e conoscenze. Più valore porti, più la gente ti ascolta."
+   },
+   "de": {
+    "titre": "2. Bau Wert auf",
+    "texte": "Verbessere dein Können und dein Wissen. Je mehr Wert du bringst, desto mehr hört man dir zu."
+   },
+   "el": {
+    "titre": "2. Χτίσε αξία",
+    "texte": "Βελτίωσε δεξιότητες και γνώσεις. Όσο περισσότερη αξία φέρνεις, τόσο περισσότερο σε ακούνε."
+   },
+   "ro": {
+    "titre": "2. Construiește valoare",
+    "texte": "Îmbunătățește-ți abilitățile și cunoștințele. Cu cât aduci mai multă valoare, cu atât ești mai ascultat."
+   },
+   "tr": {
+    "titre": "2. Değer kat",
+    "texte": "Becerilerini ve bilgini geliştir. Ne kadar çok değer katarsan, seni o kadar çok dinlerler."
+   },
+   "es-419": {
+    "titre": "2. Construye valor",
+    "texte": "Mejora tus habilidades y tu conocimiento. Cuanto más valor aportas, más te escuchan."
+   },
+   "pl": {
+    "titre": "2. Buduj wartość",
+    "texte": "Rozwijaj umiejętności i wiedzę. Im więcej wartości wnosisz, tym bardziej cię słuchają."
+   },
+   "sr": {
+    "titre": "2. Gradi vrednost",
+    "texte": "Unapredi veštine i znanje. Što više vrednosti donosiš, to te više slušaju."
+   }
+  },
+  {
+   "type": "conseil",
+   "calyra": true,
+   "image": "images/detoures/boite-repas.png",
+   "mode": "objet",
+   "taille": 440,
+   "en": {
+    "titre": "3. Build your physique",
+    "texte": "Your body is part of your value. Snap your meals on the Calyra app and hit your protein daily."
+   },
+   "hu": {
+    "titre": "3. Építsd a tested",
+    "texte": "A tested is az értéked része. Fotózd le az étkezéseidet a Calyra alkalmazásban, és edd meg a napi fehérjédet."
+   },
+   "it": {
+    "titre": "3. Costruisci il tuo fisico",
+    "texte": "Il tuo corpo fa parte del tuo valore. Fotografa i pasti nell'app Calyra e raggiungi le tue proteine ogni giorno."
+   },
+   "de": {
+    "titre": "3. Bau deinen Körper auf",
+    "texte": "Dein Körper gehört zu deinem Wert. Fotografier deine Mahlzeiten in der Calyra-App und erreich jeden Tag dein Protein."
+   },
+   "el": {
+    "titre": "3. Χτίσε το σώμα σου",
+    "texte": "Το σώμα σου είναι μέρος της αξίας σου. Φωτογράφισε τα γεύματά σου στην εφαρμογή Calyra και πιάσε την πρωτεΐνη σου κάθε μέρα."
+   },
+   "ro": {
+    "titre": "3. Construiește-ți fizicul",
+    "texte": "Corpul face parte din valoarea ta. Fotografiază-ți mesele în aplicația Calyra și atinge-ți proteinele zilnic."
+   },
+   "tr": {
+    "titre": "3. Fiziğini geliştir",
+    "texte": "Bedenin değerinin bir parçası. Öğünlerinin fotoğrafını Calyra uygulaması ile çek ve her gün proteinini tamamla."
+   },
+   "es-419": {
+    "titre": "3. Construye tu físico",
+    "texte": "Tu cuerpo es parte de tu valor. Tómale foto a tus comidas en la app Calyra y cumple tu proteína cada día."
+   },
+   "pl": {
+    "titre": "3. Zbuduj sylwetkę",
+    "texte": "Twoje ciało to część twojej wartości. Rób zdjęcia posiłków w aplikacji Calyra i dobijaj białko codziennie."
+   },
+   "sr": {
+    "titre": "3. Izgradi telo",
+    "texte": "Tvoje telo je deo tvoje vrednosti. Slikaj obroke u aplikaciji Calyra i unesi svoje proteine svaki dan."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/cadenas.png",
+   "mode": "objet",
+   "taille": 320,
+   "en": {
+    "titre": "4. Set clear boundaries",
+    "texte": "Know your limits and say them clearly. Respect yourself, and others will too."
+   },
+   "hu": {
+    "titre": "4. Húzz világos határokat",
+    "texte": "Ismerd a határaidat, és mondd ki őket világosan. Tiszteld magad, és mások is tisztelni fognak."
+   },
+   "it": {
+    "titre": "4. Metti limiti chiari",
+    "texte": "Conosci i tuoi limiti e dilli chiaramente. Rispetta te stesso e lo faranno anche gli altri."
+   },
+   "de": {
+    "titre": "4. Setz klare Grenzen",
+    "texte": "Kenn deine Grenzen und sprich sie klar aus. Respektier dich selbst, dann tun es auch andere."
+   },
+   "el": {
+    "titre": "4. Βάλε ξεκάθαρα όρια",
+    "texte": "Μάθε τα όριά σου και πες τα καθαρά. Σεβάσου τον εαυτό σου και θα σε σεβαστούν κι οι άλλοι."
+   },
+   "ro": {
+    "titre": "4. Pune limite clare",
+    "texte": "Cunoaște-ți limitele și spune-le clar. Respectă-te și te vor respecta și ceilalți."
+   },
+   "tr": {
+    "titre": "4. Net sınırlar koy",
+    "texte": "Sınırlarını bil ve açıkça söyle. Kendine saygı duy, başkaları da duyacaktır."
+   },
+   "es-419": {
+    "titre": "4. Pon límites claros",
+    "texte": "Conoce tus límites y dilos con claridad. Respétate y los demás también lo harán."
+   },
+   "pl": {
+    "titre": "4. Stawiaj jasne granice",
+    "texte": "Znaj swoje granice i mów o nich jasno. Szanuj siebie, a inni też będą."
+   },
+   "sr": {
+    "titre": "4. Postavi jasne granice",
+    "texte": "Znaj svoje granice i reci ih jasno. Poštuj sebe i drugi će te poštovati."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/poignee-main.png",
+   "mode": "objet",
+   "taille": 520,
+   "en": {
+    "titre": "5. Keep your word",
+    "texte": "Do what you say, always. Consistency builds respect and trust."
+   },
+   "hu": {
+    "titre": "5. Tartsd a szavad",
+    "texte": "Mindig tedd meg, amit mondasz. A következetesség tiszteletet és bizalmat épít."
+   },
+   "it": {
+    "titre": "5. Mantieni la parola",
+    "texte": "Fai sempre quello che dici. La coerenza costruisce rispetto e fiducia."
+   },
+   "de": {
+    "titre": "5. Halte dein Wort",
+    "texte": "Tu immer, was du sagst. Beständigkeit schafft Respekt und Vertrauen."
+   },
+   "el": {
+    "titre": "5. Κράτα τον λόγο σου",
+    "texte": "Κάνε πάντα ό,τι λες. Η συνέπεια χτίζει σεβασμό και εμπιστοσύνη."
+   },
+   "ro": {
+    "titre": "5. Ține-ți cuvântul",
+    "texte": "Fă mereu ce spui. Consecvența construiește respect și încredere."
+   },
+   "tr": {
+    "titre": "5. Sözünü tut",
+    "texte": "Ne dersen her zaman onu yap. Tutarlılık saygı ve güven kazandırır."
+   },
+   "es-419": {
+    "titre": "5. Cumple tu palabra",
+    "texte": "Haz siempre lo que dices. La constancia genera respeto y confianza."
+   },
+   "pl": {
+    "titre": "5. Dotrzymuj słowa",
+    "texte": "Zawsze rób to, co mówisz. Konsekwencja buduje szacunek i zaufanie."
+   },
+   "sr": {
+    "titre": "5. Drži svoju reč",
+    "texte": "Uvek uradi ono što kažeš. Doslednost gradi poštovanje i poverenje."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/homme-debout.png",
+   "mode": "objet",
+   "taille": 560,
+   "en": {
+    "titre": "6. Take full responsibility",
+    "texte": "Own your actions, your choices and their results. Blaming others gives your power away."
+   },
+   "hu": {
+    "titre": "6. Vállalj teljes felelősséget",
+    "texte": "Vállald a tetteidet, a döntéseidet és azok eredményét. Aki másokat hibáztat, odaadja az erejét."
+   },
+   "it": {
+    "titre": "6. Prenditi ogni responsabilità",
+    "texte": "Assumiti azioni, scelte e risultati. Dare la colpa agli altri significa cedere il tuo potere."
+   },
+   "de": {
+    "titre": "6. Übernimm volle Verantwortung",
+    "texte": "Steh zu deinen Taten, deinen Entscheidungen und ihren Folgen. Wer anderen die Schuld gibt, gibt seine Macht ab."
+   },
+   "el": {
+    "titre": "6. Ανάλαβε πλήρη ευθύνη",
+    "texte": "Ανάλαβε τις πράξεις, τις επιλογές και τα αποτελέσματά σου. Όταν κατηγορείς άλλους, χαρίζεις τη δύναμή σου."
+   },
+   "ro": {
+    "titre": "6. Asumă-ți responsabilitatea",
+    "texte": "Asumă-ți faptele, alegerile și rezultatele. Când dai vina pe alții, îți cedezi puterea."
+   },
+   "tr": {
+    "titre": "6. Tüm sorumluluğu al",
+    "texte": "Davranışlarını, seçimlerini ve sonuçlarını sahiplen. Başkalarını suçlamak gücünü elinden alır."
+   },
+   "es-419": {
+    "titre": "6. Asume toda la responsabilidad",
+    "texte": "Hazte cargo de tus actos, tus decisiones y sus resultados. Culpar a otros es regalar tu poder."
+   },
+   "pl": {
+    "titre": "6. Bierz pełną odpowiedzialność",
+    "texte": "Odpowiadaj za swoje czyny, wybory i ich skutki. Obwinianie innych oddaje im twoją siłę."
+   },
+   "sr": {
+    "titre": "6. Preuzmi punu odgovornost",
+    "texte": "Stani iza svojih dela, izbora i njihovih posledica. Okrivljujući druge, predaješ im svoju moć."
+   }
+  },
+  {
+   "type": "fin",
+   "image": "images/detoures/fin-16.png",
+   "en": {
+    "texte": "Follow for more"
+   },
+   "hu": {
+    "texte": "Kövess még többért"
+   },
+   "it": {
+    "texte": "Seguimi per altro"
+   },
+   "de": {
+    "texte": "Folge für mehr"
+   },
+   "el": {
+    "texte": "Ακολούθησε για άλλα"
+   },
+   "ro": {
+    "texte": "Urmărește pentru mai mult"
+   },
+   "tr": {
+    "texte": "Daha fazlası için takip et"
+   },
+   "es-419": {
+    "texte": "Sígueme para más"
+   },
+   "pl": {
+    "texte": "Obserwuj po więcej"
+   },
+   "sr": {
+    "texte": "Zaprati za još"
+   }
+  }
+ ]
+}

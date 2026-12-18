@@ -1,0 +1,478 @@
+{
+ "id": "df-022",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@fit.zone86/photo/7393056072891780358",
+  "vues": 139300,
+  "publie_le": "2024-07-18",
+  "accroche": "Exercises for a Flat Stomach"
+ },
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@fit.zone86/photo/7393056072891780358",
+ "titre": {
+  "en": "Exercises for a Flat Stomach",
+  "sr": "Vežbe za ravan stomak",
+  "hu": "Gyakorlatok a lapos hasért",
+  "it": "Esercizi per una pancia piatta",
+  "pt-BR": "Exercícios para uma barriga chapada",
+  "ro": "Exerciții pentru abdomen plat",
+  "el": "Ασκήσεις για επίπεδη κοιλιά"
+ },
+ "legendes": {
+  "en": "Exercises for a flat stomach. #flatstomachworkouts #lossfat #abs #fypage #foryoupage #tiktok",
+  "sr": "Vežbe za ravan stomak. #vežbezastomak #gubitakmasti #trbušnjaci #fypage #foryoupage #tiktok",
+  "hu": "Gyakorlatok a lapos hasért. #hasizomedzés #zsírégetés #hasizom #fypage #foryoupage #tiktok",
+  "it": "Esercizi per una pancia piatta. #allenamentoaddominali #perderegrasso #addominali #fypage #foryoupage #tiktok",
+  "pt-BR": "Exercícios para uma barriga chapada. #treinodeabdomen #perdergordura #abdomen #fypage #foryoupage #tiktok",
+  "ro": "Exerciții pentru abdomen plat. #antrenamentabdomen #ardegrasimi #abdomen #fypage #foryoupage #tiktok",
+  "el": "Ασκήσεις για επίπεδη κοιλιά. #κοιλιακοί #απώλειαλίπους #γυμναστική #fypage #foryoupage #tiktok"
+ },
+ "musique": {
+  "titre": "sonido original",
+  "url": "https://www.tiktok.com/music/sonido-original-7376373292818844422"
+ },
+ "images": {
+  "images/source/7393056072891780358/1.jpg": {
+   "source": "sa slide 1 (son fond nu, vidé de son texte, pour la slide Calyra)",
+   "url": "https://www.tiktok.com/@fit.zone86/photo/7393056072891780358",
+   "slide": 1
+  },
+  "images/source/7393056072891780358/2.jpg": {
+   "source": "sa slide 2",
+   "url": "https://www.tiktok.com/@fit.zone86/photo/7393056072891780358",
+   "slide": 2
+  }
+ },
+ "notes": "Son « Exercises for a Flat Stomach » (@fit.zone86, 139,3 k vues, 18/07/2024), à 2 slides : refait le 15/12 (ROUTINE du 14/12 : rien ne s’écarte ; `livrer` accepte 3 slides quand les siennes sont 2). Ses 2 slides au pixel près, son texte retiré sans IA (FSR, et l’aplat de son fond uni sous « Do three sets ») et réécrit dans chaque langue à ses polices (Mountains of Christmas pour son titre à la plume, Amatic SC en roumain, que la sienne n’écrit pas ; Zilla Slab pour ses exercices, Questrial pour ses séries ; le grec en Roboto Condensed / Open Sans / Didact Gothic), aux tailles et places mesurées. Une slide ajoutée au milieu (la slide Calyra) : « Track your carbs too », les suivre une semaine pour voir un schéma, « I use the Calyra app. », sur sa couverture vidée de son titre et de son illustration (aplat de son fond uni), avec la vraie carte calories et macros de l’appli, libellés traduits. Aucune promesse ni conseil médical. Son illustration de couverture (une femme ronde à côté d’une mince) reste la sienne : à signaler, pas écartée (14/12). 7 langues traduites à la main (15/12).",
+ "slides": [
+  {
+   "image": "images/source/7393056072891780358/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      78,
+      266,
+      911,
+      328
+     ]
+    ],
+    "seuil": 120,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "blocs",
+    "blocs": [
+     {
+      "zone": [
+       81,
+       288,
+       905,
+       325
+      ],
+      "police": "plume",
+      "taille": 126.2,
+      "couleur": "#070202",
+      "texte": {
+       "en": "Exercises for a Flat Stomach",
+       "sr": "Vežbe za ravan stomak",
+       "hu": "Gyakorlatok a lapos hasért",
+       "it": "Esercizi per una pancia piatta",
+       "pt-BR": "Exercícios para uma barriga chapada",
+       "ro": "Exerciții pentru abdomen plat",
+       "el": "Ασκήσεις για επίπεδη κοιλιά"
+      },
+      "align": "center",
+      "pas": 1.411,
+      "largeur_max": 1000,
+      "police_lg": {
+       "ro": "amatic"
+      }
+     }
+    ]
+   },
+   "fond": "images/fond/7393056072891780358/1.jpg"
+  },
+  {
+   "image": "images/source/7393056072891780358/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      78,
+      266,
+      911,
+      328
+     ]
+    ],
+    "seuil": 120,
+    "dilate": 5,
+    "aplat": [
+     [
+      40,
+      240,
+      1000,
+      1010
+     ]
+    ],
+    "vide": true
+   },
+   "texte": {
+    "style": "blocs",
+    "blocs": [
+     {
+      "zone": [
+       60,
+       300,
+       960,
+       300
+      ],
+      "police": "plume",
+      "taille": 150,
+      "couleur": "#070202",
+      "texte": {
+       "en": "Track your carbs too",
+       "sr": "Prati i ugljene hidrate",
+       "hu": "Kövesd a szénhidrátot is",
+       "it": "Traccia anche i carboidrati",
+       "pt-BR": "Registre também os carboidratos",
+       "ro": "Notează-ți și carbohidrații",
+       "el": "Κατέγραφε και τους υδατάνθρακες"
+      },
+      "largeur_max": 960,
+      "pas": 1.0,
+      "vertical": "centre",
+      "police_lg": {
+       "ro": "amatic"
+      }
+     },
+     {
+      "zone": [
+       100,
+       640,
+       880,
+       160
+      ],
+      "police": "questrial",
+      "taille": 50,
+      "couleur": "#070202",
+      "texte": {
+       "en": "Track them for a week to spot a pattern.\nI use the Calyra app.",
+       "sr": "Prati ih nedelju dana da uočiš obrazac.\nJa koristim aplikaciju Calyra.",
+       "hu": "Kövesd egy hétig, hogy lásd, van-e minta.\nÉn a Calyra alkalmazást használom.",
+       "it": "Tracciali per una settimana per capire se c’è uno schema.\nIo uso l’app Calyra.",
+       "pt-BR": "Registre por uma semana para ver se há um padrão.\nEu uso o app Calyra.",
+       "ro": "Notează-i o săptămână ca să vezi dacă apare un tipar.\nEu folosesc aplicația Calyra.",
+       "el": "Κατέγραψέ τους για μια εβδομάδα για να δεις αν υπάρχει μοτίβο.\nΧρησιμοποιώ την εφαρμογή Calyra."
+      },
+      "largeur_max": 880,
+      "pas": 1.3
+     }
+    ]
+   },
+   "calyra": {
+    "x": 160,
+    "y": 840,
+    "largeur": 760,
+    "carte": {
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     },
+     "ro": {
+      "calories": "Calorii",
+      "proteines": "Proteine",
+      "lipides": "Grăsimi",
+      "glucides": "Carbohidrați"
+     },
+     "el": {
+      "calories": "Θερμίδες",
+      "proteines": "Πρωτεΐνες",
+      "lipides": "Λιπαρά",
+      "glucides": "Υδατάνθρακες"
+     }
+    }
+   },
+   "fond": "images/fond/7393056072891780358/1-vide.jpg"
+  },
+  {
+   "image": "images/source/7393056072891780358/2.jpg",
+   "effacer": {
+    "zones": [
+     [
+      339,
+      273,
+      349,
+      56
+     ],
+     [
+      9,
+      410,
+      267,
+      112
+     ],
+     [
+      808,
+      415,
+      218,
+      109
+     ],
+     [
+      17,
+      847,
+      248,
+      113
+     ],
+     [
+      395,
+      883,
+      284,
+      114
+     ],
+     [
+      797,
+      815,
+      205,
+      115
+     ],
+     [
+      404,
+      1108,
+      292,
+      68
+     ],
+     [
+      162,
+      1170,
+      784,
+      68
+     ]
+    ],
+    "seuil": 170,
+    "dilate": 5,
+    "aplat": [
+     [
+      100,
+      1095,
+      900,
+      150
+     ]
+    ]
+   },
+   "texte": {
+    "style": "blocs",
+    "blocs": [
+     {
+      "zone": [
+       342,
+       283,
+       343,
+       94
+      ],
+      "police": "zilla",
+      "taille": 36.2,
+      "couleur": "#2A1F19",
+      "texte": {
+       "en": "20 second plank hold",
+       "sr": "Plank od 20 sekundi",
+       "hu": "20 másodperces plank",
+       "it": "Plank da 20 secondi",
+       "pt-BR": "Prancha de 20 segundos",
+       "ro": "Plank de 20 de secunde",
+       "el": "Σανίδα 20 δευτερολέπτων"
+      },
+      "align": "center",
+      "pas": 1.2,
+      "largeur_max": 430
+     },
+     {
+      "zone": [
+       12,
+       420,
+       261,
+       105
+      ],
+      "police": "zilla",
+      "taille": 42.2,
+      "couleur": "#2A1F19",
+      "texte": {
+       "en": "20 high knees warmup",
+       "sr": "20 visokih kolena za zagrevanje",
+       "hu": "20 magas térdemelés bemelegítésnek",
+       "it": "20 skip alti per riscaldarsi",
+       "pt-BR": "20 joelhos altos de aquecimento",
+       "ro": "20 genunchi sus, de încălzire",
+       "el": "20 ψηλά γόνατα για ζέσταμα"
+      },
+      "align": "center",
+      "pas": 1.186,
+      "largeur_max": 390
+     },
+     {
+      "zone": [
+       811,
+       425,
+       212,
+       136
+      ],
+      "police": "zilla",
+      "taille": 38.6,
+      "couleur": "#2A1F19",
+      "texte": {
+       "en": "20 plank leg raises",
+       "sr": "20 podizanja nogu u planku",
+       "hu": "20 lábemelés plankban",
+       "it": "20 sollevamenti gamba in plank",
+       "pt-BR": "20 elevações de perna na prancha",
+       "ro": "20 ridicări de picior în plank",
+       "el": "20 άρσεις ποδιού σε σανίδα"
+      },
+      "align": "center",
+      "pas": 1.294,
+      "largeur_max": 260
+     },
+     {
+      "zone": [
+       20,
+       857,
+       242,
+       140
+      ],
+      "police": "zilla",
+      "taille": 41.7,
+      "couleur": "#2A1F19",
+      "texte": {
+       "en": "20 mountain climbers",
+       "sr": "20 penjača",
+       "hu": "20 hegymászó",
+       "it": "20 mountain climber",
+       "pt-BR": "20 escaladores",
+       "ro": "20 cățărări",
+       "el": "20 ορειβάτες"
+      },
+      "align": "center",
+      "pas": 1.222,
+      "largeur_max": 300
+     },
+     {
+      "zone": [
+       398,
+       893,
+       278,
+       141
+      ],
+      "police": "zilla",
+      "taille": 42.7,
+      "couleur": "#2A1F19",
+      "texte": {
+       "en": "20 alternating leg kicks",
+       "sr": "20 naizmeničnih udaraca nogama",
+       "hu": "20 váltott lábas rúgás",
+       "it": "20 calci alternati",
+       "pt-BR": "20 chutes alternados",
+       "ro": "20 lovituri alternative cu picioarele",
+       "el": "20 εναλλάξ κλοτσιές"
+      },
+      "align": "center",
+      "pas": 1.194,
+      "largeur_max": 340
+     },
+     {
+      "zone": [
+       800,
+       825,
+       199,
+       142
+      ],
+      "police": "zilla",
+      "taille": 43.7,
+      "couleur": "#2A1F19",
+      "texte": {
+       "en": "20 bicycle crunches",
+       "sr": "20 bicikl trbušnjaka",
+       "hu": "20 biciklis hasprés",
+       "it": "20 crunch a bicicletta",
+       "pt-BR": "20 abdominais bicicleta",
+       "ro": "20 abdomene bicicletă",
+       "el": "20 κοιλιακοί ποδήλατο"
+      },
+      "align": "center",
+      "pas": 1.167,
+      "largeur_max": 260
+     },
+     {
+      "zone": [
+       407,
+       1118,
+       286,
+       56
+      ],
+      "police": "questrial",
+      "taille": 47.5,
+      "couleur": "#4B3D36",
+      "texte": {
+       "en": "Do three sets",
+       "sr": "Uradi tri serije",
+       "hu": "Csinálj három kört",
+       "it": "Fai tre serie",
+       "pt-BR": "Faça três séries",
+       "ro": "Fă trei serii",
+       "el": "Κάνε τρία σετ"
+      },
+      "align": "center",
+      "pas": 1.2,
+      "largeur_max": 800
+     },
+     {
+      "zone": [
+       165,
+       1180,
+       778,
+       55
+      ],
+      "police": "questrial",
+      "taille": 47.2,
+      "couleur": "#4B3D36",
+      "texte": {
+       "en": "Rest one minute in between each set",
+       "sr": "Odmori minut između serija",
+       "hu": "Pihenj egy percet a körök között",
+       "it": "Riposa un minuto tra una serie e l’altra",
+       "pt-BR": "Descanse um minuto entre as séries",
+       "ro": "Odihnește-te un minut între serii",
+       "el": "Ξεκουράσου ένα λεπτό ανάμεσα στα σετ"
+      },
+      "align": "center",
+      "pas": 1.2,
+      "largeur_max": 1000
+     }
+    ]
+   },
+   "fond": "images/fond/7393056072891780358/2.jpg"
+  }
+ ]
+}

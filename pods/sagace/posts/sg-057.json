@@ -23,7 +23,10 @@
   "lv": "10/10 prasmes, ko iemācīsies 24 stundās",
   "bg": "Умения 10/10, които научаваш за 24 часа",
   "fi": "10/10 taidot, jotka opit 24 tunnissa",
-  "lt": "10/10 įgūdžiai, kuriuos išmoksi per 24 valandas"
+  "lt": "10/10 įgūdžiai, kuriuos išmoksi per 24 valandas",
+  "nl": "10/10 vaardigheden die je in 24 uur kunt leren",
+  "da": "10/10-færdigheder, man lærer på 24 timer",
+  "et": "10/10 oskused, mida õpid 24 tunniga"
  },
  "legendes": {
   "fr": "Compétences 10/10 qui s'apprennent en 24 heures #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -46,7 +49,10 @@
   "lv": "10/10 prasmes, ko iemācīsies 24 stundās #mācītiestiktokā #pašattīstība #prasmes",
   "bg": "Умения 10/10, които научаваш за 24 часа #учисвтикток #саморазвитие #умения",
   "fi": "10/10 taidot, jotka opit 24 tunnissa #opitiktokissa #itsensäkehittäminen #taidot",
-  "lt": "10/10 įgūdžiai, kuriuos išmoksi per 24 valandas #mokykistiktoke #saviugda #įgūdžiai"
+  "lt": "10/10 įgūdžiai, kuriuos išmoksi per 24 valandas #mokykistiktoke #saviugda #įgūdžiai",
+  "nl": "10/10 vaardigheden die je in 24 uur kunt leren #leerioptiktok #persoonlijkegroei #vaardigheden",
+  "da": "10/10-færdigheder, man lærer på 24 timer #lærpåtiktok #selvudvikling #færdigheder",
+  "et": "10/10 oskused, mida õpid 24 tunniga #õpitiktokis #eneseareng #oskused"
  },
  "musique": {
   "titre": "sonido original - Lexn🧛🏽",
@@ -501,6 +507,72 @@
      },
      {
       "t": "24 VALANDAS",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "nl": {
+    "lignes": [
+     {
+      "t": "VAARDIGHEDEN",
+      "cap": 122
+     },
+     {
+      "t": "DIE JE KUNT LEREN",
+      "couleur": "brun",
+      "cap": 200
+     },
+     {
+      "t": "IN",
+      "cap": 150
+     },
+     {
+      "t": "24 UUR",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "da": {
+    "lignes": [
+     {
+      "t": "FÆRDIGHEDER,",
+      "cap": 122
+     },
+     {
+      "t": "MAN LÆRER",
+      "couleur": "brun",
+      "cap": 200
+     },
+     {
+      "t": "PÅ 24",
+      "cap": 150
+     },
+     {
+      "t": "TIMER",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "et": {
+    "lignes": [
+     {
+      "t": "OSKUSED,",
+      "cap": 122
+     },
+     {
+      "t": "MIDA ÕPID",
+      "couleur": "brun",
+      "cap": 200
+     },
+     {
+      "t": "24",
+      "cap": 150
+     },
+     {
+      "t": "TUNNIGA",
       "couleur": "brun",
       "cap": 198
      }
@@ -991,6 +1063,75 @@
     "sous": [
      "2 val. mokymosi"
     ]
+   },
+   "nl": {
+    "titre": [
+     [
+      {
+       "t": "GITAAR",
+       "couleur": "#c2393d"
+      }
+     ],
+     "SPELEN"
+    ],
+    "video": {
+     "id": "gxWEwZBzEVE",
+     "titre": "Gitaar leren spelen voor beginners? Deze eerste gitaarles helpt je verder!",
+     "chaine": "Gijs Music Academy (NL)",
+     "vues": "137K weergaven",
+     "date": "4 jaar geleden",
+     "duree": "8:56",
+     "avatar": "https://yt3.ggpht.com/3KQHtk4yzwZ2RU5hhwfI96E--_ma6c1oq7gL7gs1qa5hx3N32K1diKIMYoqtn1-ynL6RhrPk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 uur om te leren"
+    ]
+   },
+   "da": {
+    "titre": [
+     "SPIL",
+     [
+      {
+       "t": "GUITAR",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "0s9tJGRpGwI",
+     "titre": "Begynder guitar akkorder",
+     "chaine": "Pædagog Guitar",
+     "vues": "55 t. visninger",
+     "date": "9 år siden",
+     "duree": "2:27",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kXu52PqzzZyov_YcAqK85qP0ppExwrSd9vZTdCZAfoN5w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 timer at lære"
+    ]
+   },
+   "et": {
+    "titre": [
+     "MÄNGI",
+     [
+      {
+       "t": "KITARRI",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "TO_k-0zQFSI",
+     "titre": "Kitarritund algajatele. Esimesed akordid. Nelja akordi laul.",
+     "chaine": "Taavi-Hans Kõlar",
+     "vues": "28 tuh vaatamist",
+     "date": "6 aasta eest",
+     "duree": "7:27",
+     "avatar": "https://yt3.ggpht.com/zZ2SKaqBB54DIxv49p7R6-V1wh4sbhhy6nB8RJqP1wZOU9zfwsh0merDdZOKmJX7iK5MY9wnFPo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 tundi õppida"
+    ]
    }
   },
   {
@@ -1477,6 +1618,75 @@
     "sous": [
      "30 min mokymosi"
     ]
+   },
+   "nl": {
+    "titre": [
+     [
+      {
+       "t": "WAFELS",
+       "couleur": "#d0a239"
+      }
+     ],
+     "BAKKEN"
+    ],
+    "video": {
+     "id": "ldBPujet3sg",
+     "titre": "Zelf Wafels Maken in 10 Minuten (Simpel Recept)",
+     "chaine": "HoeDoeJe",
+     "vues": "7,3K weergaven",
+     "date": "10 maanden geleden",
+     "duree": "2:01",
+     "avatar": "https://yt3.ggpht.com/Nx_sE2tBCd9ojjUtpAI6aa8jhJaj3itNeNrE3xjmkfTA8ypIdBUZWYT1lEh5swQaw3EQJuR_nA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min om te leren"
+    ]
+   },
+   "da": {
+    "titre": [
+     "BAG",
+     [
+      {
+       "t": "VAFLER SELV",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "CXh6Rn5FnxQ",
+     "titre": "Sådan bager du nemme vafler | Micki Cheng | GoCook by Coop",
+     "chaine": "GoCook - 100% din ret",
+     "vues": "22 t. visninger",
+     "date": "8 år siden",
+     "duree": "2:24",
+     "avatar": "https://yt3.ggpht.com/hiWhfb4EpTqQ0vQD4KPo1HZnoXIprnkM6bVn6oBCmRClF6OJ4heSXsByJHw5ivnIJ_QDKn68zw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min at lære"
+    ]
+   },
+   "et": {
+    "titre": [
+     "KÜPSETA",
+     [
+      {
+       "t": "VAHVLEID",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "QetfI6qle_E",
+     "titre": "Vahvlid krõbedad 04,08,2017",
+     "chaine": "Arvo Kassin",
+     "vues": "2,2 tuh vaatamist",
+     "date": "9 aasta eest",
+     "duree": "13:39",
+     "avatar": "https://yt3.ggpht.com/V0XwcPcTbdrmZLZUjB9XcqC9rg7L3JyuktILRMIzCExZEHsiSygfYQ8Fgt4DeYcgF5yYsfUljLo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min õppida"
+    ]
    }
   },
   {
@@ -1921,6 +2131,69 @@
     },
     "sous": [
      "5 min per dieną"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "VOED",
+     [
+      {
+       "t": "JE NIEUWSGIERIGHEID",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "wat ik open",
+      "in plaats van scrollen."
+     ]
+    },
+    "sous": [
+     "5 min per dag"
+    ]
+   },
+   "da": {
+    "titre": [
+     "BLIV VED MED",
+     [
+      {
+       "t": "AT VÆRE NYSGERRIG",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "det, jeg åbner",
+      "i stedet for at scrolle."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
+    ]
+   },
+   "et": {
+    "titre": [
+     "JÄÄ",
+     [
+      {
+       "t": "UUDISHIMULIKUKS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "see, mida avan",
+      "kerimise asemel."
+     ]
+    },
+    "sous": [
+     "5 min päevas"
     ]
    }
   },
@@ -2408,6 +2681,75 @@
     "sous": [
      "1 val. mokymosi"
     ]
+   },
+   "nl": {
+    "titre": [
+     "TEKENEN IN",
+     [
+      {
+       "t": "PERSPECTIEF",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "2zDWVSQzVFs",
+     "titre": "Perspectief tekenen voor beginners",
+     "chaine": "MeneerWanders",
+     "vues": "11K weergaven",
+     "date": "5 jaar geleden",
+     "duree": "17:33",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kDZ8O9zrunoscTPMV-lpfxX-yvsvUACkMgHgYYF66OUQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 uur om te leren"
+    ]
+   },
+   "da": {
+    "titre": [
+     "TEGN I",
+     [
+      {
+       "t": "PERSPEKTIV",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "y41VbCfpVoE",
+     "titre": "Perspektivtegning",
+     "chaine": "iundervisning.dk",
+     "vues": "106 t. visninger",
+     "date": "15 år siden",
+     "duree": "26:49",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mLGaw3_uwXYzwC5aDCTmtOqPqz6Xr87FIN04IAZzqw1Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 time at lære"
+    ]
+   },
+   "et": {
+    "titre": [
+     "JOONISTA",
+     [
+      {
+       "t": "PERSPEKTIIVIS",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cD7zyphFlbc",
+     "titre": "Kuidas joonistada perspektiivi. Nr 1.",
+     "chaine": "Kamille Saabre",
+     "vues": "10 tuh vaatamist",
+     "date": "6 aasta eest",
+     "duree": "9:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n8gSyodvaskaf4wEKGGSsQ2yx7UIq96UzfKCfBOfydJCaA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tund õppida"
+    ]
    }
   },
   {
@@ -2894,6 +3236,75 @@
     "sous": [
      "1 val. mokymosi"
     ]
+   },
+   "nl": {
+    "titre": [
+     [
+      {
+       "t": "SUSHI",
+       "couleur": "#2e9e5b"
+      }
+     ],
+     "ROLLEN"
+    ],
+    "video": {
+     "id": "-lLdqaXeBp8",
+     "titre": "Sushi Maken: het ultieme recept (met TIPS & TRICKS)",
+     "chaine": "Allerhande",
+     "vues": "862K weergaven",
+     "date": "14 jaar geleden",
+     "duree": "10:21",
+     "avatar": "https://yt3.ggpht.com/9T4Js9yuHp8ssjMX45xGv4QaAUGUenkdvEOYxXOVxl-0D_3rGLRGWa3nW7evO4YwOzBEa1UKHg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 uur om te leren"
+    ]
+   },
+   "da": {
+    "titre": [
+     "RUL",
+     [
+      {
+       "t": "SUSHI SELV",
+       "couleur": "#2e9e5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ukzLCTzobTk",
+     "titre": "Sushi opskrift - Stor begynderguide til 7 populære ruller alle kan lave i eget hjem!",
+     "chaine": "Pandasiadk",
+     "vues": "71 t. visninger",
+     "date": "7 år siden",
+     "duree": "15:25",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nkOmsvVl5A5hh79Iv7cy9fw0RLB7cOB9pdmfex-aveLA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 time at lære"
+    ]
+   },
+   "et": {
+    "titre": [
+     "VALMISTA",
+     [
+      {
+       "t": "SUSHIT",
+       "couleur": "#2e9e5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "OoBjF4AGods",
+     "titre": "Sushi valmistamine",
+     "chaine": "Erik Orgu",
+     "vues": "18 tuh vaatamist",
+     "date": "11 aasta eest",
+     "duree": "17:03",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lKy8RylCuNp7RBVBQblEKld1E16zXkhg2A7pqjLd4iG5I=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tund õppida"
+    ]
    }
   },
   {
@@ -3379,6 +3790,75 @@
     },
     "sous": [
      "30 min mokymosi"
+    ]
+   },
+   "nl": {
+    "titre": [
+     [
+      {
+       "t": "TIRAMISU",
+       "couleur": "#a9715d"
+      }
+     ],
+     "MAKEN"
+    ],
+    "video": {
+     "id": "C2JLN91z-4E",
+     "titre": "Zo maak je tiramisu",
+     "chaine": "FoodTube",
+     "vues": "136K weergaven",
+     "date": "10 jaar geleden",
+     "duree": "4:43",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kMM9Z40P1ibFoAe7pD8GfqeQwlInv9EnmWafYvNVb6Gu4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min om te leren"
+    ]
+   },
+   "da": {
+    "titre": [
+     "LAV",
+     [
+      {
+       "t": "TIRAMISU SELV",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "nQN25ve_xUQ",
+     "titre": "Tiramisu - nem at lave, svær at holde sig fra!",
+     "chaine": "James' køkken",
+     "vues": "38 t. visninger",
+     "date": "2 år siden",
+     "duree": "8:17",
+     "avatar": "https://yt3.ggpht.com/ysk6wUs5Z1TiL5gsv8J_2a0fzpPL53NHKpp6ViM4FnEBiP6pQR8cpv_VK_3aqsJIRrp5UKmn=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min at lære"
+    ]
+   },
+   "et": {
+    "titre": [
+     "TEE",
+     [
+      {
+       "t": "TIRAMISU",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "iqyK2IYLVhs",
+     "titre": "Tiramisu (retsept)",
+     "chaine": "Miele Eesti",
+     "vues": "3 tuh vaatamist",
+     "date": "4 aasta eest",
+     "duree": "3:44",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m9Hjr_0uAyIToZeO9CCaAH4CD3cG-1OmzAGL9IXkrWnA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min õppida"
     ]
    }
   }

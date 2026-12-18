@@ -25,6 +25,12 @@ describe("slideEstPropre", () => {
     expect(slideEstLivree(slide("propre/c/1.jpg"))).toBe(false);
   });
 
+  it("accepte la slide de fin d'une appli : publiable, jamais signalée", () => {
+    const fin = slide("fins_app/calyra/tel-oeufs-jambon/lv-1796919119128.jpg");
+    expect(slideEstPropre(fin)).toBe(true);
+    expect(slideEstLivree(fin)).toBe(true);
+  });
+
   it("refuse un brut et une slide sans photo", () => {
     expect(slideEstPropre(slide("brut/c/1"))).toBe(false);
     expect(slideEstPropre(slide(null))).toBe(false);

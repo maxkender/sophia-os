@@ -1,0 +1,1463 @@
+{
+ "id": "my-036",
+ "format": "plan",
+ "source": {
+  "url": "https://www.tiktok.com/@kenziefit7/photo/7705218739876154655",
+  "vues": 42900,
+  "publie_le": "2026-11-07",
+  "accroche": "I want to start going to the gym 4 times a week… but I have no idea what to do"
+ },
+ "titre": {
+  "fr": "Le plan pour t’entraîner 4 fois par semaine quand tu ne sais pas par où commencer",
+  "en": "The plan to train 4 times a week when you have no idea where to start",
+  "sr": "Plan za trening 4 puta nedeljno kad ne znaš odakle da počneš",
+  "hu": "A terv heti 4 edzéshez, ha nem tudod, hol kezdd",
+  "it": "Il piano per allenarti 4 volte a settimana quando non sai da dove iniziare",
+  "ro": "Planul pentru 4 antrenamente pe săptămână când nu știi de unde să începi",
+  "de": "Der Plan für 4 Trainingseinheiten pro Woche, wenn du nicht weißt, wo du anfangen sollst"
+ },
+ "legendes": {
+  "fr": "enregistre ce plan pour ta semaine 💗 #planentrainement #gymgirls #seancefessier",
+  "en": "save this plan for your week 💗 #workoutplan #gymgirls #gymtok",
+  "sr": "sačuvaj ovaj plan za svoju nedelju 💗 #plantreninga #gymgirls #trening",
+  "hu": "mentsd el ezt a tervet a hetedre 💗 #edzesterv #gymgirls #edzes",
+  "it": "salva questo piano per la tua settimana 💗 #pianoallenamento #gymgirls #palestra",
+  "ro": "salvează acest plan pentru săptămâna ta 💗 #planantrenament #gymgirls #sala",
+  "de": "speicher dir diesen Plan für deine Woche 💗 #trainingsplan #gymgirls #fitness"
+ },
+ "musique": {
+  "titre": "original sound - Rêvernal",
+  "url": "https://www.tiktok.com/music/original-sound-7615292029123595021"
+ },
+ "notes": "Remake (13/12) de son post prouvé du 07/11 (42,9 k vues, « I want to start going to the gym 4 times a week… », plan de 4 jours de @kenziefit7, compte modèle ajouté), dans la boîte des posts à refaire : son format plan (une carte par séance : titre et italique, mots-clés, six exercices avec leur vignette et leurs séries, un finisher), nos exercices (rendus 3D de la banque), la slide Calyra au milieu à la place de sa slide d’appli (carte et phrase neuves). Couverture neuve (Seedream), vue de dessus, sans visage, marque ni texte. 7 langues traduites à la main.",
+ "images": {
+  "images/photos/couverture-plan-a.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, overhead point-of-view photo looking down at a pair of cream sneakers standing on a dark gym rubber floor, a pair of black dumbbells and plain pink over-ear headphones beside them, soft gym light, only the feet and legs in black leggings visible, all items plain and unbranded. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face.",
+   "retouche": "aucune"
+  },
+  "images/exercices/presse-cuisses.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition on a 45-degree leg press machine, pushing the platform with both feet, side view. The quadriceps muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "7231ba2c-2dc2-4347-bdf3-6af08e759139"
+  },
+  "images/exercices/squat-bulgare.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a dumbbell Bulgarian split squat, rear foot on a bench, front knee bent, side view. The quadriceps and glutes are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "9cd11ce3-4548-4ca8-ad69-21027b6169b3"
+  },
+  "images/exercices/leg-extension.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition seated on a leg extension machine, legs extended straight, side view. The quadriceps muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "3add4046-ba87-413c-8a77-5793c9ddd9dd"
+  },
+  "images/exercices/goblet-squat.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a goblet squat holding one dumbbell at her chest, deep squat, side view. The quadriceps and glutes are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "505dc6df-18e4-4393-83a0-6b1915df248f"
+  },
+  "images/exercices/leg-curl-assis.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition seated in a seated leg curl machine, legs pushing the pad down and back, side view. The hamstring muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "89fe5cfa-bc69-4e3f-91b9-8486ddadae0c"
+  },
+  "images/exercices/mollets-debout.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition on a standing calf raise machine, rising onto her toes, side view. The calf muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "64080075-30c9-4529-a00e-58e7277cffa7"
+  },
+  "images/exercices/tirage-vertical-3d.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a wide-grip lat pulldown seated at a plain cable machine, bar pulled to the upper chest, viewed from behind, the latissimus dorsi in red. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "retouche": "fond éclairci en blanc et recadré au plus près (03/12)"
+  },
+  "images/exercices/rowing-poulie-3d.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition full body, seated on a low cable row machine with feet on the foot plate and knees slightly bent, torso upright, pulling a V handle to the stomach with elbows back and shoulder blades squeezed, side view, the middle back between the shoulder blades (rhomboids and middle trapezius) in red. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "retouche": "fond éclairci en blanc et recadré au plus près (03/12)"
+  },
+  "images/exercices/rowing-haltere-3d.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a one-arm dumbbell row: left knee and left hand resting on a flat bench, right foot on the floor, back flat and parallel to the floor, right hand pulling a dumbbell up to the hip with the elbow close to the body, side view, the latissimus dorsi (side of the back) in red. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "retouche": "fond éclairci en blanc et recadré au plus près (03/12)"
+  },
+  "images/exercices/face-pull-3d.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a cable face pull with a rope, standing, pulling the rope toward her face with elbows high, side view. The rear deltoid muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "4966346a-c8ce-4e85-8b2a-ed368192a79e"
+  },
+  "images/exercices/curl-halteres-3d.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition standing side view doing an alternating dumbbell biceps curl: her upper arms hang straight DOWN along her body, one forearm curled up so the dumbbell is in front of her shoulder, the other arm hanging straight down holding a dumbbell at her thigh, ONLY the biceps in red. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "retouche": "fond éclairci en blanc et recadré au plus près (04/12)"
+  },
+  "images/exercices/hip-thrust.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a barbell hip thrust, upper back resting on a flat bench, barbell across the hips, side view. The gluteus maximus muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+  },
+  "images/exercices/souleve-de-terre-roumain.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a Romanian deadlift with a barbell, hips pushed back, slight knee bend, flat back, side view. The glutes and hamstrings are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+  },
+  "images/exercices/fentes-arriere.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a reverse lunge holding two dumbbells, back knee close to the floor, side view. The glutes of the front leg are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+  },
+  "images/exercices/step-up.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a dumbbell step-up onto a flat bench, one foot on the bench driving up, side view, the glutes (gluteus maximus) in red. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "retouche": "recadré au plus près et fond éclairci en blanc (01/12)"
+  },
+  "images/exercices/machine-abducteurs.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition seated on a hip abduction gym machine, pushing the pads outward with the knees, front view. The upper side of the glutes (gluteus medius) is highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+  },
+  "images/exercices/kickback-poulie.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition doing a cable glute kickback, ankle strap on a low pulley, leaning slightly forward holding the machine, kicking one leg straight back, side view. The glutes are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+  },
+  "images/exercices/developpe-halteres-assis.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a seated dumbbell shoulder press on an upright bench, dumbbells pressed overhead, front view. The front and side deltoid muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "4ef3519d-edef-44dc-ba48-89dfba614278"
+  },
+  "images/exercices/elevations-laterales-3d.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a dumbbell lateral raise, standing, arms raised out to the sides to shoulder height, front view. The side deltoid muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "ba04ed60-0c77-43c0-9b4d-cf0e717bc856"
+  },
+  "images/exercices/pompes-inclinees-3d.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition doing bench dips: sitting on the edge of a flat bench with her BACK to the bench, hands gripping the bench edge behind her hips, hips lowered in front of the bench, elbows bent pointing backward, legs extended forward with heels on the floor, side view, ONLY the triceps in red. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "retouche": "fond éclairci en blanc et recadré au plus près (04/12)",
+   "note": "demandé en « bench dips », sorti en pompes inclinées face au banc : gardé et nommé pour ce qu’il montre"
+  },
+  "images/exercices/extension-nuque-3d.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition doing a seated overhead triceps extension, both hands holding one dumbbell behind the head, elbows pointing up, side view, the triceps in red. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "retouche": "fond éclairci en blanc et recadré au plus près (04/12)"
+  },
+  "images/exercices/planche-3d.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition holding a forearm plank on a mat, body in a straight line, side view. The abdominal and core muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "4524fab7-766a-4281-a519-19adda40a2b3"
+  },
+  "images/exercices/dead-bug-3d.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition lying on her back on a mat performing a dead bug, opposite arm and leg extended, side view. The deep core muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "8318d2b9-f8ea-4175-98db-cb97912d9c1d"
+  },
+  "images/photos/bol-yaourt.png": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Top-down food photo of a round ceramic bowl of thick greek yogurt topped with blueberries, blackberries, banana slices and a little granola, centered, isolated on a plain pure white background with a soft shadow, natural light, appetizing, no text, no logo.",
+   "detoure": "remove_background (Higgsfield)"
+  },
+  "assets/calyra/capture-accueil.png": {
+   "source": "capture de l’appli Calyra fournie par Adrien (30/11), détourée et agrandie (Higgsfield remove_background + upscale) ; libellés réécrits au rendu"
+  },
+  "assets/calyra/logo.png": {
+   "source": "logo de Calyra fourni par Adrien (30/11), agrandi (Higgsfield upscale)"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/photos/couverture-plan-a.jpg",
+   "texte_y": 230,
+   "fr": {
+    "texte": "Le plan pour t’entraîner 4 fois par semaine quand tu ne sais pas par où commencer :"
+   },
+   "en": {
+    "texte": "The plan to train 4 times a week when you have no idea where to start:"
+   },
+   "sr": {
+    "texte": "Plan za trening 4 puta nedeljno kad ne znaš odakle da počneš:"
+   },
+   "hu": {
+    "texte": "A terv heti 4 edzéshez, ha nem tudod, hol kezdd:"
+   },
+   "it": {
+    "texte": "Il piano per allenarti 4 volte a settimana quando non sai da dove iniziare:"
+   },
+   "ro": {
+    "texte": "Planul pentru 4 antrenamente pe săptămână când nu știi de unde să începi:"
+   },
+   "de": {
+    "texte": "Der Plan für 4 Trainingseinheiten pro Woche, wenn du nicht weißt, wo du anfangen sollst:"
+   }
+  },
+  {
+   "type": "plan",
+   "items": [
+    {
+     "image": "images/exercices/presse-cuisses.jpg"
+    },
+    {
+     "image": "images/exercices/squat-bulgare.jpg"
+    },
+    {
+     "image": "images/exercices/leg-extension.jpg"
+    },
+    {
+     "image": "images/exercices/goblet-squat.jpg"
+    },
+    {
+     "image": "images/exercices/leg-curl-assis.jpg"
+    },
+    {
+     "image": "images/exercices/mollets-debout.jpg"
+    }
+   ],
+   "fr": {
+    "focus": "construire · sculpter · force",
+    "titre": [
+     "bas du corps",
+     "jour 1"
+    ],
+    "chips": "quadriceps · ischios · mollets",
+    "lignes": [
+     {
+      "nom": "Presse à cuisses",
+      "badge": "4 × 10-12"
+     },
+     {
+      "nom": "Squat bulgare",
+      "badge": "3 × 10 / jambe"
+     },
+     {
+      "nom": "Leg extension",
+      "badge": "3 × 12-15"
+     },
+     {
+      "nom": "Goblet squat",
+      "badge": "3 × 12"
+     },
+     {
+      "nom": "Leg curl assis",
+      "badge": "3 × 12"
+     },
+     {
+      "nom": "Mollets debout",
+      "badge": "4 × 12-15"
+     }
+    ],
+    "bonus": {
+     "titre": "finisher cardio (facultatif)",
+     "texte": "12 à 15 minutes de marche inclinée, à un rythme où tu peux encore parler."
+    },
+    "pied": "la régularité compte plus que la perfection"
+   },
+   "en": {
+    "focus": "build · shape · strength",
+    "titre": [
+     "lower body",
+     "day 1"
+    ],
+    "chips": "quads · hamstrings · calves",
+    "lignes": [
+     {
+      "nom": "Leg press",
+      "badge": "4 × 10-12"
+     },
+     {
+      "nom": "Bulgarian split squat",
+      "badge": "3 × 10 / leg"
+     },
+     {
+      "nom": "Leg extension",
+      "badge": "3 × 12-15"
+     },
+     {
+      "nom": "Goblet squat",
+      "badge": "3 × 12"
+     },
+     {
+      "nom": "Seated leg curl",
+      "badge": "3 × 12"
+     },
+     {
+      "nom": "Standing calf raise",
+      "badge": "4 × 12-15"
+     }
+    ],
+    "bonus": {
+     "titre": "cardio finisher (optional)",
+     "texte": "12 to 15 minutes of incline walking, at a pace where you can still talk."
+    },
+    "pied": "consistency beats perfection"
+   },
+   "sr": {
+    "focus": "gradi · oblikuj · snaga",
+    "titre": [
+     "donji deo tela",
+     "dan 1"
+    ],
+    "chips": "kvadricepsi · zadnja loža · listovi",
+    "lignes": [
+     {
+      "nom": "Nožna presa",
+      "badge": "4 × 10-12"
+     },
+     {
+      "nom": "Bugarski čučanj",
+      "badge": "3 × 10 / nogu"
+     },
+     {
+      "nom": "Ekstenzija nogu",
+      "badge": "3 × 12-15"
+     },
+     {
+      "nom": "Goblet čučanj",
+      "badge": "3 × 12"
+     },
+     {
+      "nom": "Sedeći pregib nogu",
+      "badge": "3 × 12"
+     },
+     {
+      "nom": "Listovi stojeći",
+      "badge": "4 × 12-15"
+     }
+    ],
+    "bonus": {
+     "titre": "cardio na kraju (opciono)",
+     "texte": "12 do 15 minuta hoda uzbrdo, tempom uz koji još možeš da pričaš."
+    },
+    "pied": "doslednost je bolja od savršenstva"
+   },
+   "hu": {
+    "focus": "építs · formálj · erő",
+    "titre": [
+     "alsótest",
+     "1. nap"
+    ],
+    "chips": "combfeszítő · combhajlító · vádli",
+    "lignes": [
+     {
+      "nom": "Lábtolás",
+      "badge": "4 × 10-12"
+     },
+     {
+      "nom": "Bolgár guggolás",
+      "badge": "3 × 10 / láb"
+     },
+     {
+      "nom": "Lábnyújtás",
+      "badge": "3 × 12-15"
+     },
+     {
+      "nom": "Serleg guggolás",
+      "badge": "3 × 12"
+     },
+     {
+      "nom": "Ülő lábhajlítás",
+      "badge": "3 × 12"
+     },
+     {
+      "nom": "Álló vádliemelés",
+      "badge": "4 × 12-15"
+     }
+    ],
+    "bonus": {
+     "titre": "kardió lezárás (opcionális)",
+     "texte": "12–15 perc emelkedős gyaloglás olyan tempóban, hogy még tudj beszélni."
+    },
+    "pied": "a következetesség többet ér a tökéletességnél"
+   },
+   "it": {
+    "focus": "costruisci · modella · forza",
+    "titre": [
+     "parte bassa",
+     "giorno 1"
+    ],
+    "chips": "quadricipiti · femorali · polpacci",
+    "lignes": [
+     {
+      "nom": "Leg press",
+      "badge": "4 × 10-12"
+     },
+     {
+      "nom": "Squat bulgaro",
+      "badge": "3 × 10 / gamba"
+     },
+     {
+      "nom": "Leg extension",
+      "badge": "3 × 12-15"
+     },
+     {
+      "nom": "Goblet squat",
+      "badge": "3 × 12"
+     },
+     {
+      "nom": "Leg curl seduta",
+      "badge": "3 × 12"
+     },
+     {
+      "nom": "Calf raise in piedi",
+      "badge": "4 × 12-15"
+     }
+    ],
+    "bonus": {
+     "titre": "finisher cardio (facoltativo)",
+     "texte": "12-15 minuti di camminata in salita, a un ritmo in cui riesci ancora a parlare."
+    },
+    "pied": "la costanza batte la perfezione"
+   },
+   "ro": {
+    "focus": "construiește · modelează · forță",
+    "titre": [
+     "partea de jos",
+     "ziua 1"
+    ],
+    "chips": "cvadricepși · femurali · gambe",
+    "lignes": [
+     {
+      "nom": "Presă pentru picioare",
+      "badge": "4 × 10-12"
+     },
+     {
+      "nom": "Genuflexiuni bulgărești",
+      "badge": "3 × 10 / picior"
+     },
+     {
+      "nom": "Extensii la aparat",
+      "badge": "3 × 12-15"
+     },
+     {
+      "nom": "Goblet squat",
+      "badge": "3 × 12"
+     },
+     {
+      "nom": "Flexii șezând",
+      "badge": "3 × 12"
+     },
+     {
+      "nom": "Ridicări pe vârfuri",
+      "badge": "4 × 12-15"
+     }
+    ],
+    "bonus": {
+     "titre": "final cardio (opțional)",
+     "texte": "12-15 minute de mers pe înclinație, într-un ritm în care poți încă vorbi."
+    },
+    "pied": "constanța bate perfecțiunea"
+   },
+   "de": {
+    "focus": "aufbauen · formen · Kraft",
+    "titre": [
+     "Unterkörper",
+     "Tag 1"
+    ],
+    "chips": "Quadrizeps · Beinbeuger · Waden",
+    "lignes": [
+     {
+      "nom": "Beinpresse",
+      "badge": "4 × 10-12"
+     },
+     {
+      "nom": "Bulgarian Split Squat",
+      "badge": "3 × 10 / Bein"
+     },
+     {
+      "nom": "Beinstrecker",
+      "badge": "3 × 12-15"
+     },
+     {
+      "nom": "Goblet Squat",
+      "badge": "3 × 12"
+     },
+     {
+      "nom": "Sitzender Beinbeuger",
+      "badge": "3 × 12"
+     },
+     {
+      "nom": "Wadenheben stehend",
+      "badge": "4 × 12-15"
+     }
+    ],
+    "bonus": {
+     "titre": "Cardio-Finish (optional)",
+     "texte": "12 bis 15 Minuten Gehen mit Steigung, in einem Tempo, bei dem du noch sprechen kannst."
+    },
+    "pied": "Beständigkeit schlägt Perfektion"
+   }
+  },
+  {
+   "type": "plan",
+   "items": [
+    {
+     "image": "images/exercices/tirage-vertical-3d.jpg"
+    },
+    {
+     "image": "images/exercices/rowing-poulie-3d.jpg"
+    },
+    {
+     "image": "images/exercices/rowing-haltere-3d.jpg"
+    },
+    {
+     "image": "images/exercices/face-pull-3d.jpg"
+    },
+    {
+     "image": "images/exercices/curl-halteres-3d.jpg"
+    }
+   ],
+   "fr": {
+    "focus": "construire · sculpter · force",
+    "titre": [
+     "haut du corps",
+     "jour 2"
+    ],
+    "chips": "dos · biceps · épaules arrière",
+    "lignes": [
+     {
+      "nom": "Tirage vertical",
+      "badge": "3 × 8-10"
+     },
+     {
+      "nom": "Rowing poulie basse",
+      "badge": "3 × 10"
+     },
+     {
+      "nom": "Rowing haltère",
+      "badge": "3 × 10 / jambe"
+     },
+     {
+      "nom": "Face pull",
+      "badge": "3 × 12-15"
+     },
+     {
+      "nom": "Curl haltères alterné",
+      "badge": "3 × 10"
+     }
+    ],
+    "bonus": {
+     "titre": "finisher gainage (facultatif)",
+     "texte": "planche latérale : 3 × 30 secondes de chaque côté."
+    },
+    "pied": "la régularité compte plus que la perfection"
+   },
+   "en": {
+    "focus": "build · shape · strength",
+    "titre": [
+     "upper body",
+     "day 2"
+    ],
+    "chips": "back · biceps · rear delts",
+    "lignes": [
+     {
+      "nom": "Lat pulldown",
+      "badge": "3 × 8-10"
+     },
+     {
+      "nom": "Seated cable row",
+      "badge": "3 × 10"
+     },
+     {
+      "nom": "Dumbbell row",
+      "badge": "3 × 10 / leg"
+     },
+     {
+      "nom": "Face pull",
+      "badge": "3 × 12-15"
+     },
+     {
+      "nom": "Alternating dumbbell curl",
+      "badge": "3 × 10"
+     }
+    ],
+    "bonus": {
+     "titre": "core finisher (optional)",
+     "texte": "side plank: 3 × 30 seconds each side."
+    },
+    "pied": "consistency beats perfection"
+   },
+   "sr": {
+    "focus": "gradi · oblikuj · snaga",
+    "titre": [
+     "gornji deo tela",
+     "dan 2"
+    ],
+    "chips": "leđa · bicepsi · zadnja ramena",
+    "lignes": [
+     {
+      "nom": "Povlačenje na lat mašini",
+      "badge": "3 × 8-10"
+     },
+     {
+      "nom": "Veslanje na sajli sedeći",
+      "badge": "3 × 10"
+     },
+     {
+      "nom": "Veslanje bučicom",
+      "badge": "3 × 10 / nogu"
+     },
+     {
+      "nom": "Face pull",
+      "badge": "3 × 12-15"
+     },
+     {
+      "nom": "Naizmenični pregib bučicama",
+      "badge": "3 × 10"
+     }
+    ],
+    "bonus": {
+     "titre": "core na kraju (opciono)",
+     "texte": "bočni plank: 3 × 30 sekundi sa svake strane."
+    },
+    "pied": "doslednost je bolja od savršenstva"
+   },
+   "hu": {
+    "focus": "építs · formálj · erő",
+    "titre": [
+     "felsőtest",
+     "2. nap"
+    ],
+    "chips": "hát · bicepsz · hátsó váll",
+    "lignes": [
+     {
+      "nom": "Széles lehúzás",
+      "badge": "3 × 8-10"
+     },
+     {
+      "nom": "Ülő evezés csigán",
+      "badge": "3 × 10"
+     },
+     {
+      "nom": "Egykezes evezés",
+      "badge": "3 × 10 / láb"
+     },
+     {
+      "nom": "Face pull",
+      "badge": "3 × 12-15"
+     },
+     {
+      "nom": "Váltott karú bicepszhajlítás",
+      "badge": "3 × 10"
+     }
+    ],
+    "bonus": {
+     "titre": "törzs lezárás (opcionális)",
+     "texte": "oldalsó plank: 3 × 30 másodperc oldalanként."
+    },
+    "pied": "a következetesség többet ér a tökéletességnél"
+   },
+   "it": {
+    "focus": "costruisci · modella · forza",
+    "titre": [
+     "parte alta",
+     "giorno 2"
+    ],
+    "chips": "schiena · bicipiti · spalle posteriori",
+    "lignes": [
+     {
+      "nom": "Lat machine",
+      "badge": "3 × 8-10"
+     },
+     {
+      "nom": "Pulley basso",
+      "badge": "3 × 10"
+     },
+     {
+      "nom": "Rematore con manubrio",
+      "badge": "3 × 10 / gamba"
+     },
+     {
+      "nom": "Face pull",
+      "badge": "3 × 12-15"
+     },
+     {
+      "nom": "Curl alternato con manubri",
+      "badge": "3 × 10"
+     }
+    ],
+    "bonus": {
+     "titre": "finisher core (facoltativo)",
+     "texte": "plank laterale: 3 × 30 secondi per lato."
+    },
+    "pied": "la costanza batte la perfezione"
+   },
+   "ro": {
+    "focus": "construiește · modelează · forță",
+    "titre": [
+     "partea de sus",
+     "ziua 2"
+    ],
+    "chips": "spate · bicepși · deltoizi posteriori",
+    "lignes": [
+     {
+      "nom": "Tracțiuni la helcometru",
+      "badge": "3 × 8-10"
+     },
+     {
+      "nom": "Ramat la scripete",
+      "badge": "3 × 10"
+     },
+     {
+      "nom": "Ramat cu gantera",
+      "badge": "3 × 10 / picior"
+     },
+     {
+      "nom": "Face pull",
+      "badge": "3 × 12-15"
+     },
+     {
+      "nom": "Flexii alternative cu gantere",
+      "badge": "3 × 10"
+     }
+    ],
+    "bonus": {
+     "titre": "final core (opțional)",
+     "texte": "plank lateral: 3 × 30 de secunde pe parte."
+    },
+    "pied": "constanța bate perfecțiunea"
+   },
+   "de": {
+    "focus": "aufbauen · formen · Kraft",
+    "titre": [
+     "Oberkörper",
+     "Tag 2"
+    ],
+    "chips": "Rücken · Bizeps · hintere Schultern",
+    "lignes": [
+     {
+      "nom": "Latziehen",
+      "badge": "3 × 8-10"
+     },
+     {
+      "nom": "Rudern am Kabelzug",
+      "badge": "3 × 10"
+     },
+     {
+      "nom": "Einarmiges Kurzhantelrudern",
+      "badge": "3 × 10 / Bein"
+     },
+     {
+      "nom": "Face Pull",
+      "badge": "3 × 12-15"
+     },
+     {
+      "nom": "Alternierende Kurzhantelcurls",
+      "badge": "3 × 10"
+     }
+    ],
+    "bonus": {
+     "titre": "Rumpf-Finish (optional)",
+     "texte": "Seitstütz: 3 × 30 Sekunden pro Seite."
+    },
+    "pied": "Beständigkeit schlägt Perfektion"
+   }
+  },
+  {
+   "type": "calyra",
+   "numero": "03",
+   "fr": {
+    "titre": [
+     "calories &",
+     "protéines"
+    ],
+    "texte": "Quatre séances par semaine, c’est aussi de la régularité dans l’assiette : des protéines à chaque repas. Je photographie mes repas avec **l’appli Calyra** pour voir mes protéines et mes macros.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "en": {
+    "titre": [
+     "calories &",
+     "protein"
+    ],
+    "texte": "Four sessions a week also come down to consistency on your plate: protein at every meal. I snap my meals with **the Calyra app** to see my protein and macros.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "titre": [
+     "kalorije &",
+     "proteini"
+    ],
+    "texte": "Četiri treninga nedeljno znače i doslednost u tanjiru: proteini u svakom obroku. Slikam obroke u **aplikaciji Calyra** da vidim proteine i makroe.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "titre": [
+     "kalória &",
+     "fehérje"
+    ],
+    "texte": "A heti négy edzés a tányéron is következetességet jelent: fehérje minden étkezésnél. Lefotózom az étkezéseimet a **Calyra alkalmazásban**, hogy lássam a fehérjét és a makrókat.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "titre": [
+     "calorie &",
+     "proteine"
+    ],
+    "texte": "Quattro allenamenti a settimana significano anche costanza nel piatto: proteine a ogni pasto. Fotografo i pasti con l’**app Calyra** per vedere proteine e macro.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "titre": [
+     "calorii &",
+     "proteine"
+    ],
+    "texte": "Patru antrenamente pe săptămână înseamnă și constanță în farfurie: proteine la fiecare masă. Îmi fotografiez mesele cu **aplicația Calyra** ca să-mi văd proteinele și macronutrienții.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "titre": [
+     "kalorien &",
+     "protein"
+    ],
+    "texte": "Vier Einheiten pro Woche heißt auch Beständigkeit auf dem Teller: Protein zu jeder Mahlzeit. Ich fotografiere meine Mahlzeiten mit der **Calyra-App**, um Protein und Makros zu sehen.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   }
+  },
+  {
+   "type": "plan",
+   "items": [
+    {
+     "image": "images/exercices/hip-thrust.jpg"
+    },
+    {
+     "image": "images/exercices/souleve-de-terre-roumain.jpg"
+    },
+    {
+     "image": "images/exercices/fentes-arriere.jpg"
+    },
+    {
+     "image": "images/exercices/step-up.jpg"
+    },
+    {
+     "image": "images/exercices/machine-abducteurs.jpg"
+    },
+    {
+     "image": "images/exercices/kickback-poulie.jpg"
+    }
+   ],
+   "fr": {
+    "focus": "construire · sculpter · force",
+    "titre": [
+     "fessiers + jambes",
+     "jour 3"
+    ],
+    "chips": "fessiers · ischios · abducteurs",
+    "lignes": [
+     {
+      "nom": "Hip thrust",
+      "badge": "4 × 8-10"
+     },
+     {
+      "nom": "Soulevé de terre roumain",
+      "badge": "4 × 8-10"
+     },
+     {
+      "nom": "Fentes arrière",
+      "badge": "3 × 10 / jambe"
+     },
+     {
+      "nom": "Step-up",
+      "badge": "3 × 10 / jambe"
+     },
+     {
+      "nom": "Machine abducteurs",
+      "badge": "3 × 15"
+     },
+     {
+      "nom": "Kickback à la poulie",
+      "badge": "3 × 12 / jambe"
+     }
+    ],
+    "bonus": {
+     "titre": "finisher cardio (facultatif)",
+     "texte": "10 à 12 minutes de vélo, tranquille, juste pour finir la séance."
+    },
+    "pied": "la régularité compte plus que la perfection"
+   },
+   "en": {
+    "focus": "build · shape · strength",
+    "titre": [
+     "glutes + legs",
+     "day 3"
+    ],
+    "chips": "glutes · hamstrings · abductors",
+    "lignes": [
+     {
+      "nom": "Hip thrust",
+      "badge": "4 × 8-10"
+     },
+     {
+      "nom": "Romanian deadlift",
+      "badge": "4 × 8-10"
+     },
+     {
+      "nom": "Reverse lunges",
+      "badge": "3 × 10 / leg"
+     },
+     {
+      "nom": "Step-up",
+      "badge": "3 × 10 / leg"
+     },
+     {
+      "nom": "Abductor machine",
+      "badge": "3 × 15"
+     },
+     {
+      "nom": "Cable kickback",
+      "badge": "3 × 12 / leg"
+     }
+    ],
+    "bonus": {
+     "titre": "cardio finisher (optional)",
+     "texte": "10 to 12 minutes of easy cycling, just to finish the workout."
+    },
+    "pied": "consistency beats perfection"
+   },
+   "sr": {
+    "focus": "gradi · oblikuj · snaga",
+    "titre": [
+     "gluteusi + noge",
+     "dan 3"
+    ],
+    "chips": "gluteusi · zadnja loža · abduktori",
+    "lignes": [
+     {
+      "nom": "Hip thrust",
+      "badge": "4 × 8-10"
+     },
+     {
+      "nom": "Rumunsko mrtvo dizanje",
+      "badge": "4 × 8-10"
+     },
+     {
+      "nom": "Iskoraci unazad",
+      "badge": "3 × 10 / nogu"
+     },
+     {
+      "nom": "Step-up",
+      "badge": "3 × 10 / nogu"
+     },
+     {
+      "nom": "Mašina za abduktore",
+      "badge": "3 × 15"
+     },
+     {
+      "nom": "Kickback na sajli",
+      "badge": "3 × 12 / nogu"
+     }
+    ],
+    "bonus": {
+     "titre": "cardio na kraju (opciono)",
+     "texte": "10 do 12 minuta lagane vožnje bicikla, samo da završiš trening."
+    },
+    "pied": "doslednost je bolja od savršenstva"
+   },
+   "hu": {
+    "focus": "építs · formálj · erő",
+    "titre": [
+     "farizom + láb",
+     "3. nap"
+    ],
+    "chips": "farizom · combhajlító · távolító izmok",
+    "lignes": [
+     {
+      "nom": "Hip thrust",
+      "badge": "4 × 8-10"
+     },
+     {
+      "nom": "Román felhúzás",
+      "badge": "4 × 8-10"
+     },
+     {
+      "nom": "Hátra kitörés",
+      "badge": "3 × 10 / láb"
+     },
+     {
+      "nom": "Step-up",
+      "badge": "3 × 10 / láb"
+     },
+     {
+      "nom": "Combtávolító gép",
+      "badge": "3 × 15"
+     },
+     {
+      "nom": "Kickback csigán",
+      "badge": "3 × 12 / láb"
+     }
+    ],
+    "bonus": {
+     "titre": "kardió lezárás (opcionális)",
+     "texte": "10–12 perc könnyű bringázás, csak az edzés lezárásához."
+    },
+    "pied": "a következetesség többet ér a tökéletességnél"
+   },
+   "it": {
+    "focus": "costruisci · modella · forza",
+    "titre": [
+     "glutei + gambe",
+     "giorno 3"
+    ],
+    "chips": "glutei · femorali · abduttori",
+    "lignes": [
+     {
+      "nom": "Hip thrust",
+      "badge": "4 × 8-10"
+     },
+     {
+      "nom": "Stacco rumeno",
+      "badge": "4 × 8-10"
+     },
+     {
+      "nom": "Affondi indietro",
+      "badge": "3 × 10 / gamba"
+     },
+     {
+      "nom": "Step-up",
+      "badge": "3 × 10 / gamba"
+     },
+     {
+      "nom": "Macchina abduttori",
+      "badge": "3 × 15"
+     },
+     {
+      "nom": "Kickback al cavo",
+      "badge": "3 × 12 / gamba"
+     }
+    ],
+    "bonus": {
+     "titre": "finisher cardio (facoltativo)",
+     "texte": "10-12 minuti di bici tranquilla, solo per chiudere l’allenamento."
+    },
+    "pied": "la costanza batte la perfezione"
+   },
+   "ro": {
+    "focus": "construiește · modelează · forță",
+    "titre": [
+     "fesieri + picioare",
+     "ziua 3"
+    ],
+    "chips": "fesieri · femurali · abductori",
+    "lignes": [
+     {
+      "nom": "Hip thrust",
+      "badge": "4 × 8-10"
+     },
+     {
+      "nom": "Îndreptări românești",
+      "badge": "4 × 8-10"
+     },
+     {
+      "nom": "Fandări înapoi",
+      "badge": "3 × 10 / picior"
+     },
+     {
+      "nom": "Step-up",
+      "badge": "3 × 10 / picior"
+     },
+     {
+      "nom": "Aparat abductori",
+      "badge": "3 × 15"
+     },
+     {
+      "nom": "Kickback la scripete",
+      "badge": "3 × 12 / picior"
+     }
+    ],
+    "bonus": {
+     "titre": "final cardio (opțional)",
+     "texte": "10-12 minute de bicicletă ușoară, doar ca să închei antrenamentul."
+    },
+    "pied": "constanța bate perfecțiunea"
+   },
+   "de": {
+    "focus": "aufbauen · formen · Kraft",
+    "titre": [
+     "Po + Beine",
+     "Tag 3"
+    ],
+    "chips": "Po · Beinbeuger · Abduktoren",
+    "lignes": [
+     {
+      "nom": "Hip Thrust",
+      "badge": "4 × 8-10"
+     },
+     {
+      "nom": "Rumänisches Kreuzheben",
+      "badge": "4 × 8-10"
+     },
+     {
+      "nom": "Ausfallschritte rückwärts",
+      "badge": "3 × 10 / Bein"
+     },
+     {
+      "nom": "Step-up",
+      "badge": "3 × 10 / Bein"
+     },
+     {
+      "nom": "Abduktorenmaschine",
+      "badge": "3 × 15"
+     },
+     {
+      "nom": "Kickback am Kabelzug",
+      "badge": "3 × 12 / Bein"
+     }
+    ],
+    "bonus": {
+     "titre": "Cardio-Finish (optional)",
+     "texte": "10 bis 12 Minuten lockeres Radfahren, nur zum Abschluss des Trainings."
+    },
+    "pied": "Beständigkeit schlägt Perfektion"
+   }
+  },
+  {
+   "type": "plan",
+   "items": [
+    {
+     "image": "images/exercices/developpe-halteres-assis.jpg"
+    },
+    {
+     "image": "images/exercices/elevations-laterales-3d.jpg"
+    },
+    {
+     "image": "images/exercices/pompes-inclinees-3d.jpg"
+    },
+    {
+     "image": "images/exercices/extension-nuque-3d.jpg"
+    },
+    {
+     "image": "images/exercices/planche-3d.jpg"
+    },
+    {
+     "image": "images/exercices/dead-bug-3d.jpg"
+    }
+   ],
+   "fr": {
+    "focus": "construire · sculpter · force",
+    "titre": [
+     "corps entier",
+     "jour 4"
+    ],
+    "chips": "épaules · pectoraux · gainage",
+    "lignes": [
+     {
+      "nom": "Développé haltères assis",
+      "badge": "3 × 10"
+     },
+     {
+      "nom": "Élévations latérales",
+      "badge": "3 × 12-15"
+     },
+     {
+      "nom": "Pompes inclinées serrées",
+      "badge": "3 × 10-12"
+     },
+     {
+      "nom": "Extension au-dessus de la tête",
+      "badge": "3 × 12"
+     },
+     {
+      "nom": "Planche",
+      "badge": "3 × 30-45 s"
+     },
+     {
+      "nom": "Dead bug",
+      "badge": "3 × 10 / côté"
+     }
+    ],
+    "bonus": {
+     "titre": "finisher cardio (facultatif)",
+     "texte": "15 minutes d’escalier ou de marche inclinée, à ton rythme."
+    },
+    "pied": "la régularité compte plus que la perfection"
+   },
+   "en": {
+    "focus": "build · shape · strength",
+    "titre": [
+     "full body",
+     "day 4"
+    ],
+    "chips": "shoulders · chest · core",
+    "lignes": [
+     {
+      "nom": "Seated dumbbell press",
+      "badge": "3 × 10"
+     },
+     {
+      "nom": "Lateral raises",
+      "badge": "3 × 12-15"
+     },
+     {
+      "nom": "Close-grip incline push-up",
+      "badge": "3 × 10-12"
+     },
+     {
+      "nom": "Overhead triceps extension",
+      "badge": "3 × 12"
+     },
+     {
+      "nom": "Plank",
+      "badge": "3 × 30-45 s"
+     },
+     {
+      "nom": "Dead bug",
+      "badge": "3 × 10 / side"
+     }
+    ],
+    "bonus": {
+     "titre": "cardio finisher (optional)",
+     "texte": "15 minutes on the stair climber or incline walk, at your own pace."
+    },
+    "pied": "consistency beats perfection"
+   },
+   "sr": {
+    "focus": "gradi · oblikuj · snaga",
+    "titre": [
+     "celo telo",
+     "dan 4"
+    ],
+    "chips": "ramena · grudi · core",
+    "lignes": [
+     {
+      "nom": "Potisak bučicama sedeći",
+      "badge": "3 × 10"
+     },
+     {
+      "nom": "Bočna odručenja",
+      "badge": "3 × 12-15"
+     },
+     {
+      "nom": "Sklekovi na klupi uskim hvatom",
+      "badge": "3 × 10-12"
+     },
+     {
+      "nom": "Ekstenzija iznad glave",
+      "badge": "3 × 12"
+     },
+     {
+      "nom": "Plank",
+      "badge": "3 × 30-45 s"
+     },
+     {
+      "nom": "Dead bug",
+      "badge": "3 × 10 / strana"
+     }
+    ],
+    "bonus": {
+     "titre": "cardio na kraju (opciono)",
+     "texte": "15 minuta na stepenicama ili hoda uzbrdo, svojim tempom."
+    },
+    "pied": "doslednost je bolja od savršenstva"
+   },
+   "hu": {
+    "focus": "építs · formálj · erő",
+    "titre": [
+     "egész test",
+     "4. nap"
+    ],
+    "chips": "váll · mell · törzs",
+    "lignes": [
+     {
+      "nom": "Ülő vállból nyomás",
+      "badge": "3 × 10"
+     },
+     {
+      "nom": "Oldalemelés",
+      "badge": "3 × 12-15"
+     },
+     {
+      "nom": "Szűk fekvőtámasz padon",
+      "badge": "3 × 10-12"
+     },
+     {
+      "nom": "Fej feletti tricepsznyújtás",
+      "badge": "3 × 12"
+     },
+     {
+      "nom": "Plank",
+      "badge": "3 × 30-45 s"
+     },
+     {
+      "nom": "Dead bug",
+      "badge": "3 × 10 / oldal"
+     }
+    ],
+    "bonus": {
+     "titre": "kardió lezárás (opcionális)",
+     "texte": "15 perc lépcsőzőgép vagy emelkedős gyaloglás, a saját tempódban."
+    },
+    "pied": "a következetesség többet ér a tökéletességnél"
+   },
+   "it": {
+    "focus": "costruisci · modella · forza",
+    "titre": [
+     "tutto il corpo",
+     "giorno 4"
+    ],
+    "chips": "spalle · petto · core",
+    "lignes": [
+     {
+      "nom": "Lento con manubri seduta",
+      "badge": "3 × 10"
+     },
+     {
+      "nom": "Alzate laterali",
+      "badge": "3 × 12-15"
+     },
+     {
+      "nom": "Piegamenti inclinati stretti",
+      "badge": "3 × 10-12"
+     },
+     {
+      "nom": "Estensioni sopra la testa",
+      "badge": "3 × 12"
+     },
+     {
+      "nom": "Plank",
+      "badge": "3 × 30-45 s"
+     },
+     {
+      "nom": "Dead bug",
+      "badge": "3 × 10 / lato"
+     }
+    ],
+    "bonus": {
+     "titre": "finisher cardio (facoltativo)",
+     "texte": "15 minuti di scala o camminata in salita, al tuo ritmo."
+    },
+    "pied": "la costanza batte la perfezione"
+   },
+   "ro": {
+    "focus": "construiește · modelează · forță",
+    "titre": [
+     "tot corpul",
+     "ziua 4"
+    ],
+    "chips": "umeri · piept · core",
+    "lignes": [
+     {
+      "nom": "Presă cu gantere șezând",
+      "badge": "3 × 10"
+     },
+     {
+      "nom": "Ridicări laterale",
+      "badge": "3 × 12-15"
+     },
+     {
+      "nom": "Flotări înclinate cu priză îngustă",
+      "badge": "3 × 10-12"
+     },
+     {
+      "nom": "Extensii deasupra capului",
+      "badge": "3 × 12"
+     },
+     {
+      "nom": "Planșă",
+      "badge": "3 × 30-45 s"
+     },
+     {
+      "nom": "Dead bug",
+      "badge": "3 × 10 / parte"
+     }
+    ],
+    "bonus": {
+     "titre": "final cardio (opțional)",
+     "texte": "15 minute de scară sau mers pe înclinație, în ritmul tău."
+    },
+    "pied": "constanța bate perfecțiunea"
+   },
+   "de": {
+    "focus": "aufbauen · formen · Kraft",
+    "titre": [
+     "Ganzkörper",
+     "Tag 4"
+    ],
+    "chips": "Schultern · Brust · Rumpf",
+    "lignes": [
+     {
+      "nom": "Kurzhantel-Schulterdrücken",
+      "badge": "3 × 10"
+     },
+     {
+      "nom": "Seitheben",
+      "badge": "3 × 12-15"
+     },
+     {
+      "nom": "Enge Schrägliegestütze",
+      "badge": "3 × 10-12"
+     },
+     {
+      "nom": "Trizepsdrücken über Kopf",
+      "badge": "3 × 12"
+     },
+     {
+      "nom": "Plank",
+      "badge": "3 × 30-45 s"
+     },
+     {
+      "nom": "Dead Bug",
+      "badge": "3 × 10 / Seite"
+     }
+    ],
+    "bonus": {
+     "titre": "Cardio-Finish (optional)",
+     "texte": "15 Minuten Treppensteiger oder Gehen mit Steigung, in deinem Tempo."
+    },
+    "pied": "Beständigkeit schlägt Perfektion"
+   }
+  }
+ ]
+}

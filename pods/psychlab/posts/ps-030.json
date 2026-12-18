@@ -1,0 +1,469 @@
+{
+ "id": "ps-030",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@helidoe/photo/7581230283278519554",
+  "vues": 226000,
+  "publie_le": "2025-12-07",
+  "accroche": "how to prepare for the new year"
+ },
+ "titre": {
+  "en": "how to prepare for the new year",
+  "hu": "hogyan készülj fel az új évre",
+  "sr": "kako da se pripremiš za novu godinu",
+  "it": "come prepararti al nuovo anno",
+  "ro": "cum să te pregătești pentru anul nou",
+  "pt-BR": "como se preparar para o ano novo",
+  "tr": "yeni yıla nasıl hazırlanırsın"
+ },
+ "legendes": {
+  "en": "what's your first goal for next year?\n\n#newyear #goals #journaling",
+  "hu": "mi az első célod jövőre?\n\n#újév #célok #napló",
+  "sr": "koji ti je prvi cilj za sledeću godinu?\n\n#novagodina #ciljevi #dnevnik",
+  "it": "qual è il tuo primo obiettivo per l'anno prossimo?\n\n#annonuovo #obiettivi #diario",
+  "ro": "care e primul tău obiectiv pentru anul viitor?\n\n#anulnou #obiective #jurnal",
+  "pt-BR": "qual é sua primeira meta para o ano que vem?\n\n#anonovo #metas #diario",
+  "tr": "gelecek yıl için ilk hedefin ne?\n\n#yeniyıl #hedefler #günlük"
+ },
+ "musique": {
+  "titre": "Pepper-Tree (sa musique)",
+  "url": "https://www.tiktok.com/music/pepper-tree-6751217665324353538"
+ },
+ "images": {
+  "images/source/7560793699752348950/1.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 1
+  },
+  "images/fond/couverture-psych.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 1
+  },
+  "images/source/7570296051882593558/4.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 4
+  },
+  "images/fond/pluie.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 2
+  },
+  "images/source/7556716656752397590/5.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 5
+  },
+  "images/fond/livres.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 2
+  },
+  "images/source/7560793699752348950/5.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 5
+  },
+  "images/source/7556716656752397590/6.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 6
+  },
+  "images/source/7558113111946038551/2.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  },
+  "images/fond/baroque.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  },
+  "images/source/7556716656752397590/7.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 7
+  }
+ },
+ "notes": "Remake d'un post prouvé de @helidoe (second compte modèle du label) : « how to prepare for the new year » (226 k vues, 7/12/2025). Son accroche, sa structure (une idée par slide, une phrase en minuscules) et son nombre de slides ; SANS IA. Ses photos (une par slide, son texte dessus, des marques et des visages) ne se nettoient pas sans IA : chaque idée est posée sur les fonds propres du podz (ses slides de @psychlab0, son texte effacé par `npm run fond`), une photo par slide comme chez elle. Ses idées sauf le tri du placard (déjà dans ps-028), remplacé par la slide Sophia au milieu ; « 2026 » devient « next year », « tbr » devient « reading list ». Sa rue sous la pluie (enseignes floutées), ses vieux livres du 2/10 et du 13/10, son salon baroque. Aucune autre appli ni marque citée, aucun chiffre en Cormorant. Slide Sophia en 4e sur 7 (le LOGO, la phrase vraie).",
+ "slides": [
+  {
+   "image": "images/source/7560793699752348950/1.jpg",
+   "fond": "images/fond/couverture-psych.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      150,
+      860,
+      790,
+      190
+     ]
+    },
+    {
+     "id": "marque",
+     "type": "flou",
+     "box": [
+      1012,
+      118,
+      68,
+      92
+     ]
+    }
+   ],
+   "en": {
+    "c": "how to prepare\nfor the new year"
+   },
+   "hu": {
+    "c": "hogyan készülj fel\naz új évre"
+   },
+   "sr": {
+    "c": "kako da se pripremiš\nza novu godinu"
+   },
+   "it": {
+    "c": "come prepararti\nal nuovo anno"
+   },
+   "ro": {
+    "c": "cum să te pregătești\npentru anul nou"
+   },
+   "pt-BR": {
+    "c": "como se preparar\npara o ano novo"
+   },
+   "tr": {
+    "c": "yeni yıla\nnasıl hazırlanırsın"
+   }
+  },
+  {
+   "image": "images/source/7570296051882593558/4.jpg",
+   "fond": "images/fond/pluie.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      680,
+      880,
+      700
+     ]
+    },
+    {
+     "id": "coca",
+     "type": "flou",
+     "box": [
+      880,
+      700,
+      200,
+      120
+     ]
+    },
+    {
+     "id": "enseigne2",
+     "type": "flou",
+     "box": [
+      600,
+      660,
+      150,
+      120
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      690,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "create a reading list for the whole year or set yourself a reading goal"
+   },
+   "hu": {
+    "d": "állíts össze egy egész éves olvasmánylistát, vagy tűzz ki egy olvasási célt"
+   },
+   "sr": {
+    "d": "napravi spisak knjiga za celu godinu ili postavi sebi cilj u čitanju"
+   },
+   "it": {
+    "d": "crea una lista di letture per tutto l'anno o fissati un obiettivo di lettura"
+   },
+   "ro": {
+    "d": "fă-ți o listă de lecturi pentru tot anul sau stabilește-ți un obiectiv de citit"
+   },
+   "pt-BR": {
+    "d": "monte uma lista de leitura para o ano todo ou defina uma meta de leitura"
+   },
+   "tr": {
+    "d": "tüm yıl için bir okuma listesi hazırla ya da kendine bir okuma hedefi koy"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/5.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "make a vision board and make it ambitious"
+   },
+   "hu": {
+    "d": "készíts egy vision boardot, és legyen nagyratörő"
+   },
+   "sr": {
+    "d": "napravi tablu vizije i neka bude ambiciozna"
+   },
+   "it": {
+    "d": "crea una vision board e rendila ambiziosa"
+   },
+   "ro": {
+    "d": "fă-ți un vision board și fă-l ambițios"
+   },
+   "pt-BR": {
+    "d": "faça um quadro dos sonhos e capriche na ambição"
+   },
+   "tr": {
+    "d": "bir hayal panosu hazırla ve iddialı olsun"
+   }
+  },
+  {
+   "image": "images/source/7560793699752348950/5.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      520,
+      880,
+      720
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      560,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "buy a fresh journal and challenge yourself to write in it every day next year"
+   },
+   "hu": {
+    "d": "vegyél egy új naplót, és tűzd ki célul, hogy jövőre minden nap írsz bele"
+   },
+   "sr": {
+    "d": "kupi nov dnevnik i izazovi sebe da sledeće godine pišeš u njemu svaki dan"
+   },
+   "it": {
+    "d": "compra un diario nuovo e sfidati a scriverci ogni giorno l'anno prossimo"
+   },
+   "ro": {
+    "d": "cumpără-ți un jurnal nou și provoacă-te să scrii în el în fiecare zi anul viitor"
+   },
+   "pt-BR": {
+    "d": "compre um diário novo e se desafie a escrever nele todos os dias no ano que vem"
+   },
+   "tr": {
+    "d": "yeni bir günlük al ve gelecek yıl her gün yazmayı kendine görev edin"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/6.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      455,
+      525,
+      170,
+      170
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "learn something every day",
+    "d": "Ten minutes a day with the Sophia app: short lessons written by teachers (history, philosophy, science), with a quiz after each one."
+   },
+   "hu": {
+    "t": "tanulj valamit minden nap",
+    "d": "Napi tíz perc a Sophia alkalmazással: tanárok által írt rövid leckék (történelem, filozófia, tudomány), mindegyik után egy kvízzel."
+   },
+   "sr": {
+    "t": "nauči nešto svaki dan",
+    "d": "Deset minuta dnevno uz aplikaciju Sophia: kratke lekcije koje su napisali nastavnici (istorija, filozofija, nauka), sa kvizom posle svake."
+   },
+   "it": {
+    "t": "impara qualcosa ogni giorno",
+    "d": "Dieci minuti al giorno con l'app Sophia: brevi lezioni scritte da insegnanti (storia, filosofia, scienze), con un quiz dopo ognuna."
+   },
+   "ro": {
+    "t": "învață ceva în fiecare zi",
+    "d": "Zece minute pe zi cu aplicația Sophia: lecții scurte scrise de profesori (istorie, filozofie, științe), cu un test scurt după fiecare."
+   },
+   "pt-BR": {
+    "t": "aprenda algo todo dia",
+    "d": "Dez minutos por dia com o app Sophia: aulas curtas escritas por professores (história, filosofia, ciências), com um quiz depois de cada uma."
+   },
+   "tr": {
+    "t": "her gün bir şey öğren",
+    "d": "Sophia uygulamasıyla günde on dakika: öğretmenlerin yazdığı kısa dersler (tarih, felsefe, bilim) ve her birinin ardından kısa bir test."
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/2.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "think of ten main goals you want to focus on and how you're going to make them happen"
+   },
+   "hu": {
+    "d": "gondold végig, melyik tíz fő célra akarsz koncentrálni, és hogyan valósítod meg őket"
+   },
+   "sr": {
+    "d": "smisli deset glavnih ciljeva na koje želiš da se fokusiraš i kako ćeš ih ostvariti"
+   },
+   "it": {
+    "d": "pensa a dieci obiettivi principali su cui concentrarti e a come realizzarli"
+   },
+   "ro": {
+    "d": "gândește-te la zece obiective principale și la cum le vei duce la capăt"
+   },
+   "pt-BR": {
+    "d": "pense em dez metas principais e em como você vai realizá-las"
+   },
+   "tr": {
+    "d": "odaklanmak istediğin on ana hedefi ve bunları nasıl gerçekleştireceğini düşün"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/7.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "pick one new hobby you want to start (bookbinding, antiquing, archery: the weirder the better)"
+   },
+   "hu": {
+    "d": "válassz egy új hobbit, amibe belevágsz (könyvkötés, régiségek, íjászat: minél furcsább, annál jobb)"
+   },
+   "sr": {
+    "d": "izaberi jedan novi hobi koji želiš da započneš (povezivanje knjiga, antikviteti, streličarstvo: što čudnije, to bolje)"
+   },
+   "it": {
+    "d": "scegli un nuovo hobby da iniziare (rilegatura, antiquariato, tiro con l'arco: più strano è, meglio è)"
+   },
+   "ro": {
+    "d": "alege un hobby nou pe care vrei să-l începi (legătorie, antichități, tir cu arcul: cu cât mai ciudat, cu atât mai bine)"
+   },
+   "pt-BR": {
+    "d": "escolha um hobby novo para começar (encadernação, antiguidades, arco e flecha: quanto mais estranho, melhor)"
+   },
+   "tr": {
+    "d": "başlamak istediğin yeni bir hobi seç (ciltçilik, antika, okçuluk: ne kadar tuhafsa o kadar iyi)"
+   }
+  }
+ ]
+}

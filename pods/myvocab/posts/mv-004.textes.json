@@ -1,0 +1,245 @@
+{
+ "id": "mv-004",
+ "source": {
+  "tid": "7708314534666177823",
+  "vues": 206100,
+  "publie_le": "2026-11-15",
+  "accroche": "simple ways to make your everyday English more expressive"
+ },
+ "titre": {
+  "en": "simple ways to make your everyday English more expressive",
+  "tr": "Günlük konuşmanı daha etkileyici kılmanın basit yolları",
+  "hu": "Egyszerű módszerek, hogy a hétköznapi beszéded kifejezőbb legyen",
+  "pt-BR": "Jeitos simples de deixar seu português do dia a dia mais expressivo",
+  "sr": "Jednostavni načini da tvoj svakodnevni govor bude izražajniji",
+  "it": "Modi semplici per rendere il tuo italiano di tutti i giorni più espressivo",
+  "pl": "Proste sposoby, by twoja codzienna polszczyzna była bardziej wyrazista"
+ },
+ "legendes": {
+  "en": "simple ways to make your everyday English more expressive #vocabulary #BookTok #writing #learnontiktok #english",
+  "tr": "Günlük konuşmanı daha etkileyici kılmanın basit yolları #vocabulary #BookTok #writing #learnontiktok #english",
+  "hu": "Egyszerű módszerek, hogy a hétköznapi beszéded kifejezőbb legyen #vocabulary #BookTok #writing #learnontiktok #english",
+  "pt-BR": "Jeitos simples de deixar seu português do dia a dia mais expressivo #vocabulary #BookTok #writing #learnontiktok #english",
+  "sr": "Jednostavni načini da tvoj svakodnevni govor bude izražajniji #vocabulary #BookTok #writing #learnontiktok #english",
+  "it": "Modi semplici per rendere il tuo italiano di tutti i giorni più espressivo #vocabulary #BookTok #writing #learnontiktok #english",
+  "pl": "Proste sposoby, by twoja codzienna polszczyzna była bardziej wyrazista #vocabulary #BookTok #writing #learnontiktok #english"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7651355907242117918"
+ },
+ "notes": "Remake de son 205 k (« Words that make you sound INTELLIGENT », format « Instead of saying… », carte verte), même gabarit que mv-002 (atelier/cli-dire.ts). Même accroche que mv-002 chez elle (elle l'a postée deux fois). En anglais, ses slides 1 à 4 telles quelles ; ailleurs, un mot soutenu DE la langue par carte. Sa slide 5 (pub MyVocab) devient LA slide Bovary : son texte exact, une capture de Bovary (03_word-detail) dans son téléphone, sa carte App Store refaite.",
+ "couverture": {
+  "quadrillage": true,
+  "couleurMot": "#07a13e"
+ },
+ "couleurs": {
+  "carte": "#93cb95",
+  "essai": "#114b2d",
+  "prononciation": "#193a1a"
+ },
+ "telephone": [
+  77,
+  354,
+  408,
+  881
+ ],
+ "carte": [
+  540,
+  526,
+  385,
+  148
+ ],
+ "ecran": "03_word-detail.jpg",
+ "textes": {
+  "en": {
+   "couverture": "Words that make\nyou sound",
+   "mot": "INTELLIGENT",
+   "titre": "Instead of saying...",
+   "essai": "TRY THIS",
+   "paires": [
+    {
+     "banale": "“You’re assuming too much.”",
+     "soutenue": "“That’s presumptuous.”",
+     "prononciation": "prih-ZUMP-choo-us",
+     "definition": "Too confident in assuming or expecting something."
+    },
+    {
+     "banale": "“He wasn’t being serious.”",
+     "soutenue": "“He was being facetious.”",
+     "prononciation": "fuh-SEE-shus",
+     "definition": "Joking about something that should be taken seriously."
+    },
+    {
+     "banale": "“That makes it sound too simple.”",
+     "soutenue": "“That’s reductive.”",
+     "prononciation": "rih-DUK-tiv",
+     "definition": "Oversimplifying something and missing important details."
+    }
+   ],
+   "pub": "Search “Bovary: Learn New Words”\non the App Store for more!"
+  },
+  "tr": {
+   "couverture": "Seni daha\nzeki gösteren",
+   "mot": "KELİMELER",
+   "titre": "Bunu söylemek yerine...",
+   "essai": "ŞUNU DENE",
+   "paires": [
+    {
+     "banale": "“Çok fazla şey varsayıyorsun.”",
+     "soutenue": "“Bu fazla cüretkâr.”",
+     "prononciation": "cü-ret-KÂR",
+     "definition": "Bir şeyi varsaymakta ya da beklemekte aşırı emin."
+    },
+    {
+     "banale": "“Ciddi değildi.”",
+     "soutenue": "“Laubali davranıyordu.”",
+     "prononciation": "la-u-ba-Lİ",
+     "definition": "Ciddiye alınması gereken bir şeyle şakalaşan."
+    },
+    {
+     "banale": "“Bu, onu fazla basit gösteriyor.”",
+     "soutenue": "“Bu indirgemeci.”",
+     "prononciation": "in-dir-ge-me-Cİ",
+     "definition": "Bir şeyi aşırı basitleştirip önemli ayrıntıları atlayan."
+    }
+   ],
+   "pub": "Daha fazlası için App Store’da\n“Bovary: Learn New Words” diye arat!"
+  },
+  "hu": {
+   "couverture": "Szavak, amelyektől\núgy hangzol, mint egy",
+   "mot": "ZSENI",
+   "titre": "Ne azt mondd...",
+   "essai": "MONDD INKÁBB",
+   "paires": [
+    {
+     "banale": "„Túl sokat feltételezel.”",
+     "soutenue": "„Ez elbizakodott.”",
+     "prononciation": "EL-bi-za-ko-dott",
+     "definition": "Túl magabiztos abban, amit feltételez vagy elvár."
+    },
+    {
+     "banale": "„Nem gondolta komolyan.”",
+     "soutenue": "„Léhán viselkedett.”",
+     "prononciation": "LÉ-hán",
+     "definition": "Tréfálkozik azon, amit komolyan kellene venni."
+    },
+    {
+     "banale": "„Ettől túl egyszerűnek tűnik.”",
+     "soutenue": "„Ez leegyszerűsítő.”",
+     "prononciation": "LE-egy-sze-rű-sí-tő",
+     "definition": "Túlegyszerűsít, és fontos részleteket hagy ki."
+    }
+   ],
+   "pub": "Keresd a „Bovary: Learn New Words”\nappot az App Store-ban még többért!"
+  },
+  "pt-BR": {
+   "couverture": "Palavras que fazem\nvocê parecer",
+   "mot": "INTELIGENTE",
+   "titre": "Em vez de dizer...",
+   "essai": "TENTE ISTO",
+   "paires": [
+    {
+     "banale": "“Você está supondo demais.”",
+     "soutenue": "“Isso é presunçoso.”",
+     "prononciation": "pre-sun-ÇO-so",
+     "definition": "Confiante demais ao supor ou esperar algo."
+    },
+    {
+     "banale": "“Ele não estava falando sério.”",
+     "soutenue": "“Ele estava sendo jocoso.”",
+     "prononciation": "jo-CO-so",
+     "definition": "Brinca com algo que deveria ser levado a sério."
+    },
+    {
+     "banale": "“Isso faz parecer simples demais.”",
+     "soutenue": "“Isso é reducionista.”",
+     "prononciation": "re-du-cio-NIS-ta",
+     "definition": "Simplifica demais e ignora detalhes importantes."
+    }
+   ],
+   "pub": "Pesquise “Bovary: Learn New Words”\nna App Store para ver mais!"
+  },
+  "sr": {
+   "couverture": "Reči zbog kojih\nzvučiš",
+   "mot": "PAMETNO",
+   "titre": "Umesto da kažeš...",
+   "essai": "PROBAJ OVO",
+   "paires": [
+    {
+     "banale": "„Previše pretpostavljaš.“",
+     "soutenue": "„To je drsko.“",
+     "prononciation": "DRS-ko",
+     "definition": "Previše slobodno, bez osećaja za granice."
+    },
+    {
+     "banale": "„Nije bio ozbiljan.“",
+     "soutenue": "„Bio je lakomislen.“",
+     "prononciation": "la-KO-mi-slen",
+     "definition": "Olako shvata ono što bi trebalo uzeti ozbiljno."
+    },
+    {
+     "banale": "„Zbog toga sve zvuči previše jednostavno.“",
+     "soutenue": "„To je pojednostavljeno.“",
+     "prononciation": "po-jed-NO-stav-lje-no",
+     "definition": "Previše uprošćava i izostavlja važne detalje."
+    }
+   ],
+   "pub": "Potraži „Bovary: Learn New Words“\nna App Store-u za još više!"
+  },
+  "it": {
+   "couverture": "Parole che ti fanno\nsembrare",
+   "mot": "INTELLIGENTE",
+   "titre": "Invece di dire...",
+   "essai": "PROVA QUESTO",
+   "paires": [
+    {
+     "banale": "«Stai dando troppo per scontato.»",
+     "soutenue": "«È presuntuoso.»",
+     "prononciation": "pre-sun-tu-O-so",
+     "definition": "Troppo sicuro nel supporre o pretendere qualcosa."
+    },
+    {
+     "banale": "«Non stava parlando sul serio.»",
+     "soutenue": "«Era faceto.»",
+     "prononciation": "fa-CE-to",
+     "definition": "Scherza su qualcosa che andrebbe preso sul serio."
+    },
+    {
+     "banale": "«Così sembra troppo semplice.»",
+     "soutenue": "«È riduttivo.»",
+     "prononciation": "ri-dut-TI-vo",
+     "definition": "Semplifica troppo e trascura dettagli importanti."
+    }
+   ],
+   "pub": "Cerca «Bovary: Learn New Words»\nsull’App Store per scoprirne di più!"
+  },
+  "pl": {
+   "couverture": "Słowa, dzięki którym\nbrzmisz",
+   "mot": "INTELIGENTNIE",
+   "titre": "Zamiast mówić...",
+   "essai": "SPRÓBUJ TEGO",
+   "paires": [
+    {
+     "banale": "„Za dużo zakładasz.”",
+     "soutenue": "„To zuchwałe.”",
+     "prononciation": "zu-CHWA-łe",
+     "definition": "Zbyt pewny siebie w tym, co zakłada lub czego oczekuje."
+    },
+    {
+     "banale": "„Nie mówił poważnie.”",
+     "soutenue": "„Był frywolny.”",
+     "prononciation": "fry-WOL-ny",
+     "definition": "Żartujący z czegoś, co należy traktować poważnie."
+    },
+    {
+     "banale": "„Przez to brzmi zbyt prosto.”",
+     "soutenue": "„To redukcjonistyczne.”",
+     "prononciation": "re-duk-cjo-ni-STYCZ-ne",
+     "definition": "Nadmiernie upraszczające, pomijające ważne szczegóły."
+    }
+   ],
+   "pub": "Wyszukaj „Bovary: Learn New Words”\nw App Store, by poznać więcej!"
+  }
+ }
+}

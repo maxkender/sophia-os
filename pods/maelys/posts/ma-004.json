@@ -14,7 +14,13 @@
     "sr": "šta anksioznost radi tvom telu a da ne primetiš",
     "it": "cosa fa l'ansia al tuo corpo senza che te ne accorga",
     "pt-BR": "o que a ansiedade faz com o seu corpo sem você perceber",
-    "ro": "ce îi face anxietatea corpului tău fără să observi"
+    "ro": "ce îi face anxietatea corpului tău fără să observi",
+    "tr": "kaygının sen fark etmeden vücuduna yaptıkları",
+    "de": "was angst mit deinem körper macht, ohne dass du es merkst",
+    "el": "τι κάνει το άγχος στο σώμα σου χωρίς να το καταλαβαίνεις",
+    "es-419": "lo que la ansiedad le hace a tu cuerpo sin que te des cuenta",
+    "sk": "čo robí úzkosť s tvojím telom, bez toho aby si si to všimla",
+    "cs": "co dělá úzkost s tvým tělem, aniž by sis toho všimla"
   },
   "legendes": {
     "fr": "courage <3\n\n#santementale #anxiete #pourtoi",
@@ -23,7 +29,13 @@
     "sr": "drži se <3\n\n#mentalnozdravlje #anksioznost #fyp",
     "it": "forza <3\n\n#salutementale #ansia #perte",
     "pt-BR": "força <3\n\n#saudemental #ansiedade #fyp",
-    "ro": "curaj <3\n\n#sanatatemintala #anxietate #fyp"
+    "ro": "curaj <3\n\n#sanatatemintala #anxietate #fyp",
+    "tr": "güçlü kal <3\n\n#ruhsağlığı #kaygı #keşfet",
+    "de": "kopf hoch <3\n\n#mentalegesundheit #angst #fyp",
+    "el": "κουράγιο <3\n\n#ψυχικήυγεία #άγχος #fyp",
+    "es-419": "ánimo <3\n\n#saludmental #ansiedad #parati",
+    "sk": "drž sa <3\n\n#dusevnezdravie #uzkost #fyp",
+    "cs": "drž se <3\n\n#dusevnizdravi #uzkost #fyp"
   },
   "musique": {
     "titre": "Tattoo (Instrumental) - ShyBully",
@@ -128,6 +140,30 @@
       "ro": {
         "t": "ce îi face anxietatea corpului tău fără să observi",
         "s": "de la o fată anxioasă\nde doi ani"
+      },
+      "tr": {
+        "t": "kaygının sen fark etmeden vücuduna yaptıkları",
+        "s": "iki yıldır kaygılı\nolan bir kızdan"
+      },
+      "de": {
+        "t": "was angst mit deinem körper macht, ohne dass du es merkst",
+        "s": "von einem mädchen, das seit\nzwei jahren angst hat"
+      },
+      "el": {
+        "t": "τι κάνει το άγχος στο σώμα σου χωρίς να το καταλαβαίνεις",
+        "s": "από ένα κορίτσι με άγχος\nεδώ και δύο χρόνια"
+      },
+      "es-419": {
+        "t": "lo que la ansiedad le hace a tu cuerpo sin que te des cuenta",
+        "s": "de una chica con ansiedad\ndesde hace dos años"
+      },
+      "sk": {
+        "t": "čo robí úzkosť s tvojím telom, bez toho aby si si to všimla",
+        "s": "od dievčaťa, ktoré má\núzkosť už dva roky"
+      },
+      "cs": {
+        "t": "co dělá úzkost s tvým tělem, aniž by sis toho všimla",
+        "s": "od holky, která má\núzkost už dva roky"
       }
     },
     {
@@ -172,6 +208,30 @@
       "ro": {
         "t": "1.umerii lipiți de urechi",
         "c": "nici nu mai observi. anxietatea ți s-a instalat în umeri, și ei nu se mai relaxează."
+      },
+      "tr": {
+        "t": "1.kulaklarına\nyapışmış omuzlar",
+        "c": "artık fark etmiyorsun bile. kaygın omuzlarına yerleşti ve omuzların artık hiç gevşemiyor."
+      },
+      "de": {
+        "t": "1.schultern bis zu den ohren",
+        "c": "du merkst es nicht mal mehr. deine angst hat sich in deinen schultern eingenistet, und sie lassen nicht mehr locker."
+      },
+      "el": {
+        "t": "1.ώμοι κολλημένοι στα αυτιά",
+        "c": "δεν το βλέπεις καν πια. το άγχος σου εγκαταστάθηκε στους ώμους σου, και δεν χαλαρώνουν πια."
+      },
+      "es-419": {
+        "t": "1.los hombros pegados a las orejas",
+        "c": "ya ni lo notas. tu ansiedad se instaló en tus hombros, y ya no se relajan."
+      },
+      "sk": {
+        "t": "1.ramená prilepené k ušiam",
+        "c": "už si to ani nevšímaš. úzkosť sa ti usadila v ramenách a tie sa už neuvoľnia."
+      },
+      "cs": {
+        "t": "1.ramena přilepená k uším",
+        "c": "už si toho ani nevšímáš. úzkost se ti usadila v ramenou a ta už se neuvolní."
       }
     },
     {
@@ -216,6 +276,30 @@
       "ro": {
         "t": "2.să oftezi toată ziua",
         "c": "oftezi fără să știi de ce. nu mai respiri normal pentru că _anxietatea nu te lasă_."
+      },
+      "tr": {
+        "t": "2.gün boyu iç çekmek",
+        "c": "neden olduğunu bilmeden iç çekiyorsun. artık normal nefes almıyorsun çünkü _kaygı buna_\n_izin vermiyor_."
+      },
+      "de": {
+        "t": "2.den ganzen tag seufzen",
+        "c": "du seufzt, ohne zu wissen, warum. du atmest nicht mehr normal, weil _die angst dich daran hindert_."
+      },
+      "el": {
+        "t": "2.να αναστενάζεις όλη μέρα",
+        "c": "αναστενάζεις χωρίς να ξέρεις γιατί. δεν αναπνέεις πια κανονικά γιατί _το άγχος σε εμποδίζει_."
+      },
+      "es-419": {
+        "t": "2.suspirar todo el día",
+        "c": "suspiras sin saber por qué. ya no respiras normal porque _la ansiedad no te deja_."
+      },
+      "sk": {
+        "t": "2.vzdychať celý deň",
+        "c": "vzdycháš a nevieš prečo. už nedýchaš normálne, lebo _úzkosť ti v tom bráni_."
+      },
+      "cs": {
+        "t": "2.vzdychat celý den",
+        "c": "vzdycháš a nevíš proč. už nedýcháš normálně, protože _ti v tom úzkost brání_."
       }
     },
     {
@@ -260,6 +344,30 @@
       "ro": {
         "t": "3.să-ți rozi unghiile sau să-ți ciupești pielea",
         "c": "o faci fără să te gândești, când vorbești sau în fața unui ecran. mâinile tale eliberează _o tensiune legată de anxietate_."
+      },
+      "tr": {
+        "t": "3.tırnaklarını yemek ya da derini yolmak",
+        "c": "düşünmeden yapıyorsun, konuşurken ya da ekrana bakarken. ellerin _kaygıdan gelen bir gerginliği_ atıyor."
+      },
+      "de": {
+        "t": "3.nägelkauen oder an der haut zupfen",
+        "c": "du machst es, ohne nachzudenken, beim reden oder vorm bildschirm. deine hände lassen _eine spannung aus der angst_ raus."
+      },
+      "el": {
+        "t": "3.να τρως τα νύχια ή να ξύνεις το δέρμα",
+        "c": "το κάνεις χωρίς να το σκέφτεσαι, όταν μιλάς ή μπροστά σε μια οθόνη. τα χέρια σου βγάζουν _μια ένταση από το άγχος_."
+      },
+      "es-419": {
+        "t": "3.morderte las uñas o pellizcarte la piel",
+        "c": "lo haces sin pensar, hablando o frente a una pantalla. tus manos sueltan _una tensión que viene de la ansiedad_."
+      },
+      "sk": {
+        "t": "3.obhrýzať si nechty alebo škrabať kožu",
+        "c": "robíš to bez rozmýšľania, keď rozprávaš alebo pred obrazovkou. tvoje ruky uvoľňujú _napätie z úzkosti_."
+      },
+      "cs": {
+        "t": "3.kousat si nehty nebo drásat kůži",
+        "c": "děláš to bez přemýšlení, když mluvíš nebo před obrazovkou. tvoje ruce uvolňují _napětí z úzkosti_."
       }
     },
     {
@@ -304,6 +412,30 @@
       "ro": {
         "t": "4.să tresari la cel mai\nmic zgomot",
         "c": "o ușă trântită și inima îți sare. creierul tău urmărește totul, _tot timpul, pentru_\n_orice eventualitate_."
+      },
+      "tr": {
+        "t": "4.en ufak seste irkilmek",
+        "c": "bir kapı çarpıyor ve kalbin yerinden fırlıyor. beynin her şeyi izliyor, _her zaman, her_\n_ihtimale karşı_."
+      },
+      "de": {
+        "t": "4.beim kleinsten geräusch zusammenzucken",
+        "c": "eine tür knallt und dein herz springt. dein gehirn überwacht alles, _die ganze zeit, für alle fälle_."
+      },
+      "el": {
+        "t": "4.να τινάζεσαι με τον παραμικρό θόρυβο",
+        "c": "μια πόρτα χτυπάει και η καρδιά σου πετάγεται. ο εγκέφαλός σου παρακολουθεί τα πάντα, _συνέχεια, για κάθε ενδεχόμενο_."
+      },
+      "es-419": {
+        "t": "4.sobresaltarte con el mínimo ruido",
+        "c": "una puerta se azota y tu corazón da un salto. tu cerebro vigila todo, _todo el tiempo, por si acaso_."
+      },
+      "sk": {
+        "t": "4.strhnúť sa pri najmenšom zvuku",
+        "c": "buchnú dvere a srdce ti poskočí. mozog stráži všetko, _stále, pre istotu_."
+      },
+      "cs": {
+        "t": "4.leknout se při sebemenším zvuku",
+        "c": "bouchnou dveře a srdce ti poskočí. mozek hlídá všechno, _pořád, pro jistotu_."
       }
     },
     {
@@ -328,7 +460,7 @@
         }
       ],
       "fr": {
-        "t": "5.oublier ce qu'on vient de te dire",
+        "t": "5.oublier ce qu'on vient de\nte dire",
         "c": "ta tête est tellement pleine de pensées anxieuses qu'il n'y a _plus de place pour le reste_.\n\nmoi j'utilise _l'app Artura_ pour sortir de ces pensées : elle a été créée pour réduire l'anxiété en apprenant l'art, un tableau à la fois. et ça a marché pour moi."
       },
       "en": {
@@ -354,6 +486,30 @@
       "ro": {
         "t": "5.să uiți ce ți s-a\nspus adineauri",
         "c": "mintea ta e atât de plină de gânduri anxioase încât _nu mai e loc pentru altceva_.\n\neu folosesc _aplicația Artura_ ca să ies din gândurile astea: a fost creată ca să reducă anxietatea prin învățarea artei, câte un tablou pe rând. și la mine a funcționat."
+      },
+      "tr": {
+        "t": "5.sana az önce\nsöyleneni unutmak",
+        "c": "kafan kaygılı düşüncelerle o kadar dolu ki _başka şeye yer kalmıyor_.\n\nben bu düşüncelerden çıkmak için _Artura uygulamasını_ kullanıyorum: sanatı öğrenerek kaygıyı azaltmak için yaratıldı, her seferinde bir tablo. ve bende işe yaradı."
+      },
+      "de": {
+        "t": "5.vergessen, was man dir gerade gesagt hat",
+        "c": "dein kopf ist so voll mit ängstlichen gedanken, dass _kein platz mehr für den rest_ ist.\n\nich nutze _die app Artura_, um aus diesen gedanken rauszukommen: sie wurde entwickelt, um angst durch das kennenlernen von kunst zu reduzieren, ein gemälde nach dem anderen. und bei mir hat’s funktioniert."
+      },
+      "el": {
+        "t": "5.να ξεχνάς τι σου είπαν μόλις τώρα",
+        "c": "το μυαλό σου είναι τόσο γεμάτο αγχωτικές σκέψεις που _δεν μένει χώρος για τα άλλα_.\n\nεγώ χρησιμοποιώ _την εφαρμογή Artura_ για να βγαίνω από αυτές τις σκέψεις: δημιουργήθηκε για να μειώνει το άγχος μαθαίνοντας για την τέχνη, έναν πίνακα τη φορά. και σε μένα έπιασε."
+      },
+      "es-419": {
+        "t": "5.olvidar lo que te acaban de decir",
+        "c": "tu cabeza está tan llena de pensamientos ansiosos que _no queda espacio para lo demás_.\n\nyo uso _la app Artura_ para salir de esos pensamientos: fue creada para reducir la ansiedad aprendiendo sobre arte, una pintura a la vez. y a mí me funcionó."
+      },
+      "sk": {
+        "t": "5.zabudnúť, čo ti práve povedali",
+        "c": "hlavu máš tak plnú úzkostných myšlienok, že _na nič iné už nie je miesto_.\n\nja používam _aplikáciu Artura_, aby som sa z tých myšlienok dostala: vznikla na to, aby znižovala úzkosť cez učenie o umení, jeden obraz po druhom. a u mňa to zabralo."
+      },
+      "cs": {
+        "t": "5.zapomenout, co ti\nprávě řekli",
+        "c": "hlavu máš tak plnou úzkostných myšlenek, že _na nic jiného už není místo_.\n\npoužívám _aplikaci Artura_, abych se z těch myšlenek dostala: vznikla, aby snižovala úzkost díky poznávání umění, jeden obraz po druhém. a u mě to fungovalo."
       }
     },
     {
@@ -398,6 +554,30 @@
       "ro": {
         "t": "6.o burtă care face ce vrea",
         "c": "balonare, crampe, dureri de burtă înainte să ieși. _burta ta reacționează la stres înaintea ta_."
+      },
+      "tr": {
+        "t": "6.kafasına göre takılan\nbir mide",
+        "c": "şişkinlik, kramplar, dışarı çıkmadan önce karın ağrısı. _miden strese senden önce tepki veriyor_."
+      },
+      "de": {
+        "t": "6.ein bauch, der verrücktspielt",
+        "c": "blähungen, krämpfe, bauchweh, bevor du rausgehst. _dein bauch reagiert vor dir auf stress_."
+      },
+      "el": {
+        "t": "6.ένα στομάχι που κάνει ό,τι θέλει",
+        "c": "φούσκωμα, κράμπες, πόνος στην κοιλιά πριν βγεις. _το στομάχι σου αντιδρά στο στρες πριν από σένα_."
+      },
+      "es-419": {
+        "t": "6.un estómago que hace lo que quiere",
+        "c": "inflamación, cólicos, dolor de panza antes de salir. _tu estómago reacciona al estrés antes que tú_."
+      },
+      "sk": {
+        "t": "6.brucho, ktoré si robí, čo chce",
+        "c": "nafukovanie, kŕče, bolesť brucha pred odchodom. _tvoje brucho reaguje na stres skôr ako ty_."
+      },
+      "cs": {
+        "t": "6.břicho, které si dělá,\nco chce",
+        "c": "nadýmání, křeče, bolest břicha před odchodem. _tvoje břicho reaguje na stres dřív než ty_."
       }
     },
     {
@@ -442,6 +622,30 @@
       "ro": {
         "t": "7.să te simți secătuită fără să fi făcut nimic",
         "c": "ai stat jos toată ziua și totuși ești epuizată. anxietatea _obosește cât un efort adevărat_."
+      },
+      "tr": {
+        "t": "7.hiçbir şey yapmadan tükenmiş hissetmek",
+        "c": "bütün gün oturdun ama yine de bitkinsin. kaygı _gerçek bir çaba kadar yorar_."
+      },
+      "de": {
+        "t": "7.sich leer fühlen, ohne etwas getan zu haben",
+        "c": "du hast den ganzen tag gesessen und bist trotzdem erschöpft. angst _macht so müde wie echte anstrengung_."
+      },
+      "el": {
+        "t": "7.να νιώθεις άδεια χωρίς να έχεις κάνει τίποτα",
+        "c": "κάθισες όλη μέρα κι όμως είσαι εξαντλημένη. το άγχος _κουράζει όσο μια πραγματική προσπάθεια_."
+      },
+      "es-419": {
+        "t": "7.sentirte vacía sin haber hecho nada",
+        "c": "estuviste sentada todo el día y aun así estás agotada. la ansiedad _cansa tanto como un esfuerzo de verdad_."
+      },
+      "sk": {
+        "t": "7.cítiť sa vyžmýkaná bez toho, aby si niečo robila",
+        "c": "celý deň si sedela, a aj tak si vyčerpaná. úzkosť _unaví rovnako ako skutočná námaha_."
+      },
+      "cs": {
+        "t": "7.cítit se vyždímaná, aniž bys něco dělala",
+        "c": "celý den jsi seděla, a stejně jsi vyčerpaná. úzkost _unaví stejně jako skutečná námaha_."
       }
     },
     {
@@ -486,6 +690,24 @@
       },
       "ro": {
         "c": "salvează ca să nu uiți :)\ndă follow <3"
+      },
+      "tr": {
+        "c": "unutmamak için kaydet :)\ntakip et <3"
+      },
+      "de": {
+        "c": "speichern, um es nicht zu vergessen :)\nfolg mir <3"
+      },
+      "el": {
+        "c": "αποθήκευσε για να μην το ξεχάσεις :)\nκάνε follow <3"
+      },
+      "es-419": {
+        "c": "guárdalo para no olvidarlo :)\nsígueme <3"
+      },
+      "sk": {
+        "c": "ulož si to, nech nezabudneš :)\nsleduj ma <3"
+      },
+      "cs": {
+        "c": "ulož si to, ať nezapomeneš :)\nsleduj mě <3"
       }
     }
   ]

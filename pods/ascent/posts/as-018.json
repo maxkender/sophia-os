@@ -1,0 +1,621 @@
+{
+ "id": "as-018",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ascentialism/photo/7633230398218128671",
+  "vues": 15200,
+  "publie_le": "2026-04-27",
+  "accroche": "The modern polymaths roadmap"
+ },
+ "titre": {
+  "en": "The modern polymaths roadmap",
+  "hu": "A modern polihisztor térképe",
+  "sr": "Mapa modernog polimate",
+  "it": "La mappa del polimata moderno",
+  "pt-BR": "O roteiro do polímata moderno",
+  "el": "Ο χάρτης του σύγχρονου πολυμαθούς",
+  "ro": "Harta polimatului modern"
+ },
+ "legendes": {
+  "en": "Is the way #learning #darkacademia #studytok #selfimprovement #focus",
+  "hu": "Ez az út #tanulás #darkacademia #studytok #önfejlesztés #fókusz",
+  "sr": "Ovo je put #učenje #darkacademia #studytok #samorazvoj #fokus",
+  "it": "È questa la strada #imparare #darkacademia #studytok #crescitapersonale #concentrazione",
+  "pt-BR": "É esse o caminho #aprender #darkacademia #studytok #autodesenvolvimento #foco",
+  "el": "Αυτός είναι ο δρόμος #μάθηση #darkacademia #studytok #αυτοβελτίωση #συγκέντρωση",
+  "ro": "Asta e calea #invatare #darkacademia #studytok #dezvoltarepersonala #concentrare"
+ },
+ "musique": {
+  "titre": "Deep Force Cello",
+  "url": "https://www.tiktok.com/music/deep-force-cello-7605367905535264785"
+ },
+ "notes": "Remake de « The modern polymaths roadmap » (15,2 k vues), 7 slides sur la même photo de musée : sa photo propre tirée de ses 7 slides par npm run fond (`pile` : là où elles diffèrent, la plus sombre, ses textes et boîtes étant plus clairs que la photo ; sa boîte blanche à lettres noires exclue), aucune retouche. Ses styles TikTok refaits : couverture en boîte blanche par ligne, serif gras noir (Gelasio Bold) ; intertitres en boîte grise translucide, serif blanc (Gelasio Medium épaissi) ; listes centrées en TikTok Sans blanc. « Use tools like Anki » et « in Notion or Obsidian » deviennent « Use flashcards on a spaced schedule » et « in a notes app » (autres applis refusées). La slide d’appli s’ajoute en 5e (après « The t-shaped mind »), au même style, sur une photo de « 5 words to make you seem more intelligent than you are » (son texte déjà retiré), SANS LOGO.",
+ "images": {
+  "images/source/7633230398218128671/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7633230398218128671",
+   "slide": 1
+  },
+  "images/source/7633230398218128671/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7633230398218128671",
+   "slide": 2
+  },
+  "images/source/7633230398218128671/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7633230398218128671",
+   "slide": 3
+  },
+  "images/source/7633230398218128671/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7633230398218128671",
+   "slide": 4
+  },
+  "images/source/7633230398218128671/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7633230398218128671",
+   "slide": 5
+  },
+  "images/source/7633230398218128671/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7633230398218128671",
+   "slide": 6
+  },
+  "images/source/7633230398218128671/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7633230398218128671",
+   "slide": 7
+  },
+  "images/source/7594327438096616734/3.jpg": {
+   "source": "sa slide (photo de son post « 5 words to make you seem more intelligent than you are », 17 k vues ; son texte retiré par npm run fond pour as-011)",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7594327438096616734",
+   "slide": 3
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7633230398218128671/1.jpg",
+   "efface": [],
+   "effacer": {
+    "pile": [
+     [
+      1,
+      194,
+      589,
+      698,
+      217
+     ]
+    ]
+   },
+   "bloc": {
+    "x": 40,
+    "y": 300,
+    "bas": 730,
+    "largeur": 1000,
+    "taille": 53,
+    "tailleTitre": 53,
+    "pas": 1.25,
+    "pasTitre": 1.25,
+    "para": 0,
+    "ancre": "bas",
+    "align": "centre",
+    "couleur": "rgb(0,0,0)",
+    "couleurTitre": "rgb(0,0,0)",
+    "police": "classique",
+    "surligne": {
+     "couleur": "rgb(255,255,255)",
+     "marge": 0.54,
+     "haut": 1.16,
+     "bas": 0.68,
+     "rayon": 0.3
+    },
+    "motSeul": true,
+    "limite": 1400
+   },
+   "fond": "images/fond/7633230398218128671/1.jpg",
+   "en": "The modern polymaths\nroadmap",
+   "hu": "A modern polihisztor\ntérképe",
+   "sr": "Mapa modernog\npolimate",
+   "it": "La mappa del\npolimata moderno",
+   "pt-BR": "O roteiro do\npolímata moderno",
+   "el": "Ο χάρτης του\nσύγχρονου πολυμαθούς",
+   "ro": "Harta polimatului\nmodern"
+  },
+  {
+   "image": "images/source/7633230398218128671/2.jpg",
+   "efface": [],
+   "effacer": {
+    "pile": [
+     [
+      1,
+      194,
+      589,
+      698,
+      217
+     ]
+    ]
+   },
+   "bloc": {
+    "x": 40,
+    "y": 300,
+    "bas": 561,
+    "largeur": 1000,
+    "taille": 68.5,
+    "tailleTitre": 68.5,
+    "pas": 1.25,
+    "pasTitre": 1.25,
+    "para": 0,
+    "ancre": "bas",
+    "align": "centre",
+    "couleur": "rgb(255,255,255)",
+    "couleurTitre": "rgb(255,255,255)",
+    "police": "classique",
+    "classiqueMoyen": true,
+    "contour": {
+     "couleur": "rgb(255,255,255)",
+     "largeur": 0.032,
+     "flou": 0
+    },
+    "surligne": {
+     "couleur": "rgba(200,196,195,0.62)",
+     "marge": 0.51,
+     "haut": 1.095,
+     "bas": 0.44,
+     "rayon": 0.2
+    },
+    "motSeul": true,
+    "limite": 1400
+   },
+   "bloc2": {
+    "x": 40,
+    "y": 637,
+    "largeur": 1000,
+    "taille": 31.4,
+    "tailleTitre": 31.4,
+    "pas": 1.242,
+    "pasTitre": 1.242,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(255,255,255)",
+    "couleurTitre": "rgb(255,255,255)",
+    "police": "tiktok",
+    "motSeul": true,
+    "limite": 1330
+   },
+   "fond": "images/fond/7633230398218128671/2.jpg",
+   "en": "Core 6 foundation\n===\nMath & Logic → clear thinking, problem solving\nScience (physics, biology, chemistry) → how reality works\nHistory → patterns of human behavior\nPsychology → how people (including you) actually think\nEconomics → incentives, systems, decision-making\nCommunication → writing + speaking clearly",
+   "hu": "Az alap hat\n===\nMatek és logika → tiszta gondolkodás, problémamegoldás\nTermészettudomány (fizika, biológia, kémia) → hogyan működik a valóság\nTörténelem → az emberi viselkedés mintái\nPszichológia → hogyan gondolkodnak valójában az emberek (te is)\nKözgazdaságtan → ösztönzők, rendszerek, döntéshozatal\nKommunikáció → világos írás és beszéd",
+   "sr": "Osnovnih šest\n===\nMatematika i logika → jasno razmišljanje, rešavanje problema\nNauka (fizika, biologija, hemija) → kako stvarnost funkcioniše\nIstorija → obrasci ljudskog ponašanja\nPsihologija → kako ljudi (i ti) zaista razmišljaju\nEkonomija → podsticaji, sistemi, odlučivanje\nKomunikacija → jasno pisanje i govor",
+   "it": "Le 6 basi\n===\nMatematica e logica → pensiero chiaro, problem solving\nScienze (fisica, biologia, chimica) → come funziona la realtà\nStoria → schemi del comportamento umano\nPsicologia → come pensano davvero le persone (anche tu)\nEconomia → incentivi, sistemi, decisioni\nComunicazione → scrivere e parlare con chiarezza",
+   "pt-BR": "As 6 bases\n===\nMatemática e lógica → pensamento claro, resolução de problemas\nCiências (física, biologia, química) → como a realidade funciona\nHistória → padrões do comportamento humano\nPsicologia → como as pessoas (inclusive você) pensam de verdade\nEconomia → incentivos, sistemas, tomada de decisão\nComunicação → escrever e falar com clareza",
+   "el": "Οι 6 βάσεις\n===\nΜαθηματικά και λογική → καθαρή σκέψη, επίλυση προβλημάτων\nΕπιστήμες (φυσική, βιολογία, χημεία) → πώς λειτουργεί η πραγματικότητα\nΙστορία → μοτίβα της ανθρώπινης συμπεριφοράς\nΨυχολογία → πώς σκέφτονται στ’ αλήθεια οι άνθρωποι (κι εσύ)\nΟικονομικά → κίνητρα, συστήματα, λήψη αποφάσεων\nΕπικοινωνία → καθαρό γράψιμο και λόγος",
+   "ro": "Cele 6 baze\n===\nMatematică și logică → gândire clară, rezolvarea problemelor\nȘtiințe (fizică, biologie, chimie) → cum funcționează realitatea\nIstorie → tiparele comportamentului uman\nPsihologie → cum gândesc de fapt oamenii (inclusiv tu)\nEconomie → stimulente, sisteme, luarea deciziilor\nComunicare → scris și vorbit clar"
+  },
+  {
+   "image": "images/source/7633230398218128671/3.jpg",
+   "efface": [],
+   "effacer": {
+    "pile": [
+     [
+      1,
+      194,
+      589,
+      698,
+      217
+     ]
+    ]
+   },
+   "bloc": {
+    "x": 40,
+    "y": 300,
+    "bas": 613,
+    "largeur": 1000,
+    "taille": 69.3,
+    "tailleTitre": 69.3,
+    "pas": 1.25,
+    "pasTitre": 1.25,
+    "para": 0,
+    "ancre": "bas",
+    "align": "centre",
+    "couleur": "rgb(255,255,255)",
+    "couleurTitre": "rgb(255,255,255)",
+    "police": "classique",
+    "classiqueMoyen": true,
+    "contour": {
+     "couleur": "rgb(255,255,255)",
+     "largeur": 0.032,
+     "flou": 0
+    },
+    "surligne": {
+     "couleur": "rgba(200,196,195,0.62)",
+     "marge": 0.51,
+     "haut": 1.095,
+     "bas": 0.44,
+     "rayon": 0.2
+    },
+    "motSeul": true,
+    "limite": 1400
+   },
+   "bloc2": {
+    "x": 40,
+    "y": 675,
+    "largeur": 1000,
+    "taille": 31.4,
+    "tailleTitre": 31.4,
+    "pas": 1.242,
+    "pasTitre": 1.242,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(255,255,255)",
+    "couleurTitre": "rgb(255,255,255)",
+    "police": "tiktok",
+    "motSeul": true,
+    "limite": 1330
+   },
+   "fond": "images/fond/7633230398218128671/3.jpg",
+   "en": "learn in layers\n===\nOverview first (what is this field about?)\nKey concepts (20% that explains 80%)\nMental models (how it connects to other fields)\nApplication (use it somehow)",
+   "hu": "tanulj rétegekben\n===\nElőször az áttekintés (miről szól ez a terület?)\nKulcsfogalmak (a 20%, ami 80%-ot megmagyaráz)\nGondolkodási modellek (hogyan kapcsolódik más területekhez)\nAlkalmazás (használd valahogy)",
+   "sr": "uči u slojevima\n===\nPrvo pregled (o čemu je ova oblast?)\nKljučni pojmovi (20% koji objašnjava 80%)\nMisaoni modeli (kako se povezuje s drugim oblastima)\nPrimena (iskoristi to nekako)",
+   "it": "impara a strati\n===\nPrima il quadro generale (di cosa parla questo campo?)\nConcetti chiave (il 20% che spiega l’80%)\nModelli mentali (come si collega ad altri campi)\nApplicazione (usalo in qualche modo)",
+   "pt-BR": "aprenda em camadas\n===\nPrimeiro a visão geral (do que trata essa área?)\nConceitos-chave (os 20% que explicam 80%)\nModelos mentais (como se liga a outras áreas)\nAplicação (use de algum jeito)",
+   "el": "μάθαινε σε στρώσεις\n===\nΠρώτα η γενική εικόνα (τι αφορά αυτό το πεδίο;)\nΒασικές έννοιες (το 20% που εξηγεί το 80%)\nΝοητικά μοντέλα (πώς συνδέεται με άλλα πεδία)\nΕφαρμογή (χρησιμοποίησέ το κάπως)",
+   "ro": "învață în straturi\n===\nÎntâi imaginea de ansamblu (despre ce e domeniul ăsta?)\nConcepte-cheie (cele 20% care explică 80%)\nModele mentale (cum se leagă de alte domenii)\nAplicare (folosește-l cumva)"
+  },
+  {
+   "image": "images/source/7633230398218128671/4.jpg",
+   "efface": [],
+   "effacer": {
+    "pile": [
+     [
+      1,
+      194,
+      589,
+      698,
+      217
+     ]
+    ]
+   },
+   "bloc": {
+    "x": 40,
+    "y": 300,
+    "bas": 567,
+    "largeur": 1000,
+    "taille": 68.5,
+    "tailleTitre": 68.5,
+    "pas": 1.25,
+    "pasTitre": 1.25,
+    "para": 0,
+    "ancre": "bas",
+    "align": "centre",
+    "couleur": "rgb(255,255,255)",
+    "couleurTitre": "rgb(255,255,255)",
+    "police": "classique",
+    "classiqueMoyen": true,
+    "contour": {
+     "couleur": "rgb(255,255,255)",
+     "largeur": 0.032,
+     "flou": 0
+    },
+    "surligne": {
+     "couleur": "rgba(200,196,195,0.62)",
+     "marge": 0.51,
+     "haut": 1.095,
+     "bas": 0.44,
+     "rayon": 0.2
+    },
+    "motSeul": true,
+    "limite": 1400
+   },
+   "bloc2": {
+    "x": 40,
+    "y": 640,
+    "largeur": 1000,
+    "taille": 31.4,
+    "tailleTitre": 31.4,
+    "pas": 1.242,
+    "pasTitre": 1.242,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(255,255,255)",
+    "couleurTitre": "rgb(255,255,255)",
+    "police": "tiktok",
+    "motSeul": true,
+    "limite": 1330
+   },
+   "fond": "images/fond/7633230398218128671/4.jpg",
+   "en": "The t-shaped mind\n===\nBroad knowledge across many areas (the top of the T)\nDeep expertise in 1–3 areas (the stem)",
+   "hu": "A T-alakú elme\n===\nSzéles tudás sok területen (a T teteje)\nMély szakértelem 1–3 területen (a T szára)",
+   "sr": "Um u obliku slova T\n===\nŠiroko znanje iz mnogo oblasti (vrh slova T)\nDuboka stručnost u 1–3 oblasti (stub)",
+   "it": "La mente a T\n===\nConoscenze ampie in molti campi (la barra della T)\nCompetenza profonda in 1–3 campi (l’asta)",
+   "pt-BR": "A mente em T\n===\nConhecimento amplo em muitas áreas (o topo do T)\nEspecialização profunda em 1–3 áreas (a haste)",
+   "el": "Το μυαλό σε σχήμα Τ\n===\nΕυρεία γνώση σε πολλά πεδία (η κορυφή του Τ)\nΒαθιά εξειδίκευση σε 1–3 πεδία (ο κορμός)",
+   "ro": "Mintea în formă de T\n===\nCunoștințe largi în multe domenii (bara T-ului)\nExpertiză profundă în 1–3 domenii (piciorul)"
+  },
+  {
+   "image": "images/source/7594327438096616734/3.jpg",
+   "fond": "images/fond/7594327438096616734/3.jpg",
+   "efface": [],
+   "bloc": {
+    "x": 40,
+    "y": 300,
+    "bas": 575,
+    "largeur": 1000,
+    "taille": 68.5,
+    "tailleTitre": 68.5,
+    "pas": 1.25,
+    "pasTitre": 1.25,
+    "para": 0,
+    "ancre": "bas",
+    "align": "centre",
+    "couleur": "rgb(255,255,255)",
+    "couleurTitre": "rgb(255,255,255)",
+    "police": "classique",
+    "classiqueMoyen": true,
+    "contour": {
+     "couleur": "rgb(255,255,255)",
+     "largeur": 0.032,
+     "flou": 0
+    },
+    "surligne": {
+     "couleur": "rgba(200,196,195,0.62)",
+     "marge": 0.51,
+     "haut": 1.095,
+     "bas": 0.44,
+     "rayon": 0.2
+    },
+    "motSeul": true,
+    "limite": 1400
+   },
+   "bloc2": {
+    "x": 40,
+    "y": 650,
+    "largeur": 1000,
+    "taille": 31.4,
+    "tailleTitre": 31.4,
+    "pas": 1.242,
+    "pasTitre": 1.242,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(255,255,255)",
+    "couleurTitre": "rgb(255,255,255)",
+    "police": "tiktok",
+    "motSeul": true,
+    "limite": 1330
+   },
+   "app": true,
+   "artura": {
+    "en": "Add art history\n===\nIt ties history, religion and science together\nI use the Artura app:\none masterpiece a day\nand the story behind it, in a few minutes",
+    "hu": "Vedd fel a művészettörténetet\n===\nÖsszeköti a történelmet, a vallást és a tudományt\nÉn az Artura appot használom:\nnapi egy remekmű\nés a mögötte álló történet, pár perc alatt",
+    "sr": "Dodaj istoriju umetnosti\n===\nPovezuje istoriju, religiju i nauku\nJa koristim aplikaciju Artura:\njedno remek-delo dnevno\ni priču iza njega, za par minuta",
+    "it": "Aggiungi la storia dell’arte\n===\nUnisce storia, religione e scienza\nIo uso l’app Artura:\nun capolavoro al giorno\ne la storia che c’è dietro, in pochi minuti",
+    "pt-BR": "Inclua a história da arte\n===\nEla une história, religião e ciência\nEu uso o app Artura:\numa obra-prima por dia\ne a história por trás dela, em poucos minutos",
+    "el": "Πρόσθεσε την ιστορία της τέχνης\n===\nΔένει ιστορία, θρησκεία και επιστήμη\nΧρησιμοποιώ την εφαρμογή Artura:\nένα αριστούργημα την ημέρα\nκαι την ιστορία πίσω του, σε λίγα λεπτά",
+    "ro": "Adaugă istoria artei\n===\nLeagă istoria, religia și știința\nEu folosesc aplicația Artura:\no capodoperă pe zi\nși povestea din spatele ei, în câteva minute"
+   },
+   "en": "Learn every day\n===\nPick one subject from this roadmap\nI use the Sophia app:\nshort lessons written by teachers,\na quiz after each one, ten minutes a day",
+   "hu": "Tanulj minden nap\n===\nVálassz egy tárgyat ebből a térképből\nÉn a Sophia appot használom:\ntanárok által írt rövid leckék,\nmindegyik után egy kvíz, napi tíz perc",
+   "sr": "Uči svaki dan\n===\nIzaberi jedan predmet sa ove mape\nJa koristim aplikaciju Sophia:\nkratke lekcije koje pišu profesori,\nkviz posle svake, deset minuta dnevno",
+   "it": "Impara ogni giorno\n===\nScegli una materia di questa mappa\nIo uso l’app Sophia:\nbrevi lezioni scritte da professori,\nun quiz dopo ognuna, dieci minuti al giorno",
+   "pt-BR": "Aprenda todo dia\n===\nEscolha uma matéria deste roteiro\nEu uso o app Sophia:\naulas curtas escritas por professores,\num quiz depois de cada uma, dez minutos por dia",
+   "el": "Μάθαινε κάθε μέρα\n===\nΔιάλεξε ένα μάθημα από αυτόν τον χάρτη\nΧρησιμοποιώ την εφαρμογή Sophia:\nσύντομα μαθήματα γραμμένα από καθηγητές,\nένα κουίζ μετά από καθένα, δέκα λεπτά την ημέρα",
+   "ro": "Învață în fiecare zi\n===\nAlege o materie de pe această hartă\nEu folosesc aplicația Sophia:\nlecții scurte scrise de profesori,\nun quiz după fiecare, zece minute pe zi"
+  },
+  {
+   "image": "images/source/7633230398218128671/5.jpg",
+   "efface": [],
+   "effacer": {
+    "pile": [
+     [
+      1,
+      194,
+      589,
+      698,
+      217
+     ]
+    ]
+   },
+   "bloc": {
+    "x": 40,
+    "y": 300,
+    "bas": 612,
+    "largeur": 1000,
+    "taille": 69.3,
+    "tailleTitre": 69.3,
+    "pas": 1.25,
+    "pasTitre": 1.25,
+    "para": 0,
+    "ancre": "bas",
+    "align": "centre",
+    "couleur": "rgb(255,255,255)",
+    "couleurTitre": "rgb(255,255,255)",
+    "police": "classique",
+    "classiqueMoyen": true,
+    "contour": {
+     "couleur": "rgb(255,255,255)",
+     "largeur": 0.032,
+     "flou": 0
+    },
+    "surligne": {
+     "couleur": "rgba(200,196,195,0.62)",
+     "marge": 0.51,
+     "haut": 1.095,
+     "bas": 0.44,
+     "rayon": 0.2
+    },
+    "motSeul": true,
+    "limite": 1400
+   },
+   "bloc2": {
+    "x": 40,
+    "y": 674,
+    "largeur": 1000,
+    "taille": 31.4,
+    "tailleTitre": 31.4,
+    "pas": 1.242,
+    "pasTitre": 1.242,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(255,255,255)",
+    "couleurTitre": "rgb(255,255,255)",
+    "police": "tiktok",
+    "motSeul": true,
+    "limite": 1330
+   },
+   "fond": "images/fond/7633230398218128671/5.jpg",
+   "en": "High leverage skills\n===\nLearning how to learn (meta-learning)\nCritical thinking & skepticism\nStatistics & probability\nSystems thinking\nBasic coding",
+   "hu": "Nagy hatású készségek\n===\nTanulni tanulás (metatanulás)\nKritikai gondolkodás és szkepszis\nStatisztika és valószínűség\nRendszerszemlélet\nProgramozási alapok",
+   "sr": "Veštine sa velikim efektom\n===\nUčenje kako se uči (metaučenje)\nKritičko mišljenje i skepticizam\nStatistika i verovatnoća\nSistemsko razmišljanje\nOsnove programiranja",
+   "it": "Abilità ad alto impatto\n===\nImparare a imparare (meta-apprendimento)\nPensiero critico e scetticismo\nStatistica e probabilità\nPensiero sistemico\nBasi di programmazione",
+   "pt-BR": "Habilidades de alto impacto\n===\nAprender a aprender (meta-aprendizagem)\nPensamento crítico e ceticismo\nEstatística e probabilidade\nPensamento sistêmico\nProgramação básica",
+   "el": "Δεξιότητες υψηλής απόδοσης\n===\nΝα μαθαίνεις πώς να μαθαίνεις (μεταμάθηση)\nΚριτική σκέψη και σκεπτικισμός\nΣτατιστική και πιθανότητες\nΣυστημική σκέψη\nΒασικός προγραμματισμός",
+   "ro": "Abilități cu efect mare\n===\nSă înveți cum să înveți (meta-învățare)\nGândire critică și scepticism\nStatistică și probabilități\nGândire sistemică\nProgramare de bază"
+  },
+  {
+   "image": "images/source/7633230398218128671/6.jpg",
+   "efface": [],
+   "effacer": {
+    "pile": [
+     [
+      1,
+      194,
+      589,
+      698,
+      217
+     ]
+    ]
+   },
+   "bloc": {
+    "x": 40,
+    "y": 300,
+    "bas": 554,
+    "largeur": 1000,
+    "taille": 74.3,
+    "tailleTitre": 74.3,
+    "pas": 1.25,
+    "pasTitre": 1.25,
+    "para": 0,
+    "ancre": "bas",
+    "align": "centre",
+    "couleur": "rgb(255,255,255)",
+    "couleurTitre": "rgb(255,255,255)",
+    "police": "classique",
+    "classiqueMoyen": true,
+    "contour": {
+     "couleur": "rgb(255,255,255)",
+     "largeur": 0.032,
+     "flou": 0
+    },
+    "surligne": {
+     "couleur": "rgba(200,196,195,0.62)",
+     "marge": 0.51,
+     "haut": 1.095,
+     "bas": 0.44,
+     "rayon": 0.2
+    },
+    "motSeul": true,
+    "limite": 1400
+   },
+   "bloc2": {
+    "x": 40,
+    "y": 621,
+    "largeur": 1000,
+    "taille": 31.4,
+    "tailleTitre": 31.4,
+    "pas": 1.242,
+    "pasTitre": 1.242,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(255,255,255)",
+    "couleurTitre": "rgb(255,255,255)",
+    "police": "tiktok",
+    "motSeul": true,
+    "limite": 1330
+   },
+   "fond": "images/fond/7633230398218128671/6.jpg",
+   "en": "Spaced repetition\n===\nUse flashcards on a spaced schedule\nOr keep a “second brain” in a notes app\nFocus on:\nKey ideas\nMental models\nConnections between topics",
+   "hu": "Ismétlés időközönként\n===\nHasználj szókártyákat ütemezett ismétléssel\nVagy vezess „második agyat” egy jegyzetalkalmazásban\nFókuszálj ezekre:\nFő gondolatok\nGondolkodási modellek\nKapcsolatok a témák között",
+   "sr": "Ponavljanje u razmacima\n===\nKoristi kartice po rasporedu ponavljanja\nIli vodi „drugi mozak” u aplikaciji za beleške\nFokusiraj se na:\nKljučne ideje\nMisaone modele\nVeze među temama",
+   "it": "Ripetizione dilazionata\n===\nUsa flashcard con ripassi a intervalli\nOppure tieni un “secondo cervello” in un’app di note\nConcentrati su:\nIdee chiave\nModelli mentali\nCollegamenti tra argomenti",
+   "pt-BR": "Repetição espaçada\n===\nUse flashcards com revisões espaçadas\nOu mantenha um “segundo cérebro” num app de notas\nFoque em:\nIdeias-chave\nModelos mentais\nConexões entre assuntos",
+   "el": "Επανάληψη σε διαστήματα\n===\nΧρησιμοποίησε κάρτες με προγραμματισμένες επαναλήψεις\nΉ κράτα έναν «δεύτερο εγκέφαλο» σε μια εφαρμογή σημειώσεων\nΕστίασε σε:\nΒασικές ιδέες\nΝοητικά μοντέλα\nΣυνδέσεις ανάμεσα στα θέματα",
+   "ro": "Repetiție spațiată\n===\nFolosește cartonașe cu repetări la intervale\nSau ține un „al doilea creier” într-o aplicație de notițe\nConcentrează-te pe:\nIdei-cheie\nModele mentale\nLegături între subiecte"
+  },
+  {
+   "image": "images/source/7633230398218128671/7.jpg",
+   "efface": [],
+   "effacer": {
+    "pile": [
+     [
+      1,
+      194,
+      589,
+      698,
+      217
+     ]
+    ]
+   },
+   "bloc": {
+    "x": 40,
+    "y": 300,
+    "bas": 573,
+    "largeur": 1000,
+    "taille": 54.1,
+    "tailleTitre": 54.1,
+    "pas": 1.25,
+    "pasTitre": 1.25,
+    "para": 0,
+    "ancre": "bas",
+    "align": "centre",
+    "couleur": "rgb(255,255,255)",
+    "couleurTitre": "rgb(255,255,255)",
+    "police": "classique",
+    "classiqueMoyen": true,
+    "contour": {
+     "couleur": "rgb(255,255,255)",
+     "largeur": 0.032,
+     "flou": 0
+    },
+    "surligne": {
+     "couleur": "rgba(200,196,195,0.62)",
+     "marge": 0.51,
+     "haut": 1.095,
+     "bas": 0.44,
+     "rayon": 0.2
+    },
+    "motSeul": true,
+    "limite": 1400
+   },
+   "bloc2": {
+    "x": 40,
+    "y": 637,
+    "largeur": 1000,
+    "taille": 31.4,
+    "tailleTitre": 31.4,
+    "pas": 1.242,
+    "pasTitre": 1.242,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(255,255,255)",
+    "couleurTitre": "rgb(255,255,255)",
+    "police": "tiktok",
+    "motSeul": true,
+    "limite": 1330
+   },
+   "fond": "images/fond/7633230398218128671/7.jpg",
+   "en": "Physical and mental health\n===\nCognitive performance is heavily biological.\nSleep: non-negotiable\nExercise (especially cardio)\nNutrition (stable energy > junk spikes)",
+   "hu": "Testi és lelki egészség\n===\nA szellemi teljesítmény nagyrészt biológiai.\nAlvás: nem alku tárgya\nMozgás (főleg kardió)\nTáplálkozás (stabil energia > gyors kiugrások)",
+   "sr": "Fizičko i mentalno zdravlje\n===\nKognitivni učinak je u velikoj meri biološki.\nSan: nema pregovora\nVežbanje (posebno kardio)\nIshrana (stabilna energija > nagli skokovi)",
+   "it": "Salute fisica e mentale\n===\nLe prestazioni cognitive sono molto biologiche.\nSonno: non negoziabile\nEsercizio (soprattutto cardio)\nAlimentazione (energia stabile > picchi di zuccheri)",
+   "pt-BR": "Saúde física e mental\n===\nO desempenho cognitivo é muito biológico.\nSono: inegociável\nExercício (principalmente cardio)\nAlimentação (energia estável > picos de açúcar)",
+   "el": "Σωματική και ψυχική υγεία\n===\nΗ γνωστική απόδοση είναι σε μεγάλο βαθμό βιολογική.\nΎπνος: αδιαπραγμάτευτος\nΆσκηση (ειδικά καρδιο)\nΔιατροφή (σταθερή ενέργεια > απότομες κορυφώσεις)",
+   "ro": "Sănătate fizică și mintală\n===\nPerformanța cognitivă e în mare parte biologică.\nSomnul: nenegociabil\nMișcarea (mai ales cardio)\nAlimentația (energie stabilă > vârfuri bruște)"
+  }
+ ]
+}

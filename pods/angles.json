@@ -1,6 +1,6 @@
 {
  "_doc": "Angles de placement ACTIFS du label de chaque podz, recopiés de l'OS (table angles_placement) par le chef des podz à chaque point du matin. Un podz absent = pas d'angle. Lus par `node ../angle.mjs`.",
- "maj": "2026-12-11",
+ "maj": "2026-12-18",
  "podz": {
   "originaux_adhd": [
    {
@@ -8,22 +8,6 @@
     "application": "artura",
     "maj": "2026-11-30",
     "texte": "IF the deck is a list of ADHD hacks or habits (tiny tricks, \"use ugly notebooks\", \"rename the task\"): Artura is one more hack in the exact same format: \"when your brain is too loud, look at one painting for 2 minutes\": one short lesson on Artura, with a story, is the calmest dopamine she knows.\nIF it's a relatable struggle (\"it was never laziness\", \"the part nobody sees\", \"if you're stuck right now\"): keep the emotion intact; on the closing slide, add that her reset is a few quiet minutes with one painting and its story on Artura.\nIF it's about hobbies or hyperfocus: art history is the perfect hyperfixation, one painting at a time on Artura.\nIF the deck cites a planner or productivity app (Tweep or any other): replace that slide entirely with the Artura idea; Artura is not a planner, never say it organizes your day.\nOTHERWISE: slowing down with art, a few minutes a day.\nNever medical claims (no \"treats\", \"cures\", \"helps your ADHD\"), only how it feels to her. Tone: relatable, soft, lowercase, \"tell me yours\". PERSONA: female creator, use feminine agreements."
-   }
-  ],
-  "originaux_alpha_male": [
-   {
-    "label": "alpha-male",
-    "application": "sophia",
-    "maj": "2026-10-25",
-    "texte": "IF the post is about respect, status or being listened to: tie knowing things to how seriously others take him. IF it’s about habits or transformation: learning as one of the habits that changes him. IF it’s about conversations or women: always having something interesting to say. OTHERWISE: being the interesting one in the room. Tone: direct, sober, short sentences. Never say “higher self” or “best version. PERSONA: male creator, use masculine agreements."
-   }
-  ],
-  "originaux_alpha_yellow": [
-   {
-    "label": "alpha-male-yellow",
-    "application": "sophia",
-    "maj": "2026-10-25",
-    "texte": "IF the post is about talking, charisma or dating: never running out of things to say. IF it’s about respect or boundaries: being taken seriously because he knows his stuff. IF it’s about work or ambition: knowing more than the guys around him. OTHERWISE: getting educated in his 20s. Tone: assured and direct, no emojis. PERSONA: male creator, use masculine agreements."
    }
   ],
   "originaux_art_histoire": [
@@ -98,6 +82,22 @@
     "texte": "IF the post is about AI, the brain or mental health: keeping a mind of her own. IF it’s about being likable, attractive or confident: having unexpected things to talk about. IF it’s about routines or self-care: learning as care for the mind. OTHERWISE: standing out by knowing things others don’t. Tone: personal, slightly quirky, confident."
    }
   ],
+  "remakes_awoogaworld": [
+   {
+    "label": "awooga_calyra",
+    "application": "calyra",
+    "maj": "2026-12-16",
+    "texte": "The model's own app ad (Depuff AI, LooksLab, Looksmax AI: one panel or one slide in the middle of the post) BECOMES the Calyra panel, at the same place and in his style: his bold caps title (\"CALYRA APP\"), a short line (\"TO TRACK YOUR PROTEIN\"), a black card like his filter cards with the Calyra logo, then his \"=\" and his lean face. The message, first person or plain: junk food = puffy face; tracking your protein and calories with the Calyra app (a photo of your plate, it estimates the calories and macros) = a defined face. \"Link in bio\" erased. Name Calyra only there, with the word for \"app\" in the language. Estimates, never exact; no guaranteed result, nothing medical, no extreme diet, no download, no link, no price, no other app named."
+   }
+  ],
+  "remakes_biendicho": [
+   {
+    "label": "biendicho_bovary",
+    "application": "bovary",
+    "maj": "2026-12-17",
+    "texte": "The model's own brand slide (Bien Dicho, the LAST slide of her green \"card\" posts) BECOMES the Bovary slide, at the same place and in her style (her deep green, her serif title, her coral italic line, her cream button): her wording, with her \"Follow me to speak better every day · @biendicho.app\" becoming \"Download Bovary to speak better every day\", the Bovary logo in place of hers, and an App Store badge in the language. Her portrait (\"caballero\") posts have no brand slide: ONE Bovary slide is ADDED at the end, in the same template (the same portrait, \"instead of «…»\" on top, \"say «…Bovary…»\" below) with the App Store badge. Her brand mark at the top (\"bien dicho\", \"@biendicho.app\") becomes the Bovary name or disappears. Name Bovary in the text only on that slide. No other app named, no price, no link."
+   }
+  ],
   "remakes_filbateman": [
    {
     "label": "filbateman_calyra",
@@ -106,12 +106,68 @@
     "texte": "The Calyra slide is ONE ACTIVITY of his \"Day N\" lock-in log, in the middle of the day (its image: a healthy plate, no app screen, no logo). Write it exactly like his other activities, first person, short: \"tracked my macros!\" then, on the next line, an honest aside in brackets: \"(i use the Calyra app but there are other ones for it!!)\". Name Calyra with the word for \"app\" in the language. Casual and honest, never a pitch: no download, no link, no price, never a guaranteed result, no other app named. Persona: a 19 year old male uni student, use masculine agreements."
    }
   ],
+  "remakes_fluencytok": [
+   {
+    "label": "fluency_bovary",
+    "application": "bovary",
+    "maj": "2026-12-16",
+    "texte": "The model's own app ad slide (Rhetoric: Speak Better, one slide in the middle of the ranking) BECOMES the Bovary slide, at the same place and in his style: EXACTLY his wording (his title, his paragraph, his underlined \"That's why I use…\"), with Bovary in place of Rhetoric; a real Bovary screenshot (its App Store page, in the language) in place of his Rhetoric screenshot; his black App Store card with the Bovary logo, its store name and subtitle in the language (for example \"Bovary: Learn New Words\", \"Daily vocabulary in 1 minute\"). Name Bovary only there. No other app named, no price, no link."
+   }
+  ],
+  "remakes_growthjohn": [
+   {
+    "label": "growthjohn_bovary",
+    "application": "bovary",
+    "maj": "2026-12-17",
+    "texte": "The model's own app placement (her 5th slide: \"i started using an app blocker (brainmaxx)...\", \"pro tip: use an app blocker like brainmaxx\", with a screenshot of that app) BECOMES the Bovary slide, at the same place and in her exact style (lowercase, first person, \"i used to...\", one underlined word): a step that fits the post's topic and leads to words (finding the right word, saying what you mean, sounding calm and sure), then \"i started learning one new word a day with bovary and now...\" or \"pro tip: learn one new word a day with bovary\", and a real Bovary screenshot in the language in the frame of hers. Name Bovary only on that slide. Nothing of her app (brainmaxx, app blocker), no other app, no price, no link."
+   }
+  ],
+  "remakes_myvocab": [
+   {
+    "label": "myvocab_bovary",
+    "application": "bovary",
+    "maj": "2026-12-16",
+    "texte": "The model's own app ad slide (MyVocab, always the LAST slide) BECOMES the Bovary slide, at the same place and in her style: EXACTLY her wording (\"Search “…” on the App Store for more!\", \"expand your vocabulary with … and learn more words like these\"), with \"Bovary: Learn New Words\" (or Bovary) in place of \"MyVocab – Learn new words\" (or MyVocab); a real Bovary screenshot (its App Store page, in the language) in place of her MyVocab screenshot; her App Store card with the Bovary logo, its store name and subtitle in the language. Name Bovary only there. No other app named, no price, no link."
+   }
+  ],
+  "remakes_ririlvrx": [
+   {
+    "label": "riri_calyra",
+    "application": "calyra",
+    "maj": "2026-12-16",
+    "texte": "ONE Calyra slide in the middle of the glow-up post, in the model's own style: white background, the bold serif title (\"Glow up from the inside\"), a real meal photo from the OS bank, and the real Calyra card (calories and macros), translated labels. The message, first person, short: the glow up starts on your plate; \"i track my protein with the Calyra app: i take a photo of my plate and it estimates the calories and macros\". Name Calyra only there, with the word for \"app\" in the language. Estimates, never exact; no guaranteed result, nothing medical, no extreme diet, no download, no link, no price, no other app named."
+   }
+  ],
   "remakes_saxum": [
    {
     "label": "saxum_calyra",
     "application": "calyra",
     "maj": "2026-12-01",
     "texte": "The Calyra slide is the 4-meal grid in the middle of the list (its image: his meals and the real app screen). Make it one more glow-up tip in his voice: \"eat healthy and track your carbs\", snap your plate and the app estimates the carbs, protein and fat. Short and casual like his other tips, never a guaranteed result."
+   }
+  ],
+  "remakes_swann": [
+   {
+    "label": "swann_bovary",
+    "application": "bovary",
+    "maj": "2026-12-17",
+    "texte": "The model's own app ad slide (Swann, the LAST slide) BECOMES the Bovary slide, at the same place and in her style (her blue gradient, her serif title, her cream button): EXACTLY her wording (\"Want to know more words like these?\", \"Download Bovary\", \"Bovary is the app that teaches you words and quotes as cards to collect\"), with Bovary in place of Swann, the Bovary logo, and an App Store badge in the language (no Google Play). Her brand mark top right of the other slides is the Bovary icon and name (an image, not text). Name Bovary in the text only on that slide. No other app named, no price, no link."
+   }
+  ],
+  "remakes_typisktadhd": [
+   {
+    "label": "typiskt_art",
+    "application": "artura",
+    "maj": "2026-12-15",
+    "texte": "The Artura slide REPLACES the model's last slide (the blue ad slide: \"Om du vill veta mer\", a website or e-book), at the same place and in the same style: its blue background, an underlined white title, white text, the little cartoon character copied from that slide, and the Artura logo instead of the book. The message, in first person, short and honest: \"learning about art helped me reduce my anxiety\" (the ADHD list itself stays the model's). Title like \"What helped me\", then: \"learning about art helped me reduce my anxiety. i use the Artura app: one painting and its story a day, a few minutes, and my head calms down.\" Name Artura only there, with the word for \"app\" in the language. A testimony, never a promise or a treatment: no cure, no therapy, no doctor, no study, no download, no link, no price, no other app named."
+   }
+  ],
+  "remakes_youngsmert": [
+   {
+    "label": "youngsmert_bovary",
+    "application": "bovary",
+    "maj": "2026-12-17",
+    "texte": "The model has no ad. ONE step is ADDED to her numbered list, in her exact style (her light band on top, her condensed black title \"N. Words:\", her centered paragraph, a photo of the same boxer from another of her posts below), just before her closing slide, and the cover's step count goes up by one. Its idea: \"Learn how to speak so you can learn how to think.\" The words you know are the thoughts you can have; a bigger vocabulary means clearer thinking and calmer, more confident speech; \"I learn one new word every day with Bovary.\" Name Bovary only on that slide, as a personal habit, never as an ad: no App Store badge, no link, no price, no other app."
    }
   ]
  }

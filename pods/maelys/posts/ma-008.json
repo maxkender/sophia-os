@@ -1,0 +1,492 @@
+{
+  "id": "ma-008",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@maelys.nrr/photo/7717757854907731233",
+    "vues": 2056,
+    "publie_le": "2026-12-10",
+    "accroche": "ton anxiété s'aggrave et tu ne le vois même pas"
+  },
+  "titre": {
+    "fr": "ton anxiété s'aggrave et tu ne le vois même pas",
+    "en": "your anxiety is getting worse and you don't even see it",
+    "hu": "a szorongásod egyre rosszabb, és észre sem veszed",
+    "sr": "tvoja anksioznost se pogoršava, a ti to ni ne vidiš",
+    "it": "la tua ansia peggiora e non te ne accorgi nemmeno",
+    "pt-BR": "sua ansiedade tá piorando e você nem percebe",
+    "ro": "anxietatea ta se agravează și nici nu vezi"
+  },
+  "legendes": {
+    "fr": "courage <3\n\n#santementale #anxiete #pourtoi",
+    "en": "hang in there <3\n\n#mentalhealth #anxiety #fyp",
+    "hu": "kitartás <3\n\n#mentálisegészség #szorongás #fyp",
+    "sr": "drži se <3\n\n#mentalnozdravlje #anksioznost #fyp",
+    "it": "forza <3\n\n#salutementale #ansia #perte",
+    "pt-BR": "força <3\n\n#saudemental #ansiedade #fyp",
+    "ro": "curaj <3\n\n#sanatatemintala #anxietate #fyp"
+  },
+  "musique": {
+    "titre": "Lullaby for Erik",
+    "url": "https://www.tiktok.com/music/lullaby-for-erik-6906124553827649537"
+  },
+  "notes": "Sa liste blanche du 10/12 (2 k vues, 1,8 % d'enregistrements), ses 9 slides refaites au pixel près : sa photo de couverture (une fille de dos devant un miroir) et celle de sa dernière slide (un gâteau en couches) recopiées, ses textes gardés mot pour mot. Sa slide 6 (« 5.tes pensées t'angoissent tout le temps ») citait Delesta : elle devient la slide Artura, sa forme gardée (« moi ce qui m'aide, c'est … ») ; « écrire ce que je ressens pour m'apaiser, c'est magique », faux pour Artura et trop promettant, devient sa phrase vraie et le témoignage « et ça a marché pour moi » ; le logo d'Artura à la place de son icône.",
+  "images": {
+    "images/source/7717757854907731233/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7717757854907731233",
+      "slide": 1
+    },
+    "images/source/7717757854907731233/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7717757854907731233",
+      "slide": 2
+    },
+    "images/source/7717757854907731233/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7717757854907731233",
+      "slide": 3
+    },
+    "images/source/7717757854907731233/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7717757854907731233",
+      "slide": 4
+    },
+    "images/source/7717757854907731233/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7717757854907731233",
+      "slide": 5
+    },
+    "images/source/7717757854907731233/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7717757854907731233",
+      "slide": 6
+    },
+    "images/source/7717757854907731233/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7717757854907731233",
+      "slide": 7
+    },
+    "images/source/7717757854907731233/8.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7717757854907731233",
+      "slide": 8
+    },
+    "images/source/7717757854907731233/9.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7717757854907731233",
+      "slide": 9
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7717757854907731233/1.jpg",
+      "x": 107,
+      "centre": 681.5,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "rangee",
+          "photo": [
+            510,
+            537,
+            460,
+            460
+          ],
+          "id": "s",
+          "largeur": 390,
+          "marge": 9
+        }
+      ],
+      "fr": {
+        "t": "ton anxiété s'aggrave et tu ne le vois même pas",
+        "s": "par une fille qui est\npassée par là"
+      },
+      "en": {
+        "t": "your anxiety is getting worse and you don't even see it",
+        "s": "by a girl who's\nbeen there"
+      },
+      "hu": {
+        "t": "a szorongásod egyre rosszabb, és észre\nsem veszed",
+        "s": "egy lánytól, aki\nmár átélte"
+      },
+      "sr": {
+        "t": "tvoja anksioznost se pogoršava, a ti to ni ne vidiš",
+        "s": "od devojke koja je\nprošla kroz to"
+      },
+      "it": {
+        "t": "la tua ansia peggiora e non te ne accorgi nemmeno",
+        "s": "da una ragazza che\nc'è passata"
+      },
+      "pt-BR": {
+        "t": "sua ansiedade tá piorando e você nem percebe",
+        "s": "por uma garota que\njá passou por isso"
+      },
+      "ro": {
+        "t": "anxietatea ta se agravează și nici nu vezi",
+        "s": "de la o fată care\na trecut prin asta"
+      }
+    },
+    {
+      "image": "images/source/7717757854907731233/2.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "1.tu sens tout le temps une pression dans ta poitrine",
+        "c": "comme si quelque chose t'écrasait, _même quand tout va bien_."
+      },
+      "en": {
+        "t": "1.you constantly feel pressure in your chest",
+        "c": "like something is crushing you, _even when everything is fine_."
+      },
+      "hu": {
+        "t": "1.folyton nyomást érzel\na mellkasodban",
+        "c": "mintha valami összenyomna, _még akkor is, ha minden rendben van_."
+      },
+      "sr": {
+        "t": "1.stalno osećaš pritisak\nu grudima",
+        "c": "kao da te nešto pritiska, _čak i kad je sve u redu_."
+      },
+      "it": {
+        "t": "1.senti sempre una pressione nel petto",
+        "c": "come se qualcosa ti schiacciasse, _anche quando va tutto bene_."
+      },
+      "pt-BR": {
+        "t": "1.você sente o tempo todo uma pressão no peito",
+        "c": "como se algo estivesse te esmagando, _mesmo quando tá tudo bem_."
+      },
+      "ro": {
+        "t": "1.simți tot timpul o apăsare în piept",
+        "c": "de parcă te-ar strivi ceva, _chiar și când totul_\n_e bine_."
+      }
+    },
+    {
+      "image": "images/source/7717757854907731233/3.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "2.tu n'arrives plus à prendre de décisions",
+        "c": "t'as tellement peur de faire le mauvais choix que _tu préfères ne pas choisir_."
+      },
+      "en": {
+        "t": "2.you can't make\ndecisions anymore",
+        "c": "you're so scared of making the wrong choice that _you'd rather not choose_."
+      },
+      "hu": {
+        "t": "2.már nem tudsz dönteni",
+        "c": "annyira félsz a rossz döntéstől, hogy _inkább nem is döntesz_."
+      },
+      "sr": {
+        "t": "2.više ne možeš da\ndonosiš odluke",
+        "c": "toliko se plašiš pogrešnog izbora da _radije_\n_ne biraš_."
+      },
+      "it": {
+        "t": "2.non riesci più a\nprendere decisioni",
+        "c": "hai così paura di fare la scelta sbagliata che _preferisci non scegliere_."
+      },
+      "pt-BR": {
+        "t": "2.você não consegue mais tomar decisões",
+        "c": "você tem tanto medo de fazer a escolha errada que _prefere não escolher_."
+      },
+      "ro": {
+        "t": "2.nu mai reușești să\niei decizii",
+        "c": "ți-e atât de frică să nu alegi greșit încât _preferi să nu alegi deloc_."
+      }
+    },
+    {
+      "image": "images/source/7717757854907731233/4.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "3.tu pleures ou tu t'énerves sans savoir pourquoi",
+        "c": "tout s'accumule à l'intérieur, et _ça finit par sortir d'un coup_."
+      },
+      "en": {
+        "t": "3.you cry or get angry without knowing why",
+        "c": "everything builds up inside, and _it all comes out at once_."
+      },
+      "hu": {
+        "t": "3.sírsz vagy felhúzod magad, és nem tudod, miért",
+        "c": "minden felgyűlik benned, és _egyszerre tör ki_."
+      },
+      "sr": {
+        "t": "3.plačeš ili se nerviraš a ne znaš zašto",
+        "c": "sve se gomila unutra, i _na kraju izađe odjednom_."
+      },
+      "it": {
+        "t": "3.piangi o ti arrabbi senza sapere perché",
+        "c": "tutto si accumula dentro, e _alla fine esce tutto in una volta_."
+      },
+      "pt-BR": {
+        "t": "3.você chora ou se irrita sem saber por quê",
+        "c": "tudo vai se acumulando por dentro, e _no fim sai tudo de uma vez_."
+      },
+      "ro": {
+        "t": "3.plângi sau te enervezi fără să știi de ce",
+        "c": "totul se adună înăuntru, și _până la urmă_\n_iese dintr-odată_."
+      }
+    },
+    {
+      "image": "images/source/7717757854907731233/5.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "4.tu restes de plus en plus chez toi",
+        "c": "tu annules des sorties parce que _t'as plus la force d'affronter tes peurs_."
+      },
+      "en": {
+        "t": "4.you stay home more\nand more",
+        "c": "you cancel plans because _you don't have the strength to face your fears anymore_."
+      },
+      "hu": {
+        "t": "4.egyre többet\nmaradsz otthon",
+        "c": "lemondod a programokat, mert _nincs már erőd szembenézni a félelmeiddel_."
+      },
+      "sr": {
+        "t": "4.sve više ostaješ kod kuće",
+        "c": "otkazuješ izlaske jer _više nemaš snage da se suočiš sa strahovima_."
+      },
+      "it": {
+        "t": "4.resti sempre più spesso\na casa",
+        "c": "annulli le uscite perché _non hai più la forza di affrontare le tue paure_."
+      },
+      "pt-BR": {
+        "t": "4.você fica cada vez mais em casa",
+        "c": "você cancela os rolês porque _não tem mais força pra enfrentar seus medos_."
+      },
+      "ro": {
+        "t": "4.stai tot mai mult acasă",
+        "c": "anulezi ieșirile pentru că _nu mai ai puterea să-ți înfrunți fricile_."
+      }
+    },
+    {
+      "image": "images/source/7717757854907731233/6.jpg",
+      "x": 107,
+      "centre": 681,
+      "largeur": 858,
+      "app": true,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        },
+        {
+          "type": "logo",
+          "taille": 150,
+          "avant": 35
+        }
+      ],
+      "fr": {
+        "t": "5.tes pensées t'angoissent tout le temps",
+        "c": "le matin au réveil, la journée quand t'es dehors, le soir avant de dormir, _tu overthink sans cesse_.\n\nmoi ce qui m'aide, c'est l'appli Artura : elle a été créée pour réduire l'anxiété en apprenant l'art, un tableau à la fois. et ça a marché pour moi."
+      },
+      "en": {
+        "t": "5.your thoughts make you anxious all the time",
+        "c": "in the morning when you wake up, during the day when you're out, at night before bed, _you overthink nonstop_.\n\nwhat helps me is the Artura app: it was created to reduce anxiety by learning about art, one painting at a time. and it worked for me."
+      },
+      "hu": {
+        "t": "5.a gondolataid\nfolyton szorongatnak",
+        "c": "reggel ébredéskor, napközben, amikor úton vagy, este lefekvés előtt _megállás nélkül agyalsz_.\n\nnekem az Artura app segít: azért hozták létre, hogy a művészet megismerésével csökkentse a szorongást, egyszerre egy festménnyel. és nekem bevált."
+      },
+      "sr": {
+        "t": "5.misli te\nstalno uznemiravaju",
+        "c": "ujutru kad se probudiš, preko dana kad si napolju, uveče pre spavanja, _stalno premišljaš_.\n\nmeni pomaže aplikacija Artura: napravljena je da smanji anksioznost kroz učenje o umetnosti, sliku po sliku. i kod mene je upalilo."
+      },
+      "it": {
+        "t": "5.i tuoi pensieri ti angosciano sempre",
+        "c": "la mattina appena sveglia, di giorno quando sei fuori, la sera prima di dormire, _rimugini_\n_senza sosta_.\n\na me aiuta l'app Artura: è stata creata per ridurre l'ansia imparando l'arte, un quadro alla volta. e con me ha funzionato."
+      },
+      "pt-BR": {
+        "t": "5.seus pensamentos te angustiam o tempo todo",
+        "c": "de manhã ao acordar, durante o dia na rua, à noite antes de dormir, _você pensa demais_\n_sem parar_.\n\no que me ajuda é o app Artura: ele foi criado pra reduzir a ansiedade aprendendo sobre arte, um quadro de cada vez. e funcionou pra mim."
+      },
+      "ro": {
+        "t": "5.gândurile te neliniștesc\ntot timpul",
+        "c": "dimineața când te trezești, ziua când ești afară, seara înainte de culcare, _te gândești prea mult fără oprire_.\n\npe mine mă ajută aplicația Artura: a fost creată ca să reducă anxietatea prin învățarea artei, câte un tablou pe rând. și la mine a funcționat."
+      }
+    },
+    {
+      "image": "images/source/7717757854907731233/7.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "6.ta confiance en toi est en chute libre…",
+        "c": "mais lis ça :"
+      },
+      "en": {
+        "t": "6.your self-confidence is in free fall…",
+        "c": "but read this:"
+      },
+      "hu": {
+        "t": "6.az önbizalmad szabadesésben van…",
+        "c": "de olvasd el ezt:"
+      },
+      "sr": {
+        "t": "6.tvoje samopouzdanje je u slobodnom padu…",
+        "c": "ali pročitaj ovo:"
+      },
+      "it": {
+        "t": "6.la tua autostima è in caduta libera…",
+        "c": "ma leggi questo:"
+      },
+      "pt-BR": {
+        "t": "6.sua autoconfiança tá em queda livre…",
+        "c": "mas lê isso:"
+      },
+      "ro": {
+        "t": "6.încrederea ta în tine e în cădere liberă…",
+        "c": "dar citește asta:"
+      }
+    },
+    {
+      "image": "images/source/7717757854907731233/8.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "tu peux être fière de ton parcours",
+        "c": "tout ce que t'as réussi jusqu'ici, t'as tendance à l'oublier, mais tes erreurs t'angoissent.\n\npourtant t'as toujours fait de ton mieux, _même dans les moments durs_."
+      },
+      "en": {
+        "t": "you can be proud of how far you've come",
+        "c": "you tend to forget everything you've achieved so far, but your mistakes keep you anxious.\n\nyet you've always done your best, _even in the hard moments_."
+      },
+      "hu": {
+        "t": "büszke lehetsz arra, amit eddig megtettél",
+        "c": "hajlamos vagy elfelejteni mindazt, amit eddig elértél, a hibáid viszont szorongatnak.\n\npedig mindig mindent megtettél, _még a nehéz pillanatokban is_."
+      },
+      "sr": {
+        "t": "možeš da budeš ponosna na svoj put",
+        "c": "sklona si da zaboraviš sve što si do sada postigla, ali tvoje greške te muče.\n\na ipak si uvek davala sve od sebe, _čak i u_\n_teškim trenucima_."
+      },
+      "it": {
+        "t": "puoi essere fiera del\ntuo percorso",
+        "c": "tendi a dimenticare tutto quello che hai fatto finora, ma i tuoi errori ti angosciano.\n\neppure hai sempre fatto del tuo meglio, _anche nei momenti difficili_."
+      },
+      "pt-BR": {
+        "t": "você pode ter orgulho da sua caminhada",
+        "c": "você tende a esquecer tudo o que já conquistou, mas seus erros te angustiam.\n\nmesmo assim, você sempre fez o seu melhor, _até nos momentos difíceis_."
+      },
+      "ro": {
+        "t": "poți fi mândră de drumul tău",
+        "c": "ai tendința să uiți tot ce ai reușit până acum, dar greșelile te neliniștesc.\n\ntotuși, ai făcut mereu tot ce ai putut, _chiar și în momentele grele_."
+      }
+    },
+    {
+      "image": "images/source/7717757854907731233/9.jpg",
+      "x": 360,
+      "centre": 675.5,
+      "largeur": 660,
+      "elements": [
+        {
+          "type": "photo",
+          "de": [
+            360,
+            441,
+            360,
+            351
+          ]
+        },
+        {
+          "type": "texte",
+          "id": "c",
+          "avant": 20,
+          "pas": 53
+        }
+      ],
+      "fr": {
+        "c": "enregistre-le pour les jours\ndifficiles, et abonne-toi <3"
+      },
+      "en": {
+        "c": "save this for the hard days,\nand follow <3"
+      },
+      "hu": {
+        "c": "mentsd el a nehéz napokra,\nés kövess be <3"
+      },
+      "sr": {
+        "c": "sačuvaj za teške dane,\ni zaprati <3"
+      },
+      "it": {
+        "c": "salvalo per i giorni difficili,\ne seguimi <3"
+      },
+      "pt-BR": {
+        "c": "salva pros dias difíceis,\ne me segue <3"
+      },
+      "ro": {
+        "c": "salvează-l pentru zilele grele,\nși dă follow <3"
+      }
+    }
+  ]
+}

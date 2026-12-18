@@ -32,7 +32,17 @@
     "sr": "Kako da ostaneš u njenim mislima.",
     "pt-BR": "Como ficar na cabeça dela.",
     "sk": "Ako zostať v jej mysli.",
-    "es": "Cómo quedarte en su mente."
+    "es": "Cómo quedarte en su mente.",
+    "de": "So bleibst du in ihren Gedanken.",
+    "cs": "Jak zůstat v jejích myšlenkách.",
+    "lv": "Kā palikt viņas domās.",
+    "pl": "Jak zostać w jej myślach.",
+    "hr": "Kako ostati u njezinim mislima.",
+    "lt": "Kaip likti jos mintyse.",
+    "fr": "Comment rester dans ses pensées.",
+    "fi": "Näin pysyt hänen mielessään.",
+    "bg": "Как да останеш в мислите ѝ.",
+    "sv": "Så förblir du i hennes tankar."
   },
   "legendes": {
     "en": "#datingadvice #tipsformen #attraction ",
@@ -43,7 +53,17 @@
     "sr": "#savetizamuškarce #veze #zavođenje ",
     "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
     "sk": "#vztahy #radyprechlapov #randenie ",
-    "es": "#consejosdecitas #consejosparahombres #ligar "
+    "es": "#consejosdecitas #consejosparahombres #ligar ",
+    "de": "#datingtipps #tippsfürmänner #beziehung ",
+    "cs": "#vztahy #radyprochlapy #randění ",
+    "lv": "#attiecības #padomivīriešiem #randiņi ",
+    "pl": "#randki #poradydlafacetów #relacje ",
+    "hr": "#spojevi #savjetizamuškarce #izlasci ",
+    "lt": "#pasimatymai #patarimaivyrams #santykiai ",
+    "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
+    "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
+    "bg": "#срещи #съветизамъже #връзки ",
+    "sv": "#dejtingtips #tipsförkillar #relationer "
   },
   "slides": [
     {
@@ -74,6 +94,36 @@
       },
       "es": {
         "titre": "CÓMO QUEDARTE\nEN SU MENTE."
+      },
+      "de": {
+        "titre": "SO BLEIBST DU\nIN IHREN\nGEDANKEN."
+      },
+      "cs": {
+        "titre": "JAK ZŮSTAT\nV JEJÍCH\nMYŠLENKÁCH."
+      },
+      "lv": {
+        "titre": "KĀ PALIKT\nVIŅAS\nDOMĀS."
+      },
+      "pl": {
+        "titre": "JAK ZOSTAĆ\nW JEJ\nMYŚLACH."
+      },
+      "hr": {
+        "titre": "KAKO OSTATI\nU NJEZINIM\nMISLIMA."
+      },
+      "lt": {
+        "titre": "KAIP LIKTI\nJOS\nMINTYSE."
+      },
+      "fr": {
+        "titre": "COMMENT RESTER\nDANS SES\nPENSÉES."
+      },
+      "fi": {
+        "titre": "NÄIN PYSYT\nHÄNEN\nMIELESSÄÄN."
+      },
+      "bg": {
+        "titre": "КАК ДА ОСТАНЕШ\nВ МИСЛИТЕ Ѝ."
+      },
+      "sv": {
+        "titre": "SÅ FÖRBLIR DU\nI HENNES\nTANKAR."
       }
     },
     {
@@ -130,6 +180,66 @@
         "titre": "Haz que el tiempo juntos cuente.",
         "paragraphes": [
           "Está presente del todo. Luego deja que se lo lleve a casa."
+        ]
+      },
+      "de": {
+        "titre": "Lass die gemeinsame Zeit zählen.",
+        "paragraphes": [
+          "Sei ganz da.\nDann lass sie damit nach Hause gehen."
+        ]
+      },
+      "cs": {
+        "titre": "Ať společný čas stojí za to.",
+        "paragraphes": [
+          "Buď tam celý.\nPak ji nech odejít domů s tím."
+        ]
+      },
+      "lv": {
+        "titre": "Padari kopā pavadīto laiku vērtīgu.",
+        "paragraphes": [
+          "Esi klāt pilnībā.\nTad ļauj viņai doties mājās ar to."
+        ]
+      },
+      "pl": {
+        "titre": "Spraw, by wspólny czas się liczył.",
+        "paragraphes": [
+          "Bądź w pełni obecny.\nPotem pozwól jej wrócić z tym do domu."
+        ]
+      },
+      "hr": {
+        "titre": "Neka zajedničko vrijeme vrijedi.",
+        "paragraphes": [
+          "Budi potpuno prisutan.\nZatim joj dopusti da ode kući s tim."
+        ]
+      },
+      "lt": {
+        "titre": "Padaryk bendrą laiką prasmingą.",
+        "paragraphes": [
+          "Būk visiškai čia.\nTada leisk jai grįžti namo su tuo."
+        ]
+      },
+      "fr": {
+        "titre": "Fais que le temps ensemble compte.",
+        "paragraphes": [
+          "Sois pleinement là.\nPuis laisse-la rentrer avec ça."
+        ]
+      },
+      "fi": {
+        "titre": "Tee yhteisestä ajasta merkityksellistä.",
+        "paragraphes": [
+          "Ole täysin läsnä.\nSitten anna hänen mennä kotiin sen kanssa."
+        ]
+      },
+      "bg": {
+        "titre": "Направи времето заедно ценно.",
+        "paragraphes": [
+          "Бъди напълно там.\nПосле я остави да се прибере с него."
+        ]
+      },
+      "sv": {
+        "titre": "Få tiden tillsammans att räknas.",
+        "paragraphes": [
+          "Var helt närvarande.\nLåt henne sedan gå hem med det."
         ]
       }
     },
@@ -196,6 +306,76 @@
         "paragraphes": [
           "Una historia que terminarás la próxima vez.",
           "La curiosidad es una buena razón para volver a verte."
+        ]
+      },
+      "de": {
+        "titre": "Lass eine Sache offen.",
+        "paragraphes": [
+          "Eine Geschichte, die du beim nächsten Mal zu Ende erzählst.",
+          "Neugier ist ein guter Grund,\ndich wiederzusehen."
+        ]
+      },
+      "cs": {
+        "titre": "Nech jednu věc nedokončenou.",
+        "paragraphes": [
+          "Příběh, který dokončíš příště.",
+          "Zvědavost je dobrý důvod\ntě vidět znovu."
+        ]
+      },
+      "lv": {
+        "titre": "Atstāj vienu lietu nepabeigtu.",
+        "paragraphes": [
+          "Stāstu, ko pabeigsi nākamreiz.",
+          "Zinātkāre ir labs iemesls\natkal tevi redzēt."
+        ]
+      },
+      "pl": {
+        "titre": "Zostaw jedną rzecz niedokończoną.",
+        "paragraphes": [
+          "Historię, którą skończysz następnym razem.",
+          "Ciekawość to dobry powód,\nby cię znów zobaczyć."
+        ]
+      },
+      "hr": {
+        "titre": "Ostavi jednu stvar nedovršenu.",
+        "paragraphes": [
+          "Priču koju ćeš dovršiti sljedeći put.",
+          "Znatiželja je dobar razlog\nda te opet vidi."
+        ]
+      },
+      "lt": {
+        "titre": "Palik vieną dalyką nebaigtą.",
+        "paragraphes": [
+          "Istoriją, kurią užbaigsi kitą kartą.",
+          "Smalsumas yra geras pretekstas\ntave vėl pamatyti."
+        ]
+      },
+      "fr": {
+        "titre": "Laisse une chose inachevée.",
+        "paragraphes": [
+          "Une histoire que tu finiras la prochaine fois.",
+          "La curiosité est une bonne raison\nde te revoir."
+        ]
+      },
+      "fi": {
+        "titre": "Jätä yksi asia kesken.",
+        "paragraphes": [
+          "Tarina, jonka lopetat ensi kerralla.",
+          "Uteliaisuus on hyvä syy\nnähdä sinut uudelleen."
+        ]
+      },
+      "bg": {
+        "titre": "Остави едно нещо недовършено.",
+        "paragraphes": [
+          "История, която ще довършиш следващия път.",
+          "Любопитството е добра причина\nда те види отново."
+        ]
+      },
+      "sv": {
+        "titre": "Lämna en sak ofullbordad.",
+        "paragraphes": [
+          "En historia du avslutar nästa gång.",
+          "Nyfikenhet är en bra anledning\natt träffa dig igen."
         ]
       }
     },
@@ -282,6 +462,96 @@
         "apres": [
           "No sabía nada de arte. Artura lo arregló, un cuadro al día."
         ]
+      },
+      "de": {
+        "titre": "Zeig ihr ein Gemälde mit Geschichte.",
+        "avant": [
+          "Courbet malte dieses irische Modell\nvier Mal. Ein Porträt\nwar nie genug."
+        ],
+        "apres": [
+          "Ich wusste nichts über Kunst. Artura hat das geändert, ein Gemälde pro Tag."
+        ]
+      },
+      "cs": {
+        "titre": "Ukaž jí obraz s příběhem.",
+        "avant": [
+          "Courbet namaloval tuto irskou modelku\nčtyřikrát. Jeden portrét\nnestačil."
+        ],
+        "apres": [
+          "O umění jsem nevěděl nic. Artura to změnila, jeden obraz denně."
+        ]
+      },
+      "lv": {
+        "titre": "Parādi viņai gleznu ar stāstu.",
+        "avant": [
+          "Kurbē uzgleznoja šo īru modeli\nčetras reizes. Ar vienu portretu\nnepietika."
+        ],
+        "apres": [
+          "Es neko nezināju par mākslu. Artura to izlaboja, pa vienai gleznai dienā."
+        ]
+      },
+      "pl": {
+        "titre": "Pokaż jej obraz z historią.",
+        "avant": [
+          "Courbet namalował tę irlandzką modelkę\ncztery razy. Jeden portret\nnigdy nie wystarczał."
+        ],
+        "apres": [
+          "Nie wiedziałem nic o sztuce. Artura to zmieniła, jeden obraz dziennie."
+        ]
+      },
+      "hr": {
+        "titre": "Pokaži joj sliku s pričom.",
+        "avant": [
+          "Courbet je ovu irsku modelu naslikao\nčetiri puta. Jedan portret\nnikad nije bio dovoljan."
+        ],
+        "apres": [
+          "Nisam znao ništa o umjetnosti. Artura je to promijenila, jedna slika dnevno."
+        ]
+      },
+      "lt": {
+        "titre": "Parodyk jai paveikslą su istorija.",
+        "avant": [
+          "Kurbė šią airių modelį nutapė\nketuris kartus. Vieno portreto\nvisada buvo per mažai."
+        ],
+        "apres": [
+          "Nieko nesupratau apie meną. Artura tai pakeitė – po vieną paveikslą per dieną."
+        ]
+      },
+      "fr": {
+        "titre": "Montre-lui un tableau avec une histoire.",
+        "avant": [
+          "Courbet a peint ce modèle irlandais\nquatre fois. Un seul portrait\nne suffisait pas."
+        ],
+        "apres": [
+          "Je n'y connaissais rien en art. Artura a changé ça, un tableau par jour."
+        ]
+      },
+      "fi": {
+        "titre": "Näytä hänelle maalaus, jolla on tarina.",
+        "avant": [
+          "Courbet maalasi tämän irlantilaisen mallin\nneljä kertaa. Yksi muotokuva\nei koskaan riittänyt."
+        ],
+        "apres": [
+          "En tiennyt taiteesta mitään. Artura muutti sen, yksi maalaus päivässä."
+        ]
+      },
+      "bg": {
+        "titre": "Покажи ѝ картина с история.",
+        "avant": [
+          "Курбе нарисувал този ирландски модел\nчетири пъти. Един портрет\nникога не стигал."
+        ],
+        "apres": [
+          "Не знаех нищо за изкуството. Artura промени това, по една картина на ден."
+        ]
+      },
+      "sv": {
+        "titre": "Visa henne en målning med en historia.",
+        "avant": [
+          "Courbet målade den här irländska modellen\nfyra gånger. Ett porträtt\nräckte aldrig."
+        ],
+        "apres": [
+          "Jag visste ingenting om konst. Artura fixade det, en målning om dagen."
+        ]
       }
     },
     {
@@ -347,6 +617,76 @@
         "paragraphes": [
           "Tus planes. Tus amigos. Tus metas.",
           "Pensará en el hombre que tiene una vida."
+        ]
+      },
+      "de": {
+        "titre": "Führe ein erfülltes Leben.",
+        "paragraphes": [
+          "Deine Pläne. Deine Freunde.\nDeine Ziele.",
+          "Sie denkt an den Mann,\nder ein Leben hat."
+        ]
+      },
+      "cs": {
+        "titre": "Měj plný život.",
+        "paragraphes": [
+          "Tvoje plány. Tvoji přátelé.\nTvoje cíle.",
+          "Bude myslet na muže,\nkterý má život."
+        ]
+      },
+      "lv": {
+        "titre": "Ir pilnvērtīga dzīve.",
+        "paragraphes": [
+          "Tavi plāni. Tavi draugi.\nTavi mērķi.",
+          "Viņa domās par vīrieti,\nkuram ir dzīve."
+        ]
+      },
+      "pl": {
+        "titre": "Miej pełne życie.",
+        "paragraphes": [
+          "Twoje plany. Twoi przyjaciele.\nTwoje cele.",
+          "Będzie myśleć o mężczyźnie,\nktóry ma życie."
+        ]
+      },
+      "hr": {
+        "titre": "Imaj ispunjen život.",
+        "paragraphes": [
+          "Tvoji planovi. Tvoji prijatelji.\nTvoji ciljevi.",
+          "Mislit će na muškarca\nkoji ima život."
+        ]
+      },
+      "lt": {
+        "titre": "Turėk pilną gyvenimą.",
+        "paragraphes": [
+          "Tavo planai. Tavo draugai.\nTavo tikslai.",
+          "Ji galvos apie vyrą,\nkuris turi gyvenimą."
+        ]
+      },
+      "fr": {
+        "titre": "Aie une vie bien remplie.",
+        "paragraphes": [
+          "Tes projets. Tes amis.\nTes objectifs.",
+          "Elle pensera à l'homme\nqui a une vie."
+        ]
+      },
+      "fi": {
+        "titre": "Elä täyttä elämää.",
+        "paragraphes": [
+          "Suunnitelmasi. Ystäväsi.\nTavoitteesi.",
+          "Hän ajattelee miestä,\njolla on elämä."
+        ]
+      },
+      "bg": {
+        "titre": "Имай пълноценен живот.",
+        "paragraphes": [
+          "Плановете ти. Приятелите ти.\nЦелите ти.",
+          "Тя ще мисли за мъжа,\nкойто има живот."
+        ]
+      },
+      "sv": {
+        "titre": "Ha ett fullt liv.",
+        "paragraphes": [
+          "Dina planer. Dina vänner.\nDina mål.",
+          "Hon tänker på mannen\nsom har ett liv."
         ]
       }
     },
@@ -414,6 +754,76 @@
           "“Ha estado genial. Hablamos pronto.”",
           "Cálido. Corto. Seguro."
         ]
+      },
+      "de": {
+        "titre": "Verabschiede dich herzlich.",
+        "paragraphes": [
+          "„Das war schön. Bis bald.“",
+          "Herzlich. Kurz. Sicher."
+        ]
+      },
+      "cs": {
+        "titre": "Rozluč se vřele.",
+        "paragraphes": [
+          "„Bylo to skvělé. Brzy se ozvu.“",
+          "Vřele. Stručně. Jistě."
+        ]
+      },
+      "lv": {
+        "titre": "Atvadies sirsnīgi.",
+        "paragraphes": [
+          "„Bija lieliski. Drīz parunāsim.”",
+          "Silti. Īsi. Droši."
+        ]
+      },
+      "pl": {
+        "titre": "Pożegnaj się ciepło.",
+        "paragraphes": [
+          "„Było świetnie. Odezwę się.”",
+          "Ciepło. Krótko. Pewnie."
+        ]
+      },
+      "hr": {
+        "titre": "Pozdravi se toplo.",
+        "paragraphes": [
+          "„Bilo je sjajno. Čujemo se.”",
+          "Toplo. Kratko. Sigurno."
+        ]
+      },
+      "lt": {
+        "titre": "Atsisveikink šiltai.",
+        "paragraphes": [
+          "„Buvo puiku. Netrukus pasikalbėsim.”",
+          "Šiltai. Trumpai. Užtikrintai."
+        ]
+      },
+      "fr": {
+        "titre": "Dis au revoir chaleureusement.",
+        "paragraphes": [
+          "« C'était super. À bientôt. »",
+          "Chaleureux. Court. Sûr."
+        ]
+      },
+      "fi": {
+        "titre": "Hyvästele lämpimästi.",
+        "paragraphes": [
+          "”Tämä oli hienoa. Jutellaan pian.”",
+          "Lämpimästi. Lyhyesti. Varmasti."
+        ]
+      },
+      "bg": {
+        "titre": "Сбогувай се топло.",
+        "paragraphes": [
+          "„Беше страхотно. Ще се чуем.”",
+          "Топло. Кратко. Уверено."
+        ]
+      },
+      "sv": {
+        "titre": "Säg adjö varmt.",
+        "paragraphes": [
+          "”Det här var härligt. Hörs snart.”",
+          "Varmt. Kort. Säkert."
+        ]
       }
     },
     {
@@ -480,6 +890,76 @@
           "Piensa en el hombre que la hizo sentir bien, no en el que la persiguió.",
           "**Un niño se aferra.**\n**Un hombre deja un buen recuerdo.**"
         ]
+      },
+      "de": {
+        "titre": "Die Regel hinter allem",
+        "paragraphes": [
+          "Sie denkt an den Mann, bei dem sie\nsich gut fühlte, nicht an den,\nder ihr nachlief.",
+          "**Ein Junge klammert.**\n**Ein Mann hinterlässt eine schöne Erinnerung.**"
+        ]
+      },
+      "cs": {
+        "titre": "Pravidlo za tím vším",
+        "paragraphes": [
+          "Myslí na muže, který ji\nnechal cítit se dobře, ne na toho,\nkdo ji honil.",
+          "**Kluk se drží.**\n**Muž zanechá dobrou vzpomínku.**"
+        ]
+      },
+      "lv": {
+        "titre": "Noteikums aiz visa",
+        "paragraphes": [
+          "Viņa domā par vīrieti, kurš lika\nviņai justies labi, nevis par to,\nkas viņai dzinās pakaļ.",
+          "**Zēns pieķeras.**\n**Vīrs atstāj labu atmiņu.**"
+        ]
+      },
+      "pl": {
+        "titre": "Zasada, która za tym stoi",
+        "paragraphes": [
+          "Myśli o mężczyźnie, przy którym\nczuła się dobrze, nie o tym,\nktóry ją gonił.",
+          "**Chłopiec się czepia.**\n**Mężczyzna zostawia dobre wspomnienie.**"
+        ]
+      },
+      "hr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Misli na muškarca uz kojeg se\nosjećala dobro, ne na onoga\nkoji ju je jurio.",
+          "**Dječak se lijepi.**\n**Muškarac ostavlja lijepu uspomenu.**"
+        ]
+      },
+      "lt": {
+        "titre": "Taisyklė po visu tuo",
+        "paragraphes": [
+          "Ji galvoja apie vyrą, su kuriuo\njautėsi gerai, o ne apie tą,\nkuris ją vijosi.",
+          "**Berniukas kabinasi.**\n**Vyras palieka gerą prisiminimą.**"
+        ]
+      },
+      "fr": {
+        "titre": "La règle derrière tout ça",
+        "paragraphes": [
+          "Elle pense à l'homme qui l'a fait\nse sentir bien, pas à celui\nqui lui a couru après.",
+          "**Un garçon s'accroche.**\n**Un homme laisse un bon souvenir.**"
+        ]
+      },
+      "fi": {
+        "titre": "Sääntö kaiken takana",
+        "paragraphes": [
+          "Hän ajattelee miestä, joka sai hänet\ntuntemaan olonsa hyväksi, ei sitä,\njoka jahtasi häntä.",
+          "**Poika roikkuu.**\n**Mies jättää hyvän muiston.**"
+        ]
+      },
+      "bg": {
+        "titre": "Правилото зад всичко",
+        "paragraphes": [
+          "Тя мисли за мъжа, с когото се е чувствала\nдобре, а не за онзи, който я е гонил.",
+          "**Момчето се лепи.**\n**Мъжът оставя хубав спомен.**"
+        ]
+      },
+      "sv": {
+        "titre": "Regeln bakom allt",
+        "paragraphes": [
+          "Hon tänker på mannen som fick henne\natt må bra, inte på den som\njagade henne.",
+          "**En pojke klamrar sig fast.**\n**En man lämnar ett gott minne.**"
+        ]
       }
     },
     {
@@ -527,6 +1007,56 @@
         "gras": "Sígueme",
         "milieu": " para no perderte",
         "suite": "lo que viene."
+      },
+      "de": {
+        "gras": "Folge mir",
+        "milieu": ", damit du nichts",
+        "suite": "verpasst."
+      },
+      "cs": {
+        "gras": "Sleduj mě,",
+        "milieu": " ať ti neuteče",
+        "suite": "další díl."
+      },
+      "lv": {
+        "gras": "Seko,",
+        "milieu": " lai nepalaistu garām",
+        "suite": "nākamo."
+      },
+      "pl": {
+        "gras": "Obserwuj,",
+        "milieu": " żeby nie przegapić",
+        "suite": "tego, co dalej."
+      },
+      "hr": {
+        "gras": "Prati me",
+        "milieu": " da ne propustiš",
+        "suite": "što slijedi."
+      },
+      "lt": {
+        "gras": "Sek mane,",
+        "milieu": " kad nepraleistum",
+        "suite": "to, kas toliau."
+      },
+      "fr": {
+        "gras": "Abonne-toi",
+        "milieu": " pour ne pas rater",
+        "suite": "la suite."
+      },
+      "fi": {
+        "gras": "Seuraa,",
+        "milieu": " ettet missaa",
+        "suite": "mitä seuraavaksi tulee."
+      },
+      "bg": {
+        "gras": "Последвай ме,",
+        "milieu": " за да не пропуснеш",
+        "suite": "какво следва."
+      },
+      "sv": {
+        "gras": "Följ mig",
+        "milieu": " så att du inte missar",
+        "suite": "vad som kommer härnäst."
       }
     }
   ]

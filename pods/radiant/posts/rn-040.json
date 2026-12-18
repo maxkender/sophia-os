@@ -1,0 +1,950 @@
+{
+ "id": "rn-040",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@radiantnova7/photo/7718570779465501991",
+  "vues": 20100,
+  "publie_le": "2026-12-12",
+  "accroche": "foods that reduce inflammation"
+ },
+ "titre": {
+  "en": "anti-inflammatory foods i love",
+  "hu": "kedvenc gyulladáscsökkentő ételeim",
+  "sr": "namirnice protiv upala koje volim",
+  "it": "cibi antinfiammatori che adoro",
+  "ro": "alimentele mele antiinflamatoare preferate",
+  "pt-BR": "alimentos anti-inflamatórios que eu amo",
+  "tr": "sevdiğim iltihap karşıtı besinler"
+ },
+ "legendes": {
+  "en": "anti-inflammatory foods i love 🫒 #antiinflammatory #healthyfood #healthybody",
+  "hu": "kedvenc gyulladáscsökkentő ételeim 🫒 #gyulladáscsökkentő #egészségesétel #egészségestest",
+  "sr": "namirnice protiv upala koje volim 🫒 #protivupala #zdravahrana #zdravotelo",
+  "it": "cibi antinfiammatori che adoro 🫒 #antinfiammatorio #ciboSano #corposano",
+  "ro": "alimentele mele antiinflamatoare preferate 🫒 #antiinflamator #mancaresanatoasa #corpsanatos",
+  "pt-BR": "alimentos anti-inflamatórios que eu amo 🫒 #antiinflamatorio #comidasaudavel #corposaudavel",
+  "tr": "sevdiğim iltihap karşıtı besinler 🫒 #iltihapkarşıtı #sağlıklıbeslenme #sağlıklıvücut"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/@radiantnova7/photo/7718570779465501991"
+ },
+ "notes": "Remake du post « foods that reduce inflammation » de @radiantnova7 (20,1 k vues, 12/12, posts prouvés de l'OS) : une couverture en trois photos (une salle de sport, elle en selfie, deux jus verts), puis quatre collages de quatre photos avec une étiquette blanche. SANS IA : ses slides au pixel près ; son selfie (son visage) remplacé par une photo de la banque de l'OS (un chemin en forêt) ; les marques lisibles floutées (rouge à lèvres, crayons, écrans) ; ses étiquettes effacées par recopie de chaque photo du collage, sans déborder sur la voisine (zone `borne`), et réécrites en TikTok Sans dans les 7 langues. La page Calyra à la fin.",
+ "images": {
+  "images/source/7718570779465501991/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7718570779465501991",
+   "slide": 1
+  },
+  "images/source/7718570779465501991/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7718570779465501991",
+   "slide": 2
+  },
+  "images/source/7718570779465501991/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7718570779465501991",
+   "slide": 3
+  },
+  "images/source/7718570779465501991/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7718570779465501991",
+   "slide": 4
+  },
+  "images/source/7718570779465501991/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7718570779465501991",
+   "slide": 5
+  },
+  "images/banque/chemin-foret.jpg": {
+   "source": "banque",
+   "banque": "dc4abc6e-86e9-4b1f-8a99-fd2b339ab2ba"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7718570779465501991/1.jpg",
+   "zones": [
+    {
+     "id": "photo2",
+     "type": "image",
+     "box": [
+      0,
+      640,
+      1080,
+      640
+     ],
+     "src": "images/banque/chemin-foret.jpg"
+    },
+    {
+     "id": "mq1",
+     "type": "efface",
+     "box": [
+      472,
+      1668,
+      84,
+      80
+     ],
+     "efface": "masque"
+    },
+    {
+     "id": "fd2",
+     "type": "flou",
+     "box": [
+      180,
+      1700,
+      70,
+      62
+     ],
+     "doux": 5
+    },
+    {
+     "id": "fd3",
+     "type": "flou",
+     "box": [
+      232,
+      1745,
+      68,
+      62
+     ],
+     "doux": 5
+    },
+    {
+     "id": "fd4",
+     "type": "flou",
+     "box": [
+      282,
+      1790,
+      72,
+      68
+     ],
+     "doux": 5
+    },
+    {
+     "id": "fd5",
+     "type": "flou",
+     "box": [
+      348,
+      1655,
+      38,
+      263
+     ],
+     "doux": 5
+    },
+    {
+     "id": "flou4",
+     "type": "flou",
+     "box": [
+      565,
+      190,
+      140,
+      36
+     ]
+    },
+    {
+     "id": "flou5",
+     "type": "flou",
+     "box": [
+      965,
+      8,
+      75,
+      30
+     ]
+    },
+    {
+     "id": "flou6",
+     "type": "flou",
+     "box": [
+      950,
+      430,
+      70,
+      40
+     ]
+    },
+    {
+     "id": "flou7",
+     "type": "flou",
+     "box": [
+      100,
+      258,
+      100,
+      34
+     ]
+    },
+    {
+     "id": "couv",
+     "type": "couverture",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      715,
+      826,
+      355,
+      260
+     ],
+     "align": "gauche",
+     "taille": 47,
+     "pas": 1.23,
+     "trait": 0.025
+    }
+   ],
+   "en": {
+    "couv": "anti-\ninflammatory\nfoods\ni love"
+   },
+   "hu": {
+    "couv": "kedvenc\ngyulladás-\ncsökkentő\nételeim"
+   },
+   "sr": {
+    "couv": "namirnice\nprotiv\nupala\nkoje volim"
+   },
+   "it": {
+    "couv": "cibi\nantinfiam-\nmatori\nche adoro"
+   },
+   "ro": {
+    "couv": "alimentele\nmele anti-\ninflamatoare\npreferate"
+   },
+   "pt-BR": {
+    "couv": "alimentos\nanti-\ninflamatórios\nque eu amo"
+   },
+   "tr": {
+    "couv": "sevdiğim\niltihap\nkarşıtı\nbesinler"
+   }
+  },
+  {
+   "image": "images/source/7718570779465501991/2.jpg",
+   "zones": [
+    {
+     "id": "e1_tl",
+     "type": "efface",
+     "box": [
+      422,
+      903,
+      118,
+      56
+     ],
+     "efface": [
+      0,
+      -65
+     ],
+     "borne": [
+      0,
+      0,
+      540,
+      960
+     ]
+    },
+    {
+     "id": "e1_tr",
+     "type": "efface",
+     "box": [
+      540,
+      903,
+      117,
+      56
+     ],
+     "efface": [
+      150,
+      0
+     ],
+     "borne": [
+      540,
+      0,
+      540,
+      960
+     ]
+    },
+    {
+     "id": "e2_bl",
+     "type": "efface",
+     "box": [
+      422,
+      961,
+      118,
+      42
+     ],
+     "efface": [
+      0,
+      58
+     ],
+     "borne": [
+      0,
+      960,
+      540,
+      960
+     ]
+    },
+    {
+     "id": "e2_br",
+     "type": "efface",
+     "box": [
+      540,
+      961,
+      117,
+      42
+     ],
+     "efface": [
+      0,
+      58
+     ],
+     "borne": [
+      540,
+      960,
+      540,
+      960
+     ]
+    },
+    {
+     "id": "lab",
+     "type": "couverture",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      90,
+      911,
+      900,
+      120
+     ],
+     "align": "centre",
+     "taille": 44,
+     "pas": 1.2,
+     "trait": 0.025
+    }
+   ],
+   "en": {
+    "lab": "extra virgin\nolive oil"
+   },
+   "hu": {
+    "lab": "extra szűz\nolívaolaj"
+   },
+   "sr": {
+    "lab": "ekstra devičansko\nmaslinovo ulje"
+   },
+   "it": {
+    "lab": "olio extravergine\nd'oliva"
+   },
+   "ro": {
+    "lab": "ulei de măsline\nextravirgin"
+   },
+   "pt-BR": {
+    "lab": "azeite de oliva\nextravirgem"
+   },
+   "tr": {
+    "lab": "sızma\nzeytinyağı"
+   }
+  },
+  {
+   "image": "images/source/7718570779465501991/3.jpg",
+   "zones": [
+    {
+     "id": "e1_tl",
+     "type": "efface",
+     "box": [
+      347,
+      931,
+      193,
+      29
+     ],
+     "efface": [
+      0,
+      -38
+     ],
+     "borne": [
+      0,
+      0,
+      540,
+      960
+     ]
+    },
+    {
+     "id": "e1_bl",
+     "type": "efface",
+     "box": [
+      347,
+      960,
+      193,
+      27
+     ],
+     "efface": [
+      0,
+      43
+     ],
+     "borne": [
+      0,
+      960,
+      540,
+      960
+     ]
+    },
+    {
+     "id": "e1_tr",
+     "type": "efface",
+     "box": [
+      540,
+      931,
+      181,
+      29
+     ],
+     "efface": [
+      200,
+      0
+     ],
+     "borne": [
+      540,
+      0,
+      540,
+      960
+     ]
+    },
+    {
+     "id": "e1_br",
+     "type": "efface",
+     "box": [
+      540,
+      960,
+      181,
+      27
+     ],
+     "efface": [
+      200,
+      0
+     ],
+     "borne": [
+      540,
+      960,
+      540,
+      960
+     ]
+    },
+    {
+     "id": "lab",
+     "type": "couverture",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      90,
+      940,
+      900,
+      60
+     ],
+     "align": "centre",
+     "taille": 42.6,
+     "pas": 1.2,
+     "trait": 0.025
+    }
+   ],
+   "en": {
+    "lab": "sardines & salmon"
+   },
+   "hu": {
+    "lab": "szardínia és lazac"
+   },
+   "sr": {
+    "lab": "sardine i losos"
+   },
+   "it": {
+    "lab": "sardine e salmone"
+   },
+   "ro": {
+    "lab": "sardine și somon"
+   },
+   "pt-BR": {
+    "lab": "sardinha e salmão"
+   },
+   "tr": {
+    "lab": "sardalya ve somon"
+   }
+  },
+  {
+   "image": "images/source/7718570779465501991/4.jpg",
+   "zones": [
+    {
+     "id": "e1_tl",
+     "type": "efface",
+     "box": [
+      449,
+      931,
+      91,
+      29
+     ],
+     "efface": [
+      0,
+      -38
+     ],
+     "borne": [
+      0,
+      0,
+      540,
+      960
+     ]
+    },
+    {
+     "id": "e1_bl",
+     "type": "efface",
+     "box": [
+      449,
+      960,
+      91,
+      28
+     ],
+     "efface": [
+      0,
+      44
+     ],
+     "borne": [
+      0,
+      960,
+      540,
+      960
+     ]
+    },
+    {
+     "id": "e1_tr",
+     "type": "efface",
+     "box": [
+      540,
+      931,
+      88,
+      29
+     ],
+     "efface": [
+      0,
+      -38
+     ],
+     "borne": [
+      540,
+      0,
+      540,
+      960
+     ]
+    },
+    {
+     "id": "e1_br",
+     "type": "efface",
+     "box": [
+      540,
+      960,
+      88,
+      28
+     ],
+     "efface": [
+      0,
+      44
+     ],
+     "borne": [
+      540,
+      960,
+      540,
+      960
+     ]
+    },
+    {
+     "id": "lab",
+     "type": "couverture",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      90,
+      939,
+      900,
+      60
+     ],
+     "align": "centre",
+     "taille": 44,
+     "pas": 1.2,
+     "trait": 0.025
+    }
+   ],
+   "en": {
+    "lab": "turmeric"
+   },
+   "hu": {
+    "lab": "kurkuma"
+   },
+   "sr": {
+    "lab": "kurkuma"
+   },
+   "it": {
+    "lab": "curcuma"
+   },
+   "ro": {
+    "lab": "turmeric"
+   },
+   "pt-BR": {
+    "lab": "cúrcuma"
+   },
+   "tr": {
+    "lab": "zerdeçal"
+   }
+  },
+  {
+   "image": "images/source/7718570779465501991/5.jpg",
+   "zones": [
+    {
+     "id": "e1_tl",
+     "type": "efface",
+     "box": [
+      379,
+      931,
+      161,
+      29
+     ],
+     "efface": [
+      0,
+      -38
+     ],
+     "borne": [
+      0,
+      0,
+      540,
+      960
+     ]
+    },
+    {
+     "id": "e1_bl",
+     "type": "efface",
+     "box": [
+      379,
+      960,
+      161,
+      17
+     ],
+     "efface": [
+      0,
+      33
+     ],
+     "borne": [
+      0,
+      960,
+      540,
+      960
+     ]
+    },
+    {
+     "id": "e1_tr",
+     "type": "efface",
+     "box": [
+      540,
+      931,
+      166,
+      29
+     ],
+     "efface": [
+      0,
+      -38
+     ],
+     "borne": [
+      540,
+      0,
+      540,
+      960
+     ]
+    },
+    {
+     "id": "e1_br",
+     "type": "efface",
+     "box": [
+      540,
+      960,
+      166,
+      17
+     ],
+     "efface": [
+      0,
+      33
+     ],
+     "borne": [
+      540,
+      960,
+      540,
+      960
+     ]
+    },
+    {
+     "id": "lab",
+     "type": "couverture",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      90,
+      938,
+      900,
+      60
+     ],
+     "align": "centre",
+     "taille": 46,
+     "pas": 1.2,
+     "trait": 0.025
+    }
+   ],
+   "en": {
+    "lab": "dark chocolate"
+   },
+   "hu": {
+    "lab": "étcsokoládé"
+   },
+   "sr": {
+    "lab": "crna čokolada"
+   },
+   "it": {
+    "lab": "cioccolato fondente"
+   },
+   "ro": {
+    "lab": "ciocolată neagră"
+   },
+   "pt-BR": {
+    "lab": "chocolate amargo"
+   },
+   "tr": {
+    "lab": "bitter çikolata"
+   }
+  },
+  {
+   "image": "page",
+   "zones": [
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      245,
+      36,
+      590,
+      1020
+     ],
+     "rotation": -4
+    },
+    {
+     "id": "c_t",
+     "type": "titre",
+     "box": [
+      60,
+      1112,
+      960,
+      140
+     ],
+     "taille": 108
+    },
+    {
+     "id": "c_p",
+     "type": "phrase",
+     "box": [
+      100,
+      1234,
+      880,
+      250
+     ],
+     "taille": 50,
+     "pas": 1.12
+    },
+    {
+     "id": "logo",
+     "type": "logo",
+     "box": [
+      462,
+      1560,
+      156,
+      156
+     ]
+    },
+    {
+     "id": "c_n",
+     "type": "etiquette",
+     "box": [
+      290,
+      1760,
+      500,
+      80
+     ],
+     "taille": 38
+    }
+   ],
+   "en": {
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    },
+    "c_t": "How I track it",
+    "c_p": "I snap my plate in the Calyra app: it estimates the calories and macros for me.",
+    "c_n": "Calyra"
+   },
+   "hu": {
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    },
+    "c_t": "Így követem",
+    "c_p": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli helyettem a kalóriákat és a makrókat.",
+    "c_n": "Calyra"
+   },
+   "sr": {
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    },
+    "c_t": "Kako to pratim",
+    "c_p": "Slikam tanjir u aplikaciji Calyra: ona umesto mene proceni kalorije i makroe.",
+    "c_n": "Calyra"
+   },
+   "it": {
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    },
+    "c_t": "Come tengo il conto",
+    "c_p": "Fotografo il piatto nell’app Calyra: stima per me calorie e macro.",
+    "c_n": "Calyra"
+   },
+   "ro": {
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    },
+    "c_t": "Cum țin evidența",
+    "c_p": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile și macronutrienții.",
+    "c_n": "Calyra"
+   },
+   "pt-BR": {
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    },
+    "c_t": "Como eu acompanho",
+    "c_p": "Tiro uma foto do meu prato no app Calyra: ele estima as calorias e os macros pra mim.",
+    "c_n": "Calyra"
+   },
+   "tr": {
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    },
+    "c_t": "Nasıl takip ediyorum",
+    "c_p": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kalorileri ve makroları benim için tahmin ediyor.",
+    "c_n": "Calyra"
+   }
+  }
+ ]
+}

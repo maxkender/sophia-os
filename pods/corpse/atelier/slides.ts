@@ -30,7 +30,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { APPLICATIONS, type App } from "./api.ts";
 import { retirerMetadonnees } from "./metadonnees.ts";
-import { POLICE } from "./polices.ts";
+import { CHIFFRES, FAMILLES, POLICE, type Famille } from "./polices.ts";
 
 export const RACINE = join(import.meta.dirname, "..");
 export const L = 1080;
@@ -50,7 +50,9 @@ const MARGE_DROITE = 34;
 export type Box = [number, number, number, number];
 export type Retouche =
   | { type: "efface"; box: Box; couleur?: "auto" | "fond" | string }
-  | { type: "flou"; box: Box; rayon?: number; pas?: number };
+  | { type: "flou"; box: Box; rayon?: number; pas?: number }
+  /** Ses lettres sombres posées sur un fond clair varié (le bec d'une théière) : seuls les pixels sombres prennent la couleur claire voisine. */
+  | { type: "encre"; box: Box; seuil?: number };
 /** Une de SES images reprise d'une de ses slides (`de`, provenance dans `images` du post), posée en `a`. */
 export type Colle = { de: string; box: Box; a: [number, number]; echelle?: number };
 /** Un tableau du domaine public (images/oeuvres/<nom>.jpg, fiche dans `oeuvres` du post), recadré pour remplir `a`, penché de `angle` degrés. */
@@ -76,17 +78,31 @@ export type Bloc = {
   droiteSous?: number;
   /** Réduction permise (défaut 0,72). */
   min?: number;
+  /** Son titre en gras (« unique date ideas », « boardgame »). */
+  titreGras?: boolean;
   /** Son sous-titre en gras (sa couverture « simple ways to / make life exiting »). */
   sousGras?: boolean;
   /** Le sous-titre ne descend pas sous cette taille quand le bloc se réduit (px). */
   sousMin?: number;
+  /** Son surtitre (« step II ») : une ligne fixe au-dessus du titre, à la couleur du titre. */
+  sur?: { x: number; base: number; taille: number };
+  /** Ses lignes centrées sur la slide (son « step I » : le paragraphe au milieu). */
+  centre?: boolean;
+  /** Ses listes à puces (○) dans le sous-titre : le bord gauche du texte d'une puce (px). Un paragraphe qui commence par « ○ » est une puce ; un paragraphe vide, un quart de ligne en plus. */
+  puce?: number;
+  /** Sa police pour ce bloc (gabarit @anngela830 : « montserrat », « script ») ; sinon celle du post, sinon Arimo. */
+  police?: Famille;
+  /** Son sous-titre justifié (ses paragraphes d'@anngela830), sauf la dernière ligne de chaque paragraphe. */
+  justifie?: boolean;
+  /** La forme de ses puces : un rond creux (défaut) ou une petite étoile pleine (« pay attention »). */
+  formePuce?: "rond" | "etoile";
 };
 /** Son approche, plus serrée qu'Arimo (mesurée sur ses 18 lignes du 02/12) : en em. */
 const APPROCHE = { titre: -0.016, sous: -0.006 } as const;
 /** Les lettres qui descendent sous la ligne de base, dans les 7 langues. */
 const JAMBAGES = /[gjpqyçşţșțğ,;]/;
 export type Decor = { de: Box; ecart: number; dy: number };
-export type Textes = { titre: string; sous?: string };
+export type Textes = { sur?: string; titre: string; sous?: string; blocs?: Textes[] };
 export type Slide = {
   /** Une de ses slides (images/source/<son post>/<n>.jpg), ou « fond » pour la slide d'appli. */
   image: string;
@@ -95,13 +111,15 @@ export type Slide = {
   colle?: Colle[];
   obstacles: Box[];
   bloc: Bloc;
+  /** D'autres blocs posés sur la même slide (ses jours « 01 DE DICIEMBRE » + paragraphe) : leurs textes dans `blocs` des textes. */
+  blocs?: Bloc[];
   decor?: Decor;
   /** La slide d'appli : la case du logo. Ses textes : `<langue>: { sophia: Textes, artura: Textes }`. */
   appli?: { box: Box };
   /** La slide d'appli : l'image d'une variante (Artura : un tableau), à la place de `colle`. */
   oeuvre?: Partial<Record<App, Oeuvre>>;
   /** Ses couleurs sur cette slide (son titre change de couleur d'une slide à l'autre), à la place de celles du post. */
-  couleurs?: { fond?: string; titre?: string; sous?: string };
+  couleurs?: { fond?: string; titre?: string; sous?: string; sur?: string };
   [langue: string]: unknown;
 };
 export type Provenance = { source: string; url: string; slide: number };
@@ -120,6 +138,10 @@ export type Post = {
   slides: Slide[];
   /** Ses couleurs quand ce ne sont pas celles par défaut (ses posts roses : fond rose pâle, titre rose, sous-titre noir). */
   couleurs?: { fond?: string; titre?: string; sous?: string };
+  /** Sa police par défaut pour tout le post (gabarit @anngela830 : « montserrat »). */
+  police?: Famille;
+  /** Ses chiffres en serif (Liberation Serif) dans le texte sans serif. */
+  chiffresSerif?: boolean;
   type_bleo?: "full_test" | "declinaison";
   parent_contenu_id?: string;
 };
@@ -135,7 +157,9 @@ export function textes(s: Slide, langue: string, app: App = "sophia"): Textes | 
   return (estSlideApp(s) ? t[app] : t) as Textes | undefined;
 }
 const complet = (t: Textes | undefined, s: Slide) =>
-  !!t && typeof t.titre === "string" && t.titre.trim() !== "" && (s.bloc.sous === undefined || (typeof t.sous === "string" && t.sous.trim() !== ""));
+  !!t && typeof t.titre === "string" && t.titre.trim() !== "" && (s.bloc.sous === undefined || (typeof t.sous === "string" && t.sous.trim() !== "")) &&
+  (s.bloc.sur === undefined || (typeof t.sur === "string" && t.sur.trim() !== "")) &&
+  (s.blocs ?? []).every((b, i) => !!t.blocs?.[i]?.titre?.trim() && (b.sous === undefined || !!t.blocs?.[i]?.sous?.trim()));
 /** Une langue est complète quand le titre, la légende et chaque slide (les deux applis pour la sienne) ont leurs textes. */
 export function languesCompletes(post: Post): string[] {
   return Object.keys(post.titre).filter(
@@ -147,7 +171,7 @@ export function languesCompletes(post: Post): string[] {
 export function textesSlide(s: Slide, langue: string, app: App = "sophia"): string {
   const t = textes(s, langue, app);
   if (!t) return "";
-  return [t.titre, t.sous].filter(Boolean).join(" — ").replace(/\n/g, " ");
+  return [t.sur, t.titre, t.sous, ...(t.blocs ?? []).flatMap((x) => [x.titre, x.sous])].filter(Boolean).join(" — ").replace(/\n/g, " ").replace(/○ ?/g, "");
 }
 /** Toutes ses images d'un post : ses slides et celles reprises sur la slide d'appli. */
 export const imagesPost = (post: Post) => post.slides.flatMap((s) => [...(s.image === "fond" ? [] : [s.image]), ...(s.colle ?? []).map((c) => c.de)]);
@@ -163,9 +187,14 @@ async function image(chemin: string): Promise<Image> {
   if (!cache.has(f)) cache.set(f, await loadImage(f));
   return cache.get(f)!;
 }
+/** Ses chiffres en serif (posts avec `chiffresSerif`) : posé par rendreSlide. */
+let chiffresSerif = false;
+/** La police du bloc en cours (posée par mettreEnPage et au dessin) ; null = Arimo. */
+let famille: string | null = null;
 function police(ctx: Ctx, taille: number, approche = 0, gras = false) {
-  ctx.font = `${taille}px "${gras ? POLICE.gras : POLICE.texte}"`;
-  ctx.letterSpacing = `${approche * taille}px`;
+  const nom = famille ?? (gras ? POLICE.gras : POLICE.texte);
+  ctx.font = `${taille}px ${chiffresSerif ? `"${CHIFFRES}", ` : ""}"${nom}"`;
+  ctx.letterSpacing = `${famille ? 0 : approche * taille}px`;
 }
 function rectArrondi(ctx: Ctx, x: number, y: number, l: number, h: number, r: number) {
   ctx.beginPath();
@@ -229,9 +258,40 @@ function flouter(c: Canvas, ctx: Ctx, [x, y, l, h]: Box, rayon?: number, pas?: n
   ctx.filter = "none";
 }
 
+/** Remplace, de proche en proche, chaque pixel sombre (luminance < seuil) par la moyenne de ses voisins clairs. */
+function effacerEncre(ctx: Ctx, [x, y, l, h]: Box, seuil = 140) {
+  const m = 4;
+  const x0 = Math.max(0, x - m), y0 = Math.max(0, y - m), W = Math.min(L, x + l + m) - x0, Hh = Math.min(H, y + h + m) - y0;
+  const img = ctx.getImageData(x0, y0, W, Hh);
+  const d = img.data;
+  const lum = (i: number) => 0.299 * d[i] + 0.587 * d[i + 1] + 0.114 * d[i + 2];
+  const sombre = new Uint8Array(W * Hh);
+  for (let yy = y - y0; yy < y - y0 + h; yy++) for (let xx = x - x0; xx < x - x0 + l; xx++) if (lum((yy * W + xx) * 4) < seuil) sombre[yy * W + xx] = 1;
+  for (let passe = 0; passe < 40; passe++) {
+    const faits: [number, number, number, number][] = [];
+    for (let k = 0; k < W * Hh; k++) {
+      if (!sombre[k]) continue;
+      const xx = k % W, yy = (k / W) | 0;
+      let r = 0, g = 0, b = 0, n = 0;
+      for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) {
+        const X = xx + dx, Y = yy + dy;
+        if (X < 0 || Y < 0 || X >= W || Y >= Hh || sombre[Y * W + X]) continue;
+        const i = (Y * W + X) * 4; r += d[i]; g += d[i + 1]; b += d[i + 2]; n++;
+      }
+      if (n) faits.push([k, r / n, g / n, b / n]);
+    }
+    if (!faits.length) break;
+    for (const [k, r, g, b] of faits) { d[k * 4] = r; d[k * 4 + 1] = g; d[k * 4 + 2] = b; sombre[k] = 0; }
+  }
+  ctx.putImageData(img, x0, y0);
+}
+
 // --- Le bloc de texte : titre puis sous-titre, qui coulent entre ses images --
 
-type Ligne = { texte: string; taille: number; base: number; x: number; approche: number; gras?: boolean };
+type Ligne = { texte: string; taille: number; base: number; x: number; approche: number; gras?: boolean; puce?: boolean; famille?: string | null; justif?: number };
+/** Sa puce : un rond creux, de 0,38 em, centré 0,385 em au-dessus de la ligne de base, 0,83 em avant le texte (mesuré sur ses 3 listes). */
+const ETOILE = { avant: 0.49, haut: 0.33, rayon: 0.1 } as const;
+const PUCE = { diametre: 0.38, haut: 0.385, avant: 0.83, trait: 0.045 } as const;
 /** La largeur libre d'une ligne qui part de `x` et occupe [haut, bas] : jusqu'à la première de ses images à droite. */
 function largeurLibre(s: Slide, x: number, haut: number, bas: number, sous = false): number {
   let droite = (sous ? s.bloc.droiteSous : s.bloc.droite) ?? L - MARGE_DROITE;
@@ -248,7 +308,7 @@ function couler(ctx: Ctx, s: Slide, para: string, taille: number, approche: numb
   let base = base0;
   let cur = "";
   const max = () => largeurLibre(s, x, base - ASC * taille, base + DESC * taille, sous);
-  const ligne = (texte: string): Ligne => ({ texte, taille, base, x, approche });
+  const ligne = (texte: string): Ligne => ({ texte, taille, base, x, approche, famille, justif: max() });
   for (const mot of para.split(" ").filter(Boolean)) {
     const essai = cur ? `${cur} ${mot}` : mot;
     if (ctx.measureText(essai).width <= max()) {
@@ -264,12 +324,14 @@ function couler(ctx: Ctx, s: Slide, para: string, taille: number, approche: numb
   if (cur) out.push(ligne(cur));
   return out;
 }
-function mettreEnPage(ctx: Ctx, s: Slide, t: Textes, ou: string): { lignes: Ligne[]; k: number; nTitre: number } {
+function mettreEnPage(ctx: Ctx, s: Slide, t: Textes, ou: string, defaut?: Famille): { lignes: Ligne[]; k: number; nTitre: number } {
   const b = s.bloc;
+  const f = b.police ?? defaut;
+  famille = f ? FAMILLES[f] : null;
   const min = b.min ?? 0.72;
   for (let k = 1; k >= min - 1e-9; k -= 0.01) {
     const tt = b.titre * k;
-    police(ctx, tt, APPROCHE.titre);
+    police(ctx, tt, APPROCHE.titre, b.titreGras);
     // Réduit, le bloc garde le haut de son premier titre.
     let base = b.base - ASC * b.titre * (1 - k);
     const lignes: Ligne[] = [];
@@ -277,6 +339,8 @@ function mettreEnPage(ctx: Ctx, s: Slide, t: Textes, ou: string): { lignes: Lign
     for (const para of t.titre.split("\n")) {
       const ls = couler(ctx, s, para, tt, APPROCHE.titre, b.x, base, b.pas * k);
       if (!ls) { ok = false; break; }
+      if (b.titreGras) for (const l of ls) l.gras = true;
+      for (const l of ls) l.justif = undefined;
       lignes.push(...ls);
       base = (ls.at(-1)?.base ?? base) + b.pas * k;
     }
@@ -285,7 +349,7 @@ function mettreEnPage(ctx: Ctx, s: Slide, t: Textes, ou: string): { lignes: Lign
     // Son gribouillis suit le dernier titre : le bloc se réduit jusqu'à ce qu'il tienne aussi.
     if (s.decor) {
       const der = lignes[nTitre - 1];
-      police(ctx, der.taille, der.approche);
+      police(ctx, der.taille, der.approche, der.gras);
       const gx = der.x + ctx.measureText(der.texte).width + s.decor.ecart * k;
       const gy = der.base + s.decor.dy * k;
       if (gx + s.decor.de[2] > largeurLibre(s, b.x, gy, gy + s.decor.de[3]) + b.x) continue;
@@ -298,7 +362,7 @@ function mettreEnPage(ctx: Ctx, s: Slide, t: Textes, ou: string): { lignes: Lign
       // Son écart est mesuré sur SES titres ; un dernier titre à jambages (g, p, y, ç, ș…) pousse le sous-titre de `jambage`.
       // Seuls comptent les jambages au-dessus du sous-titre (à droite de son retrait).
       const der = lignes[nTitre - 1];
-      police(ctx, der.taille, der.approche);
+      police(ctx, der.taille, der.approche, der.gras);
       const xs = b.xSous ?? b.x;
       const sousLeJambage = [...der.texte].some(
         (ch, i) => JAMBAGES.test(ch) && der.x + ctx.measureText(der.texte.slice(0, i + 1)).width > xs,
@@ -307,10 +371,18 @@ function mettreEnPage(ctx: Ctx, s: Slide, t: Textes, ou: string): { lignes: Lign
       const jambage = sousLeJambage ? (b.jambage ?? 0) : 0;
       // Un sous-titre gardé plus grand que le bloc réduit (`sousMin`) descend d'autant que sa hauteur en plus.
       let bs = lignes[nTitre - 1].base + ((b.ecart ?? b.sous * 1.3) + jambage) * k + (ks - k) * ASC * b.sous;
-      for (const para of t.sous.split("\n")) {
-        const ls = couler(ctx, s, para, ts, APPROCHE.sous, b.xSous ?? b.x, bs, pasS, true);
+      for (const p of t.sous.split("\n")) {
+        if (!p.trim()) { bs += pasS * 0.25; continue; }
+        const puce = b.puce !== undefined && p.startsWith("○");
+        // Une ligne qui commence par deux espaces continue la puce d'au-dessus (sa coupure à elle).
+        const suite = b.puce !== undefined && p.startsWith("  ");
+        const para = puce ? p.replace(/^○\s*/, "") : p.trim();
+        const ls = couler(ctx, s, para, ts, APPROCHE.sous, puce || suite ? b.puce! : (b.xSous ?? b.x), bs, pasS, true);
         if (!ls) { ok = false; break; }
+        if (puce && ls[0]) ls[0].puce = true;
         if (b.sousGras) for (const l of ls) l.gras = true;
+        // Justifié : toutes les lignes du paragraphe sauf la dernière.
+        for (const [j, l] of ls.entries()) if (!b.justifie || j === ls.length - 1) l.justif = undefined;
         lignes.push(...ls);
         bs = (ls.at(-1)?.base ?? bs) + pasS;
       }
@@ -318,6 +390,20 @@ function mettreEnPage(ctx: Ctx, s: Slide, t: Textes, ou: string): { lignes: Lign
     }
     const fin = lignes.at(-1)!;
     if (fin.base + DESC * fin.taille > b.bas) continue;
+    if (b.centre)
+      for (const l of lignes) {
+        police(ctx, l.taille, l.approche, l.gras);
+        l.x = (L - ctx.measureText(l.texte).width) / 2;
+      }
+    if (b.sur) {
+      if (!t.sur?.trim()) throw new Error(`${ou} : son surtitre manque`);
+      police(ctx, b.sur.taille, APPROCHE.titre);
+      const w = ctx.measureText(t.sur).width;
+      if (b.sur.x + w > largeurLibre(s, b.sur.x, b.sur.base - ASC * b.sur.taille, b.sur.base + DESC * b.sur.taille) + b.sur.x)
+        throw new Error(`${ou} : son surtitre « ${t.sur} » ne tient pas`);
+      lignes.unshift({ texte: t.sur, taille: b.sur.taille, base: b.sur.base, x: b.sur.x, approche: APPROCHE.titre, famille });
+      return { lignes, k, nTitre: nTitre + 1 };
+    }
     return { lignes, k, nTitre };
   }
   throw new Error(`${ou} : « ${t.titre.replace(/\n/g, " ")}${t.sous ? ` / ${t.sous.replace(/\n/g, " ")}` : ""} » ne tient pas entre ses images, même réduit à ${Math.round(min * 100)} %`);
@@ -384,6 +470,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
   const ou = `${post.id} ${langue}${estSlideApp(s) ? ` ${app}` : ""} #${n}`;
   const c = createCanvas(L, H);
   const ctx = c.getContext("2d");
+  chiffresSerif = !!post.chiffresSerif;
   const couleurs = { ...post.couleurs, ...s.couleurs };
   const fond = couleurs.fond ?? FOND;
   if (s.image === "fond") {
@@ -406,6 +493,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
   for (const r of s.retouches ?? []) {
     dansLaSlide(r.box, `${ou} ${r.type}`);
     if (r.type === "flou") flouter(c, ctx, r.box, r.rayon, r.pas);
+    else if (r.type === "encre") effacerEncre(ctx, r.box, r.seuil);
     else {
       ctx.fillStyle = !r.couleur || r.couleur === "auto" ? couleurPourtour(ctx, r.box) : r.couleur === "fond" ? fond : r.couleur;
       ctx.fillRect(...r.box);
@@ -434,15 +522,52 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
   }
   const t = textes(s, langue, app);
   if (!t || !t.titre?.trim()) throw new Error(`${ou} : textes manquants`);
-  const { lignes, k, nTitre } = mettreEnPage(ctx, s, t, ou);
+  const { lignes, k, nTitre } = mettreEnPage(ctx, s, t, ou, post.police);
+  const dessiner = (lignes: Ligne[], nTitre: number, bloc: Bloc) => {
   for (const [i, ln] of lignes.entries()) {
-    ctx.fillStyle = i < nTitre ? (couleurs.titre ?? NOIR) : (couleurs.sous ?? NOIR);
+    ctx.fillStyle = i === 0 && bloc.sur && couleurs.sur ? couleurs.sur : i < nTitre ? (couleurs.titre ?? NOIR) : (couleurs.sous ?? NOIR);
+    famille = ln.famille ?? null;
     police(ctx, ln.taille, ln.approche, ln.gras);
-    ctx.fillText(ln.texte, ln.x, ln.base);
+    if (ln.justif && ln.texte.includes(" ")) {
+      // Justifié : l'espace en trop réparti entre les mots, jusqu'au bord libre de la ligne.
+      const mots = ln.texte.split(" ");
+      const larg = mots.reduce((a, m) => a + ctx.measureText(m).width, 0);
+      const pasMot = (ln.justif - larg) / (mots.length - 1);
+      let x = ln.x;
+      for (const m of mots) { ctx.fillText(m, x, ln.base); x += ctx.measureText(m).width + pasMot; }
+    } else ctx.fillText(ln.texte, ln.x, ln.base);
+    if (ln.puce && bloc.formePuce === "etoile") {
+      // Son étoile : 5 branches, centrée 0,33 em au-dessus de la ligne de base, 0,49 em avant le texte, rayon 0,1 em.
+      const cx = ln.x - ETOILE.avant * ln.taille, cy = ln.base - ETOILE.haut * ln.taille;
+      const R = ETOILE.rayon * ln.taille, r = R * 0.45;
+      ctx.beginPath();
+      for (let i = 0; i < 10; i++) {
+        const a = -Math.PI / 2 + (i * Math.PI) / 5;
+        const d = i % 2 ? r : R;
+        ctx.lineTo(cx + d * Math.cos(a), cy + d * Math.sin(a));
+      }
+      ctx.closePath();
+      ctx.fill();
+    } else if (ln.puce) {
+      ctx.strokeStyle = ctx.fillStyle as string;
+      ctx.lineWidth = PUCE.trait * ln.taille;
+      ctx.beginPath();
+      ctx.arc(ln.x - PUCE.avant * ln.taille, ln.base - PUCE.haut * ln.taille, (PUCE.diametre * ln.taille - ctx.lineWidth) / 2, 0, 2 * Math.PI);
+      ctx.stroke();
+    }
   }
+  };
+  dessiner(lignes, nTitre, s.bloc);
+  for (const [n2, b2] of (s.blocs ?? []).entries()) {
+    const t2 = t.blocs?.[n2];
+    if (!t2?.titre?.trim()) throw new Error(`${ou} : textes du bloc ${n2 + 2} manquants`);
+    const r2 = mettreEnPage(ctx, { ...s, bloc: b2, decor: undefined }, t2, `${ou} bloc ${n2 + 2}`, post.police);
+    dessiner(r2.lignes, r2.nTitre, b2);
+  }
+  famille = lignes[0]?.famille ?? null;
   if (decor && s.decor) {
     const der = lignes[nTitre - 1];
-    police(ctx, der.taille, der.approche);
+    police(ctx, der.taille, der.approche, der.gras);
     const fin = der.x + ctx.measureText(der.texte).width;
     const gx = Math.round(fin + s.decor.ecart * k);
     const gy = Math.round(der.base + s.decor.dy * k);
@@ -450,5 +575,6 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
     if (gx + dl > largeurLibre(s, s.bloc.x, gy, gy + dh) + s.bloc.x) throw new Error(`${ou} : son gribouillis ne tient plus après « ${der.texte} »`);
     ctx.drawImage(decor, gx, gy);
   }
+  famille = null;
   return retirerMetadonnees(c.toBuffer("image/jpeg", qualite));
 }

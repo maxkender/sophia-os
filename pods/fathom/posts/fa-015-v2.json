@@ -10,20 +10,34 @@
   "de": "10/10 Skills, die du mit deiner Bildschirmzeit lernen kannst",
   "pt-BR": "10/10 habilidades para aprender de acordo com seu tempo de tela",
   "es": "10/10 habilidades para aprender según tu tiempo de pantalla",
-  "es-419": "10/10 habilidades para aprender según tu tiempo de pantalla"
+  "es-419": "10/10 habilidades para aprender según tu tiempo de pantalla",
+  "et": "10/10 oskust, mida saad ekraaniaja järgi õppida",
+  "nl": "10/10 skills die je kunt leren op basis van je schermtijd",
+  "no": "10/10 ferdigheter du kan lære ut fra skjermtiden din",
+  "pl": "10/10 umiejętności, których nauczysz się w czasie przed ekranem",
+  "pt": "10/10 competências que podes aprender com o teu tempo de ecrã",
+  "sl": "10/10 veščin, ki se jih lahko naučiš glede na čas pred zaslonom",
+  "tr": "Ekran sürene göre öğrenebileceğin 10/10 beceri"
  },
  "legendes": {
   "en": "10/10 Skills You Can Learn Based On Your ScreenTime #screentime #skills #learnontiktok",
   "de": "10/10 Skills, die du mit deiner Bildschirmzeit lernen kannst #bildschirmzeit #skills #lernenmittiktok",
   "pt-BR": "10/10 habilidades para aprender de acordo com seu tempo de tela #tempodetela #habilidades #aprendanotiktok",
   "es": "10/10 habilidades para aprender según tu tiempo de pantalla #aprendeentiktok #desarrollopersonal #habilidades",
-  "es-419": "10/10 habilidades para aprender según tu tiempo de pantalla #aprendeentiktok #desarrollopersonal #habilidades"
+  "es-419": "10/10 habilidades para aprender según tu tiempo de pantalla #aprendeentiktok #desarrollopersonal #habilidades",
+  "et": "10/10 oskust, mida saad ekraaniaja järgi õppida #oskused #eneseareng #õppimine",
+  "nl": "10/10 skills die je kunt leren op basis van je schermtijd #skills #zelfontwikkeling #leren",
+  "no": "10/10 ferdigheter du kan lære ut fra skjermtiden din #ferdigheter #selvutvikling #læring",
+  "pl": "10/10 umiejętności, których nauczysz się w czasie przed ekranem #umiejętności #rozwójosobisty #nauka",
+  "pt": "10/10 competências que podes aprender com o teu tempo de ecrã #desenvolvimentopessoal #aprendernotiktok #curiosidade",
+  "sl": "10/10 veščin, ki se jih lahko naučiš glede na čas pred zaslonom #veščine #osebnarast #učenje",
+  "tr": "Ekran sürene göre öğrenebileceğin 10/10 beceri #beceriler #kişiselgelişim #öğrenme"
  },
  "musique": {
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7471146905687395114"
  },
- "notes": "remplace fa-015 (carte UnSwipe retirée). L'étape 1 « FIRST, CUT THE REELS » redevient une étape normale avec sa vraie vidéo YouTube native (xiya chang en anglais, EINFACH LEICHTER en allemand) ; le reste du deck est inchangé (accroche, vidéos, carte Sophia à l'étape 3). Livré en en et de, comme les autres reprises du chantier. 04/12 : ajouté en pt-BR (commande de rattrapage), vidéos brésiliennes natives. 05/12 : ajouté en es et es-419 (commandes de rattrapage), même texte en espagnol neutre et mêmes vidéos natives en espagnol.",
+ "notes": "remplace fa-015 (carte UnSwipe retirée). L'étape 1 « FIRST, CUT THE REELS » redevient une étape normale avec sa vraie vidéo YouTube native (xiya chang en anglais, EINFACH LEICHTER en allemand) ; le reste du deck est inchangé (accroche, vidéos, carte Sophia à l'étape 3). Livré en en et de, comme les autres reprises du chantier. 04/12 : ajouté en pt-BR (commande de rattrapage), vidéos brésiliennes natives. 05/12 : ajouté en es et es-419 (commandes de rattrapage), même texte en espagnol neutre et mêmes vidéos natives en espagnol. 12/12 : ajouté en et, nl, no, pl, pt, sl, tr ; vidéos natives sauf, en anglais (pas de vidéo native au niveau) : et : Reels, pimekirjutamine, uus keel en anglais ; no : Reels, touch-metoden, nytt språk en anglais ; sl : Reels, slepo tipkanje, programiranje en anglais.",
  "slides": [
   {
    "type": "couverture",
@@ -116,6 +130,132 @@
       }
      ]
     ]
+   },
+   "et": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "OSKUST, MIDA SAAD",
+     "ÕPPIDA OMA",
+     [
+      {
+       "t": "EKRAANIAJA JÄRGI",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "nl": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "SKILLS DIE JE KUNT LEREN",
+     "OP BASIS VAN JE",
+     [
+      {
+       "t": "SCHERMTIJD",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "no": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "FERDIGHETER DU KAN",
+     "LÆRE UT FRA",
+     [
+      {
+       "t": "SKJERMTIDEN DIN",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "pl": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "UMIEJĘTNOŚCI, KTÓRYCH",
+     "NAUCZYSZ SIĘ W CZASIE",
+     [
+      {
+       "t": "PRZED EKRANEM",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "pt": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "COMPETÊNCIAS PARA APRENDER",
+     "COM O TEU",
+     [
+      {
+       "t": "TEMPO DE ECRÃ",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "sl": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "VEŠČIN, KI SE JIH NAUČIŠ",
+     "GLEDE NA ČAS",
+     [
+      {
+       "t": "PRED ZASLONOM",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "tr": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "EKRAN SÜRENE GÖRE",
+     "ÖĞRENEBİLECEĞİN",
+     [
+      {
+       "t": "BECERİLER",
+       "bronze": true
+      }
+     ]
+    ]
    }
   },
   {
@@ -193,6 +333,111 @@
      "date": "hace 2 meses",
      "duree": "23:23",
      "avatar": "https://yt3.ggpht.com/WcnVDyTGcckOkSI0_X1ZllXnqBAxjMXrvW-dHfnfC-625bfQv05V6xtKm59FSv4eTzN8vMZxAw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "KÕIGEPEALT,",
+     "LÕPETA REELSID"
+    ],
+    "video": {
+     "id": "10cEML9ial0",
+     "titre": "so you deleted social media... now what?",
+     "chaine": "xiya chang",
+     "vues": "1.5M views",
+     "date": "8 months ago",
+     "duree": "8:08",
+     "avatar": "https://yt3.ggpht.com/HIt5PegFvEl-1UKGyxdKHIou9H_hjfFnK73rO0HJe_gKxSkB_g_WwX1VcJvVP9R13WskgVsCvp0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "EERST:",
+     "STOP MET REELS"
+    ],
+    "video": {
+     "id": "YZEftMGjok4",
+     "titre": "Leven zonder sociale media (Dopamine Detox)",
+     "chaine": "Abraham Diop",
+     "vues": "993K weergaven",
+     "date": "3 jaar geleden",
+     "duree": "11:56",
+     "avatar": "https://yt3.ggpht.com/pppSV7YGg2KRyZkXljc_gvM2CAE7hHrSCp5KuqCq8uolrPQb0kSMVH_pAj3BgvdvUq8SgyiNXQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "FØRST:",
+     "KUTT REELS"
+    ],
+    "video": {
+     "id": "10cEML9ial0",
+     "titre": "so you deleted social media... now what?",
+     "chaine": "xiya chang",
+     "vues": "1.5M views",
+     "date": "8 months ago",
+     "duree": "8:08",
+     "avatar": "https://yt3.ggpht.com/HIt5PegFvEl-1UKGyxdKHIou9H_hjfFnK73rO0HJe_gKxSkB_g_WwX1VcJvVP9R13WskgVsCvp0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "NAJPIERW:",
+     "RZUĆ ROLKI"
+    ],
+    "video": {
+     "id": "6OPcdaCf27Y",
+     "titre": "Jak wyjść z uzależnienia od social mediów?",
+     "chaine": "Michał Brzegowy Psycholog",
+     "vues": "97 tys. wyświetleń",
+     "date": "1 rok temu",
+     "duree": "33:22",
+     "avatar": "https://yt3.ggpht.com/YIkiBO7a9O7pTopRugpT-wDbmLXyNiTCcgU6W0l1RbLGKEdDdtugwymtcpeca-_q-f02coj7fg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt": {
+    "titre": [
+     "PRIMEIRO,",
+     "CORTA OS REELS"
+    ],
+    "video": {
+     "id": "kIp9NXE1HQk",
+     "titre": "Basta apagar as redes sociais e ver o que acontece",
+     "chaine": "Eslen Delanogare",
+     "vues": "1 mi visualizações",
+     "date": "há 6 meses",
+     "duree": "12:02",
+     "avatar": "https://yt3.ggpht.com/OTYFvyU919jH9jY4pdu5OJsqzEnxtCIie48q6M85JhHoVngTN4q6PoWWJ1F7ia73rqSOZUF5mw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "NAJPREJ:",
+     "NEHAJ Z REELSI"
+    ],
+    "video": {
+     "id": "10cEML9ial0",
+     "titre": "so you deleted social media... now what?",
+     "chaine": "xiya chang",
+     "vues": "1.5M views",
+     "date": "8 months ago",
+     "duree": "8:08",
+     "avatar": "https://yt3.ggpht.com/HIt5PegFvEl-1UKGyxdKHIou9H_hjfFnK73rO0HJe_gKxSkB_g_WwX1VcJvVP9R13WskgVsCvp0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "ÖNCE:",
+     "REELS’İ BIRAK"
+    ],
+    "video": {
+     "id": "oZ1GMy-7Uws",
+     "titre": "sosyal medyayı bıraktım ve hayatım değişti",
+     "chaine": "Arda Mürseloğlu",
+     "vues": "51 B görüntüleme",
+     "date": "2 yıl önce",
+     "duree": "16:38",
+     "avatar": "https://yt3.ggpht.com/kJHK6DvAY9_Ge2S7LyFc26em5T8ZXkCWAoXCVw0WBQKxo2dfVeG1I4gattl_FZJmZH_szN0KRJ0=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -272,6 +517,111 @@
      "duree": "15:05",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_l4CBJT1nfJ5HAfnDsi3-DUKZF8q49kdSuKISt0yDYxbw=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "et": {
+    "titre": [
+     "30 MIN PÄEVAS:",
+     "PIMEKIRJUTAMINE"
+    ],
+    "video": {
+     "id": "QAb3ATOpBpE",
+     "titre": "How To Type Faster (Tips for every stage 0  - 50 - 100 - 150 WPM)",
+     "chaine": "Mr Chops",
+     "vues": "3.8M views",
+     "date": "3 years ago",
+     "duree": "4:16",
+     "avatar": "https://yt3.ggpht.com/KUH-ABz1GGHM2AE4B4z5fwmBtP3I1zpx0dZAWoh8eWHuOv8GX9S0w66mbK2qg-B5-mS6LfKr7w=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "30 MIN PER DAG:",
+     "BLIND TYPEN"
+    ],
+    "video": {
+     "id": "D2Fk3bVCZBU",
+     "titre": "Hoe blind leren typen? Typ10 - Les 1 Whizzkids",
+     "chaine": "C&Explore (Typ10, Schrijftrein & Danstrein)",
+     "vues": "21K weergaven",
+     "date": "4 jaar geleden",
+     "duree": "10:25",
+     "avatar": "https://yt3.ggpht.com/zuwNkaF7RAI5zmCewpLHOh2N5PXPtz4-_rCscl7ib6CzFafpPHJraU3LYV3vJObGxnsAxAYr=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "30 MIN OM DAGEN:",
+     "TOUCH-METODEN"
+    ],
+    "video": {
+     "id": "QAb3ATOpBpE",
+     "titre": "How To Type Faster (Tips for every stage 0  - 50 - 100 - 150 WPM)",
+     "chaine": "Mr Chops",
+     "vues": "3.8M views",
+     "date": "3 years ago",
+     "duree": "4:16",
+     "avatar": "https://yt3.ggpht.com/KUH-ABz1GGHM2AE4B4z5fwmBtP3I1zpx0dZAWoh8eWHuOv8GX9S0w66mbK2qg-B5-mS6LfKr7w=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "30 MIN DZIENNIE:",
+     "PISANIE BEZWZROKOWE"
+    ],
+    "video": {
+     "id": "AWYmqtKCDtM",
+     "titre": "Jak nauczyć się pisania bez patrzenia na klawiaturę w godzinę? NOWA LEPSZA METODA!",
+     "chaine": "TouchTyping.guru",
+     "vues": "157 tys. wyświetleń",
+     "date": "11 lat temu",
+     "duree": "2:59",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nVXgPsWANljKY_QVctcxyUYQHi97SZ4XDfv7eb02_QPw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt": {
+    "titre": [
+     "30 MIN POR DIA:",
+     "ESCREVER SEM OLHAR"
+    ],
+    "video": {
+     "id": "AnnrutHbUb8",
+     "titre": "Como Digitar Sem Olhar e Mais Rápido — Parte I",
+     "chaine": "Philippe Fanaro",
+     "vues": "246 mil visualizações",
+     "date": "há 8 anos",
+     "duree": "5:08",
+     "avatar": "https://yt3.ggpht.com/i4LIWCKVNIK0RKrwPzq39sn4FydqfPhRyp_viNBXikwLPfPRygHEixVXAEVuWAsXnPRRih24C8k=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "30 MIN NA DAN:",
+     "SLEPO TIPKANJE"
+    ],
+    "video": {
+     "id": "QAb3ATOpBpE",
+     "titre": "How To Type Faster (Tips for every stage 0  - 50 - 100 - 150 WPM)",
+     "chaine": "Mr Chops",
+     "vues": "3.8M views",
+     "date": "3 years ago",
+     "duree": "4:16",
+     "avatar": "https://yt3.ggpht.com/KUH-ABz1GGHM2AE4B4z5fwmBtP3I1zpx0dZAWoh8eWHuOv8GX9S0w66mbK2qg-B5-mS6LfKr7w=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "GÜNDE 30 DK:",
+     "10 PARMAK KLAVYE"
+    ],
+    "video": {
+     "id": "PD64sNHgb3I",
+     "titre": "Kursa Gitmeden 10 Parmak Klavye Kullanmayı Nasıl Öğrendim?",
+     "chaine": "Burak Göç",
+     "vues": "372 B görüntüleme",
+     "date": "6 yıl önce",
+     "duree": "12:20",
+     "avatar": "https://yt3.ggpht.com/ifekyx6NyK6B0siwBwS0gLnh7JTgu7WY8980ljAwvtq8R5bjevtsc5pkWjsX7aDxot0_ebnO_A=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -339,6 +689,97 @@
      "texte": [
       "lo que abro",
       "en lugar de scrollear."
+     ]
+    }
+   },
+   "et": {
+    "titre": [
+     "5 MIN PÄEVAS:",
+     "UUS TEEMA"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "mida ma avan",
+      "kerimise asemel."
+     ]
+    }
+   },
+   "nl": {
+    "titre": [
+     "5 MIN PER DAG:",
+     "EEN NIEUW ONDERWERP"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "wat ik open",
+      "in plaats van te scrollen."
+     ]
+    }
+   },
+   "no": {
+    "titre": [
+     "5 MIN OM DAGEN:",
+     "ET NYTT TEMA"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "det jeg åpner",
+      "i stedet for å scrolle."
+     ]
+    }
+   },
+   "pl": {
+    "titre": [
+     "5 MIN DZIENNIE:",
+     "NOWY TEMAT"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "co otwieram",
+      "zamiast scrollowania."
+     ]
+    }
+   },
+   "pt": {
+    "titre": [
+     "5 MIN POR DIA:",
+     "UM TEMA NOVO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "o que eu abro",
+      "em vez de fazer scroll."
+     ]
+    }
+   },
+   "sl": {
+    "titre": [
+     "5 MIN NA DAN:",
+     "NOVA TEMA"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kar odprem",
+      "namesto skrolanja."
+     ]
+    }
+   },
+   "tr": {
+    "titre": [
+     "GÜNDE 5 DK:",
+     "YENİ BİR KONU"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kaydırmak yerine",
+      "açtığım şey."
      ]
     }
    }
@@ -419,6 +860,111 @@
      "duree": "12:26",
      "avatar": "https://yt3.ggpht.com/eOlQvMcPtT9YkEhGRe6RfxEfJGCzFJJnmgceMzsvrdCKlAjT8c4XVcaSZEP2fZx1zG-TNH6ZTA=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "et": {
+    "titre": [
+     "1 TUND PÄEVAS:",
+     "UUS KEEL"
+    ],
+    "video": {
+     "id": "E6588DlZW-c",
+     "titre": "learning a new language is easy, actually",
+     "chaine": "easy, actually",
+     "vues": "4.1M views",
+     "date": "2 years ago",
+     "duree": "8:03",
+     "avatar": "https://yt3.ggpht.com/csTvPwNzaRWgjuVp1jwDhSe77wBZ3crmPihkrvybd217xnB5IrkgMKW7KmGw0oVS9E6ekpY0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "1 UUR PER DAG:",
+     "EEN NIEUWE TAAL"
+    ],
+    "video": {
+     "id": "dy04b67nEDg",
+     "titre": "Hoe je elke Taal kunt leren binnen 3 tot 6 Maanden",
+     "chaine": "Language Boost",
+     "vues": "246K weergaven",
+     "date": "10 jaar geleden",
+     "duree": "9:27",
+     "avatar": "https://yt3.ggpht.com/EuQZmqOhE4GP2Cdn02jAm4xuXMHPSuI3jtgefS1AEHqoJ1mkojemVzVhylDJOdGxfUkuS-PkiP8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "1 TIME OM DAGEN:",
+     "ET NYTT SPRÅK"
+    ],
+    "video": {
+     "id": "E6588DlZW-c",
+     "titre": "learning a new language is easy, actually",
+     "chaine": "easy, actually",
+     "vues": "4.1M views",
+     "date": "2 years ago",
+     "duree": "8:03",
+     "avatar": "https://yt3.ggpht.com/csTvPwNzaRWgjuVp1jwDhSe77wBZ3crmPihkrvybd217xnB5IrkgMKW7KmGw0oVS9E6ekpY0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "1 GODZINA DZIENNIE:",
+     "NOWY JĘZYK"
+    ],
+    "video": {
+     "id": "t6YprG3PoCw",
+     "titre": "Jak nauczyć się języka w pół roku?",
+     "chaine": "Polimaty",
+     "vues": "907 tys. wyświetleń",
+     "date": "6 lat temu",
+     "duree": "19:54",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ndmWV8aMt3ADXKOfkZ1bX0E-23lKHul8Fob3ZVfERzUEM=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt": {
+    "titre": [
+     "1 HORA POR DIA:",
+     "UMA LÍNGUA NOVA"
+    ],
+    "video": {
+     "id": "3FYqGl9Jl0Y",
+     "titre": "APRENDER qualquer IDIOMA é bem fácil, na real",
+     "chaine": "Bem fácil, na real",
+     "vues": "697 mil visualizações",
+     "date": "há 1 ano",
+     "duree": "16:44",
+     "avatar": "https://yt3.ggpht.com/9Di17we_tt8FDIN4JxbvI27PsqOxmZUMWCfbtdfnxscxZsW8_PG1LooXGPJyTTpNMXaP_zS1Vg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "1 URA NA DAN:",
+     "NOV JEZIK"
+    ],
+    "video": {
+     "id": "46zs82U6yko",
+     "titre": "Kako se naučiti tuj jezik?",
+     "chaine": "Jezikovno Mesto",
+     "vues": "511 ogledov",
+     "date": "pred 6 leti",
+     "duree": "10:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mnOFjD1howkQXdxlDDiu3IfmBI3Q8LWy-1kq9KTYmR5Vo=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "GÜNDE 1 SAAT:",
+     "YENİ BİR DİL"
+    ],
+    "video": {
+     "id": "uKBXlflkOOI",
+     "titre": "6 Ayda Herkes Herhangi Bir Dili Akıcı Konuşabilir! (10 Adımda Dil Öğrenme Formülü)",
+     "chaine": "Reşat Ören",
+     "vues": "169 B görüntüleme",
+     "date": "5 yıl önce",
+     "duree": "14:13",
+     "avatar": "https://yt3.ggpht.com/0z-zf9Q7D8PDXzIFfnlEBwDyRi2G5XyRgLjHTJlzGSLuvUwXjfvOosDUMwGgbKeQgsJxqPZe=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -496,6 +1042,111 @@
      "date": "hace 4 años",
      "duree": "26:40",
      "avatar": "https://yt3.ggpht.com/mNbmN9qWmMpQ-XN37IejdhwF5rn2-WD6fjRY8ZKcYUFer6F5Y-2vQTCDs3HpCHmOBtpeeWgu6g=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "2 TUNDI PÄEVAS:",
+     "PROGRAMMEERIMINE"
+    ],
+    "video": {
+     "id": "DicWfe2Gl9U",
+     "titre": "Programmeerimine täiesti algajatele 1: Pythoni install",
+     "chaine": "Ken Veski",
+     "vues": "7,5 tuh vaatamist",
+     "date": "10 aasta eest",
+     "duree": "7:51",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lKBd8eH-8f9TFy20LK7B2aAUVTeF-xs63UfQvs3uhQ1cU=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "2 UUR PER DAG:",
+     "PROGRAMMEREN"
+    ],
+    "video": {
+     "id": "Tleahlpw8_s",
+     "titre": "Wat is programmeren? (programmeren voor beginners)",
+     "chaine": "Buvesa",
+     "vues": "12K weergaven",
+     "date": "5 jaar geleden",
+     "duree": "3:51",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_muDqz0czY_EIpinV1u1eY0-x_aWcyfSRbzlSA97DcO=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "2 TIMER OM DAGEN:",
+     "PROGRAMMERING"
+    ],
+    "video": {
+     "id": "7Szm708j6RQ",
+     "titre": "Kom i gang med programmering på 2 min (Python)",
+     "chaine": "LektorMarius - Privatisteksamen com",
+     "vues": "10k avspillinger",
+     "date": "for 3 år siden",
+     "duree": "2:11",
+     "avatar": "https://yt3.ggpht.com/_c2xDp4ZYbbY77d1HPZZB-SVzGG9_zSGQz-gtLa4qswc7O4jTWlUTjCPeR-D1ylL5Qfmdav5IQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "2 GODZINY DZIENNIE:",
+     "PROGRAMOWANIE"
+    ],
+    "video": {
+     "id": "I1uOp-e03rw",
+     "titre": "kurs podstaw Pythona w godzinę",
+     "chaine": "Matura z Lewusem",
+     "vues": "471 tys. wyświetleń",
+     "date": "3 lata temu",
+     "duree": "59:37",
+     "avatar": "https://yt3.ggpht.com/0Lwte2m8l9WoS7YIKFEHNcNhzTe0KFc6Q_sk_ilGf60pSEWqSrpmiIMgIHL7qfrbuNxGc8zT=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt": {
+    "titre": [
+     "2 HORAS POR DIA:",
+     "PROGRAMAÇÃO"
+    ],
+    "video": {
+     "id": "C-AA7wX-Lqc",
+     "titre": "por ONDE COMEÇAR na PROGRAMAÇÃO?!",
+     "chaine": "CriaScript",
+     "vues": "339 mil visualizações",
+     "date": "há 2 anos",
+     "duree": "7:16",
+     "avatar": "https://yt3.ggpht.com/G8BFeDJpuGWTUs1gO4HE67g6oroFJom_EtQDB__afj-yZQrtg3dnh3luNaUPz9vx0PM0pyIB=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "2 URI NA DAN:",
+     "PROGRAMIRANJE"
+    ],
+    "video": {
+     "id": "I-k-iTUMQAY",
+     "titre": "basics of CODING in 10 minutes",
+     "chaine": "The StudyTube Project",
+     "vues": "2M views",
+     "date": "6 years ago",
+     "duree": "15:34",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lUFc-266KgB0hZRVR8FIP7kpGfbdKj2uhLPggNqs8CeQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "GÜNDE 2 SAAT:",
+     "KODLAMA"
+    ],
+    "video": {
+     "id": "E8tSR9lCxlE",
+     "titre": "Yazılım Nasıl Öğrenilir? Programlamaya BÖYLE başla!",
+     "chaine": "Noktalı Virgül",
+     "vues": "54 B görüntüleme",
+     "date": "1 yıl önce",
+     "duree": "8:34",
+     "avatar": "https://yt3.ggpht.com/O5HBdC2_lR_yzAMsDmfkPdERIX-_NrPuwAtp7oahbAF1oqlC_DIHnT0odJT8BM4svPuW9Ur1SQ=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

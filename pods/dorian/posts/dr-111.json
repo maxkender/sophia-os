@@ -1,0 +1,331 @@
+{
+ "id": "dr-111",
+ "format": "liste",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7696933240484990229",
+  "vues": 38800,
+  "publie_le": "2026-10-15",
+  "accroche": "Programming Languages & Their Usage"
+ },
+ "titre": {
+  "en": "programming languages & their usage",
+  "es-419": "lenguajes de programación y para qué sirven",
+  "it": "linguaggi di programmazione e a cosa servono",
+  "pt-BR": "linguagens de programação e pra que servem",
+  "tr": "programlama dilleri ve ne işe yaradıkları",
+  "hu": "programozási nyelvek és mire jók"
+ },
+ "legendes": {
+  "en": "#coding #computerscience #programming #lockedin",
+  "es-419": "#programación #código #informática #nicho",
+  "it": "#programmazione #coding #informatica #nicchia",
+  "pt-BR": "#programação #código #tecnologia #nicho",
+  "tr": "#yazılım #kodlama #programlama #bilgisayar",
+  "hu": "#programozás #kódolás #informatika #niche"
+ },
+ "musique": {
+  "titre": "Retake (Slowed) - gabriawll",
+  "url": "https://www.tiktok.com/music/original-sound-7626391140129589249"
+ },
+ "notes": "Remake du post prouvé de @dorian.frog (« Programming Languages & Their Usage », 38,8 k vues, 15/10) : ses sept langages (usages, pour, contre) réécrits ; ses logos remplacés par des images Seedream sans marque (un python, une partition, une machine à écrire, un café, une toile d'araignée, des engrenages rouillés, un moteur) ; sa slide d'appli (la dernière) devient l'item Sophia « Knowing more » au milieu (4e), téléphone « accueil ». En, es-419, it, pt-BR, tr, hu.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "programming languages & their usage",
+    "image": "images/cerveau-15.jpg",
+    "legende": "(save this)"
+   },
+   "es-419": {
+    "titre": "lenguajes de programación y para qué sirven",
+    "image": "images/cerveau-16.jpg",
+    "legende": "(guárdalo)"
+   },
+   "it": {
+    "titre": "linguaggi di programmazione e a cosa servono",
+    "image": "images/cerveau-18.jpg",
+    "legende": "(salvalo)"
+   },
+   "pt-BR": {
+    "titre": "linguagens de programação e pra que servem",
+    "image": "images/cerveau-19.jpg",
+    "legende": "(salva esse)"
+   },
+   "tr": {
+    "titre": "programlama dilleri ve ne işe yaradıkları",
+    "image": "images/cerveau-20.jpg",
+    "legende": "(kaydet)"
+   },
+   "hu": {
+    "titre": "programozási nyelvek és mire jók",
+    "image": "images/cerveau-21.jpg",
+    "legende": "(mentsd el)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Python",
+    "texte": "uses: ai, automation, data science, scripts\npros: easy to pick up, a library for almost everything\ncons: slower than compiled languages, packaging gets messy",
+    "image": "images/python-serpent.jpg"
+   },
+   "es-419": {
+    "titre": "Python",
+    "texte": "usos: ia, automatización, ciencia de datos, scripts\npros: fácil de aprender, hay una librería para casi todo\ncontras: más lento que los lenguajes compilados, manejar paquetes se complica",
+    "image": "images/python-serpent.jpg"
+   },
+   "it": {
+    "titre": "Python",
+    "texte": "usi: ia, automazione, data science, script\npro: facile da imparare, c'è una libreria per quasi tutto\ncontro: più lento dei linguaggi compilati, gestire i pacchetti diventa un caos",
+    "image": "images/python-serpent.jpg"
+   },
+   "pt-BR": {
+    "titre": "Python",
+    "texte": "usos: ia, automação, ciência de dados, scripts\nprós: fácil de aprender, tem biblioteca pra quase tudo\ncontras: mais lento que linguagens compiladas, gerenciar pacotes vira bagunça",
+    "image": "images/python-serpent.jpg"
+   },
+   "tr": {
+    "titre": "Python",
+    "texte": "kullanım: yapay zekâ, otomasyon, veri bilimi, script\nartıları: öğrenmesi kolay, neredeyse her şey için kütüphane var\neksileri: derlenen dillerden yavaş, paket yönetimi karışabiliyor",
+    "image": "images/python-serpent.jpg"
+   },
+   "hu": {
+    "titre": "Python",
+    "texte": "mire jó: ai, automatizálás, adattudomány, szkriptek\nelőnyök: könnyű megtanulni, szinte mindenre van könyvtár\nhátrányok: lassabb a fordított nyelveknél, a csomagkezelés kusza lehet",
+    "image": "images/python-serpent.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "C#",
+    "texte": "uses: windows apps, unity games, business software\npros: great tooling, strong types\ncons: tied to the microsoft world, can feel wordy",
+    "image": "images/partition-diese.jpg"
+   },
+   "es-419": {
+    "titre": "C#",
+    "texte": "usos: apps de windows, juegos en unity, software empresarial\npros: herramientas excelentes, tipado fuerte\ncontras: atado al mundo microsoft, puede sentirse verboso",
+    "image": "images/partition-diese.jpg"
+   },
+   "it": {
+    "titre": "C#",
+    "texte": "usi: app windows, giochi unity, software aziendale\npro: strumenti ottimi, tipi forti\ncontro: legato al mondo microsoft, a volte prolisso",
+    "image": "images/partition-diese.jpg"
+   },
+   "pt-BR": {
+    "titre": "C#",
+    "texte": "usos: apps de windows, jogos na unity, software corporativo\nprós: ferramentas ótimas, tipagem forte\ncontras: preso ao mundo microsoft, pode ser verboso",
+    "image": "images/partition-diese.jpg"
+   },
+   "tr": {
+    "titre": "C#",
+    "texte": "kullanım: windows uygulamaları, unity oyunları, kurumsal yazılım\nartıları: harika araçlar, güçlü tipler\neksileri: microsoft dünyasına bağlı, fazla uzun gelebiliyor",
+    "image": "images/partition-diese.jpg"
+   },
+   "hu": {
+    "titre": "C#",
+    "texte": "mire jó: windows-appok, unity-játékok, céges szoftverek\nelőnyök: remek eszközök, erős típusok\nhátrányok: a microsoft világához kötött, néha bőbeszédű",
+    "image": "images/partition-diese.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "TypeScript",
+    "texte": "uses: everything javascript does, with types\npros: catches bugs before you run the code\ncons: javascript with extra paperwork, types vanish at runtime",
+    "image": "images/machine-ecrire-bureau.jpg"
+   },
+   "es-419": {
+    "titre": "TypeScript",
+    "texte": "usos: todo lo que hace javascript, con tipos\npros: detecta errores antes de correr el código\ncontras: javascript con trámites extra, los tipos desaparecen al ejecutar",
+    "image": "images/machine-ecrire-bureau.jpg"
+   },
+   "it": {
+    "titre": "TypeScript",
+    "texte": "usi: tutto quello che fa javascript, con i tipi\npro: trova i bug prima di eseguire il codice\ncontro: javascript con più burocrazia, i tipi spariscono a runtime",
+    "image": "images/machine-ecrire-bureau.jpg"
+   },
+   "pt-BR": {
+    "titre": "TypeScript",
+    "texte": "usos: tudo que o javascript faz, com tipos\nprós: pega bugs antes de rodar o código\ncontras: javascript com burocracia extra, os tipos somem na execução",
+    "image": "images/machine-ecrire-bureau.jpg"
+   },
+   "tr": {
+    "titre": "TypeScript",
+    "texte": "kullanım: javascript'in yaptığı her şey, tiplerle\nartıları: kodu çalıştırmadan hataları yakalar\neksileri: ekstra evrak işli javascript, tipler çalışırken kaybolur",
+    "image": "images/machine-ecrire-bureau.jpg"
+   },
+   "hu": {
+    "titre": "TypeScript",
+    "texte": "mire jó: minden, amit a javascript tud, típusokkal\nelőnyök: futtatás előtt elkapja a hibákat\nhátrányok: javascript plusz papírmunkával, a típusok futáskor eltűnnek",
+    "image": "images/machine-ecrire-bureau.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "Knowing more",
+    "texte": "the languages change every few years. knowing how things work in general doesn't. i read one short course a day on the sophia app, written by real university professors",
+    "telephone": "accueil"
+   },
+   "es-419": {
+    "titre": "Saber más",
+    "texte": "los lenguajes cambian cada pocos años. entender cómo funcionan las cosas en general, no. leo un curso corto al día en la app sophia, escrito por profesores universitarios de verdad",
+    "telephone": "accueil"
+   },
+   "it": {
+    "titre": "Sapere di più",
+    "texte": "i linguaggi cambiano ogni pochi anni. capire come funzionano le cose in generale, no. leggo un corso breve al giorno sull'app sophia, scritto da veri professori universitari",
+    "telephone": "accueil"
+   },
+   "pt-BR": {
+    "titre": "Saber mais",
+    "texte": "as linguagens mudam a cada poucos anos. entender como as coisas funcionam no geral, não. leio um curso curto por dia no app sophia, escrito por professores universitários de verdade",
+    "telephone": "accueil"
+   },
+   "tr": {
+    "titre": "Daha fazlasını bilmek",
+    "texte": "diller birkaç yılda bir değişir. işlerin genel olarak nasıl yürüdüğünü bilmek değişmez. sophia uygulamasında her gün gerçek üniversite profesörlerinin yazdığı kısa bir ders okuyorum",
+    "telephone": "accueil"
+   },
+   "hu": {
+    "titre": "Többet tudni",
+    "texte": "a nyelvek pár évente változnak. az, hogy általában értsd, hogyan működnek a dolgok, nem. naponta elolvasok egy rövid kurzust a sophia appban, valódi egyetemi tanárok írják",
+    "telephone": "accueil"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Java",
+    "texte": "uses: big company backends, older android apps, huge systems\npros: mature, runs almost anywhere\ncons: lots of boilerplate, abstractions on top of abstractions",
+    "image": "images/tasse-cafe-fumante.jpg"
+   },
+   "es-419": {
+    "titre": "Java",
+    "texte": "usos: backends de grandes empresas, apps viejas de android, sistemas enormes\npros: maduro, corre casi en cualquier lado\ncontras: mucho código repetitivo, abstracciones sobre abstracciones",
+    "image": "images/tasse-cafe-fumante.jpg"
+   },
+   "it": {
+    "titre": "Java",
+    "texte": "usi: backend di grandi aziende, vecchie app android, sistemi enormi\npro: maturo, gira quasi ovunque\ncontro: tanto codice ripetitivo, astrazioni sopra astrazioni",
+    "image": "images/tasse-cafe-fumante.jpg"
+   },
+   "pt-BR": {
+    "titre": "Java",
+    "texte": "usos: backends de grandes empresas, apps antigos de android, sistemas enormes\nprós: maduro, roda em quase tudo\ncontras: muito código repetitivo, abstrações em cima de abstrações",
+    "image": "images/tasse-cafe-fumante.jpg"
+   },
+   "tr": {
+    "titre": "Java",
+    "texte": "kullanım: büyük şirket backend'leri, eski android uygulamaları, dev sistemler\nartıları: olgun, neredeyse her yerde çalışır\neksileri: bol tekrar eden kod, soyutlamaların üstüne soyutlamalar",
+    "image": "images/tasse-cafe-fumante.jpg"
+   },
+   "hu": {
+    "titre": "Java",
+    "texte": "mire jó: nagyvállalati backendek, régi android-appok, óriási rendszerek\nelőnyök: kiforrott, szinte mindenhol fut\nhátrányok: rengeteg ismétlődő kód, absztrakciók az absztrakciókon",
+    "image": "images/tasse-cafe-fumante.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "JavaScript",
+    "texte": "uses: websites, web apps, servers\npros: runs in every browser, one language for the whole stack\ncons: type coercion is a crime, dependency hell comes free",
+    "image": "images/toile-araignee.jpg"
+   },
+   "es-419": {
+    "titre": "JavaScript",
+    "texte": "usos: sitios web, apps web, servidores\npros: corre en cualquier navegador, un solo lenguaje para todo\ncontras: la conversión de tipos es un crimen, el infierno de dependencias viene gratis",
+    "image": "images/toile-araignee.jpg"
+   },
+   "it": {
+    "titre": "JavaScript",
+    "texte": "usi: siti, web app, server\npro: gira in ogni browser, un solo linguaggio per tutto\ncontro: la conversione dei tipi è un crimine, l'inferno delle dipendenze è incluso",
+    "image": "images/toile-araignee.jpg"
+   },
+   "pt-BR": {
+    "titre": "JavaScript",
+    "texte": "usos: sites, web apps, servidores\nprós: roda em qualquer navegador, uma linguagem só pra tudo\ncontras: a conversão de tipos é um crime, o inferno de dependências vem de brinde",
+    "image": "images/toile-araignee.jpg"
+   },
+   "tr": {
+    "titre": "JavaScript",
+    "texte": "kullanım: web siteleri, web uygulamaları, sunucular\nartıları: her tarayıcıda çalışır, her şey için tek dil\neksileri: tip dönüşümü tam bir suç, bağımlılık cehennemi bedava",
+    "image": "images/toile-araignee.jpg"
+   },
+   "hu": {
+    "titre": "JavaScript",
+    "texte": "mire jó: weboldalak, webappok, szerverek\nelőnyök: minden böngészőben fut, egy nyelv mindenre\nhátrányok: a típuskonverzió bűncselekmény, a függőségi pokol ingyen jár",
+    "image": "images/toile-araignee.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Rust",
+    "texte": "uses: systems programming, command-line tools, fast software\npros: memory safety without a garbage collector, very fast\ncons: the borrow checker tests your patience, steep learning curve",
+    "image": "images/engrenages-rouilles.jpg"
+   },
+   "es-419": {
+    "titre": "Rust",
+    "texte": "usos: programación de sistemas, herramientas de terminal, software rápido\npros: memoria segura sin recolector de basura, muy rápido\ncontras: el borrow checker pone a prueba tu paciencia, cuesta aprenderlo",
+    "image": "images/engrenages-rouilles.jpg"
+   },
+   "it": {
+    "titre": "Rust",
+    "texte": "usi: programmazione di sistema, tool da terminale, software veloce\npro: memoria sicura senza garbage collector, velocissimo\ncontro: il borrow checker mette alla prova la tua pazienza, curva di apprendimento ripida",
+    "image": "images/engrenages-rouilles.jpg"
+   },
+   "pt-BR": {
+    "titre": "Rust",
+    "texte": "usos: programação de sistemas, ferramentas de terminal, software rápido\nprós: memória segura sem coletor de lixo, muito rápido\ncontras: o borrow checker testa sua paciência, curva de aprendizado íngreme",
+    "image": "images/engrenages-rouilles.jpg"
+   },
+   "tr": {
+    "titre": "Rust",
+    "texte": "kullanım: sistem programlama, komut satırı araçları, hızlı yazılım\nartıları: çöp toplayıcı olmadan güvenli bellek, çok hızlı\neksileri: borrow checker sabrını sınar, öğrenmesi zor",
+    "image": "images/engrenages-rouilles.jpg"
+   },
+   "hu": {
+    "titre": "Rust",
+    "texte": "mire jó: rendszerprogramozás, parancssori eszközök, gyors szoftverek\nelőnyök: biztonságos memória szemétgyűjtő nélkül, nagyon gyors\nhátrányok: a borrow checker próbára teszi a türelmed, meredek tanulási görbe",
+    "image": "images/engrenages-rouilles.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "C++",
+    "texte": "uses: game engines, embedded systems, high-performance software\npros: total control, huge speed\ncons: undefined behavior everywhere, memory bugs eat weekends",
+    "image": "images/moteur-course.jpg"
+   },
+   "es-419": {
+    "titre": "C++",
+    "texte": "usos: motores de videojuegos, sistemas embebidos, software de alto rendimiento\npros: control total, velocidad enorme\ncontras: comportamiento indefinido por todos lados, los bugs de memoria se comen tus fines de semana",
+    "image": "images/moteur-course.jpg"
+   },
+   "it": {
+    "titre": "C++",
+    "texte": "usi: motori di gioco, sistemi embedded, software ad alte prestazioni\npro: controllo totale, velocità enorme\ncontro: comportamenti indefiniti ovunque, i bug di memoria ti mangiano i weekend",
+    "image": "images/moteur-course.jpg"
+   },
+   "pt-BR": {
+    "titre": "C++",
+    "texte": "usos: engines de jogos, sistemas embarcados, software de alto desempenho\nprós: controle total, velocidade enorme\ncontras: comportamento indefinido pra todo lado, bugs de memória comem seus fins de semana",
+    "image": "images/moteur-course.jpg"
+   },
+   "tr": {
+    "titre": "C++",
+    "texte": "kullanım: oyun motorları, gömülü sistemler, yüksek performanslı yazılım\nartıları: tam kontrol, müthiş hız\neksileri: her yerde tanımsız davranış, bellek hataları hafta sonlarını yer",
+    "image": "images/moteur-course.jpg"
+   },
+   "hu": {
+    "titre": "C++",
+    "texte": "mire jó: játékmotorok, beágyazott rendszerek, nagy teljesítményű szoftverek\nelőnyök: teljes kontroll, óriási sebesség\nhátrányok: mindenhol definiálatlan viselkedés, a memóriahibák megeszik a hétvégéd",
+    "image": "images/moteur-course.jpg"
+   }
+  }
+ ]
+}

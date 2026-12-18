@@ -1,0 +1,313 @@
+{
+ "post_id": "7685736268617059616",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "5 signs that you've harmed",
+      "your brain from scrolling"
+     ],
+     "fr": "5 signes que le scroll t'a grillé le cerveau",
+     "texte": "5 znakov, že ti scrollovanie poškodilo mozog"
+    },
+    "T2": {
+     "en": [
+      "(neuroscience-backed sources at the end)"
+     ],
+     "fr": "(les sources en neurosciences sont à la fin)",
+     "texte": "(zdroje z neurovedy na konci)"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_061dc457.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "you watch everything at",
+      "2x speed"
+     ],
+     "fr": "tu regardes tout [[en vitesse x2]]",
+     "texte": "všetko pozeráš [[na 2x]]"
+    },
+    "T2": {
+     "en": [
+      "a 20-minute video becoming 10 feels efficient, but",
+      "you're teaching yourself that normal pacing is too",
+      "slow"
+     ],
+     "fr": "passer une vidéo de 20 min en 10, ça a l'air [[rentable]] mais ton cerveau retient qu'un rythme normal, c'est [[trop lent]]",
+     "texte": "20-minútové video skrátené na 10 [[pôsobí efektívne]], ale učíš sa, že normálne tempo je [[príliš pomalé]]"
+    },
+    "T3": {
+     "en": [
+      "eventually lectures,",
+      "reading, and even",
+      "conversations start",
+      "feeling painfully",
+      "under-stimulating"
+     ],
+     "fr": "à force, même les cours, les livres et les [[conversations]] te paraissent [[d'un ennui mortel]]",
+     "texte": "nakoniec sú prednášky, čítanie a dokonca aj [[rozhovory]] bolestne [[málo podnetné]]"
+    },
+    "T4": {
+     "en": [
+      "are you really in a rush",
+      "to watch a tiktok?"
+     ],
+     "fr": "y'a vraiment urgence à regarder [[un tiktok]] ?",
+     "texte": "naozaj sa tak ponáhľaš na [[tiktok]]?"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "you feel tired even during the",
+      "day"
+     ],
+     "fr": "t'es à plat [[même en pleine journée]]",
+     "texte": "si unavená [[aj cez deň]]"
+    },
+    "T2": {
+     "en": [
+      "you can sleep 8 hours and still",
+      "feel mentally exhausted if",
+      "your brain is getting",
+      "hammered with stimulation all",
+      "day"
+     ],
+     "fr": "tu peux dormir 8 heures et [[avoir quand même la tête en vrac]] si ton cerveau se fait [[bombarder toute la journée]]",
+     "texte": "môžeš spať 8 hodín a [[aj tak byť psychicky vyčerpaná]], ak tvoj mozog celý deň bombardujú [[podnety]]"
+    },
+    "T3": {
+     "en": [
+      "constant switching, scrolling",
+      "and notifications create",
+      "attentional fatigue"
+     ],
+     "fr": "zapper sans arrêt, scroller, les notifs : ton attention finit par saturer",
+     "texte": "neustále prepínanie, scrollovanie a upozornenia unavujú pozornosť"
+    },
+    "T4": {
+     "en": [
+      "so even simple tasks start",
+      "feeling weirdly draining"
+     ],
+     "fr": "du coup, même les trucs simples te [[lessivent sans raison]]",
+     "texte": "takže aj jednoduché úlohy ťa začnú [[zvláštne vyčerpávať]]"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "you want to stop scrolling but",
+      "can't"
+     ],
+     "fr": "tu veux décrocher [[mais t'y arrives pas]]",
+     "texte": "chceš prestať scrollovať, [[ale nejde to]]"
+    },
+    "T2": {
+     "en": [
+      "if you keep opening tiktok",
+      "without even deciding to,",
+      "that's the problem"
+     ],
+     "fr": "si t'ouvres tiktok sans même l'avoir décidé, [[le problème est là]]",
+     "texte": "ak otváraš tiktok bez toho, aby si sa vôbec rozhodla, [[to je ten problém]]"
+    },
+    "T3": {
+     "en": [
+      "endless feeds remove",
+      "natural stopping points, so",
+      "“5 minutes” turns into 45"
+     ],
+     "fr": "le fil est sans fin, rien ne t'arrête, du coup [[« 5 min » ça devient 45]]",
+     "texte": "nekonečné feedy odstraňujú prirodzené zastávky, takže [[z „5 minút“ je 45]]"
+    },
+    "T4": {
+     "en": [
+      "make scrolling harder, not",
+      "your self-control stronger"
+     ],
+     "fr": "complique-toi le scroll [[au lieu de]] forcer sur ta volonté",
+     "texte": "sťaž si scrollovanie, [[namiesto]] spoliehania sa na silnú vôľu"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "you can't read a book without",
+      "getting bored"
+     ],
+     "fr": "t'arrives pas à lire un livre [[sans t'ennuyer]]",
+     "texte": "nevieš čítať knihu [[bez toho, aby si sa nudila]]"
+    },
+    "T2": {
+     "en": [
+      "if the idea of reading 20 pages seems daunting but",
+      "watching 100 tiktoks is easy, that's a serious issue"
+     ],
+     "fr": "si lire [[20 pages]] te paraît insurmontable mais que [[100 tiktoks]] passent tout seuls, y'a un [[vrai souci]]",
+     "texte": "ak ťa desí prečítať [[20 strán]], ale pozrieť [[100 tiktokov]] je ľahké, je to [[vážny problém]]"
+    },
+    "T3": {
+     "en": [
+      "this is because your attention",
+      "span is damaged from all the",
+      "short-form content"
+     ],
+     "fr": "c'est parce que ta [[concentration est cramée]] par tous ces formats courts",
+     "texte": "je to preto, že tvoja [[pozornosť je poškodená]] krátkym obsahom"
+    },
+    "T4": {
+     "en": [
+      "i personally use readup to",
+      "block tiktok until i read for 20",
+      "minutes, it keeps me",
+      "consistent"
+     ],
+     "fr": "perso, j'ai remplacé une partie de mon scroll par [[5 min par jour sur l'appli Sophia]], et je m'y tiens",
+     "texte": "ja som scrollovanie vymenila za 5 minút denne v [[aplikácii Sophia]], drží ma to v rytme"
+    },
+    "T5": {
+     "en": [
+      "you can also try moving your",
+      "phone in a different room"
+     ],
+     "fr": "sinon, laisse ton tel dans une autre pièce",
+     "texte": "keď čítaš, daj mobil do inej izby"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "you reach for your phone the",
+      "second nothing is happening"
+     ],
+     "fr": "tu sors ton tel [[à la seconde où]] il se passe rien",
+     "texte": "siahaš po mobile, [[len čo]] sa nič nedeje"
+    },
+    "T2": {
+     "en": [
+      "waiting 30 seconds,",
+      "standing in a queue, sitting",
+      "in a lift, you instantly need",
+      "input"
+     ],
+     "fr": "30 secondes d'attente, une file, un ascenseur… et [[il te faut direct un truc à regarder]]",
+     "texte": "30 sekúnd čakania, rad, výťah, [[hneď potrebuješ podnet]]"
+    },
+    "T3": {
+     "en": [
+      "boredom is where your",
+      "brain gets a chance to",
+      "wander, reflect and",
+      "connect ideas"
+     ],
+     "fr": "l'ennui, c'est le moment où ton cerveau peut divaguer, réfléchir et faire des liens",
+     "texte": "nuda je chvíľa, keď mozog môže blúdiť, premýšľať a spájať nápady"
+    },
+    "T4": {
+     "en": [
+      "stop deleting every empty",
+      "moment"
+     ],
+     "fr": "[[arrête de remplir]] chaque temps mort",
+     "texte": "[[prestaň mazať]] každú prázdnu chvíľu"
+    },
+    "T5": {
+     "en": [
+      "listen to your thoughts"
+     ],
+     "fr": "[[écoute tes pensées]]",
+     "texte": "[[počúvaj svoje myšlienky]]"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "7": {
+   "textes": {
+    "T1": {
+     "en": [
+      "sources"
+     ],
+     "fr": "sources",
+     "texte": "zdroje"
+    },
+    "T2": {
+     "en": [
+      "Nguyen et al. (2025)",
+      "“Feeds, feelings, and focus: A systematic review and meta-analysis",
+      "examining the cognitive and mental health correlates of short-form",
+      "video use”",
+      "https://doi.org/10.1037/bul0000498"
+     ],
+     "fr": "Nguyen et al. (2025)\n“Feeds, feelings, and focus: A systematic review and meta-analysis examining the cognitive and mental health correlates of short-form video use”\nhttps://doi.org/10.1037/bul0000498",
+     "texte": "Nguyen et al. (2025)\n“Feeds, feelings, and focus: A systematic review and meta-analysis examining the cognitive and mental health correlates of short-form video use”\nhttps://doi.org/10.1037/bul0000498"
+    },
+    "T3": {
+     "en": [
+      "“The effect of short-form video addiction on users’ attention”",
+      "https://doi.org/10.1080/0144929X.2022.2151512"
+     ],
+     "fr": "Chen, Li, Guo & Wang (2023)\n“The effect of short-form video addiction on users’ attention”\nhttps://doi.org/10.1080/0144929X.2022.2151512",
+     "texte": "Chen, Li, Guo & Wang (2023)\n“The effect of short-form video addiction on users’ attention”\nhttps://doi.org/10.1080/0144929X.2022.2151512"
+    },
+    "T4": {
+     "en": [
+      "Ebster et al. (2026)",
+      "“Taming the endless scroll? Short-form videos, digital routines and",
+      "https://doi.org/10.1007/s00787-026-03083-7"
+     ],
+     "fr": "Ebster et al. (2026)\n“Taming the endless scroll? Short-form videos, digital routines and neurocognitive outcomes in youth” https://doi.org/10.1007/s00787-026-03083-7",
+     "texte": "Ebster et al. (2026)\n“Taming the endless scroll? Short-form videos, digital routines and neurocognitive outcomes in youth” https://doi.org/10.1007/s00787-026-03083-7"
+    },
+    "T5": {
+     "en": [
+      "Stothart, Mitchum & Yehnert (2015)",
+      "“The attentional cost of receiving a cell phone notification”",
+      "https://doi.org/10.1037/xhp0000100"
+     ],
+     "fr": "Stothart, Mitchum & Yehnert (2015)\n“The attentional cost of receiving a cell phone notification”\nhttps://doi.org/10.1037/xhp0000100",
+     "texte": "Stothart, Mitchum & Yehnert (2015)\n“The attentional cost of receiving a cell phone notification”\nhttps://doi.org/10.1037/xhp0000100"
+    }
+   },
+   "images": {}
+  }
+ }
+}

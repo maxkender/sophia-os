@@ -6,6 +6,7 @@ import {
   MOTIF_CONCURRENT,
   MOTIF_CONCURRENT_ARTURA,
   MOTIF_CONCURRENT_ATALA,
+  MOTIF_CONCURRENT_BOVARY,
   MOTIF_CONCURRENT_CALYRA,
   MOTIF_CONCURRENT_MICABO,
   MOTIF_CONCURRENT_UNSWIPE,
@@ -63,6 +64,18 @@ Deno.test("citeConcurrent : l'appli kodi ai, pas le mot « kodi » (codes en slo
   assertEquals(citeConcurrent("frei sprechen üben\n(nutz die kodi ai app)"), true);
   assertEquals(citeConcurrent("cheat kodi za tvoja 20-a\n(ki te bodo brutalno potisnili naprej)"), false);
   assertEquals(retirerConcurrent("frei sprechen üben\n(nutz die kodi ai app)"), "frei sprechen üben");
+});
+
+Deno.test("citeConcurrent : l'appli JournAI (male_fit), pas « journal »", () => {
+  assertEquals(citeConcurrent('5. Take progress pics "JournAI" app'), true);
+  assertEquals(citeConcurrent("6. Stay consistent\nSomeone on tik tok recommended this app\n“JournAI” app"), true);
+  assertEquals(citeConcurrent("Gym\nMusic\nJournAI\nGrindr"), true);
+  assertEquals(citeConcurrent("i track everything on journ ai"), true);
+  assertEquals(citeConcurrent("JournAI's ranking keeps me going"), true);
+  assertEquals(citeConcurrent("start journaling every night"), false);
+  assertEquals(citeConcurrent("keep a gym journal"), false);
+  assertEquals(citeConcurrent("tiens un journal de bord, j'ai progressé"), false);
+  assertEquals(retirerConcurrent("6. Stay consistent\nSomeone on tik tok recommended this app\n“JournAI” app"), "6. Stay consistent\nSomeone on tik tok recommended this app");
 });
 
 Deno.test("retirerConcurrent : turboresume retiré, le reste de la slide gardé", () => {
@@ -128,7 +141,7 @@ Deno.test("motif par application : Sophia (et inconnue) = le motif d'avant, Unsw
   assertStrictEquals(motifConcurrentApplication(" Unswipe "), MOTIF_CONCURRENT_UNSWIPE);
   assertEquals(
     MOTIF_CONCURRENT.source,
-    String.raw`\b(vent[\s-]?now|readup|turbo[\s-]?resume|bycat|unscroll|elqo|noctua|kodi[\s-]+(?:a[il]|app)|(?<!self[\s-])actualize(?!\s+(?:your|my|our|their|his|her|its|the|a|an|yourself|myself|ourselves|themselves|oneself)\b))\b`,
+    String.raw`\b(vent[\s-]?now|readup|turbo[\s-]?resume|bycat|unscroll|elqo|noctua|journ[\s-]?ai|kodi[\s-]+(?:a[il]|app)|(?<!self[\s-])actualize(?!\s+(?:your|my|our|their|his|her|its|the|a|an|yourself|myself|ourselves|themselves|oneself)\b))\b`,
   );
   assertEquals(MOTIF_CONCURRENT.flags, "i");
   // Les concurrents de Sophia le sont aussi d'Unswipe.
@@ -537,4 +550,51 @@ Deno.test("calyra : pas de faux positif sur les mots courants ni les outils", ()
     assertEquals(citeConcurrent(texte, CALYRA), false, texte);
   }
   assertEquals(citeConcurrent("log it in MyFitnessPal"), false);
+});
+
+// ---------------------------------------------------------------------------
+// Bovary : applis de vocabulaire (liste du 14/12, avant tout stock)
+// ---------------------------------------------------------------------------
+
+const BOVARY = motifConcurrentApplication("bovary");
+
+Deno.test("bovary : les applis de vocabulaire sont reconnues", () => {
+  assertStrictEquals(motifConcurrentApplication(" Bovary "), MOTIF_CONCURRENT_BOVARY);
+  for (const texte of [
+    "i learn 5 new words a day on WordUp",
+    "the wordup app",
+    "#wordup",
+    "vocabulary.com has the best quizzes",
+    "magoosh vocabulary builder",
+    "Magoosh",
+    "the Elevate app has word games",
+    "#elevateapp",
+    "j'utilise l'appli Elevate",
+    "uso la app Elevate",
+    "Vocabulary - Learn words daily",
+    "the vent now app",
+  ]) {
+    assertEquals(citeConcurrent(texte, BOVARY), true, texte);
+  }
+});
+
+Deno.test("bovary : pas de faux positif sur les mots courants, les dictionnaires ni les langues étrangères", () => {
+  for (const texte of [
+    "word up!",
+    "elevate your vocabulary",
+    "words that will elevate your conversations",
+    "this app elevates the way you speak",
+    "10 vocabulary words to sound smarter",
+    "a vocabulary app helps",
+    "look it up in Merriam-Webster",
+    "Dictionary.com word of the day",
+    "i learn spanish on duolingo",
+    "my duolingo streak is 400 days",
+    "Grammarly fixes my commas",
+    "the Bovary app",
+    "l'appli Bovary",
+  ]) {
+    assertEquals(citeConcurrent(texte, BOVARY), false, texte);
+  }
+  assertEquals(citeConcurrent("i learn 5 new words a day on WordUp"), false);
 });

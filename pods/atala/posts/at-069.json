@@ -1,0 +1,550 @@
+{
+ "id": "at-069",
+ "style": "objets",
+ "source": {
+  "url": "https://www.tiktok.com/@hannah.run5/photo/7719551246843006247",
+  "vues": 14500,
+  "publie_le": "2026-12-15",
+  "accroche": "courir 3 fois par semaine / ta semaine type quand tu débutes"
+ },
+ "titre": {
+  "en": "your beginner week (3 runs) do and don’ts",
+  "fr": "ta semaine type de débutante : les do & don’ts",
+  "de": "deine anfängerwoche: die do & don’ts",
+  "it": "la tua settimana da principiante: i do & don’ts",
+  "es-419": "tu semana de principiante: los do & don’ts",
+  "hu": "kezdő heted: a do & don’ts",
+  "ro": "săptămâna ta de începătoare: do & don’ts",
+  "tr": "yeni başlayan haftan: do & don’ts",
+  "el": "η εβδομάδα της αρχάριας: τα do & don’ts"
+ },
+ "legendes": {
+  "en": "#runnergirl #running #beginnerrunner #newyear #runningtips",
+  "fr": "#runnergirl #courseapied #running #debutante #resolution",
+  "de": "#laufen #running #laufanfänger #vorsätze #girlswhorun",
+  "it": "#corsa #running #principiante #propositi #girlswhorun",
+  "es-419": "#correr #running #principiante #propositos #girlswhorun",
+  "hu": "#futás #running #kezdőfutó #újévifogadalom #girlswhorun",
+  "ro": "#alergare #running #incepator #rezolutii #girlswhorun",
+  "tr": "#koşu #running #yenibaşlayan #yenihedef #girlswhorun",
+  "el": "#τρέξιμο #running #αρχάριοι #στόχοι #girlswhorun"
+ },
+ "musique": {
+  "titre": "Housewife",
+  "url": "https://www.tiktok.com/music/housewife-7697010651306838068"
+ },
+ "notes": "Remake de « courir 3 fois par semaine : ta semaine type quand tu débutes » (@hannah.run5, 14,5 k, 15/12), 1er de la liste du 17/12, slides relevées avec Apify. Son semainier (jamais 2 jours de course d'affilée, course 30', renfo 10', 40' le samedi, balade) et « une sortie = 5' marche + 20' tranquille + 5' étirements » refaits en do & don'ts de leur tube, sa page Pacewell retirée, aucune marque (les siennes : Garmin, Hoka, Nike, Salomon). Un autre de ses posts que at-066 (« pas plus, pas moins ») : ici, la semaine d'une débutante, d'autres moments et d'autres conseils. Carte Calyra au milieu des « Do » des jours de repos (slide 4) ; « après 4 semaines » ferme le post. Pas d'angle de placement (relevé du 17/12).",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-profil-2.png",
+   "en": {
+    "titre": "your beginner week\n(3 runs) do and don’ts"
+   },
+   "fr": {
+    "titre": "ta semaine type de débutante :\nles do & don’ts"
+   },
+   "de": {
+    "titre": "deine anfängerwoche:\ndie do & don’ts"
+   },
+   "it": {
+    "titre": "la tua settimana da principiante:\ni do & don’ts"
+   },
+   "es-419": {
+    "titre": "tu semana de principiante:\nlos do & don’ts"
+   },
+   "hu": {
+    "titre": "kezdő heted:\na do & don’ts"
+   },
+   "ro": {
+    "titre": "săptămâna ta de începătoare:\ndo & don’ts"
+   },
+   "tr": {
+    "titre": "yeni başlayan haftan:\ndo & don’ts"
+   },
+   "el": {
+    "titre": "η εβδομάδα της αρχάριας:\nτα do & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/chaussures.png",
+    "images/objets/halteres.png",
+    "images/objets/casquette.png"
+   ],
+   "dont": [
+    "images/objets/reveil.png",
+    "images/objets/vieilles-baskets.png"
+   ],
+   "en": {
+    "titre": "your week",
+    "do": [
+     "runs on mon,\nthu and sat",
+     "strength on\nwednesday",
+     "a sunday\nwalk"
+    ],
+    "dont": [
+     "2 run days\nin a row",
+     "running\nevery day"
+    ]
+   },
+   "fr": {
+    "titre": "ta semaine type",
+    "do": [
+     "courir lun,\njeu et sam",
+     "10 min de\nrenfo le mer",
+     "une balade\nle dimanche"
+    ],
+    "dont": [
+     "courir 2 jours\nde suite",
+     "courir tous\nles jours"
+    ]
+   },
+   "de": {
+    "titre": "deine woche",
+    "do": [
+     "laufen mo,\ndo und sa",
+     "10 min kraft\nam mittwoch",
+     "sonntags\nspazieren"
+    ],
+    "dont": [
+     "2 lauftage\nhintereinander",
+     "jeden tag\nlaufen"
+    ]
+   },
+   "it": {
+    "titre": "la tua settimana",
+    "do": [
+     "corsa lun,\ngio e sab",
+     "10 min forza\nil mercoledì",
+     "passeggiata\nla domenica"
+    ],
+    "dont": [
+     "2 giorni di\ncorsa di fila",
+     "correre ogni\ngiorno"
+    ]
+   },
+   "es-419": {
+    "titre": "tu semana",
+    "do": [
+     "correr lun,\njue y sáb",
+     "10 min fuerza\nel miércoles",
+     "un paseo\nel domingo"
+    ],
+    "dont": [
+     "correr 2 días\nseguidos",
+     "correr todos\nlos días"
+    ]
+   },
+   "hu": {
+    "titre": "a heted",
+    "do": [
+     "futás h, cs\nés szo",
+     "10 perc erő\nszerdán",
+     "vasárnapi\nséta"
+    ],
+    "dont": [
+     "2 futónap\negymás után",
+     "futás minden\nnap"
+    ]
+   },
+   "ro": {
+    "titre": "săptămâna ta",
+    "do": [
+     "alergat lun,\njoi și sâm",
+     "10 min forță\nmiercurea",
+     "o plimbare\nduminica"
+    ],
+    "dont": [
+     "alergat 2\nzile la rând",
+     "alergat\nzilnic"
+    ]
+   },
+   "tr": {
+    "titre": "haftan",
+    "do": [
+     "pzt, per\nve cmt koşu",
+     "çarşamba\n10 dk kuvvet",
+     "pazar\nyürüyüşü"
+    ],
+    "dont": [
+     "üst üste\n2 koşu günü",
+     "her gün\nkoşmak"
+    ]
+   },
+   "el": {
+    "titre": "η εβδομάδα σου",
+    "do": [
+     "τρέξιμο δευ,\nπεμ, σαβ",
+     "10 λεπτά\nδύναμη τετ",
+     "βόλτα την\nκυριακή"
+    ],
+    "dont": [
+     "2 μέρες\nσυνεχόμενα",
+     "τρέξιμο\nκάθε μέρα"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/chrono.png",
+    "images/objets/tortue.png",
+    "images/objets/tapis-yoga.png"
+   ],
+   "dont": [
+    "images/objets/cone.png",
+    "images/objets/telephone.png"
+   ],
+   "en": {
+    "titre": "one run",
+    "do": [
+     "5 min walk\nfirst",
+     "20 min\neasy",
+     "5 min of\nstretching"
+    ],
+    "dont": [
+     "sprints from\nday one",
+     "checking\nyour pace"
+    ]
+   },
+   "fr": {
+    "titre": "une sortie",
+    "do": [
+     "5 min de\nmarche d’abord",
+     "20 min\ntranquille",
+     "5 min\nd’étirements"
+    ],
+    "dont": [
+     "sprinter dès\nle 1er jour",
+     "checker\nton allure"
+    ]
+   },
+   "de": {
+    "titre": "ein lauf",
+    "do": [
+     "erst 5 min\ngehen",
+     "20 min\nlocker",
+     "5 min\ndehnen"
+    ],
+    "dont": [
+     "sprints ab\ntag eins",
+     "aufs tempo\nschauen"
+    ]
+   },
+   "it": {
+    "titre": "una corsa",
+    "do": [
+     "prima 5 min\ndi camminata",
+     "20 min\nfacili",
+     "5 min di\nstretching"
+    ],
+    "dont": [
+     "scatti dal\nprimo giorno",
+     "guardare\nil passo"
+    ]
+   },
+   "es-419": {
+    "titre": "una salida",
+    "do": [
+     "5 min de\ncaminata antes",
+     "20 min\nsuaves",
+     "5 min de\nestiramiento"
+    ],
+    "dont": [
+     "sprints desde\nel día uno",
+     "mirar\ntu ritmo"
+    ]
+   },
+   "hu": {
+    "titre": "egy futás",
+    "do": [
+     "először\n5 perc séta",
+     "20 perc\nlaza",
+     "5 perc\nnyújtás"
+    ],
+    "dont": [
+     "sprint az\nelső naptól",
+     "a tempót\nfigyelni"
+    ]
+   },
+   "ro": {
+    "titre": "o tură",
+    "do": [
+     "întâi 5 min\nde mers",
+     "20 min\nușor",
+     "5 min de\nstretching"
+    ],
+    "dont": [
+     "sprinturi din\nprima zi",
+     "să verifici\nritmul"
+    ]
+   },
+   "tr": {
+    "titre": "bir koşu",
+    "do": [
+     "önce 5 dk\nyürüyüş",
+     "20 dk\nrahat",
+     "5 dk\nesneme"
+    ],
+    "dont": [
+     "ilk günden\nsprint",
+     "tempoya\nbakmak"
+    ]
+   },
+   "el": {
+    "titre": "ένα τρέξιμο",
+    "do": [
+     "πρώτα 5 λεπτά\nπερπάτημα",
+     "20 λεπτά\nχαλαρά",
+     "5 λεπτά\nδιατάσεις"
+    ],
+    "dont": [
+     "σπριντ από\nτην 1η μέρα",
+     "να κοιτάς\nτον ρυθμό"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/oeufs.png",
+    "calyra",
+    "images/objets/bouillotte.png"
+   ],
+   "dont": [
+    "images/objets/assiette-vide.png",
+    "images/objets/vin.png"
+   ],
+   "en": {
+    "titre": "rest days",
+    "do": [
+     "protein at\nevery meal",
+     "your macros in\nthe calyra app",
+     "heat on\nsore legs"
+    ],
+    "dont": [
+     "eating less\non rest days",
+     "late\nnights"
+    ]
+   },
+   "fr": {
+    "titre": "les jours off",
+    "do": [
+     "des protéines\nà chaque repas",
+     "tes macros via\nl’appli calyra",
+     "du chaud sur\nles jambes"
+    ],
+    "dont": [
+     "manger moins\nles jours off",
+     "les soirées\ntardives"
+    ]
+   },
+   "de": {
+    "titre": "ruhetage",
+    "do": [
+     "protein zu\njeder mahlzeit",
+     "makros in der\ncalyra-app",
+     "wärme für\nmüde beine"
+    ],
+    "dont": [
+     "an ruhetagen\nweniger essen",
+     "späte\nabende"
+    ]
+   },
+   "it": {
+    "titre": "giorni di riposo",
+    "do": [
+     "proteine a\nogni pasto",
+     "i tuoi macro\nnell’app calyra",
+     "caldo sulle\ngambe"
+    ],
+    "dont": [
+     "mangiare meno\nnei giorni off",
+     "serate\nlunghe"
+    ]
+   },
+   "es-419": {
+    "titre": "días de descanso",
+    "do": [
+     "proteína en\ncada comida",
+     "tus macros en\nla app calyra",
+     "calor en las\npiernas"
+    ],
+    "dont": [
+     "comer menos\nen descanso",
+     "noches\nlargas"
+    ]
+   },
+   "hu": {
+    "titre": "pihenőnapok",
+    "do": [
+     "fehérje\nminden ételhez",
+     "makrók a\ncalyra\nalkalmazásban",
+     "meleg a\nfáradt lábra"
+    ],
+    "dont": [
+     "kevesebb étel\npihenőnapon",
+     "késő\nesték"
+    ]
+   },
+   "ro": {
+    "titre": "zilele libere",
+    "do": [
+     "proteine la\nfiecare masă",
+     "macro-urile în\naplicația\ncalyra",
+     "căldură pe\npicioare"
+    ],
+    "dont": [
+     "să mănânci\nmai puțin",
+     "nopți\ntârzii"
+    ]
+   },
+   "tr": {
+    "titre": "dinlenme günleri",
+    "do": [
+     "her öğünde\nprotein",
+     "makrolar\ncalyra\nuygulamasında",
+     "yorgun bacağa\nsıcak"
+    ],
+    "dont": [
+     "dinlenme günü\naz yemek",
+     "geç\ngeceler"
+    ]
+   },
+   "el": {
+    "titre": "μέρες ξεκούρασης",
+    "do": [
+     "πρωτεΐνη σε\nκάθε γεύμα",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "ζέστη στα\nπόδια"
+    ],
+    "dont": [
+     "λίγο φαγητό\nστο ρεπό",
+     "αργά\nβράδια"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/carnet.png",
+    "images/objets/medaille.png",
+    "images/objets/journal.png"
+   ],
+   "dont": [
+    "images/objets/sac-sport.png",
+    "images/objets/montre.png"
+   ],
+   "en": {
+    "titre": "after 4 weeks",
+    "do": [
+     "+5 min on the\nsaturday run",
+     "your first\n5 km",
+     "note how\nyou feel"
+    ],
+    "dont": [
+     "adding it all\nat once",
+     "chasing\nthe watch"
+    ]
+   },
+   "fr": {
+    "titre": "après 4 semaines",
+    "do": [
+     "+5 min à la\nsortie du sam",
+     "tes premiers\n5 km",
+     "noter comment\ntu te sens"
+    ],
+    "dont": [
+     "tout ajouter\nd’un coup",
+     "courir après\nla montre"
+    ]
+   },
+   "de": {
+    "titre": "nach 4 wochen",
+    "do": [
+     "+5 min beim\nsamstagslauf",
+     "deine ersten\n5 km",
+     "notieren, wie\ndu dich fühlst"
+    ],
+    "dont": [
+     "alles auf\neinmal",
+     "der uhr\nhinterher"
+    ]
+   },
+   "it": {
+    "titre": "dopo 4 settimane",
+    "do": [
+     "+5 min alla\ncorsa del sab",
+     "i tuoi primi\n5 km",
+     "annota come\nti senti"
+    ],
+    "dont": [
+     "aggiungere\ntutto insieme",
+     "inseguire\nl’orologio"
+    ]
+   },
+   "es-419": {
+    "titre": "después de 4 semanas",
+    "do": [
+     "+5 min a la\nsalida del sáb",
+     "tus primeros\n5 km",
+     "anota cómo\nte sientes"
+    ],
+    "dont": [
+     "sumar todo\nde golpe",
+     "perseguir\nel reloj"
+    ]
+   },
+   "hu": {
+    "titre": "4 hét után",
+    "do": [
+     "+5 perc a\nszombatihoz",
+     "az első\n5 km-ed",
+     "írd le, hogy\nérzed magad"
+    ],
+    "dont": [
+     "mindent\negyszerre",
+     "az órát\nhajszolni"
+    ]
+   },
+   "ro": {
+    "titre": "după 4 săptămâni",
+    "do": [
+     "+5 min la\ntura de sâm",
+     "primii tăi\n5 km",
+     "notează cum\nte simți"
+    ],
+    "dont": [
+     "totul\ndintr-odată",
+     "să alergi\ndupă ceas"
+    ]
+   },
+   "tr": {
+    "titre": "4 hafta sonra",
+    "do": [
+     "cumartesiye\n+5 dk",
+     "ilk 5 km’n",
+     "hislerini\nnot et"
+    ],
+    "dont": [
+     "hepsini\nbirden eklemek",
+     "saati\nkovalamak"
+    ]
+   },
+   "el": {
+    "titre": "μετά από 4 εβδομάδες",
+    "do": [
+     "+5 λεπτά\nτο σάββατο",
+     "τα πρώτα σου\n5 χλμ",
+     "σημείωσε πώς\nνιώθεις"
+    ],
+    "dont": [
+     "όλα μαζί\nμια κι έξω",
+     "κυνήγι\nτου ρολογιού"
+    ]
+   }
+  }
+ ]
+}

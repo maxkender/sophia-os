@@ -1,0 +1,397 @@
+{
+ "id": "bd-004",
+ "format": "remake",
+ "gabarit": "caballero",
+ "source": {
+  "url": "https://www.tiktok.com/@biendicho.app/photo/7710333751762373895",
+  "vues": 23800,
+  "publie_le": "2026-11-20",
+  "accroche": "en vez de «ahorita» · di «En algún momento entre este instante y el fin de los tiempos.» (son portrait d'un vieux gentilhomme au monocle)"
+ },
+ "titre": {
+  "es": "Cómo decir «ahorita» como un caballero",
+  "en": "How to say “in a sec” like a gentleman",
+  "tr": "“Birazdan” demenin centilmence yolu",
+  "hu": "Hogyan mondd úriemberként, hogy „mindjárt”",
+  "pt-BR": "Como dizer “já já” como um cavalheiro",
+  "sr": "Kako da kažeš „sad ću“ kao pravi džentlmen",
+  "it": "Come dire «arrivo» da vero gentiluomo"
+ },
+ "legendes": {
+  "es": "¿A quién se lo vas a mandar? 🧐\nRetrato: Gustave Courbet, 1861 (The Met, dominio público).\n#español #vocabulario #hablarbien #palabrasbonitas",
+  "en": "Who are you sending this to? 🧐\nPortrait: Gustave Courbet, 1861 (The Met, public domain).\n#vocabulary #english #wordsmatter #speakwell",
+  "tr": "Bunu kime göndereceksin? 🧐\nPortre: Gustave Courbet, 1861 (The Met, kamu malı).\n#türkçe #kelime #kelimedağarcığı #güzelkonuşmak",
+  "hu": "Kinek küldöd el? 🧐\nPortré: Gustave Courbet, 1861 (The Met, közkincs).\n#magyar #szókincs #magyarnyelv #szavak",
+  "pt-BR": "Pra quem você vai mandar? 🧐\nRetrato: Gustave Courbet, 1861 (The Met, domínio público).\n#português #vocabulário #falarbem #palavras",
+  "sr": "Kome ćeš ovo da pošalješ? 🧐\nPortret: Gustave Courbet, 1861 (The Met, javno dobro).\n#srpski #rečnik #lepreči #jezik",
+  "it": "A chi lo mandi? 🧐\nRitratto: Gustave Courbet, 1861 (The Met, pubblico dominio).\n#italiano #vocabolario #parlarebene #parole"
+ },
+ "musique": {
+  "titre": "Violin of Fire",
+  "url": "https://www.tiktok.com/music/violin-of-fire-7665645985612187702"
+ },
+ "notes": "Son « caballero » du 20/11 (24 k) : sept paires argot mexicain / tournure solennelle sur le même portrait (un vieux gentilhomme au monocle, l'air peint par une IA), puis « envíaselo a tu amigo / que siempre dice «ahorita» ». Refait sur un vrai portrait du domaine public (Courbet, Monsieur Suisse, 1861, The Met : un vieil homme à lunettes), l'argot et la tournure solennelle DE chaque langue (l'envoi reprend l'argot de la slide 1 de la langue), et la slide Bovary AJOUTÉE à la fin avec le badge App Store. L'espagnol garde ses textes mot pour mot.",
+ "images": {
+  "images/fonds/met-436017.jpg": {
+   "source": "met",
+   "objet": 436017,
+   "titre": "Monsieur Suisse",
+   "artiste": "Gustave Courbet",
+   "date": "1861",
+   "url": "https://www.metmuseum.org/art/collection/search/436017"
+  }
+ },
+ "slides": [
+  {
+   "type": "retrato",
+   "fond": "images/fonds/met-436017.jpg",
+   "es": {
+    "haut": "en vez de «ahorita»",
+    "di": "di",
+    "frase": "«En algún momento entre este instante y el fin de los tiempos.»"
+   },
+   "en": {
+    "haut": "instead of “in a sec”",
+    "di": "say",
+    "frase": "“At some point between this very instant and the end of time.”"
+   },
+   "tr": {
+    "haut": "“birazdan” yerine",
+    "di": "de ki",
+    "frase": "“Şu an ile zamanın sonu arasındaki bir anda.”"
+   },
+   "hu": {
+    "haut": "„mindjárt” helyett",
+    "di": "mondd",
+    "frase": "„Valamikor e pillanat és az idők végezete között.”"
+   },
+   "pt-BR": {
+    "haut": "em vez de “já já”",
+    "di": "diga",
+    "frase": "“Em algum momento entre este instante e o fim dos tempos.”"
+   },
+   "sr": {
+    "haut": "umesto „sad ću“",
+    "di": "reci",
+    "frase": "„U nekom trenutku između ovog časa i kraja vremena.“"
+   },
+   "it": {
+    "haut": "invece di «arrivo»",
+    "di": "di'",
+    "frase": "«In un momento imprecisato tra quest'istante e la fine dei tempi.»"
+   }
+  },
+  {
+   "type": "retrato",
+   "fond": "images/fonds/met-436017.jpg",
+   "es": {
+    "haut": "en vez de «bájale»",
+    "di": "di",
+    "frase": "«Le ruego moderar su ímpetu, estimado.»"
+   },
+   "en": {
+    "haut": "instead of “chill”",
+    "di": "say",
+    "frase": "“I beg you to temper your vigor, my good sir.”"
+   },
+   "tr": {
+    "haut": "“sakin ol” yerine",
+    "di": "de ki",
+    "frase": "“Coşkunuzu biraz dizginlemenizi rica ederim, muhterem.”"
+   },
+   "hu": {
+    "haut": "„nyugi” helyett",
+    "di": "mondd",
+    "frase": "„Kérem, mérsékelje hevességét, kedves uram.”"
+   },
+   "pt-BR": {
+    "haut": "em vez de “calma aí”",
+    "di": "diga",
+    "frase": "“Rogo-lhe que modere seu ímpeto, prezado.”"
+   },
+   "sr": {
+    "haut": "umesto „polako, bre“",
+    "di": "reci",
+    "frase": "„Molim Vas da obuzdate svoj žar, poštovani.“"
+   },
+   "it": {
+    "haut": "invece di «calmati»",
+    "di": "di'",
+    "frase": "«La prego di moderare il suo impeto, egregio.»"
+   }
+  },
+  {
+   "type": "retrato",
+   "fond": "images/fonds/met-436017.jpg",
+   "es": {
+    "haut": "en vez de «me cae gordo»",
+    "di": "di",
+    "frase": "«Su sola presencia pone a prueba mi infinita paciencia.»"
+   },
+   "en": {
+    "haut": "instead of “I can't stand him”",
+    "di": "say",
+    "frase": "“His mere presence puts my infinite patience to the test.”"
+   },
+   "tr": {
+    "haut": "“gıcık oluyorum” yerine",
+    "di": "de ki",
+    "frase": "“Sadece varlığı bile sonsuz sabrımı sınıyor.”"
+   },
+   "hu": {
+    "haut": "„nem bírom” helyett",
+    "di": "mondd",
+    "frase": "„Puszta jelenléte is próbára teszi végtelen türelmemet.”"
+   },
+   "pt-BR": {
+    "haut": "em vez de “que ranço”",
+    "di": "diga",
+    "frase": "“Sua mera presença põe à prova minha infinita paciência.”"
+   },
+   "sr": {
+    "haut": "umesto „ne mogu da ga smislim“",
+    "di": "reci",
+    "frase": "„Već samo njegovo prisustvo stavlja na kušnju moje beskrajno strpljenje.“"
+   },
+   "it": {
+    "haut": "invece di «non lo sopporto»",
+    "di": "di'",
+    "frase": "«La sua sola presenza mette alla prova la mia infinita pazienza.»"
+   }
+  },
+  {
+   "type": "retrato",
+   "fond": "images/fonds/met-436017.jpg",
+   "es": {
+    "haut": "en vez de «simón»",
+    "di": "di",
+    "frase": "«Afirmativo, y con el más genuino de los entusiasmos.»"
+   },
+   "en": {
+    "haut": "instead of “yup”",
+    "di": "say",
+    "frase": "“Affirmative, and with the most genuine of enthusiasms.”"
+   },
+   "tr": {
+    "haut": "“aynen” yerine",
+    "di": "de ki",
+    "frase": "“Olumlu, hem de en içten coşkuyla.”"
+   },
+   "hu": {
+    "haut": "„ja” helyett",
+    "di": "mondd",
+    "frase": "„Igenlő, mégpedig a legőszintébb lelkesedéssel.”"
+   },
+   "pt-BR": {
+    "haut": "em vez de “pode crer”",
+    "di": "diga",
+    "frase": "“Afirmativo, e com o mais genuíno dos entusiasmos.”"
+   },
+   "sr": {
+    "haut": "umesto „aha“",
+    "di": "reci",
+    "frase": "„Potvrdno, i to sa najiskrenijim oduševljenjem.“"
+   },
+   "it": {
+    "haut": "invece di «sìsì»",
+    "di": "di'",
+    "frase": "«Affermativo, e col più genuino degli entusiasmi.»"
+   }
+  },
+  {
+   "type": "retrato",
+   "fond": "images/fonds/met-436017.jpg",
+   "es": {
+    "haut": "en vez de «¿qué pedo?»",
+    "di": "di",
+    "frase": "«¿Qué extraordinario acontecimiento nos convoca?»"
+   },
+   "en": {
+    "haut": "instead of “what's going on?”",
+    "di": "say",
+    "frase": "“What extraordinary occasion brings us together?”"
+   },
+   "tr": {
+    "haut": "“ne oluyo ya?” yerine",
+    "di": "de ki",
+    "frase": "“Bizi hangi olağanüstü hadise bir araya getiriyor?”"
+   },
+   "hu": {
+    "haut": "„mi folyik itt?” helyett",
+    "di": "mondd",
+    "frase": "„Miféle rendkívüli esemény szólít minket egybe?”"
+   },
+   "pt-BR": {
+    "haut": "em vez de “qual é a boa?”",
+    "di": "diga",
+    "frase": "“Que extraordinário acontecimento nos convoca?”"
+   },
+   "sr": {
+    "haut": "umesto „koji je fazon?“",
+    "di": "reci",
+    "frase": "„Koji nas to izvanredan događaj okuplja?“"
+   },
+   "it": {
+    "haut": "invece di «che succede?»",
+    "di": "di'",
+    "frase": "«Quale straordinario avvenimento ci convoca?»"
+   }
+  },
+  {
+   "type": "retrato",
+   "fond": "images/fonds/met-436017.jpg",
+   "es": {
+    "haut": "en vez de «ya merito»",
+    "di": "di",
+    "frase": "«Me hallo a escasos pasos de culminar mi empresa.»"
+   },
+   "en": {
+    "haut": "instead of “almost there”",
+    "di": "say",
+    "frase": "“I find myself mere steps from completing my endeavor.”"
+   },
+   "tr": {
+    "haut": "“az kaldı” yerine",
+    "di": "de ki",
+    "frase": "“Teşebbüsümü tamamlamaya yalnızca birkaç adım uzaklıktayım.”"
+   },
+   "hu": {
+    "haut": "„már csak egy kicsi” helyett",
+    "di": "mondd",
+    "frase": "„Csupán néhány lépésre vagyok vállalkozásom bevégzésétől.”"
+   },
+   "pt-BR": {
+    "haut": "em vez de “tô quase”",
+    "di": "diga",
+    "frase": "“Encontro-me a escassos passos de concluir minha empreitada.”"
+   },
+   "sr": {
+    "haut": "umesto „samo što nisam“",
+    "di": "reci",
+    "frase": "„Nalazim se na svega nekoliko koraka od okončanja svog poduhvata.“"
+   },
+   "it": {
+    "haut": "invece di «quasi fatto»",
+    "di": "di'",
+    "frase": "«Mi trovo a pochi passi dal portare a compimento la mia impresa.»"
+   }
+  },
+  {
+   "type": "retrato",
+   "fond": "images/fonds/met-436017.jpg",
+   "es": {
+    "haut": "en vez de «te quiero un chorro»",
+    "di": "di",
+    "frase": "«Le profeso un afecto de proporciones torrenciales.»"
+   },
+   "en": {
+    "haut": "instead of “love you tons”",
+    "di": "say",
+    "frase": "“I profess to you an affection of torrential proportions.”"
+   },
+   "tr": {
+    "haut": "“seni çok seviyom” yerine",
+    "di": "de ki",
+    "frase": "“Size sel misali taşan bir sevgi besliyorum.”"
+   },
+   "hu": {
+    "haut": "„imádlak” helyett",
+    "di": "mondd",
+    "frase": "„Hömpölygő, áradó szeretettel viseltetem Ön iránt.”"
+   },
+   "pt-BR": {
+    "haut": "em vez de “te amo demais”",
+    "di": "diga",
+    "frase": "“Professo-lhe um afeto de proporções torrenciais.”"
+   },
+   "sr": {
+    "haut": "umesto „volim te ludo“",
+    "di": "reci",
+    "frase": "„Gajim prema Vama naklonost bujičnih razmera.“"
+   },
+   "it": {
+    "haut": "invece di «ti voglio un mondo di bene»",
+    "di": "di'",
+    "frase": "«Le professo un affetto di proporzioni torrenziali.»"
+   }
+  },
+  {
+   "type": "retrato",
+   "fond": "images/fonds/met-436017.jpg",
+   "es": {
+    "haut": "envíaselo a tu amigo",
+    "di": "",
+    "frase": "que siempre dice «ahorita»"
+   },
+   "en": {
+    "haut": "send this to your friend",
+    "di": "",
+    "frase": "who always says “in a sec”"
+   },
+   "tr": {
+    "haut": "bunu arkadaşına gönder",
+    "di": "",
+    "frase": "hep “birazdan” diyen"
+   },
+   "hu": {
+    "haut": "küldd el a haverodnak,",
+    "di": "",
+    "frase": "aki mindig azt mondja: „mindjárt”"
+   },
+   "pt-BR": {
+    "haut": "manda pro seu amigo",
+    "di": "",
+    "frase": "que sempre diz “já já”"
+   },
+   "sr": {
+    "haut": "pošalji ovo drugu",
+    "di": "",
+    "frase": "koji uvek kaže „sad ću“"
+   },
+   "it": {
+    "haut": "mandalo al tuo amico",
+    "di": "",
+    "frase": "che dice sempre «arrivo»"
+   }
+  },
+  {
+   "type": "retrato_app",
+   "fond": "images/fonds/met-436017.jpg",
+   "es": {
+    "haut": "en vez de «no tengo palabras»",
+    "di": "di",
+    "frase": "«Cada día aprendo una palabra nueva con Bovary.»"
+   },
+   "en": {
+    "haut": "instead of “I have no words”",
+    "di": "say",
+    "frase": "“Each day I learn a new word with Bovary.”"
+   },
+   "tr": {
+    "haut": "“söz bitti” yerine",
+    "di": "de ki",
+    "frase": "“Bovary ile her gün yeni bir kelime öğreniyorum.”"
+   },
+   "hu": {
+    "haut": "„nincsenek szavaim” helyett",
+    "di": "mondd",
+    "frase": "„Bovaryval minden nap megtanulok egy új szót.”"
+   },
+   "pt-BR": {
+    "haut": "em vez de “tô sem palavras”",
+    "di": "diga",
+    "frase": "“Aprendo uma palavra nova por dia com o Bovary.”"
+   },
+   "sr": {
+    "haut": "umesto „nemam reči“",
+    "di": "reci",
+    "frase": "„Uz Bovary svaki dan naučim po jednu novu reč.“"
+   },
+   "it": {
+    "haut": "invece di «non ho parole»",
+    "di": "di'",
+    "frase": "«Ogni giorno imparo una parola nuova con Bovary.»"
+   }
+  }
+ ]
+}

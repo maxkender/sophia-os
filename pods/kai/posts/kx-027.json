@@ -1,0 +1,804 @@
+{
+ "id": "kx-027",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@kai.maxed/photo/7685093475666201863",
+  "vues": 49500,
+  "publie_le": "2026-09-13",
+  "accroche": "2026 GLOW UP HAIRCUTS FOR MEN"
+ },
+ "titre": {
+  "en": "2026 glow up haircuts for men",
+  "sr": "Glow up frizure za muškarce 2026",
+  "hu": "2026 glow up frizurái férfiaknak",
+  "it": "Tagli glow up 2026 per uomo",
+  "ro": "Tunsori glow up 2026 pentru bărbați",
+  "de": "Glow-up-Frisuren 2026 für Männer",
+  "tr": "2026 erkek glow up saç kesimleri"
+ },
+ "legendes": {
+  "en": "2026 glow up haircuts for men 🔥✂️ #menshair #hairstyle #hairinspo #glowup #glowuptips",
+  "sr": "Glow up frizure za muškarce 2026 🔥✂️ #muskefrizure #frizura #glowup #nega #izgled",
+  "hu": "2026 glow up frizurái férfiaknak 🔥✂️ #ferfifrizura #frizura #glowup #apolas #kinezet",
+  "it": "Tagli glow up 2026 per uomo 🔥✂️ #tagliuomo #capelli #glowup #curapersonale #stile",
+  "ro": "Tunsori glow up 2026 pentru bărbați 🔥✂️ #tunsoribarbati #par #glowup #ingrijire #stil",
+  "de": "Glow-up-Frisuren 2026 für Männer 🔥✂️ #männerfrisur #frisur #glowup #pflege #style",
+  "tr": "2026 erkek glow up saç kesimleri 🔥✂️ #erkeksaç #saçmodeli #glowup #bakım #stil"
+ },
+ "musique": {
+  "titre": "الصوت الأصلي",
+  "url": "https://www.tiktok.com/music/-7452005800996768513"
+ },
+ "notes": "Remake de son post de coupes de cheveux du 13/09 (49,5 k vues, hors manifeste, dans les posts prouvés de la boîte), gabarit de kx-025. SES slides 1, 2, 3, 5 et 6 au pixel près (photos de footballeur et de mannequins) ; écussons, logo d'équipementier et sponsor du maillot floutés (slide 1). Noms de coupe en `titre` Gelasio, ses étiquettes de formes de visage (sous ses cartons, sur son quadrillage) en `texte` Questrial. Sa slide 4 (« use trimr ») devient la slide Calyra de kx-025. Textes traduits à la main dans les 7 langues (13/12).",
+ "images": {
+  "images/source/7685093475666201863/1.jpg": {
+   "source": "sa slide 1 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7685093475666201863",
+   "slide": 1
+  },
+  "images/source/7685093475666201863/2.jpg": {
+   "source": "sa slide 2 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7685093475666201863",
+   "slide": 2
+  },
+  "images/source/7685093475666201863/3.jpg": {
+   "source": "sa slide 3 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7685093475666201863",
+   "slide": 3
+  },
+  "images/source/7685093475666201863/4.jpg": {
+   "source": "sa slide 4 (@kai.maxed), textes effacés et réécrits au rendu ; ses quatre cases blanchies",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7685093475666201863",
+   "slide": 4
+  },
+  "images/source/7685093475666201863/5.jpg": {
+   "source": "sa slide 5 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7685093475666201863",
+   "slide": 5
+  },
+  "images/source/7685093475666201863/6.jpg": {
+   "source": "sa slide 6 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7685093475666201863",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7685093475666201863/1.jpg",
+   "grille": [
+    735,
+    0,
+    1440,
+    660
+   ],
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      750,
+      52,
+      670,
+      104
+     ],
+     "taille": 101,
+     "police": "gelasio"
+    },
+    {
+     "id": "f0",
+     "type": "texte",
+     "box": [
+      848,
+      864,
+      150,
+      32
+     ],
+     "taille": 18,
+     "police": "questrial",
+     "couleur": "#555555",
+     "lignes": 1,
+     "marge": 0
+    },
+    {
+     "id": "f1",
+     "type": "texte",
+     "box": [
+      1016,
+      864,
+      140,
+      32
+     ],
+     "taille": 18,
+     "police": "questrial",
+     "couleur": "#555555",
+     "lignes": 1,
+     "marge": 0
+    },
+    {
+     "id": "f2",
+     "type": "texte",
+     "box": [
+      1160,
+      864,
+      180,
+      32
+     ],
+     "taille": 18,
+     "police": "questrial",
+     "couleur": "#555555",
+     "lignes": 1,
+     "marge": 0
+    },
+    {
+     "id": "m0",
+     "type": "flou",
+     "box": [
+      30,
+      700,
+      60,
+      60
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "flou",
+     "box": [
+      240,
+      1660,
+      115,
+      140
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "flou",
+     "box": [
+      1160,
+      1675,
+      145,
+      125
+     ]
+    },
+    {
+     "id": "m3",
+     "type": "flou",
+     "box": [
+      840,
+      1715,
+      100,
+      85
+     ]
+    }
+   ],
+   "en": {
+    "t": "richard riot cut",
+    "f0": "OVAL",
+    "f1": "DIAMOND",
+    "f2": "RECTANGLE/OBLONG"
+   },
+   "sr": {
+    "t": "richard riot",
+    "f0": "OVALNO",
+    "f1": "DIJAMANT",
+    "f2": "PRAVOUGAONO"
+   },
+   "hu": {
+    "t": "richard riot",
+    "f0": "OVÁLIS",
+    "f1": "GYÉMÁNT",
+    "f2": "TÉGLALAP"
+   },
+   "it": {
+    "t": "taglio richard riot",
+    "f0": "OVALE",
+    "f1": "DIAMANTE",
+    "f2": "RETTANGOLARE"
+   },
+   "ro": {
+    "t": "richard riot",
+    "f0": "OVAL",
+    "f1": "ROMB",
+    "f2": "DREPTUNGHIULAR"
+   },
+   "de": {
+    "t": "Richard-Riot-Cut",
+    "f0": "OVAL",
+    "f1": "RAUTE",
+    "f2": "RECHTECKIG"
+   },
+   "tr": {
+    "t": "richard riot kesim",
+    "f0": "OVAL",
+    "f1": "ELMAS",
+    "f2": "DİKDÖRTGEN"
+   }
+  },
+  {
+   "image": "images/source/7685093475666201863/2.jpg",
+   "grille": [
+    735,
+    0,
+    1440,
+    660
+   ],
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      750,
+      52,
+      670,
+      104
+     ],
+     "taille": 101,
+     "police": "gelasio"
+    },
+    {
+     "id": "f0",
+     "type": "texte",
+     "box": [
+      851,
+      864,
+      150,
+      32
+     ],
+     "taille": 18,
+     "police": "questrial",
+     "couleur": "#555555",
+     "lignes": 1,
+     "marge": 0
+    },
+    {
+     "id": "f1",
+     "type": "texte",
+     "box": [
+      1015,
+      864,
+      140,
+      32
+     ],
+     "taille": 18,
+     "police": "questrial",
+     "couleur": "#555555",
+     "lignes": 1,
+     "marge": 0
+    },
+    {
+     "id": "f2",
+     "type": "texte",
+     "box": [
+      1168,
+      864,
+      150,
+      32
+     ],
+     "taille": 18,
+     "police": "questrial",
+     "couleur": "#555555",
+     "lignes": 1,
+     "marge": 0
+    }
+   ],
+   "en": {
+    "t": "Slick Back",
+    "f0": "DIAMOND",
+    "f1": "SQUARE",
+    "f2": "OVAL"
+   },
+   "sr": {
+    "t": "Slick back frizura",
+    "f0": "DIJAMANT",
+    "f1": "KVADRATNO",
+    "f2": "OVALNO"
+   },
+   "hu": {
+    "t": "Hátrafésült haj",
+    "f0": "GYÉMÁNT",
+    "f1": "SZÖGLETES",
+    "f2": "OVÁLIS"
+   },
+   "it": {
+    "t": "Capelli all'indietro",
+    "f0": "DIAMANTE",
+    "f1": "QUADRATO",
+    "f2": "OVALE"
+   },
+   "ro": {
+    "t": "Păr dat pe spate",
+    "f0": "ROMB",
+    "f1": "PĂTRAT",
+    "f2": "OVAL"
+   },
+   "de": {
+    "t": "Zurückgegelt",
+    "f0": "RAUTE",
+    "f1": "ECKIG",
+    "f2": "OVAL"
+   },
+   "tr": {
+    "t": "Geriye taranmış",
+    "f0": "ELMAS",
+    "f1": "KARE",
+    "f2": "OVAL"
+   }
+  },
+  {
+   "image": "images/source/7685093475666201863/3.jpg",
+   "grille": [
+    735,
+    0,
+    1440,
+    660
+   ],
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      750,
+      52,
+      670,
+      104
+     ],
+     "taille": 101,
+     "police": "gelasio"
+    },
+    {
+     "id": "f0",
+     "type": "texte",
+     "box": [
+      848,
+      864,
+      150,
+      32
+     ],
+     "taille": 18,
+     "police": "questrial",
+     "couleur": "#555555",
+     "lignes": 1,
+     "marge": 0
+    },
+    {
+     "id": "f1",
+     "type": "texte",
+     "box": [
+      1016,
+      864,
+      140,
+      32
+     ],
+     "taille": 18,
+     "police": "questrial",
+     "couleur": "#555555",
+     "lignes": 1,
+     "marge": 0
+    },
+    {
+     "id": "f2",
+     "type": "texte",
+     "box": [
+      1160,
+      864,
+      180,
+      32
+     ],
+     "taille": 18,
+     "police": "questrial",
+     "couleur": "#555555",
+     "lignes": 1,
+     "marge": 0
+    }
+   ],
+   "en": {
+    "t": "Middle Part",
+    "f0": "OVAL",
+    "f1": "DIAMOND",
+    "f2": "RECTANGLE/OBLONG"
+   },
+   "sr": {
+    "t": "Razdeljak po sredini",
+    "f0": "OVALNO",
+    "f1": "DIJAMANT",
+    "f2": "PRAVOUGAONO"
+   },
+   "hu": {
+    "t": "Középválasztás",
+    "f0": "OVÁLIS",
+    "f1": "GYÉMÁNT",
+    "f2": "TÉGLALAP"
+   },
+   "it": {
+    "t": "Riga in mezzo",
+    "f0": "OVALE",
+    "f1": "DIAMANTE",
+    "f2": "RETTANGOLARE"
+   },
+   "ro": {
+    "t": "Cărare pe mijloc",
+    "f0": "OVAL",
+    "f1": "ROMB",
+    "f2": "DREPTUNGHIULAR"
+   },
+   "de": {
+    "t": "Mittelscheitel",
+    "f0": "OVAL",
+    "f1": "RAUTE",
+    "f2": "RECHTECKIG"
+   },
+   "tr": {
+    "t": "Ortadan ayrık",
+    "f0": "OVAL",
+    "f1": "ELMAS",
+    "f2": "DİKDÖRTGEN"
+   }
+  },
+  {
+   "image": "images/source/7685093475666201863/4.jpg",
+   "grille": [
+    735,
+    0,
+    1440,
+    660
+   ],
+   "zones": [
+    {
+     "id": "x",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1440,
+      1800
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      80,
+      110,
+      1280,
+      150
+     ],
+     "taille": 120,
+     "police": "gelasio"
+    },
+    {
+     "id": "t2",
+     "type": "titre",
+     "box": [
+      80,
+      270,
+      1280,
+      150
+     ],
+     "taille": 120,
+     "police": "gelasio"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      170,
+      560,
+      1100,
+      620
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      120,
+      1290,
+      1200,
+      330
+     ],
+     "taille": 56,
+     "police": "fin",
+     "lignes": 4,
+     "pleine": true,
+     "interligne": 1.25
+    }
+   ],
+   "en": {
+    "t": "Strong hair",
+    "t2": "starts with protein",
+    "c": "Hair is made of keratin, a protein. I check the protein on my plate with the Calyra app.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "t": "Jaka kosa",
+    "t2": "počinje od proteina",
+    "c": "Kosa je od keratina, a to je protein. Proteine u tanjiru proveravam aplikacijom Calyra.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "t": "Az erős haj",
+    "t2": "fehérjével kezdődik",
+    "c": "A haj keratinból, azaz fehérjéből áll. A tányérom fehérjetartalmát a Calyra alkalmazással nézem meg.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "t": "I capelli forti",
+    "t2": "partono dalle proteine",
+    "c": "I capelli sono fatti di cheratina, una proteina. Controllo le proteine nel piatto con l'app Calyra.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "Părul puternic",
+    "t2": "începe cu proteinele",
+    "c": "Părul e făcut din keratină, o proteină. Verific proteinele din farfurie cu aplicația Calyra.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "t": "Starkes Haar",
+    "t2": "beginnt mit Protein",
+    "c": "Haare bestehen aus Keratin, einem Protein. Das Protein auf meinem Teller checke ich mit der Calyra-App.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "tr": {
+    "t": "Güçlü saç",
+    "t2": "proteinle başlar",
+    "c": "Saç, bir protein olan keratinden oluşur. Tabağımdaki proteini Calyra uygulamasıyla kontrol ediyorum.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7685093475666201863/5.jpg",
+   "grille": [
+    735,
+    0,
+    1440,
+    660
+   ],
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      750,
+      52,
+      670,
+      104
+     ],
+     "taille": 101,
+     "police": "gelasio"
+    },
+    {
+     "id": "f0",
+     "type": "texte",
+     "box": [
+      848,
+      864,
+      150,
+      32
+     ],
+     "taille": 18,
+     "police": "questrial",
+     "couleur": "#555555",
+     "lignes": 1,
+     "marge": 0
+    },
+    {
+     "id": "f1",
+     "type": "texte",
+     "box": [
+      1013,
+      864,
+      140,
+      32
+     ],
+     "taille": 18,
+     "police": "questrial",
+     "couleur": "#555555",
+     "lignes": 1,
+     "marge": 0
+    },
+    {
+     "id": "f2",
+     "type": "texte",
+     "box": [
+      1175,
+      864,
+      150,
+      32
+     ],
+     "taille": 18,
+     "police": "questrial",
+     "couleur": "#555555",
+     "lignes": 1,
+     "marge": 0
+    }
+   ],
+   "en": {
+    "t": "Buzz Cut",
+    "f0": "OVAL",
+    "f1": "SQUARE",
+    "f2": "DIAMOND"
+   },
+   "sr": {
+    "t": "Buzz frizura",
+    "f0": "OVALNO",
+    "f1": "KVADRATNO",
+    "f2": "DIJAMANT"
+   },
+   "hu": {
+    "t": "Gépi vágás",
+    "f0": "OVÁLIS",
+    "f1": "SZÖGLETES",
+    "f2": "GYÉMÁNT"
+   },
+   "it": {
+    "t": "Buzz Cut",
+    "f0": "OVALE",
+    "f1": "QUADRATO",
+    "f2": "DIAMANTE"
+   },
+   "ro": {
+    "t": "Tuns scurt",
+    "f0": "OVAL",
+    "f1": "PĂTRAT",
+    "f2": "ROMB"
+   },
+   "de": {
+    "t": "Buzzcut",
+    "f0": "OVAL",
+    "f1": "ECKIG",
+    "f2": "RAUTE"
+   },
+   "tr": {
+    "t": "Asker Tıraşı",
+    "f0": "OVAL",
+    "f1": "KARE",
+    "f2": "ELMAS"
+   }
+  },
+  {
+   "image": "images/source/7685093475666201863/6.jpg",
+   "grille": [
+    735,
+    0,
+    1440,
+    660
+   ],
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      750,
+      52,
+      670,
+      104
+     ],
+     "taille": 101,
+     "police": "gelasio"
+    },
+    {
+     "id": "f0",
+     "type": "texte",
+     "box": [
+      848,
+      864,
+      150,
+      32
+     ],
+     "taille": 18,
+     "police": "questrial",
+     "couleur": "#555555",
+     "lignes": 1,
+     "marge": 0
+    },
+    {
+     "id": "f1",
+     "type": "texte",
+     "box": [
+      1016,
+      864,
+      140,
+      32
+     ],
+     "taille": 18,
+     "police": "questrial",
+     "couleur": "#555555",
+     "lignes": 1,
+     "marge": 0
+    },
+    {
+     "id": "f2",
+     "type": "texte",
+     "box": [
+      1160,
+      864,
+      180,
+      32
+     ],
+     "taille": 18,
+     "police": "questrial",
+     "couleur": "#555555",
+     "lignes": 1,
+     "marge": 0
+    }
+   ],
+   "en": {
+    "t": "Mod Cut",
+    "f0": "OVAL",
+    "f1": "DIAMOND",
+    "f2": "RECTANGLE/OBLONG"
+   },
+   "sr": {
+    "t": "Mod frizura",
+    "f0": "OVALNO",
+    "f1": "DIJAMANT",
+    "f2": "PRAVOUGAONO"
+   },
+   "hu": {
+    "t": "Mod frizura",
+    "f0": "OVÁLIS",
+    "f1": "GYÉMÁNT",
+    "f2": "TÉGLALAP"
+   },
+   "it": {
+    "t": "Mod Cut",
+    "f0": "OVALE",
+    "f1": "DIAMANTE",
+    "f2": "RETTANGOLARE"
+   },
+   "ro": {
+    "t": "Tunsoare Mod",
+    "f0": "OVAL",
+    "f1": "ROMB",
+    "f2": "DREPTUNGHIULAR"
+   },
+   "de": {
+    "t": "Mod-Schnitt",
+    "f0": "OVAL",
+    "f1": "RAUTE",
+    "f2": "RECHTECKIG"
+   },
+   "tr": {
+    "t": "Mod Kesim",
+    "f0": "OVAL",
+    "f1": "ELMAS",
+    "f2": "DİKDÖRTGEN"
+   }
+  }
+ ]
+}

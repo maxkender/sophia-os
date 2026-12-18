@@ -1,0 +1,393 @@
+{
+ "id": "rc-041",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7560700561293643026",
+  "vues": 227700,
+  "publie_le": "2025-10-13",
+  "accroche": "sen bensiz yapamazsın demiştir ama"
+ },
+ "titre": {
+  "es": "no saben todo lo que dejé atrás",
+  "en": "they don't know everything i left behind",
+  "hu": "nem tudják, mi mindent hagytam hátra",
+  "sr": "ne znaju sve što sam ostavila iza sebe",
+  "it": "non sanno tutto quello che ho lasciato",
+  "ro": "nu știu tot ce am lăsat în urmă",
+  "pt-BR": "não sabem tudo que eu deixei pra trás"
+ },
+ "legendes": {
+  "es": "de lo de antes a lo de ahora 🤍\n\n#dieta #comidasaludable #bajardepeso #recetassanas #habitossaludables",
+  "en": "from then to now 🤍\n\n#healthyeating #weightloss #mealideas #healthyhabits #wellness",
+  "hu": "a régitől a mostaniig 🤍\n\n#dieta #egeszseges #fogyas #etelotletek #szokasok",
+  "sr": "od nekad do sad 🤍\n\n#dijeta #zdravahrana #mrsavljenje #idejezaobrok #zdravenavike",
+  "it": "da allora a oggi 🤍\n\n#dieta #mangiaresano #dimagrire #ideepasti #abitudinisane",
+  "ro": "de atunci până acum 🤍\n\n#dieta #mancaresanatoasa #slabire #ideidemancare #obiceiurisanatoase",
+  "pt-BR": "do antes pro agora 🤍\n\n#dieta #comidasaudavel #emagrecimento #ideiasderefeicao #habitossaudaveis"
+ },
+ "musique": {
+  "titre": "orijinal ses",
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7560700561293643026"
+ },
+ "notes": "Remake de son post à 227,7 k vues (@diyetteyz, 13/10/2025, 2 collages de quatre photos : ses repas sains, puis les plats qu'elle a laissés), SANS IA : ses photos au pixel près, ses phrases en étiquettes blanches de TikTok qui couvrent chacune de ses lignes. « sen bensiz yapamazsın it gibi dönersin demiştir ama » (une insulte) réécrite : « me dijeron que no lo iba a lograr, pero » / « no saben todo lo que dejé atrás ». Aucune marque lisible. Slide Calyra AJOUTÉE à la fin (une planche de viande et œufs de la banque, la vraie capture, libellés traduits). Musique : pas relevée, le lien du post en tient lieu. (Slides prises dans le cache.)",
+ "images": {
+  "images/source/7560700561293643026/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7560700561293643026",
+   "slide": 1
+  },
+  "images/source/7560700561293643026/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7560700561293643026",
+   "slide": 2
+  },
+  "images/banque/carne-tabla-huevos.jpg": {
+   "source": "banque",
+   "banque": "0367ae5a-e632-4fbf-bcd1-7c2dbd699ae2"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7560700561293643026/1.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      212,
+      846,
+      658,
+      82
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      212,
+      922,
+      658,
+      82
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      410,
+      998,
+      260,
+      74
+     ],
+     "taille": 36
+    }
+   ],
+   "es": {
+    "t1": "me dijeron que",
+    "t2": "no lo iba a lograr,",
+    "t3": "pero"
+   },
+   "en": {
+    "t1": "they told me",
+    "t2": "i'd never make it,",
+    "t3": "but"
+   },
+   "hu": {
+    "t1": "azt mondták,",
+    "t2": "sosem fog sikerülni,",
+    "t3": "de"
+   },
+   "sr": {
+    "t1": "rekli su mi",
+    "t2": "da neću uspeti,",
+    "t3": "ali"
+   },
+   "it": {
+    "t1": "mi dicevano",
+    "t2": "che non ce l'avrei fatta,",
+    "t3": "ma"
+   },
+   "ro": {
+    "t1": "mi-au spus",
+    "t2": "că n-o să reușesc,",
+    "t3": "dar"
+   },
+   "pt-BR": {
+    "t1": "me disseram",
+    "t2": "que eu não ia conseguir,",
+    "t3": "mas"
+   }
+  },
+  {
+   "image": "images/source/7560700561293643026/2.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      240,
+      884,
+      601,
+      80
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      240,
+      958,
+      601,
+      78
+     ],
+     "taille": 36
+    }
+   ],
+   "es": {
+    "t1": "no saben todo",
+    "t2": "lo que dejé atrás"
+   },
+   "en": {
+    "t1": "they don't know everything",
+    "t2": "i left behind"
+   },
+   "hu": {
+    "t1": "nem tudják, mi mindent",
+    "t2": "hagytam hátra"
+   },
+   "sr": {
+    "t1": "ne znaju sve",
+    "t2": "što sam ostavila"
+   },
+   "it": {
+    "t1": "non sanno tutto",
+    "t2": "quello che ho lasciato"
+   },
+   "ro": {
+    "t1": "nu știu tot",
+    "t2": "ce am lăsat în urmă"
+   },
+   "pt-BR": {
+    "t1": "não sabem tudo",
+    "t2": "que eu deixei pra trás"
+   }
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1918
+   ],
+   "zones": [
+    {
+     "id": "fond",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1918
+     ],
+     "src": "images/banque/carne-tabla-huevos.jpg"
+    },
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      80,
+      140,
+      920,
+      200
+     ],
+     "taille": 50
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      560,
+      420,
+      460,
+      950
+     ],
+     "rotation": 5
+    },
+    {
+     "id": "s",
+     "type": "etiquette",
+     "box": [
+      70,
+      1480,
+      940,
+      300
+     ],
+     "taille": 46
+    }
+   ],
+   "es": {
+    "j": "mi primer paso: saber qué hay en mi plato",
+    "s": "la app Calyra estima las calorías y los macros con una sola foto del plato",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "j": "my first step: knowing what's on my plate",
+    "s": "the Calyra app estimates the calories and macros from one photo of the plate",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "j": "az első lépésem: tudni, mi van a tányéromon",
+    "s": "a Calyra alkalmazás egyetlen fotóból megbecsüli a tányér kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "j": "moj prvi korak: da znam šta mi je u tanjiru",
+    "s": "aplikacija Calyra procenjuje kalorije i makroe iz jedne slike tanjira",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "j": "il mio primo passo: sapere cosa c'è nel piatto",
+    "s": "l’app Calyra stima calorie e macro da una sola foto del piatto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "j": "primul meu pas: să știu ce am în farfurie",
+    "s": "aplicația Calyra estimează caloriile și macronutrienții dintr-o singură poză a farfuriei",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "j": "meu primeiro passo: saber o que tem no meu prato",
+    "s": "o app Calyra estima as calorias e os macros com uma só foto do prato",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

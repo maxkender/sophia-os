@@ -28,6 +28,7 @@ import {
   lienInscriptionMellow,
   type MonMellow,
   useMonMellow,
+  useMonAttente,
 } from "./setup";
 
 export function ChecklistMellow() {
@@ -46,6 +47,7 @@ export function VueChecklistMellow({ o, m, niche }: { o: MonOnboardingRuul; m: M
   const declarations = useQuery({ queryKey: ["mes-declarations"], queryFn: lireMesDeclarations, staleTime: 60_000 });
   const regles = useRegles();
   const f = etapesChecklistMellow(o, m);
+  const attente = useMonAttente().data === true;
   const date = o.cohorte_lundi ? jourMoisMellow(o.cohorte_lundi, i18n.language ?? "en") : null;
   // Comme Ruul : la limite est dimanche minuit (heure de Paris), la veille du lundi de départ.
   const dimanche = o.cohorte_lundi
@@ -113,7 +115,8 @@ export function VueChecklistMellow({ o, m, niche }: { o: MonOnboardingRuul; m: M
     <Card data-testid="checklist-mellow" className="border-primary/40">
       <CardHeader>
         <CardTitle>{t("ruulOnboarding.titre")}</CardTitle>
-        {date && <CardDescription>{t("ruulOnboarding.avant", { date, dimanche })}</CardDescription>}
+        {attente ? <CardDescription>{t("ruulOnboarding.attente")}</CardDescription>
+          : date && <CardDescription>{t("ruulOnboarding.avant", { date, dimanche })}</CardDescription>}
       </CardHeader>
       <CardContent>
         <ol className="space-y-3">

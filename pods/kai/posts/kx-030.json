@@ -1,0 +1,930 @@
+{
+ "id": "kx-030",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@toji.gym1/photo/7671300182771830046",
+  "vues": 133300,
+  "publie_le": "2026-08-07",
+  "accroche": "HABITS TO SKYROCKET TESTOSTERONE"
+ },
+ "titre": {
+  "en": "Habits to boost testosterone",
+  "sr": "Navike za viši testosteron",
+  "hu": "Szokások a magasabb tesztoszteronért",
+  "it": "Abitudini per aumentare il testosterone",
+  "ro": "Obiceiuri care cresc testosteronul",
+  "de": "Gewohnheiten für mehr Testosteron",
+  "tr": "Testosteronu artıran alışkanlıklar"
+ },
+ "legendes": {
+  "en": "Habits to boost testosterone 💪 #testosterone #gym #selfimprovement #discipline #gymtok",
+  "sr": "Navike za viši testosteron 💪 #testosteron #teretana #samorazvoj #disciplina #trening",
+  "hu": "Szokások a magasabb tesztoszteronért 💪 #tesztoszteron #edzes #onfejlesztes #fegyelem #konditerem",
+  "it": "Abitudini per aumentare il testosterone 💪 #testosterone #palestra #crescitapersonale #disciplina #allenamento",
+  "ro": "Obiceiuri care cresc testosteronul 💪 #testosteron #sala #dezvoltarepersonala #disciplina #antrenament",
+  "de": "Gewohnheiten für mehr Testosteron 💪 #testosteron #gym #selbstverbesserung #disziplin #training",
+  "tr": "Testosteronu artıran alışkanlıklar 💪 #testosteron #spor #kişiselgelişim #disiplin #antrenman"
+ },
+ "musique": {
+  "titre": "killshot.",
+  "url": "https://www.tiktok.com/music/killshot-7418219703323626272"
+ },
+ "notes": "Remake du post « HABITS TO SKYROCKET TESTOSTERONE » de @toji.gym1 (07/08, 133,3 k vues, 3e de « Posts prouvés à refaire »), gabarit de kx-028. Une slide Calyra ajoutée au milieu (3e point, « Eat enough protein », sur son fond gris uni), la carte de l'appli, libellés traduits, et son logo ; les points suivants renumérotés. Chiffres et promesses adoucis : « skyrocket » → « boost », « Max out Zinc & Vitamin D3 » → « Get enough Zinc & Vitamin D » (les aliments et le soleil, pas de complément), « Low-fat diets tank hormone levels fast » → « very low-fat diets can work against you », « Over 80% of your daily testosterone » → « Most of », « drops your testosterone by 15%, the equivalent of aging 10–15 years overnight » → « can noticeably lower ». Textes traduits à la main dans les 7 langues (17/12).",
+ "images": {
+  "images/source/7671300182771830046/1.jpg": {
+   "source": "sa slide 1 (@toji.gym1), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@toji.gym1/photo/7671300182771830046",
+   "slide": 1
+  },
+  "images/source/7671300182771830046/2.jpg": {
+   "source": "sa slide 2 (@toji.gym1), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@toji.gym1/photo/7671300182771830046",
+   "slide": 2
+  },
+  "images/source/7671300182771830046/3.jpg": {
+   "source": "sa slide 3 (@toji.gym1), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@toji.gym1/photo/7671300182771830046",
+   "slide": 3
+  },
+  "images/source/7671300182771830046/fond-calyra.jpg": {
+   "source": "son fond gris uni (216), pour la slide Calyra ajoutée",
+   "url": "https://www.tiktok.com/@toji.gym1/photo/7671300182771830046"
+  },
+  "images/source/7671300182771830046/4.jpg": {
+   "source": "sa slide 4 (@toji.gym1), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@toji.gym1/photo/7671300182771830046",
+   "slide": 4
+  },
+  "images/source/7671300182771830046/5.jpg": {
+   "source": "sa slide 5 (@toji.gym1), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@toji.gym1/photo/7671300182771830046",
+   "slide": 5
+  },
+  "images/source/7671300182771830046/6.jpg": {
+   "source": "sa slide 6 (@toji.gym1), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@toji.gym1/photo/7671300182771830046",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7671300182771830046/1.jpg",
+   "uni": 216,
+   "zones": [
+    {
+     "id": "g",
+     "type": "texte",
+     "box": [
+      90,
+      96,
+      1250,
+      355
+     ],
+     "taille": 184,
+     "police": "archivo",
+     "couleur": "#545454",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 2,
+     "pleine": true,
+     "interligne": 0.995,
+     "espace": 3
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      90,
+      463,
+      1280,
+      360
+     ],
+     "taille": 184,
+     "police": "archivo",
+     "couleur": "#292929",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 2,
+     "pleine": true,
+     "interligne": 0.995,
+     "espace": 3
+    }
+   ],
+   "en": {
+    "g": "HABITS\nTO",
+    "d": "BOOST\nTESTOSTERONE"
+   },
+   "sr": {
+    "g": "NAVIKE\nZA",
+    "d": "VIŠI\nTESTOSTERON"
+   },
+   "hu": {
+    "g": "SZOKÁSOK\nA MAGASABB",
+    "d": "TESZTOSZTERONÉRT"
+   },
+   "it": {
+    "g": "ABITUDINI\nPER",
+    "d": "AUMENTARE IL\nTESTOSTERONE"
+   },
+   "ro": {
+    "g": "OBICEIURI\nCARE",
+    "d": "CRESC\nTESTOSTERONUL"
+   },
+   "de": {
+    "g": "GEWOHNHEITEN\nFÜR MEHR",
+    "d": "TESTOSTERON"
+   },
+   "tr": {
+    "g": "TESTOSTERONU",
+    "d": "ARTIRAN\nALIŞKANLIKLAR"
+   }
+  },
+  {
+   "image": "images/source/7671300182771830046/2.jpg",
+   "uni": 216,
+   "zones": [
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      128,
+      157,
+      82,
+      100
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      208,
+      157,
+      860,
+      218
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 2,
+     "pleine": true,
+     "interligne": 1.436
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "box": [
+      240,
+      399,
+      745,
+      480
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 6,
+     "pleine": true,
+     "interligne": 1.36
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "box": [
+      240,
+      917,
+      590,
+      262
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 3,
+     "pleine": true,
+     "interligne": 1.36
+    },
+    {
+     "id": "x",
+     "type": "efface",
+     "box": [
+      985,
+      399,
+      85,
+      385
+     ]
+    }
+   ],
+   "en": {
+    "n": "1.",
+    "t": "Lift *heavy* weights",
+    "p1": "High-effort lifts like squats, deadlifts and presses recruit big muscle groups and signal your body to produce more *anabolic hormones*.",
+    "p2": "Keep your intensity high and lift in the *6–10* rep range."
+   },
+   "sr": {
+    "n": "1.",
+    "t": "Diži *teške* tegove",
+    "p1": "Čučnjevi, mrtvo dizanje i potisak angažuju velike mišićne grupe i podstiču telo da luči više *anaboličkih hormona*.",
+    "p2": "Drži visok intenzitet i radi u opsegu od *6–10* ponavljanja."
+   },
+   "hu": {
+    "n": "1.",
+    "t": "Emelj *nehéz* súlyokat",
+    "p1": "A guggolás, a felhúzás és a nyomás nagy izmokat dolgoztat meg, és a tested több *anabolikus hormont* termel tőle.",
+    "p2": "Edzz intenzíven, *6–10* ismétléssel."
+   },
+   "it": {
+    "n": "1.",
+    "t": "Solleva pesi *pesanti*",
+    "p1": "Squat, stacchi e distensioni coinvolgono grandi gruppi muscolari e spingono il corpo a produrre più *ormoni anabolici*.",
+    "p2": "Allenati intenso tra le *6 e le 10* ripetizioni."
+   },
+   "ro": {
+    "n": "1.",
+    "t": "Ridică greutăți *mari*",
+    "p1": "Genuflexiunile, îndreptările și împingerile lucrează grupe mari de mușchi și îi semnalează corpului să producă mai mulți *hormoni anabolici*.",
+    "p2": "Lucrează intens, în *6–10* repetări."
+   },
+   "de": {
+    "n": "1.",
+    "t": "Heb *schwere* Gewichte",
+    "p1": "Kniebeugen, Kreuzheben und Drücken trainieren große Muskelgruppen und regen deinen Körper an, mehr *anabole Hormone* zu bilden.",
+    "p2": "Trainiere intensiv im Bereich von *6–10* Wiederholungen."
+   },
+   "tr": {
+    "n": "1.",
+    "t": "*Ağır* ağırlık kaldır",
+    "p1": "Squat, deadlift ve press gibi ağır hareketler büyük kas gruplarını çalıştırır ve vücudunu daha fazla *anabolik hormon* üretmeye yönlendirir.",
+    "p2": "Yoğunluğu yüksek tut ve *6–10* tekrar aralığında çalış."
+   }
+  },
+  {
+   "image": "images/source/7671300182771830046/3.jpg",
+   "uni": 216,
+   "zones": [
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      128,
+      157,
+      82,
+      100
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      208,
+      157,
+      860,
+      218
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 2,
+     "pleine": true,
+     "interligne": 1.436
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "box": [
+      240,
+      477,
+      800,
+      340
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 4,
+     "pleine": true,
+     "interligne": 1.36
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "box": [
+      240,
+      877,
+      580,
+      430
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 5,
+     "pleine": true,
+     "interligne": 1.36
+    }
+   ],
+   "en": {
+    "n": "2.",
+    "t": "Get enough *Zinc & Vitamin D*",
+    "p1": "*Vitamin D* works like a hormone in your body, and *Zinc* is essential for testosterone production.",
+    "p2": "Get *15 minutes* of daylight and eat foods like eggs, beef and oysters."
+   },
+   "sr": {
+    "n": "2.",
+    "t": "Unosi dovoljno *cinka i vitamina D*",
+    "p1": "*Vitamin D* deluje kao hormon u telu, a *cink* je neophodan za stvaranje testosterona.",
+    "p2": "Provedi *15 minuta* na dnevnom svetlu i jedi jaja, govedinu i ostrige."
+   },
+   "hu": {
+    "n": "2.",
+    "t": "Vigyél be elég *cinket és D-vitamint*",
+    "p1": "A *D-vitamin* hormonként működik a szervezetben, a *cink* pedig nélkülözhetetlen a tesztoszteron termeléséhez.",
+    "p2": "Tölts *15 percet* a napfényen, és egyél tojást, marhahúst és osztrigát."
+   },
+   "it": {
+    "n": "2.",
+    "t": "Assumi abbastanza *zinco e vitamina D*",
+    "p1": "La *vitamina D* agisce come un ormone nel corpo e lo *zinco* è essenziale per produrre testosterone.",
+    "p2": "Prendi *15 minuti* di luce del giorno e mangia uova, manzo e ostriche."
+   },
+   "ro": {
+    "n": "2.",
+    "t": "Ia destul *zinc și vitamina D*",
+    "p1": "*Vitamina D* funcționează ca un hormon în corp, iar *zincul* e esențial pentru producția de testosteron.",
+    "p2": "Stai *15 minute* la lumina zilei și mănâncă ouă, carne de vită și stridii."
+   },
+   "de": {
+    "n": "2.",
+    "t": "Achte auf *Zink und Vitamin D*",
+    "p1": "*Vitamin D* wirkt in deinem Körper wie ein Hormon, und *Zink* ist wichtig für die Testosteronbildung.",
+    "p2": "Hol dir *15 Minuten* Tageslicht und iss Eier, Rindfleisch und Austern."
+   },
+   "tr": {
+    "n": "2.",
+    "t": "Yeterince *çinko ve D vitamini* al",
+    "p1": "*D vitamini* vücudunda bir hormon gibi çalışır, *çinko* ise testosteron üretimi için gereklidir.",
+    "p2": "Günde *15 dakika* gün ışığı al; yumurta, sığır eti ve istiridye ye."
+   }
+  },
+  {
+   "image": "images/source/7671300182771830046/fond-calyra.jpg",
+   "uni": 216,
+   "zones": [
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      128,
+      157,
+      82,
+      100
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      208,
+      157,
+      860,
+      218
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 2,
+     "pleine": true,
+     "interligne": 1.436
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "box": [
+      214,
+      414,
+      1016,
+      330
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 4,
+     "pleine": true,
+     "interligne": 1.36
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "box": [
+      214,
+      760,
+      1016,
+      250
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 3,
+     "pleine": true,
+     "interligne": 1.36
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      180,
+      1080,
+      1080,
+      640
+     ]
+    },
+    {
+     "id": "b1",
+     "type": "texte",
+     "box": [
+      158,
+      414,
+      60,
+      90
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1
+    },
+    {
+     "id": "b2",
+     "type": "texte",
+     "box": [
+      158,
+      760,
+      60,
+      90
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1
+    }
+   ],
+   "en": {
+    "n": "3.",
+    "t": "Eat enough *protein*",
+    "p1": "Your muscles need *protein* to repair and grow after heavy lifts.",
+    "p2": "I check the protein on my plate with the *Calyra app*.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    },
+    "b1": "•",
+    "b2": "•"
+   },
+   "sr": {
+    "n": "3.",
+    "t": "Jedi dovoljno *proteina*",
+    "p1": "Mišićima treba *protein* da se oporave i rastu posle teškog treninga.",
+    "p2": "Proteine u tanjiru proveravam *aplikacijom Calyra*.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    },
+    "b1": "•",
+    "b2": "•"
+   },
+   "hu": {
+    "n": "3.",
+    "t": "Egyél elég *fehérjét*",
+    "p1": "Az izmaidnak *fehérje* kell, hogy egy nehéz edzés után regenerálódjanak és nőjenek.",
+    "p2": "A tányérom fehérjetartalmát a *Calyra alkalmazással* nézem meg.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    },
+    "b1": "•",
+    "b2": "•"
+   },
+   "it": {
+    "n": "3.",
+    "t": "Mangia abbastanza *proteine*",
+    "p1": "I muscoli hanno bisogno di *proteine* per ripararsi e crescere dopo un allenamento pesante.",
+    "p2": "Controllo le proteine nel piatto con *l'app Calyra*.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    },
+    "b1": "•",
+    "b2": "•"
+   },
+   "ro": {
+    "n": "3.",
+    "t": "Mănâncă destule *proteine*",
+    "p1": "Mușchii au nevoie de *proteine* ca să se refacă și să crească după antrenamente grele.",
+    "p2": "Verific proteinele din farfurie cu *aplicația Calyra*.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    },
+    "b1": "•",
+    "b2": "•"
+   },
+   "de": {
+    "n": "3.",
+    "t": "Iss genug *Protein*",
+    "p1": "Deine Muskeln brauchen *Protein*, um sich nach schwerem Training zu erholen und zu wachsen.",
+    "p2": "Das Protein auf meinem Teller checke ich mit der *Calyra-App*.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    },
+    "b1": "•",
+    "b2": "•"
+   },
+   "tr": {
+    "n": "3.",
+    "t": "Yeterince *protein* ye",
+    "p1": "Kasların ağır antrenmandan sonra onarılmak ve büyümek için *proteine* ihtiyaç duyar.",
+    "p2": "Tabağımdaki proteini *Calyra uygulamasıyla* kontrol ediyorum.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    },
+    "b1": "•",
+    "b2": "•"
+   }
+  },
+  {
+   "image": "images/source/7671300182771830046/4.jpg",
+   "uni": 216,
+   "zones": [
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      128,
+      157,
+      82,
+      100
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      208,
+      157,
+      900,
+      218
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 2,
+     "pleine": true,
+     "interligne": 1.436
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "box": [
+      240,
+      557,
+      830,
+      320
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 4,
+     "pleine": true,
+     "interligne": 1.36
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "box": [
+      240,
+      957,
+      530,
+      400
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 5,
+     "pleine": true,
+     "interligne": 1.36
+    },
+    {
+     "id": "x",
+     "type": "efface",
+     "box": [
+      240,
+      538,
+      830,
+      20
+     ]
+    },
+    {
+     "id": "y",
+     "type": "efface",
+     "box": [
+      240,
+      938,
+      540,
+      20
+     ]
+    }
+   ],
+   "en": {
+    "n": "4.",
+    "t": "Stop avoiding *healthy fats*",
+    "p1": "Your body makes testosterone from *cholesterol*, so very low-fat diets can work against you.",
+    "p2": "Keep whole eggs, avocados, nuts and butter in your *daily meals*."
+   },
+   "sr": {
+    "n": "4.",
+    "t": "Ne izbegavaj *zdrave masti*",
+    "p1": "Telo pravi testosteron od *holesterola*, pa ti ishrana sa veoma malo masti može odmoći.",
+    "p2": "Neka cela jaja, avokado, orašasti plodovi i puter budu deo tvojih *dnevnih obroka*."
+   },
+   "hu": {
+    "n": "4.",
+    "t": "Ne kerüld az *egészséges zsírokat*",
+    "p1": "A tested *koleszterinből* állítja elő a tesztoszteront, ezért a nagyon zsírszegény étrend visszaüthet.",
+    "p2": "Legyen a *napi étkezéseidben* egész tojás, avokádó, dió és vaj."
+   },
+   "it": {
+    "n": "4.",
+    "t": "Non evitare i *grassi buoni*",
+    "p1": "Il corpo produce testosterone dal *colesterolo*: una dieta con pochissimi grassi può giocare contro di te.",
+    "p2": "Tieni uova intere, avocado, frutta secca e burro nei tuoi *pasti di ogni giorno*."
+   },
+   "ro": {
+    "n": "4.",
+    "t": "Nu mai evita *grăsimile sănătoase*",
+    "p1": "Corpul produce testosteron din *colesterol*, așa că o dietă cu foarte puține grăsimi poate lucra împotriva ta.",
+    "p2": "Păstrează ouăle întregi, avocado, nucile și untul în *mesele zilnice*."
+   },
+   "de": {
+    "n": "4.",
+    "t": "Meide keine *gesunden Fette*",
+    "p1": "Dein Körper bildet Testosteron aus *Cholesterin*, deshalb kann eine sehr fettarme Ernährung gegen dich arbeiten.",
+    "p2": "Gönn dir *täglich* ganze Eier, Avocados, Nüsse und Butter."
+   },
+   "tr": {
+    "n": "4.",
+    "t": "*Sağlıklı yağlardan* kaçma",
+    "p1": "Vücudun testosteronu *kolesterolden* üretir; bu yüzden çok az yağlı beslenmek aleyhine olabilir.",
+    "p2": "*Günlük öğünlerinde* bütün yumurta, avokado, kuruyemiş ve tereyağı olsun."
+   }
+  },
+  {
+   "image": "images/source/7671300182771830046/5.jpg",
+   "uni": 216,
+   "zones": [
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      128,
+      157,
+      82,
+      100
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      208,
+      157,
+      860,
+      218
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 2,
+     "pleine": true,
+     "interligne": 1.436
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "box": [
+      240,
+      397,
+      720,
+      255
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 3,
+     "pleine": true,
+     "interligne": 1.36
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "box": [
+      240,
+      677,
+      800,
+      340
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 4,
+     "pleine": true,
+     "interligne": 1.36
+    },
+    {
+     "id": "x",
+     "type": "efface",
+     "box": [
+      240,
+      1017,
+      560,
+      80
+     ]
+    },
+    {
+     "id": "y",
+     "type": "efface",
+     "box": [
+      240,
+      376,
+      730,
+      22
+     ]
+    }
+   ],
+   "en": {
+    "n": "5.",
+    "t": "Get *7–8 hours* of sleep",
+    "p1": "Most of your daily testosterone is released *while you sleep*.",
+    "p2": "Regularly sleeping *5 hours or less* can noticeably lower your testosterone levels."
+   },
+   "sr": {
+    "n": "5.",
+    "t": "Spavaj *7–8 sati*",
+    "p1": "Najveći deo testosterona telo oslobađa *dok spavaš*.",
+    "p2": "Ako redovno spavaš *5 sati ili manje*, nivo testosterona može primetno da padne."
+   },
+   "hu": {
+    "n": "5.",
+    "t": "Aludj *7–8 órát*",
+    "p1": "A napi tesztoszteronod nagy része *alvás közben* szabadul fel.",
+    "p2": "Ha rendszeresen *5 órát vagy kevesebbet* alszol, a tesztoszteronszinted érezhetően csökkenhet."
+   },
+   "it": {
+    "n": "5.",
+    "t": "Dormi *7–8 ore*",
+    "p1": "Gran parte del testosterone viene rilasciato *mentre dormi*.",
+    "p2": "Dormire spesso *5 ore o meno* può abbassare in modo evidente il testosterone."
+   },
+   "ro": {
+    "n": "5.",
+    "t": "Dormi *7–8 ore*",
+    "p1": "Cea mai mare parte din testosteron se eliberează *cât dormi*.",
+    "p2": "Dacă dormi des *5 ore sau mai puțin*, nivelul de testosteron poate scădea vizibil."
+   },
+   "de": {
+    "n": "5.",
+    "t": "Schlaf *7–8 Stunden*",
+    "p1": "Der Großteil deines Testosterons wird *im Schlaf* ausgeschüttet.",
+    "p2": "Wer regelmäßig *5 Stunden oder weniger* schläft, kann seinen Testosteronspiegel deutlich senken."
+   },
+   "tr": {
+    "n": "5.",
+    "t": "*7–8 saat* uyu",
+    "p1": "Günlük testosteronunun çoğu *uyurken* salgılanır.",
+    "p2": "Düzenli olarak *5 saat veya daha az* uyumak testosteron seviyeni belirgin şekilde düşürebilir."
+   }
+  },
+  {
+   "image": "images/source/7671300182771830046/6.jpg",
+   "uni": 216,
+   "zones": [
+    {
+     "id": "f",
+     "type": "texte",
+     "box": [
+      150,
+      234,
+      1140,
+      522
+     ],
+     "taille": 184,
+     "police": "archivo",
+     "couleur": "#545454",
+     "align": "centre",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 3,
+     "pleine": true,
+     "interligne": 0.99,
+     "espace": 3
+    }
+   ],
+   "en": {
+    "f": "FOLLOW\nFOR\nMORE"
+   },
+   "sr": {
+    "f": "ZAPRATI\nZA\nVIŠE"
+   },
+   "hu": {
+    "f": "KÖVESS\nTOVÁBBI\nTIPPEKÉRT"
+   },
+   "it": {
+    "f": "SEGUI\nPER\nALTRO"
+   },
+   "ro": {
+    "f": "URMĂREȘTE\nPENTRU\nMAI MULT"
+   },
+   "de": {
+    "f": "FOLGE\nFÜR\nMEHR"
+   },
+   "tr": {
+    "f": "DAHA FAZLASI\nİÇİN\nTAKİP ET"
+   }
+  }
+ ]
+}

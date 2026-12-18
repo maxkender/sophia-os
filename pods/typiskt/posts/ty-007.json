@@ -1,0 +1,497 @@
+{
+ "id": "ty-007",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@typisktadhd/photo/7637614328388029718",
+  "vues": 85600,
+  "publie_le": "2026-05-08",
+  "accroche": "5 saker som är svårt för personer med ADHD"
+ },
+ "titre": {
+  "sv": "5 saker som är svåra för personer med ADHD",
+  "en": "5 things that are hard for people with ADHD",
+  "hu": "5 dolog, ami nehéz, ha neked is van ADHD",
+  "tr": "Bu 5 şey zor gelir, sende de varsa DEHB",
+  "sr": "5 stvari koje su teške osobama sa ADHD",
+  "it": "5 cose difficili per chi ha ADHD",
+  "pt-BR": "5 coisas difíceis para quem tem TDAH"
+ },
+ "legendes": {
+  "sv": "5 saker som är svåra för personer med ADHD! #fyp #adhdcheck #adhd #adhdproblems",
+  "en": "5 things that are hard for people with ADHD! #fyp #adhdcheck #adhd #adhdproblems",
+  "hu": "5 dolog, ami nehéz, ha neked is van ADHD! #adhd #adhdcheck #fyp #magyar",
+  "tr": "Bu 5 şey zor gelir, sende de DEHB varsa! #dehb #adhd #keşfet #fyp",
+  "sr": "5 stvari koje su teške osobama sa ADHD! #adhd #adhdcheck #fyp #srbija",
+  "it": "5 cose difficili per chi ha ADHD! #adhd #adhdcheck #perte #fyp",
+  "pt-BR": "5 coisas difíceis para quem tem TDAH! #tdah #adhd #fyp #paravoce"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7296627417131633441"
+ },
+ "notes": "Son post du 08/05/2026 (86 k) : couverture (son « ADHD » manuscrit gardé sauf tr « DEHB », pt-BR « TDAH »), 5 points, son « @Typisktadhd » en haut à droite effacé. « TikTok » (slide 2) remplacé par « mobilen » (une autre appli nommée) : seule ligne qui ne superpose pas. Pas de slide de pub : la slide Artura est sa slide bleue de 7490121166485589270 (pilote ty-001), ajoutée à la fin. NB : 7514369227839622422 (180 k) a les mêmes six slides (son repost, avec un e-book) : pas refait.",
+ "images": {
+  "images/source/7637614328388029718/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7637614328388029718",
+   "slide": 1
+  },
+  "images/source/7637614328388029718/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7637614328388029718",
+   "slide": 2
+  },
+  "images/source/7637614328388029718/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7637614328388029718",
+   "slide": 3
+  },
+  "images/source/7637614328388029718/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7637614328388029718",
+   "slide": 4
+  },
+  "images/source/7637614328388029718/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7637614328388029718",
+   "slide": 5
+  },
+  "images/source/7637614328388029718/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7637614328388029718",
+   "slide": 6
+  },
+  "images/source/7490121166485589270/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7490121166485589270",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7637614328388029718/1.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 93,
+     "pas": 129,
+     "couleur": "#04050b",
+     "cx": 555,
+     "largeur": 1000,
+     "base": 331,
+     "ancre": "bas",
+     "min": 40,
+     "max": 395,
+     "zone": [
+      40,
+      118,
+      1020,
+      245
+     ]
+    },
+    {
+     "id": "m",
+     "taille": 160,
+     "pas": 160,
+     "couleur": "#010102",
+     "cx": 549,
+     "largeur": 980,
+     "base": 582,
+     "ancre": "haut",
+     "min": 420,
+     "max": 632,
+     "zone": [
+      335,
+      432,
+      420,
+      165
+     ],
+     "police": "main",
+     "garder": "ADHD"
+    }
+   ],
+   "sv": {
+    "t": "5 saker som är svårt för\npersoner med",
+    "m": "ADHD"
+   },
+   "en": {
+    "t": "5 things that are hard\nfor people with",
+    "m": "ADHD"
+   },
+   "hu": {
+    "t": "5 dolog, ami nehéz,\nha neked is van",
+    "m": "ADHD"
+   },
+   "tr": {
+    "t": "Bu 5 şey zor gelir,\nsende de varsa",
+    "m": "DEHB"
+   },
+   "sr": {
+    "t": "5 stvari koje su teške\nosobama sa",
+    "m": "ADHD"
+   },
+   "it": {
+    "t": "5 cose difficili\nper chi ha",
+    "m": "ADHD"
+   },
+   "pt-BR": {
+    "t": "5 coisas difíceis\npara quem tem",
+    "m": "TDAH"
+   }
+  },
+  {
+   "image": "images/source/7637614328388029718/2.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 102,
+     "couleur": "#fcfaf2",
+     "cx": 545,
+     "largeur": 975,
+     "base": 301,
+     "ancre": "haut",
+     "min": 150,
+     "max": 688,
+     "zone": [
+      40,
+      235,
+      1000,
+      386
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Att gå och lägga sig i tid. Plötsligt är klockan 02:13 och man fastnar i mobilen ”bara en video till”."
+   },
+   "en": {
+    "t": "Going to bed on time. Suddenly it's 02:13 and you're stuck on your phone, “just one more video”."
+   },
+   "hu": {
+    "t": "Időben lefeküdni. Hirtelen 02:13 van, és a telefonodon ragadsz, „csak még egy videó”."
+   },
+   "tr": {
+    "t": "Zamanında yatmak. Bir anda saat 02:13 oluyor ve telefona takılıp kalıyorsun, “bir video daha”."
+   },
+   "sr": {
+    "t": "Leći na vreme. Odjednom je 02:13, a ti ne puštaš telefon, „još samo jedan video”."
+   },
+   "it": {
+    "t": "Andare a letto in orario. All'improvviso sono le 02:13 e sei bloccata sul telefono, “solo un altro video”."
+   },
+   "pt-BR": {
+    "t": "Ir dormir na hora. De repente são 02:13 e você está presa no celular, “só mais um vídeo”."
+   },
+   "effacer": [
+    [
+     830,
+     55,
+     245,
+     50
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7637614328388029718/3.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 101,
+     "couleur": "#fcfaf2",
+     "cx": 545,
+     "largeur": 980,
+     "base": 303,
+     "ancre": "haut",
+     "min": 150,
+     "max": 575,
+     "zone": [
+      40,
+      237,
+      1000,
+      297
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Att svara i telefon. Varför ringer nån ens? Sms hade känts tusen gånger lättare."
+   },
+   "en": {
+    "t": "Answering the phone. Why does anyone even call? A text would be so much easier."
+   },
+   "hu": {
+    "t": "Felvenni a telefont. Miért hív egyáltalán bárki? Egy üzenet ezerszer könnyebb lett volna."
+   },
+   "tr": {
+    "t": "Telefona cevap vermek. Neden biri arar ki? Mesaj bin kat daha kolay olurdu."
+   },
+   "sr": {
+    "t": "Javiti se na telefon. Zašto uopšte iko zove? Poruka bi bila hiljadu puta lakša."
+   },
+   "it": {
+    "t": "Rispondere al telefono. Perché chiamare? Un messaggio era mille volte meglio."
+   },
+   "pt-BR": {
+    "t": "Atender o telefone. Por que ligar? Uma mensagem seria mil vezes mais fácil."
+   },
+   "effacer": [
+    [
+     830,
+     55,
+     245,
+     50
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7637614328388029718/4.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 102,
+     "couleur": "#fcfaf2",
+     "cx": 545,
+     "largeur": 980,
+     "base": 303,
+     "ancre": "haut",
+     "min": 150,
+     "max": 682,
+     "zone": [
+      40,
+      237,
+      1000,
+      384
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Att borsta tänderna kan kännas som att bestiga ett berg, speciellt när man är trött."
+   },
+   "en": {
+    "t": "Brushing your teeth can feel like climbing a mountain, especially when you're tired."
+   },
+   "hu": {
+    "t": "A fogmosás olyan lehet, mintha hegyet másznál, főleg, ha fáradt vagy."
+   },
+   "tr": {
+    "t": "Diş fırçalamak dağa tırmanmak gibi gelebilir, özellikle de yorgunken."
+   },
+   "sr": {
+    "t": "Pranje zuba može da deluje kao penjanje na planinu, naročito kad nemaš snage."
+   },
+   "it": {
+    "t": "Lavarsi i denti può sembrare come scalare una montagna, soprattutto quando sei a pezzi."
+   },
+   "pt-BR": {
+    "t": "Escovar os dentes pode parecer escalar uma montanha, principalmente quando bate o cansaço."
+   },
+   "effacer": [
+    [
+     830,
+     55,
+     245,
+     50
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7637614328388029718/5.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 102,
+     "couleur": "#fcfaf2",
+     "cx": 545,
+     "largeur": 980,
+     "base": 301,
+     "ancre": "haut",
+     "min": 150,
+     "max": 612,
+     "zone": [
+      40,
+      235,
+      1000,
+      283
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Att göra en skoluppgift i god tid. Det blir ofta panik sista kvällen."
+   },
+   "en": {
+    "t": "Doing a school assignment on time. It usually turns into panic the night before."
+   },
+   "hu": {
+    "t": "Időben megcsinálni egy házit. Az utolsó este általában pánik lesz belőle."
+   },
+   "tr": {
+    "t": "Bir ödevi zamanında yapmak. Genelde son akşam panik başlıyor."
+   },
+   "sr": {
+    "t": "Uraditi zadatak za školu na vreme. Obično nastane panika poslednje večeri."
+   },
+   "it": {
+    "t": "Fare un compito in tempo. Di solito l'ultima sera scatta il panico."
+   },
+   "pt-BR": {
+    "t": "Fazer o trabalho da escola com antecedência. Quase sempre vira pânico na última noite."
+   },
+   "effacer": [
+    [
+     830,
+     55,
+     245,
+     50
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7637614328388029718/6.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 102,
+     "couleur": "#fcfaf2",
+     "cx": 545,
+     "largeur": 980,
+     "base": 301,
+     "ancre": "haut",
+     "min": 150,
+     "max": 662,
+     "zone": [
+      40,
+      235,
+      1000,
+      400
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Att packa väskan i förväg. Oftast händer det i sista sekund — och något viktigt glöms nästan alltid."
+   },
+   "en": {
+    "t": "Packing your bag in advance. It's usually last minute — and you almost always forget something important."
+   },
+   "hu": {
+    "t": "Előre bepakolni a táskát. Általában az utolsó pillanatban megy — és szinte mindig kimarad valami fontos."
+   },
+   "tr": {
+    "t": "Çantayı önceden hazırlamak. Genelde son saniyede oluyor — ve önemli bir şey hep unutuluyor."
+   },
+   "sr": {
+    "t": "Spakovati torbu unapred. Obično se desi u poslednjoj sekundi — i skoro uvek se zaboravi nešto važno."
+   },
+   "it": {
+    "t": "Preparare la borsa in anticipo. Di solito all'ultimo secondo — e quasi sempre si scorda qualcosa di importante."
+   },
+   "pt-BR": {
+    "t": "Arrumar a mochila com antecedência. Quase sempre é na última hora — e algo importante fica para trás."
+   },
+   "effacer": [
+    [
+     830,
+     55,
+     245,
+     50
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7490121166485589270/7.jpg",
+   "app": true,
+   "effacer": [
+    [
+     300,
+     676,
+     540,
+     84
+    ],
+    [
+     118,
+     798,
+     190,
+     84
+    ]
+   ],
+   "logo": {
+    "x": 96,
+    "y": 880,
+    "taille": 210
+   },
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 109,
+     "pas": 130,
+     "couleur": "#f8fdfe",
+     "cx": 555,
+     "largeur": 1000,
+     "base": 263,
+     "ancre": "haut",
+     "min": 100,
+     "max": 330,
+     "souligne": [
+      4,
+      10
+     ],
+     "zone": [
+      50,
+      168,
+      1010,
+      118
+     ]
+    },
+    {
+     "id": "x",
+     "taille": 76,
+     "pas": 105,
+     "couleur": "#f8fdfe",
+     "accent": "#3db3fe",
+     "cx": 551,
+     "largeur": 940,
+     "base": 412,
+     "ancre": "haut",
+     "min": 330,
+     "max": 800,
+     "zone": [
+      60,
+      340,
+      980,
+      300
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Det som hjälpte mig",
+    "x": "Att lära mig om *konst* hjälpte\nmig att minska min *ångest*.\nJag använder appen *Artura*:\nvarje dag en målning\noch dess historia."
+   },
+   "en": {
+    "t": "What helped me",
+    "x": "Learning about *art* helped me reduce my *anxiety*. I use the *Artura* app: one painting and its story a day."
+   },
+   "hu": {
+    "t": "Ami nekem segített",
+    "x": "A *művészetről* tanulni segített\ncsökkenteni a *szorongásomat*.\nAz *Artura* appot használom:\nminden nap egy festmény\nés a története."
+   },
+   "tr": {
+    "t": "Bana iyi gelen şey",
+    "x": "*Sanat* hakkında öğrenmek *kaygımı* azaltmama yardımcı oldu. *Artura* uygulamasını kullanıyorum: her gün bir tablo ve hikâyesi."
+   },
+   "sr": {
+    "t": "Šta mi je pomoglo",
+    "x": "Učenje o *umetnosti* mi je pomoglo da smanjim *anksioznost*. Koristim aplikaciju *Artura*: jedna slika i njena priča svaki dan."
+   },
+   "it": {
+    "t": "Cosa mi ha aiutato",
+    "x": "Imparare a conoscere l'*arte*\nmi ha aiutato a ridurre\nla mia *ansia*. Uso l'app *Artura*:\nogni giorno un dipinto\ne la sua storia."
+   },
+   "pt-BR": {
+    "t": "O que me ajudou",
+    "x": "Aprender sobre *arte* me ajudou a diminuir minha *ansiedade*. Uso o app *Artura*: uma pintura e a história dela por dia."
+   }
+  }
+ ]
+}

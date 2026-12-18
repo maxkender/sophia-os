@@ -42,6 +42,12 @@ modèles (lignes `PISTES` de `profils`), ne pas conclure avant 2 $ dépensés ou
 3 cartes (changer de méthode à mi-chemin), toujours cohérente avec le label du
 sujet et son app, et une raison pour chaque écarté.
 
+Depuis le 17/12 (Max) : **jamais une carte sur un label 100 % podz**
+(`labels_100_podz`). Un compte au format podz (texte au design spécial, pas
+retapable dans TikTok) se dépose en concept, sans label, avec pour concept
+exactement « Label podz à créer (App) » de l'app du label (`eclaireur/AGENT.md`,
+« Choisir où chercher »). La base le déplace d'elle-même si tu te trompes (1120).
+
 Tu proposes, les humains décident : tu ne crées jamais une source toi-même et
 tu ne valides ni ne refuses une proposition. Commence toujours par
 `select public.sources_sujet_prendre('eclaireur-N');`, puis

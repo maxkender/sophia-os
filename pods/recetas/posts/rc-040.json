@@ -1,0 +1,793 @@
+{
+ "id": "rc-040",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7566207715417066759",
+  "vues": 225400,
+  "publie_le": "2025-10-29",
+  "accroche": "bu kiloyu verirken neler yaptımm"
+ },
+ "titre": {
+  "es": "lo que hice mientras bajaba de peso",
+  "en": "what i did while losing weight",
+  "hu": "amit tettem, amíg fogytam",
+  "sr": "šta sam radila dok sam mršavila",
+  "it": "cosa ho fatto mentre dimagrivo",
+  "ro": "ce am făcut cât am slăbit",
+  "pt-BR": "o que eu fiz enquanto emagrecia"
+ },
+ "legendes": {
+  "es": "pequeños hábitos que sí funcionaron 🤍\n\n#dieta #comidasaludable #bajardepeso #recetassanas #habitossaludables",
+  "en": "small habits that actually worked 🤍\n\n#healthyeating #weightloss #mealideas #healthyhabits #wellness",
+  "hu": "apró szokások, amik tényleg működtek 🤍\n\n#dieta #egeszseges #fogyas #etelotletek #szokasok",
+  "sr": "male navike koje su stvarno pomogle 🤍\n\n#dijeta #zdravahrana #mrsavljenje #idejezaobrok #zdravenavike",
+  "it": "piccole abitudini che hanno funzionato 🤍\n\n#dieta #mangiaresano #dimagrire #ideepasti #abitudinisane",
+  "ro": "obiceiuri mici care chiar au mers 🤍\n\n#dieta #mancaresanatoasa #slabire #ideidemancare #obiceiurisanatoase",
+  "pt-BR": "pequenos hábitos que funcionaram 🤍\n\n#dieta #comidasaudavel #emagrecimento #ideiasderefeicao #habitossaudaveis"
+ },
+ "musique": {
+  "titre": "orijinal ses",
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7566207715417066759"
+ },
+ "notes": "Remake de son post à 225,4 k vues (@diyetteyz, 29/10/2025, 6 slides : sa balance de 90,4 à 50,5 kg, puis cinq collages de quatre photos), SANS IA : ses photos au pixel près, ses phrases en étiquettes blanches de TikTok qui couvrent chacune de ses lignes. Slide 2 : ses deux captures de chaînes YouTube de sport (« yağdan kilo verdiriyor ») remplacées par deux photos de marche de la banque ; « salir a caminar cada día me cambió todo ». Slide 4 : « ödem atmak için zencefil gibi detoks etkisi gösteren » (détox, œdème) réécrit sans promesse : « tomaba jengibre, agua y bebidas caseras sin azúcar ». Slide 6 : « ekmeği kestim » adouci en « comí menos pan blanco ». La balance floutée en doux. Slide Calyra AJOUTÉE à la fin (viande, œufs et avocat de la banque, la vraie capture, libellés traduits). Musique : pas relevée, le lien du post en tient lieu. (Le compte @diyetteyz ne se relève plus chez Apify depuis le 15/12 : slides prises dans le cache.)",
+ "images": {
+  "images/source/7566207715417066759/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7566207715417066759",
+   "slide": 1
+  },
+  "images/source/7566207715417066759/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7566207715417066759",
+   "slide": 2
+  },
+  "images/source/7566207715417066759/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7566207715417066759",
+   "slide": 3
+  },
+  "images/source/7566207715417066759/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7566207715417066759",
+   "slide": 4
+  },
+  "images/source/7566207715417066759/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7566207715417066759",
+   "slide": 5
+  },
+  "images/source/7566207715417066759/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7566207715417066759",
+   "slide": 6
+  },
+  "images/banque/carne-huevos-palta.jpg": {
+   "source": "banque",
+   "banque": "0ee58d17-4091-4e48-8243-d09d9c58a53a"
+  },
+  "images/banque/sombra-camino.jpg": {
+   "source": "banque",
+   "banque": "001f9af2-5cf7-403c-9358-abd83a934a62"
+  },
+  "images/banque/sombra-camino-dos.jpg": {
+   "source": "banque",
+   "banque": "0e7bdedb-e8bb-4c37-9f4b-617016b1640c"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7566207715417066759/1.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      370,
+      510,
+      310,
+      90
+     ],
+     "doux": 14
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      300,
+      1545,
+      350,
+      110
+     ],
+     "doux": 14
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      211,
+      890,
+      659,
+      63
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      211,
+      973,
+      659,
+      62
+     ],
+     "taille": 36
+    }
+   ],
+   "es": {
+    "t1": "lo que hice",
+    "t2": "mientras bajaba de peso"
+   },
+   "en": {
+    "t1": "what i did",
+    "t2": "while losing weight"
+   },
+   "hu": {
+    "t1": "amit tettem,",
+    "t2": "amíg fogytam"
+   },
+   "sr": {
+    "t1": "šta sam radila",
+    "t2": "dok sam mršavila"
+   },
+   "it": {
+    "t1": "cosa ho fatto",
+    "t2": "mentre dimagrivo"
+   },
+   "ro": {
+    "t1": "ce am făcut",
+    "t2": "cât am slăbit"
+   },
+   "pt-BR": {
+    "t1": "o que eu fiz",
+    "t2": "enquanto emagrecia"
+   }
+  },
+  {
+   "image": "images/source/7566207715417066759/2.jpg",
+   "zones": [
+    {
+     "id": "p1",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      540,
+      960
+     ],
+     "src": "images/banque/sombra-camino.jpg"
+    },
+    {
+     "id": "p2",
+     "type": "image",
+     "box": [
+      540,
+      960,
+      540,
+      960
+     ],
+     "src": "images/banque/sombra-camino-dos.jpg"
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      160,
+      852,
+      760,
+      70
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      160,
+      926,
+      760,
+      66
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      160,
+      996,
+      760,
+      66
+     ],
+     "taille": 36
+    }
+   ],
+   "es": {
+    "t1": "salir a caminar",
+    "t2": "cada día",
+    "t3": "me cambió todo"
+   },
+   "en": {
+    "t1": "going for a walk",
+    "t2": "every day",
+    "t3": "changed everything"
+   },
+   "hu": {
+    "t1": "a napi",
+    "t2": "séta",
+    "t3": "mindent megváltoztatott"
+   },
+   "sr": {
+    "t1": "svakodnevna",
+    "t2": "šetnja",
+    "t3": "mi je sve promenila"
+   },
+   "it": {
+    "t1": "camminare",
+    "t2": "ogni giorno",
+    "t3": "mi ha cambiato tutto"
+   },
+   "ro": {
+    "t1": "plimbarea",
+    "t2": "de zi cu zi",
+    "t3": "mi-a schimbat totul"
+   },
+   "pt-BR": {
+    "t1": "sair pra caminhar",
+    "t2": "todo dia",
+    "t3": "mudou tudo"
+   }
+  },
+  {
+   "image": "images/source/7566207715417066759/3.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      330,
+      828,
+      420,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      223,
+      897,
+      634,
+      67
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      275,
+      962,
+      531,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      400,
+      1030,
+      280,
+      62
+     ],
+     "taille": 36
+    }
+   ],
+   "es": {
+    "t1": "cuando me daban",
+    "t2": "ganas de dulce, en vez de",
+    "t3": "chocolate comía",
+    "t4": "esto"
+   },
+   "en": {
+    "t1": "when i craved",
+    "t2": "something sweet, instead of",
+    "t3": "chocolate i ate",
+    "t4": "this"
+   },
+   "hu": {
+    "t1": "ha édességre",
+    "t2": "vágytam, csoki",
+    "t3": "helyett ezt",
+    "t4": "ettem"
+   },
+   "sr": {
+    "t1": "kad bi mi se",
+    "t2": "jelo slatko, umesto",
+    "t3": "čokolade jela sam",
+    "t4": "ovo"
+   },
+   "it": {
+    "t1": "quando avevo",
+    "t2": "voglia di dolce, invece del",
+    "t3": "cioccolato mangiavo",
+    "t4": "questo"
+   },
+   "ro": {
+    "t1": "când pofteam",
+    "t2": "la dulce, în loc de",
+    "t3": "ciocolată mâncam",
+    "t4": "asta"
+   },
+   "pt-BR": {
+    "t1": "quando batia",
+    "t2": "vontade de doce, em vez de",
+    "t3": "chocolate eu comia",
+    "t4": "isso"
+   }
+  },
+  {
+   "image": "images/source/7566207715417066759/4.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      248,
+      867,
+      582,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      233,
+      932,
+      611,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      315,
+      994,
+      450,
+      65
+     ],
+     "taille": 36
+    }
+   ],
+   "es": {
+    "t1": "y tomaba jengibre, agua",
+    "t2": "y bebidas caseras",
+    "t3": "sin azúcar"
+   },
+   "en": {
+    "t1": "and i had ginger, water",
+    "t2": "and homemade drinks",
+    "t3": "with no sugar"
+   },
+   "hu": {
+    "t1": "és gyömbért, vizet",
+    "t2": "és házi italokat ittam",
+    "t3": "cukor nélkül"
+   },
+   "sr": {
+    "t1": "pila sam đumbir, vodu",
+    "t2": "i domaće napitke",
+    "t3": "bez šećera"
+   },
+   "it": {
+    "t1": "e prendevo zenzero, acqua",
+    "t2": "e bevande fatte in casa",
+    "t3": "senza zucchero"
+   },
+   "ro": {
+    "t1": "și beam ghimbir, apă",
+    "t2": "și băuturi făcute în casă",
+    "t3": "fără zahăr"
+   },
+   "pt-BR": {
+    "t1": "e tomava gengibre, água",
+    "t2": "e bebidas caseiras",
+    "t3": "sem açúcar"
+   }
+  },
+  {
+   "image": "images/source/7566207715417066759/5.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      224,
+      866,
+      632,
+      66
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      270,
+      929,
+      541,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      392,
+      997,
+      284,
+      62
+     ],
+     "taille": 36
+    }
+   ],
+   "es": {
+    "t1": "a veces me daba un gusto,",
+    "t2": "en días especiales",
+    "t3": "no me privé"
+   },
+   "en": {
+    "t1": "sometimes i treated myself,",
+    "t2": "on special days",
+    "t3": "i didn't hold back"
+   },
+   "hu": {
+    "t1": "néha megengedtem magamnak,",
+    "t2": "ünnepnapokon",
+    "t3": "nem fogtam vissza magam"
+   },
+   "sr": {
+    "t1": "ponekad sam se počastila,",
+    "t2": "na posebne dane",
+    "t3": "nisam se uskraćivala"
+   },
+   "it": {
+    "t1": "a volte mi concedevo uno sfizio,",
+    "t2": "nei giorni speciali",
+    "t3": "non mi sono privata"
+   },
+   "ro": {
+    "t1": "uneori îmi făceam un răsfăț,",
+    "t2": "în zilele speciale",
+    "t3": "nu m-am privat"
+   },
+   "pt-BR": {
+    "t1": "às vezes eu me dava um agrado,",
+    "t2": "em dias especiais",
+    "t3": "não me privei"
+   }
+  },
+  {
+   "image": "images/source/7566207715417066759/6.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      245,
+      831,
+      592,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      242,
+      899,
+      596,
+      66
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      220,
+      961,
+      640,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      416,
+      1031,
+      248,
+      62
+     ],
+     "taille": 36
+    }
+   ],
+   "es": {
+    "t1": "intenté no quedarme",
+    "t2": "sin proteína y",
+    "t3": "comí menos",
+    "t4": "pan blanco"
+   },
+   "en": {
+    "t1": "i made sure",
+    "t2": "to get enough protein and",
+    "t3": "ate less",
+    "t4": "white bread"
+   },
+   "hu": {
+    "t1": "figyeltem, hogy",
+    "t2": "legyen elég fehérje, és",
+    "t3": "kevesebb fehér",
+    "t4": "kenyeret ettem"
+   },
+   "sr": {
+    "t1": "trudila sam se",
+    "t2": "da imam dovoljno proteina i",
+    "t3": "jela sam manje",
+    "t4": "belog hleba"
+   },
+   "it": {
+    "t1": "ho cercato di non",
+    "t2": "farmi mancare le proteine e",
+    "t3": "ho mangiato meno",
+    "t4": "pane bianco"
+   },
+   "ro": {
+    "t1": "am avut grijă",
+    "t2": "să am destule proteine și",
+    "t3": "am mâncat mai puțină",
+    "t4": "pâine albă"
+   },
+   "pt-BR": {
+    "t1": "tentei não ficar",
+    "t2": "sem proteína e",
+    "t3": "comi menos",
+    "t4": "pão branco"
+   }
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1918
+   ],
+   "zones": [
+    {
+     "id": "fond",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1918
+     ],
+     "src": "images/banque/carne-huevos-palta.jpg"
+    },
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      80,
+      140,
+      920,
+      200
+     ],
+     "taille": 50
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      560,
+      420,
+      460,
+      950
+     ],
+     "rotation": 5
+    },
+    {
+     "id": "s",
+     "type": "etiquette",
+     "box": [
+      70,
+      1480,
+      940,
+      300
+     ],
+     "taille": 46
+    }
+   ],
+   "es": {
+    "j": "mi primer paso: saber qué hay en mi plato",
+    "s": "la app Calyra estima las calorías y los macros con una sola foto del plato",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "j": "my first step: knowing what's on my plate",
+    "s": "the Calyra app estimates the calories and macros from one photo of the plate",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "j": "az első lépésem: tudni, mi van a tányéromon",
+    "s": "a Calyra alkalmazás egyetlen fotóból megbecsüli a tányér kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "j": "moj prvi korak: da znam šta mi je u tanjiru",
+    "s": "aplikacija Calyra procenjuje kalorije i makroe iz jedne slike tanjira",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "j": "il mio primo passo: sapere cosa c'è nel piatto",
+    "s": "l’app Calyra stima calorie e macro da una sola foto del piatto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "j": "primul meu pas: să știu ce am în farfurie",
+    "s": "aplicația Calyra estimează caloriile și macronutrienții dintr-o singură poză a farfuriei",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "j": "meu primeiro passo: saber o que tem no meu prato",
+    "s": "o app Calyra estima as calorias e os macros com uma só foto do prato",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

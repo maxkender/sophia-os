@@ -18,7 +18,8 @@
   "de": "kleine hobbys, mit denen dir nie langweilig wird",
   "sk": "malé hobby, vďaka ktorým sa nikdy nenudíš",
   "sv": "små hobbys som gör att du aldrig blir uttråkad",
-  "hu": "apró hobbik, amikkel soha nem leszel unalmas"
+  "hu": "apró hobbik, amikkel soha nem leszel unalmas",
+  "sr": "mali hobiji zbog kojih ti nikad nije dosadno"
  },
  "legendes": {
   "en": "being impossible to bore is mostly small hobbies you actually keep. save the one for this winter <3 #girlblogger #selfimprovement #hobbies #learning #cozyhobbies",
@@ -32,7 +33,8 @@
   "de": "nie gelangweilt sein heißt vor allem: kleine hobbys, die man behält. speicher dir das für diesen winter <3 #girlblogger #selbstverbesserung #hobbys #lernen #booktokdeutschland",
   "sk": "nikdy sa nenudiť sú hlavne malé hobby, ktoré si udržíš. ulož si to na túto zimu <3 #girlblogger #osobnyrozvoj #hobby #ucenie #booktok",
   "sv": "att aldrig bli uttråkad handlar mest om små hobbys man håller fast vid. spara den för den här vintern <3 #girlblogger #självutveckling #hobbys #lärande #booktoksverige",
-  "hu": "aki sosem unalmas, annak általában van pár apró hobbija, amit tényleg csinál. mentsd el a téli kedvencet <3 #girlblogger #önfejlesztés #hobbik #tanulás #cozyhobbies"
+  "hu": "aki sosem unalmas, annak általában van pár apró hobbija, amit tényleg csinál. mentsd el a téli kedvencet <3 #girlblogger #önfejlesztés #hobbik #tanulás #cozyhobbies",
+  "sr": "kad ti nikad nije dosadno, to su uglavnom mali hobiji koje stvarno zadržiš. sačuvaj jedan za ovu zimu <3 #girlblogger #licnirazvoj #hobiji #ucenje #cozy"
  },
  "musique": {
   "titre": "Solace",
@@ -110,6 +112,9 @@
    },
    "hu": {
     "titre": "apró hobbik,\namikkel soha nem\nleszel unalmas"
+   },
+   "sr": {
+    "titre": "mali hobiji zbog\nkojih ti nikad\nnije dosadno"
    }
   },
   {
@@ -206,6 +211,13 @@
     "paragraphes": [
      "Szerezz be egy 1000 darabos kirakót egy híres festményről, például id. bruegel bábel tornyáról. közben olvass arról, ki festette és miért.",
      "Az utolsó darabnál már minden sarkát ismered, és a történetét is"
+    ]
+   },
+   "sr": {
+    "titre": "1. slagalica prave slike",
+    "paragraphes": [
+     "Nabavi slagalicu od hiljadu delova sa čuvenom slikom, kao brojgelova vavilonska kula. dok je slažeš, čitaj ko ju je naslikao i zašto.",
+     "Do poslednjeg dela znaš svaki njen ugao, i priču iza nje"
     ]
    }
   },
@@ -304,6 +316,13 @@
      "Nem csak a lépéseket. tanulj meg egy megnyitást, aztán hetente játssz végig egy híres partit lépésről lépésre, egy kávé mellett.",
      "Türelemre tanít, és végre megérted, miért mondják egy játszmára, hogy szép"
     ]
+   },
+   "sr": {
+    "titre": "2. šah kako treba",
+    "paragraphes": [
+     "Ne samo potezi. nauči jedno otvaranje, pa jednom nedeljno odigraj čuvenu partiju potez po potez, uz kafu.",
+     "Uči te strpljenju, i konačno shvatiš zašto ljudi kažu da je partija lepa"
+    ]
    }
   },
   {
@@ -396,6 +415,13 @@
     "paragraphes": [
      "A Sophia minden nap ad egy leckét, valódi professzorok írják. történelem, filozófia, geopolitika, a végén egy kis kvízzel.",
      "Vacsora után a teám mellett olvasom. tíz perc, és az agyam jóllakott"
+    ]
+   },
+   "sr": {
+    "titre": "3. jedna lekcija uz čaj",
+    "paragraphes": [
+     "Sophia mi daje jednu lekciju dnevno, koju pišu pravi profesori. istorija, filozofija, geopolitika, sa malim kvizom posle.",
+     "Čitam je uz čaj posle večere. deset minuta, i mozak mi je sit"
     ]
    }
   },
@@ -494,6 +520,13 @@
      "Válassz egy barátnőt, és írj neki minden hónapban egy igazi levelet. mit olvastál, mit vettél észre, egy kérdés neki.",
      "Papíron lassabban gondolkodsz. és ő megtartja, amit egy üzenet sosem ér el"
     ]
+   },
+   "sr": {
+    "titre": "4. prava pisma",
+    "paragraphes": [
+     "Izaberi jednu prijateljicu i svakog meseca joj napiši pravo pismo. šta čitaš, šta si primetila, jedno pitanje za nju.",
+     "Na papiru razmišljaš sporije. a ona ga čuva, što nijedna poruka ne doživi"
+    ]
    }
   },
   {
@@ -591,6 +624,13 @@
      "A hónap első tiszta éjszakáján keress meg egy csillagképet, és olvasd el a neve mögötti mítoszt. kezdd az orionnal, az a legkönnyebb.",
      "Minden esti hazaséta egy fejből tudott történet lesz"
     ]
+   },
+   "sr": {
+    "titre": "5. jedno sazvežđe mesečno",
+    "paragraphes": [
+     "Prve vedre noći u mesecu pronađi jedno sazvežđe i pročitaj mit iza njegovog imena. počni od oriona, najlakšeg od svih.",
+     "Svaki povratak kući noću postane priča koju znaš napamet"
+    ]
    }
   },
   {
@@ -660,6 +700,12 @@
     "lignes": [
      "köszönöm, hogy megnézted",
      "mentsd el & kövess"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "hvala što si pogledala",
+     "sačuvaj i zaprati"
     ]
    }
   }

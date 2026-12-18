@@ -1,0 +1,393 @@
+{
+ "post_id": "7711168882563730708",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 230,
+      "l": 912,
+      "taille": 46,
+      "texte": "10/10 citas en la ciudad que [[de verdad te consiguen una segunda cita]]",
+      "interligne": 1.2
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 380,
+      "l": 739,
+      "h": 819,
+      "source": "sources/7711168882563730708_1.jpg",
+      "boite": [
+       84,
+       372,
+       739,
+       819
+      ]
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 230,
+      "l": 912,
+      "taille": 46,
+      "texte": "1. un [[cine al aire libre]] en verano.",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 301,
+      "l": 912,
+      "taille": 28,
+      "texte": "tumbonas, una peli y las luces de la ciudad.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 347,
+      "l": 912,
+      "taille": 28,
+      "texte": "reserva la última fila.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 504,
+      "l": 739,
+      "h": 599,
+      "source": "sources/7711168882563730708_2.jpg",
+      "boite": [
+       84,
+       504,
+       739,
+       599
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 230,
+      "l": 912,
+      "taille": 46,
+      "texte": "2. dumplings en el [[barrio chino.]]",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 301,
+      "l": 912,
+      "taille": 28,
+      "texte": "barato, siempre lleno.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 347,
+      "l": 912,
+      "taille": 28,
+      "texte": "siéntate en la mesa compartida y pide demasiado.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 431,
+      "l": 739,
+      "h": 599,
+      "source": "sources/7711168882563730708_3.jpg",
+      "boite": [
+       84,
+       431,
+       739,
+       599
+      ]
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 230,
+      "l": 912,
+      "taille": 46,
+      "texte": "3. el [[muelle]] después del atardecer.",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 301,
+      "l": 912,
+      "taille": 28,
+      "texte": "camina hasta el final y espera.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 347,
+      "l": 912,
+      "taille": 28,
+      "texte": "las luces de la ciudad se encienden una a una. gratis.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 431,
+      "l": 739,
+      "h": 599,
+      "source": "sources/7711168882563730708_4.jpg",
+      "boite": [
+       84,
+       431,
+       739,
+       599
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 230,
+      "l": 912,
+      "taille": 46,
+      "texte": "4. jazz en [[un bar diminuto.]]",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 301,
+      "l": 912,
+      "taille": 28,
+      "texte": "10 de la noche, sala diminuta, banda en directo.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 347,
+      "l": 912,
+      "taille": 28,
+      "texte": "pero hay un problema con todas las listas como esta…",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 481,
+      "l": 739,
+      "h": 599,
+      "source": "sources/7711168882563730708_5.jpg",
+      "boite": [
+       84,
+       481,
+       739,
+       599
+      ]
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 230,
+      "l": 912,
+      "taille": 46,
+      "texte": "este es el [[problema.]]",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 301,
+      "l": 912,
+      "taille": 28,
+      "texte": "lo vas a guardar. se lo vas a mandar. y acabaréis igual en una cena y unas copas.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 383,
+      "l": 912,
+      "taille": 28,
+      "texte": "no es que te falten ideas. es que nada hace que vayas de verdad…",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 531,
+      "l": 739,
+      "h": 599,
+      "source": "sources/7711168882563730708_6.jpg",
+      "boite": [
+       84,
+       531,
+       739,
+       599
+      ]
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 230,
+      "l": 912,
+      "taille": 46,
+      "texte": "así que esta es mi [[solución.]]",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 301,
+      "l": 912,
+      "taille": 29,
+      "texte": "5 min al día en [[la app Sophia,]] y luego elijo una cita que encaje. hoy: por qué el cielo es azul",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 407,
+      "l": 450,
+      "h": 560,
+      "source": "sources/7711168882563730708_8.jpg",
+      "boite": [
+       204,
+       482,
+       470,
+       599
+      ]
+     },
+     {
+      "t": "image",
+      "x": 554,
+      "y": 407,
+      "l": 440,
+      "h": 530,
+      "source": "assets/sophia/es/accueil.jpg",
+      "boite": [
+       0,
+       120,
+       739,
+       890
+      ]
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 987,
+      "l": 336,
+      "h": 136,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  },
+  "8": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 230,
+      "l": 912,
+      "taille": 46,
+      "texte": "manda esto a [[tu cita.]]",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 301,
+      "l": 912,
+      "taille": 28,
+      "texte": "para citas, amigos, o solo para ti xx",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 482,
+      "l": 739,
+      "h": 599,
+      "source": "sources/7711168882563730708_8.jpg",
+      "boite": [
+       84,
+       482,
+       739,
+       599
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

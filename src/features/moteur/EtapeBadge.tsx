@@ -1,3 +1,4 @@
+import { Ghost } from "lucide-react";
 import { useTranslation } from "react-i18next";
 
 import { Badge } from "@/components/ui/badge";
@@ -5,13 +6,14 @@ import { Badge } from "@/components/ui/badge";
 import type { Etape, EtatEtape, Qualite } from "./etapes";
 import { libelleEtape } from "./libelleEtape";
 
-const VARIANTE_ETAPE: Record<Etape, "outline" | "warning" | "info" | "success" | "secondary" | "error"> = {
+const VARIANTE_ETAPE: Record<Etape, "outline" | "warning" | "info" | "success" | "secondary" | "error" | "neutral"> = {
   not_created: "outline",
   not_warming_up: "warning",
   warming_up: "info",
   ready: "info",
   posting: "success",
   inactive: "error",
+  ghost: "neutral",
   dormant: "secondary",
   stopped: "secondary",
 };
@@ -21,6 +23,7 @@ export function EtapeBadge({ etat, maintenant }: { etat: EtatEtape; maintenant?:
   const { t, i18n } = useTranslation();
   return (
     <Badge variant={VARIANTE_ETAPE[etat.etape]} data-etape={etat.etape}>
+      {etat.etape === "ghost" && <Ghost aria-hidden />}
       {libelleEtape(etat, t, i18n.language, { maintenant })}
     </Badge>
   );

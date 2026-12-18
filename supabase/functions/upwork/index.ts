@@ -168,6 +168,7 @@ import { estLimiteUpwork } from "../_shared/garde_fous.ts";
 import { type PlanKill, planKill, texteKill } from "../_shared/kill_upwork.ts";
 import { ciblePlan, echeancePassee, jalonPaye, type LignePlan as LignePlanPaie, ORDRE_GROUPES } from "../_shared/plan_paie.ts";
 import { planCompleterOffre, semainesDepuis } from "../_shared/offres.ts";
+import { passageParrainageUpwork } from "./parrainage_upwork.ts";
 
 type Supabase = ReturnType<typeof serviceClient>;
 
@@ -267,6 +268,10 @@ const COMPTE = "principal";
  *       posteurs déjà embauchés (l'annonce de leur contrat, lue en lecture
  *       seule ; leur pays, langue, HM, tarif). Une annonce déjà dite à la main
  *       n'est jamais changée.
+ *   { action: "parrainage_upwork", simulation? }  cron `parrainage-upwork` (17 et 47 de chaque heure) ; admin
+ *       17/12 : les parrainages via Upwork (upwork/parrainage_upwork.ts) : profil relu, invitation sur
+ *       l'annonce du pays (20 par jour), « yes » → offre standard, relance à J+5 puis expiré. Éteint par
+ *       défaut (réglage parrainage_upwork) ; en simulation, rien n'est écrit.
  *   { action: "verifier" }                   cron `upwork-verifier`, chaque jour
  *       Renouvelle le jeton si besoin et fait un appel léger (la connexion
  *       reste valable 2 semaines après le dernier usage). En cas d'échec :
@@ -552,6 +557,10 @@ Deno.serve(async (request) => {
           hm_id: typeof body.hm_id === "string" && body.hm_id ? body.hm_id : null,
           tarif: Number(body.tarif) > 0 ? Number(body.tarif) : null,
         }));
+      case "parrainage_upwork":
+        // 17/12 : les parrainages via Upwork (cron toutes les 30 min). Réglage parrainage_upwork éteint : rien,
+        // sauf un appel admin avec « simulation: true » (lectures seulement, rien n'est écrit ni envoyé).
+        return json(await passageParrainageUpwork(supabase, par, { simulation: body.simulation === true, lire, ecrire }));
       default:
         return json({ ok: false, error: "action inconnue" }, 400);
     }

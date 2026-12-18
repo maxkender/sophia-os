@@ -1,0 +1,539 @@
+{
+ "id": "ps-045",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@helidoe/photo/7583677514426404118",
+  "vues": 23800,
+  "publie_le": "2025-12-14",
+  "accroche": "ted talk recommendations that actually teach something"
+ },
+ "titre": {
+  "en": "ideas that actually teach you something",
+  "hu": "gondolatok, amelyek tényleg tanítanak valamit",
+  "sr": "ideje koje te zaista nešto nauče",
+  "it": "idee che ti insegnano davvero qualcosa",
+  "ro": "idei care chiar te învață ceva",
+  "pt-BR": "ideias que realmente te ensinam algo",
+  "tr": "sana gerçekten bir şey öğreten fikirler"
+ },
+ "legendes": {
+  "en": "save this for your next coffee break\n\n#selfeducation #learning #psychology",
+  "hu": "mentsd el a következő kávészünetedre\n\n#önképzés #tanulás #pszichológia",
+  "sr": "sačuvaj ovo za sledeću pauzu za kafu\n\n#samoobrazovanje #učenje #psihologija",
+  "it": "salvalo per la tua prossima pausa caffè\n\n#cultura #imparare #psicologia",
+  "ro": "salvează asta pentru următoarea pauză de cafea\n\n#educatie #invatare #psihologie",
+  "pt-BR": "salve para a sua próxima pausa para o café\n\n#autodidata #aprender #psicologia",
+  "tr": "bir sonraki kahve molan için kaydet\n\n#kendinigeliştir #öğrenmek #psikoloji"
+ },
+ "musique": {
+  "titre": "Twin Peaks Theme (sa musique)",
+  "url": "https://www.tiktok.com/music/twin-peaks-theme-instrumental-227703001589731328"
+ },
+ "images": {
+  "images/source/7560793699752348950/1.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 1
+  },
+  "images/fond/couverture-psych.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 1
+  },
+  "images/source/7560793699752348950/2.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 2
+  },
+  "images/fond/livres.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 2
+  },
+  "images/source/7558113111946038551/3.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 3
+  },
+  "images/fond/baroque.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  },
+  "images/source/7556716656752397590/4.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 4
+  },
+  "images/source/7560793699752348950/3.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 3
+  },
+  "images/source/7558113111946038551/4.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 4
+  },
+  "images/source/7556716656752397590/5.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 5
+  }
+ },
+ "notes": "Remake d'un post prouvé de @helidoe (second compte modèle du label) : « ted talk recommendations that actually teach something » (23,8 k vues, 14/12/2025). Son accroche, sa structure (une idée par slide, une phrase en minuscules) et son nombre de slides ; SANS IA. Ses photos (une par slide, son texte dessus, des marques et des visages) ne se nettoient pas sans IA : chaque idée est posée sur les fonds propres du podz (ses slides de @psychlab0, son texte effacé par `npm run fond`), une photo par slide comme chez elle. Ses six slides de miniatures YouTube (une autre plateforme, des conférenciers célèbres, leurs visages) enfreignent nos règles : chaque talk devient son sujet en texte, un titre et une phrase, sans nom ni plateforme (règle du 14/12). « How childhood trauma affects health » (un sujet médical) laisse sa place à la slide Sophia, au milieu, 4e sur 7. Ses vieux livres du 2/10 et du 13/10, son salon baroque. Aucune autre appli ni marque citée, aucun chiffre en Cormorant, aucune célébrité.",
+ "slides": [
+  {
+   "image": "images/source/7560793699752348950/1.jpg",
+   "fond": "images/fond/couverture-psych.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      150,
+      860,
+      790,
+      190
+     ]
+    },
+    {
+     "id": "marque",
+     "type": "flou",
+     "box": [
+      1012,
+      118,
+      68,
+      92
+     ]
+    }
+   ],
+   "en": {
+    "c": "ideas that actually\nteach you something"
+   },
+   "hu": {
+    "c": "gondolatok, amelyek\ntényleg tanítanak valamit"
+   },
+   "sr": {
+    "c": "ideje koje te zaista\nnešto nauče"
+   },
+   "it": {
+    "c": "idee che ti insegnano\ndavvero qualcosa"
+   },
+   "ro": {
+    "c": "idei care chiar\nte învață ceva"
+   },
+   "pt-BR": {
+    "c": "ideias que realmente\nte ensinam algo"
+   },
+   "tr": {
+    "c": "sana gerçekten bir şey\nöğreten fikirler"
+   }
+  },
+  {
+   "image": "images/source/7560793699752348950/2.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      520,
+      880,
+      720
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      550,
+      880,
+      130
+     ],
+     "taille": 68
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      130,
+      710,
+      820,
+      400
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "why we procrastinate",
+    "d": "why the brain prefers easy, instant rewards, and why a deadline suddenly gets you working"
+   },
+   "hu": {
+    "t": "miért halogatunk",
+    "d": "miért szereti az agy a könnyű, azonnali jutalmat, és miért kezdesz el hirtelen dolgozni, ha közeleg a határidő"
+   },
+   "sr": {
+    "t": "zašto odlažemo obaveze",
+    "d": "zašto mozak voli lake, trenutne nagrade i zašto rok odjednom natera da radiš"
+   },
+   "it": {
+    "t": "perché rimandiamo",
+    "d": "perché il cervello preferisce le ricompense facili e immediate, e perché una scadenza ti fa lavorare all'improvviso"
+   },
+   "ro": {
+    "t": "de ce amânăm",
+    "d": "de ce creierul preferă recompensele ușoare și imediate și de ce un termen-limită te pune brusc pe treabă"
+   },
+   "pt-BR": {
+    "t": "por que procrastinamos",
+    "d": "por que o cérebro prefere recompensas fáceis e imediatas, e por que um prazo de repente te faz trabalhar"
+   },
+   "tr": {
+    "t": "neden erteleriz",
+    "d": "beyin neden kolay ve anlık ödülleri sever, bir son tarih neden birden seni çalıştırır"
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/3.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      715,
+      880,
+      130
+     ],
+     "taille": 68
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      130,
+      875,
+      820,
+      400
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "the danger of a single story",
+    "d": "how knowing only one story about a person or a place shapes the way you see them"
+   },
+   "hu": {
+    "t": "az egyetlen történet veszélye",
+    "d": "hogyan formálja a látásmódodat, ha csak egyetlen történetet ismersz egy emberről vagy egy helyről"
+   },
+   "sr": {
+    "t": "opasnost jedne jedine priče",
+    "d": "kako jedna jedina priča o nekoj osobi ili mestu oblikuje način na koji ih vidiš"
+   },
+   "it": {
+    "t": "il pericolo di una storia sola",
+    "d": "come conoscere una sola storia su una persona o un luogo cambia il modo in cui li vedi"
+   },
+   "ro": {
+    "t": "pericolul unei singure povești",
+    "d": "cum îți modelează privirea faptul că știi o singură poveste despre un om sau un loc"
+   },
+   "pt-BR": {
+    "t": "o perigo de uma história única",
+    "d": "como conhecer uma única história sobre uma pessoa ou um lugar molda o jeito como você os vê"
+   },
+   "tr": {
+    "t": "tek bir hikâyenin tehlikesi",
+    "d": "bir insan ya da yer hakkında tek bir hikâye bilmenin onlara bakışını nasıl şekillendirdiği"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/4.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      455,
+      525,
+      170,
+      170
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "lessons that actually teach something",
+    "d": "I use the Sophia app: short lessons written by teachers (history, philosophy, science), with a quiz after each one. Ten minutes a day."
+   },
+   "hu": {
+    "t": "leckék, amelyek tényleg tanítanak valamit",
+    "d": "A Sophia alkalmazást használom: tanárok által írt rövid leckék (történelem, filozófia, tudomány), mindegyik után egy kvízzel. Napi tíz perc."
+   },
+   "sr": {
+    "t": "lekcije koje te zaista nešto nauče",
+    "d": "Koristim aplikaciju Sophia: kratke lekcije koje su napisali nastavnici (istorija, filozofija, nauka), sa kvizom posle svake. Deset minuta dnevno."
+   },
+   "it": {
+    "t": "lezioni che insegnano davvero qualcosa",
+    "d": "Uso l'app Sophia: brevi lezioni scritte da insegnanti (storia, filosofia, scienze), con un quiz dopo ognuna. Dieci minuti al giorno."
+   },
+   "ro": {
+    "t": "lecții care chiar te învață ceva",
+    "d": "Folosesc aplicația Sophia: lecții scurte scrise de profesori (istorie, filozofie, științe), cu un test scurt după fiecare. Zece minute pe zi."
+   },
+   "pt-BR": {
+    "t": "aulas que realmente ensinam algo",
+    "d": "Eu uso o app Sophia: aulas curtas escritas por professores (história, filosofia, ciências), com um quiz depois de cada uma. Dez minutos por dia."
+   },
+   "tr": {
+    "t": "gerçekten bir şey öğreten dersler",
+    "d": "Sophia uygulamasını kullanıyorum: öğretmenlerin yazdığı kısa dersler (tarih, felsefe, bilim) ve her birinin ardından kısa bir test. Günde on dakika."
+   }
+  },
+  {
+   "image": "images/source/7560793699752348950/3.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      520,
+      880,
+      720
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      550,
+      880,
+      130
+     ],
+     "taille": 68
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      130,
+      710,
+      820,
+      400
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "learning a new language",
+    "d": "what people who speak many languages do differently: a little every day, speaking early, enjoying their mistakes"
+   },
+   "hu": {
+    "t": "egy új nyelv megtanulása",
+    "d": "mit csinálnak másképp, akik sok nyelven beszélnek: minden nap egy keveset, korán megszólalnak, és élvezik a hibáikat"
+   },
+   "sr": {
+    "t": "učenje novog jezika",
+    "d": "šta drugačije rade ljudi koji govore mnogo jezika: malo svaki dan, rano počinju da pričaju, uživaju u greškama"
+   },
+   "it": {
+    "t": "imparare una nuova lingua",
+    "d": "cosa fanno di diverso le persone che parlano tante lingue: un po' ogni giorno, parlano presto, si godono gli errori"
+   },
+   "ro": {
+    "t": "să înveți o limbă nouă",
+    "d": "ce fac altfel oamenii care vorbesc multe limbi: puțin în fiecare zi, vorbesc devreme, se bucură de greșeli"
+   },
+   "pt-BR": {
+    "t": "aprender um idioma novo",
+    "d": "o que quem fala muitos idiomas faz de diferente: um pouco todo dia, falar cedo, curtir os próprios erros"
+   },
+   "tr": {
+    "t": "yeni bir dil öğrenmek",
+    "d": "birçok dil konuşan insanlar neyi farklı yapar: her gün biraz, erkenden konuşmak, hatalarından keyif almak"
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/4.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      715,
+      880,
+      130
+     ],
+     "taille": 68
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      130,
+      875,
+      820,
+      400
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "training your brain to focus",
+    "d": "why constant switching wears you out, and how to rebuild deep attention"
+   },
+   "hu": {
+    "t": "hogyan szoktasd az agyad a fókuszra",
+    "d": "miért fáraszt ki az állandó váltogatás, és hogyan építheted újra a mély figyelmet"
+   },
+   "sr": {
+    "t": "kako da naučiš mozak da se fokusira",
+    "d": "zašto te stalno prebacivanje iscrpljuje i kako da povratiš duboku pažnju"
+   },
+   "it": {
+    "t": "allenare il cervello a concentrarsi",
+    "d": "perché passare di continuo da una cosa all'altra ti sfinisce, e come ricostruire un'attenzione profonda"
+   },
+   "ro": {
+    "t": "să-ți antrenezi atenția",
+    "d": "de ce trecerea continuă de la una la alta te epuizează și cum îți refaci atenția profundă"
+   },
+   "pt-BR": {
+    "t": "treinar o cérebro para se concentrar",
+    "d": "por que trocar de tarefa o tempo todo te cansa, e como reconstruir a atenção profunda"
+   },
+   "tr": {
+    "t": "beynini odaklanmaya alıştırmak",
+    "d": "sürekli bir işten ötekine geçmek seni neden yorar ve derin dikkati nasıl yeniden kurarsın"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/5.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      715,
+      880,
+      130
+     ],
+     "taille": 68
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      130,
+      875,
+      820,
+      400
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "talking to the worst parts of yourself",
+    "d": "why fighting your inner critic rarely works, and what listening to it can change"
+   },
+   "hu": {
+    "t": "beszélgess a sötét oldaladdal",
+    "d": "miért nem működik szinte soha, ha harcolsz a belső kritikusoddal, és mit változtathat, ha meghallgatod"
+   },
+   "sr": {
+    "t": "razgovor sa najgorim delovima sebe",
+    "d": "zašto borba sa unutrašnjim kritičarem retko uspeva i šta može da promeni kad ga saslušaš"
+   },
+   "it": {
+    "t": "parlare con le parti peggiori di te",
+    "d": "perché combattere il tuo critico interiore funziona di rado, e cosa può cambiare ascoltarlo"
+   },
+   "ro": {
+    "t": "să vorbești cu umbrele tale",
+    "d": "de ce lupta cu criticul tău interior merge rareori și ce poate schimba faptul că îl asculți"
+   },
+   "pt-BR": {
+    "t": "conversar com as piores partes de você",
+    "d": "por que brigar com o seu crítico interior raramente funciona, e o que ouvi-lo pode mudar"
+   },
+   "tr": {
+    "t": "karanlık yanınla konuşmak",
+    "d": "içindeki eleştirmenle savaşmak neden nadiren işe yarar, onu dinlemek neyi değiştirebilir"
+   }
+  }
+ ]
+}

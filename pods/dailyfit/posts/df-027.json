@@ -1,0 +1,436 @@
+{
+ "id": "df-027",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7617845004685364500",
+  "vues": 20100,
+  "publie_le": "2026-03-16",
+  "accroche": "Relaxing Activities to Avoid Bloating"
+ },
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@dailyfitfoodies/photo/7617845004685364500",
+ "titre": {
+  "en": "Relaxing Activities to Avoid Bloating",
+  "sr": "Opuštajuće aktivnosti protiv nadutosti",
+  "hu": "Pihentető tevékenységek a puffadás ellen",
+  "it": "Attività rilassanti contro il gonfiore",
+  "pt-BR": "Atividades relaxantes para evitar o inchaço",
+  "ro": "Activități relaxante împotriva balonării",
+  "el": "Χαλαρωτικές δραστηριότητες κατά του φουσκώματος"
+ },
+ "legendes": {
+  "en": "Simple relaxing habits that can help reduce bloating.\n\n#bloating #flatbelly #healthylifestyle #fitness",
+  "sr": "Jednostavne opuštajuće navike koje mogu da pomognu protiv nadutosti.\n\n#nadutost #ravanstomak #zdravživot #fitnes",
+  "hu": "Egyszerű, pihentető szokások, amelyek segíthetnek a puffadás ellen.\n\n#puffadás #laposhas #egészségeséletmód #fitness",
+  "it": "Semplici abitudini rilassanti che possono aiutare contro il gonfiore.\n\n#gonfiore #panciapiatta #stiledivitasano #fitness",
+  "pt-BR": "Hábitos relaxantes simples que podem ajudar a reduzir o inchaço.\n\n#inchaço #barrigachapada #vidasaudavel #fitness",
+  "ro": "Obiceiuri relaxante simple care pot ajuta la reducerea balonării.\n\n#balonare #abdomenplat #stildeviatasanatos #fitness",
+  "el": "Απλές χαλαρωτικές συνήθειες που μπορεί να βοηθήσουν με το φούσκωμα.\n\n#φούσκωμα #επίπεδηκοιλιά #υγιεινήζωή #fitness"
+ },
+ "musique": {
+  "titre": "Little Things - Adrián Berenguer",
+  "url": "https://www.tiktok.com/music/little-things-6981828410792216577"
+ },
+ "images": {
+  "images/source/7617845004685364500/1.jpg": {
+   "source": "sa slide 1",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7617845004685364500",
+   "slide": 1
+  },
+  "images/source/7617845004685364500/2.jpg": {
+   "source": "sa slide 2",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7617845004685364500",
+   "slide": 2
+  },
+  "images/source/7617845004685364500/3.jpg": {
+   "source": "sa slide 3",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7617845004685364500",
+   "slide": 3
+  },
+  "images/source/7617845004685364500/4.jpg": {
+   "source": "sa slide 4",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7617845004685364500",
+   "slide": 4
+  },
+  "images/source/7616670308858219796/1.jpg": {
+   "source": "sa couverture « Morning Habits That Prevent Bloating » (son fond nu, sans illustration), vidée de son titre",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7616670308858219796",
+   "slide": 1
+  },
+  "images/source/7617845004685364500/5.jpg": {
+   "source": "sa slide 5",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7617845004685364500",
+   "slide": 5
+  },
+  "images/source/7617845004685364500/6.jpg": {
+   "source": "sa slide 6",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7617845004685364500",
+   "slide": 6
+  }
+ },
+ "notes": "Son « Relaxing Activities to Avoid Bloating » (20,1 k vues, 16/03). Ses 6 slides au pixel près, son texte retiré sans IA (FSR) et réécrit à ses polices. Un point ajouté au milieu (04, la slide Calyra) : « Food journaling », suivre ses glucides une semaine pour voir un schéma, « I use the Calyra app », sur son fond nu (sa couverture « Morning Habits », sans illustration, vidée de son titre) avec la vraie carte calories et macros de l’appli, libellés traduits. Ses points 04 et 05 renumérotés 05 et 06. Aucune promesse ni conseil médical. 7 langues traduites à la main (17/12).",
+ "slides": [
+  {
+   "image": "images/source/7617845004685364500/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      110,
+      115,
+      860,
+      530
+     ]
+    ],
+    "seuil": 215,
+    "dilate": 7
+   },
+   "texte": {
+    "style": "couverture",
+    "haut": 131,
+    "bas": 738,
+    "titre": {
+     "en": "Relaxing Activities to Avoid Bloating",
+     "sr": "Opuštajuće aktivnosti protiv nadutosti",
+     "hu": "Pihentető tevékenységek a puffadás ellen",
+     "it": "Attività rilassanti contro il gonfiore",
+     "pt-BR": "Atividades relaxantes para evitar o inchaço",
+     "ro": "Activități relaxante împotriva balonării",
+     "el": "Χαλαρωτικές δραστηριότητες κατά του φουσκώματος"
+    },
+    "mise": {
+     "taille": 128,
+     "largeur": 800,
+     "pas": 0.93,
+     "approche": -0.03
+    }
+   },
+   "fond": "images/fond/7617845004685364500/1.jpg"
+  },
+  {
+   "image": "images/source/7617845004685364500/2.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      95,
+      960,
+      524
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 109,
+    "bas": 625,
+    "numero": "01",
+    "titre": {
+     "en": "Deep breathing",
+     "sr": "Duboko disanje",
+     "hu": "Mély légzés",
+     "it": "Respiro lento",
+     "pt-BR": "Respirar fundo",
+     "ro": "Respirație adâncă",
+     "el": "Βαθιές ανάσες"
+    },
+    "phrase": {
+     "en": "Slow breathing helps relax your nervous system and reduces stomach tension.",
+     "sr": "Sporo disanje opušta nerve i napetost u stomaku.",
+     "hu": "A lassú légzés ellazítja az idegeket és a hasat.",
+     "it": "Respirare piano rilassa nervi e stomaco.",
+     "pt-BR": "Respirar devagar relaxa os nervos e o estômago.",
+     "ro": "Respirația lentă relaxează nervii și stomacul.",
+     "el": "Η αργή αναπνοή χαλαρώνει τα νεύρα και το στομάχι."
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 820,
+     "pas_phrase": 72,
+     "largeur_titre": 960
+    }
+   },
+   "fond": "images/fond/7617845004685364500/2.jpg"
+  },
+  {
+   "image": "images/source/7617845004685364500/3.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      144,
+      960,
+      404
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 158,
+    "bas": 554,
+    "numero": "02",
+    "titre": {
+     "en": "Light walking",
+     "sr": "Lagana šetnja",
+     "hu": "Könnyű séta",
+     "it": "Camminata leggera",
+     "pt-BR": "Caminhada leve",
+     "ro": "Plimbare ușoară",
+     "el": "Ελαφρύ περπάτημα"
+    },
+    "phrase": {
+     "en": "A short 10–15 minute walk after meals can stimulate digestion.",
+     "sr": "Kratka šetnja od 10–15 minuta posle jela može da pokrene varenje.",
+     "hu": "Egy rövid, 10–15 perces séta evés után beindíthatja az emésztést.",
+     "it": "Una breve passeggiata di 10–15 minuti dopo i pasti può stimolare la digestione.",
+     "pt-BR": "Uma caminhada curta de 10–15 minutos depois das refeições pode estimular a digestão.",
+     "ro": "O plimbare scurtă de 10–15 minute după masă poate stimula digestia.",
+     "el": "Ένας σύντομος περίπατος 10–15 λεπτών μετά το φαγητό μπορεί να βοηθήσει την πέψη."
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 900,
+     "pas_phrase": 72,
+     "largeur_titre": 880
+    }
+   },
+   "fond": "images/fond/7617845004685364500/3.jpg"
+  },
+  {
+   "image": "images/source/7617845004685364500/4.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      95,
+      960,
+      599
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 109,
+    "bas": 700,
+    "numero": "03",
+    "titre": {
+     "en": "Gentle stretching",
+     "sr": "Lagano istezanje",
+     "hu": "Gyengéd nyújtás",
+     "it": "Stretching leggero",
+     "pt-BR": "Alongamento suave",
+     "ro": "Stretching ușor",
+     "el": "Ήπιες διατάσεις"
+    },
+    "phrase": {
+     "en": "Simple stretches relax the abdominal muscles.",
+     "sr": "Jednostavne vežbe istezanja opuštaju trbušne mišiće.",
+     "hu": "Az egyszerű nyújtások ellazítják a hasizmokat.",
+     "it": "Semplici allungamenti rilassano i muscoli addominali.",
+     "pt-BR": "Alongamentos simples relaxam os músculos abdominais.",
+     "ro": "Întinderile simple relaxează mușchii abdominali.",
+     "el": "Απλές διατάσεις χαλαρώνουν τους κοιλιακούς μύες."
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 820,
+     "pas_phrase": 72,
+     "largeur_titre": 880
+    }
+   },
+   "fond": "images/fond/7617845004685364500/4.jpg"
+  },
+  {
+   "image": "images/source/7616670308858219796/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      120,
+      440,
+      840,
+      580
+     ]
+    ],
+    "seuil": 215,
+    "dilate": 7,
+    "vide": true
+   },
+   "texte": {
+    "style": "point",
+    "haut": 109,
+    "bas": 760,
+    "numero": "04",
+    "titre": {
+     "en": "Food journaling",
+     "sr": "Dnevnik ishrane",
+     "hu": "Étkezési napló",
+     "it": "Diario alimentare",
+     "pt-BR": "Diário alimentar",
+     "ro": "Jurnal alimentar",
+     "el": "Ημερολόγιο φαγητού"
+    },
+    "phrase": {
+     "en": "Track your carbs for a week to spot a pattern. I use the Calyra app.",
+     "sr": "Prati ugljene hidrate nedelju dana da uočiš obrazac. Ja koristim aplikaciju Calyra.",
+     "hu": "Kövesd egy hétig a szénhidrátot, hogy lásd, van-e minta. Én a Calyra alkalmazást használom.",
+     "it": "Traccia i carboidrati per una settimana per capire se c’è uno schema. Io uso l’app Calyra.",
+     "pt-BR": "Registre seus carboidratos por uma semana pra ver se tem um padrão. Eu uso o app Calyra.",
+     "ro": "Notează-ți carbohidrații o săptămână ca să vezi dacă apare un tipar. Eu folosesc aplicația Calyra.",
+     "el": "Κατέγραψε τους υδατάνθρακές σου για μια εβδομάδα για να δεις αν υπάρχει μοτίβο. Εγώ χρησιμοποιώ την εφαρμογή Calyra."
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 880,
+     "pas_phrase": 72,
+     "largeur_titre": 880
+    }
+   },
+   "calyra": {
+    "x": 160,
+    "y": 830,
+    "largeur": 760,
+    "carte": {
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     },
+     "ro": {
+      "calories": "Calorii",
+      "proteines": "Proteine",
+      "lipides": "Grăsimi",
+      "glucides": "Carbohidrați"
+     },
+     "el": {
+      "calories": "Θερμίδες",
+      "proteines": "Πρωτεΐνες",
+      "lipides": "Λιπαρά",
+      "glucides": "Υδατάνθρακες"
+     }
+    }
+   },
+   "fond": "images/fond/7616670308858219796/1-vide.jpg"
+  },
+  {
+   "image": "images/source/7617845004685364500/5.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      96,
+      960,
+      475
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 110,
+    "bas": 577,
+    "numero": "05",
+    "titre": {
+     "en": "Meditation",
+     "sr": "Meditacija",
+     "hu": "Meditáció",
+     "it": "Meditazione",
+     "pt-BR": "Meditação",
+     "ro": "Meditație",
+     "el": "Διαλογισμός"
+    },
+    "phrase": {
+     "en": "Meditation lowers stress hormones that can interfere with digestion.",
+     "sr": "Meditacija snižava hormone stresa koji mogu da ometaju varenje.",
+     "hu": "A meditáció csökkenti a stresszhormonokat, amelyek zavarhatják az emésztést.",
+     "it": "La meditazione abbassa gli ormoni dello stress che possono disturbare la digestione.",
+     "pt-BR": "A meditação reduz os hormônios do estresse que podem atrapalhar a digestão.",
+     "ro": "Meditația scade hormonii de stres care pot încurca digestia.",
+     "el": "Ο διαλογισμός μειώνει τις ορμόνες του στρες που μπορεί να επηρεάζουν την πέψη."
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 820,
+     "pas_phrase": 72,
+     "largeur_titre": 880
+    }
+   },
+   "fond": "images/fond/7617845004685364500/5.jpg"
+  },
+  {
+   "image": "images/source/7617845004685364500/6.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      96,
+      960,
+      528
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 110,
+    "bas": 630,
+    "numero": "06",
+    "titre": {
+     "en": "Quality sleep",
+     "sr": "Kvalitetan san",
+     "hu": "Minőségi alvás",
+     "it": "Sonno di qualità",
+     "pt-BR": "Sono de qualidade",
+     "ro": "Somn de calitate",
+     "el": "Ποιοτικός ύπνος"
+    },
+    "phrase": {
+     "en": "Getting enough rest allows the body to regulate digestion and reduce inflammation in the gut.",
+     "sr": "Dovoljno odmora pomaže telu da reguliše varenje i smanji upalu u crevima.",
+     "hu": "Elég pihenéssel a szervezet jobban szabályozza az emésztést és csökken a bélgyulladás.",
+     "it": "Riposare abbastanza aiuta il corpo a regolare la digestione e a ridurre l’infiammazione intestinale.",
+     "pt-BR": "Descansar o suficiente ajuda o corpo a regular a digestão e reduzir a inflamação no intestino.",
+     "ro": "Odihna suficientă ajută corpul să regleze digestia și să reducă inflamația din intestin.",
+     "el": "Η αρκετή ξεκούραση βοηθά τον οργανισμό να ρυθμίζει την πέψη και να μειώνει τη φλεγμονή στο έντερο."
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 820,
+     "pas_phrase": 72,
+     "largeur_titre": 880
+    }
+   },
+   "fond": "images/fond/7617845004685364500/6.jpg"
+  }
+ ]
+}

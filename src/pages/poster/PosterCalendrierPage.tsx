@@ -39,6 +39,7 @@ import { BoutonAbsence } from "@/features/absences/BoutonAbsence";
 import { DemandeHandle } from "@/features/onboarding/DemandeHandle";
 import { IdentiteACopier } from "@/features/onboarding/IdentiteACopier";
 import { StartWarmupHandle } from "@/features/onboarding/StartWarmupHandle";
+import { CartesFantomesPosteur } from "@/features/fantomes/CarteFantomePosteur";
 import { lireMaPremiereSemaine } from "@/features/onboarding/cinqEtapesApi";
 import { BandeauCohorteRuul, FriseCohorteRuul } from "@/features/onboarding/CohorteRuulCalendrier";
 import { ajouterJours, formaterJour, partiesParis, premierPaiementRuul } from "@/features/onboarding/datesRuul";
@@ -62,7 +63,7 @@ import { calendrierWarmup, lundiApres, premierJourPosts } from "@/features/moteu
 import { useAuth } from "@/features/auth/AuthContext";
 import { cn } from "@/lib/utils";
 import { localeDate } from "@/locales/localeDate";
-import { useParrainageActif } from "@/features/bonus/parrainageActif";
+import { useBonusParrainage, useParrainageActif } from "@/features/bonus/parrainageActif";
 import { ChecklistRuul } from "@/features/ruul/ChecklistRuul";
 import { lireMonEmailRuul, lireMonOnboardingRuul } from "@/features/ruul/api";
 
@@ -258,6 +259,7 @@ export function PosterCalendrierPage() {
   const { t, i18n } = useTranslation();
   const { user } = useAuth();
   const parrainage = useParrainageActif();
+  const bonusParrainage = useBonusParrainage();
   const jour = aujourdhui();
   // Page laissée ouverte la nuit (Olena, 29/10) : sans le jour dans la clé ni
   // rechargement au retour sur l'onglet, « Today » gardait la liste de la
@@ -440,6 +442,8 @@ export function PosterCalendrierPage() {
 
       {/* Compte recréé (0368) : quoi faire, en haut de son espace. */}
       <BandeauRecreation actif={Boolean(user?.id)} />
+      {/* 1136 (Adrien, 17/12) : un compte fantôme dont le warm-up était lancé : « I'm here, sorry, I can start ». */}
+      <CartesFantomesPosteur comptes={comptes} />
 
       {/* 21/11 (Max) : posteur RUUL pas prêt : le bloc « Get paid » tout en haut (impossible à fermer). */}
       <BlocGetPaid />
@@ -630,7 +634,7 @@ export function PosterCalendrierPage() {
             </div>
             <div className="min-w-0 flex-1 space-y-1">
               <p className="text-sm font-semibold">{t("referral.dashTitre")}</p>
-              <p className="text-sm text-muted-foreground">{t("referral.dashCorps")}</p>
+              <p className="text-sm text-muted-foreground">{t("referral.dashCorps", { montant: bonusParrainage, total: bonusParrainage * 10 })}</p>
               <p className="text-xs font-medium text-primary">{t("referral.dashLien")}</p>
             </div>
           </div>

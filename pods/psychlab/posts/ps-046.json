@@ -1,0 +1,559 @@
+{
+ "id": "ps-046",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@helidoe/photo/7582702290147003670",
+  "vues": 20700,
+  "publie_le": "2025-12-11",
+  "accroche": "short video essays you can watch instead of doomscrolling"
+ },
+ "titre": {
+  "en": "big ideas to think about instead of doomscrolling",
+  "hu": "nagy gondolatok görgetés helyett",
+  "sr": "velike ideje za razmišljanje umesto skrolovanja",
+  "it": "grandi idee su cui riflettere invece di scrollare",
+  "ro": "idei mari la care să te gândești în loc să dai scroll",
+  "pt-BR": "grandes ideias para pensar em vez de rolar o feed",
+  "tr": "kaydırmak yerine üzerine düşüneceğin fikirler"
+ },
+ "legendes": {
+  "en": "which one changed the way you think?\n\n#selfeducation #creativity #philosophy",
+  "hu": "melyik változtatta meg, ahogy gondolkodsz?\n\n#önképzés #kreativitás #filozófia",
+  "sr": "koja ti je promenila način razmišljanja?\n\n#samoobrazovanje #kreativnost #filozofija",
+  "it": "quale ha cambiato il tuo modo di pensare?\n\n#cultura #creatività #filosofia",
+  "ro": "care ți-a schimbat felul de a gândi?\n\n#educatie #creativitate #filozofie",
+  "pt-BR": "qual mudou seu jeito de pensar?\n\n#autodidata #criatividade #filosofia",
+  "tr": "hangisi düşünme biçimini değiştirdi?\n\n#kendinigeliştir #yaratıcılık #felsefe"
+ },
+ "musique": {
+  "titre": "original sound (sa musique)",
+  "url": "https://www.tiktok.com/music/original-sound-7494521297108486955"
+ },
+ "images": {
+  "images/source/7570296051882593558/1.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 1
+  },
+  "images/fond/couverture-oct8.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 1
+  },
+  "images/source/7558113111946038551/2.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  },
+  "images/fond/baroque.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  },
+  "images/source/7560793699752348950/4.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 4
+  },
+  "images/fond/livres.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 2
+  },
+  "images/source/7556716656752397590/3.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 3
+  },
+  "images/source/7558113111946038551/5.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 5
+  },
+  "images/source/7560793699752348950/5.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 5
+  },
+  "images/source/7556716656752397590/6.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 6
+  }
+ },
+ "notes": "Remake d'un post prouvé de @helidoe (second compte modèle du label) : « short video essays you can watch instead of doomscrolling » (20,7 k vues, 11/12/2025). Son accroche, sa structure (une idée par slide, une phrase en minuscules) et son nombre de slides ; SANS IA. Ses photos (une par slide, son texte dessus, des marques et des visages) ne se nettoient pas sans IA : chaque idée est posée sur les fonds propres du podz (ses slides de @psychlab0, son texte effacé par `npm run fond`), une photo par slide comme chez elle. Ses sept slides de miniatures YouTube (une autre plateforme, des chaînes, des visages, des films) enfreignent nos règles : chaque essai devient son idée en texte, un titre et une phrase, sans chaîne ni plateforme (règle du 14/12). Sans « consumerism… » (un essai politique) ni « Whiplash vs. Black Swan » (deux films) ; la slide Sophia au milieu, 4e sur 7. Sa couverture du 8/11, son salon baroque, ses vieux livres du 2/10 et du 13/10. Aucune autre appli ni marque citée, aucun chiffre en Cormorant, aucune célébrité.",
+ "slides": [
+  {
+   "image": "images/source/7570296051882593558/1.jpg",
+   "fond": "images/fond/couverture-oct8.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      150,
+      925,
+      790,
+      180
+     ]
+    },
+    {
+     "id": "marque",
+     "type": "flou",
+     "box": [
+      995,
+      95,
+      85,
+      115
+     ]
+    },
+    {
+     "id": "enseigne",
+     "type": "flou",
+     "box": [
+      855,
+      115,
+      70,
+      60
+     ]
+    },
+    {
+     "id": "eleves",
+     "type": "flou",
+     "box": [
+      120,
+      1810,
+      200,
+      110
+     ]
+    }
+   ],
+   "en": {
+    "c": "big ideas to think about\ninstead of doomscrolling"
+   },
+   "hu": {
+    "c": "nagy gondolatok\ngörgetés helyett"
+   },
+   "sr": {
+    "c": "velike ideje za razmišljanje\numesto skrolovanja"
+   },
+   "it": {
+    "c": "grandi idee su cui riflettere\ninvece di scrollare"
+   },
+   "ro": {
+    "c": "idei mari la care să te gândești\nîn loc să dai scroll"
+   },
+   "pt-BR": {
+    "c": "grandes ideias para pensar\nem vez de rolar o feed"
+   },
+   "tr": {
+    "c": "kaydırmak yerine\nüzerine düşüneceğin fikirler"
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/2.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      715,
+      880,
+      130
+     ],
+     "taille": 68
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      130,
+      875,
+      820,
+      400
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "those who curate, and those who consume",
+    "d": "if you're not making your own world, you're living in someone else's"
+   },
+   "hu": {
+    "t": "akik válogatnak, és akik fogyasztanak",
+    "d": "ha nem a saját világodat építed, akkor valaki másénak élsz"
+   },
+   "sr": {
+    "t": "oni koji biraju i oni koji samo troše",
+    "d": "ako ne stvaraš svoj svet, živiš u tuđem"
+   },
+   "it": {
+    "t": "chi sceglie e chi consuma",
+    "d": "se non costruisci il tuo mondo, vivi in quello di qualcun altro"
+   },
+   "ro": {
+    "t": "cei care aleg și cei care doar consumă",
+    "d": "dacă nu-ți construiești propria lume, trăiești în lumea altcuiva"
+   },
+   "pt-BR": {
+    "t": "quem escolhe e quem só consome",
+    "d": "se você não está criando o seu mundo, está vivendo no de outra pessoa"
+   },
+   "tr": {
+    "t": "seçenler ve sadece tüketenler",
+    "d": "kendi dünyanı kurmuyorsan, başkasınınkinde yaşıyorsun"
+   }
+  },
+  {
+   "image": "images/source/7560793699752348950/4.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      520,
+      880,
+      720
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      550,
+      880,
+      130
+     ],
+     "taille": 68
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      130,
+      710,
+      820,
+      400
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "self-education against brain rot",
+    "d": "why learning on your own terms is the best way to protect your attention"
+   },
+   "hu": {
+    "t": "önképzés az agyzsibbadás ellen",
+    "d": "miért a saját tempódban tanulás a legjobb módja annak, hogy megvédd a figyelmedet"
+   },
+   "sr": {
+    "t": "samoučenje protiv otupelosti",
+    "d": "zašto je učenje po tvojim pravilima najbolji način da zaštitiš svoju pažnju"
+   },
+   "it": {
+    "t": "imparare da sola contro l'apatia",
+    "d": "perché imparare alle tue condizioni è il modo migliore per proteggere la tua attenzione"
+   },
+   "ro": {
+    "t": "autoeducația contra amorțelii",
+    "d": "de ce să înveți în ritmul tău e cel mai bun mod de a-ți proteja atenția"
+   },
+   "pt-BR": {
+    "t": "aprender sozinha contra o tédio",
+    "d": "por que aprender do seu jeito é a melhor forma de proteger a sua atenção"
+   },
+   "tr": {
+    "t": "beyin çürümesine karşı öğrenmek",
+    "d": "kendi kurallarınla öğrenmek neden dikkatini korumanın en iyi yolu"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/3.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      455,
+      525,
+      170,
+      170
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "feed your mind instead",
+    "d": "I use the Sophia app: short lessons written by teachers (history, philosophy, science), with a quiz after each one. Ten minutes a day."
+   },
+   "hu": {
+    "t": "tápláld inkább az elmédet",
+    "d": "A Sophia alkalmazást használom: tanárok által írt rövid leckék (történelem, filozófia, tudomány), mindegyik után egy kvízzel. Napi tíz perc."
+   },
+   "sr": {
+    "t": "radije nahrani svoj um",
+    "d": "Koristim aplikaciju Sophia: kratke lekcije koje su napisali nastavnici (istorija, filozofija, nauka), sa kvizom posle svake. Deset minuta dnevno."
+   },
+   "it": {
+    "t": "nutri la tua mente, piuttosto",
+    "d": "Uso l'app Sophia: brevi lezioni scritte da insegnanti (storia, filosofia, scienze), con un quiz dopo ognuna. Dieci minuti al giorno."
+   },
+   "ro": {
+    "t": "hrănește-ți mai bine mintea",
+    "d": "Folosesc aplicația Sophia: lecții scurte scrise de profesori (istorie, filozofie, științe), cu un test scurt după fiecare. Zece minute pe zi."
+   },
+   "pt-BR": {
+    "t": "alimente a sua mente",
+    "d": "Eu uso o app Sophia: aulas curtas escritas por professores (história, filosofia, ciências), com um quiz depois de cada uma. Dez minutos por dia."
+   },
+   "tr": {
+    "t": "bunun yerine zihnini besle",
+    "d": "Sophia uygulamasını kullanıyorum: öğretmenlerin yazdığı kısa dersler (tarih, felsefe, bilim) ve her birinin ardından kısa bir test. Günde on dakika."
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/5.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      715,
+      880,
+      130
+     ],
+     "taille": 68
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      130,
+      875,
+      820,
+      400
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "what actually makes you creative",
+    "d": "why creativity comes from mixing the things you love, not from chasing ideas no one has ever had"
+   },
+   "hu": {
+    "t": "mitől leszel valójában kreatív",
+    "d": "miért abból születik a kreativitás, hogy összekevered, amit szeretsz, és nem abból, hogy soha nem látott ötleteket hajszolsz"
+   },
+   "sr": {
+    "t": "šta te zaista čini kreativnom",
+    "d": "zašto kreativnost nastaje kad spojiš ono što voliš, a ne kad juriš ideje koje niko nikad nije imao"
+   },
+   "it": {
+    "t": "cosa ti rende davvero creativa",
+    "d": "perché la creatività nasce dal mescolare ciò che ami, non dall'inseguire idee che nessuno ha mai avuto"
+   },
+   "ro": {
+    "t": "ce te face cu adevărat creativă",
+    "d": "de ce creativitatea vine din amestecul lucrurilor pe care le iubești, nu din goana după idei pe care nu le-a avut nimeni"
+   },
+   "pt-BR": {
+    "t": "o que realmente te torna criativa",
+    "d": "por que a criatividade vem de misturar o que você ama, e não de correr atrás de ideias que ninguém nunca teve"
+   },
+   "tr": {
+    "t": "seni asıl yaratıcı yapan şey",
+    "d": "yaratıcılık neden sevdiğin şeyleri karıştırmaktan doğar, kimsenin aklına gelmemiş fikirlerin peşinden koşmaktan değil"
+   }
+  },
+  {
+   "image": "images/source/7560793699752348950/5.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      520,
+      880,
+      720
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      550,
+      880,
+      130
+     ],
+     "taille": 68
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      130,
+      710,
+      820,
+      400
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "the paradox of self-awareness",
+    "d": "why knowing yourself very well can also make it harder to simply live"
+   },
+   "hu": {
+    "t": "az önismeret paradoxona",
+    "d": "miért nehezítheti meg az egyszerű életet, ha nagyon jól ismered önmagad"
+   },
+   "sr": {
+    "t": "paradoks samosvesti",
+    "d": "zašto te dobro poznavanje sebe ponekad sprečava da jednostavno živiš"
+   },
+   "it": {
+    "t": "il paradosso della consapevolezza di sé",
+    "d": "perché conoscerti molto bene può anche renderti più difficile vivere e basta"
+   },
+   "ro": {
+    "t": "paradoxul conștiinței de sine",
+    "d": "de ce a te cunoaște foarte bine te poate împiedica uneori să trăiești pur și simplu"
+   },
+   "pt-BR": {
+    "t": "o paradoxo do autoconhecimento",
+    "d": "por que se conhecer muito bem também pode tornar mais difícil simplesmente viver"
+   },
+   "tr": {
+    "t": "öz farkındalığın paradoksu",
+    "d": "kendini çok iyi tanımak neden sadece yaşamayı da zorlaştırabilir"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/6.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      715,
+      880,
+      130
+     ],
+     "taille": 68
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      130,
+      875,
+      820,
+      400
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "the power of believing in yourself",
+    "d": "how expecting to succeed changes what you are willing to try"
+   },
+   "hu": {
+    "t": "az önbizalom ereje",
+    "d": "hogyan változtatja meg, hogy mit mersz kipróbálni, ha számítasz a sikerre"
+   },
+   "sr": {
+    "t": "snaga verovanja u sebe",
+    "d": "kako očekivanje uspeha menja ono što si spremna da probaš"
+   },
+   "it": {
+    "t": "il potere di credere in te stessa",
+    "d": "come aspettarti di riuscire cambia ciò che sei disposta a tentare"
+   },
+   "ro": {
+    "t": "puterea de a crede în tine",
+    "d": "cum schimbă așteptarea succesului lucrurile pe care ești dispusă să le încerci"
+   },
+   "pt-BR": {
+    "t": "o poder de acreditar em si mesma",
+    "d": "como esperar dar certo muda o que você está disposta a tentar"
+   },
+   "tr": {
+    "t": "kendine inanmanın gücü",
+    "d": "başarıyı beklemek, denemeye istekli olduğun şeyleri nasıl değiştirir"
+   }
+  }
+ ]
+}

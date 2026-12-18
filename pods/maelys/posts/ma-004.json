@@ -19,7 +19,8 @@
     "de": "was angst mit deinem körper macht, ohne dass du es merkst",
     "el": "τι κάνει το άγχος στο σώμα σου χωρίς να το καταλαβαίνεις",
     "es-419": "lo que la ansiedad le hace a tu cuerpo sin que te des cuenta",
-    "sk": "čo robí úzkosť s tvojím telom, bez toho aby si si to všimla"
+    "sk": "čo robí úzkosť s tvojím telom, bez toho aby si si to všimla",
+    "cs": "co dělá úzkost s tvým tělem, aniž by sis toho všimla"
   },
   "legendes": {
     "fr": "courage <3\n\n#santementale #anxiete #pourtoi",
@@ -33,7 +34,8 @@
     "de": "kopf hoch <3\n\n#mentalegesundheit #angst #fyp",
     "el": "κουράγιο <3\n\n#ψυχικήυγεία #άγχος #fyp",
     "es-419": "ánimo <3\n\n#saludmental #ansiedad #parati",
-    "sk": "drž sa <3\n\n#dusevnezdravie #uzkost #fyp"
+    "sk": "drž sa <3\n\n#dusevnezdravie #uzkost #fyp",
+    "cs": "drž se <3\n\n#dusevnizdravi #uzkost #fyp"
   },
   "musique": {
     "titre": "Tattoo (Instrumental) - ShyBully",
@@ -148,16 +150,20 @@
         "s": "von einem mädchen, das seit\nzwei jahren angst hat"
       },
       "el": {
-        "t": "τι κάνει το άγχος στο σώμα σου χωρίς να\nτο καταλαβαίνεις",
-        "s": "από ένα κορίτσι\nμε άγχος\nεδώ και δύο χρόνια"
+        "t": "τι κάνει το άγχος στο σώμα σου χωρίς να το καταλαβαίνεις",
+        "s": "από ένα κορίτσι με άγχος\nεδώ και δύο χρόνια"
       },
       "es-419": {
-        "t": "lo que la ansiedad le hace a tu cuerpo sin que te\ndes cuenta",
-        "s": "de una chica\ncon ansiedad\ndesde hace dos años"
+        "t": "lo que la ansiedad le hace a tu cuerpo sin que te des cuenta",
+        "s": "de una chica con ansiedad\ndesde hace dos años"
       },
       "sk": {
-        "t": "čo robí úzkosť s tvojím telom, bez toho aby si si\nto všimla",
+        "t": "čo robí úzkosť s tvojím telom, bez toho aby si si to všimla",
         "s": "od dievčaťa, ktoré má\núzkosť už dva roky"
+      },
+      "cs": {
+        "t": "co dělá úzkost s tvým tělem, aniž by sis toho všimla",
+        "s": "od holky, která má\núzkost už dva roky"
       }
     },
     {
@@ -222,6 +228,10 @@
       "sk": {
         "t": "1.ramená prilepené k ušiam",
         "c": "už si to ani nevšímaš. úzkosť sa ti usadila v ramenách a tie sa už neuvoľnia."
+      },
+      "cs": {
+        "t": "1.ramena přilepená k uším",
+        "c": "už si toho ani nevšímáš. úzkost se ti usadila v ramenou a ta už se neuvolní."
       }
     },
     {
@@ -273,7 +283,7 @@
       },
       "de": {
         "t": "2.den ganzen tag seufzen",
-        "c": "du seufzt, ohne zu wissen, warum. du atmest nicht mehr normal, weil _die angst dich_\n_daran hindert_."
+        "c": "du seufzt, ohne zu wissen, warum. du atmest nicht mehr normal, weil _die angst dich daran hindert_."
       },
       "el": {
         "t": "2.να αναστενάζεις όλη μέρα",
@@ -286,6 +296,10 @@
       "sk": {
         "t": "2.vzdychať celý deň",
         "c": "vzdycháš a nevieš prečo. už nedýchaš normálne, lebo _úzkosť ti v tom bráni_."
+      },
+      "cs": {
+        "t": "2.vzdychat celý den",
+        "c": "vzdycháš a nevíš proč. už nedýcháš normálně, protože _ti v tom úzkost brání_."
       }
     },
     {
@@ -349,7 +363,11 @@
       },
       "sk": {
         "t": "3.obhrýzať si nechty alebo škrabať kožu",
-        "c": "robíš to bez rozmýšľania, keď rozprávaš alebo pred obrazovkou. tvoje ruky uvoľňujú _napätie_\n_z úzkosti_."
+        "c": "robíš to bez rozmýšľania, keď rozprávaš alebo pred obrazovkou. tvoje ruky uvoľňujú _napätie z úzkosti_."
+      },
+      "cs": {
+        "t": "3.kousat si nehty nebo drásat kůži",
+        "c": "děláš to bez přemýšlení, když mluvíš nebo před obrazovkou. tvoje ruce uvolňují _napětí z úzkosti_."
       }
     },
     {
@@ -400,7 +418,7 @@
         "c": "bir kapı çarpıyor ve kalbin yerinden fırlıyor. beynin her şeyi izliyor, _her zaman, her_\n_ihtimale karşı_."
       },
       "de": {
-        "t": "4.beim kleinsten\ngeräusch zusammenzucken",
+        "t": "4.beim kleinsten geräusch zusammenzucken",
         "c": "eine tür knallt und dein herz springt. dein gehirn überwacht alles, _die ganze zeit, für alle fälle_."
       },
       "el": {
@@ -412,8 +430,12 @@
         "c": "una puerta se azota y tu corazón da un salto. tu cerebro vigila todo, _todo el tiempo, por si acaso_."
       },
       "sk": {
-        "t": "4.strhnúť sa pri\nnajmenšom zvuku",
+        "t": "4.strhnúť sa pri najmenšom zvuku",
         "c": "buchnú dvere a srdce ti poskočí. mozog stráži všetko, _stále, pre istotu_."
+      },
+      "cs": {
+        "t": "4.leknout se při sebemenším zvuku",
+        "c": "bouchnou dveře a srdce ti poskočí. mozek hlídá všechno, _pořád, pro jistotu_."
       }
     },
     {
@@ -482,8 +504,12 @@
         "c": "tu cabeza está tan llena de pensamientos ansiosos que _no queda espacio para lo demás_.\n\nyo uso _la app Artura_ para salir de esos pensamientos: fue creada para reducir la ansiedad aprendiendo sobre arte, una pintura a la vez. y a mí me funcionó."
       },
       "sk": {
-        "t": "5.zabudnúť, čo ti\npráve povedali",
+        "t": "5.zabudnúť, čo ti práve povedali",
         "c": "hlavu máš tak plnú úzkostných myšlienok, že _na nič iné už nie je miesto_.\n\nja používam _aplikáciu Artura_, aby som sa z tých myšlienok dostala: vznikla na to, aby znižovala úzkosť cez učenie o umení, jeden obraz po druhom. a u mňa to zabralo."
+      },
+      "cs": {
+        "t": "5.zapomenout, co ti\nprávě řekli",
+        "c": "hlavu máš tak plnou úzkostných myšlenek, že _na nic jiného už není místo_.\n\npoužívám _aplikaci Artura_, abych se z těch myšlenek dostala: vznikla, aby snižovala úzkost díky poznávání umění, jeden obraz po druhém. a u mě to fungovalo."
       }
     },
     {
@@ -534,20 +560,24 @@
         "c": "şişkinlik, kramplar, dışarı çıkmadan önce karın ağrısı. _miden strese senden önce tepki veriyor_."
       },
       "de": {
-        "t": "6.ein bauch,\nder verrücktspielt",
+        "t": "6.ein bauch, der verrücktspielt",
         "c": "blähungen, krämpfe, bauchweh, bevor du rausgehst. _dein bauch reagiert vor dir auf stress_."
       },
       "el": {
-        "t": "6.ένα στομάχι που κάνει\nό,τι θέλει",
+        "t": "6.ένα στομάχι που κάνει ό,τι θέλει",
         "c": "φούσκωμα, κράμπες, πόνος στην κοιλιά πριν βγεις. _το στομάχι σου αντιδρά στο στρες πριν από σένα_."
       },
       "es-419": {
         "t": "6.un estómago que hace lo que quiere",
-        "c": "inflamación, cólicos, dolor de panza antes de salir. _tu estómago reacciona al estrés antes_\n_que tú_."
+        "c": "inflamación, cólicos, dolor de panza antes de salir. _tu estómago reacciona al estrés antes que tú_."
       },
       "sk": {
-        "t": "6.brucho, ktoré si robí,\nčo chce",
+        "t": "6.brucho, ktoré si robí, čo chce",
         "c": "nafukovanie, kŕče, bolesť brucha pred odchodom. _tvoje brucho reaguje na stres skôr ako ty_."
+      },
+      "cs": {
+        "t": "6.břicho, které si dělá,\nco chce",
+        "c": "nadýmání, křeče, bolest břicha před odchodem. _tvoje břicho reaguje na stres dřív než ty_."
       }
     },
     {
@@ -603,7 +633,7 @@
       },
       "el": {
         "t": "7.να νιώθεις άδεια χωρίς να έχεις κάνει τίποτα",
-        "c": "κάθισες όλη μέρα κι όμως είσαι εξαντλημένη. το άγχος _κουράζει όσο μια_\n_πραγματική προσπάθεια_."
+        "c": "κάθισες όλη μέρα κι όμως είσαι εξαντλημένη. το άγχος _κουράζει όσο μια πραγματική προσπάθεια_."
       },
       "es-419": {
         "t": "7.sentirte vacía sin haber hecho nada",
@@ -612,6 +642,10 @@
       "sk": {
         "t": "7.cítiť sa vyžmýkaná bez toho, aby si niečo robila",
         "c": "celý deň si sedela, a aj tak si vyčerpaná. úzkosť _unaví rovnako ako skutočná námaha_."
+      },
+      "cs": {
+        "t": "7.cítit se vyždímaná, aniž bys něco dělala",
+        "c": "celý den jsi seděla, a stejně jsi vyčerpaná. úzkost _unaví stejně jako skutečná námaha_."
       }
     },
     {
@@ -661,7 +695,7 @@
         "c": "unutmamak için kaydet :)\ntakip et <3"
       },
       "de": {
-        "c": "speichern, um es nicht zu\nvergessen :)\nfolg mir <3"
+        "c": "speichern, um es nicht zu vergessen :)\nfolg mir <3"
       },
       "el": {
         "c": "αποθήκευσε για να μην το ξεχάσεις :)\nκάνε follow <3"
@@ -671,6 +705,9 @@
       },
       "sk": {
         "c": "ulož si to, nech nezabudneš :)\nsleduj ma <3"
+      },
+      "cs": {
+        "c": "ulož si to, ať nezapomeneš :)\nsleduj mě <3"
       }
     }
   ]

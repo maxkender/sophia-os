@@ -1,0 +1,1086 @@
+{
+ "id": "kx-017",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@kai.maxed/photo/7706656670847339784",
+  "vues": 57700,
+  "publie_le": "2026-11-10",
+  "accroche": "HOW TO BECOME INSTANTLY ATTRACTIVE"
+ },
+ "titre": {
+  "en": "How to become instantly attractive",
+  "sr": "Kako da odmah postaneš privlačan",
+  "hu": "Hogyan legyél azonnal vonzó",
+  "it": "Come diventare subito attraente",
+  "ro": "Cum să devii instant atrăgător",
+  "de": "So wirst du sofort attraktiv",
+  "tr": "Anında çekici olmanın yolu"
+ },
+ "legendes": {
+  "en": "Small habits, big difference 🔥 #GlowUp #glowuptips #SelfImprovement #groomingtips #attractiveness",
+  "sr": "Male navike, velika razlika 🔥 #glowup #samorazvoj #nega #muškarci #izgled",
+  "hu": "Apró szokások, nagy különbség 🔥 #glowup #onfejlesztes #apolas #ferfiak #kinezet",
+  "it": "Piccole abitudini, grande differenza 🔥 #glowup #crescitapersonale #curapersonale #uomo #consigli",
+  "ro": "Obiceiuri mici, diferență mare 🔥 #glowup #dezvoltarepersonala #ingrijire #barbati #aspect",
+  "de": "Kleine Gewohnheiten, großer Unterschied 🔥 #glowup #selbstverbesserung #pflege #männer #tipps",
+  "tr": "Küçük alışkanlıklar, büyük fark 🔥 #glowup #kişiselgelişim #bakım #erkek #ipuçları"
+ },
+ "musique": {
+  "titre": "som original - 𝐑𝐊𝐙'",
+  "url": "https://www.tiktok.com/music/som-original-7680872395159489298"
+ },
+ "notes": "Remake de son post « HOW TO BECOME INSTANTLY ATTRACTIVE » (10/11, 57,7 k vues, rang 10 du manifeste), même musique. SES 6 slides au pixel près, son personnage compris ; son gabarit « titre souligné, trois points 01 / 02 / 03 » (titres et points en League Gothic, `titre` avec `police: \"gothique\"`, `souligne: true` et `align: \"gauche\"` ; légendes en Poppins 400, `texte` avec `pleine: true`), ajouté à l'atelier le 8/12. « 01 / Mewing » (langue au palais pour la mâchoire) → « Nasal breathing », le même dessin de bouche ; « Vaseline » → « Brow balm », la marque du pot floutée ; « reduce breakouts » → « can help your skin look clearer ». Sa case LooksLab (« Hair analysis », captures, logo, « LINK IN MY BIO ») devient la case Calyra : « Eat enough protein », le cheveu est fait de kératine, la carte calories et macros de l'appli, libellés traduits, et son logo. Textes traduits à la main dans les 7 langues (8/12).",
+ "images": {
+  "images/source/7706656670847339784/1.jpg": {
+   "source": "sa slide 1 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7706656670847339784",
+   "slide": 1
+  },
+  "images/source/7706656670847339784/2.jpg": {
+   "source": "sa slide 2 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7706656670847339784",
+   "slide": 2
+  },
+  "images/source/7706656670847339784/3.jpg": {
+   "source": "sa slide 3 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7706656670847339784",
+   "slide": 3
+  },
+  "images/source/7706656670847339784/4.jpg": {
+   "source": "sa slide 4 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7706656670847339784",
+   "slide": 4
+  },
+  "images/source/7706656670847339784/5.jpg": {
+   "source": "sa slide 5 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7706656670847339784",
+   "slide": 5
+  },
+  "images/source/7706656670847339784/6.jpg": {
+   "source": "sa slide 6 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7706656670847339784",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7706656670847339784/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      50,
+      190,
+      1340,
+      560
+     ],
+     "taille": 178
+    }
+   ],
+   "en": {
+    "t": "HOW TO\nBECOME INSTANTLY\n{ATTRACTIVE}"
+   },
+   "sr": {
+    "t": "KAKO DA\nODMAH POSTANEŠ\n{PRIVLAČAN}"
+   },
+   "hu": {
+    "t": "HOGYAN LEGYÉL\nAZONNAL\n{VONZÓ}"
+   },
+   "it": {
+    "t": "COME DIVENTARE\nSUBITO\n{ATTRAENTE}"
+   },
+   "ro": {
+    "t": "CUM SĂ DEVII\nINSTANT\n{ATRĂGĂTOR}"
+   },
+   "de": {
+    "t": "SO WIRST DU\nSOFORT\n{ATTRAKTIV}"
+   },
+   "tr": {
+    "t": "ANINDA\n{ÇEKİCİ}\nOLMANIN YOLU"
+   }
+  },
+  {
+   "image": "images/source/7706656670847339784/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      150,
+      133,
+      1140,
+      193
+     ],
+     "taille": 169,
+     "police": "gothique",
+     "espace": 2,
+     "ombre": false,
+     "souligne": true,
+     "ecart": 41,
+     "epais": 11
+    },
+    {
+     "id": "a1",
+     "type": "titre",
+     "box": [
+      116,
+      436,
+      656,
+      92
+     ],
+     "taille": 81,
+     "police": "gothique",
+     "espace": 1.2,
+     "ombre": false,
+     "align": "gauche"
+    },
+    {
+     "id": "c1",
+     "type": "texte",
+     "box": [
+      97,
+      557,
+      685,
+      220
+     ],
+     "taille": 44,
+     "espace": 1.5,
+     "police": "fin",
+     "align": "gauche",
+     "ancre": "haut",
+     "interligne": 1.136,
+     "pleine": true,
+     "lignes": 3
+    },
+    {
+     "id": "a2",
+     "type": "titre",
+     "box": [
+      116,
+      921,
+      721,
+      92
+     ],
+     "taille": 81,
+     "police": "gothique",
+     "espace": 1.2,
+     "ombre": false,
+     "align": "gauche"
+    },
+    {
+     "id": "c2",
+     "type": "texte",
+     "box": [
+      97,
+      1042,
+      750,
+      220
+     ],
+     "taille": 44,
+     "espace": 1.5,
+     "police": "fin",
+     "align": "gauche",
+     "ancre": "haut",
+     "interligne": 1.136,
+     "pleine": true,
+     "lignes": 3
+    },
+    {
+     "id": "a3",
+     "type": "titre",
+     "box": [
+      116,
+      1406,
+      767,
+      92
+     ],
+     "taille": 81,
+     "police": "gothique",
+     "espace": 1.2,
+     "ombre": false,
+     "align": "gauche"
+    },
+    {
+     "id": "c3",
+     "type": "texte",
+     "box": [
+      97,
+      1527,
+      796,
+      220
+     ],
+     "taille": 44,
+     "espace": 1.5,
+     "police": "fin",
+     "align": "gauche",
+     "ancre": "haut",
+     "interligne": 1.136,
+     "pleine": true,
+     "lignes": 3
+    }
+   ],
+   "en": {
+    "t": "JAWLINE",
+    "a1": "01 / {Nasal breathing}",
+    "c1": "Breathe through your nose and keep your lips closed during the day.",
+    "a2": "02 / {Fix posture}",
+    "c2": "Keep your head straight and chin tucked for a sharper neck and jawline.",
+    "a3": "03 / {Cardio}",
+    "c3": "Regular cardio helps reduce overall body fat and reveal your jawline."
+   },
+   "sr": {
+    "t": "VILICA",
+    "a1": "01 / {Disanje na nos}",
+    "c1": "Diši na nos i drži usne zatvorene tokom dana.",
+    "a2": "02 / {Popravi držanje}",
+    "c2": "Drži glavu pravo i bradu blago uvučenu za oštriji vrat i vilicu.",
+    "a3": "03 / {Kardio}",
+    "c3": "Redovan kardio pomaže da smanjiš masno tkivo i istakneš vilicu."
+   },
+   "hu": {
+    "t": "ÁLLKAPOCS",
+    "a1": "01 / {Orron át légzés}",
+    "c1": "Napközben az orrodon át lélegezz, csukott szájjal.",
+    "a2": "02 / {Javíts a tartásodon}",
+    "c2": "Tartsd egyenesen a fejed, az állad kissé behúzva: élesebb nyak és állvonal.",
+    "a3": "03 / {Kardió}",
+    "c3": "A rendszeres kardió segít csökkenteni a testzsírt és kiemelni az állvonalat."
+   },
+   "it": {
+    "t": "MASCELLA",
+    "a1": "01 / {Respira col naso}",
+    "c1": "Respira con il naso e tieni le labbra chiuse durante il giorno.",
+    "a2": "02 / {Correggi la postura}",
+    "c2": "Tieni la testa dritta e il mento indietro per collo e mascella più definiti.",
+    "a3": "03 / {Cardio}",
+    "c3": "Il cardio regolare aiuta a ridurre il grasso corporeo e a far risaltare la mascella."
+   },
+   "ro": {
+    "t": "MAXILAR",
+    "a1": "01 / {Respiră pe nas}",
+    "c1": "Respiră pe nas și ține buzele închise în timpul zilei.",
+    "a2": "02 / {Corectează postura}",
+    "c2": "Ține capul drept și bărbia ușor trasă pentru un gât și un maxilar mai definite.",
+    "a3": "03 / {Cardio}",
+    "c3": "Cardio-ul regulat ajută la reducerea grăsimii corporale și scoate în evidență maxilarul."
+   },
+   "de": {
+    "t": "KIEFERLINIE",
+    "a1": "01 / {Nasenatmung}",
+    "c1": "Atme tagsüber durch die Nase und halte die Lippen geschlossen.",
+    "a2": "02 / {Haltung verbessern}",
+    "c2": "Halte den Kopf gerade und das Kinn leicht zurück: Hals und Kiefer wirken klarer.",
+    "a3": "03 / {Cardio}",
+    "c3": "Regelmäßiges Cardio hilft, Körperfett abzubauen und die Kieferlinie zu zeigen."
+   },
+   "tr": {
+    "t": "ÇENE HATTI",
+    "a1": "01 / {Burundan nefes}",
+    "c1": "Gün içinde burnundan nefes al, dudaklarını kapalı tut.",
+    "a2": "02 / {Duruşunu düzelt}",
+    "c2": "Başını dik, çeneni hafif içeride tut; boyun ve çene hattın daha belirgin olur.",
+    "a3": "03 / {Kardiyo}",
+    "c3": "Düzenli kardiyo vücut yağını azaltmaya ve çene hattını ortaya çıkarmaya yardımcı olur."
+   }
+  },
+  {
+   "image": "images/source/7706656670847339784/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      150,
+      133,
+      1140,
+      193
+     ],
+     "taille": 169,
+     "police": "gothique",
+     "espace": 2,
+     "ombre": false,
+     "souligne": true,
+     "ecart": 41,
+     "epais": 11
+    },
+    {
+     "id": "a1",
+     "type": "titre",
+     "box": [
+      116,
+      436,
+      716,
+      92
+     ],
+     "taille": 81,
+     "police": "gothique",
+     "espace": 1.2,
+     "ombre": false,
+     "align": "gauche"
+    },
+    {
+     "id": "c1",
+     "type": "texte",
+     "box": [
+      97,
+      557,
+      745,
+      220
+     ],
+     "taille": 44,
+     "espace": 1.5,
+     "police": "fin",
+     "align": "gauche",
+     "ancre": "haut",
+     "interligne": 1.136,
+     "pleine": true,
+     "lignes": 3
+    },
+    {
+     "id": "a2",
+     "type": "titre",
+     "box": [
+      116,
+      921,
+      745,
+      92
+     ],
+     "taille": 81,
+     "police": "gothique",
+     "espace": 1.2,
+     "ombre": false,
+     "align": "gauche"
+    },
+    {
+     "id": "c2",
+     "type": "texte",
+     "box": [
+      97,
+      1042,
+      774,
+      220
+     ],
+     "taille": 44,
+     "espace": 1.5,
+     "police": "fin",
+     "align": "gauche",
+     "ancre": "haut",
+     "interligne": 1.136,
+     "pleine": true,
+     "lignes": 3
+    },
+    {
+     "id": "a3",
+     "type": "titre",
+     "box": [
+      116,
+      1406,
+      742,
+      92
+     ],
+     "taille": 81,
+     "police": "gothique",
+     "espace": 1.2,
+     "ombre": false,
+     "align": "gauche"
+    },
+    {
+     "id": "c3",
+     "type": "texte",
+     "box": [
+      97,
+      1527,
+      771,
+      220
+     ],
+     "taille": 44,
+     "espace": 1.5,
+     "police": "fin",
+     "align": "gauche",
+     "ancre": "haut",
+     "interligne": 1.136,
+     "pleine": true,
+     "lignes": 3
+    }
+   ],
+   "en": {
+    "t": "DEBLOATING",
+    "a1": "01 / {Potassium-rich foods}",
+    "c1": "Bananas and coconut water help balance sodium and reduce water retention.",
+    "a2": "02 / {Cold compress}",
+    "c2": "Ice helps tighten skin and reduce facial puffiness.",
+    "a3": "03 / {Walk after eating}",
+    "c3": "A short walk after meals gets digestion moving and eases bloating."
+   },
+   "sr": {
+    "t": "BEZ NADUTOSTI",
+    "a1": "01 / {Hrana bogata kalijumom}",
+    "c1": "Banane i kokosova voda pomažu da se izbalansira natrijum i smanji zadržavanje vode.",
+    "a2": "02 / {Hladna obloga}",
+    "c2": "Led pomaže da se koža zategne i smanji podbulost lica.",
+    "a3": "03 / {Šetnja posle jela}",
+    "c3": "Kratka šetnja posle obroka pokreće varenje i smanjuje nadutost."
+   },
+   "hu": {
+    "t": "PUFFADÁS ELLEN",
+    "a1": "01 / {Káliumban gazdag ételek}",
+    "c1": "A banán és a kókuszvíz segít csökkenteni a vízvisszatartást.",
+    "a2": "02 / {Hideg borogatás}",
+    "c2": "A jég feszesíti a bőrt és csökkenti az arc duzzadtságát.",
+    "a3": "03 / {Séta evés után}",
+    "c3": "Egy rövid séta étkezés után beindítja az emésztést, így kevésbé puffadsz."
+   },
+   "it": {
+    "t": "SGONFIARSI",
+    "a1": "01 / {Cibi ricchi di potassio}",
+    "c1": "Banane e acqua di cocco aiutano a bilanciare il sodio e a ridurre la ritenzione idrica.",
+    "a2": "02 / {Impacco freddo}",
+    "c2": "Il ghiaccio aiuta a tonificare la pelle e a sgonfiare il viso.",
+    "a3": "03 / {Cammina dopo i pasti}",
+    "c3": "Una breve camminata dopo i pasti aiuta la digestione e riduce il gonfiore."
+   },
+   "ro": {
+    "t": "FĂRĂ BALONARE",
+    "a1": "01 / {Alimente bogate în potasiu}",
+    "c1": "Bananele și apa de cocos ajută la echilibrarea sodiului și reduc retenția de apă.",
+    "a2": "02 / {Compresă rece}",
+    "c2": "Gheața ajută la tonifierea pielii și reduce umflarea feței.",
+    "a3": "03 / {Plimbare după masă}",
+    "c3": "O plimbare scurtă după masă ajută digestia și reduce balonarea."
+   },
+   "de": {
+    "t": "ABSCHWELLEN",
+    "a1": "01 / {Kaliumreiche Lebensmittel}",
+    "c1": "Bananen und Kokoswasser helfen gegen Wassereinlagerungen.",
+    "a2": "02 / {Kalte Kompresse}",
+    "c2": "Eis strafft die Haut und mindert Schwellungen im Gesicht.",
+    "a3": "03 / {Spaziergang nach dem Essen}",
+    "c3": "Ein kurzer Spaziergang nach dem Essen bringt die Verdauung in Schwung."
+   },
+   "tr": {
+    "t": "ŞİŞKİNLİĞE VEDA",
+    "a1": "01 / {Potasyumlu besinler}",
+    "c1": "Muz ve hindistan cevizi suyu sodyumu dengelemeye ve su tutulumunu azaltmaya yardımcı olur.",
+    "a2": "02 / {Soğuk kompres}",
+    "c2": "Buz cildi sıkılaştırmaya ve yüzdeki şişliği azaltmaya yardımcı olur.",
+    "a3": "03 / {Yemekten sonra yürü}",
+    "c3": "Yemekten sonra kısa bir yürüyüş sindirimi hızlandırır, şişkinliği azaltır."
+   }
+  },
+  {
+   "image": "images/source/7706656670847339784/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      150,
+      133,
+      1140,
+      193
+     ],
+     "taille": 169,
+     "police": "gothique",
+     "espace": 2,
+     "ombre": false,
+     "souligne": true,
+     "ecart": 41,
+     "epais": 11
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      700,
+      330,
+      660,
+      455
+     ]
+    },
+    {
+     "id": "a1",
+     "type": "titre",
+     "box": [
+      116,
+      436,
+      564,
+      92
+     ],
+     "taille": 81,
+     "police": "gothique",
+     "espace": 1.2,
+     "ombre": false,
+     "align": "gauche"
+    },
+    {
+     "id": "c1",
+     "type": "texte",
+     "box": [
+      97,
+      557,
+      593,
+      220
+     ],
+     "taille": 44,
+     "espace": 1.5,
+     "police": "fin",
+     "align": "gauche",
+     "ancre": "haut",
+     "interligne": 1.136,
+     "pleine": true,
+     "lignes": 4
+    },
+    {
+     "id": "a2",
+     "type": "titre",
+     "box": [
+      116,
+      921,
+      739,
+      92
+     ],
+     "taille": 81,
+     "police": "gothique",
+     "espace": 1.2,
+     "ombre": false,
+     "align": "gauche"
+    },
+    {
+     "id": "c2",
+     "type": "texte",
+     "box": [
+      97,
+      1042,
+      768,
+      220
+     ],
+     "taille": 44,
+     "espace": 1.5,
+     "police": "fin",
+     "align": "gauche",
+     "ancre": "haut",
+     "interligne": 1.136,
+     "pleine": true,
+     "lignes": 3
+    },
+    {
+     "id": "a3",
+     "type": "titre",
+     "box": [
+      116,
+      1406,
+      717,
+      92
+     ],
+     "taille": 81,
+     "police": "gothique",
+     "espace": 1.2,
+     "ombre": false,
+     "align": "gauche"
+    },
+    {
+     "id": "c3",
+     "type": "texte",
+     "box": [
+      97,
+      1527,
+      746,
+      220
+     ],
+     "taille": 44,
+     "espace": 1.5,
+     "police": "fin",
+     "align": "gauche",
+     "ancre": "haut",
+     "interligne": 1.136,
+     "pleine": true,
+     "lignes": 3
+    }
+   ],
+   "en": {
+    "t": "HEALTHY HAIR",
+    "a1": "01 / {Eat enough protein}",
+    "c1": "Hair is made of keratin, a protein. The Calyra app shows the protein on your plate.",
+    "a2": "02 / {Regular trimming}",
+    "c2": "Keeps your hair in shape, neat and with no split ends.",
+    "a3": "03 / {Good products}",
+    "c3": "Choose products that suit your hair type and needs.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "t": "ZDRAVA KOSA",
+    "a1": "01 / {Jedi dovoljno proteina}",
+    "c1": "Kosa je od keratina, a to je protein. Aplikacija Calyra pokazuje proteine u tanjiru.",
+    "a2": "02 / {Redovno šišanje}",
+    "c2": "Kosa ostaje u formi, uredna i bez ispucalih vrhova.",
+    "a3": "03 / {Dobri proizvodi}",
+    "c3": "Biraj proizvode koji odgovaraju tvom tipu kose.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "t": "EGÉSZSÉGES HAJ",
+    "a1": "01 / {Egyél elég fehérjét}",
+    "c1": "A haj keratinból, azaz fehérjéből áll. A Calyra alkalmazás mutatja a fehérjét a tányérodon.",
+    "a2": "02 / {Rendszeres vágás}",
+    "c2": "Formában tartja a hajad, rendezett marad, töredezett végek nélkül.",
+    "a3": "03 / {Jó termékek}",
+    "c3": "Olyan termékeket válassz, amelyek illenek a hajtípusodhoz.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "t": "CAPELLI SANI",
+    "a1": "01 / {Più proteine}",
+    "c1": "I capelli sono fatti di cheratina, una proteina. L'app Calyra ti mostra le proteine nel piatto.",
+    "a2": "02 / {Spunta regolarmente}",
+    "c2": "Mantiene i capelli in forma, ordinati e senza doppie punte.",
+    "a3": "03 / {Prodotti giusti}",
+    "c3": "Scegli prodotti adatti al tuo tipo di capelli.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "PĂR SĂNĂTOS",
+    "a1": "01 / {Destule proteine}",
+    "c1": "Părul e făcut din keratină, o proteină. Aplicația Calyra îți arată proteinele din farfurie.",
+    "a2": "02 / {Tuns regulat}",
+    "c2": "Părul rămâne în formă, îngrijit și fără vârfuri despicate.",
+    "a3": "03 / {Produse bune}",
+    "c3": "Alege produse potrivite pentru tipul tău de păr.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "t": "GESUNDE HAARE",
+    "a1": "01 / {Iss genug Protein}",
+    "c1": "Haare bestehen aus Keratin, einem Protein. Die Calyra-App zeigt dir das Protein auf dem Teller.",
+    "a2": "02 / {Regelmäßig schneiden}",
+    "c2": "Hält dein Haar in Form, gepflegt und ohne Spliss.",
+    "a3": "03 / {Gute Produkte}",
+    "c3": "Wähle Produkte, die zu deinem Haartyp passen.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "tr": {
+    "t": "SAĞLIKLI SAÇ",
+    "a1": "01 / {Yeterince protein ye}",
+    "c1": "Saç, bir protein olan keratinden oluşur. Calyra uygulaması tabağındaki proteini gösterir.",
+    "a2": "02 / {Düzenli kesim}",
+    "c2": "Saçını şekilli, düzenli ve kırık uçsuz tutar.",
+    "a3": "03 / {İyi ürünler}",
+    "c3": "Saç tipine ve ihtiyacına uygun ürünler seç.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7706656670847339784/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      150,
+      133,
+      1140,
+      193
+     ],
+     "taille": 169,
+     "police": "gothique",
+     "espace": 2,
+     "ombre": false,
+     "souligne": true,
+     "ecart": 41,
+     "epais": 11
+    },
+    {
+     "id": "a1",
+     "type": "titre",
+     "box": [
+      116,
+      436,
+      703,
+      92
+     ],
+     "taille": 81,
+     "police": "gothique",
+     "espace": 1.2,
+     "ombre": false,
+     "align": "gauche"
+    },
+    {
+     "id": "c1",
+     "type": "texte",
+     "box": [
+      97,
+      557,
+      732,
+      220
+     ],
+     "taille": 44,
+     "espace": 1.5,
+     "police": "fin",
+     "align": "gauche",
+     "ancre": "haut",
+     "interligne": 1.136,
+     "pleine": true,
+     "lignes": 3
+    },
+    {
+     "id": "a2",
+     "type": "titre",
+     "box": [
+      116,
+      921,
+      685,
+      92
+     ],
+     "taille": 81,
+     "police": "gothique",
+     "espace": 1.2,
+     "ombre": false,
+     "align": "gauche"
+    },
+    {
+     "id": "c2",
+     "type": "texte",
+     "box": [
+      97,
+      1042,
+      714,
+      220
+     ],
+     "taille": 44,
+     "espace": 1.5,
+     "police": "fin",
+     "align": "gauche",
+     "ancre": "haut",
+     "interligne": 1.136,
+     "pleine": true,
+     "lignes": 3
+    },
+    {
+     "id": "a3",
+     "type": "titre",
+     "box": [
+      116,
+      1406,
+      773,
+      92
+     ],
+     "taille": 81,
+     "police": "gothique",
+     "espace": 1.2,
+     "ombre": false,
+     "align": "gauche"
+    },
+    {
+     "id": "c3",
+     "type": "texte",
+     "box": [
+      97,
+      1527,
+      802,
+      220
+     ],
+     "taille": 44,
+     "espace": 1.5,
+     "police": "fin",
+     "align": "gauche",
+     "ancre": "haut",
+     "interligne": 1.136,
+     "pleine": true,
+     "lignes": 3
+    }
+   ],
+   "en": {
+    "t": "CLEAR SKIN",
+    "a1": "01 / {Eat less sugar}",
+    "c1": "Cutting back on sugary foods can help your skin look clearer.",
+    "a2": "02 / {Silk pillowcase}",
+    "c2": "Silk creates less friction against your skin while you sleep.",
+    "a3": "03 / {Gentle cleanser}",
+    "c3": "Removes excess oil, dirt and buildup to keep skin clean."
+   },
+   "sr": {
+    "t": "ČISTA KOŽA",
+    "a1": "01 / {Manje šećera}",
+    "c1": "Manje slatke hrane može da pomogne da koža izgleda čistije.",
+    "a2": "02 / {Svilena jastučnica}",
+    "c2": "Svila manje trlja kožu dok spavaš.",
+    "a3": "03 / {Blagi gel za lice}",
+    "c3": "Uklanja višak sebuma, prljavštinu i naslage da koža ostane čista."
+   },
+   "hu": {
+    "t": "TISZTA BŐR",
+    "a1": "01 / {Kevesebb cukor}",
+    "c1": "Ha kevesebb édességet eszel, a bőröd tisztábbnak tűnhet.",
+    "a2": "02 / {Selyem párnahuzat}",
+    "c2": "A selyem kevésbé dörzsöli a bőrt alvás közben.",
+    "a3": "03 / {Kíméletes arctisztító}",
+    "c3": "Eltávolítja a felesleges faggyút és a szennyeződést, tisztán tartja a bőrt."
+   },
+   "it": {
+    "t": "PELLE PULITA",
+    "a1": "01 / {Meno zuccheri}",
+    "c1": "Ridurre i cibi zuccherati può aiutare la pelle ad apparire più pulita.",
+    "a2": "02 / {Federa di seta}",
+    "c2": "La seta crea meno attrito sulla pelle mentre dormi.",
+    "a3": "03 / {Detergente delicato}",
+    "c3": "Rimuove sebo in eccesso, sporco e residui per una pelle pulita."
+   },
+   "ro": {
+    "t": "PIELE CURATĂ",
+    "a1": "01 / {Mai puțin zahăr}",
+    "c1": "Mai puține dulciuri pot ajuta pielea să arate mai curată.",
+    "a2": "02 / {Față de pernă din mătase}",
+    "c2": "Mătasea freacă mai puțin pielea cât dormi.",
+    "a3": "03 / {Gel de curățare blând}",
+    "c3": "Îndepărtează excesul de sebum și impuritățile, ca pielea să rămână curată."
+   },
+   "de": {
+    "t": "REINE HAUT",
+    "a1": "01 / {Weniger Zucker}",
+    "c1": "Weniger Süßes kann helfen, dass deine Haut reiner aussieht.",
+    "a2": "02 / {Seidenkissenbezug}",
+    "c2": "Seide reibt im Schlaf weniger an deiner Haut.",
+    "a3": "03 / {Milder Reiniger}",
+    "c3": "Entfernt überschüssiges Öl und Schmutz, damit die Haut sauber bleibt."
+   },
+   "tr": {
+    "t": "TEMİZ CİLT",
+    "a1": "01 / {Daha az şeker}",
+    "c1": "Şekerli yiyecekleri azaltmak cildinin daha temiz görünmesine yardımcı olabilir.",
+    "a2": "02 / {İpek yastık kılıfı}",
+    "c2": "İpek, uyurken cildine daha az sürtünür.",
+    "a3": "03 / {Nazik temizleyici}",
+    "c3": "Fazla yağı, kiri ve birikintileri alır, cildini temiz tutar."
+   }
+  },
+  {
+   "image": "images/source/7706656670847339784/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      150,
+      133,
+      1140,
+      193
+     ],
+     "taille": 169,
+     "police": "gothique",
+     "espace": 2,
+     "ombre": false,
+     "souligne": true,
+     "ecart": 41,
+     "epais": 11
+    },
+    {
+     "id": "a1",
+     "type": "titre",
+     "box": [
+      116,
+      436,
+      869,
+      92
+     ],
+     "taille": 81,
+     "police": "gothique",
+     "espace": 1.2,
+     "ombre": false,
+     "align": "gauche"
+    },
+    {
+     "id": "c1",
+     "type": "texte",
+     "box": [
+      97,
+      557,
+      898,
+      220
+     ],
+     "taille": 44,
+     "espace": 1.5,
+     "police": "fin",
+     "align": "gauche",
+     "ancre": "haut",
+     "interligne": 1.136,
+     "pleine": true,
+     "lignes": 3
+    },
+    {
+     "id": "a2",
+     "type": "titre",
+     "box": [
+      116,
+      921,
+      686,
+      92
+     ],
+     "taille": 81,
+     "police": "gothique",
+     "espace": 1.2,
+     "ombre": false,
+     "align": "gauche"
+    },
+    {
+     "id": "c2",
+     "type": "texte",
+     "box": [
+      97,
+      1042,
+      715,
+      220
+     ],
+     "taille": 44,
+     "espace": 1.5,
+     "police": "fin",
+     "align": "gauche",
+     "ancre": "haut",
+     "interligne": 1.136,
+     "pleine": true,
+     "lignes": 3
+    },
+    {
+     "id": "a3",
+     "type": "titre",
+     "box": [
+      116,
+      1406,
+      624,
+      92
+     ],
+     "taille": 81,
+     "police": "gothique",
+     "espace": 1.2,
+     "ombre": false,
+     "align": "gauche"
+    },
+    {
+     "id": "c3",
+     "type": "texte",
+     "box": [
+      97,
+      1527,
+      653,
+      220
+     ],
+     "taille": 44,
+     "espace": 1.5,
+     "police": "fin",
+     "align": "gauche",
+     "ancre": "haut",
+     "interligne": 1.136,
+     "pleine": true,
+     "lignes": 3
+    },
+    {
+     "id": "m",
+     "type": "flou",
+     "box": [
+      1125,
+      1672,
+      112,
+      74
+     ]
+    }
+   ],
+   "en": {
+    "t": "EYEBROWS",
+    "a1": "01 / {Castor oil}",
+    "c1": "Conditions eyebrow hairs and keeps them looking healthy.",
+    "a2": "02 / {Eyebrow trimming}",
+    "c2": "Trim long, uneven hairs for a cleaner, sharper shape.",
+    "a3": "03 / {Brow balm}",
+    "c3": "Moisturizes eyebrow hairs and keeps them neat."
+   },
+   "sr": {
+    "t": "OBRVE",
+    "a1": "01 / {Ricinusovo ulje}",
+    "c1": "Neguje dlačice obrva da izgledaju zdravo.",
+    "a2": "02 / {Sređivanje obrva}",
+    "c2": "Podšišaj duge, neravne dlačice za uredniji i oštriji oblik.",
+    "a3": "03 / {Balzam za obrve}",
+    "c3": "Hidrira dlačice obrva i drži ih urednim."
+   },
+   "hu": {
+    "t": "SZEMÖLDÖK",
+    "a1": "01 / {Ricinusolaj}",
+    "c1": "Ápolja a szemöldökszálakat, hogy egészségesnek tűnjenek.",
+    "a2": "02 / {Szemöldökvágás}",
+    "c2": "Vágd le a hosszú, kiálló szálakat a tisztább, élesebb formáért.",
+    "a3": "03 / {Szemöldökbalzsam}",
+    "c3": "Hidratálja a szemöldökszálakat és rendben tartja őket."
+   },
+   "it": {
+    "t": "SOPRACCIGLIA",
+    "a1": "01 / {Olio di ricino}",
+    "c1": "Nutre i peli delle sopracciglia e li mantiene sani.",
+    "a2": "02 / {Spuntare le sopracciglia}",
+    "c2": "Accorcia i peli lunghi e irregolari per una forma più pulita e decisa.",
+    "a3": "03 / {Balsamo}",
+    "c3": "Idrata i peli delle sopracciglia e li tiene in ordine."
+   },
+   "ro": {
+    "t": "SPRÂNCENE",
+    "a1": "01 / {Ulei de ricin}",
+    "c1": "Îngrijește firele sprâncenelor și le păstrează sănătoase.",
+    "a2": "02 / {Tunderea sprâncenelor}",
+    "c2": "Taie firele lungi și inegale pentru o formă mai curată și mai clară.",
+    "a3": "03 / {Balsam de sprâncene}",
+    "c3": "Hidratează firele sprâncenelor și le ține aranjate."
+   },
+   "de": {
+    "t": "AUGENBRAUEN",
+    "a1": "01 / {Rizinusöl}",
+    "c1": "Pflegt die Brauenhärchen und lässt sie gesund aussehen.",
+    "a2": "02 / {Brauen trimmen}",
+    "c2": "Kürze lange, ungleiche Härchen für eine klarere, schärfere Form.",
+    "a3": "03 / {Brauenbalsam}",
+    "c3": "Spendet den Brauen Feuchtigkeit und hält sie in Form."
+   },
+   "tr": {
+    "t": "KAŞLAR",
+    "a1": "01 / {Hint yağı}",
+    "c1": "Kaş kıllarını besler ve sağlıklı görünmesini sağlar.",
+    "a2": "02 / {Kaş düzeltme}",
+    "c2": "Uzun, düzensiz kılları kes; daha temiz ve keskin bir şekil elde et.",
+    "a3": "03 / {Kaş balmı}",
+    "c3": "Kaş kıllarını nemlendirir ve düzenli tutar."
+   }
+  }
+ ]
+}

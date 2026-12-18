@@ -1,9 +1,11 @@
 import { describe, expect, it } from "vitest";
 
 import {
-  type BesoinLabel, blocAutreIdees, CLE_CONCEPTS, compterPropositions, conseilImport, estEnManque, type FileTestLabel, filesTestParLabel,
-  filtrerPropositions, jourCourtDe, jourDe, jourEnLettres, labelsDesPropositions, manquesDuLabel, parSujet, phraseBesoin, phraseReference,
-  prioriteDuLabel, type Proposition, RAISONS_REFUS, rangerParLabel, rangerPropositions, referencesParHandle,
+  estRechercheSpeciale,
+  type BesoinLabel, blocAutreIdees, CLE_CONCEPTS, compterPropositions, conseilImport, conseilPodz, estEnManque, type FileTestLabel, filesTestParLabel,
+  clePodzACreer, cleLabelDe, filtrerPropositions, jourCourtDe, jourDe, jourEnLettres, labelsDesPropositions, manquesDuLabel, nomPodzACreer, parSujet,
+  phraseBesoin, phrasePassage, phraseReference, PODZ_A_SEC_JOURS, PODZ_RESERVE_JOURS, prioriteDuLabel, type Proposition, RAISONS_REFUS, rangerParLabel,
+  rangerPropositions, referencesParHandle, type ReservePodz, sectionDeClePodz, sectionPodzDe,
 } from "./propositions";
 import { sectionDuLabel } from "./sources";
 import type { CarteLabel } from "./moodboard";
@@ -227,6 +229,55 @@ describe("chercher par label et voir le résultat d'une recherche (14/12)", () =
   });
 });
 
+describe("« Label podz à créer (App) » : rangé sous son application, pas dans les concepts (17/12, 1120)", () => {
+  const podz = (o: Partial<Proposition>) => proposition({ sorte: "concept", labelId: null, labelNom: null, concept: "Label podz à créer (Calyra)", ...o });
+  const ps = [
+    proposition({ id: "a", handle: "fille.smart" }),
+    podz({ id: "b", handle: "grille.food", score: 80 }),
+    podz({ id: "c", handle: "tier.list", concept: "Label podz à créer (Sophia)" }),
+    podz({ id: "d", handle: "fiche.mot", concept: "  label podz à créer (bovary) " }),
+    proposition({ id: "e", handle: "idee", sorte: "concept", labelId: null, labelNom: null, concept: "Un format neuf" }),
+    podz({ id: "f", handle: "sans.app", concept: "Label podz à créer" }),
+  ];
+  const base = { statut: "a_decider" as const, recherche: "", section: "" as const };
+
+  it("la carte donne la section de son application ; un concept ou une carte de label n'en a pas", () => {
+    expect(ps.map(sectionPodzDe)).toEqual([null, "calyra", "sophia", "bovary", null, null]);
+    expect(sectionPodzDe(proposition({ concept: "Label podz à créer (Calyra)" }))).toBeNull(); // posée sur un label : le label d'abord
+    expect(ps.map(cleLabelDe)).toEqual(["L1", "podz_a_creer:calyra", "podz_a_creer:sophia", "podz_a_creer:bovary", CLE_CONCEPTS, CLE_CONCEPTS]);
+    expect(sectionDeClePodz(clePodzACreer("calyra"))).toBe("calyra");
+    expect(sectionDeClePodz("L1")).toBeNull();
+    expect(nomPodzACreer("calyra")).toBe("Label podz à créer (Calyra)");
+  });
+
+  it("le filtre par application les garde avec les labels de cette application ; « sans » ne garde que les vrais concepts", () => {
+    const voit = (section: string) => filtrerPropositions(ps, { ...base, section }, sectionDe).map((p) => p.handle);
+    expect(voit("calyra")).toEqual(["grille.food"]);
+    expect(voit("sophia")).toEqual(["fille.smart", "tier.list"]);
+    expect(voit("sans")).toEqual(["idee", "sans.app"]);
+    expect(filtrerPropositions(ps, { ...base, labels: [clePodzACreer("calyra")] }, sectionDe).map((p) => p.handle)).toEqual(["grille.food"]);
+  });
+
+  it("par label : un groupe par application, après les labels et avant les concepts nouveaux", () => {
+    const g = rangerParLabel(ps, base, sectionDe, new Map());
+    expect(g.map((x) => [x.cle, x.nom, x.podz, x.propositions.map((p) => p.handle)])).toEqual([
+      ["L1", "smart_girl", null, ["fille.smart"]],
+      ["podz_a_creer:bovary", "Label podz à créer (Bovary)", "bovary", ["fiche.mot"]],
+      ["podz_a_creer:calyra", "Label podz à créer (Calyra)", "calyra", ["grille.food"]],
+      ["podz_a_creer:sophia", "Label podz à créer (Sophia)", "sophia", ["tier.list"]],
+      [CLE_CONCEPTS, "Concepts nouveaux", null, ["idee", "sans.app"]],
+    ]);
+    expect(labelsDesPropositions(ps).map((l) => [l.cle, l.nom, l.n])).toEqual([
+      ["L1", "smart_girl", 1],
+      ["podz_a_creer:bovary", "Label podz à créer (Bovary)", 1],
+      ["podz_a_creer:calyra", "Label podz à créer (Calyra)", 1],
+      ["podz_a_creer:sophia", "Label podz à créer (Sophia)", 1],
+      [CLE_CONCEPTS, "Concepts nouveaux", 2],
+    ]);
+    expect(labelsDesPropositions([], [clePodzACreer("artura")])).toEqual([{ cle: "podz_a_creer:artura", nom: "Label podz à créer (Artura)", n: 0 }]);
+  });
+});
+
 describe("faut-il importer sur ce label ? (16/12)", () => {
   // Les chiffres du 16/12 au matin (bleo_imports_manquants).
   const file = (o: Partial<FileTestLabel>): FileTestLabel => ({
@@ -264,12 +315,57 @@ describe("faut-il importer sur ce label ? (16/12)", () => {
     expect(sec?.raison).toMatch(/^Sa file de test est à sec : ses places de test partent ailleurs\. Ses sources n'en remplissent que 9 %/);
   });
 
-  it("100 % podz, aucun compte, aucune place de test : pas d'import ; la file pas encore lue : pas de conseil", () => {
-    expect(conseilImport(besoin({ centPodz: true }))).toMatchObject({ verdict: "pas_besoin", titre: "Pas d'import" });
+  it("aucun compte, aucune place de test : pas besoin ; la file pas encore lue : pas de conseil", () => {
     expect(conseilImport(besoin({ demandeJour: 0, fileTest: undefined }))).toMatchObject({ verdict: "pas_besoin", titre: "Pas besoin pour l'instant" });
     expect(conseilImport(besoin({ demandeJour: 4, fileTest: null }))?.raison).toBe("Aucune place de test pour ses imports au dernier tirage : un import n'y serait pas testé.");
     expect(conseilImport(besoin({ fileTest: undefined }))).toBeNull();
     expect(conseilImport(null)).toBeNull();
+  });
+
+  describe("17/12 (Max) : un label 100 % podz suit les remakes qu'il reste à son podz", () => {
+    const reserve = (o: Partial<ReservePodz>): ReservePodz => ({ pod: "remakes_kai", podNom: "Remakes @kai.maxed (Calyra)", actif: true, restants: 30, parJour: 4, ...o });
+    const podz = (r: ReservePodz | null | undefined) => conseilImport(besoin({ centPodz: true, fileTest: undefined, reservePodz: r }));
+
+    it("moins de 7 jours de remakes : à importer (un modèle de plus) ; de 7 à 14 : pas urgent ; au-delà : pas besoin", () => {
+      const sec = podz(reserve({ restants: 15, parJour: 3.43 }));
+      expect(sec).toEqual({
+        verdict: "importer",
+        titre: "À importer",
+        raison: "Le podz « Remakes @kai.maxed (Calyra) » a encore 15 posts prouvés à refaire, soit ~4,4 j au rythme de 3,4 remakes par jour (7 derniers jours). Importer = ajouter ce compte à ses modèles.",
+      });
+      expect(podz(reserve({ restants: 27, parJour: 4 }))?.verdict).toBe("importer");
+      const pu = podz(reserve({ restants: 28, parJour: 4 }));
+      expect(pu?.verdict).toBe("pas_urgent");
+      expect(pu?.raison).toBe("Le podz « Remakes @kai.maxed (Calyra) » a encore 28 posts prouvés à refaire, soit ~7 j au rythme de 4 remakes par jour (7 derniers jours). Seulement un très bon modèle.");
+      expect(podz(reserve({ restants: 55, parJour: 4 }))?.verdict).toBe("pas_urgent");
+      const non = podz(reserve({ restants: 769, parJour: 1.43 }));
+      expect(non).toMatchObject({ verdict: "pas_besoin", titre: "Pas besoin d'importer" });
+      expect(non?.raison).toBe("Le podz « Remakes @kai.maxed (Calyra) » a encore 769 posts prouvés à refaire, soit ~538 j au rythme de 1,4 remake par jour (7 derniers jours).");
+    });
+
+    it("plus aucun post à refaire : à importer ; rien refait en 7 jours, ou podz en pause : pas besoin", () => {
+      expect(podz(reserve({ restants: 0, parJour: 3 }))).toEqual({
+        verdict: "importer",
+        titre: "À importer",
+        raison: "Le podz « Remakes @kai.maxed (Calyra) » n'a plus aucun post prouvé à refaire. Importer = ajouter ce compte à ses modèles.",
+      });
+      expect(podz(reserve({ restants: 1, parJour: 0 }))?.raison).toBe("Le podz « Remakes @kai.maxed (Calyra) » n'a rien refait ces 7 derniers jours et a encore 1 post prouvé à refaire : un modèle de plus n'y changerait rien.");
+      expect(podz(reserve({ actif: false, restants: 0, podNom: null, pod: "remakes_bitter" }))).toEqual({
+        verdict: "pas_besoin",
+        titre: "Pas besoin (podz en pause)",
+        raison: "Le podz « remakes_bitter » est en pause : un nouveau modèle n'y serait pas refait.",
+      });
+    });
+
+    it("réserve pas encore lue : pas de conseil ; illisible : « Modèle du podz » ; « Labels en manque » le suit", () => {
+      expect(podz(undefined)).toBeNull();
+      expect(podz(null)).toMatchObject({ verdict: "pas_besoin", titre: "Modèle du podz" });
+      expect(conseilPodz(null)?.raison).toMatch(/^Label 100 % podz : rien ne s'importe, « Importer » ajoute le compte aux modèles du podz\./);
+      expect(estEnManque(besoin({ centPodz: true, reservePodz: reserve({ restants: 7, parJour: 2 }) }))).toBe(true);
+      expect(estEnManque(besoin({ centPodz: true, reservePodz: reserve({ restants: 87, parJour: 3.71 }) }))).toBe(false);
+      expect(PODZ_A_SEC_JOURS).toBe(7);
+      expect(PODZ_RESERVE_JOURS).toBe(14);
+    });
   });
 
   it("« Labels en manque » : ceux à importer ; tant que la file n'est pas lue, réserve basse ou peu de sources", () => {
@@ -287,5 +383,25 @@ describe("faut-il importer sur ce label ? (16/12)", () => {
     });
     expect(m.get("L1")).toEqual({ rythme: 18, jours: 28.1, imports: 261, importsFrais: 84, acceptes14j: 119, passagesTest: 2, fraisJours: 10 });
     expect(m.get("L2")).toBeUndefined();
+  });
+});
+
+describe("estRechercheSpeciale (17/12)", () => {
+  it("garde les sujets demandés exprès, pas les sujets automatiques du matin ni la recherche libre", () => {
+    expect(estRechercheSpeciale({ sujetId: "a", sujetNom: "ADHD (Artura) — voisins des meilleures sources adhd" })).toBe(true);
+    expect(estRechercheSpeciale({ sujetId: "b", sujetNom: "Sources pour le label History (history)" })).toBe(false);
+    expect(estRechercheSpeciale({ sujetId: null, sujetNom: null })).toBe(false);
+  });
+});
+
+describe("18/12 : le passage du rangeur en une phrase", () => {
+  const passage = { fin: "2026-12-18T08:52:00Z", cartes: 0, aImporter: 0, prochainBatch: 0, plusTard: 0, compteRendu: null };
+  it("dit ce qu'il a rangé, où, et quand (heure de Paris)", () => {
+    expect(phrasePassage({ ...passage, cartes: 5, aImporter: 2, prochainBatch: 1, plusTard: 2 }))
+      .toBe("Rangement auto du vendredi 18 décembre à 9 h 52 : 5 cartes rangées — 2 dans À importer, 1 en Prochain batch, 2 en Plus tard.");
+    expect(phrasePassage({ ...passage, cartes: 1, plusTard: 1 })).toBe("Rangement auto du vendredi 18 décembre à 9 h 52 : 1 carte rangée — 1 en Plus tard.");
+  });
+  it("rien de rangé : il le dit", () => {
+    expect(phrasePassage(passage)).toBe("Rangement auto du vendredi 18 décembre à 9 h 52 : aucune carte rangée.");
   });
 });

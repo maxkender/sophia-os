@@ -12,7 +12,8 @@ import type { DiagnosticCkd } from "./diagnostic";
  */
 
 export type TypeControle = "jeudi" | "samedi";
-export type RegleCkd = "jeudi" | "premiere_semaine" | "anciens" | "doubler" | "absent" | "inactif";
+/** 1131 : « fantome », un compte mis de côté le mercredi (1129), proposé au Kill le samedi. */
+export type RegleCkd = "jeudi" | "premiere_semaine" | "anciens" | "doubler" | "absent" | "inactif" | "fantome";
 export type ActionCkd = "nudge" | "recreer" | "ne_pas_renouveler" | "doubler";
 export type DecisionCkd = ActionCkd | "garder" | "pas_maintenant" | "rien";
 export type SourceReglage = "defaut" | "pays" | "label" | "pays_label";

@@ -1,0 +1,547 @@
+{
+ "id": "nh-045",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@jeniiii0214/photo/7690178798226132238",
+  "vues": 10300,
+  "publie_le": "2026-09-27",
+  "accroche": "5 signs your attention span is already damaged (neuroscience backed)"
+ },
+ "titre": {
+  "en": "5 signs your attention span is already damaged (neuroscience backed)",
+  "hu": "5 jel, hogy a figyelmed már sérült (idegtudomány alapján)",
+  "sr": "5 znakova da ti je pažnja već oštećena (potvrđeno neuronaukom)",
+  "it": "5 segnali che la tua attenzione è già danneggiata (basato sulle neuroscienze)",
+  "ro": "5 semne că atenția ta e deja afectată (susținut de neuroștiință)",
+  "pt-BR": "5 sinais de que sua atenção já está danificada (com base na neurociência)",
+  "tr": "dikkat süreninin zaten hasar gördüğünü gösteren 5 işaret (nörobilim destekli)"
+ },
+ "legendes": {
+  "en": "your attention can come back. save this.\n\n#selfimprovement #screentime #dopamine #discipline #lockedin",
+  "hu": "a figyelmed visszajöhet. mentsd el.\n\n#önfejlesztés #képernyőidő #dopamin #fegyelem #fókusz",
+  "sr": "pažnja može da se vrati. sačuvaj ovo.\n\n#samorazvoj #vremeekrana #dopamin #disciplina #fokus",
+  "it": "la tua attenzione può tornare. salvalo.\n\n#crescitapersonale #tempodischermo #dopamina #disciplina #focus",
+  "ro": "atenția ta poate reveni. salvează asta.\n\n#dezvoltarepersonala #timpecran #dopamina #disciplina #focus",
+  "pt-BR": "sua atenção pode voltar. salva isso.\n\n#autodesenvolvimento #tempodetela #dopamina #disciplina #foco",
+  "tr": "dikkatin geri gelebilir. bunu kaydet.\n\n#kişiselgelişim #ekransüresi #dopamin #disiplin #odak"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/@jeniiii0214/photo/7690178798226132238"
+ },
+ "images": {
+  "images/source/7690178798226132238/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7690178798226132238",
+   "slide": 1
+  },
+  "images/source/7690178798226132238/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7690178798226132238",
+   "slide": 2
+  },
+  "images/source/7690178798226132238/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7690178798226132238",
+   "slide": 3
+  },
+  "images/source/7690178798226132238/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7690178798226132238",
+   "slide": 4
+  },
+  "images/source/7690178798226132238/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7690178798226132238",
+   "slide": 5
+  },
+  "images/source/7690178798226132238/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7690178798226132238",
+   "slide": 6
+  },
+  "images/banque/homme-lit-tel.jpg": {
+   "source": "banque",
+   "banque": "2082c0d0-7102-41cc-bb7a-e061744fec26"
+  },
+  "images/banque/homme-seul-ordi.jpg": {
+   "source": "banque",
+   "banque": "0636c749-ef3c-4314-bd7f-308dd58a20a4"
+  },
+  "images/banque/homme-casque-cafe.jpg": {
+   "source": "banque",
+   "banque": "b91ded6c-eec3-4b9a-9fe1-920450c1f80c"
+  },
+  "images/banque/homme-lit.jpg": {
+   "source": "banque",
+   "banque": "04352c26-c571-40f1-b03a-671d62ee7d86"
+  },
+  "images/banque/homme-front-bureau.jpg": {
+   "source": "banque",
+   "banque": "73ae038a-cce2-4d1d-9e42-3c51cd729120"
+  }
+ },
+ "notes": "Remake d'un post prouvé de la liste : @jeniiii0214, « 5 signs your attention span is already damaged » (10,3 k vues, 27/09). SANS IA : ses 6 slides au pixel près, ses textes réécrits (mots soulignés gardés) dans les 7 langues ; ses « tiktoks » devenus « vidéos ». Label genre homme : ses photos de femmes remplacées par la banque, recadrées : couverture (un homme au lit sur son téléphone), slide 2 (un homme sur son ordinateur), slide 3 (un homme au casque avec son café), slide 4 (un homme au lit), slide 6 (un homme épuisé à son bureau). Sa slide 5 (Brainmaxx, capture et nom) devient la slide Sophia : logo et nom, phrase vraie (une leçon courte, écrite par des profs, un quiz après chaque leçon, 10 minutes par jour). Sa musique n'est pas relevée : le lien de son post.",
+ "slides": [
+  {
+   "image": "images/source/7690178798226132238/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      70,
+      236,
+      960,
+      180
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      92,
+      416,
+      746,
+      524
+     ],
+     "src": "images/banque/homme-lit-tel.jpg"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "taille": 38,
+     "box": [
+      340,
+      962,
+      500,
+      72
+     ]
+    }
+   ],
+   "en": {
+    "t": "5 signs your attention span\nis already _damaged_",
+    "p": "(neuroscience backed)"
+   },
+   "hu": {
+    "t": "5 jel, hogy a figyelmed\nmár _sérült_",
+    "p": "(idegtudomány alapján)"
+   },
+   "sr": {
+    "t": "5 znakova da ti je pažnja\nveć _oštećena_",
+    "p": "(potvrđeno neuronaukom)"
+   },
+   "it": {
+    "t": "5 segnali che la tua attenzione\nè già _danneggiata_",
+    "p": "(basato sulle neuroscienze)"
+   },
+   "ro": {
+    "t": "5 semne că atenția ta\ne deja _afectată_",
+    "p": "(susținut de neuroștiință)"
+   },
+   "pt-BR": {
+    "t": "5 sinais de que sua atenção\njá está _danificada_",
+    "p": "(com base na neurociência)"
+   },
+   "tr": {
+    "t": "dikkat süreninin zaten\n_hasar gördüğünü_ gösteren 5 işaret",
+    "p": "(nörobilim destekli)"
+   }
+  },
+  {
+   "image": "images/source/7690178798226132238/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      170
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      536,
+      436,
+      320
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      470,
+      536,
+      572,
+      440
+     ],
+     "src": "images/banque/homme-seul-ordi.jpg"
+    }
+   ],
+   "en": {
+    "t": "you watch everything at _2x speed_",
+    "s": "a 20 minute video becoming 10 feels efficient, but you're teaching your brain that _normal pacing is too slow_",
+    "c": "eventually lectures, books and even conversations start feeling painfully under stimulating"
+   },
+   "hu": {
+    "t": "mindent _kétszeres sebességgel_ nézel",
+    "s": "hatékonynak tűnik, hogy egy 20 perces videó 10 lesz, de azt tanítod az agyadnak, hogy _a normál tempó túl lassú_",
+    "c": "idővel az előadások, a könyvek, sőt a beszélgetések is fájdalmasan unalmasnak tűnnek"
+   },
+   "sr": {
+    "t": "sve gledaš _ubrzano 2x_",
+    "s": "deluje efikasno kad video od 20 minuta traje 10, ali učiš mozak da je _normalan ritam prespor_",
+    "c": "s vremenom predavanja, knjige pa i razgovori počnu da deluju bolno dosadno"
+   },
+   "it": {
+    "t": "guardi tutto a _velocità 2x_",
+    "s": "un video di 20 minuti che diventa di 10 sembra efficiente, ma stai insegnando al cervello che _il ritmo normale è troppo lento_",
+    "c": "alla fine lezioni, libri e perfino conversazioni iniziano a sembrare dolorosamente poco stimolanti"
+   },
+   "ro": {
+    "t": "te uiți la tot _pe 2x_",
+    "s": "un video de 20 de minute care devine de 10 pare eficient, dar îți înveți creierul că _ritmul normal e prea lent_",
+    "c": "în timp, cursurile, cărțile și chiar conversațiile încep să pară dureros de plictisitoare"
+   },
+   "pt-BR": {
+    "t": "você assiste tudo em _2x_",
+    "s": "um vídeo de 20 minutos virar 10 parece eficiente, mas você está ensinando seu cérebro que _o ritmo normal é lento demais_",
+    "c": "com o tempo, aulas, livros e até conversas começam a parecer dolorosamente sem graça"
+   },
+   "tr": {
+    "t": "her şeyi _2x hızda_ izliyorsun",
+    "s": "20 dakikalık bir videonun 10'a inmesi verimli geliyor ama beynine _normal hızın fazla yavaş_ olduğunu öğretiyorsun",
+    "c": "zamanla dersler, kitaplar, hatta sohbetler bile acı verecek kadar sıkıcı gelmeye başlıyor"
+   }
+  },
+  {
+   "image": "images/source/7690178798226132238/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      170
+     ],
+     "vertical": "haut"
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      412,
+      1030,
+      120
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      44,
+      560,
+      560,
+      422
+     ],
+     "src": "images/banque/homme-casque-cafe.jpg"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      618,
+      560,
+      420,
+      320
+     ]
+    }
+   ],
+   "en": {
+    "t": "you reach for your phone the _second\nnothing happens_",
+    "s": "waiting for the kettle, standing in a lift, a friend going to the bathroom, you instantly need input",
+    "c": "boredom is where your brain wanders, reflects and _connects ideas_. stop deleting every empty moment"
+   },
+   "hu": {
+    "t": "_a telefonodért nyúlsz_, amint nem történik semmi",
+    "s": "várod, hogy felforrjon a víz, állsz a liftben, a barátod kimegy a mosdóba, és azonnal inger kell",
+    "c": "az unalomban kalandozik el az agyad, ott gondolkodik és _köti össze a gondolatokat_. ne töröld ki az összes üres pillanatot"
+   },
+   "sr": {
+    "t": "posegneš za telefonom _čim se ništa ne dešava_",
+    "s": "čekaš da proključa voda, stojiš u liftu, drug ode u toalet, i odmah ti treba sadržaj",
+    "c": "u dosadi mozak luta, razmišlja i _povezuje ideje_. prestani da brišeš svaki prazan trenutak"
+   },
+   "it": {
+    "t": "prendi il telefono _appena non succede niente_",
+    "s": "aspetti che bolla l'acqua, sei in ascensore, un amico va in bagno, e subito ti servono stimoli",
+    "c": "la noia è dove il cervello vaga, riflette e _collega le idee_. smetti di cancellare ogni momento vuoto"
+   },
+   "ro": {
+    "t": "iei telefonul _în secunda în care nu se întâmplă nimic_",
+    "s": "aștepți să fiarbă apa, stai în lift, un prieten merge la baie, și imediat ai nevoie de stimuli",
+    "c": "plictiseala e locul unde creierul hoinărește, reflectează și _leagă ideile_. nu mai șterge fiecare moment gol"
+   },
+   "pt-BR": {
+    "t": "você pega o celular _no segundo em que nada acontece_",
+    "s": "esperando a água ferver, no elevador, um amigo indo ao banheiro, e na hora você precisa de estímulo",
+    "c": "o tédio é onde seu cérebro divaga, reflete e _conecta ideias_. pare de apagar todo momento vazio"
+   },
+   "tr": {
+    "t": "_hiçbir şey olmadığı an_ telefona uzanıyorsun",
+    "s": "suyun kaynamasını beklerken, asansörde, arkadaşın tuvalete gidince, hemen bir uyaran istiyorsun",
+    "c": "can sıkıntısı, beyninin dolaştığı, düşündüğü ve _fikirleri bağladığı_ yerdir. her boş anı silmeyi bırak"
+   }
+  },
+  {
+   "image": "images/source/7690178798226132238/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      170
+     ],
+     "vertical": "haut"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      418,
+      560,
+      440
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      602,
+      416,
+      434,
+      626
+     ],
+     "src": "images/banque/homme-lit.jpg"
+    }
+   ],
+   "en": {
+    "t": "you can't read _20 pages_ but you can\nwatch 200 videos",
+    "c": "reading needs sustained attention. short form content trains the exact opposite, _novelty every 8 seconds_\n\nif a chapter feels like a chore, that isn't you being lazy, that's your attention being retrained"
+   },
+   "hu": {
+    "t": "nem bírsz el olvasni _20 oldalt_, de 200 videót megnézel",
+    "c": "az olvasáshoz kitartó figyelem kell. a rövid videók pont az ellenkezőjére edzenek: _8 másodpercenként valami új_\n\nha egy fejezet kínszenvedés, az nem lustaság, hanem az átnevelt figyelmed"
+   },
+   "sr": {
+    "t": "ne možeš da pročitaš _20 strana_, ali možeš da pogledaš 200 videa",
+    "c": "čitanje traži dugu pažnju. kratki video sadržaj trenira tačno suprotno, _nešto novo na svakih 8 sekundi_\n\nako ti je poglavlje muka, to nije lenjost, to je tvoja pažnja koja je preučena"
+   },
+   "it": {
+    "t": "non riesci a leggere _20 pagine_ ma riesci a guardare 200 video",
+    "c": "leggere richiede attenzione prolungata. i video brevi allenano l'esatto contrario, _una novità ogni 8 secondi_\n\nse un capitolo ti pesa, non sei pigro: è la tua attenzione che è stata riaddestrata"
+   },
+   "ro": {
+    "t": "nu poți citi _20 de pagini_, dar te uiți la 200 de clipuri",
+    "c": "cititul cere atenție susținută. clipurile scurte antrenează exact opusul, _ceva nou la fiecare 8 secunde_\n\ndacă un capitol ți se pare un chin, nu ești leneș, e atenția ta reantrenată"
+   },
+   "pt-BR": {
+    "t": "você não consegue ler _20 páginas_ mas consegue ver 200 vídeos",
+    "c": "ler exige atenção contínua. vídeo curto treina exatamente o contrário, _novidade a cada 8 segundos_\n\nse um capítulo parece um castigo, não é preguiça, é a sua atenção sendo retreinada"
+   },
+   "tr": {
+    "t": "_20 sayfa_ okuyamıyorsun ama 200 video izleyebiliyorsun",
+    "c": "okumak uzun süreli dikkat ister. kısa videolar tam tersini çalıştırır, _her 8 saniyede yeni bir şey_\n\nbir bölüm sana angarya geliyorsa bu tembellik değil, dikkatinin yeniden eğitilmesi"
+   }
+  },
+  {
+   "image": "images/source/7690178798226132238/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      170
+     ],
+     "vertical": "haut"
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      412,
+      1030,
+      120
+     ]
+    },
+    {
+     "id": "s2",
+     "type": "sophia",
+     "box": [
+      38,
+      560,
+      476,
+      626
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      520,
+      560,
+      520,
+      620
+     ]
+    }
+   ],
+   "en": {
+    "t": "you have no idea what scrolling\n_actually costs you_",
+    "s": "screen time is just a number, so you feel nothing when it says 6 hours",
+    "c": "what changed it for me: swapping part of that time for one short lesson a day on the Sophia app, written by teachers, with a quiz after each one\n\nten minutes, and the number finally _means something_"
+   },
+   "hu": {
+    "t": "fogalmad sincs, mibe _kerül valójában_ a görgetés",
+    "s": "a képernyőidő csak egy szám, ezért semmit sem érzel, amikor 6 órát mutat",
+    "c": "nálam az változtatott, hogy ennek az időnek egy részét napi egy rövid leckére cseréltem a Sophia alkalmazásban: tanárok írják, mindegyik után egy kvíz\n\ntíz perc, és a szám végre _jelent valamit_"
+   },
+   "sr": {
+    "t": "nemaš pojma koliko te skrolovanje _zaista košta_",
+    "s": "vreme pred ekranom je samo broj, pa ništa ne osetiš kad piše 6 sati",
+    "c": "meni je pomoglo da deo tog vremena zamenim jednom kratkom lekcijom dnevno u aplikaciji Sophia: pišu ih profesori, sa kvizom posle svake\n\ndeset minuta, i taj broj konačno _nešto znači_"
+   },
+   "it": {
+    "t": "non hai idea di quanto lo scroll _ti costi davvero_",
+    "s": "il tempo di schermo è solo un numero, quindi non senti niente quando dice 6 ore",
+    "c": "per me è cambiato tutto sostituendo una parte di quel tempo con una lezione breve al giorno sull'app Sophia: scritte da professori, con un quiz dopo ognuna\n\ndieci minuti, e quel numero finalmente _significa qualcosa_"
+   },
+   "ro": {
+    "t": "n-ai idee cât te _costă de fapt_ scroll-ul",
+    "s": "timpul pe ecran e doar un număr, așa că nu simți nimic când scrie 6 ore",
+    "c": "pe mine m-a schimbat să înlocuiesc o parte din timpul ăla cu o lecție scurtă pe zi în aplicația Sophia: scrise de profesori, cu un quiz după fiecare\n\nzece minute, și numărul ăla în sfârșit _înseamnă ceva_"
+   },
+   "pt-BR": {
+    "t": "você não faz ideia do quanto rolar o feed _te custa de verdade_",
+    "s": "tempo de tela é só um número, então você não sente nada quando ele marca 6 horas",
+    "c": "o que mudou pra mim foi trocar parte desse tempo por uma lição curta por dia no app Sophia: escritas por professores, com um quiz depois de cada uma\n\ndez minutos, e esse número finalmente _significa algo_"
+   },
+   "tr": {
+    "t": "kaydırmanın sana _gerçekte neye mal olduğunu_ bilmiyorsun",
+    "s": "ekran süresi sadece bir sayı, bu yüzden 6 saat yazdığında hiçbir şey hissetmiyorsun",
+    "c": "bende değişimi başlatan, o zamanın bir kısmını Sophia uygulamasında günde bir kısa dersle değiştirmekti: öğretmenlerin yazdığı dersler, her birinin ardından bir test\n\non dakika ve o sayı sonunda _bir anlam taşıyor_"
+   }
+  },
+  {
+   "image": "images/source/7690178798226132238/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      170
+     ],
+     "vertical": "haut"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      418,
+      440,
+      540
+     ],
+     "largeur": 420
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      470,
+      416,
+      566,
+      446
+     ],
+     "src": "images/banque/homme-front-bureau.jpg"
+    }
+   ],
+   "en": {
+    "t": "you feel tired even after _8 hours of\nsleep_",
+    "c": "constant switching, notifications and scrolling create attentional fatigue, so even simple tasks feel weirdly draining\n\nyour brain isn't tired from work. it's tired from _never resting_"
+   },
+   "hu": {
+    "t": "fáradt vagy még _8 óra alvás_ után is",
+    "c": "az állandó váltogatás, az értesítések és a görgetés kifárasztják a figyelmet, így még az egyszerű feladatok is furcsán lemerítenek\n\naz agyad nem a munkától fáradt. attól fáradt, hogy _sosem pihen_"
+   },
+   "sr": {
+    "t": "umoran si čak i posle _8 sati sna_",
+    "c": "stalno prebacivanje, obaveštenja i skrolovanje zamaraju pažnju, pa te i proste stvari čudno iscrpljuju\n\nmozak nije umoran od posla. umoran je jer se _nikad ne odmara_"
+   },
+   "it": {
+    "t": "ti senti stanco anche dopo _8 ore di sonno_",
+    "c": "passare di continuo da una cosa all'altra, notifiche e scroll affaticano l'attenzione, così anche i compiti semplici sfiniscono in modo strano\n\nil cervello non è stanco per il lavoro. è stanco perché _non riposa mai_"
+   },
+   "ro": {
+    "t": "ești obosit chiar și după _8 ore de somn_",
+    "c": "trecerea constantă de la una la alta, notificările și scroll-ul obosesc atenția, așa că și sarcinile simple te seacă ciudat\n\ncreierul nu e obosit de la muncă. e obosit pentru că _nu se odihnește niciodată_"
+   },
+   "pt-BR": {
+    "t": "você se sente cansado mesmo depois de _8 horas de sono_",
+    "c": "trocar de coisa toda hora, notificações e feed criam fadiga de atenção, então até tarefas simples drenam de um jeito estranho\n\nseu cérebro não está cansado do trabalho. está cansado de _nunca descansar_"
+   },
+   "tr": {
+    "t": "_8 saat uykudan_ sonra bile yorgunsun",
+    "c": "sürekli geçiş yapmak, bildirimler ve kaydırmak dikkat yorgunluğu yaratır, bu yüzden basit işler bile tuhaf şekilde tüketir\n\nbeynin işten yorulmadı. _hiç dinlenmediği_ için yorgun"
+   }
+  }
+ ]
+}

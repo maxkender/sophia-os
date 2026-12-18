@@ -78,6 +78,13 @@ for (const l of langues) {
     if (malL.length) throw new Error(`${id} (${l}) : les points des listes sont numérotés de 1 à ${nums.length} (à revoir : ${malL.join(" | ")})`);
     continue;
   }
+  // Ses « resets » (18/12) : « 1. … », « 2. … » sur les points ; la slide Sophia n'est pas numérotée.
+  if (post.slides.some((s) => s.type === "reset")) {
+    const tr = post.slides.filter((s) => s.type === "reset").map((s) => (s[l] as { titre?: string } | undefined)?.titre ?? "");
+    const malR = tr.filter((t, i) => !t.startsWith(`${i + 1}. `));
+    if (malR.length) throw new Error(`${id} (${l}) : les points sont numérotés « 1. », « 2. »… (à revoir : ${malR.join(" | ")})`);
+    continue;
+  }
   const titres = post.slides.filter((s) => s.type === "element" || s.type === "piste" || s.type === "sophia").map((s) => (s[l] as { titre?: string } | undefined)?.titre ?? "");
   const mal = titres.filter((t, i) => !t.startsWith(`${i + 1}. `));
   if (mal.length) throw new Error(`${id} (${l}) : les éléments sont numérotés « 1. … », « 2. … » (à revoir : ${mal.join(" | ")})`);

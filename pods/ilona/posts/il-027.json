@@ -1,0 +1,824 @@
+{
+ "id": "il-027",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ilona.pdt/photo/7719126926714998055",
+  "vues": 14100,
+  "publie_le": "2026-12-14",
+  "accroche": "en 2026 no pasó nada..."
+ },
+ "titre": {
+  "es": "en 2026 no pasó nada...",
+  "en": "nothing happened in 2026...",
+  "hu": "2026-ban semmi sem történt...",
+  "sr": "u 2026. se ništa nije desilo...",
+  "it": "nel 2026 non è successo niente...",
+  "pt-BR": "em 2026 não aconteceu nada...",
+  "ro": "în 2026 nu s-a întâmplat nimic..."
+ },
+ "legendes": {
+  "es": "#acne #skincare #dermatologa #tips",
+  "en": "#acne #skincare #dermatologist #tips",
+  "hu": "#akne #skincare #bőrgyógyász #tippek",
+  "sr": "#akne #negakože #dermatolog #saveti",
+  "it": "#acne #skincare #dermatologa #consigli",
+  "pt-BR": "#acne #skincare #dermatologista #dicas",
+  "ro": "#acnee #skincare #dermatolog #sfaturi"
+ },
+ "musique": {
+  "titre": "sunet original",
+  "url": "https://www.tiktok.com/music/sunet-original-7417861853289696033"
+ },
+ "notes": "Remake de son post à 14 k vues (14/12). Sa couverture et sa slide 2 (son visage, sa peau d'avant) remplacées par des photos de la banque (une fille blonde de dos ; une fille de dos au ruban), le texte de la slide 2 sans renvoi à sa photo ; les marques de ses tubes (slide 3), de ses produits (slide 5), de son spray (slide 7) et du tapis de course (slide 8) floutées, ses textes effacés d'abord ; sa slide 6 (une capture de son appli de skincare) retirée ; la slide Calyra ajoutée à la fin : une assiette de fruits de la banque, la vraie carte de l'appli.",
+ "images": {
+  "images/source/7719126926714998055/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7719126926714998055",
+   "slide": 1
+  },
+  "images/banque/blonde-brosse.jpg": {
+   "source": "banque",
+   "banque": "20aabccd-369b-44d9-ba3d-9437399ca068"
+  },
+  "images/source/7719126926714998055/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7719126926714998055",
+   "slide": 2
+  },
+  "images/banque/ruban-cheveux-dos.jpg": {
+   "source": "banque",
+   "banque": "35354789-f4d7-4bca-ba64-18d3b5fb58bb"
+  },
+  "images/source/7719126926714998055/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7719126926714998055",
+   "slide": 3
+  },
+  "images/source/7719126926714998055/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7719126926714998055",
+   "slide": 4
+  },
+  "images/source/7719126926714998055/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7719126926714998055",
+   "slide": 5
+  },
+  "images/source/7719126926714998055/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7719126926714998055",
+   "slide": 7
+  },
+  "images/source/7719126926714998055/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7719126926714998055",
+   "slide": 8
+  },
+  "images/banque/assiette-fruits-plaid.jpg": {
+   "source": "banque",
+   "banque": "22b29ce8-c5c3-4e30-aad3-7e805ce62630"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7719126926714998055/1.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/blonde-brosse.jpg"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      233,
+      916,
+      612,
+      84
+     ],
+     "ecrire": [
+      199,
+      932,
+      680,
+      312
+     ],
+     "taille": 50.7,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "en 2026 no pasó nada..."
+   },
+   "en": {
+    "t": "nothing happened in 2026..."
+   },
+   "hu": {
+    "t": "2026-ban semmi sem történt..."
+   },
+   "sr": {
+    "t": "u 2026. se ništa nije desilo..."
+   },
+   "it": {
+    "t": "nel 2026 non è successo niente..."
+   },
+   "pt-BR": {
+    "t": "em 2026 não aconteceu nada..."
+   },
+   "ro": {
+    "t": "în 2026 nu s-a întâmplat nimic..."
+   }
+  },
+  {
+   "image": "images/source/7719126926714998055/2.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/ruban-cheveux-dos.jpg"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      153,
+      889,
+      772,
+      129
+     ],
+     "ecrire": [
+      119,
+      905,
+      840,
+      357
+     ],
+     "taille": 46.6,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "salvo que en febrero mi piel todavía tenía acné, y entendí:"
+   },
+   "en": {
+    "t": "except that in february my skin still had acne, and i realized:"
+   },
+   "hu": {
+    "t": "csak annyi, hogy februárban még aknés volt a bőröm, és rájöttem:"
+   },
+   "sr": {
+    "t": "osim što mi je u februaru koža još imala akne, i shvatila sam:"
+   },
+   "it": {
+    "t": "tranne che a febbraio la mia pelle aveva ancora l'acne, e ho capito:"
+   },
+   "pt-BR": {
+    "t": "só que em fevereiro minha pele ainda tinha acne, e eu entendi:"
+   },
+   "ro": {
+    "t": "doar că în februarie pielea mea încă avea acnee, și am înțeles:"
+   }
+  },
+  {
+   "image": "images/source/7719126926714998055/3.jpg",
+   "zones": [
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      154,
+      897,
+      772,
+      125
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      257,
+      1248,
+      565,
+      55
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      180,
+      600,
+      560,
+      760
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      154,
+      897,
+      772,
+      125
+     ],
+     "ecrire": [
+      120,
+      913,
+      840,
+      353
+     ],
+     "taille": 41.5,
+     "pas": 1.3,
+     "efface": "rien"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      257,
+      1248,
+      565,
+      55
+     ],
+     "ecrire": [
+      223,
+      1264,
+      632,
+      283
+     ],
+     "taille": 29.5,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "que el protector solar por la mañana no era opcional",
+    "s": "reduce las manchas postinflamatorias"
+   },
+   "en": {
+    "t": "that morning sunscreen was not optional",
+    "s": "it reduces post-inflammatory marks"
+   },
+   "hu": {
+    "t": "hogy a reggeli fényvédő nem opcionális",
+    "s": "csökkenti a gyulladás utáni foltokat"
+   },
+   "sr": {
+    "t": "da krema za sunčanje ujutru nije opciona",
+    "s": "smanjuje fleke posle upale"
+   },
+   "it": {
+    "t": "che la crema solare al mattino non era facoltativa",
+    "s": "riduce le macchie post-infiammatorie"
+   },
+   "pt-BR": {
+    "t": "que o protetor solar de manhã não era opcional",
+    "s": "reduz as manchas pós-inflamatórias"
+   },
+   "ro": {
+    "t": "că protecția solară dimineața nu era opțională",
+    "s": "reduce petele post-inflamatorii"
+   }
+  },
+  {
+   "image": "images/source/7719126926714998055/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      171,
+      903,
+      736,
+      109
+     ],
+     "ecrire": [
+      137,
+      919,
+      804,
+      337
+     ],
+     "taille": 33.7,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "que una alimentación antiinflamatoria era la base de una piel bonita desde dentro"
+   },
+   "en": {
+    "t": "that an anti-inflammatory diet was the base of pretty skin from the inside"
+   },
+   "hu": {
+    "t": "hogy a gyulladáscsökkentő étrend a szép bőr alapja belülről"
+   },
+   "sr": {
+    "t": "da je antiinflamatorna ishrana osnova lepe kože iznutra"
+   },
+   "it": {
+    "t": "che un'alimentazione antinfiammatoria era la base di una pelle bella da dentro"
+   },
+   "pt-BR": {
+    "t": "que uma alimentação anti-inflamatória era a base de uma pele bonita por dentro"
+   },
+   "ro": {
+    "t": "că o alimentație antiinflamatoare e baza unei piele frumoase din interior"
+   }
+  },
+  {
+   "image": "images/source/7719126926714998055/5.jpg",
+   "zones": [
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      239,
+      928,
+      592,
+      60
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      0,
+      1060,
+      820,
+      760
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      119,
+      636,
+      841,
+      126
+     ],
+     "ecrire": [
+      85,
+      652,
+      908,
+      354
+     ],
+     "taille": 40.8,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      239,
+      928,
+      592,
+      60
+     ],
+     "ecrire": [
+      205,
+      944,
+      660,
+      288
+     ],
+     "taille": 29.0,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "que tener una rutina adaptada a tu piel está muy subestimado",
+    "s": "cada piel es diferente, tu rutina también."
+   },
+   "en": {
+    "t": "that a routine made for your skin is way underrated",
+    "s": "every skin is different, so is your routine."
+   },
+   "hu": {
+    "t": "hogy a bőrödhöz illő rutin nagyon alul van értékelve",
+    "s": "minden bőr más, a rutinod is."
+   },
+   "sr": {
+    "t": "da je rutina prilagođena tvojoj koži mnogo potcenjena",
+    "s": "svaka koža je drugačija, pa i tvoja rutina."
+   },
+   "it": {
+    "t": "che avere una routine adatta alla tua pelle è molto sottovalutato",
+    "s": "ogni pelle è diversa, anche la tua routine."
+   },
+   "pt-BR": {
+    "t": "que ter uma rotina adaptada à sua pele é muito subestimado",
+    "s": "cada pele é diferente, sua rotina também."
+   },
+   "ro": {
+    "t": "că o rutină potrivită pentru pielea ta e mult subestimată",
+    "s": "fiecare piele e diferită, și rutina ta."
+   }
+  },
+  {
+   "image": "images/source/7719126926714998055/7.jpg",
+   "zones": [
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      200,
+      892,
+      679,
+      133
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      310,
+      1210,
+      458,
+      61
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      300,
+      430,
+      600,
+      1300
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      200,
+      892,
+      679,
+      133
+     ],
+     "ecrire": [
+      166,
+      908,
+      746,
+      361
+     ],
+     "taille": 44.0,
+     "pas": 1.3,
+     "efface": "rien"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      310,
+      1210,
+      458,
+      61
+     ],
+     "ecrire": [
+      276,
+      1226,
+      526,
+      289
+     ],
+     "taille": 29.2,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "que solo había que limpiarse la cara por la noche",
+    "s": "por la mañana usa agua termal"
+   },
+   "en": {
+    "t": "that you only need to wash your face at night",
+    "s": "in the morning, use thermal water"
+   },
+   "hu": {
+    "t": "hogy elég csak este arcot mosni",
+    "s": "reggel használj termálvizet"
+   },
+   "sr": {
+    "t": "da treba umivati lice samo uveče",
+    "s": "ujutru koristi termalnu vodu"
+   },
+   "it": {
+    "t": "che bastava lavarsi il viso solo la sera",
+    "s": "la mattina usa acqua termale"
+   },
+   "pt-BR": {
+    "t": "que só precisava lavar o rosto à noite",
+    "s": "de manhã use água termal"
+   },
+   "ro": {
+    "t": "că trebuie să te speli pe față doar seara",
+    "s": "dimineața folosește apă termală"
+   }
+  },
+  {
+   "image": "images/source/7719126926714998055/8.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      880,
+      1000,
+      200,
+      260
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      166,
+      900,
+      747,
+      109
+     ],
+     "ecrire": [
+      132,
+      916,
+      814,
+      337
+     ],
+     "taille": 37.1,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      340,
+      1252,
+      398,
+      60
+     ],
+     "ecrire": [
+      306,
+      1268,
+      466,
+      288
+     ],
+     "taille": 29.3,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "y por último, que el cardio me ayudaría a reducir mis niveles de cortisol",
+    "s": "y por tanto mi inflamación"
+   },
+   "en": {
+    "t": "and lastly, that cardio would help me lower my cortisol levels",
+    "s": "and so my inflammation"
+   },
+   "hu": {
+    "t": "és végül, hogy a kardió segít csökkenteni a kortizolszintemet",
+    "s": "és ezzel a gyulladást is"
+   },
+   "sr": {
+    "t": "i na kraju, da će mi kardio pomoći da smanjim kortizol",
+    "s": "a time i upalu"
+   },
+   "it": {
+    "t": "e infine, che il cardio mi avrebbe aiutata a ridurre il cortisolo",
+    "s": "e quindi la mia infiammazione"
+   },
+   "pt-BR": {
+    "t": "e por último, que o cardio ia me ajudar a reduzir meu cortisol",
+    "s": "e assim minha inflamação"
+   },
+   "ro": {
+    "t": "și în final, că cardio m-ar ajuta să-mi reduc cortizolul",
+    "s": "și astfel inflamația"
+   }
+  },
+  {
+   "image": "images/banque/assiette-fruits-plaid.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      150,
+      180,
+      780,
+      300
+     ],
+     "taille": 44,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      180,
+      400,
+      720,
+      140
+     ],
+     "taille": 32,
+     "pas": 1.3
+    },
+    {
+     "id": "carte",
+     "type": "calyra",
+     "box": [
+      600,
+      1060,
+      420,
+      820
+     ],
+     "rotation": 6
+    }
+   ],
+   "es": {
+    "t": "come tu skincare: ahora sigo mis macros con la app Calyra",
+    "s": "lo que comes también se ve en tu piel",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "t": "eat your skincare: now i track my macros with the Calyra app",
+    "s": "what you eat shows on your skin too",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "edd meg a skincare-ed: most a Calyra alkalmazással követem a makróimat",
+    "s": "amit eszel, az a bőrödön is látszik",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "jedi svoj skincare: sada pratim makroe uz aplikaciju Calyra",
+    "s": "ono što jedeš vidi se i na tvojoj koži",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "mangia la tua skincare: ora traccio i miei macro con l'app Calyra",
+    "s": "quello che mangi si vede anche sulla pelle",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "coma seu skincare: agora acompanho meus macros com o app Calyra",
+    "s": "o que você come também aparece na sua pele",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "ro": {
+    "t": "mănâncă-ți skincare-ul: acum îmi urmăresc macro-urile cu aplicația Calyra",
+    "s": "ce mănânci se vede și pe pielea ta",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   }
+  }
+ ]
+}

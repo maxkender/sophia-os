@@ -164,3 +164,12 @@ Le pilote `posts/fa-001.json` est l'exemple complet. Les ids : `fa-001`, `fa-002
 	- `sous` en morceaux colorés marche aussi sans `sousTitre` (Inter, mots dorés : fa-172). Avec quatre lignes de `grand` sous la carte, mets `tailles: [125, …]` sur le titre et `grandTailles: [100, 80, 100, 80]`, sinon la slide déborde (fa-175).
 	- Miniatures écartées : barres Quest (marque lisible), Arm & Hammer (marque), Duolingo et Babbel (l'étape devient la carte Sophia), des groupes d'inconnus (« social circle » : Maarten Hermans puis Rosey Li, remplacés par Mark Manson), un présentateur télé (TV 2, no), Benedict Cumberbatch en Sherlock (pt, tr).
 	- fa-012, fa-015 et fa-022 (cartes UnSwipe) sont toujours commandés en rattrapage et toujours pas livrés : la réponse du chef pour fa-015 et fa-022 n'est pas arrivée.
+- **18/12.** Un compte **et** (estonien) est arrivé dans « Langues à livrer ». Les 5 rattrapages du jour sont en et : fa-146, fa-008-v2, fa-010-v2, fa-165 et fa-024-v2. S'y ajoutent 4 remakes de @fathom0g (fa-176 à fa-179).
+	- En et, YouTube n'a presque pas de vidéos natives au niveau (une recherche par étape, rien de bon). Chaque étape garde la vidéo anglaise de son post. Les phrases de Sophia en et étaient déjà dans les posts : A (fa-001-v2), B (fa-005), C (fa-009).
+	- Formats refaits sans rien ajouter à l'atelier :
+		- titres d'une ligne en bandeau (`bandeau: true`, fa-176) ;
+		- étapes sans titre (fa-177) ;
+		- titre d'une ligne (`tailles: [100]`) avec la légende en Anton (`sousTitre`, fa-178) ;
+		- titres orange avec la légende en capitales (fa-179, « Skills You Can Learn Based On Your Screen Time »).
+	- Miniature écartée : « NO BULLSH**!! » (8axologic), remplacée par Jacobs Vocal Academy.
+	- fa-168 (9 langues, titres « 7 HOURS. ») attend encore son rattrapage. fa-012, fa-015, fa-022 et fa-001 (cartes UnSwipe) ne sont toujours pas livrés.

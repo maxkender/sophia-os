@@ -47,7 +47,17 @@ def encre(img, boite, ecart=55):
     m = np.zeros(img.shape[:2], np.uint8)
     sub = v[y0:y1, x0:x1]
     m[y0:y1, x0:x1] = (sub < np.median(sub) - ecart).astype(np.uint8) * 255
-    return cv2.dilate(m, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (5, 5)))
+    return cv2.dilate(m, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (9, 9)))
+
+
+def clair(img, boite, ecart=40):
+    """Les lettres claires d'une marque sur un fond plus sombre (un nom blanc sur un tube rose) dans la boîte."""
+    x0, y0, x1, y1 = boite
+    v = cv2.cvtColor(img, cv2.COLOR_BGR2HSV)[..., 2]
+    m = np.zeros(img.shape[:2], np.uint8)
+    sub = v[y0:y1, x0:x1]
+    m[y0:y1, x0:x1] = (sub > np.median(sub) + ecart).astype(np.uint8) * 255
+    return cv2.dilate(m, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (9, 9)))
 
 
 def mesurer(chemin, boite=None):
@@ -96,7 +106,7 @@ def effacer(post_id):
         trou = cv2.dilate(trou, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (d, d)))
         # Les lettres claires d'une marque (« Hatch » sur sa boîte, un nom blanc sur un emballage) : sans le filtre de ses mots.
         for b in e.get("claires", []):
-            trou |= cv2.dilate(lettres(img, b), cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (5, 5)))
+            trou |= cv2.dilate(lettres(img, b), cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (5, 5))) | clair(img, b)
         for b in e.get("marques", []):
             trou |= encre(img, b)
         for x0, y0, x1, y1 in e.get("blocs", []):

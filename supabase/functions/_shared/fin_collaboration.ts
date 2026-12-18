@@ -14,6 +14,7 @@ const RAISONS: { motif: RegExp; texte: string }[] = [
   { motif: /^ckd:(absent|jeudi)$/i, texte: "posts were missing" },
   { motif: /^ckd:premiere_semaine$/i, texte: "the first week of posts was not completed" },
   { motif: /^ckd:inactif$/i, texte: "there was no activity on the account" },
+  { motif: /^ckd:fantome$/i, texte: "no post was published on the account" },
   { motif: /^ckd:(vues|mauvaises_vues|anciens|mort)/i, texte: "the account wasn't getting views" },
   { motif: /stop jamais post|never posted/i, texte: "no post was ever published" },
   { motif: /sans aucune activit|no activity/i, texte: "there was no activity for 14 days" },

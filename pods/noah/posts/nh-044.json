@@ -1,0 +1,547 @@
+{
+ "id": "nh-044",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@jeniiii0214/photo/7694004393607318798",
+  "vues": 10100,
+  "publie_le": "2026-10-07",
+  "accroche": "5 signs your brain is overstimulated from scrolling (neuroscience based)"
+ },
+ "titre": {
+  "en": "5 signs your brain is overstimulated from scrolling (neuroscience based)",
+  "hu": "5 jel, hogy a görgetéstől túlingerelt az agyad (idegtudomány alapján)",
+  "sr": "5 znakova da ti je mozak prestimulisan od skrolovanja (zasnovano na neuronauci)",
+  "it": "5 segnali che il tuo cervello è sovrastimolato dallo scroll (basato sulle neuroscienze)",
+  "ro": "5 semne că ai creierul suprastimulat de scroll (bazat pe neuroștiință)",
+  "pt-BR": "5 sinais de que seu cérebro está superestimulado pelo feed (com base na neurociência)",
+  "tr": "beyninin kaydırmaktan aşırı uyarıldığını gösteren 5 işaret (nörobilime dayalı)"
+ },
+ "legendes": {
+  "en": "if you saw yourself here, start small. save this.\n\n#selfimprovement #screentime #dopamine #discipline #lockedin",
+  "hu": "ha magadra ismertél, kezdd kicsiben. mentsd el.\n\n#önfejlesztés #képernyőidő #dopamin #fegyelem #fókusz",
+  "sr": "ako si se prepoznao, počni od malog. sačuvaj ovo.\n\n#samorazvoj #vremeekrana #dopamin #disciplina #fokus",
+  "it": "se ti ci sei ritrovato, inizia in piccolo. salvalo.\n\n#crescitapersonale #tempodischermo #dopamina #disciplina #focus",
+  "ro": "dacă te-ai regăsit, începe cu pași mici. salvează asta.\n\n#dezvoltarepersonala #timpecran #dopamina #disciplina #focus",
+  "pt-BR": "se você se viu aqui, comece pequeno. salva isso.\n\n#autodesenvolvimento #tempodetela #dopamina #disciplina #foco",
+  "tr": "kendini burada gördüysen küçük başla. bunu kaydet.\n\n#kişiselgelişim #ekransüresi #dopamin #disiplin #odak"
+ },
+ "musique": {
+  "titre": "originalljud - ostt",
+  "url": "https://www.tiktok.com/music/originalljud-ostt-7606051272655309590"
+ },
+ "images": {
+  "images/source/7694004393607318798/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7694004393607318798",
+   "slide": 1
+  },
+  "images/source/7694004393607318798/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7694004393607318798",
+   "slide": 2
+  },
+  "images/source/7694004393607318798/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7694004393607318798",
+   "slide": 3
+  },
+  "images/source/7694004393607318798/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7694004393607318798",
+   "slide": 4
+  },
+  "images/source/7694004393607318798/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7694004393607318798",
+   "slide": 5
+  },
+  "images/source/7694004393607318798/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7694004393607318798",
+   "slide": 6
+  },
+  "images/banque/homme-ombre-tel.jpg": {
+   "source": "banque",
+   "banque": "26aa8a1c-6140-4d7e-a5f0-a50b9c9a40d1"
+  },
+  "images/banque/homme-boit-dehors.jpg": {
+   "source": "banque",
+   "banque": "3a293ecd-8d58-4d74-a06a-6719498445cc"
+  },
+  "images/banque/carnet-stylo-sombre.jpg": {
+   "source": "banque",
+   "banque": "0ea2af72-79d5-4e34-86d2-ed8a82815076"
+  },
+  "images/banque/homme-tel-blanc.jpg": {
+   "source": "banque",
+   "banque": "4704dfc0-1c0d-49f0-afa2-0169fe59ca9d"
+  }
+ },
+ "notes": "Remake d'un post prouvé de la liste : @jeniiii0214, « 5 signs your brain is overstimulated from scrolling » (10,1 k vues, 07/10). SANS IA : ses 6 slides au pixel près, ses textes réécrits (mots soulignés gardés) dans les 7 langues. Label genre homme : ses photos de femmes remplacées par la banque, recadrées : couverture (un homme et son téléphone dans l'ombre), slide 2 (un homme qui boit dehors), slide 3 (un carnet et un stylo), slide 4 (un homme et son téléphone) ; sa bibliothèque avec une tablette (slide 6, personne dessus) gardée. Sa slide 5 (Brainmaxx, capture et nom) devient la slide Sophia : logo et nom, phrase vraie (une leçon courte, écrite par des profs, un quiz après chaque leçon, 10 minutes par jour).",
+ "slides": [
+  {
+   "image": "images/source/7694004393607318798/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      70,
+      236,
+      960,
+      180
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      92,
+      416,
+      746,
+      524
+     ],
+     "src": "images/banque/homme-ombre-tel.jpg"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "taille": 38,
+     "box": [
+      340,
+      962,
+      500,
+      72
+     ]
+    }
+   ],
+   "en": {
+    "t": "5 signs your brain is\n_overstimulated_ from scrolling",
+    "p": "(neuroscience based)"
+   },
+   "hu": {
+    "t": "5 jel, hogy a görgetéstől\n_túlingerelt az agyad_",
+    "p": "(idegtudomány alapján)"
+   },
+   "sr": {
+    "t": "5 znakova da ti je mozak\n_prestimulisan_ od skrolovanja",
+    "p": "(zasnovano na neuronauci)"
+   },
+   "it": {
+    "t": "5 segnali che il tuo cervello è\n_sovrastimolato_ dallo scroll",
+    "p": "(basato sulle neuroscienze)"
+   },
+   "ro": {
+    "t": "5 semne că ai creierul\n_suprastimulat_ de scroll",
+    "p": "(bazat pe neuroștiință)"
+   },
+   "pt-BR": {
+    "t": "5 sinais de que seu cérebro está\n_superestimulado_ pelo feed",
+    "p": "(com base na neurociência)"
+   },
+   "tr": {
+    "t": "beyninin kaydırmaktan\n_aşırı uyarıldığını_ gösteren 5 işaret",
+    "p": "(nörobilime dayalı)"
+   }
+  },
+  {
+   "image": "images/source/7694004393607318798/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      170
+     ],
+     "vertical": "haut"
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      412,
+      1030,
+      120
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      536,
+      560,
+      500,
+      626
+     ],
+     "src": "images/banque/homme-boit-dehors.jpg"
+    }
+   ],
+   "en": {
+    "t": "you can't eat _without something\nplaying_",
+    "s": "a meal with no video feels strange now. your brain has learned that every quiet moment _needs filling_"
+   },
+   "hu": {
+    "t": "nem tudsz enni úgy, hogy _ne menjen valami_",
+    "s": "egy étkezés videó nélkül most furcsa. az agyad megtanulta, hogy minden csendes pillanatot _ki kell tölteni_"
+   },
+   "sr": {
+    "t": "ne možeš da jedeš _a da nešto ne ide_",
+    "s": "obrok bez videa ti je sada čudan. mozak je naučio da svaki miran trenutak _mora da se popuni_"
+   },
+   "it": {
+    "t": "non riesci a mangiare _senza qualcosa in sottofondo_",
+    "s": "un pasto senza video ora sembra strano. il cervello ha imparato che ogni momento di silenzio _va riempito_"
+   },
+   "ro": {
+    "t": "nu poți mânca _fără să meargă ceva_",
+    "s": "o masă fără video ți se pare ciudată acum. creierul a învățat că fiecare moment de liniște _trebuie umplut_"
+   },
+   "pt-BR": {
+    "t": "você não consegue comer _sem algo passando_",
+    "s": "uma refeição sem vídeo parece estranha agora. seu cérebro aprendeu que todo momento quieto _precisa ser preenchido_"
+   },
+   "tr": {
+    "t": "_bir şey açmadan_ yemek yiyemiyorsun",
+    "s": "video olmadan yemek yemek artık tuhaf geliyor. beynin her sessiz anın _doldurulması gerektiğini_ öğrendi"
+   }
+  },
+  {
+   "image": "images/source/7694004393607318798/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      38,
+      488,
+      572,
+      470
+     ],
+     "src": "images/banque/carnet-stylo-sombre.jpg"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      618,
+      488,
+      420,
+      320
+     ]
+    }
+   ],
+   "en": {
+    "t": "you read the same paragraph _4 times_",
+    "s": "your eyes get to the end of the page and nothing went in",
+    "c": "your brain is used to a new hit every few seconds, so one idea at a time feels _impossible to hold_"
+   },
+   "hu": {
+    "t": "ugyanazt a bekezdést _4-szer_ olvasod el",
+    "s": "a szemed a lap aljára ér, és semmi sem maradt meg",
+    "c": "az agyad pár másodpercenként új löketet szokott meg, így egyetlen gondolatot _lehetetlen megtartani_"
+   },
+   "sr": {
+    "t": "isti pasus čitaš _4 puta_",
+    "s": "oči stignu do kraja strane, a ništa nije ušlo",
+    "c": "mozak je navikao na novu dozu na svakih par sekundi, pa je jednu po jednu ideju _nemoguće zadržati_"
+   },
+   "it": {
+    "t": "leggi lo stesso paragrafo _4 volte_",
+    "s": "gli occhi arrivano in fondo alla pagina e non è entrato niente",
+    "c": "il cervello è abituato a una nuova dose ogni pochi secondi, così un'idea alla volta è _impossibile da tenere_"
+   },
+   "ro": {
+    "t": "citești același paragraf _de 4 ori_",
+    "s": "ochii ajung la capătul paginii și n-a intrat nimic",
+    "c": "creierul e obișnuit cu o doză nouă la câteva secunde, așa că o idee pe rând e _imposibil de ținut_"
+   },
+   "pt-BR": {
+    "t": "você lê o mesmo parágrafo _4 vezes_",
+    "s": "seus olhos chegam no fim da página e nada entrou",
+    "c": "seu cérebro está acostumado a uma nova dose a cada poucos segundos, então uma ideia por vez fica _impossível de segurar_"
+   },
+   "tr": {
+    "t": "aynı paragrafı _4 kez_ okuyorsun",
+    "s": "gözlerin sayfanın sonuna geliyor ve hiçbir şey kalmamış",
+    "c": "beynin birkaç saniyede bir yeni doza alışık, bu yüzden tek bir fikri _tutmak imkânsız_ geliyor"
+   }
+  },
+  {
+   "image": "images/source/7694004393607318798/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      470,
+      320
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      524,
+      488,
+      518,
+      626
+     ],
+     "src": "images/banque/homme-tel-blanc.jpg"
+    }
+   ],
+   "en": {
+    "t": "you close an app and _open it again_",
+    "s": "10 seconds later, without deciding to. you didn't even want anything from it",
+    "c": "that's not a choice anymore. it's _a reflex_ your thumb learned"
+   },
+   "hu": {
+    "t": "bezársz egy appot, és _újra megnyitod_",
+    "s": "10 másodperccel később, anélkül hogy eldöntenéd. nem is akartál tőle semmit",
+    "c": "ez már nem döntés. ez egy _reflex_, amit a hüvelykujjad megtanult"
+   },
+   "sr": {
+    "t": "zatvoriš aplikaciju i _opet je otvoriš_",
+    "s": "10 sekundi kasnije, a da nisi ni odlučio. ništa ti nije ni trebalo od nje",
+    "c": "to više nije izbor. to je _refleks_ koji je tvoj palac naučio"
+   },
+   "it": {
+    "t": "chiudi un'app e _la riapri_",
+    "s": "10 secondi dopo, senza deciderlo. non volevi nemmeno niente",
+    "c": "non è più una scelta. è _un riflesso_ che il tuo pollice ha imparato"
+   },
+   "ro": {
+    "t": "închizi o aplicație și _o deschizi iar_",
+    "s": "după 10 secunde, fără să hotărăști. nici nu voiai nimic de la ea",
+    "c": "nu mai e o alegere. e _un reflex_ pe care l-a învățat degetul tău"
+   },
+   "pt-BR": {
+    "t": "você fecha um app e _abre de novo_",
+    "s": "10 segundos depois, sem decidir. você nem queria nada dele",
+    "c": "isso não é mais uma escolha. é _um reflexo_ que seu dedo aprendeu"
+   },
+   "tr": {
+    "t": "bir uygulamayı kapatıp _yeniden açıyorsun_",
+    "s": "10 saniye sonra, karar vermeden. ondan bir şey istemedin bile",
+    "c": "bu artık bir seçim değil. başparmağının öğrendiği _bir refleks_"
+   }
+  },
+  {
+   "image": "images/source/7694004393607318798/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "s2",
+     "type": "sophia",
+     "box": [
+      38,
+      488,
+      476,
+      626
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      520,
+      488,
+      520,
+      640
+     ]
+    }
+   ],
+   "en": {
+    "t": "your screen time is _over 6 hours_",
+    "s": "having a high screen time is linked to _brain and mental health problems_",
+    "c": "after getting mine down, part of that time went to one short lesson a day on the Sophia app: written by teachers, with a quiz after each one\n\nten minutes, and i feel _so much better mentally_"
+   },
+   "hu": {
+    "t": "a képernyőidőd _több mint 6 óra_",
+    "s": "a sok képernyőidőt _agyi és mentális problémákkal_ hozzák összefüggésbe",
+    "c": "amióta lejjebb vittem, az idő egy része napi egy rövid leckére megy a Sophia alkalmazásban: tanárok írják, mindegyik után egy kvíz\n\ntíz perc, és _mentálisan sokkal jobban vagyok_"
+   },
+   "sr": {
+    "t": "vreme pred ekranom ti je _preko 6 sati_",
+    "s": "mnogo vremena pred ekranom povezuje se sa _problemima mozga i mentalnog zdravlja_",
+    "c": "otkad sam ga smanjio, deo tog vremena ide na jednu kratku lekciju dnevno u aplikaciji Sophia: pišu ih profesori, sa kvizom posle svake\n\ndeset minuta, i _psihički mi je mnogo bolje_"
+   },
+   "it": {
+    "t": "il tuo tempo di schermo è _oltre 6 ore_",
+    "s": "tanto tempo davanti allo schermo è collegato a _problemi al cervello e alla salute mentale_",
+    "c": "da quando l'ho ridotto, una parte di quel tempo va a una lezione breve al giorno sull'app Sophia: scritte da professori, con un quiz dopo ognuna\n\ndieci minuti, e _mentalmente sto molto meglio_"
+   },
+   "ro": {
+    "t": "timpul tău pe ecran e _peste 6 ore_",
+    "s": "mult timp pe ecran e legat de _probleme ale creierului și de sănătate mintală_",
+    "c": "de când l-am redus, o parte din timpul ăla merge pe o lecție scurtă pe zi în aplicația Sophia: scrise de profesori, cu un quiz după fiecare\n\nzece minute, și _mă simt mult mai bine psihic_"
+   },
+   "pt-BR": {
+    "t": "seu tempo de tela passa de _6 horas_",
+    "s": "muito tempo de tela está ligado a _problemas no cérebro e na saúde mental_",
+    "c": "depois que reduzi o meu, parte desse tempo foi pra uma lição curta por dia no app Sophia: escritas por professores, com um quiz depois de cada uma\n\ndez minutos, e _me sinto muito melhor mentalmente_"
+   },
+   "tr": {
+    "t": "ekran süren _6 saati aşıyor_",
+    "s": "uzun ekran süresi _beyin ve ruh sağlığı sorunlarıyla_ ilişkilendiriliyor",
+    "c": "kendiminkini azalttığımdan beri o zamanın bir kısmı Sophia uygulamasında günde bir kısa derse gidiyor: öğretmenlerin yazdığı dersler, her birinin ardından bir test\n\non dakika ve _zihnen çok daha iyiyim_"
+   }
+  },
+  {
+   "image": "images/source/7694004393607318798/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      170
+     ],
+     "vertical": "haut"
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      412,
+      1030,
+      140
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      560,
+      520,
+      280
+     ]
+    }
+   ],
+   "en": {
+    "t": "you need _a second screen_ to watch\na show",
+    "s": "one screen isn't enough stimulation anymore, so you scroll while the episode plays",
+    "c": "and then you can't remember _what happened_ in it"
+   },
+   "hu": {
+    "t": "_egy második képernyő_ kell ahhoz, hogy megnézz egy sorozatot",
+    "s": "egy képernyő már nem elég inger, ezért görgetsz, miközben megy az epizód",
+    "c": "aztán nem emlékszel, _mi történt_ benne"
+   },
+   "sr": {
+    "t": "treba ti _drugi ekran_ da gledaš seriju",
+    "s": "jedan ekran više nije dovoljno stimulacije, pa skroluješ dok ide epizoda",
+    "c": "a onda se ne sećaš _šta se desilo_ u njoj"
+   },
+   "it": {
+    "t": "ti serve _un secondo schermo_ per guardare una serie",
+    "s": "uno schermo non è più abbastanza stimolante, così scrolli mentre va l'episodio",
+    "c": "e poi non ricordi _cosa è successo_"
+   },
+   "ro": {
+    "t": "ai nevoie de _un al doilea ecran_ ca să te uiți la un serial",
+    "s": "un ecran nu mai e destulă stimulare, așa că dai scroll în timp ce merge episodul",
+    "c": "și apoi nu-ți mai amintești _ce s-a întâmplat_ în el"
+   },
+   "pt-BR": {
+    "t": "você precisa de _uma segunda tela_ pra ver uma série",
+    "s": "uma tela só não é mais estímulo suficiente, então você rola o feed enquanto o episódio passa",
+    "c": "e depois não lembra _o que aconteceu_ nele"
+   },
+   "tr": {
+    "t": "bir dizi izlemek için _ikinci bir ekrana_ ihtiyacın var",
+    "s": "tek ekran artık yeterli uyaran değil, bu yüzden bölüm oynarken kaydırıyorsun",
+    "c": "sonra da bölümde _ne olduğunu_ hatırlayamıyorsun"
+   }
+  }
+ ]
+}

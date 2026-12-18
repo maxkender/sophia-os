@@ -1,0 +1,670 @@
+{
+ "id": "df-029",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7622600117308214549",
+  "vues": 9900,
+  "publie_le": "2026-03-29",
+  "accroche": "Food Swap to Debloat"
+ },
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@dailyfitfoodies/photo/7622600117308214549",
+ "titre": {
+  "en": "Food Swap to Debloat",
+  "sr": "Zamene protiv nadutosti",
+  "hu": "Ételcserék a puffadás ellen",
+  "it": "Scambi di cibo per sgonfiarsi",
+  "pt-BR": "Trocas para desinchar",
+  "ro": "Schimburi de mâncare contra balonării",
+  "el": "Αλλαγές στο φαγητό κατά του φουσκώματος"
+ },
+ "legendes": {
+  "en": "Simple swaps that help reduce bloating.\n\n#bloating #guthealth",
+  "sr": "Jednostavne zamene koje pomažu protiv nadutosti.\n\n#nadutost #zdravljecreva",
+  "hu": "Egyszerű cserék, amelyek segítenek a puffadás ellen.\n\n#puffadás #bélegészség",
+  "it": "Semplici scambi che aiutano contro il gonfiore.\n\n#gonfiore #saluteintestinale",
+  "pt-BR": "Trocas simples que ajudam a reduzir o inchaço.\n\n#inchaço #saudeintestinal",
+  "ro": "Schimburi simple care ajută la reducerea balonării.\n\n#balonare #sanatateintestinala",
+  "el": "Απλές αλλαγές που βοηθούν με το φούσκωμα.\n\n#φούσκωμα #υγείαεντέρου"
+ },
+ "musique": {
+  "titre": "Little Things - Adrián Berenguer",
+  "url": "https://www.tiktok.com/music/little-things-6981828410792216577"
+ },
+ "images": {
+  "images/source/7622600117308214549/1.jpg": {
+   "source": "sa slide 1",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7622600117308214549",
+   "slide": 1
+  },
+  "images/source/7622600117308214549/2.jpg": {
+   "source": "sa slide 2",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7622600117308214549",
+   "slide": 2
+  },
+  "images/source/7622600117308214549/3.jpg": {
+   "source": "sa slide 3",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7622600117308214549",
+   "slide": 3
+  },
+  "images/source/7622600117308214549/4.jpg": {
+   "source": "sa slide 4",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7622600117308214549",
+   "slide": 4
+  },
+  "images/source/7622600117308214549/5.jpg": {
+   "source": "sa slide 5",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7622600117308214549",
+   "slide": 5
+  },
+  "images/source/7622600117308214549/6.jpg": {
+   "source": "sa slide 6",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7622600117308214549",
+   "slide": 6
+  },
+  "images/source/7622600117308214549/7.jpg": {
+   "source": "sa slide 7",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7622600117308214549",
+   "slide": 7
+  },
+  "images/source/7616670308858219796/1.jpg": {
+   "source": "sa couverture « Morning Habits That Prevent Bloating » (son fond nu, sans illustration), vidée de son titre",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7616670308858219796",
+   "slide": 1
+  },
+  "images/source/7622600117308214549/8.jpg": {
+   "source": "sa slide 8",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7622600117308214549",
+   "slide": 8
+  },
+  "images/source/7622600117308214549/9.jpg": {
+   "source": "sa slide 9",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7622600117308214549",
+   "slide": 9
+  },
+  "images/source/7622600117308214549/10.jpg": {
+   "source": "sa slide 10",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7622600117308214549",
+   "slide": 10
+  },
+  "images/source/7622600117308214549/11.jpg": {
+   "source": "sa slide 11",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7622600117308214549",
+   "slide": 11
+  }
+ },
+ "notes": "Son « Food Swap to Debloat » (9,9 k vues, 29/03). Ses 11 slides au pixel près (ses flèches « >>>>> » gardées), son texte retiré sans IA (FSR) et réécrit à ses polices. Une slide ajoutée au milieu, après sa 3e paire (la slide Calyra, dans le style de ses slides « bon choix », sans numéro : ses numéros 01 à 05 restent les siens) : « Tracking your carbs », suivre ses glucides une semaine pour voir un schéma, « I use the Calyra app », sur son fond nu (sa couverture « Morning Habits », sans illustration, vidée de son titre) avec la vraie carte calories et macros de l’appli, libellés traduits. 12 slides, le maximum. Aucune promesse ni conseil médical. 7 langues traduites à la main (17/12).",
+ "slides": [
+  {
+   "image": "images/source/7622600117308214549/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      100,
+      280,
+      880,
+      260
+     ]
+    ],
+    "seuil": 215,
+    "dilate": 7
+   },
+   "texte": {
+    "style": "couverture",
+    "haut": 294,
+    "bas": 610,
+    "titre": {
+     "en": "Food Swap to Debloat",
+     "sr": "Zamene protiv\nnadutosti",
+     "hu": "Ételcserék a puffadás ellen",
+     "it": "Scambi di cibo per sgonfiarsi",
+     "pt-BR": "Trocas para desinchar",
+     "ro": "Schimburi de mâncare contra balonării",
+     "el": "Αλλαγές στο φαγητό κατά του φουσκώματος"
+    },
+    "mise": {
+     "taille": 130,
+     "largeur": 880,
+     "pas": 0.88,
+     "approche": -0.04
+    }
+   },
+   "fond": "images/fond/7622600117308214549/1.jpg"
+  },
+  {
+   "image": "images/source/7622600117308214549/2.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      83,
+      960,
+      346
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 97,
+    "bas": 435,
+    "numero": "01",
+    "titre": {
+     "en": "Fried food",
+     "sr": "Pržena hrana",
+     "hu": "Olajban sült ételek",
+     "it": "Cibo fritto",
+     "pt-BR": "Frituras",
+     "ro": "Mâncare prăjită",
+     "el": "Τηγανητά"
+    },
+    "mise": {
+     "titre_haut": 101,
+     "taille_titre": 82,
+     "pas_titre": 1.05,
+     "largeur_titre": 960
+    }
+   },
+   "fond": "images/fond/7622600117308214549/2.jpg"
+  },
+  {
+   "image": "images/source/7622600117308214549/3.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      135,
+      960,
+      316
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 149,
+    "bas": 457,
+    "numero": "",
+    "titre": {
+     "en": "Grilled food",
+     "sr": "Hrana sa roštilja",
+     "hu": "Grillezett ételek",
+     "it": "Cibo alla griglia",
+     "pt-BR": "Comida grelhada",
+     "ro": "Mâncare la grătar",
+     "el": "Ψητά στη σχάρα"
+    },
+    "phrase": {
+     "en": "It’s easier to digest and less heavy on your stomach",
+     "sr": "Lakše se vari i manje opterećuje stomak",
+     "hu": "Könnyebb megemészteni, és kevésbé nehéz a gyomornak",
+     "it": "È più facile da digerire e meno pesante per lo stomaco",
+     "pt-BR": "É mais fácil de digerir e pesa menos no estômago",
+     "ro": "Se digeră mai ușor și e mai puțin grea pentru stomac",
+     "el": "Χωνεύεται πιο εύκολα και βαραίνει λιγότερο το στομάχι"
+    },
+    "mise": {
+     "titre_haut": 20,
+     "taille_titre": 82,
+     "pas_titre": 1.05,
+     "largeur_titre": 960,
+     "taille_phrase": 50,
+     "largeur_phrase": 820,
+     "pas_phrase": 73,
+     "ecart_phrase": 58
+    }
+   },
+   "fond": "images/fond/7622600117308214549/3.jpg"
+  },
+  {
+   "image": "images/source/7622600117308214549/4.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      83,
+      960,
+      308
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 97,
+    "bas": 397,
+    "numero": "02",
+    "titre": {
+     "en": "White bread",
+     "sr": "Beli hleb",
+     "hu": "Fehér kenyér",
+     "it": "Pane bianco",
+     "pt-BR": "Pão branco",
+     "ro": "Pâine albă",
+     "el": "Λευκό ψωμί"
+    },
+    "mise": {
+     "titre_haut": 101,
+     "taille_titre": 82,
+     "pas_titre": 1.05,
+     "largeur_titre": 960
+    }
+   },
+   "fond": "images/fond/7622600117308214549/4.jpg"
+  },
+  {
+   "image": "images/source/7622600117308214549/5.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      181,
+      960,
+      360
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 195,
+    "bas": 547,
+    "numero": "",
+    "titre": {
+     "en": "Sweet potato",
+     "sr": "Batat",
+     "hu": "Édesburgonya",
+     "it": "Patata dolce",
+     "pt-BR": "Batata-doce",
+     "ro": "Cartof dulce",
+     "el": "Γλυκοπατάτα"
+    },
+    "phrase": {
+     "en": "It supports smoother digestion and less heaviness",
+     "sr": "Pomaže lakšem varenju i manjem osećaju težine",
+     "hu": "Segíti a simább emésztést, kevesebb a teltségérzet",
+     "it": "Aiuta una digestione più fluida e meno pesantezza",
+     "pt-BR": "Ajuda numa digestão mais leve e com menos peso",
+     "ro": "Ajută la o digestie mai lină și mai puțină greutate",
+     "el": "Βοηθά σε πιο ομαλή πέψη και λιγότερο βάρος"
+    },
+    "mise": {
+     "titre_haut": 20,
+     "taille_titre": 82,
+     "pas_titre": 1.05,
+     "largeur_titre": 960,
+     "taille_phrase": 50,
+     "largeur_phrase": 820,
+     "pas_phrase": 73,
+     "ecart_phrase": 58
+    }
+   },
+   "fond": "images/fond/7622600117308214549/5.jpg"
+  },
+  {
+   "image": "images/source/7622600117308214549/6.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      83,
+      960,
+      233
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 97,
+    "bas": 322,
+    "numero": "03",
+    "titre": {
+     "en": "Ice cream",
+     "sr": "Sladoled",
+     "hu": "Fagylalt",
+     "it": "Gelato",
+     "pt-BR": "Sorvete",
+     "ro": "Înghețată",
+     "el": "Παγωτό"
+    },
+    "mise": {
+     "titre_haut": 101,
+     "taille_titre": 82,
+     "pas_titre": 1.05,
+     "largeur_titre": 960
+    }
+   },
+   "fond": "images/fond/7622600117308214549/6.jpg"
+  },
+  {
+   "image": "images/source/7622600117308214549/7.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      189,
+      960,
+      287
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 203,
+    "bas": 482,
+    "numero": "",
+    "titre": {
+     "en": "Yogurt",
+     "sr": "Jogurt",
+     "hu": "Joghurt",
+     "it": "Yogurt",
+     "pt-BR": "Iogurte",
+     "ro": "Iaurt",
+     "el": "Γιαούρτι"
+    },
+    "phrase": {
+     "en": "It supports gut health and easier digestion",
+     "sr": "Podržava zdravlje creva i lakše varenje",
+     "hu": "Támogatja a bélrendszert és a könnyebb emésztést",
+     "it": "Aiuta la salute intestinale e una digestione più facile",
+     "pt-BR": "Ajuda a saúde do intestino e facilita a digestão",
+     "ro": "Susține sănătatea intestinală și o digestie mai ușoară",
+     "el": "Βοηθά την υγεία του εντέρου και την πιο εύκολη πέψη"
+    },
+    "mise": {
+     "titre_haut": 20,
+     "taille_titre": 82,
+     "pas_titre": 1.05,
+     "largeur_titre": 960,
+     "taille_phrase": 50,
+     "largeur_phrase": 820,
+     "pas_phrase": 73,
+     "ecart_phrase": 58
+    }
+   },
+   "fond": "images/fond/7622600117308214549/7.jpg"
+  },
+  {
+   "image": "images/source/7616670308858219796/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      120,
+      440,
+      840,
+      580
+     ]
+    ],
+    "seuil": 215,
+    "dilate": 7,
+    "vide": true
+   },
+   "texte": {
+    "style": "point",
+    "haut": 130,
+    "bas": 760,
+    "numero": "",
+    "titre": {
+     "en": "Tracking your carbs",
+     "sr": "Praćenje ugljenih hidrata",
+     "hu": "Szénhidrát követése",
+     "it": "Tracciare i carboidrati",
+     "pt-BR": "Registrar carboidratos",
+     "ro": "Notarea carbohidraților",
+     "el": "Καταγραφή υδατανθράκων"
+    },
+    "phrase": {
+     "en": "Track your carbs for a week to spot a pattern. I use the Calyra app.",
+     "sr": "Prati ugljene hidrate nedelju dana da uočiš obrazac. Ja koristim aplikaciju Calyra.",
+     "hu": "Kövesd egy hétig a szénhidrátot, hogy lásd, van-e minta. Én a Calyra alkalmazást használom.",
+     "it": "Traccia i carboidrati per una settimana per capire se c’è uno schema. Io uso l’app Calyra.",
+     "pt-BR": "Registre seus carboidratos por uma semana pra ver se tem um padrão. Eu uso o app Calyra.",
+     "ro": "Notează-ți carbohidrații o săptămână ca să vezi dacă apare un tipar. Eu folosesc aplicația Calyra.",
+     "el": "Κατέγραψε τους υδατάνθρακές σου για μια εβδομάδα για να δεις αν υπάρχει μοτίβο. Εγώ χρησιμοποιώ την εφαρμογή Calyra."
+    },
+    "mise": {
+     "titre_haut": 20,
+     "taille_titre": 82,
+     "pas_titre": 1.05,
+     "largeur_titre": 960,
+     "taille_phrase": 50,
+     "largeur_phrase": 880,
+     "pas_phrase": 73,
+     "ecart_phrase": 58
+    }
+   },
+   "calyra": {
+    "x": 160,
+    "y": 830,
+    "largeur": 760,
+    "carte": {
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     },
+     "ro": {
+      "calories": "Calorii",
+      "proteines": "Proteine",
+      "lipides": "Grăsimi",
+      "glucides": "Carbohidrați"
+     },
+     "el": {
+      "calories": "Θερμίδες",
+      "proteines": "Πρωτεΐνες",
+      "lipides": "Λιπαρά",
+      "glucides": "Υδατάνθρακες"
+     }
+    }
+   },
+   "fond": "images/fond/7616670308858219796/1-vide.jpg"
+  },
+  {
+   "image": "images/source/7622600117308214549/8.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      83,
+      960,
+      258
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 97,
+    "bas": 347,
+    "numero": "04",
+    "titre": {
+     "en": "Dairy milk",
+     "sr": "Kravlje mleko",
+     "hu": "Tehéntej",
+     "it": "Latte vaccino",
+     "pt-BR": "Leite de vaca",
+     "ro": "Lapte de vacă",
+     "el": "Αγελαδινό γάλα"
+    },
+    "mise": {
+     "titre_haut": 101,
+     "taille_titre": 82,
+     "pas_titre": 1.05,
+     "largeur_titre": 960
+    }
+   },
+   "fond": "images/fond/7622600117308214549/8.jpg"
+  },
+  {
+   "image": "images/source/7622600117308214549/9.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      180,
+      960,
+      286
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 194,
+    "bas": 472,
+    "numero": "",
+    "titre": {
+     "en": "Almond milk",
+     "sr": "Bademovo mleko",
+     "hu": "Mandulatej",
+     "it": "Latte di mandorla",
+     "pt-BR": "Leite de amêndoas",
+     "ro": "Lapte de migdale",
+     "el": "Γάλα αμυγδάλου"
+    },
+    "phrase": {
+     "en": "It helps reduce bloating if you’re lactose sensitive",
+     "sr": "Pomaže protiv nadutosti ako si osetljiva na laktozu",
+     "hu": "Segíthet a puffadás ellen, ha érzékeny vagy a laktózra",
+     "it": "Aiuta contro il gonfiore se sei sensibile al lattosio",
+     "pt-BR": "Ajuda a reduzir o inchaço se você tem sensibilidade à lactose",
+     "ro": "Ajută la reducerea balonării dacă ești sensibilă la lactoză",
+     "el": "Βοηθά με το φούσκωμα αν είσαι ευαίσθητη στη λακτόζη"
+    },
+    "mise": {
+     "titre_haut": 20,
+     "taille_titre": 82,
+     "pas_titre": 1.05,
+     "largeur_titre": 960,
+     "taille_phrase": 50,
+     "largeur_phrase": 820,
+     "pas_phrase": 73,
+     "ecart_phrase": 58
+    }
+   },
+   "fond": "images/fond/7622600117308214549/9.jpg"
+  },
+  {
+   "image": "images/source/7622600117308214549/10.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      83,
+      960,
+      225
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 97,
+    "bas": 314,
+    "numero": "05",
+    "titre": {
+     "en": "Chips",
+     "sr": "Čips",
+     "hu": "Chips",
+     "it": "Patatine",
+     "pt-BR": "Batatinha",
+     "ro": "Chipsuri",
+     "el": "Πατατάκια"
+    },
+    "mise": {
+     "titre_haut": 101,
+     "taille_titre": 82,
+     "pas_titre": 1.05,
+     "largeur_titre": 960
+    }
+   },
+   "fond": "images/fond/7622600117308214549/10.jpg"
+  },
+  {
+   "image": "images/source/7622600117308214549/11.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      180,
+      960,
+      322
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 194,
+    "bas": 508,
+    "numero": "",
+    "titre": {
+     "en": "Nuts",
+     "sr": "Orašasti plodovi",
+     "hu": "Diófélék",
+     "it": "Frutta secca",
+     "pt-BR": "Castanhas",
+     "ro": "Nuci",
+     "el": "Ξηροί καρποί"
+    },
+    "phrase": {
+     "en": "It’s less processed and helps keep you full longer",
+     "sr": "Manje je prerađeno i duže te drži sitom",
+     "hu": "Kevésbé feldolgozott, és tovább tart jóllakottan",
+     "it": "È meno lavorata e ti sazia più a lungo",
+     "pt-BR": "É menos processado e sacia por mais tempo",
+     "ro": "E mai puțin procesată și te ține sătulă mai mult",
+     "el": "Είναι λιγότερο επεξεργασμένοι και σε χορταίνουν περισσότερο"
+    },
+    "mise": {
+     "titre_haut": 20,
+     "taille_titre": 82,
+     "pas_titre": 1.05,
+     "largeur_titre": 960,
+     "taille_phrase": 50,
+     "largeur_phrase": 820,
+     "pas_phrase": 73,
+     "ecart_phrase": 58
+    }
+   },
+   "fond": "images/fond/7622600117308214549/11.jpg"
+  }
+ ]
+}

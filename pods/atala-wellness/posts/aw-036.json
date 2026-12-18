@@ -13,7 +13,8 @@
   "it": "i segreti delle parigine per essere sempre perfette",
   "hu": "a párizsi lányok titkai, hogy mindig tökéletesen nézzenek ki",
   "ro": "secretele pariziencelor care arată mereu perfect",
-  "el": "τα μυστικά των παριζιάνων για να δείχνουν πάντα τέλειες"
+  "el": "τα μυστικά των παριζιάνων για να δείχνουν πάντα τέλειες",
+  "pt-BR": "os segredos das parisienses pra estarem sempre impecáveis"
  },
  "legendes": {
   "en": "paris, but make it a habit 🥐 #wellness #healthyhabits #thatgirl #parisiangirl #selfcare",
@@ -22,7 +23,8 @@
   "it": "parigi, in versione abitudine 🥐 #wellness #healthyhabits #thatgirl #parisiangirl #selfcare",
   "hu": "párizs, szokásként 🥐 #wellness #healthyhabits #thatgirl #parisiangirl #selfcare",
   "ro": "parisul, ca obicei 🥐 #wellness #healthyhabits #thatgirl #parisiangirl #selfcare",
-  "el": "το παρίσι, σαν συνήθεια 🥐 #wellness #healthyhabits #thatgirl #parisiangirl #selfcare"
+  "el": "το παρίσι, σαν συνήθεια 🥐 #wellness #healthyhabits #thatgirl #parisiangirl #selfcare",
+  "pt-BR": "paris, mas como hábito 🥐 #wellness #healthyhabits #thatgirl #parisiangirl #selfcare"
  },
  "musique": {
   "titre": "save a prayer",
@@ -72,6 +74,10 @@
    "el": {
     "titre": "τα μυστικά των παριζιάνων για να δείχνουν πάντα τέλειες",
     "note": "(που πραγματικά δουλεύουν)"
+   },
+   "pt-BR": {
+    "titre": "os segredos das parisienses pra estarem sempre impecáveis",
+    "note": "(que funcionam de verdade)"
    }
   },
   {
@@ -139,6 +145,15 @@
      "φλατ παπούτσια _στην τσάντα_"
     ],
     "chute": "περπάτα, _μην παίρνεις μετρό_"
+   },
+   "pt-BR": {
+    "titre": "1. os pés _são o metrô delas_",
+    "intro": "menos de 25 minutos? _elas vão a pé_",
+    "paragraphes": [
+     "mercado, trabalho, jantar: os passos se somam _sem nenhum treino_",
+     "sapatilha _na bolsa_"
+    ],
+    "chute": "vá a pé, _não de metrô_"
    }
   },
   {
@@ -206,6 +221,15 @@
      "ένα ελαφρύ _κάτω από το μακιγιάζ_"
     ],
     "chute": "spf, _κάθε μέρα_"
+   },
+   "pt-BR": {
+    "titre": "2. protetor solar, _com chuva ou sol_",
+    "intro": "o último passo _de toda manhã_",
+    "paragraphes": [
+     "num estudo de 4 anos, quem usava protetor todo dia teve _menos envelhecimento da pele_",
+     "um leve _por baixo da maquiagem_"
+    ],
+    "chute": "fps, _todo santo dia_"
    }
   },
   {
@@ -273,6 +297,15 @@
      "πέντε λεπτά _στο παράθυρο_"
     ],
     "chute": "πρώτα φως, _μετά οθόνες_"
+   },
+   "pt-BR": {
+    "titre": "3. luz do dia _antes de tudo_",
+    "intro": "janela aberta, _mesmo no inverno_",
+    "paragraphes": [
+     "a luz da manhã ajuda o relógio do corpo a saber _que é hora de acordar_",
+     "cinco minutos _na janela_"
+    ],
+    "chute": "primeiro a luz, _telas depois_"
    }
   },
   {
@@ -396,6 +429,23 @@
      "lipides": "Λιπαρά",
      "glucides": "Υδατάνθρακες"
     }
+   },
+   "pt-BR": {
+    "titre": "4. elas sabem _o que tem no prato_",
+    "intro": "lugares bons, _pratos bons_",
+    "paragraphes": [
+     "uma saladona com proteína e um pouco de carboidrato segura elas _até o jantar_",
+     "minha dica: o app Calyra me mostra _as calorias e os macros_ do meu prato com uma foto só"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "o app:",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteína",
+     "lipides": "Gordura",
+     "glucides": "Carboidratos"
+    }
    }
   },
   {
@@ -463,6 +513,15 @@
      "σε μια βεράντα _αν γίνεται_"
     ],
     "chute": "χαλάρωσε, _απόλαυσέ το_"
+   },
+   "pt-BR": {
+    "titre": "5. doces, _sentadas_",
+    "intro": "nunca andando, _nunca na mesa de trabalho_",
+    "paragraphes": [
+     "um croissant fica mais gostoso _devagar, com um café_",
+     "num terraço _se der_"
+    ],
+    "chute": "desacelere, _saboreie_"
    }
   }
  ]

@@ -1,0 +1,298 @@
+{
+ "post_id": "7711978905749540148",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 230,
+      "l": 968,
+      "taille": 46,
+      "texte": "tout le monde dit que ta ville a plein de trucs à faire. [[cite 3 trucs que t'as faits le mois dernier.]]",
+      "interligne": 1.2
+     },
+     {
+      "t": "image",
+      "x": 56,
+      "y": 472,
+      "l": 815,
+      "h": 699,
+      "source": "sources/7711978905749540148_1.jpg",
+      "boite": [
+       56,
+       472,
+       815,
+       699
+      ]
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 230,
+      "l": 968,
+      "taille": 46,
+      "texte": "« brunch, bar, anniversaire » [[ça compte pas.]]",
+      "interligne": 1.2
+     },
+     {
+      "t": "image",
+      "x": 56,
+      "y": 406,
+      "l": 815,
+      "h": 609,
+      "source": "sources/7711978905749540148_2.jpg",
+      "boite": [
+       56,
+       406,
+       815,
+       609
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 230,
+      "l": 968,
+      "taille": 46,
+      "texte": "on vit dans une des plus belles villes du monde",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 356,
+      "l": 968,
+      "taille": 29,
+      "texte": "et on en [[fait 1 %.]]",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 56,
+      "y": 471,
+      "l": 815,
+      "h": 609,
+      "source": "sources/7711978905749540148_3.jpg",
+      "boite": [
+       56,
+       471,
+       815,
+       609
+      ]
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 230,
+      "l": 968,
+      "taille": 46,
+      "texte": "c'est pas qu'il y a rien à faire.",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 301,
+      "l": 968,
+      "taille": 29,
+      "texte": "y en a [[trop,]] alors on choisit rien.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 56,
+      "y": 405,
+      "l": 815,
+      "h": 609,
+      "source": "sources/7711978905749540148_4.jpg",
+      "boite": [
+       56,
+       405,
+       815,
+       609
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 230,
+      "l": 968,
+      "taille": 46,
+      "texte": "alors on retourne aux [[4 mêmes endroits.]]",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 301,
+      "l": 968,
+      "taille": 29,
+      "texte": "parce que c'est facile.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 56,
+      "y": 471,
+      "l": 815,
+      "h": 609,
+      "source": "sources/7711978905749540148_5.jpg",
+      "boite": [
+       56,
+       471,
+       815,
+       609
+      ]
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 230,
+      "l": 968,
+      "taille": 46,
+      "texte": "imagine que quelque chose te dise juste",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 301,
+      "l": 968,
+      "taille": 29,
+      "texte": "[[où aller cette semaine.]]",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 56,
+      "y": 405,
+      "l": 815,
+      "h": 609,
+      "source": "sources/7711978905749540148_6.jpg",
+      "boite": [
+       56,
+       405,
+       815,
+       609
+      ]
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 230,
+      "l": 968,
+      "taille": 46,
+      "texte": "envoie ça à l'ami qui [[irait vraiment]] avec toi.",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 356,
+      "l": 968,
+      "taille": 29,
+      "texte": "et pour avoir toujours un truc à raconter là-bas : 5 min par jour sur [[l'appli Sophia.]] aujourd'hui : pourquoi camus imagine sisyphe heureux",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 56,
+      "y": 500,
+      "l": 450,
+      "h": 560,
+      "source": "sources/7711978905749540148_7.jpg",
+      "boite": [
+       176,
+       471,
+       470,
+       609
+      ]
+     },
+     {
+      "t": "image",
+      "x": 526,
+      "y": 500,
+      "l": 440,
+      "h": 530,
+      "source": "assets/sophia/fr/lecon.jpg",
+      "boite": [
+       0,
+       120,
+       739,
+       890
+      ]
+     },
+     {
+      "t": "image",
+      "x": 56,
+      "y": 1080,
+      "l": 336,
+      "h": 136,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  }
+ }
+}

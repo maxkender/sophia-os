@@ -32,6 +32,7 @@ export function decisionDe(p: Pick<ADecider, "action" | "regle">, coche: boolean
 /** La raison d'une proposition, en une ligne, avec les nombres qui l'ont déclenchée. */
 export type Raison =
   | { cle: "inactif"; mercredi: string | null }
+  | { cle: "fantome"; depuis: string | null }
   | { cle: "absent"; manques: number; attendus: number }
   | { cle: "premiere_semaine"; publies: number; haut: number | null }
   | { cle: "anciens"; mediane: number | null; reference: number | null }
@@ -51,6 +52,8 @@ export function raison(p: Pick<ADecider, "regle" | "donnees" | "mercredi_at">): 
   switch (p.regle) {
     case "inactif":
       return { cle: "inactif", mercredi: p.mercredi_at };
+    case "fantome":
+      return { cle: "fantome", depuis: typeof d.fantome_depuis === "string" ? d.fantome_depuis : null };
     case "absent": {
       const attendus = nombre(periode.attendus) ?? 0;
       return { cle: "absent", attendus, manques: Math.max(0, attendus - (nombre(periode.publies) ?? 0)) };

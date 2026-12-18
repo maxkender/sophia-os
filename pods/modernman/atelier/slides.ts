@@ -90,6 +90,8 @@ export const COULEURS = {
   blanc: "#F5F4F2",
   marine: "#152849",
   orange: "#E06A1B",
+  brun: "#954719",
+  bleu: "#2119A3",
 } as const;
 export type Couleur = keyof typeof COULEURS;
 

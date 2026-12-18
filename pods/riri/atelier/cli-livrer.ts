@@ -97,7 +97,8 @@ for (const [i, s] of post.slides.entries()) {
   vues.add(s.image);
   const o = post.images?.[s.image];
   if (!o?.source || !o.url || !SON_POST.test(o.url) || !o.slide) throw new Error(`${id} slide ${i + 1} : provenance manquante (\`images\` du post : source, url de son post, slide) pour ${s.image}`);
-  if (!s.effacer?.length) throw new Error(`${id} slide ${i + 1} : son pseudo « ♡ ririlvrx ♡ » n'est pas effacé (\`effacer\`)`);
+  // Ses captures de checklist iOS (`sans_pseudo`) n'ont pas son pseudo : rien à effacer.
+  if (!s.effacer?.length && !s.sans_pseudo) throw new Error(`${id} slide ${i + 1} : son pseudo « ♡ ririlvrx ♡ » n'est pas effacé (\`effacer\`)`);
 }
 
 // Les textes.

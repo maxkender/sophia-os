@@ -1,0 +1,358 @@
+{
+ "id": "bd-001",
+ "format": "remake",
+ "gabarit": "caballero",
+ "source": {
+  "url": "https://www.tiktok.com/@biendicho.app/video/7704790649933024519",
+  "vues": 458000,
+  "publie_le": "2026-11-05",
+  "accroche": "en vez de «aguas» · di «Le ruego extreme precauciones, pues el peligro acecha.» (el argot mexicano, luego su versión más solemne, sobre un retrato de caballero)"
+ },
+ "titre": {
+  "es": "Cómo hablar como un caballero",
+  "en": "How to talk like a gentleman",
+  "tr": "Bir centilmen gibi nasıl konuşulur",
+  "hu": "Hogyan beszélj úgy, mint egy úriember",
+  "pt-BR": "Como falar como um cavalheiro",
+  "sr": "Kako da govoriš kao pravi džentlmen",
+  "it": "Come parlare da vero gentiluomo"
+ },
+ "legendes": {
+  "es": "¿Cuál vas a usar hoy? 🧐🍷\nRetrato: Hyacinthe Rigaud, 1693 (The Met, dominio público).\n#español #vocabulario #hablarbien #palabrasbonitas",
+  "en": "Which one are you using today? 🧐🍷\nPortrait: Hyacinthe Rigaud, 1693 (The Met, public domain).\n#vocabulary #english #wordsmatter #speakwell",
+  "tr": "Bugün hangisini kullanacaksın? 🧐🍷\nPortre: Hyacinthe Rigaud, 1693 (The Met, kamu malı).\n#türkçe #kelime #kelimedağarcığı #güzelkonuşmak",
+  "hu": "Ma melyiket használod? 🧐🍷\nPortré: Hyacinthe Rigaud, 1693 (The Met, közkincs).\n#magyar #szókincs #magyarnyelv #szavak",
+  "pt-BR": "Qual você vai usar hoje? 🧐🍷\nRetrato: Hyacinthe Rigaud, 1693 (The Met, domínio público).\n#português #vocabulário #falarbem #palavras",
+  "sr": "Koju ćeš danas da iskoristiš? 🧐🍷\nPortret: Hyacinthe Rigaud, 1693 (The Met, javno dobro).\n#srpski #rečnik #lepreči #jezik",
+  "it": "Quale userai oggi? 🧐🍷\nRitratto: Hyacinthe Rigaud, 1693 (The Met, pubblico dominio).\n#italiano #vocabolario #parlarebene #parole"
+ },
+ "musique": {
+  "titre": "Vivaldi..... · LY",
+  "url": "https://www.tiktok.com/music/Vivaldi-7456984810428205829"
+ },
+ "notes": "Son meilleur post (458 k, 05/11) : sept slides sur le même portrait (un gentilhomme à perruque, l'air peint par une IA), l'argot mexicain en haut, sa version la plus solennelle en bas ; pas de slide de marque. Refait sur un vrai portrait du domaine public (Rigaud, 1693, The Met), avec l'argot et la tournure solennelle DE chaque langue, et une slide Bovary AJOUTÉE à la fin dans le même gabarit (« en vez de «no tengo palabras» · di «Cada día aprendo una palabra nueva con Bovary.» ») avec le badge App Store. L'espagnol garde ses sept phrases mot pour mot.",
+ "images": {
+  "images/fonds/met-437465.jpg": {
+   "source": "met",
+   "objet": 437465,
+   "titre": "Portrait of a Man",
+   "artiste": "Hyacinthe Rigaud",
+   "date": "1693",
+   "url": "https://www.metmuseum.org/art/collection/search/437465"
+  }
+ },
+ "slides": [
+  {
+   "type": "retrato",
+   "fond": "images/fonds/met-437465.jpg",
+   "es": {
+    "haut": "en vez de «aguas»",
+    "di": "di",
+    "frase": "«Le ruego extreme precauciones, pues el peligro acecha.»"
+   },
+   "en": {
+    "haut": "instead of “heads up”",
+    "di": "say",
+    "frase": "“I beg you to take every precaution, for danger lurks.”"
+   },
+   "tr": {
+    "haut": "“aman ha” yerine",
+    "di": "de ki",
+    "frase": "“Azami özeni göstermenizi rica ederim, zira tehlike kol geziyor.”"
+   },
+   "hu": {
+    "haut": "„vigyi” helyett",
+    "di": "mondd",
+    "frase": "„Kérem, tegyen meg minden óvintézkedést, mert veszély leselkedik.”"
+   },
+   "pt-BR": {
+    "haut": "em vez de “se liga”",
+    "di": "diga",
+    "frase": "“Rogo-lhe que redobre as precauções, pois o perigo espreita.”"
+   },
+   "sr": {
+    "haut": "umesto „pazi bre“",
+    "di": "reci",
+    "frase": "„Molim Vas da preduzmete sve mere opreza, jer opasnost vreba.“"
+   },
+   "it": {
+    "haut": "invece di «occhio»",
+    "di": "di'",
+    "frase": "«La prego di usare ogni cautela, poiché il pericolo è in agguato.»"
+   }
+  },
+  {
+   "type": "retrato",
+   "fond": "images/fonds/met-437465.jpg",
+   "es": {
+    "haut": "en vez de «¿neta?»",
+    "di": "di",
+    "frase": "«¿Me asegura usted que tal afirmación es verídica?»"
+   },
+   "en": {
+    "haut": "instead of “fr?”",
+    "di": "say",
+    "frase": "“Do you assure me that such a claim is truthful?”"
+   },
+   "tr": {
+    "haut": "“cidden mi?” yerine",
+    "di": "de ki",
+    "frase": "“Bu beyanın hakikate uygun olduğuna emin misiniz?”"
+   },
+   "hu": {
+    "haut": "„most komoly?” helyett",
+    "di": "mondd",
+    "frase": "„Biztosít arról, hogy e kijelentés megfelel a valóságnak?”"
+   },
+   "pt-BR": {
+    "haut": "em vez de “jura?”",
+    "di": "diga",
+    "frase": "“O senhor me assegura que tal afirmação é verídica?”"
+   },
+   "sr": {
+    "haut": "umesto „majke ti?“",
+    "di": "reci",
+    "frase": "„Uveravate li me da je ta tvrdnja istinita?“"
+   },
+   "it": {
+    "haut": "invece di «ma sul serio?»",
+    "di": "di'",
+    "frase": "«Mi assicura che tale affermazione corrisponde al vero?»"
+   }
+  },
+  {
+   "type": "retrato",
+   "fond": "images/fonds/met-437465.jpg",
+   "es": {
+    "haut": "en vez de «qué hueva»",
+    "di": "di",
+    "frase": "«Me invade una desidia de proporciones colosales.»"
+   },
+   "en": {
+    "haut": "instead of “ugh, so boring”",
+    "di": "say",
+    "frase": "“I am overcome by a sloth of colossal proportions.”"
+   },
+   "tr": {
+    "haut": "“of ya, üşendim” yerine",
+    "di": "de ki",
+    "frase": "“Muazzam boyutlarda bir üşengeçlik beni esir aldı.”"
+   },
+   "hu": {
+    "haut": "„uncsi” helyett",
+    "di": "mondd",
+    "frase": "„Kolosszális méretű restség kerített hatalmába.”"
+   },
+   "pt-BR": {
+    "haut": "em vez de “que preguiça”",
+    "di": "diga",
+    "frase": "“Sou tomado por uma indolência de proporções colossais.”"
+   },
+   "sr": {
+    "haut": "umesto „smor“",
+    "di": "reci",
+    "frase": "„Obuzela me je lenjost kolosalnih razmera.“"
+   },
+   "it": {
+    "haut": "invece di «che sbatti»",
+    "di": "di'",
+    "frase": "«Mi pervade un'accidia di proporzioni colossali.»"
+   }
+  },
+  {
+   "type": "retrato",
+   "fond": "images/fonds/met-437465.jpg",
+   "es": {
+    "haut": "en vez de «me vale»",
+    "di": "di",
+    "frase": "«Tal asunto me resulta absolutamente indiferente.»"
+   },
+   "en": {
+    "haut": "instead of “idc”",
+    "di": "say",
+    "frase": "“This matter is of complete indifference to me.”"
+   },
+   "tr": {
+    "haut": "“bana ne” yerine",
+    "di": "de ki",
+    "frase": "“Bu mesele bana tamamen kayıtsız gelmektedir.”"
+   },
+   "hu": {
+    "haut": "„tökmindegy” helyett",
+    "di": "mondd",
+    "frase": "„Ez az ügy számomra teljességgel közömbös.”"
+   },
+   "pt-BR": {
+    "haut": "em vez de “tô nem aí”",
+    "di": "diga",
+    "frase": "“Tal assunto me é absolutamente indiferente.”"
+   },
+   "sr": {
+    "haut": "umesto „boli me uvo“",
+    "di": "reci",
+    "frase": "„Ta stvar mi je potpuno ravnodušna.“"
+   },
+   "it": {
+    "haut": "invece di «me ne frego»",
+    "di": "di'",
+    "frase": "«Tale questione mi lascia del tutto indifferente.»"
+   }
+  },
+  {
+   "type": "retrato",
+   "fond": "images/fonds/met-437465.jpg",
+   "es": {
+    "haut": "en vez de «ni modo»",
+    "di": "di",
+    "frase": "«Habré de resignarme ante lo inevitable.»"
+   },
+   "en": {
+    "haut": "instead of “oh well”",
+    "di": "say",
+    "frase": "“I shall resign myself to the inevitable.”"
+   },
+   "tr": {
+    "haut": "“neyse ya” yerine",
+    "di": "de ki",
+    "frase": "“Kaçınılmaz olana boyun eğmekten başka çarem yok.”"
+   },
+   "hu": {
+    "haut": "„ez van” helyett",
+    "di": "mondd",
+    "frase": "„Bele kell nyugodnom az elkerülhetetlenbe.”"
+   },
+   "pt-BR": {
+    "haut": "em vez de “fazer o quê”",
+    "di": "diga",
+    "frase": "“Hei de resignar-me diante do inevitável.”"
+   },
+   "sr": {
+    "haut": "umesto „šta da se radi“",
+    "di": "reci",
+    "frase": "„Moraću da se pomirim sa neizbežnim.“"
+   },
+   "it": {
+    "haut": "invece di «vabbè»",
+    "di": "di'",
+    "frase": "«Dovrò rassegnarmi all'inevitabile.»"
+   }
+  },
+  {
+   "type": "retrato",
+   "fond": "images/fonds/met-437465.jpg",
+   "es": {
+    "haut": "en vez de «no manches»",
+    "di": "di",
+    "frase": "«Me resulta del todo inverosímil lo que me relata.»"
+   },
+   "en": {
+    "haut": "instead of “no way”",
+    "di": "say",
+    "frase": "“What you relate strikes me as wholly implausible.”"
+   },
+   "tr": {
+    "haut": "“yok artık” yerine",
+    "di": "de ki",
+    "frase": "“Anlattıklarınız bana son derece inanılmaz geliyor.”"
+   },
+   "hu": {
+    "haut": "„ne már” helyett",
+    "di": "mondd",
+    "frase": "„Amit elbeszél, számomra teljességgel hihetetlen.”"
+   },
+   "pt-BR": {
+    "haut": "em vez de “fala sério”",
+    "di": "diga",
+    "frase": "“Parece-me de todo inverossímil o que o senhor me relata.”"
+   },
+   "sr": {
+    "haut": "umesto „ma daj“",
+    "di": "reci",
+    "frase": "„Ono što mi pripovedate čini mi se sasvim neverovatnim.“"
+   },
+   "it": {
+    "haut": "invece di «ma va'»",
+    "di": "di'",
+    "frase": "«Ciò che mi racconta mi pare del tutto inverosimile.»"
+   }
+  },
+  {
+   "type": "retrato",
+   "fond": "images/fonds/met-437465.jpg",
+   "es": {
+    "haut": "en vez de «jajaja»",
+    "di": "di",
+    "frase": "«Su ocurrencia me ha provocado un regocijo incontenible.»"
+   },
+   "en": {
+    "haut": "instead of “lmao”",
+    "di": "say",
+    "frase": "“Your wit has stirred in me an uncontainable mirth.”"
+   },
+   "tr": {
+    "haut": "“ahahah” yerine",
+    "di": "de ki",
+    "frase": "“Nükteniz bende zapt edilemez bir neşe uyandırdı.”"
+   },
+   "hu": {
+    "haut": "„hahaha” helyett",
+    "di": "mondd",
+    "frase": "„Szellemessége féktelen derültséget váltott ki belőlem.”"
+   },
+   "pt-BR": {
+    "haut": "em vez de “kkkkk”",
+    "di": "diga",
+    "frase": "“Sua tirada me causou um regozijo incontível.”"
+   },
+   "sr": {
+    "haut": "umesto „hahaha“",
+    "di": "reci",
+    "frase": "„Vaša dosetka izazvala je u meni nezadrživo veselje.“"
+   },
+   "it": {
+    "haut": "invece di «ahahah»",
+    "di": "di'",
+    "frase": "«La sua arguzia mi ha suscitato un'ilarità incontenibile.»"
+   }
+  },
+  {
+   "type": "retrato_app",
+   "fond": "images/fonds/met-437465.jpg",
+   "es": {
+    "haut": "en vez de «no tengo palabras»",
+    "di": "di",
+    "frase": "«Cada día aprendo una palabra nueva con Bovary.»"
+   },
+   "en": {
+    "haut": "instead of “I have no words”",
+    "di": "say",
+    "frase": "“Each day I learn a new word with Bovary.”"
+   },
+   "tr": {
+    "haut": "“söz bitti” yerine",
+    "di": "de ki",
+    "frase": "“Bovary ile her gün yeni bir kelime öğreniyorum.”"
+   },
+   "hu": {
+    "haut": "„nincsenek szavaim” helyett",
+    "di": "mondd",
+    "frase": "„Bovaryval minden nap megtanulok egy új szót.”"
+   },
+   "pt-BR": {
+    "haut": "em vez de “tô sem palavras”",
+    "di": "diga",
+    "frase": "“Aprendo uma palavra nova por dia com o Bovary.”"
+   },
+   "sr": {
+    "haut": "umesto „nemam reči“",
+    "di": "reci",
+    "frase": "„Uz Bovary svaki dan naučim po jednu novu reč.“"
+   },
+   "it": {
+    "haut": "invece di «non ho parole»",
+    "di": "di'",
+    "frase": "«Ogni giorno imparo una parola nuova con Bovary.»"
+   }
+  }
+ ]
+}

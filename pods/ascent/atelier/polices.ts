@@ -43,6 +43,8 @@ export const POLICE = {
   tiktokMoyen: "AS TikTok Moyen",
   /** Ses mots et leurs définitions sur photo (« words for the feelings », 13/12) : Cormorant Garamond Medium (en grec EB Garamond). */
   cormorant: "AS Cormorant",
+  /** Son italique en Cormorant (« 4 habits to become a polymath », 17/12). */
+  cormorantItalique: "AS Cormorant Italique",
 } as const;
 
 GlobalFonts.registerFromPath(join(DOSSIER, "InstrumentSerif-Regular.ttf"), POLICE.titre);
@@ -64,3 +66,4 @@ GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-Regular.ttf"), POLICE.tik
 GlobalFonts.registerFromPath(join(DOSSIER, "LeagueSpartan-Bold.ttf"), POLICE.spartan);
 GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-Medium.ttf"), POLICE.tiktokMoyen);
 GlobalFonts.registerFromPath(join(DOSSIER, "CormorantGaramond-Medium.ttf"), POLICE.cormorant);
+GlobalFonts.registerFromPath(join(DOSSIER, "CormorantGaramond-400i.ttf"), POLICE.cormorantItalique);

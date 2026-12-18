@@ -12,7 +12,8 @@
   "sk": "malé spôsoby, ako urobiť učenie romantickým",
   "sv": "små sätt att romantisera lärandet",
   "hu": "apró módok, hogy romantikussá tedd a tanulást",
-  "pt-BR": "pequenas formas de romantizar o aprendizado"
+  "pt-BR": "pequenas formas de romantizar o aprendizado",
+  "sr": "mali načini da učenje učiniš romantičnim"
  },
  "legendes": {
   "en": "learning feels different when it feels like a ritual. steal one for this week <3 #girlblogger #romanticizeyourlife #learning #studytok #booktok",
@@ -26,7 +27,8 @@
   "sk": "učenie je iné, keď sa z neho stane rituál. ukradni si jeden tento týždeň <3 #girlblogger #romanticizeyourlife #ucenie #studytok #booktok",
   "sv": "att lära sig känns annorlunda när det blir en ritual. sno en den här veckan <3 #girlblogger #romanticizeyourlife #lärande #studytok #booktoksverige",
   "hu": "a tanulás más, ha rituálé. lopj el egyet erre a hétre <3 #girlblogger #romanticizeyourlife #tanulás #studytok #booktok",
-  "pt-BR": "aprender fica diferente quando vira um ritual. pega um pra essa semana <3 #girlblogger #romanticizeyourlife #aprender #studytok #booktok"
+  "pt-BR": "aprender fica diferente quando vira um ritual. pega um pra essa semana <3 #girlblogger #romanticizeyourlife #aprender #studytok #booktok",
+  "sr": "učenje je drugačije kad liči na ritual. ukradi jedan za ovu nedelju <3 #girlblogger #romanticizeyourlife #ucenje #studytok #booktok"
  },
  "musique": {
   "titre": "life is moving",
@@ -104,6 +106,9 @@
    },
    "pt-BR": {
     "titre": "pequenas formas\nde romantizar\no aprendizado"
+   },
+   "sr": {
+    "titre": "mali načini da\nučenje učiniš\nromantičnim"
    }
   },
   {
@@ -200,6 +205,13 @@
     "paragraphes": [
      "Acenda uma vela quando sentar pra aprender algo, e apague quando parar. sempre a mesma vela.",
      "Seu cérebro aprende o sinal. um fósforo e você já está focada"
+    ]
+   },
+   "sr": {
+    "titre": "1. sveća za početak",
+    "paragraphes": [
+     "Upali sveću kad sedneš da nešto učiš, i ugasi je kad prestaneš. svaki put ista sveća.",
+     "Mozak nauči signal. jedna šibica i već si skoncentrisana"
     ]
    }
   },
@@ -298,6 +310,13 @@
      "Coloque piano ou cordas, nada com letra. os noturnos de chopin são um bom começo.",
      "O quarto parece uma biblioteca, e as horas passam em silêncio"
     ]
+   },
+   "sr": {
+    "titre": "2. muzika bez reči",
+    "paragraphes": [
+     "Pusti klavir ili gudače, ništa sa tekstom. šopenovi nokturni su dobar početak.",
+     "Soba liči na biblioteku, a sati prolaze tiho"
+    ]
    }
   },
   {
@@ -390,6 +409,13 @@
     "paragraphes": [
      "Uma lição por dia no Sophia, tipo por que a gente sonha, com um quizzinho no final. mesmo horário, mesma cadeira, com um chá.",
      "Deixou de parecer lição de casa. virou a minha parte favorita da noite"
+    ]
+   },
+   "sr": {
+    "titre": "3. lekcija kao ritual",
+    "paragraphes": [
+     "Jedna lekcija dnevno na Sophiji, na primer zašto sanjamo, sa malim kvizom posle. isto vreme, ista stolica, uz čaj.",
+     "Više ne liči na domaći. liči na moj omiljeni deo večeri"
     ]
    }
   },
@@ -488,6 +514,13 @@
      "Todo mês, compre um livro usado sobre um assunto que você não conhece. leia as anotações que o dono anterior deixou nas margens.",
      "Você aprende com o livro e com um desconhecido ao mesmo tempo"
     ]
+   },
+   "sr": {
+    "titre": "4. stare knjige, pravi papir",
+    "paragraphes": [
+     "Svakog meseca kupi polovnu knjigu o temi o kojoj ništa ne znaš. pročitaj beleške koje je prethodni vlasnik ostavio na marginama.",
+     "Učiš iz knjige i od neznanca u isto vreme"
+    ]
    }
   },
   {
@@ -585,6 +618,13 @@
      "Escolha um audiolivro de história e faça tricô enquanto ouve. as mãos ocupadas, a cabeça em algum lugar dos anos 1800.",
      "Um cachecol, um livro inteiro. e você lembra melhor do que se tivesse ficado rolando a tela"
     ]
+   },
+   "sr": {
+    "titre": "5. pletenje uz audio knjigu",
+    "paragraphes": [
+     "Izaberi istorijsku audio knjigu i pleti dok slušaš. ruke su zauzete, a glava negde u 1800-im.",
+     "Jedan šal, cela knjiga. i pamtiš je bolje nego da si skrolovala"
+    ]
    }
   },
   {
@@ -654,6 +694,12 @@
     "lignes": [
      "obrigada por assistir",
      "salva e me segue"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "hvala što si pogledala",
+     "sačuvaj i zaprati"
     ]
    }
   }

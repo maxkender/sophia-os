@@ -1,0 +1,559 @@
+{
+  "id": "kt-044",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@kittyglows.skin/photo/7705335302696602910",
+    "vues": 6768,
+    "publie_le": "2026-11-07",
+    "accroche": "top 4 easy ways to make your face uglier: (backed by actual research & studies)"
+  },
+  "titre": {
+    "en": "4 easy ways to make your skin work harder",
+    "hu": "4 egyszerű mód, hogy megnehezítsd a bőröd dolgát",
+    "sr": "4 laka načina da koži otežaš posao",
+    "it": "4 modi facili per complicare la vita alla pelle",
+    "ro": "4 moduri ușoare să-i îngreunezi pielii treaba",
+    "pt-BR": "4 jeitos fáceis de dificultar a vida da pele",
+    "tr": "cildinin işini zorlaştırmanın 4 kolay yolu"
+  },
+  "legendes": {
+    "en": "the easy mistakes, with the studies ✨\n\n#skincare #skintok #skincaretips #glowup #selfcare",
+    "hu": "a könnyű hibák, tanulmányokkal ✨\n\n#bőrápolás #skincare #szépség #glowup #tippek",
+    "sr": "lake greške, sa studijama ✨\n\n#negakoze #skincare #lepota #glowup #saveti",
+    "it": "gli errori facili, con gli studi ✨\n\n#skincare #skincaretips #bellezza #glowup #consigli",
+    "ro": "greșelile ușoare, cu studii ✨\n\n#ingrijireapielii #skincare #frumusete #glowup #sfaturi",
+    "pt-BR": "os erros fáceis, com os estudos ✨\n\n#skincare #cuidadoscomapele #beleza #glowup #dicas",
+    "tr": "kolay hatalar, çalışmalarıyla ✨\n\n#ciltbakımı #skincare #güzellik #glowup #tavsiye"
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7637192209691560722"
+  },
+  "notes": "Remake de son post à 6,8 k (07/11, « top 4 easy ways to make your face uglier: (backed by actual research & studies) », 6 slides), « Posts prouvés à refaire ». SANS IA : ses slides au pixel près. Textes neufs, écrits pour ce remake, rien de ses phrases. Ses études, déjà vérifiées : Plewig 1980 (mélanine), Harkin et al. 2016 (138 études, suivre ses progrès), Chularojanamontri et al. 2014 (les hydratants soutiennent la barrière et aident à tenir la routine ; son « moisturizer improving acne on its own » non repris), Pagnoni, Kligman & Stoudemayer 1999 (son « ça se remplit aussitôt » non repris). Slide 3 (sa slide Acnera, au milieu) devenue la slide Calyra : « checking beats guessing, on my plate too… », rien sur la peau ; carte et logo ; des flacons de marque et une fille sur un lit avec un magazine et un ordinateur à logo → une boîte thon et concombre, un bol de fraises. Gardés : son ventre et sa célébrité (couverture), le gros plan du nez pincé (slide 2), la crème sur la joue (slide 4), le patch sur le nez (slide 5), son chaton. Remplacés : slide 2 (un profil avec l'œil) → des jambes dans un drap en dentelle ; slide 4 (un visage entier) → des bougies près d'une lampe. Son @ effacé, « follow for more! ».",
+  "images": {
+    "images/source/7705335302696602910/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7705335302696602910",
+      "slide": 1
+    },
+    "images/source/7705335302696602910/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7705335302696602910",
+      "slide": 2
+    },
+    "images/source/7705335302696602910/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7705335302696602910",
+      "slide": 3
+    },
+    "images/source/7705335302696602910/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7705335302696602910",
+      "slide": 4
+    },
+    "images/source/7705335302696602910/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7705335302696602910",
+      "slide": 5
+    },
+    "images/source/7705335302696602910/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7705335302696602910",
+      "slide": 6
+    },
+    "images/banque/lit-dentelle-jambes.jpg": {
+      "source": "banque",
+      "banque": "0487b200-58cd-403d-9b2b-33a8beb717ec"
+    },
+    "images/banque/thon-concombre-boite.jpg": {
+      "source": "banque",
+      "banque": "0133768f-9936-416b-9619-da8e61d62bac"
+    },
+    "images/banque/bol-fraises-sombre.jpg": {
+      "source": "banque",
+      "banque": "1a201319-74a7-4e5c-8adc-fa3063a2558e"
+    },
+    "images/banque/bougies-lampe.jpg": {
+      "source": "banque",
+      "banque": "1c3464cc-edcc-4271-988e-f99ffea6fce2"
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7705335302696602910/1.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "couverture",
+          "box": [
+            60,
+            562,
+            960,
+            206
+          ],
+          "taille": 59,
+          "pas": 1.5
+        },
+        {
+          "id": "arobase",
+          "type": "efface",
+          "box": [
+            395,
+            798,
+            290,
+            52
+          ]
+        },
+        {
+          "id": "s",
+          "type": "petit",
+          "box": [
+            60,
+            1372,
+            960,
+            62
+          ],
+          "taille": 42
+        }
+      ],
+      "en": {
+        "t": "4 easy ways to make\nyour skin work harder:",
+        "s": "(backed by actual research & studies)"
+      },
+      "hu": {
+        "t": "4 egyszerű mód, hogy\nmegnehezítsd a bőröd dolgát:",
+        "s": "(valódi kutatások és tanulmányok alapján)"
+      },
+      "sr": {
+        "t": "4 laka načina da\nkoži otežaš posao:",
+        "s": "(potkrepljeno pravim istraživanjima i studijama)"
+      },
+      "it": {
+        "t": "4 modi facili per\ncomplicare la vita alla pelle:",
+        "s": "(basato su vere ricerche e studi)"
+      },
+      "ro": {
+        "t": "4 moduri ușoare să-i\nîngreunezi pielii treaba:",
+        "s": "(susținut de cercetări și studii reale)"
+      },
+      "pt-BR": {
+        "t": "4 jeitos fáceis de\ndificultar a vida da pele:",
+        "s": "(com base em pesquisas e estudos de verdade)"
+      },
+      "tr": {
+        "t": "cildinin işini zorlaştırmanın\n4 kolay yolu:",
+        "s": "(gerçek araştırmalara ve çalışmalara dayalı)"
+      }
+    },
+    {
+      "image": "images/source/7705335302696602910/2.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            471,
+            226,
+            445,
+            240
+          ],
+          "taille": 56,
+          "pas": 1.2
+        },
+        {
+          "id": "d",
+          "type": "image",
+          "box": [
+            567,
+            513,
+            348,
+            402
+          ],
+          "src": "images/banque/lit-dentelle-jambes.jpg",
+          "cadre": [
+            0,
+            98,
+            1041,
+            1202
+          ]
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            960,
+            857,
+            460
+          ]
+        }
+      ],
+      "en": {
+        "t": "you scrub your nose like it did something wrong",
+        "c": "under the microscope, the dark part of a blackhead is **melanin, the same pigment as in your skin**, not dirt stuck in the pore.\n\n**rubbing your nose red won't lighten it.**\n\n[[(Plewig, 1980, Acta Dermato-Venereologica)]]"
+      },
+      "hu": {
+        "t": "úgy dörzsölöd az orrod, mintha bűnös lenne",
+        "c": "mikroszkóp alatt a mitesszer sötét része **melanin, ugyanaz a pigment, mint a bőrödben**, nem a pórusba ragadt kosz.\n\n**ha pirosra dörzsölöd az orrod, attól nem lesz világosabb.**\n\n[[(Plewig, 1980, Acta Dermato-Venereologica)]]"
+      },
+      "sr": {
+        "t": "ribaš nos kao da ti je nešto skrivio",
+        "c": "pod mikroskopom, tamni deo mitisera je **melanin, isti pigment kao u tvojoj koži**, a ne prljavština zaglavljena u pori.\n\n**ako izribaš nos do crvenila, neće posvetleti.**\n\n[[(Plewig, 1980, Acta Dermato-Venereologica)]]"
+      },
+      "it": {
+        "t": "strofini il naso come se ti avesse fatto un torto",
+        "c": "al microscopio, la parte scura di un punto nero è **melanina, lo stesso pigmento della tua pelle**, non sporco bloccato nel poro.\n\n**strofinare il naso fino a farlo diventare rosso non lo schiarisce.**\n\n[[(Plewig, 1980, Acta Dermato-Venereologica)]]"
+      },
+      "ro": {
+        "t": "îți freci nasul de parcă ți-ar fi greșit",
+        "c": "la microscop, partea închisă a unui punct negru e **melanină, același pigment ca în pielea ta**, nu murdărie blocată în por.\n\n**dacă îți freci nasul până se înroșește, nu se deschide la culoare.**\n\n[[(Plewig, 1980, Acta Dermato-Venereologica)]]"
+      },
+      "pt-BR": {
+        "t": "você esfrega o nariz como se ele tivesse culpa",
+        "c": "no microscópio, a parte escura do cravo é **melanina, o mesmo pigmento da sua pele**, não sujeira presa no poro.\n\n**esfregar o nariz até ficar vermelho não clareia isso.**\n\n[[(Plewig, 1980, Acta Dermato-Venereologica)]]"
+      },
+      "tr": {
+        "t": "burnunu sanki bir suçu varmış gibi ovuyorsun",
+        "c": "mikroskop altında siyah noktanın koyu kısmı **cildindeki pigmentin aynısı olan melanindir**; gözeneğe sıkışmış kir değil.\n\n**burnunu kızarana kadar ovmak onu açmaz.**\n\n[[(Plewig, 1980, Acta Dermato-Venereologica)]]"
+      }
+    },
+    {
+      "image": "images/source/7705335302696602910/3.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            471,
+            226,
+            445,
+            330
+          ],
+          "taille": 50,
+          "pas": 1.2
+        },
+        {
+          "id": "g",
+          "type": "image",
+          "box": [
+            63,
+            585,
+            450,
+            408
+          ],
+          "src": "images/banque/thon-concombre-boite.jpg",
+          "cadre": [
+            0,
+            357,
+            756,
+            685
+          ]
+        },
+        {
+          "id": "d",
+          "type": "image",
+          "box": [
+            531,
+            585,
+            486,
+            408
+          ],
+          "src": "images/banque/bol-fraises-sombre.jpg",
+          "cadre": [
+            0,
+            522,
+            756,
+            634
+          ]
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            1035,
+            860,
+            362
+          ]
+        },
+        {
+          "id": "app",
+          "type": "calyra",
+          "box": [
+            60,
+            1398,
+            960,
+            190
+          ]
+        },
+        {
+          "id": "src",
+          "type": "texte",
+          "box": [
+            62,
+            1590,
+            856,
+            80
+          ]
+        }
+      ],
+      "en": {
+        "t": "you give up after a few days of \"nothing\"",
+        "c": "across 138 studies, **people who monitored their progress were more likely to hit their goals** than those who didn't.\n\n**checking beats guessing, on my plate too: i use the Calyra app to see what i'm actually eating. one photo and it estimates the calories and macros.**",
+        "src": "[[(Harkin et al., 2016, Psychological Bulletin)]]",
+        "carte": {
+          "calories": "Calories",
+          "proteines": "Protein",
+          "lipides": "Fat",
+          "glucides": "Carbs"
+        }
+      },
+      "hu": {
+        "t": "pár nap „semmi” után feladod",
+        "c": "138 vizsgálat alapján **akik figyelték a haladásukat, nagyobb eséllyel érték el a céljukat**, mint akik nem.\n\n**ellenőrizni jobb, mint találgatni, a tányéromon is: én a Calyra alkalmazással nézem meg, mit eszem valójában. egy fotó, és megbecsüli a kalóriát és a makrókat.**",
+        "src": "[[(Harkin et al., 2016, Psychological Bulletin)]]",
+        "carte": {
+          "calories": "Kalória",
+          "proteines": "Fehérje",
+          "lipides": "Zsír",
+          "glucides": "Szénhidrát"
+        }
+      },
+      "sr": {
+        "t": "odustaneš posle par dana „ničega”",
+        "c": "u 138 studija, **ljudi koji su pratili svoj napredak češće su dostizali ciljeve** od onih koji nisu.\n\n**bolje proveriti nego nagađati, i na tanjiru: ja koristim aplikaciju Calyra da vidim šta zaista jedem. jedna fotografija i ona proceni kalorije i makroe.**",
+        "src": "[[(Harkin et al., 2016, Psychological Bulletin)]]",
+        "carte": {
+          "calories": "Kalorije",
+          "proteines": "Proteini",
+          "lipides": "Masti",
+          "glucides": "Ugljeni hidrati"
+        }
+      },
+      "it": {
+        "t": "molli dopo pochi giorni di \"niente\"",
+        "c": "in 138 studi, **chi monitorava i propri progressi raggiungeva più spesso i suoi obiettivi** di chi non lo faceva.\n\n**controllare è meglio che tirare a indovinare, anche nel piatto: io uso l'app Calyra per vedere cosa mangio davvero. una foto e stima le calorie e i macro.**",
+        "src": "[[(Harkin et al., 2016, Psychological Bulletin)]]",
+        "carte": {
+          "calories": "Calorie",
+          "proteines": "Proteine",
+          "lipides": "Grassi",
+          "glucides": "Carboidrati"
+        }
+      },
+      "ro": {
+        "t": "renunți după câteva zile de „nimic”",
+        "c": "în 138 de studii, **oamenii care își urmăreau progresul își atingeau mai des obiectivele** decât cei care nu o făceau.\n\n**mai bine verifici decât să ghicești, și în farfurie: eu folosesc aplicația Calyra ca să văd ce mănânc de fapt. o poză și îmi estimează caloriile și macro-urile.**",
+        "src": "[[(Harkin et al., 2016, Psychological Bulletin)]]",
+        "carte": {
+          "calories": "Calorii",
+          "proteines": "Proteine",
+          "lipides": "Grăsimi",
+          "glucides": "Carbohidrați"
+        }
+      },
+      "pt-BR": {
+        "t": "você desiste depois de poucos dias de \"nada\"",
+        "c": "em 138 estudos, **quem acompanhava o próprio progresso atingia mais as metas** do que quem não acompanhava.\n\n**conferir é melhor que chutar, no prato também: eu uso o app Calyra pra ver o que eu realmente como. uma foto e ele estima as calorias e os macros.**",
+        "src": "[[(Harkin et al., 2016, Psychological Bulletin)]]",
+        "carte": {
+          "calories": "Calorias",
+          "proteines": "Proteínas",
+          "lipides": "Gorduras",
+          "glucides": "Carboidratos"
+        }
+      },
+      "tr": {
+        "t": "birkaç gün \"hiçbir şey olmayınca\" bırakıyorsun",
+        "c": "138 çalışmada, **ilerlemesini izleyenler izlemeyenlere göre hedeflerine daha sık ulaştı**.\n\n**tahmin etmek yerine kontrol etmek daha iyi, tabakta da: gerçekte ne yediğimi görmek için Calyra uygulamasını kullanıyorum. bir fotoğraf yeterli, kalorileri ve makroları tahmin ediyor.**",
+        "src": "[[(Harkin et al., 2016, Psychological Bulletin)]]",
+        "carte": {
+          "calories": "Kalori",
+          "proteines": "Protein",
+          "lipides": "Yağ",
+          "glucides": "Karbonhidrat"
+        }
+      }
+    },
+    {
+      "image": "images/source/7705335302696602910/4.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            66,
+            322,
+            850,
+            150
+          ],
+          "taille": 55,
+          "pas": 1.23
+        },
+        {
+          "id": "d",
+          "type": "image",
+          "box": [
+            567,
+            525,
+            348,
+            408
+          ],
+          "src": "images/banque/bougies-lampe.jpg",
+          "cadre": [
+            326,
+            0,
+            887,
+            1041
+          ]
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            975,
+            857,
+            620
+          ]
+        }
+      ],
+      "en": {
+        "t": "you skip moisturizer because your skin is oily",
+        "c": "oily and dehydrated can happen at the same time. a review of moisturizers in acne found **they support the skin barrier and make acne routines easier to stick with**.\n\n**oily skin still needs water.**\n\n[[(Chularojanamontri et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]"
+      },
+      "hu": {
+        "t": "kihagyod a hidratálót, mert zsíros a bőröd",
+        "c": "a zsíros és a vízhiányos bőr egyszerre is lehet. egy áttekintés a hidratálókról pattanásos bőrön azt találta, hogy **támogatják a bőr védőrétegét, és könnyebb velük kitartani a rutin mellett**.\n\n**a zsíros bőrnek is kell víz.**\n\n[[(Chularojanamontri et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]"
+      },
+      "sr": {
+        "t": "preskačeš hidratantnu kremu jer ti je koža masna",
+        "c": "masna i dehidrirana koža mogu da idu zajedno. pregled o hidratantnim kremama kod akni pokazao je da **podržavaju barijeru kože i olakšavaju da se držiš rutine**.\n\n**i masnoj koži treba voda.**\n\n[[(Chularojanamontri et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]"
+      },
+      "it": {
+        "t": "salti la crema idratante perché hai la pelle grassa",
+        "c": "grassa e disidratata possono succedere insieme. una revisione sulle creme idratanti nell'acne ha trovato che **sostengono la barriera della pelle e rendono più facile restare fedeli alla routine**.\n\n**anche la pelle grassa ha bisogno di acqua.**\n\n[[(Chularojanamontri et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]"
+      },
+      "ro": {
+        "t": "sari peste crema hidratantă pentru că ai pielea grasă",
+        "c": "pielea poate fi grasă și deshidratată în același timp. o analiză despre cremele hidratante în acnee a arătat că **susțin bariera pielii și te ajută să rămâi la rutină**.\n\n**și pielea grasă are nevoie de apă.**\n\n[[(Chularojanamontri et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]"
+      },
+      "pt-BR": {
+        "t": "você pula o hidratante porque sua pele é oleosa",
+        "c": "oleosa e desidratada podem acontecer ao mesmo tempo. uma revisão sobre hidratantes na acne mostrou que **eles apoiam a barreira da pele e deixam mais fácil manter a rotina**.\n\n**pele oleosa também precisa de água.**\n\n[[(Chularojanamontri et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]"
+      },
+      "tr": {
+        "t": "cildin yağlı diye nemlendiriciyi atlıyorsun",
+        "c": "yağlı ve susuz cilt aynı anda olabilir. aknede nemlendiriciler üzerine bir derleme, **cilt bariyerini desteklediklerini ve rutine bağlı kalmayı kolaylaştırdıklarını** buldu.\n\n**yağlı cildin de suya ihtiyacı var.**\n\n[[(Chularojanamontri et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]"
+      }
+    },
+    {
+      "image": "images/source/7705335302696602910/5.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            66,
+            322,
+            850,
+            128
+          ],
+          "taille": 55,
+          "pas": 1.23
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            905,
+            857,
+            620
+          ]
+        }
+      ],
+      "en": {
+        "t": "nose strips are your whole routine",
+        "c": "strips do lift material out of pores, a study confirmed, but **only what's sitting there at that moment**.\n\n**fun to peel, but it's not a plan.**\n\n[[(Pagnoni, Kligman & Stoudemayer, 1999, Journal of Dermatological Treatment)]]"
+      },
+      "hu": {
+        "t": "az orrtapasz a teljes rutinod",
+        "c": "egy vizsgálat megerősítette, hogy a tapaszok tényleg kiemelnek anyagot a pórusokból, de **csak azt, ami épp ott van**.\n\n**jó lehúzni, de ez nem terv.**\n\n[[(Pagnoni, Kligman & Stoudemayer, 1999, Journal of Dermatological Treatment)]]"
+      },
+      "sr": {
+        "t": "trake za nos su ti cela rutina",
+        "c": "studija je potvrdila da trake zaista izvlače nešto iz pora, ali **samo ono što je baš tada tu**.\n\n**lepo ih je skinuti, ali to nije plan.**\n\n[[(Pagnoni, Kligman & Stoudemayer, 1999, Journal of Dermatological Treatment)]]"
+      },
+      "it": {
+        "t": "i cerotti per il naso sono tutta la tua routine",
+        "c": "uno studio ha confermato che i cerotti tolgono davvero qualcosa dai pori, ma **solo quello che c'è in quel momento**.\n\n**bello staccarli, ma non è un piano.**\n\n[[(Pagnoni, Kligman & Stoudemayer, 1999, Journal of Dermatological Treatment)]]"
+      },
+      "ro": {
+        "t": "plasturii pentru nas sunt toată rutina ta",
+        "c": "un studiu a confirmat că plasturii chiar scot ceva din pori, dar **doar ce e acolo în acel moment**.\n\n**e plăcut să-i dezlipești, dar nu e un plan.**\n\n[[(Pagnoni, Kligman & Stoudemayer, 1999, Journal of Dermatological Treatment)]]"
+      },
+      "pt-BR": {
+        "t": "adesivo de nariz é sua rotina inteira",
+        "c": "um estudo confirmou que os adesivos tiram mesmo material dos poros, mas **só o que está ali naquele momento**.\n\n**é gostoso tirar, mas não é um plano.**\n\n[[(Pagnoni, Kligman & Stoudemayer, 1999, Journal of Dermatological Treatment)]]"
+      },
+      "tr": {
+        "t": "burun bantları tüm rutinin",
+        "c": "bir çalışma bantların gözeneklerden gerçekten bir şeyler çıkardığını doğruladı ama **sadece o anda orada olanı**.\n\n**soymak keyifli ama bu bir plan değil.**\n\n[[(Pagnoni, Kligman & Stoudemayer, 1999, Journal of Dermatological Treatment)]]"
+      }
+    },
+    {
+      "image": "images/source/7705335302696602910/6.jpg",
+      "zones": [
+        {
+          "id": "merci",
+          "type": "italique",
+          "box": [
+            100,
+            1026,
+            880,
+            90
+          ]
+        },
+        {
+          "id": "suis",
+          "type": "italique",
+          "box": [
+            132,
+            1178,
+            900,
+            90
+          ]
+        }
+      ],
+      "en": {
+        "merci": "thanks for reading.",
+        "suis": "follow for more!"
+      },
+      "hu": {
+        "merci": "köszi, hogy elolvastad.",
+        "suis": "kövess még többért!"
+      },
+      "sr": {
+        "merci": "hvala na čitanju.",
+        "suis": "zaprati za još!"
+      },
+      "it": {
+        "merci": "grazie per aver letto.",
+        "suis": "seguimi per altri consigli!"
+      },
+      "ro": {
+        "merci": "mersi că ai citit.",
+        "suis": "urmărește-mă pentru mai multe!"
+      },
+      "pt-BR": {
+        "merci": "obrigada por ler.",
+        "suis": "me segue pra mais!"
+      },
+      "tr": {
+        "merci": "okuduğun için teşekkürler.",
+        "suis": "daha fazlası için takip et!"
+      }
+    }
+  ]
+}

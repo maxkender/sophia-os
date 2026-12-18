@@ -16,7 +16,9 @@
   "it": "scopri il tuo tipo di corpo: il piano mesomorfo completo",
   "ro": "ce tip de corp ai: planul mezomorf complet",
   "pt-BR": "descubra seu tipo de corpo: o plano mesomorfo completo",
-  "tr": "vücut tipini tanı: eksiksiz mezomorf planı"
+  "tr": "vücut tipini tanı: eksiksiz mezomorf planı",
+  "el": "βρες τον σωματότυπό σου: όλο το πλάνο του μεσόμορφου",
+  "sk": "zisti svoj typ postavy: celý plán pre mezomorfa"
  },
  "legendes": {
   "en": "fingers just touch on the wrist test? 💗 that's the mesomorph: 3 keys, what to eat and 4 days of training, all in one post. save it for your next gym day\n\n#mesomorph #bodytype #gymgirl #fitnesstips #workoutplan",
@@ -25,7 +27,9 @@
   "it": "le dita si toccano appena nel test del polso? 💗 è il mesomorfo: 3 chiavi, cosa mangiare e 4 giorni di allenamento, tutto in un post. salvalo per il prossimo giorno in palestra\n\n#mesomorfo #tipodicorpo #palestra #fitness #allenamento",
   "ro": "degetele abia se ating la testul încheieturii? 💗 e mezomorful: 3 chei, ce să mănânci și 4 zile de antrenament, totul într-o postare. salvează-l pentru următoarea zi de sală\n\n#mezomorf #tipdecorp #sala #fitness #antrenament",
   "pt-BR": "os dedos mal se tocam no teste do pulso? 💗 é o mesomorfo: 3 chaves, o que comer e 4 dias de treino, tudo num post só. salva pro próximo dia de academia\n\n#mesomorfo #tipodecorpo #academia #fitness #treino",
-  "tr": "bilek testinde parmakların tam değiyor mu? 💗 bu mezomorf: 3 anahtar, ne yemen gerektiği ve 4 günlük antrenman, hepsi tek gönderide. bir sonraki salon günün için kaydet\n\n#mezomorf #vücuttipi #spor #fitness #antrenman"
+  "tr": "bilek testinde parmakların tam değiyor mu? 💗 bu mezomorf: 3 anahtar, ne yemen gerektiği ve 4 günlük antrenman, hepsi tek gönderide. bir sonraki salon günün için kaydet\n\n#mezomorf #vücuttipi #spor #fitness #antrenman",
+  "el": "στο τεστ του καρπού τα δάχτυλα μόλις αγγίζουν; 💗 αυτός είναι ο μεσόμορφος: 3 κλειδιά, τι να τρως και 4 μέρες προπόνησης, όλα σε ένα post. αποθήκευσέ το για την επόμενη μέρα γυμναστηρίου\n\n#μεσομορφος #σωματοτυπος #gymgirl #fitnesstips #πρόγραμμαπροπόνησης",
+  "sk": "pri teste zápästia sa prsty len dotknú? 💗 to je mezomorf: 3 kľúče, čo jesť a 4 dni tréningu, všetko v jednom poste. ulož si to na ďalší deň vo fitku\n\n#mezomorf #typpostavy #gymgirl #fitnesstipy #treningovyplan"
  },
  "musique": {
   "titre": "audio originale",
@@ -210,6 +214,18 @@
    },
    "tr": {
     "t": "VÜCUT {TİPİNİ}\nTANI",
+    "e1": "EKTOMORF",
+    "e2": "MEZOMORF",
+    "e3": "ENDOMORF"
+   },
+   "el": {
+    "t": "ΒΡΕΣ ΤΟΝ\n{ΣΩΜΑΤΟΤΥΠΟ} ΣΟΥ",
+    "e1": "ΕΚΤΟΜΟΡΦΟΣ",
+    "e2": "ΜΕΣΟΜΟΡΦΟΣ",
+    "e3": "ΕΝΔΟΜΟΡΦΟΣ"
+   },
+   "sk": {
+    "t": "ZISTI SVOJ\n{TYP} POSTAVY",
     "e1": "EKTOMORF",
     "e2": "MEZOMORF",
     "e3": "ENDOMORF"
@@ -486,6 +502,28 @@
     "c1": "üst üste biniyor",
     "c2": "tam değiyor",
     "c3": "birleşmiyor"
+   },
+   "el": {
+    "h": "ΠΡΩΤΑ, ΕΝΑ ΓΡΗΓΟΡΟ ΤΕΣΤ",
+    "t": "Πιάσε τον {καρπό}",
+    "s": "κύκλωσέ τον με τον αντίχειρα και τον μέσο, στο πιο λεπτό του σημείο",
+    "e1": "ΕΚΤΟΜΟΡΦΟΣ",
+    "e2": "ΜΕΣΟΜΟΡΦΟΣ",
+    "e3": "ΕΝΔΟΜΟΡΦΟΣ",
+    "c1": "περισσεύουν",
+    "c2": "μόλις αγγίζουν",
+    "c3": "δεν ενώνονται"
+   },
+   "sk": {
+    "h": "NAJPRV RÝCHLY TEST",
+    "t": "Chyť si {zápästie}",
+    "s": "obopni ho palcom a prostredníkom v najužšom mieste",
+    "e1": "EKTOMORF",
+    "e2": "MEZOMORF",
+    "e3": "ENDOMORF",
+    "c1": "prekrývajú sa",
+    "c2": "len sa dotknú",
+    "c3": "nestretnú sa"
    }
   },
   {
@@ -765,6 +803,28 @@
     "d1": "tüm tekrarları yapıyor musun? bir dahaki sefere 2 kg ekle",
     "d2": "ne bulk ne şok diyet: öğün başına 25–30 g protein",
     "d3": "haftada iki 20 dakikalık seans yağın artmasını engeller"
+   },
+   "el": {
+    "h": "ΤΑ ΔΑΧΤΥΛΑ ΜΟΛΙΣ ΑΓΓΙΖΟΥΝ;",
+    "t": "Μεσό{μορφος}",
+    "s": "χτίζει μυ γρήγορα, μαζεύει και λίπος γρήγορα",
+    "i1": "Βάρη 4 μέρες,\nόλο και πιο βαριά",
+    "i2": "Τρώγε για\nσυντήρηση",
+    "i3": "Λίγο\nκάρδιο",
+    "d1": "κάνεις όλες τις επαναλήψεις; την επόμενη φορά 2 κιλά πάνω",
+    "d2": "ούτε όγκος ούτε δίαιτα-εξπρές: 25–30 g πρωτεΐνη ανά γεύμα",
+    "d3": "δύο συνεδρίες 20 λεπτών την εβδομάδα κρατούν το λίπος μακριά"
+   },
+   "sk": {
+    "h": "PRSTY SA LEN DOTKNÚ?",
+    "t": "Mezo{morf}",
+    "s": "rýchlo naberá svaly, aj tuk",
+    "i1": "4 dni posilňuj,\nčoraz ťažšie",
+    "i2": "Jedz na\nudržanie",
+    "i3": "Trochu\nkardia",
+    "d1": "dáš všetky opakovania? nabudúce o 2 kg viac",
+    "d2": "žiadne objemovanie ani drastická diéta: 25–30 g bielkovín na jedlo",
+    "d3": "dva 20-minútové tréningy týždenne nedovolia tuku pribúdať"
    }
   },
   {
@@ -1150,6 +1210,36 @@
     "n3": "zeytinyağı, avokado, yumurta",
     "tip": "kilon 2 haftadır artıyor mu? karbonhidrat porsiyonlarını biraz küçült, proteini olduğu gibi bırak",
     "g1": "vücut ağırlığının kilosu başına 1,6–2,2 g"
+   },
+   "el": {
+    "h": "ΜΕΣΟΜΟΡΦΟΣ · ΚΛΕΙΔΙ 2",
+    "t": "Τρώγε για {συντήρηση}",
+    "s": "αρκετό για ενέργεια στα βάρη, όχι για λίπος",
+    "k1": "ΠΡΩΤΕΪΝΗ",
+    "k2": "ΥΔΑΤΑΝΘΡΑΚΕΣ",
+    "k3": "ΚΑΛΑ ΛΙΠΑΡΑ",
+    "g2": "μια γροθιά υδατάνθρακες\nσε κάθε γεύμα",
+    "g3": "το λάδι με κουτάλι:\n1 κ.σ. ≈ 120 kcal",
+    "n1": "κρέας, γιαούρτι, σολομός",
+    "n2": "πατάτες, ρύζι, φρούτα",
+    "n3": "ελαιόλαδο, αβοκάντο, αυγά",
+    "tip": "το βάρος ανεβαίνει 2 εβδομάδες στη σειρά; μίκρυνε λίγο τους υδατάνθρακες, κράτα ίδια την πρωτεΐνη",
+    "g1": "1,6–2,2 g ανά κιλό σωματικού βάρους"
+   },
+   "sk": {
+    "h": "MEZOMORF · KĽÚČ 2",
+    "t": "Jedz na {udržanie}",
+    "s": "dosť na energiu do tréningu, nie toľko, aby si priberala tuk",
+    "k1": "BIELKOVINY",
+    "k2": "SACHARIDY",
+    "k3": "ZDRAVÉ TUKY",
+    "g2": "päsť sacharidov\nku každému jedlu",
+    "g3": "olej odmeriavaj lyžicou:\n1 PL má asi 120 kcal",
+    "n1": "mäso, grécky jogurt, losos",
+    "n2": "zemiaky, ryža, ovocie",
+    "n3": "olivový olej, avokádo, vajcia",
+    "tip": "váha stúpa 2 týždne po sebe? trochu zmenši sacharidy, bielkoviny nechaj rovnaké",
+    "g1": "1,6–2,2 g na kilogram telesnej hmotnosti"
    }
   },
   {
@@ -1652,6 +1742,70 @@
      "voir_tout": "Tümü",
      "calcium": "Kalsiyum"
     }
+   },
+   "el": {
+    "h": "ΜΕΣΟΜΟΡΦΟΣ; ΑΥΤΟ ΕΙΝΑΙ ΓΙΑ ΣΕΝΑ",
+    "t": "Αυτό το πλάνο δεν θα πιάσει\n{αν μαντεύεις τα πιάτα σου…}",
+    "p": "τρως λίγο παραπάνω κάθε μέρα χωρίς να το καταλαβαίνεις. Ο μεσόμορφος χτίζει μυ γρήγορα και παίρνει λίπος εξίσου γρήγορα: οι μερίδες «με το μάτι» μαζεύονται.",
+    "k1": "ΠΡΩΤΕΪΝΗ",
+    "x1": "Ώστε κάθε γεύμα να τροφοδοτεί την προπόνηση.",
+    "k2": "ΠΡΟΟΔΟΣ",
+    "x2": "Για να βλέπεις όλη την εβδομάδα.",
+    "k3": "ΙΣΤΟΡΙΚΟ",
+    "x3": "Ώστε να βλέπεις τι τρως στ’ αλήθεια.",
+    "b": "Γι’ αυτό χρησιμοποιώ **την εφαρμογή Calyra**: μια φωτογραφία του πιάτου μου δείχνει θερμίδες, πρωτεΐνη, υδατάνθρακες και λιπαρά.",
+    "fin": "Μία φωτό. {Τα μακρο σου.}",
+    "carte": {
+     "mois": "Φεβρουάριος 2026",
+     "jours": [
+      "ΔΕΥ",
+      "ΤΡΙ",
+      "ΤΕΤ",
+      "ΠΕΜ",
+      "ΠΑΡ",
+      "ΣΑΒ",
+      "ΚΥΡ"
+     ],
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνη",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες",
+     "micronutriments": "Μικροθρεπτικά",
+     "voir_tout": "Προβολή όλων",
+     "calcium": "Ασβέστιο"
+    }
+   },
+   "sk": {
+    "h": "MEZOMORF? TOTO JE PRE TEBA",
+    "t": "Tento plán nebude fungovať,\n{ak taniere len odhaduješ…}",
+    "p": "každý deň zješ o trochu viac, ani si to nevšimneš. Mezomorf naberá svaly rýchlo a tuk rovnako rýchlo: porcie od oka sa nazbierajú.",
+    "k1": "BIELKOVINY",
+    "x1": "Aby každé jedlo živilo tvoj tréning.",
+    "k2": "POKROK",
+    "x2": "Aby si videla, čo sa za týždeň nazbiera.",
+    "k3": "HISTÓRIA",
+    "x3": "Aby si videla, čo naozaj ješ.",
+    "b": "Preto používam **aplikáciu Calyra**: jedna fotka taniera mi ukáže kalórie, bielkoviny, sacharidy a tuky.",
+    "fin": "Jedna fotka. {Tvoje makrá.}",
+    "carte": {
+     "mois": "február 2026",
+     "jours": [
+      "PO",
+      "UT",
+      "ST",
+      "ŠT",
+      "PI",
+      "SO",
+      "NE"
+     ],
+     "calories": "Kalórie",
+     "proteines": "Bielkoviny",
+     "lipides": "Tuky",
+     "glucides": "Sacharidy",
+     "micronutriments": "Mikroživiny",
+     "voir_tout": "Zobraziť všetko",
+     "calcium": "Vápnik"
+    }
    }
   },
   {
@@ -2067,6 +2221,38 @@
     "r3": "3 × 10–12",
     "r4": "3 × 10, her bacak",
     "r5": "3 × 12–15"
+   },
+   "el": {
+    "h": "ΠΛΑΝΟ ΜΕΣΟΜΟΡΦΟΥ · ΜΕΡΑ 1",
+    "t": "Πόδια + {γλουτοί}",
+    "s": "ο στόχος: περισσότερη δύναμη και σχήμα",
+    "tip": "έπιασες τον πάνω αριθμό σε κάθε σετ; πιο βαριά την επόμενη εβδομάδα",
+    "x1": "ΚΑΘΙΣΜΑΤΑ GOBLET",
+    "x2": "ΡΟΥΜΑΝΙΚΗ ΑΡΣΗ ΘΑΝΑΤΟΥ",
+    "x3": "ΠΙΕΣΕΙΣ ΠΟΔΙΩΝ",
+    "x4": "ΑΝΕΒΑΣΜΑΤΑ ΜΕ ΑΛΤΗΡΕΣ",
+    "x5": "ΑΝΥΨΩΣΕΙΣ ΓΑΜΠΑΣ",
+    "r1": "4 × 8–10",
+    "r2": "4 × 8–10",
+    "r3": "3 × 10–12",
+    "r4": "3 × 10 ανά πόδι",
+    "r5": "3 × 12–15"
+   },
+   "sk": {
+    "h": "PLÁN PRE MEZOMORFA · DEŇ 1",
+    "t": "Nohy + {zadok}",
+    "s": "cieľ: viac sily a krajšie tvary",
+    "tip": "dala si horné číslo v každej sérii? budúci týždeň ťažšie",
+    "x1": "GOBLET DREP",
+    "x2": "RUMUNSKÝ MŔTVY ŤAH",
+    "x3": "LEG PRESS",
+    "x4": "VÝSTUPY S JEDNORUČKAMI",
+    "x5": "VÝPONY",
+    "r1": "4 × 8–10",
+    "r2": "4 × 8–10",
+    "r3": "3 × 10–12",
+    "r4": "3 × 10 na nohu",
+    "r5": "3 × 12–15"
    }
   },
   {
@@ -2477,6 +2663,38 @@
     "x3": "OTURARAK KABLO ROW",
     "x4": "DAMBILLA OMUZ PRES",
     "x5": "YANA ELEVASYON",
+    "r1": "4 × 8–10",
+    "r2": "3 × 8–10",
+    "r3": "3 × 10–12",
+    "r4": "3 × 8–10",
+    "r5": "3 × 12–15"
+   },
+   "el": {
+    "h": "ΠΛΑΝΟ ΜΕΣΟΜΟΡΦΟΥ · ΜΕΡΑ 2",
+    "t": "Πάνω {σώμα}",
+    "s": "ο στόχος: πλάτη, στήθος και ώμοι",
+    "tip": "ξεκουράσου 90 δευτερόλεπτα ως 2 λεπτά ανάμεσα στα σετ, για να μένει ψηλά το βάρος",
+    "x1": "ΕΛΞΕΙΣ ΤΡΟΧΑΛΙΑΣ",
+    "x2": "ΚΕΚΛΙΜΕΝΕΣ ΠΙΕΣΕΙΣ ΜΕ ΑΛΤΗΡΕΣ",
+    "x3": "ΚΩΠΗΛΑΤΙΚΗ ΚΑΘΙΣΤΗ",
+    "x4": "ΠΙΕΣΕΙΣ ΩΜΩΝ ΜΕ ΑΛΤΗΡΕΣ",
+    "x5": "ΠΛΑΓΙΕΣ ΑΝΥΨΩΣΕΙΣ",
+    "r1": "4 × 8–10",
+    "r2": "3 × 8–10",
+    "r3": "3 × 10–12",
+    "r4": "3 × 8–10",
+    "r5": "3 × 12–15"
+   },
+   "sk": {
+    "h": "PLÁN PRE MEZOMORFA · DEŇ 2",
+    "t": "Horná {časť tela}",
+    "s": "cieľ: chrbát, hruď a ramená",
+    "tip": "medzi sériami si daj 90 sekúnd až 2 minúty, aby váha ostala vysoko",
+    "x1": "SŤAHOVANIE KLADKY",
+    "x2": "TLAK JEDNORUČIEK NA ŠIKMEJ LAVIČKE",
+    "x3": "VESLOVANIE V SEDE",
+    "x4": "TLAK NAD HLAVU S JEDNORUČKAMI",
+    "x5": "UPAŽOVANIE",
     "r1": "4 × 8–10",
     "r2": "3 × 8–10",
     "r3": "3 × 10–12",
@@ -2897,6 +3115,38 @@
     "r3": "3 × 10, her taraf",
     "r4": "3 × 12",
     "r5": "2 × 25 sn, her taraf"
+   },
+   "el": {
+    "h": "ΠΛΑΝΟ ΜΕΣΟΜΟΡΦΟΥ · ΜΕΡΑ 3",
+    "t": "Κάρδιο + {κορμός}",
+    "s": "ο στόχος: σταθερό κάρδιο και δυνατοί κοιλιακοί",
+    "tip": "πρόσθεσε έναν δεύτερο περίπατο 20 λεπτών σε μια ρεπό μέρα και το κάρδιο έγινε",
+    "x1": "ΠΕΡΠΑΤΗΜΑ ΣΕ ΚΛΙΣΗ",
+    "x2": "ΣΑΝΙΔΑ ΣΤΟΥΣ ΠΗΧΕΙΣ",
+    "x3": "DEAD BUG",
+    "x4": "ΑΝΑΣΤΡΟΦΟΙ ΚΟΙΛΙΑΚΟΙ",
+    "x5": "ΠΛΑΓΙΑ ΣΑΝΙΔΑ",
+    "r1": "20 λεπτά, γρήγορο βήμα",
+    "r2": "3 × 30–40 δευτ.",
+    "r3": "3 × 10/πλευρά",
+    "r4": "3 × 12",
+    "r5": "2 × 25 δευτ./πλευρά"
+   },
+   "sk": {
+    "h": "PLÁN PRE MEZOMORFA · DEŇ 3",
+    "t": "Kardio + {stred tela}",
+    "s": "cieľ: stabilné kardio a silné brucho",
+    "tip": "pridaj druhú 20-minútovú prechádzku vo voľný deň a kardio máš hotové",
+    "x1": "CHÔDZA DO KOPCA",
+    "x2": "PLANK NA PREDLAKTIACH",
+    "x3": "DEAD BUG",
+    "x4": "OBRÁTENÉ BRUŠÁKY",
+    "x5": "BOČNÝ PLANK",
+    "r1": "20 min, svižným tempom",
+    "r2": "3 × 30–40 s",
+    "r3": "3 × 10 na stranu",
+    "r4": "3 × 12",
+    "r5": "2 × 25 s na stranu"
    }
   },
   {
@@ -3311,6 +3561,38 @@
     "r2": "3 × 8–10, her bacak",
     "r3": "3 × 12–15",
     "r4": "3 × 12–15, her bacak",
+    "r5": "3 × 10–12"
+   },
+   "el": {
+    "h": "ΠΛΑΝΟ ΜΕΣΟΜΟΡΦΟΥ · ΜΕΡΑ 4",
+    "t": "Γλουτοί + {τετρακέφαλοι}",
+    "s": "ο στόχος: πιο στρογγυλοί γλουτοί, πιο δυνατά πόδια",
+    "tip": "κοιμήσου 7–9 ώρες: τότε μεγαλώνει ο μυς",
+    "x1": "HIP THRUST",
+    "x2": "ΒΟΥΛΓΑΡΙΚΑ ΚΑΘΙΣΜΑΤΑ",
+    "x3": "ΕΚΤΑΣΕΙΣ ΠΟΔΙΩΝ",
+    "x4": "KICKBACK ΤΡΟΧΑΛΙΑΣ",
+    "x5": "ΚΑΘΙΣΜΑΤΑ ΣΟΥΜΟ",
+    "r1": "4 × 8–10",
+    "r2": "3 × 8–10 ανά πόδι",
+    "r3": "3 × 12–15",
+    "r4": "3 × 12–15 ανά πόδι",
+    "r5": "3 × 10–12"
+   },
+   "sk": {
+    "h": "PLÁN PRE MEZOMORFA · DEŇ 4",
+    "t": "Zadok + {stehná}",
+    "s": "cieľ: oblejší zadok, silnejšie nohy",
+    "tip": "spi 7–9 hodín: vtedy svaly rastú",
+    "x1": "HIP THRUST",
+    "x2": "BULHARSKÝ DREP",
+    "x3": "PREDKOPÁVANIE",
+    "x4": "ZÁNOŽ NA KLADKE",
+    "x5": "SUMO DREP",
+    "r1": "4 × 8–10",
+    "r2": "3 × 8–10 na nohu",
+    "r3": "3 × 12–15",
+    "r4": "3 × 12–15 na nohu",
     "r5": "3 × 10–12"
    }
   }

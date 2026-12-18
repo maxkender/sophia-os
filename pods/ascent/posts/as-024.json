@@ -1,0 +1,633 @@
+{
+ "id": "as-024",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ascentialism/photo/7591732935393316127",
+  "vues": 4400,
+  "publie_le": "2026-01-05",
+  "accroche": "4 habits to become a polymath"
+ },
+ "titre": {
+  "en": "4 habits to become a polymath",
+  "hu": "4 szokás, hogy polihisztor légy",
+  "sr": "4 navike da postaneš polimata",
+  "it": "4 abitudini per diventare un polimata",
+  "pt-BR": "4 hábitos para virar um polímata",
+  "el": "4 συνήθειες για να γίνεις πολυμαθής",
+  "ro": "4 obiceiuri ca să devii polimat"
+ },
+ "legendes": {
+  "en": "teach → collect → rotate → transfer #polymath #darkacademia #studytokaesthetic #habits",
+  "hu": "tanítsd → gyűjtsd → váltogasd → vidd át #polihisztor #darkacademia #tanulás #szokások",
+  "sr": "nauči druge → skupljaj → menjaj → prenosi #polimata #darkacademia #učenje #navike",
+  "it": "insegna → raccogli → alterna → trasferisci #polimata #darkacademia #studio #abitudini",
+  "pt-BR": "ensine → colete → alterne → transfira #polímata #darkacademia #estudos #hábitos",
+  "el": "δίδαξε → μάζευε → άλλαζε → μετέφερε #πολυμάθεια #darkacademia #μάθηση #συνήθειες",
+  "ro": "predă → adună → schimbă → transferă #polimat #darkacademia #studiu #obiceiuri"
+ },
+ "musique": {
+  "titre": "Beanie Waltz",
+  "url": "https://www.tiktok.com/music/beanie-waltz-7512544637941222176"
+ },
+ "notes": "Remake de « 4 habits to become a polymath » (4,4 k vues), 5 slides : son bandeau noir uni en haut (titre Cormorant Garamond blanc, effacé par `efface`), ses photos dessous (sa couverture : le portrait peint avec son widget « Screen Time » gardé tel quel, ses pixels) ; sur ses photos une ligne en Cormorant italique et une phrase en Cormorant Garamond blanc cerné de noir, effacées par npm run fond (masque `contour`) et réécrites à leur place. La slide d’appli s’ajoute en 4e (après « Build a commonplace book »), au même format, sur une photo de « 5 words to make you seem more intelligent than you are » (son texte déjà retiré) avec son bandeau noir uni redessiné de sa couleur, SANS LOGO.",
+ "images": {
+  "images/source/7591732935393316127/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7591732935393316127",
+   "slide": 1
+  },
+  "images/source/7591732935393316127/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7591732935393316127",
+   "slide": 2
+  },
+  "images/source/7591732935393316127/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7591732935393316127",
+   "slide": 3
+  },
+  "images/source/7591732935393316127/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7591732935393316127",
+   "slide": 4
+  },
+  "images/source/7591732935393316127/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7591732935393316127",
+   "slide": 5
+  },
+  "images/source/7594327438096616734/4.jpg": {
+   "source": "sa slide (photo de son post « 5 words to make you seem more intelligent than you are », 17 k vues ; son texte retiré par npm run fond pour as-011 ; son bandeau noir uni redessiné au-dessus, de sa couleur)",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7594327438096616734",
+   "slide": 4
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7591732935393316127/1.jpg",
+   "efface": [],
+   "cartes": [
+    {
+     "x": 0,
+     "y": 0,
+     "l": 1080,
+     "h": 192,
+     "couleur": "rgb(19,19,19)"
+    }
+   ],
+   "bloc": {
+    "x": 40,
+    "y": 59,
+    "largeur": 1000,
+    "taille": 66.3,
+    "tailleTitre": 66.3,
+    "pas": 1.2,
+    "pasTitre": 1.2,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(250,250,248)",
+    "couleurTitre": "rgb(250,250,248)",
+    "police": "cormorant",
+    "ajuste": true,
+    "limite": 185
+   },
+   "en": "4 habits to become a polymath",
+   "hu": "4 szokás, hogy polihisztor légy",
+   "sr": "4 navike da postaneš polimata",
+   "it": "4 abitudini per diventare un polimata",
+   "pt-BR": "4 hábitos para virar um polímata",
+   "el": "4 συνήθειες για να γίνεις πολυμαθής",
+   "ro": "4 obiceiuri ca să devii polimat"
+  },
+  {
+   "image": "images/source/7591732935393316127/2.jpg",
+   "efface": [],
+   "cartes": [
+    {
+     "x": 0,
+     "y": 0,
+     "l": 1080,
+     "h": 192,
+     "couleur": "rgb(19,19,19)"
+    }
+   ],
+   "effacer": {
+    "zones": [
+     [
+      300,
+      560,
+      470,
+      50
+     ],
+     [
+      260,
+      630,
+      560,
+      90
+     ],
+     [
+      230,
+      718,
+      740,
+      70
+     ]
+    ],
+    "dilate": 4,
+    "contour": true,
+    "noir": 60,
+    "blanc": 228
+   },
+   "bloc": {
+    "x": 40,
+    "y": 64,
+    "largeur": 1000,
+    "taille": 57.8,
+    "tailleTitre": 57.8,
+    "pas": 1.2,
+    "pasTitre": 1.2,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(250,250,248)",
+    "couleurTitre": "rgb(250,250,248)",
+    "police": "cormorant",
+    "ajuste": true,
+    "limite": 185
+   },
+   "bloc2": {
+    "x": 40,
+    "y": 577,
+    "largeur": 1000,
+    "taille": 51.8,
+    "tailleTitre": 51.8,
+    "pas": 1.2,
+    "pasTitre": 1.2,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(250,250,248)",
+    "couleurTitre": "rgb(250,250,248)",
+    "police": "cormorant",
+    "contour": {
+     "couleur": "rgb(8,8,8)",
+     "largeur": 0.09,
+     "flou": 0.12
+    },
+    "limite": 1300
+   },
+   "blocs": [
+    {
+     "x": 40,
+     "y": 650,
+     "largeur": 1000,
+     "taille": 61.7,
+     "tailleTitre": 61.7,
+     "pas": 1.17,
+     "pasTitre": 1.17,
+     "para": 0,
+     "ancre": "haut",
+     "align": "centre",
+     "couleur": "rgb(250,250,248)",
+     "couleurTitre": "rgb(250,250,248)",
+     "police": "cormorant",
+     "contour": {
+      "couleur": "rgb(8,8,8)",
+      "largeur": 0.09,
+      "flou": 0.12
+     },
+     "motSeul": true,
+     "limite": 1300
+    }
+   ],
+   "en": "Teach what you learn within 24 hours\n===\n*the Feynman technique*\n===\nSolidifies knowledge,\nexposes gaps fast",
+   "hu": "Tanítsd tovább, amit tanultál, 24 órán belül\n===\n*a Feynman-technika*\n===\nMegszilárdítja a tudást,\ngyorsan feltárja a hiányokat",
+   "sr": "Nauči druge ono što si naučio u roku od 24 sata\n===\n*Fajnmanova tehnika*\n===\nUčvršćuje znanje,\nbrzo otkriva rupe",
+   "it": "Insegna ciò che impari entro 24 ore\n===\n*la tecnica Feynman*\n===\nConsolida il sapere,\nrivela subito le lacune",
+   "pt-BR": "Ensine o que aprendeu em até 24 horas\n===\n*a técnica de Feynman*\n===\nConsolida o conhecimento,\nexpõe lacunas rápido",
+   "el": "Δίδαξε ό,τι μαθαίνεις μέσα σε 24 ώρες\n===\n*η τεχνική Φάινμαν*\n===\nΣτερεώνει τη γνώση,\nδείχνει γρήγορα τα κενά",
+   "ro": "Predă ce înveți în cel mult 24 de ore\n===\n*tehnica Feynman*\n===\nConsolidează cunoașterea,\narată repede golurile",
+   "fond": "images/fond/7591732935393316127/2.jpg"
+  },
+  {
+   "image": "images/source/7591732935393316127/3.jpg",
+   "efface": [],
+   "cartes": [
+    {
+     "x": 0,
+     "y": 0,
+     "l": 1080,
+     "h": 192,
+     "couleur": "rgb(19,19,19)"
+    }
+   ],
+   "effacer": {
+    "zones": [
+     [
+      180,
+      570,
+      720,
+      55
+     ],
+     [
+      150,
+      645,
+      780,
+      70
+     ],
+     [
+      190,
+      718,
+      690,
+      90
+     ]
+    ],
+    "dilate": 4,
+    "contour": true,
+    "noir": 60,
+    "blanc": 228
+   },
+   "bloc": {
+    "x": 40,
+    "y": 64,
+    "largeur": 1000,
+    "taille": 77.8,
+    "tailleTitre": 77.8,
+    "pas": 1.2,
+    "pasTitre": 1.2,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(250,250,248)",
+    "couleurTitre": "rgb(250,250,248)",
+    "police": "cormorant",
+    "ajuste": true,
+    "limite": 185
+   },
+   "bloc2": {
+    "x": 40,
+    "y": 590,
+    "largeur": 1000,
+    "taille": 51.7,
+    "tailleTitre": 51.7,
+    "pas": 1.2,
+    "pasTitre": 1.2,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(250,250,248)",
+    "couleurTitre": "rgb(250,250,248)",
+    "police": "cormorant",
+    "contour": {
+     "couleur": "rgb(8,8,8)",
+     "largeur": 0.09,
+     "flou": 0.12
+    },
+    "limite": 1300
+   },
+   "blocs": [
+    {
+     "x": 40,
+     "y": 663,
+     "largeur": 1000,
+     "taille": 61.7,
+     "tailleTitre": 61.7,
+     "pas": 1.17,
+     "pasTitre": 1.17,
+     "para": 0,
+     "ancre": "haut",
+     "align": "centre",
+     "couleur": "rgb(250,250,248)",
+     "couleurTitre": "rgb(250,250,248)",
+     "police": "cormorant",
+     "contour": {
+      "couleur": "rgb(8,8,8)",
+      "largeur": 0.09,
+      "flou": 0.12
+     },
+     "motSeul": true,
+     "limite": 1300
+    }
+   ],
+   "en": "Build a commonplace book\n===\n*Collect quotes, ideas, and connections*\n===\nTurns scattered interests into a\npersonal knowledge system",
+   "hu": "Vezess gyűjtőfüzetet\n===\n*Gyűjts idézeteket, ötleteket és kapcsolatokat*\n===\nSzétszórt érdeklődésből\nszemélyes tudásrendszert épít",
+   "sr": "Vodi svesku zapisa\n===\n*Skupljaj citate, ideje i veze*\n===\nRasuta interesovanja pretvara\nu lični sistem znanja",
+   "it": "Tieni un quaderno di appunti\n===\n*Raccogli citazioni, idee e collegamenti*\n===\nTrasforma interessi sparsi in un\nsistema personale di conoscenza",
+   "pt-BR": "Mantenha um caderno de citações\n===\n*Junte citações, ideias e conexões*\n===\nTransforma interesses soltos num\nsistema pessoal de conhecimento",
+   "el": "Κράτα ένα τετράδιο αποσπασμάτων\n===\n*Μάζευε φράσεις, ιδέες και συνδέσεις*\n===\nΚάνει τα σκόρπια ενδιαφέροντα\nπροσωπικό σύστημα γνώσης",
+   "ro": "Ține un caiet de citate\n===\n*Adună citate, idei și legături*\n===\nTransformă interesele răzlețe\nîntr-un sistem personal de cunoaștere",
+   "fond": "images/fond/7591732935393316127/3.jpg"
+  },
+  {
+   "image": "images/source/7594327438096616734/4.jpg",
+   "efface": [],
+   "cartes": [
+    {
+     "x": 0,
+     "y": 0,
+     "l": 1080,
+     "h": 192,
+     "couleur": "rgb(19,19,19)"
+    }
+   ],
+   "bloc": {
+    "x": 40,
+    "y": 64,
+    "largeur": 1000,
+    "taille": 64,
+    "tailleTitre": 64,
+    "pas": 1.2,
+    "pasTitre": 1.2,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(250,250,248)",
+    "couleurTitre": "rgb(250,250,248)",
+    "police": "cormorant",
+    "ajuste": true,
+    "limite": 185
+   },
+   "bloc2": {
+    "x": 40,
+    "y": 590,
+    "largeur": 1000,
+    "taille": 51.7,
+    "tailleTitre": 51.7,
+    "pas": 1.2,
+    "pasTitre": 1.2,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(250,250,248)",
+    "couleurTitre": "rgb(250,250,248)",
+    "police": "cormorant",
+    "contour": {
+     "couleur": "rgb(8,8,8)",
+     "largeur": 0.09,
+     "flou": 0.12
+    },
+    "limite": 1300
+   },
+   "blocs": [
+    {
+     "x": 40,
+     "y": 663,
+     "largeur": 1000,
+     "taille": 61.7,
+     "tailleTitre": 61.7,
+     "pas": 1.17,
+     "pasTitre": 1.17,
+     "para": 0,
+     "ancre": "haut",
+     "align": "centre",
+     "couleur": "rgb(250,250,248)",
+     "couleurTitre": "rgb(250,250,248)",
+     "police": "cormorant",
+     "contour": {
+      "couleur": "rgb(8,8,8)",
+      "largeur": 0.09,
+      "flou": 0.12
+     },
+     "motSeul": true,
+     "limite": 1300
+    }
+   ],
+   "app": true,
+   "artura": {
+    "en": "Look at one masterpiece a day\n===\n*art history*\n===\nI use the Artura app: one masterpiece a day\nand the story behind it, in a few minutes",
+    "hu": "Nézz meg naponta egy remekművet\n===\n*művészettörténet*\n===\nÉn az Artura appot használom: napi egy remekmű\nés a mögötte álló történet, pár perc alatt",
+    "sr": "Pogledaj jedno remek-delo dnevno\n===\n*istorija umetnosti*\n===\nJa koristim aplikaciju Artura: jedno remek-delo\ndnevno i priču iza njega, za par minuta",
+    "it": "Guarda un capolavoro al giorno\n===\n*storia dell’arte*\n===\nIo uso l’app Artura: un capolavoro al giorno\ne la storia che c’è dietro, in pochi minuti",
+    "pt-BR": "Veja uma obra-prima por dia\n===\n*história da arte*\n===\nEu uso o app Artura: uma obra-prima por dia\ne a história por trás dela, em poucos minutos",
+    "el": "Δες ένα αριστούργημα την ημέρα\n===\n*ιστορία της τέχνης*\n===\nΧρησιμοποιώ την εφαρμογή Artura: ένα αριστούργημα\nτην ημέρα και την ιστορία πίσω του, σε λίγα λεπτά",
+    "ro": "Privește o capodoperă pe zi\n===\n*istoria artei*\n===\nEu folosesc aplicația Artura: o capodoperă pe zi\nși povestea din spatele ei, în câteva minute"
+   },
+   "en": "Learn a little every day\n===\n*ten minutes a day*\n===\nI use the Sophia app: short lessons written by\nteachers, a quiz after each one, ten minutes a day",
+   "hu": "Tanulj egy keveset minden nap\n===\n*napi tíz perc*\n===\nÉn a Sophia appot használom: tanárok által írt rövid\nleckék, mindegyik után egy kvíz, napi tíz perc",
+   "sr": "Uči pomalo svaki dan\n===\n*deset minuta dnevno*\n===\nJa koristim aplikaciju Sophia: kratke lekcije koje\npišu profesori, kviz posle svake, deset minuta dnevno",
+   "it": "Impara un po’ ogni giorno\n===\n*dieci minuti al giorno*\n===\nIo uso l’app Sophia: brevi lezioni scritte da professori,\nun quiz dopo ognuna, dieci minuti al giorno",
+   "pt-BR": "Aprenda um pouco todo dia\n===\n*dez minutos por dia*\n===\nEu uso o app Sophia: aulas curtas escritas por professores,\num quiz depois de cada uma, dez minutos por dia",
+   "el": "Μάθαινε λίγο κάθε μέρα\n===\n*δέκα λεπτά την ημέρα*\n===\nΧρησιμοποιώ την εφαρμογή Sophia: σύντομα μαθήματα\nγραμμένα από καθηγητές, ένα κουίζ μετά από καθένα,\nδέκα λεπτά την ημέρα",
+   "ro": "Învață puțin în fiecare zi\n===\n*zece minute pe zi*\n===\nEu folosesc aplicația Sophia: lecții scurte scrise de\nprofesori, un quiz după fiecare, zece minute pe zi",
+   "fond": "images/fond/7594327438096616734/4.jpg"
+  },
+  {
+   "image": "images/source/7591732935393316127/4.jpg",
+   "efface": [],
+   "cartes": [
+    {
+     "x": 0,
+     "y": 0,
+     "l": 1080,
+     "h": 192,
+     "couleur": "rgb(19,19,19)"
+    }
+   ],
+   "effacer": {
+    "zones": [
+     [
+      280,
+      532,
+      520,
+      70
+     ],
+     [
+      140,
+      615,
+      800,
+      85
+     ],
+     [
+      260,
+      705,
+      540,
+      90
+     ]
+    ],
+    "dilate": 4,
+    "contour": true,
+    "noir": 60,
+    "blanc": 228
+   },
+   "bloc": {
+    "x": 40,
+    "y": 64,
+    "largeur": 1000,
+    "taille": 68.4,
+    "tailleTitre": 68.4,
+    "pas": 1.2,
+    "pasTitre": 1.2,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(250,250,248)",
+    "couleurTitre": "rgb(250,250,248)",
+    "police": "cormorant",
+    "ajuste": true,
+    "limite": 185
+   },
+   "bloc2": {
+    "x": 40,
+    "y": 553,
+    "largeur": 1000,
+    "taille": 51.7,
+    "tailleTitre": 51.7,
+    "pas": 1.2,
+    "pasTitre": 1.2,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(250,250,248)",
+    "couleurTitre": "rgb(250,250,248)",
+    "police": "cormorant",
+    "contour": {
+     "couleur": "rgb(8,8,8)",
+     "largeur": 0.09,
+     "flou": 0.12
+    },
+    "limite": 1300
+   },
+   "blocs": [
+    {
+     "x": 40,
+     "y": 634,
+     "largeur": 1000,
+     "taille": 61.7,
+     "tailleTitre": 61.7,
+     "pas": 1.17,
+     "pasTitre": 1.17,
+     "para": 0,
+     "ancre": "haut",
+     "align": "centre",
+     "couleur": "rgb(250,250,248)",
+     "couleurTitre": "rgb(250,250,248)",
+     "police": "cormorant",
+     "contour": {
+      "couleur": "rgb(8,8,8)",
+      "largeur": 0.09,
+      "flou": 0.12
+     },
+     "motSeul": true,
+     "limite": 1300
+    }
+   ],
+   "en": "Rotate your subjects in seasons\n===\n*depth > endless dabbling*\n===\nPrevents burnout and lets\nskills compound",
+   "hu": "Váltogasd a témáidat évszakonként\n===\n*mélység > végtelen csipegetés*\n===\nMegelőzi a kiégést, és\na készségek összeadódnak",
+   "sr": "Menjaj teme po godišnjim dobima\n===\n*dubina > beskrajno čeprkanje*\n===\nSprečava sagorevanje i\nveštine se nadograđuju",
+   "it": "Alterna le materie a stagioni\n===\n*profondità > assaggi infiniti*\n===\nPreviene il burnout e fa\ncrescere le abilità insieme",
+   "pt-BR": "Alterne seus temas por estações\n===\n*profundidade > beliscar sem fim*\n===\nEvita o esgotamento e faz\nas habilidades se somarem",
+   "el": "Άλλαζε θέματα ανά εποχή\n===\n*βάθος > ατελείωτο τσιμπολόγημα*\n===\nΠρολαβαίνει την εξουθένωση\nκαι οι δεξιότητες αθροίζονται",
+   "ro": "Schimbă materiile pe anotimpuri\n===\n*profunzime > ciugulit la nesfârșit*\n===\nPrevine epuizarea și lasă\nabilitățile să se adune",
+   "fond": "images/fond/7591732935393316127/4.jpg"
+  },
+  {
+   "image": "images/source/7591732935393316127/5.jpg",
+   "efface": [],
+   "cartes": [
+    {
+     "x": 0,
+     "y": 0,
+     "l": 1080,
+     "h": 192,
+     "couleur": "rgb(19,19,19)"
+    }
+   ],
+   "effacer": {
+    "zones": [
+     [
+      180,
+      548,
+      720,
+      75
+     ],
+     [
+      120,
+      650,
+      850,
+      85
+     ],
+     [
+      300,
+      740,
+      480,
+      80
+     ]
+    ],
+    "dilate": 4,
+    "contour": true,
+    "noir": 60,
+    "blanc": 228
+   },
+   "bloc": {
+    "x": 40,
+    "y": 64,
+    "largeur": 1000,
+    "taille": 74.3,
+    "tailleTitre": 74.3,
+    "pas": 1.2,
+    "pasTitre": 1.2,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(250,250,248)",
+    "couleurTitre": "rgb(250,250,248)",
+    "police": "cormorant",
+    "ajuste": true,
+    "limite": 185
+   },
+   "bloc2": {
+    "x": 40,
+    "y": 570,
+    "largeur": 1000,
+    "taille": 51.7,
+    "tailleTitre": 51.7,
+    "pas": 1.2,
+    "pasTitre": 1.2,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(250,250,248)",
+    "couleurTitre": "rgb(250,250,248)",
+    "police": "cormorant",
+    "contour": {
+     "couleur": "rgb(8,8,8)",
+     "largeur": 0.09,
+     "flou": 0.12
+    },
+    "limite": 1300
+   },
+   "blocs": [
+    {
+     "x": 40,
+     "y": 670,
+     "largeur": 1000,
+     "taille": 61.7,
+     "tailleTitre": 61.7,
+     "pas": 1.17,
+     "pasTitre": 1.17,
+     "para": 0,
+     "ancre": "haut",
+     "align": "centre",
+     "couleur": "rgb(250,250,248)",
+     "couleurTitre": "rgb(250,250,248)",
+     "police": "cormorant",
+     "contour": {
+      "couleur": "rgb(8,8,8)",
+      "largeur": 0.09,
+      "flou": 0.12
+     },
+     "motSeul": true,
+     "limite": 1300
+    }
+   ],
+   "en": "Practice ‘transfer’ on purpose\n===\n*Use one field to sharpen another*\n===\nPolymaths translate patterns\nacross domains",
+   "hu": "Gyakorold tudatosan az „átvitelt”\n===\n*Egy terület élesítse a másikat*\n===\nA polihisztorok mintákat\nfordítanak át területek között",
+   "sr": "Namerno vežbaj „prenos”\n===\n*Koristi jednu oblast da izoštriš drugu*\n===\nPolimate prevode obrasce\niz jedne oblasti u drugu",
+   "it": "Allena il ‘transfer’ di proposito\n===\n*Usa un campo per affinarne un altro*\n===\nI polimati traducono schemi\nda un campo all’altro",
+   "pt-BR": "Pratique a ‘transferência’ de propósito\n===\n*Use uma área para afiar outra*\n===\nPolímatas traduzem padrões\nentre áreas",
+   "el": "Εξασκήσου σκόπιμα στη «μεταφορά»\n===\n*Χρησιμοποίησε ένα πεδίο για να ακονίσεις άλλο*\n===\nΟι πολυμαθείς μεταφράζουν\nμοτίβα από πεδίο σε πεδίο",
+   "ro": "Exersează intenționat „transferul”\n===\n*Folosește un domeniu ca să-l ascuți pe altul*\n===\nPolimații traduc tipare\ndintr-un domeniu în altul",
+   "fond": "images/fond/7591732935393316127/5.jpg"
+  }
+ ]
+}

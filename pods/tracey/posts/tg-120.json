@@ -1,0 +1,609 @@
+{
+ "id": "tg-120",
+ "source": {
+  "url": "https://www.tiktok.com/@thementalhealthmouse/photo/7719301376940985633",
+  "vues": 16500,
+  "publie_le": "2026-12-14",
+  "accroche": "5 signs you might actually be a bad listener"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @thementalhealthmouse (gabarit carte, ses illustrations remplacées, sa souris jamais reprise) : « 5 Signs You Might Actually Be a Bad Listener », 16500 vues (18/12). Slide Calyra (repas 0ee1c308, sans logo ni « pro tip ») et slide Artura (tableau a-fleurs-tete) ajoutées ; ses items gardés.",
+ "titre": {
+  "en": "5 Signs You Might Actually Be a Bad Listener",
+  "bg": "5 знака, че може наистина да си лош слушател",
+  "cs": "5 znamení, že možná opravdu neumíš naslouchat",
+  "de": "5 Anzeichen, dass du vielleicht wirklich ein schlechter Zuhörer bist",
+  "es-419": "5 señales de que quizá sí eres mal oyente",
+  "hu": "5 jel, hogy valójában rossz hallgató vagy",
+  "it": "5 segnali che forse sei davvero un cattivo ascoltatore",
+  "lv": "5 pazīmes, ka tu patiesībā vari būt slikts klausītājs",
+  "tr": "Aslında kötü bir dinleyici olabileceğinin 5 işareti"
+ },
+ "legendes": {
+  "en": "#listening #communication #relationships #psychology #selfimprovement",
+  "bg": "#слушане #общуване #връзки #психология #саморазвитие",
+  "cs": "#naslouchání #komunikace #vztahy #psychologie #sebezlepšování",
+  "de": "#zuhören #kommunikation #beziehungen #psychologie #selbstverbesserung",
+  "es-419": "#escucha #comunicacion #relaciones #psicologia #crecimientopersonal",
+  "hu": "#hallgatás #kommunikáció #kapcsolatok #pszichológia #önfejlesztés",
+  "it": "#ascolto #comunicazione #relazioni #psicologia #crescitapersonale",
+  "lv": "#klausīšanās #komunikācija #attiecības #psiholoģija #pašattīstība",
+  "tr": "#dinlemek #iletişim #ilişkiler #psikoloji #kişiselgelişim"
+ },
+ "banque": {
+  "images/banque/repas-120.jpg": "0ee1c308-2f49-4219-ad0c-5f7a184feffd",
+  "images/banque/a-fleurs-tete.jpg": "06e64dc6-78a7-4d50-98ad-b9540aee9ad6"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/ic120-0.jpg",
+   "en": {
+    "titre": "5 Signs You Might Actually Be a Bad Listener"
+   },
+   "bg": {
+    "titre": "5 знака, че може наистина да си лош слушател"
+   },
+   "cs": {
+    "titre": "5 znamení, že možná opravdu neumíš naslouchat"
+   },
+   "de": {
+    "titre": "5 Anzeichen, dass du vielleicht wirklich ein schlechter Zuhörer bist"
+   },
+   "es-419": {
+    "titre": "5 señales de que quizá sí eres mal oyente"
+   },
+   "hu": {
+    "titre": "5 jel, hogy valójában rossz hallgató vagy"
+   },
+   "it": {
+    "titre": "5 segnali che forse sei davvero un cattivo ascoltatore"
+   },
+   "lv": {
+    "titre": "5 pazīmes, ka tu patiesībā vari būt slikts klausītājs"
+   },
+   "tr": {
+    "titre": "Aslında kötü bir dinleyici olabileceğinin 5 işareti"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic120-1.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "You listen just to respond",
+    "accroche": "",
+    "colonne": [
+     "¶ Instead of really paying attention to what someone is saying, you're already thinking about what you'll say next."
+    ]
+   },
+   "bg": {
+    "nom": "Слушаш само за да отговориш",
+    "accroche": "",
+    "colonne": [
+     "¶ Вместо наистина да чуеш какво казва човекът, вече мислиш какво ще кажеш после."
+    ]
+   },
+   "cs": {
+    "nom": "Posloucháš jen, abys odpověděl",
+    "accroche": "",
+    "colonne": [
+     "¶ Místo abys opravdu vnímal, co člověk říká, už přemýšlíš, co řekneš dál."
+    ]
+   },
+   "de": {
+    "nom": "Du hörst nur zu, um zu antworten",
+    "accroche": "",
+    "colonne": [
+     "¶ Statt wirklich darauf zu achten, was jemand sagt, überlegst du schon, was du als Nächstes sagst."
+    ]
+   },
+   "es-419": {
+    "nom": "Escuchas solo para responder",
+    "accroche": "",
+    "colonne": [
+     "¶ En lugar de prestar atención a lo que dice la otra persona, ya estás pensando en lo que dirás después."
+    ]
+   },
+   "hu": {
+    "nom": "Csak azért hallgatsz, hogy válaszolj",
+    "accroche": "",
+    "colonne": [
+     "¶ Ahelyett, hogy valóban figyelnél, már azon jár az agyad, mit mondasz majd."
+    ]
+   },
+   "it": {
+    "nom": "Ascolti solo per rispondere",
+    "accroche": "",
+    "colonne": [
+     "¶ Invece di prestare davvero attenzione a ciò che dice l'altro, stai già pensando a cosa dirai dopo."
+    ]
+   },
+   "lv": {
+    "nom": "Klausies tikai, lai atbildētu",
+    "accroche": "",
+    "colonne": [
+     "¶ Tā vietā, lai patiesi uzklausītu, ko cilvēks saka, tu jau domā, ko teiksi tālāk."
+    ]
+   },
+   "tr": {
+    "nom": "Sadece cevap vermek için dinlersin",
+    "accroche": "",
+    "colonne": [
+     "¶ Karşındakini gerçekten dinlemek yerine bir sonra ne diyeceğini düşünürsün."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-120.jpg",
+   "cadrage": {
+    "y": 0.08
+   },
+   "en": {
+    "nom": "Practise at the Table",
+    "accroche": "",
+    "colonne": [
+     "¶ Mealtimes are a natural place to practise listening.",
+     "Phone away, one question, then really listen.",
+     "I look at my plate with the calyra app before we start, so my phone stays away during the meal."
+    ],
+    "chute": "One meal, one full conversation."
+   },
+   "bg": {
+    "nom": "Упражнявай се на масата",
+    "accroche": "",
+    "colonne": [
+     "¶ Храненията са естествено място да тренираш слушане.",
+     "Телефонът настрана, един въпрос, после истинско слушане.",
+     "Преди да започнем, гледам чинията си с приложението calyra, та телефонът да стои настрана през яденето."
+    ],
+    "chute": "Едно хранене, един цял разговор."
+   },
+   "cs": {
+    "nom": "Trénink u stolu",
+    "accroche": "",
+    "colonne": [
+     "¶ Jídlo je přirozené místo, kde trénovat naslouchání.",
+     "Telefon stranou, jedna otázka, pak opravdové naslouchání.",
+     "V aplikaci calyra se před jídlem dívám na svůj talíř, aby telefon zůstal stranou."
+    ],
+    "chute": "Jedno jídlo, jeden celý rozhovor."
+   },
+   "de": {
+    "nom": "Übe am Tisch",
+    "accroche": "",
+    "colonne": [
+     "¶ Mahlzeiten sind ein natürlicher Ort, um Zuhören zu üben.",
+     "Handy weg, eine Frage, dann wirklich zuhören.",
+     "Ich schaue mir meinen Teller vor dem Essen mit der calyra-App an, damit das Handy beim Essen weg bleibt."
+    ],
+    "chute": "Eine Mahlzeit, ein ganzes Gespräch."
+   },
+   "es-419": {
+    "nom": "Practica en la mesa",
+    "accroche": "",
+    "colonne": [
+     "¶ La hora de comer es un buen lugar para practicar la escucha.",
+     "Celular guardado, una pregunta y escuchar de verdad.",
+     "Miro mi plato con la app calyra antes de empezar, así el celular queda lejos durante la comida."
+    ],
+    "chute": "Una comida, una conversación completa."
+   },
+   "hu": {
+    "nom": "Gyakorolj az asztalnál",
+    "accroche": "",
+    "colonne": [
+     "¶ Az étkezés természetes hely a hallgatás gyakorlására.",
+     "Telefon félre, egy kérdés, aztán igazán hallgass.",
+     "A calyra alkalmazással nézem a tányéromat evés előtt, így a telefon félre marad."
+    ],
+    "chute": "Egy étkezés, egy teljes beszélgetés."
+   },
+   "it": {
+    "nom": "Allenati a tavola",
+    "accroche": "",
+    "colonne": [
+     "¶ L'ora dei pasti è un luogo naturale per allenare l'ascolto.",
+     "Telefono via, una domanda, poi ascolta davvero.",
+     "Guardo il mio piatto con l'app calyra prima di iniziare, così il telefono resta lontano durante il pasto."
+    ],
+    "chute": "Un pasto, una conversazione intera."
+   },
+   "lv": {
+    "nom": "Treniņš pie galda",
+    "accroche": "",
+    "colonne": [
+     "¶ Maltītes ir dabiska vieta, kur trenēt klausīšanos.",
+     "Telefons malā, viens jautājums, tad patiesa klausīšanās.",
+     "Lietotnē calyra pirms sākam apskatu savu šķīvi, lai telefons maltītes laikā paliek malā."
+    ],
+    "chute": "Viena maltīte, viena pilnīga saruna."
+   },
+   "tr": {
+    "nom": "Masada pratik yap",
+    "accroche": "",
+    "colonne": [
+     "¶ Yemek saatleri dinlemeyi denemek için doğal bir yer.",
+     "Telefon uzakta, tek soru, sonra gerçekten dinle.",
+     "Başlamadan önce tabağıma calyra uygulamasıyla bakıyorum, telefon yemek boyunca uzakta kalıyor."
+    ],
+    "chute": "Bir öğün, tam bir sohbet."
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic120-2.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "You constantly interrupt",
+    "accroche": "",
+    "colonne": [
+     "¶ You cut people off before they finish their thoughts, often because you think you already know what they'll say. It can make others feel unheard."
+    ]
+   },
+   "bg": {
+    "nom": "Постоянно прекъсваш",
+    "accroche": "",
+    "colonne": [
+     "¶ Прекъсваш хората, преди да довършат мисълта си, често защото мислиш, че вече знаеш какво ще кажат. Така те се чувстват нечути."
+    ]
+   },
+   "cs": {
+    "nom": "Pořád skáčeš do řeči",
+    "accroche": "",
+    "colonne": [
+     "¶ Přerušuješ lidi dřív, než dokončí myšlenku, často protože si myslíš, že víš, co řeknou. Tak se cítí neslyšeni."
+    ]
+   },
+   "de": {
+    "nom": "Du unterbrichst ständig",
+    "accroche": "",
+    "colonne": [
+     "¶ Du fällst anderen ins Wort, bevor sie fertig sind, oft weil du glaubst zu wissen, was sie sagen werden. Das kann sie sich ungehört fühlen lassen."
+    ]
+   },
+   "es-419": {
+    "nom": "Interrumpes todo el tiempo",
+    "accroche": "",
+    "colonne": [
+     "¶ Cortas a la gente antes de que termine, muchas veces porque crees saber lo que dirá. Puede hacer que los demás se sientan ignorados."
+    ]
+   },
+   "hu": {
+    "nom": "Folyton közbevágsz",
+    "accroche": "",
+    "colonne": [
+     "¶ Félbeszakítod az embereket, mert azt hiszed, tudod, mit mondanak. Ettől mások nem érzik magukat meghallgatva."
+    ]
+   },
+   "it": {
+    "nom": "Interrompi di continuo",
+    "accroche": "",
+    "colonne": [
+     "¶ Tagli la parola prima che finiscano di parlare, spesso perché pensi di sapere già cosa diranno. Può far sentire gli altri non ascoltati."
+    ]
+   },
+   "lv": {
+    "nom": "Nemitīgi pārtrauc",
+    "accroche": "",
+    "colonne": [
+     "¶ Pārtrauc cilvēkus, pirms viņi pabeidz domu, bieži tāpēc, ka domā, ka jau zini, ko viņi teiks. Tā viņi jūtas nesadzirdēti."
+    ]
+   },
+   "tr": {
+    "nom": "Sürekli sözünü kesersin",
+    "accroche": "",
+    "colonne": [
+     "¶ İnsanların ne diyeceğini bildiğini sandığın için düşüncelerini bitirmelerini beklemezsin. Bu, karşındakini dinlenmemiş hissettirir."
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic120-4.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "You jump to conclusions",
+    "accroche": "",
+    "colonne": [
+     "¶ You assume you understand what someone means before they finish explaining. Instead of asking questions, you respond to things they never said."
+    ]
+   },
+   "bg": {
+    "nom": "Правиш прибързани изводи",
+    "accroche": "",
+    "colonne": [
+     "¶ Мислиш, че разбираш какво има предвид човекът, преди да е обяснил. Вместо да питаш, отговаряш на неща, които никога не е казвал."
+    ]
+   },
+   "cs": {
+    "nom": "Skáčeš k závěrům",
+    "accroche": "",
+    "colonne": [
+     "¶ Myslíš, že rozumíš, co člověk myslí, dřív než domluví. Místo ptaní reaguješ na věci, které nikdy neřekl."
+    ]
+   },
+   "de": {
+    "nom": "Du ziehst voreilige Schlüsse",
+    "accroche": "",
+    "colonne": [
+     "¶ Du glaubst zu verstehen, was jemand meint, bevor er fertig erklärt hat. Statt nachzufragen, antwortest du auf Dinge, die nie gesagt wurden."
+    ]
+   },
+   "es-419": {
+    "nom": "Sacas conclusiones apresuradas",
+    "accroche": "",
+    "colonne": [
+     "¶ Supones que entiendes lo que quieren decir antes de que terminen de explicar. En lugar de preguntar, respondes a cosas que nunca dijeron."
+    ]
+   },
+   "hu": {
+    "nom": "Elhamarkodottan következtetsz",
+    "accroche": "",
+    "colonne": [
+     "¶ Azt hiszed, érted, mire gondol valaki, mielőtt befejezi. Kérdezés helyett olyasmire válaszolsz, amit nem mondott."
+    ]
+   },
+   "it": {
+    "nom": "Tiri conclusioni affrettate",
+    "accroche": "",
+    "colonne": [
+     "¶ Pensi di aver capito cosa intendono prima che finiscano di spiegare. Invece di fare domande, rispondi a cose che non hanno mai detto."
+    ]
+   },
+   "lv": {
+    "nom": "Steidzies ar secinājumiem",
+    "accroche": "",
+    "colonne": [
+     "¶ Domā, ka saproti, ko cilvēks domā, pirms viņš beidzis skaidrot. Tā vietā, lai jautātu, atbildi uz lietām, ko viņš nekad nav teicis."
+    ]
+   },
+   "tr": {
+    "nom": "Sonuca atlarsın",
+    "accroche": "",
+    "colonne": [
+     "¶ Biri anlatmayı bitirmeden ne demek istediğini anladığını varsayarsın. Soru sormak yerine hiç söylemediği şeylere cevap verirsin."
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-fleurs-tete.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Looking Slowly Is Listening Practice",
+    "accroche": "",
+    "colonne": [
+     "¶ Staying with one painting for a few minutes trains the same patience as listening.",
+     "Notice a detail, then another, before judging.",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ]
+   },
+   "bg": {
+    "nom": "Бавното гледане тренира слушане",
+    "accroche": "",
+    "colonne": [
+     "¶ Няколко минути пред една картина тренират същото търпение като слушането.",
+     "Забележи детайл, после още един, преди да съдиш.",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за броени минути"
+    ]
+   },
+   "cs": {
+    "nom": "Pomalé koukání trénuje naslouchání",
+    "accroche": "",
+    "colonne": [
+     "¶ Pár minut u jednoho obrazu trénuje stejnou trpělivost jako naslouchání.",
+     "Všimni si detailu, pak dalšího, než začneš soudit.",
+     "_tip_: artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ]
+   },
+   "de": {
+    "nom": "Langsam hinschauen übt das Zuhören",
+    "accroche": "",
+    "colonne": [
+     "¶ Ein paar Minuten bei einem Gemälde zu bleiben trainiert dieselbe Geduld wie Zuhören.",
+     "Erst ein Detail bemerken, dann das nächste, bevor man urteilt.",
+     "_pro tipp_: artura gibt mir jeden tag ein gemälde und die geschichte dahinter, in wenigen minuten"
+    ]
+   },
+   "es-419": {
+    "nom": "Mirar despacio es practicar la escucha",
+    "accroche": "",
+    "colonne": [
+     "¶ Quedarte unos minutos con un cuadro entrena la misma paciencia que escuchar.",
+     "Fíjate en un detalle y luego en otro, antes de juzgar.",
+     "_tip extra_: artura me da un cuadro al día y la historia detrás, en pocos minutos"
+    ]
+   },
+   "hu": {
+    "nom": "A lassú nézés hallgatásgyakorlat",
+    "accroche": "",
+    "colonne": [
+     "¶ Egy festménynél pár percig maradni ugyanazt a türelmet edzi, mint a hallgatás.",
+     "Vegyél észre egy részletet, aztán még egyet, mielőtt ítélsz.",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte álló történetet, pár perc alatt"
+    ]
+   },
+   "it": {
+    "nom": "Guardare piano allena l'ascolto",
+    "accroche": "",
+    "colonne": [
+     "¶ Restare qualche minuto davanti a un quadro allena la stessa pazienza dell'ascolto.",
+     "Nota un dettaglio, poi un altro, prima di giudicare.",
+     "_piccolo consiglio_: artura mi dà un quadro al giorno e la storia dietro, in pochi minuti"
+    ]
+   },
+   "lv": {
+    "nom": "Lēna skatīšanās trenē klausīšanos",
+    "accroche": "",
+    "colonne": [
+     "¶ Dažas minūtes pie vienas gleznas trenē to pašu pacietību, kas vajadzīga klausīšanās.",
+     "Pamani detaļu, tad vēl vienu, pirms vērtē.",
+     "_padoms_: artura katru dienu dod man vienu gleznu un stāstu aiz tās, dažās minūtēs"
+    ]
+   },
+   "tr": {
+    "nom": "Yavaş bakmak dinleme pratiğidir",
+    "accroche": "",
+    "colonne": [
+     "¶ Bir tabloda birkaç dakika kalmak dinlemeyle aynı sabrı çalıştırır.",
+     "Yargılamadan önce bir ayrıntıyı, sonra bir tane daha fark et.",
+     "_ipucu_: artura bana her gün bir tablo ve arkasındaki hikayeyi, birkaç dakikada veriyor"
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic120-6.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "You turn the conversation back to yourself",
+    "accroche": "",
+    "colonne": [
+     "¶ When someone shares an experience, you immediately bring up something similar from your own life. You may mean well, but the attention shifts away."
+    ]
+   },
+   "bg": {
+    "nom": "Връщаш разговора към себе си",
+    "accroche": "",
+    "colonne": [
+     "¶ Когато някой споделя преживяване, веднага разказваш подобно свое. Може да е с добро, но вниманието се измества."
+    ]
+   },
+   "cs": {
+    "nom": "Vracíš hovor k sobě",
+    "accroche": "",
+    "colonne": [
+     "¶ Když někdo sdílí zkušenost, hned vyprávíš podobnou svou. Možná to myslíš dobře, ale pozornost se posune."
+    ]
+   },
+   "de": {
+    "nom": "Du lenkst das Gespräch auf dich",
+    "accroche": "",
+    "colonne": [
+     "¶ Wenn jemand etwas erzählt, bringst du sofort etwas Ähnliches aus deinem Leben. Vielleicht meinst du es gut, aber die Aufmerksamkeit wandert weg."
+    ]
+   },
+   "es-419": {
+    "nom": "Llevas la conversación hacia ti",
+    "accroche": "",
+    "colonne": [
+     "¶ Cuando alguien comparte algo, enseguida cuentas algo parecido de tu vida. Quizá lo haces con buena intención, pero la atención se desvía."
+    ]
+   },
+   "hu": {
+    "nom": "Mindent magadra terelsz",
+    "accroche": "",
+    "colonne": [
+     "¶ Amikor valaki megoszt egy élményt, rögtön a sajátodat mondod. Jó szándékkal, de a figyelem átkerül rád."
+    ]
+   },
+   "it": {
+    "nom": "Riporti la conversazione su di te",
+    "accroche": "",
+    "colonne": [
+     "¶ Quando qualcuno condivide un'esperienza, ne racconti subito una simile della tua vita. Magari lo fai in buona fede, ma l'attenzione si sposta."
+    ]
+   },
+   "lv": {
+    "nom": "Sarunu atgriez pie sevis",
+    "accroche": "",
+    "colonne": [
+     "¶ Kad kāds dalās pieredzē, tu uzreiz stāsti līdzīgu savu. Iespējams, vēlies labu, bet uzmanība pazūd."
+    ]
+   },
+   "tr": {
+    "nom": "Sohbeti hep kendine çevirirsin",
+    "accroche": "",
+    "colonne": [
+     "¶ Biri bir deneyimini paylaşınca hemen kendi hayatından benzerini anlatırsın. İyi niyetli olsan da ilgi sana kayar."
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic120-7.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "You try to fix everyone's problems",
+    "accroche": "",
+    "colonne": [
+     "¶ When someone opens up, you rush to give advice. Sometimes people don't need answers; they simply want someone who listens and makes them feel understood."
+    ]
+   },
+   "bg": {
+    "nom": "Бързаш да решаваш чужди проблеми",
+    "accroche": "",
+    "colonne": [
+     "¶ Когато някой се отвори, веднага даваш съвети. Понякога хората не искат отговори, а някой, който слуша и ги кара да се чувстват разбрани."
+    ]
+   },
+   "cs": {
+    "nom": "Hned řešíš cizí problémy",
+    "accroche": "",
+    "colonne": [
+     "¶ Když se někdo otevře, spěcháš s radou. Někdy lidé nepotřebují odpovědi, jen někoho, kdo poslouchá a nechá je cítit se pochopeni."
+    ]
+   },
+   "de": {
+    "nom": "Du willst die Probleme aller lösen",
+    "accroche": "",
+    "colonne": [
+     "¶ Wenn sich jemand öffnet, gibst du sofort Ratschläge. Manchmal brauchen Menschen keine Antworten, sondern jemanden, der zuhört und sie verstanden fühlen lässt."
+    ]
+   },
+   "es-419": {
+    "nom": "Quieres arreglar los problemas de todos",
+    "accroche": "",
+    "colonne": [
+     "¶ Cuando alguien se abre, te apuras a dar consejos. A veces la gente no necesita respuestas, solo alguien que escuche y la haga sentir comprendida."
+    ]
+   },
+   "hu": {
+    "nom": "Mindenki gondját megoldanád",
+    "accroche": "",
+    "colonne": [
+     "¶ Ha valaki megnyílik, sietsz tanácsot adni. Néha nincs szükség válaszra, csak valakire, aki meghallgat és megérti."
+    ]
+   },
+   "it": {
+    "nom": "Cerchi di risolvere i problemi di tutti",
+    "accroche": "",
+    "colonne": [
+     "¶ Quando qualcuno si apre, ti affretti a dare consigli. A volte le persone non cercano risposte, ma solo qualcuno che ascolti e le faccia sentire capite."
+    ]
+   },
+   "lv": {
+    "nom": "Steidzies risināt visiem problēmas",
+    "accroche": "",
+    "colonne": [
+     "¶ Kad kāds atveras, tu steidzies dot padomus. Dažreiz cilvēkiem nevajag atbildes, viņi vienkārši grib, lai kāds uzklausa un liek justies saprastiem."
+    ]
+   },
+   "tr": {
+    "nom": "Herkesin sorununu çözmeye çalışırsın",
+    "accroche": "",
+    "colonne": [
+     "¶ Biri açılınca hemen tavsiye vermeye koşarsın. Bazen insanlar cevap istemez; sadece dinleyen ve anlaşıldığını hissettiren biri ister."
+    ]
+   }
+  }
+ ],
+ "gabarit": "carte"
+}

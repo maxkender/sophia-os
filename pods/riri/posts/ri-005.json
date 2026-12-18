@@ -1,0 +1,1276 @@
+{
+ "id": "ri-005",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ririlvrx/photo/7541781971005934871",
+  "vues": 337700,
+  "publie_le": "2025-08-23",
+  "accroche": "Want to glow up?"
+ },
+ "titre": {
+  "en": "Want to glow up?",
+  "hu": "Glow upra vágysz?",
+  "tr": "Glow up olmak mı istiyorsun?",
+  "sr": "Želiš glow up?",
+  "it": "Vuoi fare glow up?",
+  "pt-BR": "Quer dar um glow up?",
+  "pl": "Chcesz glow up?"
+ },
+ "legendes": {
+  "en": "hair care tips for your glow up 💆‍♀️ #glowup #glowuptips #haircare #hairtips #fyp",
+  "hu": "hajápolási tippek a glow uphoz 💆‍♀️ #glowup #hajápolás #tippek #haj #fyp",
+  "tr": "glow up için saç bakımı ipuçları 💆‍♀️ #glowup #saçbakımı #ipuçları #saç #keşfet",
+  "sr": "saveti za negu kose za tvoj glow up 💆‍♀️ #glowup #negakose #saveti #kosa #fyp",
+  "it": "consigli per i capelli per il tuo glow up 💆‍♀️ #glowup #capelli #haircare #consigli #perte",
+  "pt-BR": "dicas de cuidados com o cabelo pro glow up 💆‍♀️ #glowup #cabelo #cuidadoscomocabelo #dicas #fyp",
+  "pl": "porady pielęgnacji włosów na glow up 💆‍♀️ #glowup #pielęgnacjawłosów #włosy #porady #dlaciebie"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7528919621370399502"
+ },
+ "notes": "Routine du 17/12. Son « Want to glow up? » (338 k, ses conseils cheveux) : sa couverture, sa checklist iOS en capitales (traduite, sa flèche rose recollée au bout du premier item), ses slides « Right way to dry your hair », « Brushes for every hair type » (ses brosses gardées, ses étiquettes réécrites, le bas gris de deux de ses photos repeint de son gris), « Hot water / Cold water », « How often to wash your hair », LA slide Calyra (angle du label), « How to clean your hair brush », ses quatre conseils en zigzag, « How to grow your hair faster naturally ». Ses fautes de frappe corrigées (« pull out », « water and », « pillowcase »). Sa slide 10, infographie d'un autre site au petit texte, retirée. Son pseudo effacé.",
+ "images": {
+  "images/source/7541781971005934871/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7541781971005934871",
+   "slide": 1
+  },
+  "images/source/7541781971005934871/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7541781971005934871",
+   "slide": 2
+  },
+  "images/source/7541781971005934871/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7541781971005934871",
+   "slide": 3
+  },
+  "images/source/7541781971005934871/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7541781971005934871",
+   "slide": 4
+  },
+  "images/source/7541781971005934871/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7541781971005934871",
+   "slide": 5
+  },
+  "images/source/7541781971005934871/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7541781971005934871",
+   "slide": 6
+  },
+  "images/source/7541781971005934871/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7541781971005934871",
+   "slide": 7
+  },
+  "images/source/7541781971005934871/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7541781971005934871",
+   "slide": 8
+  },
+  "images/source/7541781971005934871/9.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7541781971005934871",
+   "slide": 9
+  },
+  "images/banque/saumon-salade-pommes.jpg": {
+   "source": "banque de l'OS (photo réelle, saumon, riz et salade)",
+   "banque": "fb4c4c83-55bd-4a36-82ca-02d5ba5f9858"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7541781971005934871/1.jpg",
+   "effacer": [
+    [
+     365,
+     772,
+     350,
+     44
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 77,
+     "pas": 85,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 980,
+     "base": 891,
+     "ancre": "bas",
+     "min": 600,
+     "max": 1300,
+     "zone": [
+      60,
+      826,
+      960,
+      98
+     ]
+    }
+   ],
+   "en": {
+    "titre": "Want to glow up?"
+   },
+   "hu": {
+    "titre": "Glow upra vágysz?"
+   },
+   "tr": {
+    "titre": "Glow up olmak\nmı istiyorsun?"
+   },
+   "sr": {
+    "titre": "Želiš glow up?"
+   },
+   "it": {
+    "titre": "Vuoi fare glow up?"
+   },
+   "pt-BR": {
+    "titre": "Quer dar um\nglow up?"
+   },
+   "pl": {
+    "titre": "Chcesz glow up?"
+   }
+  },
+  {
+   "image": "images/source/7541781971005934871/2.jpg",
+   "sans_pseudo": true,
+   "effacer": [
+    [
+     295,
+     505,
+     100,
+     80
+    ]
+   ],
+   "coller": {
+    "src": [
+     300,
+     512,
+     90,
+     66
+    ],
+    "apres": "liste",
+    "ecart": 33
+   },
+   "blocs": [
+    {
+     "id": "liste",
+     "taille": 45,
+     "pas": 93.8,
+     "couleur": "#ebebeb",
+     "cx": 168,
+     "largeur": 700,
+     "base": 561,
+     "ancre": "haut",
+     "min": 500,
+     "max": 1440,
+     "zone": [
+      160,
+      505,
+      640,
+      930
+     ],
+     "police": "inter",
+     "aligne": "gauche"
+    }
+   ],
+   "en": {
+    "liste": "HAIR\nMAKEUP\nBODY\nEVERYTHING SHOWER\nFOOD\nFACE\nTEETH\nNAILS\nMINDSET\nJEWELLERY"
+   },
+   "hu": {
+    "liste": "HAJ\nSMINK\nTEST\nZUHANYRUTIN\nÉTEL\nARC\nFOGAK\nKÖRMÖK\nGONDOLKODÁSMÓD\nÉKSZEREK"
+   },
+   "tr": {
+    "liste": "SAÇ\nMAKYAJ\nVÜCUT\nDUŞ RUTİNİ\nYEMEK\nYÜZ\nDİŞLER\nTIRNAKLAR\nZİHNİYET\nTAKILAR"
+   },
+   "sr": {
+    "liste": "KOSA\nŠMINKA\nTELO\nRUTINA TUŠIRANJA\nHRANA\nLICE\nZUBI\nNOKTI\nNAČIN RAZMIŠLJANJA\nNAKIT"
+   },
+   "it": {
+    "liste": "CAPELLI\nTRUCCO\nCORPO\nROUTINE DOCCIA\nCIBO\nVISO\nDENTI\nUNGHIE\nMINDSET\nGIOIELLI"
+   },
+   "pt-BR": {
+    "liste": "CABELO\nMAQUIAGEM\nCORPO\nROTINA DE BANHO\nCOMIDA\nROSTO\nDENTES\nUNHAS\nMENTALIDADE\nJOIAS"
+   },
+   "pl": {
+    "liste": "WŁOSY\nMAKIJAŻ\nCIAŁO\nRYTUAŁ POD PRYSZNICEM\nJEDZENIE\nTWARZ\nZĘBY\nPAZNOKCIE\nNASTAWIENIE\nBIŻUTERIA"
+   }
+  },
+  {
+   "image": "images/source/7541781971005934871/3.jpg",
+   "effacer": [
+    [
+     290,
+     146,
+     500,
+     58
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 81,
+     "pas": 86,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 900,
+     "base": 274,
+     "ancre": "haut",
+     "min": 200,
+     "max": 470,
+     "zone": [
+      100,
+      206,
+      880,
+      185
+     ]
+    },
+    {
+     "id": "liste",
+     "taille": 66,
+     "pas": 72.6,
+     "couleur": "#030303",
+     "cx": 199,
+     "largeur": 720,
+     "base": 583,
+     "ancre": "haut",
+     "min": 520,
+     "max": 1840,
+     "zone": [
+      180,
+      525,
+      880,
+      870
+     ],
+     "aligne": "gauche"
+    }
+   ],
+   "en": {
+    "titre": "Right way to dry\nyour hair",
+    "liste": "1. Squeeze out excess\nwater\n\n2. Use microfibre\ntowel or a t-shirt\n\n3. Wrap the towel or t-\nshirt around for 10-15\nminutes\n\n4. Do not rub your\nhair with the towel"
+   },
+   "hu": {
+    "titre": "A haj helyes\nszárítása",
+    "liste": "1. Nyomd ki a felesleges vizet\n\n2. Használj mikroszálas törölközőt vagy pólót\n\n3. Tekerd a törölközőt vagy a pólót a hajadra 10-15 percre\n\n4. Ne dörzsöld a hajad a törölközővel"
+   },
+   "tr": {
+    "titre": "Saçını doğru\nkurutmanın yolu",
+    "liste": "1. Fazla suyu sık\n\n2. Mikrofiber havlu ya da tişört kullan\n\n3. Havluyu ya da tişörtü 10-15 dakika saçına sar\n\n4. Saçını havluyla ovalama"
+   },
+   "sr": {
+    "titre": "Pravi način da\nosušiš kosu",
+    "liste": "1. Iscedi višak vode\n\n2. Koristi peškir od mikrovlakana ili majicu\n\n3. Umotaj kosu u peškir ili majicu na 10-15 minuta\n\n4. Ne trljaj kosu peškirom"
+   },
+   "it": {
+    "titre": "Il modo giusto per\nasciugare i capelli",
+    "liste": "1. Strizza l’acqua in eccesso\n\n2. Usa un asciugamano in microfibra o una t-shirt\n\n3. Avvolgi i capelli nell’asciugamano o nella t-shirt per 10-15 minuti\n\n4. Non sfregare i capelli\ncon l’asciugamano"
+   },
+   "pt-BR": {
+    "titre": "O jeito certo de\nsecar o cabelo",
+    "liste": "1. Tire o excesso de água\n\n2. Use uma toalha de microfibra ou uma camiseta\n\n3. Enrole o cabelo na toalha ou na camiseta por 10-15 minutos\n\n4. Não esfregue o cabelo com a toalha"
+   },
+   "pl": {
+    "titre": "Jak dobrze\nsuszyć włosy",
+    "liste": "1. Odciśnij nadmiar wody\n\n2. Użyj ręcznika z mikrofibry lub koszulki\n\n3. Owiń włosy ręcznikiem lub koszulką na 10-15 minut\n\n4. Nie trzyj włosów ręcznikiem"
+   }
+  },
+  {
+   "image": "images/source/7541781971005934871/4.jpg",
+   "effacer": [
+    [
+     290,
+     146,
+     500,
+     58
+    ]
+   ],
+   "peindre": [
+    [
+     520,
+     700,
+     520,
+     90,
+     "#fefefe"
+    ],
+    [
+     634,
+     700,
+     291,
+     56,
+     "#f2f2f2"
+    ],
+    [
+     70,
+     1140,
+     380,
+     62,
+     "#fefefe"
+    ],
+    [
+     108,
+     1140,
+     296,
+     22,
+     "#f1f1f1"
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 79,
+     "pas": 86,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 900,
+     "base": 288,
+     "ancre": "haut",
+     "min": 205,
+     "max": 440,
+     "zone": [
+      150,
+      215,
+      780,
+      185
+     ]
+    },
+    {
+     "id": "e1",
+     "taille": 61,
+     "pas": 64,
+     "couleur": "#030303",
+     "cx": 237,
+     "largeur": 470,
+     "base": 743,
+     "ancre": "haut",
+     "min": 686,
+     "max": 775,
+     "zone": [
+      60,
+      690,
+      400,
+      82
+     ]
+    },
+    {
+     "id": "e2",
+     "taille": 63,
+     "pas": 66,
+     "couleur": "#030303",
+     "cx": 756,
+     "largeur": 500,
+     "base": 760,
+     "ancre": "haut",
+     "min": 700,
+     "max": 790
+    },
+    {
+     "id": "e3",
+     "taille": 60,
+     "pas": 64,
+     "couleur": "#030303",
+     "cx": 268,
+     "largeur": 420,
+     "base": 1191,
+     "ancre": "haut",
+     "min": 1140,
+     "max": 1210
+    },
+    {
+     "id": "e4",
+     "taille": 60,
+     "pas": 63,
+     "couleur": "#030303",
+     "cx": 782,
+     "largeur": 440,
+     "base": 1223,
+     "ancre": "haut",
+     "min": 1168,
+     "max": 1310,
+     "zone": [
+      560,
+      1170,
+      460,
+      140
+     ]
+    },
+    {
+     "id": "e5",
+     "taille": 68,
+     "pas": 72,
+     "couleur": "#030303",
+     "cx": 300,
+     "largeur": 480,
+     "base": 1713,
+     "ancre": "haut",
+     "min": 1620,
+     "max": 1760,
+     "zone": [
+      100,
+      1650,
+      400,
+      75
+     ]
+    }
+   ],
+   "en": {
+    "titre": "Brushes for every\nhair type",
+    "e1": "Curly hair",
+    "e2": "Thinning hair",
+    "e3": "Fine hair",
+    "e4": "Long hair /\nstraight hair",
+    "e5": "Thick hair"
+   },
+   "hu": {
+    "titre": "Kefék minden\nhajtípusra",
+    "e1": "Göndör haj",
+    "e2": "Ritkuló haj",
+    "e3": "Vékony haj",
+    "e4": "Hosszú haj /\negyenes haj",
+    "e5": "Dús haj"
+   },
+   "tr": {
+    "titre": "Her saç tipine\nuygun fırçalar",
+    "e1": "Kıvırcık saç",
+    "e2": "Seyrelen saç",
+    "e3": "İnce saç",
+    "e4": "Uzun saç /\ndüz saç",
+    "e5": "Gür saç"
+   },
+   "sr": {
+    "titre": "Četke za svaki\ntip kose",
+    "e1": "Kovrdžava kosa",
+    "e2": "Proređena kosa",
+    "e3": "Tanka kosa",
+    "e4": "Duga kosa /\nravna kosa",
+    "e5": "Gusta kosa"
+   },
+   "it": {
+    "titre": "Spazzole per ogni\ntipo di capelli",
+    "e1": "Capelli ricci",
+    "e2": "Capelli diradati",
+    "e3": "Capelli fini",
+    "e4": "Capelli lunghi /\ncapelli lisci",
+    "e5": "Capelli folti"
+   },
+   "pt-BR": {
+    "titre": "Escovas para cada\ntipo de cabelo",
+    "e1": "Cabelo cacheado",
+    "e2": "Cabelo ralo",
+    "e3": "Cabelo fino",
+    "e4": "Cabelo longo /\ncabelo liso",
+    "e5": "Cabelo grosso"
+   },
+   "pl": {
+    "titre": "Szczotki do każdego\nrodzaju włosów",
+    "e1": "Kręcone włosy",
+    "e2": "Rzadkie włosy",
+    "e3": "Cienkie włosy",
+    "e4": "Długie włosy /\nproste włosy",
+    "e5": "Gęste włosy"
+   }
+  },
+  {
+   "image": "images/source/7541781971005934871/5.jpg",
+   "effacer": [
+    [
+     300,
+     146,
+     480,
+     56
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "t1",
+     "taille": 69,
+     "pas": 70,
+     "couleur": "#030303",
+     "cx": 273,
+     "largeur": 460,
+     "base": 377,
+     "ancre": "haut",
+     "min": 300,
+     "max": 400,
+     "zone": [
+      60,
+      318,
+      440,
+      72
+     ]
+    },
+    {
+     "id": "t2",
+     "taille": 69,
+     "pas": 70,
+     "couleur": "#030303",
+     "cx": 805,
+     "largeur": 460,
+     "base": 379,
+     "ancre": "haut",
+     "min": 300,
+     "max": 400,
+     "zone": [
+      580,
+      320,
+      440,
+      72
+     ]
+    },
+    {
+     "id": "g1",
+     "taille": 60,
+     "pas": 64.5,
+     "couleur": "#030303",
+     "cx": 266,
+     "largeur": 400,
+     "base": 514,
+     "ancre": "haut",
+     "min": 462,
+     "max": 725,
+     "zone": [
+      40,
+      462,
+      480,
+      840
+     ]
+    },
+    {
+     "id": "g2",
+     "taille": 60,
+     "pas": 64.5,
+     "couleur": "#030303",
+     "cx": 266,
+     "largeur": 400,
+     "base": 837,
+     "ancre": "haut",
+     "min": 780,
+     "max": 855,
+     "zone": [
+      40,
+      462,
+      480,
+      840
+     ]
+    },
+    {
+     "id": "g3",
+     "taille": 60,
+     "pas": 64.5,
+     "couleur": "#030303",
+     "cx": 266,
+     "largeur": 400,
+     "base": 966,
+     "ancre": "haut",
+     "min": 910,
+     "max": 1112,
+     "zone": [
+      40,
+      462,
+      480,
+      840
+     ]
+    },
+    {
+     "id": "g4",
+     "taille": 60,
+     "pas": 64.5,
+     "couleur": "#030303",
+     "cx": 266,
+     "largeur": 400,
+     "base": 1225,
+     "ancre": "haut",
+     "min": 1170,
+     "max": 1305,
+     "zone": [
+      40,
+      462,
+      480,
+      840
+     ]
+    },
+    {
+     "id": "d1",
+     "taille": 55,
+     "pas": 60.6,
+     "couleur": "#030303",
+     "cx": 817,
+     "largeur": 400,
+     "base": 514,
+     "ancre": "haut",
+     "min": 462,
+     "max": 660,
+     "zone": [
+      560,
+      462,
+      500,
+      790
+     ]
+    },
+    {
+     "id": "d2",
+     "taille": 55,
+     "pas": 60.6,
+     "couleur": "#030303",
+     "cx": 817,
+     "largeur": 400,
+     "base": 756,
+     "ancre": "haut",
+     "min": 700,
+     "max": 835,
+     "zone": [
+      560,
+      462,
+      500,
+      790
+     ]
+    },
+    {
+     "id": "d3",
+     "taille": 55,
+     "pas": 60.6,
+     "couleur": "#030303",
+     "cx": 817,
+     "largeur": 400,
+     "base": 938,
+     "ancre": "haut",
+     "min": 885,
+     "max": 1075,
+     "zone": [
+      560,
+      462,
+      500,
+      790
+     ]
+    },
+    {
+     "id": "d4",
+     "taille": 55,
+     "pas": 60.6,
+     "couleur": "#030303",
+     "cx": 817,
+     "largeur": 400,
+     "base": 1180,
+     "ancre": "haut",
+     "min": 1120,
+     "max": 1260,
+     "zone": [
+      560,
+      462,
+      500,
+      790
+     ]
+    },
+    {
+     "id": "p",
+     "taille": 45,
+     "pas": 48.8,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 480,
+     "base": 1410,
+     "ancre": "haut",
+     "min": 1360,
+     "max": 1880,
+     "zone": [
+      240,
+      1365,
+      600,
+      410
+     ]
+    }
+   ],
+   "en": {
+    "t1": "Hot water",
+    "t2": "Cold water",
+    "g1": "Removes\ndirt,\noil and\nbuild up",
+    "g2": "Causes frizz",
+    "g3": "Makes hair\ncolour fade\nfaster",
+    "g4": "Dry and\nbrittle hair",
+    "d1": "Seals the\nmoisture in\nyour hair",
+    "d2": "Increases\nshine",
+    "d3": "Hair looks\nflat and less\nbouncy",
+    "d4": "Smooth\nhair",
+    "p": "Wash your hair with\nwarm water to\nremove product build\nup and dirt. But at the\nend, rinse with cool\nwater to add shine,\nseal in moisture, and\nprevent frizz"
+   },
+   "hu": {
+    "t1": "Meleg víz",
+    "t2": "Hideg víz",
+    "g1": "Lemossa a koszt, zsírt és lerakódást",
+    "g2": "Szöszösít",
+    "g3": "Gyorsabban fakul tőle a hajszín",
+    "g4": "Száraz, töredezett haj",
+    "d1": "Bezárja a nedvességet a hajba",
+    "d2": "Fényesebb lesz",
+    "d3": "A haj lapos és kevésbé dús",
+    "d4": "Sima haj",
+    "p": "Mosd a hajad langyos vízzel, hogy eltávolítsd a termékmaradékot és a koszt. A végén öblítsd le hideg vízzel: fényesebb lesz, bezárja a nedvességet és megelőzi a szöszösödést"
+   },
+   "tr": {
+    "t1": "Sıcak su",
+    "t2": "Soğuk su",
+    "g1": "Kiri, yağı ve birikintiyi temizler",
+    "g2": "Kabartır",
+    "g3": "Saç rengi daha hızlı solar",
+    "g4": "Kuru ve kırılgan saç",
+    "d1": "Nemi saçının içinde tutar",
+    "d2": "Parlaklığı artırır",
+    "d3": "Saç düz ve daha az hacimli görünür",
+    "d4": "Pürüzsüz saç",
+    "p": "Ürün birikintisini ve kiri gidermek için saçını ılık suyla yıka. Sonunda soğuk suyla durula: parlaklık katar, nemi hapseder ve kabarmayı önler"
+   },
+   "sr": {
+    "t1": "Topla voda",
+    "t2": "Hladna voda",
+    "g1": "Uklanja prljavštinu, masnoću i naslage",
+    "g2": "Stvara frizz",
+    "g3": "Boja kose brže bledi",
+    "g4": "Suva i lomljiva kosa",
+    "d1": "Zadržava vlagu u kosi",
+    "d2": "Pojačava sjaj",
+    "d3": "Kosa izgleda ravno i bez volumena",
+    "d4": "Glatka kosa",
+    "p": "Operi kosu mlakom vodom da skineš ostatke proizvoda i prljavštinu. Na kraju je isperi hladnom vodom: dodaje sjaj, zadržava vlagu i sprečava neposlušnu kosu"
+   },
+   "it": {
+    "t1": "Acqua calda",
+    "t2": "Acqua fredda",
+    "g1": "Elimina sporco, sebo e residui",
+    "g2": "Crea crespo",
+    "g3": "Il colore sbiadisce più in fretta",
+    "g4": "Capelli secchi e fragili",
+    "d1": "Sigilla l’idratazione nei capelli",
+    "d2": "Aumenta la lucentezza",
+    "d3": "Capelli piatti e meno voluminosi",
+    "d4": "Capelli morbidi",
+    "p": "Lava i capelli con acqua tiepida per eliminare residui di prodotto e sporco. Alla fine, risciacqua con acqua fresca per dare lucentezza, sigillare l’idratazione ed evitare il crespo"
+   },
+   "pt-BR": {
+    "t1": "Água quente",
+    "t2": "Água fria",
+    "g1": "Remove sujeira, oleosidade e resíduos",
+    "g2": "Causa frizz",
+    "g3": "Desbota a cor\nmais rápido",
+    "g4": "Cabelo seco e quebradiço",
+    "d1": "Sela a hidratação no cabelo",
+    "d2": "Aumenta o brilho",
+    "d3": "Cabelo fica sem volume e sem balanço",
+    "d4": "Cabelo macio",
+    "p": "Lave o cabelo com água morna para tirar resíduos de produto e sujeira. No final, enxágue com água fria para dar brilho, selar a hidratação e evitar o frizz"
+   },
+   "pl": {
+    "t1": "Gorąca woda",
+    "t2": "Zimna woda",
+    "g1": "Usuwa brud, sebum i osad",
+    "g2": "Puszy włosy",
+    "g3": "Kolor włosów szybciej blaknie",
+    "g4": "Suche i łamliwe włosy",
+    "d1": "Zamyka wilgoć we włosach",
+    "d2": "Dodaje blasku",
+    "d3": "Włosy są płaskie i mniej sprężyste",
+    "d4": "Gładkie włosy",
+    "p": "Myj włosy ciepłą wodą, żeby usunąć resztki kosmetyków i brud. Na koniec spłucz je chłodną wodą, żeby dodać blasku, zamknąć wilgoć i zapobiec puszeniu"
+   }
+  },
+  {
+   "image": "images/source/7541781971005934871/6.jpg",
+   "effacer": [
+    [
+     290,
+     146,
+     500,
+     58
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 82,
+     "pas": 89,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 900,
+     "base": 279,
+     "ancre": "haut",
+     "min": 200,
+     "max": 445,
+     "zone": [
+      100,
+      210,
+      880,
+      185
+     ]
+    },
+    {
+     "id": "liste",
+     "taille": 68,
+     "pas": 74.47,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 900,
+     "base": 522,
+     "ancre": "haut",
+     "min": 455,
+     "max": 1860,
+     "zone": [
+      100,
+      465,
+      880,
+      1280
+     ]
+    }
+   ],
+   "en": {
+    "titre": "How often to wash\nyour hair",
+    "liste": "OILY HAIR\nEvery day\n\nDRY/DAMAGED HAIR\nEvery 5-7 days\n\nFINE/THIN HAIR\nEvery day\n\nWAVY/CURLY HAIR\nEvery 4-5 days\n\nCOILY HAIR\nOnce per week\n\nTHICK HAIR\nOnce per week"
+   },
+   "hu": {
+    "titre": "Milyen gyakran\nmoss hajat",
+    "liste": "ZSÍROS HAJ\nMinden nap\n\nSZÁRAZ/SÉRÜLT HAJ\n5-7 naponta\n\nVÉKONY HAJ\nMinden nap\n\nHULLÁMOS/GÖNDÖR\n4-5 naponta\n\nAFRO HAJ\nHetente egyszer\n\nDÚS HAJ\nHetente egyszer"
+   },
+   "tr": {
+    "titre": "Saçını ne sıklıkla\nyıkamalısın",
+    "liste": "YAĞLI SAÇ\nHer gün\n\nKURU/YIPRANMIŞ SAÇ\n5-7 günde bir\n\nİNCE SAÇ\nHer gün\n\nDALGALI/KIVIRCIK\n4-5 günde bir\n\nKIVIR KIVIR SAÇ\nHaftada bir\n\nGÜR SAÇ\nHaftada bir"
+   },
+   "sr": {
+    "titre": "Koliko često da\nperes kosu",
+    "liste": "MASNA KOSA\nSvaki dan\n\nSUVA/OŠTEĆENA KOSA\nNa 5-7 dana\n\nTANKA KOSA\nSvaki dan\n\nTALASASTA/KOVRDŽAVA\nNa 4-5 dana\n\nAFRO KOSA\nJednom nedeljno\n\nGUSTA KOSA\nJednom nedeljno"
+   },
+   "it": {
+    "titre": "Ogni quanto lavare\ni capelli",
+    "liste": "CAPELLI GRASSI\nOgni giorno\n\nSECCHI/DANNEGGIATI\nOgni 5-7 giorni\n\nCAPELLI FINI\nOgni giorno\n\nMOSSI/RICCI\nOgni 4-5 giorni\n\nCAPELLI AFRO\nUna volta a settimana\n\nCAPELLI FOLTI\nUna volta a settimana"
+   },
+   "pt-BR": {
+    "titre": "Com que frequência\nlavar o cabelo",
+    "liste": "CABELO OLEOSO\nTodo dia\n\nSECO/DANIFICADO\nA cada 5-7 dias\n\nCABELO FINO\nTodo dia\n\nONDULADO/CACHEADO\nA cada 4-5 dias\n\nCABELO CRESPO\nUma vez por semana\n\nCABELO GROSSO\nUma vez por semana"
+   },
+   "pl": {
+    "titre": "Jak często\nmyć włosy",
+    "liste": "TŁUSTE WŁOSY\nCodziennie\n\nSUCHE/ZNISZCZONE\nCo 5-7 dni\n\nCIENKIE WŁOSY\nCodziennie\n\nFALOWANE/KRĘCONE\nCo 4-5 dni\n\nWŁOSY AFRO\nRaz w tygodniu\n\nGĘSTE WŁOSY\nRaz w tygodniu"
+   }
+  },
+  {
+   "image": "blanc",
+   "app": true,
+   "photos": [
+    {
+     "src": "images/banque/saumon-salade-pommes.jpg",
+     "cadre": [
+      290,
+      420,
+      500,
+      560
+     ],
+     "recadrage": [
+      0,
+      330,
+      756,
+      847
+     ],
+     "rayon": 34
+    }
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 80,
+     "pas": 87,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 940,
+     "base": 260,
+     "ancre": "haut",
+     "min": 150,
+     "max": 400,
+     "zone": [
+      60,
+      190,
+      960,
+      10
+     ]
+    },
+    {
+     "id": "phrase",
+     "taille": 62,
+     "pas": 74,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 900,
+     "base": 1470,
+     "ancre": "haut",
+     "min": 1400,
+     "max": 1840,
+     "zone": [
+      60,
+      1410,
+      960,
+      10
+     ]
+    }
+   ],
+   "calyra": {
+    "x": 210,
+    "y": 905,
+    "largeur": 660,
+    "colonne": "proteines",
+    "carte": {
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "tr": {
+      "calories": "Kalori",
+      "proteines": "Protein",
+      "lipides": "Yağ",
+      "glucides": "Karbonhidrat"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     },
+     "pl": {
+      "calories": "Kalorie",
+      "proteines": "Białko",
+      "lipides": "Tłuszcze",
+      "glucides": "Węglowodany"
+     }
+    }
+   },
+   "en": {
+    "titre": "Glow up from\nthe inside",
+    "phrase": "i track my protein with the Calyra app: i take a photo of my plate and it estimates the calories and macros"
+   },
+   "hu": {
+    "titre": "Glow up\nbelülről",
+    "phrase": "a Calyra alkalmazással követem a fehérjét: lefotózom a tányérom, és megbecsüli a kalóriát és a makrókat"
+   },
+   "tr": {
+    "titre": "İçeriden\nglow up",
+    "phrase": "proteinimi Calyra uygulamasıyla takip ediyorum: tabağımın fotoğrafını çekiyorum, kaloriyi ve makroları tahmin ediyor"
+   },
+   "sr": {
+    "titre": "Glow up\niznutra",
+    "phrase": "pratim proteine uz aplikaciju Calyra: slikam tanjir, a ona proceni kalorije i makroe"
+   },
+   "it": {
+    "titre": "Il glow up parte\nda dentro",
+    "phrase": "tengo d’occhio le proteine con l’app Calyra: fotografo il piatto e lei stima calorie e macro"
+   },
+   "pt-BR": {
+    "titre": "Glow up de\ndentro pra fora",
+    "phrase": "eu acompanho minha proteína com o app Calyra: tiro uma foto do prato e ele estima as calorias e os macros"
+   },
+   "pl": {
+    "titre": "Glow up\nod środka",
+    "phrase": "śledzę białko w aplikacji Calyra: robię zdjęcie talerza, a ona szacuje kalorie i makro"
+   }
+  },
+  {
+   "image": "images/source/7541781971005934871/7.jpg",
+   "effacer": [
+    [
+     290,
+     146,
+     500,
+     58
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 78,
+     "pas": 87,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 900,
+     "base": 281,
+     "ancre": "haut",
+     "min": 205,
+     "max": 450,
+     "zone": [
+      100,
+      215,
+      880,
+      165
+     ]
+    },
+    {
+     "id": "liste",
+     "taille": 61,
+     "pas": 68.25,
+     "couleur": "#030303",
+     "cx": 250,
+     "largeur": 640,
+     "base": 531,
+     "ancre": "haut",
+     "min": 470,
+     "max": 1860,
+     "zone": [
+      200,
+      478,
+      860,
+      965
+     ],
+     "aligne": "gauche"
+    }
+   ],
+   "en": {
+    "titre": "How to clean your\nhair brush",
+    "liste": "1. Use a comb to pull\nout all the hair\n\n2. Fill a bowl with\nwarm water and\nshampoo\n\n3. Swirl around the\nbrush in the water\nand keep it in the\nwater for 1-2 hours\n\n4. Keep the brush\noutside to dry"
+   },
+   "hu": {
+    "titre": "Hogyan tisztítsd\na hajkeféd",
+    "liste": "1. Egy fésűvel szedd ki az összes hajszálat\n\n2. Tölts meg egy tálat meleg vízzel és samponnal\n\n3. Mozgasd meg benne a kefét, és hagyd a vízben 1-2 órán át\n\n4. Hagyd a kefét levegőn megszáradni"
+   },
+   "tr": {
+    "titre": "Saç fırçanı nasıl\ntemizlersin",
+    "liste": "1. Bir tarakla tüm saçları çıkar\n\n2. Bir kaseyi ılık su ve şampuanla doldur\n\n3. Fırçayı suda çalkala ve 1-2 saat suda beklet\n\n4. Fırçayı açık havada kurumaya bırak"
+   },
+   "sr": {
+    "titre": "Kako da očistiš\nčetku za kosu",
+    "liste": "1. Češljem izvuci svu kosu\n\n2. Napuni činiju toplom vodom i šamponom\n\n3. Promućkaj četku u vodi i ostavi je u vodi 1-2 sata\n\n4. Ostavi četku napolju da se osuši"
+   },
+   "it": {
+    "titre": "Come pulire\nla spazzola",
+    "liste": "1. Con un pettine togli tutti i capelli\n\n2. Riempi una ciotola di acqua tiepida e shampoo\n\n3. Muovi la spazzola nell’acqua e lasciala in ammollo per 1-2 ore\n\n4. Lascia asciugare la spazzola all’aria"
+   },
+   "pt-BR": {
+    "titre": "Como limpar sua\nescova de cabelo",
+    "liste": "1. Use um pente para tirar todos os fios\n\n2. Encha uma tigela com água morna e shampoo\n\n3. Mexa a escova na água e deixe de molho por 1-2 horas\n\n4. Deixe a escova secar ao ar livre"
+   },
+   "pl": {
+    "titre": "Jak wyczyścić\nszczotkę do włosów",
+    "liste": "1. Grzebieniem usuń wszystkie włosy\n\n2. Napełnij miskę ciepłą wodą z szamponem\n\n3. Zamieszaj szczotką w wodzie i zostaw ją w niej na 1-2 godziny\n\n4. Zostaw szczotkę do wyschnięcia na powietrzu"
+   }
+  },
+  {
+   "image": "images/source/7541781971005934871/8.jpg",
+   "effacer": [
+    [
+     350,
+     146,
+     380,
+     46
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "c1",
+     "taille": 54,
+     "pas": 59.8,
+     "couleur": "#030303",
+     "cx": 301,
+     "largeur": 540,
+     "base": 295,
+     "ancre": "haut",
+     "min": 240,
+     "max": 945,
+     "zone": [
+      20,
+      245,
+      1050,
+      1565
+     ]
+    },
+    {
+     "id": "c2",
+     "taille": 52,
+     "pas": 57.2,
+     "couleur": "#030303",
+     "cx": 775,
+     "largeur": 545,
+     "base": 653,
+     "ancre": "haut",
+     "min": 600,
+     "max": 1440,
+     "zone": [
+      20,
+      245,
+      1050,
+      1565
+     ]
+    },
+    {
+     "id": "c3",
+     "taille": 52,
+     "pas": 55.8,
+     "couleur": "#030303",
+     "cx": 286,
+     "largeur": 510,
+     "base": 1006,
+     "ancre": "haut",
+     "min": 955,
+     "max": 1835,
+     "zone": [
+      20,
+      245,
+      1050,
+      1565
+     ]
+    },
+    {
+     "id": "c4",
+     "taille": 52,
+     "pas": 57.6,
+     "couleur": "#030303",
+     "cx": 751,
+     "largeur": 510,
+     "base": 1496,
+     "ancre": "haut",
+     "min": 1445,
+     "max": 1880,
+     "zone": [
+      20,
+      245,
+      1050,
+      1565
+     ]
+    }
+   ],
+   "en": {
+    "c1": "1. Use a T-shirt not a\ntowel\n(Ditch rough towels.\nGently dry your hair\nwith a cotton t-shirt\nfor less frizz)",
+    "c2": "2. Leave-in\nConditioner\n(Coat your hair with\nleave-in 10-15 min\nbefore shampooing. It\nprotects from harsh\nwater)",
+    "c3": "3.\nCool Shot =\nSalon Finish\n(Use the cool setting\nfor the last minute of\nblow drying.\nIt seals the cuticle\nand adds shine).",
+    "c4": "4.Sleep on Silk\n(Silk or satin\npillowcases reduce\nfriction and protect\nyour ends. Wake up\nfrizz-free.)"
+   },
+   "hu": {
+    "c1": "1. Törölköző helyett póló\n(Hagyd a durva törölközőket. Pamutpólóval szárítsd a hajad, így kevésbé lesz szöszös)",
+    "c2": "2. Öblítés nélküli balzsam\n(Kend be a hajad 10-15 perccel samponozás előtt. Védi a kemény víztől)",
+    "c3": "3.\nHideg levegő = szalonos hatás\n(A szárítás utolsó percében használd a hideg fokozatot. Lezárja a kutikulát és fényt ad).",
+    "c4": "4. Aludj selymen\n(A selyem vagy szatén párnahuzat kíméli a hajvégeket. Szöszmentesen ébredsz.)"
+   },
+   "tr": {
+    "c1": "1. Havlu yerine tişört\n(Sert havluları bırak. Saçını pamuklu bir tişörtle nazikçe kurula, daha az kabarsın)",
+    "c2": "2. Bakım kremi\n(Şampuandan 10-15 dk önce saçına sür. Sert sudan korur)",
+    "c3": "3.\nSoğuk hava = kuaför bitişi\n(Kurutmanın son dakikasında soğuk ayarı kullan. Kütikülü kapatır ve parlaklık katar).",
+    "c4": "4. İpek üzerinde uyu\n(İpek ya da saten yastık kılıfı sürtünmeyi azaltır ve uçları korur. Kabarmadan uyan.)"
+   },
+   "sr": {
+    "c1": "1. Majica umesto peškira\n(Zaboravi grube peškire. Nežno osuši kosu pamučnom majicom da bude manje neposlušna)",
+    "c2": "2. Regenerator bez ispiranja\n(Nanesi ga 10-15 min pre pranja. Štiti kosu od tvrde vode)",
+    "c3": "3.\nHladan vazduh = kao iz salona\n(Poslednji minut sušenja koristi hladan vazduh. Zatvara kutikulu i daje sjaj).",
+    "c4": "4. Spavaj na svili\n(Jastučnice od svile ili satena smanjuju trenje i čuvaju vrhove. Budiš se bez neposlušne kose.)"
+   },
+   "it": {
+    "c1": "1. Una t-shirt, non l’asciugamano\n(Basta asciugamani ruvidi. Asciuga i capelli con una t-shirt di cotone, per meno crespo)",
+    "c2": "2. Balsamo senza risciacquo\n(Applicalo 10-15 min prima dello shampoo. Protegge dall’acqua dura)",
+    "c3": "3.\nGetto freddo = effetto salone\n(Usa l’aria fredda nell’ultimo minuto di asciugatura. Sigilla la cuticola e dà lucentezza).",
+    "c4": "4. Dormi sulla seta\n(Le federe di seta o raso riducono l’attrito e proteggono le punte. Ti svegli senza crespo.)"
+   },
+   "pt-BR": {
+    "c1": "1. Camiseta em vez de toalha\n(Esqueça as toalhas ásperas. Seque o cabelo com uma camiseta de algodão para ter menos frizz)",
+    "c2": "2. Leave-in\n(Passe o leave-in 10-15 min antes do shampoo. Ele protege da água dura)",
+    "c3": "3.\nJato frio = acabamento de salão\n(Use o ar frio no último minuto da secagem. Ele sela a cutícula e dá brilho).",
+    "c4": "4. Durma na seda\n(Fronhas de seda ou cetim reduzem o atrito e protegem as pontas. Acorde sem frizz.)"
+   },
+   "pl": {
+    "c1": "1. Koszulka zamiast ręcznika\n(Odstaw szorstkie ręczniki. Delikatnie osusz włosy bawełnianą koszulką, będą mniej się puszyć)",
+    "c2": "2. Odżywka bez spłukiwania\n(Nałóż ją 10-15 min przed myciem. Chroni przed twardą wodą)",
+    "c3": "3.\nZimny nawiew = efekt z salonu\n(Przez ostatnią minutę suszenia używaj zimnego nawiewu. Domyka łuskę włosa i dodaje blasku).",
+    "c4": "4. Śpij na jedwabiu\n(Poszewki z jedwabiu lub satyny zmniejszają tarcie i chronią końcówki. Budzisz się bez puszenia.)"
+   }
+  },
+  {
+   "image": "images/source/7541781971005934871/9.jpg",
+   "effacer": [
+    [
+     350,
+     146,
+     380,
+     46
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 74,
+     "pas": 80,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 900,
+     "base": 252,
+     "ancre": "haut",
+     "min": 185,
+     "max": 520,
+     "zone": [
+      120,
+      192,
+      840,
+      165
+     ]
+    },
+    {
+     "id": "liste",
+     "taille": 85,
+     "pas": 93.6,
+     "couleur": "#030303",
+     "cx": 222,
+     "largeur": 840,
+     "base": 653,
+     "ancre": "haut",
+     "min": 560,
+     "max": 1860,
+     "zone": [
+      200,
+      585,
+      860,
+      750
+     ],
+     "aligne": "gauche"
+    }
+   ],
+   "en": {
+    "titre": "How to grow your\nhair faster naturally",
+    "liste": "- Scalp massage\n- Healthy diet\n- Aloe vera\n- Rice water\n- Rosemary oil\n- Less heat\n- Silk pillowcase\n- Hydration"
+   },
+   "hu": {
+    "titre": "Így nő gyorsabban\na hajad, természetesen",
+    "liste": "- Fejbőrmasszázs\n- Egészséges étrend\n- Aloe vera\n- Rizsvíz\n- Rozmaringolaj\n- Kevesebb hő\n- Selyem párnahuzat\n- Hidratálás"
+   },
+   "tr": {
+    "titre": "Saçını doğal yoldan\ndaha hızlı uzatmak",
+    "liste": "- Kafa derisi masajı\n- Sağlıklı beslenme\n- Aloe vera\n- Pirinç suyu\n- Biberiye yağı\n- Daha az ısı\n- İpek yastık kılıfı\n- Nem"
+   },
+   "sr": {
+    "titre": "Kako da ti kosa\nbrže raste, prirodno",
+    "liste": "- Masaža kože glave\n- Zdrava ishrana\n- Aloja vera\n- Pirinčana voda\n- Ulje ruzmarina\n- Manje toplote\n- Svilena jastučnica\n- Hidratacija"
+   },
+   "it": {
+    "titre": "Far crescere i capelli\npiù in fretta, al naturale",
+    "liste": "- Massaggi alla cute\n- Dieta sana\n- Aloe vera\n- Acqua di riso\n- Olio di rosmarino\n- Meno calore\n- Federa di seta\n- Idratazione"
+   },
+   "pt-BR": {
+    "titre": "Como fazer o cabelo\ncrescer mais rápido",
+    "liste": "- Massagem capilar\n- Dieta saudável\n- Babosa\n- Água de arroz\n- Óleo de alecrim\n- Menos calor\n- Fronha de seda\n- Hidratação"
+   },
+   "pl": {
+    "titre": "Jak przyspieszyć\nporost włosów",
+    "liste": "- Masaż skóry głowy\n- Zdrowa dieta\n- Aloes\n- Woda ryżowa\n- Olej rozmarynowy\n- Mniej ciepła\n- Jedwab na noc\n- Nawilżenie"
+   }
+  }
+ ]
+}

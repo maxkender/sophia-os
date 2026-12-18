@@ -1,0 +1,550 @@
+{
+ "id": "aw-002",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@awoogaworld/photo/7652479335252626710",
+  "vues": 9700000,
+  "publie_le": "2026-06-17",
+  "accroche": "Use these glow up filters!"
+ },
+ "titre": {
+  "en": "Use these glow up filters!",
+  "tr": "Bu glow up filtrelerini kullan!",
+  "hu": "Használd ezeket a glow up filtereket!",
+  "pt-BR": "Usa esses filtros de glow up!",
+  "sr": "Koristi ove glow up filtere!",
+  "it": "Usa questi filtri glow up!",
+  "pl": "Używaj tych filtrów do glow upu!"
+ },
+ "legendes": {
+  "en": "Use these glow up filters! #glowup #glowuptips #jawline #huntereyes #buzzcut",
+  "tr": "Bu glow up filtrelerini kullan! #glowup #glowuptips #jawline #huntereyes #buzzcut",
+  "hu": "Használd ezeket a glow up filtereket! #glowup #glowuptips #jawline #huntereyes #buzzcut",
+  "pt-BR": "Usa esses filtros de glow up! #glowup #glowuptips #jawline #huntereyes #buzzcut",
+  "sr": "Koristi ove glow up filtere! #glowup #glowuptips #jawline #huntereyes #buzzcut",
+  "it": "Usa questi filtri glow up! #glowup #glowuptips #jawline #huntereyes #buzzcut",
+  "pl": "Używaj tych filtrów do glow upu! #glowup #glowuptips #jawline #huntereyes #buzzcut"
+ },
+ "musique": {
+  "titre": "son original",
+  "url": "https://www.tiktok.com/music/original-sound-7610249316754148103"
+ },
+ "notes": "Remake du 17/12. Son 2e post le plus vu (9,7 M) : grilles « TITRE, sa carte de filtre TikTok = un visage », deux par slide sur son crème. Sa slide 4 entière est sa pub LooksLab (deux écrans « Food Scan » de LooksLab, son « (LINK IN BIO) », et un visage de célébrité, Cristiano Ronaldo, qui ne peut pas rester sur la slide d'appli : ROUTINE, règle du 08/12) : elle devient une slide Calyra entière sur son crème (« THE CALYRA APP », « TO TRACK YOUR PROTEIN », une vraie photo de repas de la banque, la vraie carte de l'appli). Ses cartes de filtres restent les siennes ; ses titres traduits. cta B (slide entière ; aw-001 : case, cta A).",
+ "images": {
+  "images/source/7652479335252626710/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7652479335252626710",
+   "slide": 1
+  },
+  "images/source/7652479335252626710/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7652479335252626710",
+   "slide": 2
+  },
+  "images/source/7652479335252626710/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7652479335252626710",
+   "slide": 3
+  },
+  "images/banque/poulet-riz-bol.jpg": {
+   "source": "banque",
+   "banque": "09e4a672-8e91-497d-b237-d7dc5c24d5c2"
+  },
+  "images/source/7652479335252626710/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7652479335252626710",
+   "slide": 5
+  },
+  "images/source/7652479335252626710/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7652479335252626710",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7652479335252626710/1.jpg",
+   "blocs": [
+    {
+     "id": "buzz",
+     "taille": 54,
+     "pas": 64,
+     "couleur": "#000000",
+     "cx": 244,
+     "largeur": 455,
+     "base": 258,
+     "ancre": "bas",
+     "min": 20,
+     "max": 273,
+     "zone": [
+      20,
+      208,
+      452,
+      61
+     ]
+    },
+    {
+     "id": "jaw",
+     "taille": 54,
+     "pas": 64,
+     "couleur": "#000000",
+     "cx": 249,
+     "largeur": 455,
+     "base": 938,
+     "ancre": "bas",
+     "min": 740,
+     "max": 953,
+     "zone": [
+      20,
+      888,
+      452,
+      62
+     ]
+    }
+   ],
+   "en": {
+    "buzz": "BUZZ CUT",
+    "jaw": "JAWLINE"
+   },
+   "tr": {
+    "buzz": "ASKER TIRAŞI",
+    "jaw": "ÇENE HATTI"
+   },
+   "hu": {
+    "buzz": "GÉPI NYÍRÁS",
+    "jaw": "ÁLLKAPOCSVONAL"
+   },
+   "pt-BR": {
+    "buzz": "CABELO RASPADO",
+    "jaw": "MAXILAR MARCADO"
+   },
+   "sr": {
+    "buzz": "VOJNIČKA FRIZURA",
+    "jaw": "IZRAŽENA VILICA"
+   },
+   "it": {
+    "buzz": "TAGLIO MILITARE",
+    "jaw": "MASCELLA DEFINITA"
+   },
+   "pl": {
+    "buzz": "FRYZURA NA JEŻA",
+    "jaw": "LINIA ŻUCHWY"
+   }
+  },
+  {
+   "image": "images/source/7652479335252626710/2.jpg",
+   "blocs": [
+    {
+     "id": "teeth",
+     "taille": 54,
+     "pas": 64,
+     "couleur": "#000000",
+     "cx": 241,
+     "largeur": 455,
+     "base": 257,
+     "ancre": "bas",
+     "min": 20,
+     "max": 272,
+     "zone": [
+      20,
+      207,
+      452,
+      62
+     ]
+    },
+    {
+     "id": "blonde",
+     "taille": 54,
+     "pas": 64,
+     "couleur": "#000000",
+     "cx": 253,
+     "largeur": 455,
+     "base": 939,
+     "ancre": "bas",
+     "min": 740,
+     "max": 954,
+     "zone": [
+      20,
+      889,
+      452,
+      53
+     ]
+    }
+   ],
+   "en": {
+    "teeth": "WHITE TEETH",
+    "blonde": "BLONDE HAIR"
+   },
+   "tr": {
+    "teeth": "BEYAZ DİŞLER",
+    "blonde": "SARI SAÇ"
+   },
+   "hu": {
+    "teeth": "FEHÉR FOGAK",
+    "blonde": "SZŐKE HAJ"
+   },
+   "pt-BR": {
+    "teeth": "DENTES BRANCOS",
+    "blonde": "CABELO LOIRO"
+   },
+   "sr": {
+    "teeth": "BELI ZUBI",
+    "blonde": "PLAVA KOSA"
+   },
+   "it": {
+    "teeth": "DENTI BIANCHI",
+    "blonde": "CAPELLI BIONDI"
+   },
+   "pl": {
+    "teeth": "BIAŁE ZĘBY",
+    "blonde": "BLOND WŁOSY"
+   }
+  },
+  {
+   "image": "images/source/7652479335252626710/3.jpg",
+   "blocs": [
+    {
+     "id": "hunter",
+     "taille": 54,
+     "pas": 64,
+     "couleur": "#000000",
+     "cx": 244,
+     "largeur": 455,
+     "base": 258,
+     "ancre": "bas",
+     "min": 20,
+     "max": 273,
+     "zone": [
+      20,
+      208,
+      452,
+      60
+     ]
+    },
+    {
+     "id": "blue",
+     "taille": 54,
+     "pas": 64,
+     "couleur": "#000000",
+     "cx": 251,
+     "largeur": 455,
+     "base": 932,
+     "ancre": "bas",
+     "min": 740,
+     "max": 947,
+     "zone": [
+      20,
+      882,
+      452,
+      62
+     ]
+    }
+   ],
+   "en": {
+    "hunter": "HUNTER EYES",
+    "blue": "BLUE EYES"
+   },
+   "tr": {
+    "hunter": "AVCI GÖZLER",
+    "blue": "MAVİ GÖZLER"
+   },
+   "hu": {
+    "hunter": "VADÁSZSZEMEK",
+    "blue": "KÉK SZEMEK"
+   },
+   "pt-BR": {
+    "hunter": "OLHAR DE CAÇADOR",
+    "blue": "OLHOS AZUIS"
+   },
+   "sr": {
+    "hunter": "LOVAČKE OČI",
+    "blue": "PLAVE OČI"
+   },
+   "it": {
+    "hunter": "HUNTER EYES",
+    "blue": "OCCHI AZZURRI"
+   },
+   "pl": {
+    "hunter": "OCZY ŁOWCY",
+    "blue": "NIEBIESKIE OCZY"
+   }
+  },
+  {
+   "image": "blanc",
+   "fond": "#FFFBEF",
+   "app": true,
+   "blocs": [
+    {
+     "id": "app",
+     "taille": 54,
+     "pas": 64,
+     "couleur": "#000000",
+     "cx": 540,
+     "largeur": 900,
+     "base": 168,
+     "ancre": "bas",
+     "min": 40,
+     "max": 186,
+     "zone": [
+      200,
+      120,
+      680,
+      60
+     ]
+    },
+    {
+     "id": "pour",
+     "taille": 30,
+     "pas": 36,
+     "couleur": "#000000",
+     "cx": 540,
+     "largeur": 900,
+     "base": 222,
+     "ancre": "haut",
+     "min": 190,
+     "max": 238,
+     "zone": [
+      200,
+      192,
+      680,
+      40
+     ]
+    }
+   ],
+   "photos": [
+    {
+     "src": "images/banque/poulet-riz-bol.jpg",
+     "cadre": [
+      190,
+      268,
+      700,
+      640
+     ],
+     "recadrage": [
+      0,
+      284,
+      1041,
+      952
+     ],
+     "rayon": 28
+    }
+   ],
+   "calyra": {
+    "x": 240,
+    "y": 990,
+    "largeur": 600,
+    "colonne": "proteines",
+    "carte": {
+     "tr": {
+      "calories": "Kalori",
+      "proteines": "Protein",
+      "lipides": "Yağ",
+      "glucides": "Karbonhidrat"
+     },
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pl": {
+      "calories": "Kalorie",
+      "proteines": "Białko",
+      "lipides": "Tłuszcze",
+      "glucides": "Węglowodany"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     }
+    }
+   },
+   "en": {
+    "app": "THE CALYRA APP",
+    "pour": "TO TRACK YOUR PROTEIN"
+   },
+   "tr": {
+    "app": "CALYRA UYGULAMASI",
+    "pour": "PROTEİN TAKİBİ İÇİN"
+   },
+   "hu": {
+    "app": "A CALYRA ALKALMAZÁS",
+    "pour": "A FEHÉRJE KÖVETÉSÉHEZ"
+   },
+   "pt-BR": {
+    "app": "O APP CALYRA",
+    "pour": "PARA CONTAR PROTEÍNA"
+   },
+   "sr": {
+    "app": "APLIKACIJA CALYRA",
+    "pour": "ZA PRAĆENJE PROTEINA"
+   },
+   "it": {
+    "app": "L’APP CALYRA",
+    "pour": "PER CONTARE LE PROTEINE"
+   },
+   "pl": {
+    "app": "APLIKACJA CALYRA",
+    "pour": "DO LICZENIA BIAŁKA"
+   }
+  },
+  {
+   "image": "images/source/7652479335252626710/5.jpg",
+   "blocs": [
+    {
+     "id": "dreads",
+     "taille": 54,
+     "pas": 64,
+     "couleur": "#000000",
+     "cx": 244,
+     "largeur": 455,
+     "base": 258,
+     "ancre": "bas",
+     "min": 20,
+     "max": 273,
+     "zone": [
+      20,
+      208,
+      452,
+      55
+     ]
+    },
+    {
+     "id": "eyebrow",
+     "taille": 54,
+     "pas": 64,
+     "couleur": "#000000",
+     "cx": 252,
+     "largeur": 455,
+     "base": 932,
+     "ancre": "bas",
+     "min": 740,
+     "max": 947,
+     "zone": [
+      20,
+      882,
+      452,
+      54
+     ]
+    }
+   ],
+   "en": {
+    "dreads": "DREADS",
+    "eyebrow": "EYEBROW SLIT"
+   },
+   "tr": {
+    "dreads": "RASTA SAÇ",
+    "eyebrow": "KAŞ KESİĞİ"
+   },
+   "hu": {
+    "dreads": "RASZTAHAJ",
+    "eyebrow": "SZEMÖLDÖKVÁGÁS"
+   },
+   "pt-BR": {
+    "dreads": "DREADS",
+    "eyebrow": "SOBRANCELHA\nRISCADA"
+   },
+   "sr": {
+    "dreads": "DREDOVI",
+    "eyebrow": "ZAREZ NA OBRVI"
+   },
+   "it": {
+    "dreads": "DREADLOCKS",
+    "eyebrow": "TAGLIO\nSOPRACCIGLIO"
+   },
+   "pl": {
+    "dreads": "DREDY",
+    "eyebrow": "NACIĘCIE BRWI"
+   }
+  },
+  {
+   "image": "images/source/7652479335252626710/6.jpg",
+   "blocs": [
+    {
+     "id": "pale",
+     "taille": 54,
+     "pas": 64,
+     "couleur": "#000000",
+     "cx": 244,
+     "largeur": 455,
+     "base": 258,
+     "ancre": "bas",
+     "min": 20,
+     "max": 273,
+     "zone": [
+      20,
+      208,
+      452,
+      62
+     ]
+    },
+    {
+     "id": "tanned",
+     "taille": 54,
+     "pas": 64,
+     "couleur": "#000000",
+     "cx": 251,
+     "largeur": 455,
+     "base": 939,
+     "ancre": "bas",
+     "min": 740,
+     "max": 954,
+     "zone": [
+      20,
+      889,
+      452,
+      54
+     ]
+    }
+   ],
+   "en": {
+    "pale": "PALE",
+    "tanned": "TANNED"
+   },
+   "tr": {
+    "pale": "AÇIK TEN",
+    "tanned": "BRONZ TEN"
+   },
+   "hu": {
+    "pale": "SÁPADT",
+    "tanned": "BARNA BŐR"
+   },
+   "pt-BR": {
+    "pale": "PÁLIDO",
+    "tanned": "BRONZEADO"
+   },
+   "sr": {
+    "pale": "BLED",
+    "tanned": "PREPLANULO"
+   },
+   "it": {
+    "pale": "PALLIDO",
+    "tanned": "ABBRONZATO"
+   },
+   "pl": {
+    "pale": "BLADA CERA",
+    "tanned": "OPALENIZNA"
+   }
+  }
+ ]
+}

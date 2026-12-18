@@ -20,7 +20,8 @@
   "lv": "5 nepārtulkojami vārdi, kas tiešām apraksta tavu dzīvi",
   "pl": "5 nieprzetłumaczalnych słów, które opisują twoje życie",
   "sk": "5 nepreložiteľných slov, ktoré fakt opisujú tvoj život",
-  "sv": "5 oöversättbara ord som faktiskt beskriver ditt liv"
+  "sv": "5 oöversättbara ord som faktiskt beskriver ditt liv",
+  "es-419": "5 palabras intraducibles que describen tu vida"
  },
  "legendes": {
   "en": "#words #languages #niche #smarttok",
@@ -41,7 +42,8 @@
   "lv": "#vārdi #valodas #zināšanas #fakti",
   "pl": "#słowa #języki #ciekawostki #wiedza",
   "sk": "#slová #jazyky #fakty #nika",
-  "sv": "#ord #språk #fakta #kunskap"
+  "sv": "#ord #språk #fakta #kunskap",
+  "es-419": "#palabras #idiomas #nicho #smarttok"
  },
  "musique": {
   "titre": "Ashes and Embers - WATIWO LIA",
@@ -145,6 +147,11 @@
     "titre": "5 oöversättbara ord som faktiskt beskriver ditt liv",
     "image": "images/cerveau-17.jpg",
     "legende": "(svenskan har inget ord för dem)"
+   },
+   "es-419": {
+    "titre": "5 palabras intraducibles que describen tu vida",
+    "image": "images/cerveau-06.jpg",
+    "legende": "(no existen en inglés)"
    }
   },
   {
@@ -243,6 +250,11 @@
     "titre": "Tsundoku",
     "texte": "japanska: att köpa böcker och låta dem samlas på hög utan att läsa dem. ordet har funnits sedan slutet av 1800-talet",
     "image": "images/tsundoku.jpg"
+   },
+   "es-419": {
+    "titre": "Tsundoku",
+    "texte": "japonés: comprar libros y dejar que se acumulen sin leerlos. la palabra existe desde finales del siglo xix",
+    "image": "images/tsundoku.jpg"
    }
   },
   {
@@ -340,6 +352,11 @@
    "sv": {
     "titre": "Waldeinsamkeit",
     "texte": "tyska: känslan av att vara ensam i skogen, fridfull och lite kuslig. poeten ludwig tieck gjorde den känd 1797",
+    "image": "images/foret-dore.jpg"
+   },
+   "es-419": {
+    "titre": "Waldeinsamkeit",
+    "texte": "alemán: la sensación de estar solo en el bosque, en paz y un poco inquietante. el poeta ludwig tieck la hizo famosa en 1797",
     "image": "images/foret-dore.jpg"
    }
   },
@@ -440,6 +457,11 @@
     "titre": "En lektion om dagen på Sophia",
     "texte": "10 minuter om dagen, en lektion skriven av en riktig professor, sedan ett quiz. det var så jag hittade alla de här orden",
     "telephone": "cours"
+   },
+   "es-419": {
+    "titre": "Una lección al día en Sophia",
+    "texte": "10 minutos al día, una lección escrita por un profesor de verdad y luego un quiz. así encontré todas estas palabras",
+    "telephone": "cours"
    }
   },
   {
@@ -537,6 +559,11 @@
    "sv": {
     "titre": "Sobremesa",
     "texte": "spanska: tiden man sitter kvar och pratar vid bordet efter maten. ingen reser sig, ingen dukar av",
+    "image": "images/coin-table.jpg"
+   },
+   "es-419": {
+    "titre": "Sobremesa",
+    "texte": "español: el tiempo que pasas platicando en la mesa cuando ya terminó la comida. nadie se levanta, nadie recoge los platos",
     "image": "images/coin-table.jpg"
    }
   },
@@ -636,6 +663,11 @@
     "titre": "Kummerspeck",
     "texte": "tyska, ordagrant ”sorgbacon”: kilona man går upp av att äta sina känslor",
     "image": "images/kummerspeck.jpg"
+   },
+   "es-419": {
+    "titre": "Kummerspeck",
+    "texte": "alemán, literalmente \"tocino de pena\": el peso que subes por comer cuando estás triste",
+    "image": "images/kummerspeck.jpg"
    }
   },
   {
@@ -733,6 +765,11 @@
    "sv": {
     "titre": "Hiraeth",
     "texte": "walesiska: hemlängtan till ett hem man inte kan återvända till, eller som kanske aldrig fanns",
+    "image": "images/paysage-cazin.jpg"
+   },
+   "es-419": {
+    "titre": "Hiraeth",
+    "texte": "galés: nostalgia por un hogar al que no puedes volver, o que quizá nunca existió",
     "image": "images/paysage-cazin.jpg"
    }
   }

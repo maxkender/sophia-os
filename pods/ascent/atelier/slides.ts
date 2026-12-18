@@ -530,7 +530,7 @@ function fonte(m: { gras: boolean; italique: boolean }, titre: boolean, taille: 
   if (classique) return `${taille}px "${grec ? POLICE.classiqueGrec : classiqueMoyen ? POLICE.classiqueMoyen : POLICE.classique}"`;
   const droit = m.gras ? (grasMoyen ? POLICE.papierMoyen : POLICE.papierGras) : moyen ? POLICE.papierMoyen : POLICE.papier;
   if (titre && capsTitre && !m.italique) return `${taille * capsTitre}px "${droit}"`;
-  if (cormorant) return `${taille}px "${grec ? POLICE.livreGrec : POLICE.cormorant}"`;
+  if (cormorant) return `${taille}px "${grec ? POLICE.livreGrec : m.italique ? POLICE.cormorantItalique : POLICE.cormorant}"`;
   if (livre && !(titre && titreSerif)) return `${taille}px "${grec ? POLICE.livreGrec : POLICE.livre}"`;
   if (titre) {
     const nom = grec ? (m.italique ? POLICE.titreGrecItalique : POLICE.titreGrec) : m.italique ? POLICE.titreItalique : POLICE.titre;

@@ -1,0 +1,568 @@
+{
+ "id": "ri-002",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ririlvrx/photo/7510685196283383062",
+  "vues": 6500000,
+  "publie_le": "2025-05-31",
+  "accroche": "Want to glow up?"
+ },
+ "titre": {
+  "en": "Want to glow up?",
+  "hu": "Glow upra vágysz?",
+  "tr": "Glow up olmak mı istiyorsun?",
+  "sr": "Želiš glow up?",
+  "it": "Vuoi fare glow up?",
+  "pt-BR": "Quer dar um glow up?",
+  "pl": "Chcesz glow up?"
+ },
+ "legendes": {
+  "en": "hair glow up for every hair type 💇‍♀️ #glowup #glowuptips #haircare #hairtok #fyp",
+  "hu": "glow up minden hajtípusra 💇‍♀️ #glowup #hajápolás #tippek #haj #fyp",
+  "tr": "her saç tipi için glow up 💇‍♀️ #glowup #saçbakımı #ipuçları #saç #keşfet",
+  "sr": "glow up za svaki tip kose 💇‍♀️ #glowup #negakose #saveti #kosa #fyp",
+  "it": "glow up per ogni tipo di capelli 💇‍♀️ #glowup #capelli #haircare #consigli #perte",
+  "pt-BR": "glow up pra cada tipo de cabelo 💇‍♀️ #glowup #cabelo #cuidadoscomocabelo #dicas #fyp",
+  "pl": "glow up dla każdego typu włosów 💇‍♀️ #glowup #pielęgnacjawłosów #włosy #porady #dlaciebie"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-6888315366930402053"
+ },
+ "notes": "Routine du 17/12. Son « Want to glow up? » (6,5 M, cheveux) : sa couverture, sa checklist iOS (traduite, Inter Regular sur son noir), ses quatre slides par type de cheveux (ses collages de produits gardés au pixel près, seuls ses titres réécrits), LA slide Calyra au milieu (angle de placement du label : « Glow up from the inside », une vraie photo de la banque, la vraie carte, protéines entourées), sa checklist cochée. Son pseudo effacé partout. Ses slides 2 et 7 (captures 1170 × 1286 et × 1306) posées au centre de son noir, comme TikTok les affiche.",
+ "images": {
+  "images/source/7510685196283383062/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7510685196283383062",
+   "slide": 1
+  },
+  "images/source/7510685196283383062/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7510685196283383062",
+   "slide": 2
+  },
+  "images/source/7510685196283383062/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7510685196283383062",
+   "slide": 3
+  },
+  "images/source/7510685196283383062/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7510685196283383062",
+   "slide": 4
+  },
+  "images/source/7510685196283383062/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7510685196283383062",
+   "slide": 5
+  },
+  "images/source/7510685196283383062/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7510685196283383062",
+   "slide": 6
+  },
+  "images/source/7510685196283383062/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7510685196283383062",
+   "slide": 7
+  },
+  "images/banque/saumon-asperges-riz.jpg": {
+   "source": "banque de l'OS (photo réelle, saumon, asperges et riz)",
+   "banque": "a74d3185-6218-4711-9f48-ccd62a2695b8"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7510685196283383062/1.jpg",
+   "effacer": [
+    [
+     365,
+     772,
+     350,
+     44
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 77,
+     "pas": 85,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 980,
+     "base": 891,
+     "ancre": "bas",
+     "min": 600,
+     "max": 1300,
+     "zone": [
+      60,
+      826,
+      960,
+      98
+     ]
+    }
+   ],
+   "en": {
+    "titre": "Want to glow up?"
+   },
+   "hu": {
+    "titre": "Glow upra vágysz?"
+   },
+   "tr": {
+    "titre": "Glow up olmak\nmı istiyorsun?"
+   },
+   "sr": {
+    "titre": "Želiš glow up?"
+   },
+   "it": {
+    "titre": "Vuoi fare glow up?"
+   },
+   "pt-BR": {
+    "titre": "Quer dar um\nglow up?"
+   },
+   "pl": {
+    "titre": "Chcesz glow up?"
+   }
+  },
+  {
+   "image": "images/source/7510685196283383062/2.jpg",
+   "sans_pseudo": true,
+   "blocs": [
+    {
+     "id": "liste",
+     "taille": 45,
+     "pas": 93.73,
+     "couleur": "#ebebeb",
+     "cx": 168,
+     "largeur": 600,
+     "base": 460,
+     "ancre": "haut",
+     "min": 405,
+     "max": 1518,
+     "zone": [
+      160,
+      410,
+      640,
+      1103
+     ],
+     "police": "inter",
+     "aligne": "gauche"
+    }
+   ],
+   "en": {
+    "liste": "Hair\nBody\nSkincare\nSelf care\nNails\nMakeup\nLips\nTeeth\nFashion\nJewellery\nPosture\nSmell"
+   },
+   "hu": {
+    "liste": "Haj\nTest\nBőrápolás\nÉnidő\nKörmök\nSmink\nAjkak\nFogak\nDivat\nÉkszerek\nTesttartás\nIllat"
+   },
+   "tr": {
+    "liste": "Saç\nVücut\nCilt bakımı\nÖz bakım\nTırnaklar\nMakyaj\nDudaklar\nDişler\nModa\nTakılar\nDuruş\nKoku"
+   },
+   "sr": {
+    "liste": "Kosa\nTelo\nNega kože\nBriga o sebi\nNokti\nŠminka\nUsne\nZubi\nModa\nNakit\nDržanje\nMiris"
+   },
+   "it": {
+    "liste": "Capelli\nCorpo\nSkincare\nSelf care\nUnghie\nTrucco\nLabbra\nDenti\nModa\nGioielli\nPostura\nProfumo"
+   },
+   "pt-BR": {
+    "liste": "Cabelo\nCorpo\nSkincare\nAutocuidado\nUnhas\nMaquiagem\nLábios\nDentes\nModa\nJoias\nPostura\nCheiro"
+   },
+   "pl": {
+    "liste": "Włosy\nCiało\nPielęgnacja skóry\nDbanie o siebie\nPaznokcie\nMakijaż\nUsta\nZęby\nModa\nBiżuteria\nPostawa\nZapach"
+   }
+  },
+  {
+   "image": "images/source/7510685196283383062/3.jpg",
+   "effacer": [
+    [
+     380,
+     146,
+     320,
+     38
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 62,
+     "pas": 67,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 860,
+     "base": 678,
+     "ancre": "haut",
+     "min": 606,
+     "max": 728,
+     "zone": [
+      150,
+      614,
+      780,
+      104
+     ]
+    }
+   ],
+   "en": {
+    "titre": "Straight hair"
+   },
+   "hu": {
+    "titre": "Egyenes haj"
+   },
+   "tr": {
+    "titre": "Düz saç"
+   },
+   "sr": {
+    "titre": "Ravna kosa"
+   },
+   "it": {
+    "titre": "Capelli lisci"
+   },
+   "pt-BR": {
+    "titre": "Cabelo liso"
+   },
+   "pl": {
+    "titre": "Proste włosy"
+   }
+  },
+  {
+   "image": "images/source/7510685196283383062/4.jpg",
+   "effacer": [
+    [
+     380,
+     146,
+     320,
+     38
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 62,
+     "pas": 67,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 860,
+     "base": 678,
+     "ancre": "haut",
+     "min": 621,
+     "max": 730,
+     "zone": [
+      150,
+      625,
+      780,
+      100
+     ]
+    }
+   ],
+   "en": {
+    "titre": "Wavy hair"
+   },
+   "hu": {
+    "titre": "Hullámos haj"
+   },
+   "tr": {
+    "titre": "Dalgalı saç"
+   },
+   "sr": {
+    "titre": "Talasasta kosa"
+   },
+   "it": {
+    "titre": "Capelli mossi"
+   },
+   "pt-BR": {
+    "titre": "Cabelo ondulado"
+   },
+   "pl": {
+    "titre": "Falowane włosy"
+   }
+  },
+  {
+   "image": "blanc",
+   "app": true,
+   "photos": [
+    {
+     "src": "images/banque/saumon-asperges-riz.jpg",
+     "cadre": [
+      290,
+      420,
+      500,
+      560
+     ],
+     "recadrage": [
+      0,
+      330,
+      756,
+      847
+     ],
+     "rayon": 34
+    }
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 80,
+     "pas": 87,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 940,
+     "base": 260,
+     "ancre": "haut",
+     "min": 150,
+     "max": 400,
+     "zone": [
+      60,
+      190,
+      960,
+      10
+     ]
+    },
+    {
+     "id": "phrase",
+     "taille": 62,
+     "pas": 74,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 900,
+     "base": 1470,
+     "ancre": "haut",
+     "min": 1400,
+     "max": 1840,
+     "zone": [
+      60,
+      1410,
+      960,
+      10
+     ]
+    }
+   ],
+   "calyra": {
+    "x": 210,
+    "y": 905,
+    "largeur": 660,
+    "colonne": "proteines",
+    "carte": {
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "tr": {
+      "calories": "Kalori",
+      "proteines": "Protein",
+      "lipides": "Yağ",
+      "glucides": "Karbonhidrat"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     },
+     "pl": {
+      "calories": "Kalorie",
+      "proteines": "Białko",
+      "lipides": "Tłuszcze",
+      "glucides": "Węglowodany"
+     }
+    }
+   },
+   "en": {
+    "titre": "Glow up from\nthe inside",
+    "phrase": "i track my protein with the Calyra app: i take a photo of my plate and it estimates the calories and macros"
+   },
+   "hu": {
+    "titre": "Glow up\nbelülről",
+    "phrase": "a Calyra alkalmazással követem a fehérjét: lefotózom a tányérom, és megbecsüli a kalóriát és a makrókat"
+   },
+   "tr": {
+    "titre": "İçeriden\nglow up",
+    "phrase": "proteinimi Calyra uygulamasıyla takip ediyorum: tabağımın fotoğrafını çekiyorum, kaloriyi ve makroları tahmin ediyor"
+   },
+   "sr": {
+    "titre": "Glow up\niznutra",
+    "phrase": "pratim proteine uz aplikaciju Calyra: slikam tanjir, a ona proceni kalorije i makroe"
+   },
+   "it": {
+    "titre": "Il glow up parte\nda dentro",
+    "phrase": "tengo d’occhio le proteine con l’app Calyra: faccio una foto al piatto e lei stima calorie e macro"
+   },
+   "pt-BR": {
+    "titre": "Glow up de\ndentro pra fora",
+    "phrase": "eu acompanho minha proteína com o app Calyra: tiro uma foto do prato e ele estima as calorias e os macros"
+   },
+   "pl": {
+    "titre": "Glow up\nod środka",
+    "phrase": "śledzę białko w aplikacji Calyra: robię zdjęcie talerza, a ona szacuje kalorie i makro"
+   }
+  },
+  {
+   "image": "images/source/7510685196283383062/5.jpg",
+   "effacer": [
+    [
+     380,
+     146,
+     320,
+     38
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 70,
+     "pas": 76,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 860,
+     "base": 701,
+     "ancre": "haut",
+     "min": 630,
+     "max": 719,
+     "zone": [
+      200,
+      634,
+      680,
+      84
+     ]
+    }
+   ],
+   "en": {
+    "titre": "curly hair"
+   },
+   "hu": {
+    "titre": "göndör haj"
+   },
+   "tr": {
+    "titre": "kıvırcık saç"
+   },
+   "sr": {
+    "titre": "kovrdžava kosa"
+   },
+   "it": {
+    "titre": "capelli ricci"
+   },
+   "pt-BR": {
+    "titre": "cabelo cacheado"
+   },
+   "pl": {
+    "titre": "kręcone włosy"
+   }
+  },
+  {
+   "image": "images/source/7510685196283383062/6.jpg",
+   "effacer": [
+    [
+     380,
+     146,
+     320,
+     38
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 69,
+     "pas": 75,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 860,
+     "base": 702,
+     "ancre": "haut",
+     "min": 634,
+     "max": 732,
+     "zone": [
+      200,
+      638,
+      680,
+      92
+     ]
+    }
+   ],
+   "en": {
+    "titre": "4a-c hair"
+   },
+   "hu": {
+    "titre": "4a-c haj"
+   },
+   "tr": {
+    "titre": "4a-c saç"
+   },
+   "sr": {
+    "titre": "4a-c kosa"
+   },
+   "it": {
+    "titre": "capelli 4a-c"
+   },
+   "pt-BR": {
+    "titre": "cabelo 4a-c"
+   },
+   "pl": {
+    "titre": "włosy 4a-c"
+   }
+  },
+  {
+   "image": "images/source/7510685196283383062/7.jpg",
+   "sans_pseudo": true,
+   "blocs": [
+    {
+     "id": "liste",
+     "taille": 45,
+     "pas": 93.73,
+     "couleur": "#ebebeb",
+     "cx": 168,
+     "largeur": 600,
+     "base": 452,
+     "ancre": "haut",
+     "min": 397,
+     "max": 1510,
+     "zone": [
+      160,
+      402,
+      640,
+      1103
+     ],
+     "police": "inter",
+     "aligne": "gauche"
+    }
+   ],
+   "en": {
+    "liste": "Hair\nBody\nSkincare\nSelf care\nNails\nMakeup\nLips\nTeeth\nFashion\nJewellery\nPosture\nSmell"
+   },
+   "hu": {
+    "liste": "Haj\nTest\nBőrápolás\nÉnidő\nKörmök\nSmink\nAjkak\nFogak\nDivat\nÉkszerek\nTesttartás\nIllat"
+   },
+   "tr": {
+    "liste": "Saç\nVücut\nCilt bakımı\nÖz bakım\nTırnaklar\nMakyaj\nDudaklar\nDişler\nModa\nTakılar\nDuruş\nKoku"
+   },
+   "sr": {
+    "liste": "Kosa\nTelo\nNega kože\nBriga o sebi\nNokti\nŠminka\nUsne\nZubi\nModa\nNakit\nDržanje\nMiris"
+   },
+   "it": {
+    "liste": "Capelli\nCorpo\nSkincare\nSelf care\nUnghie\nTrucco\nLabbra\nDenti\nModa\nGioielli\nPostura\nProfumo"
+   },
+   "pt-BR": {
+    "liste": "Cabelo\nCorpo\nSkincare\nAutocuidado\nUnhas\nMaquiagem\nLábios\nDentes\nModa\nJoias\nPostura\nCheiro"
+   },
+   "pl": {
+    "liste": "Włosy\nCiało\nPielęgnacja skóry\nDbanie o siebie\nPaznokcie\nMakijaż\nUsta\nZęby\nModa\nBiżuteria\nPostawa\nZapach"
+   }
+  }
+ ]
+}

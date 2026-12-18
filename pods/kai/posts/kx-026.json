@@ -1,0 +1,779 @@
+{
+ "id": "kx-026",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@kai.maxed/photo/7683679381067287815",
+  "vues": 130400,
+  "publie_le": "2026-09-09",
+  "accroche": "2026 GLOW UP HAIRCUTS FOR MEN"
+ },
+ "titre": {
+  "en": "2026 glow up haircuts for men",
+  "sr": "Glow up frizure za muškarce 2026",
+  "hu": "2026 glow up frizurái férfiaknak",
+  "it": "Tagli glow up 2026 per uomo",
+  "ro": "Tunsori glow up 2026 pentru bărbați",
+  "de": "Glow-up-Frisuren 2026 für Männer",
+  "tr": "2026 erkek glow up saç kesimleri"
+ },
+ "legendes": {
+  "en": "2026 glow up haircuts for men 🔥✂️ #menshair #hairstyle #hairinspo #glowup #glowuptips",
+  "sr": "Glow up frizure za muškarce 2026 🔥✂️ #muskefrizure #frizura #glowup #nega #izgled",
+  "hu": "2026 glow up frizurái férfiaknak 🔥✂️ #ferfifrizura #frizura #glowup #apolas #kinezet",
+  "it": "Tagli glow up 2026 per uomo 🔥✂️ #tagliuomo #capelli #glowup #curapersonale #stile",
+  "ro": "Tunsori glow up 2026 pentru bărbați 🔥✂️ #tunsoribarbati #par #glowup #ingrijire #stil",
+  "de": "Glow-up-Frisuren 2026 für Männer 🔥✂️ #männerfrisur #frisur #glowup #pflege #style",
+  "tr": "2026 erkek glow up saç kesimleri 🔥✂️ #erkeksaç #saçmodeli #glowup #bakım #stil"
+ },
+ "musique": {
+  "titre": "suono originale",
+  "url": "https://www.tiktok.com/music/suono-originale-7435661645974784800"
+ },
+ "notes": "Remake de son post « 2026 glow up haircuts for men » (09/09, 130,4 k vues, hors manifeste, dans les posts prouvés de la boîte), même gabarit que kx-025. SES slides 1, 2, 3, 5 et 6 au pixel près (ses photos de célébrités) : nom de la coupe en `titre` `police: \"gelasio\"` (« 8 gaurd buzz », sa coquille, devient « 8 guard buzz »), ses trois lignes « Face shape: / Hair type: / Product: » en `texte` `police: \"gelasio\"` (serif ajouté aux zones `texte` le 12/12), l'étiquette en rouge. Sa slide 4 (« use trimr ») blanchie devient la slide Calyra de kx-025, telle quelle. Textes traduits à la main dans les 7 langues (12/12).",
+ "images": {
+  "images/source/7683679381067287815/1.jpg": {
+   "source": "sa slide 1 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7683679381067287815",
+   "slide": 1
+  },
+  "images/source/7683679381067287815/2.jpg": {
+   "source": "sa slide 2 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7683679381067287815",
+   "slide": 2
+  },
+  "images/source/7683679381067287815/3.jpg": {
+   "source": "sa slide 3 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7683679381067287815",
+   "slide": 3
+  },
+  "images/source/7683679381067287815/4.jpg": {
+   "source": "sa slide 4 (@kai.maxed), textes effacés et réécrits au rendu ; ses quatre cases blanchies",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7683679381067287815",
+   "slide": 4
+  },
+  "images/source/7683679381067287815/5.jpg": {
+   "source": "sa slide 5 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7683679381067287815",
+   "slide": 5
+  },
+  "images/source/7683679381067287815/6.jpg": {
+   "source": "sa slide 6 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7683679381067287815",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7683679381067287815/1.jpg",
+   "grille": [
+    735,
+    0,
+    1440,
+    660
+   ],
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      735,
+      40,
+      700,
+      105
+     ],
+     "taille": 101,
+     "police": "gelasio"
+    },
+    {
+     "id": "f",
+     "type": "texte",
+     "box": [
+      758,
+      694,
+      680,
+      50
+     ],
+     "taille": 40,
+     "police": "gelasio",
+     "gras": 1.2,
+     "align": "gauche",
+     "lignes": 1,
+     "marge": 0
+    },
+    {
+     "id": "h",
+     "type": "texte",
+     "box": [
+      758,
+      748,
+      680,
+      50
+     ],
+     "taille": 40,
+     "police": "gelasio",
+     "gras": 1.2,
+     "align": "gauche",
+     "lignes": 1,
+     "marge": 0
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "box": [
+      758,
+      802,
+      680,
+      50
+     ],
+     "taille": 40,
+     "police": "gelasio",
+     "gras": 1.2,
+     "align": "gauche",
+     "lignes": 1,
+     "marge": 0
+    }
+   ],
+   "en": {
+    "t": "90s Mod Cut",
+    "f": "{Face shape:} Oval, diamond",
+    "h": "{Hair type:} 1a, 1b, 1c",
+    "p": "{Product:} Matte clay"
+   },
+   "sr": {
+    "t": "Mod iz 90-ih",
+    "f": "{Oblik lica:} Ovalno, dijamant",
+    "h": "{Tip kose:} 1a, 1b, 1c",
+    "p": "{Proizvod:} Mat glina"
+   },
+   "hu": {
+    "t": "90-es Mod",
+    "f": "{Arcforma:} Ovális, gyémánt",
+    "h": "{Hajtípus:} 1a, 1b, 1c",
+    "p": "{Termék:} Matt wax"
+   },
+   "it": {
+    "t": "Mod Cut anni '90",
+    "f": "{Forma del viso:} Ovale, diamante",
+    "h": "{Tipo di capelli:} 1a, 1b, 1c",
+    "p": "{Prodotto:} Argilla opaca"
+   },
+   "ro": {
+    "t": "Mod anii '90",
+    "f": "{Forma feței:} Oval, romb",
+    "h": "{Tip de păr:} 1a, 1b, 1c",
+    "p": "{Produs:} Argilă mată"
+   },
+   "de": {
+    "t": "90er Mod-Schnitt",
+    "f": "{Gesichtsform:} Oval, Raute",
+    "h": "{Haartyp:} 1a, 1b, 1c",
+    "p": "{Produkt:} Matt-Clay"
+   },
+   "tr": {
+    "t": "90'lar Mod Kesim",
+    "f": "{Yüz şekli:} Oval, elmas",
+    "h": "{Saç tipi:} 1a, 1b, 1c",
+    "p": "{Ürün:} Mat kil"
+   }
+  },
+  {
+   "image": "images/source/7683679381067287815/2.jpg",
+   "grille": [
+    735,
+    0,
+    1440,
+    660
+   ],
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      735,
+      40,
+      700,
+      128
+     ],
+     "taille": 101,
+     "police": "gelasio"
+    },
+    {
+     "id": "f",
+     "type": "texte",
+     "box": [
+      758,
+      694,
+      680,
+      50
+     ],
+     "taille": 40,
+     "police": "gelasio",
+     "gras": 1.2,
+     "align": "gauche",
+     "lignes": 1,
+     "marge": 0
+    },
+    {
+     "id": "h",
+     "type": "texte",
+     "box": [
+      758,
+      748,
+      680,
+      50
+     ],
+     "taille": 40,
+     "police": "gelasio",
+     "gras": 1.2,
+     "align": "gauche",
+     "lignes": 1,
+     "marge": 0
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "box": [
+      758,
+      802,
+      680,
+      50
+     ],
+     "taille": 40,
+     "police": "gelasio",
+     "gras": 1.2,
+     "align": "gauche",
+     "lignes": 1,
+     "marge": 0
+    }
+   ],
+   "en": {
+    "t": "8 guard buzz",
+    "f": "{Face shape:} Oval, diamond, square",
+    "h": "{Hair type:} Any",
+    "p": "{Product:} None"
+   },
+   "sr": {
+    "t": "Mašinica broj 8",
+    "f": "{Oblik lica:} Ovalno, dijamant, kvadratno",
+    "h": "{Tip kose:} Bilo koji",
+    "p": "{Proizvod:} Ništa"
+   },
+   "hu": {
+    "t": "8-as gépi vágás",
+    "f": "{Arcforma:} Ovális, gyémánt, szögletes",
+    "h": "{Hajtípus:} Bármilyen",
+    "p": "{Termék:} Nincs"
+   },
+   "it": {
+    "t": "Rasato col 8",
+    "f": "{Forma del viso:} Ovale, diamante, quadrato",
+    "h": "{Tipo di capelli:} Qualsiasi",
+    "p": "{Prodotto:} Nessuno"
+   },
+   "ro": {
+    "t": "Tuns cu pieptenul 8",
+    "f": "{Forma feței:} Oval, romb, pătrat",
+    "h": "{Tip de păr:} Oricare",
+    "p": "{Produs:} Niciunul"
+   },
+   "de": {
+    "t": "Buzzcut mit 8er",
+    "f": "{Gesichtsform:} Oval, Raute, eckig",
+    "h": "{Haartyp:} Jeder",
+    "p": "{Produkt:} Keins"
+   },
+   "tr": {
+    "t": "8 numara tıraş",
+    "f": "{Yüz şekli:} Oval, elmas, kare",
+    "h": "{Saç tipi:} Hepsi",
+    "p": "{Ürün:} Yok"
+   }
+  },
+  {
+   "image": "images/source/7683679381067287815/3.jpg",
+   "grille": [
+    735,
+    0,
+    1440,
+    660
+   ],
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      735,
+      40,
+      700,
+      105
+     ],
+     "taille": 101,
+     "police": "gelasio"
+    },
+    {
+     "id": "f",
+     "type": "texte",
+     "box": [
+      758,
+      694,
+      680,
+      50
+     ],
+     "taille": 40,
+     "police": "gelasio",
+     "gras": 1.2,
+     "align": "gauche",
+     "lignes": 1,
+     "marge": 0
+    },
+    {
+     "id": "h",
+     "type": "texte",
+     "box": [
+      758,
+      748,
+      680,
+      50
+     ],
+     "taille": 40,
+     "police": "gelasio",
+     "gras": 1.2,
+     "align": "gauche",
+     "lignes": 1,
+     "marge": 0
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "box": [
+      758,
+      802,
+      680,
+      50
+     ],
+     "taille": 40,
+     "police": "gelasio",
+     "gras": 1.2,
+     "align": "gauche",
+     "lignes": 1,
+     "marge": 0
+    }
+   ],
+   "en": {
+    "t": "warrior cut",
+    "f": "{Face shape:} Oval, diamond, square",
+    "h": "{Hair type:} 1a, 1b, 1c",
+    "p": "{Product:} Clay"
+   },
+   "sr": {
+    "t": "warrior frizura",
+    "f": "{Oblik lica:} Ovalno, dijamant, kvadratno",
+    "h": "{Tip kose:} 1a, 1b, 1c",
+    "p": "{Proizvod:} Glina"
+   },
+   "hu": {
+    "t": "warrior frizura",
+    "f": "{Arcforma:} Ovális, gyémánt, szögletes",
+    "h": "{Hajtípus:} 1a, 1b, 1c",
+    "p": "{Termék:} Wax"
+   },
+   "it": {
+    "t": "warrior cut",
+    "f": "{Forma del viso:} Ovale, diamante, quadrato",
+    "h": "{Tipo di capelli:} 1a, 1b, 1c",
+    "p": "{Prodotto:} Argilla"
+   },
+   "ro": {
+    "t": "tunsoare warrior",
+    "f": "{Forma feței:} Oval, romb, pătrat",
+    "h": "{Tip de păr:} 1a, 1b, 1c",
+    "p": "{Produs:} Argilă"
+   },
+   "de": {
+    "t": "Warrior-Schnitt",
+    "f": "{Gesichtsform:} Oval, Raute, eckig",
+    "h": "{Haartyp:} 1a, 1b, 1c",
+    "p": "{Produkt:} Clay"
+   },
+   "tr": {
+    "t": "warrior kesim",
+    "f": "{Yüz şekli:} Oval, elmas, kare",
+    "h": "{Saç tipi:} 1a, 1b, 1c",
+    "p": "{Ürün:} Kil"
+   }
+  },
+  {
+   "image": "images/source/7683679381067287815/4.jpg",
+   "grille": [
+    735,
+    0,
+    1440,
+    660
+   ],
+   "zones": [
+    {
+     "id": "x",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1440,
+      1800
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      80,
+      110,
+      1280,
+      150
+     ],
+     "taille": 120,
+     "police": "gelasio"
+    },
+    {
+     "id": "t2",
+     "type": "titre",
+     "box": [
+      80,
+      270,
+      1280,
+      150
+     ],
+     "taille": 120,
+     "police": "gelasio"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      170,
+      560,
+      1100,
+      620
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      120,
+      1290,
+      1200,
+      330
+     ],
+     "taille": 56,
+     "police": "fin",
+     "lignes": 4,
+     "pleine": true,
+     "interligne": 1.25
+    }
+   ],
+   "en": {
+    "t": "Strong hair",
+    "t2": "starts with protein",
+    "c": "Hair is made of keratin, a protein. I check the protein on my plate with the Calyra app.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "t": "Jaka kosa",
+    "t2": "počinje od proteina",
+    "c": "Kosa je od keratina, a to je protein. Proteine u tanjiru proveravam aplikacijom Calyra.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "t": "Az erős haj",
+    "t2": "fehérjével kezdődik",
+    "c": "A haj keratinból, azaz fehérjéből áll. A tányérom fehérjetartalmát a Calyra alkalmazással nézem meg.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "t": "I capelli forti",
+    "t2": "partono dalle proteine",
+    "c": "I capelli sono fatti di cheratina, una proteina. Controllo le proteine nel piatto con l'app Calyra.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "Părul puternic",
+    "t2": "începe cu proteinele",
+    "c": "Părul e făcut din keratină, o proteină. Verific proteinele din farfurie cu aplicația Calyra.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "t": "Starkes Haar",
+    "t2": "beginnt mit Protein",
+    "c": "Haare bestehen aus Keratin, einem Protein. Das Protein auf meinem Teller checke ich mit der Calyra-App.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "tr": {
+    "t": "Güçlü saç",
+    "t2": "proteinle başlar",
+    "c": "Saç, bir protein olan keratinden oluşur. Tabağımdaki proteini Calyra uygulamasıyla kontrol ediyorum.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7683679381067287815/5.jpg",
+   "grille": [
+    735,
+    0,
+    1440,
+    660
+   ],
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      735,
+      40,
+      700,
+      105
+     ],
+     "taille": 101,
+     "police": "gelasio"
+    },
+    {
+     "id": "f",
+     "type": "texte",
+     "box": [
+      758,
+      694,
+      680,
+      50
+     ],
+     "taille": 40,
+     "police": "gelasio",
+     "gras": 1.2,
+     "align": "gauche",
+     "lignes": 1,
+     "marge": 0
+    },
+    {
+     "id": "h",
+     "type": "texte",
+     "box": [
+      758,
+      748,
+      680,
+      50
+     ],
+     "taille": 40,
+     "police": "gelasio",
+     "gras": 1.2,
+     "align": "gauche",
+     "lignes": 1,
+     "marge": 0
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "box": [
+      758,
+      802,
+      680,
+      50
+     ],
+     "taille": 40,
+     "police": "gelasio",
+     "gras": 1.2,
+     "align": "gauche",
+     "lignes": 1,
+     "marge": 0
+    }
+   ],
+   "en": {
+    "t": "Buzz Cut",
+    "f": "{Face shape:} Oval, diamond, square",
+    "h": "{Hair type:} Any",
+    "p": "{Product:} None"
+   },
+   "sr": {
+    "t": "Buzz frizura",
+    "f": "{Oblik lica:} Ovalno, dijamant, kvadratno",
+    "h": "{Tip kose:} Bilo koji",
+    "p": "{Proizvod:} Ništa"
+   },
+   "hu": {
+    "t": "Gépi vágás",
+    "f": "{Arcforma:} Ovális, gyémánt, szögletes",
+    "h": "{Hajtípus:} Bármilyen",
+    "p": "{Termék:} Nincs"
+   },
+   "it": {
+    "t": "Buzz Cut",
+    "f": "{Forma del viso:} Ovale, diamante, quadrato",
+    "h": "{Tipo di capelli:} Qualsiasi",
+    "p": "{Prodotto:} Nessuno"
+   },
+   "ro": {
+    "t": "Tuns scurt",
+    "f": "{Forma feței:} Oval, romb, pătrat",
+    "h": "{Tip de păr:} Oricare",
+    "p": "{Produs:} Niciunul"
+   },
+   "de": {
+    "t": "Buzzcut",
+    "f": "{Gesichtsform:} Oval, Raute, eckig",
+    "h": "{Haartyp:} Jeder",
+    "p": "{Produkt:} Keins"
+   },
+   "tr": {
+    "t": "Asker Tıraşı",
+    "f": "{Yüz şekli:} Oval, elmas, kare",
+    "h": "{Saç tipi:} Hepsi",
+    "p": "{Ürün:} Yok"
+   }
+  },
+  {
+   "image": "images/source/7683679381067287815/6.jpg",
+   "grille": [
+    735,
+    0,
+    1440,
+    660
+   ],
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      735,
+      40,
+      700,
+      105
+     ],
+     "taille": 101,
+     "police": "gelasio"
+    },
+    {
+     "id": "f",
+     "type": "texte",
+     "box": [
+      758,
+      694,
+      680,
+      50
+     ],
+     "taille": 40,
+     "police": "gelasio",
+     "gras": 1.2,
+     "align": "gauche",
+     "lignes": 1,
+     "marge": 0
+    },
+    {
+     "id": "h",
+     "type": "texte",
+     "box": [
+      758,
+      748,
+      680,
+      50
+     ],
+     "taille": 40,
+     "police": "gelasio",
+     "gras": 1.2,
+     "align": "gauche",
+     "lignes": 1,
+     "marge": 0
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "box": [
+      758,
+      802,
+      680,
+      50
+     ],
+     "taille": 40,
+     "police": "gelasio",
+     "gras": 1.2,
+     "align": "gauche",
+     "lignes": 1,
+     "marge": 0
+    }
+   ],
+   "en": {
+    "t": "Crew Cut",
+    "f": "{Face shape:} Oval, diamond, square",
+    "h": "{Hair type:} 1a, 1b, 1c",
+    "p": "{Product:} Matte paste"
+   },
+   "sr": {
+    "t": "Crew frizura",
+    "f": "{Oblik lica:} Ovalno, dijamant, kvadratno",
+    "h": "{Tip kose:} 1a, 1b, 1c",
+    "p": "{Proizvod:} Mat pasta"
+   },
+   "hu": {
+    "t": "Crew frizura",
+    "f": "{Arcforma:} Ovális, gyémánt, szögletes",
+    "h": "{Hajtípus:} 1a, 1b, 1c",
+    "p": "{Termék:} Matt paszta"
+   },
+   "it": {
+    "t": "Crew Cut",
+    "f": "{Forma del viso:} Ovale, diamante, quadrato",
+    "h": "{Tipo di capelli:} 1a, 1b, 1c",
+    "p": "{Prodotto:} Pasta opaca"
+   },
+   "ro": {
+    "t": "Tunsoare Crew",
+    "f": "{Forma feței:} Oval, romb, pătrat",
+    "h": "{Tip de păr:} 1a, 1b, 1c",
+    "p": "{Produs:} Pastă mată"
+   },
+   "de": {
+    "t": "Crew-Cut",
+    "f": "{Gesichtsform:} Oval, Raute, eckig",
+    "h": "{Haartyp:} 1a, 1b, 1c",
+    "p": "{Produkt:} Matt-Paste"
+   },
+   "tr": {
+    "t": "Crew Kesim",
+    "f": "{Yüz şekli:} Oval, elmas, kare",
+    "h": "{Saç tipi:} 1a, 1b, 1c",
+    "p": "{Ürün:} Mat pasta"
+   }
+  }
+ ]
+}

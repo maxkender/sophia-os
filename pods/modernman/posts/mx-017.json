@@ -1,0 +1,1617 @@
+{
+ "id": "mx-017",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@the.modern.man/photo/7703648829240790294",
+  "vues": 54400,
+  "publie_le": "2026-11-02",
+  "accroche": "HOW TO FIX YOUR SKIN TEXTURE (You're probably over-exfoliating it)"
+ },
+ "papier": "images/source/7703648829240790294/papier.jpg",
+ "titre": {
+  "en": "How to fix your skin texture",
+  "hu": "Így javítsd a bőrtextúrád",
+  "sr": "Kako da popraviš teksturu kože",
+  "it": "Come sistemare la grana della pelle",
+  "pt-BR": "Como melhorar a textura da pele",
+  "tr": "Cilt dokunu nasıl düzeltirsin",
+  "de": "So wird deine Haut glatter"
+ },
+ "legendes": {
+  "en": "It's built inside the pore 🗿 #skintexture #skincare #mensgrooming #glowup #selfimprovement",
+  "hu": "A póruson belül dől el 🗿 #bortextura #borapolas #ferfiapolas #glowup #onfejlesztes",
+  "sr": "Gradi se u pori 🗿 #teksturakoze #negakoze #muskanega #glowup #samorazvoj",
+  "it": "Si costruisce nel poro 🗿 #granadellapelle #skincare #curauomo #glowup #crescitapersonale",
+  "pt-BR": "Isso se constrói no poro 🗿 #texturadapele #skincare #cuidadosmasculinos #glowup #autocuidado",
+  "tr": "Gözeneğin içinde oluşur 🗿 #ciltdokusu #ciltbakımı #erkekbakımı #glowup #kişiselgelişim",
+  "de": "Es entsteht in der Pore 🗿 #hautstruktur #hautpflege #maennerpflege #glowup #selbstverbesserung"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7698371434388802337"
+ },
+ "notes": "Son post du 02/11 (54,4 k vues), 5 slides : couverture, BEFORE | AFTER, WHAT ACTUALLY CAUSES IT?, HOW TO FIX IT (3 points), fin. Le point Calyra est AJOUTÉ en 5e, sur son papier recomposé, dans le gabarit de sa slide 4 (« FEED YOUR SKIN », la vraie capture à droite, SANS logo ni nom de l'appli dans le titre). Ses marques (The Ordinary, CeraVe) retirées du texte et floutées sur les produits ; son @ de couverture retouché.",
+ "images": {
+  "images/source/7703648829240790294/1.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7703648829240790294",
+   "slide": 1
+  },
+  "images/source/7703648829240790294/2.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7703648829240790294",
+   "slide": 2
+  },
+  "images/source/7703648829240790294/3.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7703648829240790294",
+   "slide": 3
+  },
+  "images/source/7703648829240790294/4.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7703648829240790294",
+   "slide": 4
+  },
+  "images/source/7703648829240790294/5.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7703648829240790294",
+   "slide": 5
+  },
+  "images/source/7703648829240790294/papier.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7703648829240790294",
+   "slides": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7703648829240790294/1.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      80,
+      280,
+      925,
+      122
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      155,
+      463,
+      770,
+      123
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      225,
+      635,
+      630,
+      60
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      340,
+      690,
+      395,
+      62
+     ]
+    },
+    {
+     "id": "e_at",
+     "type": "efface",
+     "box": [
+      470,
+      1840,
+      335,
+      40
+     ],
+     "efface": [
+      0,
+      40
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      286,
+      1000,
+      340
+     ],
+     "taille": 157,
+     "espace": 0.045,
+     "pas": 1.166,
+     "lignes": 2,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      60,
+      641,
+      960,
+      120
+     ],
+     "taille": 47,
+     "espace": 0.07,
+     "pas": 1.17,
+     "lignes": 2,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "HOW TO FIX YOUR\n*SKIN TEXTURE*",
+    "s": "(You’re probably over-\nexfoliating it)",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍGY JAVÍTSD A\n*BŐRTEXTÚRÁD*",
+    "s": "(Valószínűleg túl-\nhámlasztod)",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO DA POPRAVIŠ\n*TEKSTURU KOŽE*",
+    "s": "(Verovatno je previše\npiluješ)",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME SISTEMARE LA\n*GRANA DELLA PELLE*",
+    "s": "(Probabilmente la\nesfolii troppo)",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO MELHORAR A\n*TEXTURA DA PELE*",
+    "s": "(Você provavelmente\nesfolia demais)",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "*CİLT DOKUNU*\nNASIL DÜZELTİRSİN",
+    "s": "(Muhtemelen fazla\npeeling yapıyorsun)",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SO WIRD DEINE\n*HAUT GLATTER*",
+    "s": "(Du peelst sie\nwahrscheinlich zu oft)",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7703648829240790294/2.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      35,
+      380,
+      500,
+      150
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      570,
+      390,
+      400,
+      145
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      280,
+      1532,
+      378,
+      56
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "w",
+     "type": "titre",
+     "box": [
+      40,
+      398,
+      480,
+      135
+     ],
+     "taille": 190,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "rouge"
+    },
+    {
+     "id": "r",
+     "type": "titre",
+     "box": [
+      578,
+      398,
+      480,
+      135
+     ],
+     "taille": 190,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      60,
+      1544,
+      592,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.03,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "droite",
+     "couleur": "grisfonce"
+    }
+   ],
+   "en": {
+    "w": "BEFORE",
+    "r": "AFTER",
+    "f": "SLIDE TO LEARN",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "w": "ELŐTTE",
+    "r": "UTÁNA",
+    "f": "LAPOZZ A MEGOLDÁSÉRT",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "w": "PRE",
+    "r": "POSLE",
+    "f": "PREVUCI DA SAZNAŠ",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "w": "PRIMA",
+    "r": "DOPO",
+    "f": "SCORRI PER SCOPRIRLO",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "w": "ANTES",
+    "r": "DEPOIS",
+    "f": "ARRASTE PARA APRENDER",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "w": "ÖNCE",
+    "r": "SONRA",
+    "f": "ÖĞRENMEK İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "w": "VORHER",
+    "r": "NACHHER",
+    "f": "WISCH WEITER ZUM LERNEN",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7703648829240790294/3.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      160,
+      277,
+      760,
+      108
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      275,
+      435,
+      530,
+      110
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      105,
+      1120,
+      880,
+      475
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      140,
+      1628,
+      650,
+      58
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      283,
+      960,
+      300
+     ],
+     "taille": 136,
+     "espace": 0.055,
+     "pas": 1.16,
+     "lignes": 2,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "p",
+     "type": "sous",
+     "box": [
+      60,
+      1127,
+      960,
+      480
+     ],
+     "taille": 47,
+     "espace": 0.1,
+     "pas": 1.277,
+     "lignes": 8,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false,
+     "accent2": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      110,
+      1636,
+      710,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.025,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "encre"
+    }
+   ],
+   "en": {
+    "t": "WHAT ACTUALLY\n*CAUSES* IT?",
+    "p": "Texture isn't dirt. Dead cells\nand oil lock into a *keratin*\n*plug* that stretches the pore.\nScrubbing strips your *barrier*,\nso oil overproduces.\nThe fix: ~dissolve and regulate~\nwhat's inside the pore, *not*\n*scrub it*.",
+    "f": "SLIDE TO SEE HOW TO FIX IT",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "MI OKOZZA\n*VALÓJÁBAN*?",
+    "p": "A textúra nem kosz. Az elhalt sejtek és a faggyú *keratindugóvá* állnak össze, ami kitágítja a pórust. A dörzsölés lehántja a *védőréteget*, így több lesz a faggyú. A megoldás: ~feloldani és szabályozni~ a pórusban lévőt, *nem dörzsölni*.",
+    "f": "LAPOZZ A MEGOLDÁSÉRT",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "ŠTA JE ZAPRAVO\n*UZROKUJE*?",
+    "p": "Tekstura nije prljavština. Mrtve ćelije i sebum se zaključaju u *keratinski čep* koji širi poru. Ribanje skida tvoju *barijeru*, pa koža luči više sebuma. Rešenje: ~rastvori i reguliši~ ono što je u pori, *ne ribaj je*.",
+    "f": "PREVUCI DA VIDIŠ REŠENJE",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COSA LA CAUSA\n*DAVVERO*?",
+    "p": "La grana non è sporco. Cellule morte e sebo si chiudono in un *tappo di cheratina* che allarga il poro. Strofinare toglie la tua *barriera*, e il sebo aumenta. La soluzione: ~sciogliere e regolare~ ciò che c'è nel poro, *non strofinarlo*.",
+    "f": "SCORRI PER LA SOLUZIONE",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "O QUE REALMENTE\n*CAUSA* ISSO?",
+    "p": "Textura não é sujeira. Células mortas e oleosidade formam um *tampão de queratina* que estica o poro. Esfregar tira a sua *barreira*, e a pele produz mais óleo. A solução: ~dissolver e regular~ o que está dentro do poro, *não esfregar*.",
+    "f": "DESLIZE PARA A SOLUÇÃO",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "ASIL *NEDENİ*\nNE?",
+    "p": "Doku kir değildir. Ölü hücreler ve yağ, gözeneği genişleten bir *keratin tıkacı* oluşturur. Ovalamak *bariyerini* soyar, yağ fazla üretilir. Çözüm: gözeneğin içindekini ~çözmek ve dengelemek~, *ovalamak değil*.",
+    "f": "ÇÖZÜM İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "WAS SIE WIRKLICH\n*VERURSACHT*",
+    "p": "Struktur ist kein Schmutz. Tote Zellen und Talg verkleben zu einem *Keratinpfropf*, der die Pore dehnt. Rubbeln zerstört deine *Barriere*, also wird mehr Talg gebildet. Die Lösung: ~lösen und regulieren~, was in der Pore ist, *nicht rubbeln*.",
+    "f": "WISCHE FÜR DIE LÖSUNG",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7703648829240790294/4.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      180,
+      272,
+      720,
+      125
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      20,
+      480,
+      665,
+      68
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      20,
+      555,
+      665,
+      272
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      20,
+      878,
+      665,
+      60
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      20,
+      952,
+      665,
+      272
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      20,
+      1274,
+      665,
+      66
+     ]
+    },
+    {
+     "id": "e8",
+     "type": "efface",
+     "box": [
+      20,
+      1349,
+      665,
+      218
+     ]
+    },
+    {
+     "id": "e9",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      283,
+      960,
+      120
+     ],
+     "taille": 150,
+     "espace": 0.045,
+     "lignes": 1,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "fl1",
+     "type": "flou",
+     "box": [
+      700,
+      640,
+      130,
+      140
+     ]
+    },
+    {
+     "id": "fl2",
+     "type": "flou",
+     "box": [
+      835,
+      900,
+      110,
+      290
+     ]
+    },
+    {
+     "id": "fl3",
+     "type": "flou",
+     "box": [
+      735,
+      1215,
+      180,
+      250
+     ]
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      29,
+      494,
+      640,
+      70
+     ],
+     "taille": 52.5,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      28,
+      561,
+      640,
+      281
+     ],
+     "taille": 43,
+     "pas": 1.29,
+     "lignes": 5,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      29,
+      892,
+      640,
+      70
+     ],
+     "taille": 52.5,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      28,
+      958,
+      640,
+      281
+     ],
+     "taille": 43,
+     "pas": 1.29,
+     "lignes": 5,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h3",
+     "type": "sous",
+     "box": [
+      29,
+      1288,
+      640,
+      70
+     ],
+     "taille": 52.5,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b3",
+     "type": "corps",
+     "box": [
+      28,
+      1355,
+      640,
+      225
+     ],
+     "taille": 43,
+     "pas": 1.29,
+     "lignes": 4,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "e_btn",
+     "type": "efface",
+     "box": [
+      243,
+      1590,
+      594,
+      108
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "btn",
+     "type": "sous",
+     "box": [
+      252,
+      1595,
+      576,
+      98
+     ],
+     "taille": 42,
+     "espace": 0.03,
+     "pas": 1.25,
+     "lignes": 2,
+     "couleur": "blanc",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "centre",
+     "remplir": false,
+     "souligne": true
+    }
+   ],
+   "en": {
+    "t": "HOW TO *FIX* IT",
+    "btn": "SLIDE FOR YOUR PLATE",
+    "h1": "01 / *Salicylic acid 2%*",
+    "h2": "02 / *Retinol*",
+    "h3": "03 / *Stop the scrub*",
+    "b1": "A 2% salicylic acid serum. Oil-soluble, so it dissolves the plug inside the pore. 3 nights a week, never on retinol nights.",
+    "b2": "A gentle retinol serum. Speeds up cell turnover so plugs stop forming. Pea-sized amount, 2 nights a week, then build up.",
+    "b3": "Drop scrubs and brushes. Rebuild the barrier with a plain moisturiser and SPF 50 every morning.",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍGY *JAVÍTSD*",
+    "btn": "LAPOZZ A TÁNYÉRODÉRT",
+    "h1": "01 / *2%-os szalicilsav*",
+    "h2": "02 / *Retinol*",
+    "h3": "03 / *Ne dörzsölj*",
+    "b1": "Egy 2%-os szalicilsavas szérum. Zsírban oldódik, így feloldja a dugót a pórusban. Heti 3 este, retinolos estéken soha.",
+    "b2": "Egy kíméletes retinolszérum. Gyorsítja a sejtmegújulást, így nem képződnek dugók. Borsónyi adag, heti 2 este, aztán emeld.",
+    "b3": "Hagyd el a radírokat és a keféket. Építsd újra a védőréteget egy sima hidratálóval és reggelente SPF 50-nel.",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO DA *POPRAVIŠ*",
+    "btn": "PREVUCI ZA SVOJ TANJIR",
+    "h1": "01 / *Salicilna kiselina 2%*",
+    "h2": "02 / *Retinol*",
+    "h3": "03 / *Prestani da ribaš*",
+    "b1": "Serum sa 2% salicilne kiseline. Rastvorljiva je u masti, pa rastvara čep u pori. 3 večeri nedeljno, nikad uz retinol.",
+    "b2": "Blagi retinol serum. Ubrzava obnovu ćelija, pa se čepovi ne stvaraju. Količina zrna graška, 2 večeri nedeljno, pa pojačaj.",
+    "b3": "Izbaci pilinge i četke. Obnovi barijeru običnom hidratantnom kremom i SPF 50 svako jutro.",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME *SISTEMARLA*",
+    "btn": "SCORRI PER IL TUO PIATTO",
+    "h1": "01 / *Acido salicilico 2%*",
+    "h2": "02 / *Retinolo*",
+    "h3": "03 / *Basta scrub*",
+    "b1": "Un siero al 2% di acido salicilico. È liposolubile, quindi scioglie il tappo nel poro. 3 sere a settimana, mai con il retinolo.",
+    "b2": "Un siero al retinolo delicato. Accelera il ricambio cellulare e i tappi non si formano. Quanto un pisello, 2 sere a settimana, poi aumenta.",
+    "b3": "Via scrub e spazzole. Ricostruisci la barriera con una crema idratante semplice e SPF 50 ogni mattina.",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO *MELHORAR*",
+    "btn": "ARRASTE PARA O SEU PRATO",
+    "h1": "01 / *Ácido salicílico 2%*",
+    "h2": "02 / *Retinol*",
+    "h3": "03 / *Pare de esfregar*",
+    "b1": "Um sérum com 2% de ácido salicílico. É lipossolúvel, então dissolve o tampão dentro do poro. 3 noites por semana, nunca com retinol.",
+    "b2": "Um sérum de retinol suave. Acelera a renovação celular e os tampões param de se formar. Um grão de ervilha, 2 noites por semana, depois aumente.",
+    "b3": "Largue esfoliantes e escovas. Reconstrua a barreira com um hidratante simples e FPS 50 toda manhã.",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "NASIL *DÜZELTİLİR*",
+    "btn": "TABAĞIN İÇİN KAYDIR",
+    "h1": "01 / *%2 salisilik asit*",
+    "h2": "02 / *Retinol*",
+    "h3": "03 / *Ovalamayı bırak*",
+    "b1": "%2 salisilik asitli bir serum. Yağda çözünür, gözenekteki tıkacı çözer. Haftada 3 gece, retinol gecelerinde asla.",
+    "b2": "Hafif bir retinol serumu. Hücre yenilenmesini hızlandırır, tıkaçlar oluşmaz. Bezelye kadar, haftada 2 gece, sonra artır.",
+    "b3": "Peelingleri ve fırçaları bırak. Bariyeri sade bir nemlendirici ve her sabah SPF 50 ile onar.",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SO *PACKST* DU ES AN",
+    "btn": "WISCH WEITER ZU DEINEM TELLER",
+    "h1": "01 / *Salicylsäure 2%*",
+    "h2": "02 / *Retinol*",
+    "h3": "03 / *Schluss mit Peelings*",
+    "b1": "Ein Serum mit 2% Salicylsäure. Fettlöslich, also löst es den Pfropf in der Pore. 3 Abende pro Woche, nie an Retinol-Abenden.",
+    "b2": "Ein mildes Retinolserum. Beschleunigt die Zellerneuerung, damit sich keine Pfropfen bilden. Erbsengroß, 2 Abende pro Woche, dann steigern.",
+    "b3": "Weg mit Peelings und Bürsten. Bau die Barriere mit einer einfachen Feuchtigkeitscreme und morgens LSF 50 wieder auf.",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "ajoutee": true,
+   "fond": "images/source/7703648829240790294/papier.jpg",
+   "zones": [
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      283,
+      960,
+      120
+     ],
+     "taille": 150,
+     "espace": 0.045,
+     "lignes": 1,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      29,
+      494,
+      615,
+      70
+     ],
+     "taille": 52.5,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      28,
+      561,
+      560,
+      225
+     ],
+     "taille": 43,
+     "pas": 1.29,
+     "lignes": 4,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      29,
+      892,
+      615,
+      70
+     ],
+     "taille": 52.5,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      28,
+      958,
+      540,
+      392
+     ],
+     "taille": 43,
+     "pas": 1.29,
+     "lignes": 7,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      660,
+      450,
+      420,
+      1040
+     ],
+     "rotation": -3
+    },
+    {
+     "id": "pbtn",
+     "type": "piece",
+     "box": [
+      243,
+      1590,
+      594,
+      109
+     ],
+     "de": "images/source/7703648829240790294/4.jpg"
+    },
+    {
+     "id": "e_btn",
+     "type": "efface",
+     "box": [
+      243,
+      1590,
+      594,
+      108
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "btn",
+     "type": "sous",
+     "box": [
+      252,
+      1595,
+      576,
+      98
+     ],
+     "taille": 42,
+     "espace": 0.03,
+     "pas": 1.25,
+     "lignes": 2,
+     "couleur": "blanc",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "centre",
+     "remplir": false,
+     "souligne": true
+    }
+   ],
+   "en": {
+    "t": "FEED YOUR *SKIN*",
+    "h1": "01 / *Protein every meal*",
+    "b1": "Collagen is built from protein. Spread it across your meals, not just dinner.",
+    "h2": "02 / *Know your plate*",
+    "b2": "I snap my meals in the Calyra app: it estimates the calories, protein, carbs and fat from the photo.",
+    "btn": "SAVE THIS AND START TONIGHT",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "TÁPLÁLD A *BŐRÖD*",
+    "h1": "01 / *Mindig fehérje*",
+    "b1": "A kollagén fehérjéből épül. Oszd el az étkezéseid között, ne csak vacsorára.",
+    "h2": "02 / *Tudd, mit eszel*",
+    "b2": "Lefotózom az ételeimet a Calyra alkalmazásban: a fotóból megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "btn": "MENTSD EL, ÉS KEZDD EL MA ESTE",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "HRANI SVOJU *KOŽU*",
+    "h1": "01 / *Uvek protein*",
+    "b1": "Kolagen se gradi od proteina. Rasporedi ga kroz obroke, ne samo uz večeru.",
+    "h2": "02 / *Znaj šta jedeš*",
+    "b2": "Slikam obroke u aplikaciji Calyra: sa fotografije procenjuje kalorije, proteine, ugljene hidrate i masti.",
+    "btn": "SAČUVAJ I POČNI VEČERAS",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "NUTRI LA TUA *PELLE*",
+    "h1": "01 / *Sempre proteine*",
+    "b1": "Il collagene si costruisce con le proteine. Distribuiscile nei pasti, non solo a cena.",
+    "h2": "02 / *Sappi cosa mangi*",
+    "b2": "Fotografo i miei pasti con l'app Calyra: dalla foto stima calorie, proteine, carboidrati e grassi.",
+    "btn": "SALVALO E INIZIA STASERA",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "ALIMENTE SUA *PELE*",
+    "h1": "01 / *Sempre proteína*",
+    "b1": "O colágeno é feito de proteína. Divida entre as refeições, não só no jantar.",
+    "h2": "02 / *Saiba o que come*",
+    "b2": "Fotografo minhas refeições no app Calyra: pela foto, ele estima as calorias, proteínas, carboidratos e gorduras.",
+    "btn": "SALVE E COMECE HOJE À NOITE",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "t": "CİLDİNİ *BESLE*",
+    "h1": "01 / *Her öğünde protein*",
+    "b1": "Kolajen proteinden yapılır. Sadece akşam yemeğine değil, tüm öğünlere yay.",
+    "h2": "02 / *Tabağını bil*",
+    "b2": "Öğünlerimi Calyra uygulamasıyla fotoğraflıyorum: fotoğraftan kaloriyi, proteini, karbonhidratı ve yağı tahmin ediyor.",
+    "btn": "KAYDET VE BU GECE BAŞLA",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   },
+   "de": {
+    "t": "NÄHRE DEINE *HAUT*",
+    "h1": "01 / *Immer Eiweiß*",
+    "b1": "Kollagen wird aus Eiweiß gebaut. Verteile es über deine Mahlzeiten, nicht nur abends.",
+    "h2": "02 / *Kenne deinen Teller*",
+    "b2": "Ich fotografiere meine Mahlzeiten mit der Calyra-App: Sie schätzt anhand des Fotos Kalorien, Protein, Kohlenhydrate und Fett.",
+    "btn": "SPEICHERN UND HEUTE ABEND STARTEN",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER",
+    "carte": {
+     "mois": "Februar 2026",
+     "jours": [
+      "MO",
+      "DI",
+      "MI",
+      "DO",
+      "FR",
+      "SA",
+      "SO"
+     ],
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate",
+     "micronutriments": "Mikronährstoffe",
+     "voir_tout": "Alle",
+     "calcium": "Calcium"
+    }
+   }
+  },
+  {
+   "image": "images/source/7703648829240790294/5.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      190,
+      482,
+      705,
+      106
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      168,
+      641,
+      728,
+      106
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      420,
+      800,
+      222,
+      106
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      128,
+      1060,
+      825,
+      125
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      132,
+      1298,
+      812,
+      250
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      488,
+      960,
+      480
+     ],
+     "taille": 136,
+     "espace": 0.01,
+     "pas": 1.17,
+     "lignes": 3,
+     "valign": "haut"
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      80,
+      1066,
+      920,
+      130
+     ],
+     "taille": 40,
+     "espace": 0.08,
+     "pas": 1.75,
+     "lignes": 2,
+     "couleur": "rouge",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "fo",
+     "type": "sous",
+     "box": [
+      100,
+      1352,
+      880,
+      200
+     ],
+     "taille": 56,
+     "espace": 0.07,
+     "pas": 1.7,
+     "lignes": 2,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "SMOOTH SKIN IS\nBUILT INSIDE THE\nPORE",
+    "r": "(SAVE THIS, THEN SEND IT TO THE\nFRIEND WITH BAD SKIN)",
+    "fo": "FOLLOW\n*FOR MORE*",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "A SIMA BŐR\nA PÓRUSBAN\nÉPÜL",
+    "r": "(MENTSD EL, AZTÁN KÜLDD EL\nA ROSSZ BŐRŰ BARÁTODNAK)",
+    "fo": "KÖVESS\n*TÖBBÉRT*",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "GLATKA KOŽA\nSE GRADI\nU PORI",
+    "r": "(SAČUVAJ, PA POŠALJI DRUGU\nSA LOŠOM KOŽOM)",
+    "fo": "ZAPRATI\n*ZA JOŠ*",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "LA PELLE LISCIA\nSI COSTRUISCE\nNEL PORO",
+    "r": "(SALVALO, POI MANDALO\nALL'AMICO CON LA PELLE BRUTTA)",
+    "fo": "SEGUI\n*PER ALTRO*",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "PELE LISA SE\nCONSTRÓI DENTRO\nDO PORO",
+    "r": "(SALVE E MANDE PARA O\nAMIGO COM A PELE RUIM)",
+    "fo": "SIGA\n*PARA MAIS*",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "PÜRÜZSÜZ CİLT\nGÖZENEĞİN\nİÇİNDE OLUŞUR",
+    "r": "(KAYDET, SONRA CİLDİ KÖTÜ\nOLAN ARKADAŞINA GÖNDER)",
+    "fo": "DAHA FAZLASI İÇİN\n*TAKİP ET*",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "GLATTE HAUT\nENTSTEHT IN\nDER PORE",
+    "r": "(SPEICHERN, DANN AN DEN FREUND\nMIT DER SCHLECHTEN HAUT SCHICKEN)",
+    "fo": "FOLG MIR\n*FÜR MEHR*",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  }
+ ]
+}

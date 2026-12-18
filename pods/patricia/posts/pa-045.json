@@ -1,0 +1,614 @@
+{
+ "id": "pa-045",
+ "format": "remake",
+ "qualite": 72,
+ "source": {
+  "url": "https://www.tiktok.com/@gymbratzzzz/photo/7702612276527828238",
+  "vues": 21300,
+  "publie_le": "2026-10-30",
+  "accroche": "Foods that go straight to your glutes and help you keep a flat stomach"
+ },
+ "titre": {
+  "fr": "Les aliments qui vont droit aux fessiers et t’aident à garder un ventre plat",
+  "en": "Foods that go straight to your glutes and help you keep a flat stomach",
+  "hu": "Ételek, amik egyenesen a fenekedre mennek, és feszesen tartják a hasad",
+  "sr": "Namirnice koje idu pravo u gluteus i pomažu ti da zadržiš ravan stomak",
+  "it": "Cibi che vanno dritti ai glutei e ti aiutano a mantenere la pancia piatta",
+  "ro": "Alimente care merg direct în fesieri și te ajută să ai abdomenul plat",
+  "pt-BR": "Alimentos que vão direto pro glúteo e te ajudam a manter a barriga chapada"
+ },
+ "legendes": {
+  "fr": "enregistre pour tes prochaines courses 🛒\n\n#protéines #mealprep #muscu #gymgirl #pourtoi",
+  "en": "save for your next grocery run 🛒\n\n#gymgirl #gymtok #proteinmeals #healthyfood #gymtipsforbeginner",
+  "hu": "mentsd el a következő bevásárláshoz 🛒\n\n#fehérje #mealprep #edzőterem #gymgirl #fyp",
+  "sr": "sačuvaj za sledeću kupovinu 🛒\n\n#proteini #ishrana #teretana #gymgirl #fyp",
+  "it": "salvalo per la prossima spesa 🛒\n\n#proteine #mealprep #palestra #gymgirl #perte",
+  "ro": "salvează-l pentru următoarele cumpărături 🛒\n\n#proteine #mealprep #sala #gymgirl #pentrutine",
+  "pt-BR": "salva pra próxima ida ao mercado 🛒\n\n#proteina #mealprep #academia #gymgirl #fyp"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7686644251815332639"
+ },
+ "notes": "Remake de @gymbratzzzz (compte modèle) : « Foods that go straight to your glutes and help you keep a flat stomach » (21 k vues, 30/10/2026). SANS IA : ses slides 1 à 5 et 7 au pixel près, ses textes blancs retirés par retouche FSR (npm run fond ; seuil 235 sur sa slide d’œufs pour garder les blancs et l’assiette) et réécrits en TikTok Sans dans les 7 langues ; son émoji de couverture retiré. Sa 5e slide disait que le blanc de poulet a « plus de gras qu’on ne croit » : c’est faux (c’est une viande maigre), réécrite en vrai (beaucoup de protéines pour très peu de gras). Sa 6e slide (la pub d’une autre appli) n’est pas reprise. Page Calyra ajoutée en 4e, au milieu, dans son style sombre : assez de protéines, et l’appli Calyra estime les calories et les macros d’une photo de l’assiette ; la vraie capture, libellés traduits.",
+ "images": {
+  "images/source/7702612276527828238/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7702612276527828238",
+   "slide": 1
+  },
+  "images/source/7702612276527828238/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7702612276527828238",
+   "slide": 2
+  },
+  "images/source/7702612276527828238/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7702612276527828238",
+   "slide": 3
+  },
+  "images/source/7702612276527828238/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7702612276527828238",
+   "slide": 4
+  },
+  "images/source/7702612276527828238/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7702612276527828238",
+   "slide": 5
+  },
+  "images/source/7702612276527828238/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7702612276527828238",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7702612276527828238/1.jpg",
+   "retouche": "images/retouche/7702612276527828238/1.jpg",
+   "effacer": [
+    {
+     "zone": [
+      225,
+      680,
+      610,
+      260
+     ],
+     "seuil": 215,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      600,
+      882,
+      80,
+      64
+     ],
+     "seuil": 0,
+     "dilate": 0
+    }
+   ],
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      850,
+      925,
+      230,
+      105
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      0,
+      1755,
+      140,
+      110
+     ]
+    },
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      120,
+      676,
+      840,
+      272
+     ],
+     "taille": 54,
+     "pas": 1.27
+    }
+   ],
+   "fr": {
+    "q": "Les aliments qui vont droit\naux fessiers et t’aident\nà garder un ventre plat"
+   },
+   "en": {
+    "q": "Foods that go straight\nto your glutes and help\nyou keep a flat\nstomach"
+   },
+   "hu": {
+    "q": "Ételek, amik egyenesen\na fenekedre mennek,\nés feszesen tartják a hasad"
+   },
+   "sr": {
+    "q": "Namirnice koje idu pravo\nu gluteus i pomažu ti\nda zadržiš ravan stomak"
+   },
+   "it": {
+    "q": "Cibi che vanno dritti\nai glutei e ti aiutano a\nmantenere la pancia piatta"
+   },
+   "ro": {
+    "q": "Alimente care merg direct\nîn fesieri și te ajută\nsă ai abdomenul plat"
+   },
+   "pt-BR": {
+    "q": "Alimentos que vão direto\npro glúteo e te ajudam a\nmanter a barriga chapada"
+   }
+  },
+  {
+   "image": "images/source/7702612276527828238/2.jpg",
+   "retouche": "images/retouche/7702612276527828238/2.jpg",
+   "effacer": [
+    {
+     "zone": [
+      200,
+      470,
+      690,
+      345
+     ],
+     "seuil": 235,
+     "dilate": 6
+    }
+   ],
+   "zones": [
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      130,
+      466,
+      820,
+      350
+     ],
+     "taille": 56,
+     "pas": 1.25
+    }
+   ],
+   "fr": {
+    "q": "Les œufs (surtout les blancs) : des protéines de qualité + de la leucine, qui donne le signal de construire du muscle."
+   },
+   "en": {
+    "q": "Eggs (especially the\negg whites): high-quality\nprotein + leucine, which\ntriggers the signal to\nbuild muscle."
+   },
+   "hu": {
+    "q": "Tojás (főleg a fehérje): minőségi fehérje + leucin, ami beindítja az izomépítés jelét."
+   },
+   "sr": {
+    "q": "Jaja (posebno belanca): kvalitetni proteini + leucin, koji pokreće signal za izgradnju mišića."
+   },
+   "it": {
+    "q": "Uova (soprattutto gli albumi): proteine di qualità + leucina, che attiva il segnale per costruire muscolo."
+   },
+   "ro": {
+    "q": "Ouăle (mai ales albușurile): proteine de calitate + leucină, care declanșează semnalul de a construi mușchi."
+   },
+   "pt-BR": {
+    "q": "Ovos (principalmente a clara): proteína de qualidade + leucina, que ativa o sinal pra construir músculo."
+   }
+  },
+  {
+   "image": "images/source/7702612276527828238/3.jpg",
+   "retouche": "images/retouche/7702612276527828238/3.jpg",
+   "effacer": [
+    {
+     "zone": [
+      180,
+      314,
+      720,
+      262
+     ],
+     "seuil": 215,
+     "dilate": 6
+    }
+   ],
+   "zones": [
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      110,
+      310,
+      860,
+      270
+     ],
+     "taille": 51,
+     "pas": 1.27
+    }
+   ],
+   "fr": {
+    "q": "Yaourt grec / skyr (des protéines à digestion lente) : parfait pour la récupération musculaire, surtout la nuit."
+   },
+   "en": {
+    "q": "Greek yogurt / Skyr (both are\nslow-digesting proteins):\nperfect for muscle recovery,\nespecially overnight."
+   },
+   "hu": {
+    "q": "Görög joghurt / skyr (mindkettő lassan emésztődő fehérje): tökéletes az izmok regenerálódásához, főleg éjszaka."
+   },
+   "sr": {
+    "q": "Grčki jogurt / skyr (oba su sporosvarljivi proteini): savršeni za oporavak mišića, naročito preko noći."
+   },
+   "it": {
+    "q": "Yogurt greco / skyr (proteine a digestione lenta): perfetti per il recupero muscolare, soprattutto di notte."
+   },
+   "ro": {
+    "q": "Iaurt grecesc / skyr (proteine cu digestie lentă): perfecte pentru refacerea musculară, mai ales peste noapte."
+   },
+   "pt-BR": {
+    "q": "Iogurte grego / skyr (proteínas de digestão lenta): perfeitos pra recuperação muscular, principalmente à noite."
+   }
+  },
+  {
+   "fond": "#0E0E0E",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      250,
+      960,
+      150
+     ],
+     "taille": 70,
+     "couleur": "#FFFFFF"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      110,
+      410,
+      860,
+      230
+     ],
+     "taille": 44,
+     "couleur": "#FFFFFF"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      260,
+      690,
+      560,
+      1090
+     ]
+    }
+   ],
+   "fr": {
+    "t": "Et pour qu’ils poussent : assez de protéines",
+    "c": "je prends mon assiette en photo dans l’appli Calyra, elle estime les calories et les macros",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Voir tout",
+     "calcium": "Calcium"
+    }
+   },
+   "en": {
+    "t": "And to make them grow: enough protein",
+    "c": "I snap my plate in the Calyra app and it estimates the calories and macros",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "És hogy nőjenek: elég fehérje",
+    "c": "lefotózom a tányérom a Calyra alkalmazásban, és megbecsüli a kalóriákat és a makrókat",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "A da bi rasli: dovoljno proteina",
+    "c": "slikam tanjir u aplikaciji Calyra i ona proceni kalorije i makroe",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "E per farli crescere: abbastanza proteine",
+    "c": "fotografo il piatto con l’app Calyra e lei stima calorie e macro",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t": "Iar ca să crească: destule proteine",
+    "c": "îmi fotografiez farfuria în aplicația Calyra și ea estimează caloriile și macro-urile",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t": "E pra eles crescerem: proteína suficiente",
+    "c": "tiro foto do prato no app Calyra e ele estima as calorias e os macros",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  },
+  {
+   "image": "images/source/7702612276527828238/4.jpg",
+   "retouche": "images/retouche/7702612276527828238/4.jpg",
+   "effacer": [
+    {
+     "zone": [
+      210,
+      526,
+      720,
+      322
+     ],
+     "seuil": 215,
+     "dilate": 6
+    }
+   ],
+   "zones": [
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      120,
+      522,
+      840,
+      330
+     ],
+     "taille": 50,
+     "pas": 1.28
+    }
+   ],
+   "fr": {
+    "q": "Le saumon pour les protéines et les oméga-3 : il améliore la récupération, réduit l’inflammation et soutient la synthèse des protéines musculaires."
+   },
+   "en": {
+    "q": "Salmon for protein and\nomega-3s: improves\nrecovery, reduces\ninflammation and supports\nmuscle protein synthesis."
+   },
+   "hu": {
+    "q": "Lazac a fehérjéért és az omega-3-ért: javítja a regenerációt, csökkenti a gyulladást és segíti az izomfehérje-szintézist."
+   },
+   "sr": {
+    "q": "Losos zbog proteina i omega-3: poboljšava oporavak, smanjuje upale i podržava sintezu mišićnih proteina."
+   },
+   "it": {
+    "q": "Salmone per proteine e omega-3: migliora il recupero, riduce l’infiammazione e sostiene la sintesi proteica muscolare."
+   },
+   "ro": {
+    "q": "Somon pentru proteine și omega-3: îmbunătățește refacerea, reduce inflamația și susține sinteza proteinelor musculare."
+   },
+   "pt-BR": {
+    "q": "Salmão pela proteína e pelo ômega-3: melhora a recuperação, reduz a inflamação e ajuda na síntese de proteína muscular."
+   }
+  },
+  {
+   "image": "images/source/7702612276527828238/5.jpg",
+   "retouche": "images/retouche/7702612276527828238/5.jpg",
+   "effacer": [
+    {
+     "zone": [
+      172,
+      402,
+      740,
+      266
+     ],
+     "seuil": 215,
+     "dilate": 6
+    }
+   ],
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      230,
+      150
+     ]
+    },
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      110,
+      398,
+      860,
+      276
+     ],
+     "taille": 54,
+     "pas": 1.3
+    }
+   ],
+   "fr": {
+    "q": "Le blanc de poulet : beaucoup de protéines pour très peu de gras, parfait pour prendre du muscle."
+   },
+   "en": {
+    "q": "Chicken breast: lots of\nprotein for very little fat,\nperfect for building\nmuscle."
+   },
+   "hu": {
+    "q": "Csirkemell: sok fehérje nagyon kevés zsírral, tökéletes izomépítéshez."
+   },
+   "sr": {
+    "q": "Pileća prsa: puno proteina uz vrlo malo masti, savršena za izgradnju mišića."
+   },
+   "it": {
+    "q": "Petto di pollo: tante proteine con pochissimi grassi, perfetto per costruire muscolo."
+   },
+   "ro": {
+    "q": "Pieptul de pui: multe proteine cu foarte puține grăsimi, perfect pentru masă musculară."
+   },
+   "pt-BR": {
+    "q": "Peito de frango: muita proteína com pouquíssima gordura, perfeito pra ganhar músculo."
+   }
+  },
+  {
+   "image": "images/source/7702612276527828238/7.jpg",
+   "retouche": "images/retouche/7702612276527828238/7.jpg",
+   "effacer": [
+    {
+     "zone": [
+      210,
+      602,
+      656,
+      128
+     ],
+     "seuil": 215,
+     "dilate": 6
+    }
+   ],
+   "zones": [
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      110,
+      598,
+      860,
+      136
+     ],
+     "taille": 54,
+     "pas": 1.28
+    }
+   ],
+   "fr": {
+    "q": "L’avocat pour les bons gras\net l’équilibre hormonal."
+   },
+   "en": {
+    "q": "Avocado for healthy fats\nand hormonal balance."
+   },
+   "hu": {
+    "q": "Avokádó az egészséges zsírokért\nés a hormonális egyensúlyért."
+   },
+   "sr": {
+    "q": "Avokado zbog zdravih masti\ni hormonske ravnoteže."
+   },
+   "it": {
+    "q": "Avocado per i grassi buoni\ne l’equilibrio ormonale."
+   },
+   "ro": {
+    "q": "Avocado pentru grăsimi sănătoase\nși echilibru hormonal."
+   },
+   "pt-BR": {
+    "q": "Abacate pelas gorduras boas\ne pelo equilíbrio hormonal."
+   }
+  }
+ ]
+}

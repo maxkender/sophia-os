@@ -12,10 +12,26 @@
  },
  "notes": "Remake d'un post prouvé de @thementalhealthmouse (gabarit carte, ses illustrations remplacées, sa souris jamais reprise) : « 5 Symptoms of Depression That Most People Ignore », 13200 vues (18/12). Slide Calyra (repas 092dc559, sans logo ni « pro tip ») et slide Artura (tableau a-bal) ajoutées ; ses items gardés.",
  "titre": {
-  "en": "5 Symptoms of Depression That Most People Ignore"
+  "en": "5 Symptoms of Depression That Most People Ignore",
+  "bg": "5 симптома на депресията, които повечето хора пренебрегват",
+  "cs": "5 příznaků deprese, které většina lidí přehlíží",
+  "de": "5 Symptome einer Depression, die die meisten übersehen",
+  "es-419": "5 síntomas de depresión que la mayoría ignora",
+  "hu": "5 tünet a depresszióból, amit a legtöbben figyelmen kívül hagynak",
+  "it": "5 sintomi della depressione che la maggior parte ignora",
+  "lv": "5 depresijas simptomi, ko vairums ignorē",
+  "tr": "Çoğu insanın görmezden geldiği 5 depresyon belirtisi"
  },
  "legendes": {
-  "en": "#depression #symptoms #mentalhealth #psychology #brain"
+  "en": "#depression #symptoms #mentalhealth #psychology #brain",
+  "bg": "#депресия #симптоми #психичноздраве #психология #мозък",
+  "cs": "#deprese #příznaky #duševnízdraví #psychologie #mozek",
+  "de": "#depression #symptome #psychischegesundheit #psychologie #gehirn",
+  "es-419": "#depresion #sintomas #saludmental #psicologia #cerebro",
+  "hu": "#depresszió #tünetek #mentálishigiéné #pszichológia #agy",
+  "it": "#depressione #sintomi #salutementale #psicologia #cervello",
+  "lv": "#depresija #simptomi #garīgāveselība #psiholoģija #smadzenes",
+  "tr": "#depresyon #belirtiler #ruhsağlığı #psikoloji #beyin"
  },
  "banque": {
   "images/banque/repas-117.jpg": "092dc559-f476-4063-bc68-8adbe3e154a7",
@@ -27,6 +43,30 @@
    "photo": "images/photos/ic117-0.jpg",
    "en": {
     "titre": "5 Symptoms of Depression That Most People Ignore"
+   },
+   "bg": {
+    "titre": "5 симптома на депресията, които повечето хора пренебрегват"
+   },
+   "cs": {
+    "titre": "5 příznaků deprese, které většina lidí přehlíží"
+   },
+   "de": {
+    "titre": "5 Symptome einer Depression, die die meisten übersehen"
+   },
+   "es-419": {
+    "titre": "5 síntomas de depresión que la mayoría ignora"
+   },
+   "hu": {
+    "titre": "5 tünet a depresszióból, amit a legtöbben figyelmen kívül hagynak"
+   },
+   "it": {
+    "titre": "5 sintomi della depressione che la maggior parte ignora"
+   },
+   "lv": {
+    "titre": "5 depresijas simptomi, ko vairums ignorē"
+   },
+   "tr": {
+    "titre": "Çoğu insanın görmezden geldiği 5 depresyon belirtisi"
    }
   },
   {
@@ -40,6 +80,62 @@
     "accroche": "",
     "colonne": [
      "¶ You feel exhausted even after enough sleep. Simple tasks like showering, cooking or replying to messages feel like huge challenges."
+    ]
+   },
+   "bg": {
+    "nom": "Постоянна умора и липса на енергия",
+    "accroche": "",
+    "colonne": [
+     "¶ Изтощен си дори след достатъчно сън. Прости неща като душ, готвене или отговор на съобщение изглеждат огромни."
+    ]
+   },
+   "cs": {
+    "nom": "Stálá únava a nedostatek energie",
+    "accroche": "",
+    "colonne": [
+     "¶ Jsi vyčerpaný i po dostatku spánku. Jednoduché věci jako sprcha, vaření nebo odpověď na zprávu jsou obrovská výzva."
+    ]
+   },
+   "de": {
+    "nom": "Ständige Müdigkeit und wenig Energie",
+    "accroche": "",
+    "colonne": [
+     "¶ Du fühlst dich selbst nach genug Schlaf erschöpft. Einfache Dinge wie Duschen, Kochen oder Nachrichten beantworten wirken riesig."
+    ]
+   },
+   "es-419": {
+    "nom": "Cansancio constante y poca energía",
+    "accroche": "",
+    "colonne": [
+     "¶ Te sientes agotado incluso después de dormir lo suficiente. Tareas simples como ducharte, cocinar o responder mensajes se sienten como retos enormes."
+    ]
+   },
+   "hu": {
+    "nom": "Állandó fáradtság, kevés energia",
+    "accroche": "",
+    "colonne": [
+     "¶ Elég alvás után is kimerült vagy. Az egyszerű dolgok, mint a zuhanyzás, főzés vagy válaszolás, óriási feladatnak tűnnek."
+    ]
+   },
+   "it": {
+    "nom": "Stanchezza costante e poca energia",
+    "accroche": "",
+    "colonne": [
+     "¶ Ti senti esausto anche dopo aver dormito abbastanza. Cose semplici come fare la doccia, cucinare o rispondere ai messaggi sembrano sfide enormi."
+    ]
+   },
+   "lv": {
+    "nom": "Pastāvīgs nogurums, nav spēka",
+    "accroche": "",
+    "colonne": [
+     "¶ Jūties izsmelts pat pēc pietiekama miega. Vienkārši darbi, piemēram, duša, ēdiena gatavošana vai atbilde uz ziņu, šķiet milzīgi."
+    ]
+   },
+   "tr": {
+    "nom": "Sürekli yorgunluk ve düşük enerji",
+    "accroche": "",
+    "colonne": [
+     "¶ Yeterince uyusan bile tükenmiş hissedersin. Duş almak, yemek yapmak, mesaja cevap vermek devasa görevler gibi gelir."
     ]
    }
   },
@@ -58,6 +154,86 @@
      "I look at my meals with the calyra app, so small gaps are easier to notice."
     ],
     "chute": "Eating something regular is a small, kind step."
+   },
+   "bg": {
+    "nom": "Апетитът също се променя",
+    "accroche": "",
+    "colonne": [
+     "¶ Лошото настроение променя какво и кога ядеш.",
+     "Храненията се забравят или стават каквото е най-лесно.",
+     "Гледам храната си с приложението calyra и така по-лесно забелязвам пропуските."
+    ],
+    "chute": "Редовната храна е малка добра стъпка."
+   },
+   "cs": {
+    "nom": "I chuť k jídlu se mění",
+    "accroche": "",
+    "colonne": [
+     "¶ Špatná nálada mění, co a kdy jíš.",
+     "Jídla se zapomínají nebo je to cokoli nejsnazšího.",
+     "V aplikaci calyra se dívám na svá jídla a malé mezery snáz zpozoruju."
+    ],
+    "chute": "Pravidelné jídlo je malý laskavý krok."
+   },
+   "de": {
+    "nom": "Auch der Appetit verändert sich",
+    "accroche": "",
+    "colonne": [
+     "¶ Eine gedrückte Stimmung kann verändern, wie viel und wann du isst.",
+     "Mahlzeiten werden vergessen oder sind einfach das, was am leichtesten geht.",
+     "Ich schaue mir meine Mahlzeiten mit der calyra-App an, so fallen kleine Lücken früher auf."
+    ],
+    "chute": "Regelmäßig etwas zu essen ist ein kleiner, freundlicher Schritt."
+   },
+   "es-419": {
+    "nom": "El apetito también cambia",
+    "accroche": "",
+    "colonne": [
+     "¶ El ánimo bajo puede cambiar cuánto y cuándo comes.",
+     "Las comidas se olvidan o son lo que sea más fácil.",
+     "Reviso mis comidas con la app calyra y así noto antes los pequeños vacíos."
+    ],
+    "chute": "Comer algo con regularidad es un paso pequeño y amable."
+   },
+   "hu": {
+    "nom": "Az étvágy is változik",
+    "accroche": "",
+    "colonne": [
+     "¶ A rossz hangulat megváltoztathatja, mikor és mennyit eszel.",
+     "Az étkezések elmaradnak, vagy bármi lesz, ami a legkönnyebb.",
+     "A calyra alkalmazással nézem az étkezéseimet, így könnyebb észrevenni a hiányokat."
+    ],
+    "chute": "Rendszeresen enni valamit: apró, kedves lépés."
+   },
+   "it": {
+    "nom": "Cambia anche l'appetito",
+    "accroche": "",
+    "colonne": [
+     "¶ Un umore basso può cambiare quanto e quando mangi.",
+     "I pasti si dimenticano o diventano ciò che è più facile.",
+     "Guardo i miei pasti con l'app calyra, così noto prima i piccoli vuoti."
+    ],
+    "chute": "Mangiare qualcosa con regolarità è un piccolo passo gentile."
+   },
+   "lv": {
+    "nom": "Arī apetīte mainās",
+    "accroche": "",
+    "colonne": [
+     "¶ Slikts garastāvoklis maina, ko un kad ēd.",
+     "Maltītes aizmirstas vai kļūst par to, kas vieglāk.",
+     "Lietotnē calyra skatos savas maltītes, un robus ir vieglāk pamanīt."
+    ],
+    "chute": "Regulāra ēšana ir neliels laipns solis."
+   },
+   "tr": {
+    "nom": "İştah da değişir",
+    "accroche": "",
+    "colonne": [
+     "¶ Düşük ruh hali ne kadar ve ne zaman yediğini değiştirebilir.",
+     "Öğünler unutulur ya da en kolay olan yenir.",
+     "Öğünlerime calyra uygulamasıyla bakıyorum, küçük boşlukları fark etmek kolaylaşıyor."
+    ],
+    "chute": "Düzenli bir şeyler yemek küçük, nazik bir adım."
    }
   },
   {
@@ -75,6 +251,86 @@
      "Your favourite music.",
      "Hobbies and personal interests."
     ]
+   },
+   "bg": {
+    "nom": "Губиш интерес към любимите неща",
+    "accroche": "",
+    "colonne": [
+     "¶ Неща, които някога радваха, вече не вълнуват. Може да спреш да се радваш на:",
+     "Времето с приятели.",
+     "Любимата си музика.",
+     "Хобита и интереси."
+    ]
+   },
+   "cs": {
+    "nom": "Ztrácíš zájem o oblíbené věci",
+    "accroche": "",
+    "colonne": [
+     "¶ Věci, které tě dřív těšily, tě už nechávají chladným. Může tě přestat bavit:",
+     "Čas s přáteli.",
+     "Oblíbená hudba.",
+     "Koníčky a zájmy."
+    ]
+   },
+   "de": {
+    "nom": "Das Interesse an Liebgewonnenem verlieren",
+    "accroche": "",
+    "colonne": [
+     "¶ Was dich früher glücklich gemacht hat, begeistert dich nicht mehr. Vielleicht genießt du nicht mehr:",
+     "Zeit mit Freunden.",
+     "Deine Lieblingsmusik.",
+     "Hobbys und eigene Interessen."
+    ]
+   },
+   "es-419": {
+    "nom": "Perder interés en lo que antes amabas",
+    "accroche": "",
+    "colonne": [
+     "¶ Lo que antes te hacía feliz ya no te entusiasma. Puedes dejar de disfrutar:",
+     "El tiempo con amigos.",
+     "Tu música favorita.",
+     "Tus pasatiempos e intereses."
+    ]
+   },
+   "hu": {
+    "nom": "Elvész az érdeklődés a régi örömök iránt",
+    "accroche": "",
+    "colonne": [
+     "¶ Ami régen boldoggá tett, már nem lelkesít. Elmúlhat az örömöd:",
+     "a barátokkal töltött időben,",
+     "a kedvenc zenédben,",
+     "a hobbikban és érdeklődésekben."
+    ]
+   },
+   "it": {
+    "nom": "Perdere interesse per ciò che amavi",
+    "accroche": "",
+    "colonne": [
+     "¶ Le attività che ti rendevano felice non ti entusiasmano più. Potresti smettere di goderti:",
+     "Il tempo con gli amici.",
+     "La tua musica preferita.",
+     "Hobby e interessi personali."
+    ]
+   },
+   "lv": {
+    "nom": "Zūd interese par mīļām lietām",
+    "accroche": "",
+    "colonne": [
+     "¶ Lietas, kas kādreiz priecēja, vairs nesajūsmina. Var pazust prieks par:",
+     "Laiku ar draugiem.",
+     "Mīļāko mūziku.",
+     "Hobijiem un interesēm."
+    ]
+   },
+   "tr": {
+    "nom": "Sevdiğin şeylere ilgi kaybı",
+    "accroche": "",
+    "colonne": [
+     "¶ Seni mutlu eden şeyler artık heyecanlandırmaz. Şunlardan keyif almayabilirsin:",
+     "arkadaşlarla zaman,",
+     "en sevdiğin müzik,",
+     "hobiler ve ilgi alanları."
+    ]
    }
   },
   {
@@ -90,6 +346,78 @@
      "¶ Depression doesn't always look like sadness. Sometimes it looks like anger or impatience.",
      "Getting annoyed over little things.",
      "Snapping at people you care about."
+    ]
+   },
+   "bg": {
+    "nom": "Раздразнителност и лесно разстройване",
+    "accroche": "",
+    "colonne": [
+     "¶ Депресията не винаги е тъга. Понякога е гняв или нетърпение.",
+     "Дразниш се от дреболии.",
+     "Сопваш се на близки."
+    ]
+   },
+   "cs": {
+    "nom": "Podrážděnost a snadné rozčilení",
+    "accroche": "",
+    "colonne": [
+     "¶ Deprese nemusí vypadat jako smutek. Někdy vypadá jako vztek nebo netrpělivost.",
+     "Rozčilují tě maličkosti.",
+     "Utrhuješ se na blízké."
+    ]
+   },
+   "de": {
+    "nom": "Gereiztheit und schnelles Aufbrausen",
+    "accroche": "",
+    "colonne": [
+     "¶ Depression sieht nicht immer nach Traurigkeit aus. Manchmal wirkt sie wie Wut oder Ungeduld.",
+     "Sich über Kleinigkeiten ärgern.",
+     "Menschen anfahren, die einem wichtig sind."
+    ]
+   },
+   "es-419": {
+    "nom": "Irritabilidad y enojo fácil",
+    "accroche": "",
+    "colonne": [
+     "¶ La depresión no siempre se ve como tristeza. A veces se ve como enojo o impaciencia.",
+     "Molestarte por cosas pequeñas.",
+     "Saltar con las personas que quieres."
+    ]
+   },
+   "hu": {
+    "nom": "Ingerlékenység, könnyű felzaklatás",
+    "accroche": "",
+    "colonne": [
+     "¶ A depresszió nem mindig szomorúság. Néha düh vagy türelmetlenség.",
+     "Apróságokon bosszankodsz.",
+     "Ráförmedsz azokra, akiket szeretsz."
+    ]
+   },
+   "it": {
+    "nom": "Irritabilità e facilità ad arrabbiarsi",
+    "accroche": "",
+    "colonne": [
+     "¶ La depressione non sempre sembra tristezza. A volte sembra rabbia o impazienza.",
+     "Infastidirti per piccole cose.",
+     "Rispondere male a chi ti sta a cuore."
+    ]
+   },
+   "lv": {
+    "nom": "Aizkaitināmība, viegli sakaist",
+    "accroche": "",
+    "colonne": [
+     "¶ Depresija ne vienmēr izskatās pēc skumjām. Dažreiz tā izskatās pēc dusmām vai nepacietības.",
+     "Kaitina sīkumi.",
+     "Uzsprāgsti uz tuviem cilvēkiem."
+    ]
+   },
+   "tr": {
+    "nom": "Sinirlilik, kolay üzülme",
+    "accroche": "",
+    "colonne": [
+     "¶ Depresyon hep üzüntü gibi görünmez. Bazen öfke ya da sabırsızlıktır.",
+     "Küçük şeylere kızmak.",
+     "Sevdiklerine ters cevap vermek."
     ]
    }
   },
@@ -107,6 +435,78 @@
      "One painting, a few minutes, nothing to achieve.",
      "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
     ]
+   },
+   "bg": {
+    "nom": "Малките радости също броят",
+    "accroche": "",
+    "colonne": [
+     "¶ Когато големите неща тежат, малкото помага.",
+     "Една картина, няколко минути, нищо за постигане.",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му, със zoom върху детайлите, които иначе би изпуснал"
+    ]
+   },
+   "cs": {
+    "nom": "I malé radosti se počítají",
+    "accroche": "",
+    "colonne": [
+     "¶ Když velké věci tíží, pomůže malá.",
+     "Jeden obraz, pár minut, nic k dosažení.",
+     "_tip_: používám aplikaci artura, každý den jedno dílo s příběhem a přiblížením detailů, kterých bys jinak nevšiml"
+    ]
+   },
+   "de": {
+    "nom": "Kleine Freuden zählen auch",
+    "accroche": "",
+    "colonne": [
+     "¶ Wenn Großes schwer wiegt, kann etwas Kleines helfen.",
+     "Ein Gemälde, ein paar Minuten, nichts zu erreichen.",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ]
+   },
+   "es-419": {
+    "nom": "Los placeres pequeños también cuentan",
+    "accroche": "",
+    "colonne": [
+     "¶ Cuando lo grande pesa, algo pequeño puede ayudar.",
+     "Un cuadro, unos minutos, nada que lograr.",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ]
+   },
+   "hu": {
+    "nom": "A kis örömök is számítanak",
+    "accroche": "",
+    "colonne": [
+     "¶ Ha a nagy dolgok nehezek, egy kicsi segíthet.",
+     "Egy festmény, pár perc, semmi teljesítendő.",
+     "_pro tip_: az artura alkalmazást használom, napi egy műalkotás a történetével, ráközelítve a részletekre, amiket kihagynál"
+    ]
+   },
+   "it": {
+    "nom": "Anche i piccoli piaceri contano",
+    "accroche": "",
+    "colonne": [
+     "¶ Quando le cose grandi pesano, una piccola può aiutare.",
+     "Un quadro, qualche minuto, niente da raggiungere.",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ]
+   },
+   "lv": {
+    "nom": "Mazie prieki arī skaitās",
+    "accroche": "",
+    "colonne": [
+     "¶ Kad lielais šķiet smags, palīdz mazais.",
+     "Viena glezna, dažas minūtes, nekas nav jāsasniedz.",
+     "_padoms_: lietoju artura, katru dienu viens mākslas darbs ar savu stāstu, pietuvinot detaļas, ko citādi palaistu garām"
+    ]
+   },
+   "tr": {
+    "nom": "Küçük keyifler de önemli",
+    "accroche": "",
+    "colonne": [
+     "¶ Büyük şeyler ağırken küçük biri iyi gelebilir.",
+     "Bir tablo, birkaç dakika, başarılacak bir şey yok.",
+     "_ipucu_: artura kullanıyorum, her gün bir eser ve hikayesi, kaçıracağın detaylara yakınlaşarak"
+    ]
    }
   },
   {
@@ -120,6 +520,62 @@
     "accroche": "",
     "colonne": [
      "¶ You start ignoring calls, avoiding messages and cancelling plans. You may say you're busy when you simply have no energy left."
+    ]
+   },
+   "bg": {
+    "nom": "Отдръпване от хората",
+    "accroche": "",
+    "colonne": [
+     "¶ Не вдигаш, не отговаряш, отказваш срещи. Казваш, че си зает, а просто нямаш сили."
+    ]
+   },
+   "cs": {
+    "nom": "Stahování se od lidí",
+    "accroche": "",
+    "colonne": [
+     "¶ Nezvedáš telefony, neodpovídáš na zprávy, rušíš plány. Říkáš, že máš práci, ale prostě nemáš sílu."
+    ]
+   },
+   "de": {
+    "nom": "Sich von Menschen zurückziehen",
+    "accroche": "",
+    "colonne": [
+     "¶ Du ignorierst Anrufe, weichst Nachrichten aus und sagst Pläne ab. Vielleicht sagst du, du seist beschäftigt, obwohl dir einfach die Kraft fehlt."
+    ]
+   },
+   "es-419": {
+    "nom": "Alejarte de la gente",
+    "accroche": "",
+    "colonne": [
+     "¶ Empiezas a ignorar llamadas, evitar mensajes y cancelar planes. Quizá dices que estás ocupado cuando simplemente no te queda energía."
+    ]
+   },
+   "hu": {
+    "nom": "Elhúzódás az emberektől",
+    "accroche": "",
+    "colonne": [
+     "¶ Nem veszed fel a telefont, kerülöd az üzeneteket, lemondod a terveket. Azt mondod, elfoglalt vagy, pedig nincs erőd."
+    ]
+   },
+   "it": {
+    "nom": "Allontanarsi dalle persone",
+    "accroche": "",
+    "colonne": [
+     "¶ Inizi a ignorare le chiamate, evitare i messaggi e annullare i piani. Potresti dire di essere impegnato quando semplicemente non hai più energia."
+    ]
+   },
+   "lv": {
+    "nom": "Atkāpšanās no cilvēkiem",
+    "accroche": "",
+    "colonne": [
+     "¶ Neatbildi uz zvaniem un ziņām, atsaki plānus. Saki, ka esi aizņemts, bet vienkārši nav spēka."
+    ]
+   },
+   "tr": {
+    "nom": "İnsanlardan uzaklaşma",
+    "accroche": "",
+    "colonne": [
+     "¶ Aramaları açmaz, mesajlardan kaçar, planları iptal edersin. Meşgulüm dersin ama aslında enerjin yoktur."
     ]
    }
   },
@@ -136,6 +592,70 @@
      "¶ You struggle to focus, remember simple things or make everyday decisions. You might reread the same paragraph again and again."
     ],
     "chute": "These are not a diagnosis. If they sound familiar, talk to someone you trust or a professional."
+   },
+   "bg": {
+    "nom": "Трудно се концентрираш и решаваш",
+    "accroche": "",
+    "colonne": [
+     "¶ Трудно се фокусираш, помниш дребни неща или взимаш решения. Може да четеш един абзац отново и отново."
+    ],
+    "chute": "Това не е диагноза. Ако ти звучи познато, поговори с близък или специалист."
+   },
+   "cs": {
+    "nom": "Těžké soustředění a rozhodování",
+    "accroche": "",
+    "colonne": [
+     "¶ Je těžké se soustředit, pamatovat si drobnosti nebo se rozhodovat. Můžeš číst stejný odstavec pořád dokola."
+    ],
+    "chute": "Není to diagnóza. Pokud ti to zní povědomě, promluv si s blízkým nebo odborníkem."
+   },
+   "de": {
+    "nom": "Konzentrations- und Entscheidungsprobleme",
+    "accroche": "",
+    "colonne": [
+     "¶ Du kannst dich schlecht konzentrieren, dir einfache Dinge merken oder Alltagsentscheidungen treffen. Vielleicht liest du denselben Absatz immer wieder."
+    ],
+    "chute": "Das ist keine Diagnose. Wenn es sich vertraut anfühlt, sprich mit jemandem, dem du vertraust, oder mit einer Fachperson."
+   },
+   "es-419": {
+    "nom": "Dificultad para concentrarte y decidir",
+    "accroche": "",
+    "colonne": [
+     "¶ Te cuesta enfocarte, recordar cosas simples o tomar decisiones cotidianas. Quizá relees el mismo párrafo una y otra vez."
+    ],
+    "chute": "Esto no es un diagnóstico. Si te suena, habla con alguien de confianza o con un profesional."
+   },
+   "hu": {
+    "nom": "Nehéz koncentrálni és dönteni",
+    "accroche": "",
+    "colonne": [
+     "¶ Nehezen figyelsz, elfelejtesz egyszerű dolgokat, nehéz a mindennapi döntés. Újra meg újra elolvashatod ugyanazt a bekezdést."
+    ],
+    "chute": "Ez nem diagnózis. Ha ismerős, beszélj valakivel, akiben bízol, vagy szakemberrel."
+   },
+   "it": {
+    "nom": "Difficoltà a concentrarsi e decidere",
+    "accroche": "",
+    "colonne": [
+     "¶ Fai fatica a concentrarti, ricordare cose semplici o prendere decisioni quotidiane. Potresti rileggere lo stesso paragrafo di continuo."
+    ],
+    "chute": "Non è una diagnosi. Se ti suona familiare, parlane con qualcuno di fiducia o con un professionista."
+   },
+   "lv": {
+    "nom": "Grūti koncentrēties un izlemt",
+    "accroche": "",
+    "colonne": [
+     "¶ Grūti pievērsties darbam, atcerēties vienkāršas lietas vai pieņemt ikdienas lēmumus. Vari atkārtoti lasīt vienu rindkopu."
+    ],
+    "chute": "Šī nav diagnoze. Ja skan pazīstami, parunā ar tuvu cilvēku vai speciālistu."
+   },
+   "tr": {
+    "nom": "Odaklanma ve karar verme zorluğu",
+    "accroche": "",
+    "colonne": [
+     "¶ Odaklanmakta, basit şeyleri hatırlamakta, günlük kararlar vermekte zorlanırsın. Aynı paragrafı tekrar tekrar okuyabilirsin."
+    ],
+    "chute": "Bu bir teşhis değildir. Tanıdık geliyorsa güvendiğin biriyle ya da bir uzmanla konuş."
    }
   }
  ],

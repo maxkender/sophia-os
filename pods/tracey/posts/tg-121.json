@@ -12,10 +12,26 @@
  },
  "notes": "Remake d'un post prouvé de @thementalhealthmouse (gabarit carte, ses illustrations remplacées, sa souris jamais reprise) : « 5 Examples Of Betrayal In The Mind Of Someone With BPD », 62000 vues (18/12). Slide Calyra (repas 1016e71a, sans logo ni « pro tip ») et slide Artura (tableau a-paolo) ajoutées ; ses items gardés.",
  "titre": {
-  "en": "5 Examples Of Betrayal In The Mind Of Someone With BPD"
+  "en": "5 Examples Of Betrayal In The Mind Of Someone With BPD",
+  "bg": "5 примера за предателство в ума на човек с ГЛР",
+  "cs": "5 příkladů zrady v mysli člověka s HPO",
+  "de": "5 Beispiele für Verrat im Kopf eines Menschen mit BPS",
+  "es-419": "5 ejemplos de traición en la mente de alguien con TLP",
+  "hu": "5 példa az árulásra egy BPD-vel élő ember fejében",
+  "it": "5 esempi di tradimento nella mente di chi ha il DBP",
+  "lv": "5 nodevības piemēri cilvēka ar RPT prātā",
+  "tr": "BPD'si olan birinin zihninde ihanetin 5 örneği"
  },
  "legendes": {
-  "en": "#bpd #relationships #fearofabandonment #mentalhealth #psychology"
+  "en": "#bpd #relationships #fearofabandonment #mentalhealth #psychology",
+  "bg": "#глр #връзки #страхотизоставяне #психичноздраве #психология",
+  "cs": "#hpo #vztahy #strachzopuštění #duševnízdraví #psychologie",
+  "de": "#bps #beziehungen #verlustangst #psychischegesundheit #psychologie",
+  "es-419": "#tlp #relaciones #miedoalabandono #saludmental #psicologia",
+  "hu": "#bpd #kapcsolatok #elhagyástóllévőfélelem #mentálishigiéné #pszichológia",
+  "it": "#dbp #relazioni #paura #salutementale #psicologia",
+  "lv": "#rpt #attiecības #pamešanasbailes #garīgāveselība #psiholoģija",
+  "tr": "#bpd #ilişkiler #terkedilmekorkusu #ruhsağlığı #psikoloji"
  },
  "banque": {
   "images/banque/repas-121.jpg": "1016e71a-e620-4378-a418-2b41039a9069",
@@ -27,6 +43,30 @@
    "photo": "images/photos/ic121-0.jpg",
    "en": {
     "titre": "5 Examples Of Betrayal In The Mind Of Someone With BPD"
+   },
+   "bg": {
+    "titre": "5 примера за предателство в ума на човек с ГЛР"
+   },
+   "cs": {
+    "titre": "5 příkladů zrady v mysli člověka s HPO"
+   },
+   "de": {
+    "titre": "5 Beispiele für Verrat im Kopf eines Menschen mit BPS"
+   },
+   "es-419": {
+    "titre": "5 ejemplos de traición en la mente de alguien con TLP"
+   },
+   "hu": {
+    "titre": "5 példa az árulásra egy BPD-vel élő ember fejében"
+   },
+   "it": {
+    "titre": "5 esempi di tradimento nella mente di chi ha il DBP"
+   },
+   "lv": {
+    "titre": "5 nodevības piemēri cilvēka ar RPT prātā"
+   },
+   "tr": {
+    "titre": "BPD'si olan birinin zihninde ihanetin 5 örneği"
    }
   },
   {
@@ -43,6 +83,86 @@
      "The thoughts: 'They're tired of me.'",
      "'I've done something wrong.'",
      "'They're going to leave me.'"
+    ]
+   },
+   "bg": {
+    "nom": "Изоставяне при нужда от пространство",
+    "accroche": "",
+    "colonne": [
+     "¶ Ситуацията: партньор казва, че тази вечер иска да е сам.",
+     "Мислите: „Омръзнах му.“",
+     "„Направил съм нещо грешно.“",
+     "„Ще ме напусне.“"
+    ]
+   },
+   "cs": {
+    "nom": "Opuštění, když někdo chce prostor",
+    "accroche": "",
+    "colonne": [
+     "¶ Situace: partner říká, že chce dnes večer být sám.",
+     "Myšlenky: „Už ho nudím.“",
+     "„Udělal jsem něco špatně.“",
+     "„Opustí mě.“"
+    ]
+   },
+   "de": {
+    "nom": "Sich verlassen fühlen, wenn jemand Raum braucht",
+    "accroche": "",
+    "colonne": [
+     "¶ Die Situation: Der Partner sagt, er brauche heute Abend etwas Zeit für sich.",
+     "Die Gedanken: „Er hat mich satt.“",
+     "„Ich habe etwas falsch gemacht.“",
+     "„Er wird mich verlassen.“"
+    ]
+   },
+   "es-419": {
+    "nom": "Sentirte abandonado si alguien pide espacio",
+    "accroche": "",
+    "colonne": [
+     "¶ La situación: tu pareja dice que necesita tiempo a solas esta noche.",
+     "Los pensamientos: «Está harto de mí».",
+     "«Hice algo mal».",
+     "«Me va a dejar»."
+    ]
+   },
+   "hu": {
+    "nom": "Elhagyottnak érzed magad, ha tér kell a másiknak",
+    "accroche": "",
+    "colonne": [
+     "¶ A helyzet: a társad azt mondja, ma este egyedül szeretne lenni.",
+     "A gondolatok: „Elege van belőlem.”",
+     "„Valamit rosszul csináltam.”",
+     "„Elhagy majd.”"
+    ]
+   },
+   "it": {
+    "nom": "Sentirsi abbandonati se qualcuno vuole spazio",
+    "accroche": "",
+    "colonne": [
+     "¶ La situazione: il partner dice di aver bisogno di stare un po' da solo stasera.",
+     "I pensieri: «Si è stancato di me».",
+     "«Ho sbagliato qualcosa».",
+     "«Mi lascerà»."
+    ]
+   },
+   "lv": {
+    "nom": "Pamestības sajūta, kad kāds grib telpu",
+    "accroche": "",
+    "colonne": [
+     "¶ Situācija: partneris saka, ka šovakar vēlas būt viens.",
+     "Domas: „Es viņam apnicis.”",
+     "„Esmu kaut ko izdarījis nepareizi.”",
+     "„Viņš mani pametīs.”"
+    ]
+   },
+   "tr": {
+    "nom": "Biri alan isteyince terk edilmiş hissetmek",
+    "accroche": "",
+    "colonne": [
+     "¶ Durum: partner bu akşam biraz yalnız kalmak istediğini söyler.",
+     "Düşünceler: „Benden bıktı.”",
+     "„Bir şeyi yanlış yaptım.”",
+     "„Beni bırakacak.”"
     ]
    }
   },
@@ -61,6 +181,86 @@
      "I check my meals with the calyra app, so i know i've eaten before i reply."
     ],
     "chute": "Eat first, then answer."
+   },
+   "bg": {
+    "nom": "Гладът оцветява всичко",
+    "accroche": "",
+    "colonne": [
+     "¶ Когато не си ял, всяко съобщение звучи по-студено.",
+     "Едно истинско хранене може да смекчи първата реакция.",
+     "Гледам храната си с приложението calyra, за да не отговарям на гладно."
+    ],
+    "chute": "Първо хапни, после отговори."
+   },
+   "cs": {
+    "nom": "Hlad zabarvuje všechno",
+    "accroche": "",
+    "colonne": [
+     "¶ Když jsi nejedl, každá zpráva zní chladněji.",
+     "Pořádné jídlo může zmírnit první reakci.",
+     "V aplikaci calyra se dívám na svá jídla, abych neodpovídal hladový."
+    ],
+    "chute": "Nejdřív se najez, pak odpověz."
+   },
+   "de": {
+    "nom": "Hunger färbt alles ein",
+    "accroche": "",
+    "colonne": [
+     "¶ Wenn du nichts gegessen hast, klingt jede Nachricht kälter.",
+     "Eine richtige Mahlzeit kann die erste Reaktion mildern.",
+     "Ich prüfe meine Mahlzeiten mit der calyra-App, damit ich gegessen habe, bevor ich antworte."
+    ],
+    "chute": "Erst essen, dann antworten."
+   },
+   "es-419": {
+    "nom": "El hambre tiñe todo",
+    "accroche": "",
+    "colonne": [
+     "¶ Cuando no has comido, cada mensaje suena más frío.",
+     "Una buena comida puede suavizar la primera reacción.",
+     "Reviso mis comidas con la app calyra para saber que comí antes de responder."
+    ],
+    "chute": "Primero come, luego responde."
+   },
+   "hu": {
+    "nom": "Éhesen minden szín másabb",
+    "accroche": "",
+    "colonne": [
+     "¶ Ha nem ettél, minden üzenet hidegebbnek hangzik.",
+     "Egy rendes étkezés puhíthatja az első reakciót.",
+     "A calyra alkalmazással nézem, ettem-e, mielőtt válaszolok."
+    ],
+    "chute": "Előbb egyél, aztán válaszolj."
+   },
+   "it": {
+    "nom": "La fame colora ogni cosa",
+    "accroche": "",
+    "colonne": [
+     "¶ Quando non hai mangiato, ogni messaggio suona più freddo.",
+     "Un pasto vero può ammorbidire la prima reazione.",
+     "Controllo i miei pasti con l'app calyra, così so di aver mangiato prima di rispondere."
+    ],
+    "chute": "Prima mangia, poi rispondi."
+   },
+   "lv": {
+    "nom": "Izsalkums iekrāso visu",
+    "accroche": "",
+    "colonne": [
+     "¶ Kad neesi ēdis, katra ziņa izklausās aukstāka.",
+     "Pilnvērtīga maltīte var mīkstināt pirmo reakciju.",
+     "Lietotnē calyra skatos savas maltītes, lai neatbildētu izsalcis."
+    ],
+    "chute": "Vispirms paēd, tad atbildi."
+   },
+   "tr": {
+    "nom": "Açlık her şeyi soğuk gösterir",
+    "accroche": "",
+    "colonne": [
+     "¶ Yemediğinde her mesaj daha soğuk gelir.",
+     "Düzgün bir öğün ilk tepkiyi yumuşatabilir.",
+     "Cevap vermeden önce yediğimi calyra uygulamasıyla kontrol ediyorum."
+    ],
+    "chute": "Önce ye, sonra cevapla."
    }
   },
   {
@@ -76,6 +276,78 @@
      "¶ The situation: someone who was affectionate becomes quieter or less attentive.",
      "The thoughts: 'They've changed their mind about me.'",
      "'They don't love me like they used to.'"
+    ]
+   },
+   "bg": {
+    "nom": "Предателство, когато някой се променя",
+    "accroche": "",
+    "colonne": [
+     "¶ Ситуацията: някой, който е бил нежен, става по-мълчалив или по-невнимателен.",
+     "Мислите: „Променил е мнението си за мен.“",
+     "„Не ме обича както преди.“"
+    ]
+   },
+   "cs": {
+    "nom": "Zrada, když se někdo změní",
+    "accroche": "",
+    "colonne": [
+     "¶ Situace: někdo, kdo býval něžný, je tišší nebo méně pozorný.",
+     "Myšlenky: „Změnil na mě názor.“",
+     "„Nemá mě rád jako dřív.“"
+    ]
+   },
+   "de": {
+    "nom": "Sich verraten fühlen, wenn jemand sich ändert",
+    "accroche": "",
+    "colonne": [
+     "¶ Die Situation: Jemand, der zärtlich war, wird stiller oder weniger aufmerksam.",
+     "Die Gedanken: „Er denkt anders über mich.“",
+     "„Er liebt mich nicht mehr wie früher.“"
+    ]
+   },
+   "es-419": {
+    "nom": "Sentirte traicionado cuando alguien cambia",
+    "accroche": "",
+    "colonne": [
+     "¶ La situación: alguien que era cariñoso se vuelve más callado o menos atento.",
+     "Los pensamientos: «Cambió de opinión sobre mí».",
+     "«Ya no me quiere como antes»."
+    ]
+   },
+   "hu": {
+    "nom": "Árulásnak érzed, ha valaki megváltozik",
+    "accroche": "",
+    "colonne": [
+     "¶ A helyzet: aki eddig kedves volt, csendesebb vagy figyelmetlenebb lesz.",
+     "A gondolatok: „Meggondolta magát velem kapcsolatban.”",
+     "„Már nem szeret úgy, mint régen.”"
+    ]
+   },
+   "it": {
+    "nom": "Sentirsi traditi quando qualcuno cambia",
+    "accroche": "",
+    "colonne": [
+     "¶ La situazione: qualcuno che era affettuoso diventa più silenzioso o meno attento.",
+     "I pensieri: «Ha cambiato idea su di me».",
+     "«Non mi ama più come prima»."
+    ]
+   },
+   "lv": {
+    "nom": "Nodevība, kad kāds mainās",
+    "accroche": "",
+    "colonne": [
+     "¶ Situācija: kāds, kas bija mīļš, kļūst klusāks vai mazāk uzmanīgs.",
+     "Domas: „Viņš pārdomājis par mani.”",
+     "„Viņš mani vairs nemīl kā agrāk.”"
+    ]
+   },
+   "tr": {
+    "nom": "Biri değişince ihanete uğramış hissetmek",
+    "accroche": "",
+    "colonne": [
+     "¶ Durum: eskiden sevecen olan biri sessizleşir ya da ilgisizleşir.",
+     "Düşünceler: „Hakkımda fikrini değiştirdi.”",
+     "„Eskisi gibi sevmiyor.”"
     ]
    }
   },
@@ -93,6 +365,78 @@
      "The thoughts: 'I've been replaced.'",
      "'Everyone else comes before me.'"
     ]
+   },
+   "bg": {
+    "nom": "Предателство при променени планове",
+    "accroche": "",
+    "colonne": [
+     "¶ Ситуацията: близък приятел отменя планове или не отговаря на съобщение.",
+     "Мислите: „Заместили са ме.“",
+     "„Всички други са преди мен.“"
+    ]
+   },
+   "cs": {
+    "nom": "Zrada, když se změní plány",
+    "accroche": "",
+    "colonne": [
+     "¶ Situace: blízký přítel ruší plány nebo neodpoví na zprávu.",
+     "Myšlenky: „Nahradili mě.“",
+     "„Všichni ostatní jsou před mnou.“"
+    ]
+   },
+   "de": {
+    "nom": "Sich verraten fühlen, wenn Pläne platzen",
+    "accroche": "",
+    "colonne": [
+     "¶ Die Situation: Ein enger Freund sagt Pläne ab oder antwortet nicht auf eine Nachricht.",
+     "Die Gedanken: „Ich wurde ersetzt.“",
+     "„Alle anderen sind wichtiger als ich.“"
+    ]
+   },
+   "es-419": {
+    "nom": "Sentirte traicionado cuando cambian los planes",
+    "accroche": "",
+    "colonne": [
+     "¶ La situación: un amigo cercano cancela planes o no responde un mensaje.",
+     "Los pensamientos: «Me reemplazaron».",
+     "«Todos van antes que yo»."
+    ]
+   },
+   "hu": {
+    "nom": "Árulásnak érzed, ha változnak a tervek",
+    "accroche": "",
+    "colonne": [
+     "¶ A helyzet: egy közeli barát lemondja a találkozót, vagy nem válaszol.",
+     "A gondolatok: „Lecseréltek.”",
+     "„Mindenki fontosabb nálam.”"
+    ]
+   },
+   "it": {
+    "nom": "Sentirsi traditi quando i piani cambiano",
+    "accroche": "",
+    "colonne": [
+     "¶ La situazione: un amico stretto annulla i piani o non risponde a un messaggio.",
+     "I pensieri: «Mi hanno sostituito».",
+     "«Tutti vengono prima di me»."
+    ]
+   },
+   "lv": {
+    "nom": "Nodevība, kad plāni mainās",
+    "accroche": "",
+    "colonne": [
+     "¶ Situācija: tuvs draugs atceļ plānus vai neatbild uz ziņu.",
+     "Domas: „Mani ir aizstājuši.”",
+     "„Visi citi ir svarīgāki par mani.”"
+    ]
+   },
+   "tr": {
+    "nom": "Planlar değişince ihanete uğramış hissetmek",
+    "accroche": "",
+    "colonne": [
+     "¶ Durum: yakın bir arkadaş planı iptal eder ya da mesaja cevap vermez.",
+     "Düşünceler: „Yerime biri geçti.”",
+     "„Herkes benden önce geliyor.”"
+    ]
    }
   },
   {
@@ -109,6 +453,78 @@
      "Looking at a painting from three distances is practice at seeing more than one meaning.",
      "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
     ]
+   },
+   "bg": {
+    "nom": "Пауза преди да тълкуваш",
+    "accroche": "",
+    "colonne": [
+     "¶ Първото четене на ситуацията не винаги е цялата история.",
+     "Гледането на картина от три разстояния тренира да виждаш повече от едно значение.",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му, със zoom върху детайлите, които иначе би изпуснал"
+    ]
+   },
+   "cs": {
+    "nom": "Pauza před výkladem",
+    "accroche": "",
+    "colonne": [
+     "¶ První výklad situace není vždy celý příběh.",
+     "Dívat se na obraz ze tří vzdáleností trénuje vidět víc než jeden význam.",
+     "_tip_: používám aplikaci artura, každý den jedno dílo s příběhem a přiblížením detailů, kterých bys jinak nevšiml"
+    ]
+   },
+   "de": {
+    "nom": "Eine Pause vor dem Deuten",
+    "accroche": "",
+    "colonne": [
+     "¶ Die erste Deutung einer Situation ist nicht immer die ganze Geschichte.",
+     "Ein Gemälde aus drei Entfernungen zu betrachten übt, mehr als eine Bedeutung zu sehen.",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ]
+   },
+   "es-419": {
+    "nom": "Una pausa antes de interpretar",
+    "accroche": "",
+    "colonne": [
+     "¶ La primera lectura de una situación no siempre es toda la historia.",
+     "Mirar un cuadro desde tres distancias es práctica para ver más de un significado.",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ]
+   },
+   "hu": {
+    "nom": "Egy szünet értelmezés előtt",
+    "accroche": "",
+    "colonne": [
+     "¶ Az első olvasat nem mindig a teljes történet.",
+     "Egy festményt három távolságból nézni gyakorlat a többféle jelentés meglátására.",
+     "_pro tip_: az artura alkalmazást használom, napi egy műalkotás a történetével, ráközelítve a részletekre, amiket kihagynál"
+    ]
+   },
+   "it": {
+    "nom": "Una pausa prima di interpretare",
+    "accroche": "",
+    "colonne": [
+     "¶ La prima lettura di una situazione non è sempre tutta la storia.",
+     "Guardare un quadro da tre distanze è un esercizio per vedere più di un significato.",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ]
+   },
+   "lv": {
+    "nom": "Pauze pirms interpretēšanas",
+    "accroche": "",
+    "colonne": [
+     "¶ Pirmais situācijas izlasījums ne vienmēr ir viss stāsts.",
+     "Gleznas skatīšanās no trīs attālumiem trenē redzēt vairāk nekā vienu nozīmi.",
+     "_padoms_: lietoju artura, katru dienu viens mākslas darbs ar savu stāstu, pietuvinot detaļas, ko citādi palaistu garām"
+    ]
+   },
+   "tr": {
+    "nom": "Yorumlamadan önce bir duraklama",
+    "accroche": "",
+    "colonne": [
+     "¶ Bir durumun ilk okuması her zaman bütün hikaye değildir.",
+     "Bir tabloya üç farklı mesafeden bakmak, birden fazla anlam görme pratiğidir.",
+     "_ipucu_: artura kullanıyorum, her gün bir eser ve hikayesi, kaçıracağın detaylara yakınlaşarak"
+    ]
    }
   },
   {
@@ -124,6 +540,78 @@
      "¶ The situation: a partner explains how something hurt them.",
      "The thoughts: 'They think i'm a terrible person.'",
      "'They don't accept me.'"
+    ]
+   },
+   "bg": {
+    "nom": "Предателство при посочена грешка",
+    "accroche": "",
+    "colonne": [
+     "¶ Ситуацията: партньор обяснява как нещо го е наранило.",
+     "Мислите: „Мисли ме за ужасен човек.“",
+     "„Не ме приема.“"
+    ]
+   },
+   "cs": {
+    "nom": "Zrada, když někdo vytkne chybu",
+    "accroche": "",
+    "colonne": [
+     "¶ Situace: partner vysvětluje, čím ho něco zranilo.",
+     "Myšlenky: „Myslí si, že jsem hrozný člověk.“",
+     "„Nepřijímá mě.“"
+    ]
+   },
+   "de": {
+    "nom": "Sich verraten fühlen bei Kritik an Fehlern",
+    "accroche": "",
+    "colonne": [
+     "¶ Die Situation: Der Partner erklärt, wie ihn etwas verletzt hat.",
+     "Die Gedanken: „Er hält mich für einen schrecklichen Menschen.“",
+     "„Er akzeptiert mich nicht.“"
+    ]
+   },
+   "es-419": {
+    "nom": "Sentirte traicionado si te señalan errores",
+    "accroche": "",
+    "colonne": [
+     "¶ La situación: tu pareja explica cómo algo la lastimó.",
+     "Los pensamientos: «Cree que soy una persona terrible».",
+     "«No me acepta»."
+    ]
+   },
+   "hu": {
+    "nom": "Árulásnak érzed, ha hibára mutatnak rá",
+    "accroche": "",
+    "colonne": [
+     "¶ A helyzet: a társad elmondja, mi fájt neki.",
+     "A gondolatok: „Szörnyű embernek tart.”",
+     "„Nem fogad el engem.”"
+    ]
+   },
+   "it": {
+    "nom": "Sentirsi traditi se ti fanno notare errori",
+    "accroche": "",
+    "colonne": [
+     "¶ La situazione: il partner spiega come qualcosa lo ha ferito.",
+     "I pensieri: «Pensa che io sia una persona terribile».",
+     "«Non mi accetta»."
+    ]
+   },
+   "lv": {
+    "nom": "Nodevība, kad norāda uz kļūdām",
+    "accroche": "",
+    "colonne": [
+     "¶ Situācija: partneris izskaidro, kā kaut kas viņu ir sāpinājis.",
+     "Domas: „Viņš domā, ka esmu briesmīgs cilvēks.”",
+     "„Viņš mani nepieņem.”"
+    ]
+   },
+   "tr": {
+    "nom": "Biri hatayı söyleyince ihanete uğramış hissetmek",
+    "accroche": "",
+    "colonne": [
+     "¶ Durum: partner bir şeyin onu nasıl incittiğini anlatır.",
+     "Düşünceler: „Beni berbat biri sanıyor.”",
+     "„Beni kabul etmiyor.”"
     ]
    }
   },
@@ -142,6 +630,86 @@
      "'They're withdrawing their love.'"
     ],
     "chute": "These are common thoughts, not a diagnosis. A therapist can help."
+   },
+   "bg": {
+    "nom": "Предателство при поставени граници",
+    "accroche": "",
+    "colonne": [
+     "¶ Ситуацията: някой казва „Обичам те, но няма да търпя викове.“",
+     "Мислите: „Изоставят ме, когато най-много имам нужда.“",
+     "„Оттеглят любовта си.“"
+    ],
+    "chute": "Това са чести мисли, не диагноза. Терапевт може да помогне."
+   },
+   "cs": {
+    "nom": "Zrada, když někdo vymezí hranice",
+    "accroche": "",
+    "colonne": [
+     "¶ Situace: někdo řekne „Miluju tě, ale nenechám na sebe křičet.“",
+     "Myšlenky: „Opouští mě, když ho nejvíc potřebuju.“",
+     "„Bere mi svou lásku.“"
+    ],
+    "chute": "Jsou to časté myšlenky, ne diagnóza. Pomoci může terapeut."
+   },
+   "de": {
+    "nom": "Sich verraten fühlen bei Grenzen",
+    "accroche": "",
+    "colonne": [
+     "¶ Die Situation: Jemand sagt: „Ich liebe dich, aber ich lasse mich nicht anschreien.“",
+     "Die Gedanken: „Er verlässt mich, wenn ich ihn am meisten brauche.“",
+     "„Er entzieht mir seine Liebe.“"
+    ],
+    "chute": "Das sind häufige Gedanken, keine Diagnose. Eine Therapeutin oder ein Therapeut kann helfen."
+   },
+   "es-419": {
+    "nom": "Sentirte traicionado ante un límite",
+    "accroche": "",
+    "colonne": [
+     "¶ La situación: alguien dice «Te quiero, pero no voy a aceptar gritos».",
+     "Los pensamientos: «Me abandona cuando más lo necesito».",
+     "«Me quita su amor»."
+    ],
+    "chute": "Son pensamientos comunes, no un diagnóstico. Un terapeuta puede ayudar."
+   },
+   "hu": {
+    "nom": "Árulásnak érzed, ha határt húznak",
+    "accroche": "",
+    "colonne": [
+     "¶ A helyzet: valaki azt mondja: „Szeretlek, de nem hagyom, hogy kiabálj velem.”",
+     "A gondolatok: „Elhagy, amikor a legjobban szükségem van rá.”",
+     "„Megvonja tőlem a szeretetét.”"
+    ],
+    "chute": "Ezek gyakori gondolatok, nem diagnózis. Terapeuta segíthet."
+   },
+   "it": {
+    "nom": "Sentirsi traditi di fronte a un limite",
+    "accroche": "",
+    "colonne": [
+     "¶ La situazione: qualcuno dice «Ti amo, ma non accetto di essere urlato contro».",
+     "I pensieri: «Mi abbandona proprio quando ho più bisogno».",
+     "«Mi toglie il suo amore»."
+    ],
+    "chute": "Sono pensieri comuni, non una diagnosi. Un terapeuta può aiutare."
+   },
+   "lv": {
+    "nom": "Nodevība, kad kāds liek robežas",
+    "accroche": "",
+    "colonne": [
+     "¶ Situācija: kāds saka: „Es tevi mīlu, bet nepieļaušu, ka uz mani kliedz.”",
+     "Domas: „Viņš mani pamet tad, kad man vajag visvairāk.”",
+     "„Viņš atņem savu mīlestību.”"
+    ],
+    "chute": "Šīs ir bieži sastopamas domas, nevis diagnoze. Terapeits var palīdzēt."
+   },
+   "tr": {
+    "nom": "Biri sınır koyunca ihanete uğramış hissetmek",
+    "accroche": "",
+    "colonne": [
+     "¶ Durum: biri „Seni seviyorum ama bana bağırılmasına izin vermem” der.",
+     "Düşünceler: „En çok ihtiyacım varken beni terk ediyor.”",
+     "„Sevgisini geri çekiyor.”"
+    ],
+    "chute": "Bunlar yaygın düşüncelerdir, teşhis değildir. Bir terapist yardımcı olabilir."
    }
   }
  ],

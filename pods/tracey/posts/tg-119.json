@@ -12,10 +12,26 @@
  },
  "notes": "Remake d'un post prouvé de @thementalhealthmouse (gabarit carte, ses illustrations remplacées, sa souris jamais reprise) : « 5 Ways Depression Looks Different in Borderline Personality Disorder (BPD) », 117000 vues (18/12). Slide Calyra (repas 3f785ee8, sans logo ni « pro tip ») et slide Artura (tableau a-trone-or) ajoutées ; ses items gardés.",
  "titre": {
-  "en": "5 Ways Depression Looks Different in Borderline Personality Disorder (BPD)"
+  "en": "5 Ways Depression Looks Different in Borderline Personality Disorder (BPD)",
+  "bg": "5 начина, по които депресията изглежда различно при гранично личностово разстройство (ГЛР)",
+  "cs": "5 způsobů, jak vypadá deprese jinak u hraniční poruchy osobnosti (HPO)",
+  "de": "5 Wege, wie Depression bei der Borderline-Persönlichkeitsstörung (BPS) anders aussieht",
+  "es-419": "5 formas en que la depresión se ve distinta en el trastorno límite de la personalidad (TLP)",
+  "hu": "5 módon más a depresszió borderline személyiségzavarban (BPD)",
+  "it": "5 modi in cui la depressione appare diversa nel disturbo borderline di personalità (DBP)",
+  "lv": "5 veidi, kā depresija izskatās savādāk robežstāvokļa personības traucējumu (RPT) gadījumā",
+  "tr": "Sınır kişilik bozukluğunda (BPD) depresyonun farklı görünmesinin 5 yolu"
  },
  "legendes": {
-  "en": "#bpd #depression #borderline #mentalhealth #psychology"
+  "en": "#bpd #depression #borderline #mentalhealth #psychology",
+  "bg": "#глр #депресия #гранично #психичноздраве #психология",
+  "cs": "#hpo #deprese #hraniční #duševnízdraví #psychologie",
+  "de": "#bps #depression #borderline #psychischegesundheit #psychologie",
+  "es-419": "#tlp #depresion #borderline #saludmental #psicologia",
+  "hu": "#bpd #depresszió #borderline #mentálishigiéné #pszichológia",
+  "it": "#borderline #depressione #dbp #salutementale #psicologia",
+  "lv": "#rpt #depresija #robežstāvoklis #garīgāveselība #psiholoģija",
+  "tr": "#bpd #depresyon #sınırkişilik #ruhsağlığı #psikoloji"
  },
  "banque": {
   "images/banque/repas-119.jpg": "3f785ee8-7f76-41bd-bd83-4cfaefb64cd3",
@@ -27,6 +43,30 @@
    "photo": "images/photos/ic119-0.jpg",
    "en": {
     "titre": "5 Ways Depression Looks Different in Borderline Personality Disorder (BPD)"
+   },
+   "bg": {
+    "titre": "5 начина, по които депресията е различна при гранично разстройство (BPD)"
+   },
+   "cs": {
+    "titre": "5 způsobů, jak vypadá deprese jinak u hraniční poruchy osobnosti (HPO)"
+   },
+   "de": {
+    "titre": "5 Wege, wie Depression bei der Borderline-Persönlichkeitsstörung (BPS) anders aussieht"
+   },
+   "es-419": {
+    "titre": "5 formas en que la depresión se ve distinta en el trastorno límite de la personalidad (TLP)"
+   },
+   "hu": {
+    "titre": "5 módon más a depresszió borderline személyiségzavarban (BPD)"
+   },
+   "it": {
+    "titre": "5 modi in cui la depressione appare diversa nel disturbo borderline di personalità (DBP)"
+   },
+   "lv": {
+    "titre": "5 veidi, kā depresija izskatās savādāk robežstāvokļa personības traucējumu (RPT) gadījumā"
+   },
+   "tr": {
+    "titre": "Sınır kişilik bozukluğunda (BPD) depresyonun farklı görünmesinin 5 yolu"
    }
   },
   {
@@ -43,6 +83,86 @@
      "You feel hollow or emotionally numb.",
      "Nothing seems to satisfy you.",
      "You feel disconnected from yourself."
+    ]
+   },
+   "bg": {
+    "nom": "Хронична празнота, а не тъга",
+    "accroche": "",
+    "colonne": [
+     "¶ Едно от най-разпознаваемите преживявания при ГЛР е постоянното усещане за празнота.",
+     "Чувстваш се празен или емоционално вцепенен.",
+     "Нищо не те задоволява.",
+     "Чувстваш се откъснат от себе си."
+    ]
+   },
+   "cs": {
+    "nom": "Chronická prázdnota místo smutku",
+    "accroche": "",
+    "colonne": [
+     "¶ Jedním z nejznámějších prožitků u HPO je trvalý pocit prázdnoty.",
+     "Cítíš se vyprázdněný nebo emočně otupělý.",
+     "Nic tě neuspokojuje.",
+     "Cítíš se odpojený od sebe."
+    ]
+   },
+   "de": {
+    "nom": "Chronische Leere statt Traurigkeit",
+    "accroche": "",
+    "colonne": [
+     "¶ Eine der bekanntesten Erfahrungen bei BPS ist ein anhaltendes Gefühl von Leere.",
+     "Du fühlst dich hohl oder emotional taub.",
+     "Nichts scheint dich zu befriedigen.",
+     "Du fühlst dich von dir selbst getrennt."
+    ]
+   },
+   "es-419": {
+    "nom": "Vacío crónico en lugar de tristeza",
+    "accroche": "",
+    "colonne": [
+     "¶ Una de las experiencias más reconocidas del TLP es una sensación persistente de vacío.",
+     "Te sientes hueco o emocionalmente entumecido.",
+     "Nada parece satisfacerte.",
+     "Te sientes desconectado de ti mismo."
+    ]
+   },
+   "hu": {
+    "nom": "Krónikus ürességérzet, nem szomorúság",
+    "accroche": "",
+    "colonne": [
+     "¶ A BPD egyik leggyakoribb tapasztalata az állandó ürességérzet.",
+     "Üresnek vagy érzelmileg zsibbadtnak érzed magad.",
+     "Semmi sem tölt el.",
+     "Elszakadtnak érzed magad önmagadtól."
+    ]
+   },
+   "it": {
+    "nom": "Vuoto cronico invece di tristezza",
+    "accroche": "",
+    "colonne": [
+     "¶ Una delle esperienze più riconosciute legate al DBP è una sensazione persistente di vuoto.",
+     "Ti senti vuoto o emotivamente anestetizzato.",
+     "Niente sembra soddisfarti.",
+     "Ti senti scollegato da te stesso."
+    ]
+   },
+   "lv": {
+    "nom": "Hroniska tukšuma sajūta",
+    "accroche": "",
+    "colonne": [
+     "¶ Viena no atpazīstamākajām RPT pieredzēm ir pastāvīga tukšuma sajūta.",
+     "Jūties tukšs vai emocionāli notrulis.",
+     "Nekas nešķiet apmierinošs.",
+     "Jūties atslēgts no sevis."
+    ]
+   },
+   "tr": {
+    "nom": "Üzüntü değil, kronik boşluk",
+    "accroche": "",
+    "colonne": [
+     "¶ BPD ile en çok ilişkilendirilen deneyimlerden biri sürekli boşluk hissidir.",
+     "İçin boş ya da duygusal olarak uyuşuk.",
+     "Hiçbir şey seni doyurmaz.",
+     "Kendinden kopuk hissedersin."
     ]
    }
   },
@@ -61,6 +181,86 @@
      "I check my meals with the calyra app, so i know i've eaten before a hard conversation."
     ],
     "chute": "A steady plate won't fix it, but it helps."
+   },
+   "bg": {
+    "nom": "Редовната храна стабилизира дните",
+    "accroche": "",
+    "colonne": [
+     "¶ Когато емоциите се люшкат, простите рутини помагат.",
+     "Редовното хранене дава на деня няколко опорни точки.",
+     "Гледам храната си с приложението calyra, за да не започвам труден разговор на гладно."
+    ],
+    "chute": "Стабилната чиния не решава всичко, но помага."
+   },
+   "cs": {
+    "nom": "Pravidelné jídlo stabilizuje dny",
+    "accroche": "",
+    "colonne": [
+     "¶ Když emoce kolísají, pomáhají jednoduché rutiny.",
+     "Pravidelné jídlo dává dni pár pevných bodů.",
+     "V aplikaci calyra se dívám na svá jídla, abych do těžkého rozhovoru nešel hladový."
+    ],
+    "chute": "Stabilní talíř to nevyřeší, ale pomůže."
+   },
+   "de": {
+    "nom": "Feste Mahlzeiten geben den Tagen Halt",
+    "accroche": "",
+    "colonne": [
+     "¶ Wenn Gefühle schwanken, helfen einfache Routinen.",
+     "Zu festen Zeiten zu essen gibt dem Tag ein paar Fixpunkte.",
+     "Ich prüfe meine Mahlzeiten mit der calyra-App, damit ich vor einem schwierigen Gespräch sicher gegessen habe."
+    ],
+    "chute": "Ein stetiger Teller löst nichts, aber er hilft."
+   },
+   "es-419": {
+    "nom": "Comer con horarios da estabilidad",
+    "accroche": "",
+    "colonne": [
+     "¶ Cuando las emociones oscilan, las rutinas simples ayudan.",
+     "Comer a horas regulares le da al día algunos puntos fijos.",
+     "Reviso mis comidas con la app calyra para saber que comí antes de una conversación difícil."
+    ],
+    "chute": "Un plato constante no lo arregla, pero ayuda."
+   },
+   "hu": {
+    "nom": "A rendszeres étkezés tartást ad",
+    "accroche": "",
+    "colonne": [
+     "¶ Ha az érzelmek hullámzanak, az egyszerű rutin segít.",
+     "A rendszeres étkezés fix pontokat ad a naphoz.",
+     "A calyra alkalmazással nézem, ettem-e egy nehéz beszélgetés előtt."
+    ],
+    "chute": "Egy rendes étkezés nem old meg mindent, de segít."
+   },
+   "it": {
+    "nom": "I pasti regolari stabilizzano le giornate",
+    "accroche": "",
+    "colonne": [
+     "¶ Quando le emozioni oscillano, le routine semplici aiutano.",
+     "Mangiare a orari regolari dà alla giornata qualche punto fermo.",
+     "Controllo i miei pasti con l'app calyra, così so di aver mangiato prima di una conversazione difficile."
+    ],
+    "chute": "Un piatto regolare non risolve, ma aiuta."
+   },
+   "lv": {
+    "nom": "Regulāras maltītes stabilizē dienas",
+    "accroche": "",
+    "colonne": [
+     "¶ Kad emocijas šūpojas, palīdz vienkārši ieradumi.",
+     "Regulāra ēšana dod dienai dažus pastāvīgus punktus.",
+     "Lietotnē calyra skatos savas maltītes, lai neietu uz grūtu sarunu izsalcis."
+    ],
+    "chute": "Stabils šķīvis visu neatrisina, bet palīdz."
+   },
+   "tr": {
+    "nom": "Düzenli öğünler günleri dengeler",
+    "accroche": "",
+    "colonne": [
+     "¶ Duygular dalgalanırken basit rutinler yardımcı olur.",
+     "Düzenli saatlerde yemek güne birkaç sabit nokta verir.",
+     "Zor bir konuşmadan önce yediğimi calyra uygulamasıyla kontrol ediyorum."
+    ],
+    "chute": "Dengeli bir tabak her şeyi çözmez ama yardımcı olur."
    }
   },
   {
@@ -77,6 +277,86 @@
      "A delayed text response triggers intense distress.",
      "Small disagreements feel devastating.",
      "You struggle to recover after feeling rejected."
+    ]
+   },
+   "bg": {
+    "nom": "Емоционални сривове след конфликт",
+    "accroche": "",
+    "colonne": [
+     "¶ Връзките и усещането за отхвърляне могат да имат силно емоционално въздействие.",
+     "Забавен отговор на съобщение предизвиква силен дистрес.",
+     "Малки разправии изглеждат опустошителни.",
+     "Трудно се съвземаш след отхвърляне."
+    ]
+   },
+   "cs": {
+    "nom": "Emoční zhroucení po konfliktu",
+    "accroche": "",
+    "colonne": [
+     "¶ Vztahy a pocit odmítnutí mohou mít silný emoční dopad.",
+     "Zpožděná odpověď na zprávu vyvolá silné trápení.",
+     "Drobné neshody působí zničujícím dojmem.",
+     "Těžko se vzpamatováváš po odmítnutí."
+    ]
+   },
+   "de": {
+    "nom": "Emotionale Einbrüche nach Konflikten",
+    "accroche": "",
+    "colonne": [
+     "¶ Beziehungen und gefühlte Ablehnung können emotional sehr stark wirken.",
+     "Eine späte Antwort auf eine Nachricht löst intensive Belastung aus.",
+     "Kleine Meinungsverschiedenheiten fühlen sich verheerend an.",
+     "Du erholst dich nur schwer, wenn du dich abgelehnt fühlst."
+    ]
+   },
+   "es-419": {
+    "nom": "Caídas emocionales tras un conflicto",
+    "accroche": "",
+    "colonne": [
+     "¶ Las relaciones y el rechazo percibido pueden tener un fuerte impacto emocional.",
+     "Una respuesta tardía a un mensaje provoca un malestar intenso.",
+     "Los desacuerdos pequeños se sienten devastadores.",
+     "Te cuesta recuperarte después de sentirte rechazado."
+    ]
+   },
+   "hu": {
+    "nom": "Érzelmi összeomlás konfliktus után",
+    "accroche": "",
+    "colonne": [
+     "¶ A kapcsolatok és az elutasítás érzete erős hatással lehet.",
+     "Egy késői válasz heves szorongást vált ki.",
+     "Apró vita is összetörőnek tűnik.",
+     "Nehezen heverszel ki az elutasítás érzéséből."
+    ]
+   },
+   "it": {
+    "nom": "Crolli emotivi dopo un conflitto",
+    "accroche": "",
+    "colonne": [
+     "¶ Le relazioni e il rifiuto percepito possono avere un forte impatto emotivo.",
+     "Una risposta in ritardo a un messaggio scatena un disagio intenso.",
+     "Piccoli disaccordi sembrano devastanti.",
+     "Fai fatica a riprenderti dopo esserti sentito rifiutato."
+    ]
+   },
+   "lv": {
+    "nom": "Emocionālas sagrāves pēc konflikta",
+    "accroche": "",
+    "colonne": [
+     "¶ Attiecības un sajūta, ka tevi noraida, var radīt spēcīgu emocionālu ietekmi.",
+     "Novēlota atbilde uz ziņu izraisa spēcīgas ciešanas.",
+     "Nelieli strīdi šķiet postoši.",
+     "Grūti atgūties pēc noraidījuma sajūtas."
+    ]
+   },
+   "tr": {
+    "nom": "Çatışma sonrası duygusal çöküş",
+    "accroche": "",
+    "colonne": [
+     "¶ İlişkiler ve reddedilme hissi güçlü bir etki yaratabilir.",
+     "Gecikmiş bir mesaj yoğun sıkıntı yaratır.",
+     "Küçük tartışmalar yıkıcı gelir.",
+     "Reddedildikten sonra toparlanmak zordur."
     ]
    }
   },
@@ -95,6 +375,86 @@
      "You blame yourself for relationship problems.",
      "You replay conversations and regret everything you said."
     ]
+   },
+   "bg": {
+    "nom": "Силна самоненавист и срам",
+    "accroche": "",
+    "colonne": [
+     "¶ ГЛР може да включва болезнено и нестабилно усещане за себе си.",
+     "Чувстваш се недостоен за обич.",
+     "Обвиняваш себе си за проблемите във връзките.",
+     "Преповтаряш разговорите и съжаляваш за всичко казано."
+    ]
+   },
+   "cs": {
+    "nom": "Silná sebenenávist a stud",
+    "accroche": "",
+    "colonne": [
+     "¶ HPO může zahrnovat bolestivý a nestabilní pocit sebe sama.",
+     "Cítíš se zásadně nemilovatelný.",
+     "Obviňuješ se z problémů ve vztazích.",
+     "Přehráváš rozhovory a lituješ všeho, co jsi řekl."
+    ]
+   },
+   "de": {
+    "nom": "Starker Selbsthass und Scham",
+    "accroche": "",
+    "colonne": [
+     "¶ BPS kann ein schmerzhaftes, instabiles Selbstbild mit sich bringen.",
+     "Du fühlst dich im Kern nicht liebenswert.",
+     "Du gibst dir die Schuld für Beziehungsprobleme.",
+     "Du spielst Gespräche immer wieder durch und bereust alles, was du gesagt hast."
+    ]
+   },
+   "es-419": {
+    "nom": "Odio hacia ti mismo y vergüenza intensos",
+    "accroche": "",
+    "colonne": [
+     "¶ El TLP puede implicar una imagen de uno mismo dolorosa e inestable.",
+     "Sientes que no mereces amor.",
+     "Te culpas por los problemas de pareja o amistad.",
+     "Repites las conversaciones y te arrepientes de todo lo que dijiste."
+    ]
+   },
+   "hu": {
+    "nom": "Heves önutálat és szégyen",
+    "accroche": "",
+    "colonne": [
+     "¶ A BPD fájdalmas, ingadozó énképpel járhat.",
+     "Alapvetően szerethetetlennek érzed magad.",
+     "Magadat hibáztatod a kapcsolati gondokért.",
+     "Újra lejátszod a beszélgetéseket, és megbánsz mindent."
+    ]
+   },
+   "it": {
+    "nom": "Odio per sé e vergogna intensi",
+    "accroche": "",
+    "colonne": [
+     "¶ Il DBP può comportare un senso di sé doloroso e instabile.",
+     "Ti senti fondamentalmente non amabile.",
+     "Ti incolpi per i problemi nelle relazioni.",
+     "Rivivi le conversazioni e ti penti di tutto ciò che hai detto."
+    ]
+   },
+   "lv": {
+    "nom": "Spēcīga sevis nīšana un kauns",
+    "accroche": "",
+    "colonne": [
+     "¶ RPT var ietvert sāpīgu un nestabilu pašsajūtu.",
+     "Jūties pamatā nemīlams.",
+     "Vaino sevi attiecību problēmās.",
+     "Atkārto sarunas un nožēlo visu pateikto."
+    ]
+   },
+   "tr": {
+    "nom": "Yoğun kendinden nefret ve utanç",
+    "accroche": "",
+    "colonne": [
+     "¶ BPD acı verici, dengesiz bir benlik algısı içerebilir.",
+     "Temelde sevilmez hissedersin.",
+     "İlişki sorunları için kendini suçlarsın.",
+     "Konuşmaları tekrar oynatır, söylediğin her şeye pişman olursun."
+    ]
    }
   },
   {
@@ -110,6 +470,78 @@
      "¶ Big feelings need a quiet space.",
      "Looking at one painting for a few minutes is a gentle way to sit with them.",
      "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ]
+   },
+   "bg": {
+    "nom": "Тихо място за чувствата",
+    "accroche": "",
+    "colonne": [
+     "¶ Големите чувства имат нужда от тихо място.",
+     "Няколко минути пред една картина са нежен начин да останеш с тях.",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му, със zoom върху детайлите, които иначе би изпуснал"
+    ]
+   },
+   "cs": {
+    "nom": "Klidné místo pro pocity",
+    "accroche": "",
+    "colonne": [
+     "¶ Velké pocity potřebují tiché místo.",
+     "Pár minut u jednoho obrazu je jemný způsob, jak s nimi pobýt.",
+     "_tip_: používám aplikaci artura, každý den jedno dílo s příběhem a přiblížením detailů, kterých bys jinak nevšiml"
+    ]
+   },
+   "de": {
+    "nom": "Ein ruhiger Ort zum Fühlen",
+    "accroche": "",
+    "colonne": [
+     "¶ Große Gefühle brauchen einen stillen Raum.",
+     "Ein paar Minuten vor einem Gemälde sind eine sanfte Art, bei ihnen zu bleiben.",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ]
+   },
+   "es-419": {
+    "nom": "Un lugar tranquilo para sentir",
+    "accroche": "",
+    "colonne": [
+     "¶ Las emociones grandes necesitan un espacio tranquilo.",
+     "Mirar un cuadro unos minutos es una forma suave de acompañarlas.",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ]
+   },
+   "hu": {
+    "nom": "Nyugodt hely az érzéseknek",
+    "accroche": "",
+    "colonne": [
+     "¶ A nagy érzéseknek csendes tér kell.",
+     "Egy festmény pár percnyi nézése szelíd módja, hogy velük maradj.",
+     "_pro tip_: az artura alkalmazást használom, napi egy műalkotás a történetével, ráközelítve a részletekre, amiket kihagynál"
+    ]
+   },
+   "it": {
+    "nom": "Un posto calmo per sentire",
+    "accroche": "",
+    "colonne": [
+     "¶ Le emozioni grandi hanno bisogno di uno spazio quieto.",
+     "Guardare un quadro per qualche minuto è un modo gentile di starci accanto.",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ]
+   },
+   "lv": {
+    "nom": "Mierīga vieta sajūtām",
+    "accroche": "",
+    "colonne": [
+     "¶ Lielām sajūtām vajag klusu vietu.",
+     "Dažas minūtes pie vienas gleznas ir maigs veids, kā pabūt ar tām.",
+     "_padoms_: lietoju artura, katru dienu viens mākslas darbs ar savu stāstu, pietuvinot detaļas, ko citādi palaistu garām"
+    ]
+   },
+   "tr": {
+    "nom": "Duygulara sakin bir yer",
+    "accroche": "",
+    "colonne": [
+     "¶ Büyük duygular sessiz bir alan ister.",
+     "Bir tabloya birkaç dakika bakmak onlarla kalmanın nazik yolu.",
+     "_ipucu_: artura kullanıyorum, her gün bir eser ve hikayesi, kaçıracağın detaylara yakınlaşarak"
     ]
    }
   },
@@ -128,6 +560,86 @@
      "You stop responding to messages.",
      "You want connection but also want to be left alone."
     ]
+   },
+   "bg": {
+    "nom": "Емоционално изтощение и отдръпване",
+    "accroche": "",
+    "colonne": [
+     "¶ Животът с интензивни емоции може да е изтощителен.",
+     "Отдръпваш се от хората.",
+     "Спираш да отговаряш на съобщения.",
+     "Искаш близост, но и да те оставят на мира."
+    ]
+   },
+   "cs": {
+    "nom": "Emoční vyčerpání a stažení se",
+    "accroche": "",
+    "colonne": [
+     "¶ Život s intenzivními emocemi může být vyčerpávající.",
+     "Stahuješ se od lidí.",
+     "Přestáváš odpovídat na zprávy.",
+     "Chceš blízkost, ale zároveň chceš mít klid."
+    ]
+   },
+   "de": {
+    "nom": "Emotionale Erschöpfung und Rückzug",
+    "accroche": "",
+    "colonne": [
+     "¶ Mit intensiven Gefühlen zu leben kann erschöpfen.",
+     "Du ziehst dich von Menschen zurück.",
+     "Du antwortest nicht mehr auf Nachrichten.",
+     "Du willst Nähe, möchtest aber auch deine Ruhe."
+    ]
+   },
+   "es-419": {
+    "nom": "Agotamiento emocional y retraimiento",
+    "accroche": "",
+    "colonne": [
+     "¶ Vivir con emociones intensas puede agotar.",
+     "Te alejas de la gente.",
+     "Dejas de responder mensajes.",
+     "Quieres conexión, pero también que te dejen en paz."
+    ]
+   },
+   "hu": {
+    "nom": "Érzelmi kimerültség és elvonulás",
+    "accroche": "",
+    "colonne": [
+     "¶ Az intenzív érzelmekkel élni kimerítő.",
+     "Elhúzódsz az emberektől.",
+     "Nem válaszolsz az üzenetekre.",
+     "Kapcsolatra vágysz, de egyedül is szeretnél lenni."
+    ]
+   },
+   "it": {
+    "nom": "Esaurimento emotivo e ritiro",
+    "accroche": "",
+    "colonne": [
+     "¶ Vivere con emozioni intense può essere estenuante.",
+     "Ti allontani dalle persone.",
+     "Smetti di rispondere ai messaggi.",
+     "Vuoi un legame, ma anche essere lasciato in pace."
+    ]
+   },
+   "lv": {
+    "nom": "Emocionāls nogurums un atvilkšanās",
+    "accroche": "",
+    "colonne": [
+     "¶ Dzīve ar intensīvām emocijām var nogurdināt.",
+     "Atkāpies no cilvēkiem.",
+     "Pārstāj atbildēt uz ziņām.",
+     "Gribi tuvību, bet vienlaikus gribi palikt viens."
+    ]
+   },
+   "tr": {
+    "nom": "Duygusal tükenme ve çekilme",
+    "accroche": "",
+    "colonne": [
+     "¶ Yoğun duygularla yaşamak yorucu olabilir.",
+     "İnsanlardan uzaklaşırsın.",
+     "Mesajlara cevap vermezsin.",
+     "Bağ istersin ama yalnız kalmak da istersin."
+    ]
    }
   },
   {
@@ -145,6 +657,86 @@
      "Your mood changes after interactions."
     ],
     "chute": "This is not a diagnosis. A mental health professional can help."
+   },
+   "bg": {
+    "nom": "Бързи смени: болка и вцепенение",
+    "accroche": "",
+    "colonne": [
+     "¶ Депресивните преживявания при ГЛР могат да се променят бързо.",
+     "В един момент си съкрушен, в следващия — вцепенен.",
+     "Настроението ти се мени след срещи с хора."
+    ],
+    "chute": "Това не е диагноза. Специалист по психично здраве може да помогне."
+   },
+   "cs": {
+    "nom": "Rychlé střídání trápení a otupělosti",
+    "accroche": "",
+    "colonne": [
+     "¶ Depresivní prožitky u HPO mohou rychle kolísat.",
+     "V jednu chvíli jsi zdrcený, v další otupělý.",
+     "Nálada se mění po setkáních s lidmi."
+    ],
+    "chute": "Není to diagnóza. Pomoci může odborník na duševní zdraví."
+   },
+   "de": {
+    "nom": "Schnelle Wechsel zwischen Leid und Taubheit",
+    "accroche": "",
+    "colonne": [
+     "¶ Depressive Erfahrungen bei BPS können schnell schwanken.",
+     "Mal fühlst du dich am Boden zerstört, dann wieder taub.",
+     "Deine Stimmung ändert sich nach Begegnungen."
+    ],
+    "chute": "Das ist keine Diagnose. Eine Fachperson für psychische Gesundheit kann helfen."
+   },
+   "es-419": {
+    "nom": "Cambios rápidos entre dolor y vacío",
+    "accroche": "",
+    "colonne": [
+     "¶ Las vivencias depresivas en el TLP pueden cambiar rápido.",
+     "Un momento te sientes devastado y al siguiente, entumecido.",
+     "Tu ánimo cambia después de interactuar con otros."
+    ],
+    "chute": "Esto no es un diagnóstico. Un profesional de salud mental puede ayudar."
+   },
+   "hu": {
+    "nom": "Gyors váltás szenvedés és zsibbadtság közt",
+    "accroche": "",
+    "colonne": [
+     "¶ A BPD depressziós élményei gyorsan ingadozhatnak.",
+     "Egyszer összetörtnek, máskor zsibbadtnak érzed magad.",
+     "Az interakciók után változik a hangulatod."
+    ],
+    "chute": "Ez nem diagnózis. Mentális egészségügyi szakember segíthet."
+   },
+   "it": {
+    "nom": "Passaggi rapidi tra dolore e torpore",
+    "accroche": "",
+    "colonne": [
+     "¶ Le esperienze depressive nel DBP possono cambiare in fretta.",
+     "Un momento ti senti devastato e il successivo anestetizzato.",
+     "Il tuo umore cambia dopo le interazioni."
+    ],
+    "chute": "Non è una diagnosi. Un professionista della salute mentale può aiutare."
+   },
+   "lv": {
+    "nom": "Straujas maiņas: sāpes un notrulums",
+    "accroche": "",
+    "colonne": [
+     "¶ Depresīvā pieredze RPT gadījumā var strauji mainīties.",
+     "Vienā brīdī jūties sagrauts, nākamajā — notrulis.",
+     "Garastāvoklis mainās pēc saskarsmes."
+    ],
+    "chute": "Šī nav diagnoze. Garīgās veselības speciālists var palīdzēt."
+   },
+   "tr": {
+    "nom": "Sıkıntı ve uyuşukluk arasında hızlı geçişler",
+    "accroche": "",
+    "colonne": [
+     "¶ BPD'de depresif deneyimler hızla dalgalanabilir.",
+     "Bir an yıkılmış, sonra uyuşmuş hissedersin.",
+     "Etkileşimlerden sonra ruh halin değişir."
+    ],
+    "chute": "Bu bir teşhis değildir. Bir ruh sağlığı uzmanı yardımcı olabilir."
    }
   }
  ],

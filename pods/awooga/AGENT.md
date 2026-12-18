@@ -157,13 +157,17 @@ plus long, avant de livrer.
    aw-003 (1,8 M, même gabarit), aw-004 (7,8 M, ses podiums par forme de
    visage sur son gris en dégradé : `degrade: true` sur la slide, et
    `contour` d'un bloc pour son texte blanc cerclé de noir), aw-005 (7,5 M,
-   ses podiums par type de cheveux). **Chantiers, à faire en premier le
-   18/12** : 7452451317273971990 (23,2 M, deux colonnes blanc/noir, marques
-   Based, Kirkland, Armani et minoxidil, qui est un médicament : à remplacer par
-   la slide Calyra), 7285433291493100832 (21,2 M), 7472107539912477974
-   (10,7 M) et 7583411406779763990 (5,5 M) (ses textes posés sur des photos,
-   à effacer sur un fond qui n'est pas uni), 7469541334509178134 (8,1 M,
-   tableau de produits de marque). Un post sans pub : ajoute une case ou une
+   ses podiums par type de cheveux). **Fait le 18/12** : aw-006 (23,2 M, colonnes blanc/noir : le minoxidil
+   devenu la slide Calyra, ses marques floutées avec `flou`), aw-007 (21,2 M)
+   et aw-008 (10,7 M) : ses légendes posées sur des photos sont retirées par
+   `python3 atelier/nettoyer.py` (OpenCV, sans IA : `pip install
+   opencv-contrib-python-headless`), qui écrit `<n>-net.jpg`, puis réécrites
+   en TikTok Sans (`police: "tiktok"`, bloc à zone vide `[0, 0, 0, 0]`,
+   `contour`, `surligne`) ; ses images de tailles diverses vont dans une toile
+   9:16 (`toile: [1080, 1920]`). **Chantiers, à faire en premier le 19/12** :
+   7583411406779763990 (5,5 M : textes sur schémas, sa pub Depuff entière, un
+   logo BetterMe à retirer) et 7469541334509178134 (8,1 M : tableau de
+   produits de marque à flouter ou remplacer). Un post sans pub : ajoute une case ou une
    slide Calyra au milieu, dans son style. Jamais deux fois le même post. Seuls
    ses diaporamas comptent.
 3. **Le lundi et le jeudi**, le relevé des comptes modèles fait entrer ses

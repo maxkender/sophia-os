@@ -26,9 +26,10 @@
 --   3. reactive_raison accepte « posteur_revenu » et « warmup_lance » (et
 --      « compte_neuf », 1135, quel que soit l'ordre d'application).
 --
--- ⏳ À APPLIQUER (attend le go d'Adrien). Le front et l'Edge tolèrent son
--- absence : sans `mes_comptes_fantomes`, l'app montre les seuls comptes actifs,
--- comme avant ; sans `fantome_revenir`, Start warmup marche comme avant.
+-- ✅ Appliquée le 18/12 (MCP, go d'Adrien), après un essai complet dans une
+-- transaction annulée (posteur : voit son fantôme, ne touche pas celui d'un
+-- autre, revient, 2e appel sans effet ; service : warmup_lance). Le front et
+-- l'Edge tolèrent son absence (sans elle : l'app comme avant).
 -- Retour arrière : `drop function public.fantome_revenir(uuid, text),
 -- public.mes_comptes_fantomes()`.
 

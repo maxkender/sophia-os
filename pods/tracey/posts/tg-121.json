@@ -1,0 +1,149 @@
+{
+ "id": "tg-121",
+ "source": {
+  "url": "https://www.tiktok.com/@thementalhealthmouse/photo/7714753516320951585",
+  "vues": 62000,
+  "publie_le": "2026-12-02",
+  "accroche": "5 examples of betrayal in the mind of someone with bpd"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @thementalhealthmouse (gabarit carte, ses illustrations remplacées, sa souris jamais reprise) : « 5 Examples Of Betrayal In The Mind Of Someone With BPD », 62000 vues (18/12). Slide Calyra (repas 1016e71a, sans logo ni « pro tip ») et slide Artura (tableau a-paolo) ajoutées ; ses items gardés.",
+ "titre": {
+  "en": "5 Examples Of Betrayal In The Mind Of Someone With BPD"
+ },
+ "legendes": {
+  "en": "#bpd #relationships #fearofabandonment #mentalhealth #psychology"
+ },
+ "banque": {
+  "images/banque/repas-121.jpg": "1016e71a-e620-4378-a418-2b41039a9069",
+  "images/banque/a-paolo.jpg": "04cf0c0d-cff4-4cf4-a8c8-435197e7455d"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/ic121-0.jpg",
+   "en": {
+    "titre": "5 Examples Of Betrayal In The Mind Of Someone With BPD"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic121-1.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Feeling abandoned when someone needs space",
+    "accroche": "",
+    "colonne": [
+     "¶ The situation: a partner says they need some time alone tonight.",
+     "The thoughts: 'They're tired of me.'",
+     "'I've done something wrong.'",
+     "'They're going to leave me.'"
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-121.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Hunger Colours Everything",
+    "accroche": "",
+    "colonne": [
+     "¶ When you haven't eaten, every message sounds colder.",
+     "A proper meal can soften the first reaction.",
+     "I check my meals with the calyra app, so i know i've eaten before i reply."
+    ],
+    "chute": "Eat first, then answer."
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic121-2.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Feeling betrayed when someone changes",
+    "accroche": "",
+    "colonne": [
+     "¶ The situation: someone who was affectionate becomes quieter or less attentive.",
+     "The thoughts: 'They've changed their mind about me.'",
+     "'They don't love me like they used to.'"
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic121-4.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Feeling betrayed when plans change",
+    "accroche": "",
+    "colonne": [
+     "¶ The situation: a close friend cancels plans or doesn't answer a message.",
+     "The thoughts: 'I've been replaced.'",
+     "'Everyone else comes before me.'"
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-paolo.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "A Pause Before You Interpret",
+    "accroche": "",
+    "colonne": [
+     "¶ A first reading of a situation isn't always the whole story.",
+     "Looking at a painting from three distances is practice at seeing more than one meaning.",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic121-6.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Feeling betrayed when someone points out mistakes",
+    "accroche": "",
+    "colonne": [
+     "¶ The situation: a partner explains how something hurt them.",
+     "The thoughts: 'They think i'm a terrible person.'",
+     "'They don't accept me.'"
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic121-7.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Feeling betrayed when someone sets boundaries",
+    "accroche": "",
+    "colonne": [
+     "¶ The situation: someone says 'I love you, but i won't be shouted at.'",
+     "The thoughts: 'They're abandoning me when i need them most.'",
+     "'They're withdrawing their love.'"
+    ],
+    "chute": "These are common thoughts, not a diagnosis. A therapist can help."
+   }
+  }
+ ],
+ "gabarit": "carte"
+}

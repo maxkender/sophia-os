@@ -1,0 +1,143 @@
+{
+ "id": "tg-117",
+ "source": {
+  "url": "https://www.tiktok.com/@thementalhealthmouse/photo/7719574539000171815",
+  "vues": 13200,
+  "publie_le": "2026-12-15",
+  "accroche": "5 symptoms of depression that most people ignore"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @thementalhealthmouse (gabarit carte, ses illustrations remplacées, sa souris jamais reprise) : « 5 Symptoms of Depression That Most People Ignore », 13200 vues (18/12). Slide Calyra (repas 092dc559, sans logo ni « pro tip ») et slide Artura (tableau a-bal) ajoutées ; ses items gardés.",
+ "titre": {
+  "en": "5 Symptoms of Depression That Most People Ignore"
+ },
+ "legendes": {
+  "en": "#depression #symptoms #mentalhealth #psychology #brain"
+ },
+ "banque": {
+  "images/banque/repas-117.jpg": "092dc559-f476-4063-bc68-8adbe3e154a7",
+  "images/banque/a-bal.jpg": "603c3a70-3146-449e-83a1-56f728f5cffb"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/ic117-0.jpg",
+   "en": {
+    "titre": "5 Symptoms of Depression That Most People Ignore"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic117-1.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Constant Tiredness and Low Energy",
+    "accroche": "",
+    "colonne": [
+     "¶ You feel exhausted even after enough sleep. Simple tasks like showering, cooking or replying to messages feel like huge challenges."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-117.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Appetite Changes Too",
+    "accroche": "",
+    "colonne": [
+     "¶ Low mood can change how much and when you eat.",
+     "Meals get forgotten, or become whatever is easiest.",
+     "I look at my meals with the calyra app, so small gaps are easier to notice."
+    ],
+    "chute": "Eating something regular is a small, kind step."
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic117-2.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Losing Interest in Things You Once Loved",
+    "accroche": "",
+    "colonne": [
+     "¶ Activities that once made you happy no longer excite you. You may stop enjoying:",
+     "Time with friends.",
+     "Your favourite music.",
+     "Hobbies and personal interests."
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic117-4.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Irritability and Getting Upset Easily",
+    "accroche": "",
+    "colonne": [
+     "¶ Depression doesn't always look like sadness. Sometimes it looks like anger or impatience.",
+     "Getting annoyed over little things.",
+     "Snapping at people you care about."
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-bal.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Small Pleasures Still Count",
+    "accroche": "",
+    "colonne": [
+     "¶ When big things feel heavy, a small one can help.",
+     "One painting, a few minutes, nothing to achieve.",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic117-6.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Withdrawing From People",
+    "accroche": "",
+    "colonne": [
+     "¶ You start ignoring calls, avoiding messages and cancelling plans. You may say you're busy when you simply have no energy left."
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic117-7.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Difficulty Concentrating and Deciding",
+    "accroche": "",
+    "colonne": [
+     "¶ You struggle to focus, remember simple things or make everyday decisions. You might reread the same paragraph again and again."
+    ],
+    "chute": "These are not a diagnosis. If they sound familiar, talk to someone you trust or a professional."
+   }
+  }
+ ],
+ "gabarit": "carte"
+}

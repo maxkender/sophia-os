@@ -1,0 +1,143 @@
+{
+ "id": "tg-118",
+ "source": {
+  "url": "https://www.tiktok.com/@thementalhealthmouse/photo/7698735953157885216",
+  "vues": 438000,
+  "publie_le": "2026-10-20",
+  "accroche": "5 anxiety habits you didn't know had names"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @thementalhealthmouse (gabarit carte, ses illustrations remplacées, sa souris jamais reprise) : « 5 Anxiety Habits You Didn't Know Had Names », 438000 vues (18/12). Slide Calyra (repas 06a3cc66, sans logo ni « pro tip ») et slide Artura (tableau a-corbeaux) ajoutées ; ses items gardés.",
+ "titre": {
+  "en": "5 Anxiety Habits You Didn't Know Had Names"
+ },
+ "legendes": {
+  "en": "#anxiety #habits #mentalhealth #psychology #brain"
+ },
+ "banque": {
+  "images/banque/repas-118.jpg": "06a3cc66-34c5-467d-9a25-f668ded06924",
+  "images/banque/a-corbeaux.jpg": "0cb24573-604c-4fff-96f6-b16e5ef35706"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/ic118-0.jpg",
+   "en": {
+    "titre": "5 Anxiety Habits You Didn't Know Had Names"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic118-1.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Dermatillomania (Skin Picking)",
+    "accroche": "",
+    "colonne": [
+     "¶ Repeatedly picking at the skin around your fingers, nails or lips.",
+     "Why it happens: it may temporarily relieve tension or provide sensory stimulation."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-118.jpg",
+   "cadrage": {
+    "y": 0.08
+   },
+   "en": {
+    "nom": "Eating Under Stress",
+    "accroche": "",
+    "colonne": [
+     "¶ Stress can change what and how fast we eat.",
+     "Eating slowly gives your body a calmer signal.",
+     "I look at my plate with the calyra app, to notice when i eat on autopilot."
+    ],
+    "chute": "Notice it first, change it later."
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic118-2.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Hypervigilance",
+    "accroche": "",
+    "colonne": [
+     "¶ Constantly scanning people's expressions, tone of voice or surroundings for signs that something is wrong.",
+     "Why it happens: your brain stays on alert, even when you're safe."
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic118-4.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Mental Rumination",
+    "accroche": "",
+    "colonne": [
+     "¶ Replaying conversations, mistakes or embarrassing moments over and over in your head.",
+     "Why it happens: your brain tries to solve uncertainty but gets trapped in repetitive thinking."
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-corbeaux.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Slow Looking Calms the Mind",
+    "accroche": "",
+    "colonne": [
+     "¶ A painting gives restless thoughts one calm place to land.",
+     "Five minutes with one artwork is a small break from rumination.",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic118-6.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Body-Focused Repetitive Behaviors",
+    "accroche": "",
+    "colonne": [
+     "¶ Biting the inside of your cheeks or repeatedly pulling at your hair.",
+     "Why it happens: these habits can become automatic responses to stress, tension or boredom."
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic118-7.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Reassurance-Seeking Behavior",
+    "accroche": "",
+    "colonne": [
+     "¶ Constantly asking 'Are you mad at me?' or 'Are you sure everything is okay?'",
+     "Why it happens: reassurance briefly reduces anxiety, but the relief may not last."
+    ],
+    "chute": "If these habits get in the way of life, a professional can help."
+   }
+  }
+ ],
+ "gabarit": "carte"
+}

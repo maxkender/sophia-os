@@ -1,0 +1,152 @@
+{
+ "id": "tg-119",
+ "source": {
+  "url": "https://www.tiktok.com/@thementalhealthmouse/photo/7713247189937458465",
+  "vues": 117000,
+  "publie_le": "2026-11-28",
+  "accroche": "5 ways depression looks different in borderline personality disorder (bpd)"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @thementalhealthmouse (gabarit carte, ses illustrations remplacées, sa souris jamais reprise) : « 5 Ways Depression Looks Different in Borderline Personality Disorder (BPD) », 117000 vues (18/12). Slide Calyra (repas 3f785ee8, sans logo ni « pro tip ») et slide Artura (tableau a-trone-or) ajoutées ; ses items gardés.",
+ "titre": {
+  "en": "5 Ways Depression Looks Different in Borderline Personality Disorder (BPD)"
+ },
+ "legendes": {
+  "en": "#bpd #depression #borderline #mentalhealth #psychology"
+ },
+ "banque": {
+  "images/banque/repas-119.jpg": "3f785ee8-7f76-41bd-bd83-4cfaefb64cd3",
+  "images/banque/a-trone-or.jpg": "b06d0765-fc1a-45ac-88e7-8048b7206895"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/ic119-0.jpg",
+   "en": {
+    "titre": "5 Ways Depression Looks Different in Borderline Personality Disorder (BPD)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic119-1.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Chronic emptiness rather than sadness",
+    "accroche": "",
+    "colonne": [
+     "¶ One of the most recognised experiences linked to BPD is a persistent feeling of emptiness.",
+     "You feel hollow or emotionally numb.",
+     "Nothing seems to satisfy you.",
+     "You feel disconnected from yourself."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-119.jpg",
+   "cadrage": {
+    "y": 0.08
+   },
+   "en": {
+    "nom": "Regular Meals Steady the Days",
+    "accroche": "",
+    "colonne": [
+     "¶ When emotions swing, simple routines help.",
+     "Eating at regular times gives the day a few fixed points.",
+     "I check my meals with the calyra app, so i know i've eaten before a hard conversation."
+    ],
+    "chute": "A steady plate won't fix it, but it helps."
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic119-2.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Emotional crashes after conflict",
+    "accroche": "",
+    "colonne": [
+     "¶ Relationships and perceived rejection can have a powerful emotional impact.",
+     "A delayed text response triggers intense distress.",
+     "Small disagreements feel devastating.",
+     "You struggle to recover after feeling rejected."
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic119-4.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Intense self-hatred and shame",
+    "accroche": "",
+    "colonne": [
+     "¶ BPD can involve a painful and unstable sense of self.",
+     "You feel fundamentally unlovable.",
+     "You blame yourself for relationship problems.",
+     "You replay conversations and regret everything you said."
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-trone-or.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "A Calm Place to Feel",
+    "accroche": "",
+    "colonne": [
+     "¶ Big feelings need a quiet space.",
+     "Looking at one painting for a few minutes is a gentle way to sit with them.",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic119-6.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Emotional exhaustion and withdrawal",
+    "accroche": "",
+    "colonne": [
+     "¶ Living with intense emotions can be exhausting.",
+     "You withdraw from people.",
+     "You stop responding to messages.",
+     "You want connection but also want to be left alone."
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic119-7.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Rapid shifts between distress and numbness",
+    "accroche": "",
+    "colonne": [
+     "¶ Depressive experiences in BPD can fluctuate quickly.",
+     "You feel devastated one moment and numb the next.",
+     "Your mood changes after interactions."
+    ],
+    "chute": "This is not a diagnosis. A mental health professional can help."
+   }
+  }
+ ],
+ "gabarit": "carte"
+}

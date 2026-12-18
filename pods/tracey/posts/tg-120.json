@@ -1,0 +1,137 @@
+{
+ "id": "tg-120",
+ "source": {
+  "url": "https://www.tiktok.com/@thementalhealthmouse/photo/7719301376940985633",
+  "vues": 16500,
+  "publie_le": "2026-12-14",
+  "accroche": "5 signs you might actually be a bad listener"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @thementalhealthmouse (gabarit carte, ses illustrations remplacées, sa souris jamais reprise) : « 5 Signs You Might Actually Be a Bad Listener », 16500 vues (18/12). Slide Calyra (repas 0ee1c308, sans logo ni « pro tip ») et slide Artura (tableau a-fleurs-tete) ajoutées ; ses items gardés.",
+ "titre": {
+  "en": "5 Signs You Might Actually Be a Bad Listener"
+ },
+ "legendes": {
+  "en": "#listening #communication #relationships #psychology #selfimprovement"
+ },
+ "banque": {
+  "images/banque/repas-120.jpg": "0ee1c308-2f49-4219-ad0c-5f7a184feffd",
+  "images/banque/a-fleurs-tete.jpg": "06e64dc6-78a7-4d50-98ad-b9540aee9ad6"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/ic120-0.jpg",
+   "en": {
+    "titre": "5 Signs You Might Actually Be a Bad Listener"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic120-1.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "You listen just to respond",
+    "accroche": "",
+    "colonne": [
+     "¶ Instead of really paying attention to what someone is saying, you're already thinking about what you'll say next."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-120.jpg",
+   "cadrage": {
+    "y": 0.08
+   },
+   "en": {
+    "nom": "Practise at the Table",
+    "accroche": "",
+    "colonne": [
+     "¶ Mealtimes are a natural place to practise listening.",
+     "Phone away, one question, then really listen.",
+     "I look at my plate with the calyra app before we start, so my phone stays away during the meal."
+    ],
+    "chute": "One meal, one full conversation."
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic120-2.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "You constantly interrupt",
+    "accroche": "",
+    "colonne": [
+     "¶ You cut people off before they finish their thoughts, often because you think you already know what they'll say. It can make others feel unheard."
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic120-4.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "You jump to conclusions",
+    "accroche": "",
+    "colonne": [
+     "¶ You assume you understand what someone means before they finish explaining. Instead of asking questions, you respond to things they never said."
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-fleurs-tete.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Looking Slowly Is Listening Practice",
+    "accroche": "",
+    "colonne": [
+     "¶ Staying with one painting for a few minutes trains the same patience as listening.",
+     "Notice a detail, then another, before judging.",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic120-6.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "You turn the conversation back to yourself",
+    "accroche": "",
+    "colonne": [
+     "¶ When someone shares an experience, you immediately bring up something similar from your own life. You may mean well, but the attention shifts away."
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic120-7.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "You try to fix everyone's problems",
+    "accroche": "",
+    "colonne": [
+     "¶ When someone opens up, you rush to give advice. Sometimes people don't need answers; they simply want someone who listens and makes them feel understood."
+    ]
+   }
+  }
+ ],
+ "gabarit": "carte"
+}

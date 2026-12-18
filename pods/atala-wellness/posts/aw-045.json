@@ -13,7 +13,8 @@
   "it": "modi semplici per avere meno voglie",
   "hu": "egyszerű módszerek a nassolhatnék ellen",
   "ro": "metode simple ca să ai mai puține pofte",
-  "el": "απλοί τρόποι για λιγότερες λιγούρες"
+  "el": "απλοί τρόποι για λιγότερες λιγούρες",
+  "pt-BR": "jeitos simples de ter menos vontade de beliscar"
  },
  "legendes": {
   "en": "how to get fewer cravings… 🧘‍♀️ #wellness #cravings #healthyhabits #guthealth #thatgirl",
@@ -22,7 +23,8 @@
   "it": "come avere meno voglie… 🧘‍♀️ #wellness #cravings #healthyhabits #guthealth #thatgirl",
   "hu": "hogyan nassolj kevesebbet… 🧘‍♀️ #wellness #cravings #healthyhabits #guthealth #thatgirl",
   "ro": "cum să ai mai puține pofte… 🧘‍♀️ #wellness #cravings #healthyhabits #guthealth #thatgirl",
-  "el": "πώς να έχεις λιγότερες λιγούρες… 🧘‍♀️ #wellness #cravings #healthyhabits #guthealth #thatgirl"
+  "el": "πώς να έχεις λιγότερες λιγούρες… 🧘‍♀️ #wellness #cravings #healthyhabits #guthealth #thatgirl",
+  "pt-BR": "como ter menos vontade de beliscar… 🧘‍♀️ #wellness #cravings #healthyhabits #guthealth #thatgirl"
  },
  "musique": {
   "titre": "save a prayer",
@@ -73,6 +75,10 @@
    "el": {
     "titre": "απλοί τρόποι για λιγότερες λιγούρες",
     "note": "(που πραγματικά δουλεύουν)"
+   },
+   "pt-BR": {
+    "titre": "jeitos simples de ter menos vontade de beliscar",
+    "note": "(que funcionam de verdade)"
    }
   },
   {
@@ -140,6 +146,15 @@
      "και οδοντικό νήμα, _αφού είσαι εκεί_"
     ],
     "chute": "στόμα μέντα, _κουζίνα κλειστή_"
+   },
+   "pt-BR": {
+    "titre": "1. escove os dentes _depois do jantar_",
+    "intro": "acaba com a vontade de _só mais uma mordida_",
+    "paragraphes": [
+     "o gosto de menta avisa o cérebro _que a cozinha fechou_",
+     "passe o fio dental também, _já que está lá_"
+    ],
+    "chute": "boca mentolada, _cozinha fechada_"
    }
   },
   {
@@ -207,6 +222,15 @@
      "ένα γεμάτο ποτήρι, _μετά αποφάσισε_"
     ],
     "chute": "πρώτα πιες, _μετά τσίμπα_"
+   },
+   "pt-BR": {
+    "titre": "2. _água primeiro_",
+    "intro": "antes de _pegar um lanche_",
+    "paragraphes": [
+     "às vezes o que parece fome _é só sede_",
+     "um copo cheio, _depois decida_"
+    ],
+    "chute": "primeiro um gole, _lanche depois_"
    }
   },
   {
@@ -274,6 +298,15 @@
      "ένα μικρό μπολ, _όχι η σακούλα_"
     ],
     "chute": "σχεδίασέ το, _απόλαυσέ το_"
+   },
+   "pt-BR": {
+    "titre": "3. amêndoas e _chocolate amargo_",
+    "intro": "um lanche _planejado_",
+    "paragraphes": [
+     "ter um lanche bom pronto é melhor que _atacar o armário às 16h_",
+     "uma tigelinha, _não o pacote_"
+    ],
+    "chute": "planeje, _aproveite_"
    }
   },
   {
@@ -397,6 +430,23 @@
      "lipides": "Λιπαρά",
      "glucides": "Υδατάνθρακες"
     }
+   },
+   "pt-BR": {
+    "titre": "4. coma em _horários regulares_",
+    "intro": "ficar sem comer _volta contra você 3 horas depois_",
+    "paragraphes": [
+     "ovos, legumes e um pouco de carboidrato no almoço me impedem _de beliscar a tarde toda_",
+     "minha dica: uma foto no app Calyra me mostra _as calorias e os macros_ do meu prato"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "o app:",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteína",
+     "lipides": "Gordura",
+     "glucides": "Carboidratos"
+    }
    }
   },
   {
@@ -464,6 +514,15 @@
      "γύρω από το τετράγωνο, _χωρίς κινητό_"
     ],
     "chute": "περπάτα, _άφησέ το να περάσει_"
+   },
+   "pt-BR": {
+    "titre": "5. uma _caminhada de 5 minutos_",
+    "intro": "quando a _vontade bate_",
+    "paragraphes": [
+     "num estudo, uma caminhada curta e rápida _diminuiu a vontade de chocolate_",
+     "uma volta no quarteirão, _sem celular_"
+    ],
+    "chute": "caminhe, _deixe passar_"
    }
   },
   {
@@ -531,6 +590,15 @@
      "ίδια ώρα ύπνου, _σκοτεινό δωμάτιο_"
     ],
     "chute": "κοιμήσου περισσότερο, _λιγότερες λιγούρες_"
+   },
+   "pt-BR": {
+    "titre": "6. cuide _do seu sono_",
+    "intro": "uma noite curta _muda tudo_",
+    "paragraphes": [
+     "depois de uma noite ruim, o cérebro reage mais forte a _comidas muito calóricas_",
+     "mesmo horário, _quarto escuro_"
+    ],
+    "chute": "durma mais, _belisque menos_"
    }
   }
  ]

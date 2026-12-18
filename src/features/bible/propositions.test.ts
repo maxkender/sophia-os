@@ -3,9 +3,9 @@ import { describe, expect, it } from "vitest";
 import {
   estRechercheSpeciale,
   type BesoinLabel, blocAutreIdees, CLE_CONCEPTS, compterPropositions, conseilImport, conseilPodz, estEnManque, type FileTestLabel, filesTestParLabel,
-  filtrerPropositions, jourCourtDe, jourDe, jourEnLettres, labelsDesPropositions, manquesDuLabel, parSujet, phraseBesoin, phraseReference,
-  PODZ_A_SEC_JOURS, PODZ_RESERVE_JOURS, prioriteDuLabel, type Proposition, RAISONS_REFUS, rangerParLabel, rangerPropositions,
-  referencesParHandle, type ReservePodz,
+  clePodzACreer, cleLabelDe, filtrerPropositions, jourCourtDe, jourDe, jourEnLettres, labelsDesPropositions, manquesDuLabel, nomPodzACreer, parSujet,
+  phraseBesoin, phrasePassage, phraseReference, PODZ_A_SEC_JOURS, PODZ_RESERVE_JOURS, prioriteDuLabel, type Proposition, RAISONS_REFUS, rangerParLabel,
+  rangerPropositions, referencesParHandle, type ReservePodz, sectionDeClePodz, sectionPodzDe,
 } from "./propositions";
 import { sectionDuLabel } from "./sources";
 import type { CarteLabel } from "./moodboard";
@@ -229,6 +229,55 @@ describe("chercher par label et voir le résultat d'une recherche (14/12)", () =
   });
 });
 
+describe("« Label podz à créer (App) » : rangé sous son application, pas dans les concepts (17/12, 1120)", () => {
+  const podz = (o: Partial<Proposition>) => proposition({ sorte: "concept", labelId: null, labelNom: null, concept: "Label podz à créer (Calyra)", ...o });
+  const ps = [
+    proposition({ id: "a", handle: "fille.smart" }),
+    podz({ id: "b", handle: "grille.food", score: 80 }),
+    podz({ id: "c", handle: "tier.list", concept: "Label podz à créer (Sophia)" }),
+    podz({ id: "d", handle: "fiche.mot", concept: "  label podz à créer (bovary) " }),
+    proposition({ id: "e", handle: "idee", sorte: "concept", labelId: null, labelNom: null, concept: "Un format neuf" }),
+    podz({ id: "f", handle: "sans.app", concept: "Label podz à créer" }),
+  ];
+  const base = { statut: "a_decider" as const, recherche: "", section: "" as const };
+
+  it("la carte donne la section de son application ; un concept ou une carte de label n'en a pas", () => {
+    expect(ps.map(sectionPodzDe)).toEqual([null, "calyra", "sophia", "bovary", null, null]);
+    expect(sectionPodzDe(proposition({ concept: "Label podz à créer (Calyra)" }))).toBeNull(); // posée sur un label : le label d'abord
+    expect(ps.map(cleLabelDe)).toEqual(["L1", "podz_a_creer:calyra", "podz_a_creer:sophia", "podz_a_creer:bovary", CLE_CONCEPTS, CLE_CONCEPTS]);
+    expect(sectionDeClePodz(clePodzACreer("calyra"))).toBe("calyra");
+    expect(sectionDeClePodz("L1")).toBeNull();
+    expect(nomPodzACreer("calyra")).toBe("Label podz à créer (Calyra)");
+  });
+
+  it("le filtre par application les garde avec les labels de cette application ; « sans » ne garde que les vrais concepts", () => {
+    const voit = (section: string) => filtrerPropositions(ps, { ...base, section }, sectionDe).map((p) => p.handle);
+    expect(voit("calyra")).toEqual(["grille.food"]);
+    expect(voit("sophia")).toEqual(["fille.smart", "tier.list"]);
+    expect(voit("sans")).toEqual(["idee", "sans.app"]);
+    expect(filtrerPropositions(ps, { ...base, labels: [clePodzACreer("calyra")] }, sectionDe).map((p) => p.handle)).toEqual(["grille.food"]);
+  });
+
+  it("par label : un groupe par application, après les labels et avant les concepts nouveaux", () => {
+    const g = rangerParLabel(ps, base, sectionDe, new Map());
+    expect(g.map((x) => [x.cle, x.nom, x.podz, x.propositions.map((p) => p.handle)])).toEqual([
+      ["L1", "smart_girl", null, ["fille.smart"]],
+      ["podz_a_creer:bovary", "Label podz à créer (Bovary)", "bovary", ["fiche.mot"]],
+      ["podz_a_creer:calyra", "Label podz à créer (Calyra)", "calyra", ["grille.food"]],
+      ["podz_a_creer:sophia", "Label podz à créer (Sophia)", "sophia", ["tier.list"]],
+      [CLE_CONCEPTS, "Concepts nouveaux", null, ["idee", "sans.app"]],
+    ]);
+    expect(labelsDesPropositions(ps).map((l) => [l.cle, l.nom, l.n])).toEqual([
+      ["L1", "smart_girl", 1],
+      ["podz_a_creer:bovary", "Label podz à créer (Bovary)", 1],
+      ["podz_a_creer:calyra", "Label podz à créer (Calyra)", 1],
+      ["podz_a_creer:sophia", "Label podz à créer (Sophia)", 1],
+      [CLE_CONCEPTS, "Concepts nouveaux", 2],
+    ]);
+    expect(labelsDesPropositions([], [clePodzACreer("artura")])).toEqual([{ cle: "podz_a_creer:artura", nom: "Label podz à créer (Artura)", n: 0 }]);
+  });
+});
+
 describe("faut-il importer sur ce label ? (16/12)", () => {
   // Les chiffres du 16/12 au matin (bleo_imports_manquants).
   const file = (o: Partial<FileTestLabel>): FileTestLabel => ({
@@ -342,5 +391,17 @@ describe("estRechercheSpeciale (17/12)", () => {
     expect(estRechercheSpeciale({ sujetId: "a", sujetNom: "ADHD (Artura) — voisins des meilleures sources adhd" })).toBe(true);
     expect(estRechercheSpeciale({ sujetId: "b", sujetNom: "Sources pour le label History (history)" })).toBe(false);
     expect(estRechercheSpeciale({ sujetId: null, sujetNom: null })).toBe(false);
+  });
+});
+
+describe("18/12 : le passage du rangeur en une phrase", () => {
+  const passage = { fin: "2026-12-18T08:52:00Z", cartes: 0, aImporter: 0, prochainBatch: 0, plusTard: 0, compteRendu: null };
+  it("dit ce qu'il a rangé, où, et quand (heure de Paris)", () => {
+    expect(phrasePassage({ ...passage, cartes: 5, aImporter: 2, prochainBatch: 1, plusTard: 2 }))
+      .toBe("Rangement auto du vendredi 18 décembre à 9 h 52 : 5 cartes rangées — 2 dans À importer, 1 en Prochain batch, 2 en Plus tard.");
+    expect(phrasePassage({ ...passage, cartes: 1, plusTard: 1 })).toBe("Rangement auto du vendredi 18 décembre à 9 h 52 : 1 carte rangée — 1 en Plus tard.");
+  });
+  it("rien de rangé : il le dit", () => {
+    expect(phrasePassage(passage)).toBe("Rangement auto du vendredi 18 décembre à 9 h 52 : aucune carte rangée.");
   });
 });

@@ -1,0 +1,393 @@
+{
+ "post_id": "7711168882563730708",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 230,
+      "l": 912,
+      "taille": 46,
+      "texte": "10/10 appuntamenti in città che [[ti fanno davvero avere un secondo appuntamento]]",
+      "interligne": 1.2
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 380,
+      "l": 739,
+      "h": 819,
+      "source": "sources/7711168882563730708_1.jpg",
+      "boite": [
+       84,
+       372,
+       739,
+       819
+      ]
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 230,
+      "l": 912,
+      "taille": 46,
+      "texte": "1. un [[cinema all'aperto]] d'estate.",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 301,
+      "l": 912,
+      "taille": 28,
+      "texte": "sdraio, un film e le luci della città.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 347,
+      "l": 912,
+      "taille": 28,
+      "texte": "prenota l'ultima fila.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 504,
+      "l": 739,
+      "h": 599,
+      "source": "sources/7711168882563730708_2.jpg",
+      "boite": [
+       84,
+       504,
+       739,
+       599
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 230,
+      "l": 912,
+      "taille": 46,
+      "texte": "2. ravioli cinesi nella [[chinatown.]]",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 301,
+      "l": 912,
+      "taille": 28,
+      "texte": "economico, sempre pieno.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 347,
+      "l": 912,
+      "taille": 28,
+      "texte": "siediti al tavolo comune e ordina troppo.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 431,
+      "l": 739,
+      "h": 599,
+      "source": "sources/7711168882563730708_3.jpg",
+      "boite": [
+       84,
+       431,
+       739,
+       599
+      ]
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 230,
+      "l": 912,
+      "taille": 46,
+      "texte": "3. il [[molo]] dopo il tramonto.",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 301,
+      "l": 912,
+      "taille": 28,
+      "texte": "cammina fino in fondo e aspetta.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 347,
+      "l": 912,
+      "taille": 28,
+      "texte": "le luci della città si accendono una a una. gratis.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 431,
+      "l": 739,
+      "h": 599,
+      "source": "sources/7711168882563730708_4.jpg",
+      "boite": [
+       84,
+       431,
+       739,
+       599
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 230,
+      "l": 912,
+      "taille": 46,
+      "texte": "4. jazz in [[un bar minuscolo.]]",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 301,
+      "l": 912,
+      "taille": 28,
+      "texte": "alle 22, stanza minuscola, band dal vivo.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 347,
+      "l": 912,
+      "taille": 28,
+      "texte": "ma c'è un problema con tutte le liste come questa…",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 481,
+      "l": 739,
+      "h": 599,
+      "source": "sources/7711168882563730708_5.jpg",
+      "boite": [
+       84,
+       481,
+       739,
+       599
+      ]
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 230,
+      "l": 912,
+      "taille": 46,
+      "texte": "ecco il [[problema.]]",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 301,
+      "l": 912,
+      "taille": 28,
+      "texte": "lo salverai. glielo manderai. e finirete comunque a cena e a bere qualcosa.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 383,
+      "l": 912,
+      "taille": 28,
+      "texte": "non è che ti servono più idee. è che niente ti fa andare davvero…",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 531,
+      "l": 739,
+      "h": 599,
+      "source": "sources/7711168882563730708_6.jpg",
+      "boite": [
+       84,
+       531,
+       739,
+       599
+      ]
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 230,
+      "l": 912,
+      "taille": 46,
+      "texte": "quindi ecco la mia [[soluzione.]]",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 301,
+      "l": 912,
+      "taille": 29,
+      "texte": "5 minuti al giorno sull'[[app Sophia,]] poi scelgo un appuntamento che c'entri. oggi: perché la porpora era il colore dei re",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 407,
+      "l": 450,
+      "h": 560,
+      "source": "sources/7711168882563730708_8.jpg",
+      "boite": [
+       204,
+       482,
+       470,
+       599
+      ]
+     },
+     {
+      "t": "image",
+      "x": 554,
+      "y": 407,
+      "l": 440,
+      "h": 530,
+      "source": "assets/sophia/it/accueil.jpg",
+      "boite": [
+       0,
+       120,
+       739,
+       890
+      ]
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 987,
+      "l": 336,
+      "h": 136,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  },
+  "8": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 230,
+      "l": 912,
+      "taille": 46,
+      "texte": "manda questo [[al tuo appuntamento.]]",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 301,
+      "l": 912,
+      "taille": 28,
+      "texte": "per appuntamenti, amici, o solo per te xx",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 482,
+      "l": 739,
+      "h": 599,
+      "source": "sources/7711168882563730708_8.jpg",
+      "boite": [
+       84,
+       482,
+       739,
+       599
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

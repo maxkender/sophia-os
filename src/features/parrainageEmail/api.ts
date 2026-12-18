@@ -1,10 +1,12 @@
 import { supabase } from "@/lib/supabase/client";
 
-import type { Filleul, StatutFilleul } from "./BlocParrainer";
+import type { Filleul, StatutFilleul, StatutFilleulUpwork } from "./BlocParrainer";
 import type { LignePaysParrainage } from "./PaysParrainage";
 
 export interface MonParrainage {
   actif: boolean;
+  /** 1131 : le bonus du parrain (réglage bonus.parrainage_montant) ; absent avant la migration. */
+  bonus?: number;
   ce_mois: number;
   pays: { code: string; ouvert: boolean }[];
   filleuls: (Omit<Filleul, "statut"> & { statut: StatutFilleul })[];
@@ -54,4 +56,34 @@ export function nomPays(code: string, langue: "en" | "fr" = "en"): string {
   } catch {
     return code;
   }
+}
+
+/** 1130 : le parrainage via Upwork, vu par le parrain (visible = ouvert, admin ou testeur). */
+export interface MonParrainageUpwork {
+  visible: boolean;
+  actif: boolean;
+  max_mois: number;
+  bonus: number;
+  ce_mois: number;
+  pays: { code: string; ouvert: boolean; attente: boolean; langue: string }[];
+  filleuls: { id: string; prenom: string; pays: string; cree_at: string; statut: StatutFilleulUpwork; raison: string | null }[];
+}
+
+export async function lireMonParrainageUpwork(): Promise<MonParrainageUpwork | null> {
+  const { data, error } = await supabase.rpc("mon_parrainage_upwork");
+  // Avant la migration 1130, la fonction n'existe pas : pas de bloc Upwork.
+  if (error) return null;
+  return data as MonParrainageUpwork;
+}
+
+/** 1130 : un seul point d'entrée : Upwork (lien obligatoire) ou email (le flux existant parrainage_inviter). */
+export async function refererAmi(f: {
+  aUpwork: boolean; lien: string | null; email: string | null; prenom: string; pays: string; langue: string | null; accord: boolean;
+}): Promise<{ attente: boolean; canal: "upwork" | "email" }> {
+  const { data, error } = await supabase.rpc("parrainage_referer", {
+    p_a_upwork: f.aUpwork, p_lien: f.lien, p_email: f.email, p_pays: f.pays, p_langue: f.langue, p_prenom: f.prenom, p_accord: f.accord,
+  });
+  if (error) throw new Error(error.message);
+  const r = (data ?? {}) as { attente?: boolean; canal?: "upwork" | "email" };
+  return { attente: Boolean(r.attente), canal: r.canal ?? (f.aUpwork ? "upwork" : "email") };
 }

@@ -1,0 +1,380 @@
+{
+ "id": "sw-005",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@swannapp/photo/7715041664468798753",
+  "vues": 43700,
+  "publie_le": "2026-12-03",
+  "accroche": "Seuls les gens cultivés connaissent ces 5 mots"
+ },
+ "titre": {
+  "en": "Only cultured people know these 5 words.",
+  "tr": "Bu 5 kelimeyi sadece kültürlü insanlar bilir.",
+  "hu": "Ezt az 5 szót csak a művelt emberek ismerik.",
+  "pt-BR": "Só pessoas cultas conhecem estas 5 palavras.",
+  "sr": "Samo obrazovani ljudi znaju ovih 5 reči.",
+  "it": "Solo le persone colte conoscono queste 5 parole.",
+  "pl": "Tylko oczytani ludzie znają tych 5 słów."
+ },
+ "legendes": {
+  "en": "How many did you know out of 5? Drop your score in the comments and save the post. Public domain artworks (The Met). #vocabulary #englishwords #wordsoftheday #booktok",
+  "tr": "Kaç tanesini biliyordun? Puanını yorumlara yaz ve gönderiyi kaydet. Kamu malı eserler (The Met). #kelime #türkçe #kelimedağarcığı #genelkültür",
+  "hu": "Hányat ismertél az 5-ből? Írd meg kommentben, és mentsd el a posztot. Közkincs műalkotások (The Met). #szókincs #magyarnyelv #műveltség #szavak",
+  "pt-BR": "Quantas você conhecia das 5? Diga sua nota nos comentários e salve o post. Obras em domínio público (The Met). #vocabulário #portugues #culturageral #palavras",
+  "sr": "Koliko si ih znao od 5? Napiši rezultat u komentaru i sačuvaj objavu. Dela u javnom domenu (The Met). #rečnik #srpskijezik #opštakultura #reči",
+  "it": "Quante ne conoscevi su 5? Scrivi il tuo punteggio nei commenti e salva il post. Opere di pubblico dominio (The Met). #vocabolario #linguaitaliana #culturagenerale #parole",
+  "pl": "Ile z 5 znałeś? Napisz wynik w komentarzu i zapisz post. Dzieła z domeny publicznej (The Met). #słownictwo #językpolski #wiedzaogólna #słowa"
+ },
+ "musique": {
+  "titre": "The Final Act of a Divided Mind · edivieira",
+  "url": "https://www.tiktok.com/music/The-Final-Act-of-a-Divided-Mind-7604943082875996177"
+ },
+ "notes": "Sa série « Seuls les gens cultivés connaissent ces 5 mots », son post du 03/12 (44 k : Irénisme, Argutie, Persifler, Contempteur, Quolibet), à son format « carte ». Dans chaque langue, des mots DE la langue sur ses idées (la paix à tout prix, l'argument pour esquiver, la moquerie déguisée en éloge, celui qui méprise, la pique en public). Fonds du Met (Daumier, Rowlandson, Boilly). Sa pub (« Tu veux découvrir plus de cartes ? ») devient la slide Bovary, son texte exact. Musique : celle de ses deux meilleurs posts.",
+ "images": {
+  "images/fonds/met-390188.jpg": {
+   "source": "met",
+   "objet": 390188,
+   "titre": "Academy of Women, from \"Le Charivari\"",
+   "artiste": "Honoré Daumier",
+   "date": "August 2, 1843",
+   "url": "https://www.metmuseum.org/art/collection/search/390188"
+  },
+  "images/fonds/met-392701.jpg": {
+   "source": "met",
+   "objet": 392701,
+   "titre": "Six Stages of Mending a Face, Dedicated with respect to the Right Hon-ble. Lady Archer",
+   "artiste": "Thomas Rowlandson",
+   "date": "May 29, 1792",
+   "url": "https://www.metmuseum.org/art/collection/search/392701"
+  },
+  "images/fonds/met-788315.jpg": {
+   "source": "met",
+   "objet": 788315,
+   "titre": "Macassar Oil, An Oily Puff for Soft Heads",
+   "artiste": "Thomas Rowlandson",
+   "date": "March 15, 1814",
+   "url": "https://www.metmuseum.org/art/collection/search/788315"
+  },
+  "images/fonds/met-394900.jpg": {
+   "source": "met",
+   "objet": 394900,
+   "titre": "The Rag Picker",
+   "artiste": "Louis Léopold Boilly",
+   "date": "1822",
+   "url": "https://www.metmuseum.org/art/collection/search/394900"
+  },
+  "images/fonds/met-625296.jpg": {
+   "source": "met",
+   "objet": 625296,
+   "titre": "Le Gens de Justice, Plate 21, \"Voila le ministere public qui vous dit des choses tres desagreeables\"",
+   "artiste": "Honoré Daumier",
+   "date": "August 24, 1846",
+   "url": "https://www.metmuseum.org/art/collection/search/625296"
+  },
+  "images/fonds/met-394902.jpg": {
+   "source": "met",
+   "objet": 394902,
+   "titre": "The Beggar",
+   "artiste": "Louis Léopold Boilly",
+   "date": "1822",
+   "url": "https://www.metmuseum.org/art/collection/search/394902"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "traitement": "clair",
+   "fond": "images/fonds/met-390188.jpg",
+   "en": {
+    "titre": "Only\n[cultured]\npeople know\nthese 5 words"
+   },
+   "tr": {
+    "titre": "Bu 5 kelimeyi\nsadece\n[kültürlü]\ninsanlar\nbilir"
+   },
+   "hu": {
+    "titre": "Ezt az 5 szót\ncsak a\n[művelt]\nemberek\nismerik"
+   },
+   "pt-BR": {
+    "titre": "Só pessoas\n[cultas]\nconhecem\nestas 5\npalavras"
+   },
+   "sr": {
+    "titre": "Samo\n[obrazovani]\nljudi znaju\novih 5 reči"
+   },
+   "it": {
+    "titre": "Solo le\npersone\n[colte]\nconoscono\nqueste 5 parole"
+   },
+   "pl": {
+    "titre": "Tylko\n[oczytani]\nludzie znają\ntych 5 słów"
+   }
+  },
+  {
+   "type": "carte",
+   "fond": "images/fonds/met-392701.jpg",
+   "en": {
+    "mot": "Irenicism",
+    "nature": "noun",
+    "def": "A wish for peace and agreement, pushed to the point of ignoring real disagreements.",
+    "cit": "“Trying to reconcile everyone at this stage is pure [irenicism].”"
+   },
+   "tr": {
+    "mot": "Uzlaşmacılık",
+    "nature": "isim",
+    "def": "Gerçek anlaşmazlıkları görmezden gelecek kadar ileri giden barış isteği.",
+    "cit": "“Bu aşamada herkesi barıştırmaya çalışmak düpedüz [uzlaşmacılık].”"
+   },
+   "hu": {
+    "mot": "Irenizmus",
+    "nature": "főnév",
+    "def": "Békevágy, amely a valódi nézeteltéréseket is figyelmen kívül hagyja.",
+    "cit": "„Ezen a ponton mindenkit kibékíteni akarni tiszta [irenizmus].”"
+   },
+   "pt-BR": {
+    "mot": "Irenismo",
+    "nature": "substantivo masculino",
+    "def": "Vontade de paz e de acordo levada ao ponto de ignorar as divergências reais.",
+    "cit": "“Querer reconciliar todo mundo, a essa altura, é puro [irenismo].”"
+   },
+   "sr": {
+    "mot": "Pomirljivost",
+    "nature": "imenica",
+    "def": "Težnja ka miru i slozi, čak i po cenu prećutkivanja stvarnih razlika.",
+    "cit": "„Pomiriti sve u ovoj fazi? To je naivna [pomirljivost].”"
+   },
+   "it": {
+    "mot": "Irenismo",
+    "nature": "sostantivo maschile",
+    "def": "Desiderio di pace e d'intesa spinto fino a ignorare i dissensi reali.",
+    "cit": "«Voler riconciliare tutti, a questo punto, è puro [irenismo].»"
+   },
+   "pl": {
+    "mot": "Irenizm",
+    "nature": "rzeczownik",
+    "def": "Dążenie do zgody posunięte aż do pomijania realnych różnic.",
+    "cit": "„Godzenie wszystkich na tym etapie to czysty [irenizm].”"
+   }
+  },
+  {
+   "type": "carte",
+   "fond": "images/fonds/met-788315.jpg",
+   "en": {
+    "mot": "Cavil",
+    "nature": "noun",
+    "def": "A petty, overly subtle objection, often used to dodge the point.",
+    "cit": "“He hides behind [cavils] the moment numbers come up.”"
+   },
+   "tr": {
+    "mot": "Laf cambazlığı",
+    "nature": "isim",
+    "def": "Konudan kaçmak için yapılan aşırı ince, kurnaz akıl yürütme.",
+    "cit": "“Rakamlar konuşulunca hemen [laf cambazlığına] sığınıyor.”"
+   },
+   "hu": {
+    "mot": "Szőrszálhasogatás",
+    "nature": "főnév",
+    "def": "Túlzottan aprólékos okoskodás, ami gyakran kitérésre szolgál.",
+    "cit": "„A [szőrszálhasogatásba] menekül, amint számokról van szó.”"
+   },
+   "pt-BR": {
+    "mot": "Argúcia",
+    "nature": "substantivo feminino",
+    "def": "Raciocínio sutil demais, que muitas vezes serve para fugir do assunto.",
+    "cit": "“Ele se esconde atrás de [argúcias] assim que se fala em números.”"
+   },
+   "sr": {
+    "mot": "Cepidlačenje",
+    "nature": "imenica",
+    "def": "Preterano sitničavo rezonovanje, često radi izbegavanja suštine.",
+    "cit": "„Čim se pomenu brojke, sakrije se iza [cepidlačenja].”"
+   },
+   "it": {
+    "mot": "Cavillo",
+    "nature": "sostantivo maschile",
+    "def": "Argomento sottile e pretestuoso, usato spesso per eludere.",
+    "cit": "«Si rifugia nei [cavilli] appena si parla di numeri.»"
+   },
+   "pl": {
+    "mot": "Wykręt",
+    "nature": "rzeczownik",
+    "def": "Zbyt subtelny argument, który służy do wymigania się.",
+    "cit": "„Chowa się za [wykrętami], gdy tylko mowa o liczbach.”"
+   }
+  },
+  {
+   "type": "carte",
+   "fond": "images/fonds/met-394900.jpg",
+   "en": {
+    "mot": "Persiflage",
+    "nature": "noun",
+    "def": "Mockery disguised as praise, so subtle the target doesn't notice.",
+    "cit": "“Her [persiflage] was so fine that he thanked her.”"
+   },
+   "tr": {
+    "mot": "İğnelemek",
+    "nature": "fiil",
+    "def": "Birini, övüyormuş gibi görünerek incelikle alaya almak.",
+    "cit": "“Onu öyle ince [iğneledi] ki adam bir de teşekkür etti.”"
+   },
+   "hu": {
+    "mot": "Csipkelődik",
+    "nature": "ige",
+    "def": "Finoman gúnyolódik valakivel, néha dicséretnek álcázva.",
+    "cit": "„Olyan finoman [csipkelődött] vele, hogy még meg is köszönte.”"
+   },
+   "pt-BR": {
+    "mot": "Motejar",
+    "nature": "verbo",
+    "def": "Zombar de alguém com ditos finos, às vezes disfarçados de elogio.",
+    "cit": "“Ela o [motejou] com tanta finura que ele agradeceu.”"
+   },
+   "sr": {
+    "mot": "Zadirkivati",
+    "nature": "glagol",
+    "def": "Fino se rugati nekome, ponekad pod vidom pohvale.",
+    "cit": "„Toliko ga je fino [zadirkivala] da joj je još i zahvalio.”"
+   },
+   "it": {
+    "mot": "Canzonare",
+    "nature": "verbo",
+    "def": "Prendere in giro qualcuno con garbo, a volte fingendo di lodarlo.",
+    "cit": "«L'ha [canzonato] con tale finezza che lui l'ha ringraziata.»"
+   },
+   "pl": {
+    "mot": "Persyflaż",
+    "nature": "rzeczownik",
+    "def": "Drwina ukryta pod pozorem pochwały.",
+    "cit": "„Jej [persyflaż] był tak subtelny, że jej podziękował.”"
+   }
+  },
+  {
+   "type": "carte",
+   "fond": "images/fonds/met-625296.jpg",
+   "en": {
+    "mot": "Contemner",
+    "nature": "noun",
+    "def": "Someone who scorns and despises a person or an idea.",
+    "cit": "“This [contemner] of progress writes his reviews on a tablet.”"
+   },
+   "tr": {
+    "mot": "Muarız",
+    "nature": "isim",
+    "def": "Bir kişiye ya da bir fikre karşı çıkan, onu yeren kimse.",
+    "cit": "“Bu ilerleme [muarızı] eleştirilerini tablette yazıyor.”"
+   },
+   "hu": {
+    "mot": "Ócsárló",
+    "nature": "főnév",
+    "def": "Aki becsmérel és lenéz valakit vagy valamit.",
+    "cit": "„A haladás [ócsárlója] tableten írja a kritikáit.”"
+   },
+   "pt-BR": {
+    "mot": "Contemptor",
+    "nature": "substantivo masculino",
+    "def": "Pessoa que critica e despreza alguém ou uma ideia.",
+    "cit": "“Esse [contemptor] do progresso escreve suas críticas num tablet.”"
+   },
+   "sr": {
+    "mot": "Kritizer",
+    "nature": "imenica",
+    "def": "Onaj ko sve kritikuje i omalovažava.",
+    "cit": "„Taj [kritizer] napretka piše kritike na tabletu.”"
+   },
+   "it": {
+    "mot": "Spregiatore",
+    "nature": "sostantivo maschile",
+    "def": "Chi critica e disprezza qualcuno o un'idea.",
+    "cit": "«Questo [spregiatore] del progresso scrive le sue critiche su un tablet.»"
+   },
+   "pl": {
+    "mot": "Krytykant",
+    "nature": "rzeczownik",
+    "def": "Ktoś, kto krytykuje i lekceważy wszystko i wszystkich.",
+    "cit": "„Ten [krytykant] postępu pisze recenzje na tablecie.”"
+   }
+  },
+  {
+   "type": "carte",
+   "fond": "images/fonds/met-394902.jpg",
+   "en": {
+    "mot": "Gibe",
+    "nature": "noun",
+    "def": "A mocking remark thrown at someone, often in public.",
+    "cit": "“He walked on stage to a chorus of [gibes].”"
+   },
+   "tr": {
+    "mot": "İstihza",
+    "nature": "isim",
+    "def": "Birine, çoğu zaman herkesin önünde yöneltilen alaycı söz.",
+    "cit": "“Sahneye [istihzalar] arasında çıktı.”"
+   },
+   "hu": {
+    "mot": "Élc",
+    "nature": "főnév",
+    "def": "Csípős tréfa valaki rovására, gyakran nyilvánosan.",
+    "cit": "„[Élcek] közepette lépett a színpadra.”"
+   },
+   "pt-BR": {
+    "mot": "Remoque",
+    "nature": "substantivo masculino",
+    "def": "Dito zombeteiro lançado contra alguém, muitas vezes em público.",
+    "cit": "“Ele subiu ao palco debaixo de [remoques].”"
+   },
+   "sr": {
+    "mot": "Žaoka",
+    "nature": "imenica",
+    "def": "Podrugljiva primedba upućena nekome, često javno.",
+    "cit": "„Popeo se na binu praćen [žaokama] publike.”"
+   },
+   "it": {
+    "mot": "Lazzo",
+    "nature": "sostantivo maschile",
+    "def": "Battuta canzonatoria lanciata contro qualcuno, spesso in pubblico.",
+    "cit": "«È salito sul palco tra i [lazzi] del pubblico.»"
+   },
+   "pl": {
+    "mot": "Przytyk",
+    "nature": "rzeczownik",
+    "def": "Kpiąca uwaga rzucona pod czyimś adresem, często publicznie.",
+    "cit": "„Wszedł na scenę wśród [przytyków] widowni.”"
+   }
+  },
+  {
+   "type": "app",
+   "mise": "serree",
+   "en": {
+    "titre": "Want to discover more cards?",
+    "bouton": "Download Bovary",
+    "corps": "Bovary is the app that teaches you words and quotes as cards to collect."
+   },
+   "tr": {
+    "titre": "Daha fazla kart keşfetmek ister misin?",
+    "bouton": "Bovary'yi indir",
+    "corps": "Bovary, sana kelimeleri ve alıntıları koleksiyon kartları hâlinde öğreten uygulama."
+   },
+   "hu": {
+    "titre": "Szeretnél még több kártyát felfedezni?",
+    "bouton": "Töltsd le a Bovaryt",
+    "corps": "A Bovary az app, amely gyűjthető kártyákon tanít szavakat és idézeteket."
+   },
+   "pt-BR": {
+    "titre": "Quer descobrir mais cartas?",
+    "bouton": "Baixe o Bovary",
+    "corps": "O Bovary é o app que te ensina palavras e citações em forma de cartas colecionáveis."
+   },
+   "sr": {
+    "titre": "Želiš da otkriješ još kartica?",
+    "bouton": "Preuzmi Bovary",
+    "corps": "Bovary je aplikacija koja te uči rečima i citatima u obliku kartica za sakupljanje."
+   },
+   "it": {
+    "titre": "Vuoi scoprire altre carte?",
+    "bouton": "Scarica Bovary",
+    "corps": "Bovary è l'app che ti insegna parole e citazioni sotto forma di carte da collezionare."
+   },
+   "pl": {
+    "titre": "Chcesz odkryć więcej kart?",
+    "bouton": "Pobierz Bovary",
+    "corps": "Bovary to aplikacja, która uczy słów i cytatów w formie kart do kolekcjonowania."
+   }
+  }
+ ]
+}

@@ -50,3 +50,26 @@ describe("repartirArchive", () => {
     expect(archive.map((e) => e.posteur.id)).toEqual(["b"]);
   });
 });
+
+describe("fantômes (1129, 1132)", () => {
+  const fantomes = new Set(["f"]);
+
+  it("garde hors de l'Archive un posteur dont le seul compte est fantôme", () => {
+    expect(estPosteurArchive(posteur("p"), [compte("f", "p", false)], fantomes)).toBe(false);
+    expect(estPosteurArchive(posteur("p"), [compte("f", "p", false)])).toBe(true);
+  });
+
+  it("ne range pas un compte fantôme parmi les dormants", () => {
+    const { actifs, archive } = repartirArchive(
+      [posteur("p"), posteur("q")],
+      [compte("f", "p", false), compte("a", "q"), compte("d", "q", false)],
+      fantomes,
+    );
+    expect(actifs.map((p) => p.id)).toEqual(["p", "q"]);
+    expect(archive.map((e) => [e.posteur.id, e.comptes.map((c) => c.id)])).toEqual([["q", ["d"]]]);
+  });
+
+  it("archive toujours un posteur désactivé, même avec un compte fantôme", () => {
+    expect(estPosteurArchive(posteur("p", false), [compte("f", "p", false)], fantomes)).toBe(true);
+  });
+});

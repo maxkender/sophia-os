@@ -45,6 +45,7 @@ export function SectionArchive({
       void queryClient.invalidateQueries({ queryKey: ["comptes"] });
       void queryClient.invalidateQueries({ queryKey: ["posters"] });
       void queryClient.invalidateQueries({ queryKey: ["etapes-comptes"] });
+      void queryClient.invalidateQueries({ queryKey: ["comptes-fantomes"] });
     },
     onError: (e: Error) => setErreur(e.message),
   });

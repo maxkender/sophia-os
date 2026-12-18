@@ -28,7 +28,9 @@
   "lv": "10/10 prasmes, ko apgūsi līdz vakaram",
   "bg": "Умения 10/10, които усвояваш до вечерта",
   "fi": "10/10 taidot, jotka opit ennen iltaa",
-  "lt": "10/10 įgūdžiai, kuriuos išmoksi iki vakaro"
+  "lt": "10/10 įgūdžiai, kuriuos išmoksi iki vakaro",
+  "da": "10/10-færdigheder, du skal kunne inden i aften",
+  "nl": "10/10-vaardigheden die je vóór vanavond kunt"
  },
  "legendes": {
   "fr": "Compétences 10/10 à maîtriser avant ce soir #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -51,7 +53,9 @@
   "lv": "10/10 prasmes, ko apgūsi līdz vakaram #mācītiestiktokā #pašattīstība #prasmes",
   "bg": "Умения 10/10, които усвояваш до вечерта #учисвтикток #саморазвитие #умения",
   "fi": "10/10 taidot, jotka opit ennen iltaa #opitiktokissa #itsensäkehittäminen #taidot",
-  "lt": "10/10 įgūdžiai, kuriuos išmoksi iki vakaro #mokykistiktoke #saviugda #įgūdžiai"
+  "lt": "10/10 įgūdžiai, kuriuos išmoksi iki vakaro #mokykistiktoke #saviugda #įgūdžiai",
+  "da": "10/10-færdigheder, du skal kunne inden i aften #lærpåtiktok #selvudvikling #færdigheder",
+  "nl": "10/10-vaardigheden die je vóór vanavond kunt #leerioptiktok #persoonlijkegroei #vaardigheden"
  },
  "slides": [
   {
@@ -501,6 +505,50 @@
      },
      {
       "t": "VAKARO",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "da": {
+    "lignes": [
+     {
+      "t": "FÆRDIGHEDER",
+      "cap": 122
+     },
+     {
+      "t": "AT KUNNE",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "INDEN",
+      "cap": 150
+     },
+     {
+      "t": "I AFTEN",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "nl": {
+    "lignes": [
+     {
+      "t": "VAARDIGHEDEN",
+      "cap": 122
+     },
+     {
+      "t": "DIE JE KUNT",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "VÓÓR",
+      "cap": 150
+     },
+     {
+      "t": "VANAVOND",
       "cap": 198,
       "couleur": "brun"
      }
@@ -991,6 +1039,52 @@
     "sous": [
      "15 min mokymosi"
     ]
+   },
+   "da": {
+    "titre": [
+     "VASK",
+     [
+      {
+       "t": "HVIDE SNEAKERS",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "wjgHBrjC1uw",
+     "titre": "Sneaker rens 101 - Sådan renser du alle former for sko",
+     "chaine": "KarlsKicks",
+     "vues": "23 t. visninger",
+     "date": "6 år siden",
+     "duree": "9:56",
+     "avatar": "https://yt3.ggpht.com/qrMALTAo6AK4rzPdW7GoZycf5WjjPXo5xV-3M-L1TDlm29S9W6_nNJagJK7eZugpvO2C-TIk8Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min at lære"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "WITTE SNEAKERS",
+     [
+      {
+       "t": "SCHOONMAKEN",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "OWoNF8XnkG0",
+     "titre": "Hoe maak ik mijn witte sneakers schoon?",
+     "chaine": "Deleye",
+     "vues": "9,2K weergaven",
+     "date": "10 jaar geleden",
+     "duree": "1:00",
+     "avatar": "https://yt3.ggpht.com/Ob-kVPIK30_xcWCm89hdkhrf4usLsatL1bkhJrwiRvYPiVOiClCiSMouVHafgaCuGdseLzjNhQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min om te leren"
+    ]
    }
   },
   {
@@ -1477,6 +1571,52 @@
     "sous": [
      "15 min mokymosi"
     ]
+   },
+   "da": {
+    "titre": [
+     "SY",
+     [
+      {
+       "t": "EN KNAP I",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "P-dCNMHIQuo",
+     "titre": "Den eneste rigtige måde at sy en knap i tøjet",
+     "chaine": "Synoter_Skaberlyst",
+     "vues": "56 t. visninger",
+     "date": "8 år siden",
+     "duree": "13:01",
+     "avatar": "https://yt3.ggpht.com/_scvFBdZyleK-a2LxY0u8rV40v_LYwImQR-OH1taotRXLzPbr_AIpIpMwl-C-qKSfle-Ngv-=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min at lære"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "EEN KNOOP",
+     [
+      {
+       "t": "AANNAAIEN",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vFSuhZ11tX0",
+     "titre": "HOE NAAI JE EEN KNOOP AAN met de hand?",
+     "chaine": "Celine Gabriëlle",
+     "vues": "17K weergaven",
+     "date": "3 jaar geleden",
+     "duree": "6:00",
+     "avatar": "https://yt3.ggpht.com/fQOnZRqMPJfaKC65VIJkXrDb-jpkeCzQuRzh45At1fVoMsAdyuI-N0tuNlQF61iW45MoynVh=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min om te leren"
+    ]
    }
   },
   {
@@ -1921,6 +2061,48 @@
     },
     "sous": [
      "5 min per dieną"
+    ]
+   },
+   "da": {
+    "titre": [
+     "UDVID",
+     [
+      {
+       "t": "HORISONTEN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "korte lektioner skrevet",
+      "af rigtige lærere."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "VERRUIM",
+     [
+      {
+       "t": "JE BLIK",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "korte lessen geschreven",
+      "door echte docenten."
+     ]
+    },
+    "sous": [
+     "5 min per dag"
     ]
    }
   },
@@ -2408,6 +2590,52 @@
     "sous": [
      "30 min mokymosi"
     ]
+   },
+   "da": {
+    "titre": [
+     "SLIB",
+     [
+      {
+       "t": "EN KNIV",
+       "couleur": "#66696f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FyD6h8S4KMQ",
+     "titre": "Sådan holder du dine knive skarpe med slibsten",
+     "chaine": "Gastrotools",
+     "vues": "27 t. visninger",
+     "date": "5 år siden",
+     "duree": "1:15",
+     "avatar": "https://yt3.ggpht.com/zgCMQ2CicPkOxeC40IJuEEAgKRWMm-r2-F5Ecnhhx8d9U7A2hnZuMnpYV_NS0fSTIO9BgXGJ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min at lære"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "EEN MES",
+     [
+      {
+       "t": "SLIJPEN",
+       "couleur": "#66696f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Vwgm6tJro_I",
+     "titre": "Mes slijpen op een slijpsteen",
+     "chaine": "knivesandtools",
+     "vues": "547K weergaven",
+     "date": "17 jaar geleden",
+     "duree": "3:48",
+     "avatar": "https://yt3.ggpht.com/IXmhf5vJqSBUWXIGtRWJ4x9r1eU75ygOLIdgDKszZsQQbTmN5AwMv9J8psWE2w32W_ZQYus2JmM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min om te leren"
+    ]
    }
   },
   {
@@ -2894,6 +3122,52 @@
     "sous": [
      "2 val. mokymosi"
     ]
+   },
+   "da": {
+    "titre": [
+     "LAV",
+     [
+      {
+       "t": "PIZZADEJ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Ts01XSeZ76A",
+     "titre": "Sådan laver du Napolitansk Pizzadej på 20 minutter - Jons Madklub",
+     "chaine": "PizzaJon",
+     "vues": "40 t. visninger",
+     "date": "1 år siden",
+     "duree": "18:12",
+     "avatar": "https://yt3.ggpht.com/tboJvgSpQU_OIfs5TDWwLhhlmSqT5t6vGk2anvrzqNDoN843kQIhKC8EuTXFpkJgCEX23gLL-Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 timer at lære"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "PIZZADEEG",
+     [
+      {
+       "t": "MAKEN",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "2OhdRfm28uI",
+     "titre": "Zo maak je het perfecte pizzadeeg met de hand 🍕",
+     "chaine": "Pizza Store",
+     "vues": "51K weergaven",
+     "date": "3 jaar geleden",
+     "duree": "13:19",
+     "avatar": "https://yt3.ggpht.com/4Z5Kfgp5q_xuIbkCErd9qNvnL28eFLO_sVgCXvmUG_nYlHJq9B72D4ONCNOAh1s3nThMl4PnsG4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 uur om te leren"
+    ]
    }
   },
   {
@@ -3379,6 +3653,52 @@
     },
     "sous": [
      "15 min mokymosi"
+    ]
+   },
+   "da": {
+    "titre": [
+     "STRYG",
+     [
+      {
+       "t": "EN SKJORTE",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "hxsoZdFpnfI",
+     "titre": "Hvordan stryger man en skjorte?",
+     "chaine": "Sjölin Denmark",
+     "vues": "9,9 t. visninger",
+     "date": "5 år siden",
+     "duree": "9:53",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nWLjqsd2o5V2XoklD0JGPjHSEAqeaqkQZJ40sQJ8ghwQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min at lære"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "EEN OVERHEMD",
+     [
+      {
+       "t": "STRIJKEN",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "X8T_zfpzgnQ",
+     "titre": "Hoe strijk je een overhemd in 3 stappen?",
+     "chaine": "MEN TODAY",
+     "vues": "25K weergaven",
+     "date": "11 jaar geleden",
+     "duree": "1:33",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lBciRFWN_G3tnktdM1XT77W5fNpGbN72fxlASvicgLe1U=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min om te leren"
     ]
    }
   }

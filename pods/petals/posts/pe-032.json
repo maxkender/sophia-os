@@ -1,0 +1,575 @@
+{
+  "id": "pe-032",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@petalsofemily/photo/7613945662178200846",
+    "vues": 697500,
+    "publie_le": "2026-03-06",
+    "accroche": "How I became the calmest person in every room (my guide to emotional detachment)"
+  },
+  "titre": {
+    "en": "how i became the calmest person in every room",
+    "hu": "hogyan lettem a legnyugodtabb ember minden szobában",
+    "sr": "kako sam postala najmirnija osoba u svakoj prostoriji",
+    "it": "come sono diventata la persona più calma in ogni stanza",
+    "pt-BR": "como eu virei a pessoa mais calma de qualquer lugar",
+    "ro": "cum am devenit cea mai calmă persoană din orice cameră",
+    "el": "πώς έγινα η πιο ήρεμη παρουσία σε κάθε δωμάτιο"
+  },
+  "legendes": {
+    "en": "#detachment #selflove #growth #tips",
+    "hu": "#elengedés #önszeretet #fejlődés #tippek",
+    "sr": "#odvajanje #ljubavpremasebi #rast #saveti",
+    "it": "#distacco #amoreproprio #crescita #consigli",
+    "pt-BR": "#desapego #amorpróprio #crescimento #dicas",
+    "ro": "#detașare #iubiredesine #creștere #sfaturi",
+    "el": "#απόσταση #αγάπηγιατονεαυτό #εξέλιξη #συμβουλές"
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7242352903993985818"
+  },
+  "notes": "@petalsofemily, ses fruits peints pleine page sous un voile, texte « Classique » de TikTok blanc, effacé par retouche par exemples ; le tableau de la slide Artura sous le même voile",
+  "images": {
+    "images/source/7613945662178200846/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7613945662178200846",
+      "slide": 1
+    },
+    "images/source/7613945662178200846/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7613945662178200846",
+      "slide": 2
+    },
+    "images/source/7613945662178200846/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7613945662178200846",
+      "slide": 3
+    },
+    "images/source/7613945662178200846/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7613945662178200846",
+      "slide": 4
+    },
+    "images/source/7613945662178200846/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7613945662178200846",
+      "slide": 5
+    },
+    "images/source/7613945662178200846/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7613945662178200846",
+      "slide": 6
+    },
+    "images/source/7613945662178200846/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7613945662178200846",
+      "slide": 7
+    }
+  },
+  "oeuvres": {
+    "images/oeuvres/cezanne-plat-pommes.jpg": {
+      "musee": "The Met",
+      "id": "437989",
+      "titre": "Dish of Apples",
+      "artiste": "Paul Cézanne",
+      "date": "ca. 1876–77",
+      "url": "https://www.metmuseum.org/art/collection/search/437989"
+    }
+  },
+  "slides": [
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 539,
+          "base": 665.2,
+          "taille": 35.0,
+          "pas": 51,
+          "largeur": 700,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true,
+          "align": "centre"
+        },
+        {
+          "id": "c",
+          "x": 539,
+          "apres": "t",
+          "ecart": 86.5,
+          "taille": 28.9,
+          "pas": 40.8,
+          "largeur": 700,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true,
+          "align": "centre"
+        }
+      ],
+      "effaceBlanc": [
+        [
+          200,
+          610,
+          680,
+          230
+        ]
+      ],
+      "image": "images/source/7613945662178200846/1.jpg",
+      "en": {
+        "t": "how i became the calmest person in every room",
+        "c": "(my guide to emotional detachment)"
+      },
+      "hu": {
+        "t": "hogyan lettem a legnyugodtabb ember minden szobában",
+        "c": "(az érzelmi elengedés kalauzom)"
+      },
+      "sr": {
+        "t": "kako sam postala najmirnija osoba u svakoj prostoriji",
+        "c": "(moj vodič kroz emotivno odvajanje)"
+      },
+      "it": {
+        "t": "come sono diventata la persona più calma in ogni stanza",
+        "c": "(la mia guida al distacco emotivo)"
+      },
+      "pt-BR": {
+        "t": "como eu virei a pessoa mais calma de qualquer lugar",
+        "c": "(meu guia de desapego emocional)"
+      },
+      "ro": {
+        "t": "cum am devenit cea mai calmă persoană din orice cameră",
+        "c": "(ghidul meu de detașare emoțională)"
+      },
+      "el": {
+        "t": "πώς έγινα η πιο ήρεμη παρουσία σε κάθε δωμάτιο",
+        "c": "(ο οδηγός μου για τη συναισθηματική απόσταση)"
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 54,
+          "base": 773.2,
+          "taille": 35.0,
+          "pas": 51,
+          "largeur": 600,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 54,
+          "apres": "t",
+          "ecart": 87.0,
+          "taille": 28.9,
+          "pas": 40.8,
+          "largeur": 640,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "effaceBlanc": [
+        [
+          38,
+          732,
+          680,
+          600
+        ]
+      ],
+      "image": "images/source/7613945662178200846/2.jpg",
+      "en": {
+        "t": "i stopped giving people access to my emotions",
+        "c": "• my peace is expensive and i no longer put it on clearance\n• i learned that not responding is a response, and it hits different\n• the moment i matched someone's anger, i handed them control over my entire mood\n• people who deserve my energy never have to beg for it\n• my silence started doing all the talking i used to exhaust myself with"
+      },
+      "hu": {
+        "t": "nem adok többé hozzáférést az érzelmeimhez",
+        "c": "• a békém drága, és már nem árulom leárazva\n• megtanultam, hogy a válasz hiánya is válasz, és másképp üt\n• amikor átvettem valaki dühét, átadtam neki az irányítást a hangulatom felett\n• akik megérdemlik az energiámat, azoknak sosem kell könyörögniük érte\n• a hallgatásom elkezdte elmondani mindazt, amibe régen belefáradtam"
+      },
+      "sr": {
+        "t": "prestala sam da dajem ljudima pristup svojim emocijama",
+        "c": "• moj mir je skup i više ga ne dajem na rasprodaji\n• naučila sam da je neodgovaranje odgovor, i drugačije pogađa\n• onog trena kad sam uzvratila nečiji bes, predala sam im kontrolu nad celim raspoloženjem\n• ljudi koji zaslužuju moju energiju nikad ne moraju da je mole\n• moja tišina je počela da govori sve ono čime sam se ranije iscrpljivala"
+      },
+      "it": {
+        "t": "ho smesso di dare alla gente accesso alle mie emozioni",
+        "c": "• la mia pace è cara e non la metto più in saldo\n• ho imparato che non rispondere è una risposta, e colpisce diversamente\n• appena ho risposto alla rabbia di qualcuno, gli ho dato il controllo del mio umore\n• chi merita la mia energia non deve mai implorarla\n• il mio silenzio ha iniziato a dire tutto ciò con cui prima mi sfinivo"
+      },
+      "pt-BR": {
+        "t": "parei de dar às pessoas acesso às minhas emoções",
+        "c": "• minha paz é cara e eu não coloco mais em liquidação\n• aprendi que não responder é uma resposta, e bate diferente\n• no momento em que devolvi a raiva de alguém, entreguei o controle do meu humor inteiro\n• quem merece minha energia nunca precisa implorar por ela\n• meu silêncio começou a falar tudo aquilo com que eu me esgotava"
+      },
+      "ro": {
+        "t": "am încetat să le dau oamenilor acces la emoțiile mele",
+        "c": "• liniștea mea e scumpă și n-o mai pun la reduceri\n• am învățat că lipsa unui răspuns e tot un răspuns, și lovește altfel\n• din clipa în care am răspuns furiei cuiva, i-am dat controlul asupra întregii mele stări\n• cei care îmi merită energia nu trebuie niciodată s-o cerșească\n• tăcerea mea a început să spună tot ce mă epuiza înainte"
+      },
+      "el": {
+        "t": "σταμάτησα να δίνω στους άλλους πρόσβαση στα συναισθήματά μου",
+        "c": "• η γαλήνη μου είναι ακριβή και δεν τη βγάζω πια σε εκπτώσεις\n• έμαθα ότι το να μην απαντάς είναι απάντηση, και χτυπά αλλιώς\n• τη στιγμή που ανταπέδωσα τον θυμό κάποιου, του έδωσα τον έλεγχο της διάθεσής μου\n• όσοι αξίζουν την ενέργειά μου δεν χρειάζεται ποτέ να την ικετέψουν\n• η σιωπή μου άρχισε να λέει όλα όσα με εξαντλούσαν πριν"
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 61,
+          "base": 206.2,
+          "taille": 35.0,
+          "pas": 51,
+          "largeur": 610,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 61,
+          "apres": "t",
+          "ecart": 87.0,
+          "taille": 28.9,
+          "pas": 40.8,
+          "largeur": 632,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "effaceBlanc": [
+        [
+          46,
+          165,
+          660,
+          700
+        ]
+      ],
+      "image": "images/source/7613945662178200846/3.jpg",
+      "en": {
+        "t": "i stopped explaining myself to people who already decided who i am",
+        "c": "• i will never audition for a role in someone else's narrative\n• the second i started defending my character to people who misread me, i lost myself\n• what they think of me has nothing to do with who i actually am\n• i let them believe whatever they want while i quietly level up\n• eagles do not circle back to argue with pigeons"
+      },
+      "hu": {
+        "t": "nem magyarázkodom többé azoknak, akik már eldöntötték, ki vagyok",
+        "c": "• soha nem fogok szerepért meghallgatásra járni valaki más történetébe\n• amint elkezdtem védeni magam azok előtt, akik félreolvastak, elveszítettem önmagam\n• amit rólam gondolnak, annak semmi köze ahhoz, aki valójában vagyok\n• hadd higgyenek, amit akarnak, amíg én csendben szintet lépek\n• a sasok nem fordulnak vissza vitatkozni a galambokkal"
+      },
+      "sr": {
+        "t": "prestala sam da se objašnjavam ljudima koji su već odlučili ko sam",
+        "c": "• nikad neću ići na audiciju za ulogu u tuđoj priči\n• čim sam počela da branim svoj karakter pred onima koji me pogrešno čitaju, izgubila sam sebe\n• to što misle o meni nema veze sa tim ko sam zapravo\n• puštam ih da veruju šta hoće dok ja tiho idem napred\n• orlovi se ne vraćaju da se svađaju sa golubovima"
+      },
+      "it": {
+        "t": "ho smesso di spiegarmi con chi ha già deciso chi sono",
+        "c": "• non farò mai un provino per un ruolo nella storia di qualcun altro\n• appena ho iniziato a difendermi con chi mi leggeva male, ho perso me stessa\n• quello che pensano di me non ha niente a che fare con chi sono davvero\n• lascio che credano ciò che vogliono mentre io salgo di livello in silenzio\n• le aquile non tornano indietro a litigare con i piccioni"
+      },
+      "pt-BR": {
+        "t": "parei de me explicar para quem já decidiu quem eu sou",
+        "c": "• nunca vou fazer teste para um papel na narrativa de outra pessoa\n• no segundo em que comecei a defender meu caráter para quem me lia errado, me perdi\n• o que pensam de mim não tem nada a ver com quem eu realmente sou\n• deixo que acreditem no que quiserem enquanto eu subo de nível em silêncio\n• águias não voltam para discutir com pombos"
+      },
+      "ro": {
+        "t": "am încetat să mă explic celor care au decis deja cine sunt",
+        "c": "• n-o să dau niciodată probe pentru un rol în povestea altcuiva\n• din clipa în care am început să-mi apăr caracterul în fața celor care mă citeau greșit, m-am pierdut\n• ce cred ei despre mine n-are nicio legătură cu cine sunt de fapt\n• îi las să creadă ce vor cât eu urc în liniște\n• vulturii nu se întorc să se certe cu porumbeii"
+      },
+      "el": {
+        "t": "σταμάτησα να εξηγούμαι σε όσους έχουν ήδη αποφασίσει ποια είμαι",
+        "c": "• δεν θα περάσω ποτέ οντισιόν για έναν ρόλο στην ιστορία κάποιου άλλου\n• μόλις άρχισα να υπερασπίζομαι τον χαρακτήρα μου σε όσους με διάβαζαν λάθος, έχασα τον εαυτό μου\n• ό,τι σκέφτονται για μένα δεν έχει σχέση με το ποια είμαι στ' αλήθεια\n• τους αφήνω να πιστεύουν ό,τι θέλουν ενώ εγώ ανεβαίνω ήσυχα\n• οι αετοί δεν γυρίζουν πίσω για να μαλώσουν με περιστέρια"
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 42,
+          "base": 773.2,
+          "taille": 35.0,
+          "pas": 51,
+          "largeur": 600,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 42,
+          "apres": "t",
+          "ecart": 87.0,
+          "taille": 28.9,
+          "pas": 40.8,
+          "largeur": 615,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "effaceBlanc": [
+        [
+          27,
+          732,
+          660,
+          560
+        ]
+      ],
+      "image": "images/source/7613945662178200846/4.jpg",
+      "en": {
+        "t": "i started treating my energy like a finite resource",
+        "c": "• other people's chaos is contagious and i refuse to catch it\n• i closed the door to anyone who only shows up to unload their mess\n• i stay focused on my own path so i do not crash into someone else's wreckage\n• i got so invested in building my life that bitterness, guilt, and anxiety lost their grip\n• if it costs me my calm, i cannot afford it"
+      },
+      "hu": {
+        "t": "elkezdtem véges erőforrásként kezelni az energiámat",
+        "c": "• mások káosza ragályos, és nem vagyok hajlandó elkapni\n• bezártam az ajtót mindenki előtt, aki csak azért jön, hogy rám zúdítsa a rendetlenségét\n• a saját utamra figyelek, hogy ne rohanjak bele más roncsaiba\n• annyira belemerültem az életem építésébe, hogy a keserűség, a bűntudat és a szorongás elengedett\n• ha a nyugalmamba kerül, nem engedhetem meg magamnak"
+      },
+      "sr": {
+        "t": "počela sam da tretiram svoju energiju kao ograničen resurs",
+        "c": "• tuđi haos je zarazan i odbijam da ga pokupim\n• zatvorila sam vrata svakome ko dolazi samo da istovari svoj nered\n• ostajem fokusirana na svoj put da ne bih udarila u tuđe olupine\n• toliko sam se posvetila građenju svog života da su gorčina, krivica i anksioznost popustile stisak\n• ako me košta mira, ne mogu to sebi da priuštim"
+      },
+      "it": {
+        "t": "ho iniziato a trattare la mia energia come una risorsa limitata",
+        "c": "• il caos degli altri è contagioso e mi rifiuto di prenderlo\n• ho chiuso la porta a chi si presenta solo per rovesciare il suo disordine\n• resto concentrata sul mio percorso per non schiantarmi contro le macerie altrui\n• mi sono impegnata così tanto a costruire la mia vita che amarezza, senso di colpa e ansia hanno perso la presa\n• se mi costa la calma, non posso permettermelo"
+      },
+      "pt-BR": {
+        "t": "comecei a tratar minha energia como um recurso finito",
+        "c": "• o caos dos outros é contagioso e eu me recuso a pegar\n• fechei a porta para quem só aparece para despejar a própria bagunça\n• fico focada no meu caminho para não bater nos destroços de ninguém\n• me dediquei tanto a construir minha vida que amargura, culpa e ansiedade perderam a força\n• se me custa a calma, eu não posso pagar"
+      },
+      "ro": {
+        "t": "am început să-mi tratez energia ca pe o resursă limitată",
+        "c": "• haosul altora e contagios și refuz să-l iau\n• am închis ușa oricui vine doar ca să-și descarce dezordinea\n• rămân concentrată pe drumul meu ca să nu intru în epava altcuiva\n• m-am implicat atât de mult în construirea vieții mele încât amărăciunea, vinovăția și anxietatea și-au pierdut strânsoarea\n• dacă mă costă liniștea, nu-mi permit"
+      },
+      "el": {
+        "t": "άρχισα να αντιμετωπίζω την ενέργειά μου σαν πεπερασμένο πόρο",
+        "c": "• το χάος των άλλων είναι μεταδοτικό και αρνούμαι να το κολλήσω\n• έκλεισα την πόρτα σε όποιον έρχεται μόνο για να ξεφορτώσει το χάος του\n• μένω στον δικό μου δρόμο για να μην πέσω πάνω στα συντρίμμια κάποιου άλλου\n• αφοσιώθηκα τόσο στο να χτίζω τη ζωή μου που η πίκρα, οι ενοχές και το άγχος έχασαν τη δύναμή τους\n• αν μου κοστίζει την ηρεμία μου, δεν μπορώ να το αντέξω"
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 51,
+          "base": 206.2,
+          "taille": 35.0,
+          "pas": 51,
+          "largeur": 600,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 51,
+          "apres": "t",
+          "ecart": 87.0,
+          "taille": 28.9,
+          "pas": 40.8,
+          "largeur": 636,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "effaceBlanc": [
+        [
+          35,
+          165,
+          680,
+          600
+        ]
+      ],
+      "image": "images/source/7613945662178200846/5.jpg",
+      "en": {
+        "t": "i realized real power never announces itself",
+        "c": "• i am not 'too intense' — they just do not have the range\n• i started carrying myself like the answer and people began treating me like one\n• i move through life like i know something beautiful that no one else does\n• i am not here to be everyone's favorite; i am here to be undeniable\n• i raised my standards and dropped my tolerance for nonsense overnight"
+      },
+      "hu": {
+        "t": "rájöttem, hogy az igazi erő sosem jelenti be magát",
+        "c": "• nem vagyok „túl intenzív” — nekik nincs hozzá elég befogadóképességük\n• úgy kezdtem viselkedni, mint a válasz, és az emberek is úgy kezdtek bánni velem\n• úgy megyek át az életen, mintha tudnék valami szépet, amit senki más\n• nem azért vagyok itt, hogy mindenki kedvence legyek; azért, hogy megkérdőjelezhetetlen legyek\n• egyik napról a másikra megemeltem a mércémet, és lecsökkentettem a hülyeségtűrésemet"
+      },
+      "sr": {
+        "t": "shvatila sam da prava moć nikad sebe ne najavljuje",
+        "c": "• nisam „previše intenzivna” — oni samo nemaju raspon\n• počela sam da se držim kao odgovor i ljudi su počeli tako da me tretiraju\n• krećem se kroz život kao da znam nešto lepo što niko drugi ne zna\n• nisam tu da budem svačija omiljena; tu sam da budem neporeciva\n• preko noći sam podigla standarde i spustila toleranciju na gluposti"
+      },
+      "it": {
+        "t": "ho capito che il vero potere non si annuncia mai",
+        "c": "• non sono 'troppo intensa' — semplicemente non hanno l'estensione\n• ho iniziato a portarmi come la risposta e la gente ha cominciato a trattarmi così\n• attraverso la vita come se sapessi qualcosa di bello che nessun altro sa\n• non sono qui per essere la preferita di tutti; sono qui per essere innegabile\n• da un giorno all'altro ho alzato i miei standard e abbassato la tolleranza per le sciocchezze"
+      },
+      "pt-BR": {
+        "t": "percebi que o poder de verdade nunca se anuncia",
+        "c": "• eu não sou 'intensa demais' — eles só não têm alcance\n• comecei a me portar como a resposta e as pessoas passaram a me tratar assim\n• passo pela vida como se soubesse algo bonito que ninguém mais sabe\n• não estou aqui para ser a favorita de todo mundo; estou aqui para ser inegável\n• da noite para o dia subi meus padrões e reduzi minha tolerância a bobagens"
+      },
+      "ro": {
+        "t": "mi-am dat seama că puterea adevărată nu se anunță niciodată",
+        "c": "• nu sunt „prea intensă” — ei doar nu au amplitudinea\n• am început să mă port ca răspunsul și oamenii au început să mă trateze așa\n• trec prin viață ca și cum aș ști ceva frumos ce nimeni altcineva nu știe\n• nu sunt aici ca să fiu preferata tuturor; sunt aici ca să fiu de netăgăduit\n• peste noapte mi-am ridicat standardele și mi-am scăzut toleranța la prostii"
+      },
+      "el": {
+        "t": "κατάλαβα ότι η αληθινή δύναμη δεν αναγγέλλεται ποτέ",
+        "c": "• δεν είμαι «πολύ έντονη» — απλώς δεν έχουν το εύρος\n• άρχισα να φέρομαι σαν την απάντηση και οι άλλοι άρχισαν να μου φέρονται έτσι\n• περνάω από τη ζωή σαν να ξέρω κάτι όμορφο που κανείς άλλος δεν ξέρει\n• δεν είμαι εδώ για να είμαι η αγαπημένη όλων· είμαι εδώ για να είμαι αδιαμφισβήτητη\n• μέσα σε μια νύχτα ανέβασα τα στάνταρ μου και μείωσα την ανοχή μου στις ανοησίες"
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 49,
+          "base": 206.2,
+          "taille": 35.0,
+          "pas": 51,
+          "largeur": 620,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 49,
+          "apres": "t",
+          "ecart": 87.0,
+          "taille": 28.9,
+          "pas": 40.8,
+          "largeur": 636,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "app": true,
+      "oeuvre": {
+        "de": "images/oeuvres/cezanne-plat-pommes.jpg",
+        "a": [
+          0,
+          0,
+          1080,
+          1440
+        ],
+        "cadrage": [
+          0.5,
+          0.5
+        ],
+        "rogne": 0.012,
+        "voile": 0.45
+      },
+      "image": "images/source/7613945662178200846/6.jpg",
+      "en": {
+        "t": "i deal with the storm in private so i can walk out in sunshine",
+        "c": "• being unbothered was never about feeling nothing; it is about refusing to react from my worst moment\n• i pause long enough to take the venom out of my words before i speak\n• i refuse to let a 10-minute frustration poison my entire day\n• some nights i just need to set every ugly thought down somewhere before i can breathe again\n• (i open the Artura app and learn one painting at a time — it gives my mind something beautiful instead of a spiral, and slowly i'm becoming an expert in something that's only mine)"
+      },
+      "hu": {
+        "t": "a vihart csendben élem meg, hogy napsütésben léphessek ki",
+        "c": "• a nyugalom sosem arról szólt, hogy semmit sem érzek; arról szól, hogy nem a legrosszabb pillanatomból reagálok\n• elég sokáig megállok ahhoz, hogy kivegyem a mérget a szavaimból, mielőtt megszólalok\n• nem hagyom, hogy egy 10 perces bosszúság megmérgezze az egész napomat\n• vannak esték, amikor minden csúnya gondolatot le kell tennem valahová, mielőtt újra levegőt kapok\n• (megnyitom az Artura appot, és egyszerre egy festményt tanulok meg — valami szépet ad az elmémnek egy spirál helyett, és lassan szakértője leszek valaminek, ami csak az enyém)"
+      },
+      "sr": {
+        "t": "oluju proživim nasamo da bih izašla na sunce",
+        "c": "• biti mirna nikad nije značilo ne osećati ništa; znači odbiti da reagujem iz svog najgoreg trenutka\n• zastanem dovoljno dugo da izvadim otrov iz reči pre nego što progovorim\n• ne dozvoljavam da frustracija od 10 minuta otruje ceo moj dan\n• nekih večeri samo moram da spustim svaku ružnu misao negde pre nego što ponovo prodišem\n• (otvorim aplikaciju Artura i učim jednu po jednu sliku — umu daje nešto lepo umesto spirale, i polako postajem stručnjakinja za nešto što je samo moje)"
+      },
+      "it": {
+        "t": "affronto la tempesta in privato per uscire sotto il sole",
+        "c": "• restare impassibile non ha mai significato non sentire niente; significa rifiutarmi di reagire dal mio momento peggiore\n• mi fermo abbastanza da togliere il veleno dalle parole prima di parlare\n• non lascio che una frustrazione di 10 minuti avveleni tutta la giornata\n• certe sere devo solo posare da qualche parte ogni pensiero brutto prima di tornare a respirare\n• (apro l'app Artura e imparo un dipinto alla volta — dà alla mente qualcosa di bello al posto di una spirale, e piano piano divento esperta di qualcosa che è solo mio)"
+      },
+      "pt-BR": {
+        "t": "eu enfrento a tempestade em particular para sair no sol",
+        "c": "• não se abalar nunca foi não sentir nada; é se recusar a reagir a partir do meu pior momento\n• paro o suficiente para tirar o veneno das palavras antes de falar\n• não deixo uma frustração de 10 minutos envenenar o meu dia inteiro\n• em algumas noites só preciso colocar cada pensamento feio em algum lugar antes de conseguir respirar\n• (abro o app Artura e aprendo uma pintura de cada vez — dá à mente algo bonito no lugar de uma espiral, e aos poucos estou virando especialista em algo que é só meu)"
+      },
+      "ro": {
+        "t": "trec prin furtună în privat ca să ies în soare",
+        "c": "• să fii netulburată n-a însemnat niciodată să nu simți nimic; înseamnă să refuzi să reacționezi din cel mai rău moment\n• mă opresc destul cât să scot veninul din cuvinte înainte să vorbesc\n• nu las o frustrare de 10 minute să-mi otrăvească toată ziua\n• în unele seri trebuie doar să las undeva fiecare gând urât înainte să pot respira din nou\n• (deschid aplicația Artura și învăț câte un tablou — îi dă minții ceva frumos în loc de o spirală, și încet devin expertă în ceva ce e doar al meu)"
+      },
+      "el": {
+        "t": "περνάω την καταιγίδα ιδιωτικά για να βγω στον ήλιο",
+        "c": "• το να μη με αγγίζει τίποτα δεν σήμαινε ποτέ να μη νιώθω τίποτα· σημαίνει να αρνούμαι να αντιδρώ από τη χειρότερη στιγμή μου\n• σταματώ αρκετά ώστε να βγάλω το δηλητήριο από τα λόγια μου πριν μιλήσω\n• δεν αφήνω έναν εκνευρισμό 10 λεπτών να δηλητηριάσει όλη μου τη μέρα\n• κάποια βράδια απλώς πρέπει να αφήσω κάπου κάθε άσχημη σκέψη πριν ξαναπάρω ανάσα\n• (ανοίγω την εφαρμογή Artura και μαθαίνω έναν πίνακα τη φορά — δίνει στο μυαλό μου κάτι όμορφο αντί για μια δίνη, και σιγά σιγά γίνομαι ειδική σε κάτι μόνο δικό μου)"
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 47,
+          "base": 773.2,
+          "taille": 35.0,
+          "pas": 51,
+          "largeur": 640,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 47,
+          "apres": "t",
+          "ecart": 87.0,
+          "taille": 28.9,
+          "pas": 40.8,
+          "largeur": 632,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "effaceBlanc": [
+        [
+          32,
+          731,
+          665,
+          480
+        ]
+      ],
+      "image": "images/source/7613945662178200846/7.jpg",
+      "en": {
+        "t": "the greatest comeback is living well and saying nothing",
+        "c": "• i just keep building a life that speaks so loud they hear it from the outside\n• i let the universe handle the justice while i keep my hands and my conscience clean\n• real strength is watching it all unfold from a distance with a knowing smile\n• stay detached, stay nourished, stay ahead"
+      },
+      "hu": {
+        "t": "a legnagyobb visszavágás jól élni és hallgatni",
+        "c": "• csak építem tovább az életet, ami olyan hangos, hogy kívülről is hallják\n• hagyom, hogy az univerzum intézze az igazságot, amíg a kezem és a lelkiismeretem tiszta marad\n• az igazi erő az, ha távolról, tudó mosollyal nézed végig\n• maradj távol, maradj táplált, maradj előrébb"
+      },
+      "sr": {
+        "t": "najveći povratak je dobro živeti i ćutati",
+        "c": "• samo nastavljam da gradim život koji je toliko glasan da ga čuju spolja\n• puštam univerzum da se bavi pravdom dok su mi ruke i savest čiste\n• prava snaga je gledati kako se sve odvija iz daljine, sa osmehom koji zna\n• ostani odvojena, ostani nahranjena, ostani ispred"
+      },
+      "it": {
+        "t": "il miglior ritorno è vivere bene e non dire niente",
+        "c": "• continuo solo a costruire una vita che parla così forte da sentirsi da fuori\n• lascio che l'universo si occupi della giustizia mentre tengo pulite le mani e la coscienza\n• la vera forza è guardare tutto da lontano con un sorriso di chi sa\n• resta distaccata, resta nutrita, resta avanti"
+      },
+      "pt-BR": {
+        "t": "a maior volta por cima é viver bem e não dizer nada",
+        "c": "• só continuo construindo uma vida que fala tão alto que se ouve de fora\n• deixo o universo cuidar da justiça enquanto mantenho as mãos e a consciência limpas\n• força de verdade é ver tudo acontecer de longe com um sorriso de quem sabe\n• fique desapegada, fique nutrida, fique à frente"
+      },
+      "ro": {
+        "t": "cea mai mare revenire e să trăiești bine și să taci",
+        "c": "• doar continui să-mi construiesc o viață care vorbește atât de tare încât se aude de afară\n• las universul să se ocupe de dreptate cât îmi păstrez mâinile și conștiința curate\n• puterea adevărată e să privești totul de la distanță cu un zâmbet care știe\n• rămâi detașată, rămâi hrănită, rămâi înainte"
+      },
+      "el": {
+        "t": "η μεγαλύτερη επιστροφή είναι να ζεις καλά και να μη λες τίποτα",
+        "c": "• απλώς συνεχίζω να χτίζω μια ζωή που μιλά τόσο δυνατά που ακούγεται απ' έξω\n• αφήνω το σύμπαν να φροντίσει τη δικαιοσύνη ενώ κρατάω καθαρά τα χέρια και τη συνείδησή μου\n• αληθινή δύναμη είναι να τα βλέπεις όλα από μακριά με ένα χαμόγελο που ξέρει\n• μείνε αποστασιοποιημένη, μείνε θρεμμένη, μείνε μπροστά"
+      }
+    }
+  ]
+}

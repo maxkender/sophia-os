@@ -128,12 +128,14 @@ export interface SlideCouleurs {
   position: number;
   raw_url?: string | null;
   sticker_pub?: boolean;
+  /** Logo répété (17/12) : la slide porte encore le logo du concurrent tant qu'il n'est pas effacé. */
+  logo_repete?: boolean;
 }
 
 /**
- * Les slides qui donnent les couleurs du post pour remplacer la slide `position` : ni elle, ni une slide promo, ni
- * une slide où la vision a vu une appli (`eviter`) ; les plus proches d'elle d'abord, la couverture (souvent un gros
- * texte) en dernier. `max` au plus.
+ * Les slides qui donnent les couleurs du post pour remplacer la slide `position` : ni elle, ni une slide promo ou à
+ * logo répété, ni une slide où la vision a vu une appli (`eviter`) ; les plus proches d'elle d'abord, la couverture
+ * (souvent un gros texte) en dernier. `max` au plus.
  */
 export function slidesPourCouleurs(
   slides: readonly SlideCouleurs[],
@@ -143,7 +145,9 @@ export function slidesPourCouleurs(
 ): SlideCouleurs[] {
   const couverture = Math.min(...slides.map((s) => s.position));
   return slides
-    .filter((s) => s.position !== position && s.raw_url && !s.sticker_pub && !eviter.includes(s.position))
+    .filter((s) =>
+      s.position !== position && s.raw_url && !s.sticker_pub && !s.logo_repete && !eviter.includes(s.position)
+    )
     .sort((a, b) =>
       Number(a.position === couverture) - Number(b.position === couverture) ||
       Math.abs(a.position - position) - Math.abs(b.position - position) ||

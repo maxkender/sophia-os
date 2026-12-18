@@ -180,6 +180,14 @@ sortie affichée.
    `police: "SerifGras"` (Liberation Serif Bold, SIL OFL 1.1),
    `alignement: "justifie"`, `justifierTout: true` ; une ligne forcée trop
    large fait baisser la taille.
+   Faits le 17/12 : **ak-027** « you know my flaws » (@futureunreleased),
+   **ak-028** « nothing is impossible » (@aleo.g), **ak-029** « feel the fear
+   & do it anyway » (sa couverture peinte pleine toile sautée, sa slide 5 en
+   couverture).
+   @futureunreleased : un plan de film plus large que 16:9 (1200 × 622) est
+   posé par `npm run source` entre deux bandes noires dans le 1920 × 1080 ;
+   son sous-titre dans une boîte sombre : `boite: { couleur, zone }` sur
+   `sous-titre` (la sienne gardée, prolongée si la traduction est plus large).
    Jamais deux fois le même post. Seuls ses diaporamas comptent.
    Un sous-titre en italique : `italique: true`.
    Son feutre épais : `epais` (contour de la même couleur) sur `libre` ; un

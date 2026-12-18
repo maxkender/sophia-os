@@ -1,0 +1,550 @@
+{
+ "id": "aw-003",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@awoogaworld/photo/7667668035020377366",
+  "vues": 1800000,
+  "publie_le": "2026-07-28",
+  "accroche": "Use these filters to glow up"
+ },
+ "titre": {
+  "en": "Use these filters to glow up",
+  "tr": "Glow up olmak için bu filtreleri kullan",
+  "hu": "Használd ezeket a filtereket a glow uphoz",
+  "pt-BR": "Usa esses filtros pra dar um glow up",
+  "sr": "Koristi ove filtere za glow up",
+  "it": "Usa questi filtri per fare glow up",
+  "pl": "Używaj tych filtrów, żeby zrobić glow up"
+ },
+ "legendes": {
+  "en": "Use these filters to glow up #glowup #glowuptips #jawline #eyebrowslit #marlon",
+  "tr": "Glow up olmak için bu filtreleri kullan #glowup #glowuptips #jawline #eyebrowslit #marlon",
+  "hu": "Használd ezeket a filtereket a glow uphoz #glowup #glowuptips #jawline #eyebrowslit #marlon",
+  "pt-BR": "Usa esses filtros pra dar um glow up #glowup #glowuptips #jawline #eyebrowslit #marlon",
+  "sr": "Koristi ove filtere za glow up #glowup #glowuptips #jawline #eyebrowslit #marlon",
+  "it": "Usa questi filtri per fare glow up #glowup #glowuptips #jawline #eyebrowslit #marlon",
+  "pl": "Używaj tych filtrów, żeby zrobić glow up #glowup #glowuptips #jawline #eyebrowslit #marlon"
+ },
+ "musique": {
+  "titre": "son original",
+  "url": "https://www.tiktok.com/music/original-sound-7610249316754148103"
+ },
+ "notes": "Remake du 17/12. « Use these filters to glow up » (1,8 M) : ses grilles « TITRE, sa carte de filtre TikTok = un visage », deux par slide sur son crème. Sa slide 4 entière est sa pub (« JUNK FOOD » = un Cristiano Ronaldo grossi, « DEPUFF AI », sa carte App Store, son « (LINK IN BIO) » = Cristiano Ronaldo) : deux visages de célébrité qui ne peuvent pas rester sur la slide d’appli (ROUTINE, règle du 08/12), elle devient une slide Calyra entière sur son crème (« THE CALYRA APP », « SNAP YOUR PLATE, SEE YOUR CALORIES », une vraie photo de repas de la banque, la vraie carte de l’appli). Ses cartes de filtres et ses captures de filtres restent les siennes ; ses titres traduits. cta C (slide entière, calories ; aw-002 : cta B protéines).",
+ "images": {
+  "images/source/7667668035020377366/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7667668035020377366",
+   "slide": 1
+  },
+  "images/source/7667668035020377366/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7667668035020377366",
+   "slide": 2
+  },
+  "images/source/7667668035020377366/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7667668035020377366",
+   "slide": 3
+  },
+  "images/banque/steak-oeufs-avocat-assiette.jpg": {
+   "source": "banque",
+   "banque": "0ee58d17-4091-4e48-8243-d09d9c58a53a"
+  },
+  "images/source/7667668035020377366/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7667668035020377366",
+   "slide": 5
+  },
+  "images/source/7667668035020377366/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7667668035020377366",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7667668035020377366/1.jpg",
+   "blocs": [
+    {
+     "id": "side",
+     "taille": 54,
+     "pas": 64,
+     "couleur": "#000000",
+     "cx": 242,
+     "largeur": 455,
+     "base": 258,
+     "ancre": "bas",
+     "min": 20,
+     "max": 273,
+     "zone": [
+      20,
+      208,
+      452,
+      61
+     ]
+    },
+    {
+     "id": "jaw",
+     "taille": 54,
+     "pas": 64,
+     "couleur": "#000000",
+     "cx": 249,
+     "largeur": 455,
+     "base": 938,
+     "ancre": "bas",
+     "min": 740,
+     "max": 953,
+     "zone": [
+      20,
+      888,
+      452,
+      62
+     ]
+    }
+   ],
+   "en": {
+    "side": "SIDE PROFILE",
+    "jaw": "JAWLINE"
+   },
+   "tr": {
+    "side": "YAN PROFİL",
+    "jaw": "ÇENE HATTI"
+   },
+   "hu": {
+    "side": "OLDALPROFIL",
+    "jaw": "ÁLLKAPOCSVONAL"
+   },
+   "pt-BR": {
+    "side": "PERFIL LATERAL",
+    "jaw": "MAXILAR MARCADO"
+   },
+   "sr": {
+    "side": "BOČNI PROFIL",
+    "jaw": "IZRAŽENA VILICA"
+   },
+   "it": {
+    "side": "PROFILO LATERALE",
+    "jaw": "MASCELLA DEFINITA"
+   },
+   "pl": {
+    "side": "PROFIL Z BOKU",
+    "jaw": "LINIA ŻUCHWY"
+   }
+  },
+  {
+   "image": "images/source/7667668035020377366/2.jpg",
+   "blocs": [
+    {
+     "id": "dreads",
+     "taille": 54,
+     "pas": 64,
+     "couleur": "#000000",
+     "cx": 244,
+     "largeur": 455,
+     "base": 258,
+     "ancre": "bas",
+     "min": 20,
+     "max": 273,
+     "zone": [
+      20,
+      208,
+      452,
+      55
+     ]
+    },
+    {
+     "id": "blonde",
+     "taille": 54,
+     "pas": 64,
+     "couleur": "#000000",
+     "cx": 253,
+     "largeur": 455,
+     "base": 939,
+     "ancre": "bas",
+     "min": 740,
+     "max": 954,
+     "zone": [
+      20,
+      889,
+      452,
+      54
+     ]
+    }
+   ],
+   "en": {
+    "dreads": "DREADS",
+    "blonde": "BLONDE HAIR"
+   },
+   "tr": {
+    "dreads": "RASTA SAÇ",
+    "blonde": "SARI SAÇ"
+   },
+   "hu": {
+    "dreads": "RASZTAHAJ",
+    "blonde": "SZŐKE HAJ"
+   },
+   "pt-BR": {
+    "dreads": "DREADS",
+    "blonde": "CABELO LOIRO"
+   },
+   "sr": {
+    "dreads": "DREDOVI",
+    "blonde": "PLAVA KOSA"
+   },
+   "it": {
+    "dreads": "DREADLOCKS",
+    "blonde": "CAPELLI BIONDI"
+   },
+   "pl": {
+    "dreads": "DREDY",
+    "blonde": "BLOND WŁOSY"
+   }
+  },
+  {
+   "image": "images/source/7667668035020377366/3.jpg",
+   "blocs": [
+    {
+     "id": "teeth",
+     "taille": 54,
+     "pas": 64,
+     "couleur": "#000000",
+     "cx": 241,
+     "largeur": 455,
+     "base": 257,
+     "ancre": "bas",
+     "min": 20,
+     "max": 272,
+     "zone": [
+      20,
+      207,
+      452,
+      62
+     ]
+    },
+    {
+     "id": "mustache",
+     "taille": 54,
+     "pas": 64,
+     "couleur": "#000000",
+     "cx": 252,
+     "largeur": 455,
+     "base": 939,
+     "ancre": "bas",
+     "min": 740,
+     "max": 954,
+     "zone": [
+      20,
+      889,
+      452,
+      59
+     ]
+    }
+   ],
+   "en": {
+    "teeth": "WHITE TEETH",
+    "mustache": "MUSTACHE"
+   },
+   "tr": {
+    "teeth": "BEYAZ DİŞLER",
+    "mustache": "BIYIK"
+   },
+   "hu": {
+    "teeth": "FEHÉR FOGAK",
+    "mustache": "BAJUSZ"
+   },
+   "pt-BR": {
+    "teeth": "DENTES BRANCOS",
+    "mustache": "BIGODE"
+   },
+   "sr": {
+    "teeth": "BELI ZUBI",
+    "mustache": "BRKOVI"
+   },
+   "it": {
+    "teeth": "DENTI BIANCHI",
+    "mustache": "BAFFI"
+   },
+   "pl": {
+    "teeth": "BIAŁE ZĘBY",
+    "mustache": "WĄSY"
+   }
+  },
+  {
+   "image": "blanc",
+   "fond": "#FFFBEF",
+   "app": true,
+   "blocs": [
+    {
+     "id": "app",
+     "taille": 54,
+     "pas": 64,
+     "couleur": "#000000",
+     "cx": 540,
+     "largeur": 900,
+     "base": 168,
+     "ancre": "bas",
+     "min": 40,
+     "max": 186,
+     "zone": [
+      200,
+      120,
+      680,
+      60
+     ]
+    },
+    {
+     "id": "pour",
+     "taille": 30,
+     "pas": 36,
+     "couleur": "#000000",
+     "cx": 540,
+     "largeur": 900,
+     "base": 222,
+     "ancre": "haut",
+     "min": 190,
+     "max": 238,
+     "zone": [
+      200,
+      192,
+      680,
+      40
+     ]
+    }
+   ],
+   "photos": [
+    {
+     "src": "images/banque/steak-oeufs-avocat-assiette.jpg",
+     "cadre": [
+      190,
+      268,
+      700,
+      640
+     ],
+     "recadrage": [
+      0,
+      330,
+      756,
+      691
+     ],
+     "rayon": 28
+    }
+   ],
+   "calyra": {
+    "x": 240,
+    "y": 990,
+    "largeur": 600,
+    "colonne": "proteines",
+    "carte": {
+     "tr": {
+      "calories": "Kalori",
+      "proteines": "Protein",
+      "lipides": "Yağ",
+      "glucides": "Karbonhidrat"
+     },
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pl": {
+      "calories": "Kalorie",
+      "proteines": "Białko",
+      "lipides": "Tłuszcze",
+      "glucides": "Węglowodany"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     }
+    }
+   },
+   "en": {
+    "app": "THE CALYRA APP",
+    "pour": "SNAP YOUR PLATE, SEE YOUR CALORIES"
+   },
+   "tr": {
+    "app": "CALYRA UYGULAMASI",
+    "pour": "TABAĞINI ÇEK, KALORİLERİNİ GÖR"
+   },
+   "hu": {
+    "app": "A CALYRA ALKALMAZÁS",
+    "pour": "FOTÓZD LE A TÁNYÉROD, LÁSD A KALÓRIÁT"
+   },
+   "pt-BR": {
+    "app": "O APP CALYRA",
+    "pour": "FOTOGRAFE O PRATO, VEJA AS CALORIAS"
+   },
+   "sr": {
+    "app": "APLIKACIJA CALYRA",
+    "pour": "SLIKAJ TANJIR, VIDI KALORIJE"
+   },
+   "it": {
+    "app": "L’APP CALYRA",
+    "pour": "FOTOGRAFA IL PIATTO, VEDI LE CALORIE"
+   },
+   "pl": {
+    "app": "APLIKACJA CALYRA",
+    "pour": "ZRÓB ZDJĘCIE TALERZA, ZOBACZ KALORIE"
+   }
+  },
+  {
+   "image": "images/source/7667668035020377366/5.jpg",
+   "blocs": [
+    {
+     "id": "noeyebrows",
+     "taille": 54,
+     "pas": 64,
+     "couleur": "#000000",
+     "cx": 244,
+     "largeur": 455,
+     "base": 258,
+     "ancre": "bas",
+     "min": 20,
+     "max": 273,
+     "zone": [
+      20,
+      208,
+      452,
+      62
+     ]
+    },
+    {
+     "id": "eyebrow",
+     "taille": 54,
+     "pas": 64,
+     "couleur": "#000000",
+     "cx": 252,
+     "largeur": 455,
+     "base": 932,
+     "ancre": "bas",
+     "min": 740,
+     "max": 947,
+     "zone": [
+      20,
+      882,
+      452,
+      54
+     ]
+    }
+   ],
+   "en": {
+    "noeyebrows": "NO EYEBROWS",
+    "eyebrow": "EYEBROW SLIT"
+   },
+   "tr": {
+    "noeyebrows": "KAŞSIZ",
+    "eyebrow": "KAŞ KESİĞİ"
+   },
+   "hu": {
+    "noeyebrows": "SZEMÖLDÖK NÉLKÜL",
+    "eyebrow": "SZEMÖLDÖKVÁGÁS"
+   },
+   "pt-BR": {
+    "noeyebrows": "SEM SOBRANCELHA",
+    "eyebrow": "SOBRANCELHA\nRISCADA"
+   },
+   "sr": {
+    "noeyebrows": "BEZ OBRVA",
+    "eyebrow": "ZAREZ NA OBRVI"
+   },
+   "it": {
+    "noeyebrows": "SENZA\nSOPRACCIGLIA",
+    "eyebrow": "TAGLIO\nSOPRACCIGLIO"
+   },
+   "pl": {
+    "noeyebrows": "BEZ BRWI",
+    "eyebrow": "NACIĘCIE BRWI"
+   }
+  },
+  {
+   "image": "images/source/7667668035020377366/6.jpg",
+   "blocs": [
+    {
+     "id": "eyetype",
+     "taille": 54,
+     "pas": 64,
+     "couleur": "#000000",
+     "cx": 244,
+     "largeur": 455,
+     "base": 257,
+     "ancre": "bas",
+     "min": 20,
+     "max": 272,
+     "zone": [
+      20,
+      207,
+      452,
+      62
+     ]
+    },
+    {
+     "id": "nosetype",
+     "taille": 54,
+     "pas": 64,
+     "couleur": "#000000",
+     "cx": 252,
+     "largeur": 455,
+     "base": 939,
+     "ancre": "bas",
+     "min": 740,
+     "max": 954,
+     "zone": [
+      20,
+      889,
+      452,
+      59
+     ]
+    }
+   ],
+   "en": {
+    "eyetype": "EYE TYPE",
+    "nosetype": "NOSE TYPE"
+   },
+   "tr": {
+    "eyetype": "GÖZ TİPİ",
+    "nosetype": "BURUN TİPİ"
+   },
+   "hu": {
+    "eyetype": "SZEMTÍPUS",
+    "nosetype": "ORRTÍPUS"
+   },
+   "pt-BR": {
+    "eyetype": "TIPO DE OLHO",
+    "nosetype": "TIPO DE NARIZ"
+   },
+   "sr": {
+    "eyetype": "TIP OČIJU",
+    "nosetype": "TIP NOSA"
+   },
+   "it": {
+    "eyetype": "TIPO DI OCCHI",
+    "nosetype": "TIPO DI NASO"
+   },
+   "pl": {
+    "eyetype": "TYP OCZU",
+    "nosetype": "TYP NOSA"
+   }
+  }
+ ]
+}

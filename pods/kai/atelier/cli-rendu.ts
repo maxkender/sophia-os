@@ -31,7 +31,9 @@ for (const langue of langues) {
   // La planche : toutes les slides, 5 par rangée, numérotées.
   const col = 5;
   const lv = 360;
-  const hv = Math.round((lv * H) / L);
+  // Hauteur des vignettes : celle de la première slide (4:5, ou 3:4 pour @toji.gym1).
+  const premiere = await loadImage(fichiers[0]);
+  const hv = Math.round((lv * (premiere.height || H)) / (premiere.width || L));
   const rangees = Math.ceil(fichiers.length / col);
   const planche = createCanvas(col * (lv + 8) + 8, rangees * (hv + 40) + 8);
   const ctx = planche.getContext("2d");

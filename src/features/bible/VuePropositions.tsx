@@ -42,8 +42,9 @@ import { type EtapeManuelle, type Section, SECTIONS } from "./moodboard";
 import { NoticeImport, PastilleImport } from "./PastilleImport";
 import {
   appsDAbord, type BesoinLabel, CLE_CONCEPTS, type ConseilImport, compterPropositions, conseilImport, estEnManque, estRechercheSpeciale, filtrerPropositions, type GroupeLabel,
-  jourCourtDe, jourDe, jourEnLettres, labelsDesPropositions, ligneChiffres, lireCartesDecideesDuSujet, manquesDuLabel, parSujet, phraseBesoin,
-  phraseReference, type Proposition, RAISONS_REFUS, rangerParLabel, rangerPropositions, type ReferenceCompte, type VerdictImport,
+  jourCourtDe, jourDe, jourEnLettres, labelsDesPropositions, ligneChiffres, lireCartesDecideesDuSujet, lireDernierRangement, manquesDuLabel,
+  nomPodzACreer, parSujet, phraseBesoin, phrasePassage, phraseReference, type Proposition, RAISONS_REFUS, rangerParLabel, rangerPropositions,
+  type ReferenceCompte, sectionDeClePodz, sectionPodzDe, type VerdictImport,
 } from "./propositions";
 import { CLE_TWEETS, SectionTweets } from "./SectionTweets";
 import type { SujetRecherche } from "./sujets";
@@ -157,7 +158,7 @@ function MenuPodz({ p, apps, app, disabled, onChoisir }: {
 
 function TuileProposition({ p, dejaBible, reference, actions, occupe, parLabel, app }: {
   p: Proposition; dejaBible: boolean; actions: ActionsProposition; occupe: boolean;
-  /** L'application du label de la carte (rien : concept nouveau). */
+  /** L'application du label de la carte, ou de son « Label podz à créer » (rien : concept nouveau). */
   app?: string | null;
   /** Ce que le compte est déjà chez nous (source de l'import, modèle d'un podz) ; rien : il n'y est pas. */
   reference?: ReferenceCompte;
@@ -166,6 +167,8 @@ function TuileProposition({ p, dejaBible, reference, actions, occupe, parLabel, 
 }) {
   const enReference = phraseReference(reference);
   const chiffres = ligneChiffres(p);
+  // 17/12 : une carte « Label podz à créer (Calyra) » : un compte au format podz, rangé sous son application.
+  const podz = sectionPodzDe(p);
   // L'aperçu, comme sur les autres onglets : les 3 posts d'exemple (les plus vus), en miniatures cliquables.
   // 14/12 : un clic les lit ici, dans le lecteur officiel de TikTok, au lieu d'ouvrir TikTok.
   const apercus = p.exemples.slice(0, 3);
@@ -196,7 +199,9 @@ function TuileProposition({ p, dejaBible, reference, actions, occupe, parLabel, 
           ? !parLabel && (p.labelId && actions.onOuvrirLabel
             ? <button type="button" onClick={() => actions.onOuvrirLabel?.(p.labelId!)} title={`Voir la fiche du label ${p.labelNom}`} className="rounded-full bg-emerald-50 px-1.5 py-px text-[10px] font-medium text-emerald-700 ring-1 ring-emerald-200 hover:bg-emerald-100 hover:underline">pour {p.labelNom}</button>
             : <span className="rounded-full bg-emerald-50 px-1.5 py-px text-[10px] font-medium text-emerald-700 ring-1 ring-emerald-200">pour {p.labelNom}</span>)
-          : <span className="rounded-full bg-violet-50 px-1.5 py-px text-[10px] font-medium text-violet-700 ring-1 ring-violet-200">concept nouveau</span>}
+          : podz
+            ? !parLabel && <span className="rounded-full bg-amber-50 px-1.5 py-px text-[10px] font-medium text-amber-800 ring-1 ring-amber-200" title="Format podz : texte au design spécial, pas retapable dans TikTok">pour {nomPodzACreer(podz)}</span>
+            : <span className="rounded-full bg-violet-50 px-1.5 py-px text-[10px] font-medium text-violet-700 ring-1 ring-violet-200">concept nouveau</span>}
         {parLabel && <span className="rounded-full bg-stone-50 px-1.5 py-px text-[10px] tabular-nums text-stone-500 ring-1 ring-stone-200 dark:bg-stone-800 dark:ring-stone-700" title={jourEnLettres(jourDe(p.creeLe))}>déposée le {jourCourtDe(p.creeLe)}</span>}
         {p.statut === "plus_tard" && <span className="rounded-full bg-stone-100 px-1.5 py-px text-[10px] font-medium text-stone-600 ring-1 ring-stone-200">plus tard</span>}
         {dejaBible && <span className="rounded-full bg-sky-50 px-1.5 py-px text-[10px] font-medium text-sky-700 ring-1 ring-sky-200">déjà dans la Bible</span>}
@@ -213,6 +218,12 @@ function TuileProposition({ p, dejaBible, reference, actions, occupe, parLabel, 
       {p.pourquoi && <p className="line-clamp-4 text-[11px] leading-snug text-stone-500" title={p.pourquoi}>{p.pourquoi}</p>}
       {p.risques && <p className="line-clamp-2 rounded-md bg-amber-50 px-1.5 py-1 text-[11px] leading-snug text-amber-800 dark:bg-amber-950/40 dark:text-amber-200" title={p.risques}>À savoir : {p.risques}</p>}
       {p.note && <p className="text-[11px] leading-snug text-stone-600 dark:text-stone-300"><b className="font-medium">Note :</b> {p.note}</p>}
+      {p.rangeAuto && (
+        <p className="flex items-start gap-1 rounded-md bg-indigo-50 px-1.5 py-1 text-[11px] leading-snug text-indigo-900 dark:bg-indigo-950/40 dark:text-indigo-100" data-testid={`range-auto-${p.handle}`}>
+          <Sparkles className="mt-px size-3 shrink-0" aria-hidden />
+          <span><b className="font-medium">Rangée par l'agent le {jourCourtDe(p.rangeAuto.le)}</b>{p.rangeAuto.raison ? ` : ${p.rangeAuto.raison}` : "."}</span>
+        </p>
+      )}
 
       {apercus.length > 0 && (
         <div className="grid grid-cols-3 gap-1" data-testid={`apercus-${p.handle}`}>
@@ -323,8 +334,8 @@ function GroupeDuLabel({ g, app, ouvert, onOuvrir, actions, occupes, tuile }: {
   const visibles = ouvert ? g.propositions : g.propositions.slice(0, VISIBLES_PAR_LABEL);
   const reste = nb - visibles.length;
   const manques = manquesDuLabel(g.besoin);
-  const concepts = !g.labelId;
-  const conseil = concepts ? null : conseilImport(g.besoin);
+  const concepts = !g.labelId && !g.podz;
+  const conseil = g.labelId ? conseilImport(g.besoin) : null;
   const libres = g.propositions.filter((p) => !occupes.has(p.id));
   const refuserTout = (raison: string) => {
     const quoi = concepts ? "concepts nouveaux" : `propositions de ${g.nom}`;
@@ -364,7 +375,11 @@ function GroupeDuLabel({ g, app, ouvert, onOuvrir, actions, occupes, tuile }: {
         )}
       </header>
       <p className="text-[11px] leading-snug tabular-nums text-stone-500" data-testid={`besoin-${g.cle}`}>
-        {concepts ? "Des formats qu'on n'a pas encore : de quoi faire un label ou un podz, pas des sources à importer telles quelles." : phraseBesoin(g.besoin)}
+        {concepts
+          ? "Des formats qu'on n'a pas encore : de quoi faire un label ou un podz, pas des sources à importer telles quelles."
+          : g.podz
+            ? "Des comptes au format podz (texte au design spécial, pas retapable dans TikTok) : à refaire par un podz de cette application, pas à importer tels quels. « Podz à créer » les met dans « À importer », sous son bloc « Label podz à créer »."
+            : phraseBesoin(g.besoin)}
       </p>
       {conseil && <NoticeImport conseil={conseil} testId={`import-${g.cle}`} />}
       <div className="flex flex-wrap gap-3">
@@ -426,9 +441,12 @@ export interface LabelACocher {
 
 const RANG_VERDICT: Record<VerdictImport, number> = { importer: 0, pas_urgent: 1, pas_besoin: 2 };
 
-/** Les labels à cocher : ceux où importer sert d'abord, puis pas urgent, pas besoin, inconnu ; les concepts à la fin. */
+/**
+ * Les labels à cocher : ceux où importer sert d'abord, puis pas urgent, pas besoin, inconnu ; les « Label podz à
+ * créer » des applications ensuite (17/12), les concepts à la fin.
+ */
 function ordonnerLabelsACocher(ls: readonly LabelACocher[]): LabelACocher[] {
-  const rang = (l: LabelACocher) => (l.cle === CLE_CONCEPTS ? 9 : l.conseil ? RANG_VERDICT[l.conseil.verdict] : 3);
+  const rang = (l: LabelACocher) => (l.cle === CLE_CONCEPTS ? 9 : sectionDeClePodz(l.cle) ? 8 : l.conseil ? RANG_VERDICT[l.conseil.verdict] : 3);
   return [...ls].sort((a, b) => rang(a) - rang(b) || a.nom.localeCompare(b.nom, "fr", { sensitivity: "base" }));
 }
 
@@ -527,6 +545,25 @@ function RechercheSpeciale({ ps, tuile, onTrier }: { ps: Proposition[]; tuile: (
   );
 }
 
+/**
+ * 18/12 : le dernier passage du rangeur (rangeur/AGENT.md), qui range chaque matin les propositions nouvelles comme Max
+ * (Plus tard : pas adaptée). Ce qu'il a rangé, et son compte rendu à déplier.
+ */
+function DernierRangement() {
+  const passage = useQuery({ queryKey: ["bible", "rangeur"], queryFn: lireDernierRangement });
+  const r = passage.data;
+  if (!r) return null;
+  return (
+    <details className="rounded-xl border border-indigo-200 bg-indigo-50/60 px-4 py-2 text-sm text-indigo-950 dark:border-indigo-900 dark:bg-indigo-950/30 dark:text-indigo-100" data-testid="dernier-rangement">
+      <summary className="flex cursor-pointer list-none items-start gap-1.5">
+        <Sparkles className="mt-0.5 size-3.5 shrink-0 text-indigo-500" aria-hidden />
+        <span>{phrasePassage(r)}{r.compteRendu && <span className="text-indigo-700 underline-offset-2 hover:underline dark:text-indigo-300"> Compte rendu</span>}</span>
+      </summary>
+      {r.compteRendu && <p className="mt-1.5 whitespace-pre-line pl-5 text-xs leading-relaxed text-indigo-900 dark:text-indigo-100">{r.compteRendu}</p>}
+    </details>
+  );
+}
+
 export function VuePropositions({ propositions, mise = "a_decider", recherche, section, sectionDe, besoins, handlesBible, references, actions, occupes, sujet, onFermerSujet }: {
   propositions: Proposition[];
   /** À décider (l'onglet « Propositions ») ou mises à plus tard (Sorties → Plus tard). */
@@ -558,13 +595,17 @@ export function VuePropositions({ propositions, mise = "a_decider", recherche, s
   // Le résultat d'une recherche se lit côté comptes TikTok.
   React.useEffect(() => { if (sujetId) setPartie("comptes"); }, [sujetId]);
   const filtre = { statut, recherche, section, labels: choisis, sujetId };
-  const appDe = (labelId: string | null) => (labelId ? SECTIONS.find((x) => x.cle === sectionDe(labelId))?.libelle ?? null : null);
+  const libelleSection = (section: Section | null) => (section ? SECTIONS.find((x) => x.cle === section)?.libelle ?? section : null);
+  const appDe = (labelId: string | null) => (labelId ? libelleSection(sectionDe(labelId)) : null);
+  // 17/12 : l'application d'un label, ou celle d'un groupe « Label podz à créer ».
+  const appDeCle = (cle: string, labelId: string | null) => appDe(labelId) ?? libelleSection(sectionDeClePodz(cle));
   // Les labels à cocher : ceux des cartes que les autres filtres laissent voir, et ceux cochés.
   const sansLabel = filtrerPropositions(propositions, { ...filtre, labels: [] }, sectionDe);
   const labelsACocher = ordonnerLabelsACocher(labelsDesPropositions(sansLabel, choisis).map((l) => {
-    const concepts = l.cle === CLE_CONCEPTS;
-    const b = concepts ? null : besoins?.get(l.cle) ?? null;
-    return { ...l, app: concepts ? null : appDe(l.cle), conseil: concepts ? null : conseilImport(b), enManque: !concepts && l.n > 0 && estEnManque(b) };
+    const podz = sectionDeClePodz(l.cle);
+    if (l.cle === CLE_CONCEPTS || podz) return { ...l, app: libelleSection(podz), conseil: null, enManque: false };
+    const b = besoins?.get(l.cle) ?? null;
+    return { ...l, app: appDe(l.cle), conseil: conseilImport(b), enManque: l.n > 0 && estEnManque(b) };
   }));
   const enManque = labelsACocher.filter((l) => l.enManque).map((l) => l.cle);
   const surEnManque = enManque.length > 0 && memesCles(choisis, enManque);
@@ -577,7 +618,7 @@ export function VuePropositions({ propositions, mise = "a_decider", recherche, s
   const restantes = idsSpeciales.size > 0 && rangement !== "une" ? propositions.filter((p) => !idsSpeciales.has(p.id)) : propositions;
   const jours = rangement === "jour" ? rangerPropositions(restantes, filtre, sectionDe) : [];
   const groupes = rangement !== "jour" ? rangerParLabel(restantes, filtre, sectionDe, besoins ?? new Map()) : [];
-  const appDeCarte = (p: Proposition) => (p.sorte === "label" && p.labelId ? sectionDe(p.labelId) : null);
+  const appDeCarte = (p: Proposition) => (p.sorte === "label" && p.labelId ? sectionDe(p.labelId) : sectionPodzDe(p));
   const tuile = (p: Proposition) => (
     <TuileProposition
       key={p.id} p={p} dejaBible={handlesBible.has(p.handle)} reference={references?.get(p.handle.trim().replace(/^@+/, "").toLowerCase())}
@@ -654,6 +695,8 @@ export function VuePropositions({ propositions, mise = "a_decider", recherche, s
         {choixOuvert && <ChoixLabels labels={labelsACocher} choisis={choisis} onChoix={setChoisis} onFermer={() => setChoixOuvert(false)} />}
       </div>
 
+      <DernierRangement />
+
       {sujet && <ResultatRecherche sujet={sujet} aDecider={propositions.filter((p) => p.sujetId === sujet.id).length} onFermer={onFermerSujet} />}
 
       {voitSpeciale && rangement !== "une" && !enTriSpeciale && <RechercheSpeciale ps={speciales} tuile={tuile} onTrier={() => setTriSpeciale(true)} />}
@@ -671,7 +714,7 @@ export function VuePropositions({ propositions, mise = "a_decider", recherche, s
             key="speciale"
             ps={ordreSpeciale(speciales)}
             labels={rangerParLabel(propositions.filter(estRechercheSpeciale), { ...filtre, labels: [] }, sectionDe, besoins ?? new Map())
-              .map((g) => ({ cle: g.cle, nom: g.nom, app: appDe(g.labelId), n: g.propositions.length }))}
+              .map((g) => ({ cle: g.cle, nom: g.nom, app: appDeCle(g.cle, g.labelId), n: g.propositions.length }))}
             choisis={choisis} onChoisir={setChoisis} conseils={conseils}
             actions={actions} occupes={occupes} handlesBible={handlesBible} references={references} appDe={appDeCarte}
             onQuitter={() => setTriSpeciale(false)} libelleQuitter="Retour au carré"
@@ -682,7 +725,7 @@ export function VuePropositions({ propositions, mise = "a_decider", recherche, s
           key="toutes"
           ps={groupes.flatMap((g) => g.propositions)}
           labels={rangerParLabel(propositions, { ...filtre, labels: [] }, sectionDe, besoins ?? new Map())
-            .map((g) => ({ cle: g.cle, nom: g.nom, app: appDe(g.labelId), n: g.propositions.length }))}
+            .map((g) => ({ cle: g.cle, nom: g.nom, app: appDeCle(g.cle, g.labelId), n: g.propositions.length }))}
           choisis={choisis} onChoisir={setChoisis} conseils={conseils}
           actions={actions} occupes={occupes} handlesBible={handlesBible} references={references} appDe={appDeCarte}
           onQuitter={() => setRangement("label")}
@@ -697,7 +740,7 @@ export function VuePropositions({ propositions, mise = "a_decider", recherche, s
           )}
           {groupes.map((g) => (
             <GroupeDuLabel
-              key={g.cle} g={g} app={appDe(g.labelId)} ouvert={ouverts.has(g.cle)} onOuvrir={() => basculer(g.cle)}
+              key={g.cle} g={g} app={appDeCle(g.cle, g.labelId)} ouvert={ouverts.has(g.cle)} onOuvrir={() => basculer(g.cle)}
               actions={actions} occupes={occupes} tuile={tuile}
             />
           ))}

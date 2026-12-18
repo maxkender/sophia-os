@@ -24,6 +24,10 @@ export function libelleEtape(
         );
     return t("etapes.inactiveDepuis", { date });
   }
+  if (etat.etape === "ghost" && etat.fantomeDepuis) {
+    const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(etat.fantomeDepuis);
+    return t("etapes.ghostDepuis", { date: m ? `${m[3]}/${m[2]}` : etat.fantomeDepuis });
+  }
   if (etat.etape === "warming_up" && etat.warmupFin) {
     const { jours, heures } = tempsRestant(etat.warmupFin, o.maintenant);
     const temps = jours > 0 ? t("etapes.tempsJours", { j: jours, h: heures }) : t("etapes.tempsHeures", { h: Math.max(1, heures) });

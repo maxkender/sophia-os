@@ -60,7 +60,7 @@ import { PanneauSujets } from "./PanneauSujets";
 import type { SujetRecherche } from "./sujets";
 import {
   type BesoinLabel, blocAutreIdees, chargerApercus, deciderProposition, filesTestParLabel, lirePropositions, LOT_APERCUS, passerDansLaBible, type Proposition,
-  referencesParHandle, sansApercu,
+  referencesParHandle, sansApercu, sectionPodzDe,
 } from "./propositions";
 import { compterSources, lireSources, rangerSources, regleDeLaVue, REGLES_DEFAUT, sectionDuLabel, sourcesParHandle } from "./sources";
 import { couleurSection, PASTILLE_A_CREER, PASTILLE_PODZ } from "./teintes";
@@ -157,6 +157,8 @@ export function PageBible() {
 
   const liste = React.useMemo(() => comptes.data ?? [], [comptes.data]);
   const toutes = React.useMemo(() => cartes.data ?? [], [cartes.data]);
+  // 17/12 : le bloc « Label podz à créer » de l'application d'une carte « Label podz à créer (App) », s'il existe.
+  const blocPodzDeLaCarte = (p: Proposition) => { const section = sectionPodzDe(p); return section ? blocPodzACreer(toutes, section) : null; };
   const sources = React.useMemo(() => donnees.data?.sources ?? [], [donnees.data]);
   const regles = donnees.data?.regles ?? REGLES_DEFAUT;
   // Tous les labels de l'OS : un compte ou un bloc se rattache à n'importe lequel, pas seulement à ceux qui ont déjà un bloc.
@@ -860,7 +862,10 @@ export function PageBible() {
       <DialogueChoixLabel
         cible={propositionAPasser ? {
           handle: propositionAPasser.p.handle,
-          valeur: propositionAPasser.p.sorte === "label" ? valeurDuLabel(propositionAPasser.p.labelId, toutes, labelsOs) : "",
+          // 17/12 : une carte « Label podz à créer (Calyra) » arrive sous le bloc « Label podz à créer » de son application.
+          valeur: propositionAPasser.p.sorte === "label"
+            ? valeurDuLabel(propositionAPasser.p.labelId, toutes, labelsOs)
+            : blocPodzDeLaCarte(propositionAPasser.p)?.id ?? "",
           langue: propositionAPasser.p.langue ?? "",
         } : null}
         titre={propositionAPasser?.etape === "prochain_batch" ? "Envoyer dans le prochain batch" : "Envoyer dans « À importer »"}

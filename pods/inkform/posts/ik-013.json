@@ -16,7 +16,9 @@
   "it": "palestra o casa? gli stessi muscoli, due modi di allenarli",
   "ro": "sală sau acasă? aceiași mușchi, două feluri de a-i antrena",
   "pt-BR": "academia ou em casa? os mesmos músculos, dois jeitos de treinar",
-  "tr": "salon mu ev mi? aynı kaslar, iki farklı antrenman"
+  "tr": "salon mu ev mi? aynı kaslar, iki farklı antrenman",
+  "el": "γυμναστήριο ή σπίτι; οι ίδιοι μύες, δύο τρόποι να τους δουλέψεις",
+  "sk": "fitko alebo doma? tie isté svaly, dva spôsoby, ako ich trénovať"
  },
  "legendes": {
   "en": "no gym? no excuse 💗 glutes, back, quads and chest, at the gym or at home. save it for your next workout\n\n#gymtok #gymgirl #fitness #homeworkout #workoutplan",
@@ -25,7 +27,9 @@
   "it": "niente palestra? niente scuse 💗 glutei, schiena, quadricipiti e petto, in palestra o a casa. salvalo per il prossimo allenamento\n\n#fitness #palestra #allenamentoacasa #schedadallenamento #gymgirl",
   "ro": "nu ai sală? nicio scuză 💗 fesieri, spate, cvadricepși și piept, la sală sau acasă. salvează-l pentru următorul antrenament\n\n#fitness #sala #antrenamentacasa #antrenament #gymgirl",
   "pt-BR": "sem academia? sem desculpa 💗 glúteos, costas, quadríceps e peito, na academia ou em casa. salva pro próximo treino\n\n#academia #treino #treinoemcasa #fitness #gymgirl",
-  "tr": "salon yok mu? bahane yok 💗 kalça, sırt, ön bacak ve göğüs, salonda ya da evde. bir sonraki antrenman için kaydet\n\n#fitness #spor #evdeantrenman #antrenmanprogramı #gymgirl"
+  "tr": "salon yok mu? bahane yok 💗 kalça, sırt, ön bacak ve göğüs, salonda ya da evde. bir sonraki antrenman için kaydet\n\n#fitness #spor #evdeantrenman #antrenmanprogramı #gymgirl",
+  "el": "δεν έχεις γυμναστήριο; καμία δικαιολογία 💗 γλουτοί, πλάτη, τετρακέφαλοι και στήθος, στο γυμναστήριο ή στο σπίτι. αποθήκευσέ το για την επόμενη προπόνηση\n\n#gymtok #gymgirl #fitness #προπόνησηστοσπίτι #πρόγραμμαπροπόνησης",
+  "sk": "nemáš fitko? žiadna výhovorka 💗 zadok, chrbát, stehná a hruď, vo fitku alebo doma. ulož si to na ďalší tréning\n\n#gymtok #gymgirl #fitness #cviceniedoma #treningovyplan"
  },
  "musique": {
   "titre": "audio originale",
@@ -221,6 +225,18 @@
     "c": "{EVDE}",
     "h1": "SALON",
     "h2": "EVDE"
+   },
+   "el": {
+    "g": "GYM",
+    "c": "{ΣΤΟ ΣΠΙΤΙ}",
+    "h1": "GYM",
+    "h2": "ΣΤΟ ΣΠΙΤΙ"
+   },
+   "sk": {
+    "g": "FITKO",
+    "c": "{DOMA}",
+    "h1": "FITKO",
+    "h2": "DOMA"
    }
   },
   {
@@ -773,6 +789,42 @@
     "s4g": "her bacak",
     "s3d": "her bacak",
     "s4d": "her bacak"
+   },
+   "el": {
+    "t": "ΓΛΟΥΤΟΙ",
+    "h1": "ΣΤΟ ΓΥΜΝΑΣΤΗΡΙΟ",
+    "h2": "ΣΤΟ ΣΠΙΤΙ",
+    "g1": "ΚΑΘΙΣΜΑΤΑ GOBLET",
+    "g2": "HIP THRUST\nΜΕ ΜΠΑΡΑ",
+    "g3": "ΑΠΑΓΩΓΟΙ\nΣΤΟ ΜΗΧΑΝΗΜΑ",
+    "g4": "KICKBACK ΤΡΟΧΑΛΙΑΣ",
+    "g5": "ΡΟΥΜΑΝΙΚΗ ΑΡΣΗ ΘΑΝΑΤΟΥ",
+    "d1": "ΚΑΘΙΣΜΑΤΑ ΣΟΥΜΟ",
+    "d2": "ΓΕΦΥΡΑ ΓΛΟΥΤΩΝ\nΜΕ ΛΑΣΤΙΧΟ",
+    "d3": "ΚΛΩΤΣΙΕΣ ΠΙΣΩ",
+    "d4": "ΠΡΟΒΟΛΕΣ ΠΙΣΩ",
+    "d5": "ΜΟΝΟΠΟΔΙΚΗ\nΓΕΦΥΡΑ ΓΛΟΥΤΩΝ",
+    "s4g": "ανά πόδι",
+    "s3d": "ανά πόδι",
+    "s4d": "ανά πόδι"
+   },
+   "sk": {
+    "t": "ZADOK",
+    "h1": "VO FITKU",
+    "h2": "DOMA",
+    "g1": "GOBLET DREP",
+    "g2": "HIP THRUST\nS ČINKOU",
+    "g3": "ABDUKTOR\nNA STROJI",
+    "g4": "ZÁNOŽ NA KLADKE",
+    "g5": "RUMUNSKÝ MŔTVY ŤAH",
+    "d1": "SUMO DREP",
+    "d2": "MOSTÍK\nS GUMOU",
+    "d3": "KOPY VZAD",
+    "d4": "VÝPAD VZAD",
+    "d5": "MOSTÍK\nNA JEDNEJ NOHE",
+    "s4g": "na nohu",
+    "s3d": "na nohu",
+    "s4d": "na nohu"
    }
   },
   {
@@ -1226,6 +1278,36 @@
     "d3": "ÇANTAYLA\nPULLOVER",
     "d4": "BANTLA BİSEPS CURL",
     "d5": "ŞİŞEYLE BİSEPS CURL"
+   },
+   "el": {
+    "t": "ΠΛΑΤΗ + {ΔΙΚΕΦΑΛΑ}",
+    "h1": "ΣΤΟ ΓΥΜΝΑΣΤΗΡΙΟ",
+    "h2": "ΣΤΟ ΣΠΙΤΙ",
+    "g1": "ΕΛΞΕΙΣ ΤΡΟΧΑΛΙΑΣ",
+    "g2": "ΚΩΠΗΛΑΤΙΚΗ ΣΤΟ ΜΗΧΑΝΗΜΑ",
+    "g3": "ΚΩΠΗΛΑΤΙΚΗ ΜΕ\nΑΛΤΗΡΑ, ΕΝΑ ΧΕΡΙ",
+    "g4": "ΚΑΜΨΕΙΣ ΔΙΚΕΦΑΛΩΝ\nΜΕ ΜΠΑΡΑ",
+    "g5": "ΚΑΜΨΕΙΣ HAMMER",
+    "d1": "ΚΩΠΗΛΑΤΙΚΗ ΜΕ ΛΑΣΤΙΧΟ",
+    "d2": "SUPERMAN",
+    "d3": "PULLOVER\nΜΕ ΣΑΚΙΔΙΟ",
+    "d4": "ΚΑΜΨΕΙΣ ΜΕ ΛΑΣΤΙΧΟ",
+    "d5": "ΚΑΜΨΕΙΣ ΜΕ ΜΠΟΥΚΑΛΙ ΝΕΡΟ"
+   },
+   "sk": {
+    "t": "CHRBÁT + {BICEPS}",
+    "h1": "VO FITKU",
+    "h2": "DOMA",
+    "g1": "SŤAHOVANIE KLADKY",
+    "g2": "VESLOVANIE NA STROJI",
+    "g3": "PRÍŤAH JEDNORUČKY\nJEDNOU RUKOU",
+    "g4": "BICEPSOVÝ ZDVIH\nS ČINKOU",
+    "g5": "KLADIVOVÝ ZDVIH",
+    "d1": "PRÍŤAH S GUMOU",
+    "d2": "SUPERMAN",
+    "d3": "PULLOVER\nS BATOHOM",
+    "d4": "BICEPSOVÝ ZDVIH S GUMOU",
+    "d5": "ZDVIH S FĽAŠOU VODY"
    }
   },
   {
@@ -1789,6 +1871,40 @@
     "d5": "SANDALYEYE ÇIKMA",
     "s3d": "her bacak",
     "s5d": "her bacak"
+   },
+   "el": {
+    "t": "ΤΕΤΡΑΚΕΦΑΛΟΙ",
+    "h1": "ΣΤΟ ΓΥΜΝΑΣΤΗΡΙΟ",
+    "h2": "ΣΤΟ ΣΠΙΤΙ",
+    "g1": "HACK SQUAT",
+    "g2": "ΠΙΕΣΕΙΣ ΠΟΔΙΩΝ",
+    "g3": "ΕΚΤΑΣΕΙΣ\nΠΟΔΙΩΝ",
+    "g4": "ΠΡΟΒΟΛΕΣ ΜΕ ΒΗΜΑ",
+    "g5": "ΒΟΥΛΓΑΡΙΚΑ ΚΑΘΙΣΜΑΤΑ",
+    "d1": "ΚΑΘΙΣΜΑΤΑ ΜΕ ΠΑΥΣΗ",
+    "d2": "ΑΛΜΑΤΙΚΑ ΚΑΘΙΣΜΑΤΑ",
+    "d3": "ΣΤΑΤΙΚΗ ΠΡΟΒΟΛΗ",
+    "d4": "ΚΑΘΙΣΜΑ ΣΤΟΝ ΤΟΙΧΟ",
+    "d5": "ΑΝΕΒΑΣΜΑ ΣΕ ΚΑΡΕΚΛΑ",
+    "s3d": "ανά πόδι",
+    "s5d": "ανά πόδι"
+   },
+   "sk": {
+    "t": "STEHNÁ",
+    "h1": "VO FITKU",
+    "h2": "DOMA",
+    "g1": "HACK DREP",
+    "g2": "LEG PRESS",
+    "g3": "PREDKOPÁVANIE\nNA STROJI",
+    "g4": "VÝPADY V CHÔDZI",
+    "g5": "BULHARSKÝ DREP",
+    "d1": "DREP S PAUZOU",
+    "d2": "DREP S VÝSKOKOM",
+    "d3": "STATICKÝ VÝPAD",
+    "d4": "SED PRI STENE",
+    "d5": "VÝSTUPY NA STOLIČKU",
+    "s3d": "na nohu",
+    "s5d": "na nohu"
    }
   },
   {
@@ -2106,6 +2222,56 @@
      "micronutriments": "Mikro besinler",
      "voir_tout": "Tümü",
      "calcium": "Kalsiyum"
+    }
+   },
+   "el": {
+    "pil": "ΠΡΙΝ ΞΕΚΙΝΗΣΕΙΣ",
+    "t": "Προπονήσου όπως θες,\n{στο γυμναστήριο} ή στο σπίτι",
+    "p": "όπου κι αν προπονείσαι, η πρόοδός σου εξαρτάται και από το πιάτο σου, και από το να ξέρεις πόση πρωτεΐνη τρως στ’ αλήθεια.",
+    "b": "Γι’ αυτό χρησιμοποιώ **την εφαρμογή Calyra**: μια φωτογραφία του πιάτου μου δείχνει θερμίδες, πρωτεΐνη, υδατάνθρακες και λιπαρά, έτσι ξέρω αν τρώω αρκετά για να μεγαλώσω.",
+    "carte": {
+     "mois": "Φεβρουάριος 2026",
+     "jours": [
+      "ΔΕΥ",
+      "ΤΡΙ",
+      "ΤΕΤ",
+      "ΠΕΜ",
+      "ΠΑΡ",
+      "ΣΑΒ",
+      "ΚΥΡ"
+     ],
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνη",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες",
+     "micronutriments": "Μικροθρεπτικά",
+     "voir_tout": "Προβολή όλων",
+     "calcium": "Ασβέστιο"
+    }
+   },
+   "sk": {
+    "pil": "NEŽ ZAČNEŠ",
+    "t": "Cvič po svojom,\n{vo fitku} alebo doma",
+    "p": "nech trénuješ kdekoľvek, tvoj pokrok závisí aj od toho, čo máš na tanieri, a od toho, či vieš, koľko bielkovín naozaj zješ.",
+    "b": "Preto používam **aplikáciu Calyra**: jedna fotka taniera mi ukáže kalórie, bielkoviny, sacharidy a tuky, takže viem, či jem dosť na rast.",
+    "carte": {
+     "mois": "február 2026",
+     "jours": [
+      "PO",
+      "UT",
+      "ST",
+      "ŠT",
+      "PI",
+      "SO",
+      "NE"
+     ],
+     "calories": "Kalórie",
+     "proteines": "Bielkoviny",
+     "lipides": "Tuky",
+     "glucides": "Sacharidy",
+     "micronutriments": "Mikroživiny",
+     "voir_tout": "Zobraziť všetko",
+     "calcium": "Vápnik"
     }
    }
   },
@@ -2560,6 +2726,36 @@
     "d3": "BANTLA\nFLY",
     "d4": "SANDALYEDE DIP",
     "d5": "BANTLA\nTRİSEPS"
+   },
+   "el": {
+    "t": "ΣΤΗΘΟΣ + {ΤΡΙΚΕΦΑΛΑ}",
+    "h1": "ΣΤΟ ΓΥΜΝΑΣΤΗΡΙΟ",
+    "h2": "ΣΤΟ ΣΠΙΤΙ",
+    "g1": "ΠΙΕΣΕΙΣ ΠΑΓΚΟΥ",
+    "g2": "ΚΕΚΛΙΜΕΝΕΣ ΠΙΕΣΕΙΣ",
+    "g3": "ΑΝΟΙΓΜΑΤΑ ΤΡΟΧΑΛΙΑΣ",
+    "g4": "ΒΥΘΙΣΕΙΣ ΣΤΟ ΜΗΧΑΝΗΜΑ",
+    "g5": "ΕΚΤΑΣΕΙΣ ΤΡΙΚΕΦΑΛΩΝ\nΣΤΗΝ ΤΡΟΧΑΛΙΑ",
+    "d1": "ΚΑΜΨΕΙΣ",
+    "d2": "ΠΙΕΣΕΙΣ ΣΤΗΘΟΥΣ\nΜΕ ΛΑΣΤΙΧΟ",
+    "d3": "ΑΝΟΙΓΜΑΤΑ\nΜΕ ΛΑΣΤΙΧΟ",
+    "d4": "ΒΥΘΙΣΕΙΣ ΣΕ ΚΑΡΕΚΛΑ",
+    "d5": "ΕΚΤΑΣΕΙΣ ΤΡΙΚΕΦΑΛΩΝ\nΜΕ ΛΑΣΤΙΧΟ"
+   },
+   "sk": {
+    "t": "HRUĎ + {TRICEPS}",
+    "h1": "VO FITKU",
+    "h2": "DOMA",
+    "g1": "TLAK NA LAVIČKE",
+    "g2": "TLAK NA ŠIKMEJ LAVIČKE",
+    "g3": "ROZPAŽOVANIE NA KLADKE",
+    "g4": "DIPY NA STROJI",
+    "g5": "TRICEPSOVÉ EXTENZIE\nNA KLADKE",
+    "d1": "KLIKY",
+    "d2": "TLAK NA HRUĎ\nS GUMOU",
+    "d3": "ROZPAŽOVANIE\nS GUMOU",
+    "d4": "DIPY NA STOLIČKE",
+    "d5": "TRICEPSOVÉ EXTENZIE\nS GUMOU"
    }
   }
  ]

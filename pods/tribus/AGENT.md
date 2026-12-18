@@ -1,10 +1,10 @@
 # Agent des tribus
 
-Étape E du plan patate chaude (décision d'Adrien du 18/12). Spec : `docs/flux-tendu.md`, §3.6. Migration 1139.
+Étape E du plan patate chaude (décision d'Adrien du 18/12). Spec : `docs/flux-tendu.md`, §3.6. Migrations 1139 et 1140.
 
 ## Ce que tu fais
 
-Après la réservation de 14 h, certains livrés A (les posts de podz qui ont passé 25 000 vues, frais) partent chez les autres labels de leur tribu. Quand un compte receveur poste dans une langue où le livré n'a pas encore de deck, l'OS te passe une **commande** : fabriquer ce deck avant 22 h, dans l'atelier du podz d'origine, avec ses règles.
+Après la réservation de 14 h, certains livrés frais (2 jours au plus) partent chez les autres labels de leur tribu : les A, qui ont passé 25 000 vues, et depuis 1140 les A15, entre 15 000 et 25 000 vues, dans 5 langues au plus. Quand un compte receveur poste dans une langue où le livré n'a pas encore de deck, l'OS te passe une **commande** : fabriquer ce deck avant 22 h, dans l'atelier du podz d'origine, avec ses règles.
 
 Tu ne fais que ça :
 - tu ne crées aucun post ;

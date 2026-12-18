@@ -1,0 +1,998 @@
+{
+  "id": "mv-008",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@myvocab/photo/7707579281190309150",
+    "vues": 90300,
+    "publie_le": "2026-11-13",
+    "accroche": "everyday phrases to make your vocabulary more expressive"
+  },
+  "titre": {
+    "en": "everyday phrases to make your vocabulary more expressive",
+    "tr": "Kelime dağarcığını daha etkileyici kılacak gündelik ifadeler",
+    "hu": "Hétköznapi kifejezések, hogy a szókincsed kifejezőbb legyen",
+    "pt-BR": "Frases do dia a dia para deixar seu vocabulário mais expressivo",
+    "sr": "Svakodnevni izrazi da tvoj rečnik bude izražajniji",
+    "it": "Frasi quotidiane per rendere il tuo vocabolario più espressivo",
+    "pl": "Codzienne zwroty, by twoje słownictwo było bardziej wyraziste"
+  },
+  "legendes": {
+    "en": "everyday phrases to make your vocabulary more expressive #vocabulary #booktok #writing #learnontiktok #words",
+    "tr": "Kelime dağarcığını daha etkileyici kılacak gündelik ifadeler #vocabulary #booktok #writing #learnontiktok #words",
+    "hu": "Hétköznapi kifejezések, hogy a szókincsed kifejezőbb legyen #vocabulary #booktok #writing #learnontiktok #words",
+    "pt-BR": "Frases do dia a dia para deixar seu vocabulário mais expressivo #vocabulary #booktok #writing #learnontiktok #words",
+    "sr": "Svakodnevni izrazi da tvoj rečnik bude izražajniji #vocabulary #booktok #writing #learnontiktok #words",
+    "it": "Frasi quotidiane per rendere il tuo vocabolario più espressivo #vocabulary #booktok #writing #learnontiktok #words",
+    "pl": "Codzienne zwroty, by twoje słownictwo było bardziej wyraziste #vocabulary #booktok #writing #learnontiktok #words"
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7676636625253714702"
+  },
+  "notes": "Remake de son 90 k (« Instead of saying… », sa troisième variante en DM Sans, carte vert pâle « Say it better. », 6 slides ; gabarit « sans » d'atelier/cli-dire.ts). En anglais, ses slides 1 à 5 telles quelles ; ailleurs, ses textes réécrits (DM Sans, Cormorant vert), un mot soutenu DE la langue par carte (au féminin là où la phrase parle d'elle : label genre femme). Sa slide 6 (pub « Discover new words every day. Expand your vocabulary with MyVocab. ») devient LA slide Bovary : son texte exact, 03_word-detail dans son téléphone, sa carte App Store refaite.",
+  "images": {
+    "images/source/7707579281190309150/1.jpg": {
+      "source": "@myvocab",
+      "url": "https://www.tiktok.com/@myvocab/photo/7707579281190309150",
+      "slide": 1
+    },
+    "images/source/7707579281190309150/2.jpg": {
+      "source": "@myvocab",
+      "url": "https://www.tiktok.com/@myvocab/photo/7707579281190309150",
+      "slide": 2
+    },
+    "images/source/7707579281190309150/3.jpg": {
+      "source": "@myvocab",
+      "url": "https://www.tiktok.com/@myvocab/photo/7707579281190309150",
+      "slide": 3
+    },
+    "images/source/7707579281190309150/4.jpg": {
+      "source": "@myvocab",
+      "url": "https://www.tiktok.com/@myvocab/photo/7707579281190309150",
+      "slide": 4
+    },
+    "images/source/7707579281190309150/5.jpg": {
+      "source": "@myvocab",
+      "url": "https://www.tiktok.com/@myvocab/photo/7707579281190309150",
+      "slide": 5
+    },
+    "images/source/7707579281190309150/6.jpg": {
+      "source": "@myvocab",
+      "url": "https://www.tiktok.com/@myvocab/photo/7707579281190309150",
+      "slide": 6
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7707579281190309150/1.jpg",
+      "garder": [
+        "en"
+      ],
+      "blocs": [
+        {
+          "id": "lignes",
+          "police": "sansTitre",
+          "taille": 117,
+          "pas": 130,
+          "espacement": -0.04,
+          "couleur": "#212622",
+          "x": 85,
+          "largeur": 900,
+          "base": 640,
+          "ancre": "bas",
+          "min": 150,
+          "max": 700,
+          "zone": [
+            70,
+            400,
+            940,
+            290
+          ]
+        },
+        {
+          "id": "sous",
+          "police": "soutenueSans",
+          "taille": 95.8,
+          "pas": 105,
+          "couleur": "#134a39",
+          "x": 135,
+          "largeur": 820,
+          "base": 858,
+          "min": 750,
+          "max": 935,
+          "zone": [
+            120,
+            760,
+            860,
+            165
+          ]
+        }
+      ],
+      "en": {
+        "lignes": "Instead of\nsaying...",
+        "sous": "Say it better."
+      },
+      "tr": {
+        "lignes": "Bunu söylemek\nyerine...",
+        "sous": "Daha iyi söyle."
+      },
+      "hu": {
+        "lignes": "Ne azt\nmondd...",
+        "sous": "Mondd szebben."
+      },
+      "pt-BR": {
+        "lignes": "Em vez\nde dizer...",
+        "sous": "Diga melhor."
+      },
+      "sr": {
+        "lignes": "Umesto da\nkažeš...",
+        "sous": "Reci to bolje."
+      },
+      "it": {
+        "lignes": "Invece\ndi dire...",
+        "sous": "Dillo meglio."
+      },
+      "pl": {
+        "lignes": "Zamiast\nmówić...",
+        "sous": "Powiedz to lepiej."
+      }
+    },
+    {
+      "image": "images/source/7707579281190309150/2.jpg",
+      "garder": [
+        "en"
+      ],
+      "effacer": [
+        [
+          40,
+          170,
+          1000,
+          1000
+        ]
+      ],
+      "cartes": [
+        {
+          "x": 86,
+          "l": 908,
+          "rayon": 22,
+          "couleur": "#fffef9",
+          "haut": 394,
+          "bas": {
+            "bloc": "banale",
+            "ecart": 91
+          }
+        },
+        {
+          "x": 86,
+          "l": 908,
+          "rayon": 22,
+          "couleur": "#dceadb",
+          "haut": {
+            "bloc": "banale",
+            "ecart": 131
+          },
+          "bas": {
+            "bloc": "soutenue",
+            "ecart": 114
+          }
+        }
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "police": "sansTitre",
+          "taille": 76.8,
+          "pas": 88,
+          "espacement": -0.03,
+          "couleur": "#212621",
+          "x": 87,
+          "largeur": 900,
+          "base": 279,
+          "min": 160,
+          "max": 345
+        },
+        {
+          "id": "etiquette",
+          "police": "sansEtiquette",
+          "taille": 22.3,
+          "pas": 26,
+          "espacement": 0.08,
+          "couleur": "#6b706b",
+          "x": 125,
+          "largeur": 830,
+          "base": 450,
+          "min": 410,
+          "max": 470
+        },
+        {
+          "id": "banale",
+          "police": "sans",
+          "taille": 43.3,
+          "pas": 54,
+          "espacement": -0.025,
+          "couleur": "#232723",
+          "x": 125,
+          "largeur": 830,
+          "suit": "etiquette",
+          "ecart": 85,
+          "base": 0,
+          "min": 470,
+          "max": 680
+        },
+        {
+          "id": "essai",
+          "police": "sansEtiquette",
+          "taille": 22.3,
+          "pas": 26,
+          "espacement": 0.08,
+          "couleur": "#1d4634",
+          "x": 125,
+          "largeur": 830,
+          "suit": "banale",
+          "ecart": 196,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "soutenue",
+          "police": "soutenueSans",
+          "taille": 60.4,
+          "pas": 70,
+          "couleur": "#174937",
+          "x": 126,
+          "largeur": 830,
+          "suit": "essai",
+          "ecart": 101,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "definition",
+          "police": "sans",
+          "taille": 34,
+          "pas": 44,
+          "espacement": -0.02,
+          "couleur": "#2a2923",
+          "x": 90,
+          "largeur": 880,
+          "suit": "soutenue",
+          "ecart": 206,
+          "base": 0,
+          "min": 900,
+          "max": 1290
+        }
+      ],
+      "en": {
+        "titre": "Instead of saying...",
+        "etiquette": "INSTEAD",
+        "banale": "“I have mixed feelings about it.”",
+        "essai": "TRY THIS",
+        "soutenue": "“I’m ambivalent.”",
+        "definition": "Having conflicting feelings about something."
+      },
+      "tr": {
+        "titre": "Bunu söylemek yerine...",
+        "etiquette": "BUNUN YERİNE",
+        "banale": "“Bu konuda karışık duygular içindeyim.”",
+        "essai": "ŞUNU DENE",
+        "soutenue": "“İkircikli hissediyorum.”",
+        "definition": "Bir şey hakkında çelişkili duygular taşımak."
+      },
+      "hu": {
+        "titre": "Ne azt mondd...",
+        "etiquette": "EZ HELYETT",
+        "banale": "„Vegyes érzéseim vannak ezzel kapcsolatban.”",
+        "essai": "MONDD INKÁBB",
+        "soutenue": "„Ambivalens vagyok.”",
+        "definition": "Ellentmondásos érzései vannak valamivel kapcsolatban."
+      },
+      "pt-BR": {
+        "titre": "Em vez de dizer...",
+        "etiquette": "EM VEZ DE",
+        "banale": "“Tenho sentimentos confusos sobre isso.”",
+        "essai": "TENTE ISTO",
+        "soutenue": "“Estou ambivalente.”",
+        "definition": "Ter sentimentos contraditórios sobre algo."
+      },
+      "sr": {
+        "titre": "Umesto da kažeš...",
+        "etiquette": "UMESTO",
+        "banale": "„Imam pomešana osećanja u vezi s tim.“",
+        "essai": "PROBAJ OVO",
+        "soutenue": "„Ambivalentna sam.“",
+        "definition": "Ima protivrečna osećanja prema nečemu."
+      },
+      "it": {
+        "titre": "Invece di dire...",
+        "etiquette": "INVECE DI",
+        "banale": "«Ho sentimenti contrastanti al riguardo.»",
+        "essai": "PROVA QUESTO",
+        "soutenue": "«Sono ambivalente.»",
+        "definition": "Avere sentimenti contrastanti su qualcosa."
+      },
+      "pl": {
+        "titre": "Zamiast mówić...",
+        "etiquette": "ZAMIAST",
+        "banale": "„Mam co do tego mieszane uczucia.”",
+        "essai": "SPRÓBUJ TEGO",
+        "soutenue": "„Jestem ambiwalentna.”",
+        "definition": "Mający sprzeczne uczucia wobec czegoś."
+      }
+    },
+    {
+      "image": "images/source/7707579281190309150/3.jpg",
+      "garder": [
+        "en"
+      ],
+      "effacer": [
+        [
+          40,
+          170,
+          1000,
+          1000
+        ]
+      ],
+      "cartes": [
+        {
+          "x": 86,
+          "l": 908,
+          "rayon": 22,
+          "couleur": "#fffef9",
+          "haut": 394,
+          "bas": {
+            "bloc": "banale",
+            "ecart": 91
+          }
+        },
+        {
+          "x": 86,
+          "l": 908,
+          "rayon": 22,
+          "couleur": "#dceadb",
+          "haut": {
+            "bloc": "banale",
+            "ecart": 131
+          },
+          "bas": {
+            "bloc": "soutenue",
+            "ecart": 114
+          }
+        }
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "police": "sansTitre",
+          "taille": 76.8,
+          "pas": 88,
+          "espacement": -0.03,
+          "couleur": "#212621",
+          "x": 87,
+          "largeur": 900,
+          "base": 279,
+          "min": 160,
+          "max": 345
+        },
+        {
+          "id": "etiquette",
+          "police": "sansEtiquette",
+          "taille": 22.3,
+          "pas": 26,
+          "espacement": 0.08,
+          "couleur": "#6b706b",
+          "x": 125,
+          "largeur": 830,
+          "base": 450,
+          "min": 410,
+          "max": 470
+        },
+        {
+          "id": "banale",
+          "police": "sans",
+          "taille": 43.3,
+          "pas": 54,
+          "espacement": -0.025,
+          "couleur": "#232723",
+          "x": 125,
+          "largeur": 830,
+          "suit": "etiquette",
+          "ecart": 85,
+          "base": 0,
+          "min": 470,
+          "max": 680
+        },
+        {
+          "id": "essai",
+          "police": "sansEtiquette",
+          "taille": 22.3,
+          "pas": 26,
+          "espacement": 0.08,
+          "couleur": "#1d4634",
+          "x": 125,
+          "largeur": 830,
+          "suit": "banale",
+          "ecart": 196,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "soutenue",
+          "police": "soutenueSans",
+          "taille": 60.4,
+          "pas": 70,
+          "couleur": "#174937",
+          "x": 126,
+          "largeur": 830,
+          "suit": "essai",
+          "ecart": 101,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "definition",
+          "police": "sans",
+          "taille": 34,
+          "pas": 44,
+          "espacement": -0.02,
+          "couleur": "#2a2923",
+          "x": 90,
+          "largeur": 880,
+          "suit": "soutenue",
+          "ecart": 206,
+          "base": 0,
+          "min": 900,
+          "max": 1290
+        }
+      ],
+      "en": {
+        "titre": "Instead of saying...",
+        "etiquette": "INSTEAD",
+        "banale": "“That explanation seems hard to believe.”",
+        "essai": "TRY THIS",
+        "soutenue": "“That sounds implausible.”",
+        "definition": "Unlikely to be true or convincing."
+      },
+      "tr": {
+        "titre": "Bunu söylemek yerine...",
+        "etiquette": "BUNUN YERİNE",
+        "banale": "“Bu açıklamaya inanmak zor.”",
+        "essai": "ŞUNU DENE",
+        "soutenue": "“Bu, muhal görünüyor.”",
+        "definition": "Doğru ya da inandırıcı olması pek olası değil."
+      },
+      "hu": {
+        "titre": "Ne azt mondd...",
+        "etiquette": "EZ HELYETT",
+        "banale": "„Ezt a magyarázatot nehéz elhinni.”",
+        "essai": "MONDD INKÁBB",
+        "soutenue": "„Ez valószerűtlenül hangzik.”",
+        "definition": "Nem valószínű, hogy igaz vagy meggyőző."
+      },
+      "pt-BR": {
+        "titre": "Em vez de dizer...",
+        "etiquette": "EM VEZ DE",
+        "banale": "“Essa explicação é difícil de acreditar.”",
+        "essai": "TENTE ISTO",
+        "soutenue": "“Isso soa inverossímil.”",
+        "definition": "Pouco provável de ser verdade ou convincente."
+      },
+      "sr": {
+        "titre": "Umesto da kažeš...",
+        "etiquette": "UMESTO",
+        "banale": "„Teško je poverovati u to objašnjenje.“",
+        "essai": "PROBAJ OVO",
+        "soutenue": "„To zvuči neverodostojno.“",
+        "definition": "Malo verovatno da je istinito ili ubedljivo."
+      },
+      "it": {
+        "titre": "Invece di dire...",
+        "etiquette": "INVECE DI",
+        "banale": "«Quella spiegazione è difficile da credere.»",
+        "essai": "PROVA QUESTO",
+        "soutenue": "«Sembra inverosimile.»",
+        "definition": "Difficilmente vero o convincente."
+      },
+      "pl": {
+        "titre": "Zamiast mówić...",
+        "etiquette": "ZAMIAST",
+        "banale": "„Trudno uwierzyć w to wyjaśnienie.”",
+        "essai": "SPRÓBUJ TEGO",
+        "soutenue": "„To brzmi nieprawdopodobnie.”",
+        "definition": "Mało prawdopodobne, by było prawdziwe lub przekonujące."
+      }
+    },
+    {
+      "image": "images/source/7707579281190309150/4.jpg",
+      "garder": [
+        "en"
+      ],
+      "effacer": [
+        [
+          40,
+          170,
+          1000,
+          1000
+        ]
+      ],
+      "cartes": [
+        {
+          "x": 86,
+          "l": 908,
+          "rayon": 22,
+          "couleur": "#fffef9",
+          "haut": 394,
+          "bas": {
+            "bloc": "banale",
+            "ecart": 91
+          }
+        },
+        {
+          "x": 86,
+          "l": 908,
+          "rayon": 22,
+          "couleur": "#dceadb",
+          "haut": {
+            "bloc": "banale",
+            "ecart": 131
+          },
+          "bas": {
+            "bloc": "soutenue",
+            "ecart": 114
+          }
+        }
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "police": "sansTitre",
+          "taille": 76.8,
+          "pas": 88,
+          "espacement": -0.03,
+          "couleur": "#212621",
+          "x": 87,
+          "largeur": 900,
+          "base": 279,
+          "min": 160,
+          "max": 345
+        },
+        {
+          "id": "etiquette",
+          "police": "sansEtiquette",
+          "taille": 22.3,
+          "pas": 26,
+          "espacement": 0.08,
+          "couleur": "#6b706b",
+          "x": 125,
+          "largeur": 830,
+          "base": 450,
+          "min": 410,
+          "max": 470
+        },
+        {
+          "id": "banale",
+          "police": "sans",
+          "taille": 43.3,
+          "pas": 54,
+          "espacement": -0.025,
+          "couleur": "#232723",
+          "x": 125,
+          "largeur": 830,
+          "suit": "etiquette",
+          "ecart": 85,
+          "base": 0,
+          "min": 470,
+          "max": 680
+        },
+        {
+          "id": "essai",
+          "police": "sansEtiquette",
+          "taille": 22.3,
+          "pas": 26,
+          "espacement": 0.08,
+          "couleur": "#1d4634",
+          "x": 125,
+          "largeur": 830,
+          "suit": "banale",
+          "ecart": 196,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "soutenue",
+          "police": "soutenueSans",
+          "taille": 60.4,
+          "pas": 70,
+          "couleur": "#174937",
+          "x": 126,
+          "largeur": 830,
+          "suit": "essai",
+          "ecart": 101,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "definition",
+          "police": "sans",
+          "taille": 34,
+          "pas": 44,
+          "espacement": -0.02,
+          "couleur": "#2a2923",
+          "x": 90,
+          "largeur": 880,
+          "suit": "soutenue",
+          "ecart": 206,
+          "base": 0,
+          "min": 900,
+          "max": 1290
+        }
+      ],
+      "en": {
+        "titre": "Instead of saying...",
+        "etiquette": "INSTEAD",
+        "banale": "“She notices what everyone else misses.”",
+        "essai": "TRY THIS",
+        "soutenue": "“She’s perceptive.”",
+        "definition": "Quick to notice and understand subtle details."
+      },
+      "tr": {
+        "titre": "Bunu söylemek yerine...",
+        "etiquette": "BUNUN YERİNE",
+        "banale": "“Herkesin kaçırdığını o fark ediyor.”",
+        "essai": "ŞUNU DENE",
+        "soutenue": "“O, feraset sahibi.”",
+        "definition": "İnce ayrıntıları çabucak fark edip anlayan."
+      },
+      "hu": {
+        "titre": "Ne azt mondd...",
+        "etiquette": "EZ HELYETT",
+        "banale": "„Észreveszi, amit mindenki más elszalaszt.”",
+        "essai": "MONDD INKÁBB",
+        "soutenue": "„Éleslátó.”",
+        "definition": "Gyorsan észreveszi és megérti a finom részleteket."
+      },
+      "pt-BR": {
+        "titre": "Em vez de dizer...",
+        "etiquette": "EM VEZ DE",
+        "banale": "“Ela percebe o que todo mundo deixa passar.”",
+        "essai": "TENTE ISTO",
+        "soutenue": "“Ela é perspicaz.”",
+        "definition": "Rápida em notar e entender detalhes sutis."
+      },
+      "sr": {
+        "titre": "Umesto da kažeš...",
+        "etiquette": "UMESTO",
+        "banale": "„Primećuje ono što drugima promakne.“",
+        "essai": "PROBAJ OVO",
+        "soutenue": "„Ona je pronicljiva.“",
+        "definition": "Brzo primećuje i razume suptilne detalje."
+      },
+      "it": {
+        "titre": "Invece di dire...",
+        "etiquette": "INVECE DI",
+        "banale": "«Nota ciò che a tutti sfugge.»",
+        "essai": "PROVA QUESTO",
+        "soutenue": "«È perspicace.»",
+        "definition": "Pronta a cogliere e capire i dettagli sottili."
+      },
+      "pl": {
+        "titre": "Zamiast mówić...",
+        "etiquette": "ZAMIAST",
+        "banale": "„Zauważa to, co innym umyka.”",
+        "essai": "SPRÓBUJ TEGO",
+        "soutenue": "„Jest przenikliwa.”",
+        "definition": "Szybko dostrzega i rozumie subtelne szczegóły."
+      }
+    },
+    {
+      "image": "images/source/7707579281190309150/5.jpg",
+      "garder": [
+        "en"
+      ],
+      "effacer": [
+        [
+          40,
+          170,
+          1000,
+          1000
+        ]
+      ],
+      "cartes": [
+        {
+          "x": 86,
+          "l": 908,
+          "rayon": 22,
+          "couleur": "#fffef9",
+          "haut": 394,
+          "bas": {
+            "bloc": "banale",
+            "ecart": 91
+          }
+        },
+        {
+          "x": 86,
+          "l": 908,
+          "rayon": 22,
+          "couleur": "#dceadb",
+          "haut": {
+            "bloc": "banale",
+            "ecart": 131
+          },
+          "bas": {
+            "bloc": "soutenue",
+            "ecart": 114
+          }
+        }
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "police": "sansTitre",
+          "taille": 76.8,
+          "pas": 88,
+          "espacement": -0.03,
+          "couleur": "#212621",
+          "x": 87,
+          "largeur": 900,
+          "base": 279,
+          "min": 160,
+          "max": 345
+        },
+        {
+          "id": "etiquette",
+          "police": "sansEtiquette",
+          "taille": 22.3,
+          "pas": 26,
+          "espacement": 0.08,
+          "couleur": "#6b706b",
+          "x": 125,
+          "largeur": 830,
+          "base": 450,
+          "min": 410,
+          "max": 470
+        },
+        {
+          "id": "banale",
+          "police": "sans",
+          "taille": 43.3,
+          "pas": 54,
+          "espacement": -0.025,
+          "couleur": "#232723",
+          "x": 125,
+          "largeur": 830,
+          "suit": "etiquette",
+          "ecart": 85,
+          "base": 0,
+          "min": 470,
+          "max": 680
+        },
+        {
+          "id": "essai",
+          "police": "sansEtiquette",
+          "taille": 22.3,
+          "pas": 26,
+          "espacement": 0.08,
+          "couleur": "#1d4634",
+          "x": 125,
+          "largeur": 830,
+          "suit": "banale",
+          "ecart": 196,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "soutenue",
+          "police": "soutenueSans",
+          "taille": 60.4,
+          "pas": 70,
+          "couleur": "#174937",
+          "x": 126,
+          "largeur": 830,
+          "suit": "essai",
+          "ecart": 101,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "definition",
+          "police": "sans",
+          "taille": 34,
+          "pas": 44,
+          "espacement": -0.02,
+          "couleur": "#2a2923",
+          "x": 90,
+          "largeur": 880,
+          "suit": "soutenue",
+          "ecart": 206,
+          "base": 0,
+          "min": 900,
+          "max": 1290
+        }
+      ],
+      "en": {
+        "titre": "Instead of saying...",
+        "etiquette": "INSTEAD",
+        "banale": "“He changes his mind all the time.”",
+        "essai": "TRY THIS",
+        "soutenue": "“He’s fickle.”",
+        "definition": "Often changing opinions, feelings, or loyalties."
+      },
+      "tr": {
+        "titre": "Bunu söylemek yerine...",
+        "etiquette": "BUNUN YERİNE",
+        "banale": "“Sürekli fikir değiştiriyor.”",
+        "essai": "ŞUNU DENE",
+        "soutenue": "“Maymun iştahlı biri.”",
+        "definition": "Fikirlerini, duygularını ya da bağlılıklarını sık sık değiştiren."
+      },
+      "hu": {
+        "titre": "Ne azt mondd...",
+        "etiquette": "EZ HELYETT",
+        "banale": "„Folyton meggondolja magát.”",
+        "essai": "MONDD INKÁBB",
+        "soutenue": "„Állhatatlan.”",
+        "definition": "Gyakran változtatja véleményét, érzéseit vagy hűségét."
+      },
+      "pt-BR": {
+        "titre": "Em vez de dizer...",
+        "etiquette": "EM VEZ DE",
+        "banale": "“Ele muda de ideia o tempo todo.”",
+        "essai": "TENTE ISTO",
+        "soutenue": "“Ele é volúvel.”",
+        "definition": "Que muda com frequência de opinião, sentimento ou lealdade."
+      },
+      "sr": {
+        "titre": "Umesto da kažeš...",
+        "etiquette": "UMESTO",
+        "banale": "„Stalno se predomišlja.“",
+        "essai": "PROBAJ OVO",
+        "soutenue": "„On je prevrtljiv.“",
+        "definition": "Često menja mišljenje, osećanja ili odanost."
+      },
+      "it": {
+        "titre": "Invece di dire...",
+        "etiquette": "INVECE DI",
+        "banale": "«Cambia idea di continuo.»",
+        "essai": "PROVA QUESTO",
+        "soutenue": "«È volubile.»",
+        "definition": "Cambia spesso opinioni, sentimenti o lealtà."
+      },
+      "pl": {
+        "titre": "Zamiast mówić...",
+        "etiquette": "ZAMIAST",
+        "banale": "„Ciągle zmienia zdanie.”",
+        "essai": "SPRÓBUJ TEGO",
+        "soutenue": "„Jest zmienny.”",
+        "definition": "Często zmieniający opinie, uczucia lub lojalność."
+      }
+    },
+    {
+      "image": "images/source/7707579281190309150/6.jpg",
+      "app": true,
+      "blocs": [
+        {
+          "id": "pub",
+          "police": "sansPub",
+          "taille": 54.15,
+          "pas": 64,
+          "couleur": "#302820",
+          "x": 78,
+          "largeur": 930,
+          "base": 172,
+          "min": 80,
+          "max": 352,
+          "zone": [
+            60,
+            100,
+            960,
+            254
+          ]
+        }
+      ],
+      "effacer": [
+        [
+          73,
+          360,
+          416,
+          889
+        ],
+        [
+          551,
+          532,
+          128,
+          130
+        ],
+        [
+          685,
+          540,
+          236,
+          76
+        ]
+      ],
+      "evite": [
+        [
+          77,
+          364,
+          408,
+          881
+        ],
+        [
+          540,
+          526,
+          385,
+          148
+        ]
+      ],
+      "capture": [
+        {
+          "ecran": "03_word-detail.jpg",
+          "cadre": [
+            77,
+            364,
+            408,
+            881
+          ],
+          "recadrage": [
+            69,
+            382,
+            506,
+            1016
+          ],
+          "rayon": 50,
+          "fond": "#FFF8F5"
+        }
+      ],
+      "magasin": {
+        "icone": [
+          557,
+          538,
+          117,
+          117
+        ],
+        "x": 691,
+        "baseNom": 560.5,
+        "pasNom": 26,
+        "tailleNom": 20.5,
+        "largeurNom": 185,
+        "couleurNom": "#040404",
+        "lignesNom": [
+          2,
+          1
+        ],
+        "baseSous": 582.5,
+        "tailleSous": 14.2,
+        "couleurSous": "#767676",
+        "largeur": 226,
+        "basMax": 622
+      },
+      "en": {
+        "pub": "Discover new words every day.\nExpand your vocabulary with Bovary."
+      },
+      "tr": {
+        "pub": "Her gün yeni kelimeler keşfet.\nKelime hazineni Bovary ile genişlet."
+      },
+      "hu": {
+        "pub": "Fedezz fel minden nap új szavakat.\nBővítsd a szókincsed a Bovaryvel."
+      },
+      "pt-BR": {
+        "pub": "Descubra palavras novas todo dia.\nAmplie seu vocabulário com o Bovary."
+      },
+      "sr": {
+        "pub": "Otkrivaj nove reči svakog dana.\nProširi svoj rečnik uz Bovary."
+      },
+      "it": {
+        "pub": "Scopri parole nuove ogni giorno.\nAmplia il tuo vocabolario con Bovary."
+      },
+      "pl": {
+        "pub": "Odkrywaj nowe słowa każdego dnia.\nPoszerz swoje słownictwo z Bovary."
+      }
+    }
+  ]
+}

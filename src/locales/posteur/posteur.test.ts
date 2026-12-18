@@ -31,7 +31,7 @@ const variables = (s: string) => [...new Set([...s.matchAll(/\{\{\s*([\w.]+)\s*\
 // Ni bot, ni IA, ni « automatique » (sauf si l'anglais le dit déjà).
 // Bornes Unicode : « botão » (bouton, en portugais) n'est pas « bot ».
 // Coréen et chinois (17/12) : pas d'espaces entre les mots, donc sans bornes (봇 couvre aussi 로봇, « robot »).
-const INTERDIT_MOTS = /(?<!\p{L})(bot|бот)(?!\p{L})|automat|automaat|αυτόματ|автомат|봇|인공지능|자동|机器人|人工智能|自动/iu;
+const INTERDIT_MOTS = /(?<!\p{L})(bot|бот)(?!\p{L})|automat|automaat|αυτόματ|автомат|봇|인공지능|자동|机器人|人工智能|自动|機器人|人工智慧|自動/iu;
 const INTERDIT_SIGLES = /(?<!\p{L})(AI|A\.I\.|IA|KI|YZ|ΤΝ|ИИ)(?!\p{L})/u;
 const interdit = (s: string) => INTERDIT_MOTS.test(s) || INTERDIT_SIGLES.test(s);
 
@@ -94,7 +94,9 @@ describe("écrans posteur dans la langue des posteurs Mellow (08/12)", () => {
     expect(langueEcransPosteur("en")).toBeNull();
     expect(langueEcransPosteur("ko")).toBe("ko");
     expect(langueEcransPosteur("ko-KR")).toBe("ko");
-    for (const z of ["zh", "zh-cn", "zh-hans", "zh-TW", "zh_CN"]) expect(langueEcransPosteur(z), z).toBe("zh");
+    for (const z of ["zh", "zh-cn", "zh-hans", "zh_CN", "zh-SG"]) expect(langueEcransPosteur(z), z).toBe("zh");
+    // 18/12 : le chinois traditionnel (Taïwan, Hong Kong, Macao, zh-Hant) a son fichier.
+    for (const z of ["zh-TW", "zh_tw", "zh-Hant", "zh-Hant-TW", "zh-HK", "zh-MO"]) expect(langueEcransPosteur(z), z).toBe("zh-TW");
     expect(langueEcransPosteur("nl")).toBeNull();
     expect(langueEcransPosteur(null)).toBeNull();
   });

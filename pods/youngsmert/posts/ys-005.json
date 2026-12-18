@@ -1,0 +1,605 @@
+{
+ "id": "ys-005",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@youngsmertoo/photo/7554495163268107551",
+  "vues": 47600,
+  "publie_le": "2025-09-26",
+  "accroche": "Sometimes… I feel like I have no real friends."
+ },
+ "titre": {
+  "en": "Sometimes… I feel like I have no real friends.",
+  "tr": "Bazen… hiç gerçek arkadaşım yokmuş gibi hissediyorum.",
+  "hu": "Néha… úgy érzem, nincsenek igazi barátaim.",
+  "pt-BR": "Às vezes… sinto que não tenho amigos de verdade.",
+  "sr": "Ponekad… osećam da nemam prave prijatelje.",
+  "it": "A volte… mi sembra di non avere veri amici.",
+  "pl": "Czasem… czuję, że nie mam prawdziwych przyjaciół."
+ },
+ "legendes": {
+  "en": "#fyp #relatable #hopecore #boxing #mindset",
+  "tr": "#fyp #sosyalkaygı #hopecore #boks #zihniyet",
+  "hu": "#fyp #szorongás #hopecore #boksz #mindset",
+  "pt-BR": "#fyp #ansiedadesocial #hopecore #boxe #mentalidade",
+  "sr": "#fyp #anksioznost #hopecore #boks #mindset",
+  "it": "#fyp #ansiasociale #hopecore #boxe #mentalità",
+  "pl": "#fyp #lękspołeczny #hopecore #boks #nastawienie"
+ },
+ "musique": {
+  "titre": "wish trippie redd orchestra version ON YT",
+  "url": "https://www.tiktok.com/music/wish-trippie-redd-orchestra-version-on-yt-7529537814942321463"
+ },
+ "notes": "48 k, Naoya Inoue, récit à la première personne sur l'anxiété sociale. Ses 10 slides gardées, son bandeau réécrit (sans son cœur émoji) ; la slide Bovary, sans numéro ni titre, ajoutée avant sa conclusion en deux slides (fin : nommer ce qu'on ressent), sur sa photo d'Inoue en garde (7563074245761223966, slide 2).",
+ "images": {
+  "images/source/7554495163268107551/1.jpg": {
+   "source": "@youngsmertoo",
+   "url": "https://www.tiktok.com/@youngsmertoo/photo/7554495163268107551",
+   "slide": 1
+  },
+  "images/source/7554495163268107551/2.jpg": {
+   "source": "@youngsmertoo",
+   "url": "https://www.tiktok.com/@youngsmertoo/photo/7554495163268107551",
+   "slide": 2
+  },
+  "images/source/7554495163268107551/3.jpg": {
+   "source": "@youngsmertoo",
+   "url": "https://www.tiktok.com/@youngsmertoo/photo/7554495163268107551",
+   "slide": 3
+  },
+  "images/source/7554495163268107551/4.jpg": {
+   "source": "@youngsmertoo",
+   "url": "https://www.tiktok.com/@youngsmertoo/photo/7554495163268107551",
+   "slide": 4
+  },
+  "images/source/7554495163268107551/5.jpg": {
+   "source": "@youngsmertoo",
+   "url": "https://www.tiktok.com/@youngsmertoo/photo/7554495163268107551",
+   "slide": 5
+  },
+  "images/source/7554495163268107551/6.jpg": {
+   "source": "@youngsmertoo",
+   "url": "https://www.tiktok.com/@youngsmertoo/photo/7554495163268107551",
+   "slide": 6
+  },
+  "images/source/7554495163268107551/7.jpg": {
+   "source": "@youngsmertoo",
+   "url": "https://www.tiktok.com/@youngsmertoo/photo/7554495163268107551",
+   "slide": 7
+  },
+  "images/source/7554495163268107551/8.jpg": {
+   "source": "@youngsmertoo",
+   "url": "https://www.tiktok.com/@youngsmertoo/photo/7554495163268107551",
+   "slide": 8
+  },
+  "images/source/7563074245761223966/2.jpg": {
+   "source": "@youngsmertoo",
+   "url": "https://www.tiktok.com/@youngsmertoo/photo/7563074245761223966",
+   "slide": 2
+  },
+  "images/source/7554495163268107551/9.jpg": {
+   "source": "@youngsmertoo",
+   "url": "https://www.tiktok.com/@youngsmertoo/photo/7554495163268107551",
+   "slide": 9
+  },
+  "images/source/7554495163268107551/10.jpg": {
+   "source": "@youngsmertoo",
+   "url": "https://www.tiktok.com/@youngsmertoo/photo/7554495163268107551",
+   "slide": 10
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7554495163268107551/1.jpg",
+   "fond": "#F1F0EE",
+   "blocs": [
+    {
+     "id": "texte",
+     "police": "corps",
+     "taille": 81.7,
+     "pas": 116.0,
+     "espacement": 0.0,
+     "couleur": "#151515",
+     "cx": 720,
+     "largeur": 1320,
+     "base": 209.8,
+     "min": 6,
+     "max": 352,
+     "zone": [
+      0,
+      0,
+      1440,
+      420
+     ]
+    }
+   ],
+   "en": {
+    "texte": "Sometimes… I feel like I have no real friends."
+   },
+   "tr": {
+    "texte": "Bazen… hiç gerçek arkadaşım yokmuş gibi hissediyorum."
+   },
+   "hu": {
+    "texte": "Néha… úgy érzem, nincsenek igazi barátaim."
+   },
+   "pt-BR": {
+    "texte": "Às vezes… sinto que não tenho amigos de verdade."
+   },
+   "sr": {
+    "texte": "Ponekad… osećam da nemam prave prijatelje."
+   },
+   "it": {
+    "texte": "A volte… mi sembra di non avere veri amici."
+   },
+   "pl": {
+    "texte": "Czasem… czuję, że nie mam prawdziwych przyjaciół."
+   }
+  },
+  {
+   "image": "images/source/7554495163268107551/2.jpg",
+   "fond": "#F1F0EE",
+   "blocs": [
+    {
+     "id": "texte",
+     "police": "corps",
+     "taille": 96.4,
+     "pas": 138.0,
+     "espacement": 0.0,
+     "couleur": "#151515",
+     "cx": 720,
+     "largeur": 1320,
+     "base": 273.3,
+     "min": 6,
+     "max": 455,
+     "zone": [
+      0,
+      0,
+      1440,
+      543
+     ]
+    }
+   ],
+   "en": {
+    "texte": "Like I’m wearing a mask just to fit in."
+   },
+   "tr": {
+    "texte": "Sanki uyum için maske takıyormuşum gibi."
+   },
+   "hu": {
+    "texte": "Mintha maszkot viselnék, csak hogy beilleszkedjek."
+   },
+   "pt-BR": {
+    "texte": "Como se usasse uma máscara para me encaixar."
+   },
+   "sr": {
+    "texte": "Kao da nosim masku samo da bih se uklopio."
+   },
+   "it": {
+    "texte": "Come se portassi una maschera per adattarmi."
+   },
+   "pl": {
+    "texte": "Jakbym nosił maskę, tylko żeby pasować."
+   }
+  },
+  {
+   "image": "images/source/7554495163268107551/3.jpg",
+   "fond": "#F1F0EE",
+   "blocs": [
+    {
+     "id": "texte",
+     "police": "corps",
+     "taille": 96.2,
+     "pas": 137.5,
+     "espacement": 0.0,
+     "couleur": "#151515",
+     "cx": 720,
+     "largeur": 1320,
+     "base": 141.1,
+     "min": 6,
+     "max": 460,
+     "zone": [
+      0,
+      0,
+      1440,
+      478
+     ]
+    }
+   ],
+   "en": {
+    "texte": "Secretly, I’ve been dealing with social anxiety."
+   },
+   "tr": {
+    "texte": "Gizlice sosyal kaygıyla boğuşuyorum."
+   },
+   "hu": {
+    "texte": "Titokban szociális szorongással küzdök."
+   },
+   "pt-BR": {
+    "texte": "Em segredo, venho lidando com ansiedade social."
+   },
+   "sr": {
+    "texte": "Potajno se borim sa socijalnom anksioznošću."
+   },
+   "it": {
+    "texte": "Di nascosto, sto affrontando l’ansia sociale."
+   },
+   "pl": {
+    "texte": "Po cichu zmagam się z lękiem społecznym."
+   }
+  },
+  {
+   "image": "images/source/7554495163268107551/4.jpg",
+   "fond": "#F1F0EE",
+   "blocs": [
+    {
+     "id": "texte",
+     "police": "etroit",
+     "taille": 119.5,
+     "pas": 145.0,
+     "espacement": 0.02,
+     "couleur": "#151515",
+     "cx": 720,
+     "largeur": 1320,
+     "base": 218.6,
+     "min": 6,
+     "max": 396,
+     "zone": [
+      0,
+      0,
+      1440,
+      426
+     ]
+    }
+   ],
+   "en": {
+    "texte": "But today I asked myself…\nwhy am I chasing validation?"
+   },
+   "tr": {
+    "texte": "Ama bugün kendime sordum…\nneden onay peşinde koşuyorum?"
+   },
+   "hu": {
+    "texte": "De ma megkérdeztem magamtól…\nmiért hajszolom mások elismerését?"
+   },
+   "pt-BR": {
+    "texte": "Mas hoje eu me perguntei…\npor que busco aprovação?"
+   },
+   "sr": {
+    "texte": "Ali danas sam se zapitao…\nzašto jurim tuđe odobravanje?"
+   },
+   "it": {
+    "texte": "Ma oggi mi sono chiesto…\nperché inseguo l’approvazione?"
+   },
+   "pl": {
+    "texte": "Ale dziś zapytałem siebie…\ndlaczego gonię za aprobatą?"
+   }
+  },
+  {
+   "image": "images/source/7554495163268107551/5.jpg",
+   "fond": "#F1F0EE",
+   "blocs": [
+    {
+     "id": "texte",
+     "police": "etroit",
+     "taille": 129.3,
+     "pas": 156.0,
+     "espacement": 0.02,
+     "couleur": "#151515",
+     "cx": 720,
+     "largeur": 1320,
+     "base": 226.2,
+     "min": 6,
+     "max": 394,
+     "zone": [
+      0,
+      0,
+      1440,
+      425
+     ]
+    }
+   ],
+   "en": {
+    "texte": "From people I don’t even want to be like…"
+   },
+   "tr": {
+    "texte": "Benzemek bile istemediğim insanlardan…"
+   },
+   "hu": {
+    "texte": "Olyanoktól, akikre nem is akarok hasonlítani…"
+   },
+   "pt-BR": {
+    "texte": "De pessoas com quem eu nem quero parecer…"
+   },
+   "sr": {
+    "texte": "Od ljudi na koje ne želim ni da ličim…"
+   },
+   "it": {
+    "texte": "Da persone a cui non voglio nemmeno somigliare…"
+   },
+   "pl": {
+    "texte": "Od ludzi, do których nawet nie chcę być podobny…"
+   }
+  },
+  {
+   "image": "images/source/7554495163268107551/6.jpg",
+   "fond": "#F1F0EE",
+   "blocs": [
+    {
+     "id": "texte",
+     "police": "etroit",
+     "taille": 128.7,
+     "pas": 156.5,
+     "espacement": 0.02,
+     "couleur": "#151515",
+     "cx": 720,
+     "largeur": 1320,
+     "base": 183.8,
+     "min": 6,
+     "max": 508,
+     "zone": [
+      0,
+      0,
+      1440,
+      542
+     ]
+    }
+   ],
+   "en": {
+    "texte": "From people who wouldn’t care if I lived or died."
+   },
+   "tr": {
+    "texte": "Yaşasam da ölsem de umursamayacak insanlardan."
+   },
+   "hu": {
+    "texte": "Olyanoktól, akiket nem érdekelne, élek vagy halok."
+   },
+   "pt-BR": {
+    "texte": "De pessoas que não ligariam se eu vivesse ou morresse."
+   },
+   "sr": {
+    "texte": "Od ljudi kojima bi bilo svejedno da li sam živ ili mrtav."
+   },
+   "it": {
+    "texte": "Da persone a cui non importerebbe se vivessi o morissi."
+   },
+   "pl": {
+    "texte": "Od ludzi, których nie obchodziłoby, czy żyję, czy nie."
+   }
+  },
+  {
+   "image": "images/source/7554495163268107551/7.jpg",
+   "fond": "#F1F0EE",
+   "blocs": [
+    {
+     "id": "texte",
+     "police": "etroit",
+     "taille": 118.6,
+     "pas": 146.0,
+     "espacement": 0.02,
+     "couleur": "#151515",
+     "cx": 720,
+     "largeur": 1320,
+     "base": 195.7,
+     "min": 6,
+     "max": 523,
+     "zone": [
+      0,
+      0,
+      1440,
+      543
+     ]
+    }
+   ],
+   "en": {
+    "texte": "Their opinions won’t feed me. Won’t build me. Won’t shape my future."
+   },
+   "tr": {
+    "texte": "Fikirleri beni doyurmayacak. Beni inşa etmeyecek. Geleceğimi şekillendirmeyecek."
+   },
+   "hu": {
+    "texte": "A véleményük nem etet meg. Nem épít fel. Nem formálja a jövőmet."
+   },
+   "pt-BR": {
+    "texte": "A opinião deles não vai me alimentar. Não vai me construir. Não vai moldar meu futuro."
+   },
+   "sr": {
+    "texte": "Njihovo mišljenje me neće nahraniti. Neće me izgraditi. Neće oblikovati moju budućnost."
+   },
+   "it": {
+    "texte": "Le loro opinioni non mi sfameranno. Non mi costruiranno. Non decideranno il mio futuro."
+   },
+   "pl": {
+    "texte": "Ich opinie mnie nie wykarmią. Nie zbudują mnie. Nie ukształtują mojej przyszłości."
+   }
+  },
+  {
+   "image": "images/source/7554495163268107551/8.jpg",
+   "fond": "#F1F0EE",
+   "blocs": [
+    {
+     "id": "texte",
+     "police": "etroit",
+     "taille": 98.9,
+     "pas": 117.5,
+     "espacement": 0.02,
+     "couleur": "#151515",
+     "cx": 720,
+     "largeur": 1320,
+     "base": 195.9,
+     "min": 6,
+     "max": 460,
+     "zone": [
+      0,
+      0,
+      1440,
+      479
+     ]
+    }
+   ],
+   "en": {
+    "texte": "So why give it energy?\nThe only thing I can truly control… is myself."
+   },
+   "tr": {
+    "texte": "Peki neden ona enerji vereyim?\nGerçekten kontrol edebildiğim tek şey… kendimim."
+   },
+   "hu": {
+    "texte": "Akkor miért adnék neki energiát?\nAz egyetlen, amit igazán irányíthatok… én magam vagyok."
+   },
+   "pt-BR": {
+    "texte": "Então por que dar energia a isso?\nA única coisa que eu realmente controlo… sou eu mesmo."
+   },
+   "sr": {
+    "texte": "Pa zašto da mu dajem energiju?\nJedino što zaista mogu da kontrolišem… sam ja."
+   },
+   "it": {
+    "texte": "Allora perché dargli energia?\nL’unica cosa che posso davvero controllare… sono io."
+   },
+   "pl": {
+    "texte": "Więc po co dawać temu energię?\nJedyne, co naprawdę kontroluję… to ja sam."
+   }
+  },
+  {
+   "image": "images/source/7563074245761223966/2.jpg",
+   "app": true,
+   "bande": {
+    "hauteur": 640,
+    "couleur": "#F1F0EE",
+    "photo": 581,
+    "decalage": -1
+   },
+   "fond": "#F1F0EE",
+   "blocs": [
+    {
+     "id": "texte",
+     "police": "etroit",
+     "taille": 98.9,
+     "pas": 117.5,
+     "espacement": 0.02,
+     "couleur": "#151515",
+     "cx": 720,
+     "largeur": 1320,
+     "base": 141.0,
+     "min": 6,
+     "max": 616,
+     "zone": [
+      0,
+      0,
+      1440,
+      640
+     ]
+    }
+   ],
+   "en": {
+    "texte": "Learn how to speak so you\ncan learn how to think.\nSo I learn one new word a day\nwith Bovary, to name what I feel."
+   },
+   "tr": {
+    "texte": "Düşünmeyi öğrenmek\niçin konuşmayı öğren.\nBen de her gün Bovary\nile bir kelime öğreniyorum,\nhislerime isim vermek için."
+   },
+   "hu": {
+    "texte": "Tanulj meg beszélni,\nhogy megtanulj gondolkodni.\nÍgy minden nap tanulok egy\nszót a Bovaryval, hogy meg\ntudjam nevezni, amit érzek."
+   },
+   "pt-BR": {
+    "texte": "Aprenda a falar para\npoder aprender a pensar.\nEntão aprendo uma palavra\npor dia com o Bovary,\npara nomear o que sinto."
+   },
+   "sr": {
+    "texte": "Nauči da govoriš da\nbi naučio da misliš.\nZato svaki dan učim jednu reč uz\nBovary, da imenujem ono što osećam."
+   },
+   "it": {
+    "texte": "Impara a parlare,\ncosì impari a pensare.\nCosì imparo una parola al\ngiorno con Bovary, per dare\nun nome a ciò che provo."
+   },
+   "pl": {
+    "texte": "Naucz się mówić,\nżeby nauczyć się myśleć.\nWięc codziennie uczę się słowa\nz Bovary, by nazwać to, co czuję."
+   }
+  },
+  {
+   "image": "images/source/7554495163268107551/9.jpg",
+   "fond": "#F1F0EE",
+   "blocs": [
+    {
+     "id": "texte",
+     "police": "etroit",
+     "taille": 120.0,
+     "pas": 166.0,
+     "espacement": 0.02,
+     "couleur": "#151515",
+     "cx": 720,
+     "largeur": 1320,
+     "base": 201.0,
+     "min": 6,
+     "max": 412,
+     "zone": [
+      0,
+      0,
+      1440,
+      440
+     ]
+    }
+   ],
+   "en": {
+    "texte": "If you’re struggling with social anxiety, remember this:"
+   },
+   "tr": {
+    "texte": "Sosyal kaygıyla boğuşuyorsan, şunu unutma:"
+   },
+   "hu": {
+    "texte": "Ha szociális szorongással küzdesz, ezt jegyezd meg:"
+   },
+   "pt-BR": {
+    "texte": "Se você está lutando contra a ansiedade social, lembre-se disso:"
+   },
+   "sr": {
+    "texte": "Ako se boriš sa socijalnom anksioznošću, zapamti ovo:"
+   },
+   "it": {
+    "texte": "Se stai lottando con l’ansia sociale, ricorda questo:"
+   },
+   "pl": {
+    "texte": "Jeśli zmagasz się z lękiem społecznym, zapamiętaj to:"
+   }
+  },
+  {
+   "image": "images/source/7554495163268107551/10.jpg",
+   "fond": "#F1F0EE",
+   "blocs": [
+    {
+     "id": "texte",
+     "police": "etroit",
+     "taille": 113.5,
+     "pas": 149.5,
+     "espacement": 0.02,
+     "couleur": "#151515",
+     "cx": 720,
+     "largeur": 1320,
+     "base": 148.6,
+     "min": 6,
+     "max": 496,
+     "zone": [
+      0,
+      0,
+      1440,
+      517
+     ]
+    }
+   ],
+   "en": {
+    "texte": "You are loved. You are enough.\nBe your true self — the right people will find you."
+   },
+   "tr": {
+    "texte": "Seviliyorsun. Yeterlisin.\nGerçek kendin ol, doğru insanlar seni bulacak."
+   },
+   "hu": {
+    "texte": "Szeretnek. Elég vagy.\nLégy önmagad, a megfelelő emberek rád fognak találni."
+   },
+   "pt-BR": {
+    "texte": "Você é amado. Você é suficiente.\nSeja você mesmo, as pessoas certas vão te encontrar."
+   },
+   "sr": {
+    "texte": "Voljen si. Dovoljan si.\nBudi svoj, pravi ljudi će te pronaći."
+   },
+   "it": {
+    "texte": "Sei amato. Sei abbastanza.\nSii te stesso, le persone giuste ti troveranno."
+   },
+   "pl": {
+    "texte": "Jesteś kochany. Wystarczysz.\nBądź sobą, właściwi ludzie cię znajdą."
+   }
+  }
+ ]
+}

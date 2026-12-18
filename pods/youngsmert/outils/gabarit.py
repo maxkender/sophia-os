@@ -95,16 +95,28 @@ def blocs(chemin, specs, cx=720, marge_largeur=24):
 
 
 def equilibre(texte, police, taille, larg):
-    """Coupe en deux lignes de largeurs proches chaque phrase trop large pour `larg` à `taille`
-    (comme elle : « Learn how to speak so you / can learn how to think. »), jamais un mot seul."""
+    """Coupe chaque phrase trop large pour `larg` à `taille` en autant de lignes qu'il faut (2 ou 3),
+    de largeurs proches, de préférence après une ponctuation (« Learn how to speak so you / can learn
+    how to think. »), jamais un mot seul."""
+    import itertools
     out = []
     for p in texte.split("\n"):
         mots = p.split(" ")
         if largeur(police, p, taille) <= larg or len(mots) < 4:
             out.append(p)
             continue
-        # Coupe de préférence après une ponctuation (« Clear words. / Clear mind. »).
-        cout = lambda i: max(largeur(police, " ".join(mots[:i]), taille), largeur(police, " ".join(mots[i:]), taille)) * (0.8 if mots[i - 1][-1] in ".,;:" else 1)  # noqa: E731
-        meilleur = min(range(2, len(mots) - 1), key=cout)
-        out += [" ".join(mots[:meilleur]), " ".join(mots[meilleur:])]
+        meilleur = None
+        for k in (2, 3):
+            for coupes in itertools.combinations(range(2, len(mots) - 1), k - 1):
+                bornes = (0,) + coupes + (len(mots),)
+                if any(b - a < 2 for a, b in zip(bornes, bornes[1:])):
+                    continue
+                lignes = [" ".join(mots[a:b]) for a, b in zip(bornes, bornes[1:])]
+                w = max(largeur(police, l, taille) for l in lignes)
+                cout = w * (0.85 ** sum(mots[c - 1][-1] in ".,;:" for c in coupes))
+                if w <= larg and (meilleur is None or cout < meilleur[0]):
+                    meilleur = (cout, lignes)
+            if meilleur:
+                break
+        out += meilleur[1] if meilleur else [p]
     return "\n".join(out)

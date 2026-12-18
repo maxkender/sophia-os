@@ -1,0 +1,863 @@
+{
+ "id": "kx-028",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@toji.gym1/photo/7670561053712846111",
+  "vues": 244500,
+  "publie_le": "2026-08-05",
+  "accroche": "PEAK HUMAN MORNING ROUTINE"
+ },
+ "titre": {
+  "en": "Peak human morning routine",
+  "sr": "Vrhunska jutarnja rutina",
+  "hu": "Csúcs reggeli rutin",
+  "it": "Routine mattutina da campione",
+  "ro": "Rutina de dimineață perfectă",
+  "de": "Die perfekte Morgenroutine",
+  "tr": "Zirve sabah rutini"
+ },
+ "legendes": {
+  "en": "Peak human morning routine ☀️ #morningroutine #gym #selfimprovement #discipline #gymtok",
+  "sr": "Vrhunska jutarnja rutina ☀️ #jutarnjarutina #teretana #samorazvoj #disciplina #navike",
+  "hu": "Csúcs reggeli rutin ☀️ #reggelirutin #edzes #onfejlesztes #fegyelem #szokasok",
+  "it": "Routine mattutina da campione ☀️ #routinemattutina #palestra #crescitapersonale #disciplina #abitudini",
+  "ro": "Rutina de dimineață perfectă ☀️ #rutinadedimineata #sala #dezvoltarepersonala #disciplina #obiceiuri",
+  "de": "Die perfekte Morgenroutine ☀️ #morgenroutine #gym #selbstverbesserung #disziplin #gewohnheiten",
+  "tr": "Zirve sabah rutini ☀️ #sabahrutini #spor #kişiselgelişim #disiplin #alışkanlıklar"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7553067854109281055"
+ },
+ "notes": "Remake du post « PEAK HUMAN MORNING ROUTINE » de @toji.gym1 (05/08, 244,5 k vues, compte modèle ajouté le 9/12, 1er de « Posts prouvés à refaire »). SES 6 slides au pixel près (ses dessins), en 3:4 (960 × 1280 mis à l'échelle sur 1440 × 1920 par `npm run source`), sur son fond gris uni (`uni: 216`). Ses textes en DM Sans (gras `*mot*`, ajouté à l'atelier le 15/12), sa couverture et sa fin en Archivo Narrow 700. Une slide Calyra ajoutée au milieu (3e point, « Eat a protein-rich breakfast », sur son fond gris uni, sans dessin : `livrer` refuse une de ses slides deux fois), avec la carte de l'appli, libellés traduits, et son logo ; les points suivants renumérotés. Affirmations douteuses adoucies : « a liter of water », « rehydrates your brain and fires up your metabolism in seconds », « cheap dopamine », « 120 seconds of freezing water triggers a massive dopamine release ». Textes traduits à la main dans les 7 langues (15/12).",
+ "images": {
+  "images/source/7670561053712846111/1.jpg": {
+   "source": "sa slide 1 (@toji.gym1), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@toji.gym1/photo/7670561053712846111",
+   "slide": 1
+  },
+  "images/source/7670561053712846111/2.jpg": {
+   "source": "sa slide 2 (@toji.gym1), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@toji.gym1/photo/7670561053712846111",
+   "slide": 2
+  },
+  "images/source/7670561053712846111/3.jpg": {
+   "source": "sa slide 3 (@toji.gym1), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@toji.gym1/photo/7670561053712846111",
+   "slide": 3
+  },
+  "images/source/7670561053712846111/fond-calyra.jpg": {
+   "source": "son fond gris uni (216), pour la slide Calyra ajoutée",
+   "url": "https://www.tiktok.com/@toji.gym1/photo/7670561053712846111"
+  },
+  "images/source/7670561053712846111/4.jpg": {
+   "source": "sa slide 4 (@toji.gym1), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@toji.gym1/photo/7670561053712846111",
+   "slide": 4
+  },
+  "images/source/7670561053712846111/5.jpg": {
+   "source": "sa slide 5 (@toji.gym1), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@toji.gym1/photo/7670561053712846111",
+   "slide": 5
+  },
+  "images/source/7670561053712846111/6.jpg": {
+   "source": "sa slide 6 (@toji.gym1), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@toji.gym1/photo/7670561053712846111",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7670561053712846111/1.jpg",
+   "uni": 216,
+   "zones": [
+    {
+     "id": "p",
+     "type": "texte",
+     "box": [
+      90,
+      96,
+      800,
+      170
+     ],
+     "taille": 184,
+     "police": "archivo",
+     "couleur": "#292929",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1,
+     "espace": 3
+    },
+    {
+     "id": "r",
+     "type": "texte",
+     "box": [
+      90,
+      281,
+      740,
+      532
+     ],
+     "taille": 184,
+     "police": "archivo",
+     "couleur": "#545454",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 3,
+     "pleine": true,
+     "interligne": 0.995,
+     "espace": 3
+    }
+   ],
+   "en": {
+    "p": "PEAK",
+    "r": "HUMAN\nMORNING\nROUTINE"
+   },
+   "sr": {
+    "p": "VRHUNSKA",
+    "r": "JUTARNJA\nRUTINA"
+   },
+   "hu": {
+    "p": "CSÚCS",
+    "r": "REGGELI\nRUTIN"
+   },
+   "it": {
+    "p": "ROUTINE",
+    "r": "MATTUTINA\nDA CAMPIONE"
+   },
+   "ro": {
+    "p": "RUTINA DE",
+    "r": "DIMINEAȚĂ\nPERFECTĂ"
+   },
+   "de": {
+    "p": "PERFEKTE",
+    "r": "MORGEN-\nROUTINE"
+   },
+   "tr": {
+    "p": "ZİRVE",
+    "r": "SABAH\nRUTİNİ"
+   }
+  },
+  {
+   "image": "images/source/7670561053712846111/2.jpg",
+   "uni": 216,
+   "zones": [
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      128,
+      157,
+      82,
+      100
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      208,
+      157,
+      860,
+      218
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 2,
+     "pleine": true,
+     "interligne": 1.436
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "box": [
+      214,
+      414,
+      736,
+      330
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 4,
+     "pleine": true,
+     "interligne": 1.36
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "box": [
+      214,
+      809,
+      666,
+      330
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 4,
+     "pleine": true,
+     "interligne": 1.36
+    }
+   ],
+   "en": {
+    "n": "1.",
+    "t": "Get Morning *Sunlight*",
+    "p1": "Getting *10 minutes* of natural light in your eyes right after waking up sets your circadian rhythm.",
+    "p2": "It boosts your morning *energy* and helps you sleep better at night."
+   },
+   "sr": {
+    "n": "1.",
+    "t": "Uhvati *jutarnje sunce*",
+    "p1": "*10 minuta* dnevnog svetla odmah po buđenju podešava tvoj cirkadijalni ritam.",
+    "p2": "Daje ti više *energije* ujutru i pomaže da bolje spavaš noću."
+   },
+   "hu": {
+    "n": "1.",
+    "t": "Kapj el *reggeli napfényt*",
+    "p1": "Ébredés után *10 perc* természetes fény beállítja a cirkadián ritmusodat.",
+    "p2": "Több *energiát* ad reggel, és este jobban alszol tőle."
+   },
+   "it": {
+    "n": "1.",
+    "t": "Prendi la *luce del mattino*",
+    "p1": "*10 minuti* di luce naturale appena sveglio regolano il tuo ritmo circadiano.",
+    "p2": "Ti dà più *energia* al mattino e ti aiuta a dormire meglio la notte."
+   },
+   "ro": {
+    "n": "1.",
+    "t": "Prinde *lumina dimineții*",
+    "p1": "*10 minute* de lumină naturală imediat după trezire îți reglează ritmul circadian.",
+    "p2": "Îți dă mai multă *energie* dimineața și te ajută să dormi mai bine noaptea."
+   },
+   "de": {
+    "n": "1.",
+    "t": "Hol dir *Morgensonne*",
+    "p1": "*10 Minuten* Tageslicht direkt nach dem Aufwachen stellen deinen Tagesrhythmus ein.",
+    "p2": "Es gibt dir morgens mehr *Energie* und hilft dir, nachts besser zu schlafen."
+   },
+   "tr": {
+    "n": "1.",
+    "t": "*Sabah güneşi* al",
+    "p1": "Uyandıktan hemen sonra *10 dakika* gün ışığı, sirkadiyen ritmini ayarlar.",
+    "p2": "Sabah sana daha fazla *enerji* verir ve geceleri daha iyi uyumana yardım eder."
+   }
+  },
+  {
+   "image": "images/source/7670561053712846111/3.jpg",
+   "uni": 216,
+   "zones": [
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      128,
+      157,
+      82,
+      100
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      208,
+      157,
+      860,
+      218
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 2,
+     "pleine": true,
+     "interligne": 1.436
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "box": [
+      236,
+      489,
+      724,
+      270
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 3,
+     "pleine": true,
+     "interligne": 1.36
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "box": [
+      236,
+      785,
+      694,
+      470
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 5,
+     "pleine": true,
+     "interligne": 1.36
+    }
+   ],
+   "en": {
+    "n": "2.",
+    "t": "*Hydrate* with electrolytes",
+    "p1": "You lose water overnight just by *breathing*.",
+    "p2": "A big glass of water with a pinch of *sea salt* when you wake up helps you rehydrate and start the day."
+   },
+   "sr": {
+    "n": "2.",
+    "t": "*Hidriraj se* elektrolitima",
+    "p1": "Preko noći gubiš vodu samim *disanjem*.",
+    "p2": "Velika čaša vode sa prstohvatom *morske soli* po buđenju pomaže da nadoknadiš tečnost i pokreneš dan."
+   },
+   "hu": {
+    "n": "2.",
+    "t": "*Hidratálj* elektrolitokkal",
+    "p1": "Éjszaka már a *légzéssel* is vizet veszítesz.",
+    "p2": "Ébredés után egy nagy pohár víz egy csipet *tengeri sóval* segít pótolni a folyadékot és elindítani a napot."
+   },
+   "it": {
+    "n": "2.",
+    "t": "*Idratati* con gli elettroliti",
+    "p1": "Durante la notte perdi acqua solo *respirando*.",
+    "p2": "Un grande bicchiere d'acqua con un pizzico di *sale marino* al risveglio ti aiuta a reidratarti e a iniziare la giornata."
+   },
+   "ro": {
+    "n": "2.",
+    "t": "*Hidratează-te* cu electroliți",
+    "p1": "Peste noapte pierzi apă doar *respirând*.",
+    "p2": "Un pahar mare cu apă și un vârf de *sare de mare* la trezire te ajută să te rehidratezi și să începi ziua."
+   },
+   "de": {
+    "n": "2.",
+    "t": "*Hydrier dich* mit Elektrolyten",
+    "p1": "Über Nacht verlierst du Wasser, allein durch das *Atmen*.",
+    "p2": "Ein großes Glas Wasser mit einer Prise *Meersalz* nach dem Aufstehen hilft dir, hydriert in den Tag zu starten."
+   },
+   "tr": {
+    "n": "2.",
+    "t": "*Elektrolitlerle* sıvı al",
+    "p1": "Gece boyunca sadece *nefes alarak* su kaybedersin.",
+    "p2": "Uyanınca bir tutam *deniz tuzu* eklenmiş büyük bir bardak su, vücudunu nemlendirip güne başlamana yardım eder."
+   }
+  },
+  {
+   "image": "images/source/7670561053712846111/fond-calyra.jpg",
+   "uni": 216,
+   "zones": [
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      128,
+      157,
+      82,
+      100
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      208,
+      157,
+      860,
+      218
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 2,
+     "pleine": true,
+     "interligne": 1.436
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "box": [
+      214,
+      414,
+      1016,
+      330
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 4,
+     "pleine": true,
+     "interligne": 1.36
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "box": [
+      214,
+      760,
+      1016,
+      250
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 3,
+     "pleine": true,
+     "interligne": 1.36
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      180,
+      1080,
+      1080,
+      640
+     ]
+    },
+    {
+     "id": "b1",
+     "type": "texte",
+     "box": [
+      158,
+      414,
+      60,
+      90
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1
+    },
+    {
+     "id": "b2",
+     "type": "texte",
+     "box": [
+      158,
+      760,
+      60,
+      90
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1
+    }
+   ],
+   "en": {
+    "n": "3.",
+    "t": "Eat a *protein-rich* breakfast",
+    "p1": "*Eggs*, Greek yogurt or oats with milk keep you full and focused until lunch.",
+    "p2": "I check the protein on my plate with the *Calyra app*.",
+    "b1": "•",
+    "b2": "•",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "n": "3.",
+    "t": "Doručkuj *bogato proteinima*",
+    "p1": "*Jaja*, grčki jogurt ili ovsene pahuljice sa mlekom drže te sitim i fokusiranim do ručka.",
+    "p2": "Proteine u tanjiru proveravam *aplikacijom Calyra*.",
+    "b1": "•",
+    "b2": "•",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "n": "3.",
+    "t": "Egyél *fehérjedús* reggelit",
+    "p1": "A *tojás*, a görög joghurt vagy a zabpehely tejjel ebédig jóllakottan és fókuszáltan tart.",
+    "p2": "A tányérom fehérjetartalmát a *Calyra alkalmazással* nézem meg.",
+    "b1": "•",
+    "b2": "•",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "n": "3.",
+    "t": "Fai una colazione *ricca di proteine*",
+    "p1": "*Uova*, yogurt greco o avena con latte ti tengono sazio e concentrato fino a pranzo.",
+    "p2": "Controllo le proteine nel piatto con *l'app Calyra*.",
+    "b1": "•",
+    "b2": "•",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "n": "3.",
+    "t": "Mănâncă un mic dejun *bogat în proteine*",
+    "p1": "*Ouăle*, iaurtul grecesc sau ovăzul cu lapte te țin sătul și concentrat până la prânz.",
+    "p2": "Verific proteinele din farfurie cu *aplicația Calyra*.",
+    "b1": "•",
+    "b2": "•",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "n": "3.",
+    "t": "Iss ein *proteinreiches* Frühstück",
+    "p1": "*Eier*, griechischer Joghurt oder Haferflocken mit Milch halten dich bis mittags satt und fokussiert.",
+    "p2": "Das Protein auf meinem Teller checke ich mit der *Calyra-App*.",
+    "b1": "•",
+    "b2": "•",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "tr": {
+    "n": "3.",
+    "t": "*Proteinli* bir kahvaltı yap",
+    "p1": "*Yumurta*, Yunan yoğurdu ya da sütlü yulaf seni öğlene kadar tok ve odaklı tutar.",
+    "p2": "Tabağımdaki proteini *Calyra uygulamasıyla* kontrol ediyorum.",
+    "b1": "•",
+    "b2": "•",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7670561053712846111/4.jpg",
+   "uni": 216,
+   "zones": [
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      128,
+      157,
+      82,
+      100
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      208,
+      157,
+      860,
+      218
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 2,
+     "pleine": true,
+     "interligne": 1.436
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "box": [
+      273,
+      454,
+      654,
+      420
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 5,
+     "pleine": true,
+     "interligne": 1.36
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "box": [
+      273,
+      901,
+      567,
+      395
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 5,
+     "pleine": true,
+     "interligne": 1.36
+    },
+    {
+     "id": "x",
+     "type": "efface",
+     "box": [
+      838,
+      1148,
+      55,
+      66
+     ]
+    }
+   ],
+   "en": {
+    "n": "4.",
+    "t": "*Delay your phone* for 60 mins",
+    "p1": "Scrolling social media or checking emails right away fills your head with *noise and stress*.",
+    "p2": "Protect your focus by keeping your phone on Do Not Disturb for your *first hour*."
+   },
+   "sr": {
+    "n": "4.",
+    "t": "*Odloži telefon* na 60 minuta",
+    "p1": "Skrolovanje mreža ili čitanje mejlova odmah po buđenju puni ti glavu *bukom i stresom*.",
+    "p2": "Sačuvaj fokus: drži telefon na „Ne uznemiravaj” *prvih sat vremena*."
+   },
+   "hu": {
+    "n": "4.",
+    "t": "*Tedd félre a telefont* 60 percre",
+    "p1": "Ha rögtön a közösségi médiát görgeted vagy e-maileket nézel, *zajjal és stresszel* telik meg a fejed.",
+    "p2": "Óvd a fókuszod: az *első órában* legyen a telefonod „Ne zavarjanak” módban."
+   },
+   "it": {
+    "n": "4.",
+    "t": "*Niente telefono* per 60 minuti",
+    "p1": "Scorrere i social o leggere le email appena sveglio ti riempie la testa di *rumore e stress*.",
+    "p2": "Proteggi la concentrazione: tieni il telefono su Non disturbare per la *prima ora*."
+   },
+   "ro": {
+    "n": "4.",
+    "t": "*Lasă telefonul* deoparte 60 de minute",
+    "p1": "Dacă dai scroll pe rețele sau citești e-mailuri imediat, îți umpli mintea cu *zgomot și stres*.",
+    "p2": "Protejează-ți concentrarea: ține telefonul pe Nu deranja în *prima oră*."
+   },
+   "de": {
+    "n": "4.",
+    "t": "*Handy weg* für 60 Minuten",
+    "p1": "Sofort Social Media oder E-Mails checken füllt deinen Kopf mit *Lärm und Stress*.",
+    "p2": "Schütze deinen Fokus: Lass dein Handy in der *ersten Stunde* auf „Nicht stören“."
+   },
+   "tr": {
+    "n": "4.",
+    "t": "*Telefona* 60 dakika dokunma",
+    "p1": "Hemen sosyal medyada gezinmek ya da e-postalara bakmak kafanı *gürültü ve stresle* doldurur.",
+    "p2": "Odağını koru: *ilk bir saat* telefonunu Rahatsız Etmeyin modunda tut."
+   }
+  },
+  {
+   "image": "images/source/7670561053712846111/5.jpg",
+   "uni": 216,
+   "zones": [
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      128,
+      157,
+      82,
+      100
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      208,
+      157,
+      860,
+      218
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 2,
+     "pleine": true,
+     "interligne": 1.436
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "box": [
+      236,
+      478,
+      844,
+      560
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 7,
+     "pleine": true,
+     "interligne": 1.36
+    }
+   ],
+   "en": {
+    "n": "5.",
+    "t": "Take a short *cold shower*",
+    "p1": "Ending your morning shower with *30 seconds* of cold water wakes you up and leaves you feeling *alert*."
+   },
+   "sr": {
+    "n": "5.",
+    "t": "Kratko se *istuširaj hladnom vodom*",
+    "p1": "Završi jutarnje tuširanje sa *30 sekundi* hladne vode: razbudi te i ostaješ *budan i oran*."
+   },
+   "hu": {
+    "n": "5.",
+    "t": "Zuhanyozz röviden *hideg vízzel*",
+    "p1": "Ha a reggeli zuhanyt *30 másodperc* hideg vízzel zárod, felébredsz és *éber* leszel."
+   },
+   "it": {
+    "n": "5.",
+    "t": "Fai una breve *doccia fredda*",
+    "p1": "Chiudere la doccia del mattino con *30 secondi* di acqua fredda ti sveglia e ti lascia *attivo*."
+   },
+   "ro": {
+    "n": "5.",
+    "t": "Fă un *duș rece* scurt",
+    "p1": "Dacă închei dușul de dimineață cu *30 de secunde* de apă rece, te trezești și rămâi *alert*."
+   },
+   "de": {
+    "n": "5.",
+    "t": "Nimm eine kurze *kalte Dusche*",
+    "p1": "Beende deine Morgendusche mit *30 Sekunden* kaltem Wasser: Das macht dich wach und *aufmerksam*."
+   },
+   "tr": {
+    "n": "5.",
+    "t": "Kısa bir *soğuk duş* al",
+    "p1": "Sabah duşunu *30 saniye* soğuk suyla bitirmek seni uyandırır ve *dinç* hissettirir."
+   }
+  },
+  {
+   "image": "images/source/7670561053712846111/6.jpg",
+   "uni": 216,
+   "zones": [
+    {
+     "id": "f",
+     "type": "texte",
+     "box": [
+      150,
+      234,
+      1140,
+      522
+     ],
+     "taille": 184,
+     "police": "archivo",
+     "couleur": "#545454",
+     "align": "centre",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 3,
+     "pleine": true,
+     "interligne": 0.99,
+     "espace": 3
+    }
+   ],
+   "en": {
+    "f": "FOLLOW\nFOR\nMORE"
+   },
+   "sr": {
+    "f": "ZAPRATI\nZA\nVIŠE"
+   },
+   "hu": {
+    "f": "KÖVESS\nTOVÁBBI\nTIPPEKÉRT"
+   },
+   "it": {
+    "f": "SEGUI\nPER\nALTRO"
+   },
+   "ro": {
+    "f": "URMĂREȘTE\nPENTRU\nMAI MULT"
+   },
+   "de": {
+    "f": "FOLGE\nFÜR\nMEHR"
+   },
+   "tr": {
+    "f": "DAHA FAZLASI\nİÇİN\nTAKİP ET"
+   }
+  }
+ ]
+}

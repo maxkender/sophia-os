@@ -98,6 +98,12 @@ export type Zone = {
   etroit?: number;
   /** Un halo blanc autour des lettres (flou en px) : son titre lumineux sur fond noir. */
   lueur?: number;
+  /** Une ombre sombre et douce sous les lettres (flou en px) : ses légendes noires sur blanc. */
+  ombre?: number;
+  /** Sa police plus grasse que la nôtre : les lettres épaissies d'un contour de cette largeur (px). */
+  epais?: number;
+  /** « telle » : le texte gardé tel qu'écrit (ses légendes en minuscules), même pour un style en majuscules. */
+  casse?: "telle" | "majuscules";
   /** Un premier plan de sa slide (x1, y1, x2, y2, …) redessiné par-dessus le texte : son titre passe derrière la tête. */
   devant?: number[];
   /** L'inclinaison de l'italique (cisaillement, 0,2 ≈ 11°) ; par défaut 0,2 pour `penche`. */
@@ -787,6 +793,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     let texte = t[z.id];
     if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
     const st = { ...STYLE[z.type], ...(z.pas ? { pas: z.pas } : {}), ...(z.lignes ? { lignes: z.lignes } : {}) };
+    if (z.casse) st.casse = z.casse === "telle" ? undefined : z.casse;
     if (st.casse === "majuscules") texte = texte.toLocaleUpperCase(langue);
     // Ses mots en rouge dans une ligne noire (« FUERZA {4 DÍAS} », « {10–12} repeticiones ») : entre accolades.
     const rouge: boolean[] = [];
@@ -815,6 +822,15 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     const trace = (ln: string, lx: number, by: number) => {
       const debut = texte.indexOf(ln, curseur);
       curseur = debut + ln.length;
+      if (z.epais && (debut < 0 || !rouge.some(Boolean))) {
+        // Sa police plus grasse que la nôtre : un contour de la couleur du texte épaissit les lettres.
+        ctx.save();
+        ctx.strokeStyle = encre;
+        ctx.lineWidth = z.epais;
+        ctx.lineJoin = "round";
+        ctx.strokeText(ln, lx, by);
+        ctx.restore();
+      }
       if (debut < 0 || !rouge.some(Boolean)) return ctx.fillText(ln, lx, by);
       let a = 0;
       while (a < ln.length) {
@@ -835,6 +851,14 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
         // Penché autour de sa ligne de base (le pied des lettres reste en place), resserré depuis son bord gauche.
         ctx.save();
         ctx.transform(ex, 0, -k, 1, lx * (1 - ex) + k * by, 0);
+        trace(ln, lx, by);
+        ctx.restore();
+      } else if (z.ombre) {
+        ctx.save();
+        ctx.shadowColor = "rgba(0,0,0,0.6)";
+        ctx.shadowBlur = z.ombre;
+        ctx.shadowOffsetX = Math.round(z.ombre / 3);
+        ctx.shadowOffsetY = Math.round(z.ombre / 3);
         trace(ln, lx, by);
         ctx.restore();
       } else if (z.lueur) {

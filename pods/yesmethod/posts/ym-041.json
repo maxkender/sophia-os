@@ -1,0 +1,782 @@
+{
+ "id": "ym-041",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@theyesmethod/photo/7587771893688765698",
+  "vues": 107400,
+  "publie_le": "2025-12-25",
+  "accroche": "Things that you can / can not eat on Christmas Day"
+ },
+ "titre": {
+  "en": "Things you can eat on Christmas Day",
+  "hu": "Amit megehetsz karácsonykor",
+  "sr": "Šta sme da se jede za Božić",
+  "it": "Cose che puoi mangiare a Natale",
+  "ro": "Ce poți mânca de Crăciun",
+  "pt-BR": "O que você pode comer no Natal",
+  "tr": "Noel günü yiyebileceklerin"
+ },
+ "legendes": {
+  "en": "merry Christmas, back to the deficit after 🎄\n\n#christmas #caloriedeficit #weightloss #festive #funny",
+  "hu": "boldog karácsonyt, utána vissza a deficitbe 🎄\n\n#karacsony #kaloriadeficit #fogyas #unnep #vicces",
+  "sr": "srećan Božić, posle nazad u deficit 🎄\n\n#bozic #kalorijskideficit #mrsavljenje #praznici #smesno",
+  "it": "buon Natale, dopo si torna in deficit 🎄\n\n#natale #deficitcalorico #dimagrire #feste #divertente",
+  "ro": "Crăciun fericit, după înapoi în deficit 🎄\n\n#craciun #deficitcaloric #slabire #sarbatori #amuzant",
+  "pt-BR": "feliz Natal, depois de volta ao déficit 🎄\n\n#natal #deficitcalorico #emagrecimento #festas #engracado",
+  "tr": "mutlu Noeller, sonra açığa geri dönüş 🎄\n\n#noel #kaloriaçığı #zayıflama #bayram #komik"
+ },
+ "musique": {
+  "titre": "Merry Christmas Everyone",
+  "url": "https://www.tiktok.com/music/merry-christmas-everyone-114845723"
+ },
+ "notes": "Post prouvé (règle du 9/12, précisée le 14/12 : rien ne s'écarte, un item qui enfreint une règle de l'appli se remplace par un des nôtres) : « Things that you can / can not eat on Christmas Day » (107,4 k, 25/12/2025). Remake SANS IA : ses 2 slides gardées, la bouteille, la boîte de chocolats et le filet de pièces à marque floutés, ses titres et étiquettes repeints à son rose uni et réécrits dans chaque langue. Ses items à sous-entendu (« the big man has deposited his package », « your ex ») et le sachet de pâtes à marque sont remplacés par des nôtres : une étiquette réécrite, et de vraies photos de la banque de l'OS (cake au chocolat, plaque de cookies). Slide Calyra en 2e, entre ses deux slides (images/source/7588124463682604310/3.jpg, comme ym-021).",
+ "images": {
+  "images/source/7587771893688765698/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7587771893688765698",
+   "slide": 1
+  },
+  "images/source/7587771893688765698/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7587771893688765698",
+   "slide": 2
+  },
+  "images/source/7588124463682604310/3.jpg": {
+   "source": "sa slide (fond rose uni, sous la slide Calyra)",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7588124463682604310",
+   "slide": 3
+  },
+  "images/banque/cake-chocolat.jpg": {
+   "source": "banque de l'OS",
+   "banque": "312a92b5-e27b-41f6-9095-9360b900ab81"
+  },
+  "images/banque/plaque-cookies.jpg": {
+   "source": "banque de l'OS",
+   "banque": "1400edc0-55d2-4462-8e4b-1e9b294e88c5"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7587771893688765698/1.jpg",
+   "zones": [
+    {
+     "id": "fb0",
+     "type": "flou",
+     "box": [
+      85,
+      260,
+      180,
+      510
+     ]
+    },
+    {
+     "id": "fb1",
+     "type": "flou",
+     "box": [
+      85,
+      260,
+      180,
+      510
+     ]
+    },
+    {
+     "id": "fb2",
+     "type": "flou",
+     "box": [
+      85,
+      260,
+      180,
+      510
+     ]
+    },
+    {
+     "id": "fc0",
+     "type": "flou",
+     "box": [
+      300,
+      220,
+      370,
+      290
+     ]
+    },
+    {
+     "id": "fc1",
+     "type": "flou",
+     "box": [
+      300,
+      220,
+      370,
+      290
+     ]
+    },
+    {
+     "id": "fc2",
+     "type": "flou",
+     "box": [
+      300,
+      220,
+      370,
+      290
+     ]
+    },
+    {
+     "id": "fn0",
+     "type": "flou",
+     "box": [
+      540,
+      935,
+      180,
+      335
+     ]
+    },
+    {
+     "id": "fn1",
+     "type": "flou",
+     "box": [
+      540,
+      935,
+      180,
+      335
+     ]
+    },
+    {
+     "id": "fn2",
+     "type": "flou",
+     "box": [
+      540,
+      935,
+      180,
+      335
+     ]
+    },
+    {
+     "id": "et",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      30,
+      60,
+      1020,
+      170
+     ]
+    },
+    {
+     "id": "ea",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      290,
+      515,
+      420,
+      140
+     ]
+    },
+    {
+     "id": "eb",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      720,
+      260,
+      340,
+      55
+     ]
+    },
+    {
+     "id": "ec",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      50,
+      790,
+      300,
+      115
+     ]
+    },
+    {
+     "id": "ed",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      590,
+      790,
+      235,
+      140
+     ]
+    },
+    {
+     "id": "ee",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      30,
+      1160,
+      460,
+      115
+     ]
+    },
+    {
+     "id": "ef",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      690,
+      1008,
+      370,
+      150
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      30,
+      65,
+      1020,
+      160
+     ],
+     "taille": 84,
+     "pas": 0.95,
+     "largeur": 1030
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      280,
+      515,
+      440,
+      140
+     ],
+     "taille": 40,
+     "pas": 0.98,
+     "largeur": 500
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      710,
+      262,
+      360,
+      52
+     ],
+     "taille": 42,
+     "pas": 1.0,
+     "largeur": 380
+    },
+    {
+     "id": "c",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      40,
+      790,
+      320,
+      115
+     ],
+     "taille": 40,
+     "pas": 0.98,
+     "largeur": 380
+    },
+    {
+     "id": "d",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      580,
+      790,
+      260,
+      140
+     ],
+     "taille": 40,
+     "pas": 0.98,
+     "largeur": 320
+    },
+    {
+     "id": "e",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      20,
+      1160,
+      480,
+      115
+     ],
+     "taille": 40,
+     "pas": 0.98,
+     "largeur": 540
+    },
+    {
+     "id": "f",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      690,
+      990,
+      380,
+      145
+     ],
+     "taille": 38,
+     "pas": 0.98,
+     "largeur": 400
+    }
+   ],
+   "en": {
+    "t": "THINGS THAT YOU CAN\nEAT ON CHRISTMAS DAY",
+    "a": "Chocolate before the\npresents are even\nopened",
+    "b": "35 roast potatoes",
+    "c": "The only day I\nwill agree that\nliquid is food",
+    "d": "Anything, if\nyou’re not\ncelebrating\ntoday",
+    "e": "The “don’t eat that yet,\nthat’s for the big day”\ncheese",
+    "f": "Your children’s\nchocolate every\ntime they ask for a\ntriple A battery"
+   },
+   "hu": {
+    "t": "AMIT MEGEHETSZ\nKARÁCSONYKOR",
+    "a": "Csoki még az\najándékbontás\nelőtt",
+    "b": "35 sült krumpli",
+    "c": "Az egyetlen nap,\namikor elfogadom,\nhogy az ital étel",
+    "d": "Bármit, ha\nma nem\nünnepelsz",
+    "e": "Az „azt még ne edd meg,\naz a nagy napra van”\nsajt",
+    "f": "A gyerekeid csokija,\nvalahányszor\nelemet kérnek"
+   },
+   "sr": {
+    "t": "ŠTA SME DA SE JEDE\nZA BOŽIĆ",
+    "a": "Čokolada pre nego\nšto se otvore\npokloni",
+    "b": "35 pečenih krompira",
+    "c": "Jedini dan kad\npriznajem da je\ntečnost hrana",
+    "d": "Bilo šta, ako\ndanas ne\nslaviš",
+    "e": "Sir „ne diraj to,\nto je za\nveliki dan”",
+    "f": "Čokolada tvoje\ndece svaki put\nkad traže bateriju"
+   },
+   "it": {
+    "t": "COSE CHE PUOI\nMANGIARE A NATALE",
+    "a": "Cioccolato prima\ndi aprire\ni regali",
+    "b": "35 patate arrosto",
+    "c": "L’unico giorno in cui\nammetto che i liquidi\nsono cibo",
+    "d": "Qualsiasi cosa,\nse oggi non\nfesteggi",
+    "e": "Il formaggio\n“non mangiarlo, è per\nil grande giorno”",
+    "f": "Il cioccolato dei tuoi\nfigli ogni volta che\nchiedono una pila"
+   },
+   "ro": {
+    "t": "CE POȚI MÂNCA\nDE CRĂCIUN",
+    "a": "Ciocolată înainte\nsă deschizi\ncadourile",
+    "b": "35 de cartofi la cuptor",
+    "c": "Singura zi în care\nrecunosc că lichidul\ne mâncare",
+    "d": "Orice, dacă\nazi nu\nsărbătorești",
+    "e": "Brânza „nu mânca\nde-acum, e pentru\nziua cea mare”",
+    "f": "Ciocolata copiilor\nde fiecare dată când\ncer o baterie"
+   },
+   "pt-BR": {
+    "t": "O QUE VOCÊ PODE\nCOMER NO NATAL",
+    "a": "Chocolate antes\nde abrir os\npresentes",
+    "b": "35 batatas assadas",
+    "c": "O único dia em\nque eu aceito que\nlíquido é comida",
+    "d": "Qualquer coisa,\nse você não\ncomemora hoje",
+    "e": "O queijo “não\ncome agora, é pro\ngrande dia”",
+    "f": "O chocolate dos seus\nfilhos toda vez que\npedem uma pilha"
+   },
+   "tr": {
+    "t": "NOEL GÜNÜ\nYİYEBİLECEKLERİN",
+    "a": "Hediyeler\naçılmadan önce\nçikolata",
+    "b": "35 fırın patates",
+    "c": "Sıvının yemek\nolduğunu kabul\nettiğim tek gün",
+    "d": "Bugün\nkutlamıyorsan,\nher şey",
+    "e": "“Onu daha yeme,\nbüyük gün için”\npeyniri",
+    "f": "Her pil\nistediklerinde\nçocuklarının\nçikolatası"
+   }
+  },
+  {
+   "image": "images/source/7588124463682604310/3.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      16,
+      330,
+      1048,
+      700
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      120,
+      1048,
+      240
+     ],
+     "taille": 82,
+     "pas": 1.2,
+     "largeur": 1040
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      90,
+      420,
+      900,
+      390
+     ]
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      16,
+      880,
+      1048,
+      250
+     ],
+     "taille": 58,
+     "pas": 1.36,
+     "largeur": 1000
+    }
+   ],
+   "en": {
+    "t": "How I check my day:\nmy plates",
+    "b": "I snap my plate in the Calyra app: it estimates the calories, protein, carbs and fat for me.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "hu": {
+    "t": "Így ellenőrzöm a napom: a tányéraimmal",
+    "b": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "sr": {
+    "t": "Ovako proveravam svoj dan: tanjirima",
+    "b": "Slikam tanjir u aplikaciji Calyra: ona mi proceni kalorije, proteine, ugljene hidrate i masti.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "it": {
+    "t": "Così controllo la mia giornata: i miei piatti",
+    "b": "Fotografo il piatto con l'app Calyra: stima per me calorie, proteine, carboidrati e grassi.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "Așa îmi verific ziua: farfuriile mele",
+    "b": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile, proteinele, carbohidrații și grăsimile.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "pt-BR": {
+    "t": "Assim eu confiro meu dia: meus pratos",
+    "b": "Tiro foto do prato no app Calyra: ele estima as calorias, proteínas, carboidratos e gorduras pra mim.",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos"
+    }
+   },
+   "tr": {
+    "t": "Günümü böyle kontrol ediyorum: tabaklarım",
+    "b": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kaloriyi, proteini, karbonhidratı ve yağı benim için tahmin ediyor.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7587771893688765698/2.jpg",
+   "zones": [
+    {
+     "id": "ex",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      70,
+      260,
+      360,
+      400
+     ]
+    },
+    {
+     "id": "egx",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      80,
+      660,
+      350,
+      140
+     ]
+    },
+    {
+     "id": "em",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      660,
+      860,
+      270,
+      360
+     ]
+    },
+    {
+     "id": "ek",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      660,
+      1215,
+      400,
+      110
+     ]
+    },
+    {
+     "id": "et",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      30,
+      60,
+      1020,
+      230
+     ]
+    },
+    {
+     "id": "eh",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      440,
+      555,
+      340,
+      130
+     ]
+    },
+    {
+     "id": "ei",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      540,
+      735,
+      290,
+      55
+     ]
+    },
+    {
+     "id": "ej",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      225,
+      1130,
+      390,
+      180
+     ]
+    },
+    {
+     "id": "i1",
+     "type": "image",
+     "src": "images/banque/cake-chocolat.jpg",
+     "box": [
+      110,
+      280,
+      260,
+      360
+     ]
+    },
+    {
+     "id": "i2",
+     "type": "image",
+     "src": "images/banque/plaque-cookies.jpg",
+     "box": [
+      670,
+      880,
+      250,
+      320
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      30,
+      65,
+      1020,
+      220
+     ],
+     "taille": 84,
+     "pas": 0.95,
+     "largeur": 1030
+    },
+    {
+     "id": "g",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      60,
+      660,
+      400,
+      140
+     ],
+     "taille": 40,
+     "pas": 0.98,
+     "largeur": 460
+    },
+    {
+     "id": "h",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      430,
+      555,
+      360,
+      130
+     ],
+     "taille": 40,
+     "pas": 0.98,
+     "largeur": 420
+    },
+    {
+     "id": "i",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      530,
+      735,
+      310,
+      55
+     ],
+     "taille": 42,
+     "pas": 1.0,
+     "largeur": 360
+    },
+    {
+     "id": "j",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      215,
+      1130,
+      410,
+      180
+     ],
+     "taille": 40,
+     "pas": 0.98,
+     "largeur": 470
+    },
+    {
+     "id": "k",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      640,
+      1215,
+      430,
+      110
+     ],
+     "taille": 40,
+     "pas": 0.98,
+     "largeur": 490
+    }
+   ],
+   "en": {
+    "t": "THINGS THAT YOU CAN\nNOT EAT ON CHRISTMAS\nDAY",
+    "g": "The Christmas cake\nbefore it’s even iced",
+    "h": "Mistletoe. No kiss\nis worth a\ndamaged\noesophagus",
+    "i": "The family dog",
+    "j": "The opinions of\ncertain family\nmembers around\nthe table and/or the\ntable itself",
+    "k": "A whole tray of\ncookies before\nlunch"
+   },
+   "hu": {
+    "t": "AMIT NEM EHETSZ\nMEG KARÁCSONYKOR",
+    "g": "A karácsonyi süti,\nmég mielőtt\nmegkenték",
+    "h": "Fagyöngy. Egy csók\nsem ér meg egy\nsérült nyelőcsövet",
+    "i": "A család kutyája",
+    "j": "Bizonyos rokonok\nvéleménye az asztal\nkörül, és/vagy\nmaga az asztal",
+    "k": "Egy egész tálca\nkeksz ebéd előtt"
+   },
+   "sr": {
+    "t": "ŠTA NE SME DA SE\nJEDE ZA BOŽIĆ",
+    "g": "Božićni kolač\npre nego što\nse ukrasi",
+    "h": "Imela. Nijedan\npoljubac ne vredi\noštećen jednjak",
+    "i": "Porodični pas",
+    "j": "Mišljenja nekih\nrođaka za stolom\ni/ili sam sto",
+    "k": "Ceo pleh kolačića\npre ručka"
+   },
+   "it": {
+    "t": "COSE CHE NON PUOI\nMANGIARE A NATALE",
+    "g": "Il dolce di Natale\nprima ancora\ndi glassarlo",
+    "h": "Il vischio. Nessun\nbacio vale un\nesofago danneggiato",
+    "i": "Il cane di famiglia",
+    "j": "Le opinioni di certi\nparenti a tavola\ne/o il tavolo stesso",
+    "k": "Una teglia intera\ndi biscotti prima\ndi pranzo"
+   },
+   "ro": {
+    "t": "CE NU POȚI MÂNCA\nDE CRĂCIUN",
+    "g": "Prăjitura de Crăciun\nînainte să fie\nglazurată",
+    "h": "Vâscul. Niciun\nsărut nu merită\nun esofag rănit",
+    "i": "Câinele familiei",
+    "j": "Părerile unor rude\nde la masă și/sau\nmasa însăși",
+    "k": "O tavă întreagă\nde fursecuri\nînainte de prânz"
+   },
+   "pt-BR": {
+    "t": "O QUE VOCÊ NÃO\nPODE COMER NO NATAL",
+    "g": "O bolo de Natal\nantes de ganhar\na cobertura",
+    "h": "Visco. Nenhum\nbeijo vale um\nesôfago machucado",
+    "i": "O cachorro da família",
+    "j": "As opiniões de certos\nparentes na mesa\ne/ou a própria mesa",
+    "k": "Uma forma inteira\nde cookies antes\ndo almoço"
+   },
+   "tr": {
+    "t": "NOEL GÜNÜ\nYİYEMEYECEKLERİN",
+    "g": "Daha kreması\nsürülmemiş\nyılbaşı keki",
+    "h": "Ökseotu. Hiçbir öpücük\nzarar görmüş bir yemek\nborusuna değmez",
+    "i": "Ailenin köpeği",
+    "j": "Masadaki bazı\nakrabaların fikirleri\nve/veya masanın kendisi",
+    "k": "Öğle yemeğinden\nönce bir tepsi\nkurabiye"
+   }
+  }
+ ]
+}

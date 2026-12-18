@@ -18,7 +18,8 @@
   "tr": "İnsanların Seninle Konuşmayı Sevmesini Nasıl Sağlarsın",
   "hu": "Hogyan szeressenek veled az emberek beszélgetni",
   "sr": "Kako učiniti da ljudi vole da razgovaraju s tobom",
-  "el": "Πώς να κάνεις τους ανθρώπους να λατρεύουν να μιλούν μαζί σου"
+  "el": "Πώς να κάνεις τους ανθρώπους να λατρεύουν να μιλούν μαζί σου",
+  "sk": "Ako docieliť, aby ľudia radi rozprávali s tebou"
  },
  "legendes": {
   "en": "Good conversations are about listening, not talking.\n\n#psychology #charisma #socialskills #communication #socialintelligence",
@@ -32,7 +33,8 @@
   "tr": "İyi sohbetler dinlemekle ilgilidir, konuşmakla değil.\n\n#psikoloji #karizma #sosyalbecerilar #iletisim #sosyalzeka",
   "hu": "A jó beszélgetés a hallgatásról szól, nem a beszélésről.\n\n#pszichologia #karizma #tarsasagikeszsegek #kommunikacio #tarsasagiintelligencia",
   "sr": "Dobri razgovori se tiču slušanja, a ne govorenja.\n\n#psihologija #harizma #socijalnevestine #komunikacija #socijalnainteligencija",
-  "el": "Οι καλές συζητήσεις αφορούν το να ακούς, όχι το να μιλάς.\n\n#ψυχολογία #χάρισμα #κοινωνικεςδεξιοτητες #επικοινωνία #κοινωνικήνοημοσύνη"
+  "el": "Οι καλές συζητήσεις αφορούν το να ακούς, όχι το να μιλάς.\n\n#ψυχολογία #χάρισμα #κοινωνικεςδεξιοτητες #επικοινωνία #κοινωνικήνοημοσύνη",
+  "sk": "Dobré rozhovory sú o počúvaní, nie o rozprávaní.\n\n#psychologia #charizma #socialnezrucnosti #komunikacia #socialnainteligencia"
  },
  "musique": {
   "titre": "son original - Trendformusic",
@@ -108,6 +110,9 @@
    },
    "el": {
     "titre": "Πώς να κάνεις τους ανθρώπους να {λατρεύουν να μιλούν μαζί σου}"
+   },
+   "sk": {
+    "titre": "Ako docieliť, aby ľudia {radi rozprávali s tebou}"
    }
   },
   {
@@ -232,6 +237,16 @@
      "Και σχεδόν δεν μιλάς για τον εαυτό σου.",
      "Δεν θα μπορούν καν να εξηγήσουν γιατί.",
      "[Αυτό που το κάνει είναι ακριβώς αυτό που οι άνθρωποι χαλάνε προσπαθώντας να φανούν ενδιαφερόμενοι.]"
+    ]
+   },
+   "sk": {
+    "surtitre": "UPOZORNENIE",
+    "titre": "PREČÍTAJ SI TO, KÝM TO POUŽIJEŠ",
+    "avant": [
+     "Desať minút s tebou a niekto sa cíti bližšie k tebe než k ľuďom, ktorých pozná celé mesiace.",
+     "A ty o sebe takmer nehovoríš.",
+     "Nebudú vedieť ani vysvetliť prečo.",
+     "[To, čo to dokáže, je presne to, čo ľudia pokazia, keď sa snažia pôsobiť zaujato.]"
     ]
    }
   },
@@ -381,6 +396,18 @@
     "apres": [
      "{Πετούν το καλύτερο κομμάτι κάθε απάντησης.}",
      "Μερικές φορές όλη η συζήτηση κρύβεται σε μία λέξη..."
+    ]
+   },
+   "sk": {
+    "titre": "{PRESTAŇ} ZBIERAŤ ODPOVEDE",
+    "avant": [
+     "Vieš, ako ide nudný rozhovor. Otázka. Odpoveď. Ďalšia otázka. Odpoveď. Ďalšia otázka.",
+     "Strašne zdvorilé a pôsobí to ako vypĺňanie žiadosti o prácu.",
+     "Otázky nie sú problém."
+    ],
+    "apres": [
+     "{Vyhadzujú to najlepšie z každej odpovede.}",
+     "Niekedy sa celý rozhovor skrýva v jedinom slove..."
     ]
    }
   },
@@ -543,6 +570,19 @@
      "{Τώρα βρίσκεται σε μια συζήτηση που δεν περίμενε.}",
      "Αυτό που θα πεις μετά τη φτιάχνει ή την καταστρέφει."
     ]
+   },
+   "sk": {
+    "titre": "SLOVO, {KTORÉ VŠETCI PRESKAKUJÚ}",
+    "avant": [
+     "Niekto povie: „minulý rok som sa takmer odsťahoval do zahraničia.“ Všetci sa pýtajú kam.",
+     "Zlé slovo. Slovo je TAKMER.",
+     "Skoro opustil celý svoj život a niečo ho zastavilo. To je ten príbeh.",
+     "Tak sa spýtaš: „čo ťa zastavilo?“"
+    ],
+    "apres": [
+     "{Teraz je v rozhovore, ktorý nečakal.}",
+     "To, čo povieš potom, ho buď vytvorí, alebo zabije."
+    ]
    }
   },
   {
@@ -704,6 +744,19 @@
     "apres": [
      "{Το να κάνεις λάθος είναι παράξενα το καλύτερο που μπορεί να συμβεί.}"
     ]
+   },
+   "sk": {
+    "titre": "TU {ĽUDIA VŠETKO POKAZIA}",
+    "avant": [
+     "Povedia ti, že sa báli začať odznova.",
+     "Tvoj inštinkt je vystreliť ďalšiu otázku.",
+     "Nerob to. Takto sa z toho stane výsluch.",
+     "Daj im radšej niečo, proti čomu sa môžu ohradiť. „Znie to, akoby zostať bolo odvážnejšie rozhodnutie.“",
+     "Možno povedia áno. Možno povedia nie, pochopil si to zle."
+    ],
+    "apres": [
+     "{Pochopiť to zle je zvláštne to najlepšie, čo sa môže stať.}"
+    ]
    }
   },
   {
@@ -864,6 +917,19 @@
      "{Τώρα το χτίζετε μαζί και δεν μοιάζει πια με δουλειά.}",
      "Το να ανοίξει κάποιος είναι μόνο το μισό όμως."
     ]
+   },
+   "sk": {
+    "titre": "NECH {TA OPRAVIA}",
+    "avant": [
+     "Keď ťa niekto opraví, musí vysvetliť, čo naozaj myslel.",
+     "Nie krátku verziu, ktorú dáva všetkým.",
+     "Skutočnú. Veci, o ktorých premýšľal, ale nikdy ich nepovedal nahlas.",
+     "Nesnažíš sa čítať myšlienky. Dávaš im niečo, na čom môžu pracovať."
+    ],
+    "apres": [
+     "{Teraz to budujete obaja a už to nepôsobí ako práca.}",
+     "Priviesť niekoho k otvoreniu je však len polovica."
+    ]
    }
   },
   {
@@ -998,6 +1064,17 @@
     "apres": [
      "Δέκα λεπτά στο {Sophia} κάθε πρωί, και δεν μου τελειώνουν ποτέ τα θέματα συζήτησης.",
      "{Τώρα παίρνουν κάτι κι εκείνοι από σένα.}"
+    ]
+   },
+   "sk": {
+    "titre": "{DAJ NIEČO} NASPÄŤ",
+    "avant": [
+     "Druhá polovica je to, čo si odnesú.",
+     "Zvláštny fakt. Príbeh, ktorý nikdy nepočuli. Niečo, po čom povedia „počkaj, naozaj?“"
+    ],
+    "apres": [
+     "Desať minút na {Sophia} každé ráno a nikdy mi nedôjdu témy na rozhovor.",
+     "{Teraz získavajú niečo aj od teba.}"
     ]
    }
   },
@@ -1147,6 +1224,18 @@
     "apres": [
      "Δεν χρειάζεσαι τρελές ιστορίες ή μεγάλη προσωπικότητα.",
      "{Κάνε τους ανθρώπους να αγαπούν αυτό που είναι όταν μιλούν μαζί σου.}"
+    ]
+   },
+   "sk": {
+    "titre": "ČASŤ, {KTORÁ NAOZAJ ZÁLEŽÍ}",
+    "avant": [
+     "Nikto neodchádza a nepočíta tvoje dobré otázky.",
+     "Pamätajú si, aké to bolo rozprávať sa s tebou.",
+     "Zachytil si, čo takmer preskočili. Nechal si ich ísť do hĺbky. Niečo si dal späť."
+    ],
+    "apres": [
+     "Nepotrebuješ šialené príbehy ani veľkú osobnosť.",
+     "{Spôsob, aby mali ľudia radi, kým sú, keď sa s tebou rozprávajú.}"
     ]
    }
   }

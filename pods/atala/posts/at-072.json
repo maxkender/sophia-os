@@ -1,0 +1,492 @@
+{
+ "id": "at-072",
+ "style": "objets",
+ "source": {
+  "url": "https://www.tiktok.com/@hannah.run5/photo/7702056893094628641",
+  "vues": 24800,
+  "publie_le": "2026-10-29",
+  "accroche": "si je reprenais / la course à zéro"
+ },
+ "titre": {
+  "en": "if i started running from zero",
+  "fr": "si je reprenais la course à zéro",
+  "de": "wenn ich bei null anfangen würde",
+  "it": "se ricominciassi a correre da zero",
+  "es-419": "si empezara a correr desde cero",
+  "hu": "ha nulláról kezdeném a futást",
+  "ro": "dacă aș relua alergatul de la zero",
+  "tr": "koşuya sıfırdan başlasaydım",
+  "el": "αν ξεκινούσα το τρέξιμο από το μηδέν"
+ },
+ "legendes": {
+  "en": "#runningtips #girlswhorun #running #beginnerrunner #runnergirl",
+  "fr": "#runningtips #girlswhorun #running #courseapied #conseil",
+  "de": "#laufen #running #laufanfänger #girlswhorun #lauftipps",
+  "it": "#corsa #running #principiante #girlswhorun #consiglirunning",
+  "es-419": "#correr #running #principiante #girlswhorun #tipsderunning",
+  "hu": "#futás #running #kezdőfutó #girlswhorun #futótippek",
+  "ro": "#alergare #running #incepator #girlswhorun #sfaturi",
+  "tr": "#koşu #running #yenibaşlayan #girlswhorun #koşuipuçları",
+  "el": "#τρέξιμο #running #αρχάριοι #girlswhorun #runningtips"
+ },
+ "musique": {
+  "titre": "Run Boy Run - Instrumental",
+  "url": "https://www.tiktok.com/music/run-boy-run-instrumental-6929219807355078657"
+ },
+ "notes": "Remake de « si je reprenais la course à zéro » (@hannah.run5, 24,8 k, 29/10), 1er de la liste du 18/12, slides relevées avec Apify le 16/12 : sa grille de 9 (partir plus lentement, marcher sans honte, 3 sorties pas 7, de vraies chaussures, banane 2 h avant, eau toute la journée, 8 h de sommeil, s'étirer après, un run club) au format grille de l'atelier. Ses deux conseils repas passent dans une 2e grille « ce que je mangerais » (9, le logo de Calyra au milieu), remplacés dans la 1re par le renfo et un podcast ; une grille « ce que j'éviterais » (9) ferme le post à la place de sa page Pacewell, pour que Calyra ne soit pas la dernière. Même accroche que at-054 (un autre de ses posts) : refait quand même (règle du 14/12). Aucune marque (les siennes : Apple, Adidas, On, Salomon). Pas d'angle de placement (relevé du 18/12).",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-profil-2.png",
+   "en": {
+    "titre": "if i started\nrunning *from zero*"
+   },
+   "fr": {
+    "titre": "si je reprenais\nla course *à zéro*"
+   },
+   "de": {
+    "titre": "wenn ich *bei null*\nanfangen würde"
+   },
+   "it": {
+    "titre": "se ricominciassi\na correre *da zero*"
+   },
+   "es-419": {
+    "titre": "si empezara a\ncorrer *desde cero*"
+   },
+   "hu": {
+    "titre": "ha *nulláról*\nkezdeném a futást"
+   },
+   "ro": {
+    "titre": "dacă aș relua\nalergatul *de la zero*"
+   },
+   "tr": {
+    "titre": "koşuya *sıfırdan*\nbaşlasaydım"
+   },
+   "el": {
+    "titre": "αν ξεκινούσα\nτο τρέξιμο *από το μηδέν*"
+   }
+  },
+  {
+   "type": "grille",
+   "images": [
+    "images/objets/tortue.png",
+    "images/objets/chaussures.png",
+    "images/objets/carnet.png",
+    "images/objets/chaussures-trail.png",
+    "images/objets/elastique.png",
+    "images/objets/ecouteurs.png",
+    "images/objets/masque.png",
+    "images/objets/tapis-yoga.png",
+    "images/objets/maillot.png"
+   ],
+   "bon": true,
+   "en": {
+    "titre": "what *i’d do*",
+    "legendes": [
+     "start\nslower",
+     "walk with\nno shame",
+     "3 runs,\nnot 7",
+     "real running\nshoes",
+     "10 min of\nstrength",
+     "a podcast\nto slow down",
+     "8 h of\nsleep",
+     "stretch\nafter",
+     "a run club\nfrom day one"
+    ]
+   },
+   "fr": {
+    "titre": "ce que *je ferais*",
+    "legendes": [
+     "partir plus\nlentement",
+     "marcher\nsans honte",
+     "3 sorties,\npas 7",
+     "de vraies\nchaussures",
+     "10 min\nde renfo",
+     "un podcast\npour ralentir",
+     "8 h de\nsommeil",
+     "s’étirer\naprès",
+     "un run club\ndès le début"
+    ]
+   },
+   "de": {
+    "titre": "was *ich tun* würde",
+    "legendes": [
+     "langsamer\nstarten",
+     "gehen ohne\nscham",
+     "3 läufe,\nnicht 7",
+     "echte\nlaufschuhe",
+     "10 min\nkraft",
+     "ein podcast\nzum bremsen",
+     "8 std\nschlaf",
+     "danach\ndehnen",
+     "lauftreff\nab tag eins"
+    ]
+   },
+   "it": {
+    "titre": "cosa *farei*",
+    "legendes": [
+     "partire più\npiano",
+     "camminare\nsenza paura",
+     "3 corse,\nnon 7",
+     "vere scarpe\nda corsa",
+     "10 min di\nforza",
+     "un podcast\nper calmarmi",
+     "8 ore di\nsonno",
+     "stretching\ndopo",
+     "un run club\nda subito"
+    ]
+   },
+   "es-419": {
+    "titre": "lo que *haría*",
+    "legendes": [
+     "empezar más\nlento",
+     "caminar sin\nvergüenza",
+     "3 salidas,\nno 7",
+     "tenis de\ncorrer",
+     "10 min de\nfuerza",
+     "un podcast\npara ir lento",
+     "8 h de\nsueño",
+     "estirar\ndespués",
+     "un run club\nya de entrada"
+    ]
+   },
+   "hu": {
+    "titre": "amit *tennék*",
+    "legendes": [
+     "lassabban\nindulni",
+     "bátran\nsétálni",
+     "3 futás,\nnem 7",
+     "igazi\nfutócipő",
+     "10 perc\nerősítés",
+     "podcast a\nlassításhoz",
+     "8 óra\nalvás",
+     "nyújtás\nutána",
+     "futóklub az\nelejétől"
+    ]
+   },
+   "ro": {
+    "titre": "ce *aș face*",
+    "legendes": [
+     "pornesc mai\nîncet",
+     "mers fără\nrușine",
+     "3 ture,\nnu 7",
+     "pantofi\nde alergare",
+     "10 min\nde forță",
+     "un podcast\npentru ritm",
+     "8 ore\nde somn",
+     "stretching\ndupă",
+     "un club\nde la început"
+    ]
+   },
+   "tr": {
+    "titre": "*ne yapardım*",
+    "legendes": [
+     "daha yavaş\nbaşlamak",
+     "utanmadan\nyürümek",
+     "3 koşu,\n7 değil",
+     "gerçek koşu\nayakkabısı",
+     "10 dk\nkuvvet",
+     "yavaşlatan\npodcast",
+     "8 saat\nuyku",
+     "sonra\nesneme",
+     "ilk günden\nkoşu kulübü"
+    ]
+   },
+   "el": {
+    "titre": "τι *θα έκανα*",
+    "legendes": [
+     "πιο αργή\nαρχή",
+     "περπάτημα\nχωρίς ντροπή",
+     "3 τρεξίματα,\nόχι 7",
+     "κανονικά\nπαπούτσια",
+     "10 λεπτά\nενδυνάμωση",
+     "ένα podcast\nγια να κόψω",
+     "8 ώρες\nύπνος",
+     "διατάσεις\nμετά",
+     "run club\nαπό την αρχή"
+    ]
+   }
+  },
+  {
+   "type": "grille",
+   "images": [
+    "images/objets/banane.png",
+    "images/objets/gourde.png",
+    "images/objets/yaourt.png",
+    "images/objets/bol-riz-poulet.png",
+    "images/objets/pates.png",
+    "images/objets/fruits-rouges.png",
+    "images/objets/oeufs.png",
+    "calyra",
+    "images/objets/the.png"
+   ],
+   "bon": true,
+   "en": {
+    "titre": "what *i’d eat*",
+    "legendes": [
+     "a banana\n2 h before",
+     "water all\nday long",
+     "protein\nafter",
+     "a real meal\nlater",
+     "carbs the\nnight before",
+     "fruit",
+     "eggs",
+     "your macros\nin the\ncalyra app",
+     "herbal tea\nat night"
+    ]
+   },
+   "fr": {
+    "titre": "ce que *je mangerais*",
+    "legendes": [
+     "une banane\n2 h avant",
+     "de l’eau du\nmatin au soir",
+     "des protéines\naprès",
+     "un vrai\nrepas",
+     "glucides\nla veille",
+     "des fruits",
+     "des œufs",
+     "tes macros\nvia l’appli\ncalyra",
+     "une tisane\nle soir"
+    ]
+   },
+   "de": {
+    "titre": "was *ich essen* würde",
+    "legendes": [
+     "banane\n2 std vorher",
+     "wasser über\nden tag",
+     "protein\ndanach",
+     "ein richtiges\nessen",
+     "carbs am\nvorabend",
+     "obst",
+     "eier",
+     "makros in der\ncalyra-app",
+     "kräutertee\nam abend"
+    ]
+   },
+   "it": {
+    "titre": "cosa *mangerei*",
+    "legendes": [
+     "banana\n2 h prima",
+     "acqua tutto\nil giorno",
+     "proteine\ndopo",
+     "un vero\npasto",
+     "carboidrati\nla sera prima",
+     "frutta",
+     "uova",
+     "i tuoi macro\nnell’app\ncalyra",
+     "tisana\nla sera"
+    ]
+   },
+   "es-419": {
+    "titre": "lo que *comería*",
+    "legendes": [
+     "plátano\n2 h antes",
+     "agua todo\nel día",
+     "proteína\ndespués",
+     "una comida\nreal",
+     "carbos la\nnoche antes",
+     "fruta",
+     "huevos",
+     "tus macros en\nla app calyra",
+     "té de\nhierbas"
+    ]
+   },
+   "hu": {
+    "titre": "amit *ennék*",
+    "legendes": [
+     "banán 2\nórával előbb",
+     "víz egész\nnap",
+     "fehérje\nutána",
+     "rendes\nétel",
+     "szénhidrát\nelőző este",
+     "gyümölcs",
+     "tojás",
+     "makrók a\ncalyra\nalkalmazásban",
+     "esti\ngyógytea"
+    ]
+   },
+   "ro": {
+    "titre": "ce *aș mânca*",
+    "legendes": [
+     "o banană\n2 h înainte",
+     "apă toată\nziua",
+     "proteine\ndupă",
+     "o masă\nadevărată",
+     "carbo\nseara",
+     "fructe",
+     "ouă",
+     "macro-urile\nîn aplicația\ncalyra",
+     "ceai\nseara"
+    ]
+   },
+   "tr": {
+    "titre": "*ne yerdim*",
+    "legendes": [
+     "2 saat önce\nmuz",
+     "gün boyu\nsu",
+     "sonra\nprotein",
+     "gerçek\nbir öğün",
+     "önceki akşam\nkarbonhidrat",
+     "meyve",
+     "yumurta",
+     "makrolar\ncalyra\nuygulamasında",
+     "akşam\nbitki çayı"
+    ]
+   },
+   "el": {
+    "titre": "τι *θα έτρωγα*",
+    "legendes": [
+     "μπανάνα\n2 ώρες πριν",
+     "νερό όλη\nμέρα",
+     "πρωτεΐνη\nμετά",
+     "κανονικό\nγεύμα",
+     "υδατάνθρακες\nτο βράδυ",
+     "φρούτα",
+     "αυγά",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "τσάι από\nβότανα"
+    ]
+   }
+  },
+  {
+   "type": "grille",
+   "images": [
+    "images/objets/chrono.png",
+    "images/objets/reveil.png",
+    "images/objets/vieilles-baskets.png",
+    "images/objets/assiette-vide.png",
+    "images/objets/canette.png",
+    "images/objets/vin.png",
+    "images/objets/telephone.png",
+    "images/objets/medaille.png",
+    "images/objets/tshirt-coton.png"
+   ],
+   "en": {
+    "titre": "what *i’d skip*",
+    "legendes": [
+     "starting\ntoo fast",
+     "running\nevery day",
+     "old\nsneakers",
+     "running\non empty",
+     "energy\ndrinks",
+     "drinks the\nnight before",
+     "comparing\nmyself",
+     "a race too\nsoon",
+     "cotton\nlayers"
+    ]
+   },
+   "fr": {
+    "titre": "ce que *j’éviterais*",
+    "legendes": [
+     "partir\ntrop vite",
+     "courir tous\nles jours",
+     "de vieilles\nbaskets",
+     "courir\nà jeun",
+     "les energy\ndrinks",
+     "l’alcool\nla veille",
+     "me\ncomparer",
+     "une course\ntrop tôt",
+     "le\ncoton"
+    ]
+   },
+   "de": {
+    "titre": "was *ich lassen* würde",
+    "legendes": [
+     "zu schnell\nstarten",
+     "jeden tag\nlaufen",
+     "alte\nturnschuhe",
+     "nüchtern\nlaufen",
+     "energy-\ndrinks",
+     "alkohol am\nvorabend",
+     "mich\nvergleichen",
+     "ein rennen\nzu früh",
+     "baumwolle"
+    ]
+   },
+   "it": {
+    "titre": "cosa *eviterei*",
+    "legendes": [
+     "partire\ntroppo forte",
+     "correre\nogni giorno",
+     "scarpe\nvecchie",
+     "correre a\ndigiuno",
+     "energy\ndrink",
+     "alcol la\nsera prima",
+     "confrontarmi",
+     "una gara\ntroppo presto",
+     "il cotone"
+    ]
+   },
+   "es-419": {
+    "titre": "lo que *evitaría*",
+    "legendes": [
+     "salir muy\nrápido",
+     "correr\ndiario",
+     "tenis\nviejos",
+     "correr en\nayunas",
+     "bebidas\nenergéticas",
+     "alcohol la\nnoche antes",
+     "compararme",
+     "una carrera\nmuy pronto",
+     "el algodón"
+    ]
+   },
+   "hu": {
+    "titre": "amit *kerülnék*",
+    "legendes": [
+     "túl gyors\nkezdés",
+     "minden nap\nfutni",
+     "régi\ncipő",
+     "éhgyomorra\nfutni",
+     "energia-\nitalok",
+     "alkohol\nelőző este",
+     "hasonlítgatni\nmagam",
+     "túl korai\nverseny",
+     "pamut"
+    ]
+   },
+   "ro": {
+    "titre": "ce *aș evita*",
+    "legendes": [
+     "să pornesc\nprea repede",
+     "alergat\nzilnic",
+     "pantofi\nvechi",
+     "alergat\nnemâncată",
+     "energizante",
+     "alcool\nseara",
+     "să mă\ncompar",
+     "o cursă\nprea devreme",
+     "bumbacul"
+    ]
+   },
+   "tr": {
+    "titre": "*neden kaçınırdım*",
+    "legendes": [
+     "çok hızlı\nbaşlamak",
+     "her gün\nkoşmak",
+     "eski\nayakkabı",
+     "aç karnına\nkoşmak",
+     "enerji\niçeceği",
+     "önceki akşam\nalkol",
+     "kendimi\nkıyaslamak",
+     "çok erken\nyarış",
+     "pamuklu"
+    ]
+   },
+   "el": {
+    "titre": "τι *θα απέφευγα*",
+    "legendes": [
+     "πολύ γρήγορη\nαρχή",
+     "τρέξιμο\nκάθε μέρα",
+     "παλιά\nπαπούτσια",
+     "τρέξιμο\nνηστική",
+     "ενεργειακά\nποτά",
+     "αλκοόλ\nτο βράδυ",
+     "να\nσυγκρίνομαι",
+     "αγώνας πολύ\nνωρίς",
+     "το βαμβάκι"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,615 @@
+{
+ "id": "il-028",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ilona.pdt/photo/7630857274289917216",
+  "vues": 6727,
+  "publie_le": "2026-04-20",
+  "accroche": "lo que comí esta semana para tener una piel bonita:"
+ },
+ "titre": {
+  "es": "lo que comí esta semana para tener una piel bonita:",
+  "en": "what i ate this week for pretty skin:",
+  "hu": "amit ezen a héten ettem a szép bőrért:",
+  "sr": "šta sam jela ove nedelje za lepu kožu:",
+  "it": "cosa ho mangiato questa settimana per una pelle bella:",
+  "pt-BR": "o que eu comi essa semana pra ter uma pele bonita:",
+  "ro": "ce am mâncat săptămâna asta pentru o piele frumoasă:"
+ },
+ "legendes": {
+  "es": "#glowup #skincare #comidasaludable #piel",
+  "en": "#glowup #skincare #healthyfood #skin",
+  "hu": "#glowup #skincare #egészségesétel #bőr",
+  "sr": "#glowup #negakože #zdravahrana #koža",
+  "it": "#glowup #skincare #mangiaresano #pelle",
+  "pt-BR": "#glowup #skincare #comidasaudavel #pele",
+  "ro": "#glowup #skincare #mancaresanatoasa #piele"
+ },
+ "musique": {
+  "titre": "your kidding right",
+  "url": "https://www.tiktok.com/music/your-kidding-right-7382661465285954336"
+ },
+ "notes": "Remake de son post à 6,7 k vues (20/04). Sa couverture (son visage) remplacée par une photo de la banque (une fille blonde de dos qui se brosse les cheveux) ; ses slides 6 et 7 (des captures de son appli de skincare) retirées ; la slide Calyra ajoutée à la fin : une assiette de fruits rouges de la banque, la vraie carte de l'appli.",
+ "images": {
+  "images/source/7630857274289917216/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7630857274289917216",
+   "slide": 1
+  },
+  "images/banque/blonde-brosse-rose.jpg": {
+   "source": "banque",
+   "banque": "45c660e2-e81e-4edb-be8b-56bc5c9088fb"
+  },
+  "images/source/7630857274289917216/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7630857274289917216",
+   "slide": 2
+  },
+  "images/source/7630857274289917216/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7630857274289917216",
+   "slide": 3
+  },
+  "images/source/7630857274289917216/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7630857274289917216",
+   "slide": 4
+  },
+  "images/source/7630857274289917216/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7630857274289917216",
+   "slide": 5
+  },
+  "images/banque/fruits-rouges-assiette.jpg": {
+   "source": "banque",
+   "banque": "33e176d5-8a00-48ea-9767-4f5c26f17552"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7630857274289917216/1.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/blonde-brosse-rose.jpg"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      183,
+      1026,
+      703,
+      63
+     ],
+     "ecrire": [
+      149,
+      1042,
+      770,
+      291
+     ],
+     "taille": 32.0,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "lo que comí esta semana para tener una piel bonita:"
+   },
+   "en": {
+    "t": "what i ate this week for pretty skin:"
+   },
+   "hu": {
+    "t": "amit ezen a héten ettem a szép bőrért:"
+   },
+   "sr": {
+    "t": "šta sam jela ove nedelje za lepu kožu:"
+   },
+   "it": {
+    "t": "cosa ho mangiato questa settimana per una pelle bella:"
+   },
+   "pt-BR": {
+    "t": "o que eu comi essa semana pra ter uma pele bonita:"
+   },
+   "ro": {
+    "t": "ce am mâncat săptămâna asta pentru o piele frumoasă:"
+   }
+  },
+  {
+   "image": "images/source/7630857274289917216/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      198,
+      927,
+      684,
+      63
+     ],
+     "ecrire": [
+      164,
+      943,
+      752,
+      291
+     ],
+     "taille": 38.0,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      315,
+      1362,
+      442,
+      56
+     ],
+     "ecrire": [
+      281,
+      1378,
+      510,
+      284
+     ],
+     "taille": 29.1,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "kiwi melón chocolate + frutos secos",
+    "s": "rico en vitamina C + omega 6"
+   },
+   "en": {
+    "t": "kiwi melon chocolate + nuts",
+    "s": "rich in vitamin C + omega 6"
+   },
+   "hu": {
+    "t": "kivi dinnye csoki + olajos magvak",
+    "s": "tele C-vitaminnal + omega-6-tal"
+   },
+   "sr": {
+    "t": "kivi dinja čokolada + orašasti plodovi",
+    "s": "bogato vitaminom C + omega 6"
+   },
+   "it": {
+    "t": "kiwi melone cioccolato + frutta secca",
+    "s": "ricco di vitamina C + omega 6"
+   },
+   "pt-BR": {
+    "t": "kiwi melão chocolate + castanhas",
+    "s": "rico em vitamina C + ômega 6"
+   },
+   "ro": {
+    "t": "kiwi pepene ciocolată + nuci",
+    "s": "bogat în vitamina C + omega 6"
+   }
+  },
+  {
+   "image": "images/source/7630857274289917216/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      352,
+      585,
+      375,
+      62
+     ],
+     "ecrire": [
+      318,
+      601,
+      442,
+      290
+     ],
+     "taille": 38.1,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      229,
+      931,
+      621,
+      61
+     ],
+     "ecrire": [
+      195,
+      947,
+      688,
+      289
+     ],
+     "taille": 29.5,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "zumo de zanahoria",
+    "s": "rico en betacaroteno, perfecto para tu piel"
+   },
+   "en": {
+    "t": "carrot juice",
+    "s": "rich in beta-carotene, perfect for your skin"
+   },
+   "hu": {
+    "t": "répalé",
+    "s": "tele béta-karotinnal, tökéletes a bőrödnek"
+   },
+   "sr": {
+    "t": "sok od šargarepe",
+    "s": "bogat beta-karotenom, savršen za kožu"
+   },
+   "it": {
+    "t": "succo di carota",
+    "s": "ricco di beta-carotene, perfetto per la pelle"
+   },
+   "pt-BR": {
+    "t": "suco de cenoura",
+    "s": "rico em betacaroteno, perfeito pra sua pele"
+   },
+   "ro": {
+    "t": "suc de morcov",
+    "s": "bogat în beta-caroten, perfect pentru piele"
+   }
+  },
+  {
+   "image": "images/source/7630857274289917216/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      358,
+      926,
+      359,
+      68
+     ],
+     "ecrire": [
+      324,
+      942,
+      426,
+      296
+     ],
+     "taille": 37.6,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      284,
+      1211,
+      510,
+      56
+     ],
+     "ecrire": [
+      250,
+      1227,
+      578,
+      284
+     ],
+     "taille": 29.3,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "fresas (sin azúcar)",
+    "s": "ricas en vitaminas, antiinflamatorias"
+   },
+   "en": {
+    "t": "strawberries (no sugar)",
+    "s": "rich in vitamins, anti-inflammatory"
+   },
+   "hu": {
+    "t": "eper (cukor nélkül)",
+    "s": "vitamindús, gyulladáscsökkentő"
+   },
+   "sr": {
+    "t": "jagode (bez šećera)",
+    "s": "bogate vitaminima, antiinflamatorne"
+   },
+   "it": {
+    "t": "fragole (senza zucchero)",
+    "s": "ricche di vitamine, antinfiammatorie"
+   },
+   "pt-BR": {
+    "t": "morangos (sem açúcar)",
+    "s": "ricos em vitaminas, anti-inflamatórios"
+   },
+   "ro": {
+    "t": "căpșuni (fără zahăr)",
+    "s": "bogate în vitamine, antiinflamatoare"
+   }
+  },
+  {
+   "image": "images/source/7630857274289917216/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      148,
+      927,
+      781,
+      68
+     ],
+     "ecrire": [
+      114,
+      943,
+      848,
+      296
+     ],
+     "taille": 36.4,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      229,
+      1117,
+      619,
+      61
+     ],
+     "ecrire": [
+      195,
+      1133,
+      686,
+      289
+     ],
+     "taille": 29.6,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "aguacate salmón calabacín + arroz basmati",
+    "s": "rico en omega 3 + grasas buenas"
+   },
+   "en": {
+    "t": "avocado salmon zucchini + basmati rice",
+    "s": "rich in omega 3 + good fats"
+   },
+   "hu": {
+    "t": "avokádó lazac cukkini + basmati rizs",
+    "s": "tele omega-3-mal + jó zsírokkal"
+   },
+   "sr": {
+    "t": "avokado losos tikvica + basmati pirinač",
+    "s": "bogato omega 3 + dobrim mastima"
+   },
+   "it": {
+    "t": "avocado salmone zucchina + riso basmati",
+    "s": "ricco di omega 3 + grassi buoni"
+   },
+   "pt-BR": {
+    "t": "abacate salmão abobrinha + arroz basmati",
+    "s": "rico em ômega 3 + gorduras boas"
+   },
+   "ro": {
+    "t": "avocado somon dovlecel + orez basmati",
+    "s": "bogat în omega 3 + grăsimi bune"
+   }
+  },
+  {
+   "image": "images/banque/fruits-rouges-assiette.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      150,
+      180,
+      780,
+      300
+     ],
+     "taille": 44,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      180,
+      400,
+      720,
+      140
+     ],
+     "taille": 32,
+     "pas": 1.3
+    },
+    {
+     "id": "carte",
+     "type": "calyra",
+     "box": [
+      600,
+      1060,
+      420,
+      820
+     ],
+     "rotation": 6
+    }
+   ],
+   "es": {
+    "t": "come tu skincare: ahora sigo mis macros con la app Calyra",
+    "s": "lo que comes también se ve en tu piel",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "t": "eat your skincare: now i track my macros with the Calyra app",
+    "s": "what you eat shows on your skin too",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "edd meg a skincare-ed: most a Calyra alkalmazással követem a makróimat",
+    "s": "amit eszel, az a bőrödön is látszik",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "jedi svoj skincare: sada pratim makroe uz aplikaciju Calyra",
+    "s": "ono što jedeš vidi se i na tvojoj koži",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "mangia la tua skincare: ora traccio i miei macro con l'app Calyra",
+    "s": "quello che mangi si vede anche sulla pelle",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "coma seu skincare: agora acompanho meus macros com o app Calyra",
+    "s": "o que você come também aparece na sua pele",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "ro": {
+    "t": "mănâncă-ți skincare-ul: acum îmi urmăresc macro-urile cu aplicația Calyra",
+    "s": "ce mănânci se vede și pe pielea ta",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   }
+  }
+ ]
+}

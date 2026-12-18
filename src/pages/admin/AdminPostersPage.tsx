@@ -108,7 +108,9 @@ import { WarmupBadge } from "@/features/moteur/WarmupBadge";
 import { EtapeBadge, QualiteBadge } from "@/features/moteur/EtapeBadge";
 import { ETAPES, etapeCompte, qualiteAffichee, type Etape, type EtatEtape } from "@/features/moteur/etapes";
 import { lireEtapesComptes, lirePosteursAyantPublie } from "@/features/moteur/etapesApi";
-import { compteActif, repartirArchive } from "@/features/archive/archive";
+import { compteActif, compteEnPlace, repartirArchive } from "@/features/archive/archive";
+import { CLASSE_FANTOME, useFantomes } from "@/features/fantomes/api";
+import { BadgeFantome, BoutonReactiverFantome } from "@/features/fantomes/BadgeFantome";
 import { SectionArchive, type LigneArchive } from "@/features/archive/SectionArchive";
 import { lireInactifs } from "@/features/inactifs/api";
 import { phaseCreateur, type PhaseCreateur } from "@/features/moteur/warmup";
@@ -753,6 +755,8 @@ export function AdminPostersPage() {
   // Comptes en sommeil compris (badge « Dormant ») : sous la clé ["comptes"],
   // les invalidations de la page les rechargent aussi.
   const comptes = useQuery({ queryKey: ["comptes", "avec-dormants"], queryFn: listerComptesAvecDormants });
+  // 1132 : les fantômes (1129) restent avec leur posteur, grisés avec l'icône fantôme, hors de l'Archive.
+  const fantomes = useFantomes();
   // TOUS les pays, avec le nombre de comptes de chacun. Une première version
   // ne listait que les marchés déjà ouverts : l'Australie, la Nouvelle-Zélande
   // et l'Irlande manquaient donc à l'appel, précisément les pays où l'on veut
@@ -883,6 +887,7 @@ export function AdminPostersPage() {
           compteId: c.id,
           isActive: c.is_active,
           arrete: d?.arrete,
+          fantomeDepuis: d?.fantomeDepuis,
           warmupStartedAt: c.warmup_started_at,
           warmupEndsAt: c.warmup_ends_at,
           tiktokExiste: d?.tiktokExiste,
@@ -1529,7 +1534,11 @@ export function AdminPostersPage() {
 
   // 1/12 (Max) : les compteurs des filtres (pays, cohorte, RUUL) comptent les posteurs que la liste montre :
   // actifs, hors Archive. Avant, « Mon 30 Nov (702) » comptait aussi 473 posteurs désactivés.
-  const posteursEnPlace = repartirArchive((posters.data ?? []).filter((p) => p.role === "poster"), comptes.data).actifs;
+  const posteursEnPlace = repartirArchive(
+    (posters.data ?? []).filter((p) => p.role === "poster"),
+    comptes.data,
+    fantomes,
+  ).actifs;
   const nbParPays = new Map<string, number>();
   let nbSansPays = 0;
   for (const p of posteursEnPlace) {
@@ -1793,7 +1802,7 @@ export function AdminPostersPage() {
   // L'Archive (0366) : posteurs désactivés ou sans compte actif, et comptes
   // dormants. Hors des listes, compteurs, carte et équipes ; en bas de page,
   // par HM, fermée par défaut.
-  const { actifs: createursEnPlace, archive } = repartirArchive(tousCreateurs, comptes.data);
+  const { actifs: createursEnPlace, archive } = repartirArchive(tousCreateurs, comptes.data, fantomes);
   // Prompt 25 v4 : sans la liste (pas encore lue, ou vide), personne n'est caché.
   const createursActifs =
     seulementPostes && ayantPoste.data?.size ? createursEnPlace.filter((p) => ayantPoste.data.has(p.id)) : createursEnPlace;
@@ -1896,7 +1905,7 @@ export function AdminPostersPage() {
     // Les comptes dormants sont dans l'Archive, pas sur la carte (sauf un
     // posteur de l'Archive, montré par le filtre Dormant / Stopped).
     const siens = comptesParPoster.get(poster.id) ?? [];
-    const liste = idsCreateursActifs.has(poster.id) ? siens.filter(compteActif) : siens;
+    const liste = idsCreateursActifs.has(poster.id) ? siens.filter((c) => compteEnPlace(c, fantomes)) : siens;
     const cohorte = cohorteDe(poster.id);
     const semaine = cohorte ? semaineDansCohorte(cohorte, aujourdhui) : null;
     return (
@@ -1964,7 +1973,8 @@ export function AdminPostersPage() {
             {liste.map((c) => (
               <li
                 key={c.id}
-                className="rounded-md border bg-muted/30 px-2.5 py-2"
+                className={cn("rounded-md border bg-muted/30 px-2.5 py-2", fantomes.has(c.id) && CLASSE_FANTOME)}
+                data-fantome={fantomes.has(c.id) || undefined}
                 onClick={(e) => {
                   e.stopPropagation();
                   ouvrirFiche(poster.id, c.id);
@@ -2674,11 +2684,13 @@ export function AdminPostersPage() {
                       return (
                         <li
                           key={c.id}
-                          className={
+                          className={cn(
                             ouvert
                               ? "space-y-3 rounded-lg border border-primary/40 bg-muted/20 p-3"
-                              : "space-y-2 rounded-lg border p-3"
-                          }
+                              : "space-y-2 rounded-lg border p-3",
+                            fantomes.has(c.id) && !ouvert && CLASSE_FANTOME,
+                          )}
+                          data-fantome={fantomes.has(c.id) || undefined}
                         >
                           <div
                             className="cursor-pointer"
@@ -2689,7 +2701,14 @@ export function AdminPostersPage() {
                               applications={applicationsCompte(c)}
                               extra={
                                 <div className="mt-1.5 flex flex-wrap items-center gap-2">
-                                  {!c.is_active && <BadgeDormant />}
+                                  {fantomes.get(c.id) ? (
+                                    <>
+                                      <BadgeFantome fantome={fantomes.get(c.id)!} />
+                                      {(role === "admin" || role === "head_of_ops") && <BoutonReactiverFantome compteId={c.id} />}
+                                    </>
+                                  ) : (
+                                    !c.is_active && <BadgeDormant />
+                                  )}
                                   <BadgeClassement classement={c.classement} />
                                   {c.is_active && !estCompteCm(c) && (
                                     <span onClick={(e) => e.stopPropagation()}>

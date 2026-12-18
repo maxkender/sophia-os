@@ -19,7 +19,8 @@
     "de": "was jahre voller angst mit deinem körper machen",
     "el": "τι κάνουν στο σώμα σου τα χρόνια άγχους",
     "es-419": "lo que años de ansiedad le hacen a tu cuerpo",
-    "sk": "čo robia roky úzkosti s tvojím telom"
+    "sk": "čo robia roky úzkosti s tvojím telom",
+    "cs": "co dělají roky úzkosti s tvým tělem"
   },
   "legendes": {
     "fr": "courage <3\n\n#santementale #anxiete #pourtoi",
@@ -33,7 +34,8 @@
     "de": "kopf hoch <3\n\n#mentalegesundheit #angst #fyp",
     "el": "κουράγιο <3\n\n#ψυχικήυγεία #άγχος #fyp",
     "es-419": "ánimo <3\n\n#saludmental #ansiedad #parati",
-    "sk": "drž sa <3\n\n#dusevnezdravie #uzkost #fyp"
+    "sk": "drž sa <3\n\n#dusevnezdravie #uzkost #fyp",
+    "cs": "drž se <3\n\n#dusevnizdravi #uzkost #fyp"
   },
   "musique": {
     "titre": "original sound - 🌀",
@@ -140,7 +142,7 @@
       },
       "de": {
         "t": "was jahre voller angst mit deinem körper machen",
-        "s": "von einem\nmädchen, das\nschon lange\ndamit lebt"
+        "s": "von einem mädchen, das\nschon lange\ndamit lebt"
       },
       "el": {
         "t": "τι κάνουν στο σώμα σου τα χρόνια άγχους",
@@ -153,6 +155,10 @@
       "sk": {
         "t": "čo robia roky úzkosti s tvojím telom",
         "s": "od dievčaťa, ktoré\ns tým žije\nuž dlho"
+      },
+      "cs": {
+        "t": "co dělají roky úzkosti s\ntvým tělem",
+        "s": "od holky, která\ns tím žije\nuž dlouho"
       }
     },
     {
@@ -203,7 +209,7 @@
         "c": "kasların o kadar uzun zamandır alarmda ki _nasıl gevşeyeceklerini unutmuşlar_."
       },
       "de": {
-        "t": "1.schultern, die nie\nlocker lassen",
+        "t": "1.schultern, die nie locker lassen",
         "c": "deine muskeln sind schon so lange in alarmbereitschaft, dass sie _vergessen haben, wie entspannen geht_."
       },
       "el": {
@@ -211,12 +217,16 @@
         "c": "οι μύες σου είναι σε επιφυλακή τόσο καιρό που _ξέχασαν πώς να χαλαρώνουν_."
       },
       "es-419": {
-        "t": "1.los hombros que nunca\nse relajan",
+        "t": "1.los hombros que nunca se relajan",
         "c": "tus músculos llevan tanto tiempo en alerta que _olvidaron cómo relajarse_."
       },
       "sk": {
-        "t": "1.ramená, ktoré sa\nnikdy neuvoľnia",
+        "t": "1.ramená, ktoré sa nikdy neuvoľnia",
         "c": "tvoje svaly sú v pohotovosti už tak dlho, že _zabudli, ako sa uvoľniť_."
+      },
+      "cs": {
+        "t": "1.ramena, která se\nnikdy neuvolní",
+        "c": "tvoje svaly jsou v pohotovosti tak dlouho, že _zapomněly, jak se uvolnit_."
       }
     },
     {
@@ -268,7 +278,7 @@
       },
       "de": {
         "t": "2.ein verknoteter bauch ohne grund",
-        "c": "übelkeit am morgen, blähungen, dringend aufs klo, bevor du rausgehst: _dein bauch stresst_\n_vor dir_."
+        "c": "übelkeit am morgen, blähungen, dringend aufs klo, bevor du rausgehst: _dein bauch stresst vor dir_."
       },
       "el": {
         "t": "2.ένας κόμπος στο στομάχι χωρίς λόγο",
@@ -279,8 +289,12 @@
         "c": "náuseas en la mañana, inflamación, ganas urgentes de ir al baño antes de salir: _tu estómago se estresa antes que tú_."
       },
       "sk": {
-        "t": "2.stiahnuté brucho\nbez dôvodu",
+        "t": "2.stiahnuté brucho bez dôvodu",
         "c": "ranná nevoľnosť, nafukovanie, náhla potreba ísť na záchod pred odchodom: _tvoje brucho sa stresuje skôr ako ty_."
+      },
+      "cs": {
+        "t": "2.stažené břicho\nbez důvodu",
+        "c": "ranní nevolnost, nadýmání, náhlá potřeba na záchod před odchodem: _tvoje břicho se stresuje dřív než ty_."
       }
     },
     {
@@ -339,12 +353,16 @@
         "c": "δεν είναι κακή συνήθεια, είναι _το σώμα σου που προσπαθεί να ηρεμήσει_."
       },
       "es-419": {
-        "t": "3.la piel pellizcada, las\nuñas mordidas",
-        "c": "no es un mal hábito, es _tu cuerpo tratando_\n_de calmarse_."
+        "t": "3.la piel pellizcada, las uñas mordidas",
+        "c": "no es un mal hábito, es _tu cuerpo tratando de calmarse_."
       },
       "sk": {
         "t": "3.oškrabaná koža, obhryzené nechty",
-        "c": "nie je to zlozvyk, to je _tvoje telo, ktoré sa_\n_snaží upokojiť_."
+        "c": "nie je to zlozvyk, to je _tvoje telo, ktoré sa snaží upokojiť_."
+      },
+      "cs": {
+        "t": "3.rozdrásaná kůže, okousané nehty",
+        "c": "není to zlozvyk, to je _tvoje tělo, které se_\n_snaží uklidnit_."
       }
     },
     {
@@ -395,20 +413,24 @@
         "c": "farkında olmadan dişlerini sıkıyorsun ve sonu _baş ağrısıyla_ bitiyor."
       },
       "de": {
-        "t": "4.der verspannte kiefer\nbeim aufwachen",
+        "t": "4.der verspannte kiefer beim aufwachen",
         "c": "du knirschst mit den zähnen, ohne es zu merken, und am ende _hast du kopfweh_."
       },
       "el": {
-        "t": "4.σφιγμένο σαγόνι\nόταν ξυπνάς",
+        "t": "4.σφιγμένο σαγόνι όταν ξυπνάς",
         "c": "τρίζεις τα δόντια χωρίς να το ξέρεις, και καταλήγει _σε πονοκέφαλο_."
       },
       "es-419": {
-        "t": "4.la mandíbula apretada\nal despertar",
+        "t": "4.la mandíbula apretada al despertar",
         "c": "aprietas los dientes sin darte cuenta, y terminas _con dolor de cabeza_."
       },
       "sk": {
-        "t": "4.zaťatá čeľusť\npo prebudení",
+        "t": "4.zaťatá čeľusť po prebudení",
         "c": "škrípeš zubami a ani o tom nevieš, a končí to _bolesťou hlavy_."
+      },
+      "cs": {
+        "t": "4.zaťatá čelist po probuzení",
+        "c": "skřípeš zuby a ani o tom nevíš, a končí to\n_bolestí hlavy_."
       }
     },
     {
@@ -466,10 +488,10 @@
       },
       "de": {
         "t": "5.angstgedanken rund um die uhr",
-        "c": "selbst wenn alles gut ist, findet dein kopf _einen neuen grund zur sorge_.\n\nich nutze, um abzuschalten, _die app Artura_: sie wurde entwickelt, um angst durch das kennenlernen von kunst zu reduzieren, ein gemälde nach dem anderen. und bei mir\nhat’s funktioniert."
+        "c": "selbst wenn alles gut ist, findet dein kopf _einen neuen grund zur sorge_.\n\nich nutze, um abzuschalten, _die app Artura_: sie wurde entwickelt, um angst durch das kennenlernen von kunst zu reduzieren, ein gemälde nach dem anderen. und bei mir hat’s funktioniert."
       },
       "el": {
-        "t": "5.αγχωτικές σκέψεις\nόλη μέρα",
+        "t": "5.αγχωτικές σκέψεις όλη μέρα",
         "c": "ακόμα κι όταν όλα πάνε καλά, το μυαλό σου βρίσκει _νέο λόγο να ανησυχεί_.\n\nεγώ, για να ξεφορτώνομαι, χρησιμοποιώ _την εφαρμογή Artura_: δημιουργήθηκε για να μειώνει το άγχος μαθαίνοντας για την τέχνη, έναν πίνακα τη φορά. και σε μένα έπιασε."
       },
       "es-419": {
@@ -477,8 +499,12 @@
         "c": "aunque todo esté bien, tu cabeza encuentra _una nueva razón para preocuparse_.\n\nyo, para soltar, uso _la app Artura_: fue creada para reducir la ansiedad aprendiendo sobre arte, una pintura a la vez. y a mí me funcionó."
       },
       "sk": {
-        "t": "5.úzkostné\nmyšlienky nonstop",
+        "t": "5.úzkostné myšlienky nonstop",
         "c": "aj keď je všetko v poriadku, hlava nájde _nový dôvod na obavy_.\n\nja, aby som to zo seba dostala, používam _aplikáciu Artura_: vznikla na to, aby znižovala úzkosť cez učenie o umení, jeden obraz po druhom. a u mňa to zabralo."
+      },
+      "cs": {
+        "t": "5.úzkostné\nmyšlenky nonstop",
+        "c": "i když je všechno v pořádku, hlava najde _nový důvod k obavám_.\n\nabych to ze sebe dostala, používám _aplikaci Artura_: vznikla, aby snižovala úzkost díky poznávání umění, jeden obraz po druhém. a u mě to fungovalo."
       }
     },
     {
@@ -529,7 +555,7 @@
         "c": "yorgunluk, kas ağrıları, zihin bulanıklığı: vücudun _toparlanmaya hiç vakit bulamıyor_."
       },
       "de": {
-        "t": "6.sich älter fühlen, als\nman ist",
+        "t": "6.sich älter fühlen, als man ist",
         "c": "müdigkeit, muskelkater, nebel im kopf: dein körper _hat nie zeit, sich zu erholen_."
       },
       "el": {
@@ -543,6 +569,10 @@
       "sk": {
         "t": "6.cítiť sa staršia, než si",
         "c": "únava, boľavé svaly, hmla v hlave: tvoje telo _nikdy nemá čas zotaviť sa_."
+      },
+      "cs": {
+        "t": "6.cítit se starší, než jsi",
+        "c": "únava, bolavé svaly, mlha v hlavě: tvoje tělo _nikdy nemá čas se zotavit_."
       }
     },
     {
@@ -602,6 +632,9 @@
       },
       "sk": {
         "c": "tvoje telo nepreháňa, len\nvšetko držalo v sebe pridlho.\nulož si to a sleduj ma <3"
+      },
+      "cs": {
+        "c": "tvoje tělo nepřehání, jen\nvšechno drželo v sobě moc dlouho.\nulož si to a sleduj mě <3"
       }
     }
   ]

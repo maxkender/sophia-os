@@ -36,6 +36,27 @@ export interface ExtrasCompte {
   derniere_reaction_at: string | null;
 }
 
+/**
+ * 1131 : un fantôme, compte mis de côté le mercredi par 1129 (inactif, contrat ouvert, il peut revenir).
+ * A (assigne_sans_post) : a reçu des posts sans en publier, Kill proposé ; B (jamais_demarre) : n'a jamais reçu de
+ * post, Keep (il revient seul s'il démarre). Rendu par ckd_fantomes_semaine une fois le contrôle du samedi calculé.
+ */
+export interface FantomeSemaine {
+  compte_id: string;
+  poster_id: string;
+  regle_mercredi: "assigne_sans_post" | "jamais_demarre";
+  fantome_depuis: string;
+  proposition: "kill" | "keep";
+  garde_le: string | null;
+  posts_recus: number;
+  premier_jour: string | null;
+  cohorte_lundi: string | null;
+  canal: string | null;
+  mellow_pret: boolean | null;
+  warmup_commence: boolean;
+  autres_comptes_actifs: number;
+}
+
 export type Statut = "rouge" | "orange" | "ok" | "vert";
 export type Proposition = "kill" | "keep" | "double" | "recreate" | "repondre" | "reporter";
 
@@ -54,7 +75,9 @@ export interface Signal {
     | "un_jour_manque"
     | "liens_a_verifier"
     | "vues_baisse"
-    | "message_traite";
+    | "message_traite"
+    | "fantome_a"
+    | "fantome_b";
   valeurs?: Record<string, string | number>;
 }
 
@@ -80,6 +103,7 @@ export const SEUILS_DEFAUT: SeuilsConfiance = { semaines: 3, posts: 6 };
 
 const GRAVITE: Record<Signal["cle"], number> = {
   zero_post: 1,
+  fantome_a: 1,
   recrue_sans_reaction: 2,
   jours_manques: 3,
   shadowban: 4,
@@ -92,10 +116,11 @@ const GRAVITE: Record<Signal["cle"], number> = {
   liens_a_verifier: 22,
   vues_baisse: 23,
   message_traite: 24,
+  fantome_b: 19,
 };
 
 const ROUGES = new Set<Signal["cle"]>([
-  "zero_post", "recrue_sans_reaction", "jours_manques", "shadowban", "mort", "liens_introuvables", "sans_contrat", "message_recu",
+  "zero_post", "fantome_a", "recrue_sans_reaction", "jours_manques", "shadowban", "mort", "liens_introuvables", "sans_contrat", "message_recu",
 ]);
 
 const normaliser = (s: string | null | undefined) =>
@@ -119,7 +144,11 @@ const semainesDepuis = (iso: string | null, maintenant: Date) =>
 export function evaluerCompte(
   c: CompteSemaine,
   x: ExtrasCompte | undefined,
-  o: { lundi: string; aujourdhui: string; maintenant: Date; page: "samedi" | "jeudi"; seuils?: SeuilsConfiance; ruul?: boolean },
+  o: {
+    lundi: string; aujourdhui: string; maintenant: Date; page: "samedi" | "jeudi"; seuils?: SeuilsConfiance; ruul?: boolean;
+    /** 1131 : le compte est un fantôme (masterlist du samedi). */
+    fantome?: FantomeSemaine;
+  },
 ): EvaluationCompte {
   const seuils = o.seuils ?? SEUILS_DEFAUT;
   // 19/11 (Max) : un posteur Ruul n'a pas de contrat Upwork (son contrat : la signature sur le Hub). Jamais « sans contrat ».
@@ -135,6 +164,13 @@ export function evaluerCompte(
     const sansReaction = Boolean(x && x.relances > 0 && !x.derniere_reaction_at && !pret);
     if (sansReaction) signaux.push({ cle: "recrue_sans_reaction", valeurs: { n: x!.relances } });
     else if (x && !pret) signaux.push({ cle: "recrue_etapes" });
+  } else if (o.fantome) {
+    // 1131 : un fantôme ne reçoit plus de posts : sa règle du mercredi au lieu des jours manqués.
+    const f = o.fantome;
+    const depuis = `${f.fantome_depuis.slice(8, 10)}/${f.fantome_depuis.slice(5, 7)}`;
+    signaux.push(f.regle_mercredi === "assigne_sans_post"
+      ? { cle: "fantome_a", valeurs: { depuis, n: f.posts_recus } }
+      : { cle: "fantome_b", valeurs: { depuis } });
   } else {
     const attendus = attendusJusquIci(c);
     // Les jours passés manqués ; à défaut, un manque dans les totaux (posts prévus avant aujourd'hui sans lien).
@@ -187,6 +223,11 @@ export function evaluerCompte(
   if (o.page === "samedi" && c.ckd_samedi_action === "ne_pas_renouveler" && proposition === "keep" && rouge) {
     [proposition, raison] = ["kill", "controle_samedi"];
   }
+  // 1131 : un fantôme suit la proposition du samedi (A : Kill, sauf gardé il y a moins de 14 jours ; B : Keep).
+  if (o.fantome && !recrue && o.page === "samedi") {
+    [proposition, raison] = o.fantome.proposition === "kill" ? ["kill", "fantome_a"]
+      : o.fantome.garde_le ? ["keep", "fantome_garde"] : ["keep", "fantome_b"];
+  }
   // Pas de contrat relié : jamais de Kill (bloqué tant que le contrat n'est pas relié).
   if (sansContrat && proposition === "kill") [proposition, raison] = ["keep", "sans_contrat"];
 
@@ -207,7 +248,7 @@ export function ordreStatut(a: EvaluationCompte, b: EvaluationCompte): number {
   return rang[a.statut] - rang[b.statut] || a.gravite - b.gravite;
 }
 
-export type Onglet = "recrues" | "premiere" | "anciens" | "tous";
+export type Onglet = "recrues" | "premiere" | "anciens" | "fantomes" | "tous";
 
 /**
  * 31/10 : la 1re semaine de posting a-t-elle commencé ? Non pour la cohorte qui arrive
@@ -218,7 +259,13 @@ export function semaineCommencee(cohorteLundi: string | null | undefined, lundi:
   return !cohorteLundi || cohorteLundi <= lundi;
 }
 
-export function ongletDe(c: CompteSemaine, lundi: string): Exclude<Onglet, "tous"> {
+export function ongletDe(
+  c: CompteSemaine,
+  lundi: string,
+  fantomes?: { has(compteId: string): boolean },
+): Exclude<Onglet, "tous"> {
+  // 1131 : les fantômes à part, quelle que soit leur cohorte.
+  if (fantomes?.has(c.compte_id)) return "fantomes";
   if (c.cohorte_lundi && c.cohorte_lundi > lundi) return "recrues";
   if (c.cohorte_lundi === lundi) return "premiere";
   return "anciens";
@@ -261,4 +308,11 @@ export async function enregistrerSeuilsConfiance(s: SeuilsConfiance): Promise<vo
 export async function noterPause(posterId: string, jours: number, raison: string): Promise<void> {
   const { error } = await supabase.rpc("posteur_pause_noter", { p_poster: posterId, p_jours: jours, p_raison: raison });
   if (error) throw error;
+}
+
+/** 1131 : les fantômes de la semaine (vide tant que le contrôle du samedi n'est pas calculé). */
+export async function lireFantomes(lundi: string): Promise<Map<string, FantomeSemaine>> {
+  const { data, error } = await supabase.rpc("ckd_fantomes_semaine", { p_lundi: lundi });
+  if (error) throw error;
+  return new Map(((data ?? []) as FantomeSemaine[]).map((f) => [f.compte_id, f]));
 }

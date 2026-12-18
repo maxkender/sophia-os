@@ -1,0 +1,378 @@
+{
+ "id": "sw-001",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@swannapp/photo/7714467133802990887",
+  "vues": 97000,
+  "publie_le": "2026-12-01",
+  "accroche": "Seuls les gens cultivés connaissent ces 5 mots"
+ },
+ "titre": {
+  "en": "Only cultured people know these 5 words.",
+  "tr": "Bu 5 kelimeyi sadece kültürlü insanlar bilir.",
+  "hu": "Ezt az 5 szót csak a művelt emberek ismerik.",
+  "pt-BR": "Só pessoas cultas conhecem estas 5 palavras.",
+  "sr": "Samo obrazovani ljudi znaju ovih 5 reči.",
+  "it": "Solo le persone colte conoscono queste 5 parole.",
+  "pl": "Tylko oczytani ludzie znają tych 5 słów."
+ },
+ "legendes": {
+  "en": "How many did you know out of 5? Drop your score in the comments and save the post. Public domain artworks (The Met). #vocabulary #englishwords #wordsoftheday #booktok",
+  "tr": "Kaç tanesini biliyordun? Puanını yorumlara yaz ve gönderiyi kaydet. Kamu malı eserler (The Met). #kelime #türkçe #kelimedağarcığı #genelkültür",
+  "hu": "Hányat ismertél az 5-ből? Írd meg kommentben, és mentsd el a posztot. Közkincs műalkotások (The Met). #szókincs #magyarnyelv #műveltség #szavak",
+  "pt-BR": "Quantas você conhecia das 5? Diga sua nota nos comentários e salve o post. Obras em domínio público (The Met). #vocabulário #portugues #culturageral #palavras",
+  "sr": "Koliko si ih znao od 5? Napiši rezultat u komentaru i sačuvaj objavu. Dela u javnom domenu (The Met). #rečnik #srpskijezik #opštakultura #reči",
+  "it": "Quante ne conoscevi su 5? Scrivi il tuo punteggio nei commenti e salva il post. Opere di pubblico dominio (The Met). #vocabolario #linguaitaliana #culturagenerale #parole",
+  "pl": "Ile z 5 znałeś? Napisz wynik w komentarzu i zapisz post. Dzieła z domeny publicznej (The Met). #słownictwo #językpolski #wiedzaogólna #słowa"
+ },
+ "musique": {
+  "titre": "The Final Act of a Divided Mind · edivieira",
+  "url": "https://www.tiktok.com/music/The-Final-Act-of-a-Divided-Mind-7604943082875996177"
+ },
+ "notes": "Pilote du podz 73 : sa série « Seuls les gens cultivés connaissent ces 5 mots » (ici son post à 97 k : Ubuesque, Marivaudage, Philautie, Galantin, Componction, et sa slide de pub). Sa mise en page refaite au pixel sur des gravures du domaine public du Met (Boilly, Daumier, Hogarth) ; dans chaque langue, cinq mots soutenus DE la langue sur les mêmes idées (une absurdité littéraire, un jeu de séduction, l'amour de soi, un dragueur ridicule, une gravité de façade) ; sa slide 7 (pub Swann) devient LA slide Bovary, son texte exact ; sa marque en haut à droite devient celle de Bovary. Musique : celle de ses deux meilleurs posts.",
+ "images": {
+  "images/fonds/met-343404.jpg": {
+   "source": "met",
+   "objet": 343404,
+   "titre": "The Grimaces",
+   "artiste": "Louis Léopold Boilly",
+   "date": "1823",
+   "url": "https://www.metmuseum.org/art/collection/search/343404"
+  },
+  "images/fonds/met-360119.jpg": {
+   "source": "met",
+   "objet": 360119,
+   "titre": "The Art Connoisseurs",
+   "artiste": "Louis Léopold Boilly",
+   "date": "1823–28",
+   "url": "https://www.metmuseum.org/art/collection/search/360119"
+  },
+  "images/fonds/met-401496.jpg": {
+   "source": "met",
+   "objet": 401496,
+   "titre": "Study of Three Heads",
+   "artiste": "Louis Léopold Boilly",
+   "date": "ca. 1823",
+   "url": "https://www.metmuseum.org/art/collection/search/401496"
+  },
+  "images/fonds/met-355825.jpg": {
+   "source": "met",
+   "objet": 355825,
+   "titre": "A Day When You Do Not Pay–Twenty-Five-Degree Heat (Un jour ou l'on ne paye pas. Vingt-cinq degres de chaleur ), from Le Public du Salon, published in Le Charivari, May 17, 1852",
+   "artiste": "Honoré Daumier",
+   "date": "May 17, 1852",
+   "url": "https://www.metmuseum.org/art/collection/search/355825"
+  },
+  "images/fonds/met-388094.jpg": {
+   "source": "met",
+   "objet": 388094,
+   "titre": "The Orchestra During the Performance of a Tragedy (L'orchestre pendant qu'on joue une tragédie), from Croquis Musicaux, published in Le Charivari,  April 5, 1852",
+   "artiste": "Honoré Daumier",
+   "date": "April 5, 1852",
+   "url": "https://www.metmuseum.org/art/collection/search/388094"
+  },
+  "images/fonds/met-396793.jpg": {
+   "source": "met",
+   "objet": 396793,
+   "titre": "The Sleeping Congregation",
+   "artiste": "William Hogarth",
+   "date": "April 21, 1762",
+   "url": "https://www.metmuseum.org/art/collection/search/396793"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "fond": "images/fonds/met-343404.jpg",
+   "en": {
+    "titre": "Only\n[cultured]\npeople know\nthese 5 words"
+   },
+   "tr": {
+    "titre": "Bu 5 kelimeyi\nsadece\n[kültürlü]\ninsanlar\nbilir"
+   },
+   "hu": {
+    "titre": "Ezt az 5 szót\ncsak a\n[művelt]\nemberek\nismerik"
+   },
+   "pt-BR": {
+    "titre": "Só pessoas\n[cultas]\nconhecem\nestas 5\npalavras"
+   },
+   "sr": {
+    "titre": "Samo\n[obrazovani]\nljudi znaju\novih 5 reči"
+   },
+   "it": {
+    "titre": "Solo le\npersone\n[colte]\nconoscono\nqueste 5 parole"
+   },
+   "pl": {
+    "titre": "Tylko\n[oczytani]\nludzie znają\ntych 5 słów"
+   }
+  },
+  {
+   "type": "mot",
+   "fond": "images/fonds/met-360119.jpg",
+   "en": {
+    "mot": "Pecksniffian",
+    "nature": "adjective",
+    "cit": "“Late again, he lectured us on punctuality. Pecksniffian.”",
+    "def": "Smugly [hypocritical], preaching virtues you never practise. After [Mr Pecksniff], in Dickens."
+   },
+   "tr": {
+    "mot": "Hezeyan",
+    "nature": "isim",
+    "cit": "“Bir imza için dört ayrı belge istemek: tam bir hezeyan.”",
+    "def": "[Saçma sapan], akıl dışı söz ya da davranış; bir tür [sayıklama]."
+   },
+   "hu": {
+    "mot": "Szemforgató",
+    "nature": "melléknév",
+    "cit": "„Pontosságról prédikált, húsz perc késéssel. Szemforgató.”",
+    "def": "[Álszent], aki [ájtatosságot] színlel, és mást prédikál, mint amit tesz."
+   },
+   "pt-BR": {
+    "mot": "Quixotesco",
+    "nature": "adjetivo",
+    "cit": "“Mudar o mundo com uma planilha: um plano quixotesco.”",
+    "def": "[Sonhador] e [idealista] a ponto do ridículo. De [Dom Quixote], de Cervantes."
+   },
+   "sr": {
+    "mot": "Koketerija",
+    "nature": "imenica",
+    "cit": "„Tri meseca koketerije porukama, a sastanka još nema.”",
+    "def": "[Zavodljivo] ponašanje, [igra] osmesima i pogledima."
+   },
+   "it": {
+    "mot": "Pirandelliano",
+    "nature": "aggettivo",
+    "cit": "«Un certificato per ottenere un certificato: roba pirandelliana.»",
+    "def": "[Paradossale], dove [verità e finzione] si confondono. Da [Pirandello]."
+   },
+   "pl": {
+    "mot": "Kafkowski",
+    "nature": "przymiotnik",
+    "cit": "„Zaświadczenie, żeby dostać zaświadczenie? Kafkowskie.”",
+    "def": "[Absurdalny] i [przytłaczający], jak u [Kafki]."
+   }
+  },
+  {
+   "type": "mot",
+   "fond": "images/fonds/met-401496.jpg",
+   "en": {
+    "mot": "Badinage",
+    "nature": "noun",
+    "cit": "“Three months of badinage by text, and still no date.”",
+    "def": "Light, [playful banter], all charm and [no commitment]."
+   },
+   "tr": {
+    "mot": "Cilveleşmek",
+    "nature": "fiil",
+    "cit": "“Üç aydır mesajla cilveleşiyorlar, hâlâ buluşma yok.”",
+    "def": "Karşılıklı [nazlanıp şakalaşarak] birbirine [kur yapmak]."
+   },
+   "hu": {
+    "mot": "Évődik",
+    "nature": "ige",
+    "cit": "„Három hónapja évődnek üzenetben, és még mindig nincs randi.”",
+    "def": "[Kedvesen ugrat] valakit, csipkelődve [kacérkodik] vele."
+   },
+   "pt-BR": {
+    "mot": "Galanteio",
+    "nature": "substantivo masculino",
+    "cit": "“Três meses de galanteio por mensagem, e nada de encontro.”",
+    "def": "Elogio ou [gesto de sedução] feito com [graça e leveza]."
+   },
+   "sr": {
+    "mot": "Prenemaganje",
+    "nature": "imenica",
+    "cit": "„Dvanaest selfija pre jedne objave: čisto prenemaganje.”",
+    "def": "[Usiljeno], [izveštačeno] ponašanje radi utiska."
+   },
+   "it": {
+    "mot": "Civetteria",
+    "nature": "sostantivo femminile",
+    "cit": "«Tre mesi di civetteria in chat, e ancora nessun appuntamento.»",
+    "def": "Il [gioco di seduzione] di chi vuole [piacere] a tutti."
+   },
+   "pl": {
+    "mot": "Zalotność",
+    "nature": "rzeczownik",
+    "cit": "„Trzy miesiące zalotności na czacie, a randki brak.”",
+    "def": "[Kokieteryjne] zachowanie, by się [przypodobać]."
+   }
+  },
+  {
+   "type": "mot",
+   "fond": "images/fonds/met-355825.jpg",
+   "en": {
+    "mot": "Vainglory",
+    "nature": "noun",
+    "cit": "“Twelve selfies before posting one: that’s vainglory.”",
+    "def": "[Excessive pride] in yourself and in [your own image]."
+   },
+   "tr": {
+    "mot": "Hodbin",
+    "nature": "sıfat",
+    "cit": "“Tek bir paylaşım için on iki selfie: tam bir hodbin.”",
+    "def": "Yalnızca [kendini düşünen], [kendini beğenmiş] kimse."
+   },
+   "hu": {
+    "mot": "Tetszelgés",
+    "nature": "főnév",
+    "cit": "„Tizenkét szelfi egy posztért: ez már tetszelgés.”",
+    "def": "Önmagunk [csodálata], a [magamutogatás] öröme."
+   },
+   "pt-BR": {
+    "mot": "Fátuo",
+    "nature": "adjetivo",
+    "cit": "“Doze selfies antes de postar uma: que fátuo.”",
+    "def": "[Vaidoso] e [presunçoso], cheio de si sem motivo."
+   },
+   "sr": {
+    "mot": "Nadobudan",
+    "nature": "pridev",
+    "cit": "„Nadobudni pripravnik već savetuje direktora.”",
+    "def": "[Uobražen] i [pretenciozan], umišlja da je važan."
+   },
+   "it": {
+    "mot": "Vanagloria",
+    "nature": "sostantivo femminile",
+    "cit": "«Dodici selfie per postarne uno: pura vanagloria.»",
+    "def": "[Vanto] eccessivo e [presuntuoso] di sé."
+   },
+   "pl": {
+    "mot": "Kabotyn",
+    "nature": "rzeczownik",
+    "cit": "„Dwanaście selfie do jednego posta? Kabotyn.”",
+    "def": "[Pozer], który [gra pod publiczkę]."
+   }
+  },
+  {
+   "type": "mot",
+   "fond": "images/fonds/met-388094.jpg",
+   "en": {
+    "mot": "Philanderer",
+    "nature": "noun",
+    "cit": "“The old philanderer gives a rose to every waitress.”",
+    "def": "A man who [flirts with every woman] but [never commits]."
+   },
+   "tr": {
+    "mot": "Zampara",
+    "nature": "isim",
+    "cit": "“O yaşlı zampara her garsona bir gül uzatıyor.”",
+    "def": "Her kadının peşinden koşan [çapkın], [hovarda] erkek."
+   },
+   "hu": {
+    "mot": "Szoknyavadász",
+    "nature": "főnév",
+    "cit": "„Az öreg szoknyavadász minden pincérnőnek rózsát ad.”",
+    "def": "Férfi, aki [minden nő után fut], de [sosem köteleződik el]."
+   },
+   "pt-BR": {
+    "mot": "Janota",
+    "nature": "substantivo masculino",
+    "cit": "“O velho janota dá uma rosa a cada garçonete.”",
+    "def": "Homem que se veste e se porta com [elegância exagerada]."
+   },
+   "sr": {
+    "mot": "Kicoš",
+    "nature": "imenica",
+    "cit": "„Stari kicoš svakoj konobarici nosi ružu.”",
+    "def": "Muškarac koji se [preterano doteruje] i [udvara] svima."
+   },
+   "it": {
+    "mot": "Cicisbeo",
+    "nature": "sostantivo maschile",
+    "cit": "«Il vecchio cicisbeo offre una rosa a ogni cameriera.»",
+    "def": "Uomo [galante] e [lezioso] che fa la corte alle dame."
+   },
+   "pl": {
+    "mot": "Fircyk",
+    "nature": "rzeczownik",
+    "cit": "„Stary fircyk daje różę każdej kelnerce.”",
+    "def": "[Strojniś] i [lekkoduch], który flirtuje z każdą."
+   }
+  },
+  {
+   "type": "mot",
+   "fond": "images/fonds/met-396793.jpg",
+   "en": {
+    "mot": "Unctuous",
+    "nature": "adjective",
+    "cit": "“He announced the end of remote work in an unctuous tone.”",
+    "def": "[Excessively solemn] or flattering, in a way that [feels fake]."
+   },
+   "tr": {
+    "mot": "Riyakâr",
+    "nature": "sıfat",
+    "cit": "“Uzaktan çalışmanın bitişini riyakâr bir hüzünle duyurdu.”",
+    "def": "İçi başka dışı başka; [ikiyüzlü] ve [samimiyetsiz]."
+   },
+   "hu": {
+    "mot": "Fennhéjázó",
+    "nature": "melléknév",
+    "cit": "„Fennhéjázó hangon jelentette be a home office végét.”",
+    "def": "[Gőgös], lekezelő, aki [lenézi] a többieket."
+   },
+   "pt-BR": {
+    "mot": "Circunspecto",
+    "nature": "adjetivo",
+    "cit": "“Anunciou o fim do home office em tom circunspecto.”",
+    "def": "[Sério] e [grave], que fala e age com [cautela]."
+   },
+   "sr": {
+    "mot": "Ćifta",
+    "nature": "imenica",
+    "cit": "„Ćifta je podelio račun do poslednjeg dinara.”",
+    "def": "[Sitničav], [škrt] čovek uskih pogleda."
+   },
+   "it": {
+    "mot": "Contegnoso",
+    "nature": "aggettivo",
+    "cit": "«Ha annunciato la fine dello smart working, tutto contegnoso.»",
+    "def": "Che ostenta un [contegno grave] e [compassato]."
+   },
+   "pl": {
+    "mot": "Świętoszkowaty",
+    "nature": "przymiotnik",
+    "cit": "„Świętoszkowatym tonem ogłosił koniec pracy zdalnej.”",
+    "def": "[Obłudnie] pobożny albo [przesadnie] moralny."
+   }
+  },
+  {
+   "type": "app",
+   "en": {
+    "titre": "Want to know more words like these?",
+    "bouton": "Download Bovary",
+    "corps": "Bovary is the app that teaches you words and quotes as cards to collect."
+   },
+   "tr": {
+    "titre": "Bunlar gibi daha fazla kelime bilmek ister misin?",
+    "bouton": "Bovary'yi indir",
+    "corps": "Bovary, sana kelimeleri ve alıntıları koleksiyon kartları hâlinde öğreten uygulama."
+   },
+   "hu": {
+    "titre": "Szeretnél még több ilyen szót ismerni?",
+    "bouton": "Töltsd le a Bovaryt",
+    "corps": "A Bovary az app, amely gyűjthető kártyákon tanít szavakat és idézeteket."
+   },
+   "pt-BR": {
+    "titre": "Quer conhecer mais palavras como essas?",
+    "bouton": "Baixe o Bovary",
+    "corps": "O Bovary é o app que te ensina palavras e citações em forma de cartas colecionáveis."
+   },
+   "sr": {
+    "titre": "Želiš da znaš još ovakvih reči?",
+    "bouton": "Preuzmi Bovary",
+    "corps": "Bovary je aplikacija koja te uči rečima i citatima u obliku kartica za sakupljanje."
+   },
+   "it": {
+    "titre": "Vuoi conoscere altre parole come queste?",
+    "bouton": "Scarica Bovary",
+    "corps": "Bovary è l'app che ti insegna parole e citazioni sotto forma di carte da collezionare."
+   },
+   "pl": {
+    "titre": "Chcesz poznać więcej takich słów?",
+    "bouton": "Pobierz Bovary",
+    "corps": "Bovary to aplikacja, która uczy słów i cytatów w formie kart do kolekcjonowania."
+   }
+  }
+ ]
+}

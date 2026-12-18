@@ -1749,24 +1749,69 @@ export interface MonCompte {
   pays: string | null;
   warmup_started_at: string | null;
   warmup_ends_at: string | null;
+  /**
+   * 1136 : le compte est un FANTÔME (1129 : passé inactif le mercredi, rien publié). Son posteur le voit
+   * encore et peut le remettre en route (Start warmup, ou « I'm here »). Absent ou nul : compte actif.
+   */
+  fantome?: FantomeMonCompte | null;
 }
 
-/** Tous les comptes du poster connecté (RLS : ses lignes seulement). */
+/** Un compte fantôme vu par son posteur (1136, `mes_comptes_fantomes`). */
+export interface FantomeMonCompte {
+  regle: string;
+  /** Le mercredi du passage (AAAA-MM-JJ). */
+  depuis: string;
+}
+
+const COLONNES_MON_COMPTE =
+  "id, type_compte, persona_nom, persona_bio, handle_tiktok, handle_instagram, videos_uniquement, avatar_url, langue, pays, warmup_started_at, warmup_ends_at";
+
+/** Les comptes fantômes du posteur connecté (1136). Ne lève jamais : sans la fonction, aucun. */
+async function lireMesFantomes(): Promise<Map<string, FantomeMonCompte>> {
+  try {
+    const { data, error } = await supabase.rpc("mes_comptes_fantomes");
+    if (error) return new Map();
+    return new Map(
+      ((data ?? []) as Array<{ compte_id: string; regle: string; depuis: string }>).map((f) => [
+        String(f.compte_id),
+        { regle: String(f.regle), depuis: String(f.depuis) },
+      ]),
+    );
+  } catch {
+    return new Map();
+  }
+}
+
+/**
+ * Tous les comptes du poster connecté (RLS : ses lignes seulement) : les actifs, puis ses fantômes (1136), pour
+ * que le compte principal reste un compte actif quand il en a un.
+ */
 export async function mesComptes(): Promise<MonCompte[]> {
-  const { data, error } = await supabase
-    .from("comptes")
-    .select(
-      "id, type_compte, persona_nom, persona_bio, handle_tiktok, handle_instagram, videos_uniquement, avatar_url, langue, pays, warmup_started_at, warmup_ends_at",
-    )
-    .eq("is_active", true)
-    .order("created_at", { ascending: true });
-  if (error) throw error;
-  return ((data ?? []) as Array<Omit<MonCompte, "type_compte"> & { type_compte?: string }>).map(
-    (c) => ({
-      ...c,
-      type_compte: normaliserTypeCompte(c.type_compte),
-    }),
-  );
+  const [actifs, fantomes] = await Promise.all([
+    supabase
+      .from("comptes")
+      .select(COLONNES_MON_COMPTE)
+      .eq("is_active", true)
+      .order("created_at", { ascending: true }),
+    lireMesFantomes(),
+  ]);
+  if (actifs.error) throw actifs.error;
+  type Ligne = Omit<MonCompte, "type_compte" | "fantome"> & { type_compte?: string };
+  let lignesFantomes: Ligne[] = [];
+  if (fantomes.size > 0) {
+    const { data, error } = await supabase
+      .from("comptes")
+      .select(COLONNES_MON_COMPTE)
+      .in("id", [...fantomes.keys()])
+      .order("created_at", { ascending: true });
+    // Les comptes actifs d'abord, quoi qu'il arrive : un fantôme illisible ne cache pas le reste.
+    if (!error) lignesFantomes = (data ?? []) as Ligne[];
+  }
+  return [...((actifs.data ?? []) as Ligne[]), ...lignesFantomes].map((c) => ({
+    ...c,
+    type_compte: normaliserTypeCompte(c.type_compte),
+    fantome: fantomes.get(c.id) ?? null,
+  }));
 }
 
 /** Premier compte perso (rétrocompat calendrier / warmup). */

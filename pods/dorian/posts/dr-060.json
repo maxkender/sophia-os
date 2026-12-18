@@ -10,12 +10,30 @@
  "titre": {
   "en": "Iceberg of math nerd hobbies",
   "sv": "Isberget av matematiknördens hobbyer",
-  "nl": "IJsberg van hobby's van wiskundenerds"
+  "nl": "IJsberg van hobby's van wiskundenerds",
+  "de": "Eisberg der Mathe-Nerd-Hobbys",
+  "es-419": "Iceberg de hobbies de nerd de mates",
+  "hr": "Santa leda hobija matematičkog štrebera",
+  "hu": "A matekzseni hobbijainak jéghegye",
+  "it": "Iceberg degli hobby da nerd della matematica",
+  "lt": "Matematikos nerdo pomėgių ledkalnis",
+  "lv": "Matemātikas nerda hobiju aisbergs",
+  "sr": "Santa leda hobija matematičkog štrebera",
+  "tr": "Matematik nerdü hobileri buzdağı"
  },
  "legendes": {
   "en": "#iceberg #hobbies #math #lockedin #selfimprovement",
   "sv": "#isberg #hobbyer #matte #självutveckling",
-  "nl": "#ijsberg #hobbys #wiskunde #zelfontwikkeling"
+  "nl": "#ijsberg #hobbys #wiskunde #zelfontwikkeling",
+  "de": "#eisberg #hobbys #mathe #selbstverbesserung",
+  "es-419": "#iceberg #hobbies #matemáticas #superación",
+  "hr": "#santaleda #hobiji #matematika #samorazvoj",
+  "hu": "#jéghegy #hobbik #matek #önfejlesztés",
+  "it": "#iceberg #hobby #matematica #crescitapersonale",
+  "lt": "#ledkalnis #pomėgiai #matematika #saviugda",
+  "lv": "#aisbergs #hobiji #matemātika #pašattīstība",
+  "sr": "#santaleda #hobiji #matematika #samorazvoj",
+  "tr": "#buzdağı #hobiler #matematik #kişiselgelişim"
  },
  "musique": {
   "titre": "QUANTUM - PHNKR & dnvn & Phonk King",
@@ -39,6 +57,51 @@
     "haut": "IJsberg van",
     "bas": "wiskundenerd-hobby's",
     "variante": 6
+   },
+   "de": {
+    "haut": "Eisberg der",
+    "bas": "Mathe-Nerd-Hobbys",
+    "variante": 0
+   },
+   "es-419": {
+    "haut": "Iceberg de hobbies",
+    "bas": "de nerd de mates",
+    "variante": 1
+   },
+   "hr": {
+    "haut": "Santa leda hobija",
+    "bas": "matematičkog štrebera",
+    "variante": 2
+   },
+   "hu": {
+    "haut": "A matekzseni",
+    "bas": "hobbijainak jéghegye",
+    "variante": 3
+   },
+   "it": {
+    "haut": "Iceberg degli hobby",
+    "bas": "da nerd della matematica",
+    "variante": 4
+   },
+   "lt": {
+    "haut": "Matematikos nerdo",
+    "bas": "pomėgių ledkalnis",
+    "variante": 0
+   },
+   "lv": {
+    "haut": "Matemātikas nerda",
+    "bas": "hobiju aisbergs",
+    "variante": 1
+   },
+   "sr": {
+    "haut": "Santa leda hobija",
+    "bas": "matematičkog štrebera",
+    "variante": 2
+   },
+   "tr": {
+    "haut": "Matematik nerdü",
+    "bas": "hobileri buzdağı",
+    "variante": 3
    }
   },
   {
@@ -280,6 +343,717 @@
      ]
     ],
     "question": "oneens?"
+   },
+   "de": {
+    "etages": [
+     [
+      {
+       "t": "sudoku",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "schach",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "speedcubing",
+       "image": "images/objets/cube.png"
+      },
+      {
+       "t": "logikrätsel",
+       "image": "images/objets/puzzle.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia jeden tag",
+       "image": "sophia"
+      },
+      {
+       "t": "kopfrechnen",
+       "image": "images/objets/crayon-surligneur.png"
+      },
+      {
+       "t": "stochastik",
+       "image": "images/objets/cartes.png"
+      },
+      {
+       "t": "programmieren",
+       "image": "images/objets/ordinateur.png"
+      }
+     ],
+     [
+      {
+       "t": "beweise",
+       "image": "images/objets/carnet.png"
+      },
+      {
+       "t": "blitzrechnen",
+       "image": "images/objets/sablier.png"
+      },
+      {
+       "t": "orbits",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "pi auswendig",
+       "image": "images/objets/fiches.png"
+      }
+     ],
+     [
+      {
+       "t": "zahlentheorie",
+       "image": "images/objets/parchemin.png"
+      },
+      {
+       "t": "alte geometrie",
+       "image": "images/objets/globe-ancien.png"
+      },
+      {
+       "t": "griechische mathe",
+       "image": "images/objets/buste-romain.png"
+      }
+     ],
+     [
+      {
+       "t": "ungelöste probleme",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "nicht einverstanden?"
+   },
+   "es-419": {
+    "etages": [
+     [
+      {
+       "t": "sudoku",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "ajedrez",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "speedcubing",
+       "image": "images/objets/cube.png"
+      },
+      {
+       "t": "acertijos lógicos",
+       "image": "images/objets/puzzle.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia a diario",
+       "image": "sophia"
+      },
+      {
+       "t": "cálculo mental",
+       "image": "images/objets/crayon-surligneur.png"
+      },
+      {
+       "t": "probabilidad",
+       "image": "images/objets/cartes.png"
+      },
+      {
+       "t": "programar",
+       "image": "images/objets/ordinateur.png"
+      }
+     ],
+     [
+      {
+       "t": "escribir pruebas",
+       "image": "images/objets/carnet.png"
+      },
+      {
+       "t": "cálculo rápido",
+       "image": "images/objets/sablier.png"
+      },
+      {
+       "t": "órbitas",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "memorizar pi",
+       "image": "images/objets/fiches.png"
+      }
+     ],
+     [
+      {
+       "t": "teoría de números",
+       "image": "images/objets/parchemin.png"
+      },
+      {
+       "t": "geometría antigua",
+       "image": "images/objets/globe-ancien.png"
+      },
+      {
+       "t": "mates griegas",
+       "image": "images/objets/buste-romain.png"
+      }
+     ],
+     [
+      {
+       "t": "problemas abiertos",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "¿no estás de acuerdo?"
+   },
+   "hr": {
+    "etages": [
+     [
+      {
+       "t": "sudoku",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "šah",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "speedcubing",
+       "image": "images/objets/cube.png"
+      },
+      {
+       "t": "logičke zagonetke",
+       "image": "images/objets/puzzle.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia svaki dan",
+       "image": "sophia"
+      },
+      {
+       "t": "računanje napamet",
+       "image": "images/objets/crayon-surligneur.png"
+      },
+      {
+       "t": "vjerojatnost",
+       "image": "images/objets/cartes.png"
+      },
+      {
+       "t": "programiranje",
+       "image": "images/objets/ordinateur.png"
+      }
+     ],
+     [
+      {
+       "t": "pisanje dokaza",
+       "image": "images/objets/carnet.png"
+      },
+      {
+       "t": "brzo računanje",
+       "image": "images/objets/sablier.png"
+      },
+      {
+       "t": "orbite",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "pi napamet",
+       "image": "images/objets/fiches.png"
+      }
+     ],
+     [
+      {
+       "t": "teorija brojeva",
+       "image": "images/objets/parchemin.png"
+      },
+      {
+       "t": "stara geometrija",
+       "image": "images/objets/globe-ancien.png"
+      },
+      {
+       "t": "grčka matematika",
+       "image": "images/objets/buste-romain.png"
+      }
+     ],
+     [
+      {
+       "t": "neriješeni problemi",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   },
+   "hu": {
+    "etages": [
+     [
+      {
+       "t": "sudoku",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "sakk",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "speedcubing",
+       "image": "images/objets/cube.png"
+      },
+      {
+       "t": "logikai feladványok",
+       "image": "images/objets/puzzle.png"
+      }
+     ],
+     [
+      {
+       "t": "napi sophia",
+       "image": "sophia"
+      },
+      {
+       "t": "fejszámolás",
+       "image": "images/objets/crayon-surligneur.png"
+      },
+      {
+       "t": "valószínűség",
+       "image": "images/objets/cartes.png"
+      },
+      {
+       "t": "programozás",
+       "image": "images/objets/ordinateur.png"
+      }
+     ],
+     [
+      {
+       "t": "bizonyítás",
+       "image": "images/objets/carnet.png"
+      },
+      {
+       "t": "gyors matek",
+       "image": "images/objets/sablier.png"
+      },
+      {
+       "t": "pályák",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "pí fejből",
+       "image": "images/objets/fiches.png"
+      }
+     ],
+     [
+      {
+       "t": "számelmélet",
+       "image": "images/objets/parchemin.png"
+      },
+      {
+       "t": "régi geometria",
+       "image": "images/objets/globe-ancien.png"
+      },
+      {
+       "t": "görög matek",
+       "image": "images/objets/buste-romain.png"
+      }
+     ],
+     [
+      {
+       "t": "megoldatlan problémák",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "nem értesz egyet?"
+   },
+   "it": {
+    "etages": [
+     [
+      {
+       "t": "sudoku",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "scacchi",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "speedcubing",
+       "image": "images/objets/cube.png"
+      },
+      {
+       "t": "rompicapi logici",
+       "image": "images/objets/puzzle.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia ogni giorno",
+       "image": "sophia"
+      },
+      {
+       "t": "calcolo mentale",
+       "image": "images/objets/crayon-surligneur.png"
+      },
+      {
+       "t": "probabilità",
+       "image": "images/objets/cartes.png"
+      },
+      {
+       "t": "programmare",
+       "image": "images/objets/ordinateur.png"
+      }
+     ],
+     [
+      {
+       "t": "scrivere dimostrazioni",
+       "image": "images/objets/carnet.png"
+      },
+      {
+       "t": "calcolo veloce",
+       "image": "images/objets/sablier.png"
+      },
+      {
+       "t": "orbite",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "pi a memoria",
+       "image": "images/objets/fiches.png"
+      }
+     ],
+     [
+      {
+       "t": "teoria dei numeri",
+       "image": "images/objets/parchemin.png"
+      },
+      {
+       "t": "geometria antica",
+       "image": "images/objets/globe-ancien.png"
+      },
+      {
+       "t": "matematica greca",
+       "image": "images/objets/buste-romain.png"
+      }
+     ],
+     [
+      {
+       "t": "problemi irrisolti",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "non sei d'accordo?"
+   },
+   "lt": {
+    "etages": [
+     [
+      {
+       "t": "sudoku",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "šachmatai",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "speedcubing",
+       "image": "images/objets/cube.png"
+      },
+      {
+       "t": "logikos galvosūkiai",
+       "image": "images/objets/puzzle.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia kasdien",
+       "image": "sophia"
+      },
+      {
+       "t": "skaičiavimas mintinai",
+       "image": "images/objets/crayon-surligneur.png"
+      },
+      {
+       "t": "tikimybės",
+       "image": "images/objets/cartes.png"
+      },
+      {
+       "t": "kodas",
+       "image": "images/objets/ordinateur.png"
+      }
+     ],
+     [
+      {
+       "t": "įrodymai",
+       "image": "images/objets/carnet.png"
+      },
+      {
+       "t": "greitas skaičiavimas",
+       "image": "images/objets/sablier.png"
+      },
+      {
+       "t": "orbitos",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "pi atmintinai",
+       "image": "images/objets/fiches.png"
+      }
+     ],
+     [
+      {
+       "t": "skaičių teorija",
+       "image": "images/objets/parchemin.png"
+      },
+      {
+       "t": "senoji geometrija",
+       "image": "images/objets/globe-ancien.png"
+      },
+      {
+       "t": "graikų matematika",
+       "image": "images/objets/buste-romain.png"
+      }
+     ],
+     [
+      {
+       "t": "neišspręsti uždaviniai",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "nesutinki?"
+   },
+   "lv": {
+    "etages": [
+     [
+      {
+       "t": "sudoku",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "šahs",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "speedcubing",
+       "image": "images/objets/cube.png"
+      },
+      {
+       "t": "loģikas mīklas",
+       "image": "images/objets/puzzle.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia katru dienu",
+       "image": "sophia"
+      },
+      {
+       "t": "rēķināšana galvā",
+       "image": "images/objets/crayon-surligneur.png"
+      },
+      {
+       "t": "varbūtība",
+       "image": "images/objets/cartes.png"
+      },
+      {
+       "t": "kods",
+       "image": "images/objets/ordinateur.png"
+      }
+     ],
+     [
+      {
+       "t": "pierādījumi",
+       "image": "images/objets/carnet.png"
+      },
+      {
+       "t": "ātrā rēķināšana",
+       "image": "images/objets/sablier.png"
+      },
+      {
+       "t": "orbītas",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "pi no galvas",
+       "image": "images/objets/fiches.png"
+      }
+     ],
+     [
+      {
+       "t": "skaitļu teorija",
+       "image": "images/objets/parchemin.png"
+      },
+      {
+       "t": "senā ģeometrija",
+       "image": "images/objets/globe-ancien.png"
+      },
+      {
+       "t": "grieķu matemātika",
+       "image": "images/objets/buste-romain.png"
+      }
+     ],
+     [
+      {
+       "t": "neatrisinātas problēmas",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "nepiekrīti?"
+   },
+   "sr": {
+    "etages": [
+     [
+      {
+       "t": "sudoku",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "šah",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "speedcubing",
+       "image": "images/objets/cube.png"
+      },
+      {
+       "t": "logičke zagonetke",
+       "image": "images/objets/puzzle.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia svaki dan",
+       "image": "sophia"
+      },
+      {
+       "t": "računanje napamet",
+       "image": "images/objets/crayon-surligneur.png"
+      },
+      {
+       "t": "verovatnoća",
+       "image": "images/objets/cartes.png"
+      },
+      {
+       "t": "programiranje",
+       "image": "images/objets/ordinateur.png"
+      }
+     ],
+     [
+      {
+       "t": "pisanje dokaza",
+       "image": "images/objets/carnet.png"
+      },
+      {
+       "t": "brzo računanje",
+       "image": "images/objets/sablier.png"
+      },
+      {
+       "t": "orbite",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "pi napamet",
+       "image": "images/objets/fiches.png"
+      }
+     ],
+     [
+      {
+       "t": "teorija brojeva",
+       "image": "images/objets/parchemin.png"
+      },
+      {
+       "t": "stara geometrija",
+       "image": "images/objets/globe-ancien.png"
+      },
+      {
+       "t": "grčka matematika",
+       "image": "images/objets/buste-romain.png"
+      }
+     ],
+     [
+      {
+       "t": "nerešeni problemi",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   },
+   "tr": {
+    "etages": [
+     [
+      {
+       "t": "sudoku",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "satranç",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "speedcubing",
+       "image": "images/objets/cube.png"
+      },
+      {
+       "t": "mantık bulmacaları",
+       "image": "images/objets/puzzle.png"
+      }
+     ],
+     [
+      {
+       "t": "her gün sophia",
+       "image": "sophia"
+      },
+      {
+       "t": "zihinden hesap",
+       "image": "images/objets/crayon-surligneur.png"
+      },
+      {
+       "t": "olasılık",
+       "image": "images/objets/cartes.png"
+      },
+      {
+       "t": "kodlama",
+       "image": "images/objets/ordinateur.png"
+      }
+     ],
+     [
+      {
+       "t": "ispat yazmak",
+       "image": "images/objets/carnet.png"
+      },
+      {
+       "t": "hızlı hesap",
+       "image": "images/objets/sablier.png"
+      },
+      {
+       "t": "yörüngeler",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "pi ezberlemek",
+       "image": "images/objets/fiches.png"
+      }
+     ],
+     [
+      {
+       "t": "sayılar teorisi",
+       "image": "images/objets/parchemin.png"
+      },
+      {
+       "t": "eski geometri",
+       "image": "images/objets/globe-ancien.png"
+      },
+      {
+       "t": "yunan matematiği",
+       "image": "images/objets/buste-romain.png"
+      }
+     ],
+     [
+      {
+       "t": "çözülmemiş problemler",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "katılmıyor musun?"
    }
   }
  ]

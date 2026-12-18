@@ -14,7 +14,13 @@
     "de": "so bist du mental nicht mehr schwach (laut wissenschaft)",
     "ro": "cum să nu mai fii slab mental (după știință)",
     "hu": "hogyan ne légy többé gyenge fejben (a tudomány szerint)",
-    "es-419": "cómo dejar de ser débil (mentalmente)"
+    "es-419": "cómo dejar de ser débil (mentalmente)",
+    "hr": "kako prestati biti slab (mentalno)",
+    "sk": "ako prestať byť slabý (mentálne)",
+    "fi": "miten lakata olemasta heikko (henkisesti)",
+    "lt": "kaip nustoti būti silpnas (psichiškai)",
+    "lv": "kā pārstāt būt vājam (garīgi)",
+    "en": "how to stop being weak (mentally)"
   },
   "legendes": {
     "es": "#mentalidad #disciplina #fortaleza #habitos #exito",
@@ -24,7 +30,13 @@
     "de": "#mindset #disziplin #staerke #gewohnheiten #erfolg",
     "ro": "#mentalitate #disciplina #putere #obiceiuri #succes",
     "hu": "#mentalitas #fegyelem #erosseg #szokasok #siker",
-    "es-419": "#mentalidad #disciplina #fortaleza #habitos #exito"
+    "es-419": "#mentalidad #disciplina #fortaleza #habitos #exito",
+    "hr": "#mentalitet #disciplina #snaga #navike #uspjeh",
+    "sk": "#mentalita #disciplina #sila #navyky #uspech",
+    "fi": "#ajattelutapa #kuri #voima #tavat #menestys",
+    "lt": "#mastymas #disciplina #stiprybe #iprociai #sekme",
+    "lv": "#domasana #disciplina #speks #ieradumi #panakumi",
+    "en": "#mindset #discipline #strength #habits #success"
   },
   "musique": {
     "titre": "original sound",
@@ -93,6 +105,36 @@
         "haut": "cómo dejar de ser",
         "mot": "DÉBIL",
         "note": "(mentalmente)"
+      },
+      "hr": {
+        "haut": "kako prestati biti",
+        "mot": "SLAB",
+        "note": "(mentalno)"
+      },
+      "sk": {
+        "haut": "ako prestať byť",
+        "mot": "SLABÝ",
+        "note": "(mentálne)"
+      },
+      "fi": {
+        "haut": "miten lakata olemasta",
+        "mot": "HEIKKO",
+        "note": "(henkisesti)"
+      },
+      "lt": {
+        "haut": "kaip nustoti būti",
+        "mot": "SILPNAS",
+        "note": "(psichiškai)"
+      },
+      "lv": {
+        "haut": "kā pārstāt būt",
+        "mot": "VĀJAM",
+        "note": "(garīgi)"
+      },
+      "en": {
+        "haut": "how to stop being",
+        "mot": "WEAK",
+        "note": "(mentally)"
       }
     },
     {
@@ -169,6 +211,54 @@
           "en la ucla, unos voluntarios veían caras enfadadas dentro de un escáner. cuando **ponían nombre a la emoción**, **la alarma del cerebro bajaba**.",
           "dilo en voz baja: **«estoy nervioso»**. ya no te controla igual."
         ]
+      },
+      "hr": {
+        "titre": "daj mu ime.",
+        "paragraphes": [
+          "kad te nešto nadvlada, tvoj mozak **pali alarm** i prestaješ jasno misliti.",
+          "na uclau su dobrovoljci gledali ljutita lica u skeneru. kad bi **emociji dali ime**, **alarm u mozgu se smirivao**.",
+          "reci tiho: **„nervozan sam“**. više te ne kontrolira jednako."
+        ]
+      },
+      "sk": {
+        "titre": "daj tomu meno.",
+        "paragraphes": [
+          "keď ťa niečo premôže, tvoj mozog **zapne alarm** a prestaneš jasne myslieť.",
+          "na ucla sa dobrovoľníci v skeneri pozerali na nahnevané tváre. keď **emóciu pomenovali**, **alarm v mozgu klesol**.",
+          "povedz si potichu: **„som nervózny“**. už ťa nekontroluje rovnako."
+        ]
+      },
+      "fi": {
+        "titre": "anna sille nimi.",
+        "paragraphes": [
+          "kun jokin ylittää voimasi, aivosi **laittavat hälytyksen päälle** ja lakkaat ajattelemasta selkeästi.",
+          "uclassa vapaaehtoiset katsoivat vihaisia kasvoja kuvantamislaitteessa. kun he **nimesivät tunteen**, **aivojen hälytys laantui**.",
+          "sano hiljaa: **«olen hermostunut»**. se ei enää hallitse yhtä paljon."
+        ]
+      },
+      "lt": {
+        "titre": "duok tam vardą.",
+        "paragraphes": [
+          "kai kas nors tave užvaldo, smegenys **įjungia aliarmą** ir nustoji aiškiai mąstyti.",
+          "ucla savanoriai skeneryje žiūrėjo į piktus veidus. kai **emociją įvardydavo**, **smegenų aliarmas nusileisdavo**.",
+          "pasakyk tyliai: **«esu įsitempęs»**. jis nebevaldo taip stipriai."
+        ]
+      },
+      "lv": {
+        "titre": "dod tam vārdu.",
+        "paragraphes": [
+          "kad kaut kas tevi pārņem, smadzenes **ieslēdz trauksmi** un tu pārstāj skaidri domāt.",
+          "ucla brīvprātīgie skenerī skatījās uz dusmīgām sejām. kad viņi **emociju nosauca**, **smadzeņu trauksme nolaidās**.",
+          "pasaki klusi: **«es esmu nervozs»**. tā tevi vairs nekontrolē tik ļoti."
+        ]
+      },
+      "en": {
+        "titre": "name it.",
+        "paragraphes": [
+          "when something overwhelms you, your brain **turns on the alarm** and you stop thinking clearly.",
+          "at ucla, volunteers looked at angry faces inside a scanner. when they **put a name on the emotion**, **the brain's alarm went down**.",
+          "say it quietly: **\"i'm nervous\"**. it no longer controls you the same."
+        ]
       }
     },
     {
@@ -244,6 +334,54 @@
           "ese grupo **sacó mejor nota en matemáticas** que el grupo al que no le dijeron nada.",
           "no intentes quitarte los nervios: **úsalos**."
         ]
+      },
+      "hr": {
+        "titre": "nervoza pomaže",
+        "paragraphes": [
+          "na harvardu su prije probnog ispita rekli nekim studentima da im **nervoza može pomoći** da bolje rade.",
+          "ta je skupina **dobila bolju ocjenu iz matematike** od one kojoj nisu rekli ništa.",
+          "ne pokušavaj se riješiti nervoze: **iskoristi je**."
+        ]
+      },
+      "sk": {
+        "titre": "nervozita pomáha",
+        "paragraphes": [
+          "na harvarde pred skúšobným testom povedali niektorým študentom, že im **nervozita môže pomôcť** podať lepší výkon.",
+          "táto skupina **dostala lepšiu známku z matematiky** než skupina, ktorej nepovedali nič.",
+          "nesnaž sa zbaviť nervozity: **využi ju**."
+        ]
+      },
+      "fi": {
+        "titre": "jännitys auttaa",
+        "paragraphes": [
+          "harvardissa ennen harjoituskoetta jotkut opiskelijat saivat kuulla, että **jännitys voi auttaa heitä** suoriutumaan.",
+          "se ryhmä **sai paremman arvosanan matematiikassa** kuin ryhmä, jolle ei sanottu mitään.",
+          "älä yritä päästä eroon jännityksestä: **käytä sitä**."
+        ]
+      },
+      "lt": {
+        "titre": "nervai padeda",
+        "paragraphes": [
+          "harvarde prieš bandomąjį egzaminą kai kuriems studentams pasakė, kad **nervai gali jiems padėti** pasirodyti geriau.",
+          "ta grupė **gavo geresnį matematikos pažymį** nei grupė, kuriai nieko nesakė.",
+          "nesistenk atsikratyti nervų: **panaudok juos**."
+        ]
+      },
+      "lv": {
+        "titre": "nervi palīdz",
+        "paragraphes": [
+          "hārvardā pirms izmēģinājuma eksāmena dažiem studentiem pateica, ka **nervi var viņiem palīdzēt** labāk izpildīt.",
+          "šī grupa **ieguva labāku atzīmi matemātikā** nekā grupa, kurai neko nepateica.",
+          "nemēģini atbrīvoties no nerviem: **izmanto tos**."
+        ]
+      },
+      "en": {
+        "titre": "nerves help",
+        "paragraphes": [
+          "at harvard, before a practice exam, some students were told that **nerves could help them** perform.",
+          "that group **got a better math score** than the group that was told nothing.",
+          "don't try to get rid of the nerves: **use them**."
+        ]
       }
     },
     {
@@ -315,6 +453,54 @@
           "la fuerza mental se construye con **pequeñas victorias** repetidas.",
           "por la noche, en vez de abrir tiktok, hago **la lección del día en Sophia**: historia, filosofía, ciencia, economía.",
           "**10 minutos y un quiz**: algo que empiezo y **termino**, todos los días."
+        ]
+      },
+      "hr": {
+        "titre": "treniraj svaki dan",
+        "paragraphes": [
+          "mentalna snaga gradi se **malim pobjedama** koje se ponavljaju.",
+          "navečer umjesto da otvorim tiktok radim **lekciju dana u aplikaciji Sophia**: povijest, filozofija, znanost, ekonomija.",
+          "**10 minuta i kviz**: nešto što počnem i **završim**, svaki dan."
+        ]
+      },
+      "sk": {
+        "titre": "trénuj každý deň",
+        "paragraphes": [
+          "mentálna sila sa buduje **malými víťazstvami**, ktoré sa opakujú.",
+          "večer namiesto otvárania tiktoku robím **lekciu dňa v aplikácii Sophia**: história, filozofia, veda, ekonómia.",
+          "**10 minút a kvíz**: niečo, čo začnem a **dokončím**, každý deň."
+        ]
+      },
+      "fi": {
+        "titre": "harjoittele joka päivä",
+        "paragraphes": [
+          "henkinen vahvuus rakentuu **pienistä voitoista**, jotka toistuvat.",
+          "iltaisin tiktokin avaamisen sijaan teen **päivän oppitunnin Sophia-sovelluksessa**: historiaa, filosofiaa, tiedettä, taloutta.",
+          "**10 minuuttia ja tietovisa**: jotain, minkä aloitan ja **lopetan**, joka päivä."
+        ]
+      },
+      "lt": {
+        "titre": "treniruokis kasdien",
+        "paragraphes": [
+          "psichinė stiprybė kuriama **mažomis pergalėmis**, kurios kartojasi.",
+          "vakare užuot atsidaręs tiktok atlieku **dienos pamoką Sophia programėlėje**: istorija, filosofija, mokslas, ekonomika.",
+          "**10 minučių ir viktorina**: kažkas, ką pradedu ir **baigiu**, kiekvieną dieną."
+        ]
+      },
+      "lv": {
+        "titre": "trenējies katru dienu",
+        "paragraphes": [
+          "garīgais spēks tiek veidots ar **maziem panākumiem**, kas atkārtojas.",
+          "vakarā tiktok vietā es veicu **dienas nodarbību Sophia lietotnē**: vēsture, filozofija, zinātne, ekonomika.",
+          "**10 minūtes un viktorīna**: kaut kas, ko sāku un **pabeidzu**, katru dienu."
+        ]
+      },
+      "en": {
+        "titre": "train every day",
+        "paragraphes": [
+          "mental strength is built with **small wins** that repeat.",
+          "at night, instead of opening tiktok, i do **the lesson of the day in the Sophia app**: history, philosophy, science, economics.",
+          "**10 minutes and a quiz**: something i start and **finish**, every day."
         ]
       }
     },
@@ -391,6 +577,54 @@
           "en michigan, unas personas tenían que dar **un discurso** casi sin tiempo para prepararlo.",
           "las que se hablaban **por su nombre**, como a otra persona, estaban **más tranquilas** y lo hicieron **mejor** que las que se decían «yo».",
           "esa pequeña distancia **te deja pensar**."
+        ]
+      },
+      "hr": {
+        "titre": "koristi svoje ime.",
+        "paragraphes": [
+          "u michiganu su neki ljudi morali održati **govor** gotovo bez vremena za pripremu.",
+          "oni koji su se obraćali **svojim imenom**, kao drugoj osobi, bili su **mirniji** i prošli **bolje** od onih koji su govorili „ja“.",
+          "ta mala distanca **dopušta ti razmišljati**."
+        ]
+      },
+      "sk": {
+        "titre": "použi svoje meno.",
+        "paragraphes": [
+          "v michigane mali niektorí ľudia predniesť **prejav** takmer bez času na prípravu.",
+          "tí, čo sa oslovovali **svojím menom**, ako inú osobu, boli **pokojnejší** a dopadli **lepšie** než tí, čo si hovorili „ja“.",
+          "táto malá vzdialenosť **ti dovolí premýšľať**."
+        ]
+      },
+      "fi": {
+        "titre": "käytä nimeäsi.",
+        "paragraphes": [
+          "michiganissa ihmisten piti pitää **puhe** lähes ilman valmisteluaikaa.",
+          "ne, jotka puhuttelivat itseään **omalla nimellään**, kuin toista ihmistä, olivat **rauhallisempia** ja onnistuivat **paremmin** kuin ne, jotka sanoivat «minä».",
+          "tuo pieni etäisyys **antaa sinun ajatella**."
+        ]
+      },
+      "lt": {
+        "titre": "naudok savo vardą.",
+        "paragraphes": [
+          "mičigane žmonės turėjo pasakyti **kalbą** beveik be laiko pasiruošti.",
+          "tie, kurie kreipėsi į save **savo vardu**, tarsi į kitą žmogų, buvo **ramesni** ir pasirodė **geriau** nei tie, kurie sakė «aš».",
+          "tas mažas atstumas **leidžia tau mąstyti**."
+        ]
+      },
+      "lv": {
+        "titre": "izmanto savu vārdu.",
+        "paragraphes": [
+          "mičiganā cilvēkiem bija jāsaka **runa** gandrīz bez sagatavošanās laika.",
+          "tie, kas uzrunāja sevi **savā vārdā**, kā citu cilvēku, bija **mierīgāki** un tika galā **labāk** nekā tie, kas teica «es».",
+          "šis mazais attālums **ļauj tev domāt**."
+        ]
+      },
+      "en": {
+        "titre": "use your name.",
+        "paragraphes": [
+          "in michigan, some people had to give **a speech** with almost no time to prepare.",
+          "those who addressed themselves **by their own name**, like another person, were **calmer** and did **better** than those who said \"i\".",
+          "that small distance **lets you think**."
         ]
       }
     },
@@ -471,6 +705,60 @@
           "nombra lo que sientes, **usa los nervios** y háblate como a un amigo.",
           "¿cuál vas a probar primero? comenta el número.",
           "guárdalo para **tu próximo día difícil**."
+        ]
+      },
+      "hr": {
+        "titre": "snaga se trenira.",
+        "paragraphes": [
+          "nitko se ne rađa jak: **vježba se**.",
+          "imenuj što osjećaš, **iskoristi nervozu** i govori sebi kao prijatelju.",
+          "koju ćeš prvu isprobati? napiši broj u komentaru.",
+          "spremi za **svoj sljedeći težak dan**."
+        ]
+      },
+      "sk": {
+        "titre": "sila sa trénuje.",
+        "paragraphes": [
+          "nikto sa nerodí silný: **cvičí sa**.",
+          "pomenuj, čo cítiš, **využi nervozitu** a hovor si ako priateľovi.",
+          "ktorú vyskúšaš ako prvú? napíš číslo do komentára.",
+          "ulož si to na **svoj ďalší ťažký deň**."
+        ]
+      },
+      "fi": {
+        "titre": "vahvuutta harjoitetaan.",
+        "paragraphes": [
+          "kukaan ei synny vahvana: **sitä harjoitellaan**.",
+          "nimeä tunteesi, **käytä jännitys** ja puhu itsellesi kuin ystävälle.",
+          "minkä kokeilet ensin? kommentoi numero.",
+          "tallenna **seuraavaa vaikeaa päivääsi** varten."
+        ]
+      },
+      "lt": {
+        "titre": "stiprybė lavinama.",
+        "paragraphes": [
+          "niekas negimsta stiprus: **ji lavinama**.",
+          "įvardyk, ką jauti, **panaudok nervus** ir kalbėk sau kaip draugui.",
+          "kurį išbandysi pirmą? parašyk numerį komentaruose.",
+          "išsaugok **kitai sunkiai dienai**."
+        ]
+      },
+      "lv": {
+        "titre": "spēku var trenēt.",
+        "paragraphes": [
+          "neviens nepiedzimst spēcīgs: **to trenē**.",
+          "nosauc, ko jūti, **izmanto nervus** un runā ar sevi kā ar draugu.",
+          "kuru izmēģināsi pirmo? uzraksti numuru komentāros.",
+          "saglabā **savai nākamajai grūtajai dienai**."
+        ]
+      },
+      "en": {
+        "titre": "strength is trained.",
+        "paragraphes": [
+          "nobody is born strong: **it's practiced**.",
+          "name what you feel, **use the nerves** and talk to yourself like a friend.",
+          "which one will you try first? comment the number.",
+          "save it for **your next hard day**."
         ]
       }
     }

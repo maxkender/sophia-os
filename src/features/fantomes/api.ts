@@ -52,3 +52,16 @@ export function useFantomes(): ReadonlyMap<string, Fantome> {
 
 /** Une ligne de compte fantôme : grisée (le badge garde l'icône lisible). */
 export const CLASSE_FANTOME = "opacity-60 grayscale";
+
+export type IssueRevenir = { ok: true; deja?: boolean } | { ok: false; error: string };
+
+/**
+ * Le posteur remet son compte fantôme en route (1136, `fantome_revenir`) : « I'm here, sorry, I can start ». Le
+ * compte redevient actif ; il reçoit des posts au tirage suivant. Refusé pour un compte coupé au Kill du samedi.
+ */
+export async function fantomeRevenir(compteId: string): Promise<IssueRevenir> {
+  const { data, error } = await supabase.rpc("fantome_revenir", { p_compte: compteId, p_raison: "posteur_revenu" });
+  if (error) throw error;
+  const r = (data ?? {}) as { ok?: boolean; deja?: boolean; error?: string };
+  return r.ok === false ? { ok: false, error: String(r.error ?? "erreur") } : { ok: true, ...(r.deja ? { deja: true } : {}) };
+}

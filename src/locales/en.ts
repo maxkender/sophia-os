@@ -7224,6 +7224,14 @@ export const en = {
           "Ghost since Wednesday {{date}}: never received a post (warm-up not finished). Set aside (no more posts, out of pods and stats), contract still open: it comes back if its file gets ready or its start is postponed, otherwise Saturday's Kill decides.",
       },
     },
+    fantomesPosteur: {
+      titre: "Your account {{handle}} is paused",
+      texte: "Nothing has been posted on this account since your start, so we paused it. Still with us? Tap the button to switch it back on.",
+      bouton: "I'm here, sorry, I can start",
+      revenu: "Welcome back! Your account is active again: your posts will show up here.",
+      coupe: "This account was closed on Saturday and can't come back. Write to us in Help.",
+      erreur: "Something went wrong. Try again, or write to us in Help.",
+    },
     etapes: {
       legende: "Stages: Account not created → Not warming up → Warming up → Ready → Posting · week N (Inactive: no post for over 4 days) → Ghost (set aside on Wednesday, nothing published) → Stopped / Dormant",
       filtre: "Stages",

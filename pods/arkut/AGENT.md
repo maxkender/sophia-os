@@ -188,6 +188,13 @@ sortie affichée.
    posé par `npm run source` entre deux bandes noires dans le 1920 × 1080 ;
    son sous-titre dans une boîte sombre : `boite: { couleur, zone }` sur
    `sous-titre` (la sienne gardée, prolongée si la traduction est plus large).
+   Faits le 18/12 : **ak-030** « your dreams don't live at home », **ak-031**
+   « I can do this » (@futureunreleased), **ak-032** « dream out loud ».
+   Ses cartes au pinceau rouge sur halo cyan (« LIVE YOUR LIFE TO THE
+   FULLEST », « TRUST YOUR GUT ») : `effacer` avec `rouge: true` (masque par
+   la teinte), `dilate` 12 à 14 et `lisser` 18 à 22 (flou large qui efface
+   les traces sur le dégradé), puis Mynerve rouge épaissie (`epais` 16), en
+   trois lignes courtes dans chaque langue.
    Jamais deux fois le même post. Seuls ses diaporamas comptent.
    Un sous-titre en italique : `italique: true`.
    Son feutre épais : `epais` (contour de la même couleur) sur `libre` ; un

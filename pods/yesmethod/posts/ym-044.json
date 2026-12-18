@@ -1,0 +1,608 @@
+{
+ "id": "ym-044",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@theyesmethod/photo/7563371374975225110",
+  "vues": 104900,
+  "publie_le": "2025-10-20",
+  "accroche": "Calories in Christmas tubes"
+ },
+ "titre": {
+  "en": "Calories in Christmas tubes",
+  "hu": "Kalóriák a karácsonyi tubusokban",
+  "sr": "Kalorije u božićnim tubama",
+  "it": "Calorie nei tubi di Natale",
+  "ro": "Calorii în tuburile de Crăciun",
+  "pt-BR": "Calorias nos tubos de Natal",
+  "tr": "Yılbaşı tüplerinin kalorileri"
+ },
+ "legendes": {
+  "en": "Christmas tubes, low to high 🎄\n\n#christmas #caloriedeficit #weightloss #chocolate #caloriecounting",
+  "hu": "karácsonyi tubusok, a legkevesebbtől 🎄\n\n#karacsony #kaloriadeficit #fogyas #csoki #kaloriaszamlalas",
+  "sr": "božićne tube, od najmanje 🎄\n\n#bozic #kalorijskideficit #mrsavljenje #cokolada #brojanjekalorija",
+  "it": "tubi di Natale, dal meno al più 🎄\n\n#natale #deficitcalorico #dimagrire #cioccolato #contarelecalorie",
+  "ro": "tuburi de Crăciun, de la mic la mare 🎄\n\n#craciun #deficitcaloric #slabire #ciocolata #numararecalorii",
+  "pt-BR": "tubos de Natal, do menor pro maior 🎄\n\n#natal #deficitcalorico #emagrecimento #chocolate #contagemdecalorias",
+  "tr": "yılbaşı tüpleri, azdan çoğa 🎄\n\n#noel #kaloriaçığı #zayıflama #çikolata #kalorisayma"
+ },
+ "musique": {
+  "titre": "Christmas Is Coming",
+  "url": "https://www.tiktok.com/music/christmas-is-coming-7167189298565875713"
+ },
+ "notes": "Post prouvé (règle du 9/12 : tous les posts, marques comprises) : « Calories in Christmas tubes, low to high » (104,9 k, 20/10/2025), ses 4 tubes. Remake SANS IA : ses slides gardées, les tubes à marque floutés, ses textes repeints à son rose uni et réécrits dans chaque langue, chaque tube nommé sans marque au-dessus de ses calories (gardées). Slide Calyra en 2e, entre ses deux slides (images/source/7588124463682604310/3.jpg, comme ym-021).",
+ "images": {
+  "images/source/7563371374975225110/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7563371374975225110",
+   "slide": 1
+  },
+  "images/source/7563371374975225110/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7563371374975225110",
+   "slide": 2
+  },
+  "images/source/7588124463682604310/3.jpg": {
+   "source": "sa slide (fond rose uni, sous la slide Calyra)",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7588124463682604310",
+   "slide": 3
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7563371374975225110/1.jpg",
+   "zones": [
+    {
+     "id": "fa0",
+     "type": "flou",
+     "box": [
+      60,
+      525,
+      430,
+      120
+     ]
+    },
+    {
+     "id": "fa1",
+     "type": "flou",
+     "box": [
+      60,
+      525,
+      430,
+      120
+     ]
+    },
+    {
+     "id": "fa2",
+     "type": "flou",
+     "box": [
+      60,
+      525,
+      430,
+      120
+     ]
+    },
+    {
+     "id": "fb0",
+     "type": "flou",
+     "box": [
+      540,
+      535,
+      440,
+      150
+     ]
+    },
+    {
+     "id": "fb1",
+     "type": "flou",
+     "box": [
+      540,
+      535,
+      440,
+      150
+     ]
+    },
+    {
+     "id": "fb2",
+     "type": "flou",
+     "box": [
+      540,
+      535,
+      440,
+      150
+     ]
+    },
+    {
+     "id": "fc0",
+     "type": "flou",
+     "box": [
+      90,
+      880,
+      420,
+      135
+     ]
+    },
+    {
+     "id": "fc1",
+     "type": "flou",
+     "box": [
+      90,
+      880,
+      420,
+      135
+     ]
+    },
+    {
+     "id": "fc2",
+     "type": "flou",
+     "box": [
+      90,
+      880,
+      420,
+      135
+     ]
+    },
+    {
+     "id": "fd0",
+     "type": "flou",
+     "box": [
+      570,
+      865,
+      430,
+      150
+     ]
+    },
+    {
+     "id": "fd1",
+     "type": "flou",
+     "box": [
+      570,
+      865,
+      430,
+      150
+     ]
+    },
+    {
+     "id": "fd2",
+     "type": "flou",
+     "box": [
+      570,
+      865,
+      430,
+      150
+     ]
+    },
+    {
+     "id": "et",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      40,
+      40,
+      1010,
+      410
+     ]
+    },
+    {
+     "id": "ek1",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      180,
+      700,
+      260,
+      70
+     ]
+    },
+    {
+     "id": "ek2",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      650,
+      700,
+      260,
+      70
+     ]
+    },
+    {
+     "id": "ek3",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      200,
+      1035,
+      260,
+      70
+     ]
+    },
+    {
+     "id": "ek4",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      650,
+      1035,
+      260,
+      70
+     ]
+    },
+    {
+     "id": "el",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      560,
+      1170,
+      440,
+      80
+     ]
+    },
+    {
+     "id": "t1",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      70,
+      50,
+      700,
+      80
+     ],
+     "taille": 64,
+     "pas": 1.0,
+     "largeur": 900,
+     "aligne": "gauche",
+     "retrait": 0
+    },
+    {
+     "id": "t2",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      60,
+      150,
+      960,
+      290
+     ],
+     "taille": 122,
+     "pas": 0.9,
+     "largeur": 980
+    },
+    {
+     "id": "lo",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      520,
+      1172,
+      520,
+      72
+     ],
+     "taille": 48,
+     "pas": 1.0,
+     "largeur": 560
+    },
+    {
+     "id": "k0",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      60,
+      690,
+      460,
+      120
+     ],
+     "taille": 40,
+     "pas": 1.15,
+     "largeur": 460
+    },
+    {
+     "id": "k1",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      530,
+      690,
+      460,
+      120
+     ],
+     "taille": 40,
+     "pas": 1.15,
+     "largeur": 460
+    },
+    {
+     "id": "k2",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      60,
+      1020,
+      460,
+      120
+     ],
+     "taille": 40,
+     "pas": 1.15,
+     "largeur": 460
+    },
+    {
+     "id": "k3",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      530,
+      1020,
+      460,
+      120
+     ],
+     "taille": 40,
+     "pas": 1.15,
+     "largeur": 460
+    }
+   ],
+   "en": {
+    "t1": "CALORIES IN",
+    "t2": "CHRISTMAS\nTUBES",
+    "lo": "LOW TO HIGH",
+    "k0": "MINT BUBBLY CHOC\n374 KCAL",
+    "k1": "MILK CHOC BUTTONS\n384 KCAL",
+    "k2": "WHITE CHOC BUTTONS\n433 KCAL",
+    "k3": "CANDY-COATED CHOCS\n565 KCAL"
+   },
+   "hu": {
+    "t1": "KALÓRIÁK A",
+    "t2": "KARÁCSONYI\nTUBUSOKBAN",
+    "lo": "KEVESEBBTŐL A TÖBBIG",
+    "k0": "MENTÁS BUBORÉKOS CSOKI\n374 KCAL",
+    "k1": "TEJCSOKI KORONGOK\n384 KCAL",
+    "k2": "FEHÉRCSOKI KORONGOK\n433 KCAL",
+    "k3": "CUKORBEVONATOS CSOKI\n565 KCAL"
+   },
+   "sr": {
+    "t1": "KALORIJE U",
+    "t2": "BOŽIĆNIM\nTUBAMA",
+    "lo": "OD MANJE KA VIŠE",
+    "k0": "ČOKOLADA S MENTOM\n374 KCAL",
+    "k1": "MLEČNA DUGMAD\n384 KCAL",
+    "k2": "BELA DUGMAD\n433 KCAL",
+    "k3": "ŠARENE ČOKO BOMBONE\n565 KCAL"
+   },
+   "it": {
+    "t1": "CALORIE NEI",
+    "t2": "TUBI DI\nNATALE",
+    "lo": "DAL MENO AL PIÙ",
+    "k0": "CIOCCOLATO ALLA MENTA\n374 KCAL",
+    "k1": "BOTTONCINI AL LATTE\n384 KCAL",
+    "k2": "BOTTONCINI BIANCHI\n433 KCAL",
+    "k3": "CONFETTI DI CIOCCOLATO\n565 KCAL"
+   },
+   "ro": {
+    "t1": "CALORII ÎN",
+    "t2": "TUBURILE\nDE CRĂCIUN",
+    "lo": "DE LA MIC LA MARE",
+    "k0": "CIOCOLATĂ CU MENTĂ\n374 KCAL",
+    "k1": "NASTURI CU LAPTE\n384 KCAL",
+    "k2": "NASTURI ALBI\n433 KCAL",
+    "k3": "DRAJEURI DE CIOCOLATĂ\n565 KCAL"
+   },
+   "pt-BR": {
+    "t1": "CALORIAS NOS",
+    "t2": "TUBOS DE\nNATAL",
+    "lo": "DO MENOR PRO MAIOR",
+    "k0": "CHOCOLATE DE MENTA\n374 KCAL",
+    "k1": "BOTÕES AO LEITE\n384 KCAL",
+    "k2": "BOTÕES BRANCOS\n433 KCAL",
+    "k3": "CONFEITOS DE CHOCOLATE\n565 KCAL"
+   },
+   "tr": {
+    "t1": "KALORİLER:",
+    "t2": "YILBAŞI\nTÜPLERİ",
+    "lo": "AZDAN ÇOĞA",
+    "k0": "NANELİ ÇİKOLATA\n374 KCAL",
+    "k1": "SÜTLÜ ÇİKOLATA DÜĞMELERİ\n384 KCAL",
+    "k2": "BEYAZ ÇİKOLATA DÜĞMELERİ\n433 KCAL",
+    "k3": "ŞEKER KAPLI ÇİKOLATA\n565 KCAL"
+   }
+  },
+  {
+   "image": "images/source/7588124463682604310/3.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      16,
+      330,
+      1048,
+      700
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      120,
+      1048,
+      240
+     ],
+     "taille": 82,
+     "pas": 1.2,
+     "largeur": 1040
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      90,
+      420,
+      900,
+      390
+     ]
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      16,
+      880,
+      1048,
+      250
+     ],
+     "taille": 58,
+     "pas": 1.36,
+     "largeur": 1000
+    }
+   ],
+   "en": {
+    "t": "How I check my day:\nmy plates",
+    "b": "I snap my plate in the Calyra app: it estimates the calories, protein, carbs and fat for me.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "hu": {
+    "t": "Így ellenőrzöm a napom: a tányéraimmal",
+    "b": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "sr": {
+    "t": "Ovako proveravam svoj dan: tanjirima",
+    "b": "Slikam tanjir u aplikaciji Calyra: ona mi proceni kalorije, proteine, ugljene hidrate i masti.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "it": {
+    "t": "Così controllo la mia giornata: i miei piatti",
+    "b": "Fotografo il piatto con l'app Calyra: stima per me calorie, proteine, carboidrati e grassi.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "Așa îmi verific ziua: farfuriile mele",
+    "b": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile, proteinele, carbohidrații și grăsimile.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "pt-BR": {
+    "t": "Assim eu confiro meu dia: meus pratos",
+    "b": "Tiro foto do prato no app Calyra: ele estima as calorias, proteínas, carboidratos e gorduras pra mim.",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos"
+    }
+   },
+   "tr": {
+    "t": "Günümü böyle kontrol ediyorum: tabaklarım",
+    "b": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kaloriyi, proteini, karbonhidratı ve yağı benim için tahmin ediyor.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7563371374975225110/2.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      20,
+      270,
+      1040,
+      740
+     ]
+    },
+    {
+     "id": "p1",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      30,
+      285,
+      1020,
+      350
+     ],
+     "taille": 74,
+     "pas": 0.92,
+     "largeur": 1000
+    },
+    {
+     "id": "p2",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      30,
+      700,
+      1020,
+      300
+     ],
+     "taille": 74,
+     "pas": 0.92,
+     "largeur": 1000
+    }
+   ],
+   "en": {
+    "p1": "Yes, it’s early to be talking Christmas food, but it’s on the shelves. Meaning: you’re buying it.",
+    "p2": "These posts are to enable you to make better choices during temptation."
+   },
+   "hu": {
+    "p1": "Igen, korai még a karácsonyi ételekről beszélni, de már a polcokon vannak. Vagyis megveszed őket.",
+    "p2": "Ezek a posztok abban segítenek, hogy jobban válassz, amikor jön a kísértés."
+   },
+   "sr": {
+    "p1": "Da, rano je za priču o božićnoj hrani, ali već je na policama. Znači, kupuješ je.",
+    "p2": "Ove objave su tu da ti pomognu da biraš bolje kad dođe iskušenje."
+   },
+   "it": {
+    "p1": "Sì, è presto per parlare di cibo natalizio, ma è già sugli scaffali. Quindi lo stai comprando.",
+    "p2": "Questi post servono ad aiutarti a scegliere meglio quando arriva la tentazione."
+   },
+   "ro": {
+    "p1": "Da, e devreme să vorbim de mâncarea de Crăciun, dar e deja pe rafturi. Adică o cumperi.",
+    "p2": "Postările astea te ajută să alegi mai bine când vine tentația."
+   },
+   "pt-BR": {
+    "p1": "Sim, é cedo pra falar de comida de Natal, mas já está nas prateleiras. Ou seja: você está comprando.",
+    "p2": "Esses posts são pra te ajudar a fazer escolhas melhores na hora da tentação."
+   },
+   "tr": {
+    "p1": "Evet, yılbaşı yiyeceklerinden bahsetmek için erken ama raflarda bile. Yani satın alıyorsun.",
+    "p2": "Bu paylaşımlar, cazibe anında daha iyi seçimler yapman için."
+   }
+  }
+ ]
+}

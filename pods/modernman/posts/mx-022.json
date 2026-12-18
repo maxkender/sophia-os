@@ -1,0 +1,1916 @@
+{
+ "id": "mx-022",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@the.modern.man/photo/7700666185985133846",
+  "vues": 34600,
+  "publie_le": "2026-10-25",
+  "accroche": "WHY YOUR NOSE LOOKS BIGGER THAN IT IS (The actual nose ideally isn't the issue)"
+ },
+ "papier": "images/source/7700666185985133846/papier.jpg",
+ "titre": {
+  "en": "Why your nose looks bigger than it is",
+  "hu": "Miért tűnik nagyobbnak az orrod",
+  "sr": "Zašto ti nos izgleda veći nego što jeste",
+  "it": "Perché il naso sembra più grande del vero",
+  "pt-BR": "Por que seu nariz parece maior do que é",
+  "tr": "Burnun neden olduğundan büyük görünür",
+  "de": "Warum deine Nase größer wirkt, als sie ist"
+ },
+ "legendes": {
+  "en": "It's judged against your face 🗿 #nose #faceharmony #mensgrooming #glowup #selfimprovement",
+  "hu": "Az arcodhoz mérik 🗿 #orr #archarmonia #ferfiapolas #glowup #onfejlesztes",
+  "sr": "Meri se prema licu 🗿 #nos #harmonijalica #muskanega #glowup #samorazvoj",
+  "it": "Si giudica rispetto al viso 🗿 #naso #armoniadelviso #curauomo #glowup #crescitapersonale",
+  "pt-BR": "É julgado pelo rosto 🗿 #nariz #harmoniafacial #cuidadosmasculinos #glowup #autocuidado",
+  "tr": "Yüzüne göre ölçülür 🗿 #burun #yüzuyumu #erkekbakımı #glowup #kişiselgelişim",
+  "de": "Gemessen am Gesicht 🗿 #nase #gesichtsharmonie #maennerpflege #glowup #selbstverbesserung"
+ },
+ "musique": {
+  "titre": "оригинальный звук",
+  "url": "https://www.tiktok.com/music/-7683563400764394270"
+ },
+ "notes": "Son post du 25/10 (34,6 k vues), 5 slides : couverture, BEFORE | AFTER, WHY IT LOOKS BIGGER (4 points), HOW TO FIX IT (4 points), fin. Son point 02 « Adapalene » (médicament, pods/CALYRA.md) remplacé par du rétinol cosmétique ; « Expect 8-12 weeks » retiré ; l'étiquette « Adapalene » de son tube floutée. Le point Calyra est AJOUTÉ en 5e, sur son papier recomposé, dans le gabarit de sa slide 4 (05 et 06, la vraie capture, SANS logo). Son @ de couverture effacé.",
+ "images": {
+  "images/source/7700666185985133846/1.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7700666185985133846",
+   "slide": 1
+  },
+  "images/source/7700666185985133846/2.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7700666185985133846",
+   "slide": 2
+  },
+  "images/source/7700666185985133846/3.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7700666185985133846",
+   "slide": 3
+  },
+  "images/source/7700666185985133846/4.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7700666185985133846",
+   "slide": 4
+  },
+  "images/source/7700666185985133846/5.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7700666185985133846",
+   "slide": 5
+  },
+  "images/source/7700666185985133846/papier.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7700666185985133846",
+   "slides": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7700666185985133846/1.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      105,
+      276,
+      870,
+      122
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      165,
+      459,
+      755,
+      122
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      255,
+      642,
+      565,
+      122
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      135,
+      787,
+      810,
+      60
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      395,
+      844,
+      285,
+      60
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      100,
+      1685,
+      330,
+      42
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      282,
+      1000,
+      540
+     ],
+     "taille": 157,
+     "espace": 0.05,
+     "pas": 1.166,
+     "lignes": 3,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      60,
+      793,
+      960,
+      120
+     ],
+     "taille": 47,
+     "espace": 0.06,
+     "pas": 1.21,
+     "lignes": 2,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "WHY YOUR *NOSE*\nLOOKS BIGGER\nTHAN IT IS",
+    "s": "(The actual nose ideally isn’t\nthe issue)",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "MIÉRT TŰNIK\nNAGYOBBNAK\nAZ *ORROD*?",
+    "s": "(Valószínűleg nem maga az orr\na gond)",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "ZAŠTO TI *NOS*\nIZGLEDA VEĆI\nNEGO ŠTO JESTE",
+    "s": "(Sam nos verovatno nije\nproblem)",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "PERCHÉ IL *NASO*\nSEMBRA PIÙ GRANDE\nDEL VERO",
+    "s": "(Il naso in sé probabilmente\nnon è il problema)",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "POR QUE SEU *NARIZ*\nPARECE MAIOR\nDO QUE É",
+    "s": "(O nariz em si provavelmente\nnão é o problema)",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "*BURNUN* NEDEN\nOLDUĞUNDAN BÜYÜK\nGÖRÜNÜR",
+    "s": "(Sorun büyük ihtimalle\nburnun kendisi değil)",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "WARUM DEINE *NASE*\nGRÖSSER WIRKT,\nALS SIE IST",
+    "s": "(Die Nase selbst ist meist\nnicht das Problem)",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7700666185985133846/2.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      35,
+      380,
+      500,
+      150
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      570,
+      390,
+      400,
+      145
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      280,
+      1532,
+      378,
+      56
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "w",
+     "type": "titre",
+     "box": [
+      40,
+      398,
+      480,
+      135
+     ],
+     "taille": 190,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "rouge"
+    },
+    {
+     "id": "r",
+     "type": "titre",
+     "box": [
+      578,
+      398,
+      480,
+      135
+     ],
+     "taille": 190,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      60,
+      1544,
+      592,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.03,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "droite",
+     "couleur": "grisfonce"
+    }
+   ],
+   "en": {
+    "w": "BEFORE",
+    "r": "AFTER",
+    "f": "SLIDE TO LEARN",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "w": "ELŐTTE",
+    "r": "UTÁNA",
+    "f": "LAPOZZ A MEGOLDÁSÉRT",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "w": "PRE",
+    "r": "POSLE",
+    "f": "PREVUCI DA SAZNAŠ",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "w": "PRIMA",
+    "r": "DOPO",
+    "f": "SCORRI PER SCOPRIRLO",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "w": "ANTES",
+    "r": "DEPOIS",
+    "f": "ARRASTE PARA APRENDER",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "w": "ÖNCE",
+    "r": "SONRA",
+    "f": "ÖĞRENMEK İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "w": "VORHER",
+    "r": "NACHHER",
+    "f": "WISCH WEITER ZUM LERNEN",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7700666185985133846/3.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      30,
+      274,
+      1015,
+      108
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      40,
+      430,
+      684,
+      56
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      40,
+      500,
+      684,
+      195
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      40,
+      717,
+      684,
+      56
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      40,
+      788,
+      684,
+      252
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      40,
+      1055,
+      684,
+      56
+     ]
+    },
+    {
+     "id": "e8",
+     "type": "efface",
+     "box": [
+      40,
+      1125,
+      684,
+      160
+     ]
+    },
+    {
+     "id": "e9",
+     "type": "efface",
+     "box": [
+      40,
+      1295,
+      684,
+      56
+     ]
+    },
+    {
+     "id": "e10",
+     "type": "efface",
+     "box": [
+      40,
+      1366,
+      722,
+      205
+     ]
+    },
+    {
+     "id": "e11",
+     "type": "efface",
+     "box": [
+      260,
+      1598,
+      492,
+      44
+     ]
+    },
+    {
+     "id": "e12",
+     "type": "efface",
+     "box": [
+      340,
+      1658,
+      330,
+      44
+     ]
+    },
+    {
+     "id": "e13",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      280,
+      1000,
+      110
+     ],
+     "taille": 136,
+     "espace": 0.05,
+     "lignes": 1,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      49,
+      442,
+      680,
+      64
+     ],
+     "taille": 46,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      83,
+      507,
+      640,
+      230
+     ],
+     "taille": 39.5,
+     "pas": 1.29,
+     "lignes": 4,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      49,
+      729,
+      680,
+      64
+     ],
+     "taille": 46,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      79,
+      795,
+      640,
+      286
+     ],
+     "taille": 39.5,
+     "pas": 1.29,
+     "lignes": 5,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h3",
+     "type": "sous",
+     "box": [
+      49,
+      1067,
+      680,
+      64
+     ],
+     "taille": 46,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b3",
+     "type": "corps",
+     "box": [
+      79,
+      1132,
+      640,
+      181
+     ],
+     "taille": 39.5,
+     "pas": 1.35,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h4",
+     "type": "sous",
+     "box": [
+      49,
+      1307,
+      680,
+      64
+     ],
+     "taille": 46,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b4",
+     "type": "corps",
+     "box": [
+      83,
+      1373,
+      640,
+      240
+     ],
+     "taille": 39.5,
+     "pas": 1.35,
+     "lignes": 4,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      265,
+      1605,
+      465,
+      110
+     ],
+     "taille": 42,
+     "espace": 0.025,
+     "pas": 1.3,
+     "lignes": 2,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "grisfonce"
+    }
+   ],
+   "en": {
+    "t": "WHY IT LOOKS BIGGER",
+    "f": "SLIDE TO MAKE YOURS\nLOOK SMALLER",
+    "h1": "01 / *Ratio*",
+    "h2": "02 / *Pores*",
+    "h3": "03 / *Maxilla*",
+    "h4": "04 / *Infraorbitals*",
+    "b1": "The brain judges every feature\nagainst the rest of the face\n(configural processing). Nose size\nis a ratio.",
+    "b2": "Androgens drive oil output. Oil\nmixes with dead skin and stretches\nthe follicle. The plug oxidises dark,\nand shine scatters light across the\ntip, so it reads wider and rougher.",
+    "b3": "A recessed upper jaw removes the\nsupport under the nose, so it\nprojects more.",
+    "b4": "A flat infraorbital rim removes the\ncheek line beside the nose. The eye\nfalls into shadow and the nose is all\nthat sticks out.",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "MIÉRT TŰNIK NAGYOBBNAK",
+    "f": "LAPOZZ, ÉS KISEBBNEK\nTŰNIK A TIÉD",
+    "h1": "01 / *Arány*",
+    "h2": "02 / *Pórusok*",
+    "h3": "03 / *Felső állcsont*",
+    "h4": "04 / *Szem alatti perem*",
+    "b1": "Az agy minden vonást az arc többi részéhez mér (konfigurális feldolgozás). Az orr mérete arány.",
+    "b2": "Az androgének fokozzák a faggyút, ami elhalt bőrrel keveredve kitágítja a tüszőt. A dugó sötétre oxidálódik, a fény szétszóródik az orrhegyen: szélesebbnek, durvábbnak hat.",
+    "b3": "A hátrébb álló felső állcsont elveszi az orr alatti támaszt, így az orr jobban kiugrik.",
+    "b4": "A lapos szem alatti perem eltünteti az orr melletti arcvonalat. A szem árnyékba kerül, és csak az orr áll ki.",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "ZAŠTO IZGLEDA VEĆI",
+    "f": "PREVUCI DA TVOJ\nIZGLEDA MANJI",
+    "h1": "01 / *Odnos*",
+    "h2": "02 / *Pore*",
+    "h3": "03 / *Gornja vilica*",
+    "h4": "04 / *Ispod očiju*",
+    "b1": "Mozak svaku crtu meri u odnosu na ostatak lica (konfiguraciona obrada). Veličina nosa je odnos.",
+    "b2": "Androgeni pojačavaju lučenje sebuma. Sebum se meša s mrtvom kožom i širi folikul. Čep oksidiše i tamni, a sjaj rasipa svetlo po vrhu, pa nos deluje širi i grublji.",
+    "b3": "Uvučena gornja vilica uklanja oslonac ispod nosa, pa on više štrči.",
+    "b4": "Ravan rub ispod očiju briše liniju obraza pored nosa. Oko pada u senku i samo nos štrči.",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "PERCHÉ SEMBRA PIÙ GRANDE",
+    "f": "SCORRI PER FARLO\nSEMBRARE PIÙ PICCOLO",
+    "h1": "01 / *Proporzione*",
+    "h2": "02 / *Pori*",
+    "h3": "03 / *Mascellare*",
+    "h4": "04 / *Infraorbitali*",
+    "b1": "Il cervello giudica ogni tratto rispetto al resto del viso (elaborazione configurale). La misura del naso è una proporzione.",
+    "b2": "Gli androgeni aumentano il sebo. Il sebo si mescola alla pelle morta e dilata il follicolo. Il tappo si ossida e scurisce, e la lucidità sparge luce sulla punta: sembra più largo e ruvido.",
+    "b3": "Una mascella superiore arretrata toglie il sostegno sotto il naso, che sporge di più.",
+    "b4": "Un bordo infraorbitale piatto cancella la linea della guancia accanto al naso. L'occhio va in ombra e sporge solo il naso.",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "POR QUE PARECE MAIOR",
+    "f": "DESLIZE PARA O SEU\nPARECER MENOR",
+    "h1": "01 / *Proporção*",
+    "h2": "02 / *Poros*",
+    "h3": "03 / *Maxila*",
+    "h4": "04 / *Infraorbitais*",
+    "b1": "O cérebro julga cada traço em relação ao resto do rosto (processamento configural). Tamanho do nariz é proporção.",
+    "b2": "Andrógenos aumentam a oleosidade. O óleo se mistura à pele morta e dilata o folículo. O tampão oxida e escurece, e o brilho espalha luz na ponta: parece mais largo e áspero.",
+    "b3": "Uma maxila recuada tira o apoio embaixo do nariz, que se projeta mais.",
+    "b4": "Uma borda infraorbital plana apaga a linha da bochecha ao lado do nariz. O olho fica na sombra e só o nariz se destaca.",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "NEDEN BÜYÜK GÖRÜNÜR",
+    "f": "SENİNKİ KÜÇÜK\nGÖRÜNSÜN, KAYDIR",
+    "h1": "01 / *Oran*",
+    "h2": "02 / *Gözenekler*",
+    "h3": "03 / *Üst çene*",
+    "h4": "04 / *Göz altı kemiği*",
+    "b1": "Beyin her hattı yüzün geri kalanına göre değerlendirir (yapısal işleme). Burun boyutu bir orandır.",
+    "b2": "Androjenler yağ üretimini artırır. Yağ ölü deriyle karışır ve folikülü genişletir. Tıkaç oksitlenip koyulaşır, parlaklık uçtaki ışığı dağıtır; burun daha geniş ve pürüzlü görünür.",
+    "b3": "Geride duran üst çene burnun altındaki desteği alır, burun daha çok öne çıkar.",
+    "b4": "Düz bir göz altı kenarı burnun yanındaki elmacık hattını siler. Göz gölgede kalır, öne çıkan tek şey burun olur.",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "WARUM SIE GRÖSSER WIRKT",
+    "f": "WISCHE, DAMIT DEINE\nKLEINER WIRKT",
+    "h1": "01 / *Verhältnis*",
+    "h2": "02 / *Poren*",
+    "h3": "03 / *Oberkiefer*",
+    "h4": "04 / *Augenrand*",
+    "b1": "Das Gehirn bewertet jedes Merkmal im Verhältnis zum Rest des Gesichts (konfigurale Verarbeitung). Nasengröße ist ein Verhältnis.",
+    "b2": "Androgene treiben die Talgproduktion. Talg mischt sich mit abgestorbener Haut und dehnt den Follikel. Der Pfropf oxidiert dunkel, Glanz streut Licht über die Spitze: Sie wirkt breiter und rauer.",
+    "b3": "Ein zurückliegender Oberkiefer nimmt der Nase den Halt von unten, sie ragt mehr hervor.",
+    "b4": "Ein flacher Augenrand löscht die Wangenlinie neben der Nase. Das Auge fällt in Schatten, und nur die Nase ragt heraus.",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7700666185985133846/4.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      200,
+      272,
+      760,
+      112
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      40,
+      424,
+      700,
+      56
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      40,
+      486,
+      700,
+      225
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      40,
+      722,
+      700,
+      56
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      40,
+      786,
+      700,
+      265
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      40,
+      1066,
+      700,
+      56
+     ]
+    },
+    {
+     "id": "e8",
+     "type": "efface",
+     "box": [
+      40,
+      1128,
+      700,
+      140
+     ]
+    },
+    {
+     "id": "e9",
+     "type": "efface",
+     "box": [
+      40,
+      1279,
+      700,
+      56
+     ]
+    },
+    {
+     "id": "e10",
+     "type": "efface",
+     "box": [
+      40,
+      1342,
+      700,
+      226
+     ]
+    },
+    {
+     "id": "e11",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      280,
+      1000,
+      110
+     ],
+     "taille": 136,
+     "espace": 0.05,
+     "lignes": 1,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "fl1",
+     "type": "flou",
+     "box": [
+      1012,
+      932,
+      56,
+      50
+     ]
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      49,
+      439,
+      680,
+      55
+     ],
+     "taille": 39.5,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      85,
+      493,
+      630,
+      271
+     ],
+     "taille": 37,
+     "pas": 1.303,
+     "lignes": 5,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      49,
+      737,
+      680,
+      55
+     ],
+     "taille": 39.5,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      81,
+      793,
+      630,
+      302
+     ],
+     "taille": 37,
+     "pas": 1.216,
+     "lignes": 6,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h3",
+     "type": "sous",
+     "box": [
+      49,
+      1081,
+      680,
+      55
+     ],
+     "taille": 39.5,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b3",
+     "type": "corps",
+     "box": [
+      82,
+      1135,
+      630,
+      161
+     ],
+     "taille": 37,
+     "pas": 1.27,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h4",
+     "type": "sous",
+     "box": [
+      49,
+      1294,
+      680,
+      55
+     ],
+     "taille": 39.5,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b4",
+     "type": "corps",
+     "box": [
+      85,
+      1349,
+      630,
+      264
+     ],
+     "taille": 37,
+     "pas": 1.27,
+     "lignes": 5,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "e_btn",
+     "type": "efface",
+     "box": [
+      243,
+      1590,
+      594,
+      108
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "btn",
+     "type": "sous",
+     "box": [
+      252,
+      1595,
+      576,
+      98
+     ],
+     "taille": 42,
+     "espace": 0.03,
+     "pas": 1.25,
+     "lignes": 2,
+     "couleur": "blanc",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "centre",
+     "remplir": false,
+     "souligne": true
+    }
+   ],
+   "en": {
+    "t": "HOW TO FIX IT",
+    "btn": "SLIDE FOR YOUR PLATE",
+    "h1": "01 / *Dissolve the plug*",
+    "h2": "02 / *Retinol*",
+    "h3": "03 / *Support the midface*",
+    "h4": "04 / *Light the rim*",
+    "b1": "Oil-cleanse the nose for 60 seconds on dry\nskin. Oil dissolves oxidised sebum. Follow\nwith a 2% salicylic acid leave-on 3-4 nights\na week. It's oil-soluble, so it goes inside the\npore.",
+    "b2": "Retinol 0.3%, a pea-sized amount, 3 nights a week at first. It speeds how skin cells shed around the pore rim. Use SPF daily. Alternate nights with the BHA; never stack them.",
+    "b3": "Full tongue on the palate, including the\nback third. Lips sealed, nose breathing.\nChew evenly on both sides.",
+    "b4": "Morning vitamin C plus SPF protects the\ncollagen around the infraorbitals. Sleep\nwith your head raised to cut morning\nfluid. Use front light so the eye socket\ndoesn't fall into shadow.",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍGY JAVÍTSD",
+    "btn": "LAPOZZ A TÁNYÉRODÉRT",
+    "h1": "01 / *Oldd fel a dugót*",
+    "h2": "02 / *Retinol*",
+    "h3": "03 / *Támaszd meg a középarcot*",
+    "h4": "04 / *Világítsd meg a peremet*",
+    "b1": "Olajos tisztítás az orron 60 másodpercig, száraz bőrön. Az olaj feloldja az oxidált faggyút. Utána 2%-os szalicilsav heti 3-4 este. Zsírban oldódik, így a pórusba jut.",
+    "b2": "0,3%-os retinol, borsónyi adag, eleinte heti 3 este. Gyorsítja a sejtek leválását a pórus peremén. Napi SPF. Váltogasd a BHA-val, soha ne együtt.",
+    "b3": "Teljes nyelv a szájpadláson, a hátsó harmadot is. Csukott ajak, orrlégzés. Rágj egyenletesen mindkét oldalon.",
+    "b4": "Reggel C-vitamin és SPF védi a kollagént a szem alatti peremen. Emelt fejjel aludj a reggeli duzzanat ellen. Szemből jövő fény, hogy a szemüreg ne kerüljön árnyékba.",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO DA POPRAVIŠ",
+    "btn": "PREVUCI ZA SVOJ TANJIR",
+    "h1": "01 / *Rastvori čep*",
+    "h2": "02 / *Retinol*",
+    "h3": "03 / *Podrži srednji deo lica*",
+    "h4": "04 / *Osvetli rub*",
+    "b1": "Očisti nos uljem 60 sekundi na suvoj koži. Ulje rastvara oksidisani sebum. Zatim 2% salicilna kiselina 3-4 večeri nedeljno. Rastvorljiva je u masti, pa ulazi u poru.",
+    "b2": "Retinol 0,3%, količina zrna graška, u početku 3 večeri nedeljno. Ubrzava ljuštenje ćelija oko pore. SPF svaki dan. Smenjuj ga sa BHA, nikad zajedno.",
+    "b3": "Ceo jezik na nepcu, i zadnja trećina. Zatvorene usne, disanje na nos. Žvaći ravnomerno na obe strane.",
+    "b4": "Jutarnji vitamin C i SPF štite kolagen ispod očiju. Spavaj s podignutom glavom protiv jutarnjeg otoka. Svetlo spreda, da očna duplja ne padne u senku.",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME SISTEMARLO",
+    "btn": "SCORRI PER IL TUO PIATTO",
+    "h1": "01 / *Sciogli il tappo*",
+    "h2": "02 / *Retinolo*",
+    "h3": "03 / *Sostieni il medio viso*",
+    "h4": "04 / *Illumina il bordo*",
+    "b1": "Detergi il naso con olio per 60 secondi a pelle asciutta. L'olio scioglie il sebo ossidato. Poi acido salicilico al 2% 3-4 sere a settimana. È liposolubile, quindi entra nel poro.",
+    "b2": "Retinolo 0,3%, quanto un pisello, all'inizio 3 sere a settimana. Accelera il ricambio delle cellule intorno al poro. SPF ogni giorno. Alternalo al BHA, mai insieme.",
+    "b3": "Lingua tutta sul palato, anche il terzo posteriore. Labbra chiuse, respiro dal naso. Mastica in modo uguale sui due lati.",
+    "b4": "Vitamina C al mattino più SPF proteggono il collagene sotto gli occhi. Dormi con la testa alta contro il gonfiore. Luce frontale, così l'orbita non va in ombra.",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO RESOLVER",
+    "btn": "ARRASTE PARA O SEU PRATO",
+    "h1": "01 / *Dissolva o tampão*",
+    "h2": "02 / *Retinol*",
+    "h3": "03 / *Apoie o terço médio*",
+    "h4": "04 / *Ilumine a borda*",
+    "b1": "Limpe o nariz com óleo por 60 segundos na pele seca. O óleo dissolve o sebo oxidado. Depois, ácido salicílico 2% 3-4 noites por semana. É lipossolúvel, então entra no poro.",
+    "b2": "Retinol 0,3%, um grão de ervilha, 3 noites por semana no início. Acelera a renovação das células ao redor do poro. FPS todo dia. Alterne com o BHA, nunca juntos.",
+    "b3": "Língua inteira no céu da boca, incluindo o terço de trás. Lábios fechados, respiração nasal. Mastigue igual dos dois lados.",
+    "b4": "Vitamina C de manhã com FPS protege o colágeno abaixo dos olhos. Durma com a cabeça elevada contra o inchaço. Luz de frente, para a órbita não cair na sombra.",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "NASIL DÜZELTİLİR",
+    "btn": "TABAĞIN İÇİN KAYDIR",
+    "h1": "01 / *Tıkacı çöz*",
+    "h2": "02 / *Retinol*",
+    "h3": "03 / *Orta yüzü destekle*",
+    "h4": "04 / *Kenarı aydınlat*",
+    "b1": "Kuru ciltte burnu 60 saniye yağla temizle. Yağ, oksitlenmiş sebumu çözer. Ardından haftada 3-4 gece %2 salisilik asit. Yağda çözünür, gözeneğin içine girer.",
+    "b2": "%0,3 retinol, bezelye kadar, başta haftada 3 gece. Gözenek çevresindeki hücre yenilenmesini hızlandırır. Her gün SPF. BHA ile dönüşümlü kullan, asla birlikte.",
+    "b3": "Dilin tamamı damakta, arka üçte bir dahil. Dudaklar kapalı, burundan nefes. İki tarafta eşit çiğne.",
+    "b4": "Sabah C vitamini ve SPF göz altındaki kolajeni korur. Sabah şişliği için başın yüksekte uyu. Önden ışık al, göz çukuru gölgeye düşmesin.",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SO GEHST DU ES AN",
+    "btn": "WISCH WEITER ZU DEINEM TELLER",
+    "h1": "01 / *Pfropf lösen*",
+    "h2": "02 / *Retinol*",
+    "h3": "03 / *Mittelgesicht stützen*",
+    "h4": "04 / *Augenrand aufhellen*",
+    "b1": "Nase 60 Sekunden auf trockener Haut mit Öl reinigen. Öl löst oxidierten Talg. Danach 2% Salicylsäure an 3-4 Abenden pro Woche. Fettlöslich, also geht sie in die Pore.",
+    "b2": "Retinol 0,3%, erbsengroß, anfangs 3 Abende pro Woche. Beschleunigt die Zellerneuerung am Porenrand. Täglich LSF. Im Wechsel mit dem BHA, nie zusammen.",
+    "b3": "Ganze Zunge an den Gaumen, auch das hintere Drittel. Lippen zu, Nasenatmung. Gleichmäßig auf beiden Seiten kauen.",
+    "b4": "Morgens Vitamin C plus LSF schützt das Kollagen am Augenrand. Mit erhöhtem Kopf schlafen gegen Morgenschwellung. Licht von vorn, damit die Augenhöhle nicht im Schatten liegt.",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "ajoutee": true,
+   "fond": "images/source/7700666185985133846/papier.jpg",
+   "zones": [
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      280,
+      1000,
+      110
+     ],
+     "taille": 136,
+     "espace": 0.05,
+     "lignes": 1,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      49,
+      478,
+      600,
+      64
+     ],
+     "taille": 46,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      83,
+      540,
+      580,
+      174
+     ],
+     "taille": 39.5,
+     "pas": 1.29,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      49,
+      798,
+      600,
+      64
+     ],
+     "taille": 46,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      83,
+      860,
+      580,
+      342
+     ],
+     "taille": 39.5,
+     "pas": 1.29,
+     "lignes": 6,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      660,
+      470,
+      420,
+      1040
+     ],
+     "rotation": -3
+    },
+    {
+     "id": "pbtn",
+     "type": "piece",
+     "box": [
+      243,
+      1590,
+      594,
+      109
+     ],
+     "de": "images/source/7700666185985133846/4.jpg"
+    },
+    {
+     "id": "e_btn",
+     "type": "efface",
+     "box": [
+      243,
+      1590,
+      594,
+      108
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "btn",
+     "type": "sous",
+     "box": [
+      252,
+      1595,
+      576,
+      98
+     ],
+     "taille": 42,
+     "espace": 0.03,
+     "pas": 1.25,
+     "lignes": 2,
+     "couleur": "blanc",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "centre",
+     "remplir": false,
+     "souligne": true
+    }
+   ],
+   "en": {
+    "t": "FEED YOUR *SKIN*",
+    "h1": "05 / *Protein every meal*",
+    "b1": "Skin is rebuilt from protein. Spread it across your meals, not just dinner.",
+    "h2": "06 / *Know your plate*",
+    "b2": "I snap my meals in the Calyra app: it estimates the calories, protein, carbs and fat from the photo.",
+    "btn": "SAVE THIS AND START TODAY",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "TÁPLÁLD A *BŐRÖD*",
+    "h1": "05 / *Mindig fehérje*",
+    "b1": "A bőr fehérjéből épül újra. Oszd el az étkezéseid között, ne csak vacsorára.",
+    "h2": "06 / *Tudd, mit eszel*",
+    "b2": "Lefotózom az ételeimet a Calyra alkalmazásban: a fotóból megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "btn": "MENTSD EL, ÉS KEZDD EL MA",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "HRANI SVOJU *KOŽU*",
+    "h1": "05 / *Uvek protein*",
+    "b1": "Koža se obnavlja od proteina. Rasporedi ga kroz obroke, ne samo uz večeru.",
+    "h2": "06 / *Znaj šta jedeš*",
+    "b2": "Slikam obroke u aplikaciji Calyra: sa fotografije procenjuje kalorije, proteine, ugljene hidrate i masti.",
+    "btn": "SAČUVAJ I POČNI DANAS",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "NUTRI LA TUA *PELLE*",
+    "h1": "05 / *Sempre proteine*",
+    "b1": "La pelle si rifà con le proteine. Distribuiscile nei pasti, non solo a cena.",
+    "h2": "06 / *Sappi cosa mangi*",
+    "b2": "Fotografo i miei pasti con l'app Calyra: dalla foto stima calorie, proteine, carboidrati e grassi.",
+    "btn": "SALVALO E INIZIA OGGI",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "ALIMENTE SUA *PELE*",
+    "h1": "05 / *Sempre proteína*",
+    "b1": "A pele se refaz com proteína. Divida entre as refeições, não só no jantar.",
+    "h2": "06 / *Saiba o que come*",
+    "b2": "Fotografo minhas refeições no app Calyra: pela foto, ele estima as calorias, proteínas, carboidratos e gorduras.",
+    "btn": "SALVE E COMECE HOJE",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "t": "CİLDİNİ *BESLE*",
+    "h1": "05 / *Her öğünde protein*",
+    "b1": "Cilt proteinle yenilenir. Sadece akşam yemeğine değil, tüm öğünlere yay.",
+    "h2": "06 / *Tabağını bil*",
+    "b2": "Öğünlerimi Calyra uygulamasıyla fotoğraflıyorum: fotoğraftan kaloriyi, proteini, karbonhidratı ve yağı tahmin ediyor.",
+    "btn": "KAYDET VE BUGÜN BAŞLA",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   },
+   "de": {
+    "t": "NÄHRE DEINE *HAUT*",
+    "h1": "05 / *Immer Eiweiß*",
+    "b1": "Haut erneuert sich aus Eiweiß. Verteile es über deine Mahlzeiten, nicht nur abends.",
+    "h2": "06 / *Dein Teller*",
+    "b2": "Ich fotografiere meine Mahlzeiten mit der Calyra-App: Sie schätzt anhand des Fotos Kalorien, Protein, Kohlenhydrate und Fett.",
+    "btn": "SPEICHERN UND HEUTE STARTEN",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER",
+    "carte": {
+     "mois": "Februar 2026",
+     "jours": [
+      "MO",
+      "DI",
+      "MI",
+      "DO",
+      "FR",
+      "SA",
+      "SO"
+     ],
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate",
+     "micronutriments": "Mikronährstoffe",
+     "voir_tout": "Alle",
+     "calcium": "Calcium"
+    }
+   }
+  },
+  {
+   "image": "images/source/7700666185985133846/5.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      270,
+      465,
+      535,
+      108
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      185,
+      624,
+      705,
+      108
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      152,
+      783,
+      768,
+      108
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      495,
+      943,
+      85,
+      105
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      180,
+      1174,
+      705,
+      125
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      130,
+      1421,
+      818,
+      250
+     ]
+    },
+    {
+     "id": "e8",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      471,
+      1000,
+      640
+     ],
+     "taille": 136,
+     "espace": 0.01,
+     "pas": 1.17,
+     "lignes": 4,
+     "valign": "haut"
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      80,
+      1180,
+      920,
+      130
+     ],
+     "taille": 40,
+     "espace": 0.08,
+     "pas": 1.75,
+     "lignes": 2,
+     "couleur": "rouge",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "fo",
+     "type": "sous",
+     "box": [
+      100,
+      1475,
+      880,
+      200
+     ],
+     "taille": 56,
+     "espace": 0.07,
+     "pas": 1.7,
+     "lignes": 2,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "NOSE SIZE IS\nJUDGED AGAINST\nTHE FACE AROUND\nIT",
+    "r": "(SEND THIS TO YOUR FRIEND\nWITH A BIG NOSE)",
+    "fo": "FOLLOW\n*FOR MORE*",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "AZ ORR MÉRETÉT\nAZ ARC TÖBBI\nRÉSZÉHEZ\nMÉRJÜK",
+    "r": "(KÜLDD EL A NAGY ORRÚ\nBARÁTODNAK)",
+    "fo": "KÖVESS\n*TÖBBÉRT*",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "VELIČINU NOSA\nMERIMO PREMA\nLICU OKO\nNJEGA",
+    "r": "(POŠALJI OVO DRUGU\nSA VELIKIM NOSOM)",
+    "fo": "ZAPRATI\n*ZA JOŠ*",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "IL NASO SI\nGIUDICA RISPETTO\nAL VISO INTORNO",
+    "r": "(MANDALO ALL'AMICO\nCOL NASO GRANDE)",
+    "fo": "SEGUI\n*PER ALTRO*",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "O TAMANHO DO NARIZ\nÉ JULGADO PELO\nROSTO EM\nVOLTA DELE",
+    "r": "(MANDE PARA O SEU AMIGO\nDE NARIZ GRANDE)",
+    "fo": "SIGA\n*PARA MAIS*",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "BURNUN BOYUTU\nETRAFINDAKİ YÜZE\nGÖRE ÖLÇÜLÜR",
+    "r": "(BUNU BURNU BÜYÜK\nARKADAŞINA GÖNDER)",
+    "fo": "DAHA FAZLASI İÇİN\n*TAKİP ET*",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "NASENGRÖSSE\nWIRD AM GESICHT\nDRUMHERUM\nGEMESSEN",
+    "r": "(SCHICK DAS DEINEM FREUND\nMIT DER GROSSEN NASE)",
+    "fo": "FOLG MIR\n*FÜR MEHR*",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  }
+ ]
+}

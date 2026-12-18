@@ -97,3 +97,23 @@ describe("Inactive et temps restant du warm-up", () => {
     expect(tempsRestant("2026-10-27T08:00:00Z", MAINTENANT)).toEqual({ jours: 0, heures: 0 });
   });
 });
+
+describe("fantôme (1129, 1132)", () => {
+  it("un compte inactif fantôme : Ghost, avec son mercredi, même marqué arrêté en cohorte", () => {
+    expect(etape({ ...base, isActive: false, fantomeDepuis: "2026-12-16" })).toEqual({
+      etape: "ghost",
+      semaine: null,
+      fantomeDepuis: "2026-12-16",
+    });
+    expect(etape({ ...base, isActive: false, arrete: true, fantomeDepuis: "2026-12-16" }).etape).toBe("ghost");
+  });
+
+  it("sans fantôme, rien ne change : Dormant ou Stopped", () => {
+    expect(etape({ ...base, isActive: false, fantomeDepuis: null }).etape).toBe("dormant");
+    expect(etape({ ...base, isActive: false, arrete: true }).etape).toBe("stopped");
+  });
+
+  it("compté à part", () => {
+    expect(compterEtapes([{ etape: "ghost", semaine: null }]).ghost).toBe(1);
+  });
+});

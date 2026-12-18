@@ -19,7 +19,8 @@
     "de": "seltsame gewohnheiten, die eigentlich depression sind",
     "el": "παράξενες συνήθειες που στην πραγματικότητα είναι κατάθλιψη",
     "es-419": "hábitos raros que en realidad son depresión",
-    "sk": "zvláštne zvyky, ktoré sú v skutočnosti depresia"
+    "sk": "zvláštne zvyky, ktoré sú v skutočnosti depresia",
+    "cs": "divné zvyky, které jsou ve skutečnosti deprese"
   },
   "legendes": {
     "fr": "courage <3\n\n#santementale #pourtoi",
@@ -33,7 +34,8 @@
     "de": "kopf hoch <3\n\n#mentalegesundheit #fyp",
     "el": "κουράγιο <3\n\n#ψυχικήυγεία #fyp",
     "es-419": "ánimo <3\n\n#saludmental #parati",
-    "sk": "drž sa <3\n\n#dusevnezdravie #fyp"
+    "sk": "drž sa <3\n\n#dusevnezdravie #fyp",
+    "cs": "drž se <3\n\n#dusevnizdravi #fyp"
   },
   "musique": {
     "titre": "Heart To Heart - Mac DeMarco",
@@ -145,10 +147,10 @@
       },
       "de": {
         "t": "seltsame gewohnheiten, die eigentlich depression sind",
-        "s": "von einem\nmädchen, das\ndas durchgemacht hat"
+        "s": "von einem mädchen, das\ndas durchgemacht hat"
       },
       "el": {
-        "t": "παράξενες συνήθειες που στην πραγματικότητα\nείναι κατάθλιψη",
+        "t": "παράξενες συνήθειες που στην πραγματικότητα είναι κατάθλιψη",
         "s": "από ένα κορίτσι που\nτο έχει περάσει"
       },
       "es-419": {
@@ -158,6 +160,10 @@
       "sk": {
         "t": "zvláštne zvyky, ktoré sú v skutočnosti depresia",
         "s": "od dievčaťa, ktoré\nsi tým prešlo"
+      },
+      "cs": {
+        "t": "divné zvyky, které jsou ve skutečnosti deprese",
+        "s": "od holky, která\ntím prošla"
       }
     },
     {
@@ -209,7 +215,7 @@
       },
       "de": {
         "t": "1.tagelang denselben pyjama tragen",
-        "c": "das ist keine faulheit. sich anzuziehen ist _eine entscheidung zu viel_ an einem schon\nschweren tag."
+        "c": "das ist keine faulheit. sich anzuziehen ist _eine entscheidung zu viel_ an einem schon schweren tag."
       },
       "el": {
         "t": "1.να φοράς την ίδια πιτζάμα για μέρες",
@@ -222,6 +228,10 @@
       "sk": {
         "t": "1.nosiť to isté pyžamo niekoľko dní",
         "c": "to nie je lenivosť. obliecť sa je _jedno rozhodnutie navyše_ v už aj tak ťažkom dni."
+      },
+      "cs": {
+        "t": "1.nosit stejné pyžamo několik dní",
+        "c": "to není lenost. obléct se je _jedno rozhodnutí navíc_ v už tak těžkém dni."
       }
     },
     {
@@ -284,8 +294,12 @@
         "c": "dormir es el único momento en que _tu cabeza te deja en paz_."
       },
       "sk": {
-        "t": "2.spať, aby deň\nubehol rýchlejšie",
-        "c": "spánok je jediná chvíľa, keď _ťa hlava nechá_\n_na pokoji_."
+        "t": "2.spať, aby deň ubehol rýchlejšie",
+        "c": "spánok je jediná chvíľa, keď _ťa hlava nechá na pokoji_."
+      },
+      "cs": {
+        "t": "2.spát, aby den rychleji utekl",
+        "c": "spánek je jediná chvíle, kdy _tě hlava nechá_\n_na pokoji_."
       }
     },
     {
@@ -336,20 +350,24 @@
         "c": "_gerçekte ne hissettiğini_ anlatmaktan daha kolay."
       },
       "de": {
-        "t": "3.allen sagen „ich bin\nnur müde“",
-        "c": "das ist einfacher, als zu erklären, _was du_\n_wirklich fühlst_."
+        "t": "3.allen sagen „ich bin nur müde“",
+        "c": "das ist einfacher, als zu erklären, _was du wirklich fühlst_."
       },
       "el": {
         "t": "3.να λες σε όλους «απλώς είμαι κουρασμένη»",
-        "c": "είναι πιο εύκολο από το να εξηγήσεις _τι_\n_νιώθεις πραγματικά_."
+        "c": "είναι πιο εύκολο από το να εξηγήσεις _τι νιώθεις πραγματικά_."
       },
       "es-419": {
         "t": "3.decirle a todo el mundo “solo estoy cansada”",
-        "c": "es más fácil que explicar _lo que sientes_\n_de verdad_."
+        "c": "es más fácil que explicar _lo que sientes de verdad_."
       },
       "sk": {
-        "t": "3.hovoriť všetkým „som\nlen unavená“",
-        "c": "je to jednoduchšie, než vysvetľovať, _čo_\n_naozaj cítiš_."
+        "t": "3.hovoriť všetkým „som len unavená“",
+        "c": "je to jednoduchšie, než vysvetľovať, _čo naozaj cítiš_."
+      },
+      "cs": {
+        "t": "3.říkat všem „jsem\njen unavená“",
+        "c": "je to jednodušší než vysvětlovat, _co_\n_doopravdy cítíš_."
       }
     },
     {
@@ -414,6 +432,10 @@
       "sk": {
         "t": "4.nechať riad a prádlo hromadiť sa",
         "c": "každá úloha sa zdá obrovská, tak _všetko čaká_, aj pocit viny."
+      },
+      "cs": {
+        "t": "4.nechat nádobí a\nprádlo hromadit",
+        "c": "každý úkol se zdá obrovský, takže _všechno čeká_, i pocit viny."
       }
     },
     {
@@ -478,12 +500,16 @@
         "c": "σκρολάρεις μόνο για να _μη σκέφτεσαι_.\n\nεγώ, για να βγω από το μυαλό μου, χρησιμοποιώ την εφαρμογή Artura: δημιουργήθηκε για να μειώνει το άγχος μαθαίνοντας για την τέχνη, έναν πίνακα τη φορά. και _με βοηθάει_."
       },
       "es-419": {
-        "t": "5.scrollear horas sin\nver nada",
+        "t": "5.scrollear horas sin ver nada",
         "c": "haces scroll solo para _no pensar_.\n\nyo, para salir de mi cabeza, uso la app Artura: fue creada para reducir la ansiedad aprendiendo sobre arte, una pintura a la vez. y _me ayuda_."
       },
       "sk": {
-        "t": "5.hodiny scrollovať a\nnič nepozerať",
+        "t": "5.hodiny scrollovať a nič nepozerať",
         "c": "scrolluješ len preto, aby si _nemusela myslieť_.\n\nja, aby som sa dostala z hlavy, používam aplikáciu Artura: vznikla na to, aby znižovala úzkosť cez učenie o umení, jeden obraz po druhom. a _pomáha mi to_."
+      },
+      "cs": {
+        "t": "5.hodiny scrollovat a\nnic nesledovat",
+        "c": "scrolluješ jen proto, abys _nemusela přemýšlet_.\n\nabych se dostala z hlavy, používám aplikaci Artura: vznikla, aby snižovala úzkost díky poznávání umění, jeden obraz po druhém. a _pomáhá mi to_."
       }
     },
     {
@@ -542,12 +568,16 @@
         "c": "ήθελες να πας, αλλά τη μέρα εκείνη _δεν έχεις πια την ενέργεια_ να προσποιηθείς."
       },
       "es-419": {
-        "t": "6.cancelar a\núltimo momento",
+        "t": "6.cancelar a último momento",
         "c": "tenías ganas de ir, pero llegado el día _ya no tienes energía_ para fingir."
       },
       "sk": {
-        "t": "6.rušiť plány na\nposlednú chvíľu",
-        "c": "chcela si ísť, ale v ten deň _už nemáš energiu_\nsa pretvarovať."
+        "t": "6.rušiť plány na poslednú chvíľu",
+        "c": "chcela si ísť, ale v ten deň _už nemáš energiu_ sa pretvarovať."
+      },
+      "cs": {
+        "t": "6.rušit plány na\nposlední chvíli",
+        "c": "chtěla jsi jít, ale ten den _už nemáš energii_\nse přetvařovat."
       }
     },
     {
@@ -612,6 +642,10 @@
       "sk": {
         "t": "7.prestať počúvať hudbu, ktorú si milovala",
         "c": "aj to, čo ti robilo dobre, _sa zdá ďaleko_."
+      },
+      "cs": {
+        "t": "7.přestat poslouchat hudbu, kterou jsi milovala",
+        "c": "i to, co ti dělalo dobře, _ti připadá daleko_."
       }
     },
     {
@@ -671,6 +705,9 @@
       },
       "sk": {
         "c": "ulož si to na ťažké dni\na sleduj ma <3"
+      },
+      "cs": {
+        "c": "ulož si to na těžké dny\na sleduj mě <3"
       }
     }
   ],

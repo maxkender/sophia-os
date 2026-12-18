@@ -261,6 +261,32 @@ Tout le reste lui répond 401 ou 403.
 
 **Minuit.** Pour un créneau du plan placé au cercle 3, un deck prêt dans la langue part. Ce peut être celui de l'appli du compte, ou à défaut le deck d'origine (`decksAssignation.sophia`), tel quel. Le passage garde l'appli du créneau (`assignation_contenu.ts`, `LignePlanBleo.livreTribu`). Sans deck, le créneau va au remplaçant, comme une promesse non tenue (3.4).
 
+**À blanc le 18/12** (plan du 18/12, run 5e2b33f2, 1139 appliquée et éteinte). Avec le réglage éteint, les passes 1 et 2 sortent exactement les mêmes chiffres qu'avant 1139 : 133 places pour le label (+21,5) et 61 pour la tribu (+5,8), avec les mêmes paires.
+
+Pour tester la passe 3, sept podz ont été rangés dans des tribus provisoires, dans une transaction annulée :
+- pagine et victoire dans girly ;
+- mentalmaxxing dans psycologie ;
+- highlevel dans alpha ;
+- kai et built-run dans male_gym ;
+- inkform dans female_gym.
+
+Résultat :
+
+| | Places | Livrés | 25 k attendus | Créneaux pris | Gain |
+|---|---|---|---|---|---|
+| Passe 3 (livrés A de la tribu) | +18 | 5 | +2,8 | 0,6 | +2,2 |
+
+Sur ces 18 places, 17 ont déjà un deck dans la langue et 1 seule devient une commande. Les paires :
+- victoire_sophia vers smart_girl (8), vers beau_smart_girl (2) et vers pagine_sophia (1) ;
+- built-run vers male_fit (5) et vers looksmaxxing_man (1) ;
+- highlevel_art vers weird_alpha (1, la commande).
+
+Ce qui limite :
+- les langues : 69 couples (livré, langue) au-dessus de la marge n'ont ni deck ni atelier qui produise la langue, contre 24 qui en ont un ;
+- les plafonds, peu : un compte a déjà reçu sa patate d'un autre label, un label receveur est à 25 %.
+
+Appliquée dans la même transaction annulée, la réservation écrit ses commandes : 2 lignes, un livré dans la boîte (highlevel hl-065, ro et tr, 2 comptes), avec l'id du post retrouvé. La fermeture tourne sans erreur.
+
 **Réglage** `flux_tendu.reservation.tribus.livres`, **éteint** :
 ```json
 { "actif": false, "paliers": ["A"], "facteur": 0.5, "max_commandes_jour": 20, "echeance": "22:00" }

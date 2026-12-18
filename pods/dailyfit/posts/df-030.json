@@ -1,0 +1,460 @@
+{
+  "id": "df-030",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7621487343836482837",
+    "vues": 9700,
+    "publie_le": "2026-03-26",
+    "accroche": "How Walking Helps Digestion"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@dailyfitfoodies/photo/7621487343836482837",
+  "titre": {
+    "en": "How Walking Helps Digestion",
+    "sr": "Kako šetnja pomaže varenju",
+    "hu": "Hogyan segíti a séta az emésztést",
+    "it": "Come camminare aiuta la digestione",
+    "pt-BR": "Como caminhar ajuda a digestão",
+    "ro": "Cum ajută mersul pe jos digestia",
+    "el": "Πώς το περπάτημα βοηθά την πέψη"
+  },
+  "legendes": {
+    "en": "A simple walk after meals can help your body digest food better and reduce bloating.\n\n#bloating #guthealth",
+    "sr": "Kratka šetnja posle jela može da pomogne telu da bolje svari hranu i smanji nadutost.\n\n#nadutost #zdravljecreva",
+    "hu": "Egy egyszerű séta evés után segíthet jobban megemészteni az ételt és csökkenteni a puffadást.\n\n#puffadás #bélegészség",
+    "it": "Una semplice passeggiata dopo i pasti può aiutare il corpo a digerire meglio e ridurre il gonfiore.\n\n#gonfiore #saluteintestinale",
+    "pt-BR": "Uma caminhada simples depois das refeições pode ajudar o corpo a digerir melhor e reduzir o inchaço.\n\n#inchaço #saudeintestinal",
+    "ro": "O plimbare simplă după masă poate ajuta corpul să digere mai bine și să reducă balonarea.\n\n#balonare #sanatateintestinala",
+    "el": "Ένας απλός περίπατος μετά το φαγητό μπορεί να βοηθήσει την πέψη και να μειώσει το φούσκωμα.\n\n#φούσκωμα #υγείαεντέρου"
+  },
+  "musique": {
+    "titre": "Little Things - Adrián Berenguer",
+    "url": "https://www.tiktok.com/music/little-things-6981828410792216577"
+  },
+  "images": {
+    "images/source/7621487343836482837/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7621487343836482837",
+      "slide": 1
+    },
+    "images/source/7621487343836482837/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7621487343836482837",
+      "slide": 2
+    },
+    "images/source/7621487343836482837/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7621487343836482837",
+      "slide": 3
+    },
+    "images/source/7621487343836482837/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7621487343836482837",
+      "slide": 4
+    },
+    "images/source/7616670308858219796/1.jpg": {
+      "source": "sa couverture « Morning Habits That Prevent Bloating » (son fond nu, sans illustration), vidée de son titre",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7616670308858219796",
+      "slide": 1
+    },
+    "images/source/7621487343836482837/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7621487343836482837",
+      "slide": 5
+    },
+    "images/source/7621487343836482837/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7621487343836482837",
+      "slide": 6
+    }
+  },
+  "notes": "Son « How Walking Helps Digestion » (9,7 k vues, 26/03). Ses 6 slides au pixel près, son texte retiré sans IA (FSR) et réécrit à ses polices. Un point ajouté au milieu (04, la slide Calyra) : « Tracking your carbs », suivre ses glucides une semaine pour voir un schéma, « I use the Calyra app », sur son fond nu (sa couverture « Morning Habits », sans illustration, vidée de son titre) avec la vraie carte calories et macros de l’appli, libellés traduits. Ses points 04 et 05 renumérotés 05 et 06. Aucune promesse ni conseil médical. 7 langues traduites à la main (18/12).",
+  "slides": [
+    {
+      "image": "images/source/7621487343836482837/1.jpg",
+      "effacer": {
+        "zones": [
+          [
+            100,
+            185,
+            880,
+            405
+          ]
+        ],
+        "seuil": 215,
+        "dilate": 7
+      },
+      "texte": {
+        "style": "couverture",
+        "haut": 200,
+        "bas": 608,
+        "titre": {
+          "en": "How Walking Helps Digestion",
+          "sr": "Kako šetnja pomaže varenju",
+          "hu": "Hogyan segíti a séta az emésztést",
+          "it": "Come camminare aiuta la digestione",
+          "pt-BR": "Como caminhar ajuda a digestão",
+          "ro": "Cum ajută mersul pe jos digestia",
+          "el": "Πώς το περπάτημα βοηθά την πέψη"
+        },
+        "mise": {
+          "taille": 130,
+          "largeur": 880,
+          "pas": 0.92,
+          "approche": -0.03
+        }
+      },
+      "fond": "images/fond/7621487343836482837/1.jpg"
+    },
+    {
+      "image": "images/source/7621487343836482837/2.jpg",
+      "effacer": {
+        "zones": [
+          [
+            60,
+            92,
+            960,
+            530
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "point",
+        "haut": 106,
+        "bas": 628,
+        "numero": "01",
+        "titre": {
+          "en": "Walking stimulates your digestive system",
+          "sr": "Šetnja pokreće tvoj sistem za varenje",
+          "hu": "A séta beindítja az emésztőrendszert",
+          "it": "Camminare stimola l’apparato digerente",
+          "pt-BR": "Caminhar estimula o sistema digestivo",
+          "ro": "Mersul stimulează sistemul digestiv",
+          "el": "Το περπάτημα ενεργοποιεί το πεπτικό σύστημα"
+        },
+        "phrase": {
+          "en": "Gentle movement helps food move smoothly through your intestines.",
+          "sr": "Lagano kretanje pomaže hrani da glatko prolazi kroz creva.",
+          "hu": "A könnyű mozgás segít, hogy az étel simán haladjon a beleidben.",
+          "it": "Il movimento leggero aiuta il cibo a scorrere meglio nell’intestino.",
+          "pt-BR": "O movimento leve ajuda a comida a passar melhor pelo intestino.",
+          "ro": "Mișcarea ușoară ajută mâncarea să treacă ușor prin intestine.",
+          "el": "Η ήπια κίνηση βοηθά την τροφή να κινείται ομαλά στο έντερο."
+        },
+        "mise": {
+          "titre_haut": 138,
+          "taille_titre": 62,
+          "pas_titre": 1.08,
+          "largeur_titre": 880,
+          "taille_phrase": 50,
+          "largeur_phrase": 760,
+          "pas_phrase": 72,
+          "ecart_phrase": 68
+        }
+      },
+      "fond": "images/fond/7621487343836482837/2.jpg"
+    },
+    {
+      "image": "images/source/7621487343836482837/3.jpg",
+      "effacer": {
+        "zones": [
+          [
+            60,
+            95,
+            960,
+            416
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "point",
+        "haut": 109,
+        "bas": 517,
+        "numero": "02",
+        "titre": {
+          "en": "Walking reduces bloating",
+          "sr": "Šetnja smanjuje nadutost",
+          "hu": "A séta csökkenti a puffadást",
+          "it": "Camminare riduce il gonfiore",
+          "pt-BR": "Caminhar reduz o inchaço",
+          "ro": "Mersul reduce balonarea",
+          "el": "Το περπάτημα μειώνει το φούσκωμα"
+        },
+        "phrase": {
+          "en": "It helps release trapped gas and eases that heavy, tight feeling.",
+          "sr": "Pomaže da izađu zarobljeni gasovi i ublažava težinu i zategnutost.",
+          "hu": "Segít távozni a bennrekedt gázoknak, és enyhíti a nehéz, feszes érzést.",
+          "it": "Aiuta a liberare il gas intrappolato e allevia la pesantezza.",
+          "pt-BR": "Ajuda a liberar gases presos e alivia a sensação pesada e apertada.",
+          "ro": "Ajută la eliberarea gazelor blocate și alină senzația de greutate.",
+          "el": "Βοηθά να φύγουν τα παγιδευμένα αέρια και ανακουφίζει το βάρος."
+        },
+        "mise": {
+          "titre_haut": 138,
+          "taille_titre": 62,
+          "pas_titre": 1.08,
+          "largeur_titre": 880,
+          "taille_phrase": 50,
+          "largeur_phrase": 760,
+          "pas_phrase": 72,
+          "ecart_phrase": 68
+        }
+      },
+      "fond": "images/fond/7621487343836482837/3.jpg"
+    },
+    {
+      "image": "images/source/7621487343836482837/4.jpg",
+      "effacer": {
+        "zones": [
+          [
+            60,
+            95,
+            960,
+            497
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "point",
+        "haut": 109,
+        "bas": 598,
+        "numero": "03",
+        "titre": {
+          "en": "Walking speeds up digestion",
+          "sr": "Šetnja ubrzava varenje",
+          "hu": "A séta felgyorsítja az emésztést",
+          "it": "Camminare velocizza la digestione",
+          "pt-BR": "Caminhar acelera a digestão",
+          "ro": "Mersul grăbește digestia",
+          "el": "Το περπάτημα επιταχύνει την πέψη"
+        },
+        "phrase": {
+          "en": "It encourages faster stomach emptying so you feel lighter sooner.",
+          "sr": "Pomaže da se želudac brže isprazni, pa se brže osećaš lakše.",
+          "hu": "Segíti a gyomor gyorsabb kiürülését, így hamarabb leszel könnyebb.",
+          "it": "Favorisce lo svuotamento dello stomaco, così ti senti leggera prima.",
+          "pt-BR": "Ajuda o estômago a esvaziar mais rápido, e você se sente leve antes.",
+          "ro": "Ajută stomacul să se golească mai repede, ca să te simți ușoară mai devreme.",
+          "el": "Βοηθά το στομάχι να αδειάζει πιο γρήγορα και νιώθεις ελαφριά νωρίτερα."
+        },
+        "mise": {
+          "titre_haut": 138,
+          "taille_titre": 62,
+          "pas_titre": 1.08,
+          "largeur_titre": 880,
+          "taille_phrase": 50,
+          "largeur_phrase": 760,
+          "pas_phrase": 72,
+          "ecart_phrase": 68
+        }
+      },
+      "fond": "images/fond/7621487343836482837/4.jpg"
+    },
+    {
+      "image": "images/source/7616670308858219796/1.jpg",
+      "effacer": {
+        "zones": [
+          [
+            120,
+            440,
+            840,
+            580
+          ]
+        ],
+        "seuil": 215,
+        "dilate": 7,
+        "vide": true
+      },
+      "texte": {
+        "style": "point",
+        "haut": 109,
+        "bas": 760,
+        "numero": "04",
+        "titre": {
+          "en": "Tracking your carbs",
+          "sr": "Praćenje ugljenih hidrata",
+          "hu": "Szénhidrát követése",
+          "it": "Tracciare i carboidrati",
+          "pt-BR": "Registrar carboidratos",
+          "ro": "Notarea carbohidraților",
+          "el": "Καταγραφή υδατανθράκων"
+        },
+        "phrase": {
+          "en": "Track your carbs for a week to spot a pattern. I use the Calyra app.",
+          "sr": "Prati ugljene hidrate nedelju dana da uočiš obrazac. Ja koristim aplikaciju Calyra.",
+          "hu": "Kövesd egy hétig a szénhidrátot, hogy lásd, van-e minta. Én a Calyra alkalmazást használom.",
+          "it": "Traccia i carboidrati per una settimana per capire se c’è uno schema. Io uso l’app Calyra.",
+          "pt-BR": "Registre seus carboidratos por uma semana pra ver se tem um padrão. Eu uso o app Calyra.",
+          "ro": "Notează-ți carbohidrații o săptămână ca să vezi dacă apare un tipar. Eu folosesc aplicația Calyra.",
+          "el": "Κατέγραψε τους υδατάνθρακές σου για μια εβδομάδα για να δεις αν υπάρχει μοτίβο. Εγώ χρησιμοποιώ την εφαρμογή Calyra."
+        },
+        "mise": {
+          "titre_haut": 138,
+          "taille_titre": 62,
+          "pas_titre": 1.08,
+          "largeur_titre": 880,
+          "taille_phrase": 50,
+          "largeur_phrase": 880,
+          "pas_phrase": 72,
+          "ecart_phrase": 68
+        }
+      },
+      "calyra": {
+        "x": 160,
+        "y": 830,
+        "largeur": 760,
+        "carte": {
+          "en": {
+            "calories": "Calories",
+            "proteines": "Protein",
+            "lipides": "Fat",
+            "glucides": "Carbs"
+          },
+          "sr": {
+            "calories": "Kalorije",
+            "proteines": "Proteini",
+            "lipides": "Masti",
+            "glucides": "Ugljeni hidrati"
+          },
+          "hu": {
+            "calories": "Kalória",
+            "proteines": "Fehérje",
+            "lipides": "Zsír",
+            "glucides": "Szénhidrát"
+          },
+          "it": {
+            "calories": "Calorie",
+            "proteines": "Proteine",
+            "lipides": "Grassi",
+            "glucides": "Carboidrati"
+          },
+          "pt-BR": {
+            "calories": "Calorias",
+            "proteines": "Proteínas",
+            "lipides": "Gorduras",
+            "glucides": "Carboidratos"
+          },
+          "ro": {
+            "calories": "Calorii",
+            "proteines": "Proteine",
+            "lipides": "Grăsimi",
+            "glucides": "Carbohidrați"
+          },
+          "el": {
+            "calories": "Θερμίδες",
+            "proteines": "Πρωτεΐνες",
+            "lipides": "Λιπαρά",
+            "glucides": "Υδατάνθρακες"
+          }
+        }
+      },
+      "fond": "images/fond/7616670308858219796/1-vide.jpg"
+    },
+    {
+      "image": "images/source/7621487343836482837/5.jpg",
+      "effacer": {
+        "zones": [
+          [
+            60,
+            96,
+            960,
+            506
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "point",
+        "haut": 110,
+        "bas": 608,
+        "numero": "05",
+        "titre": {
+          "en": "Walking supports gut health",
+          "sr": "Šetnja podržava zdravlje creva",
+          "hu": "A séta támogatja a bélrendszert",
+          "it": "Camminare aiuta la salute intestinale",
+          "pt-BR": "Caminhar apoia a saúde intestinal",
+          "ro": "Mersul susține sănătatea intestinală",
+          "el": "Το περπάτημα στηρίζει την υγεία του εντέρου"
+        },
+        "phrase": {
+          "en": "Regular movement improves blood flow to your digestive organs.",
+          "sr": "Redovno kretanje poboljšava protok krvi do organa za varenje.",
+          "hu": "A rendszeres mozgás javítja az emésztőszervek vérellátását.",
+          "it": "Il movimento regolare migliora l’afflusso di sangue agli organi digestivi.",
+          "pt-BR": "O movimento regular melhora o fluxo de sangue para os órgãos digestivos.",
+          "ro": "Mișcarea regulată îmbunătățește circulația spre organele digestive.",
+          "el": "Η τακτική κίνηση βελτιώνει τη ροή αίματος στα πεπτικά όργανα."
+        },
+        "mise": {
+          "titre_haut": 138,
+          "taille_titre": 62,
+          "pas_titre": 1.08,
+          "largeur_titre": 880,
+          "taille_phrase": 50,
+          "largeur_phrase": 760,
+          "pas_phrase": 72,
+          "ecart_phrase": 68
+        }
+      },
+      "fond": "images/fond/7621487343836482837/5.jpg"
+    },
+    {
+      "image": "images/source/7621487343836482837/6.jpg",
+      "effacer": {
+        "zones": [
+          [
+            60,
+            95,
+            960,
+            544
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "point",
+        "haut": 109,
+        "bas": 645,
+        "numero": "06",
+        "titre": {
+          "en": "Walking reduces stress-related bloating",
+          "sr": "Šetnja smanjuje nadutost od stresa",
+          "hu": "A séta csökkenti a stressz okozta puffadást",
+          "it": "Camminare riduce il gonfiore da stress",
+          "pt-BR": "Caminhar reduz o inchaço causado pelo estresse",
+          "ro": "Mersul reduce balonarea cauzată de stres",
+          "el": "Το περπάτημα μειώνει το φούσκωμα από το στρες"
+        },
+        "phrase": {
+          "en": "It lowers stress hormones that can slow down digestion.",
+          "sr": "Snižava hormone stresa koji mogu da uspore varenje.",
+          "hu": "Csökkenti a stresszhormonokat, amelyek lassíthatják az emésztést.",
+          "it": "Abbassa gli ormoni dello stress che possono rallentare la digestione.",
+          "pt-BR": "Reduz os hormônios do estresse que podem deixar a digestão lenta.",
+          "ro": "Scade hormonii de stres care pot încetini digestia.",
+          "el": "Μειώνει τις ορμόνες του στρες που μπορεί να καθυστερούν την πέψη."
+        },
+        "mise": {
+          "titre_haut": 138,
+          "taille_titre": 62,
+          "pas_titre": 1.08,
+          "largeur_titre": 640,
+          "taille_phrase": 50,
+          "largeur_phrase": 760,
+          "pas_phrase": 72,
+          "ecart_phrase": 68
+        }
+      },
+      "fond": "images/fond/7621487343836482837/6.jpg"
+    }
+  ]
+}

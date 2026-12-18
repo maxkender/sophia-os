@@ -127,6 +127,7 @@ export const PAYS_PAR_DEFAUT_LANGUE: Readonly<Record<string, string>> = Object.f
   lv: "LV",
   ja: "JP",
   ko: "KR",
+  "zh-TW": "TW",
 });
 
 export function paysParDefaut(langue: string | null | undefined): string | null {

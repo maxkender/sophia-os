@@ -83,6 +83,16 @@ for i, s in enumerate(post["slides"], start=1):
         # Une zone peut avoir son propre seuil (5e nombre) : son blanc sur un ciel clair (REACHER, 14/12).
         seuil = propre[0] if propre else e.get("seuil", 120)
         morceau = img[y : y + h, x : x + l].astype(np.int32)
+        if e.get("cerne"):
+            # `cerne` (18/12) : son texte blanc cerné de noir sur une photo à visages : seulement ses lettres
+            # (le blanc pur), élargies de `cerne` px pour prendre leur contour, jamais le reste de la photo.
+            b_, g_, r_ = morceau[..., 0], morceau[..., 1], morceau[..., 2]
+            lettres = (np.minimum(np.minimum(r_, g_), b_) > e.get("blanc", 228)).astype(np.uint8)
+            lettres = cv2.morphologyEx(lettres, cv2.MORPH_OPEN, np.ones((2, 2), np.uint8))
+            k = e["cerne"]
+            m = cv2.dilate(lettres, np.ones((2 * k + 1, 2 * k + 1), np.uint8))
+            masque[y : y + h, x : x + l] = np.maximum(masque[y : y + h, x : x + l], m * 255)
+            continue
         if e.get("contour"):
             # Son texte blanc cerné de noir (« words for the feelings », 13/12) : les blancs collés à du noir,
             # et ce noir collé à du blanc (son contour), quel que soit le fond (neige comprise).

@@ -1,0 +1,411 @@
+{
+ "id": "sg-100",
+ "source": {
+  "url": "https://www.tiktok.com/@s_tier_escapes/photo/7699956103232212256",
+  "vues": 65600,
+  "publie_le": "2026-10-23",
+  "accroche": "S-Tier YouTube Videos You Should Watch (Instead Of Doomscrolling)"
+ },
+ "titre": {
+  "fr": "10/10 vidéos YouTube S-tier à regarder (au lieu de doomscroller)",
+  "en": "10/10 S-tier YouTube videos to watch (instead of doomscrolling)"
+ },
+ "legendes": {
+  "fr": "10/10 vidéos YouTube S-tier à regarder (au lieu de doomscroller) #apprendresurtiktok #learnontiktok #developpementpersonnel",
+  "en": "10/10 S-tier YouTube videos to watch (instead of doomscrolling) #learnontiktok #selfimprovement #skills"
+ },
+ "musique": {
+  "titre": "still love you - GLM-RST",
+  "url": "https://www.tiktok.com/music/still-love-you-7673789150877779985"
+ },
+ "notes": "Remake @s_tier_escapes, son post du 23/10 (65,6 k vues, « S-Tier YouTube Videos You Should Watch (Instead Of Doomscrolling) », part 49), reporté du 17/12. Couverture 4 lignes (brun 2 et 4), ses sujets dans son ordre (Nestlé, l'entreprise la plus détestée, les ados hackers les plus recherchés, l'homme qui a piraté la télé (Max Headroom), l'esthétique Frutiger Aero, la génération Z en manque de sens, deux humains peuvent-ils repeupler la Terre), d'autres vidéos que les siennes, un petit avis sous chaque carte, l'étape Sophia au milieu (cta A, « DEVENIR / INCOLLABLE »). Livré en fr et en.",
+ "slides": [
+  {
+   "type": "couverture",
+   "fr": {
+    "lignes": [
+     {
+      "t": "VIDÉOS",
+      "cap": 111
+     },
+     {
+      "t": "À REGARDER",
+      "cap": 139,
+      "couleur": "brun"
+     },
+     {
+      "t": "AU LIEU DE",
+      "cap": 118
+     },
+     {
+      "t": "DOOMSCROLLER",
+      "cap": 152,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "en": {
+    "lignes": [
+     {
+      "t": "VIDEOS",
+      "cap": 111
+     },
+     {
+      "t": "TO WATCH",
+      "cap": 139,
+      "couleur": "brun"
+     },
+     {
+      "t": "INSTEAD OF",
+      "cap": 118
+     },
+     {
+      "t": "DOOMSCROLLING",
+      "cap": 152,
+      "couleur": "brun"
+     }
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "LA FACE CACHÉE",
+     [
+      {
+       "t": "DE NESTLÉ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "eGWeP-otfIc",
+     "titre": "Scandale Nestlé : symbole d’un capitalisme irresponsable",
+     "chaine": "Stupid Economics",
+     "vues": "138 k vues",
+     "date": "il y a 1 an",
+     "duree": "35:28",
+     "avatar": "https://yt3.ggpht.com/-HUAw-3R2YhLkXaEJ_Uz1dv4DfQfAx21tqyAS1NSa9aNfyeFXAXbBNLBu7WNHQQRz9_sNjcIYQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Tu ne verras plus tes courses pareil."
+    ]
+   },
+   "en": {
+    "titre": [
+     "THE DARK SIDE",
+     [
+      {
+       "t": "OF NESTLÉ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "rj6JOKrL_vg",
+     "titre": "Nestlé: The Most Evil Business in the World",
+     "chaine": "Jake Tran",
+     "vues": "7M views",
+     "date": "5 years ago",
+     "duree": "14:28",
+     "avatar": "https://yt3.ggpht.com/aGFrykG3CtdcZybiiU-q6QKT6ga_HKTPYq7Gse0oprUITTW9hckdETRzmNXxgslC5o4GotY1=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "You'll never shop the same way."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "LE HACKER",
+     [
+      {
+       "t": "LE PLUS RECHERCHÉ",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "pcrq7ZJxDck",
+     "titre": "À 17 ANS, IL EST LE HACKER FRANÇAIS LE PLUS RECHERCHÉ PAR LA CIA (FLORENT CURTET)",
+     "chaine": "LEGEND",
+     "vues": "4,3 M de vues",
+     "date": "il y a 3 ans",
+     "duree": "1:18:16",
+     "avatar": "https://yt3.ggpht.com/xS5_gZPfxkt8cXOIhWBNxKKAxDJst3Pe7TwaF-lhfbfOIB7Ctyt2R5YE6tNIfiZJpGsdyRG-=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Une histoire de dingue."
+    ]
+   },
+   "en": {
+    "titre": [
+     "THE TEENS WHO",
+     [
+      {
+       "t": "HACKED AMERICA",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "88itHnh8eMI",
+     "titre": "How Teenagers Got Past America's Toughest Security",
+     "chaine": "fern",
+     "vues": "2.5M views",
+     "date": "2 months ago",
+     "duree": "1:57:16",
+     "avatar": "https://yt3.ggpht.com/7Pztg8I_KJBkX9XhWnQRQNmulnqCI6KEkSpWX5qYuzZiSoDv4QT7MiEu4XcCQQNBPcrUX1ko=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "An insane true story."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "LE PIRATE",
+     [
+      {
+       "t": "DE LA TÉLÉ",
+       "couleur": "#d0632a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Qre_Yb8erMU",
+     "titre": "Et si la Télévision Était Piratée ?! L’Incroyable Incident Max Headroom",
+     "chaine": "Les Étranges Histoires",
+     "vues": "4,5 k vues",
+     "date": "il y a 3 ans",
+     "duree": "17:07",
+     "avatar": "https://yt3.ggpht.com/O0r8uj5L3GCJtJB9uPb-Pq6KztuXDVw69MIrwSLQ05A4AK0iKZqNzK2l8oKQcMqZEANTTpHQug=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Le piratage le plus flippant de l'histoire."
+    ]
+   },
+   "en": {
+    "titre": [
+     "THE CREEPIEST",
+     [
+      {
+       "t": "TV HACK",
+       "couleur": "#d0632a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "aTuonpTAIOw",
+     "titre": "UNSOLVED: The Creepiest TV Hack in History",
+     "chaine": "The Why Files",
+     "vues": "5.2M views",
+     "date": "5 years ago",
+     "duree": "16:02",
+     "avatar": "https://yt3.ggpht.com/DUUYgkoiYIqiSeCBct3K_RtDbq_veVmcja2Ve0mOF12ozGtEgqF5sP0ITq5UMcbaW-9W4MLcDg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Still unsolved to this day."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "fr": {
+    "titre": [
+     "DEVENIR",
+     [
+      {
+       "t": "INCOLLABLE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "des cours courts écrits",
+      "par de vrais profs."
+     ]
+    },
+    "sous": [
+     "5 min par jour"
+    ]
+   },
+   "en": {
+    "titre": [
+     "BECOME",
+     [
+      {
+       "t": "UNBEATABLE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "short lessons written",
+      "by real teachers."
+     ]
+    },
+    "sous": [
+     "5 min a day"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "LA NOSTALGIE",
+     [
+      {
+       "t": "FRUTIGER AERO",
+       "couleur": "#6a4fc4"
+      }
+     ]
+    ],
+    "video": {
+     "id": "VVNv1Js9lPE",
+     "titre": "Le Frutiger Aero",
+     "chaine": "rockylevrai",
+     "vues": "94 k vues",
+     "date": "il y a 1 an",
+     "duree": "17:24",
+     "avatar": "https://yt3.ggpht.com/Spam7HLtxJt_c-9iePgw3ai6v7P25ZLJbne6Uvt0xhmVfhe_v9Q_jfsvHXI0I91KS-4_5rGLEos=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Internet était plus beau avant."
+    ]
+   },
+   "en": {
+    "titre": [
+     "THE RISE OF",
+     [
+      {
+       "t": "FRUTIGER AERO",
+       "couleur": "#6a4fc4"
+      }
+     ]
+    ],
+    "video": {
+     "id": "HHU7Pb3eSZ8",
+     "titre": "The Rise Of Frutiger Aero",
+     "chaine": "Izzzyzzz",
+     "vues": "601K views",
+     "date": "2 years ago",
+     "duree": "25:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m6HT3cEBadCitBrRzLbYrOnvkdEGyOvhSB1zIHxIrwqOg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "The internet used to be prettier."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "LA GEN Z",
+     [
+      {
+       "t": "EN QUÊTE DE SENS",
+       "couleur": "#7a3fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "MpPngPUV2SQ",
+     "titre": "GEN Z : Simple CRISE ou vraie TRANSFORMATION ?",
+     "chaine": "20 Minutes France",
+     "vues": "17 k vues",
+     "date": "il y a 6 mois",
+     "duree": "25:43",
+     "avatar": "https://yt3.ggpht.com/LndS_sLCvBylVJjllKlMaeBVC_5LxBZ8-p8ee0Wz0QLx0agY5c_CDcU7t1_nQ4ReTbcBs0sbHg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Ça parle à toute ma génération."
+    ]
+   },
+   "en": {
+    "titre": [
+     "GEN Z'S",
+     [
+      {
+       "t": "MEANING CRISIS",
+       "couleur": "#7a3fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Se891RuhhL0",
+     "titre": "Gen Z Is Dealing With The Meaning Crisis Through Memes",
+     "chaine": "Cole Hastings",
+     "vues": "61K views",
+     "date": "2 years ago",
+     "duree": "14:09",
+     "avatar": "https://yt3.ggpht.com/eCM0MN8w-3ubdQ7I07_6Nb2YO1wckXAKhbRB0FCCJpXAPAJGmcGAOm9U2axLQkQ8m6fPcRK86qQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "It speaks to my whole generation."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "REPEUPLER LA TERRE",
+     [
+      {
+       "t": "À DEUX ?",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "mQcQWSdZirQ",
+     "titre": "Un couple peut-il repeupler la planète ? 🌍",
+     "chaine": "AVRE",
+     "vues": "457 k vues",
+     "date": "il y a 3 ans",
+     "duree": "6:43",
+     "avatar": "https://yt3.ggpht.com/kYxNY2wJON9wV1MzEUJPz2RTVmsRmOOYAFeiV-P7MpumHknBCgl846ja_WtmH50gLdv9g3T4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "La réponse est surprenante."
+    ]
+   },
+   "en": {
+    "titre": [
+     "COULD 2 PEOPLE",
+     [
+      {
+       "t": "REPOPULATE EARTH?",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Z83I2tz5UzM",
+     "titre": "Could 2 People Actually Repopulate Earth",
+     "chaine": "The Infographics Show",
+     "vues": "11M views",
+     "date": "4 years ago",
+     "duree": "13:59",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lXfGenrTAobxcy-fKXlzwvp7w2l7IlLOVk0jS7NUZZTGQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "The answer is surprising."
+    ]
+   }
+  }
+ ]
+}

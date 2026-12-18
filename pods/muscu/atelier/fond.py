@@ -50,6 +50,10 @@ def masque_de(s):
                     sel |= (g > 140) & (g - r > 60) & (g - b > 40)
                 elif c == "blanc":
                     sel |= (r > 225) & (g > 225) & (b > 225)
+                elif c == "marine":
+                    # son bleu marine et ses bords fondus dans le crème, sans le noir de ses traits
+                    # (gris : b ≈ r) ni le violet de ses personnages (r bien au-dessus de g)
+                    sel |= (b - r > 15) & (g - r > -10) & (r < 200)
                 elif c == "ombre":
                     # son ombre portée, semi-transparente : nettement plus sombre que son mur
                     sel |= (r + g + b) < 360
@@ -156,6 +160,18 @@ for i, s in enumerate(post["slides"], start=1):
         img[trou] = doux[trou]
         print(f"#{i} : {int(trou.sum())} px repris de son collage, de part et d'autre de la couture")
         masque[:] = 0
+    # une zone marquée « c » (6e élément) : ses pixels de texte y prennent la couleur de son fond
+    # clair autour (la médiane de ses pixels clairs dans la zone), sans retouche : au ras d'un
+    # personnage, la retouche tirerait son trait noir dans le fond.
+    for z in [z for z in e.get("zones", []) if len(z) > 5 and z[5] == "c"]:
+        x, y, l, h = z[:4]
+        part = img[y : y + h, x : x + l]
+        trou = masque[y : y + h, x : x + l] > 0
+        clair = (part.astype(np.int32).sum(axis=2) > 600) & ~trou
+        if trou.any() and clair.any():
+            img = img.copy()
+            img[y : y + h, x : x + l][trou] = np.median(part[clair], axis=0).astype(np.uint8)
+            masque[y : y + h, x : x + l] = 0
     # une zone marquée « v » (6e élément) se remplit colonne par colonne même sans `vertical` ;
     # le reste de la slide garde la retouche FSR
     zones_v = [z for z in e.get("zones", []) if len(z) > 5 and z[5] == "v"]

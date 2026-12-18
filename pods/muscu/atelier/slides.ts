@@ -36,6 +36,12 @@ GlobalFonts.registerFromPath(P("Inter-500.ttf"), "Carte");
 GlobalFonts.registerFromPath(P("Inter-700.ttf"), "CarteGras");
 // Sa deuxième police, celle des valeurs de ses tableaux (« 10 POMPES ») : Poppins (OFL), latin et latin étendu ; le grec en Inter.
 GlobalFonts.registerFromPath(P("Poppins-400-latin.ttf"), "PoppinsL");
+// Montserrat gras (OFL) : les titres et les séries de @trainmystyle ; Open Sans gras (OFL) pour
+// le grec, que Montserrat n'a pas.
+GlobalFonts.registerFromPath(P("Montserrat-Bold.ttf"), "MontserratB");
+GlobalFonts.registerFromPath(P("OpenSans-700.ttf"), "OpenSansB");
+GlobalFonts.registerFromPath(P("Montserrat-Regular.ttf"), "MontserratR");
+GlobalFonts.registerFromPath(P("OpenSans-400.ttf"), "OpenSansR");
 GlobalFonts.registerFromPath(P("Poppins-400-latin-ext.ttf"), "PoppinsX");
 const policeValeur = (langue: string, taille: number) => (langue === "el" ? `${taille}px Carte` : `${taille}px PoppinsL, PoppinsX`);
 
@@ -68,12 +74,18 @@ export type Bloc = {
   ajuste?: number;
   /** Son ombre dure (ses titres sur photo) : le texte redessiné en noir, décalé de [dx, dy] px, sous ses lettres ; un 3e nombre la rend translucide (opacité du noir, ex. 0.38 : son fond assombri). */
   ombreDure?: [number, number] | [number, number, number];
+  /** Posé juste après la fin du bloc précédent (sa ligne), à ce nombre de px : ses en-têtes « Lats (largeur du dos) » en deux tailles. */
+  apres?: number;
+  /** L'espace entre ses mots, en part de celle de la police (ses titres serrés : 0,4). */
+  espace?: number;
+  /** Ses lignes à sa largeur (sa couverture) : la ligne est étirée ou resserrée horizontalement jusqu'à ce nombre de px (×0,75 à ×1,25), autour de son centre. */
+  etireA?: number;
   /** Son contour noir autour des lettres (ses titres blancs sur photo), en px d'épaisseur. */
   contour?: number;
   /** L'ombre douce de ses titres noirs ; par défaut : oui pour le noir, non sinon. */
   ombre?: boolean;
   /** « texte » : sa police de texte (Poppins, ses étiquettes « Blanc de poulet ») au lieu d'Anton ; « inter » : ses listes en sans humaniste (son planning de la semaine). */
-  police?: "texte" | "inter";
+  police?: "texte" | "inter" | "montserrat" | "montserratR";
   /** Interligne, en multiple de la taille ; 1,1 par défaut. */
   interligne?: number;
   /** En capitales (par défaut), comme ses titres ; false pour ses répétitions (« 3 x 10 », « 3 x 30 sec »). */
@@ -182,20 +194,24 @@ function couper(ctx: SKRSContext2D, ms: Morceau[], largeur: number): Morceau[][]
 }
 
 /** Un bloc écrit ; rend le décalage (px) qu'il impose aux blocs suivants. */
+/** La fin (x) de la dernière ligne du dernier bloc dessiné, pour `apres`. */
+let FIN_X = 0;
+
 function bloc(ctx: SKRSContext2D, b: Bloc, langue: string, dy: number): number {
   const texte = b.textes[langue];
   if (!texte?.trim()) throw new Error(`texte ${langue} manquant`);
   const ms = mots(b.capitales === false ? texte : capitales(texte, langue));
-  const largeur = b.largeur ?? 1000;
+  // un bloc `apres` tient dans ce qui reste de la ligne, jusqu'à 50 px du bord
+  const largeur = b.apres !== undefined ? Math.min(b.largeur ?? 1000, L - 50 - FIN_X - b.apres) : (b.largeur ?? 1000);
   const max = b.lignes ?? 1;
   let taille = b.taille;
   let ls: Morceau[][] = [];
   for (; taille >= b.taille * 0.55; taille -= 1) {
-    ctx.font = b.police === "texte" ? policeValeur(langue, taille) : b.police === "inter" ? `${taille}px Carte` : police(langue, taille);
+    ctx.font = b.police === "texte" ? policeValeur(langue, taille) : b.police === "inter" ? `${taille}px Carte` : b.police === "montserrat" ? `${taille}px MontserratB, OpenSansB` : b.police === "montserratR" ? `${taille}px MontserratR, OpenSansR` : police(langue, taille);
     ls = couper(ctx, ms, largeur);
     if (ls.length <= max && ls.every((l) => ctx.measureText(l.map((m) => m.t).join(" ")).width <= largeur)) break;
   }
-  ctx.font = b.police === "texte" ? policeValeur(langue, taille) : b.police === "inter" ? `${taille}px Carte` : police(langue, taille);
+  ctx.font = b.police === "texte" ? policeValeur(langue, taille) : b.police === "inter" ? `${taille}px Carte` : b.police === "montserrat" ? `${taille}px MontserratB, OpenSansB` : b.police === "montserratR" ? `${taille}px MontserratR, OpenSansR` : police(langue, taille);
   if (b.ajuste && ls.length === 1) {
     const larg = () => ctx.measureText(ls[0].map((m) => m.t).join(" ")).width;
     while (larg() < b.ajuste && taille < b.taille * 1.25 && larg() < largeur) {
@@ -204,15 +220,17 @@ function bloc(ctx: SKRSContext2D, b: Bloc, langue: string, dy: number): number {
     }
   }
   const pas = taille * (b.interligne ?? 1.1);
-  const cx = b.x ?? L / 2;
-  const espace = ctx.measureText(" ").width;
+  const cx = b.apres !== undefined ? FIN_X + b.apres : (b.x ?? L / 2);
+  const espace = ctx.measureText(" ").width * (b.espace ?? 1);
   const ombre = b.ombre ?? b.couleur === "noir";
   ls.forEach((l, i) => {
     const y = (b.ys ? (b.ys[langue] ?? b.y) : b.y + dy) + i * pas;
-    const w = ctx.measureText(l.map((m) => m.t).join(" ")).width;
-    let x = b.aligne === "gauche" ? cx : cx - w / 2;
+    const w = l.reduce((a, m) => a + ctx.measureText(m.t).width, 0) + espace * (l.length - 1);
+    let x = b.aligne === "gauche" || b.apres !== undefined ? cx : cx - w / 2;
+    const sx = b.etireA ? Math.min(Math.max(b.etireA / w, 0.75), 1.25) : 1;
     for (const m of l) {
       ctx.save();
+      if (sx !== 1) ctx.transform(sx, 0, 0, 1, cx * (1 - sx), 0);
       if (ombre) {
         ctx.shadowColor = "rgba(70,55,35,0.55)";
         ctx.shadowBlur = taille * 0.04;
@@ -235,6 +253,7 @@ function bloc(ctx: SKRSContext2D, b: Bloc, langue: string, dy: number): number {
       ctx.restore();
       x += ctx.measureText(m.t).width + espace;
     }
+    FIN_X = x - espace;
   });
   // Les blocs suivants descendent des lignes ajoutées (sauf un bloc posé à sa ligne de base par langue, `ys`).
   return b.ys ? 0 : (ls.length - 1) * pas;

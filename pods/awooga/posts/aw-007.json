@@ -1,0 +1,1253 @@
+{
+ "id": "aw-007",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@awoogaworld/photo/7285433291493100832",
+  "vues": 21200000,
+  "publie_le": "2023-10-02",
+  "accroche": "glow up tips 2/∞"
+ },
+ "titre": {
+  "en": "glow up tips 2/∞",
+  "tr": "glow up tüyoları 2/∞",
+  "hu": "glow up tippek 2/∞",
+  "pt-BR": "dicas de glow up 2/∞",
+  "sr": "glow up saveti 2/∞",
+  "it": "consigli glow up 2/∞",
+  "pl": "porady glow up 2/∞"
+ },
+ "legendes": {
+  "en": "glow up tips 2/∞ #glowup #glowuptips #glowupmen #improve #mew #mewing #jawline #fy #fyp #foryou",
+  "tr": "glow up tüyoları 2/∞ #glowup #glowuptips #glowupmen #improve #mew #mewing #jawline #fy #fyp #foryou",
+  "hu": "glow up tippek 2/∞ #glowup #glowuptips #glowupmen #improve #mew #mewing #jawline #fy #fyp #foryou",
+  "pt-BR": "dicas de glow up 2/∞ #glowup #glowuptips #glowupmen #improve #mew #mewing #jawline #fy #fyp #foryou",
+  "sr": "glow up saveti 2/∞ #glowup #glowuptips #glowupmen #improve #mew #mewing #jawline #fy #fyp #foryou",
+  "it": "consigli glow up 2/∞ #glowup #glowuptips #glowupmen #improve #mew #mewing #jawline #fy #fyp #foryou",
+  "pl": "porady glow up 2/∞ #glowup #glowuptips #glowupmen #improve #mew #mewing #jawline #fy #fyp #foryou"
+ },
+ "musique": {
+  "titre": "son original",
+  "url": "https://www.tiktok.com/music/original-sound-7248253009405954842"
+ },
+ "notes": "Remake du 18/12 (chantier du 17/12). « glow up tips 2/∞ » (21,2 M) : ses huit slides de mewing à leur format (photos et schémas de tailles diverses). Ses légendes TikTok posées sur ses photos retirées par une retouche OpenCV sans IA (atelier/nettoyer.py : masque de ses lettres, inpainting de Telea ; ses étiquettes du schéma glyphe par glyphe, ses traits gardés), puis réécrites au même endroit en TikTok Sans, cerclées comme les siennes ; ses textes sur fond uni effacés comme d’habitude. Pas de pub chez lui : une slide Calyra ajoutée au milieu (après « this / to this »), dans son style de légende TikTok sur une vraie photo de repas de la banque, avec la vraie carte de l’appli. Ses émojis retirés. cta C (légende TikTok en 1re personne).",
+ "images": {
+  "images/source/7285433291493100832/1-net.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7285433291493100832",
+   "slide": 1
+  },
+  "images/source/7285433291493100832/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7285433291493100832",
+   "slide": 2
+  },
+  "images/source/7285433291493100832/3-net.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7285433291493100832",
+   "slide": 3
+  },
+  "images/source/7285433291493100832/4-net.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7285433291493100832",
+   "slide": 4
+  },
+  "images/source/7285433291493100832/5-net.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7285433291493100832",
+   "slide": 5
+  },
+  "images/source/7285433291493100832/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7285433291493100832",
+   "slide": 6
+  },
+  "images/source/7285433291493100832/7-net.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7285433291493100832",
+   "slide": 7
+  },
+  "images/source/7285433291493100832/8-net.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7285433291493100832",
+   "slide": 8
+  },
+  "images/banque/bol-poulet-riz-brocoli-main.jpg": {
+   "source": "banque",
+   "banque": "41800364-e997-4fd9-bf60-6ed8f9cea40e"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7285433291493100832/1-net.jpg",
+   "blocs": [
+    {
+     "id": "a",
+     "taille": 79.9,
+     "pas": 100,
+     "couleur": "#FFFFFF",
+     "cx": 540,
+     "largeur": 900,
+     "base": 985,
+     "ancre": "bas",
+     "min": 880,
+     "max": 1040,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    },
+    {
+     "id": "b",
+     "taille": 104.6,
+     "pas": 100,
+     "couleur": "#FFFFFF",
+     "cx": 540,
+     "largeur": 900,
+     "base": 1180,
+     "ancre": "bas",
+     "min": 1100,
+     "max": 1215,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    }
+   ],
+   "toile": [
+    1080,
+    1920
+   ],
+   "en": {
+    "a": "glow up tips",
+    "b": "2/∞"
+   },
+   "tr": {
+    "a": "glow up tüyoları",
+    "b": "2/∞"
+   },
+   "hu": {
+    "a": "glow up tippek",
+    "b": "2/∞"
+   },
+   "pt-BR": {
+    "a": "dicas de glow up",
+    "b": "2/∞"
+   },
+   "sr": {
+    "a": "glow up saveti",
+    "b": "2/∞"
+   },
+   "it": {
+    "a": "consigli glow up",
+    "b": "2/∞"
+   },
+   "pl": {
+    "a": "porady glow up",
+    "b": "2/∞"
+   }
+  },
+  {
+   "image": "images/source/7285433291493100832/2.jpg",
+   "blocs": [
+    {
+     "id": "a",
+     "taille": 79.3,
+     "pas": 90,
+     "couleur": "#FFFFFF",
+     "cx": 544,
+     "largeur": 540,
+     "base": 100,
+     "ancre": "bas",
+     "min": 20,
+     "max": 130,
+     "zone": [
+      262,
+      16,
+      566,
+      114
+     ],
+     "police": "tiktok"
+    }
+   ],
+   "toile": [
+    1080,
+    1920
+   ],
+   "en": {
+    "a": "start mewing"
+   },
+   "tr": {
+    "a": "mewing’e başla"
+   },
+   "hu": {
+    "a": "mewingelj"
+   },
+   "pt-BR": {
+    "a": "faça mewing"
+   },
+   "sr": {
+    "a": "počni mewing"
+   },
+   "it": {
+    "a": "inizia il mewing"
+   },
+   "pl": {
+    "a": "zacznij mewing"
+   }
+  },
+  {
+   "image": "images/source/7285433291493100832/3-net.jpg",
+   "blocs": [
+    {
+     "id": "a",
+     "taille": 74.2,
+     "pas": 95,
+     "couleur": "#000000",
+     "cx": 250,
+     "largeur": 420,
+     "base": 155,
+     "ancre": "haut",
+     "min": 80,
+     "max": 290,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#FFFFFF",
+      3
+     ]
+    },
+    {
+     "id": "b",
+     "taille": 74.2,
+     "pas": 95,
+     "couleur": "#000000",
+     "cx": 835,
+     "largeur": 360,
+     "base": 185,
+     "ancre": "haut",
+     "min": 100,
+     "max": 300,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#FFFFFF",
+      3
+     ]
+    }
+   ],
+   "toile": [
+    1080,
+    1920
+   ],
+   "en": {
+    "a": "go from\nthis",
+    "b": "to this"
+   },
+   "tr": {
+    "a": "bundan",
+    "b": "buna"
+   },
+   "hu": {
+    "a": "ebből",
+    "b": "ebbe"
+   },
+   "pt-BR": {
+    "a": "saia\ndisso",
+    "b": "pra isso"
+   },
+   "sr": {
+    "a": "od\novoga",
+    "b": "do ovoga"
+   },
+   "it": {
+    "a": "passa\nda così",
+    "b": "a così"
+   },
+   "pl": {
+    "a": "z tego",
+    "b": "do tego"
+   }
+  },
+  {
+   "image": "images/source/7285433291493100832/4-net.jpg",
+   "blocs": [
+    {
+     "id": "a",
+     "taille": 74.2,
+     "pas": 95,
+     "couleur": "#FFFFFF",
+     "cx": 240,
+     "largeur": 480,
+     "base": 835,
+     "ancre": "bas",
+     "min": 740,
+     "max": 870,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    },
+    {
+     "id": "b",
+     "taille": 74.2,
+     "pas": 95,
+     "couleur": "#FFFFFF",
+     "cx": 765,
+     "largeur": 500,
+     "base": 835,
+     "ancre": "bas",
+     "min": 740,
+     "max": 870,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    }
+   ],
+   "toile": [
+    1080,
+    1920
+   ],
+   "en": {
+    "a": "this",
+    "b": "to this"
+   },
+   "tr": {
+    "a": "bundan",
+    "b": "buna"
+   },
+   "hu": {
+    "a": "ebből",
+    "b": "ebbe"
+   },
+   "pt-BR": {
+    "a": "disso",
+    "b": "pra isso"
+   },
+   "sr": {
+    "a": "od ovoga",
+    "b": "do ovoga"
+   },
+   "it": {
+    "a": "da così",
+    "b": "a così"
+   },
+   "pl": {
+    "a": "z tego",
+    "b": "do tego"
+   }
+  },
+  {
+   "image": "blanc",
+   "fond": "#000000",
+   "app": true,
+   "hauteur": 1920,
+   "photos": [
+    {
+     "src": "images/banque/bol-poulet-riz-brocoli-main.jpg",
+     "cadre": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "recadrage": [
+      0,
+      28,
+      756,
+      1344
+     ]
+    }
+   ],
+   "blocs": [
+    {
+     "id": "a",
+     "taille": 60,
+     "pas": 80,
+     "couleur": "#FFFFFF",
+     "cx": 540,
+     "largeur": 920,
+     "base": 300,
+     "ancre": "haut",
+     "min": 200,
+     "max": 560,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    }
+   ],
+   "calyra": {
+    "x": 240,
+    "y": 1420,
+    "largeur": 600,
+    "colonne": "proteines",
+    "carte": {
+     "tr": {
+      "calories": "Kalori",
+      "proteines": "Protein",
+      "lipides": "Yağ",
+      "glucides": "Karbonhidrat"
+     },
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pl": {
+      "calories": "Kalorie",
+      "proteines": "Białko",
+      "lipides": "Tłuszcze",
+      "glucides": "Węglowodany"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     }
+    }
+   },
+   "toile": [
+    1080,
+    1920
+   ],
+   "en": {
+    "a": "eat enough protein:\nI track mine with the Calyra app"
+   },
+   "tr": {
+    "a": "yeterince protein ye:\nben Calyra uygulamasıyla\ntakip ediyorum"
+   },
+   "hu": {
+    "a": "egyél elég fehérjét:\nén a Calyra alkalmazással követem"
+   },
+   "pt-BR": {
+    "a": "coma proteína suficiente:\neu acompanho com o app Calyra"
+   },
+   "sr": {
+    "a": "jedi dovoljno proteina:\nja ih pratim u aplikaciji Calyra"
+   },
+   "it": {
+    "a": "mangia abbastanza proteine:\nio le traccio con l’app Calyra"
+   },
+   "pl": {
+    "a": "jedz dość białka:\nja liczę je w aplikacji Calyra"
+   }
+  },
+  {
+   "image": "images/source/7285433291493100832/5-net.jpg",
+   "blocs": [
+    {
+     "id": "s",
+     "taille": 45,
+     "pas": 50,
+     "couleur": "#111111",
+     "cx": 313,
+     "largeur": 300,
+     "base": 70,
+     "ancre": "bas",
+     "min": 30,
+     "max": 80,
+     "zone": [
+      240,
+      30,
+      150,
+      48
+     ],
+     "police": "tiktok"
+    },
+    {
+     "id": "f",
+     "taille": 45,
+     "pas": 50,
+     "couleur": "#111111",
+     "cx": 744,
+     "largeur": 300,
+     "base": 70,
+     "ancre": "bas",
+     "min": 30,
+     "max": 80,
+     "zone": [
+      668,
+      30,
+      154,
+      48
+     ],
+     "police": "tiktok"
+    },
+    {
+     "id": "r",
+     "taille": 58.6,
+     "pas": 78,
+     "couleur": "#E33B3B",
+     "cx": 540,
+     "largeur": 900,
+     "base": 150,
+     "ancre": "haut",
+     "min": 95,
+     "max": 260,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#FFFFFF",
+      3
+     ]
+    }
+   ],
+   "toile": [
+    1080,
+    1920
+   ],
+   "en": {
+    "s": "START",
+    "f": "FINISH",
+    "r": "huge results after a\ncouple of months"
+   },
+   "tr": {
+    "s": "BAŞLANGIÇ",
+    "f": "SONUÇ",
+    "r": "birkaç ay sonra\nmüthiş sonuçlar"
+   },
+   "hu": {
+    "s": "KEZDET",
+    "f": "VÉGE",
+    "r": "óriási eredmények\npár hónap után"
+   },
+   "pt-BR": {
+    "s": "INÍCIO",
+    "f": "FIM",
+    "r": "resultados enormes\ndepois de alguns meses"
+   },
+   "sr": {
+    "s": "POČETAK",
+    "f": "KRAJ",
+    "r": "ogromni rezultati\nposle par meseci"
+   },
+   "it": {
+    "s": "INIZIO",
+    "f": "FINE",
+    "r": "risultati enormi\ndopo un paio di mesi"
+   },
+   "pl": {
+    "s": "POCZĄTEK",
+    "f": "KONIEC",
+    "r": "ogromne efekty\npo kilku miesiącach"
+   }
+  },
+  {
+   "image": "images/source/7285433291493100832/6.jpg",
+   "effacer": [
+    [
+     274,
+     568,
+     140,
+     38
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 83.3,
+     "pas": 90,
+     "couleur": "#FFFFFF",
+     "cx": 540,
+     "largeur": 1030,
+     "base": 159,
+     "ancre": "bas",
+     "min": 60,
+     "max": 190,
+     "zone": [
+      18,
+      86,
+      1048,
+      84
+     ]
+    },
+    {
+     "id": "c1",
+     "taille": 24,
+     "pas": 30,
+     "couleur": "#FFFFFF",
+     "cx": 23,
+     "largeur": 212,
+     "base": 502,
+     "ancre": "haut",
+     "min": 476,
+     "max": 662,
+     "zone": [
+      18,
+      476,
+      226,
+      130
+     ],
+     "police": "tiktok",
+     "aligne": "gauche"
+    },
+    {
+     "id": "c2",
+     "taille": 24,
+     "pas": 30,
+     "couleur": "#FFFFFF",
+     "cx": 279,
+     "largeur": 212,
+     "base": 502,
+     "ancre": "haut",
+     "min": 476,
+     "max": 578,
+     "zone": [
+      274,
+      476,
+      224,
+      98
+     ],
+     "police": "tiktok",
+     "aligne": "gauche"
+    },
+    {
+     "id": "c3",
+     "taille": 24,
+     "pas": 30,
+     "couleur": "#FFFFFF",
+     "cx": 532,
+     "largeur": 212,
+     "base": 502,
+     "ancre": "haut",
+     "min": 476,
+     "max": 578,
+     "zone": [
+      527,
+      476,
+      224,
+      100
+     ],
+     "police": "tiktok",
+     "aligne": "gauche"
+    },
+    {
+     "id": "c4",
+     "taille": 24,
+     "pas": 30,
+     "couleur": "#FFFFFF",
+     "cx": 786,
+     "largeur": 212,
+     "base": 502,
+     "ancre": "haut",
+     "min": 476,
+     "max": 662,
+     "zone": [
+      781,
+      476,
+      226,
+      130
+     ],
+     "police": "tiktok",
+     "aligne": "gauche"
+    },
+    {
+     "id": "v",
+     "taille": 40,
+     "pas": 44,
+     "couleur": "#FFFFFF",
+     "cx": 540,
+     "largeur": 210,
+     "base": 636,
+     "ancre": "bas",
+     "min": 596,
+     "max": 650,
+     "zone": [
+      432,
+      594,
+      216,
+      58
+     ],
+     "police": "tiktok"
+    }
+   ],
+   "toile": [
+    1080,
+    1920
+   ],
+   "en": {
+    "t": "HOW TO MEW PROPERLY",
+    "c1": "Keep your mouth closed and your teeth gently touching.",
+    "c2": "Move your tongue to the roof of your mouth and lightly press it",
+    "c3": "Be sure to not block your airway as you breathe",
+    "c4": "Your tongue is resting at the top of your mouth",
+    "v": "save this"
+   },
+   "tr": {
+    "t": "DOĞRU MEWING NASIL YAPILIR",
+    "c1": "Ağzını kapalı tut, dişlerin hafifçe değsin.",
+    "c2": "Dilini damağına götür ve hafifçe bastır",
+    "c3": "Nefes alırken hava yolunu kapatma",
+    "c4": "Dilin damağında dinleniyor",
+    "v": "kaydet"
+   },
+   "hu": {
+    "t": "A HELYES MEWING",
+    "c1": "Tartsd csukva a szád, a fogaid finoman érjenek össze.",
+    "c2": "Tedd a nyelved a szájpadlásodra, és nyomd finoman",
+    "c3": "Légzés közben ne zárd el a légutad",
+    "c4": "A nyelved a szájpadlásodon pihen",
+    "v": "mentsd el"
+   },
+   "pt-BR": {
+    "t": "MEWING DO JEITO CERTO",
+    "c1": "Mantenha a boca fechada e os dentes se tocando de leve.",
+    "c2": "Leve a língua ao céu da boca e pressione de leve",
+    "c3": "Não bloqueie as vias aéreas ao respirar",
+    "c4": "Sua língua descansa no céu da boca",
+    "v": "salva isso"
+   },
+   "sr": {
+    "t": "PRAVILAN MEWING",
+    "c1": "Drži usta zatvorena, a zube lagano spojene.",
+    "c2": "Podigni jezik na nepce i lagano ga pritisni",
+    "c3": "Ne blokiraj disajne puteve dok dišeš",
+    "c4": "Jezik ti se odmara na nepcu",
+    "v": "sačuvaj"
+   },
+   "it": {
+    "t": "COME FARE MEWING BENE",
+    "c1": "Tieni la bocca chiusa e i denti che si toccano appena.",
+    "c2": "Porta la lingua al palato e premi leggermente",
+    "c3": "Non bloccare le vie aeree mentre respiri",
+    "c4": "La lingua riposa sul palato",
+    "v": "salvalo"
+   },
+   "pl": {
+    "t": "POPRAWNY MEWING",
+    "c1": "Trzymaj usta zamknięte, a zęby lekko złączone.",
+    "c2": "Przyłóż język do podniebienia i lekko dociśnij",
+    "c3": "Nie blokuj dróg oddechowych podczas oddychania",
+    "c4": "Język spoczywa na podniebieniu",
+    "v": "zapisz to"
+   }
+  },
+  {
+   "image": "images/source/7285433291493100832/7-net.jpg",
+   "blocs": [
+    {
+     "id": "poor",
+     "taille": 20,
+     "pas": 23,
+     "couleur": "#3A3A3A",
+     "cx": 194,
+     "largeur": 175,
+     "base": 150,
+     "ancre": "haut",
+     "min": 118,
+     "max": 205,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "aligne": "droite"
+    },
+    {
+     "id": "good",
+     "taille": 20,
+     "pas": 23,
+     "couleur": "#3A3A3A",
+     "cx": 717,
+     "largeur": 175,
+     "base": 135,
+     "ancre": "haut",
+     "min": 105,
+     "max": 195,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "aligne": "droite"
+    },
+    {
+     "id": "steeth",
+     "taille": 20,
+     "pas": 23,
+     "couleur": "#3A3A3A",
+     "cx": 686,
+     "largeur": 175,
+     "base": 266,
+     "ancre": "haut",
+     "min": 236,
+     "max": 300,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "aligne": "droite"
+    },
+    {
+     "id": "cteeth",
+     "taille": 20,
+     "pas": 23,
+     "couleur": "#3A3A3A",
+     "cx": 168,
+     "largeur": 175,
+     "base": 280,
+     "ancre": "haut",
+     "min": 250,
+     "max": 312,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "aligne": "droite"
+    },
+    {
+     "id": "wider",
+     "taille": 20,
+     "pas": 23,
+     "couleur": "#3A3A3A",
+     "cx": 950,
+     "largeur": 125,
+     "base": 280,
+     "ancre": "haut",
+     "min": 250,
+     "max": 330,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "aligne": "gauche"
+    },
+    {
+     "id": "narrow",
+     "taille": 20,
+     "pas": 23,
+     "couleur": "#3A3A3A",
+     "cx": 432,
+     "largeur": 115,
+     "base": 295,
+     "ancre": "haut",
+     "min": 265,
+     "max": 330,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "aligne": "gauche"
+    },
+    {
+     "id": "alert",
+     "taille": 20,
+     "pas": 23,
+     "couleur": "#3A3A3A",
+     "cx": 651,
+     "largeur": 175,
+     "base": 552,
+     "ancre": "haut",
+     "min": 520,
+     "max": 585,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "aligne": "droite"
+    },
+    {
+     "id": "tired",
+     "taille": 20,
+     "pas": 23,
+     "couleur": "#3A3A3A",
+     "cx": 144,
+     "largeur": 175,
+     "base": 561,
+     "ancre": "haut",
+     "min": 530,
+     "max": 592,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "aligne": "droite"
+    },
+    {
+     "id": "snose",
+     "taille": 20,
+     "pas": 23,
+     "couleur": "#3A3A3A",
+     "cx": 640,
+     "largeur": 150,
+     "base": 612,
+     "ancre": "haut",
+     "min": 582,
+     "max": 668,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "aligne": "droite"
+    },
+    {
+     "id": "cnose",
+     "taille": 20,
+     "pas": 23,
+     "couleur": "#3A3A3A",
+     "cx": 140,
+     "largeur": 135,
+     "base": 620,
+     "ancre": "haut",
+     "min": 596,
+     "max": 680,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "aligne": "droite"
+    },
+    {
+     "id": "well",
+     "taille": 20,
+     "pas": 23,
+     "couleur": "#3A3A3A",
+     "cx": 940,
+     "largeur": 135,
+     "base": 672,
+     "ancre": "haut",
+     "min": 640,
+     "max": 745,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "aligne": "gauche"
+    },
+    {
+     "id": "setback",
+     "taille": 20,
+     "pas": 23,
+     "couleur": "#3A3A3A",
+     "cx": 432,
+     "largeur": 120,
+     "base": 709,
+     "ancre": "haut",
+     "min": 680,
+     "max": 745,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "aligne": "gauche"
+    },
+    {
+     "id": "gair",
+     "taille": 20,
+     "pas": 23,
+     "couleur": "#3A3A3A",
+     "cx": 717,
+     "largeur": 175,
+     "base": 772,
+     "ancre": "haut",
+     "min": 745,
+     "max": 835,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "aligne": "droite"
+    },
+    {
+     "id": "small",
+     "taille": 20,
+     "pas": 23,
+     "couleur": "#3A3A3A",
+     "cx": 195,
+     "largeur": 175,
+     "base": 780,
+     "ancre": "haut",
+     "min": 752,
+     "max": 835,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "aligne": "droite"
+    }
+   ],
+   "toile": [
+    1080,
+    1920
+   ],
+   "en": {
+    "poor": "Poor definition of cheekbones",
+    "good": "Good definition of cheekbones",
+    "steeth": "Straight teeth",
+    "cteeth": "Crooked teeth",
+    "wider": "Wider face",
+    "narrow": "Narrow face",
+    "alert": "Alert eyes",
+    "tired": "Tired eyes",
+    "snose": "Straight nose",
+    "cnose": "Crooked nose",
+    "well": "Well developed jaw",
+    "setback": "Set back jaw",
+    "gair": "Good airway size",
+    "small": "Smaller airways"
+   },
+   "tr": {
+    "poor": "Belirsiz elmacık kemikleri",
+    "good": "Belirgin elmacık kemikleri",
+    "steeth": "Düz dişler",
+    "cteeth": "Çarpık dişler",
+    "wider": "Daha geniş yüz",
+    "narrow": "Dar yüz",
+    "alert": "Dinç gözler",
+    "tired": "Yorgun gözler",
+    "snose": "Düz burun",
+    "cnose": "Eğri burun",
+    "well": "Gelişmiş çene",
+    "setback": "Geride kalan çene",
+    "gair": "Geniş hava yolu",
+    "small": "Dar hava yolu"
+   },
+   "hu": {
+    "poor": "Gyenge arccsontok",
+    "good": "Kiemelkedő arccsontok",
+    "steeth": "Egyenes fogak",
+    "cteeth": "Ferde fogak",
+    "wider": "Szélesebb arc",
+    "narrow": "Keskeny arc",
+    "alert": "Éber szemek",
+    "tired": "Fáradt szemek",
+    "snose": "Egyenes orr",
+    "cnose": "Ferde orr",
+    "well": "Fejlett állkapocs",
+    "setback": "Hátrahúzott áll",
+    "gair": "Jó légút",
+    "small": "Szűkebb légút"
+   },
+   "pt-BR": {
+    "poor": "Maçãs do rosto pouco definidas",
+    "good": "Maçãs do rosto definidas",
+    "steeth": "Dentes alinhados",
+    "cteeth": "Dentes tortos",
+    "wider": "Rosto mais largo",
+    "narrow": "Rosto estreito",
+    "alert": "Olhar desperto",
+    "tired": "Olhar cansado",
+    "snose": "Nariz reto",
+    "cnose": "Nariz torto",
+    "well": "Mandíbula desenvolvida",
+    "setback": "Mandíbula recuada",
+    "gair": "Vias aéreas amplas",
+    "small": "Vias aéreas menores"
+   },
+   "sr": {
+    "poor": "Slabo izražene jagodice",
+    "good": "Izražene jagodice",
+    "steeth": "Pravi zubi",
+    "cteeth": "Krivi zubi",
+    "wider": "Šire lice",
+    "narrow": "Usko lice",
+    "alert": "Budne oči",
+    "tired": "Umorne oči",
+    "snose": "Prav nos",
+    "cnose": "Kriv nos",
+    "well": "Razvijena vilica",
+    "setback": "Uvučena vilica",
+    "gair": "Dobri disajni putevi",
+    "small": "Uži disajni putevi"
+   },
+   "it": {
+    "poor": "Zigomi poco definiti",
+    "good": "Zigomi ben definiti",
+    "steeth": "Denti dritti",
+    "cteeth": "Denti storti",
+    "wider": "Viso più largo",
+    "narrow": "Viso stretto",
+    "alert": "Occhi svegli",
+    "tired": "Occhi stanchi",
+    "snose": "Naso dritto",
+    "cnose": "Naso storto",
+    "well": "Mascella sviluppata",
+    "setback": "Mascella arretrata",
+    "gair": "Vie aeree ampie",
+    "small": "Vie aeree ristrette"
+   },
+   "pl": {
+    "poor": "Słabo zarysowane kości policzkowe",
+    "good": "Wyraźne kości policzkowe",
+    "steeth": "Proste zęby",
+    "cteeth": "Krzywe zęby",
+    "wider": "Szersza twarz",
+    "narrow": "Wąska twarz",
+    "alert": "Bystre oczy",
+    "tired": "Zmęczone oczy",
+    "snose": "Prosty nos",
+    "cnose": "Krzywy nos",
+    "well": "Rozwinięta żuchwa",
+    "setback": "Cofnięta żuchwa",
+    "gair": "Dobre drogi oddechowe",
+    "small": "Węższe drogi oddechowe"
+   }
+  },
+  {
+   "image": "images/source/7285433291493100832/8-net.jpg",
+   "blocs": [
+    {
+     "id": "a",
+     "taille": 54,
+     "pas": 81,
+     "couleur": "#FFFFFF",
+     "cx": 542,
+     "largeur": 740,
+     "base": 603,
+     "ancre": "haut",
+     "min": 540,
+     "max": 905,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "surligne": [
+      "#2444B3",
+      16,
+      10,
+      14
+     ]
+    }
+   ],
+   "toile": [
+    1080,
+    1920
+   ],
+   "en": {
+    "a": "follow for more glow up tips and become the best version of yourself"
+   },
+   "tr": {
+    "a": "daha fazla glow up tüyosu için takip et ve kendinin en iyi versiyonu ol"
+   },
+   "hu": {
+    "a": "kövess további glow up tippekért, és légy önmagad legjobb verziója"
+   },
+   "pt-BR": {
+    "a": "me segue pra mais dicas de glow up e vira a melhor versão de você"
+   },
+   "sr": {
+    "a": "zaprati za još glow up saveta i postani najbolja verzija sebe"
+   },
+   "it": {
+    "a": "seguimi per altri consigli glow up e diventa la versione migliore di te"
+   },
+   "pl": {
+    "a": "obserwuj po więcej porad glow up i stań się najlepszą wersją siebie"
+   }
+  }
+ ]
+}

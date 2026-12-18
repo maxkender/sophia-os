@@ -20,7 +20,12 @@
     "pl": "rzeczy do robienia w ciszy (nikomu nie mów)",
     "sr": "stvari koje radiš u tišini (nikom ne reci)",
     "el": "πράγματα που κάνεις στη σιωπη (μην το πεις σε κανέναν)",
-    "tr": "sessizce yapılacak şeyler sessi̇zce (kimseye söyleme)"
+    "tr": "sessizce yapılacak şeyler sessi̇zce (kimseye söyleme)",
+    "hr": "stvari koje radiš u tišini (nikome ne reci)",
+    "sk": "veci, ktoré robiť v tichu (nikomu to nehovor)",
+    "fi": "asioita, joita tehdä hiljaa (älä kerro kenellekään)",
+    "lt": "dalykai, kuriuos daryti tyloje (niekam nesakyk)",
+    "lv": "lietas, ko darīt klusumā (nestāsti nevienam)"
   },
   "legendes": {
     "es": "#disciplina #habitos #focus #exito #silencio",
@@ -36,7 +41,12 @@
     "pl": "#dyscyplina #nawyki #skupienie #sukces #cisza",
     "sr": "#disciplina #navike #fokus #uspeh #tisina",
     "el": "#πειθαρχία #συνήθειες #συγκέντρωση #επιτυχία #σιωπή",
-    "tr": "#disiplin #aliskanlik #odak #basari #sessizlik"
+    "tr": "#disiplin #aliskanlik #odak #basari #sessizlik",
+    "hr": "#disciplina #navike #fokus #uspjeh #tisina",
+    "sk": "#disciplina #navyky #sustredenie #uspech #ticho",
+    "fi": "#kuri #tavat #keskittyminen #menestys #hiljaisuus",
+    "lt": "#disciplina #iprociai #susikaupimas #sekme #tyla",
+    "lv": "#disciplina #ieradumi #koncentracija #panakumi #klusums"
   },
   "musique": {
     "titre": "original sound",
@@ -135,6 +145,31 @@
         "haut": "sessizce yapılacak şeyler",
         "mot": "SESSİZCE",
         "note": "(kimseye söyleme)"
+      },
+      "hr": {
+        "haut": "stvari koje radiš",
+        "mot": "U TIŠINI",
+        "note": "(nikome ne reci)"
+      },
+      "sk": {
+        "haut": "veci, ktoré robiť",
+        "mot": "V TICHU",
+        "note": "(nikomu to nehovor)"
+      },
+      "fi": {
+        "haut": "asioita, joita tehdä",
+        "mot": "HILJAA",
+        "note": "(älä kerro kenellekään)"
+      },
+      "lt": {
+        "haut": "dalykai, kuriuos daryti",
+        "mot": "TYLOJE",
+        "note": "(niekam nesakyk)"
+      },
+      "lv": {
+        "haut": "lietas, ko darīt",
+        "mot": "KLUSUMĀ",
+        "note": "(nestāsti nevienam)"
       }
     },
     {
@@ -259,6 +294,46 @@
           "new york'ta, önemli bir hedefi olan öğrenciler, **birisi niyetlerini öğrendikten** sonra **daha az** çabaladı.",
           "söylemek **zaten yapmış gibi hissettiriyor**. önce yap, sonra anlat."
         ]
+      },
+      "hr": {
+        "titre": "ne objavljuj to.",
+        "paragraphes": [
+          "kažeš da ćeš početi teretanu, projekt, dijetu… **i volja ti nestane**.",
+          "u new yorku su studenti s važnim ciljem ulagali **manje truda** nakon što je **netko znao** njihovu namjeru.",
+          "kad to izgovoriš, **već ti se čini da si učinio**. prvo učini, poslije reci."
+        ]
+      },
+      "sk": {
+        "titre": "neoznamuj to.",
+        "paragraphes": [
+          "hovoríš, že začneš cvičiť, projekt, diétu… **a chuť ťa prejde**.",
+          "v new yorku študenti s dôležitým cieľom vynaložili **menej úsilia**, keď **niekto vedel** o ich zámere.",
+          "povedať to **už pôsobí, akoby si to urobil**. najprv to urob, potom to povedz."
+        ]
+      },
+      "fi": {
+        "titre": "älä julista sitä.",
+        "paragraphes": [
+          "sanot aloittavasi kuntosalin, projektin, ruokavalion… **ja halu menee ohi**.",
+          "new yorkissa opiskelijat, joilla oli tärkeä tavoite, ponnistelivat **vähemmän**, kun **joku tiesi** heidän aikeensa.",
+          "sanominen **tuntuu jo siltä kuin olisi tehnyt sen**. tee ensin, kerro sitten."
+        ]
+      },
+      "lt": {
+        "titre": "neskelbk to.",
+        "paragraphes": [
+          "sakai, kad pradėsi sporto salę, projektą, dietą… **ir noras dingsta**.",
+          "niujorke studentai su svarbiu tikslu stengėsi **mažiau**, kai **kažkas sužinojo** jų ketinimą.",
+          "pasakyti tai **jau jaučiasi, tarsi būtum padaręs**. pirmiausia padaryk, paskui papasakok."
+        ]
+      },
+      "lv": {
+        "titre": "neizsludini to.",
+        "paragraphes": [
+          "tu saki, ka sāksi sporta zāli, projektu, diētu… **un vēlme pazūd**.",
+          "ņujorkā studenti ar svarīgu mērķi pūlējās **mazāk**, kad **kāds uzzināja** viņu nodomu.",
+          "pateikt to **jau jūtas kā izdarīts**. vispirms izdari, tad pastāsti."
+        ]
       }
     },
     {
@@ -382,6 +457,46 @@
           "2009'da yapılan bir alman çalışmasında, erken kalkanlar kendilerini **daha girişken** tanımladı: sorunların önüne geçiyorlar.",
           "bir saat erken, **sadece sana ait bir saat**."
         ]
+      },
+      "hr": {
+        "titre": "ustani ranije",
+        "paragraphes": [
+          "kuća je tiha, nitko ti ne piše, **nitko ništa ne traži od tebe**.",
+          "u njemačkoj studiji iz 2009. ranoranioci su sebe opisali kao **proaktivnije**: preduhitre probleme.",
+          "sat ranije je **sat samo tvoj**."
+        ]
+      },
+      "sk": {
+        "titre": "vstávaj skôr",
+        "paragraphes": [
+          "dom je tichý, nikto ti nepíše, **nikto od teba nič nechce**.",
+          "v nemeckej štúdii z roku 2009 sa ranné vtáčatá opísali ako **proaktívnejšie**: predchádzajú problémom.",
+          "hodina navyše je **hodina len tvoja**."
+        ]
+      },
+      "fi": {
+        "titre": "herää aikaisemmin",
+        "paragraphes": [
+          "talo on hiljainen, kukaan ei kirjoita sinulle, **kukaan ei pyydä sinulta mitään**.",
+          "saksalaisessa vuoden 2009 tutkimuksessa aamuvirkut kuvasivat itseään **aloitteellisimmiksi**: he ennakoivat ongelmat.",
+          "tunti aikaisemmin on **tunti vain sinulle**."
+        ]
+      },
+      "lt": {
+        "titre": "keliskis anksčiau",
+        "paragraphes": [
+          "namas tylus, niekas tau nerašo, **niekas nieko iš tavęs nereikalauja**.",
+          "2009 metų vokiečių tyrime ankstyvieji paukščiai save apibūdino kaip **iniciatyvesnius**: jie aplenkia problemas.",
+          "valanda anksčiau – tai **valanda tik tau**."
+        ]
+      },
+      "lv": {
+        "titre": "celies agrāk",
+        "paragraphes": [
+          "māja ir klusa, neviens tev neraksta, **neviens neko no tevis neprasa**.",
+          "2009. gada vācu pētījumā agrie putni sevi raksturoja kā **proaktīvākus**: viņi apsteidz problēmas.",
+          "stunda agrāk ir **stunda tikai tev**."
+        ]
       }
     },
     {
@@ -501,6 +616,46 @@
           "ne çalıştığını anlatmana gerek yok: **sonradan belli olur**.",
           "akşamları tiktok açmak yerine **Sophia uygulamasında günün dersini** yapıyorum: tarih, felsefe, bilim, ekonomi.",
           "**10 dakika ve bir test**, her gece, **kimseye söylemeden**."
+        ]
+      },
+      "hr": {
+        "titre": "radi svaku večer",
+        "paragraphes": [
+          "ne moraš pričati što učiš: **poslije se vidi**.",
+          "navečer umjesto da otvorim tiktok radim **lekciju dana u aplikaciji Sophia**: povijest, filozofija, znanost, ekonomija.",
+          "**10 minuta i kviz**, svaku večer, **a da nikome ne kažem**."
+        ]
+      },
+      "sk": {
+        "titre": "pracuj každý večer",
+        "paragraphes": [
+          "nemusíš nikomu hovoriť, čo študuješ: **neskôr to bude vidieť**.",
+          "večer namiesto otvárania tiktoku robím **lekciu dňa v aplikácii Sophia**: história, filozofia, veda, ekonómia.",
+          "**10 minút a kvíz**, každý večer, **bez toho, aby som to niekomu povedal**."
+        ]
+      },
+      "fi": {
+        "titre": "työskentele joka ilta",
+        "paragraphes": [
+          "sinun ei tarvitse kertoa, mitä opiskelet: **se näkyy myöhemmin**.",
+          "iltaisin tiktokin avaamisen sijaan teen **päivän oppitunnin Sophia-sovelluksessa**: historiaa, filosofiaa, tiedettä, taloutta.",
+          "**10 minuuttia ja tietovisa**, joka ilta, **kertomatta kenellekään**."
+        ]
+      },
+      "lt": {
+        "titre": "dirbk kiekvieną vakarą",
+        "paragraphes": [
+          "nereikia niekam sakyti, ką studijuoji: **vėliau pasimatys**.",
+          "vakare užuot atsidaręs tiktok atlieku **dienos pamoką Sophia programėlėje**: istorija, filosofija, mokslas, ekonomika.",
+          "**10 minučių ir viktorina**, kiekvieną vakarą, **niekam nesakant**."
+        ]
+      },
+      "lv": {
+        "titre": "strādā katru vakaru",
+        "paragraphes": [
+          "nevajag nevienam stāstīt, ko mācies: **vēlāk būs redzams**.",
+          "vakarā tiktok vietā es veicu **dienas nodarbību Sophia lietotnē**: vēsture, filozofija, zinātne, ekonomika.",
+          "**10 minūtes un viktorīna**, katru vakaru, **nevienam nesakot**."
         ]
       }
     },
@@ -625,6 +780,46 @@
           "amerika birleşik devletleri'nde çalışanlar, **gelecekteki her zammın bir kısmını** görmeden **biriktirmeye** söz verdi.",
           "üç yıldan biraz uzun sürede maaşlarının **%3,5**'ini biriktirmekten **%13,6**'sına ulaştılar.",
           "hesapta görmediğini **harcamazsın**. ve kimseye söylemene gerek yok."
+        ]
+      },
+      "hr": {
+        "titre": "prvo uštedi.",
+        "paragraphes": [
+          "u sjedinjenim državama radnici su se obvezali da će **uštedjeti dio svakog budućeg povećanja plaće** prije nego što ga vide.",
+          "za nešto više od tri godine, od štednje od **3,5 %** plaće stigli su do **13,6 %**.",
+          "što ne vidiš na računu, **ne potrošiš**. i ne moraš nikome reći."
+        ]
+      },
+      "sk": {
+        "titre": "najprv ušetri.",
+        "paragraphes": [
+          "v spojených štátoch sa zamestnanci zaviazali **ušetriť časť každého budúceho zvýšenia platu** skôr, než ho uvidia.",
+          "za niečo viac ako tri roky vzrástli ich úspory z **3,5 %** platu na **13,6 %**.",
+          "čo nevidíš na účte, **nevyutrácaš**. a nemusíš to nikomu hovoriť."
+        ]
+      },
+      "fi": {
+        "titre": "säästä ensin.",
+        "paragraphes": [
+          "yhdysvalloissa työntekijät sitoutuivat **säästämään osan jokaisesta tulevasta palkankorotuksesta** ennen kuin näkivät sen.",
+          "vähän yli kolmessa vuodessa he siirtyivät säästämään **3,5 %** palkastaan **13,6 %:iin**.",
+          "mitä et näe tililläsi, **sitä et kuluta**. eikä sinun tarvitse kertoa kenellekään."
+        ]
+      },
+      "lt": {
+        "titre": "pirmiausia taupyk.",
+        "paragraphes": [
+          "jungtinėse valstijose darbuotojai įsipareigojo **taupyti dalį kiekvieno būsimo atlyginimo padidinimo**, dar jo nepamatę.",
+          "per kiek daugiau nei trejus metus jie nuo **3,5 %** taupymo perėjo prie **13,6 %**.",
+          "ko nematai sąskaitoje, **neišleidi**. ir nereikia niekam sakyti."
+        ]
+      },
+      "lv": {
+        "titre": "vispirms ietaupi.",
+        "paragraphes": [
+          "amerikas savienotajās valstīs darbinieki apņēmās **ietaupīt daļu no katra turpmākā algas paaugstinājuma**, pirms to ieraudzījuši.",
+          "nedaudz vairāk nekā trīs gados viņi no **3,5 %** algas ietaupīšanas nonāca pie **13,6 %**.",
+          "ko neredzi kontā, **to netērē**. un nevajag nevienam stāstīt."
         ]
       }
     },
@@ -759,6 +954,51 @@
           "duyurma, **erken kalk** ve göze batmadan biriktir.",
           "hangisini önce deneyeceksin? yorumlara numarasını yaz.",
           "kaydet ve **kimseye söyleme**."
+        ]
+      },
+      "hr": {
+        "titre": "radi u tišini.",
+        "paragraphes": [
+          "neka vide **rezultate, a ne planove**.",
+          "ne objavljuj, **ustani ranije** i štedi neprimjetno.",
+          "koju ćeš prvu isprobati? napiši broj u komentaru.",
+          "spremi i **nikome ne reci**."
+        ]
+      },
+      "sk": {
+        "titre": "pracuj potichu.",
+        "paragraphes": [
+          "nech vidia **výsledky, nie plány**.",
+          "neoznamuj, **vstávaj skôr** a šetri nenápadne.",
+          "ktorú vyskúšaš ako prvú? napíš číslo do komentára.",
+          "ulož si to a **nikomu to nehovor**."
+        ]
+      },
+      "fi": {
+        "titre": "työskentele hiljaa.",
+        "paragraphes": [
+          "anna heidän nähdä **tulokset, ei suunnitelmat**.",
+          "älä julista, **herää aikaisemmin** ja säästä huomaamatta.",
+          "minkä kokeilet ensin? kommentoi numero.",
+          "tallenna ja **älä kerro kenellekään**."
+        ]
+      },
+      "lt": {
+        "titre": "dirbk tyloje.",
+        "paragraphes": [
+          "tegu mato **rezultatus, o ne planus**.",
+          "neskelbk, **keliskis anksčiau** ir taupyk nepastebimai.",
+          "kurį išbandysi pirmą? parašyk numerį komentaruose.",
+          "išsaugok ir **niekam nesakyk**."
+        ]
+      },
+      "lv": {
+        "titre": "strādā klusumā.",
+        "paragraphes": [
+          "lai redz **rezultātus, nevis plānus**.",
+          "neizsludini, **celies agrāk** un krāj nemanāmi.",
+          "kuru izmēģināsi pirmo? uzraksti numuru komentāros.",
+          "saglabā un **nestāsti nevienam**."
         ]
       }
     }

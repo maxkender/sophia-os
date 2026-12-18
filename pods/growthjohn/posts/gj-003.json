@@ -1,0 +1,480 @@
+{
+  "id": "gj-003",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@growthwithjohn2/photo/7717705047827565838",
+    "vues": 86400,
+    "publie_le": "2026-12-10",
+    "accroche": "5 niche things that make everyone at work like you"
+  },
+  "titre": {
+    "en": "5 niche things that make everyone at work like you",
+    "tr": "işteki herkesin seni sevmesini sağlayan 5 niş şey",
+    "hu": "5 apróság, amitől a munkahelyen mindenki kedvelni fog",
+    "pt-BR": "5 coisas de nicho que fazem todo mundo no trabalho gostar de você",
+    "sr": "5 sitnica zbog kojih te svi na poslu vole",
+    "it": "5 cose di nicchia che ti fanno piacere a tutti al lavoro",
+    "pl": "5 drobiazgów, dzięki którym wszyscy w pracy cię lubią"
+  },
+  "legendes": {
+    "en": "#worklife #socialskills #selfimprovement",
+    "tr": "#işhayatı #sosyalbeceriler #kişiselgelişim",
+    "hu": "#munkahely #szociáliskészségek #önfejlesztés",
+    "pt-BR": "#trabalho #habilidadessociais #autodesenvolvimento",
+    "sr": "#posao #socijalneveštine #samorazvoj",
+    "it": "#lavoro #abilitàsociali #crescitapersonale",
+    "pl": "#praca #umiejętnościspołeczne #samorozwój"
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7677187939658418952"
+  },
+  "notes": "Son 86,4 k. Ses 6 slides et ses photos gardées, ses textes dans les 7 langues ; sa slide de pub (« 4.no scrolling in meetings », son app blocker et sa capture) devient la slide Bovary « 4.speak up in meetings », dans sa voix, avec le widget de Bovary (le mot du jour) dans la langue dans le cadre de sa capture.",
+  "images": {
+    "images/source/7717705047827565838/1.jpg": {
+      "source": "@growthwithjohn2",
+      "url": "https://www.tiktok.com/@growthwithjohn2/photo/7717705047827565838",
+      "slide": 1
+    },
+    "images/source/7717705047827565838/2.jpg": {
+      "source": "@growthwithjohn2",
+      "url": "https://www.tiktok.com/@growthwithjohn2/photo/7717705047827565838",
+      "slide": 2
+    },
+    "images/source/7717705047827565838/3.jpg": {
+      "source": "@growthwithjohn2",
+      "url": "https://www.tiktok.com/@growthwithjohn2/photo/7717705047827565838",
+      "slide": 3
+    },
+    "images/source/7717705047827565838/4.jpg": {
+      "source": "@growthwithjohn2",
+      "url": "https://www.tiktok.com/@growthwithjohn2/photo/7717705047827565838",
+      "slide": 4
+    },
+    "images/source/7717705047827565838/5.jpg": {
+      "source": "@growthwithjohn2",
+      "url": "https://www.tiktok.com/@growthwithjohn2/photo/7717705047827565838",
+      "slide": 5
+    },
+    "images/source/7717705047827565838/6.jpg": {
+      "source": "@growthwithjohn2",
+      "url": "https://www.tiktok.com/@growthwithjohn2/photo/7717705047827565838",
+      "slide": 6
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7717705047827565838/1.jpg",
+      "garder": [
+        [
+          492,
+          589,
+          480,
+          358
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "taille": 82,
+          "pas": 89,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 570,
+          "max": 593,
+          "ancre": "bas",
+          "lignesMax": 3
+        },
+        {
+          "id": "sous",
+          "taille": 48.6,
+          "pas": 53,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 0,
+          "suit": "titre",
+          "ecart": 65,
+          "autour": true,
+          "marge": 18,
+          "max": 1250
+        }
+      ],
+      "en": {
+        "titre": "5 niche things that make everyone at work like you",
+        "sous": "(as someone who used to eat lunch at my desk so nobody would talk to me)"
+      },
+      "tr": {
+        "titre": "işteki herkesin seni sevmesini sağlayan 5 niş şey",
+        "sous": "(kimse benimle konuşmasın diye öğle yemeğini masasında yiyen biri olarak)"
+      },
+      "hu": {
+        "titre": "5 apróság, amitől a munkahelyen mindenki kedvelni fog",
+        "sous": "(valakiként, aki régen az asztalánál ebédelt, hogy senki ne szóljon hozzá)"
+      },
+      "pt-BR": {
+        "titre": "5 coisas de nicho que fazem todo mundo no trabalho gostar de você",
+        "sous": "(de alguém que almoçava na própria mesa pra ninguém puxar papo)"
+      },
+      "sr": {
+        "titre": "5 sitnica zbog kojih te svi na poslu vole",
+        "sous": "(kao neko ko je ručao za svojim stolom da mu se niko ne bi obraćao)"
+      },
+      "it": {
+        "titre": "5 cose di nicchia che ti fanno piacere a tutti al lavoro",
+        "sous": "(da uno che pranzava alla scrivania così nessuno gli parlava)"
+      },
+      "pl": {
+        "titre": "5 drobiazgów, dzięki którym wszyscy w pracy cię lubią",
+        "sous": "(jako ktoś, kto jadł lunch przy biurku, żeby nikt do niego nie zagadał)"
+      }
+    },
+    {
+      "image": "images/source/7717705047827565838/2.jpg",
+      "garder": [
+        [
+          108,
+          485,
+          440,
+          331
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "taille": 82,
+          "pas": 89,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 465,
+          "max": 489,
+          "ancre": "bas",
+          "lignesMax": 2
+        },
+        {
+          "id": "texte",
+          "taille": 48.6,
+          "pas": 53,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 0,
+          "suit": "titre",
+          "ecart": 66,
+          "autour": true,
+          "marge": 18,
+          "max": 1250
+        }
+      ],
+      "en": {
+        "titre": "1.learn everyone's name",
+        "texte": "the cleaner, the security guard, the new intern. i used to only learn the names of people who mattered to my job. knowing everyone's name gets noticed _more than you think_, and it costs you nothing."
+      },
+      "tr": {
+        "titre": "1.herkesin adını öğren",
+        "texte": "temizlikçi, güvenlik görevlisi, yeni stajyer. eskiden sadece işim için önemli olan insanların adını öğrenirdim. herkesin adını bilmek _sandığından çok_ fark edilir ve sana hiçbir şeye mal olmaz."
+      },
+      "hu": {
+        "titre": "1.tanuld meg mindenki nevét",
+        "texte": "a takarító, a biztonsági őr, az új gyakornok. régen csak azoknak a nevét tanultam meg, akik számítottak a munkámban. ha mindenkit a nevén szólítasz, az _jobban feltűnik, mint gondolnád_, és semmibe sem kerül."
+      },
+      "pt-BR": {
+        "titre": "1.aprenda o nome de todo mundo",
+        "texte": "a pessoa da limpeza, o segurança, o estagiário novo. eu só aprendia o nome de quem importava pro meu trabalho. saber o nome de todo mundo é notado _mais do que você imagina_, e não custa nada."
+      },
+      "sr": {
+        "titre": "1.nauči svačije ime",
+        "texte": "spremačica, obezbeđenje, novi praktikant. pamtio sam samo imena ljudi koji su bili važni za moj posao. kad znaš svačije ime, to se primeti _više nego što misliš_, a ništa te ne košta."
+      },
+      "it": {
+        "titre": "1.impara il nome di tutti",
+        "texte": "chi fa le pulizie, la guardia, il nuovo stagista. imparavo solo i nomi delle persone che contavano per il mio lavoro. sapere il nome di tutti si nota _più di quanto pensi_, e non ti costa niente."
+      },
+      "pl": {
+        "titre": "1.poznaj imię każdego",
+        "texte": "sprzątaczka, ochroniarz, nowy stażysta. uczyłem się tylko imion ludzi, którzy liczyli się w mojej pracy. znajomość imion wszystkich zauważa się _bardziej, niż myślisz_, a nic cię nie kosztuje."
+      }
+    },
+    {
+      "image": "images/source/7717705047827565838/3.jpg",
+      "garder": [
+        [
+          528,
+          511,
+          444,
+          330
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "taille": 82,
+          "pas": 89,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 491,
+          "max": 515,
+          "ancre": "bas",
+          "lignesMax": 2
+        },
+        {
+          "id": "texte",
+          "taille": 48.6,
+          "pas": 53,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 0,
+          "suit": "titre",
+          "ecart": 66,
+          "autour": true,
+          "marge": 18,
+          "max": 1250
+        }
+      ],
+      "en": {
+        "titre": "2.do the tea round",
+        "texte": "when you get up, ask who wants one. i used to sneak to the kitchen and make just mine. a tea round is the smallest thing in the world and it makes you _everyone's favourite_."
+      },
+      "tr": {
+        "titre": "2.herkese çay sor",
+        "texte": "kalktığında, isteyen var mı diye sor. eskiden mutfağa gizlice gidip sadece kendiminkini yapardım. herkese çay sormak dünyanın en küçük şeyi ama seni _herkesin favorisi_ yapar."
+      },
+      "hu": {
+        "titre": "2.főzz teát mindenkinek",
+        "texte": "ha felállsz, kérdezd meg, ki kér egyet. régen kiosontam a konyhába, és csak magamnak csináltam. egy kör tea a világ legkisebb dolga, mégis _mindenki kedvence_ leszel tőle."
+      },
+      "pt-BR": {
+        "titre": "2.faça a rodada do café",
+        "texte": "quando levantar, pergunte quem quer um. eu ia escondido pra copa e fazia só o meu. a rodada do café é a menor coisa do mundo e te deixa _o favorito de todo mundo_."
+      },
+      "sr": {
+        "titre": "2.skuvaj čaj za sve",
+        "texte": "kad ustaneš, pitaj ko još želi. šunjao sam se do kuhinje i pravio samo svoj. tura čaja je najmanja stvar na svetu, a od tebe pravi _svačijeg miljenika_."
+      },
+      "it": {
+        "titre": "2.offri il giro di caffè",
+        "texte": "quando ti alzi, chiedi chi ne vuole uno. sgattaiolavo in cucina e facevo solo il mio. un giro di caffè è la cosa più piccola del mondo e ti rende _il preferito di tutti_."
+      },
+      "pl": {
+        "titre": "2.zrób herbatę dla wszystkich",
+        "texte": "kiedy wstajesz, zapytaj, kto chce. wymykałem się do kuchni i robiłem tylko swoją. herbata dla wszystkich to najmniejsza rzecz na świecie, a robi z ciebie _ulubieńca wszystkich_."
+      }
+    },
+    {
+      "image": "images/source/7717705047827565838/4.jpg",
+      "garder": [
+        [
+          528,
+          485,
+          445,
+          331
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "taille": 82,
+          "pas": 89,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 465,
+          "max": 489,
+          "ancre": "bas",
+          "lignesMax": 2
+        },
+        {
+          "id": "texte",
+          "taille": 48.6,
+          "pas": 53,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 0,
+          "suit": "titre",
+          "ecart": 66,
+          "autour": true,
+          "marge": 18,
+          "max": 1250
+        }
+      ],
+      "en": {
+        "titre": "3.say it was you, fast",
+        "texte": "if you messed something up, say \"that was me\" before anyone has to find out. i used to go quiet and hope nobody noticed. owning it quickly makes people _trust_ you, and they like you more for it."
+      },
+      "tr": {
+        "titre": "3.senin hatan olduğunu hemen söyle",
+        "texte": "bir şeyi berbat ettiysen, kimse öğrenmek zorunda kalmadan \"o bendim\" de. eskiden susar, kimse fark etmesin diye umardım. hemen sahiplenmek insanların sana _güvenmesini_ sağlar ve seni daha çok severler."
+      },
+      "hu": {
+        "titre": "3.mondd ki gyorsan, hogy te voltál",
+        "texte": "ha elrontottál valamit, mondd, hogy „én voltam”, mielőtt bárkinek ki kellene derítenie. régen hallgattam, és reméltem, hogy senki sem veszi észre. ha gyorsan vállalod, az emberek _megbíznak_ benned, és jobban is kedvelnek."
+      },
+      "pt-BR": {
+        "titre": "3.assuma o erro, rápido",
+        "texte": "se você fez besteira, diga \"fui eu\" antes que alguém precise descobrir. eu ficava quieto torcendo pra ninguém perceber. assumir rápido faz as pessoas _confiarem_ em você, e elas gostam mais de você por isso."
+      },
+      "sr": {
+        "titre": "3.priznaj brzo da si to bio ti",
+        "texte": "ako si nešto zabrljao, reci „to sam bio ja” pre nego što neko mora da otkrije. ćutao sam i nadao se da niko neće primetiti. kad brzo priznaš, ljudi ti _veruju_ i više te vole zbog toga."
+      },
+      "it": {
+        "titre": "3.di' subito che sei stato tu",
+        "texte": "se hai combinato un guaio, di' \"sono stato io\" prima che qualcuno debba scoprirlo. stavo zitto sperando che nessuno se ne accorgesse. ammetterlo subito fa sì che la gente si _fidi_ di te, e ti apprezzi di più."
+      },
+      "pl": {
+        "titre": "3.przyznaj się szybko",
+        "texte": "jeśli coś zawaliłeś, powiedz „to ja”, zanim ktokolwiek musi się dowiedzieć. milczałem i liczyłem, że nikt nie zauważy. szybkie przyznanie się sprawia, że ludzie ci _ufają_ i bardziej cię lubią."
+      }
+    },
+    {
+      "image": "images/source/7717705047827565838/5.jpg",
+      "garder": [],
+      "blocs": [
+        {
+          "id": "titre",
+          "taille": 82,
+          "pas": 89,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 359,
+          "max": 382,
+          "ancre": "bas",
+          "lignesMax": 2
+        },
+        {
+          "id": "texte",
+          "taille": 48.6,
+          "pas": 53,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 0,
+          "suit": "titre",
+          "ecart": 66,
+          "autour": true,
+          "marge": 18,
+          "max": 1250
+        }
+      ],
+      "app": true,
+      "capture": {
+        "ecran": "05_widget.jpg",
+        "cadre": [
+          107,
+          378,
+          437,
+          582
+        ],
+        "recadrage": [
+          68,
+          446,
+          508,
+          677
+        ],
+        "rayon": 30,
+        "bord": "#E6E0DA"
+      },
+      "en": {
+        "titre": "4.speak up in meetings",
+        "texte": "people notice who stays silent. i used to sit through every meeting saying nothing and wondered why nobody _asked what i thought_.\n\npro tip: learn one new word a day with bovary. i finally have the words to say what i think, and people actually _listen_."
+      },
+      "tr": {
+        "titre": "4.toplantılarda söz al",
+        "texte": "insanlar kimin sustuğunu fark eder. eskiden her toplantıda tek kelime etmeden oturur, neden kimsenin _ne düşündüğümü sormadığını_ merak ederdim.\n\nküçük bir tavsiye: bovary ile her gün yeni bir kelime öğren. sonunda ne düşündüğümü söyleyecek kelimelerim var ve insanlar gerçekten _dinliyor_."
+      },
+      "hu": {
+        "titre": "4.szólalj meg a meetingeken",
+        "texte": "az emberek észreveszik, ki hallgat. régen végigültem minden meetinget szó nélkül, és nem értettem, miért nem _kérdezi meg senki a véleményem_.\n\ntipp: tanulj minden nap egy új szót a bovaryval. végre megvannak a szavaim, hogy elmondjam, mit gondolok, és tényleg _odafigyelnek_."
+      },
+      "pt-BR": {
+        "titre": "4.fale nas reuniões",
+        "texte": "as pessoas percebem quem fica calado. eu passava as reuniões inteiras sem falar nada e não entendia por que ninguém _perguntava minha opinião_.\n\ndica: aprenda uma palavra nova por dia com o bovary. finalmente tenho as palavras pra dizer o que penso, e as pessoas _escutam_ de verdade."
+      },
+      "sr": {
+        "titre": "4.javi se na sastancima",
+        "texte": "ljudi primećuju ko ćuti. sedeo sam na svakom sastanku bez reči i pitao se zašto me niko _ne pita šta mislim_.\n\nsavet: uči jednu novu reč dnevno uz bovary. konačno imam reči da kažem šta mislim, i ljudi me stvarno _slušaju_."
+      },
+      "it": {
+        "titre": "4.parla nelle riunioni",
+        "texte": "la gente nota chi resta in silenzio. passavo ogni riunione senza dire niente e mi chiedevo perché nessuno mi _chiedesse cosa ne pensavo_.\n\nconsiglio: impara una parola nuova al giorno con bovary. finalmente ho le parole per dire cosa penso, e la gente _ascolta_ davvero."
+      },
+      "pl": {
+        "titre": "4.odzywaj się na spotkaniach",
+        "texte": "ludzie zauważają, kto milczy. przesiadywałem każde spotkanie bez słowa i dziwiłem się, czemu nikt _nie pyta mnie o zdanie_.\n\nrada: ucz się jednego nowego słowa dziennie z bovary. wreszcie mam słowa, żeby powiedzieć, co myślę, i ludzie naprawdę _słuchają_."
+      }
+    },
+    {
+      "image": "images/source/7717705047827565838/6.jpg",
+      "garder": [
+        [
+          108,
+          485,
+          444,
+          331
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "taille": 82,
+          "pas": 89,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 465,
+          "max": 489,
+          "ancre": "bas",
+          "lignesMax": 2
+        },
+        {
+          "id": "texte",
+          "taille": 48.6,
+          "pas": 53,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 0,
+          "suit": "titre",
+          "ecart": 66,
+          "autour": true,
+          "marge": 18,
+          "max": 1250
+        }
+      ],
+      "en": {
+        "titre": "5.look after the new person",
+        "texte": "show them where the good mugs are, ask them to lunch. i used to keep my head down whenever someone started. remembering how scary your first week was makes you the person they _never forget_."
+      },
+      "tr": {
+        "titre": "5.yeni gelene göz kulak ol",
+        "texte": "güzel kupaların yerini göster, onu öğle yemeğine çağır. eskiden biri işe başladığında başımı önüme eğerdim. ilk haftanın ne kadar korkutucu olduğunu hatırlamak, seni _asla unutmayacakları_ kişi yapar."
+      },
+      "hu": {
+        "titre": "5.figyelj oda az újoncra",
+        "texte": "mutasd meg, hol vannak a jó bögrék, hívd el ebédelni. régen lesütöttem a szemem, ha valaki új jött. ha emlékszel, milyen ijesztő volt az első heted, te leszel az, akit _sosem felejtenek el_."
+      },
+      "pt-BR": {
+        "titre": "5.cuide de quem acabou de chegar",
+        "texte": "mostre onde ficam as canecas boas, chame pra almoçar. eu ficava de cabeça baixa sempre que alguém entrava. lembrar como sua primeira semana foi assustadora te torna a pessoa que _ninguém esquece_."
+      },
+      "sr": {
+        "titre": "5.pobrini se za novajliju",
+        "texte": "pokaži gde su dobre šolje, pozovi ga na ručak. gledao sam u pod kad god bi neko novi počeo. kad se setiš koliko ti je prva nedelja bila strašna, postaješ osoba koju _nikad ne zaborave_."
+      },
+      "it": {
+        "titre": "5.prenditi cura del nuovo arrivato",
+        "texte": "mostragli dove sono le tazze buone, invitalo a pranzo. tenevo la testa bassa ogni volta che arrivava qualcuno. ricordare quanto faceva paura la tua prima settimana ti rende la persona che _non dimenticano mai_."
+      },
+      "pl": {
+        "titre": "5.zaopiekuj się nową osobą",
+        "texte": "pokaż, gdzie są dobre kubki, zaproś na lunch. spuszczałem głowę, kiedy ktoś nowy zaczynał. pamiętając, jak straszny był twój pierwszy tydzień, stajesz się osobą, której _nigdy nie zapomną_."
+      }
+    }
+  ]
+}

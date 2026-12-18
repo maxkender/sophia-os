@@ -1,0 +1,661 @@
+{
+ "id": "my-048",
+ "format": "liste",
+ "source": {
+  "url": "https://www.tiktok.com/@maya.muscu/photo/7708785783347416342",
+  "vues": 4100,
+  "publie_le": "2026-11-16",
+  "accroche": "POV : t'as trouvé LA séance qui a fait doubler tes fessiers de volume"
+ },
+ "titre": {
+  "fr": "POV : tu as enfin trouvé la séance fessiers qu’il te fallait",
+  "en": "POV: you finally found the glute workout you needed",
+  "sr": "POV: konačno si našla trening gluteusa koji ti treba",
+  "hu": "POV: végre megtaláltad a fenékedzést, ami kellett",
+  "it": "POV: hai finalmente trovato l’allenamento glutei che ti serviva",
+  "ro": "POV: ai găsit în sfârșit antrenamentul de fesieri de care aveai nevoie",
+  "de": "POV: Du hast endlich das Po-Training gefunden, das Du gebraucht hast"
+ },
+ "legendes": {
+  "fr": "enregistre-la pour ta prochaine séance 🍑 #seancefessier #fessiers #gymgirls",
+  "en": "save it for your next session 🍑 #gluteworkout #glutes #gymgirls",
+  "sr": "sačuvaj za sledeći trening 🍑 #gluteusi #trening #gymgirls",
+  "hu": "mentsd el a következő edzésedre 🍑 #fenekedzes #fenek #gymgirls",
+  "it": "salvalo per il prossimo allenamento 🍑 #allenamentoglutei #glutei #gymgirls",
+  "ro": "salvează-l pentru următorul antrenament 🍑 #antrenamentfesieri #fesieri #gymgirls",
+  "de": "speicher es dir für dein nächstes Training 🍑 #potraining #glutes #gymgirls"
+ },
+ "musique": {
+  "titre": "original sound - Rêvernal",
+  "url": "https://www.tiktok.com/music/original-sound-7615292029123595021"
+ },
+ "notes": "Remake (18/12) de son post prouvé du 16/11 (4,1 k vues, « POV : t’as trouvé LA séance qui a fait doubler tes fessiers de volume »), dans la boîte des posts à refaire : son format liste (#1 quatre exercices, #2 la slide Calyra à la place de sa slide Micron, #3 quatre exercices), notre accroche sans promesse de résultat, nos exercices (rendus 3D de la banque) et nos notes. Couverture de la banque (my-031), sans visage ni marque. 7 langues traduites à la main.",
+ "images": {
+  "images/photos/couverture-fessiers-g.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic phone photo, mirror selfie in a dimly lit gym with dark charcoal walls and plain black equipment with no labels, nothing written anywhere, lots of dark empty space above her head, a young woman with long dark wavy hair, seen from behind at a three-quarter angle, wearing a plain solid black long-sleeve crop top and plain navy blue biker shorts, the back of her phone completely plain with no logo: a young woman holds a plain phone in front of her face so her face is completely hidden, wearing plain solid sportswear, toned midriff. All clothing and equipment plain and unbranded, no lettering, no logos, no text anywhere.",
+   "retouche": "petites étiquettes des machines floutées (07/12)"
+  },
+  "images/exercices/hip-thrust.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a barbell hip thrust, upper back resting on a flat bench, barbell across the hips, side view. The gluteus maximus muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+  },
+  "images/exercices/kickback-poulie.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition doing a cable glute kickback, ankle strap on a low pulley, leaning slightly forward holding the machine, kicking one leg straight back, side view. The glutes are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+  },
+  "images/exercices/squat-sumo.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a sumo squat holding one dumbbell between the legs, wide stance, toes pointed out, three-quarter front view. The glutes and inner thighs are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+  },
+  "images/exercices/souleve-de-terre-roumain.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a Romanian deadlift with a barbell, hips pushed back, slight knee bend, flat back, side view. The glutes and hamstrings are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+  },
+  "images/exercices/presse-cuisses.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition on a 45-degree leg press machine, pushing the platform with both feet, side view. The quadriceps muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "7231ba2c-2dc2-4347-bdf3-6af08e759139"
+  },
+  "images/exercices/squat-bulgare.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a dumbbell Bulgarian split squat, rear foot on a bench, front knee bent, side view. The quadriceps and glutes are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "9cd11ce3-4548-4ca8-ad69-21027b6169b3"
+  },
+  "images/exercices/machine-abducteurs.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition seated on a hip abduction gym machine, pushing the pads outward with the knees, front view. The upper side of the glutes (gluteus medius) is highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+  },
+  "images/exercices/step-up.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a dumbbell step-up onto a flat bench, one foot on the bench driving up, side view, the glutes (gluteus maximus) in red. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "retouche": "recadré au plus près et fond éclairci en blanc (01/12)"
+  },
+  "images/photos/bol-yaourt.png": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Top-down food photo of a round ceramic bowl of thick greek yogurt topped with blueberries, blackberries, banana slices and a little granola, centered, isolated on a plain pure white background with a soft shadow, natural light, appetizing, no text, no logo.",
+   "detoure": "remove_background (Higgsfield)"
+  },
+  "assets/calyra/capture-accueil.png": {
+   "source": "capture de l’appli Calyra fournie par Adrien (30/11), détourée et agrandie (Higgsfield remove_background + upscale) ; libellés réécrits au rendu"
+  },
+  "assets/calyra/logo.png": {
+   "source": "logo de Calyra fourni par Adrien (30/11), agrandi (Higgsfield upscale)"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/photos/couverture-fessiers-g.jpg",
+   "texte_y": 175,
+   "fr": {
+    "texte": "POV : tu as enfin trouvé la séance fessiers qu’il te fallait :"
+   },
+   "en": {
+    "texte": "POV: you finally found the glute workout you needed:"
+   },
+   "sr": {
+    "texte": "POV: konačno si našla trening gluteusa koji ti treba:"
+   },
+   "hu": {
+    "texte": "POV: végre megtaláltad a fenékedzést, ami kellett:"
+   },
+   "it": {
+    "texte": "POV: hai finalmente trovato l’allenamento glutei che ti serviva:"
+   },
+   "ro": {
+    "texte": "POV: ai găsit în sfârșit antrenamentul de fesieri de care aveai nevoie:"
+   },
+   "de": {
+    "texte": "POV: Du hast endlich das Po-Training gefunden, das Du gebraucht hast:"
+   }
+  },
+  {
+   "type": "liste",
+   "marque": "#1",
+   "items": [
+    {
+     "image": "images/exercices/hip-thrust.jpg"
+    },
+    {
+     "image": "images/exercices/kickback-poulie.jpg"
+    },
+    {
+     "image": "images/exercices/squat-sumo.jpg"
+    },
+    {
+     "image": "images/exercices/souleve-de-terre-roumain.jpg"
+    }
+   ],
+   "fr": {
+    "sous_titre": "4 exos · 3 à 4 séries",
+    "titre": [
+     "séance",
+     "fessiers"
+    ],
+    "items": [
+     {
+      "nom": "Hip thrust",
+      "badge": "4 × 8-10 reps",
+      "note": "Pause 1 seconde en haut"
+     },
+     {
+      "nom": "Kickback à la poulie",
+      "badge": "3 × 12 reps / jambe",
+      "note": "Serre le fessier en haut"
+     },
+     {
+      "nom": "Squat sumo",
+      "badge": "4 × 8-10 reps",
+      "note": "Pieds écartés, descends bas"
+     },
+     {
+      "nom": "Soulevé de terre roumain",
+      "badge": "3 × 10 reps",
+      "note": "Hanches vers l’arrière"
+     }
+    ]
+   },
+   "en": {
+    "sous_titre": "4 exercises · 3 to 4 sets",
+    "titre": [
+     "glute",
+     "session"
+    ],
+    "items": [
+     {
+      "nom": "Hip thrust",
+      "badge": "4 × 8-10 reps",
+      "note": "Pause 1 second at the top"
+     },
+     {
+      "nom": "Cable kickback",
+      "badge": "3 × 12 reps / leg",
+      "note": "Squeeze the glute at the top"
+     },
+     {
+      "nom": "Sumo squat",
+      "badge": "4 × 8-10 reps",
+      "note": "Wide stance, go deep"
+     },
+     {
+      "nom": "Romanian deadlift",
+      "badge": "3 × 10 reps",
+      "note": "Hips back"
+     }
+    ]
+   },
+   "sr": {
+    "sous_titre": "4 vežbe · 3 do 4 serije",
+    "titre": [
+     "trening",
+     "gluteusa"
+    ],
+    "items": [
+     {
+      "nom": "Hip thrust",
+      "badge": "4 × 8-10 pon.",
+      "note": "Zadrži 1 sekundu gore"
+     },
+     {
+      "nom": "Kickback na sajli",
+      "badge": "3 × 12 pon. / nogu",
+      "note": "Stegni gluteus na vrhu"
+     },
+     {
+      "nom": "Sumo čučanj",
+      "badge": "4 × 8-10 pon.",
+      "note": "Široki stav, spusti se duboko"
+     },
+     {
+      "nom": "Rumunsko mrtvo dizanje",
+      "badge": "3 × 10 pon.",
+      "note": "Kukovi unazad"
+     }
+    ]
+   },
+   "hu": {
+    "sous_titre": "4 gyakorlat · 3-4 sorozat",
+    "titre": [
+     "fenék",
+     "edzés"
+    ],
+    "items": [
+     {
+      "nom": "Hip thrust",
+      "badge": "4 × 8-10 ism.",
+      "note": "Fent tarts 1 másodpercet"
+     },
+     {
+      "nom": "Kickback csigán",
+      "badge": "3 × 12 ism. / láb",
+      "note": "Fent feszítsd meg a farizmod"
+     },
+     {
+      "nom": "Szumó guggolás",
+      "badge": "4 × 8-10 ism.",
+      "note": "Széles terpesz, menj mélyre"
+     },
+     {
+      "nom": "Román felhúzás",
+      "badge": "3 × 10 ism.",
+      "note": "Csípő hátra"
+     }
+    ]
+   },
+   "it": {
+    "sous_titre": "4 esercizi · 3-4 serie",
+    "titre": [
+     "allenamento",
+     "glutei"
+    ],
+    "items": [
+     {
+      "nom": "Hip thrust",
+      "badge": "4 × 8-10 rip.",
+      "note": "Pausa di 1 secondo in alto"
+     },
+     {
+      "nom": "Kickback al cavo",
+      "badge": "3 × 12 rip. / gamba",
+      "note": "Stringi il gluteo in alto"
+     },
+     {
+      "nom": "Squat sumo",
+      "badge": "4 × 8-10 rip.",
+      "note": "Piedi larghi, scendi in profondità"
+     },
+     {
+      "nom": "Stacco rumeno",
+      "badge": "3 × 10 rip.",
+      "note": "Anche indietro"
+     }
+    ]
+   },
+   "ro": {
+    "sous_titre": "4 exerciții · 3-4 seturi",
+    "titre": [
+     "antrenament",
+     "fesieri"
+    ],
+    "items": [
+     {
+      "nom": "Hip thrust",
+      "badge": "4 × 8-10 rep.",
+      "note": "Pauză 1 secundă sus"
+     },
+     {
+      "nom": "Kickback la scripete",
+      "badge": "3 × 12 rep. / picior",
+      "note": "Strânge fesierul sus"
+     },
+     {
+      "nom": "Genuflexiuni sumo",
+      "badge": "4 × 8-10 rep.",
+      "note": "Picioare depărtate, coboară adânc"
+     },
+     {
+      "nom": "Îndreptări românești",
+      "badge": "3 × 10 rep.",
+      "note": "Șoldurile în spate"
+     }
+    ]
+   },
+   "de": {
+    "sous_titre": "4 Übungen · 3 bis 4 Sätze",
+    "titre": [
+     "Po-",
+     "Training"
+    ],
+    "items": [
+     {
+      "nom": "Hip Thrust",
+      "badge": "4 × 8-10 Wdh.",
+      "note": "Oben 1 Sekunde halten"
+     },
+     {
+      "nom": "Kickback am Kabelzug",
+      "badge": "3 × 12 Wdh. / Bein",
+      "note": "Oben den Po anspannen"
+     },
+     {
+      "nom": "Sumo-Kniebeuge",
+      "badge": "4 × 8-10 Wdh.",
+      "note": "Breiter Stand, tief gehen"
+     },
+     {
+      "nom": "Rumänisches Kreuzheben",
+      "badge": "3 × 10 Wdh.",
+      "note": "Hüfte nach hinten"
+     }
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "marque": "#2",
+   "fr": {
+    "titre": [
+     "calories &",
+     "protéines"
+    ],
+    "texte": "Pour que la séance serve, il faut aussi des protéines dans l’assiette. Je photographie mes repas avec **l’appli Calyra**, qui m’estime calories et macros.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "en": {
+    "titre": [
+     "calories &",
+     "protein"
+    ],
+    "texte": "For the workout to pay off, you also need protein on your plate. I photograph my meals with **the Calyra app**, which estimates calories and macros.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "titre": [
+     "kalorije &",
+     "proteini"
+    ],
+    "texte": "Da bi trening imao smisla, trebaju ti i proteini u tanjiru. Slikam obroke u **aplikaciji Calyra**, koja mi proceni kalorije i makroe.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "titre": [
+     "kalória &",
+     "fehérje"
+    ],
+    "texte": "Hogy az edzésnek értelme legyen, fehérje is kell a tányérodra. Az étkezéseimet a **Calyra alkalmazással** fotózom, ami megbecsüli a kalóriákat és a makrókat.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "titre": [
+     "calorie &",
+     "proteine"
+    ],
+    "texte": "Perché l’allenamento serva, nel piatto servono anche proteine. Fotografo i pasti con l’**app Calyra**, che mi stima calorie e macro.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "titre": [
+     "calorii &",
+     "proteine"
+    ],
+    "texte": "Ca antrenamentul să conteze, ai nevoie și de proteine în farfurie. Îmi fotografiez mesele cu **aplicația Calyra**, care îmi estimează caloriile și macronutrienții.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "titre": [
+     "kalorien &",
+     "protein"
+    ],
+    "texte": "Damit das Training etwas bringt, braucht es auch Protein auf dem Teller. Ich fotografiere meine Mahlzeiten mit der **Calyra-App**, die mir Kalorien und Makros schätzt.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   }
+  },
+  {
+   "type": "liste",
+   "marque": "#3",
+   "items": [
+    {
+     "image": "images/exercices/presse-cuisses.jpg"
+    },
+    {
+     "image": "images/exercices/squat-bulgare.jpg"
+    },
+    {
+     "image": "images/exercices/machine-abducteurs.jpg"
+    },
+    {
+     "image": "images/exercices/step-up.jpg"
+    }
+   ],
+   "fr": {
+    "sous_titre": "4 exos · 3 à 4 séries",
+    "titre": [
+     "séance",
+     "fessiers"
+    ],
+    "items": [
+     {
+      "nom": "Presse à cuisses",
+      "badge": "4 × 10 reps",
+      "note": "Pieds hauts et larges"
+     },
+     {
+      "nom": "Squat bulgare",
+      "badge": "3 × 10 reps / jambe",
+      "note": "Buste penché en avant"
+     },
+     {
+      "nom": "Machine abducteurs",
+      "badge": "3 × 15 reps",
+      "note": "Penche-toi en avant"
+     },
+     {
+      "nom": "Step-up",
+      "badge": "3 × 10 reps / jambe",
+      "note": "Monte par le talon"
+     }
+    ]
+   },
+   "en": {
+    "sous_titre": "4 exercises · 3 to 4 sets",
+    "titre": [
+     "glute",
+     "session"
+    ],
+    "items": [
+     {
+      "nom": "Leg press",
+      "badge": "4 × 10 reps",
+      "note": "Feet high and wide"
+     },
+     {
+      "nom": "Bulgarian split squat",
+      "badge": "3 × 10 reps / leg",
+      "note": "Lean your torso forward"
+     },
+     {
+      "nom": "Abductor machine",
+      "badge": "3 × 15 reps",
+      "note": "Lean forward"
+     },
+     {
+      "nom": "Step-up",
+      "badge": "3 × 10 reps / leg",
+      "note": "Drive through the heel"
+     }
+    ]
+   },
+   "sr": {
+    "sous_titre": "4 vežbe · 3 do 4 serije",
+    "titre": [
+     "trening",
+     "gluteusa"
+    ],
+    "items": [
+     {
+      "nom": "Nožna presa",
+      "badge": "4 × 10 pon.",
+      "note": "Stopala visoko i široko"
+     },
+     {
+      "nom": "Bugarski čučanj",
+      "badge": "3 × 10 pon. / nogu",
+      "note": "Trup nagnut napred"
+     },
+     {
+      "nom": "Mašina za abduktore",
+      "badge": "3 × 15 pon.",
+      "note": "Nagni se napred"
+     },
+     {
+      "nom": "Step-up",
+      "badge": "3 × 10 pon. / nogu",
+      "note": "Guraj kroz petu"
+     }
+    ]
+   },
+   "hu": {
+    "sous_titre": "4 gyakorlat · 3-4 sorozat",
+    "titre": [
+     "fenék",
+     "edzés"
+    ],
+    "items": [
+     {
+      "nom": "Lábtolás",
+      "badge": "4 × 10 ism.",
+      "note": "Láb magasan és szélesen"
+     },
+     {
+      "nom": "Bolgár guggolás",
+      "badge": "3 × 10 ism. / láb",
+      "note": "Törzs előre dőlve"
+     },
+     {
+      "nom": "Combtávolító gép",
+      "badge": "3 × 15 ism.",
+      "note": "Dőlj előre"
+     },
+     {
+      "nom": "Step-up",
+      "badge": "3 × 10 ism. / láb",
+      "note": "A sarkaddal told el magad"
+     }
+    ]
+   },
+   "it": {
+    "sous_titre": "4 esercizi · 3-4 serie",
+    "titre": [
+     "allenamento",
+     "glutei"
+    ],
+    "items": [
+     {
+      "nom": "Leg press",
+      "badge": "4 × 10 rip.",
+      "note": "Piedi alti e larghi"
+     },
+     {
+      "nom": "Squat bulgaro",
+      "badge": "3 × 10 rip. / gamba",
+      "note": "Busto inclinato in avanti"
+     },
+     {
+      "nom": "Macchina abduttori",
+      "badge": "3 × 15 rip.",
+      "note": "Inclinati in avanti"
+     },
+     {
+      "nom": "Step-up",
+      "badge": "3 × 10 rip. / gamba",
+      "note": "Spingi sul tallone"
+     }
+    ]
+   },
+   "ro": {
+    "sous_titre": "4 exerciții · 3-4 seturi",
+    "titre": [
+     "antrenament",
+     "fesieri"
+    ],
+    "items": [
+     {
+      "nom": "Presă pentru picioare",
+      "badge": "4 × 10 rep.",
+      "note": "Picioarele sus și depărtate"
+     },
+     {
+      "nom": "Genuflexiuni bulgărești",
+      "badge": "3 × 10 rep. / picior",
+      "note": "Bustul aplecat în față"
+     },
+     {
+      "nom": "Aparat abductori",
+      "badge": "3 × 15 rep.",
+      "note": "Apleacă-te în față"
+     },
+     {
+      "nom": "Step-up",
+      "badge": "3 × 10 rep. / picior",
+      "note": "Împinge prin călcâi"
+     }
+    ]
+   },
+   "de": {
+    "sous_titre": "4 Übungen · 3 bis 4 Sätze",
+    "titre": [
+     "Po-",
+     "Training"
+    ],
+    "items": [
+     {
+      "nom": "Beinpresse",
+      "badge": "4 × 10 Wdh.",
+      "note": "Füße hoch und weit"
+     },
+     {
+      "nom": "Bulgarian Split Squat",
+      "badge": "3 × 10 Wdh. / Bein",
+      "note": "Oberkörper nach vorn geneigt"
+     },
+     {
+      "nom": "Abduktorenmaschine",
+      "badge": "3 × 15 Wdh.",
+      "note": "Neig Dich nach vorn"
+     },
+     {
+      "nom": "Step-up",
+      "badge": "3 × 10 Wdh. / Bein",
+      "note": "Über die Ferse hochdrücken"
+     }
+    ]
+   }
+  }
+ ]
+}

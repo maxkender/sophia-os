@@ -1,0 +1,387 @@
+{
+ "id": "bn-057",
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@built.not.born61/photo/7717168413482732818",
+ "source": {
+  "url": "https://www.tiktok.com/@built.not.born61/photo/7717168413482732818",
+  "vues": 7200,
+  "publie_le": "2026-12-09",
+  "accroche": "5 RULES TO BUILD CONFIDENCE"
+ },
+ "titre": {
+  "en": "6 rules to build confidence",
+  "hu": "6 szabály az önbizalom építéséhez",
+  "it": "6 regole per costruire sicurezza",
+  "de": "6 regeln für mehr selbstvertrauen",
+  "el": "6 κανόνες για να χτίσεις αυτοπεποίθηση",
+  "ro": "6 reguli ca să-ți construiești încrederea",
+  "tr": "özgüven inşa etmek için 6 kural",
+  "es-419": "6 reglas para ganar confianza",
+  "pl": "6 zasad, by zbudować pewność siebie",
+  "sr": "6 pravila za izgradnju samopouzdanja"
+ },
+ "legendes": {
+  "en": "confidence is knowing your worth and acting on it #confidence #selfimprovement #mindset #tipsformen #personaldevelopment",
+  "hu": "az önbizalom: tudod, mit érsz, és ehhez igazodsz #confidence #selfimprovement #mindset #tipsformen #personaldevelopment",
+  "it": "la sicurezza è conoscere il tuo valore e agire di conseguenza #confidence #selfimprovement #mindset #tipsformen #personaldevelopment",
+  "de": "selbstvertrauen heißt, deinen wert zu kennen und danach zu handeln #confidence #selfimprovement #mindset #tipsformen #personaldevelopment",
+  "el": "αυτοπεποίθηση είναι να ξέρεις την αξία σου και να πράττεις ανάλογα #confidence #selfimprovement #mindset #tipsformen #personaldevelopment",
+  "ro": "încrederea înseamnă să-ți știi valoarea și să acționezi pe măsură #confidence #selfimprovement #mindset #tipsformen #personaldevelopment",
+  "tr": "özgüven, değerini bilmek ve ona göre davranmaktır #confidence #selfimprovement #mindset #tipsformen #personaldevelopment",
+  "es-419": "la confianza es conocer tu valor y actuar en consecuencia #confidence #selfimprovement #mindset #tipsformen #personaldevelopment",
+  "pl": "pewność siebie to znać swoją wartość i według niej działać #confidence #selfimprovement #mindset #tipsformen #personaldevelopment",
+  "sr": "samopouzdanje je znati svoju vrednost i delovati u skladu s njom #confidence #selfimprovement #mindset #tipsformen #personaldevelopment"
+ },
+ "musique": {
+  "titre": "OSCILLATOR (Slowed)",
+  "url": "https://www.tiktok.com/music/oscillator-slowed-7704396132966189057"
+ },
+ "notes": "Remake (0986, règle du 6/12) du post prouvé « 5 RULES TO BUILD CONFIDENCE » de @built.not.born61 (7,2 k vues, 2026-12-09) : ses 5 règles, son son, notre gabarit (hommes et objets détourés Seedream, manches longues) et nos mots. La slide Calyra s'ajoute en 3e (pods/CALYRA.md), d'où « 6 RULES ». En 10 langues, traduites à la main.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/detoures/couverture-57.png",
+   "en": {
+    "titre": "6 RULES TO BUILD\nCONFIDENCE."
+   },
+   "hu": {
+    "titre": "6 SZABÁLY AZ\nÖNBIZALOM\nÉPÍTÉSÉHEZ."
+   },
+   "it": {
+    "titre": "6 REGOLE PER\nCOSTRUIRE\nSICUREZZA."
+   },
+   "de": {
+    "titre": "6 REGELN FÜR\nMEHR\nSELBSTVERTRAUEN."
+   },
+   "el": {
+    "titre": "6 ΚΑΝΟΝΕΣ ΓΙΑ\nΝΑ ΧΤΙΣΕΙΣ\nΑΥΤΟΠΕΠΟΙΘΗΣΗ."
+   },
+   "ro": {
+    "titre": "6 REGULI CA SĂ-ȚI\nCONSTRUIEȘTI\nÎNCREDEREA."
+   },
+   "tr": {
+    "titre": "ÖZGÜVEN\nİNŞA ETMEK İÇİN\n6 KURAL."
+   },
+   "es-419": {
+    "titre": "6 REGLAS PARA\nGANAR\nCONFIANZA."
+   },
+   "pl": {
+    "titre": "6 ZASAD, BY\nZBUDOWAĆ PEWNOŚĆ\nSIEBIE."
+   },
+   "sr": {
+    "titre": "6 PRAVILA ZA\nIZGRADNJU\nSAMOPOUZDANJA."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/homme-foule.png",
+   "mode": "objet",
+   "taille": 520,
+   "en": {
+    "titre": "1. Never chase approval",
+    "texte": "Not everyone has to agree with you. Make choices that reflect your values and stop changing to fit in."
+   },
+   "hu": {
+    "titre": "1. Ne hajszold a jóváhagyást",
+    "texte": "Nem kell mindenkinek egyetértenie veled. Az értékeid szerint dönts, és ne változz meg, csak hogy beilleszkedj."
+   },
+   "it": {
+    "titre": "1. Non inseguire l'approvazione",
+    "texte": "Non tutti devono essere d'accordo con te. Fai scelte che riflettono i tuoi valori e smetti di cambiare per adattarti."
+   },
+   "de": {
+    "titre": "1. Jag nie nach Anerkennung",
+    "texte": "Nicht jeder muss dir zustimmen. Triff Entscheidungen nach deinen Werten und hör auf, dich anzupassen, nur um dazuzugehören."
+   },
+   "el": {
+    "titre": "1. Μην κυνηγάς την έγκριση",
+    "texte": "Δεν χρειάζεται να συμφωνούν όλοι μαζί σου. Κάνε επιλογές με βάση τις αξίες σου και σταμάτα να αλλάζεις για να ταιριάξεις."
+   },
+   "ro": {
+    "titre": "1. Nu alerga după aprobare",
+    "texte": "Nu trebuie să fie toți de acord cu tine. Fă alegeri după valorile tale și nu te mai schimba ca să te integrezi."
+   },
+   "tr": {
+    "titre": "1. Onay peşinde koşma",
+    "texte": "Herkesin seninle aynı fikirde olması gerekmez. Değerlerine göre seç ve uyum sağlamak için değişmeyi bırak."
+   },
+   "es-419": {
+    "titre": "1. No persigas la aprobación",
+    "texte": "No todos tienen que estar de acuerdo contigo. Decide según tus valores y deja de cambiar para encajar."
+   },
+   "pl": {
+    "titre": "1. Nie goń za aprobatą",
+    "texte": "Nie każdy musi się z tobą zgadzać. Wybieraj zgodnie ze swoimi wartościami i przestań się zmieniać, by pasować."
+   },
+   "sr": {
+    "titre": "1. Ne juri odobravanje",
+    "texte": "Ne mora svako da se slaže sa tobom. Biraj po svojim vrednostima i prestani da se menjaš da bi se uklopio."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/homme-parle.png",
+   "mode": "objet",
+   "taille": 520,
+   "en": {
+    "titre": "2. Speak clearly and calmly",
+    "texte": "Take your time, make natural eye contact and say what you think without second-guessing yourself."
+   },
+   "hu": {
+    "titre": "2. Beszélj tisztán és nyugodtan",
+    "texte": "Ne siess, nézz természetesen a szemébe, és mondd ki, amit gondolsz, kétkedés nélkül."
+   },
+   "it": {
+    "titre": "2. Parla chiaro e con calma",
+    "texte": "Prenditi il tuo tempo, guarda negli occhi in modo naturale e di' ciò che pensi senza ripensarci."
+   },
+   "de": {
+    "titre": "2. Sprich klar und ruhig",
+    "texte": "Lass dir Zeit, halt natürlichen Blickkontakt und sag, was du denkst, ohne dich ständig zu hinterfragen."
+   },
+   "el": {
+    "titre": "2. Μίλα καθαρά και ήρεμα",
+    "texte": "Πάρε τον χρόνο σου, κοίτα φυσικά στα μάτια και πες τι σκέφτεσαι χωρίς να αμφιβάλλεις συνέχεια."
+   },
+   "ro": {
+    "titre": "2. Vorbește clar și calm",
+    "texte": "Ia-ți timp, privește natural în ochi și spune ce gândești fără să te îndoiești mereu."
+   },
+   "tr": {
+    "titre": "2. Net ve sakin konuş",
+    "texte": "Acele etme, doğal göz teması kur ve sürekli kendini sorgulamadan düşündüğünü söyle."
+   },
+   "es-419": {
+    "titre": "2. Habla claro y con calma",
+    "texte": "Tómate tu tiempo, mira a los ojos con naturalidad y di lo que piensas sin dudar de ti a cada rato."
+   },
+   "pl": {
+    "titre": "2. Mów jasno i spokojnie",
+    "texte": "Nie spiesz się, utrzymuj naturalny kontakt wzrokowy i mów, co myślisz, bez ciągłego podważania siebie."
+   },
+   "sr": {
+    "titre": "2. Govori jasno i mirno",
+    "texte": "Ne žuri, gledaj prirodno u oči i reci šta misliš bez stalnog preispitivanja."
+   }
+  },
+  {
+   "type": "conseil",
+   "calyra": true,
+   "image": "images/detoures/boite-repas.png",
+   "mode": "objet",
+   "taille": 440,
+   "en": {
+    "titre": "3. Take care of your body",
+    "texte": "Confidence grows when you respect yourself. Snap your meals on the Calyra app and hit your protein."
+   },
+   "hu": {
+    "titre": "3. Törődj a testeddel",
+    "texte": "Az önbizalom nő, ha tiszteled magad. Fotózd le az étkezéseidet a Calyra alkalmazásban, és edd meg a fehérjédet."
+   },
+   "it": {
+    "titre": "3. Prenditi cura del corpo",
+    "texte": "La sicurezza cresce quando ti rispetti. Fotografa i pasti nell'app Calyra e raggiungi le tue proteine."
+   },
+   "de": {
+    "titre": "3. Kümmer dich um deinen Körper",
+    "texte": "Selbstvertrauen wächst, wenn du dich respektierst. Fotografier deine Mahlzeiten in der Calyra-App und erreich dein Protein."
+   },
+   "el": {
+    "titre": "3. Φρόντισε το σώμα σου",
+    "texte": "Η αυτοπεποίθηση μεγαλώνει όταν σέβεσαι τον εαυτό σου. Φωτογράφισε τα γεύματά σου στην εφαρμογή Calyra και πιάσε την πρωτεΐνη σου."
+   },
+   "ro": {
+    "titre": "3. Ai grijă de corpul tău",
+    "texte": "Încrederea crește când te respecți. Fotografiază-ți mesele în aplicația Calyra și atinge-ți proteinele."
+   },
+   "tr": {
+    "titre": "3. Bedenine iyi bak",
+    "texte": "Kendine saygı duydukça özgüvenin artar. Öğünlerinin fotoğrafını Calyra uygulaması ile çek ve proteinini tamamla."
+   },
+   "es-419": {
+    "titre": "3. Cuida tu cuerpo",
+    "texte": "La confianza crece cuando te respetas. Tómale foto a tus comidas en la app Calyra y cumple tu proteína."
+   },
+   "pl": {
+    "titre": "3. Dbaj o swoje ciało",
+    "texte": "Pewność siebie rośnie, gdy siebie szanujesz. Rób zdjęcia posiłków w aplikacji Calyra i dobijaj białko."
+   },
+   "sr": {
+    "titre": "3. Brini o svom telu",
+    "texte": "Samopouzdanje raste kad poštuješ sebe. Slikaj obroke u aplikaciji Calyra i unesi svoje proteine."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/main-stop.png",
+   "mode": "objet",
+   "taille": 400,
+   "en": {
+    "titre": "4. Set clear boundaries",
+    "texte": "Learn to say no when something goes against your values or your priorities."
+   },
+   "hu": {
+    "titre": "4. Húzz világos határokat",
+    "texte": "Tanulj meg nemet mondani, ha valami ellentmond az értékeidnek vagy a prioritásaidnak."
+   },
+   "it": {
+    "titre": "4. Metti limiti chiari",
+    "texte": "Impara a dire di no quando qualcosa va contro i tuoi valori o le tue priorità."
+   },
+   "de": {
+    "titre": "4. Setz klare Grenzen",
+    "texte": "Lern Nein zu sagen, wenn etwas gegen deine Werte oder Prioritäten geht."
+   },
+   "el": {
+    "titre": "4. Βάλε ξεκάθαρα όρια",
+    "texte": "Μάθε να λες όχι όταν κάτι πάει κόντρα στις αξίες ή τις προτεραιότητές σου."
+   },
+   "ro": {
+    "titre": "4. Pune limite clare",
+    "texte": "Învață să spui nu când ceva contrazice valorile sau prioritățile tale."
+   },
+   "tr": {
+    "titre": "4. Net sınırlar koy",
+    "texte": "Bir şey değerlerine ya da önceliklerine ters düştüğünde hayır demeyi öğren."
+   },
+   "es-419": {
+    "titre": "4. Pon límites claros",
+    "texte": "Aprende a decir que no cuando algo va contra tus valores o tus prioridades."
+   },
+   "pl": {
+    "titre": "4. Stawiaj jasne granice",
+    "texte": "Naucz się mówić nie, gdy coś kłóci się z twoimi wartościami lub priorytetami."
+   },
+   "sr": {
+    "titre": "4. Postavi jasne granice",
+    "texte": "Nauči da kažeš ne kad je nešto protiv tvojih vrednosti ili prioriteta."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/homme-pas.png",
+   "mode": "objet",
+   "taille": 540,
+   "en": {
+    "titre": "5. Act before you feel ready",
+    "texte": "Don't wait for fear to disappear. Take the first step and learn as you go."
+   },
+   "hu": {
+    "titre": "5. Cselekedj, mielőtt késznek érzed magad",
+    "texte": "Ne várd meg, hogy eltűnjön a félelem. Tedd meg az első lépést, és tanulj menet közben."
+   },
+   "it": {
+    "titre": "5. Agisci prima di sentirti pronto",
+    "texte": "Non aspettare che la paura sparisca. Fai il primo passo e impara strada facendo."
+   },
+   "de": {
+    "titre": "5. Handle, bevor du dich bereit fühlst",
+    "texte": "Wart nicht, bis die Angst weg ist. Mach den ersten Schritt und lern unterwegs."
+   },
+   "el": {
+    "titre": "5. Δράσε πριν νιώσεις έτοιμος",
+    "texte": "Μην περιμένεις να φύγει ο φόβος. Κάνε το πρώτο βήμα και μάθαινε στην πορεία."
+   },
+   "ro": {
+    "titre": "5. Acționează înainte să te simți pregătit",
+    "texte": "Nu aștepta să dispară frica. Fă primul pas și învață pe drum."
+   },
+   "tr": {
+    "titre": "5. Hazır hissetmeden harekete geç",
+    "texte": "Korkunun geçmesini bekleme. İlk adımı at ve yolda öğren."
+   },
+   "es-419": {
+    "titre": "5. Actúa antes de sentirte listo",
+    "texte": "No esperes a que se vaya el miedo. Da el primer paso y aprende en el camino."
+   },
+   "pl": {
+    "titre": "5. Działaj, zanim poczujesz się gotowy",
+    "texte": "Nie czekaj, aż strach zniknie. Zrób pierwszy krok i ucz się po drodze."
+   },
+   "sr": {
+    "titre": "5. Deluj pre nego što se osetiš spremnim",
+    "texte": "Ne čekaj da strah nestane. Napravi prvi korak i uči usput."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/ballon-basket.png",
+   "mode": "objet",
+   "taille": 340,
+   "en": {
+    "titre": "6. Get really good at something",
+    "texte": "Pick a skill that matters to you and practise it. Real ability gives you a real reason to believe in yourself."
+   },
+   "hu": {
+    "titre": "6. Legyél nagyon jó valamiben",
+    "texte": "Válassz egy neked fontos készséget, és gyakorold. A valódi tudás valódi okot ad, hogy higgy magadban."
+   },
+   "it": {
+    "titre": "6. Diventa bravo in qualcosa",
+    "texte": "Scegli un'abilità che conta per te e allenala. La capacità vera ti dà un motivo vero per credere in te."
+   },
+   "de": {
+    "titre": "6. Werd richtig gut in etwas",
+    "texte": "Wähl eine Fähigkeit, die dir wichtig ist, und übe sie. Echtes Können gibt dir einen echten Grund, an dich zu glauben."
+   },
+   "el": {
+    "titre": "6. Γίνε πολύ καλός σε κάτι",
+    "texte": "Διάλεξε μια δεξιότητα που μετράει για σένα και εξασκήσου. Η πραγματική ικανότητα σού δίνει λόγο να πιστεύεις στον εαυτό σου."
+   },
+   "ro": {
+    "titre": "6. Devino foarte bun la ceva",
+    "texte": "Alege o abilitate care contează pentru tine și exers-o. Priceperea reală îți dă un motiv real să crezi în tine."
+   },
+   "tr": {
+    "titre": "6. Bir şeyde gerçekten iyi ol",
+    "texte": "Senin için önemli bir beceri seç ve çalış. Gerçek yetenek, kendine inanman için gerçek bir sebep verir."
+   },
+   "es-419": {
+    "titre": "6. Vuélvete muy bueno en algo",
+    "texte": "Elige una habilidad que te importe y practícala. La habilidad real te da una razón real para creer en ti."
+   },
+   "pl": {
+    "titre": "6. Bądź w czymś naprawdę dobry",
+    "texte": "Wybierz ważną dla siebie umiejętność i ćwicz ją. Prawdziwa umiejętność daje prawdziwy powód, by w siebie wierzyć."
+   },
+   "sr": {
+    "titre": "6. Postani zaista dobar u nečemu",
+    "texte": "Izaberi veštinu koja ti je važna i vežbaj je. Prava sposobnost ti daje pravi razlog da veruješ u sebe."
+   }
+  },
+  {
+   "type": "fin",
+   "image": "images/detoures/fin-25.png",
+   "en": {
+    "texte": "Follow for more"
+   },
+   "hu": {
+    "texte": "Kövess még többért"
+   },
+   "it": {
+    "texte": "Seguimi per altro"
+   },
+   "de": {
+    "texte": "Folge für mehr"
+   },
+   "el": {
+    "texte": "Ακολούθησε για άλλα"
+   },
+   "ro": {
+    "texte": "Urmărește pentru mai mult"
+   },
+   "tr": {
+    "texte": "Daha fazlası için takip et"
+   },
+   "es-419": {
+    "texte": "Sígueme para más"
+   },
+   "pl": {
+    "texte": "Obserwuj po więcej"
+   },
+   "sr": {
+    "texte": "Zaprati za još"
+   }
+  }
+ ]
+}

@@ -21,7 +21,8 @@
   "pl": "Umiejętności 10/10, które dadzą ci więcej niż dyplom",
   "fi": "10/10-taidot, joista on enemmän hyötyä kuin tutkinnosta",
   "lt": "Įgūdžiai 10/10, kurie tau pravers labiau nei diplomas",
-  "sr": "Veštine 10/10 koje će ti koristiti više od diplome"
+  "sr": "Veštine 10/10 koje će ti koristiti više od diplome",
+  "da": "10/10-færdigheder, der giver dig mere end din eksamen"
  },
  "legendes": {
   "fr": "Compétences 10/10 qui te serviront plus que ton diplôme #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -44,7 +45,8 @@
   "pl": "Umiejętności 10/10, które dadzą ci więcej niż dyplom #uczsięnatiktoku #rozwójosobisty #umiejętności",
   "fi": "10/10-taidot, joista on enemmän hyötyä kuin tutkinnosta #opitiktokissa #itsensäkehittäminen #taidot",
   "lt": "Įgūdžiai 10/10, kurie tau pravers labiau nei diplomas #mokykistiktoke #saviugda #įgūdžiai",
-  "sr": "Veštine 10/10 koje će ti koristiti više od diplome #učinatiktoku #samorazvoj #veštine"
+  "sr": "Veštine 10/10 koje će ti koristiti više od diplome #učinatiktoku #samorazvoj #veštine",
+  "da": "10/10-færdigheder, der giver dig mere end din eksamen #lærpåtiktok #selvudvikling #færdigheder"
  },
  "musique": {
   "titre": "son original - psycho - psycho",
@@ -513,6 +515,28 @@
      },
      {
       "t": "DIPLOME",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "da": {
+    "lignes": [
+     {
+      "t": "FÆRDIGHEDER,",
+      "cap": 122
+     },
+     {
+      "t": "DER GIVER DIG",
+      "cap": 176,
+      "couleur": "brun"
+     },
+     {
+      "t": "MERE END",
+      "cap": 150
+     },
+     {
+      "t": "DIN EKSAMEN",
       "cap": 198,
       "couleur": "brun"
      }
@@ -1003,6 +1027,29 @@
     "sous": [
      "2-3 sata za učenje"
     ]
+   },
+   "da": {
+    "titre": [
+     [
+      {
+       "t": "MESTR",
+       "couleur": "#2e8b57"
+      }
+     ],
+     "EXCEL"
+    ],
+    "video": {
+     "id": "8uJOCpXiZ9g",
+     "titre": "Excel kursus #1 | Introduktion til Excel",
+     "chaine": "NemProgrammering",
+     "vues": "52 t. visninger",
+     "date": "9 år siden",
+     "duree": "8:47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mUPP_BGDUy0GwHG4Ys1exJ1-feZpK_QUvPdLTnxvb7Eg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 timer at lære"
+    ]
    }
   },
   {
@@ -1489,6 +1536,29 @@
     "sous": [
      "3 meseca vežbe"
     ]
+   },
+   "da": {
+    "titre": [
+     [
+      {
+       "t": "LÆR",
+       "couleur": "#c2393d"
+      }
+     ],
+     "ENGELSK"
+    ],
+    "video": {
+     "id": "QoyUCTnL6nE",
+     "titre": "Sådan lærer du engelsk hurtigt",
+     "chaine": "EF Language Abroad",
+     "vues": "105 t. visninger",
+     "date": "9 år siden",
+     "duree": "1:18",
+     "avatar": "https://yt3.ggpht.com/nRjlK6xEfEoMbeUuf8I6R-3heGaxxhu4Nt2e08H-GHjKZ4Lv2QOm9BaE5IIbJoIzSjdKdHwShqQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3 måneders øvelse"
+    ]
    }
   },
   {
@@ -1933,6 +2003,27 @@
     },
     "sous": [
      "5 min dnevno"
+    ]
+   },
+   "da": {
+    "titre": [
+     "MERE",
+     [
+      {
+       "t": "ALMENVIDEN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "korte lektioner skrevet",
+      "af rigtige lærere."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
     ]
    }
   },
@@ -2420,6 +2511,29 @@
     "sous": [
      "1-2 sata za učenje"
     ]
+   },
+   "da": {
+    "titre": [
+     [
+      {
+       "t": "KLAR DIG",
+       "couleur": "#d0a239"
+      }
+     ],
+     "TIL JOBSAMTALEN"
+    ],
+    "video": {
+     "id": "tssAcoXxLgg",
+     "titre": "Jobsamtalen: Sådan svarer du på DE FEM VÆRSTE SPØRGSMÅL",
+     "chaine": "Kristine Sofie",
+     "vues": "34 t. visninger",
+     "date": "6 år siden",
+     "duree": "5:55",
+     "avatar": "https://yt3.ggpht.com/rvTLaO4sk8W0n5y3m5O1iCFxPYy_7GjTaUz_tzbLo0vpZfSxoN-GmcCJSC5Hmd7c_3Ns-hCXLGM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 timer at lære"
+    ]
    }
   },
   {
@@ -2906,6 +3020,29 @@
     "sous": [
      "1 sat za učenje"
     ]
+   },
+   "da": {
+    "titre": [
+     "STYR",
+     [
+      {
+       "t": "DIN TID",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "RCNA8364xcs",
+     "titre": "Personlig planlægning og effektiv tidsstyring - Fortuna Kurser",
+     "chaine": "Fortuna Kurser & Coaching",
+     "vues": "320 visninger",
+     "date": "7 år siden",
+     "duree": "8:55",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mpv7YOi6I75inr-qju7-PrX6_NIfSELnLtAi8fMOfO8Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 time at lære"
+    ]
    }
   },
   {
@@ -3391,6 +3528,29 @@
     },
     "sous": [
      "Vežbanje nekoliko nedelja"
+    ]
+   },
+   "da": {
+    "titre": [
+     [
+      {
+       "t": "SIKKER",
+       "couleur": "#a9715d"
+      }
+     ],
+     "PRÆSENTATION"
+    ],
+    "video": {
+     "id": "S9wS3sxIRUU",
+     "titre": "Præsentationsteknik - Bliv bedre til at præsentere!",
+     "chaine": "Jesper Bergstrøm",
+     "vues": "1,9 t. visninger",
+     "date": "6 år siden",
+     "duree": "3:07",
+     "avatar": "https://yt3.ggpht.com/L4MpMWu8f7AgD1lnwmvwGWGzZcRgK7LgalSe3naK41svYvPKHxoc4gqu30W8oUI_gxBZAMqE0g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Øvelse over flere uger"
     ]
    }
   }

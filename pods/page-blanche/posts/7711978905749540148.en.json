@@ -1,0 +1,298 @@
+{
+ "post_id": "7711978905749540148",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 230,
+      "l": 968,
+      "taille": 46,
+      "texte": "everyone says your city has so much to do. [[name 3 things you did last month.]]",
+      "interligne": 1.2
+     },
+     {
+      "t": "image",
+      "x": 56,
+      "y": 472,
+      "l": 815,
+      "h": 699,
+      "source": "sources/7711978905749540148_1.jpg",
+      "boite": [
+       56,
+       472,
+       815,
+       699
+      ]
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 230,
+      "l": 968,
+      "taille": 46,
+      "texte": "“brunch, the pub, a birthday” [[doesn't count.]]",
+      "interligne": 1.2
+     },
+     {
+      "t": "image",
+      "x": 56,
+      "y": 406,
+      "l": 815,
+      "h": 609,
+      "source": "sources/7711978905749540148_2.jpg",
+      "boite": [
+       56,
+       406,
+       815,
+       609
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 230,
+      "l": 968,
+      "taille": 46,
+      "texte": "we live in one of the best cities in the world",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 356,
+      "l": 968,
+      "taille": 29,
+      "texte": "and [[do 1% of it.]]",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 56,
+      "y": 471,
+      "l": 815,
+      "h": 609,
+      "source": "sources/7711978905749540148_3.jpg",
+      "boite": [
+       56,
+       471,
+       815,
+       609
+      ]
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 230,
+      "l": 968,
+      "taille": 46,
+      "texte": "it's not that there's nothing to do.",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 301,
+      "l": 968,
+      "taille": 29,
+      "texte": "there's [[too much,]] so we pick nothing.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 56,
+      "y": 405,
+      "l": 815,
+      "h": 609,
+      "source": "sources/7711978905749540148_4.jpg",
+      "boite": [
+       56,
+       405,
+       815,
+       609
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 230,
+      "l": 968,
+      "taille": 46,
+      "texte": "so we go back to the [[same 4 places.]]",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 301,
+      "l": 968,
+      "taille": 29,
+      "texte": "because they're easy.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 56,
+      "y": 471,
+      "l": 815,
+      "h": 609,
+      "source": "sources/7711978905749540148_5.jpg",
+      "boite": [
+       56,
+       471,
+       815,
+       609
+      ]
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 230,
+      "l": 968,
+      "taille": 46,
+      "texte": "imagine if something just told you",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 301,
+      "l": 968,
+      "taille": 29,
+      "texte": "[[where to go this week.]]",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 56,
+      "y": 405,
+      "l": 815,
+      "h": 609,
+      "source": "sources/7711978905749540148_6.jpg",
+      "boite": [
+       56,
+       405,
+       815,
+       609
+      ]
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 230,
+      "l": 968,
+      "taille": 46,
+      "texte": "send this to the friend who'd [[actually go]] with you.",
+      "interligne": 1.2
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 356,
+      "l": 968,
+      "taille": 29,
+      "texte": "and to always have something to talk about there: 5 min a day on [[the Sophia app.]] today: why the renaissance started in italy",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 56,
+      "y": 462,
+      "l": 450,
+      "h": 560,
+      "source": "sources/7711978905749540148_7.jpg",
+      "boite": [
+       176,
+       471,
+       470,
+       609
+      ]
+     },
+     {
+      "t": "image",
+      "x": 526,
+      "y": 462,
+      "l": 440,
+      "h": 530,
+      "source": "assets/sophia/en/lecon.jpg",
+      "boite": [
+       0,
+       150,
+       924,
+       1113
+      ]
+     },
+     {
+      "t": "image",
+      "x": 56,
+      "y": 1042,
+      "l": 336,
+      "h": 136,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  }
+ }
+}

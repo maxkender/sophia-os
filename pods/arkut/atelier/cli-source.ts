@@ -24,16 +24,25 @@ for (const f of fichiers.sort((a, b) => num(a) - num(b))) {
   const n = num(f);
   const img = await loadImage(readFileSync(join(cache, f)));
   // 9:16 (1080 × 1920) ou paysage 16:9 (1920 × 1080, @futureunreleased).
-  const paysage = Math.abs(img.width / img.height - PAYSAGE.L / PAYSAGE.H) <= 0.03;
-  if (!paysage && Math.abs(img.width / img.height - L / H) > 0.03) {
+  const r = img.width / img.height;
+  const paysage = Math.abs(r - PAYSAGE.L / PAYSAGE.H) <= 0.03;
+  // Un plan de film plus large que 16:9 (1200 × 622 chez @futureunreleased) : posé tel quel
+  // dans le 1920 × 1080, entre deux bandes noires, comme TikTok l'affiche.
+  const large = !paysage && r > PAYSAGE.L / PAYSAGE.H && r < 2.6;
+  if (!paysage && !large && Math.abs(r - L / H) > 0.03) {
     console.warn(`slide ${n} : ${img.width} × ${img.height}, ni 9:16 ni 16:9 : ignorée`);
     continue;
   }
-  const [w, h] = paysage ? [PAYSAGE.L, PAYSAGE.H] : [L, H];
+  const [w, h] = paysage || large ? [PAYSAGE.L, PAYSAGE.H] : [L, H];
   const c = createCanvas(w, h);
   const ctx = c.getContext("2d");
   ctx.imageSmoothingQuality = "high";
-  ctx.drawImage(img, 0, 0, w, h);
+  ctx.fillStyle = "#000000";
+  ctx.fillRect(0, 0, w, h);
+  if (large) {
+    const hh = Math.round(w / r);
+    ctx.drawImage(img, 0, Math.round((h - hh) / 2), w, hh);
+  } else ctx.drawImage(img, 0, 0, w, h);
   writeFileSync(join(dossier, `${n}.jpg`), retirerMetadonnees(c.toBuffer("image/jpeg", 95)));
   console.log(`images/source/${id}/${n}.jpg`);
 }

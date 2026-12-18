@@ -317,7 +317,7 @@ Deno.test("run tierlist — un ancien JSON sans bloc tierlist ne casse pas le re
 type Ligne = Record<string, unknown>;
 
 interface Filtre {
-  op: "eq" | "gt" | "gte" | "lt" | "in";
+  op: "eq" | "gt" | "gte" | "lt" | "in" | "is" | "notis";
   colonne: string;
   valeur: unknown;
 }
@@ -361,6 +361,11 @@ function applique(f: Filtre, ligne: Ligne): boolean {
       return cmp(v, f.valeur) < 0;
     case "in":
       return Array.isArray(f.valeur) && f.valeur.includes(v);
+    // `is(col, null)` : une colonne absente de la ligne vaut NULL, comme en base.
+    case "is":
+      return f.valeur === null ? v === null || v === undefined : v === f.valeur;
+    case "notis":
+      return f.valeur === null ? v !== null && v !== undefined : v !== f.valeur;
   }
 }
 
@@ -411,6 +416,16 @@ function fauxClient(
       },
       in(colonne: string, valeurs: unknown[]) {
         r.filtres.push({ op: "in", colonne, valeur: valeurs });
+        return maillon;
+      },
+      // `.not(col, "is", null)` (percées sans contenu exclues) et `.is(col, null)` (1138) :
+      // sans eux, la lecture des percées levait « not is not a function ».
+      not(colonne: string, operateur: string, valeur: unknown) {
+        if (operateur === "is") r.filtres.push({ op: "notis", colonne, valeur });
+        return maillon;
+      },
+      is(colonne: string, valeur: unknown) {
+        r.filtres.push({ op: "is", colonne, valeur });
         return maillon;
       },
       order(colonne: string, _opts?: unknown) {
@@ -496,7 +511,10 @@ function idPassage(n: number): string {
   return `p${String(n).padStart(5, "0")}`;
 }
 
-const IL_Y_A_5_JOURS = new Date(MAINTENANT - 5 * JOUR_MS).toISOString();
+// Rappels J+7 seulement : `programmerRappels` lit l'horloge réelle (fenêtre de
+// 30 jours avant `Date.now()`). Calée sur MAINTENANT (21/09), la date sortait de
+// la fenêtre dès fin octobre et les tests des rappels ne lisaient plus rien.
+const IL_Y_A_5_JOURS = new Date(Date.now() - 5 * JOUR_MS).toISOString();
 
 /** Cycle terminé, mesuré, requalifiable — le cas nominal, en ligne de base. */
 function ligneEtat(n: number, p: Partial<Ligne> = {}): Ligne {
@@ -851,6 +869,31 @@ Deno.test("rappels J+7 — le planning à venir est lu en entier : 1100 jours oc
   assertEquals(res.erreurs, []);
   assertEquals(res.programmes, 1);
   assertEquals(res.details[0].jour, attendu);
+});
+
+Deno.test("rappels J+7 — un post dont le rappel a été refusé (1138) n'est plus rappelé", async () => {
+  // Le rappel de p00001 a été rechargé par le posteur : la recharge a supprimé le
+  // rappel et noté `rappel_refuse_le` sur la source. Avant 1138, plus aucun rappel
+  // n'existant pour elle, minuit la reprogrammait la nuit suivante.
+  const refuse = lignePassage(1, { rappel_refuse_le: IL_Y_A_5_JOURS });
+  const autre = lignePassage(2);
+  const traces: Requete[] = [];
+  const supabase = fauxClient({
+    reglages: [{ cle: "tierlist", valeur: {} }],
+    passages: [refuse, autre],
+    comptes: [{ id: "compte-1", posts_par_jour: 2 }, { id: "compte-2", posts_par_jour: 2 }],
+  }, traces);
+
+  const res = await programmerRappels(supabase, jamais, { dryRun: true });
+
+  assertEquals(res.erreurs, []);
+  assertEquals(res.candidats, 1);
+  assertEquals(res.details.map((d) => d.passageSourceId), [idPassage(2)]);
+  const lecture = traces.find((t) => t.table === "passages" && t.filtres.some((f) => f.colonne === "statut"))!;
+  assert(
+    lecture.filtres.some((f) => f.op === "is" && f.colonne === "rappel_refuse_le" && f.valeur === null),
+    "la lecture des percées exclut les rappels refusés",
+  );
 });
 
 Deno.test("rappels J+7 — une lecture ratée arrête les rappels SANS faire tomber le run", async () => {

@@ -6,6 +6,7 @@ import {
 import { assignerTousComptes } from "../_shared/assignation_contenu.ts";
 import { ID_SOPHIA } from "../_shared/multi_app.ts";
 import { assertRole, json, messageErreur, serviceClient } from "../_shared/supabase.ts";
+import { noterRappelRefuse } from "../_shared/tierlist.ts";
 
 const MAX_RECHARGES_CREATEUR = 2;
 
@@ -140,7 +141,10 @@ Deno.serve(async (request) => {
     const multiApp = acces.role === "poster"
       ? await schemaMultiAppPretSinonSophia(supabase)
       : await schemaMultiAppPret(supabase);
-    const colonnesPassage = multiApp ? "id, contenu_id, application_id" : "id, contenu_id";
+    // 1138 : `est_rappel` et `rappel_source_id` pour noter un rappel refusé (voir plus bas).
+    const colonnesPassage = multiApp
+      ? "id, contenu_id, application_id, est_rappel, rappel_source_id"
+      : "id, contenu_id, est_rappel, rappel_source_id";
 
     // Passage v-next lié (pont post)
     const { data: passageBrut } = await supabase
@@ -314,6 +318,14 @@ Deno.serve(async (request) => {
 
     // Le remplaçant existe : l'ancien peut partir.
     if (passage) {
+      // 1138 (18/12) : un rappel J+7 rechargé (posteur) ou révoqué (admin, support) est un
+      // refus. On le note sur le post d'origine, sinon minuit, qui ne voit plus de rappel
+      // pour ce post à plus de 50 000 vues, le recrée la nuit suivante, et ainsi de suite
+      // (jusqu'à 9 fois pour un même post entre le 1er et le 18/12). Jamais bloquant : la
+      // recharge passe même si la note échoue.
+      if (passage.est_rappel && passage.rappel_source_id) {
+        await noterRappelRefuse(supabase, passage.rappel_source_id);
+      }
       await supabase.from("passages").delete().eq("id", passage.id);
     }
     await supabase.from("posts").delete().eq("id", post.id);
@@ -356,6 +368,9 @@ interface PassageRevoque {
   contenu_id: string | null;
   /** Présent seulement quand 0256 est passée. */
   application_id?: string | null;
+  /** 1138 : un rappel J+7, et le post qu'il rejoue. */
+  est_rappel?: boolean | null;
+  rappel_source_id?: string | null;
 }
 
 /**

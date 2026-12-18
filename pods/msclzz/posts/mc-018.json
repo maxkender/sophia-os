@@ -18,7 +18,8 @@
   "tr": "Herkesin Fikrini Değiştirmesini Nasıl Sağlarsın",
   "hu": "Hogyan változtassa meg bárki a véleményét",
   "sr": "Kako učiniti da bilo ko promeni mišljenje",
-  "el": "Πώς να κάνεις οποιονδήποτε να αλλάξει γνώμη"
+  "el": "Πώς να κάνεις οποιονδήποτε να αλλάξει γνώμη",
+  "sk": "Ako docieliť, aby si ktokoľvek zmenil názor"
  },
  "legendes": {
   "en": "You can't argue anyone out of anything.\n\n#psychology #communication #socialskills #persuasion #selfimprovement",
@@ -32,7 +33,8 @@
   "tr": "Kimseyi tartışarak bir şeyden vazgeçiremezsin.\n\n#psikoloji #iletisim #sosyalbecerilar #ikna #kisiselgelisim",
   "hu": "Senkit sem vitatkozhatsz ki valamiből.\n\n#pszichologia #kommunikacio #tarsasagikeszsegek #meggyozes #onfejlesztes",
   "sr": "Nikoga ne možeš raspravom odvratiti od bilo čega.\n\n#psihologija #komunikacija #socijalnevestine #ubedjivanje #samorazvoj",
-  "el": "Δεν μπορείς να πείσεις κανέναν με επιχειρήματα να αλλάξει.\n\n#ψυχολογία #επικοινωνία #κοινωνικεςδεξιοτητες #πειθώ #αυτοβελτίωση"
+  "el": "Δεν μπορείς να πείσεις κανέναν με επιχειρήματα να αλλάξει.\n\n#ψυχολογία #επικοινωνία #κοινωνικεςδεξιοτητες #πειθώ #αυτοβελτίωση",
+  "sk": "Nikoho nevieš vyhádať z jeho presvedčenia.\n\n#psychologia #komunikacia #socialnezrucnosti #presviedcanie #sebarozvoj"
  },
  "musique": {
   "titre": "оригинальный звук - he1zx",
@@ -104,6 +106,9 @@
    },
    "el": {
     "titre": "Πώς να κάνεις οποιονδήποτε να {αλλάξει γνώμη}"
+   },
+   "sk": {
+    "titre": "Ako docieliť, aby si ktokoľvek {zmenil názor}"
    }
   },
   {
@@ -252,6 +257,18 @@
     "apres": [
      "{Μόλις γίνει καβγάς, το να έχεις δίκιο παύει να μετράει. Μόνο η νίκη τους νοιάζει.}",
      "Αυτό που δουλεύει θα νιώθεις ότι είσαι με το μέρος {τους...}"
+    ]
+   },
+   "sk": {
+    "titre": "FAKTY TO {ZHORŠIA}",
+    "avant": [
+     "Zasypeš ho faktami a snímkami obrazovky. {„bro, daj to na google.“}",
+     "Každý fakt sa mu zdá ako {ÚDER...} tak to všetko blokuje.",
+     "Už nejde o tému. Ide o to, neprehrať s TEBOU."
+    ],
+    "apres": [
+     "{Keď sa z toho stane hádka, to, kto má pravdu, prestane byť dôležité. Rozhoduje len víťazstvo.}",
+     "To, čo funguje, bude pôsobiť, akoby si bol na jeho {strane...}"
     ]
    }
   },
@@ -402,6 +419,18 @@
      "{Οι άνθρωποι δεν αλλάζουν γνώμη όταν τους αποδεικνύεις ότι κάνουν λάθος. Την αλλάζουν όταν ακούν ΤΟΝ ΕΑΥΤΟ ΤΟΥΣ να μην ξέρει.}",
      "Μία λέξη τα χαλάει όλα όμως..."
     ]
+   },
+   "sk": {
+    "titre": "POŽIADAJ HO, NECH TI {TO PREJDE KROK ZA KROKOM}",
+    "avant": [
+     "Prestaň sa hádať. Buď zvedavý. {„ok počkaj... prejdi mi to. ako by to naozaj fungovalo?“}",
+     "Nechaj ho vysvetľovať. V polovici narazí na časť, ktorú NEVIE vysvetliť... a všimne si to skôr, než čokoľvek povieš."
+    ],
+    "apres": [
+     "Jeho mozog si myslel, že všetko chápe. Keď to povie nahlas, uvidí svoje {MEDZERY.}",
+     "{Ľudia nezmenia názor, keď im dokážeš, že sa mýlia. Zmenia ho, keď počujú SAMI SEBA, že nevedia.}",
+     "Jedno slovo to celé pokazí, však..."
+    ]
    }
   },
   {
@@ -550,6 +579,18 @@
     "apres": [
      "{Το «γιατί» χτίζει τον τοίχο τους. Το «πώς» βρίσκει τις ρωγμές.}",
      "Μετά έρχεται η στιγμή που οι περισσότεροι {τη χαλάνε...}"
+    ]
+   },
+   "sk": {
+    "titre": "NIKDY NEPÝTAJ SA {„PREČO“}",
+    "avant": [
+     "„prečo si to myslíš?“ znie ako tá istá otázka. Je to OPAK.",
+     "„Prečo“ ho núti vymenovať dôvody... a každý dôvod, ktorý povie nahlas, ho presvedčí ešte VIAC.",
+     "„Ako“ ho núti vysvetliť kroky... a práve tam sú {diery.}"
+    ],
+    "apres": [
+     "{„Prečo“ stavia jeho múr. „Ako“ nachádza praskliny.}",
+     "Potom príde chvíľa, keď to väčšina ľudí {pokazí...}"
     ]
    }
   },
@@ -700,6 +741,18 @@
      "Τώρα το να αλλάξουν γνώμη δεν τους κάνει να φαίνονται ανόητοι.",
      "{Οι άνθρωποι προτιμούν να μείνουν στο λάθος παρά να ΦΑΝΟΥΝ ότι κάνουν λάθος μπροστά σου.}"
     ]
+   },
+   "sk": {
+    "titre": "NECH SI {ZACHRÁNI HRDOSŤ}",
+    "avant": [
+     "Zasekne sa a stíchne. „hm... vlastne neviem.“",
+     "Neskáč mu do reči s {„VIDÍŠ? hovoril som ti.“} Tým z toho urobíš boj, ktorý práve prehral... a bude to obhajovať len preto, aby neprehral s tebou.",
+     "Daj mu radšej cestu von. {„úprimne, aj ja som si to nejaký čas myslel.“}"
+    ],
+    "apres": [
+     "Zmena názoru ho teraz nespraví hlúpym.",
+     "{Ľudia radšej zostanú na omyle, než aby pred tebou VYZERALI, že sa mýlia.}"
+    ]
    }
   },
   {
@@ -834,6 +887,17 @@
     "apres": [
      "Μαθαίνω κάθε μέρα ένα σύντομο μάθημα στο {Sophia,} ώστε να έχω πάντα ένα έτοιμο.",
      "{Η περιέργεια ακολουθείται πιο εύκολα από μια διάλεξη.}"
+    ]
+   },
+   "sk": {
+    "titre": "{ZOSTAŇ ZVEDAVÝ} AJ TY",
+    "avant": [
+     "Toto funguje, len ak ťa naozaj zaujíma, ako veci fungujú.",
+     "Zvedaví ľudia kladú lepšie otázky, lebo sú zvyknutí zisťovať, že sa mýlili."
+    ],
+    "apres": [
+     "Každý deň sa naučím jednu krátku lekciu na {Sophia,} takže mám vždy jednu poruke.",
+     "{Za zvedavosťou sa ide ľahšie než za prednáškou.}"
     ]
    }
   },
@@ -982,6 +1046,18 @@
     "apres": [
      "{Δεν μπορείς να πείσεις κάποιον να αλλάξει με επιχειρήματα. Μπορείς μόνο να τον αφήσεις να εξηγήσει τον εαυτό του έξω από αυτό.}",
      "Σκέψου τον έναν άνθρωπο με τον οποίο ΠΑΝΤΑ καταλήγεις να μαλώνεις. Την επόμενη φορά, ρώτα τον πώς λειτουργεί."
+    ]
+   },
+   "sk": {
+    "titre": "{ULOŽ SI TO} NA NESKÔR",
+    "avant": [
+     "Keď si je úplne istý, nehádaj sa. {„ok počkaj... prejdi mi to. ako by to naozaj fungovalo?“}",
+     "Pýtaj sa AKO, nikdy prečo. Pýtaj sa na ďalší krok.",
+     "Keď sa zasekne, podaj mu východ. {„úprimne, aj ja som si to nejaký čas myslel.“}"
+    ],
+    "apres": [
+     "{Niekoho nevyhádaš z presvedčenia. Môžeš mu len dovoliť, aby sa z neho vysvetlil sám.}",
+     "Spomeň si na jedného človeka, s ktorým sa VŽDY skončíš hádať. Nabudúce sa ho spýtaj, ako to funguje."
     ]
    }
   }

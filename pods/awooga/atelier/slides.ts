@@ -87,6 +87,8 @@ export type Slide = {
   /** La case Calyra : une carte noire comme ses cartes de filtres (coin, largeur, hauteur), le logo de Calyra, « Calyra », une ligne grise par langue. */
   carteNoire?: { x: number; y: number; largeur: number; hauteur: number; ligne: Record<string, string> };
   blocs: Bloc[];
+  /** Une marque lisible sur une de ses images (un flacon, un tube) : floutée sur place, `[x, y, l, h, rayon du flou]`. */
+  flou?: [number, number, number, number, number][];
   /** D'autres zones à lui, effacées de la même façon (sa pub d'appli, son « (LINK IN BIO) »). */
   effacer?: Box[];
   /** La slide Calyra : de vraies photos de la banque de l'OS (cadre [x, y, l, h], recadrage, coins arrondis). */
@@ -460,14 +462,24 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, qualite 
   // D'abord tout effacer (sur SA slide intacte), puis poser et écrire.
   const zones = [...(s.effacer ?? []), ...s.blocs.map((b) => b.zone)];
   if (s.degrade) {
-    const patchs = zones.map((z) => degradeAutour(ctx, z));
-    zones.forEach((z, i) => ctx.putImageData(patchs[i], z[0], z[1]));
+    // Une à une : une zone posée sur une autre (sa pub, puis un texte) prend le pourtour déjà effacé.
+    for (const z of zones) ctx.putImageData(degradeAutour(ctx, z), z[0], z[1]);
   } else {
     const couleurs = zones.map((z) => fondAutour(ctx, z));
     zones.forEach((z, i) => {
       ctx.fillStyle = couleurs[i];
       ctx.fillRect(z[0], z[1], z[2], z[3]);
     });
+  }
+  for (const [fx, fy, fl, fh, r] of s.flou ?? []) {
+    if (!sienne) break;
+    ctx.save();
+    ctx.beginPath();
+    ctx.rect(fx, fy, fl, fh);
+    ctx.clip();
+    ctx.filter = `blur(${r}px)`;
+    ctx.drawImage(sienne, 0, 0);
+    ctx.restore();
   }
   for (const p of s.photos ?? []) {
     const img = await loadImage(readFileSync(join(RACINE, p.src)));

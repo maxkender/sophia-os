@@ -16,7 +16,9 @@
   "it": "costanza: dal lunedì al venerdì, la settimana in palestra + ogni pasto",
   "ro": "constanță: de luni până vineri, săptămâna la sală + fiecare masă",
   "pt-BR": "constância: de segunda a sexta, a semana de treino + todas as refeições",
-  "tr": "istikrar: pazartesiden cumaya, spor haftası + her öğün"
+  "tr": "istikrar: pazartesiden cumaya, spor haftası + her öğün",
+  "el": "συνέπεια: Δευτέρα ως Παρασκευή, όλη η εβδομάδα στο γυμναστήριο + κάθε γεύμα",
+  "sk": "pravidelnosť: od pondelka do piatku, celý týždeň vo fitku + každé jedlo"
  },
  "legendes": {
   "en": "monday to friday, the full gym week + every meal 💗 save it and follow along\n\n#gymgirl #gymtok #glutes #workoutplan #mealplan",
@@ -25,7 +27,9 @@
   "it": "dal lunedì al venerdì, la settimana in palestra + ogni pasto 💗 salvalo e segui il piano\n\n#fitness #allenamento #palestra #glutei #alimentazione",
   "ro": "de luni până vineri, săptămâna la sală + fiecare masă 💗 salvează și urmează planul\n\n#fitness #antrenament #sala #fesieri #alimentatie",
   "pt-BR": "de segunda a sexta, a semana de treino + todas as refeições 💗 salva e segue comigo\n\n#fitness #treino #academia #gluteos #alimentacaosaudavel",
-  "tr": "pazartesiden cumaya, spor haftası + her öğün 💗 kaydet ve birlikte yapalım\n\n#fitness #antrenman #spor #kalçaegzersizi #beslenme"
+  "tr": "pazartesiden cumaya, spor haftası + her öğün 💗 kaydet ve birlikte yapalım\n\n#fitness #antrenman #spor #kalçaegzersizi #beslenme",
+  "el": "Δευτέρα ως Παρασκευή, όλη η εβδομάδα στο γυμναστήριο + κάθε γεύμα 💗 αποθήκευσέ το και ακολούθα το\n\n#gymgirl #gymtok #γλουτοί #πρόγραμμαπροπόνησης #διατροφή",
+  "sk": "od pondelka do piatku, celý týždeň vo fitku + každé jedlo 💗 ulož si to a choď podľa toho\n\n#gymgirl #gymtok #zadok #treningovyplan #jedalnicek"
  },
  "musique": {
   "titre": "One Kiss",
@@ -285,6 +289,20 @@
     "b": "6 ay",
     "c": "1 yıl",
     "f": "İstikrar"
+   },
+   "el": {
+    "t": "Συνέπεια",
+    "a": "1 μήνας",
+    "b": "6 μήνες",
+    "c": "1 χρόνος",
+    "f": "Συνέπεια"
+   },
+   "sk": {
+    "t": "Pravidelnosť",
+    "a": "1 mesiac",
+    "b": "6 mesiacov",
+    "c": "1 rok",
+    "f": "Pravidelnosť"
    }
   },
   {
@@ -777,6 +795,42 @@
     "e6p": "45 saniye × 3",
     "e7t": "MEKİK",
     "e7p": "3 × 15"
+   },
+   "el": {
+    "j": "ΔΕΥΤΕΡΑ",
+    "s": "Γλουτοί & Οπίσθιοι",
+    "e1t": "HIP THRUST",
+    "e1p": "3 × 10, πιο βαριά σε κάθε σετ",
+    "e2t": "ΒΟΥΛΓΑΡΙΚΑ ΚΑΘΙΣΜΑΤΑ",
+    "e2p": "3 × 10 ανά πόδι, με βάρος που ελέγχεις",
+    "e3t": "ΡΟΥΜΑΝΙΚΗ ΑΡΣΗ ΘΑΝΑΤΟΥ",
+    "e3p": "3 × 10, πιο βαριά σε κάθε σετ",
+    "e4t": "KICKBACK ΤΡΟΧΑΛΙΑΣ 45°",
+    "e4p": "3 × 15 ανά πόδι, πιο βαριά σε κάθε σετ",
+    "e5t": "ΚΑΜΨΕΙΣ ΠΟΔΙΩΝ",
+    "e5p": "3 × 10 βαριά + 10 με το μισό βάρος",
+    "e6t": "ΣΑΝΙΔΑ",
+    "e6p": "45 δευτ. × 3",
+    "e7t": "ΚΟΙΛΙΑΚΟΙ",
+    "e7p": "3 × 15"
+   },
+   "sk": {
+    "j": "PONDELOK",
+    "s": "Zadok a zadné stehná",
+    "e1t": "HIP THRUST",
+    "e1p": "3 × 10, v každej sérii ťažšie",
+    "e2t": "BULHARSKÝ DREP",
+    "e2p": "3 × 10 na nohu, s váhou, ktorú zvládneš",
+    "e3t": "RUMUNSKÝ MŔTVY ŤAH",
+    "e3p": "3 × 10, v každej sérii ťažšie",
+    "e4t": "ZÁNOŽ NA KLADKE 45°",
+    "e4p": "3 × 15 na nohu, v každej sérii ťažšie",
+    "e5t": "ZAKOPÁVANIE NA STROJI",
+    "e5p": "3 × 10 ťažko + 10 s polovičnou váhou",
+    "e6t": "PLANK",
+    "e6p": "45 sekúnd × 3",
+    "e7t": "BRUŠÁKY",
+    "e7p": "3 × 15"
    }
   },
   {
@@ -1120,6 +1174,32 @@
     "m4p": "Havuç çubukları ve bir avuç ceviz.",
     "m5t": "AKŞAM",
     "m5p": "Sebze çorbası + 1 yumurta ve yumurta akıyla ıspanaklı omlet."
+   },
+   "el": {
+    "j": "ΔΕΥΤΕΡΑ",
+    "m1t": "ΠΡΩΙΝΟ",
+    "m1p": "Χυλός βρώμης με φυτικό γάλα, κομματάκια μήλου και κανέλα.",
+    "m2t": "ΔΕΚΑΤΙΑΝΟ",
+    "m2p": "Γιαούρτι χαμηλών λιπαρών με 1 κ.σ. σπόρους chia.",
+    "m3t": "ΜΕΣΗΜΕΡΙΑΝΟ",
+    "m3p": "Σαλάτα με κοτόπουλο σχάρας, πράσινα φύλλα, ντομάτα, αγγούρι, ελαιόλαδο και λεμόνι.",
+    "m4t": "ΣΝΑΚ",
+    "m4p": "Στικ καρότου και μια χούφτα καρύδια.",
+    "m5t": "ΒΡΑΔΙΝΟ",
+    "m5p": "Σούπα λαχανικών + ομελέτα σπανάκι με 1 αυγό και ασπράδια."
+   },
+   "sk": {
+    "j": "PONDELOK",
+    "m1t": "RAŇAJKY",
+    "m1p": "Ovsená kaša s rastlinným mliekom, jablkom na kocky a škoricou.",
+    "m2t": "DESIATA",
+    "m2p": "Nízkotučný biely jogurt s 1 PL chia semienok.",
+    "m3t": "OBED",
+    "m3p": "Šalát s grilovaným kuracím, listovou zeleninou, paradajkou, uhorkou, olivovým olejom a citrónom.",
+    "m4t": "OLOVRANT",
+    "m4p": "Mrkvové tyčinky a hrsť vlašských orechov.",
+    "m5t": "VEČERA",
+    "m5p": "Zeleninová polievka + špenátová omeleta z 1 vajca a bielkov."
    }
   },
   {
@@ -1494,6 +1574,34 @@
     "e4p": "3 × 10, kontrol edebildiğin ağırlıkla",
     "e5t": "HAMMER CURL (BİSEPS)",
     "e5p": "3 × 10, kontrol edebildiğin ağırlıkla"
+   },
+   "el": {
+    "j": "ΤΡΙΤΗ",
+    "s": "Πλάτη & Δικέφαλα",
+    "e1t": "ΕΛΞΕΙΣ ΤΡΟΧΑΛΙΑΣ",
+    "e1p": "3 × 10 με βάρος που ελέγχεις",
+    "e2t": "ΚΩΠΗΛΑΤΙΚΗ ΜΕ ΑΛΤΗΡΑ",
+    "e2p": "3 × 10 με βάρος που ελέγχεις",
+    "e3t": "PULLOVER ΤΡΟΧΑΛΙΑΣ",
+    "e3p": "3 × 10 με βάρος που ελέγχεις",
+    "e4t": "ΠΛΑΓΙΕΣ ΑΝΥΨΩΣΕΙΣ ΚΑΘΙΣΤΗ",
+    "e4p": "3 × 10 με βάρος που ελέγχεις",
+    "e5t": "ΚΑΜΨΕΙΣ HAMMER (ΔΙΚΕΦΑΛΟΙ)",
+    "e5p": "3 × 10 με βάρος που ελέγχεις"
+   },
+   "sk": {
+    "j": "UTOROK",
+    "s": "Chrbát a biceps",
+    "e1t": "SŤAHOVANIE KLADKY",
+    "e1p": "3 × 10 s váhou, ktorú zvládneš",
+    "e2t": "PRÍŤAH JEDNORUČKY",
+    "e2p": "3 × 10 s váhou, ktorú zvládneš",
+    "e3t": "PULLOVER NA KLADKE",
+    "e3p": "3 × 10 s váhou, ktorú zvládneš",
+    "e4t": "UPAŽOVANIE V SEDE",
+    "e4p": "3 × 10 s váhou, ktorú zvládneš",
+    "e5t": "KLADIVOVÝ ZDVIH (BICEPS)",
+    "e5p": "3 × 10 s váhou, ktorú zvládneš"
    }
   },
   {
@@ -1848,6 +1956,32 @@
     "m4p": "Sade yoğurt + 1 kaşık yulaf.",
     "m5t": "AKŞAM",
     "m5p": "Kabak ve patlıcanlı fırın balık fileto."
+   },
+   "el": {
+    "j": "ΤΡΙΤΗ",
+    "m1t": "ΠΡΩΙΝΟ",
+    "m1p": "Τοστ ολικής με αβοκάντο + πράσινο τσάι.",
+    "m2t": "ΔΕΚΑΤΙΑΝΟ",
+    "m2p": "1 φρούτο (αχλάδι ή ακτινίδιο).",
+    "m3t": "ΜΕΣΗΜΕΡΙΑΝΟ",
+    "m3p": "Φακές με λαχανικά.",
+    "m4t": "ΣΝΑΚ",
+    "m4p": "Γιαούρτι + 1 κουταλιά βρώμη.",
+    "m5t": "ΒΡΑΔΙΝΟ",
+    "m5p": "Φιλέτο ψαριού στον φούρνο με κολοκυθάκια και μελιτζάνα."
+   },
+   "sk": {
+    "j": "UTOROK",
+    "m1t": "RAŇAJKY",
+    "m1p": "Celozrnný toast s avokádom + zelený čaj.",
+    "m2t": "DESIATA",
+    "m2p": "1 kus ovocia (hruška alebo kiwi).",
+    "m3t": "OBED",
+    "m3p": "Šošovicový prívarok so zeleninou.",
+    "m4t": "OLOVRANT",
+    "m4p": "Biely jogurt + 1 lyžica ovsených vločiek.",
+    "m5t": "VEČERA",
+    "m5p": "Pečené rybie filé s cuketou a baklažánom."
    }
   },
   {
@@ -2284,6 +2418,38 @@
     "e5p": "45 saniye × 3",
     "b1": "BU HAFTAYI KAYDET",
     "b2": "ve cumaya kadar her gün ona dön"
+   },
+   "el": {
+    "j": "ΤΕΤΑΡΤΗ",
+    "s": "Τετρακέφαλοι & Γάμπες",
+    "e1t": "ΠΙΕΣΕΙΣ ΠΟΔΙΩΝ",
+    "e1p": "3 × 10, πιο βαριά σε κάθε σετ",
+    "e2t": "ΚΑΘΙΣΜΑΤΑ ΜΕ ΜΠΑΡΑ",
+    "e2p": "3 × 10, πιο βαριά σε κάθε σετ",
+    "e3t": "ΠΡΟΒΟΛΕΣ",
+    "e3p": "3 × 10 ανά πόδι, με βάρος που ελέγχεις",
+    "e4t": "ΕΚΤΑΣΕΙΣ ΠΟΔΙΩΝ",
+    "e4p": "3 × 10 + 1 σετ ως την αποτυχία",
+    "e5t": "ΣΑΝΙΔΑ",
+    "e5p": "45 δευτ. × 3",
+    "b1": "ΑΠΟΘΗΚΕΥΣΕ ΤΗΝ ΕΒΔΟΜΑΔΑ",
+    "b2": "και γύρνα σε αυτήν κάθε μέρα ως την Παρασκευή"
+   },
+   "sk": {
+    "j": "STREDA",
+    "s": "Stehná a lýtka",
+    "e1t": "LEG PRESS",
+    "e1p": "3 × 10, v každej sérii ťažšie",
+    "e2t": "DREP S ČINKOU",
+    "e2p": "3 × 10, v každej sérii ťažšie",
+    "e3t": "VÝPADY",
+    "e3p": "3 × 10 na nohu, s váhou, ktorú zvládneš",
+    "e4t": "PREDKOPÁVANIE",
+    "e4p": "3 × 10 + 1 séria do zlyhania",
+    "e5t": "PLANK",
+    "e5p": "45 sekúnd × 3",
+    "b1": "ULOŽ SI TENTO TÝŽDEŇ",
+    "b2": "a vracaj sa k nemu každý deň až do piatku"
    }
   },
   {
@@ -2627,6 +2793,32 @@
     "m4p": "Salatalık dilimleri + ev yapımı humus.",
     "m5t": "AKŞAM",
     "m5p": "Marul, havuç ve tohumlu ton balığı salatası."
+   },
+   "el": {
+    "j": "ΤΕΤΑΡΤΗ",
+    "m1t": "ΠΡΩΙΝΟ",
+    "m1p": "Smoothie με μπανάνα, σπανάκι και φυτικό γάλα.",
+    "m2t": "ΔΕΚΑΤΙΑΝΟ",
+    "m2p": "1 βραστό αυγό.",
+    "m3t": "ΜΕΣΗΜΕΡΙΑΝΟ",
+    "m3p": "Στήθος κοτόπουλο με κινόα και μπρόκολο στον ατμό.",
+    "m4t": "ΣΝΑΚ",
+    "m4p": "Φέτες αγγουριού + σπιτικό χούμους.",
+    "m5t": "ΒΡΑΔΙΝΟ",
+    "m5p": "Σαλάτα τόνου με μαρούλι, καρότο και σπόρους."
+   },
+   "sk": {
+    "j": "STREDA",
+    "m1t": "RAŇAJKY",
+    "m1p": "Smoothie z banánu, špenátu a rastlinného mlieka.",
+    "m2t": "DESIATA",
+    "m2p": "1 vajce natvrdo.",
+    "m3t": "OBED",
+    "m3p": "Kuracie prsia s quinoou a dusenou brokolicou.",
+    "m4t": "OLOVRANT",
+    "m4p": "Plátky uhorky + domáci hummus.",
+    "m5t": "VEČERA",
+    "m5p": "Tuniakový šalát so šalátom, mrkvou a semienkami."
    }
   },
   {
@@ -3001,6 +3193,34 @@
     "e4p": "3 × 10, sabit tutabildiğin ağırlıkla",
     "e5t": "TRİSEPS PUSHDOWN",
     "e5p": "3 × 10, sabit tutabildiğin ağırlıkla"
+   },
+   "el": {
+    "j": "ΠΕΜΠΤΗ",
+    "s": "Ώμοι, Στήθος & Τρικέφαλα",
+    "e1t": "ΠΙΕΣΕΙΣ ΩΜΩΝ",
+    "e1p": "3 × 10 με βάρος που κρατάς σταθερό",
+    "e2t": "ΕΜΠΡΟΣ ΑΝΥΨΩΣΕΙΣ",
+    "e2p": "3 × 10 με βάρος που κρατάς σταθερό",
+    "e3t": "ΑΝΟΙΓΜΑΤΑ ΣΤΗΘΟΥΣ",
+    "e3p": "3 × 10 με βάρος που κρατάς σταθερό",
+    "e4t": "ΠΛΑΓΙΕΣ ΑΝΥΨΩΣΕΙΣ",
+    "e4p": "3 × 10 με βάρος που κρατάς σταθερό",
+    "e5t": "ΕΚΤΑΣΕΙΣ ΤΡΙΚΕΦΑΛΩΝ ΤΡΟΧΑΛΙΑΣ",
+    "e5p": "3 × 10 με βάρος που κρατάς σταθερό"
+   },
+   "sk": {
+    "j": "ŠTVRTOK",
+    "s": "Ramená, hruď a triceps",
+    "e1t": "TLAK NAD HLAVU",
+    "e1p": "3 × 10 s váhou, ktorú udržíš stabilne",
+    "e2t": "PREDPAŽOVANIE",
+    "e2p": "3 × 10 s váhou, ktorú udržíš stabilne",
+    "e3t": "ROZPAŽOVANIE",
+    "e3p": "3 × 10 s váhou, ktorú udržíš stabilne",
+    "e4t": "UPAŽOVANIE",
+    "e4p": "3 × 10 s váhou, ktorú udržíš stabilne",
+    "e5t": "TRICEPSOVÉ SŤAHOVANIE",
+    "e5p": "3 × 10 s váhou, ktorú udržíš stabilne"
    }
   },
   {
@@ -3344,6 +3564,32 @@
     "m4p": "Bir avuç badem.",
     "m5t": "AKŞAM",
     "m5p": "Balkabağı çorbası + 1 dilim tam buğday ekmeği."
+   },
+   "el": {
+    "j": "ΠΕΜΠΤΗ",
+    "m1t": "ΠΡΩΙΝΟ",
+    "m1p": "Γιαούρτι με μούρα και γκρανόλα χωρίς ζάχαρη.",
+    "m2t": "ΔΕΚΑΤΙΑΝΟ",
+    "m2p": "1 φρούτο (πορτοκάλι ή μήλο).",
+    "m3t": "ΜΕΣΗΜΕΡΙΑΝΟ",
+    "m3p": "Σολομός φούρνου με σαλάτα σπανάκι και καστανό ρύζι.",
+    "m4t": "ΣΝΑΚ",
+    "m4p": "Μια χούφτα αμύγδαλα.",
+    "m5t": "ΒΡΑΔΙΝΟ",
+    "m5p": "Σούπα κολοκύθας + 1 φέτα ψωμί ολικής."
+   },
+   "sk": {
+    "j": "ŠTVRTOK",
+    "m1t": "RAŇAJKY",
+    "m1p": "Jogurt s bobuľami a granolou bez cukru.",
+    "m2t": "DESIATA",
+    "m2p": "1 kus ovocia (pomaranč alebo jablko).",
+    "m3t": "OBED",
+    "m3p": "Pečený losos so špenátovým šalátom a hnedou ryžou.",
+    "m4t": "OLOVRANT",
+    "m4p": "Hrsť mandlí.",
+    "m5t": "VEČERA",
+    "m5p": "Tekvicová polievka + 1 plátok celozrnného chleba."
    }
   },
   {
@@ -3902,6 +4148,72 @@
      "voir_tout": "Tümü",
      "calcium": "Kalsiyum"
     }
+   },
+   "el": {
+    "h": "ΑΠΟΘΗΚΕΥΣΕ ΤΗΝ ΕΒΔΟΜΑΔΑ",
+    "t1": "ΚΑΙ ΟΙ ΣΤΡΟΓΓΥΛΟΙ ΓΛΟΥΤΟΙ",
+    "t2": "ΧΤΙΖΟΝΤΑΙ ΣΤΟ ΠΙΑΤΟ ΣΟΥ",
+    "c1": "Τα πιο βαριά σετ χτίζουν μυ, αλλά μόνο αν τρως αρκετά για να μεγαλώσει: αρκετή πρωτεΐνη, κάθε μέρα.",
+    "c2": "Γι’ αυτό χρησιμοποιώ **την εφαρμογή Calyra**: μια φωτογραφία του πιάτου μου δείχνει θερμίδες, πρωτεΐνη, υδατάνθρακες και λιπαρά.",
+    "nom": "Calyra",
+    "p1": "Μία φωτογραφία ανά πιάτο",
+    "p2": "Θερμίδες και μακρο",
+    "p3": "Πρωτεΐνη, υδατάνθρακες, λιπαρά",
+    "p4": "Χωρίς ζύγισμα",
+    "fin": "Μία φωτό.\nΤα μακρο σου.",
+    "bas": "Αποθήκευσε την εβδομάδα + ακολούθησέ με για την επόμενη",
+    "carte": {
+     "mois": "Φεβρουάριος 2026",
+     "jours": [
+      "ΔΕΥ",
+      "ΤΡΙ",
+      "ΤΕΤ",
+      "ΠΕΜ",
+      "ΠΑΡ",
+      "ΣΑΒ",
+      "ΚΥΡ"
+     ],
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνη",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες",
+     "micronutriments": "Μικροθρεπτικά",
+     "voir_tout": "Προβολή όλων",
+     "calcium": "Ασβέστιο"
+    }
+   },
+   "sk": {
+    "h": "ULOŽ SI TENTO TÝŽDEŇ",
+    "t1": "OBLEJŠÍ ZADOK SA BUDUJE",
+    "t2": "AJ NA TANIERI",
+    "c1": "Ťažšie série budujú svaly, ale len ak ješ dosť, aby rástli: dosť bielkovín, každý jeden deň.",
+    "c2": "Preto používam **aplikáciu Calyra**: jedna fotka taniera mi ukáže kalórie, bielkoviny, sacharidy a tuky.",
+    "nom": "Calyra",
+    "p1": "Jedna fotka na tanier",
+    "p2": "Kalórie a makrá",
+    "p3": "Bielkoviny, sacharidy a tuky",
+    "p4": "Bez váženia",
+    "fin": "Jedna fotka.\nTvoje makrá.",
+    "bas": "Ulož si tento týždeň + sleduj ma kvôli ďalšiemu",
+    "carte": {
+     "mois": "február 2026",
+     "jours": [
+      "PO",
+      "UT",
+      "ST",
+      "ŠT",
+      "PI",
+      "SO",
+      "NE"
+     ],
+     "calories": "Kalórie",
+     "proteines": "Bielkoviny",
+     "lipides": "Tuky",
+     "glucides": "Sacharidy",
+     "micronutriments": "Mikroživiny",
+     "voir_tout": "Zobraziť všetko",
+     "calcium": "Vápnik"
+    }
    }
   },
   {
@@ -4276,6 +4588,34 @@
     "e4p": "3 × 15, sana uygun ağırlıkla",
     "e5t": "ABDUCTOR MAKİNESİ",
     "e5p": "3 × 15"
+   },
+   "el": {
+    "j": "ΠΑΡΑΣΚΕΥΗ",
+    "s": "Μέρα για πόδια",
+    "e1t": "ΚΑΘΙΣΜΑΤΑ ΜΕ ΜΠΑΡΑ",
+    "e1p": "3 × 10, πιο βαριά σε κάθε σετ",
+    "e2t": "ΑΡΣΗ ΘΑΝΑΤΟΥ",
+    "e2p": "3 × 10, πιο βαριά σε κάθε σετ",
+    "e3t": "HIP THRUST",
+    "e3p": "3 × 15, πιο βαριά σε κάθε σετ",
+    "e4t": "ΚΑΘΙΣΜΑΤΑ ΣΟΥΜΟ (ΕΣΩ ΜΗΡΟΙ)",
+    "e4p": "3 × 15 με το σωστό βάρος για σένα",
+    "e5t": "ΜΗΧΑΝΗΜΑ ΑΠΑΓΩΓΩΝ",
+    "e5p": "3 × 15"
+   },
+   "sk": {
+    "j": "PIATOK",
+    "s": "Deň nôh",
+    "e1t": "DREP S ČINKOU",
+    "e1p": "3 × 10, v každej sérii ťažšie",
+    "e2t": "MŔTVY ŤAH",
+    "e2p": "3 × 10, v každej sérii ťažšie",
+    "e3t": "HIP THRUST",
+    "e3p": "3 × 15, v každej sérii ťažšie",
+    "e4t": "SUMO DREP (VNÚTORNÉ STEHNÁ)",
+    "e4p": "3 × 15 s váhou primeranou pre teba",
+    "e5t": "ABDUKTOR NA STROJI",
+    "e5p": "3 × 15"
    }
   },
   {
@@ -4619,6 +4959,32 @@
     "m4p": "Yeşil smoothie (salatalık, kereviz, elma).",
     "m5t": "AKŞAM",
     "m5p": "Roka salatalı mantarlı omlet."
+   },
+   "el": {
+    "j": "ΠΑΡΑΣΚΕΥΗ",
+    "m1t": "ΠΡΩΙΝΟ",
+    "m1p": "Χυλός βρώμης με μπανάνα και καρύδια.",
+    "m2t": "ΔΕΚΑΤΙΑΝΟ",
+    "m2p": "Γιαούρτι ή φρούτο.",
+    "m3t": "ΜΕΣΗΜΕΡΙΑΝΟ",
+    "m3p": "Τάκος σε φύλλα μαρουλιού με άπαχο κιμά, αβοκάντο και ντομάτα.",
+    "m4t": "ΣΝΑΚ",
+    "m4p": "Πράσινο smoothie (αγγούρι, σέλινο, μήλο).",
+    "m5t": "ΒΡΑΔΙΝΟ",
+    "m5p": "Ομελέτα με μανιτάρια και σαλάτα ρόκα."
+   },
+   "sk": {
+    "j": "PIATOK",
+    "m1t": "RAŇAJKY",
+    "m1p": "Ovsená kaša s banánom a vlašskými orechmi.",
+    "m2t": "DESIATA",
+    "m2p": "Jogurt alebo ovocie.",
+    "m3t": "OBED",
+    "m3p": "Tacos v šalátových listoch s chudým mletým mäsom, avokádom a paradajkou.",
+    "m4t": "OLOVRANT",
+    "m4p": "Zelené smoothie (uhorka, zeler, jablko).",
+    "m5t": "VEČERA",
+    "m5p": "Hubová omeleta s rukolovým šalátom."
    }
   }
  ]

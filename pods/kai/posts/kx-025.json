@@ -1,0 +1,756 @@
+{
+ "id": "kx-025",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@kai.maxed/photo/7689102600444103988",
+  "vues": 112200,
+  "publie_le": "2026-09-24",
+  "accroche": "2026 GLOW UP HAIRCUTS FOR MEN"
+ },
+ "titre": {
+  "en": "2026 glow up haircuts for men",
+  "sr": "Glow up frizure za muškarce 2026",
+  "hu": "2026 glow up frizurái férfiaknak",
+  "it": "Tagli glow up 2026 per uomo",
+  "ro": "Tunsori glow up 2026 pentru bărbați",
+  "de": "Glow-up-Frisuren 2026 für Männer",
+  "tr": "2026 erkek glow up saç kesimleri"
+ },
+ "legendes": {
+  "en": "2026 glow up haircuts for men 🔥✂️ #menshair #hairstyle #hairinspo #glowup #glowuptips",
+  "sr": "Glow up frizure za muškarce 2026 🔥✂️ #muskefrizure #frizura #glowup #nega #izgled",
+  "hu": "2026 glow up frizurái férfiaknak 🔥✂️ #ferfifrizura #frizura #glowup #apolas #kinezet",
+  "it": "Tagli glow up 2026 per uomo 🔥✂️ #tagliuomo #capelli #glowup #curapersonale #stile",
+  "ro": "Tunsori glow up 2026 pentru bărbați 🔥✂️ #tunsoribarbati #par #glowup #ingrijire #stil",
+  "de": "Glow-up-Frisuren 2026 für Männer 🔥✂️ #männerfrisur #frisur #glowup #pflege #style",
+  "tr": "2026 erkek glow up saç kesimleri 🔥✂️ #erkeksaç #saçmodeli #glowup #bakım #stil"
+ },
+ "musique": {
+  "titre": "suono originale",
+  "url": "https://www.tiktok.com/music/suono-originale-7435661645974784800"
+ },
+ "notes": "Remake de son post « 2026 glow up haircuts for men » (24/09, 112,2 k vues, hors manifeste, dans les posts prouvés de la boîte), même musique. SES slides 1, 2, 3, 5 et 6 au pixel près (ses photos de célébrités permises depuis le 8/12, jamais sur la slide Calyra) : nom de la coupe en `titre` `police: \"gelasio\"` (« Warriror Cut », sa coquille, devient « Warrior Cut »), ses étiquettes de formes de visage en `texte` Questrial sur `fond` uni (son carton gris, option ajoutée à l'atelier le 11/12). Sa slide 4 (« use trimr », l'appli, ses écrans et des photos de célébrité) est entièrement blanchie (son quadrillage) et devient la slide Calyra, selon le plan de l'AGENT.md : « Strong hair starts with protein », la carte calories et macros de l'appli, libellés traduits, son logo, et une phrase en témoignage (le cheveu est fait de kératine). Textes traduits à la main dans les 7 langues (11/12).",
+ "images": {
+  "images/source/7689102600444103988/1.jpg": {
+   "source": "sa slide 1 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7689102600444103988",
+   "slide": 1
+  },
+  "images/source/7689102600444103988/2.jpg": {
+   "source": "sa slide 2 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7689102600444103988",
+   "slide": 2
+  },
+  "images/source/7689102600444103988/3.jpg": {
+   "source": "sa slide 3 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7689102600444103988",
+   "slide": 3
+  },
+  "images/source/7689102600444103988/4.jpg": {
+   "source": "sa slide 4 (@kai.maxed), textes effacés et réécrits au rendu ; ses quatre cases blanchies",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7689102600444103988",
+   "slide": 4
+  },
+  "images/source/7689102600444103988/5.jpg": {
+   "source": "sa slide 5 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7689102600444103988",
+   "slide": 5
+  },
+  "images/source/7689102600444103988/6.jpg": {
+   "source": "sa slide 6 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7689102600444103988",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7689102600444103988/1.jpg",
+   "grille": [
+    735,
+    0,
+    1440,
+    660
+   ],
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      735,
+      55,
+      700,
+      100
+     ],
+     "taille": 101,
+     "police": "gelasio"
+    },
+    {
+     "id": "f0",
+     "type": "texte",
+     "box": [
+      867,
+      850,
+      140,
+      34
+     ],
+     "taille": 18,
+     "police": "questrial",
+     "couleur": "#555555",
+     "lignes": 1,
+     "marge": 0,
+     "fond": "#F1F2ED"
+    },
+    {
+     "id": "f1",
+     "type": "texte",
+     "box": [
+      1017,
+      850,
+      140,
+      34
+     ],
+     "taille": 18,
+     "police": "questrial",
+     "couleur": "#555555",
+     "lignes": 1,
+     "marge": 0,
+     "fond": "#F1F2ED"
+    },
+    {
+     "id": "f2",
+     "type": "texte",
+     "box": [
+      1166,
+      850,
+      140,
+      34
+     ],
+     "taille": 18,
+     "police": "questrial",
+     "couleur": "#555555",
+     "lignes": 1,
+     "marge": 0,
+     "fond": "#F1F2ED"
+    }
+   ],
+   "en": {
+    "t": "Warrior Cut",
+    "f0": "SQUARE",
+    "f1": "DIAMOND",
+    "f2": "OVAL"
+   },
+   "sr": {
+    "t": "Warrior frizura",
+    "f0": "KVADRATNO",
+    "f1": "DIJAMANT",
+    "f2": "OVALNO"
+   },
+   "hu": {
+    "t": "Warrior frizura",
+    "f0": "SZÖGLETES",
+    "f1": "GYÉMÁNT",
+    "f2": "OVÁLIS"
+   },
+   "it": {
+    "t": "Warrior Cut",
+    "f0": "QUADRATO",
+    "f1": "DIAMANTE",
+    "f2": "OVALE"
+   },
+   "ro": {
+    "t": "Tunsoare Warrior",
+    "f0": "PĂTRAT",
+    "f1": "ROMB",
+    "f2": "OVAL"
+   },
+   "de": {
+    "t": "Warrior-Schnitt",
+    "f0": "ECKIG",
+    "f1": "RAUTE",
+    "f2": "OVAL"
+   },
+   "tr": {
+    "t": "Warrior Kesim",
+    "f0": "KARE",
+    "f1": "ELMAS",
+    "f2": "OVAL"
+   }
+  },
+  {
+   "image": "images/source/7689102600444103988/2.jpg",
+   "grille": [
+    735,
+    0,
+    1440,
+    660
+   ],
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      735,
+      55,
+      700,
+      100
+     ],
+     "taille": 101,
+     "police": "gelasio"
+    },
+    {
+     "id": "f0",
+     "type": "texte",
+     "box": [
+      873,
+      850,
+      140,
+      34
+     ],
+     "taille": 18,
+     "police": "questrial",
+     "couleur": "#555555",
+     "lignes": 1,
+     "marge": 0,
+     "fond": "#F1F2EE"
+    },
+    {
+     "id": "f1",
+     "type": "texte",
+     "box": [
+      1024,
+      850,
+      140,
+      34
+     ],
+     "taille": 18,
+     "police": "questrial",
+     "couleur": "#555555",
+     "lignes": 1,
+     "marge": 0,
+     "fond": "#F1F2EE"
+    },
+    {
+     "id": "f2",
+     "type": "texte",
+     "box": [
+      1172,
+      850,
+      140,
+      34
+     ],
+     "taille": 18,
+     "police": "questrial",
+     "couleur": "#555555",
+     "lignes": 1,
+     "marge": 0,
+     "fond": "#F1F2EE"
+    }
+   ],
+   "en": {
+    "t": "Mod Cut",
+    "f0": "SQUARE",
+    "f1": "OBLONG",
+    "f2": "OVAL"
+   },
+   "sr": {
+    "t": "Mod frizura",
+    "f0": "KVADRATNO",
+    "f1": "IZDUŽENO",
+    "f2": "OVALNO"
+   },
+   "hu": {
+    "t": "Mod frizura",
+    "f0": "SZÖGLETES",
+    "f1": "HOSSZÚKÁS",
+    "f2": "OVÁLIS"
+   },
+   "it": {
+    "t": "Mod Cut",
+    "f0": "QUADRATO",
+    "f1": "ALLUNGATO",
+    "f2": "OVALE"
+   },
+   "ro": {
+    "t": "Tunsoare Mod",
+    "f0": "PĂTRAT",
+    "f1": "ALUNGIT",
+    "f2": "OVAL"
+   },
+   "de": {
+    "t": "Mod-Schnitt",
+    "f0": "ECKIG",
+    "f1": "LÄNGLICH",
+    "f2": "OVAL"
+   },
+   "tr": {
+    "t": "Mod Kesim",
+    "f0": "KARE",
+    "f1": "UZUN",
+    "f2": "OVAL"
+   }
+  },
+  {
+   "image": "images/source/7689102600444103988/3.jpg",
+   "grille": [
+    735,
+    0,
+    1440,
+    660
+   ],
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      735,
+      55,
+      700,
+      100
+     ],
+     "taille": 101,
+     "police": "gelasio"
+    },
+    {
+     "id": "f0",
+     "type": "texte",
+     "box": [
+      865,
+      850,
+      140,
+      34
+     ],
+     "taille": 18,
+     "police": "questrial",
+     "couleur": "#555555",
+     "lignes": 1,
+     "marge": 0,
+     "fond": "#F1F0ED"
+    },
+    {
+     "id": "f1",
+     "type": "texte",
+     "box": [
+      1014,
+      850,
+      140,
+      34
+     ],
+     "taille": 18,
+     "police": "questrial",
+     "couleur": "#555555",
+     "lignes": 1,
+     "marge": 0,
+     "fond": "#F1F0ED"
+    },
+    {
+     "id": "f2",
+     "type": "texte",
+     "box": [
+      1166,
+      850,
+      140,
+      34
+     ],
+     "taille": 18,
+     "police": "questrial",
+     "couleur": "#555555",
+     "lignes": 1,
+     "marge": 0,
+     "fond": "#F1F0ED"
+    }
+   ],
+   "en": {
+    "t": "Flow Cut",
+    "f0": "SQUARE",
+    "f1": "OVAL",
+    "f2": "OBLONG"
+   },
+   "sr": {
+    "t": "Flow frizura",
+    "f0": "KVADRATNO",
+    "f1": "OVALNO",
+    "f2": "IZDUŽENO"
+   },
+   "hu": {
+    "t": "Flow frizura",
+    "f0": "SZÖGLETES",
+    "f1": "OVÁLIS",
+    "f2": "HOSSZÚKÁS"
+   },
+   "it": {
+    "t": "Flow Cut",
+    "f0": "QUADRATO",
+    "f1": "OVALE",
+    "f2": "ALLUNGATO"
+   },
+   "ro": {
+    "t": "Tunsoare Flow",
+    "f0": "PĂTRAT",
+    "f1": "OVAL",
+    "f2": "ALUNGIT"
+   },
+   "de": {
+    "t": "Flow-Schnitt",
+    "f0": "ECKIG",
+    "f1": "OVAL",
+    "f2": "LÄNGLICH"
+   },
+   "tr": {
+    "t": "Flow Kesim",
+    "f0": "KARE",
+    "f1": "OVAL",
+    "f2": "UZUN"
+   }
+  },
+  {
+   "image": "images/source/7689102600444103988/4.jpg",
+   "grille": [
+    735,
+    0,
+    1440,
+    660
+   ],
+   "zones": [
+    {
+     "id": "x",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1440,
+      1800
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      80,
+      110,
+      1280,
+      150
+     ],
+     "taille": 120,
+     "police": "gelasio"
+    },
+    {
+     "id": "t2",
+     "type": "titre",
+     "box": [
+      80,
+      270,
+      1280,
+      150
+     ],
+     "taille": 120,
+     "police": "gelasio"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      170,
+      560,
+      1100,
+      620
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      120,
+      1290,
+      1200,
+      330
+     ],
+     "taille": 56,
+     "police": "fin",
+     "lignes": 4,
+     "pleine": true,
+     "interligne": 1.25
+    }
+   ],
+   "en": {
+    "t": "Strong hair",
+    "t2": "starts with protein",
+    "c": "Hair is made of keratin, a protein. I check the protein on my plate with the Calyra app.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "t": "Jaka kosa",
+    "t2": "počinje od proteina",
+    "c": "Kosa je od keratina, a to je protein. Proteine u tanjiru proveravam aplikacijom Calyra.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "t": "Az erős haj",
+    "t2": "fehérjével kezdődik",
+    "c": "A haj keratinból, azaz fehérjéből áll. A tányérom fehérjetartalmát a Calyra alkalmazással nézem meg.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "t": "I capelli forti",
+    "t2": "partono dalle proteine",
+    "c": "I capelli sono fatti di cheratina, una proteina. Controllo le proteine nel piatto con l'app Calyra.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "Părul puternic",
+    "t2": "începe cu proteinele",
+    "c": "Părul e făcut din keratină, o proteină. Verific proteinele din farfurie cu aplicația Calyra.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "t": "Starkes Haar",
+    "t2": "beginnt mit Protein",
+    "c": "Haare bestehen aus Keratin, einem Protein. Das Protein auf meinem Teller checke ich mit der Calyra-App.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "tr": {
+    "t": "Güçlü saç",
+    "t2": "proteinle başlar",
+    "c": "Saç, bir protein olan keratinden oluşur. Tabağımdaki proteini Calyra uygulamasıyla kontrol ediyorum.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7689102600444103988/5.jpg",
+   "grille": [
+    735,
+    0,
+    1440,
+    660
+   ],
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      735,
+      55,
+      700,
+      100
+     ],
+     "taille": 101,
+     "police": "gelasio"
+    },
+    {
+     "id": "f0",
+     "type": "texte",
+     "box": [
+      867,
+      850,
+      140,
+      34
+     ],
+     "taille": 18,
+     "police": "questrial",
+     "couleur": "#555555",
+     "lignes": 1,
+     "marge": 0,
+     "fond": "#F2F2EE"
+    },
+    {
+     "id": "f1",
+     "type": "texte",
+     "box": [
+      1014,
+      850,
+      140,
+      34
+     ],
+     "taille": 18,
+     "police": "questrial",
+     "couleur": "#555555",
+     "lignes": 1,
+     "marge": 0,
+     "fond": "#F2F2EE"
+    },
+    {
+     "id": "f2",
+     "type": "texte",
+     "box": [
+      1165,
+      850,
+      140,
+      34
+     ],
+     "taille": 18,
+     "police": "questrial",
+     "couleur": "#555555",
+     "lignes": 1,
+     "marge": 0,
+     "fond": "#F2F2EE"
+    }
+   ],
+   "en": {
+    "t": "Side Part Cut",
+    "f0": "ROUND",
+    "f1": "OVAL",
+    "f2": "OBLONG"
+   },
+   "sr": {
+    "t": "Bočni razdeljak",
+    "f0": "OKRUGLO",
+    "f1": "OVALNO",
+    "f2": "IZDUŽENO"
+   },
+   "hu": {
+    "t": "Oldalválasztás",
+    "f0": "KEREK",
+    "f1": "OVÁLIS",
+    "f2": "HOSSZÚKÁS"
+   },
+   "it": {
+    "t": "Riga laterale",
+    "f0": "TONDO",
+    "f1": "OVALE",
+    "f2": "ALLUNGATO"
+   },
+   "ro": {
+    "t": "Cărare laterală",
+    "f0": "ROTUND",
+    "f1": "OVAL",
+    "f2": "ALUNGIT"
+   },
+   "de": {
+    "t": "Seitenscheitel",
+    "f0": "RUND",
+    "f1": "OVAL",
+    "f2": "LÄNGLICH"
+   },
+   "tr": {
+    "t": "Yan Ayrık",
+    "f0": "YUVARLAK",
+    "f1": "OVAL",
+    "f2": "UZUN"
+   }
+  },
+  {
+   "image": "images/source/7689102600444103988/6.jpg",
+   "grille": [
+    735,
+    0,
+    1440,
+    660
+   ],
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      735,
+      55,
+      700,
+      100
+     ],
+     "taille": 101,
+     "police": "gelasio"
+    },
+    {
+     "id": "f0",
+     "type": "texte",
+     "box": [
+      885,
+      850,
+      180,
+      34
+     ],
+     "taille": 18,
+     "police": "questrial",
+     "couleur": "#555555",
+     "lignes": 1,
+     "marge": 0,
+     "fond": "#F2F2EF"
+    },
+    {
+     "id": "f1",
+     "type": "texte",
+     "box": [
+      1126,
+      850,
+      180,
+      34
+     ],
+     "taille": 18,
+     "police": "questrial",
+     "couleur": "#555555",
+     "lignes": 1,
+     "marge": 0,
+     "fond": "#F2F2EF"
+    }
+   ],
+   "en": {
+    "t": "Buzz Cut",
+    "f0": "SQUARE",
+    "f1": "DIAMOND"
+   },
+   "sr": {
+    "t": "Buzz frizura",
+    "f0": "KVADRATNO",
+    "f1": "DIJAMANT"
+   },
+   "hu": {
+    "t": "Gépi vágás",
+    "f0": "SZÖGLETES",
+    "f1": "GYÉMÁNT"
+   },
+   "it": {
+    "t": "Buzz Cut",
+    "f0": "QUADRATO",
+    "f1": "DIAMANTE"
+   },
+   "ro": {
+    "t": "Tuns scurt",
+    "f0": "PĂTRAT",
+    "f1": "ROMB"
+   },
+   "de": {
+    "t": "Buzzcut",
+    "f0": "ECKIG",
+    "f1": "RAUTE"
+   },
+   "tr": {
+    "t": "Asker Tıraşı",
+    "f0": "KARE",
+    "f1": "ELMAS"
+   }
+  }
+ ]
+}

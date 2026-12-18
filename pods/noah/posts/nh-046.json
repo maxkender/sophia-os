@@ -1,0 +1,530 @@
+{
+ "id": "nh-046",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@jeniiii0214/photo/7719519028691078430",
+  "vues": 9500,
+  "publie_le": "2026-12-15",
+  "accroche": "5 rare habits that make you quietly unbothered (niche list)"
+ },
+ "titre": {
+  "en": "5 rare habits that make you quietly unbothered (niche list)",
+  "hu": "5 ritka szokás, amitől csendben nyugodt leszel (niche lista)",
+  "sr": "5 retkih navika zbog kojih si tiho neuzdrman (niche lista)",
+  "it": "5 abitudini rare che ti rendono in silenzio imperturbabile (lista di nicchia)",
+  "ro": "5 obiceiuri rare care te fac discret de neclintit (listă de nișă)",
+  "pt-BR": "5 hábitos raros que te deixam em silêncio inabalável (lista de nicho)",
+  "tr": "seni sessizce umursamaz yapan 5 nadir alışkanlık (niş liste)"
+ },
+ "legendes": {
+  "en": "quiet is a flex. save this.\n\n#selfimprovement #screentime #dopamine #discipline #lockedin",
+  "hu": "a nyugalom is erő. mentsd el.\n\n#önfejlesztés #képernyőidő #dopamin #fegyelem #fókusz",
+  "sr": "mir je snaga. sačuvaj ovo.\n\n#samorazvoj #vremeekrana #dopamin #disciplina #fokus",
+  "it": "la calma è una forza. salvalo.\n\n#crescitapersonale #tempodischermo #dopamina #disciplina #focus",
+  "ro": "liniștea e o forță. salvează asta.\n\n#dezvoltarepersonala #timpecran #dopamina #disciplina #focus",
+  "pt-BR": "calma também é força. salva isso.\n\n#autodesenvolvimento #tempodetela #dopamina #disciplina #foco",
+  "tr": "sakinlik de bir güçtür. bunu kaydet.\n\n#kişiselgelişim #ekransüresi #dopamin #disiplin #odak"
+ },
+ "musique": {
+  "titre": "affection x without you mashup",
+  "url": "https://www.tiktok.com/music/affection-x-without-you-mashup-7701034271296752397"
+ },
+ "images": {
+  "images/source/7719519028691078430/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7719519028691078430",
+   "slide": 1
+  },
+  "images/source/7719519028691078430/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7719519028691078430",
+   "slide": 2
+  },
+  "images/source/7719519028691078430/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7719519028691078430",
+   "slide": 3
+  },
+  "images/source/7719519028691078430/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7719519028691078430",
+   "slide": 4
+  },
+  "images/source/7719519028691078430/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7719519028691078430",
+   "slide": 5
+  },
+  "images/source/7719519028691078430/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7719519028691078430",
+   "slide": 6
+  },
+  "images/banque/homme-chapeau-ombre.jpg": {
+   "source": "banque",
+   "banque": "3607b635-8f03-44e4-9eed-9d4af9c9f551"
+  },
+  "images/banque/homme-cafe-contrejour.jpg": {
+   "source": "banque",
+   "banque": "90fb2acb-110e-4f81-a5c2-2649f706583f"
+  },
+  "images/banque/homme-parc-seul.jpg": {
+   "source": "banque",
+   "banque": "3d1c81fe-f5a3-4b1f-8059-f4fe45da6cfc"
+  }
+ },
+ "notes": "Remake d'un post prouvé de la liste : @jeniiii0214, « 5 rare habits that make you quietly unbothered » (9,5 k vues, 15/12). SANS IA : ses 6 slides au pixel près, ses textes réécrits (titres à gauche, mots soulignés gardés) dans les 7 langues. Couverture : son chanteur connu (une célébrité) remplacé par un homme au chapeau dans l'ombre (banque). Label genre homme : ses photos de femmes remplacées par la banque, recadrées : slide 2 (un homme et son café à contre-jour), slide 4 (un homme seul assis dans un parc) ; ses mains à la guitare (slide 3) et son chat dans les draps (slide 6) gardés. Sa slide 5 (Brainmaxx, capture et nom) devient la slide Sophia : logo et nom, phrase vraie (une leçon courte, écrite par des profs, un quiz après chaque leçon, 10 minutes par jour).",
+ "slides": [
+  {
+   "image": "images/source/7719519028691078430/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      70,
+      236,
+      960,
+      180
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      92,
+      422,
+      476,
+      686
+     ],
+     "src": "images/banque/homme-chapeau-ombre.jpg"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "taille": 38,
+     "box": [
+      300,
+      1126,
+      350,
+      72
+     ]
+    }
+   ],
+   "en": {
+    "t": "5 rare habits that make you\nquietly _unbothered_",
+    "p": "(niche list)"
+   },
+   "hu": {
+    "t": "5 ritka szokás, amitől\ncsendben _nyugodt_ leszel",
+    "p": "(niche lista)"
+   },
+   "sr": {
+    "t": "5 retkih navika zbog kojih\nsi tiho _neuzdrman_",
+    "p": "(niche lista)"
+   },
+   "it": {
+    "t": "5 abitudini rare che ti rendono\nin silenzio _imperturbabile_",
+    "p": "(lista di nicchia)"
+   },
+   "ro": {
+    "t": "5 obiceiuri rare care te fac\ndiscret _de neclintit_",
+    "p": "(listă de nișă)"
+   },
+   "pt-BR": {
+    "t": "5 hábitos raros que te deixam\nem silêncio _inabalável_",
+    "p": "(lista de nicho)"
+   },
+   "tr": {
+    "t": "seni sessizce _umursamaz_\nyapan 5 nadir alışkanlık",
+    "p": "(niş liste)"
+   }
+  },
+  {
+   "image": "images/source/7719519028691078430/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      596,
+      440,
+      440,
+      626
+     ],
+     "src": "images/banque/homme-cafe-contrejour.jpg"
+    }
+   ],
+   "en": {
+    "t": "1. explain yourself _once_",
+    "s": "say it clearly, one time. if they don't get it, _that's fine_"
+   },
+   "hu": {
+    "t": "1. magyarázd el magad _egyszer_",
+    "s": "mondd el világosan, egyszer. ha nem értik, _az is rendben van_"
+   },
+   "sr": {
+    "t": "1. objasni se _jednom_",
+    "s": "reci jasno, jednom. ako ne shvate, _u redu je_"
+   },
+   "it": {
+    "t": "1. spiegati _una volta_",
+    "s": "dillo chiaramente, una volta. se non capiscono, _va bene così_"
+   },
+   "ro": {
+    "t": "1. explică-te _o singură dată_",
+    "s": "spune clar, o dată. dacă nu înțeleg, _e în regulă_"
+   },
+   "pt-BR": {
+    "t": "1. se explique _uma vez_",
+    "s": "fale com clareza, uma vez. se não entenderem, _tudo bem_"
+   },
+   "tr": {
+    "t": "1. kendini _bir kez_ açıkla",
+    "s": "açıkça, bir kere söyle. anlamazlarsa _sorun değil_"
+   }
+  },
+  {
+   "image": "images/source/7719519028691078430/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      618,
+      440,
+      420,
+      200
+     ]
+    }
+   ],
+   "en": {
+    "t": "2. let people _be wrong_",
+    "s": "you don't need to win every argument in the group chat",
+    "c": "_silence_ is an answer"
+   },
+   "hu": {
+    "t": "2. hagyd, hogy mások _tévedjenek_",
+    "s": "nem kell megnyerned minden vitát a csoportos chatben",
+    "c": "a _csend_ is válasz"
+   },
+   "sr": {
+    "t": "2. pusti ljude _da greše_",
+    "s": "ne moraš da pobediš u svakoj raspravi u grupnom četu",
+    "c": "_tišina_ je odgovor"
+   },
+   "it": {
+    "t": "2. lascia che la gente _sbagli_",
+    "s": "non devi vincere ogni discussione nella chat di gruppo",
+    "c": "anche il _silenzio_ è una risposta"
+   },
+   "ro": {
+    "t": "2. lasă oamenii _să greșească_",
+    "s": "nu trebuie să câștigi fiecare ceartă din grupul de chat",
+    "c": "_tăcerea_ e un răspuns"
+   },
+   "pt-BR": {
+    "t": "2. deixe as pessoas _estarem erradas_",
+    "s": "você não precisa ganhar toda discussão no grupo",
+    "c": "o _silêncio_ é uma resposta"
+   },
+   "tr": {
+    "t": "2. insanların _yanılmasına_ izin ver",
+    "s": "grup sohbetindeki her tartışmayı kazanmak zorunda değilsin",
+    "c": "_sessizlik_ de bir cevaptır"
+   }
+  },
+  {
+   "image": "images/source/7719519028691078430/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      440,
+      436,
+      240
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      470,
+      440,
+      566,
+      548
+     ],
+     "src": "images/banque/homme-parc-seul.jpg"
+    }
+   ],
+   "en": {
+    "t": "3. move _slower_",
+    "s": "walk slower, talk slower, reply slower",
+    "c": "rushing tells people _you're anxious_"
+   },
+   "hu": {
+    "t": "3. mozogj _lassabban_",
+    "s": "járj lassabban, beszélj lassabban, válaszolj lassabban",
+    "c": "a kapkodás elárulja, hogy _szorongsz_"
+   },
+   "sr": {
+    "t": "3. kreći se _sporije_",
+    "s": "hodaj sporije, pričaj sporije, odgovaraj sporije",
+    "c": "žurba ljudima govori da si _nervozan_"
+   },
+   "it": {
+    "t": "3. muoviti _più lentamente_",
+    "s": "cammina più piano, parla più piano, rispondi più piano",
+    "c": "la fretta dice agli altri che _sei in ansia_"
+   },
+   "ro": {
+    "t": "3. mișcă-te _mai încet_",
+    "s": "mergi mai încet, vorbește mai încet, răspunde mai încet",
+    "c": "graba le spune oamenilor că _ești anxios_"
+   },
+   "pt-BR": {
+    "t": "3. ande _mais devagar_",
+    "s": "ande, fale e responda mais devagar",
+    "c": "a pressa mostra pras pessoas que _você está ansioso_"
+   },
+   "tr": {
+    "t": "3. _daha yavaş_ hareket et",
+    "s": "daha yavaş yürü, daha yavaş konuş, daha yavaş cevap ver",
+    "c": "acele etmek insanlara _gergin olduğunu_ söyler"
+   }
+  },
+  {
+   "image": "images/source/7719519028691078430/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      140
+     ]
+    },
+    {
+     "id": "s2",
+     "type": "sophia",
+     "box": [
+      38,
+      488,
+      476,
+      626
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      520,
+      488,
+      520,
+      640
+     ]
+    }
+   ],
+   "en": {
+    "t": "4. _notifications off_",
+    "s": "every buzz decides what you think about next. turn them off and you stop _reacting to all of it_",
+    "c": "i spend part of that freed-up time on one short lesson a day on the Sophia app: written by teachers, with a quiz after each one\n\nten minutes, and nothing online _ruins my day_ anymore"
+   },
+   "hu": {
+    "t": "4. _értesítések kikapcsolva_",
+    "s": "minden rezgés eldönti, min gondolkodj ezután. kapcsold ki őket, és nem _reagálsz mindenre_",
+    "c": "a felszabadult idő egy részét napi egy rövid leckére fordítom a Sophia alkalmazásban: tanárok írják, mindegyik után egy kvíz\n\ntíz perc, és már semmi online nem _rontja el a napom_"
+   },
+   "sr": {
+    "t": "4. _obaveštenja isključena_",
+    "s": "svako zujanje odlučuje o čemu ćeš sledeće misliti. isključi ih i prestaćeš _da reaguješ na sve_",
+    "c": "deo oslobođenog vremena provodim na jednu kratku lekciju dnevno u aplikaciji Sophia: pišu ih profesori, sa kvizom posle svake\n\ndeset minuta, i ništa na internetu mi više _ne kvari dan_"
+   },
+   "it": {
+    "t": "4. _notifiche spente_",
+    "s": "ogni vibrazione decide a cosa pensi dopo. spegnile e smetti di _reagire a tutto_",
+    "c": "passo parte del tempo liberato su una lezione breve al giorno sull'app Sophia: scritte da professori, con un quiz dopo ognuna\n\ndieci minuti, e niente online mi _rovina più la giornata_"
+   },
+   "ro": {
+    "t": "4. _notificările oprite_",
+    "s": "fiecare vibrație decide la ce te gândești mai departe. oprește-le și nu mai _reacționezi la tot_",
+    "c": "o parte din timpul eliberat o petrec cu o lecție scurtă pe zi în aplicația Sophia: scrise de profesori, cu un quiz după fiecare\n\nzece minute, și nimic online nu-mi mai _strică ziua_"
+   },
+   "pt-BR": {
+    "t": "4. _notificações desligadas_",
+    "s": "cada vibração decide no que você vai pensar depois. desligue e você para de _reagir a tudo_",
+    "c": "passo parte desse tempo livre numa lição curta por dia no app Sophia: escritas por professores, com um quiz depois de cada uma\n\ndez minutos, e nada online _estraga meu dia_ mais"
+   },
+   "tr": {
+    "t": "4. _bildirimler kapalı_",
+    "s": "her titreşim bir sonraki düşünceni belirler. kapat ve _her şeye tepki vermeyi_ bırak",
+    "c": "boşalan zamanın bir kısmını Sophia uygulamasında günde bir kısa derse ayırıyorum: öğretmenlerin yazdığı dersler, her birinin ardından bir test\n\non dakika ve artık internetteki hiçbir şey _günümü mahvetmiyor_"
+   }
+  },
+  {
+   "image": "images/source/7719519028691078430/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      440,
+      470,
+      240
+     ]
+    }
+   ],
+   "en": {
+    "t": "5. keep _some things private_",
+    "s": "your plans, your wins, your fights",
+    "c": "people can't poke at _what they don't know_"
+   },
+   "hu": {
+    "t": "5. tarts meg _néhány dolgot magadnak_",
+    "s": "a terveidet, a győzelmeidet, a vitáidat",
+    "c": "az emberek nem piszkálhatják azt, _amiről nem tudnak_"
+   },
+   "sr": {
+    "t": "5. zadrži _neke stvari za sebe_",
+    "s": "svoje planove, svoje pobede, svoje svađe",
+    "c": "ljudi ne mogu da čačkaju ono _za šta ne znaju_"
+   },
+   "it": {
+    "t": "5. tieni _alcune cose per te_",
+    "s": "i tuoi piani, le tue vittorie, i tuoi litigi",
+    "c": "la gente non può punzecchiare _ciò che non sa_"
+   },
+   "ro": {
+    "t": "5. păstrează _unele lucruri pentru tine_",
+    "s": "planurile tale, victoriile tale, certurile tale",
+    "c": "oamenii nu pot scormoni în _ce nu știu_"
+   },
+   "pt-BR": {
+    "t": "5. guarde _algumas coisas pra você_",
+    "s": "seus planos, suas vitórias, suas brigas",
+    "c": "as pessoas não podem cutucar _o que não sabem_"
+   },
+   "tr": {
+    "t": "5. _bazı şeyleri kendine_ sakla",
+    "s": "planlarını, kazanımlarını, kavgalarını",
+    "c": "insanlar _bilmedikleri şeyi_ kurcalayamaz"
+   }
+  }
+ ]
+}

@@ -17,6 +17,7 @@ import { Tooltip, TooltipPopup, TooltipTrigger } from "@/components/ui/tooltip";
 import { lireCohorte } from "@/features/ckd/cohorte/api";
 import { ActionsPosteur } from "@/features/ckd/cohorte/ActionsPosteur";
 import { etatCohorte } from "@/features/ckd/cohorte/etapeCohorte";
+import { CLASSE_FANTOME, useFantomes } from "@/features/fantomes/api";
 import { libelleCohorte, paireDuJour } from "@/features/ckd/cohorte/logique";
 import { DiagnosticCompte } from "@/features/ckd/DiagnosticCompte";
 import { EtapeBadge, QualiteBadge } from "@/features/moteur/EtapeBadge";
@@ -127,6 +128,7 @@ export function CalendrierSemaine({ hm = "" }: { hm?: string }) {
     },
   });
   const etapes = useQuery({ queryKey: ["etapes-comptes"], queryFn: lireEtapesComptes });
+  const fantomes = useFantomes();
 
   const toutes = donnees.data?.lignes ?? [];
   const nom = (l: LigneCalendrier) => donnees.data?.noms.get(l.poster_id) ?? "—";
@@ -254,9 +256,10 @@ export function CalendrierSemaine({ hm = "" }: { hm?: string }) {
                 <tbody>
                   {visibles.map(({ l }) => {
                     const c = donnees.data!.cohorte.get(l.compte_id);
-                    const etat = c ? etatCohorte(c, aujourdhui) : null;
+                    const fantome = fantomes.get(l.compte_id);
+                    const etat = c ? etatCohorte(c, aujourdhui, undefined, fantome?.depuis ?? null) : null;
                     return (
-                      <tr key={l.compte_id} className="hover:bg-muted/30">
+                      <tr key={l.compte_id} className={cn("hover:bg-muted/30", fantome && CLASSE_FANTOME)}>
                         <td className="sticky left-0 z-10 max-w-32 border-b bg-card sm:max-w-44 px-3 py-2 align-middle">
                           <div className="flex min-w-0 items-center gap-2">
                             <span

@@ -65,7 +65,14 @@
  "slides": [
   {
    "image": "images/source/7591732935393316127/1.jpg",
-   "efface": [],
+   "efface": [
+    [
+     20,
+     20,
+     1040,
+     165
+    ]
+   ],
    "cartes": [
     {
      "x": 0,
@@ -115,28 +122,27 @@
    "effacer": {
     "zones": [
      [
-      300,
-      560,
-      470,
-      50
+      305,
+      556,
+      460,
+      66
      ],
      [
-      260,
-      630,
-      560,
-      90
+      285,
+      632,
+      510,
+      92
      ],
      [
-      230,
-      718,
-      740,
-      70
+      333,
+      712,
+      406,
+      80
      ]
     ],
-    "dilate": 4,
-    "contour": true,
-    "noir": 60,
-    "blanc": 228
+    "dilate": 2,
+    "cerne": 12,
+    "blanc": 205
    },
    "bloc": {
     "x": 40,
@@ -157,7 +163,7 @@
    },
    "bloc2": {
     "x": 40,
-    "y": 577,
+    "y": 571,
     "largeur": 1000,
     "taille": 51.8,
     "tailleTitre": 51.8,
@@ -179,12 +185,12 @@
    "blocs": [
     {
      "x": 40,
-     "y": 650,
+     "y": 647,
      "largeur": 1000,
      "taille": 61.7,
      "tailleTitre": 61.7,
-     "pas": 1.17,
-     "pasTitre": 1.17,
+     "pas": 1.39,
+     "pasTitre": 1.39,
      "para": 0,
      "ancre": "haut",
      "align": "centre",
@@ -242,10 +248,9 @@
       90
      ]
     ],
-    "dilate": 4,
-    "contour": true,
-    "noir": 60,
-    "blanc": 228
+    "dilate": 2,
+    "cerne": 12,
+    "blanc": 205
    },
    "bloc": {
     "x": 40,
@@ -266,7 +271,7 @@
    },
    "bloc2": {
     "x": 40,
-    "y": 590,
+    "y": 584,
     "largeur": 1000,
     "taille": 51.7,
     "tailleTitre": 51.7,
@@ -288,12 +293,12 @@
    "blocs": [
     {
      "x": 40,
-     "y": 663,
+     "y": 660,
      "largeur": 1000,
      "taille": 61.7,
      "tailleTitre": 61.7,
-     "pas": 1.17,
-     "pasTitre": 1.17,
+     "pas": 1.18,
+     "pasTitre": 1.18,
      "para": 0,
      "ancre": "haut",
      "align": "centre",
@@ -349,7 +354,7 @@
    },
    "bloc2": {
     "x": 40,
-    "y": 590,
+    "y": 584,
     "largeur": 1000,
     "taille": 51.7,
     "tailleTitre": 51.7,
@@ -370,13 +375,13 @@
    },
    "blocs": [
     {
-     "x": 40,
-     "y": 663,
-     "largeur": 1000,
+     "x": 130,
+     "y": 660,
+     "largeur": 820,
      "taille": 61.7,
      "tailleTitre": 61.7,
-     "pas": 1.17,
-     "pasTitre": 1.17,
+     "pas": 1.18,
+     "pasTitre": 1.18,
      "para": 0,
      "ancre": "haut",
      "align": "centre",
@@ -388,27 +393,27 @@
       "largeur": 0.09,
       "flou": 0.12
      },
-     "motSeul": true,
+     "motSeul": false,
      "limite": 1300
     }
    ],
    "app": true,
    "artura": {
-    "en": "Look at one masterpiece a day\n===\n*art history*\n===\nI use the Artura app: one masterpiece a day\nand the story behind it, in a few minutes",
-    "hu": "Nézz meg naponta egy remekművet\n===\n*művészettörténet*\n===\nÉn az Artura appot használom: napi egy remekmű\nés a mögötte álló történet, pár perc alatt",
-    "sr": "Pogledaj jedno remek-delo dnevno\n===\n*istorija umetnosti*\n===\nJa koristim aplikaciju Artura: jedno remek-delo\ndnevno i priču iza njega, za par minuta",
-    "it": "Guarda un capolavoro al giorno\n===\n*storia dell’arte*\n===\nIo uso l’app Artura: un capolavoro al giorno\ne la storia che c’è dietro, in pochi minuti",
-    "pt-BR": "Veja uma obra-prima por dia\n===\n*história da arte*\n===\nEu uso o app Artura: uma obra-prima por dia\ne a história por trás dela, em poucos minutos",
-    "el": "Δες ένα αριστούργημα την ημέρα\n===\n*ιστορία της τέχνης*\n===\nΧρησιμοποιώ την εφαρμογή Artura: ένα αριστούργημα\nτην ημέρα και την ιστορία πίσω του, σε λίγα λεπτά",
-    "ro": "Privește o capodoperă pe zi\n===\n*istoria artei*\n===\nEu folosesc aplicația Artura: o capodoperă pe zi\nși povestea din spatele ei, în câteva minute"
+    "en": "Look at one masterpiece a day\n===\n*art history*\n===\nI use the Artura app: one masterpiece a day and the story behind it, in a few minutes",
+    "hu": "Nézz meg naponta egy remekművet\n===\n*művészettörténet*\n===\nÉn az Artura appot használom: napi egy remekmű és a mögötte álló történet, pár perc alatt",
+    "sr": "Pogledaj jedno remek-delo dnevno\n===\n*istorija umetnosti*\n===\nJa koristim aplikaciju Artura: jedno remek-delo dnevno i priču iza njega, za par minuta",
+    "it": "Guarda un capolavoro al giorno\n===\n*storia dell’arte*\n===\nIo uso l’app Artura: un capolavoro al giorno e la storia che c’è dietro, in pochi minuti",
+    "pt-BR": "Veja uma obra-prima por dia\n===\n*história da arte*\n===\nEu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos",
+    "el": "Δες ένα αριστούργημα την ημέρα\n===\n*ιστορία της τέχνης*\n===\nΧρησιμοποιώ την εφαρμογή Artura: ένα αριστούργημα την ημέρα και την ιστορία πίσω του, σε λίγα λεπτά",
+    "ro": "Privește o capodoperă pe zi\n===\n*istoria artei*\n===\nEu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute"
    },
-   "en": "Learn a little every day\n===\n*ten minutes a day*\n===\nI use the Sophia app: short lessons written by\nteachers, a quiz after each one, ten minutes a day",
-   "hu": "Tanulj egy keveset minden nap\n===\n*napi tíz perc*\n===\nÉn a Sophia appot használom: tanárok által írt rövid\nleckék, mindegyik után egy kvíz, napi tíz perc",
-   "sr": "Uči pomalo svaki dan\n===\n*deset minuta dnevno*\n===\nJa koristim aplikaciju Sophia: kratke lekcije koje\npišu profesori, kviz posle svake, deset minuta dnevno",
-   "it": "Impara un po’ ogni giorno\n===\n*dieci minuti al giorno*\n===\nIo uso l’app Sophia: brevi lezioni scritte da professori,\nun quiz dopo ognuna, dieci minuti al giorno",
-   "pt-BR": "Aprenda um pouco todo dia\n===\n*dez minutos por dia*\n===\nEu uso o app Sophia: aulas curtas escritas por professores,\num quiz depois de cada uma, dez minutos por dia",
-   "el": "Μάθαινε λίγο κάθε μέρα\n===\n*δέκα λεπτά την ημέρα*\n===\nΧρησιμοποιώ την εφαρμογή Sophia: σύντομα μαθήματα\nγραμμένα από καθηγητές, ένα κουίζ μετά από καθένα,\nδέκα λεπτά την ημέρα",
-   "ro": "Învață puțin în fiecare zi\n===\n*zece minute pe zi*\n===\nEu folosesc aplicația Sophia: lecții scurte scrise de\nprofesori, un quiz după fiecare, zece minute pe zi",
+   "en": "Learn a little every day\n===\n*ten minutes a day*\n===\nI use the Sophia app: short lessons written by teachers, a quiz after each one, ten minutes a day",
+   "hu": "Tanulj egy keveset minden nap\n===\n*napi tíz perc*\n===\nÉn a Sophia appot használom: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc",
+   "sr": "Uči pomalo svaki dan\n===\n*deset minuta dnevno*\n===\nJa koristim aplikaciju Sophia: kratke lekcije koje pišu profesori, kviz posle svake, deset minuta dnevno",
+   "it": "Impara un po’ ogni giorno\n===\n*dieci minuti al giorno*\n===\nIo uso l’app Sophia: brevi lezioni scritte da professori, un quiz dopo ognuna, dieci minuti al giorno",
+   "pt-BR": "Aprenda um pouco todo dia\n===\n*dez minutos por dia*\n===\nEu uso o app Sophia: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia",
+   "el": "Μάθαινε λίγο κάθε μέρα\n===\n*δέκα λεπτά την ημέρα*\n===\nΧρησιμοποιώ την εφαρμογή Sophia: σύντομα μαθήματα γραμμένα από καθηγητές, ένα κουίζ μετά από καθένα, δέκα λεπτά την ημέρα",
+   "ro": "Învață puțin în fiecare zi\n===\n*zece minute pe zi*\n===\nEu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi",
    "fond": "images/fond/7594327438096616734/4.jpg"
   },
   {
@@ -441,13 +446,12 @@
       260,
       705,
       540,
-      90
+      115
      ]
     ],
-    "dilate": 4,
-    "contour": true,
-    "noir": 60,
-    "blanc": 228
+    "dilate": 2,
+    "cerne": 12,
+    "blanc": 205
    },
    "bloc": {
     "x": 40,
@@ -468,7 +472,7 @@
    },
    "bloc2": {
     "x": 40,
-    "y": 553,
+    "y": 547,
     "largeur": 1000,
     "taille": 51.7,
     "tailleTitre": 51.7,
@@ -490,12 +494,12 @@
    "blocs": [
     {
      "x": 40,
-     "y": 634,
+     "y": 631,
      "largeur": 1000,
      "taille": 61.7,
      "tailleTitre": 61.7,
-     "pas": 1.17,
-     "pasTitre": 1.17,
+     "pas": 1.49,
+     "pasTitre": 1.49,
      "para": 0,
      "ancre": "haut",
      "align": "centre",
@@ -553,10 +557,9 @@
       80
      ]
     ],
-    "dilate": 4,
-    "contour": true,
-    "noir": 60,
-    "blanc": 228
+    "dilate": 2,
+    "cerne": 12,
+    "blanc": 205
    },
    "bloc": {
     "x": 40,
@@ -577,7 +580,7 @@
    },
    "bloc2": {
     "x": 40,
-    "y": 570,
+    "y": 564,
     "largeur": 1000,
     "taille": 51.7,
     "tailleTitre": 51.7,
@@ -599,12 +602,12 @@
    "blocs": [
     {
      "x": 40,
-     "y": 670,
+     "y": 667,
      "largeur": 1000,
      "taille": 61.7,
      "tailleTitre": 61.7,
-     "pas": 1.17,
-     "pasTitre": 1.17,
+     "pas": 1.41,
+     "pasTitre": 1.41,
      "para": 0,
      "ancre": "haut",
      "align": "centre",

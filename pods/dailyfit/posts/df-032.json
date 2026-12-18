@@ -1,0 +1,449 @@
+{
+ "id": "df-032",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7618148392698498324",
+  "vues": 8900,
+  "publie_le": "2026-03-17",
+  "accroche": "When Bloating is Gone… (Your body feels completely different)"
+ },
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@dailyfitfoodies/photo/7618148392698498324",
+ "titre": {
+  "en": "When Bloating is Gone… (Your body feels completely different)",
+  "sr": "Kad nadutost nestane… (Telo se oseća potpuno drugačije)",
+  "hu": "Amikor elmúlik a puffadás… (Teljesen másnak érzed a tested)",
+  "it": "Quando il gonfiore sparisce… (Il corpo si sente completamente diverso)",
+  "pt-BR": "Quando o inchaço some… (Seu corpo se sente completamente diferente)",
+  "ro": "Când balonarea dispare… (Corpul se simte complet diferit)",
+  "el": "Όταν φύγει το φούσκωμα… (Το σώμα σου νιώθει εντελώς διαφορετικά)"
+ },
+ "legendes": {
+  "en": "Your body feels different when it’s not constantly bloated.\n\n#bloating #flatstomach #flatbelly #guthealth #fitness",
+  "sr": "Telo se oseća drugačije kad nije stalno naduto.\n\n#nadutost #ravanstomak #zdravljecreva #fitnes",
+  "hu": "Másnak érzed a tested, amikor nem puffadsz folyton.\n\n#puffadás #laposhas #bélegészség #fitness",
+  "it": "Il corpo si sente diverso quando non è sempre gonfio.\n\n#gonfiore #panciapiatta #saluteintestinale #fitness",
+  "pt-BR": "Seu corpo fica diferente quando não está sempre inchado.\n\n#inchaço #barrigachapada #saudeintestinal #fitness",
+  "ro": "Corpul se simte altfel când nu e mereu balonat.\n\n#balonare #abdomenplat #sanatateintestinala #fitness",
+  "el": "Το σώμα σου νιώθει αλλιώς όταν δεν είναι συνέχεια φουσκωμένο.\n\n#φούσκωμα #επίπεδηκοιλιά #υγείαεντέρου #fitness"
+ },
+ "musique": {
+  "titre": "Little Things - Adrián Berenguer",
+  "url": "https://www.tiktok.com/music/little-things-6981828410792216577"
+ },
+ "images": {
+  "images/source/7618148392698498324/1.jpg": {
+   "source": "sa slide 1",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7618148392698498324",
+   "slide": 1
+  },
+  "images/source/7618148392698498324/2.jpg": {
+   "source": "sa slide 2",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7618148392698498324",
+   "slide": 2
+  },
+  "images/source/7618148392698498324/3.jpg": {
+   "source": "sa slide 3",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7618148392698498324",
+   "slide": 3
+  },
+  "images/source/7618148392698498324/4.jpg": {
+   "source": "sa slide 4",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7618148392698498324",
+   "slide": 4
+  },
+  "images/source/7616670308858219796/1.jpg": {
+   "source": "sa couverture « Morning Habits That Prevent Bloating » (son fond nu, sans illustration), vidée de son titre",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7616670308858219796",
+   "slide": 1
+  },
+  "images/source/7618148392698498324/5.jpg": {
+   "source": "sa slide 5",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7618148392698498324",
+   "slide": 5
+  },
+  "images/source/7618148392698498324/6.jpg": {
+   "source": "sa slide 6",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7618148392698498324",
+   "slide": 6
+  }
+ },
+ "notes": "Son « When Bloating is Gone… (Your body feels completely different) » (8,9 k vues, 17/03). Ses 6 slides au pixel près, son texte retiré sans IA (FSR) et réécrit à ses polices. Un point ajouté au milieu (04, la slide Calyra) : « Tracking your carbs », suivre ses glucides une semaine pour voir un schéma, « I use the Calyra app », sur son fond nu (sa couverture « Morning Habits », sans illustration, vidée de son titre) avec la vraie carte calories et macros de l’appli, libellés traduits. Ses points 04 et 05 renumérotés 05 et 06. Aucune promesse ni conseil médical. 7 langues traduites à la main (18/12).",
+ "slides": [
+  {
+   "image": "images/source/7618148392698498324/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      100,
+      120,
+      880,
+      520
+     ]
+    ],
+    "seuil": 215,
+    "dilate": 7
+   },
+   "texte": {
+    "style": "couverture",
+    "haut": 135,
+    "bas": 655,
+    "titre": {
+     "en": "When Bloating is Gone…",
+     "sr": "Kad nadutost nestane…",
+     "hu": "Amikor elmúlik a puffadás…",
+     "it": "Quando il gonfiore sparisce…",
+     "pt-BR": "Quando o inchaço some…",
+     "ro": "Când balonarea dispare…",
+     "el": "Όταν φύγει το φούσκωμα…"
+    },
+    "sous_titre": {
+     "en": "(Your body feels completely different)",
+     "sr": "(Telo se oseća potpuno drugačije)",
+     "hu": "(Teljesen másnak érzed a tested)",
+     "it": "(Il corpo si sente completamente diverso)",
+     "pt-BR": "(Seu corpo se sente completamente diferente)",
+     "ro": "(Corpul se simte complet diferit)",
+     "el": "(Το σώμα σου νιώθει εντελώς διαφορετικά)"
+    },
+    "mise": {
+     "taille": 120,
+     "largeur": 760,
+     "pas": 0.92,
+     "approche": -0.03,
+     "taille_sous": 48,
+     "ecart_sous": 0.3,
+     "largeur_sous": 600
+    }
+   },
+   "fond": "images/fond/7618148392698498324/1.jpg"
+  },
+  {
+   "image": "images/source/7618148392698498324/2.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      83,
+      960,
+      502
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 97,
+    "bas": 591,
+    "numero": "01",
+    "titre": {
+     "en": "Flatter stomach",
+     "sr": "Ravniji stomak",
+     "hu": "Laposabb has",
+     "it": "Pancia più piatta",
+     "pt-BR": "Barriga mais chapada",
+     "ro": "Abdomen mai plat",
+     "el": "Πιο επίπεδη κοιλιά"
+    },
+    "phrase": {
+     "en": "No constant swelling or tight feeling after eating.",
+     "sr": "Nema stalnog oticanja ni zategnutosti posle jela.",
+     "hu": "Nincs állandó duzzanat vagy feszülés evés után.",
+     "it": "Niente gonfiore continuo né tensione dopo mangiato.",
+     "pt-BR": "Sem inchaço nem aperto depois de comer.",
+     "ro": "Fără umflare constantă sau strângere după masă.",
+     "el": "Χωρίς πρήξιμο ή σφίξιμο μετά το φαγητό."
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 820,
+     "pas_phrase": 72,
+     "largeur_titre": 660,
+     "titre_haut": 140
+    }
+   },
+   "fond": "images/fond/7618148392698498324/2.jpg"
+  },
+  {
+   "image": "images/source/7618148392698498324/3.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      144,
+      960,
+      448
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 158,
+    "bas": 598,
+    "numero": "02",
+    "titre": {
+     "en": "Feel lighter",
+     "sr": "Osećaj lakoće",
+     "hu": "Könnyebb érzés",
+     "it": "Più leggerezza",
+     "pt-BR": "Mais leveza",
+     "ro": "Ușurință",
+     "el": "Πιο ελαφριά"
+    },
+    "phrase": {
+     "en": "Less pressure in your stomach = more comfort moving around.",
+     "sr": "Manje pritiska u stomaku = više udobnosti u kretanju.",
+     "hu": "Kevesebb nyomás a hasadban = kényelmesebb mozgás.",
+     "it": "Meno pressione nello stomaco = più comodità nei movimenti.",
+     "pt-BR": "Menos pressão no estômago = mais conforto para se mexer.",
+     "ro": "Mai puțină presiune în stomac = mai mult confort în mișcare.",
+     "el": "Λιγότερη πίεση στο στομάχι = περισσότερη άνεση στην κίνηση."
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 820,
+     "pas_phrase": 72,
+     "largeur_titre": 880
+    }
+   },
+   "fond": "images/fond/7618148392698498324/3.jpg"
+  },
+  {
+   "image": "images/source/7618148392698498324/4.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      144,
+      960,
+      424
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 158,
+    "bas": 574,
+    "numero": "03",
+    "titre": {
+     "en": "More energy",
+     "sr": "Više energije",
+     "hu": "Több energia",
+     "it": "Più energia",
+     "pt-BR": "Mais energia",
+     "ro": "Mai multă energie",
+     "el": "Πιο πολλή ενέργεια"
+    },
+    "phrase": {
+     "en": "Bloating can make you feel sluggish.",
+     "sr": "Nadutost može da te učini tromom.",
+     "hu": "A puffadástól eltompulhatsz.",
+     "it": "Il gonfiore può farti sentire fiacca.",
+     "pt-BR": "O inchaço pode deixar você sem pique.",
+     "ro": "Balonarea te poate face să te simți moleșită.",
+     "el": "Το φούσκωμα μπορεί να σε κάνει να νιώθεις νωθρή."
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 820,
+     "pas_phrase": 72,
+     "largeur_titre": 980
+    }
+   },
+   "fond": "images/fond/7618148392698498324/4.jpg"
+  },
+  {
+   "image": "images/source/7616670308858219796/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      120,
+      440,
+      840,
+      580
+     ]
+    ],
+    "seuil": 215,
+    "dilate": 7,
+    "vide": true
+   },
+   "texte": {
+    "style": "point",
+    "haut": 109,
+    "bas": 760,
+    "numero": "04",
+    "titre": {
+     "en": "Tracking your carbs",
+     "sr": "Praćenje ugljenih hidrata",
+     "hu": "Szénhidrát követése",
+     "it": "Tracciare i carboidrati",
+     "pt-BR": "Registrar carboidratos",
+     "ro": "Notarea carbohidraților",
+     "el": "Καταγραφή υδατανθράκων"
+    },
+    "phrase": {
+     "en": "Track your carbs for a week to spot a pattern. I use the Calyra app.",
+     "sr": "Prati ugljene hidrate nedelju dana da uočiš obrazac. Ja koristim aplikaciju Calyra.",
+     "hu": "Kövesd egy hétig a szénhidrátot, hogy lásd, van-e minta. Én a Calyra alkalmazást használom.",
+     "it": "Traccia i carboidrati per una settimana per capire se c’è uno schema. Io uso l’app Calyra.",
+     "pt-BR": "Registre seus carboidratos por uma semana pra ver se tem um padrão. Eu uso o app Calyra.",
+     "ro": "Notează-ți carbohidrații o săptămână ca să vezi dacă apare un tipar. Eu folosesc aplicația Calyra.",
+     "el": "Κατέγραψε τους υδατάνθρακές σου για μια εβδομάδα για να δεις αν υπάρχει μοτίβο. Εγώ χρησιμοποιώ την εφαρμογή Calyra."
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 880,
+     "pas_phrase": 72,
+     "largeur_titre": 880
+    }
+   },
+   "calyra": {
+    "x": 160,
+    "y": 830,
+    "largeur": 760,
+    "carte": {
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     },
+     "ro": {
+      "calories": "Calorii",
+      "proteines": "Proteine",
+      "lipides": "Grăsimi",
+      "glucides": "Carbohidrați"
+     },
+     "el": {
+      "calories": "Θερμίδες",
+      "proteines": "Πρωτεΐνες",
+      "lipides": "Λιπαρά",
+      "glucides": "Υδατάνθρακες"
+     }
+    }
+   },
+   "fond": "images/fond/7616670308858219796/1-vide.jpg"
+  },
+  {
+   "image": "images/source/7618148392698498324/5.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      131,
+      960,
+      445
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 145,
+    "bas": 582,
+    "numero": "05",
+    "titre": {
+     "en": "Better mood",
+     "sr": "Bolje raspoloženje",
+     "hu": "Jobb hangulat",
+     "it": "Umore migliore",
+     "pt-BR": "Humor melhor",
+     "ro": "Stare de spirit mai bună",
+     "el": "Καλύτερη διάθεση"
+    },
+    "phrase": {
+     "en": "Digestive discomfort can affect how you feel mentally too.",
+     "sr": "Nelagodnost pri varenju može da utiče i na psihičko stanje.",
+     "hu": "Az emésztési panaszok a lelki közérzetedre is hatnak.",
+     "it": "I fastidi digestivi possono influire anche sull’umore.",
+     "pt-BR": "O desconforto digestivo também pode mexer com o seu humor.",
+     "ro": "Disconfortul digestiv îți poate afecta și starea mentală.",
+     "el": "Η δυσφορία στην πέψη μπορεί να επηρεάσει και την ψυχολογία σου."
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 820,
+     "pas_phrase": 72,
+     "largeur_titre": 880
+    }
+   },
+   "fond": "images/fond/7618148392698498324/5.jpg"
+  },
+  {
+   "image": "images/source/7618148392698498324/6.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      131,
+      960,
+      428
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 145,
+    "bas": 565,
+    "numero": "06",
+    "titre": {
+     "en": "Better sleep",
+     "sr": "Bolji san",
+     "hu": "Jobb alvás",
+     "it": "Sonno migliore",
+     "pt-BR": "Sono melhor",
+     "ro": "Somn mai bun",
+     "el": "Καλύτερος ύπνος"
+    },
+    "phrase": {
+     "en": "A relaxed stomach helps your body rest and recover better.",
+     "sr": "Opušten stomak pomaže telu da se bolje odmori i oporavi.",
+     "hu": "Az ellazult has segít jobban pihenni és regenerálódni.",
+     "it": "Uno stomaco rilassato aiuta il corpo a riposare meglio.",
+     "pt-BR": "Um estômago relaxado ajuda o corpo a descansar melhor.",
+     "ro": "Un stomac relaxat ajută corpul să se odihnească mai bine.",
+     "el": "Ένα χαλαρό στομάχι βοηθά τον οργανισμό να ξεκουράζεται καλύτερα."
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 820,
+     "pas_phrase": 72,
+     "largeur_titre": 880
+    }
+   },
+   "fond": "images/fond/7618148392698498324/6.jpg"
+  }
+ ]
+}

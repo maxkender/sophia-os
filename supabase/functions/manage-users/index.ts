@@ -286,6 +286,16 @@ async function gererRequete(request: Request): Promise<Response> {
       .eq("id", compteId);
     if (updErr) return json({ error: updErr.message }, 400);
 
+    // 1136 : un compte FANTÔME (1129, passé inactif le mercredi) qui lance enfin son warm-up revient : sans
+    // ça, le warm-up tournerait sur un compte inactif, que le tirage et minuit sautent. Sans fantôme ouvert
+    // (le cas courant), la fonction ne fait rien. Jamais bloquant : le warm-up est lancé quoi qu'il arrive.
+    try {
+      const { error: errF } = await supabase.rpc("fantome_revenir", { p_compte: compteId, p_raison: "warmup_lance" });
+      if (errF) console.warn(`[start_warmup] fantome_revenir : ${errF.message}`);
+    } catch (e) {
+      console.warn(`[start_warmup] fantome_revenir : ${e instanceof Error ? e.message : String(e)}`);
+    }
+
     return json({
       ok: true,
       warmup_started_at: start.toISOString(),

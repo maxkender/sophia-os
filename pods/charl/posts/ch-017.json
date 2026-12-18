@@ -20,7 +20,12 @@
     "pl": "jak przestać być nieśmiałym (według nauki)",
     "sr": "kako da prestaneš da budeš stidljiv (prema nauci)",
     "el": "πώς να σταματήσεις να είσαι ντροπαλος (σύμφωνα με την επιστήμη)",
-    "tr": "utangaçlığı nasıl yenersi̇n (bilime göre)"
+    "tr": "utangaçlığı nasıl yenersi̇n (bilime göre)",
+    "hr": "kako prestati biti stidljiv (prema znanosti)",
+    "sk": "ako prestať byť stydlivý (podľa vedy)",
+    "fi": "miten lakata olemasta ujo (tieteen mukaan)",
+    "lt": "kaip nustoti būti drovus (pagal mokslą)",
+    "lv": "kā pārstāt būt kautrīgam (pēc zinātnes domām)"
   },
   "legendes": {
     "es": "#timido #timidez #confianza #habitos #disciplina",
@@ -36,7 +41,12 @@
     "pl": "#niesmialosc #pewnoscsiebie #nawyki #dyscyplina #rozmowa",
     "sr": "#stidljivost #samopouzdanje #navike #disciplina #razgovor",
     "el": "#ντροπαλότητα #αυτοπεποίθηση #συνήθειες #πειθαρχία #συζήτηση",
-    "tr": "#utangaclik #cekingenlik #ozguven #aliskanlik #disiplin"
+    "tr": "#utangaclik #cekingenlik #ozguven #aliskanlik #disiplin",
+    "hr": "#stidljivost #samopouzdanje #navike #disciplina #razgovor",
+    "sk": "#stydlivost #sebavedomie #navyky #disciplina #rozhovor",
+    "fi": "#ujous #itseluottamus #tavat #kuri #keskustelu",
+    "lt": "#drovumas #pasitikejimas #iprociai #disciplina #pokalbis",
+    "lv": "#kautriba #pasapzina #ieradumi #disciplina #saruna"
   },
   "musique": {
     "titre": "do i clench my fists?",
@@ -135,6 +145,31 @@
         "haut": "utangaçlığı nasıl",
         "mot": "YENERSİN",
         "note": "(bilime göre)"
+      },
+      "hr": {
+        "haut": "kako prestati biti",
+        "mot": "STIDLJIV",
+        "note": "(prema znanosti)"
+      },
+      "sk": {
+        "haut": "ako prestať byť",
+        "mot": "STYDLIVÝ",
+        "note": "(podľa vedy)"
+      },
+      "fi": {
+        "haut": "miten lakata olemasta",
+        "mot": "UJO",
+        "note": "(tieteen mukaan)"
+      },
+      "lt": {
+        "haut": "kaip nustoti būti",
+        "mot": "DROVUS",
+        "note": "(pagal mokslą)"
+      },
+      "lv": {
+        "haut": "kā pārstāt būt",
+        "mot": "KAUTRĪGAM",
+        "note": "(pēc zinātnes domām)"
       }
     },
     {
@@ -259,6 +294,46 @@
           "chicago'da araştırmacılar tren yolcularından **yabancıyla konuşmalarını** istedi. neredeyse herkes bunun garip olacağını düşündü.",
           "sonunda yolculukları, sessiz kalanlarınkinden **daha keyifliydi**."
         ]
+      },
+      "hr": {
+        "titre": "svi to izbjegavaju.",
+        "paragraphes": [
+          "u vlaku, u redu, u liftu: **nitko ne razgovara ni s kim**. ni ti.",
+          "u chicagu su istraživači zamolili putnike u vlaku da **razgovaraju s nepoznatim**. gotovo svi su mislili da će biti neugodno.",
+          "na kraju im je vožnja bila **ugodnija** nego onima koji su šutjeli."
+        ]
+      },
+      "sk": {
+        "titre": "všetci sa vyhýbajú.",
+        "paragraphes": [
+          "vo vlaku, v rade, vo výťahu: **nikto sa s nikým nerozpráva**. ani ty.",
+          "v chicagu výskumníci požiadali cestujúcich vo vlaku, aby **prehovorili s cudzím človekom**. takmer všetci čakali, že to bude trápne.",
+          "nakoniec bola ich cesta **príjemnejšia** než cesta tých, čo mlčali."
+        ]
+      },
+      "fi": {
+        "titre": "kaikki välttävät sitä.",
+        "paragraphes": [
+          "junassa, jonossa, hississä: **kukaan ei puhu kenellekään**. etkä sinäkään.",
+          "chicagossa tutkijat pyysivät junamatkustajia **puhumaan tuntemattomalle**. lähes kaikki luulivat sen olevan kiusallista.",
+          "lopulta heidän matkansa oli **miellyttävämpi** kuin niiden, jotka pysyivät hiljaa."
+        ]
+      },
+      "lt": {
+        "titre": "visi to vengia.",
+        "paragraphes": [
+          "traukinyje, eilėje, lifte: **niekas su niekuo nekalba**. ir tu nekalbi.",
+          "čikagoje tyrėjai paprašė traukinio keleivių **pasikalbėti su nepažįstamuoju**. beveik visi manė, kad bus nepatogu.",
+          "galų gale jų kelionė buvo **malonesnė** nei tų, kurie tylėjo."
+        ]
+      },
+      "lv": {
+        "titre": "visi no tā izvairās.",
+        "paragraphes": [
+          "vilcienā, rindā, liftā: **neviens ar nevienu nerunā**. un tu arī ne.",
+          "čikāgā pētnieki lūdza vilciena pasažieriem **parunāties ar svešinieku**. gandrīz visi domāja, ka būs neērti.",
+          "beigās viņu brauciens bija **patīkamāks** nekā tiem, kas klusēja."
+        ]
       }
     },
     {
@@ -382,6 +457,46 @@
           "neredeyse hepsi **kendini küçümsedi**: karşıdaki onları **sandıklarından daha çok** sevmişti.",
           "kafan **ne kadar kötü gittiğini abartıyor**."
         ]
+      },
+      "hr": {
+        "titre": "više se sviđaš",
+        "paragraphes": [
+          "u studiji na yaleu ljudi koji se ne poznaju razgovarali su **pet minuta**, pa rekli koliko misle da su se svidjeli drugome.",
+          "gotovo svi **su se podcijenili**: drugi ih je volio **više nego što su mislili**.",
+          "tvoja glava **pretjeruje koliko ti loše ide**."
+        ]
+      },
+      "sk": {
+        "titre": "páčiš sa viac",
+        "paragraphes": [
+          "v štúdii na yale sa ľudia, ktorí sa nepoznali, rozprávali **päť minút** a potom povedali, nakoľko sa podľa nich druhému páčili.",
+          "takmer všetci **sa podcenili**: druhý ich mal rád **viac, než si mysleli**.",
+          "tvoja hlava **preháňa, aký si zlý**."
+        ]
+      },
+      "fi": {
+        "titre": "pidetään enemmän",
+        "paragraphes": [
+          "yalen tutkimuksessa toisensa tuntemattomat ihmiset puhuivat **viisi minuuttia** ja sanoivat sitten, kuinka paljon luulivat toisen pitäneen heistä.",
+          "lähes kaikki **aliarvioivat itsensä**: toinen oli pitänyt heistä **enemmän kuin he luulivat**.",
+          "päätäsi **liioittelee, kuinka huonosti sinulla menee**."
+        ]
+      },
+      "lt": {
+        "titre": "labiau patinki",
+        "paragraphes": [
+          "jeilio tyrime nepažįstami žmonės kalbėjosi **penkias minutes**, o paskui sakė, kiek, jų manymu, patiko kitam.",
+          "beveik visi **save nuvertino**: kitas juos buvo pamėgęs **labiau, nei manė**.",
+          "tavo galva **perdeda, kaip blogai tau sekasi**."
+        ]
+      },
+      "lv": {
+        "titre": "tu patīc vairāk",
+        "paragraphes": [
+          "jēlas pētījumā cilvēki, kas viens otru nepazina, runāja **piecas minūtes** un tad teica, cik, viņuprāt, patika otram.",
+          "gandrīz visi **sevi novērtēja par zemu**: otrs viņus bija iemīlējis **vairāk, nekā viņi domāja**.",
+          "tava galva **pārspīlē, cik slikti tev iet**."
+        ]
       }
     },
     {
@@ -501,6 +616,46 @@
           "utangaçlık, düşünerek değil **küçük alıştırmalarla** azalır.",
           "akşamları tiktok açmak yerine **Sophia uygulamasında günün dersini** yapıyorum: tarih, felsefe, bilim, ekonomi.",
           "**10 dakika ve bir test**, ertesi gün **anlatacak ilginç bir şeyim** oluyor."
+        ]
+      },
+      "hr": {
+        "titre": "vježbaj svaki dan",
+        "paragraphes": [
+          "stidljivost opada uz **male vježbe**, a ne razmišljanjem.",
+          "navečer umjesto da otvorim tiktok radim **lekciju dana u aplikaciji Sophia**: povijest, filozofija, znanost, ekonomija.",
+          "**10 minuta i kviz**, a sutradan imam **nešto zanimljivo za ispričati**."
+        ]
+      },
+      "sk": {
+        "titre": "cvič každý deň",
+        "paragraphes": [
+          "stydlivosť klesá s **malým cvičením**, nie premýšľaním.",
+          "večer namiesto otvárania tiktoku robím **lekciu dňa v aplikácii Sophia**: história, filozofia, veda, ekonómia.",
+          "**10 minút a kvíz** a na druhý deň mám **niečo zaujímavé na rozprávanie**."
+        ]
+      },
+      "fi": {
+        "titre": "harjoittele joka päivä",
+        "paragraphes": [
+          "ujous vähenee **pienellä harjoittelulla**, ei ajattelemalla.",
+          "iltaisin tiktokin avaamisen sijaan teen **päivän oppitunnin Sophia-sovelluksessa**: historiaa, filosofiaa, tiedettä, taloutta.",
+          "**10 minuuttia ja tietovisa**, ja seuraavana päivänä minulla on **jotain kiinnostavaa kerrottavaa**."
+        ]
+      },
+      "lt": {
+        "titre": "treniruokis kasdien",
+        "paragraphes": [
+          "drovumas mažėja nuo **mažų pratimų**, o ne nuo galvojimo.",
+          "vakare užuot atsidaręs tiktok atlieku **dienos pamoką Sophia programėlėje**: istorija, filosofija, mokslas, ekonomika.",
+          "**10 minučių ir viktorina**, o kitą dieną turiu **ką įdomaus papasakoti**."
+        ]
+      },
+      "lv": {
+        "titre": "trenējies katru dienu",
+        "paragraphes": [
+          "kautrība mazinās ar **maziem treniņiem**, nevis domājot.",
+          "vakarā tiktok vietā es veicu **dienas nodarbību Sophia lietotnē**: vēsture, filozofija, zinātne, ekonomika.",
+          "**10 minūtes un viktorīna**, un nākamajā dienā man ir **kas interesants, ko pastāstīt**."
         ]
       }
     },
@@ -625,6 +780,46 @@
           "kanada'da kahvesini garsonla **biraz sohbet ederek** sipariş edenler, doğrudan konuya girenlerden **daha iyi bir ruh haliyle** ayrıldı.",
           "konuşma yapmana gerek yok: **bir selam, bir soru**.",
           "bugün tanımadığın birine **bir şey söyle**."
+        ]
+      },
+      "hr": {
+        "titre": "nešto malo.",
+        "paragraphes": [
+          "u kanadi su ljudi koji su naručili kavu i **malo čavrljali** s konobarom odlazili **bolje raspoloženi** od onih koji su išli ravno na stvar.",
+          "ne treba ti govor: **pozdrav, pitanje**.",
+          "danas **reci nešto** nekome koga ne poznaješ."
+        ]
+      },
+      "sk": {
+        "titre": "niečo malé.",
+        "paragraphes": [
+          "v kanade ľudia, čo si objednali kávu a **chvíľu sa rozprávali** s obsluhou, odchádzali **v lepšej nálade** než tí, čo šli rovno k veci.",
+          "nepotrebuješ prejav: **pozdrav, otázku**.",
+          "dnes **povedz niečo** niekomu, koho nepoznáš."
+        ]
+      },
+      "fi": {
+        "titre": "jotain pientä.",
+        "paragraphes": [
+          "kanadassa ihmiset, jotka tilasivat kahvinsa **juttelemalla hetken** tarjoilijan kanssa, lähtivät **paremmalla mielellä** kuin ne, jotka menivät suoraan asiaan.",
+          "et tarvitse puhetta: **tervehdyksen, kysymyksen**.",
+          "sano tänään **jotain** jollekulle, jota et tunne."
+        ]
+      },
+      "lt": {
+        "titre": "kažką mažo.",
+        "paragraphes": [
+          "kanadoje žmonės, kurie užsisakė kavos ir **trumpai pasikalbėjo** su padavėju, išėjo **geresnės nuotaikos** nei tie, kurie ėjo tiesiai prie reikalo.",
+          "nereikia kalbos: **pasisveikinimo, klausimo**.",
+          "šiandien **pasakyk ką nors** nepažįstamam žmogui."
+        ]
+      },
+      "lv": {
+        "titre": "kaut kas mazs.",
+        "paragraphes": [
+          "kanādā cilvēki, kas pasūtīja kafiju, **mazliet parunājoties** ar viesmīli, aizgāja **labākā omā** nekā tie, kas gāja tieši pie lietas.",
+          "tev nevajag runu: **sasveicināšanos, jautājumu**.",
+          "šodien **pasaki ko** kādam, ko nepazīsti."
         ]
       }
     },
@@ -759,6 +954,51 @@
           "her küçük sohbet **sana hiçbir şey olmadığını gösterir**.",
           "hangisini önce deneyeceksin? yorumlara numarasını yaz.",
           "kaydet ve **bugün bir yabancıyla konuş**."
+        ]
+      },
+      "hr": {
+        "titre": "stidljivost se trenira.",
+        "paragraphes": [
+          "ne nestaje razmišljanjem: **nestaje djelovanjem**.",
+          "svaki mali razgovor **pokazuje ti da se ništa ne događa**.",
+          "koju ćeš prvu isprobati? napiši broj u komentaru.",
+          "spremi i **razgovaraj danas s nepoznatim**."
+        ]
+      },
+      "sk": {
+        "titre": "stydlivosť sa trénuje.",
+        "paragraphes": [
+          "nezmizne premýšľaním: **zmizne robením**.",
+          "každý malý rozhovor **ti ukáže, že sa nič nedeje**.",
+          "ktorú vyskúšaš ako prvú? napíš číslo do komentára.",
+          "ulož si to a **prehovor dnes s cudzím človekom**."
+        ]
+      },
+      "fi": {
+        "titre": "ujoutta voi harjoitella.",
+        "paragraphes": [
+          "se ei mene pois ajattelemalla: **se menee tekemällä**.",
+          "jokainen pieni keskustelu **osoittaa, ettei mitään tapahdu**.",
+          "minkä kokeilet ensin? kommentoi numero.",
+          "tallenna ja **puhu tänään tuntemattomalle**."
+        ]
+      },
+      "lt": {
+        "titre": "drovumas treniruojamas.",
+        "paragraphes": [
+          "jis nedingsta galvojant: **jis dingsta darant**.",
+          "kiekvienas mažas pokalbis **parodo tau, kad nieko nenutinka**.",
+          "kurį išbandysi pirmą? parašyk numerį komentaruose.",
+          "išsaugok ir **pasikalbėk šiandien su nepažįstamuoju**."
+        ]
+      },
+      "lv": {
+        "titre": "kautrību var trenēt.",
+        "paragraphes": [
+          "tā nepāriet no domāšanas: **tā pāriet no darīšanas**.",
+          "katra maza saruna **parāda tev, ka nekas nenotiek**.",
+          "kuru izmēģināsi pirmo? uzraksti numuru komentāros.",
+          "saglabā un **parunājies šodien ar svešinieku**."
         ]
       }
     }

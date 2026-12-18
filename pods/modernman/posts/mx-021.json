@@ -1,0 +1,1996 @@
+{
+ "id": "mx-021",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@the.modern.man/photo/7698440391510494497",
+  "vues": 41300,
+  "publie_le": "2026-10-19",
+  "accroche": "HOW TO GET WIDER SHOULDERS (Most people only train 1 of the 4 layers)"
+ },
+ "papier": "images/source/7698440391510494497/papier.jpg",
+ "titre": {
+  "hu": "Így lesz szélesebb a vállad",
+  "sr": "Kako da dobiješ šira ramena",
+  "tr": "Daha geniş omuzlar nasıl olur",
+  "en": "How to get wider shoulders",
+  "it": "Come avere spalle più larghe",
+  "pt-BR": "Como ter ombros mais largos",
+  "de": "So bekommst du breitere Schultern"
+ },
+ "legendes": {
+  "hu": "A szélesség arány 🗿 #vall #edzes #ferfifitness #glowup #onfejlesztes",
+  "sr": "Širina je odnos 🗿 #ramena #teretana #muskifitnes #glowup #samorazvoj",
+  "tr": "Genişlik bir orandır 🗿 #omuz #spor #erkekfitness #glowup #kişiselgelişim",
+  "en": "Width is a ratio 🗿 #shoulders #gym #mensfitness #glowup #selfimprovement",
+  "it": "La larghezza è un rapporto 🗿 #spalle #palestra #fitnessuomo #glowup #crescitapersonale",
+  "pt-BR": "Largura é proporção 🗿 #ombros #academia #fitnessmasculino #glowup #autocuidado",
+  "de": "Breite ist ein Verhältnis 🗿 #schultern #gym #maennerfitness #glowup #selbstverbesserung"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7528022066097228545"
+ },
+ "notes": "Son post du 19/10 (41,3 k vues), 5 slides : couverture, BEFORE | AFTER, THE 4 COMPONENTS OF WIDE SHOULDERS, HOW TO FIX EACH ONE, fin. Le point Calyra est AJOUTÉ en 5e, sur son papier recomposé, dans le gabarit de sa slide 4 (05 et 06 à la suite de ses 4 points, la vraie capture à droite, SANS logo). Ses étiquettes dans les photos traduites. Son @ de couverture effacé. Livré dans les 7 langues du label.",
+ "images": {
+  "images/source/7698440391510494497/1.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7698440391510494497",
+   "slide": 1
+  },
+  "images/source/7698440391510494497/2.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7698440391510494497",
+   "slide": 2
+  },
+  "images/source/7698440391510494497/3.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7698440391510494497",
+   "slide": 3
+  },
+  "images/source/7698440391510494497/4.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7698440391510494497",
+   "slide": 4
+  },
+  "images/source/7698440391510494497/5.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7698440391510494497",
+   "slide": 5
+  },
+  "images/source/7698440391510494497/papier.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7698440391510494497",
+   "slides": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7698440391510494497/1.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      220,
+      240,
+      640,
+      122
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      365,
+      424,
+      345,
+      120
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      228,
+      606,
+      620,
+      122
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      150,
+      755,
+      765,
+      60
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      350,
+      814,
+      360,
+      60
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      74,
+      1256,
+      318,
+      32
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      246,
+      1000,
+      540
+     ],
+     "taille": 157,
+     "espace": 0.04,
+     "pas": 1.172,
+     "lignes": 3,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      60,
+      761,
+      960,
+      120
+     ],
+     "taille": 47,
+     "espace": 0.06,
+     "pas": 1.255,
+     "lignes": 2,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "HOW TO GET\n*WIDER*\n*SHOULDERS*",
+    "s": "(Most people only train 1 of\nthe 4 layers)",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍGY LESZ\n*SZÉLESEBB*\n*A VÁLLAD*",
+    "s": "(A legtöbben csak 1-et edzenek\na 4 rétegből)",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO DA DOBIJEŠ\n*ŠIRA*\n*RAMENA*",
+    "s": "(Većina trenira samo 1\nod 4 sloja)",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME AVERE\n*SPALLE*\n*PIÙ LARGHE*",
+    "s": "(Quasi tutti allenano solo 1\ndei 4 strati)",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO TER\n*OMBROS*\n*MAIS LARGOS*",
+    "s": "(A maioria treina só 1\ndas 4 camadas)",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "DAHA\n*GENİŞ OMUZLAR*\nNASIL OLUR",
+    "s": "(Çoğu kişi 4 katmanın sadece\n1'ini çalıştırır)",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SO BEKOMMST DU\n*BREITERE*\n*SCHULTERN*",
+    "s": "(Die meisten trainieren nur 1\nder 4 Schichten)",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7698440391510494497/2.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      35,
+      380,
+      500,
+      150
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      570,
+      390,
+      400,
+      145
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      280,
+      1532,
+      378,
+      56
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "w",
+     "type": "titre",
+     "box": [
+      40,
+      398,
+      480,
+      135
+     ],
+     "taille": 190,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "rouge"
+    },
+    {
+     "id": "r",
+     "type": "titre",
+     "box": [
+      578,
+      398,
+      480,
+      135
+     ],
+     "taille": 190,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      60,
+      1544,
+      592,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.03,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "droite",
+     "couleur": "grisfonce"
+    }
+   ],
+   "en": {
+    "w": "BEFORE",
+    "r": "AFTER",
+    "f": "SLIDE TO LEARN",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "w": "ELŐTTE",
+    "r": "UTÁNA",
+    "f": "LAPOZZ A MEGOLDÁSÉRT",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "w": "PRE",
+    "r": "POSLE",
+    "f": "PREVUCI DA SAZNAŠ",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "w": "PRIMA",
+    "r": "DOPO",
+    "f": "SCORRI PER SCOPRIRLO",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "w": "ANTES",
+    "r": "DEPOIS",
+    "f": "ARRASTE PARA APRENDER",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "w": "ÖNCE",
+    "r": "SONRA",
+    "f": "ÖĞRENMEK İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "w": "VORHER",
+    "r": "NACHHER",
+    "f": "WISCH WEITER ZUM LERNEN",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7698440391510494497/3.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      100,
+      265,
+      890,
+      104
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      90,
+      417,
+      900,
+      104
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      70,
+      593,
+      330,
+      62
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      625,
+      593,
+      330,
+      66
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      80,
+      1179,
+      310,
+      60
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      655,
+      1179,
+      270,
+      60
+     ]
+    },
+    {
+     "id": "e8",
+     "type": "efface",
+     "box": [
+      35,
+      653,
+      480,
+      160
+     ]
+    },
+    {
+     "id": "e9",
+     "type": "efface",
+     "box": [
+      560,
+      661,
+      480,
+      155
+     ]
+    },
+    {
+     "id": "e10",
+     "type": "efface",
+     "box": [
+      25,
+      1246,
+      540,
+      100
+     ]
+    },
+    {
+     "id": "e11",
+     "type": "efface",
+     "box": [
+      550,
+      1246,
+      525,
+      100
+     ]
+    },
+    {
+     "id": "e12",
+     "type": "efface",
+     "box": [
+      376,
+      1744,
+      330,
+      36
+     ]
+    },
+    {
+     "id": "e_g1",
+     "type": "efface",
+     "box": [
+      134,
+      1133,
+      144,
+      24
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "g1",
+     "type": "sous",
+     "box": [
+      135,
+      1129,
+      142,
+      32
+     ],
+     "taille": 17,
+     "espace": 0,
+     "pas": 1.0,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "centre",
+     "remplir": false
+    },
+    {
+     "id": "e_g2",
+     "type": "efface",
+     "box": [
+      685,
+      1133,
+      141,
+      25
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "g2",
+     "type": "sous",
+     "box": [
+      686,
+      1129,
+      139,
+      33
+     ],
+     "taille": 17,
+     "espace": 0,
+     "pas": 1.0,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "centre",
+     "remplir": false
+    },
+    {
+     "id": "e_g3",
+     "type": "efface",
+     "box": [
+      141,
+      1694,
+      133,
+      18
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "g3",
+     "type": "sous",
+     "box": [
+      142,
+      1690,
+      131,
+      26
+     ],
+     "taille": 17,
+     "espace": 0,
+     "pas": 1.0,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "centre",
+     "remplir": false
+    },
+    {
+     "id": "e_g4",
+     "type": "efface",
+     "box": [
+      701,
+      1688,
+      104,
+      22
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "g4",
+     "type": "sous",
+     "box": [
+      702,
+      1684,
+      102,
+      30
+     ],
+     "taille": 17,
+     "espace": 0,
+     "pas": 1.0,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "centre",
+     "remplir": false
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      271,
+      1000,
+      300
+     ],
+     "taille": 131,
+     "espace": 0.04,
+     "pas": 1.16,
+     "lignes": 2,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      0,
+      607,
+      465,
+      62
+     ],
+     "taille": 50,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      555,
+      607,
+      470,
+      62
+     ],
+     "taille": 50,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "h3",
+     "type": "sous",
+     "box": [
+      32,
+      1193,
+      400,
+      62
+     ],
+     "taille": 50,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "h4",
+     "type": "sous",
+     "box": [
+      590,
+      1193,
+      400,
+      62
+     ],
+     "taille": 50,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      32,
+      659,
+      480,
+      172
+     ],
+     "taille": 43.5,
+     "pas": 1.29,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir",
+     "align": "centre"
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      560,
+      667,
+      480,
+      172
+     ],
+     "taille": 43.5,
+     "pas": 1.29,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir",
+     "align": "centre"
+    },
+    {
+     "id": "b3",
+     "type": "corps",
+     "box": [
+      25,
+      1252,
+      510,
+      116
+     ],
+     "taille": 43.5,
+     "pas": 1.29,
+     "lignes": 2,
+     "valign": "haut",
+     "couleur": "noir",
+     "align": "centre"
+    },
+    {
+     "id": "b4",
+     "type": "corps",
+     "box": [
+      560,
+      1252,
+      515,
+      116
+     ],
+     "taille": 43.5,
+     "pas": 1.29,
+     "lignes": 2,
+     "valign": "haut",
+     "couleur": "noir",
+     "align": "centre"
+    }
+   ],
+   "en": {
+    "t": "THE *4 COMPONENTS*\nOF WIDE SHOULDERS",
+    "h1": "01 / *Clavicle*",
+    "h2": "02 / *Scapula*",
+    "h3": "03 / *Muscle*",
+    "h4": "04 / *Waist*",
+    "b1": "The bone that sets your\nwidth. Its growth plate is\none of the last to fuse",
+    "b2": "Shoulder blades rolled\nforward make you\nnarrower from the front.",
+    "b3": "Lateral delts, lats, upper\nback and traps.",
+    "b4": "Width is a ratio. Makes the\nshoulders look wider.",
+    "g1": "01 / *Clavicle*",
+    "g2": "02 / *Scapula*",
+    "g3": "03 / *Muscle*",
+    "g4": "04 / *Waist*",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "A SZÉLES VÁLL\n*4 ÖSSZETEVŐJE*",
+    "h1": "01 / *Kulcscsont*",
+    "h2": "02 / *Lapocka*",
+    "h3": "03 / *Izom*",
+    "h4": "04 / *Derék*",
+    "b1": "A csont, ami a szélességed adja. Az egyik utolsó, ami összecsontosodik",
+    "b2": "Az előrebillent lapockák elölről keskenyebbnek mutatnak.",
+    "b3": "Oldalsó váll, széles hátizom, felső hát és csuklya.",
+    "b4": "A szélesség arány. Szélesebb vállat mutat.",
+    "g1": "01 / *Kulcscsont*",
+    "g2": "02 / *Lapocka*",
+    "g3": "03 / *Izom*",
+    "g4": "04 / *Derék*",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "*4 DELA*\nŠIROKIH RAMENA",
+    "h1": "01 / *Ključna kost*",
+    "h2": "02 / *Lopatica*",
+    "h3": "03 / *Mišić*",
+    "h4": "04 / *Struk*",
+    "b1": "Kost koja određuje tvoju širinu. Među poslednjima srasta",
+    "b2": "Lopatice zarotirane napred čine te užim spreda.",
+    "b3": "Bočni deltoidi, latovi, gornja leđa i trapezi.",
+    "b4": "Širina je odnos. Čini da ramena deluju šira.",
+    "g1": "01 / *Ključna kost*",
+    "g2": "02 / *Lopatica*",
+    "g3": "03 / *Mišić*",
+    "g4": "04 / *Struk*",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "I *4 COMPONENTI*\nDELLE SPALLE LARGHE",
+    "h1": "01 / *Clavicola*",
+    "h2": "02 / *Scapola*",
+    "h3": "03 / *Muscolo*",
+    "h4": "04 / *Vita*",
+    "b1": "L'osso che fissa la tua larghezza. È tra gli ultimi a saldarsi",
+    "b2": "Scapole ruotate in avanti ti fanno più stretto visto di fronte.",
+    "b3": "Deltoidi laterali, dorsali, alta schiena e trapezi.",
+    "b4": "La larghezza è un rapporto: allarga le spalle.",
+    "g1": "01 / *Clavicola*",
+    "g2": "02 / *Scapola*",
+    "g3": "03 / *Muscolo*",
+    "g4": "04 / *Vita*",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "OS *4 COMPONENTES*\nDE OMBROS LARGOS",
+    "h1": "01 / *Clavícula*",
+    "h2": "02 / *Escápula*",
+    "h3": "03 / *Músculo*",
+    "h4": "04 / *Cintura*",
+    "b1": "O osso que define sua largura. É um dos últimos a se fechar",
+    "b2": "Escápulas giradas para frente te deixam mais estreito de frente.",
+    "b3": "Deltoides laterais, dorsais, alto das costas e trapézio.",
+    "b4": "Largura é proporção. Faz os ombros parecerem largos.",
+    "g1": "01 / *Clavícula*",
+    "g2": "02 / *Escápula*",
+    "g3": "03 / *Músculo*",
+    "g4": "04 / *Cintura*",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "GENİŞ OMZUN\n*4 BİLEŞENİ*",
+    "h1": "01 / *Köprücük*",
+    "h2": "02 / *Kürek kemiği*",
+    "h3": "03 / *Kas*",
+    "h4": "04 / *Bel*",
+    "b1": "Genişliğini belirleyen kemik. En son kaynayanlardan biri",
+    "b2": "Öne dönük kürek kemikleri seni önden daha dar gösterir.",
+    "b3": "Yan omuz, kanat, üst sırt ve trapez.",
+    "b4": "Genişlik bir orandır. Omzu geniş gösterir.",
+    "g1": "01 / *Köprücük*",
+    "g2": "02 / *Kürek kemiği*",
+    "g3": "03 / *Kas*",
+    "g4": "04 / *Bel*",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "DIE *4 BAUSTEINE*\nBREITER SCHULTERN",
+    "h1": "01 / *Schlüsselbein*",
+    "h2": "02 / *Schulterblatt*",
+    "h3": "03 / *Muskel*",
+    "h4": "04 / *Taille*",
+    "b1": "Der Knochen, der deine Breite setzt. Seine Fuge schließt spät",
+    "b2": "Nach vorn gekippte Schulterblätter lassen dich von vorn schmaler wirken.",
+    "b3": "Seitliche Delts, Lats, oberer Rücken und Trapez.",
+    "b4": "Breite ist ein Verhältnis. Schultern wirken breiter.",
+    "g1": "01 / *Schlüsselbein*",
+    "g2": "02 / *Schulterblatt*",
+    "g3": "03 / *Muskel*",
+    "g4": "04 / *Taille*",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7698440391510494497/4.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      155,
+      274,
+      775,
+      104
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      450,
+      426,
+      175,
+      104
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      50,
+      549,
+      330,
+      60
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      50,
+      631,
+      600,
+      218
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      50,
+      870,
+      330,
+      66
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      50,
+      951,
+      562,
+      210
+     ]
+    },
+    {
+     "id": "e8",
+     "type": "efface",
+     "box": [
+      50,
+      1190,
+      310,
+      60
+     ]
+    },
+    {
+     "id": "e9",
+     "type": "efface",
+     "box": [
+      50,
+      1272,
+      562,
+      230
+     ]
+    },
+    {
+     "id": "e10",
+     "type": "efface",
+     "box": [
+      50,
+      1522,
+      270,
+      60
+     ]
+    },
+    {
+     "id": "e11",
+     "type": "efface",
+     "box": [
+      50,
+      1604,
+      650,
+      112
+     ]
+    },
+    {
+     "id": "e12",
+     "type": "efface",
+     "box": [
+      376,
+      1712,
+      330,
+      30
+     ]
+    },
+    {
+     "id": "e13",
+     "type": "efface",
+     "box": [
+      612,
+      1062,
+      72,
+      48
+     ]
+    },
+    {
+     "id": "e_t",
+     "type": "efface",
+     "box": [
+      606,
+      630,
+      58,
+      50
+     ]
+    },
+    {
+     "id": "e_x",
+     "type": "efface",
+     "box": [
+      606,
+      952,
+      34,
+      50
+     ]
+    },
+    {
+     "id": "e_y",
+     "type": "efface",
+     "box": [
+      606,
+      1390,
+      26,
+      50
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      280,
+      1000,
+      300
+     ],
+     "taille": 130,
+     "espace": 0.04,
+     "pas": 1.17,
+     "lignes": 2,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      56,
+      561,
+      560,
+      66
+     ],
+     "taille": 50,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      55,
+      637,
+      555,
+      246
+     ],
+     "taille": 43,
+     "pas": 1.408,
+     "lignes": 4,
+     "valign": "haut",
+     "couleur": "noir",
+     "align": "gauche"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      56,
+      882,
+      560,
+      66
+     ],
+     "taille": 50,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      55,
+      957,
+      570,
+      246
+     ],
+     "taille": 43,
+     "pas": 1.408,
+     "lignes": 4,
+     "valign": "haut",
+     "couleur": "noir",
+     "align": "gauche"
+    },
+    {
+     "id": "h3",
+     "type": "sous",
+     "box": [
+      56,
+      1202,
+      560,
+      66
+     ],
+     "taille": 50,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b3",
+     "type": "corps",
+     "box": [
+      55,
+      1278,
+      555,
+      240
+     ],
+     "taille": 43,
+     "pas": 1.375,
+     "lignes": 4,
+     "valign": "haut",
+     "couleur": "noir",
+     "align": "gauche"
+    },
+    {
+     "id": "h4",
+     "type": "sous",
+     "box": [
+      56,
+      1534,
+      560,
+      66
+     ],
+     "taille": 50,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b4",
+     "type": "corps",
+     "box": [
+      55,
+      1610,
+      555,
+      122
+     ],
+     "taille": 43,
+     "pas": 1.375,
+     "lignes": 2,
+     "valign": "haut",
+     "couleur": "noir",
+     "align": "gauche"
+    }
+   ],
+   "en": {
+    "t": "HOW TO *FIX* EACH\nONE",
+    "h1": "01 / *Clavicle*",
+    "h2": "02 / *Scapula*",
+    "h3": "03 / *Muscle*",
+    "h4": "04 / *Waist*",
+    "b1": "While the plate is open, support\nit. 8-9 hours of sleep, protein,\nand heavy loading: overhead\npress, pull-ups and carries.",
+    "b2": "Face pulls 3 × 15-20, Y raises 3 ×\n12, wall slides and a chest\nstretch. Set your shoulder blades\nback and down.",
+    "b3": "Cable lateral raise 4 × 12-20,\ntwice a week. Pull-ups or lat\npulldown 3 × 6-12. Overhead\npress 3 × 6-10.",
+    "b4": "Waist-to-height under 0.5, and\n8-10k steps a day.",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍGY *JAVÍTSD*\nMINDEGYIKET",
+    "h1": "01 / *Kulcscsont*",
+    "h2": "02 / *Lapocka*",
+    "h3": "03 / *Izom*",
+    "h4": "04 / *Derék*",
+    "b1": "Amíg nyitott, támogasd: 8-9 óra alvás, fehérje és nehéz terhelés, például nyomás fej fölé, húzódzkodás, cipelés.",
+    "b2": "Face pull 3 × 15-20, Y-emelés 3 × 12, falcsúsztatás és mellnyújtás. Lapockát hátra és le.",
+    "b3": "Kábeles oldalemelés 4 × 12-20, hetente kétszer. Húzódzkodás vagy lehúzás 3 × 6-12. Vállnyomás 3 × 6-10.",
+    "b4": "Derék/magasság 0,5 alatt és napi 8-10 ezer lépés.",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO DA *POPRAVIŠ*\nSVAKI",
+    "h1": "01 / *Ključna kost*",
+    "h2": "02 / *Lopatica*",
+    "h3": "03 / *Mišić*",
+    "h4": "04 / *Struk*",
+    "b1": "Dok je otvorena, podrži je: 8-9 sati sna, protein i teško opterećenje, kao rameni potisak, zgibovi i nošenje tegova.",
+    "b2": "Face pull 3 × 15-20, Y podizanje 3 × 12, wall slide i istezanje grudi. Lopatice nazad i dole.",
+    "b3": "Bočno podizanje na sajli 4 × 12-20, dva puta nedeljno. Zgibovi ili lat povlačenje 3 × 6-12. Rameni potisak 3 × 6-10.",
+    "b4": "Struk/visina ispod 0,5 i 8-10 hiljada koraka dnevno.",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME *SISTEMARLI*\nUNO PER UNO",
+    "h1": "01 / *Clavicola*",
+    "h2": "02 / *Scapola*",
+    "h3": "03 / *Muscolo*",
+    "h4": "04 / *Vita*",
+    "b1": "Finché è aperta, sostienila: 8-9 ore di sonno, proteine e carichi pesanti, come lento avanti, trazioni e farmer walk.",
+    "b2": "Face pull 3 × 15-20, alzate a Y 3 × 12, wall slide e stretching del petto. Scapole indietro e in basso.",
+    "b3": "Alzate laterali al cavo 4 × 12-20, due volte a settimana. Trazioni o lat machine 3 × 6-12. Lento avanti 3 × 6-10.",
+    "b4": "Vita/altezza sotto 0,5 e 8-10k passi al giorno.",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO *CORRIGIR*\nCADA UM",
+    "h1": "01 / *Clavícula*",
+    "h2": "02 / *Escápula*",
+    "h3": "03 / *Músculo*",
+    "h4": "04 / *Cintura*",
+    "b1": "Enquanto está aberta, apoie: 8-9 h de sono, proteína e carga pesada, como desenvolvimento, barra fixa e farmer walk.",
+    "b2": "Face pull 3 × 15-20, elevação em Y 3 × 12, wall slide e alongamento do peito. Escápulas para trás e para baixo.",
+    "b3": "Elevação lateral no cabo 4 × 12-20, duas vezes por semana. Barra fixa ou puxada 3 × 6-12. Desenvolvimento 3 × 6-10.",
+    "b4": "Cintura/altura abaixo de 0,5 e 8-10 mil passos por dia.",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "HER BİRİ\nNASIL *DÜZELİR*",
+    "h1": "01 / *Köprücük*",
+    "h2": "02 / *Kürek kemiği*",
+    "h3": "03 / *Kas*",
+    "h4": "04 / *Bel*",
+    "b1": "Açıkken destekle: 8-9 saat uyku, protein ve ağır yük; omuz pres, barfiks ve ağırlık taşıma gibi.",
+    "b2": "Face pull 3 × 15-20, Y kaldırma 3 × 12, duvar kaydırma ve göğüs esnetme. Kürek kemiklerini geri ve aşağı al.",
+    "b3": "Kabloda yana açış 4 × 12-20, haftada iki kez. Barfiks veya lat çekiş 3 × 6-12. Omuz pres 3 × 6-10.",
+    "b4": "Bel/boy oranı 0,5'in altında ve günde 8-10 bin adım.",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SO GEHST DU\n*JEDEN* AN",
+    "h1": "01 / *Schlüsselbein*",
+    "h2": "02 / *Schulterblatt*",
+    "h3": "03 / *Muskel*",
+    "h4": "04 / *Taille*",
+    "b1": "Solange die Fuge offen ist: 8-9 Std. Schlaf, Eiweiß und schwere Last, also Überkopfdrücken, Klimmzüge, Farmer's Walks.",
+    "b2": "Face Pulls 3 × 15-20, Y-Raises 3 × 12, Wall Slides und Brustdehnung. Schulterblätter nach hinten und unten.",
+    "b3": "Seitheben am Kabel 4 × 12-20, zweimal pro Woche. Klimmzüge oder Latziehen 3 × 6-12. Überkopfdrücken 3 × 6-10.",
+    "b4": "Taille/Größe unter 0,5 und 8-10k Schritte am Tag.",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "ajoutee": true,
+   "fond": "images/source/7698440391510494497/papier.jpg",
+   "zones": [
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      280,
+      1000,
+      300
+     ],
+     "taille": 130,
+     "espace": 0.04,
+     "pas": 1.17,
+     "lignes": 2,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      56,
+      561,
+      570,
+      66
+     ],
+     "taille": 50,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      55,
+      637,
+      560,
+      246
+     ],
+     "taille": 43,
+     "pas": 1.408,
+     "lignes": 4,
+     "valign": "haut",
+     "couleur": "noir",
+     "align": "gauche"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      56,
+      936,
+      570,
+      66
+     ],
+     "taille": 50,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      55,
+      1012,
+      560,
+      427
+     ],
+     "taille": 43,
+     "pas": 1.408,
+     "lignes": 7,
+     "valign": "haut",
+     "couleur": "noir",
+     "align": "gauche"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      640,
+      560,
+      420,
+      1040
+     ],
+     "rotation": -3
+    }
+   ],
+   "en": {
+    "t": "FEED THE\n*FRAME*",
+    "h1": "05 / *Protein*",
+    "b1": "Muscle is built from protein. Spread it over every meal, not just dinner.",
+    "h2": "06 / *Know your plate*",
+    "b2": "I snap my meals in the Calyra app: it estimates the calories, protein, carbs and fat from the photo.",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "TÁPLÁLD A\n*VÁZAD*",
+    "h1": "05 / *Fehérje*",
+    "b1": "Az izom fehérjéből épül. Oszd el minden étkezésre, ne csak a vacsorára.",
+    "h2": "06 / *Tudd, mit eszel*",
+    "b2": "Lefotózom az ételeimet a Calyra alkalmazásban: a fotóból megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "HRANI SVOJ\n*OKVIR*",
+    "h1": "05 / *Protein*",
+    "b1": "Mišić se gradi od proteina. Rasporedi ga na svaki obrok, ne samo uz večeru.",
+    "h2": "06 / *Znaj šta jedeš*",
+    "b2": "Slikam obroke u aplikaciji Calyra: sa fotografije procenjuje kalorije, proteine, ugljene hidrate i masti.",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "NUTRI LA\n*STRUTTURA*",
+    "h1": "05 / *Proteine*",
+    "b1": "Il muscolo si costruisce con le proteine. Distribuiscile su ogni pasto, non solo a cena.",
+    "h2": "06 / *Sappi cosa mangi*",
+    "b2": "Fotografo i miei pasti con l'app Calyra: dalla foto stima calorie, proteine, carboidrati e grassi.",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "ALIMENTE A\n*ESTRUTURA*",
+    "h1": "05 / *Proteína*",
+    "b1": "Músculo é feito de proteína. Divida entre todas as refeições, não só no jantar.",
+    "h2": "06 / *Saiba o que come*",
+    "b2": "Fotografo minhas refeições no app Calyra: pela foto, ele estima as calorias, proteínas, carboidratos e gorduras.",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "t": "ÇERÇEVENİ\n*BESLE*",
+    "h1": "05 / *Protein*",
+    "b1": "Kas proteinden yapılır. Sadece akşam değil, her öğüne yay.",
+    "h2": "06 / *Tabağını bil*",
+    "b2": "Öğünlerimi Calyra uygulamasıyla fotoğraflıyorum: fotoğraftan kaloriyi, proteini, karbonhidratı ve yağı tahmin ediyor.",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   },
+   "de": {
+    "t": "FÜTTERE DEN\n*RAHMEN*",
+    "h1": "05 / *Eiweiß*",
+    "b1": "Muskeln werden aus Eiweiß gebaut. Verteil es auf jede Mahlzeit, nicht nur abends.",
+    "h2": "06 / *Dein Teller*",
+    "b2": "Ich fotografiere meine Mahlzeiten mit der Calyra-App: Sie schätzt anhand des Fotos Kalorien, Protein, Kohlenhydrate und Fett.",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER",
+    "carte": {
+     "mois": "Februar 2026",
+     "jours": [
+      "MO",
+      "DI",
+      "MI",
+      "DO",
+      "FR",
+      "SA",
+      "SO"
+     ],
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate",
+     "micronutriments": "Mikronährstoffe",
+     "voir_tout": "Alle",
+     "calcium": "Calcium"
+    }
+   }
+  },
+  {
+   "image": "images/source/7698440391510494497/5.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      115,
+      462,
+      845,
+      108
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      320,
+      621,
+      435,
+      108
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      170,
+      780,
+      740,
+      108
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      200,
+      939,
+      675,
+      108
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      112,
+      1172,
+      840,
+      128
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      130,
+      1421,
+      818,
+      250
+     ]
+    },
+    {
+     "id": "e8",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      468,
+      1000,
+      640
+     ],
+     "taille": 136,
+     "espace": 0.01,
+     "pas": 1.17,
+     "lignes": 4,
+     "valign": "haut"
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      80,
+      1180,
+      920,
+      130
+     ],
+     "taille": 40,
+     "espace": 0.08,
+     "pas": 1.75,
+     "lignes": 2,
+     "couleur": "rouge",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "fo",
+     "type": "sous",
+     "box": [
+      100,
+      1475,
+      880,
+      200
+     ],
+     "taille": 56,
+     "espace": 0.07,
+     "pas": 1.7,
+     "lignes": 2,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "SHOULDER WIDTH IS\nTHE MOST\nIMPORTANT PART\nOF YOUR FRAME",
+    "r": "(COMMENT YOUR SHOULDER TO\nWAIST RATIO TO SEE IF IT'S GOOD)",
+    "fo": "FOLLOW\n*FOR MORE*",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "A VÁLLSZÉLESSÉG\nA TESTALKATOD\nLEGFONTOSABB\nRÉSZE",
+    "r": "(ÍRD MEG KOMMENTBEN A\nVÁLL-DERÉK ARÁNYOD)",
+    "fo": "KÖVESS\n*TÖBBÉRT*",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "ŠIRINA RAMENA\nJE NAJVAŽNIJI\nDEO TVOJE\nGRAĐE",
+    "r": "(NAPIŠI U KOMENTARU SVOJ\nODNOS RAMENA I STRUKA)",
+    "fo": "ZAPRATI\n*ZA JOŠ*",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "LA LARGHEZZA DELLE\nSPALLE È LA PARTE\nPIÙ IMPORTANTE\nDEL TUO FISICO",
+    "r": "(SCRIVI IL TUO RAPPORTO SPALLE-\nVITA PER SAPERE SE VA BENE)",
+    "fo": "SEGUI\n*PER ALTRO*",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "A LARGURA DOS\nOMBROS É A PARTE\nMAIS IMPORTANTE\nDO SEU FÍSICO",
+    "r": "(COMENTE SUA PROPORÇÃO OMBRO-\nCINTURA PARA VER SE ESTÁ BOA)",
+    "fo": "SIGA\n*PARA MAIS*",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "OMUZ GENİŞLİĞİ\nVÜCUDUNUN EN\nÖNEMLİ\nPARÇASIDIR",
+    "r": "(OMUZ-BEL ORANINI\nYORUMA YAZ)",
+    "fo": "DAHA FAZLASI İÇİN\n*TAKİP ET*",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SCHULTERBREITE IST\nDER WICHTIGSTE\nTEIL DEINES\nKÖRPERBAUS",
+    "r": "(KOMMENTIER DEIN SCHULTER-\nTAILLE-VERHÄLTNIS ZUM CHECK)",
+    "fo": "FOLG MIR\n*FÜR MEHR*",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  }
+ ]
+}

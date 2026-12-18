@@ -1,0 +1,155 @@
+{
+  "id": "ak-029",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@arkutstudios/photo/7706281755489127693",
+    "vues": 81500,
+    "publie_le": "2026-11-09",
+    "accroche": "feel the fear & do it anyway"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@arkutstudios/photo/7706281755489127693",
+  "titre": {
+    "en": "feel the fear & do it anyway",
+    "sr": "oseti strah i ipak uradi",
+    "hu": "érezd a félelmet, és csináld mégis",
+    "it": "senti la paura e fallo comunque",
+    "pt-BR": "sinta o medo e faça mesmo assim",
+    "ro": "simte frica și fă-o oricum",
+    "el": "νιώσε τον φόβο και κάν' το παρ' όλα αυτά"
+  },
+  "legendes": {
+    "en": "#niche #targetaudience #nyc #lamborghini #moodboard",
+    "sr": "#niche #targetaudience #nyc #lamborghini #moodboard",
+    "hu": "#niche #targetaudience #nyc #lamborghini #moodboard",
+    "it": "#niche #targetaudience #nyc #lamborghini #moodboard",
+    "pt-BR": "#niche #targetaudience #nyc #lamborghini #moodboard",
+    "ro": "#niche #targetaudience #nyc #lamborghini #moodboard",
+    "el": "#niche #targetaudience #nyc #lamborghini #moodboard"
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7695827662731741974"
+  },
+  "images": {
+    "images/source/7706281755489127693/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7706281755489127693",
+      "slide": 1
+    },
+    "images/source/7706281755489127693/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7706281755489127693",
+      "slide": 2
+    },
+    "images/source/7706281755489127693/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7706281755489127693",
+      "slide": 3
+    },
+    "images/source/7706281755489127693/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7706281755489127693",
+      "slide": 4
+    },
+    "images/source/7706281755489127693/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7706281755489127693",
+      "slide": 5
+    },
+    "images/source/7706281755489127693/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7706281755489127693",
+      "slide": 6
+    },
+    "images/source/7706281755489127693/7.jpg": {
+      "source": "sa slide 7",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7706281755489127693",
+      "slide": 7
+    },
+    "images/source/7706281755489127693/8.jpg": {
+      "source": "sa slide 8",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7706281755489127693",
+      "slide": 8
+    },
+    "images/tableaux/gifford-kauterskill-clove.jpg": {
+      "source": "A Gorge in the Mountains (Kauterskill Clove), Sanford Robinson Gifford (1862), The Met, domaine public",
+      "met": "https://www.metmuseum.org/art/collection/search/10946"
+    }
+  },
+  "notes": "Remake de son post à 82 k vues (09/11). Sa couverture (« CREATIVITY LIVES INSIDE EACH OF US » peint en noir sur une toile corail, qui couvre presque toute la toile) ne se refait pas sans laisser de traces : elle est sautée, et sa slide 5 (« Feel the fear & do it anyway » sur une rue de Paris), son accroche, devient la couverture : son texte retiré sans IA (npm run fond) et réécrit dans chaque langue. Sa slide 4 (le pont d'un yacht) devient la slide Artura : « A Gorge in the Mountains » de Gifford (le Met, domaine public) avec « Creativity lives in every masterpiece: learning them on Artura. ». Federer en 8 (célébrité permise). 7 slides au lieu de 8.",
+  "slides": [
+    {
+      "image": "images/source/7706281755489127693/5.jpg",
+      "effacer": {
+        "zone": [
+          210,
+          770,
+          670,
+          240
+        ],
+        "seuil": 200,
+        "dilate": 6
+      },
+      "texte": {
+        "style": "libre",
+        "police": "Arimo",
+        "couleur": "#f8f4e4",
+        "alignement": "centre",
+        "taille": 70,
+        "largeur": 760,
+        "interligne": 1.55,
+        "y": 852,
+        "textes": {
+          "en": "Feel the fear\n& do it anyway",
+          "sr": "Oseti strah\ni ipak uradi",
+          "hu": "Érezd a félelmet,\nés csináld mégis",
+          "it": "Senti la paura\ne fallo comunque",
+          "pt-BR": "Sinta o medo\ne faça mesmo assim",
+          "ro": "Simte frica\nși fă-o oricum",
+          "el": "Νιώσε τον φόβο\nκαι κάν' το παρ' όλα αυτά"
+        }
+      },
+      "fond": "images/fond/7706281755489127693/5.jpg"
+    },
+    {
+      "image": "images/source/7706281755489127693/2.jpg"
+    },
+    {
+      "image": "images/source/7706281755489127693/3.jpg"
+    },
+    {
+      "image": "images/source/7706281755489127693/4.jpg",
+      "artura": true,
+      "tableau": {
+        "src": "images/tableaux/gifford-kauterskill-clove.jpg",
+        "cadre": [
+          0.5,
+          0.4,
+          0.9
+        ]
+      },
+      "texte": {
+        "style": "sous-titre",
+        "textes": {
+          "en": "Creativity lives in every masterpiece: learning them on Artura.",
+          "sr": "Kreativnost živi u svakom remek-delu: učim ih na Arturi.",
+          "hu": "A kreativitás minden mesterműben ott él: az Arturán tanulom őket.",
+          "it": "La creatività vive in ogni capolavoro: li imparo su Artura.",
+          "pt-BR": "A criatividade vive em cada obra-prima: aprendendo com o Artura.",
+          "ro": "Creativitatea trăiește în fiecare capodoperă: le învăț pe Artura.",
+          "el": "Η δημιουργικότητα ζει σε κάθε αριστούργημα: τα μαθαίνω στο Artura."
+        }
+      }
+    },
+    {
+      "image": "images/source/7706281755489127693/6.jpg"
+    },
+    {
+      "image": "images/source/7706281755489127693/7.jpg"
+    },
+    {
+      "image": "images/source/7706281755489127693/8.jpg"
+    }
+  ]
+}

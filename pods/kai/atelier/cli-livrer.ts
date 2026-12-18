@@ -53,7 +53,8 @@ if (!langues.length) throw new Error(`${id} : aucune langue à livrer`);
 const app = post.slides.flatMap((s, i) => (estSlideApp(s) ? [i] : []));
 if (app.length !== 1) throw new Error(`${id} : une seule slide avec la case Calyra (trouvé : ${app.map((i) => i + 1).join(", ") || "aucune"})`);
 if (post.format !== "remake") throw new Error(`${id} : format « remake »`);
-if (!post.slides[0]?.zones.some((z) => z.type === "couverture")) throw new Error(`${id} : la couverture d'abord (zone « couverture »)`);
+// Ses posts de coupes de cheveux n'ont pas de couverture : leur 1re slide porte le nom de la coupe (`titre`).
+if (!post.slides[0]?.zones.some((z) => z.type === "couverture" || z.type === "titre" || z.type === "texte")) throw new Error(`${id} : la couverture d'abord (zone « couverture », ou son titre en slide 1 : « titre », ou « texte » pour les couvertures de @toji.gym1)`);
 if (post.slides.slice(1).some((s) => s.zones.some((z) => z.type === "couverture"))) throw new Error(`${id} : une seule couverture`);
 if (app[0] === 0) throw new Error(`${id} : la case Calyra n'est jamais sur la couverture`);
 if (post.slides.length < 3 || post.slides.length > 12) throw new Error(`${id} : 3 à 12 slides, comme les siennes (trouvé ${post.slides.length})`);
@@ -61,7 +62,10 @@ for (const s of post.slides) if (s.zones.filter((z) => z.type === "calyra").leng
 // Chaque slide : SA slide (images/source/<son post>/<n>.jpg), jamais deux fois, avec sa provenance.
 const images = post.slides.map((s) => s.image);
 for (const [i, s] of post.slides.entries()) {
-  if (!/^images\/source\/\d+\/\d+\.jpg$/.test(s.image)) throw new Error(`${id} slide ${i + 1} : l'image est une de ses slides (images/source/<son post>/<n>.jpg, npm run source)`);
+  // La slide d'appli ajoutée à un post qui n'en a pas (pods/ROUTINE.md, 14/12) peut poser sur son fond uni
+  // (images/source/<son post>/fond-<nom>.jpg : sa couleur de fond, sans rien d'autre), jamais une autre slide.
+  const fondApp = /^images\/source\/\d+\/fond-[a-z0-9-]+\.jpg$/.test(s.image) && estSlideApp(s);
+  if (!fondApp && !/^images\/source\/\d+\/\d+\.jpg$/.test(s.image)) throw new Error(`${id} slide ${i + 1} : l'image est une de ses slides (images/source/<son post>/<n>.jpg, npm run source)`);
   const o = post.images?.[s.image];
   // Un de SES comptes modèles : tous ceux de « Posts prouvés à refaire » (`npm run boite`), pas seulement le premier (8/12).
   if (!o?.source || !o.url || !/^https:\/\/www\.tiktok\.com\/@[\w.]+\/photo\/\d+$/.test(o.url)) throw new Error(`${id} slide ${i + 1} : provenance manquante (\`images\` du post : source, url de son post, slide) pour ${s.image}`);

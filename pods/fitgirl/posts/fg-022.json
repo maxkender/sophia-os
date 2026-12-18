@@ -1,0 +1,3796 @@
+{
+ "id": "fg-022",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@fitgirlglowup/photo/7711431488163679519",
+  "vues": 6650,
+  "publie_le": "2026-11-23",
+  "accroche": "Want a flatter stomach? · 5 core exercises, at home or at the gym"
+ },
+ "titre": {
+  "en": "want a flatter stomach? 5 core exercises",
+  "hu": "laposabb hasat szeretnél? 5 törzsgyakorlat",
+  "sr": "želiš ravniji stomak? 5 vežbi za trup",
+  "it": "vuoi una pancia più piatta? 5 esercizi per il core",
+  "ro": "vrei o burtă mai plată? 5 exerciții pentru abdomen",
+  "pt-BR": "quer uma barriga mais chapada? 5 exercícios de core",
+  "tr": "daha düz bir karın mı? 5 karın egzersizi"
+ },
+ "legendes": {
+  "en": "at home or at the gym, pick your version 🤍\n\n#coreworkout #absworkout #flatstomach #gymgirl #workoutplan",
+  "hu": "otthon vagy edzőteremben, válaszd a te verziód 🤍\n\n#hasizom #törzsedzés #edzésterv #fitness #fitlány",
+  "sr": "kod kuće ili u teretani, izaberi svoju verziju 🤍\n\n#trbušnjaci #treningtrupa #planteninga #fitness #fitgirl",
+  "it": "a casa o in palestra, scegli la tua versione 🤍\n\n#addominali #allenamentocore #schedaallenamento #fitness #gymgirl",
+  "ro": "acasă sau la sală, alege-ți varianta 🤍\n\n#abdomen #antrenamentabdomen #planantrenament #fitness #gymgirl",
+  "pt-BR": "em casa ou na academia, escolha sua versão 🤍\n\n#abdomen #treinodecore #treino #fitness #treinofeminino",
+  "tr": "evde ya da salonda, kendi versiyonunu seç 🤍\n\n#karınkası #karınantrenmanı #antrenmanplanı #fitness #gymgirl"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/son-7540842956922145591"
+ },
+ "notes": "Son post « Want a flatter stomach? » (9 k vues) : cinq exercices pour le ventre (version maison et version salle), ce qui aplatit vraiment le ventre et une semaine simple, sur son papier lilas. Ses slides en 4:5 mises en 9:16 sans IA (`npm run reprendre -- 7711431488163679519 --etendre`) ; ses textes relevés sur son encre violette (outils/fg022.py), effacés sur son papier ou dans ses cartes et pastilles, réécrits en Archivo 900 étroit, Oswald 600, Montserrat et Cookie à sa taille ; séries « 3 x 10-12 » gardées, « per side », « sec » et « total » traduits. Sa slide Gymeo (sa dernière) devient la slide Calyra en 4e sur 6 : la vraie capture à la place de son téléphone, son titre réécrit sur les repas, sa phrase devenue le témoignage « I really use the Calyra app », ses six cases et ses libellés d'icônes réécrits sur les repas, son bandeau du bas sans logo ni bouton.",
+ "images": {
+  "images/siennes/7711431488163679519/1.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7711431488163679519",
+   "slide": 1
+  },
+  "images/siennes/7711431488163679519/2.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7711431488163679519",
+   "slide": 2
+  },
+  "images/siennes/7711431488163679519/3.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7711431488163679519",
+   "slide": 3
+  },
+  "images/siennes/7711431488163679519/6.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7711431488163679519",
+   "slide": 6
+  },
+  "images/siennes/7711431488163679519/4.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7711431488163679519",
+   "slide": 4
+  },
+  "images/siennes/7711431488163679519/5.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7711431488163679519",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/siennes/7711431488163679519/1.jpg",
+   "zones": [
+    {
+     "id": "sous_fond",
+     "type": "efface",
+     "fond": "#F7F0FB",
+     "box": [
+      60,
+      617,
+      967,
+      93
+     ]
+    },
+    {
+     "id": "titre_fond",
+     "type": "efface",
+     "fond": "#F7F0FB",
+     "box": [
+      154,
+      313,
+      776,
+      262
+     ]
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "archivo",
+     "couleur": "#341336",
+     "lignes": 2,
+     "taille": 157.1,
+     "tailles": {
+      "en": 157.1,
+      "hu": 157.1,
+      "sr": 157.1,
+      "it": 157.1,
+      "ro": 157.1,
+      "pt-BR": 156.3,
+      "tr": 155.1
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 0.821,
+     "box": [
+      60,
+      328,
+      960,
+      286
+     ],
+     "etire": 0.964,
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#341336"
+    },
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "cookie",
+     "couleur": "#29112B",
+     "lignes": 1,
+     "taille": 82.8,
+     "tailles": {
+      "en": 82.8,
+      "hu": 82.8,
+      "sr": 82.8,
+      "it": 82.8,
+      "ro": 82.8,
+      "pt-BR": 82.8,
+      "tr": 82.8
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      40,
+      593,
+      1000,
+      83
+     ],
+     "etire": 0.879,
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#29112B"
+    }
+   ],
+   "en": {
+    "titre": "Want a flatter\nstomach?",
+    "sous": "5 exercises you can do at home or at the gym"
+   },
+   "hu": {
+    "titre": "Laposabb hasat\nszeretnél?",
+    "sous": "5 gyakorlat otthonra vagy az edzőterembe"
+   },
+   "sr": {
+    "titre": "Želiš ravniji\nstomak?",
+    "sous": "5 vežbi za kuću ili za teretanu"
+   },
+   "it": {
+    "titre": "Vuoi una pancia\npiù piatta?",
+    "sous": "5 esercizi da fare a casa o in palestra"
+   },
+   "ro": {
+    "titre": "Vrei o burtă\nmai plată?",
+    "sous": "5 exerciții pe care le poți face acasă sau la sală"
+   },
+   "pt-BR": {
+    "titre": "Quer uma barriga\nmais chapada?",
+    "sous": "5 exercícios pra fazer em casa ou na academia"
+   },
+   "tr": {
+    "titre": "Daha düz bir\nkarın mı istersin?",
+    "sous": "Evde ya da salonda yapabileceğin 5 egzersiz"
+   }
+  },
+  {
+   "image": "images/siennes/7711431488163679519/2.jpg",
+   "zones": [
+    {
+     "id": "pied_fond",
+     "type": "efface",
+     "fond": "#F6F0FC",
+     "box": [
+      247,
+      1662,
+      589,
+      84
+     ]
+    },
+    {
+     "id": "sous_fond",
+     "type": "efface",
+     "fond": "#F7F0FC",
+     "box": [
+      71,
+      422,
+      943,
+      87
+     ]
+    },
+    {
+     "id": "titre_fond",
+     "type": "efface",
+     "fond": "#F6F0FC",
+     "box": [
+      123,
+      285,
+      837,
+      136
+     ]
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "archivo",
+     "couleur": "#331437",
+     "lignes": 1,
+     "taille": 162.2,
+     "tailles": {
+      "en": 162.2,
+      "hu": 162.2,
+      "sr": 162.2,
+      "it": 162.2,
+      "ro": 162.2,
+      "pt-BR": 162.2,
+      "tr": 162.2
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      60,
+      250,
+      960,
+      162
+     ],
+     "etire": 0.895,
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#331437"
+    },
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "cookie",
+     "couleur": "#2A132D",
+     "lignes": 1,
+     "taille": 74.0,
+     "tailles": {
+      "en": 74.0,
+      "hu": 74.0,
+      "sr": 74.0,
+      "it": 74.0,
+      "ro": 70.4,
+      "pt-BR": 65.5,
+      "tr": 74.0
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      40,
+      403,
+      1000,
+      74
+     ],
+     "etire": 0.908,
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#2A132D"
+    },
+    {
+     "id": "n0",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#321537",
+     "lignes": 1,
+     "taille": 66.3,
+     "tailles": {
+      "en": 66.3,
+      "hu": 66.3,
+      "sr": 66.3,
+      "it": 66.3,
+      "ro": 66.3,
+      "pt-BR": 66.3,
+      "tr": 66.3
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      152,
+      568,
+      363,
+      67
+     ],
+     "lisse": true,
+     "efface": [
+      144,
+      572,
+      203,
+      71
+     ]
+    },
+    {
+     "id": "m0",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#2D1232",
+     "lignes": 1,
+     "taille": 41.0,
+     "tailles": {
+      "en": 41.0,
+      "hu": 41.0,
+      "sr": 41.0,
+      "it": 41.0,
+      "ro": 41.0,
+      "pt-BR": 41.0,
+      "tr": 41.0
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      545,
+      706,
+      240,
+      42
+     ],
+     "lisse": true,
+     "efface": [
+      581,
+      706,
+      157,
+      50
+     ]
+    },
+    {
+     "id": "g0",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#2D1232",
+     "lignes": 1,
+     "taille": 39.3,
+     "tailles": {
+      "en": 39.3,
+      "hu": 39.0,
+      "sr": 39.3,
+      "it": 39.3,
+      "ro": 39.3,
+      "pt-BR": 39.3,
+      "tr": 39.3
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      797,
+      708,
+      246,
+      40
+     ],
+     "etire": 1.02,
+     "lisse": true,
+     "efface": [
+      822,
+      707,
+      202,
+      49
+     ]
+    },
+    {
+     "id": "mv0",
+     "type": "texte",
+     "police": "montMoyen",
+     "couleur": "#28122C",
+     "lignes": 2,
+     "taille": 31.9,
+     "tailles": {
+      "en": 31.9,
+      "hu": 30.7,
+      "sr": 31.9,
+      "it": 31.5,
+      "ro": 26.8,
+      "pt-BR": 26.9,
+      "tr": 31.9
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 1.194,
+     "box": [
+      545,
+      774,
+      240,
+      72
+     ],
+     "etire": 0.855,
+     "lisse": true,
+     "efface": [
+      551,
+      764,
+      220,
+      79
+     ]
+    },
+    {
+     "id": "gv0",
+     "type": "texte",
+     "police": "montMoyen",
+     "couleur": "#29132E",
+     "lignes": 2,
+     "taille": 32.1,
+     "tailles": {
+      "en": 32.1,
+      "hu": 30.8,
+      "sr": 28.2,
+      "it": 32.1,
+      "ro": 25.6,
+      "pt-BR": 25.6,
+      "tr": 32.1
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 1.2,
+     "box": [
+      797,
+      771,
+      246,
+      72
+     ],
+     "etire": 0.941,
+     "lisse": true,
+     "efface": [
+      819,
+      761,
+      208,
+      79
+     ]
+    },
+    {
+     "id": "n1",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#311335",
+     "lignes": 1,
+     "taille": 68.3,
+     "tailles": {
+      "en": 68.3,
+      "hu": 68.3,
+      "sr": 68.3,
+      "it": 68.3,
+      "ro": 68.3,
+      "pt-BR": 68.3,
+      "tr": 68.3
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      155,
+      944,
+      360,
+      69
+     ],
+     "etire": 0.95,
+     "lisse": true,
+     "efface": [
+      147,
+      949,
+      162,
+      72
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#2C1130",
+     "lignes": 1,
+     "taille": 39.8,
+     "tailles": {
+      "en": 39.8,
+      "hu": 39.8,
+      "sr": 39.8,
+      "it": 39.8,
+      "ro": 39.8,
+      "pt-BR": 39.8,
+      "tr": 39.8
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      545,
+      1062,
+      240,
+      40
+     ],
+     "lisse": true,
+     "efface": [
+      582,
+      1062,
+      155,
+      49
+     ]
+    },
+    {
+     "id": "g1",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#2D1232",
+     "lignes": 1,
+     "taille": 39.3,
+     "tailles": {
+      "en": 39.3,
+      "hu": 39.3,
+      "sr": 39.3,
+      "it": 39.3,
+      "ro": 39.3,
+      "pt-BR": 39.3,
+      "tr": 39.3
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      797,
+      1063,
+      246,
+      40
+     ],
+     "lisse": true,
+     "efface": [
+      824,
+      1062,
+      201,
+      49
+     ]
+    },
+    {
+     "id": "mv1",
+     "type": "texte",
+     "police": "montMoyen",
+     "couleur": "#28132C",
+     "lignes": 2,
+     "taille": 30.7,
+     "tailles": {
+      "en": 30.7,
+      "hu": 30.7,
+      "sr": 26.7,
+      "it": 28.8,
+      "ro": 30.7,
+      "pt-BR": 30.7,
+      "tr": 30.7
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 1.224,
+     "box": [
+      545,
+      1129,
+      240,
+      70
+     ],
+     "etire": 0.899,
+     "lisse": true,
+     "efface": [
+      553,
+      1120,
+      215,
+      76
+     ]
+    },
+    {
+     "id": "gv1",
+     "type": "texte",
+     "police": "montMoyen",
+     "couleur": "#27112C",
+     "lignes": 2,
+     "taille": 31.6,
+     "tailles": {
+      "en": 31.6,
+      "hu": 31.6,
+      "sr": 31.6,
+      "it": 31.6,
+      "ro": 29.1,
+      "pt-BR": 29.5,
+      "tr": 31.6
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 1.169,
+     "box": [
+      797,
+      1129,
+      246,
+      70
+     ],
+     "etire": 0.862,
+     "lisse": true,
+     "efface": [
+      808,
+      1119,
+      233,
+      77
+     ]
+    },
+    {
+     "id": "n2",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#2F1335",
+     "lignes": 1,
+     "taille": 70.7,
+     "tailles": {
+      "en": 70.7,
+      "hu": 70.7,
+      "sr": 70.7,
+      "it": 70.7,
+      "ro": 70.7,
+      "pt-BR": 70.7,
+      "tr": 70.7
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      152,
+      1285,
+      363,
+      71
+     ],
+     "etire": 0.947,
+     "lisse": true,
+     "efface": [
+      144,
+      1291,
+      243,
+      74
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#2E1333",
+     "lignes": 1,
+     "taille": 41.0,
+     "tailles": {
+      "en": 41.0,
+      "hu": 41.0,
+      "sr": 41.0,
+      "it": 41.0,
+      "ro": 41.0,
+      "pt-BR": 41.0,
+      "tr": 41.0
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      545,
+      1418,
+      240,
+      42
+     ],
+     "lisse": true,
+     "efface": [
+      581,
+      1418,
+      157,
+      50
+     ]
+    },
+    {
+     "id": "g2",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#2F1434",
+     "lignes": 1,
+     "taille": 40.5,
+     "tailles": {
+      "en": 40.5,
+      "hu": 39.8,
+      "sr": 40.5,
+      "it": 40.5,
+      "ro": 40.5,
+      "pt-BR": 40.5,
+      "tr": 40.5
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      797,
+      1425,
+      246,
+      41
+     ],
+     "lisse": true,
+     "efface": [
+      820,
+      1424,
+      204,
+      50
+     ]
+    },
+    {
+     "id": "mv2",
+     "type": "texte",
+     "police": "montMoyen",
+     "couleur": "#28122D",
+     "lignes": 2,
+     "taille": 31.2,
+     "tailles": {
+      "en": 31.2,
+      "hu": 28.7,
+      "sr": 30.7,
+      "it": 31.2,
+      "ro": 31.2,
+      "pt-BR": 31.0,
+      "tr": 31.2
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 1.261,
+     "box": [
+      545,
+      1492,
+      240,
+      72
+     ],
+     "etire": 0.916,
+     "lisse": true,
+     "efface": [
+      553,
+      1482,
+      214,
+      79
+     ]
+    },
+    {
+     "id": "gv2",
+     "type": "texte",
+     "police": "montMoyen",
+     "couleur": "#28132D",
+     "lignes": 2,
+     "taille": 30.9,
+     "tailles": {
+      "en": 30.9,
+      "hu": 26.9,
+      "sr": 30.9,
+      "it": 29.1,
+      "ro": 27.7,
+      "pt-BR": 29.4,
+      "tr": 28.6
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 1.226,
+     "box": [
+      797,
+      1494,
+      246,
+      70
+     ],
+     "etire": 0.881,
+     "lisse": true,
+     "efface": [
+      799,
+      1485,
+      250,
+      83
+     ]
+    },
+    {
+     "id": "pied",
+     "type": "texte",
+     "police": "cookie",
+     "couleur": "#27132A",
+     "lignes": 1,
+     "taille": 71.6,
+     "tailles": {
+      "en": 71.6,
+      "hu": 67.5,
+      "sr": 71.6,
+      "it": 68.0,
+      "ro": 71.6,
+      "pt-BR": 59.3,
+      "tr": 71.6
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      250,
+      1643,
+      584,
+      72
+     ],
+     "etire": 0.861,
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#27132A"
+    }
+   ],
+   "en": {
+    "titre": "Exercises 1 to 3",
+    "sous": "Pick the version that fits where you train today.",
+    "n0": "Crunch",
+    "m0": "AT HOME",
+    "g0": "AT THE GYM",
+    "mv0": "Bicycle crunch,\n3 x 16-20 total",
+    "gv0": "Cable crunch,\n3 x 12-15",
+    "n1": "Plank",
+    "m1": "AT HOME",
+    "g1": "AT THE GYM",
+    "mv1": "Forearm plank,\n3 x 30-45 sec",
+    "gv1": "Weighted plank,\n3 x 20-30 sec",
+    "n2": "Rotation",
+    "m2": "AT HOME",
+    "g2": "AT THE GYM",
+    "mv2": "Russian twist,\n3 x 16-20 total",
+    "gv2": "Cable woodchop,\n3 x 10-12 per side",
+    "pied": "Same movement, different tools."
+   },
+   "hu": {
+    "titre": "1–3. gyakorlat",
+    "sous": "Válaszd azt, ami illik ahhoz, ahol ma edzel.",
+    "n0": "Hasprés",
+    "m0": "OTTHON",
+    "g0": "EDZŐTEREMBEN",
+    "mv0": "Bicikliző hasprés,\n3 x 16-20 összesen",
+    "gv0": "Kábeles hasprés,\n3 x 12-15",
+    "n1": "Plank",
+    "m1": "OTTHON",
+    "g1": "EDZŐTEREMBEN",
+    "mv1": "Alkarplank,\n3 x 30-45 mp",
+    "gv1": "Súlyozott plank,\n3 x 20-30 mp",
+    "n2": "Rotáció",
+    "m2": "OTTHON",
+    "g2": "EDZŐTEREMBEN",
+    "mv2": "Orosz csavarás,\n3 x 16-20 összesen",
+    "gv2": "Kábeles favágó,\n3 x 10-12 oldalanként",
+    "pied": "Ugyanaz a mozdulat, más eszköz."
+   },
+   "sr": {
+    "titre": "Vežbe od 1 do 3",
+    "sous": "Izaberi verziju za mesto gde danas treniraš.",
+    "n0": "Trbušnjaci",
+    "m0": "KOD KUĆE",
+    "g0": "U TERETANI",
+    "mv0": "Bicikl trbušnjaci,\n3 x 16-20 ukupno",
+    "gv0": "Trbušnjaci na sajli,\n3 x 12-15",
+    "n1": "Plank",
+    "m1": "KOD KUĆE",
+    "g1": "U TERETANI",
+    "mv1": "Plank na laktovima,\n3 x 30-45 s",
+    "gv1": "Plank sa tegom,\n3 x 20-30 s",
+    "n2": "Rotacija",
+    "m2": "KOD KUĆE",
+    "g2": "U TERETANI",
+    "mv2": "Ruski uvrtaj,\n3 x 16-20 ukupno",
+    "gv2": "Drvoseča na sajli,\n3 x 10-12 po strani",
+    "pied": "Isti pokret, drugi alat."
+   },
+   "it": {
+    "titre": "Esercizi da 1 a 3",
+    "sous": "Scegli la versione adatta a dove ti alleni oggi.",
+    "n0": "Crunch",
+    "m0": "A CASA",
+    "g0": "IN PALESTRA",
+    "mv0": "Crunch bicicletta,\n3 x 16-20 in tutto",
+    "gv0": "Crunch al cavo,\n3 x 12-15",
+    "n1": "Plank",
+    "m1": "A CASA",
+    "g1": "IN PALESTRA",
+    "mv1": "Plank avambracci,\n3 x 30-45 s",
+    "gv1": "Plank zavorrato,\n3 x 20-30 s",
+    "n2": "Rotazione",
+    "m2": "A CASA",
+    "g2": "IN PALESTRA",
+    "mv2": "Russian twist,\n3 x 16-20 in tutto",
+    "gv2": "Woodchop al cavo,\n3 x 10-12 per lato",
+    "pied": "Stesso movimento, attrezzi diversi."
+   },
+   "ro": {
+    "titre": "Exercițiile 1–3",
+    "sous": "Alege varianta potrivită locului unde te antrenezi azi.",
+    "n0": "Abdomene",
+    "m0": "ACASĂ",
+    "g0": "LA SALĂ",
+    "mv0": "Abdomene bicicletă,\n3 x 16-20 în total",
+    "gv0": "Abdomene la cablu,\n3 x 12-15",
+    "n1": "Planșă",
+    "m1": "ACASĂ",
+    "g1": "LA SALĂ",
+    "mv1": "Planșă pe coate,\n3 x 30-45 s",
+    "gv1": "Planșă cu greutate,\n3 x 20-30 s",
+    "n2": "Rotație",
+    "m2": "ACASĂ",
+    "g2": "LA SALĂ",
+    "mv2": "Răsuciri rusești,\n3 x 16-20 în total",
+    "gv2": "Woodchop la cablu,\n3 x 10-12 pe parte",
+    "pied": "Aceeași mișcare, alte unelte."
+   },
+   "pt-BR": {
+    "titre": "Exercícios 1 a 3",
+    "sous": "Escolha a versão que combina com onde você treina hoje.",
+    "n0": "Abdominal",
+    "m0": "EM CASA",
+    "g0": "NA ACADEMIA",
+    "mv0": "Abdominal bicicleta,\n3 x 16-20 no total",
+    "gv0": "Abdominal no cabo,\n3 x 12-15",
+    "n1": "Prancha",
+    "m1": "EM CASA",
+    "g1": "NA ACADEMIA",
+    "mv1": "Prancha frontal,\n3 x 30-45 s",
+    "gv1": "Prancha com peso,\n3 x 20-30 s",
+    "n2": "Rotação",
+    "m2": "EM CASA",
+    "g2": "NA ACADEMIA",
+    "mv2": "Giro russo,\n3 x 16-20 no total",
+    "gv2": "Lenhador no cabo,\n3 x 10-12 por lado",
+    "pied": "Mesmo movimento, outras ferramentas."
+   },
+   "tr": {
+    "titre": "Egzersiz 1–3",
+    "sous": "Bugün nerede çalışıyorsan ona uyanı seç.",
+    "n0": "Mekik",
+    "m0": "EVDE",
+    "g0": "SALONDA",
+    "mv0": "Bisiklet mekik,\n3 x 16-20 toplam",
+    "gv0": "Kablo mekik,\n3 x 12-15",
+    "n1": "Plank",
+    "m1": "EVDE",
+    "g1": "SALONDA",
+    "mv1": "Ön kol plank,\n3 x 30-45 sn",
+    "gv1": "Ağırlıklı plank,\n3 x 20-30 sn",
+    "n2": "Rotasyon",
+    "m2": "EVDE",
+    "g2": "SALONDA",
+    "mv2": "Russian twist,\n3 x 16-20 toplam",
+    "gv2": "Kablo odun kesme,\n3 x 10-12 taraf başı",
+    "pied": "Aynı hareket, farklı araç."
+   }
+  },
+  {
+   "image": "images/siennes/7711431488163679519/3.jpg",
+   "zones": [
+    {
+     "id": "sous_fond",
+     "type": "efface",
+     "fond": "#F6F0FC",
+     "box": [
+      154,
+      401,
+      778,
+      76
+     ]
+    },
+    {
+     "id": "titre_fond",
+     "type": "efface",
+     "fond": "#F6F0FC",
+     "box": [
+      158,
+      267,
+      778,
+      109
+     ]
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "archivo",
+     "couleur": "#2D0F33",
+     "lignes": 1,
+     "taille": 125.7,
+     "tailles": {
+      "en": 125.7,
+      "hu": 125.7,
+      "sr": 125.7,
+      "it": 125.7,
+      "ro": 125.7,
+      "pt-BR": 125.7,
+      "tr": 125.7
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      60,
+      241,
+      960,
+      125
+     ],
+     "etire": 0.957,
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#2D0F33"
+    },
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "cookie",
+     "couleur": "#1F0C24",
+     "lignes": 1,
+     "taille": 62.5,
+     "tailles": {
+      "en": 62.5,
+      "hu": 62.5,
+      "sr": 62.5,
+      "it": 62.5,
+      "ro": 62.5,
+      "pt-BR": 59.8,
+      "tr": 62.5
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      60,
+      386,
+      960,
+      63
+     ],
+     "etire": 0.953,
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#1F0C24"
+    },
+    {
+     "id": "n0",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#310B38",
+     "lignes": 1,
+     "taille": 52.5,
+     "tailles": {
+      "en": 52.5,
+      "hu": 52.5,
+      "sr": 52.5,
+      "it": 52.5,
+      "ro": 52.5,
+      "pt-BR": 52.5,
+      "tr": 52.5
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      143,
+      511,
+      857,
+      53
+     ],
+     "etire": 1.1,
+     "masque": "#310B38",
+     "efface": [
+      137,
+      515,
+      241,
+      65
+     ]
+    },
+    {
+     "id": "m0",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#4A215A",
+     "lignes": 1,
+     "taille": 31.3,
+     "tailles": {
+      "en": 31.3,
+      "hu": 31.3,
+      "sr": 31.3,
+      "it": 31.3,
+      "ro": 31.3,
+      "pt-BR": 31.3,
+      "tr": 31.3
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      205,
+      589,
+      190,
+      32
+     ],
+     "espacement": 0.115,
+     "lisse": true,
+     "efface": [
+      221,
+      589,
+      143,
+      38
+     ]
+    },
+    {
+     "id": "g0",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#492159",
+     "lignes": 1,
+     "taille": 31.0,
+     "tailles": {
+      "en": 31.0,
+      "hu": 27.7,
+      "sr": 31.0,
+      "it": 31.0,
+      "ro": 31.0,
+      "pt-BR": 30.9,
+      "tr": 31.0
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      690,
+      589,
+      208,
+      32
+     ],
+     "espacement": 0.12,
+     "fond": "#E2CDF2",
+     "efface": [
+      706,
+      590,
+      187,
+      36
+     ]
+    },
+    {
+     "id": "ml0",
+     "type": "texte",
+     "police": "montMoyen",
+     "couleur": "#240A2C",
+     "lignes": 1,
+     "taille": 31.2,
+     "tailles": {
+      "en": 31.2,
+      "hu": 31.2,
+      "sr": 30.8,
+      "it": 31.2,
+      "ro": 31.2,
+      "pt-BR": 31.2,
+      "tr": 30.3
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      62,
+      922,
+      466,
+      32
+     ],
+     "policeAccent": "montGras",
+     "etire": 0.909,
+     "lisse": true,
+     "efface": [
+      121,
+      922,
+      360,
+      46
+     ]
+    },
+    {
+     "id": "gl0",
+     "type": "texte",
+     "police": "montMoyen",
+     "couleur": "#24092C",
+     "lignes": 1,
+     "taille": 30.2,
+     "tailles": {
+      "en": 30.2,
+      "hu": 30.2,
+      "sr": 30.2,
+      "it": 30.2,
+      "ro": 30.2,
+      "pt-BR": 30.2,
+      "tr": 30.2
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      556,
+      922,
+      488,
+      31
+     ],
+     "policeAccent": "montGras",
+     "etire": 0.909,
+     "lisse": true,
+     "efface": [
+      590,
+      922,
+      420,
+      45
+     ]
+    },
+    {
+     "id": "n1",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#2D0835",
+     "lignes": 1,
+     "taille": 67.1,
+     "tailles": {
+      "en": 67.1,
+      "hu": 67.1,
+      "sr": 67.1,
+      "it": 67.1,
+      "ro": 67.1,
+      "pt-BR": 67.1,
+      "tr": 67.1
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      144,
+      1015,
+      856,
+      67
+     ],
+     "lisse": true,
+     "efface": [
+      136,
+      1020,
+      362,
+      71
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#4B235A",
+     "lignes": 1,
+     "taille": 30.1,
+     "tailles": {
+      "en": 30.1,
+      "hu": 30.1,
+      "sr": 30.1,
+      "it": 30.1,
+      "ro": 30.1,
+      "pt-BR": 30.1,
+      "tr": 30.1
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      205,
+      1108,
+      190,
+      31
+     ],
+     "espacement": 0.149,
+     "lisse": true,
+     "efface": [
+      220,
+      1107,
+      146,
+      39
+     ]
+    },
+    {
+     "id": "g1",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#472057",
+     "lignes": 1,
+     "taille": 31.0,
+     "tailles": {
+      "en": 31.0,
+      "hu": 27.9,
+      "sr": 31.0,
+      "it": 31.0,
+      "ro": 31.0,
+      "pt-BR": 31.0,
+      "tr": 31.0
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      690,
+      1106,
+      208,
+      32
+     ],
+     "espacement": 0.116,
+     "fond": "#E2CEF1",
+     "efface": [
+      707,
+      1107,
+      186,
+      36
+     ]
+    },
+    {
+     "id": "ml1",
+     "type": "texte",
+     "police": "montMoyen",
+     "couleur": "#1F0827",
+     "lignes": 1,
+     "taille": 32.3,
+     "tailles": {
+      "en": 32.3,
+      "hu": 32.3,
+      "sr": 32.3,
+      "it": 32.3,
+      "ro": 32.3,
+      "pt-BR": 32.3,
+      "tr": 32.3
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      62,
+      1402,
+      466,
+      33
+     ],
+     "policeAccent": "montGras",
+     "etire": 0.859,
+     "lisse": true,
+     "efface": [
+      98,
+      1402,
+      395,
+      47
+     ]
+    },
+    {
+     "id": "gl1",
+     "type": "texte",
+     "police": "montMoyen",
+     "couleur": "#1E0726",
+     "lignes": 1,
+     "taille": 30.2,
+     "tailles": {
+      "en": 30.2,
+      "hu": 29.5,
+      "sr": 30.2,
+      "it": 30.2,
+      "ro": 30.0,
+      "pt-BR": 30.0,
+      "tr": 30.2
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      556,
+      1405,
+      488,
+      31
+     ],
+     "policeAccent": "montGras",
+     "etire": 0.891,
+     "lisse": true,
+     "efface": [
+      562,
+      1406,
+      466,
+      43
+     ]
+    },
+    {
+     "id": "n0_point",
+     "type": "efface",
+     "masque": "#310B38",
+     "box": [
+      296,
+      504,
+      24,
+      20
+     ]
+    },
+    {
+     "id": "faire",
+     "type": "texte",
+     "police": "archivo",
+     "couleur": "#2B0733",
+     "lignes": 1,
+     "taille": 67.6,
+     "tailles": {
+      "en": 67.6,
+      "hu": 67.6,
+      "sr": 67.6,
+      "it": 67.6,
+      "ro": 67.6,
+      "pt-BR": 67.6,
+      "tr": 67.6
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      389,
+      1488,
+      616,
+      68
+     ],
+     "etire": 0.947,
+     "lisse": true,
+     "efface": [
+      381,
+      1501,
+      384,
+      64
+     ]
+    },
+    {
+     "id": "faire2",
+     "type": "texte",
+     "police": "montMoyen",
+     "couleur": "#250E2D",
+     "lignes": 2,
+     "taille": 30.9,
+     "tailles": {
+      "en": 30.2,
+      "hu": 30.9,
+      "sr": 30.9,
+      "it": 30.9,
+      "ro": 29.7,
+      "pt-BR": 29.7,
+      "tr": 30.9
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.156,
+     "box": [
+      388,
+      1574,
+      622,
+      68
+     ],
+     "etire": 0.889,
+     "lisse": true,
+     "efface": [
+      380,
+      1565,
+      631,
+      81
+     ]
+    },
+    {
+     "id": "pied",
+     "type": "texte",
+     "police": "cookie",
+     "couleur": "#5F3879",
+     "lignes": 1,
+     "taille": 56.8,
+     "tailles": {
+      "en": 56.8,
+      "hu": 56.8,
+      "sr": 56.8,
+      "it": 56.8,
+      "ro": 56.8,
+      "pt-BR": 56.8,
+      "tr": 56.8
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      150,
+      1676,
+      780,
+      57
+     ],
+     "etire": 0.914,
+     "lisse": true,
+     "efface": [
+      194,
+      1691,
+      698,
+      66
+     ]
+    },
+    {
+     "id": "n0_haut",
+     "type": "efface",
+     "masque": "#310B38",
+     "box": [
+      136,
+      502,
+      26,
+      22
+     ]
+    }
+   ],
+   "en": {
+    "titre": "Exercises 4 and 5",
+    "sous": "Two moves that finish off a full core routine.",
+    "n0": "Leg raise",
+    "m0": "AT HOME",
+    "g0": "AT THE GYM",
+    "ml0": "*Lying leg raise,* 3 x 10-12",
+    "gl0": "*Hanging knee raise,* 3 x 10-12",
+    "n1": "Anti-rotation",
+    "m1": "AT HOME",
+    "g1": "AT THE GYM",
+    "ml1": "*Dead bug,* 3 x 8-10 per side",
+    "gl1": "*Cable press-out,* 3 x 8-10 per side",
+    "faire": "MAKE IT WORK",
+    "faire2": "Train your core two to three times a week\nand keep the movement slow and controlled.",
+    "pied": "Five moves, every angle of your core covered."
+   },
+   "hu": {
+    "titre": "4. és 5. gyakorlat",
+    "sous": "Két mozdulat, ami lezár egy teljes törzsedzést.",
+    "n0": "Lábemelés",
+    "m0": "OTTHON",
+    "g0": "EDZŐTEREMBEN",
+    "ml0": "*Fekvő lábemelés,* 3 x 10-12",
+    "gl0": "*Függő térdemelés,* 3 x 10-12",
+    "n1": "Rotációgátlás",
+    "m1": "OTTHON",
+    "g1": "EDZŐTEREMBEN",
+    "ml1": "*Dead bug,* 3 x 8-10 oldalanként",
+    "gl1": "*Kábeles kitolás,* 3 x 8-10 oldalanként",
+    "faire": "HOGY MŰKÖDJÖN",
+    "faire2": "Eddz törzset hetente kétszer-háromszor,\nlassú és kontrollált mozdulatokkal.",
+    "pied": "Öt mozdulat, a törzsed minden oldala."
+   },
+   "sr": {
+    "titre": "Vežbe 4 i 5",
+    "sous": "Dva pokreta koja zaokružuju ceo trening trupa.",
+    "n0": "Podizanje nogu",
+    "m0": "KOD KUĆE",
+    "g0": "U TERETANI",
+    "ml0": "*Ležeće podizanje nogu,* 3 x 10-12",
+    "gl0": "*Kolena u visu,* 3 x 10-12",
+    "n1": "Antirotacija",
+    "m1": "KOD KUĆE",
+    "g1": "U TERETANI",
+    "ml1": "*Dead bug,* 3 x 8-10 po strani",
+    "gl1": "*Potisak sa sajle,* 3 x 8-10 po strani",
+    "faire": "DA BI DELOVALO",
+    "faire2": "Treniraj trup dva do tri puta nedeljno,\npolako i pod kontrolom.",
+    "pied": "Pet pokreta, svaki ugao trupa pokriven."
+   },
+   "it": {
+    "titre": "Esercizi 4 e 5",
+    "sous": "Due esercizi che chiudono una routine per il core.",
+    "n0": "Alzate gambe",
+    "m0": "A CASA",
+    "g0": "IN PALESTRA",
+    "ml0": "*Alzate gambe a terra,* 3 x 10-12",
+    "gl0": "*Ginocchia alla sbarra,* 3 x 10-12",
+    "n1": "Antirotazione",
+    "m1": "A CASA",
+    "g1": "IN PALESTRA",
+    "ml1": "*Dead bug,* 3 x 8-10 per lato",
+    "gl1": "*Press-out al cavo,* 3 x 8-10 per lato",
+    "faire": "PERCHÉ FUNZIONI",
+    "faire2": "Allena il core due o tre volte a settimana,\ncon movimenti lenti e controllati.",
+    "pied": "Cinque esercizi, ogni angolo del core."
+   },
+   "ro": {
+    "titre": "Exercițiile 4 și 5",
+    "sous": "Două mișcări care încheie o rutină pentru abdomen.",
+    "n0": "Ridicări de picioare",
+    "m0": "ACASĂ",
+    "g0": "LA SALĂ",
+    "ml0": "*Ridicări din culcat,* 3 x 10-12",
+    "gl0": "*Genunchi la bară,* 3 x 10-12",
+    "n1": "Antirotație",
+    "m1": "ACASĂ",
+    "g1": "LA SALĂ",
+    "ml1": "*Dead bug,* 3 x 8-10 pe parte",
+    "gl1": "*Press-out la cablu,* 3 x 8-10 pe parte",
+    "faire": "CA SĂ MEARGĂ",
+    "faire2": "Lucrează abdomenul de 2-3 ori pe săptămână,\ncu mișcări lente și controlate.",
+    "pied": "Cinci mișcări, fiecare unghi al abdomenului."
+   },
+   "pt-BR": {
+    "titre": "Exercícios 4 e 5",
+    "sous": "Dois movimentos que fecham um treino de core completo.",
+    "n0": "Elevação de pernas",
+    "m0": "EM CASA",
+    "g0": "NA ACADEMIA",
+    "ml0": "*Elevação deitada,* 3 x 10-12",
+    "gl0": "*Joelhos na barra,* 3 x 10-12",
+    "n1": "Antirrotação",
+    "m1": "EM CASA",
+    "g1": "NA ACADEMIA",
+    "ml1": "*Dead bug,* 3 x 8-10 por lado",
+    "gl1": "*Press-out no cabo,* 3 x 8-10 por lado",
+    "faire": "PARA FUNCIONAR",
+    "faire2": "Treine o core de duas a três vezes por semana,\ncom movimentos lentos e controlados.",
+    "pied": "Cinco movimentos, todos os ângulos do core."
+   },
+   "tr": {
+    "titre": "Egzersiz 4 ve 5",
+    "sous": "Tam bir karın rutinini bitiren iki hareket.",
+    "n0": "Bacak kaldırma",
+    "m0": "EVDE",
+    "g0": "SALONDA",
+    "ml0": "*Yatarak bacak kaldırma,* 3 x 10-12",
+    "gl0": "*Asılı diz çekme,* 3 x 10-12",
+    "n1": "Anti-rotasyon",
+    "m1": "EVDE",
+    "g1": "SALONDA",
+    "ml1": "*Dead bug,* 3 x 8-10 taraf başı",
+    "gl1": "*Kablo press-out,* 3 x 8-10 taraf başı",
+    "faire": "İŞE YARAMASI İÇİN",
+    "faire2": "Karnını haftada iki üç kez çalıştır,\nhareketi yavaş ve kontrollü yap.",
+    "pied": "Beş hareket, karnının her açısı."
+   }
+  },
+  {
+   "image": "images/siennes/7711431488163679519/6.jpg",
+   "zones": [
+    {
+     "id": "tem_fond",
+     "type": "efface",
+     "fond": "#F0E7FA",
+     "box": [
+      77,
+      538,
+      579,
+      138
+     ]
+    },
+    {
+     "id": "sous_fond",
+     "type": "efface",
+     "fond": "#F2E8FA",
+     "box": [
+      75,
+      449,
+      590,
+      54
+     ]
+    },
+    {
+     "id": "titre_fond",
+     "type": "efface",
+     "fond": "#F1E7FA",
+     "box": [
+      80,
+      318,
+      587,
+      129
+     ]
+    },
+    {
+     "id": "bandeau",
+     "type": "efface",
+     "fond": "#EEE0F7",
+     "box": [
+      44,
+      1614,
+      994,
+      118
+     ]
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "archivo",
+     "couleur": "#3F153D",
+     "lignes": 1,
+     "taille": 159.2,
+     "tailles": {
+      "en": 159.2,
+      "hu": 159.2,
+      "sr": 159.2,
+      "it": 139.6,
+      "ro": 126.2,
+      "pt-BR": 159.2,
+      "tr": 159.2
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      88,
+      279,
+      602,
+      159
+     ],
+     "etire": 0.792,
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#3F153D"
+    },
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#371437",
+     "lignes": 1,
+     "taille": 45.2,
+     "tailles": {
+      "en": 45.2,
+      "hu": 45.2,
+      "sr": 45.2,
+      "it": 45.2,
+      "ro": 44.7,
+      "pt-BR": 43.3,
+      "tr": 44.7
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      83,
+      449,
+      607,
+      46
+     ],
+     "etire": 0.852,
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#371437"
+    },
+    {
+     "id": "tem",
+     "type": "texte",
+     "police": "cookie",
+     "couleur": "#290F29",
+     "lignes": 2,
+     "taille": 65.1,
+     "tailles": {
+      "en": 62.5,
+      "hu": 63.1,
+      "sr": 61.1,
+      "it": 65.1,
+      "ro": 65.1,
+      "pt-BR": 65.1,
+      "tr": 60.8
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.0,
+     "box": [
+      85,
+      534,
+      605,
+      131
+     ],
+     "etire": 0.963,
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#290F29"
+    },
+    {
+     "id": "telephone",
+     "type": "efface",
+     "lisse": true,
+     "box": [
+      694,
+      200,
+      282,
+      552
+     ]
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      714,
+      212,
+      250,
+      528
+     ]
+    },
+    {
+     "id": "pourquoi",
+     "type": "texte",
+     "police": "archivo",
+     "couleur": "#3A1438",
+     "lignes": 1,
+     "taille": 77.5,
+     "tailles": {
+      "en": 74.4,
+      "hu": 77.5,
+      "sr": 77.5,
+      "it": 77.5,
+      "ro": 77.5,
+      "pt-BR": 64.1,
+      "tr": 65.6
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      300,
+      763,
+      480,
+      78
+     ],
+     "etire": 0.854,
+     "lisse": true,
+     "efface": [
+      304,
+      778,
+      473,
+      71
+     ]
+    },
+    {
+     "id": "c0t",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#351234",
+     "lignes": 1,
+     "taille": 31.3,
+     "tailles": {
+      "en": 31.3,
+      "hu": 31.3,
+      "sr": 31.3,
+      "it": 31.3,
+      "ro": 31.3,
+      "pt-BR": 31.3,
+      "tr": 31.3
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      256,
+      967,
+      240,
+      32
+     ],
+     "etire": 0.931,
+     "lisse": true,
+     "efface": [
+      313,
+      965,
+      129,
+      42
+     ]
+    },
+    {
+     "id": "c0d",
+     "type": "texte",
+     "police": "montMoyen",
+     "couleur": "#251228",
+     "lignes": 3,
+     "taille": 22.9,
+     "tailles": {
+      "en": 22.9,
+      "hu": 22.9,
+      "sr": 22.9,
+      "it": 22.9,
+      "ro": 22.9,
+      "pt-BR": 22.9,
+      "tr": 22.9
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 1.157,
+     "box": [
+      256,
+      1018,
+      240,
+      78
+     ],
+     "etire": 0.927,
+     "lisse": true,
+     "efface": [
+      280,
+      1009,
+      197,
+      91
+     ]
+    },
+    {
+     "id": "c1t",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#341234",
+     "lignes": 1,
+     "taille": 31.0,
+     "tailles": {
+      "en": 31.0,
+      "hu": 31.0,
+      "sr": 31.0,
+      "it": 31.0,
+      "ro": 31.0,
+      "pt-BR": 31.0,
+      "tr": 31.0
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      530,
+      967,
+      238,
+      32
+     ],
+     "etire": 0.933,
+     "lisse": true,
+     "efface": [
+      555,
+      965,
+      200,
+      42
+     ]
+    },
+    {
+     "id": "c1d",
+     "type": "texte",
+     "police": "montMoyen",
+     "couleur": "#281429",
+     "lignes": 3,
+     "taille": 23.2,
+     "tailles": {
+      "en": 23.2,
+      "hu": 23.2,
+      "sr": 23.2,
+      "it": 23.2,
+      "ro": 23.2,
+      "pt-BR": 23.2,
+      "tr": 23.2
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 1.133,
+     "box": [
+      530,
+      1016,
+      238,
+      77
+     ],
+     "etire": 0.947,
+     "lisse": true,
+     "efface": [
+      558,
+      1007,
+      195,
+      86
+     ]
+    },
+    {
+     "id": "c2t",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#341234",
+     "lignes": 1,
+     "taille": 31.3,
+     "tailles": {
+      "en": 31.3,
+      "hu": 31.3,
+      "sr": 31.3,
+      "it": 31.3,
+      "ro": 31.3,
+      "pt-BR": 31.3,
+      "tr": 31.3
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      801,
+      967,
+      243,
+      32
+     ],
+     "etire": 0.935,
+     "lisse": true,
+     "efface": [
+      805,
+      965,
+      237,
+      42
+     ]
+    },
+    {
+     "id": "c2d",
+     "type": "texte",
+     "police": "montMoyen",
+     "couleur": "#241026",
+     "lignes": 3,
+     "taille": 23.4,
+     "tailles": {
+      "en": 23.4,
+      "hu": 23.4,
+      "sr": 23.4,
+      "it": 23.0,
+      "ro": 23.4,
+      "pt-BR": 23.4,
+      "tr": 23.4
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 1.151,
+     "box": [
+      801,
+      1017,
+      243,
+      79
+     ],
+     "etire": 0.95,
+     "lisse": true,
+     "efface": [
+      835,
+      1008,
+      182,
+      92
+     ]
+    },
+    {
+     "id": "c3t",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#321233",
+     "lignes": 1,
+     "taille": 31.0,
+     "tailles": {
+      "en": 31.0,
+      "hu": 31.0,
+      "sr": 31.0,
+      "it": 31.0,
+      "ro": 31.0,
+      "pt-BR": 31.0,
+      "tr": 31.0
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      256,
+      1212,
+      240,
+      32
+     ],
+     "etire": 0.95,
+     "lisse": true,
+     "efface": [
+      290,
+      1210,
+      184,
+      42
+     ]
+    },
+    {
+     "id": "c3d",
+     "type": "texte",
+     "police": "montMoyen",
+     "couleur": "#230F26",
+     "lignes": 3,
+     "taille": 23.4,
+     "tailles": {
+      "en": 23.4,
+      "hu": 23.4,
+      "sr": 23.4,
+      "it": 23.4,
+      "ro": 23.4,
+      "pt-BR": 23.4,
+      "tr": 21.8
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 1.054,
+     "box": [
+      256,
+      1269,
+      240,
+      74
+     ],
+     "lisse": true,
+     "efface": [
+      288,
+      1253,
+      192,
+      90
+     ]
+    },
+    {
+     "id": "c4t",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#351234",
+     "lignes": 1,
+     "taille": 31.3,
+     "tailles": {
+      "en": 31.3,
+      "hu": 31.3,
+      "sr": 31.3,
+      "it": 31.3,
+      "ro": 31.3,
+      "pt-BR": 31.3,
+      "tr": 31.3
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      530,
+      1212,
+      238,
+      32
+     ],
+     "lisse": true,
+     "efface": [
+      593,
+      1210,
+      123,
+      42
+     ]
+    },
+    {
+     "id": "c4d",
+     "type": "texte",
+     "police": "montMoyen",
+     "couleur": "#230E25",
+     "lignes": 3,
+     "taille": 23.7,
+     "tailles": {
+      "en": 23.7,
+      "hu": 23.7,
+      "sr": 23.7,
+      "it": 23.7,
+      "ro": 23.7,
+      "pt-BR": 23.7,
+      "tr": 23.7
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 1.161,
+     "box": [
+      530,
+      1262,
+      238,
+      80
+     ],
+     "etire": 0.958,
+     "lisse": true,
+     "efface": [
+      568,
+      1253,
+      163,
+      89
+     ]
+    },
+    {
+     "id": "c5t",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#331233",
+     "lignes": 1,
+     "taille": 31.0,
+     "tailles": {
+      "en": 31.0,
+      "hu": 31.0,
+      "sr": 31.0,
+      "it": 31.0,
+      "ro": 31.0,
+      "pt-BR": 31.0,
+      "tr": 31.0
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      801,
+      1211,
+      243,
+      32
+     ],
+     "etire": 0.925,
+     "lisse": true,
+     "efface": [
+      806,
+      1209,
+      237,
+      42
+     ]
+    },
+    {
+     "id": "c5d",
+     "type": "texte",
+     "police": "montMoyen",
+     "couleur": "#231025",
+     "lignes": 3,
+     "taille": 24.0,
+     "tailles": {
+      "en": 24.0,
+      "hu": 24.0,
+      "sr": 24.0,
+      "it": 24.0,
+      "ro": 24.0,
+      "pt-BR": 24.0,
+      "tr": 24.0
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 1.165,
+     "box": [
+      801,
+      1262,
+      243,
+      82
+     ],
+     "etire": 0.931,
+     "lisse": true,
+     "efface": [
+      807,
+      1253,
+      235,
+      94
+     ]
+    },
+    {
+     "id": "phrase",
+     "type": "texte",
+     "police": "cookie",
+     "couleur": "#230A26",
+     "lignes": 1,
+     "taille": 56.8,
+     "tailles": {
+      "en": 56.8,
+      "hu": 56.8,
+      "sr": 56.8,
+      "it": 56.8,
+      "ro": 56.8,
+      "pt-BR": 56.8,
+      "tr": 56.8
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      320,
+      1362,
+      720,
+      57
+     ],
+     "etire": 0.92,
+     "efface": [
+      326,
+      1382,
+      702,
+      64
+     ],
+     "fond": "#EADBF5"
+    },
+    {
+     "id": "i0",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#331532",
+     "lignes": 1,
+     "taille": 26.2,
+     "tailles": {
+      "en": 26.2,
+      "hu": 26.2,
+      "sr": 26.2,
+      "it": 26.2,
+      "ro": 26.2,
+      "pt-BR": 26.2,
+      "tr": 26.2
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      60,
+      1539,
+      165,
+      27
+     ],
+     "etire": 1.098,
+     "lisse": true,
+     "efface": [
+      92,
+      1536,
+      101,
+      38
+     ]
+    },
+    {
+     "id": "i1",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#331432",
+     "lignes": 1,
+     "taille": 26.2,
+     "tailles": {
+      "en": 26.2,
+      "hu": 26.2,
+      "sr": 26.2,
+      "it": 26.2,
+      "ro": 26.2,
+      "pt-BR": 26.2,
+      "tr": 26.2
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      260,
+      1539,
+      155,
+      27
+     ],
+     "lisse": true,
+     "efface": [
+      298,
+      1536,
+      76,
+      38
+     ]
+    },
+    {
+     "id": "i2",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#341532",
+     "lignes": 1,
+     "taille": 26.2,
+     "tailles": {
+      "en": 26.2,
+      "hu": 26.2,
+      "sr": 26.2,
+      "it": 26.2,
+      "ro": 26.2,
+      "pt-BR": 26.2,
+      "tr": 26.2
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      440,
+      1539,
+      200,
+      27
+     ],
+     "etire": 1.1,
+     "lisse": true,
+     "efface": [
+      466,
+      1536,
+      140,
+      38
+     ]
+    },
+    {
+     "id": "i3",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#32122F",
+     "lignes": 1,
+     "taille": 26.5,
+     "tailles": {
+      "en": 26.5,
+      "hu": 26.5,
+      "sr": 26.5,
+      "it": 26.5,
+      "ro": 26.5,
+      "pt-BR": 26.5,
+      "tr": 26.5
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      660,
+      1538,
+      182,
+      27
+     ],
+     "etire": 1.1,
+     "lisse": true,
+     "efface": [
+      693,
+      1536,
+      118,
+      38
+     ]
+    },
+    {
+     "id": "i4",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#311430",
+     "lignes": 1,
+     "taille": 26.5,
+     "tailles": {
+      "en": 26.5,
+      "hu": 26.5,
+      "sr": 26.5,
+      "it": 26.5,
+      "ro": 26.5,
+      "pt-BR": 26.5,
+      "tr": 26.5
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      862,
+      1538,
+      180,
+      27
+     ],
+     "etire": 1.1,
+     "lisse": true,
+     "efface": [
+      884,
+      1536,
+      136,
+      38
+     ]
+    },
+    {
+     "id": "b1",
+     "type": "texte",
+     "police": "montDemi",
+     "couleur": "#2C112F",
+     "lignes": 1,
+     "taille": 23.6,
+     "tailles": {
+      "en": 23.6,
+      "hu": 23.6,
+      "sr": 23.6,
+      "it": 23.6,
+      "ro": 23.6,
+      "pt-BR": 23.6,
+      "tr": 23.6
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      70,
+      1622,
+      940,
+      24
+     ],
+     "espacement": -0.036,
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#2C112F"
+    },
+    {
+     "id": "b2",
+     "type": "texte",
+     "police": "archivo",
+     "couleur": "#391339",
+     "lignes": 1,
+     "taille": 66.2,
+     "tailles": {
+      "en": 66.2,
+      "hu": 66.2,
+      "sr": 66.2,
+      "it": 66.2,
+      "ro": 66.2,
+      "pt-BR": 66.2,
+      "tr": 66.2
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      70,
+      1645,
+      940,
+      67
+     ],
+     "etire": 0.808,
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#391339"
+    }
+   ],
+   "en": {
+    "titre": "EAT WELL",
+    "sous": "TO FUEL THE MUSCLES YOU TRAIN",
+    "tem": "I really use the Calyra app:\none photo, and my meal is logged.",
+    "pourquoi": "WHAT IT SHOWS ME",
+    "c0t": "ONE PHOTO",
+    "c0d": "Of my plate, and\nthe meal is\nlogged.",
+    "c1t": "CALORIES",
+    "c1d": "Estimated for\nevery meal\nI eat.",
+    "c2t": "PROTEIN",
+    "c2d": "So I know if I\nate enough to\ntrain.",
+    "c3t": "MACROS",
+    "c3d": "Carbs and fat\nnext to my\nprotein.",
+    "c4t": "HISTORY",
+    "c4d": "Look back at\nevery meal\nI logged.",
+    "c5t": "MY WHOLE DAY",
+    "c5d": "All my meals\nin one place,\nday by day.",
+    "phrase": "Train your core, and feed it too.",
+    "i0": "DIARY",
+    "i1": "MEALS",
+    "i2": "PROGRESS",
+    "i3": "HISTORY",
+    "i4": "CALORIES",
+    "b1": "TRAIN. EAT. TRACK.",
+    "b2": "ENOUGH FOOD, STRONG CORE",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "titre": "EGYÉL JÓL",
+    "sous": "HOGY TÁPLÁLD AZ EDZETT IZMAID",
+    "tem": "A Calyra alkalmazást használom:\negy fotó, és rögzül az étkezés.",
+    "pourquoi": "AMIT MEGMUTAT",
+    "c0t": "EGY FOTÓ",
+    "c0d": "A tányéromról,\nés az étkezés\nrögzítve.",
+    "c1t": "KALÓRIA",
+    "c1d": "Minden étkezésem\nkalóriája\nmegbecsülve.",
+    "c2t": "FEHÉRJE",
+    "c2d": "Tudom, ettem-e\neleget az\nedzéshez.",
+    "c3t": "MAKRÓK",
+    "c3d": "Szénhidrát és\nzsír a fehérje\nmellett.",
+    "c4t": "ELŐZMÉNYEK",
+    "c4d": "Visszanézem\nminden rögzített\nétkezésem.",
+    "c5t": "AZ EGÉSZ NAPOM",
+    "c5d": "Minden étkezésem\negy helyen,\nnapról napra.",
+    "phrase": "Eddz a törzsedért, és tápláld is.",
+    "i0": "NAPLÓ",
+    "i1": "ÉTKEZÉS",
+    "i2": "FEJLŐDÉS",
+    "i3": "ELŐZMÉNY",
+    "i4": "KALÓRIA",
+    "b1": "EDZÉS. ÉTEL. NAPLÓ.",
+    "b2": "ELÉG ÉTEL, ERŐS TÖRZS",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "titre": "JEDI DOBRO",
+    "sous": "DA HRANIŠ MIŠIĆE KOJE TRENIRAŠ",
+    "tem": "Stvarno koristim aplikaciju Calyra:\njedna slika i obrok je upisan.",
+    "pourquoi": "ŠTA MI POKAZUJE",
+    "c0t": "JEDNA SLIKA",
+    "c0d": "Mog tanjira, i\nobrok je\nupisan.",
+    "c1t": "KALORIJE",
+    "c1d": "Procenjene za\nsvaki moj\nobrok.",
+    "c2t": "PROTEINI",
+    "c2d": "Znam da li sam\npojela dovoljno\nza trening.",
+    "c3t": "MAKROI",
+    "c3d": "Ugljeni hidrati\ni masti pored\nproteina.",
+    "c4t": "ISTORIJA",
+    "c4d": "Vidim svaki\nobrok koji sam\nupisala.",
+    "c5t": "CEO MOJ DAN",
+    "c5d": "Svi moji obroci\nna jednom mestu,\ndan po dan.",
+    "phrase": "Treniraj trup, ali ga i hrani.",
+    "i0": "DNEVNIK",
+    "i1": "OBROCI",
+    "i2": "NAPREDAK",
+    "i3": "ISTORIJA",
+    "i4": "KALORIJE",
+    "b1": "TRENING. HRANA. BELEŠKE.",
+    "b2": "DOVOLJNO HRANE, JAK TRUP",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "titre": "MANGIA BENE",
+    "sous": "PER NUTRIRE I MUSCOLI CHE ALLENI",
+    "tem": "Uso davvero l’app Calyra:\nuna foto e il pasto è registrato.",
+    "pourquoi": "COSA MI MOSTRA",
+    "c0t": "UNA FOTO",
+    "c0d": "Del mio piatto,\ne il pasto è\nregistrato.",
+    "c1t": "CALORIE",
+    "c1d": "Stimate per\nogni pasto\nche mangio.",
+    "c2t": "PROTEINE",
+    "c2d": "So se ho\nmangiato abbastanza\nper allenarmi.",
+    "c3t": "MACRO",
+    "c3d": "Carboidrati e\ngrassi accanto\nalle proteine.",
+    "c4t": "STORICO",
+    "c4d": "Rivedo ogni\npasto che ho\nregistrato.",
+    "c5t": "TUTTA LA GIORNATA",
+    "c5d": "Tutti i miei pasti\nin un posto,\ngiorno per giorno.",
+    "phrase": "Allena il core, e nutrilo anche.",
+    "i0": "DIARIO",
+    "i1": "PASTI",
+    "i2": "PROGRESSI",
+    "i3": "STORICO",
+    "i4": "CALORIE",
+    "b1": "ALLENATI. MANGIA. SEGNA.",
+    "b2": "CIBO GIUSTO, CORE FORTE",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "titre": "MĂNÂNCĂ BINE",
+    "sous": "PENTRU MUȘCHII PE CARE ÎI ANTRENEZI",
+    "tem": "Folosesc chiar aplicația Calyra:\no poză și masa e notată.",
+    "pourquoi": "CE ÎMI ARATĂ",
+    "c0t": "O POZĂ",
+    "c0d": "Cu farfuria, și\nmasa e\nnotată.",
+    "c1t": "CALORII",
+    "c1d": "Estimate pentru\nfiecare masă\npe care o mănânc.",
+    "c2t": "PROTEINE",
+    "c2d": "Știu dacă am\nmâncat destul\npentru antrenament.",
+    "c3t": "MACRO",
+    "c3d": "Carbohidrați și\ngrăsimi lângă\nproteine.",
+    "c4t": "ISTORIC",
+    "c4d": "Revăd fiecare\nmasă pe care\nam notat-o.",
+    "c5t": "TOATĂ ZIUA",
+    "c5d": "Toate mesele\nîntr-un loc,\nzi de zi.",
+    "phrase": "Antrenează-ți abdomenul și hrănește-l.",
+    "i0": "JURNAL",
+    "i1": "MESE",
+    "i2": "PROGRES",
+    "i3": "ISTORIC",
+    "i4": "CALORII",
+    "b1": "ANTRENEAZĂ. MĂNÂNCĂ. NOTEAZĂ.",
+    "b2": "HRANĂ DESTULĂ, ABDOMEN TARE",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "titre": "COMA BEM",
+    "sous": "PARA NUTRIR OS MÚSCULOS QUE TREINA",
+    "tem": "Eu uso mesmo o app Calyra:\numa foto e a refeição fica salva.",
+    "pourquoi": "O QUE ELE ME MOSTRA",
+    "c0t": "UMA FOTO",
+    "c0d": "Do meu prato,\ne a refeição\nfica salva.",
+    "c1t": "CALORIAS",
+    "c1d": "Estimadas em\ncada refeição\nque faço.",
+    "c2t": "PROTEÍNA",
+    "c2d": "Sei se comi\no suficiente\npara treinar.",
+    "c3t": "MACROS",
+    "c3d": "Carboidrato e\ngordura junto\nda proteína.",
+    "c4t": "HISTÓRICO",
+    "c4d": "Revejo cada\nrefeição que\nregistrei.",
+    "c5t": "MEU DIA TODO",
+    "c5d": "Todas as refeições\nnum só lugar,\ndia a dia.",
+    "phrase": "Treine o core e alimente seu corpo.",
+    "i0": "DIÁRIO",
+    "i1": "REFEIÇÕES",
+    "i2": "PROGRESSO",
+    "i3": "HISTÓRICO",
+    "i4": "CALORIAS",
+    "b1": "TREINE. COMA. ANOTE.",
+    "b2": "COMIDA SUFICIENTE, CORE FORTE",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "titre": "İYİ BESLEN",
+    "sous": "ÇALIŞTIRDIĞIN KASLARI BESLEMEK İÇİN",
+    "tem": "Calyra uygulamasını kullanıyorum:\nbir fotoğraf, öğünüm kayıtlı.",
+    "pourquoi": "BANA NE GÖSTERİYOR",
+    "c0t": "BİR FOTOĞRAF",
+    "c0d": "Tabağımın, ve\nöğün\nkaydedilir.",
+    "c1t": "KALORİ",
+    "c1d": "Yediğim her\növün için\ntahmin edilir.",
+    "c2t": "PROTEİN",
+    "c2d": "Antrenman için\nyeterince yedim mi,\nbilirim.",
+    "c3t": "MAKROLAR",
+    "c3d": "Proteinin\nyanında karbonhidrat\nve yağ.",
+    "c4t": "GEÇMİŞ",
+    "c4d": "Kaydettiğim\nher öğüne geri\ndönüp bakarım.",
+    "c5t": "BÜTÜN GÜNÜM",
+    "c5d": "Tüm öğünlerim\ntek bir yerde,\ngün gün.",
+    "phrase": "Karnını çalıştır, onu besle de.",
+    "i0": "GÜNLÜK",
+    "i1": "ÖĞÜNLER",
+    "i2": "İLERLEME",
+    "i3": "GEÇMİŞ",
+    "i4": "KALORİ",
+    "b1": "ÇALIŞ. YE. KAYDET.",
+    "b2": "YETERLİ YEMEK, GÜÇLÜ KARIN",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   }
+  },
+  {
+   "image": "images/siennes/7711431488163679519/4.jpg",
+   "zones": [
+    {
+     "id": "pied_fond",
+     "type": "efface",
+     "fond": "#F6F0FC",
+     "box": [
+      121,
+      1670,
+      854,
+      76
+     ]
+    },
+    {
+     "id": "sous_fond",
+     "type": "efface",
+     "fond": "#F6F0FC",
+     "box": [
+      248,
+      491,
+      587,
+      75
+     ]
+    },
+    {
+     "id": "titre_fond",
+     "type": "efface",
+     "fond": "#F6F0FC",
+     "box": [
+      115,
+      273,
+      857,
+      205
+     ]
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "archivo",
+     "couleur": "#2F0E2E",
+     "lignes": 2,
+     "taille": 101.1,
+     "tailles": {
+      "en": 101.1,
+      "hu": 101.1,
+      "sr": 101.1,
+      "it": 101.1,
+      "ro": 101.1,
+      "pt-BR": 101.1,
+      "tr": 101.1
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 1.021,
+     "box": [
+      60,
+      275,
+      960,
+      205
+     ],
+     "etire": 1.025,
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#2F0E2E"
+    },
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "cookie",
+     "couleur": "#270F27",
+     "lignes": 1,
+     "taille": 90.8,
+     "tailles": {
+      "en": 90.8,
+      "hu": 88.3,
+      "sr": 90.8,
+      "it": 90.8,
+      "ro": 90.8,
+      "pt-BR": 90.8,
+      "tr": 90.8
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      200,
+      465,
+      680,
+      91
+     ],
+     "etire": 0.845,
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#270F27"
+    },
+    {
+     "id": "h0",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#2A0C2B",
+     "lignes": 1,
+     "taille": 48.0,
+     "tailles": {
+      "en": 48.0,
+      "hu": 48.0,
+      "sr": 48.0,
+      "it": 43.8,
+      "ro": 40.9,
+      "pt-BR": 48.0,
+      "tr": 48.0
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      411,
+      634,
+      601,
+      49
+     ],
+     "etire": 0.975,
+     "lisse": true,
+     "efface": [
+      403,
+      635,
+      602,
+      65
+     ]
+    },
+    {
+     "id": "b0",
+     "type": "texte",
+     "police": "montMoyen",
+     "couleur": "#230B26",
+     "lignes": 2,
+     "taille": 33.3,
+     "tailles": {
+      "en": 33.3,
+      "hu": 33.3,
+      "sr": 33.3,
+      "it": 33.3,
+      "ro": 33.3,
+      "pt-BR": 31.8,
+      "tr": 33.3
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.23,
+     "box": [
+      413,
+      707,
+      599,
+      76
+     ],
+     "etire": 0.972,
+     "lisse": true,
+     "efface": [
+      405,
+      697,
+      590,
+      89
+     ]
+    },
+    {
+     "id": "h1",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#2A0C2B",
+     "lignes": 2,
+     "taille": 48.9,
+     "tailles": {
+      "en": 48.9,
+      "hu": 48.9,
+      "sr": 48.9,
+      "it": 48.9,
+      "ro": 48.9,
+      "pt-BR": 48.9,
+      "tr": 48.9
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.06,
+     "box": [
+      413,
+      882,
+      599,
+      102
+     ],
+     "lisse": true,
+     "efface": [
+      405,
+      874,
+      569,
+      108
+     ]
+    },
+    {
+     "id": "b1",
+     "type": "texte",
+     "police": "montMoyen",
+     "couleur": "#230B26",
+     "lignes": 2,
+     "taille": 33.3,
+     "tailles": {
+      "en": 33.3,
+      "hu": 33.3,
+      "sr": 33.3,
+      "it": 33.3,
+      "ro": 33.3,
+      "pt-BR": 33.3,
+      "tr": 33.3
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.153,
+     "box": [
+      414,
+      995,
+      598,
+      73
+     ],
+     "lisse": true,
+     "efface": [
+      406,
+      984,
+      563,
+      87
+     ]
+    },
+    {
+     "id": "h2",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#290B2A",
+     "lignes": 1,
+     "taille": 48.0,
+     "tailles": {
+      "en": 48.0,
+      "hu": 48.0,
+      "sr": 47.6,
+      "it": 44.4,
+      "ro": 48.0,
+      "pt-BR": 48.0,
+      "tr": 48.0
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      414,
+      1141,
+      598,
+      49
+     ],
+     "lisse": true,
+     "efface": [
+      406,
+      1143,
+      488,
+      64
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "texte",
+     "police": "montMoyen",
+     "couleur": "#230A26",
+     "lignes": 3,
+     "taille": 33.3,
+     "tailles": {
+      "en": 33.3,
+      "hu": 33.3,
+      "sr": 33.3,
+      "it": 33.3,
+      "ro": 33.3,
+      "pt-BR": 33.3,
+      "tr": 33.3
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.175,
+     "box": [
+      413,
+      1213,
+      599,
+      113
+     ],
+     "etire": 0.978,
+     "lisse": true,
+     "efface": [
+      405,
+      1203,
+      593,
+      120
+     ]
+    },
+    {
+     "id": "h3",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#2A0C2C",
+     "lignes": 1,
+     "taille": 50.0,
+     "tailles": {
+      "en": 50.0,
+      "hu": 47.7,
+      "sr": 48.2,
+      "it": 50.0,
+      "ro": 50.0,
+      "pt-BR": 50.0,
+      "tr": 50.0
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      414,
+      1415,
+      598,
+      51
+     ],
+     "lisse": true,
+     "efface": [
+      406,
+      1416,
+      555,
+      65
+     ]
+    },
+    {
+     "id": "b3",
+     "type": "texte",
+     "police": "montMoyen",
+     "couleur": "#240B27",
+     "lignes": 2,
+     "taille": 34.3,
+     "tailles": {
+      "en": 34.3,
+      "hu": 34.3,
+      "sr": 34.3,
+      "it": 31.5,
+      "ro": 30.0,
+      "pt-BR": 28.9,
+      "tr": 34.3
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.182,
+     "box": [
+      413,
+      1489,
+      599,
+      76
+     ],
+     "etire": 0.949,
+     "lisse": true,
+     "efface": [
+      405,
+      1479,
+      577,
+      83
+     ]
+    },
+    {
+     "id": "pied",
+     "type": "texte",
+     "police": "cookie",
+     "couleur": "#76538D",
+     "lignes": 1,
+     "taille": 62.5,
+     "tailles": {
+      "en": 62.5,
+      "hu": 62.5,
+      "sr": 62.5,
+      "it": 62.5,
+      "ro": 51.7,
+      "pt-BR": 62.5,
+      "tr": 54.8
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      110,
+      1655,
+      880,
+      63
+     ],
+     "etire": 0.91,
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#76538D"
+    }
+   ],
+   "en": {
+    "titre": "What actually flattens\nyour stomach",
+    "sous": "It's not the exercise alone.",
+    "h0": "Core training builds the muscle",
+    "b0": "It strengthens and tightens what's\nunderneath, which is real progress.",
+    "h1": "Visibility depends on overall\nfat levels",
+    "b1": "No single exercise burns fat from\none specific area.",
+    "h2": "Daily movement adds up",
+    "b2": "Walking and staying active support\nthe calorie balance that reveals\ndefinition.",
+    "h3": "Consistency beats intensity",
+    "b3": "A routine you repeat for months\nworks better than one hard week.",
+    "pied": "Train your core because it's strong, not just to see it."
+   },
+   "hu": {
+    "titre": "Mitől lesz tényleg\nlaposabb a hasad",
+    "sous": "Nem csak a gyakorlaton múlik.",
+    "h0": "A törzsedzés izmot épít",
+    "b0": "Erősíti és feszesíti, ami alatta van,\nés ez valódi fejlődés.",
+    "h1": "A láthatóság a teljes\nzsírszinttől függ",
+    "b1": "Egyetlen gyakorlat sem éget zsírt\negy adott helyről.",
+    "h2": "A napi mozgás összeadódik",
+    "b2": "A séta és az aktív nap segíti\nazt a kalóriaegyensúlyt, ami\nláthatóvá teszi a formát.",
+    "h3": "A kitartás legyőzi az intenzitást",
+    "b3": "A hónapokig ismételt rutin\ntöbbet ér egy kemény hétnél.",
+    "pied": "Eddz a törzsedért, mert erős, ne csak a látványért."
+   },
+   "sr": {
+    "titre": "Šta stvarno čini\nstomak ravnijim",
+    "sous": "Nije samo do vežbe.",
+    "h0": "Trening trupa gradi mišić",
+    "b0": "Jača i zateže ono što je ispod,\na to je pravi napredak.",
+    "h1": "Vidljivost zavisi od ukupnog\nnivoa masti",
+    "b1": "Nijedna vežba ne topi salo\nsa jednog određenog mesta.",
+    "h2": "Svakodnevno kretanje se sabira",
+    "b2": "Šetnja i aktivnost pomažu\nkalorijski balans koji\notkriva definiciju.",
+    "h3": "Doslednost pobeđuje intenzitet",
+    "b3": "Rutina koju ponavljaš mesecima\nradi bolje od jedne teške nedelje.",
+    "pied": "Treniraj trup jer je jak, ne samo da bi se video."
+   },
+   "it": {
+    "titre": "Cosa appiattisce\ndavvero la pancia",
+    "sous": "Non è solo l’esercizio.",
+    "h0": "Allenare il core costruisce muscolo",
+    "b0": "Rinforza e tonifica ciò che c’è sotto,\ned è un vero progresso.",
+    "h1": "Vederlo dipende dal grasso\ncorporeo totale",
+    "b1": "Nessun esercizio brucia grasso\nda una zona precisa.",
+    "h2": "Il movimento di ogni giorno conta",
+    "b2": "Camminare e stare attiva aiuta\nil bilancio calorico che mostra\nla definizione.",
+    "h3": "La costanza batte l’intensità",
+    "b3": "Una routine ripetuta per mesi\nfunziona meglio di una settimana dura.",
+    "pied": "Allena il core perché è forte, non solo per vederlo."
+   },
+   "ro": {
+    "titre": "Ce îți aplatizează\ncu adevărat burta",
+    "sous": "Nu e doar exercițiul.",
+    "h0": "Antrenamentul construiește mușchiul",
+    "b0": "Întărește și tonifiază ce e dedesubt,\niar asta e progres real.",
+    "h1": "Vizibilitatea depinde de\ngrăsimea totală",
+    "b1": "Niciun exercițiu nu arde grăsime\ndintr-o singură zonă.",
+    "h2": "Mișcarea zilnică se adună",
+    "b2": "Mersul și o zi activă susțin\nbalanța calorică ce scoate\nla iveală definiția.",
+    "h3": "Constanța bate intensitatea",
+    "b3": "O rutină repetată luni la rând\nmerge mai bine decât o săptămână grea.",
+    "pied": "Antrenează-ți abdomenul ca să fie puternic, nu doar să se vadă."
+   },
+   "pt-BR": {
+    "titre": "O que realmente\nachata a barriga",
+    "sous": "Não é só o exercício.",
+    "h0": "Treinar o core constrói músculo",
+    "b0": "Fortalece e firma o que está por baixo,\no que é progresso de verdade.",
+    "h1": "Aparecer depende da gordura\ncorporal total",
+    "b1": "Nenhum exercício queima gordura\nde uma área específica.",
+    "h2": "O movimento diário se soma",
+    "b2": "Caminhar e ficar ativa ajuda\no balanço calórico que revela\na definição.",
+    "h3": "Constância vence intensidade",
+    "b3": "Uma rotina repetida por meses\nfunciona melhor que uma semana pesada.",
+    "pied": "Treine o core para ser forte, não só para aparecer."
+   },
+   "tr": {
+    "titre": "Karnını gerçekten\nne düzleştirir",
+    "sous": "Mesele sadece egzersiz değil.",
+    "h0": "Karın antrenmanı kas yapar",
+    "b0": "Alttakini güçlendirir ve sıkılaştırır,\nbu da gerçek bir ilerlemedir.",
+    "h1": "Görünmesi toplam yağ\noranına bağlı",
+    "b1": "Hiçbir egzersiz tek bir bölgeden\nyağ yakmaz.",
+    "h2": "Günlük hareket birikir",
+    "b2": "Yürümek ve aktif kalmak,\ntanımı ortaya çıkaran kalori\ndengesine destek olur.",
+    "h3": "İstikrar yoğunluğu yener",
+    "b3": "Aylarca tekrarladığın bir rutin,\ntek bir zor haftadan iyidir.",
+    "pied": "Karnını güçlü olsun diye çalıştır, sadece görünsün diye değil."
+   }
+  },
+  {
+   "image": "images/siennes/7711431488163679519/5.jpg",
+   "zones": [
+    {
+     "id": "pied_fond",
+     "type": "efface",
+     "fond": "#F6F0FC",
+     "box": [
+      246,
+      1691,
+      588,
+      62
+     ]
+    },
+    {
+     "id": "sous_fond",
+     "type": "efface",
+     "fond": "#F6EFFC",
+     "box": [
+      177,
+      381,
+      735,
+      76
+     ]
+    },
+    {
+     "id": "titre_fond",
+     "type": "efface",
+     "fond": "#F7EFFC",
+     "box": [
+      108,
+      261,
+      867,
+      108
+     ]
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "archivo",
+     "couleur": "#371539",
+     "lignes": 1,
+     "taille": 110.8,
+     "tailles": {
+      "en": 110.8,
+      "hu": 110.8,
+      "sr": 83.8,
+      "it": 110.8,
+      "ro": 86.8,
+      "pt-BR": 110.8,
+      "tr": 95.5
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      60,
+      234,
+      960,
+      111
+     ],
+     "etire": 0.955,
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#371539"
+    },
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "cookie",
+     "couleur": "#2C152D",
+     "lignes": 1,
+     "taille": 62.5,
+     "tailles": {
+      "en": 62.5,
+      "hu": 62.5,
+      "sr": 62.5,
+      "it": 62.5,
+      "ro": 62.5,
+      "pt-BR": 62.5,
+      "tr": 62.5
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      100,
+      366,
+      880,
+      63
+     ],
+     "etire": 0.909,
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#2C152D"
+    },
+    {
+     "id": "j0",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#331436",
+     "lignes": 1,
+     "taille": 54.2,
+     "tailles": {
+      "en": 54.2,
+      "hu": 54.2,
+      "sr": 54.2,
+      "it": 54.2,
+      "ro": 54.2,
+      "pt-BR": 54.2,
+      "tr": 54.2
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      143,
+      475,
+      377,
+      55
+     ],
+     "etire": 1.083,
+     "lisse": true,
+     "efface": [
+      135,
+      477,
+      214,
+      61
+     ]
+    },
+    {
+     "id": "p0",
+     "type": "texte",
+     "police": "montMoyen",
+     "couleur": "#2A112D",
+     "lignes": 5,
+     "taille": 32.2,
+     "tailles": {
+      "en": 32.2,
+      "hu": 31.3,
+      "sr": 31.9,
+      "it": 32.2,
+      "ro": 28.5,
+      "pt-BR": 29.8,
+      "tr": 32.2
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.141,
+     "box": [
+      693,
+      565,
+      347,
+      181
+     ],
+     "lisse": true,
+     "efface": [
+      685,
+      556,
+      301,
+      193
+     ]
+    },
+    {
+     "id": "j1",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#331435",
+     "lignes": 1,
+     "taille": 55.4,
+     "tailles": {
+      "en": 55.4,
+      "hu": 55.4,
+      "sr": 55.4,
+      "it": 55.4,
+      "ro": 55.4,
+      "pt-BR": 55.4,
+      "tr": 55.4
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      141,
+      808,
+      329,
+      56
+     ],
+     "etire": 1.1,
+     "lisse": true,
+     "efface": [
+      133,
+      810,
+      310,
+      62
+     ]
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "police": "montMoyen",
+     "couleur": "#2A0F2D",
+     "lignes": 4,
+     "taille": 31.7,
+     "tailles": {
+      "en": 31.7,
+      "hu": 29.6,
+      "sr": 28.3,
+      "it": 28.8,
+      "ro": 29.6,
+      "pt-BR": 31.7,
+      "tr": 27.9
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.178,
+     "box": [
+      695,
+      873,
+      345,
+      146
+     ],
+     "etire": 1.039,
+     "lisse": true,
+     "efface": [
+      687,
+      863,
+      338,
+      159
+     ]
+    },
+    {
+     "id": "j2",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#341436",
+     "lignes": 1,
+     "taille": 53.7,
+     "tailles": {
+      "en": 53.7,
+      "hu": 53.7,
+      "sr": 53.7,
+      "it": 53.7,
+      "ro": 53.7,
+      "pt-BR": 53.7,
+      "tr": 53.7
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      144,
+      1121,
+      376,
+      54
+     ],
+     "etire": 1.087,
+     "lisse": true,
+     "efface": [
+      136,
+      1124,
+      182,
+      60
+     ]
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "police": "montMoyen",
+     "couleur": "#2A112E",
+     "lignes": 5,
+     "taille": 32.3,
+     "tailles": {
+      "en": 32.3,
+      "hu": 31.6,
+      "sr": 32.3,
+      "it": 32.3,
+      "ro": 28.8,
+      "pt-BR": 29.8,
+      "tr": 27.9
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.154,
+     "box": [
+      694,
+      1174,
+      346,
+      183
+     ],
+     "lisse": true,
+     "efface": [
+      686,
+      1164,
+      331,
+      196
+     ]
+    },
+    {
+     "id": "repos",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#331336",
+     "lignes": 1,
+     "taille": 56.2,
+     "tailles": {
+      "en": 56.2,
+      "hu": 56.2,
+      "sr": 56.2,
+      "it": 56.2,
+      "ro": 56.2,
+      "pt-BR": 56.2,
+      "tr": 56.2
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      110,
+      1500,
+      860,
+      57
+     ],
+     "etire": 1.1,
+     "lisse": true,
+     "efface": [
+      142,
+      1505,
+      804,
+      66
+     ]
+    },
+    {
+     "id": "repos2",
+     "type": "texte",
+     "police": "montMoyen",
+     "couleur": "#2E1331",
+     "lignes": 1,
+     "taille": 34.7,
+     "tailles": {
+      "en": 34.7,
+      "hu": 34.7,
+      "sr": 34.7,
+      "it": 27.5,
+      "ro": 32.6,
+      "pt-BR": 30.2,
+      "tr": 33.3
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      200,
+      1581,
+      680,
+      35
+     ],
+     "etire": 1.051,
+     "lisse": true,
+     "efface": [
+      248,
+      1582,
+      586,
+      49
+     ]
+    },
+    {
+     "id": "pied",
+     "type": "texte",
+     "police": "cookie",
+     "couleur": "#9879B3",
+     "lignes": 1,
+     "taille": 48.4,
+     "tailles": {
+      "en": 48.4,
+      "hu": 48.4,
+      "sr": 48.4,
+      "it": 48.4,
+      "ro": 48.4,
+      "pt-BR": 48.4,
+      "tr": 48.4
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      180,
+      1681,
+      720,
+      49
+     ],
+     "etire": 1.05,
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#9879B3"
+    }
+   ],
+   "en": {
+    "titre": "A simple week to start",
+    "sous": "Two or three core days, and rest in between.",
+    "j0": "MONDAY",
+    "p0": "Forearm plank or\ncable crunch,\nbicycle crunch or\ncable woodchop,\ndead bug.",
+    "j1": "WEDNESDAY",
+    "p1": "Lying leg raise or\nhanging knee raise,\nRussian twist,\nplank.",
+    "j2": "FRIDAY",
+    "p2": "Cable crunch or\nbicycle crunch,\ncable woodchop or\nRussian twist,\ndead bug.",
+    "repos": "TUESDAY, THURSDAY, WEEKEND:",
+    "repos2": "rest, a walk or easy movement.",
+    "pied": "Consistency beats a perfect ab workout."
+   },
+   "hu": {
+    "titre": "Egy egyszerű kezdő hét",
+    "sous": "Két-három törzsnap, közte pihenő.",
+    "j0": "HÉTFŐ",
+    "p0": "Alkarplank vagy\nkábeles hasprés,\nbicikliző hasprés vagy\nkábeles favágó,\ndead bug.",
+    "j1": "SZERDA",
+    "p1": "Fekvő lábemelés vagy\nfüggő térdemelés,\norosz csavarás,\nplank.",
+    "j2": "PÉNTEK",
+    "p2": "Kábeles hasprés vagy\nbicikliző hasprés,\nkábeles favágó vagy\norosz csavarás,\ndead bug.",
+    "repos": "KEDD, CSÜTÖRTÖK, HÉTVÉGE:",
+    "repos2": "pihenő, séta vagy könnyű mozgás.",
+    "pied": "A kitartás többet ér egy tökéletes hasedzésnél."
+   },
+   "sr": {
+    "titre": "Jednostavna nedelja za početak",
+    "sous": "Dva ili tri dana za trup, pa dan odmora.",
+    "j0": "PONEDELJAK",
+    "p0": "Plank na laktovima ili\ntrbušnjaci na sajli,\nbicikl trbušnjaci ili\ndrvoseča na sajli,\ndead bug.",
+    "j1": "SREDA",
+    "p1": "Ležeće podizanje nogu\nili kolena u visu,\nruski uvrtaj,\nplank.",
+    "j2": "PETAK",
+    "p2": "Trbušnjaci na sajli ili\nbicikl trbušnjaci,\ndrvoseča na sajli ili\nruski uvrtaj,\ndead bug.",
+    "repos": "UTORAK, ČETVRTAK, VIKEND:",
+    "repos2": "odmor, šetnja ili lagano kretanje.",
+    "pied": "Doslednost je važnija od savršenog treninga."
+   },
+   "it": {
+    "titre": "La tua prima settimana",
+    "sous": "Due o tre giorni di core, con riposo in mezzo.",
+    "j0": "LUNEDÌ",
+    "p0": "Plank avambracci o\ncrunch al cavo,\ncrunch bicicletta o\nwoodchop al cavo,\ndead bug.",
+    "j1": "MERCOLEDÌ",
+    "p1": "Alzate gambe a terra o\nginocchia alla sbarra,\nRussian twist,\nplank.",
+    "j2": "VENERDÌ",
+    "p2": "Crunch al cavo o\ncrunch bicicletta,\nwoodchop al cavo o\nRussian twist,\ndead bug.",
+    "repos": "MARTEDÌ, GIOVEDÌ, WEEKEND:",
+    "repos2": "riposo, una passeggiata o movimento leggero.",
+    "pied": "La costanza batte l’allenamento perfetto."
+   },
+   "ro": {
+    "titre": "O săptămână simplă de început",
+    "sous": "Două sau trei zile de abdomen, cu pauză între ele.",
+    "j0": "LUNI",
+    "p0": "Planșă pe coate sau\nabdomene la cablu,\nabdomene bicicletă sau\nwoodchop la cablu,\ndead bug.",
+    "j1": "MIERCURI",
+    "p1": "Ridicări din culcat sau\ngenunchi la bară,\nrăsuciri rusești,\nplanșă.",
+    "j2": "VINERI",
+    "p2": "Abdomene la cablu sau\nabdomene bicicletă,\nwoodchop la cablu sau\nrăsuciri rusești,\ndead bug.",
+    "repos": "MARȚI, JOI, WEEKEND:",
+    "repos2": "odihnă, o plimbare sau mișcare ușoară.",
+    "pied": "Constanța bate antrenamentul perfect."
+   },
+   "pt-BR": {
+    "titre": "Sua primeira semana",
+    "sous": "Dois ou três dias de core, com descanso no meio.",
+    "j0": "SEGUNDA",
+    "p0": "Prancha frontal ou\nabdominal no cabo,\nabdominal bicicleta ou\nlenhador no cabo,\ndead bug.",
+    "j1": "QUARTA",
+    "p1": "Elevação deitada ou\njoelhos na barra,\ngiro russo,\nprancha.",
+    "j2": "SEXTA",
+    "p2": "Abdominal no cabo ou\nabdominal bicicleta,\nlenhador no cabo ou\ngiro russo,\ndead bug.",
+    "repos": "TERÇA, QUINTA, FIM DE SEMANA:",
+    "repos2": "descanso, caminhada ou movimento leve.",
+    "pied": "Constância vence o treino de abdômen perfeito."
+   },
+   "tr": {
+    "titre": "Başlamak için basit bir hafta",
+    "sous": "İki üç karın günü, arada dinlenme.",
+    "j0": "PAZARTESİ",
+    "p0": "Ön kol plank ya da\nkablo mekik,\nbisiklet mekik ya da\nkablo odun kesme,\ndead bug.",
+    "j1": "ÇARŞAMBA",
+    "p1": "Yatarak bacak kaldırma\nya da asılı diz çekme,\nRussian twist,\nplank.",
+    "j2": "CUMA",
+    "p2": "Kablo mekik ya da\nbisiklet mekik,\nkablo odun kesme ya da\nRussian twist,\ndead bug.",
+    "repos": "SALI, PERŞEMBE, HAFTA SONU:",
+    "repos2": "dinlenme, yürüyüş ya da hafif hareket.",
+    "pied": "İstikrar, kusursuz bir karın antrenmanını yener."
+   }
+  }
+ ]
+}

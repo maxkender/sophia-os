@@ -467,6 +467,8 @@ export const fr = {
               liens_a_verifier: "{{n}} lien(s) pas encore vérifié(s).",
               vues_baisse: "Vues en baisse depuis 2 semaines.",
               message_traite: "A écrit cette semaine (traité par l'OS).",
+              fantome_a: "Fantôme depuis le {{depuis}} : a reçu {{n}} post(s), n'en a publié aucun.",
+              fantome_b: "Fantôme depuis le {{depuis}} : n'a jamais reçu de post (pas démarré).",
             },
             propositions: { kill: "Kill", keep: "Keep", double: "Double", recreate: "Recreate", repondre: "Répondre", reporter: "Reporter" },
             raisons: {
@@ -476,6 +478,9 @@ export const fr = {
               liens_introuvables: "vérifier les liens avec le posteur", sans_contrat: "relier le contrat d'abord (Kill bloqué)",
               message_recu: "répondre au message", surveiller: "petit signal, rien à faire", confiance: "de confiance",
               controle_samedi: "contrôle du samedi",
+              fantome_a: "fantôme : rien publié depuis son départ",
+              fantome_b: "fantôme : revient seul s'il démarre",
+              fantome_garde: "fantôme gardé il y a moins de 14 jours",
             },
           },
           samedi: {
@@ -497,7 +502,7 @@ export const fr = {
             },
             filtreDecision: { titre: "Filtrer par décision", toutes: "Toutes les décisions", preparees: "Préparées avant samedi ({{n}})" },
             autre: "Autre…",
-            onglets: { recrues: "Recrues de la cohorte qui arrive ({{n}})", premiere: "1re semaine ({{n}})", anciens: "Anciens ({{n}})", tous: "Tous ({{n}})" },
+            onglets: { recrues: "Recrues de la cohorte qui arrive ({{n}})", premiere: "1re semaine ({{n}})", anciens: "Anciens ({{n}})", fantomes: "Fantômes ({{n}})", tous: "Tous ({{n}})" },
             ongletsAria: "Comptes affichés",
             tousLesComptes: "Tous les comptes ({{n}})",
             aVenir: "Cohorte qui arrive : Keep. Son warm-up est vérifié le dimanche soir (Dimanche : warm-up) ; « Valider » n'y touche pas.",
@@ -1215,6 +1220,7 @@ export const fr = {
       raisons: {
         absent: "posts manqués",
         premiere_semaine: "1re semaine",
+        fantome: "fantôme",
         manuel: "à la main",
         je_ne_veux_plus: "a demandé à arrêter",
         desactive: "désactivé",
@@ -2896,6 +2902,7 @@ export const fr = {
         doubler: "Bonne semaine : assez de bons posts, presque aucun post manqué, et un seul compte.",
         absent: "Absent : trop de posts manqués ou sans lien du lundi au vendredi. À vérifier avec le HM : le poster a peut-être posté sans coller ses liens.",
         inactif: "Inactif : marqué par l'agent de 7 h (aucun post depuis plusieurs jours et des nudges sans réponse, voir la page Inactifs).",
+        fantome: "Fantôme : compte mis de côté le mercredi (aucun post publié depuis son départ). Kill le coupe pour de bon (arrêt normal) ; Garder le laisse fantôme, il revient seul s'il publie.",
       },
       motifs: { reveil: "réveil", surveiller: "à surveiller", discipline: "discipline" },
       periodeValeur: "du {{du}} au {{au}}",
@@ -3120,6 +3127,7 @@ export const fr = {
         doubler: "bonne semaine",
         absent: "absent",
         inactif: "inactif",
+        fantome: "fantôme",
       },
       systeme: "système",
       semaine: {
@@ -5672,6 +5680,7 @@ export const fr = {
       raison: {
         inactif: "aucun post depuis lundi · message du mercredi {{date}} · rien depuis",
         inactifSansMessage: "aucun post depuis lundi · rien depuis",
+        fantome: "fantôme depuis le {{date}} · aucun post publié",
         absent: "{{manques}} posts manqués sur {{attendus}}",
         premiere: "{{n}} posts, aucun au-dessus de {{vues}} vues",
         premiereSansVues: "{{n}} posts, aucune vue mesurée",
@@ -7218,8 +7227,26 @@ export const fr = {
       sansCompte: "aucun compte",
       sansHandle: "compte sans @",
     },
+    fantomes: {
+      badge: "Fantôme",
+      reactiver: "Réactiver",
+      aide: {
+        assigne_sans_post:
+          "Fantôme depuis le mercredi {{date}} : a reçu des posts sans en publier aucun. Mis de côté (plus de posts, hors des pods et des stats), contrat ouvert : il revient s'il publie, sinon le Kill du samedi décide.",
+        jamais_demarre:
+          "Fantôme depuis le mercredi {{date}} : n'a jamais reçu de post (warm-up pas fini). Mis de côté (plus de posts, hors des pods et des stats), contrat ouvert : il revient si son dossier est prêt ou son départ reporté, sinon le Kill du samedi décide.",
+      },
+    },
+    fantomesPosteur: {
+      titre: "Ton compte {{handle}} est en pause",
+      texte: "Rien n'a été publié sur ce compte depuis ton démarrage, alors on l'a mis en pause. Toujours partant ? Appuie sur le bouton pour le remettre en route.",
+      bouton: "Je suis là, désolé, je peux commencer",
+      revenu: "Bon retour ! Ton compte est de nouveau actif : tes posts apparaîtront ici.",
+      coupe: "Ce compte a été arrêté samedi et ne peut pas revenir. Écris-nous dans Help.",
+      erreur: "Ça n'a pas marché. Réessaie, ou écris-nous dans Help.",
+    },
     etapes: {
-      legende: "Étapes : Account not created → Not warming up → Warming up → Ready → Posting · week N (Inactive : plus de 4 jours sans post) → Stopped / Dormant",
+      legende: "Étapes : Account not created → Not warming up → Warming up → Ready → Posting · week N (Inactive : plus de 4 jours sans post) → Fantôme (mis de côté le mercredi, rien publié) → Stopped / Dormant",
       filtre: "Étapes",
       filtreMultiAide: "Choisis une ou plusieurs étapes ; aucune = toutes. Dormant et Stopped vont chercher dans l'Archive.",
       not_created: "Account not created",
@@ -7234,6 +7261,8 @@ export const fr = {
       warmingRestant: "Warming up · {{temps}} left",
       tempsJours: "{{j}}d {{h}}h",
       tempsHeures: "{{h}}h",
+      ghost: "Fantôme",
+      ghostDepuis: "Fantôme · depuis le {{date}}",
       dormant: "Dormant",
       stopped: "Stopped",
       compteurs: {
@@ -7243,6 +7272,7 @@ export const fr = {
         ready: "{{n}} ready",
         posting: "{{n}} posting",
         inactive: "{{n}} inactive",
+        ghost: "{{n}} fantômes",
         dormant: "{{n}} dormant",
         stopped: "{{n}} stopped",
       },
@@ -11186,7 +11216,7 @@ export const fr = {
       mesVide: "Aucune proposition pour l’instant.",
       dashTitre: "Parrainage créateur",
       dashCorps:
-        "Recommande quelqu’un pour devenir créateur. S’il ou elle termine sa première semaine de posts, tu reçois 5 $. 10 personnes = 50 $.",
+        "Recommande quelqu’un pour devenir créateur. S’il ou elle termine sa première semaine de posts, tu reçois {{montant}} $. 10 personnes = {{total}} $.",
       dashLien: "Ouvrir le parrainage →",
       parrain: "Recommandé par",
       recuLe: "Reçu le",

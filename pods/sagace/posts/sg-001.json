@@ -25,7 +25,8 @@
   "sr": "Veštine 10/10 koje treba naučiti pre 20.",
   "da": "10/10 færdigheder at lære før du fylder 20",
   "el": "Δεξιότητες 10/10 να μάθεις πριν τα 20",
-  "sk": "Zručnosti 10/10, ktoré sa naučiť pred dvadsiatkou"
+  "sk": "Zručnosti 10/10, ktoré sa naučiť pred dvadsiatkou",
+  "fi": "10/10-taidot, jotka kannattaa oppia ennen 20 vuoden ikää"
  },
  "legendes": {
   "fr": "Compétence 10/10 à apprendre avant 20 ans #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -46,7 +47,8 @@
   "sr": "Veštine 10/10 koje treba naučiti pre 20. #učinatiktoku #samorazvoj #veštine",
   "da": "10/10 færdigheder at lære før du fylder 20 #lærpåtiktok #selvudvikling #færdigheder",
   "el": "Δεξιότητες 10/10 να μάθεις πριν τα 20 #μάθεστοtiktok #αυτοβελτίωση #δεξιότητες",
-  "sk": "Zručnosti 10/10, ktoré sa naučiť pred dvadsiatkou #učímesanatiktoku #osobnýrozvoj #zručnosti"
+  "sk": "Zručnosti 10/10, ktoré sa naučiť pred dvadsiatkou #učímesanatiktoku #osobnýrozvoj #zručnosti",
+  "fi": "10/10-taidot, jotka kannattaa oppia ennen 20 vuoden ikää #opitiktokissa #itsensäkehittäminen #taidot"
  },
  "musique": {
   "titre": "original sound - rithu",
@@ -470,6 +472,28 @@
      },
      {
       "t": "20",
+      "cap": 169
+     }
+    ]
+   },
+   "fi": {
+    "lignes": [
+     {
+      "t": "TAIDOT,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "JOTKA OPPIA",
+      "cap": 93
+     },
+     {
+      "t": "ENNEN",
+      "couleur": "brun",
+      "cap": 283
+     },
+     {
+      "t": "20:TÄ",
       "cap": 169
      }
     ]
@@ -913,6 +937,29 @@
     "sous": [
      "1 hodina učenia"
     ]
+   },
+   "fi": {
+    "titre": [
+     [
+      {
+       "t": "HALLITSE",
+       "couleur": "#d0a239"
+      }
+     ],
+     "RAHOJASI"
+    ],
+    "video": {
+     "id": "UTkVFjanzIc",
+     "titre": "TULEVAISUUS & RAHA I Kuinka hallita massin käyttöö?",
+     "chaine": "Poikien Puhelin",
+     "vues": "2,3 t. katselukertaa",
+     "date": "6 vuotta sitten",
+     "duree": "1:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kJ7o2PGy1TDFuXTrkbZptM6IzTGOzD8-vbNlXFjZFug-Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tunti opetteluun"
+    ]
    }
   },
   {
@@ -1353,6 +1400,29 @@
     "sous": [
      "2 hodiny učenia"
     ]
+   },
+   "fi": {
+    "titre": [
+     [
+      {
+       "t": "OPI",
+       "couleur": "#66696f"
+      }
+     ],
+     "OPPIMAAN"
+    ],
+    "video": {
+     "id": "uDtuENB2r3A",
+     "titre": "Näin opit muistamaan asioita nopeammin I Feynmanin tekniikka",
+     "chaine": "Yle Areena",
+     "vues": "9,4 t. katselukertaa",
+     "date": "7 vuotta sitten",
+     "duree": "1:53",
+     "avatar": "https://yt3.ggpht.com/AMu3nilefIIOIal_2TggMmAdLlw2jkR1nJLYBBr3OhL_TItQFmL9fyIi9CBkIBofNYvwuynGsw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 tuntia opetteluun"
+    ]
    }
   },
   {
@@ -1755,6 +1825,27 @@
     },
     "sous": [
      "5 min denne"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "KARTUTA",
+     [
+      {
+       "t": "YLEISSIVISTYSTÄ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lyhyitä oppitunteja",
+      "oikeilta opettajilta."
+     ]
+    },
+    "sous": [
+     "5 min päivässä"
     ]
    }
   },
@@ -2196,6 +2287,29 @@
     "sous": [
      "2-3 hodiny učenia"
     ]
+   },
+   "fi": {
+    "titre": [
+     "MITEN",
+     [
+      {
+       "t": "NEUVOTELLA",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "aGgEHs3Ibo8",
+     "titre": "Palkkaneuvottelu #2: Miten saada haluamansa palkka?⎪Duunitori",
+     "chaine": "Duunitori",
+     "vues": "2,1 t. katselukertaa",
+     "date": "7 vuotta sitten",
+     "duree": "3:05",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lvb9IzAoVVZRZdnuQwjEth4jSBla2ksh7YJhZitu9lvIo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 tuntia opetteluun"
+    ]
    }
   },
   {
@@ -2636,6 +2750,29 @@
     "sous": [
      "Tréning niekoľko dní"
     ]
+   },
+   "fi": {
+    "titre": [
+     "ESIINTYMINEN",
+     [
+      {
+       "t": "YLEISÖLLE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "55JKxfmWlNc",
+     "titre": "SYDÄN HAKKAA!! – MISTÄ ESIINTYMISJÄNNITYS JOHTUU?!",
+     "chaine": "Yle Mix – uutisia lapsille",
+     "vues": "14 t. katselukertaa",
+     "date": "5 vuotta sitten",
+     "duree": "8:20",
+     "avatar": "https://yt3.ggpht.com/QoKZZWCwAaDuOZoMQtbgP3sqkqwEcMe_41b17nXxNr3CC6hKw-CjUXUeC83ESHE4BnrkWmxw-g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Muutaman päivän harjoittelu"
+    ]
    }
   },
   {
@@ -3075,6 +3212,29 @@
     },
     "sous": [
      "30 min učenia"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "OPI",
+     [
+      {
+       "t": "KOKKAAMAAN",
+       "couleur": "#d9b07f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "KerNGiPEzJ0",
+     "titre": "Helppo MAKARONILAATIKKO Resepti – Suomalainen Arkiruoka Koko Perheelle!",
+     "chaine": "JuHAHOO",
+     "vues": "11 t. katselukertaa",
+     "date": "11 kuukautta sitten",
+     "duree": "5:14",
+     "avatar": "https://yt3.ggpht.com/veUsIlesAvm7WfzntFoRrFCstd-QqblnppI6V0jWLjjRxFk1EflC05d6n_zByvxAIixkbNdXfw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min opetteluun"
     ]
    }
   }

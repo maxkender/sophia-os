@@ -16,6 +16,8 @@ import { EtapeBadge } from "@/features/moteur/EtapeBadge";
 import { BarreRepartition } from "@/features/moteur/repartition/graphes";
 import { cn } from "@/lib/utils";
 
+import { CLASSE_FANTOME, useFantomes } from "@/features/fantomes/api";
+
 import { etatCohorte } from "./etapeCohorte";
 import type { CompteCohorte } from "./api";
 import { useFormats, vuesCourtes } from "./formats";
@@ -514,12 +516,13 @@ function RetardsDuJour({
 }
 
 function CelluleCompte({ compte: c, poster, hm }: { compte: CompteCohorte; poster?: PersonneCkd; hm?: PersonneCkd }) {
+  const fantome = useFantomes().get(c.compte_id);
   return (
-    <div className="flex min-w-0 flex-col gap-0.5">
+    <div className={cn("flex min-w-0 flex-col gap-0.5", fantome && CLASSE_FANTOME)}>
       <span className="inline-flex items-center gap-1.5">
         <HandleTiktok handle={c.handle} pays={c.pays} />
         {c.application && <LogoApplication slug={c.application} taille="xs" />}
-        <EtapeBadge etat={etatCohorte(c, aujourdhuiParis())} />
+        <EtapeBadge etat={etatCohorte(c, aujourdhuiParis(), undefined, fantome?.depuis ?? null)} />
       </span>
       <span className="truncate text-xs text-muted-foreground">
         <PosteurEtHm compteId={c.compte_id} poster={poster} hm={hm} aUnHm={Boolean(hm)} />

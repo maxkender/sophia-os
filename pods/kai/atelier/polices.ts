@@ -11,6 +11,9 @@
 // - ses titres en minuscules condensées (« Healthy hair ») : Oswald 600 ; ses points numérotés : Poppins 400 ;
 // - ses titres serif de « 7 THINGS KILLING YOUR ATTRACTIVENESS » : Gelasio 500, ombré ;
 //   leurs puces et leur FIX : Questrial épaissie et espacée, « FIX : » en Bebas vert ;
+// - ses titres soulignés et ses points « 01 / Mewing » de « HOW TO BECOME INSTANTLY ATTRACTIVE » : League Gothic ;
+// - @toji.gym1 (3:4, fond gris) : texte en DM Sans 400 et ses mots en gras en DM Sans 700 ; sa couverture en Archivo Narrow 700 ;
+// - ses tier lists de coupes par forme de visage (« Diamond », « Great / Mid / Trash ») : Arimo 700 ;
 // - la carte de l'appli Calyra : TikTok Sans, proche de la police de l'appli.
 
 import { GlobalFonts } from "@napi-rs/canvas";
@@ -31,6 +34,11 @@ export const POLICE = {
   fin: "KX Poppins Regular",
   serif: "KX Gelasio Medium",
   geo: "KX Questrial",
+  gothique: "KX League Gothic",
+  dm: "KX DM Sans",
+  dmGras: "KX DM Sans Bold",
+  archivo: "KX Archivo Narrow Bold",
+  arimo: "KX Arimo Bold",
 } as const;
 
 const fichiers: Record<string, string> = {
@@ -46,5 +54,10 @@ const fichiers: Record<string, string> = {
   [POLICE.fin]: "Poppins-400.ttf",
   [POLICE.serif]: "Gelasio-500.ttf",
   [POLICE.geo]: "Questrial-400.ttf",
+  [POLICE.gothique]: "LeagueGothic-400.ttf",
+  [POLICE.dm]: "DMSans-400.ttf",
+  [POLICE.dmGras]: "DMSans-700.ttf",
+  [POLICE.archivo]: "ArchivoNarrow-700.ttf",
+  [POLICE.arimo]: "Arimo-700.ttf",
 };
 for (const [nom, f] of Object.entries(fichiers)) GlobalFonts.registerFromPath(join(DOSSIER, f), nom);

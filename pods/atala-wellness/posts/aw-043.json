@@ -13,7 +13,8 @@
   "it": "cose che mi gonfiavano senza che lo sapessi",
   "hu": "amik csendben felpuffasztottak",
   "ro": "lucruri care mă balonau pe ascuns",
-  "el": "πράγματα που με φούσκωναν χωρίς να το ξέρω"
+  "el": "πράγματα που με φούσκωναν χωρίς να το ξέρω",
+  "pt-BR": "coisas que estavam me deixando estufada sem eu perceber"
  },
  "legendes": {
   "en": "when i stopped these, my gut changed 🪷 #wellness #guthealth #debloat #healthyhabits #digestion",
@@ -22,7 +23,8 @@
   "it": "quando ho smesso, la mia pancia è cambiata 🪷 #wellness #guthealth #debloat #healthyhabits #digestion",
   "hu": "amikor abbahagytam, megváltozott a hasam 🪷 #wellness #guthealth #debloat #healthyhabits #digestion",
   "ro": "când m-am oprit, burta mea s-a schimbat 🪷 #wellness #guthealth #debloat #healthyhabits #digestion",
-  "el": "όταν τα σταμάτησα, η κοιλιά μου άλλαξε 🪷 #wellness #guthealth #debloat #healthyhabits #digestion"
+  "el": "όταν τα σταμάτησα, η κοιλιά μου άλλαξε 🪷 #wellness #guthealth #debloat #healthyhabits #digestion",
+  "pt-BR": "quando parei com isso, minha barriga mudou 🪷 #wellness #guthealth #debloat #healthyhabits #digestion"
  },
  "musique": {
   "titre": "save a prayer",
@@ -72,6 +74,10 @@
    "el": {
     "titre": "πράγματα που με φούσκωναν χωρίς να το ξέρω",
     "note": "(και τι κάνω τώρα)"
+   },
+   "pt-BR": {
+    "titre": "coisas que estavam me deixando estufada sem eu perceber",
+    "note": "(e o que eu faço agora)"
    }
   },
   {
@@ -139,6 +145,15 @@
      "νερό χωρίς ανθρακικό _τις περισσότερες ώρες_"
     ],
     "chute": "τις φυσαλίδες _για το βραδινό_"
+   },
+   "pt-BR": {
+    "titre": "1. água _com gás_",
+    "intro": "o dia todo, _todo dia_",
+    "paragraphes": [
+     "as bolhas são gás, e parte dele _vai parar na sua barriga_",
+     "água sem gás _na maior parte do dia_"
+    ],
+    "chute": "guarde as bolhas _pro jantar_"
    }
   },
   {
@@ -206,6 +221,15 @@
      "ψητά ή στον ατμό _είναι πιο εύκολα_"
     ],
     "chute": "μαγείρεψε μερικά, _κράτα λίγα ωμά_"
+   },
+   "pt-BR": {
+    "titre": "2. _montanhas de_ vegetais crus",
+    "intro": "quanto maior a tigela, _pior_",
+    "paragraphes": [
+     "alguns vegetais são ricos em fodmap e _pesam em barrigas sensíveis_ quando crus",
+     "assados ou no vapor _caem melhor_"
+    ],
+    "chute": "cozinhe alguns, _deixe outros crus_"
    }
   },
   {
@@ -273,6 +297,15 @@
      "κατευθείαν από το ποτήρι, _αργά_"
     ],
     "chute": "λιγότερος αέρας, _λιγότερο φούσκωμα_"
+   },
+   "pt-BR": {
+    "titre": "3. beber _de canudinho_",
+    "intro": "café gelado, _a tarde toda_",
+    "paragraphes": [
+     "beber de canudo faz você _engolir mais ar_",
+     "direto do copo, _devagar_"
+    ],
+    "chute": "menos ar, _menos inchaço_"
    }
   },
   {
@@ -396,6 +429,23 @@
      "lipides": "Λιπαρά",
      "glucides": "Υδατάνθρακες"
     }
+   },
+   "pt-BR": {
+    "titre": "4. proteína _só de barrinha_",
+    "intro": "barrinhas e shakes _o dia todo_",
+    "paragraphes": [
+     "algumas barrinhas usam polióis que _fermentam no intestino_; comida de verdade me caiu melhor",
+     "minha dica: o app Calyra me mostra _a proteína e as calorias_ do meu prato com uma foto só"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "o app:",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteína",
+     "lipides": "Gordura",
+     "glucides": "Carboidratos"
+    }
    }
   },
   {
@@ -463,6 +513,15 @@
      "πρόσθεσέ τες _σιγά σιγά_"
     ],
     "chute": "αργά, _η κοιλιά σου θα σ' ευχαριστεί_"
+   },
+   "pt-BR": {
+    "titre": "5. _toda a fibra_ de uma vez",
+    "intro": "de zero _a uma saladona_",
+    "paragraphes": [
+     "fibra faz bem, mas um salto de repente _dá mais gases_",
+     "aumente _aos poucos_"
+    ],
+    "chute": "vá devagar, _seu intestino agradece_"
    }
   }
  ]

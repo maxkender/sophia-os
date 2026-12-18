@@ -26,3 +26,7 @@ Certains de ses posts ont une autre mise en page : sa photo en haut à gauche, s
 - **`deux`** : 2 photos du bas, en diagonale.
 
 Les filigranes de comptes tiers (un nom d'utilisateur écrit sur la photo) sont effacés avec `nettoie.py`.
+
+### Variante « infographies » (`sharp_skincare_infographies.cjs`, sx-018)
+
+Certains de ses posts sont faits d'infographies couvertes de texte en haut, et de ses puces écrites sur des photos assombries en bas. On garde ses photos propres, avec un zoom (`Z`) pour une 2e case. Une étape sans photo propre prend une de nos grilles déjà propres, de lui ou de @project.saxum, sans rien écarter.

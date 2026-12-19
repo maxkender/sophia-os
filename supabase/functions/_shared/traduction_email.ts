@@ -21,6 +21,7 @@ const NOMS: Record<string, string> = {
   fr: "French", es: "Spanish (Spain)", "es-419": "Latin American Spanish", pt: "European Portuguese", "pt-BR": "Brazilian Portuguese",
   sv: "Swedish", fi: "Finnish", no: "Norwegian (Bokmål)", da: "Danish", nl: "Dutch", lt: "Lithuanian", lv: "Latvian", et: "Estonian",
   bg: "Bulgarian", uk: "Ukrainian", ru: "Russian", he: "Hebrew", ar: "Arabic", ja: "Japanese", ko: "Korean", id: "Indonesian",
+  "zh-TW": "Traditional Chinese as written in Taiwan (zh-Hant-TW, Taiwanese vocabulary, never Simplified characters)",
 };
 
 /** Le code de langue tel qu'on le garde (« pt-BR », « es-419 », sinon en minuscules) ; « en » par défaut. */
@@ -31,6 +32,8 @@ export function normaliserLangue(langue: string | null | undefined): string {
   const b = base.toLowerCase();
   if (b === "pt" && region?.toUpperCase() === "BR") return "pt-BR";
   if (b === "es" && region === "419") return "es-419";
+  // 18/12 : le chinois traditionnel (Taïwan, Hong Kong, Macao, zh-Hant) ; le simplifié reste « zh » (non traduit).
+  if (b === "zh" && /^(tw|hk|mo|hant)$/i.test(region ?? "")) return "zh-TW";
   return b;
 }
 

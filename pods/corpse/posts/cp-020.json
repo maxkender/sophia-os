@@ -1,0 +1,998 @@
+{
+ "id": "cp-020",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@corpseprize/photo/7709495421604842774",
+  "vues": 227300,
+  "publie_le": "2026-11-18",
+  "accroche": "low effort activities to do instead of doomscrolling"
+ },
+ "titre": {
+  "en": "low effort activities to do instead of doomscrolling",
+  "hu": "könnyű elfoglaltságok görgetés helyett",
+  "sr": "aktivnosti bez mnogo truda umesto beskonačnog skrolovanja",
+  "it": "attività senza sforzo da fare invece di scrollare",
+  "pt-BR": "atividades de baixo esforço pra fazer em vez de rolar o feed",
+  "ro": "activități fără efort în loc să dai scroll",
+  "tr": "sonsuz kaydırmak yerine az emek isteyen aktiviteler"
+ },
+ "legendes": {
+  "en": "for the nights you want to put the phone down\n\n#hobby #activity #fun #activities #inspiration",
+  "hu": "azokra az estékre, amikor le akarod tenni a telefont\n\n#hobbi #elfoglaltság #ötletek #inspiráció #görgetéshelyett",
+  "sr": "za večeri kad želiš da ostaviš telefon\n\n#hobi #aktivnosti #ideje #inspiracija #bezskrolovanja",
+  "it": "per le sere in cui vuoi mettere giù il telefono\n\n#hobby #attività #idee #ispirazione #menoscroll",
+  "pt-BR": "pras noites em que você quer largar o celular\n\n#hobby #atividades #ideias #inspiracao #menosscroll",
+  "ro": "pentru serile în care vrei să lași telefonul jos\n\n#hobby #activitati #idei #inspiratie #farascroll",
+  "tr": "telefonu bırakmak istediğin akşamlar için\n\n#hobi #aktivite #fikirler #ilham #kaydırmayıbırak"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7670973411276180246"
+ },
+ "couleurs": {
+  "fond": "#FBF0F4",
+  "titre": "#F67DBA",
+  "sous": "#E886B7"
+ },
+ "notes": "Preuve : « low effort activities to do instead of doomscrolling » (227,3 k vues, publié le 18/11, 7709495421604842774), en tête des posts prouvés de la boîte du 18/12 ; même titre que cp-013 mais un autre post (titres roses, ses autres photos). Remake SANS IA de ses 8 slides, ses textes effacés et réécrits à ses tailles (superposées), titres en gras (titreGras) sauf la couverture, ses « made by » effacés. Couverture : son sous-titre posé sur sa spirale blanche effacé avec la retouche `encre` en mode `rose` (pixels roses et franges JPEG, interpolés dans le sens du trait le plus court puis ramenés aux deux couleurs du motif), son gribouillis suit le titre ; la marque de l’éditeur du sudoku floutée. Slide 4 : ses deux captures vidéo retirées (carte d’appli, visage d’un vidéaste), sa photo d’allée gardée sans son sous-titre ; « youtube » devenu « video essays ». Slide 6 (son 5) : « post it on pinterest » devenu « for your journal », marques floutées (démaquillant, carte de métro, carte de magasin). Slide 7 (son 6) : ses deux captures (réseau social, écran Spotify) retirées, « spotify » retiré du titre. Slide 8 (son 7) : « from tiktok and pinterest » devenu « save ideas in a notebook », les deux portraits de Frida Kahlo des boîtes floutés, étiquettes floutées. Slide 9 (son 8) : le visage de Marilyn Monroe du t-shirt flouté, la fiche anglaise floutée. Allumettes : noms de fabrique floutés. Slide d’appli en 5 : Sophia avec SON carnet (slide 2), « learn one new thing » ; Artura sur « A Maid Asleep » de Vermeer (vers 1656–57, The Met 437878), « look closely at one painting ». Traduit à la main.",
+ "images": {
+  "images/source/7709495421604842774/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7709495421604842774",
+   "slide": 1
+  },
+  "images/source/7709495421604842774/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7709495421604842774",
+   "slide": 2
+  },
+  "images/source/7709495421604842774/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7709495421604842774",
+   "slide": 3
+  },
+  "images/source/7709495421604842774/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7709495421604842774",
+   "slide": 4
+  },
+  "images/source/7709495421604842774/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7709495421604842774",
+   "slide": 5
+  },
+  "images/source/7709495421604842774/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7709495421604842774",
+   "slide": 6
+  },
+  "images/source/7709495421604842774/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7709495421604842774",
+   "slide": 7
+  },
+  "images/source/7709495421604842774/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7709495421604842774",
+   "slide": 8
+  }
+ },
+ "oeuvres": {
+  "images/oeuvres/vermeer-servante-endormie.jpg": {
+   "musee": "The Met",
+   "id": "437878",
+   "titre": "A Maid Asleep",
+   "artiste": "Johannes Vermeer",
+   "date": "ca. 1656–57",
+   "url": "https://www.metmuseum.org/art/collection/search/437878"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7709495421604842774/1.jpg",
+   "decor": {
+    "de": [
+     556,
+     716,
+     206,
+     64
+    ],
+    "ecart": 1,
+    "dy": -104
+   },
+   "retouches": [
+    {
+     "type": "flou",
+     "box": [
+      815,
+      483,
+      135,
+      35
+     ],
+     "rayon": 5
+    },
+    {
+     "type": "efface",
+     "box": [
+      30,
+      578,
+      565,
+      228
+     ],
+     "couleur": "fond"
+    },
+    {
+     "type": "efface",
+     "box": [
+      556,
+      708,
+      214,
+      80
+     ],
+     "couleur": "fond"
+    },
+    {
+     "type": "efface",
+     "box": [
+      36,
+      806,
+      420,
+      98
+     ],
+     "couleur": "fond"
+    },
+    {
+     "type": "encre",
+     "box": [
+      452,
+      806,
+      324,
+      98
+     ],
+     "seuil": 238,
+     "rose": 16
+    }
+   ],
+   "efface": [
+    [
+     30,
+     578,
+     565,
+     228
+    ],
+    [
+     556,
+     708,
+     214,
+     80
+    ],
+    [
+     588,
+     556,
+     372,
+     50
+    ]
+   ],
+   "obstacles": [
+    [
+     425,
+     120,
+     615,
+     440
+    ]
+   ],
+   "bloc": {
+    "x": 39,
+    "base": 684,
+    "titre": 140,
+    "pas": 136,
+    "sous": 54.4,
+    "pasSous": 54,
+    "xSous": 52.7,
+    "ecart": 63,
+    "bas": 1300,
+    "min": 0.55,
+    "sousMin": 40
+   },
+   "en": {
+    "titre": "low effort\nactivities",
+    "sous": "to do instead of doomscrolling"
+   },
+   "hu": {
+    "titre": "könnyű\nötletek",
+    "sous": "görgetés helyett"
+   },
+   "sr": {
+    "titre": "aktivnosti\nbez truda",
+    "sous": "umesto beskonačnog skrolovanja"
+   },
+   "it": {
+    "titre": "attività\nfacili",
+    "sous": "da fare invece di scrollare"
+   },
+   "pt-BR": {
+    "titre": "atividades\nleves",
+    "sous": "pra fazer em vez de rolar o feed"
+   },
+   "ro": {
+    "titre": "activități\nfără efort",
+    "sous": "în loc să dai scroll la nesfârșit"
+   },
+   "tr": {
+    "titre": "kolay\naktiviteler",
+    "sous": "sonsuz kaydırmak yerine"
+   }
+  },
+  {
+   "image": "images/source/7709495421604842774/2.jpg",
+   "efface": [
+    [
+     40,
+     628,
+     915,
+     93
+    ],
+    [
+     40,
+     721,
+     830,
+     115
+    ],
+    [
+     40,
+     836,
+     330,
+     62
+    ],
+    [
+     45,
+     592,
+     340,
+     48
+    ]
+   ],
+   "obstacles": [
+    [
+     420,
+     838,
+     520,
+     380
+    ],
+    [
+     885,
+     775,
+     50,
+     275
+    ]
+   ],
+   "bloc": {
+    "x": 46,
+    "base": 700,
+    "titre": 83,
+    "pas": 87.5,
+    "droite": 955,
+    "bas": 1300,
+    "min": 0.6,
+    "titreGras": true
+   },
+   "en": {
+    "titre": "write a bad poem about the worst date you’ve gone on"
+   },
+   "hu": {
+    "titre": "írj egy rossz verset a legrosszabb randidról"
+   },
+   "sr": {
+    "titre": "napiši lošu pesmu o najgorem izlasku na kom si bila"
+   },
+   "it": {
+    "titre": "scrivi una brutta poesia sul peggior appuntamento che hai avuto"
+   },
+   "pt-BR": {
+    "titre": "escreva um poema ruim sobre o pior encontro que você já teve"
+   },
+   "ro": {
+    "titre": "scrie o poezie proastă despre cea mai urâtă întâlnire pe care ai avut-o"
+   },
+   "tr": {
+    "titre": "gittiğin en kötü randevu hakkında kötü bir şiir yaz"
+   }
+  },
+  {
+   "image": "images/source/7709495421604842774/3.jpg",
+   "retouches": [
+    {
+     "type": "flou",
+     "box": [
+      60,
+      183,
+      36,
+      100
+     ],
+     "rayon": 5
+    },
+    {
+     "type": "flou",
+     "box": [
+      58,
+      373,
+      170,
+      32
+     ],
+     "rayon": 5
+    },
+    {
+     "type": "flou",
+     "box": [
+      148,
+      406,
+      90,
+      34
+     ],
+     "rayon": 5
+    },
+    {
+     "type": "flou",
+     "box": [
+      60,
+      316,
+      86,
+      28
+     ],
+     "rayon": 5
+    }
+   ],
+   "efface": [
+    [
+     35,
+     632,
+     840,
+     295
+    ],
+    [
+     35,
+     632,
+     560,
+     305
+    ],
+    [
+     50,
+     928,
+     335,
+     45
+    ]
+   ],
+   "obstacles": [
+    [
+     0,
+     95,
+     395,
+     505
+    ],
+    [
+     600,
+     936,
+     470,
+     344
+    ]
+   ],
+   "bloc": {
+    "x": 41.5,
+    "base": 712,
+    "titre": 92.5,
+    "pas": 99,
+    "sous": 50,
+    "pasSous": 49,
+    "xSous": 40.7,
+    "ecart": 57,
+    "droiteSous": 880,
+    "droite": 870,
+    "sousMin": 40,
+    "bas": 1300,
+    "min": 0.6,
+    "titreGras": true
+   },
+   "en": {
+    "titre": "start collecting something specific",
+    "sous": "(for example, I collect the word burger being used in funny ways)"
+   },
+   "hu": {
+    "titre": "kezdj el gyűjteni valami nagyon konkrétat",
+    "sous": "(én például azt gyűjtöm, amikor a burger szót vicces módon használják)"
+   },
+   "sr": {
+    "titre": "počni da skupljaš nešto vrlo specifično",
+    "sous": "(na primer, ja skupljam reč burger upotrebljenu na smešne načine)"
+   },
+   "it": {
+    "titre": "inizia a collezionare qualcosa di molto specifico",
+    "sous": "(per esempio, io colleziono la parola burger usata in modi buffi)"
+   },
+   "pt-BR": {
+    "titre": "comece a colecionar algo bem específico",
+    "sous": "(por exemplo, eu coleciono a palavra burger sendo usada de jeitos engraçados)"
+   },
+   "ro": {
+    "titre": "începe să colecționezi ceva foarte specific",
+    "sous": "(de exemplu, eu colecționez cuvântul burger folosit în moduri amuzante)"
+   },
+   "tr": {
+    "titre": "çok belirli bir şey biriktirmeye başla",
+    "sous": "(mesela ben burger kelimesinin komik şekillerde kullanıldığı yerleri biriktiriyorum)"
+   }
+  },
+  {
+   "image": "images/source/7709495421604842774/4.jpg",
+   "efface": [
+    [
+     20,
+     284,
+     420,
+     332
+    ],
+    [
+     505,
+     755,
+     520,
+     512
+    ],
+    [
+     38,
+     638,
+     870,
+     105
+    ],
+    [
+     38,
+     743,
+     290,
+     78
+    ],
+    [
+     485,
+     588,
+     335,
+     42
+    ]
+   ],
+   "obstacles": [
+    [
+     20,
+     80,
+     420,
+     210
+    ]
+   ],
+   "bloc": {
+    "x": 43,
+    "base": 716,
+    "titre": 89.3,
+    "pas": 96,
+    "droite": 900,
+    "bas": 1300,
+    "min": 0.6,
+    "titreGras": true
+   },
+   "en": {
+    "titre": "watch oddly niche video essays"
+   },
+   "hu": {
+    "titre": "nézz furcsán szűk témájú videóesszéket"
+   },
+   "sr": {
+    "titre": "gledaj video-eseje o čudno specifičnim temama"
+   },
+   "it": {
+    "titre": "guarda video-saggi su temi stranamente di nicchia"
+   },
+   "pt-BR": {
+    "titre": "assista a vídeo-ensaios sobre temas estranhamente de nicho"
+   },
+   "ro": {
+    "titre": "uită-te la eseuri video pe teme ciudat de nișate"
+   },
+   "tr": {
+    "titre": "tuhaf derecede niş konularda video denemeler izle"
+   }
+  },
+  {
+   "image": "fond",
+   "colle": [
+    {
+     "de": "images/source/7709495421604842774/2.jpg",
+     "box": [
+      424,
+      842,
+      462,
+      368
+     ],
+     "a": [
+      400,
+      120
+     ],
+     "echelle": 1.2
+    }
+   ],
+   "oeuvre": {
+    "artura": {
+     "de": "images/oeuvres/vermeer-servante-endormie.jpg",
+     "a": [
+      440,
+      95,
+      450,
+      515
+     ],
+     "angle": 2
+    }
+   },
+   "appli": {
+    "box": [
+     90,
+     170,
+     250,
+     340
+    ]
+   },
+   "obstacles": [],
+   "bloc": {
+    "x": 41.5,
+    "base": 712,
+    "titre": 92.5,
+    "pas": 99,
+    "sous": 50,
+    "pasSous": 49,
+    "xSous": 40.7,
+    "ecart": 68,
+    "droiteSous": 1045,
+    "droite": 1040,
+    "sousMin": 40,
+    "bas": 1300,
+    "min": 0.6,
+    "titreGras": true
+   },
+   "en": {
+    "sophia": {
+     "titre": "learn one new thing",
+     "sous": "ten quiet minutes instead of scrolling. i use the Sophia app for it: short lessons written by teachers, a quiz after each one, ten minutes a day"
+    },
+    "artura": {
+     "titre": "look closely at one painting",
+     "sous": "find three details you missed at first. i use the Artura app: one masterpiece a day and the story behind it, in a few minutes"
+    }
+   },
+   "hu": {
+    "sophia": {
+     "titre": "tanulj meg egy új dolgot",
+     "sous": "tíz nyugodt perc görgetés helyett. én a Sophia appot használom hozzá: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc"
+    },
+    "artura": {
+     "titre": "nézz meg alaposan egy festményt",
+     "sous": "keress három részletet, amit elsőre nem vettél észre. én az Artura appot használom: napi egy remekmű és a története, pár perc alatt"
+    }
+   },
+   "sr": {
+    "sophia": {
+     "titre": "nauči jednu novu stvar",
+     "sous": "deset mirnih minuta umesto skrolovanja. ja za to koristim aplikaciju Sophia: kratke lekcije koje pišu nastavnici, kviz posle svake, deset minuta dnevno"
+    },
+    "artura": {
+     "titre": "pažljivo pogledaj jednu sliku",
+     "sous": "pronađi tri detalja koja ti nisu odmah zapala za oko. ja koristim aplikaciju Artura: jedno remek-delo dnevno i priča iza njega, za nekoliko minuta"
+    }
+   },
+   "it": {
+    "sophia": {
+     "titre": "impara una cosa nuova",
+     "sous": "dieci minuti tranquilli invece di scrollare. io uso l'app Sophia: brevi lezioni scritte da insegnanti, un quiz dopo ognuna, dieci minuti al giorno"
+    },
+    "artura": {
+     "titre": "guarda bene un quadro",
+     "sous": "trova tre dettagli che all'inizio ti erano sfuggiti. io uso l'app Artura: un capolavoro al giorno e la storia che c'è dietro, in pochi minuti"
+    }
+   },
+   "pt-BR": {
+    "sophia": {
+     "titre": "aprenda uma coisa nova",
+     "sous": "dez minutos tranquilos em vez de rolar o feed. eu uso o app Sophia pra isso: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia"
+    },
+    "artura": {
+     "titre": "observe uma pintura com calma",
+     "sous": "ache três detalhes que você não tinha notado. eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos"
+    }
+   },
+   "ro": {
+    "sophia": {
+     "titre": "învață un lucru nou",
+     "sous": "zece minute liniștite în loc de scroll. eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi"
+    },
+    "artura": {
+     "titre": "privește atent o pictură",
+     "sous": "găsește trei detalii pe care nu le-ai observat la început. eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute"
+    }
+   },
+   "tr": {
+    "sophia": {
+     "titre": "yeni bir şey öğren",
+     "sous": "kaydırmak yerine sakin on dakika. ben Sophia uygulamasını kullanıyorum: öğretmenlerin yazdığı kısa dersler, her dersten sonra bir test, günde on dakika"
+    },
+    "artura": {
+     "titre": "bir tabloya dikkatle bak",
+     "sous": "ilk bakışta kaçırdığın üç ayrıntıyı bul. ben Artura uygulamasını kullanıyorum: her gün bir başyapıt ve arkasındaki hikâye, birkaç dakikada"
+    }
+   }
+  },
+  {
+   "image": "images/source/7709495421604842774/5.jpg",
+   "retouches": [
+    {
+     "type": "flou",
+     "box": [
+      203,
+      418,
+      55,
+      45
+     ],
+     "rayon": 5
+    },
+    {
+     "type": "flou",
+     "box": [
+      588,
+      376,
+      75,
+      48
+     ],
+     "rayon": 5
+    },
+    {
+     "type": "flou",
+     "box": [
+      496,
+      424,
+      80,
+      50
+     ],
+     "rayon": 5
+    }
+   ],
+   "efface": [
+    [
+     35,
+     600,
+     705,
+     182
+    ],
+    [
+     35,
+     782,
+     585,
+     18
+    ],
+    [
+     35,
+     795,
+     565,
+     105
+    ],
+    [
+     35,
+     900,
+     375,
+     90
+    ],
+    [
+     45,
+     985,
+     335,
+     48
+    ]
+   ],
+   "obstacles": [
+    [
+     40,
+     100,
+     650,
+     480
+    ],
+    [
+     600,
+     802,
+     480,
+     78
+    ],
+    [
+     495,
+     880,
+     585,
+     400
+    ]
+   ],
+   "bloc": {
+    "x": 37.6,
+    "base": 680,
+    "titre": 90,
+    "pas": 94.3,
+    "droite": 740,
+    "bas": 1300,
+    "min": 0.6,
+    "titreGras": true
+   },
+   "en": {
+    "titre": "make a ‘whats in my bag’ picture for your journal"
+   },
+   "hu": {
+    "titre": "fotózd le a naplódnak, mi van a táskádban"
+   },
+   "sr": {
+    "titre": "napravi sliku „šta je u torbi” za svoj dnevnik"
+   },
+   "it": {
+    "titre": "fotografa cosa c’è nella tua borsa per il diario"
+   },
+   "pt-BR": {
+    "titre": "fotografe “o que tem na bolsa” pro seu diário"
+   },
+   "ro": {
+    "titre": "fă o poză „ce am în geantă” pentru jurnalul tău"
+   },
+   "tr": {
+    "titre": "günlüğün için bir “çantamda neler var” fotoğrafı çek"
+   }
+  },
+  {
+   "image": "images/source/7709495421604842774/6.jpg",
+   "efface": [
+    [
+     38,
+     80,
+     700,
+     557
+    ],
+    [
+     55,
+     636,
+     830,
+     180
+    ],
+    [
+     55,
+     816,
+     245,
+     75
+    ]
+   ],
+   "obstacles": [
+    [
+     470,
+     840,
+     610,
+     470
+    ]
+   ],
+   "bloc": {
+    "x": 58,
+    "base": 709,
+    "titre": 82,
+    "pas": 86.5,
+    "droite": 1040,
+    "bas": 1300,
+    "min": 0.6,
+    "titreGras": true
+   },
+   "en": {
+    "titre": "clean out your playlists and find new music"
+   },
+   "hu": {
+    "titre": "takarítsd ki a lejátszási listáidat, és keress új zenét"
+   },
+   "sr": {
+    "titre": "očisti svoje plejliste i pronađi novu muziku"
+   },
+   "it": {
+    "titre": "fai pulizia nelle tue playlist e trova nuova musica"
+   },
+   "pt-BR": {
+    "titre": "faça uma limpa nas suas playlists e descubra músicas novas"
+   },
+   "ro": {
+    "titre": "fă curat în playlisturi și descoperă muzică nouă"
+   },
+   "tr": {
+    "titre": "çalma listelerini temizle ve yeni müzikler keşfet"
+   }
+  },
+  {
+   "image": "images/source/7709495421604842774/7.jpg",
+   "retouches": [
+    {
+     "type": "flou",
+     "box": [
+      150,
+      188,
+      72,
+      80
+     ],
+     "rayon": 6
+    },
+    {
+     "type": "flou",
+     "box": [
+      272,
+      398,
+      72,
+      90
+     ],
+     "rayon": 6
+    },
+    {
+     "type": "flou",
+     "box": [
+      940,
+      960,
+      60,
+      70
+     ],
+     "rayon": 5
+    },
+    {
+     "type": "flou",
+     "box": [
+      960,
+      1140,
+      45,
+      60
+     ],
+     "rayon": 5
+    }
+   ],
+   "efface": [
+    [
+     25,
+     610,
+     890,
+     318
+    ],
+    [
+     410,
+     565,
+     340,
+     45
+    ]
+   ],
+   "obstacles": [
+    [
+     20,
+     60,
+     410,
+     500
+    ],
+    [
+     560,
+     940,
+     470,
+     300
+    ]
+   ],
+   "bloc": {
+    "x": 28.5,
+    "base": 674,
+    "titre": 72.6,
+    "pas": 77.3,
+    "droite": 910,
+    "bas": 1300,
+    "min": 0.6,
+    "titreGras": true
+   },
+   "en": {
+    "titre": "collect items you could use for crafts from around your home and save ideas in a notebook"
+   },
+   "hu": {
+    "titre": "gyűjts otthon olyan tárgyakat, amiket kézműveskedéshez használhatsz, és írd egy füzetbe az ötleteidet"
+   },
+   "sr": {
+    "titre": "skupljaj po kući stvari koje možeš da iskoristiš za rukotvorine i zapisuj ideje u svesku"
+   },
+   "it": {
+    "titre": "raccogli in casa oggetti che potresti usare per i lavoretti e annota le idee in un quaderno"
+   },
+   "pt-BR": {
+    "titre": "junte coisas de casa que você poderia usar em artesanato e anote as ideias num caderno"
+   },
+   "ro": {
+    "titre": "adună prin casă lucruri pe care le-ai putea folosi la proiecte creative și notează ideile într-un caiet"
+   },
+   "tr": {
+    "titre": "evde el işinde kullanabileceğin eşyaları topla ve fikirleri bir deftere not et"
+   }
+  },
+  {
+   "image": "images/source/7709495421604842774/8.jpg",
+   "retouches": [
+    {
+     "type": "flou",
+     "box": [
+      170,
+      215,
+      60,
+      125
+     ],
+     "rayon": 6
+    },
+    {
+     "type": "flou",
+     "box": [
+      662,
+      1140,
+      55,
+      105
+     ],
+     "rayon": 5
+    }
+   ],
+   "efface": [
+    [
+     48,
+     625,
+     790,
+     197
+    ],
+    [
+     48,
+     815,
+     320,
+     85
+    ],
+    [
+     60,
+     902,
+     345,
+     50
+    ]
+   ],
+   "obstacles": [
+    [
+     30,
+     75,
+     815,
+     540
+    ],
+    [
+     518,
+     850,
+     535,
+     400
+    ]
+   ],
+   "bloc": {
+    "x": 49.5,
+    "base": 703,
+    "titre": 90,
+    "pas": 94,
+    "droite": 880,
+    "bas": 1300,
+    "min": 0.6,
+    "titreGras": true
+   },
+   "en": {
+    "titre": "try to make a new outfit from your old clothes"
+   },
+   "hu": {
+    "titre": "próbálj új szettet összerakni a régi ruháidból"
+   },
+   "sr": {
+    "titre": "pokušaj da napraviš novi autfit od svoje stare odeće"
+   },
+   "it": {
+    "titre": "prova a creare un outfit nuovo con i tuoi vestiti vecchi"
+   },
+   "pt-BR": {
+    "titre": "tente montar um look novo com as suas roupas velhas"
+   },
+   "ro": {
+    "titre": "încearcă să-ți faci o ținută nouă din hainele vechi"
+   },
+   "tr": {
+    "titre": "eski kıyafetlerinden yeni bir kombin yapmayı dene"
+   }
+  }
+ ]
+}

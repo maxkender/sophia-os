@@ -18,7 +18,8 @@
   "tr": "Herkesin Seni Sevmesini Nasıl Sağlarsın",
   "hu": "Hogyan szeressen meg bárki",
   "sr": "Kako učiniti da te svako zavoli",
-  "el": "Πώς να σε συμπαθήσει οποιοσδήποτε"
+  "el": "Πώς να σε συμπαθήσει οποιοσδήποτε",
+  "sk": "Ako docieliť, aby ťa mal rád každý"
  },
  "legendes": {
   "en": "People like you more when you stop trying so hard to be liked.\n\n#psychology #charisma #socialskills #confidence #humanbehavior",
@@ -32,7 +33,8 @@
   "tr": "İnsanlar, sevilmek için bu kadar uğraşmayı bıraktığında seni daha çok sever.\n\n#psikoloji #karizma #sosyalbecerilar #ozguven #insandavranisi",
   "hu": "Az emberek jobban kedvelnek, ha abbahagyod, hogy annyira igyekezz megkedveltetni magad.\n\n#pszichologia #karizma #tarsasagikeszsegek #onbizalom #emberiviselkedes",
   "sr": "Ljudi te više vole kad prestaneš toliko da se trudiš da te vole.\n\n#psihologija #harizma #socijalnevestine #samopouzdanje #ljudskoponasanje",
-  "el": "Οι άνθρωποι σε συμπαθούν περισσότερο όταν σταματάς να προσπαθείς τόσο πολύ να σε συμπαθήσουν.\n\n#ψυχολογία #χάρισμα #κοινωνικεςδεξιοτητες #αυτοπεποίθηση #ανθρώπινηςυμπεριφορά"
+  "el": "Οι άνθρωποι σε συμπαθούν περισσότερο όταν σταματάς να προσπαθείς τόσο πολύ να σε συμπαθήσουν.\n\n#ψυχολογία #χάρισμα #κοινωνικεςδεξιοτητες #αυτοπεποίθηση #ανθρώπινηςυμπεριφορά",
+  "sk": "Ľudia ťa majú radšej, keď sa prestaneš tak snažiť zapáčiť.\n\n#psychologia #charizma #socialnezrucnosti #sebavedomie #ludskespravanie"
  },
  "musique": {
   "titre": "mafios_4 - super slowed - 77yolan",
@@ -108,6 +110,9 @@
    },
    "el": {
     "titre": "Πώς να σε {συμπαθήσει} οποιοσδήποτε"
+   },
+   "sk": {
+    "titre": "Ako docieliť, aby ťa {mal rád} každý"
    }
   },
   {
@@ -233,7 +238,17 @@
      "Να τι κάνουν διαφορετικά."
     ]
    },
-   "hauteur": 300
+   "hauteur": 300,
+   "sk": {
+    "surtitre": "UPOZORNENIE",
+    "titre": "PREČÍTAJ SI TO, KÝM TO POUŽIJEŠ",
+    "avant": [
+     "Väčšina ľudí sa snaží zapáčiť tým, že zapôsobí.",
+     "Zvyčajne to funguje presne naopak.",
+     "Ľudia, ktorých majú všetci radi, sa nesnažia vyhrať miestnosť. Sú [príjemní v spoločnosti.]",
+     "Tu je, čo robia inak."
+    ]
+   }
   },
   {
    "type": "etape",
@@ -356,6 +371,16 @@
     ],
     "apres": [
      "{Οι άνθρωποι δεν ζεσταίνονται με κάποιον που ανταγωνίζεται μαζί τους.}"
+    ]
+   },
+   "sk": {
+    "titre": "PREČO {ZAPÔSOBENIE} NEFUNGUJE",
+    "avant": [
+     "Spomenieš povýšenie, výlet, človeka, ktorého poznáš. Všetko pravda.",
+     "Ale každá veta ťa posunie o kúsok nad nich. Cítia to skôr, než to dokážu vysvetliť."
+    ],
+    "apres": [
+     "{Ľudia sa nezblížia s niekým, kto s nimi súťaží.}"
     ]
    }
   },
@@ -493,6 +518,17 @@
     "apres": [
      "{Ένα συγκεκριμένο κομπλιμέντο αποδεικνύει ότι πρόσεχες.}"
     ]
+   },
+   "sk": {
+    "titre": "DAJ JEDEN {KONKRÉTNY} KOMPLIMENT",
+    "avant": [
+     "„Vyzeráš skvele“ po nich len steká.",
+     "„Tak dobre si to vysvetlil, že som to konečne pochopil“ zaberie.",
+     "Pochváľ rozhodnutie, snahu, detail. Nie nálepku."
+    ],
+    "apres": [
+     "{Konkrétny kompliment dokazuje, že si dával pozor.}"
+    ]
    }
   },
   {
@@ -616,6 +652,16 @@
     ],
     "apres": [
      "{Κανείς δεν δένεται με έναν άψογο άνθρωπο. Δένεται με έναν αληθινό.}"
+    ]
+   },
+   "sk": {
+    "titre": "UKÁŽ JEDEN {MALÝ NEDOSTATOK}",
+    "avant": [
+     "Priznaj drobnosť. „Dnes som tú istú stránku čítal štyrikrát.“",
+     "Človek, ktorý vyzerá dokonale, pôsobí vzdialene. Malé zaváhanie z teba urobí niekoho, s kým sa vedia stotožniť."
+    ],
+    "apres": [
+     "{S dokonalým človekom sa nikto nezblíži. Zblíži sa so skutočným.}"
     ]
    }
   },
@@ -751,6 +797,17 @@
     "apres": [
      "Δέκα λεπτά στο {Sophia} κάθε πρωί, και δεν μου τελειώνουν ποτέ τα θέματα συζήτησης.",
      "{Οι ενδιαφέροντες άνθρωποι δεν χρειάζεται να εντυπωσιάζουν.}"
+    ]
+   },
+   "sk": {
+    "titre": "{PRINIES NIEČO} NOVÉ",
+    "avant": [
+     "Príjemná spoločnosť je niekto, kto má vždy niečo zaujímavé a nikdy nepotrebuje reflektor.",
+     "To pramení z toho, čo prijímaš, nie z toho, čo predvádzaš."
+    ],
+    "apres": [
+     "Desať minút na {Sophia} každé ráno a nikdy mi nedôjdu témy na rozhovor.",
+     "{Zaujímaví ľudia nepotrebujú zapôsobiť.}"
     ]
    }
   },
@@ -888,6 +945,17 @@
     "apres": [
      "{Οι άνθρωποι θυμούνται αυτόν που τους άφησε να μιλήσουν.}"
     ]
+   },
+   "sk": {
+    "titre": "NECH {DOROZPRÁVA} PRÍBEH",
+    "avant": [
+     "Sú v polovici príbehu, ktorý si už počul. Nechaj ich ho aj tak dokončiť.",
+     "Ak ich prerušíš vlastnou verziou, dáš im najavo, že ich verzia nemala význam.",
+     "Pekný smiech na konci ťa nestojí nič."
+    ],
+    "apres": [
+     "{Ľudia si pamätajú, kto im nechal slovo.}"
+    ]
    }
   },
   {
@@ -1011,6 +1079,16 @@
     ],
     "apres": [
      "{Οι άνθρωποι σε συμπαθούν όταν σταματάς να προσπαθείς να σε συμπαθήσουν και αρχίζεις να τους κάνεις να νιώθουν άνετα.}"
+    ]
+   },
+   "sk": {
+    "titre": "PRAVIDLO {TICHA} (ULOŽ SI TO)",
+    "avant": [
+     "Prestaň súťažiť. Pochváľ niečo konkrétne. Priznaj malý nedostatok. Nechaj ich dohovoriť.",
+     "Vyber si jedno a skús to ešte dnes."
+    ],
+    "apres": [
+     "{Ľudia ťa majú radi, keď sa prestaneš snažiť zapáčiť a začneš im vytvárať pohodlie.}"
     ]
    }
   }

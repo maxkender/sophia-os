@@ -971,6 +971,16 @@ export async function assignerCompteJour(
         if (deck.statut === "pret" && deck.slides.length > 0) {
           return { choisi: choisiPlan, slides: deck.slides, hashtags: deck.hashtags ?? "", app: appPlan };
         }
+        // Livré A d'un autre label de la tribu (1139) : pas de deck pour cette
+        // appli, le deck d'origine part tel quel, avec la slide d'appli de son
+        // podz (règle d'Adrien du 18/12). Le passage garde l'appli du créneau.
+        if (ligne.livreTribu) {
+          const origine = await decksAssignation.sophia(supabase, ligne.contenuId, langue);
+          if (origine.slides.length > 0) {
+            log(`Plan BLEO : livré de la tribu, deck d'origine ${langue} tel quel sur ${appPlan.nom}`);
+            return { choisi: choisiPlan, slides: origine.slides, hashtags: origine.hashtags, app: appPlan };
+          }
+        }
         log(`Plan BLEO : deck ${appPlan.nom} ${deck.statut}${"raison" in deck ? ` (${deck.raison})` : ""} — tierlist`);
         return null;
       }

@@ -1,0 +1,271 @@
+{
+ "id": "vk-029",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@victoire.km24/photo/7708533024299699489",
+  "vues": 56400,
+  "publie_le": "2026-11-15",
+  "accroche": "27 règles d'argent que personne ne t'apprend avant 25 ans :"
+ },
+ "titre": {
+  "fr": "27 règles d’argent que personne ne t’apprend avant 25 ans",
+  "en": "27 money rules nobody teaches you before 25",
+  "sr": "27 pravila o novcu koja te niko ne nauči pre 25. godine",
+  "hu": "27 pénzügyi szabály, amit senki nem tanít meg 25 éves korod előtt",
+  "it": "27 regole sui soldi che nessuno ti insegna prima dei 25 anni",
+  "pt-BR": "27 regras sobre dinheiro que ninguém te ensina antes dos 25",
+  "el": "27 κανόνες για τα χρήματα που κανείς δεν σου μαθαίνει πριν τα 25"
+ },
+ "legendes": {
+  "fr": "27 règles d’argent que personne ne t’apprend avant 25 ans 💸 laquelle tu ne suivrais jamais ? #argent #epargne #budget #conseils",
+  "en": "27 money rules nobody teaches you before 25 💸 which one would you never follow? #money #saving #moneytips #adulting",
+  "sr": "27 pravila o novcu koja te niko ne nauči pre 25. godine 💸 koje nikad ne bi poštovala? #novac #štednja #saveti #odraslost",
+  "hu": "27 pénzügyi szabály, amit senki nem tanít meg 25 éves korod előtt 💸 melyiket nem tartanád be soha? #pénz #spórolás #tanácsok #felnőttlét",
+  "it": "27 regole sui soldi che nessuno ti insegna prima dei 25 anni 💸 quale non seguiresti mai? #soldi #risparmio #consigli #vitadaadulti",
+  "pt-BR": "27 regras sobre dinheiro que ninguém te ensina antes dos 25 💸 qual você nunca seguiria? #dinheiro #economia #dicas #vidaadulta",
+  "el": "27 κανόνες για τα χρήματα που κανείς δεν σου μαθαίνει πριν τα 25 💸 ποιον δεν θα ακολουθούσες ποτέ; #χρήματα #αποταμίευση #οικονομικά #ενηλικίωση"
+ },
+ "musique": {
+  "titre": "wheres my love",
+  "url": "https://www.tiktok.com/music/wheres-my-love-7031917753288248070"
+ },
+ "notes": "Remake de son post « 27 règles d'argent que personne ne t'apprend avant 25 ans » (56,4 k vues, 15/11), 7 slides sur son papier gris, le gabarit de vk-008 et vk-027 (41 px, interligne 1,146, 32 px entre deux règles ; couverture 52 px ; fin 57,5 px). Sans IA : ses 7 slides à leur taille, son texte effacé (son papier refait) et réécrit en Liberation Serif. Sa règle 7 (« Mets ton réveil à 5 h 30 », l'appli réveil BedOut et son icône) devient la règle Sophia : « 7. Lis UN cours par jour au lieu de scroller », la phrase vraie, sans logo ni capture ; l'icône BedOut est effacée avec son texte. Les traductions en, sr, hu, it, pt-BR, el viennent du jumeau pg-015 du podz 54 (montants recalculés dans la monnaie de chaque langue), sa règle 7 réécrite. Son #bedout retiré de la légende.",
+ "images": {
+  "images/source/7708533024299699489/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7708533024299699489",
+   "slide": 1
+  },
+  "images/source/7708533024299699489/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7708533024299699489",
+   "slide": 2
+  },
+  "images/source/7708533024299699489/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7708533024299699489",
+   "slide": 3
+  },
+  "images/source/7708533024299699489/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7708533024299699489",
+   "slide": 4
+  },
+  "images/source/7708533024299699489/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7708533024299699489",
+   "slide": 5
+  },
+  "images/source/7708533024299699489/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7708533024299699489",
+   "slide": 6
+  },
+  "images/source/7708533024299699489/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7708533024299699489",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7708533024299699489/1.jpg",
+   "efface": [
+    [
+     91,
+     645,
+     740,
+     140
+    ]
+   ],
+   "bloc": {
+    "x": 109,
+    "y": 663,
+    "bas": 765,
+    "largeur": 700,
+    "taille": 52,
+    "pas": 1.08,
+    "para": 0,
+    "ancre": "centre"
+   },
+   "fr": "**27 règles d’argent** que personne\nne t’apprend avant 25 ans :",
+   "en": "**27 money rules** nobody teaches you before 25:",
+   "sr": "**27 pravila o novcu** koja te niko ne nauči pre 25. godine:",
+   "hu": "**27 pénzügyi szabály,** amit senki nem tanít meg 25 éves korod előtt:",
+   "it": "**27 regole sui soldi** che nessuno ti insegna prima dei 25 anni:",
+   "pt-BR": "**27 regras sobre dinheiro** que ninguém te ensina antes dos 25:",
+   "el": "**27 κανόνες για τα χρήματα** που κανείς δεν σου μαθαίνει πριν τα 25:"
+  },
+  {
+   "image": "images/source/7708533024299699489/2.jpg",
+   "efface": [
+    [
+     29,
+     194,
+     1000,
+     749
+    ]
+   ],
+   "bloc": {
+    "x": 47,
+    "y": 212,
+    "largeur": 993,
+    "taille": 41,
+    "pas": 1.146,
+    "para": 32,
+    "ancre": "haut"
+   },
+   "fr": "**1.** Vis avec la moitié de ton salaire jusqu’à 25 ans. L’autre moitié, tu n’y touches pas.\n\n**2.** Zéro vêtement neuf pendant 3 mois. Ton armoire suffit largement.\n\n**3.** Note chaque dépense pendant 30 jours, même le café à 2 €. Tu vas avoir honte, c’est le but.\n\n**4.** Fais tes courses avec une liste et le ventre plein. Tu dépenseras 20 % de moins.\n\n**5.** Ton café à emporter à 3,50 € chaque matin, c’est 1 270 € par an.\n\n**6.** Paie tes soirées en espèces. Quand le billet de 50 € est parti, la soirée est finie.",
+   "en": "**1.** Live on half your paycheck until you’re 25. The other half stays untouched.\n\n**2.** No new clothes for 3 months. Your closet is more than enough.\n\n**3.** Write down every expense for 30 days, even the $2 coffee. You’ll be embarrassed, and that’s exactly the point.\n\n**4.** Shop for groceries with a list and a full stomach. You’ll spend 20% less.\n\n**5.** A $3 coffee and pastry every morning is $1,095 a year.\n\n**6.** Pay for nights out in cash. When the $50 is gone, the night is over.",
+   "sr": "**1.** Do 25. godine živi od pola plate. Druga polovina se ne dira.\n\n**2.** Nula nove odeće 3 meseca. Tvoj ormar je više nego dovoljan.\n\n**3.** Zapisuj svaki trošak 30 dana, čak i kafu od 150 dinara. Biće te sramota, i upravo je to poenta.\n\n**4.** U kupovinu idi sa spiskom i punim stomakom. Potrošićeš 20 % manje.\n\n**5.** Kafa i kroasan svakog jutra po 330 dinara su 120.450 dinara godišnje.\n\n**6.** Izlaske plaćaj u kešu. Kad nestane 6.000 dinara, gotovo je veče.",
+   "hu": "**1.** 25 éves korodig élj a fizetésed feléből. A másik felét nem érinted.\n\n**2.** 3 hónapig semmi új ruha. A szekrényed bőven elég.\n\n**3.** 30 napig írj fel minden kiadást, az 500 forintos kávét is. Szégyellni fogod magad, és pont ez a lényeg.\n\n**4.** Bevásárolni listával és tele hassal menj. 20 %-kal kevesebbet költesz.\n\n**5.** Reggelente egy 1 100 forintos kávé és croissant évente 401 500 forint.\n\n**6.** A kimenőket készpénzzel fizesd. Ha elfogyott a 20 000 forint, vége az estének.",
+   "it": "**1.** Vivi con metà del tuo stipendio fino a 25 anni. L’altra metà non si tocca.\n\n**2.** Zero vestiti nuovi per 3 mesi. Il tuo armadio basta e avanza.\n\n**3.** Segna ogni spesa per 30 giorni, anche il caffè da 1,20 €. Ti vergognerai, ed è proprio questo il punto.\n\n**4.** Fai la spesa con la lista e la pancia piena. Spenderai il 20 % in meno.\n\n**5.** Cappuccino e cornetto al bar ogni mattina a 2,80 € sono 1.022 € l’anno.\n\n**6.** Paga le uscite in contanti. Finiti i 50 €, finita la serata.",
+   "pt-BR": "**1.** Viva com metade do seu salário até os 25. A outra metade não se toca.\n\n**2.** Zero roupa nova por 3 meses. Seu guarda-roupa dá e sobra.\n\n**3.** Anote cada gasto por 30 dias, até o cafezinho de R$ 6. Você vai ficar com vergonha, e é exatamente essa a ideia.\n\n**4.** Vá ao mercado com lista e de barriga cheia. Você vai gastar 20% menos.\n\n**5.** Café e pão de queijo na padaria toda manhã a R$ 15 dão R$ 5.475 por ano.\n\n**6.** Pague as saídas em dinheiro. Acabaram os R$ 250, acabou a noite.",
+   "el": "**1.** Ζήσε με τον μισό σου μισθό μέχρι τα 25. Ο άλλος μισός δεν αγγίζεται.\n\n**2.** Καθόλου καινούρια ρούχα για 3 μήνες. Η ντουλάπα σου είναι υπεραρκετή.\n\n**3.** Γράψε κάθε έξοδο για 30 μέρες, ακόμα και τον καφέ των 2 €. Θα ντραπείς, και αυτό ακριβώς είναι το ζητούμενο.\n\n**4.** Ψώνιζε στο σούπερ μάρκετ με λίστα και με γεμάτο στομάχι. Θα ξοδέψεις 20% λιγότερα.\n\n**5.** Καφές και κρουασάν των 3 € κάθε πρωί κάνουν 1.095 € τον χρόνο.\n\n**6.** Τις εξόδους πλήρωνέ τες με μετρητά. Όταν τελειώσουν τα 50 €, τελειώνει και η βραδιά."
+  },
+  {
+   "image": "images/source/7708533024299699489/3.jpg",
+   "efface": [
+    [
+     56,
+     152,
+     980,
+     650
+    ]
+   ],
+   "bloc": {
+    "x": 74,
+    "y": 170,
+    "largeur": 966,
+    "taille": 41,
+    "pas": 1.146,
+    "para": 32,
+    "ancre": "haut"
+   },
+   "sophia": {
+    "logo": [
+     0,
+     0,
+     0
+    ],
+    "nom": 0
+   },
+   "fr": "**7.** Lis UN cours par jour au lieu de scroller. Moi j’y arrive avec l’appli Sophia : dix minutes par jour, de courtes leçons écrites par des profs, un quiz après chacune.\n\n**8.** Prépare tes déjeuners le dimanche. Un plat acheté, c’est 12 €, une boîte faite maison, 3 €.\n\n**9.** Zéro livraison de repas. Les frais et le pourboire doublent le prix de ton burger.",
+   "en": "**7.** Read ONE lesson a day instead of scrolling. I manage it with the Sophia app: ten minutes a day, short lessons written by teachers, a quiz after each one.\n\n**8.** Pack your lunches on Sunday. Lunch out costs $15, one made at home $4.\n\n**9.** No food delivery. Between the fee and the tip, your burger costs double.",
+   "sr": "**7.** Čitaj JEDNU lekciju dnevno umesto skrolovanja. Ja to uspevam sa aplikacijom Sophia: deset minuta dnevno, kratke lekcije koje pišu profesori, kviz posle svake.\n\n**8.** Spremi ručkove za posao u nedelju. Ručak napolju košta 1.400 dinara, napravljen kod kuće 350.\n\n**9.** Nula dostave hrane. Sa dostavom i bakšišem, tvoj burger košta duplo.",
+   "hu": "**7.** Görgetés helyett olvass el napi EGY leckét. Nekem a Sophia appal sikerül: napi tíz perc, tanárok által írt rövid leckék, mindegyik után egy kvíz.\n\n**8.** Vasárnap készítsd el a heti ebédeidet. Egy ebéd étteremben 4 500 forint, otthon főzve 1 200.\n\n**9.** Semmi ételrendelés. A szállítási díjjal és a borravalóval a hamburgered duplájába kerül.",
+   "it": "**7.** Leggi UNA lezione al giorno invece di scrollare. Io ci riesco con l’app Sophia: dieci minuti al giorno, brevi lezioni scritte da professori, un quiz dopo ognuna.\n\n**8.** Preparati la schiscetta la domenica. Un pranzo fuori costa 12 €, uno fatto in casa 3 €.\n\n**9.** Zero cibo a domicilio. Tra consegna e mancia, il tuo hamburger costa il doppio.",
+   "pt-BR": "**7.** Leia UMA aula por dia em vez de rolar o feed. Eu consigo com o app Sophia: dez minutos por dia, aulas curtas escritas por professores, um quiz depois de cada uma.\n\n**8.** Prepare a marmita no domingo. Um almoço fora custa R$ 50, um feito em casa R$ 15.\n\n**9.** Zero delivery. Entre taxa de entrega e gorjeta, seu hambúrguer custa o dobro.",
+   "el": "**7.** Διάβαζε ΕΝΑ μάθημα την ημέρα αντί να σκρολάρεις. Εγώ τα καταφέρνω με την εφαρμογή Sophia: δέκα λεπτά την ημέρα, σύντομα μαθήματα γραμμένα από καθηγητές, ένα κουίζ μετά από το καθένα.\n\n**8.** Ετοίμαζε τα μεσημεριανά σου την Κυριακή. Ένα γεύμα έξω κοστίζει 15 €, ένα σπιτικό 4 €.\n\n**9.** Καθόλου ντελίβερι. Με τα έξοδα αποστολής και το φιλοδώρημα, το μπέργκερ σου κοστίζει διπλάσιο."
+  },
+  {
+   "image": "images/source/7708533024299699489/4.jpg",
+   "efface": [
+    [
+     60,
+     163,
+     975,
+     787
+    ]
+   ],
+   "bloc": {
+    "x": 78,
+    "y": 181,
+    "largeur": 962,
+    "taille": 41,
+    "pas": 1.146,
+    "para": 32,
+    "ancre": "haut"
+   },
+   "fr": "**10.** Un seul abonnement streaming à la fois. Tu changes quand tu as fini ta série.\n\n**11.** Supprime les applis de shopping de ton téléphone. Les notifs promo sont faites pour toi.\n\n**12.** Le paiement en 4 fois, c’est un crédit. Si tu ne peux pas payer en une fois, c’est trop cher pour toi.\n\n**13.** Garde ton téléphone 4 ans. Un nouveau modèle chaque année, c’est 1 000 € de jetés.\n\n**14.** Ton loyer ne doit jamais dépasser un tiers de ton salaire.\n\n**15.** Demande une augmentation tous les 12 mois, avec la liste de tes réussites. Ceux qui ne demandent rien n’ont rien.",
+   "en": "**10.** One streaming subscription at a time. Switch when you’ve finished the show.\n\n**11.** Delete the shopping apps from your phone. Sale notifications are made exactly for you.\n\n**12.** Paying in installments is a loan. If you can’t pay for it all right now, it’s too expensive for you.\n\n**13.** Keep your phone for 4 years. A new model every year is $1,000 thrown away.\n\n**14.** Rent should never be more than a third of your paycheck.\n\n**15.** Ask for a raise every 12 months, with a list of your results. If you don’t ask, you don’t get.",
+   "sr": "**10.** Samo jedna striming pretplata u isto vreme. Menjaj kad završiš seriju.\n\n**11.** Obriši aplikacije za kupovinu sa telefona. Obaveštenja o popustima su napravljena baš za tebe.\n\n**12.** Plaćanje na rate je kredit. Ako ne možeš da platiš sve odmah, preskupo je za tebe.\n\n**13.** Drži telefon 4 godine. Novi model svake godine je 120.000 dinara bačeno.\n\n**14.** Kirija nikad ne sme da pređe trećinu tvoje plate.\n\n**15.** Traži povišicu svakih 12 meseci, sa spiskom svojih rezultata. Ko ne traži, ne dobije.",
+   "hu": "**10.** Egyszerre csak egy streaming-előfizetés. Akkor válts, ha befejezted a sorozatot.\n\n**11.** Töröld a vásárlós appokat a telefonodról. Az akciós értesítéseket pont neked találták ki.\n\n**12.** A részletfizetés hitel. Ha nem tudod most egyben kifizetni, túl drága neked.\n\n**13.** Tartsd meg a telefonodat 4 évig. Minden évben egy új modell 400 000 forint kidobva.\n\n**14.** Az albérlet soha ne legyen több a fizetésed harmadánál.\n\n**15.** 12 havonta kérj fizetésemelést, az eredményeid listájával. Aki nem kér, nem kap.",
+   "it": "**10.** Un solo abbonamento streaming alla volta. Cambi quando hai finito la serie.\n\n**11.** Cancella le app di shopping dal telefono. Le notifiche delle offerte sono fatte apposta per te.\n\n**12.** Pagare a rate è un prestito. Se non puoi pagarlo tutto subito, è troppo caro per te.\n\n**13.** Tieni il telefono 4 anni. Un modello nuovo ogni anno sono 1.000 € buttati.\n\n**14.** L’affitto non deve mai superare un terzo del tuo stipendio.\n\n**15.** Chiedi un aumento ogni 12 mesi, con la lista dei tuoi risultati. Chi non chiede non ottiene.",
+   "pt-BR": "**10.** Uma assinatura de streaming por vez. Troque quando terminar a série.\n\n**11.** Apague os apps de compras do celular. As notificações de promoção são feitas sob medida para você.\n\n**12.** Parcelar é um empréstimo. Se você não pode pagar tudo agora, é caro demais para você.\n\n**13.** Fique com o celular por 4 anos. Um modelo novo todo ano são R$ 5 mil jogados fora.\n\n**14.** O aluguel nunca deve passar de um terço do seu salário.\n\n**15.** Peça aumento a cada 12 meses, com a lista dos seus resultados. Quem não pede não ganha.",
+   "el": "**10.** Μία συνδρομή streaming τη φορά. Αλλάζεις όταν τελειώσεις τη σειρά.\n\n**11.** Σβήσε τις εφαρμογές αγορών από το κινητό. Οι ειδοποιήσεις για εκπτώσεις είναι φτιαγμένες ακριβώς για σένα.\n\n**12.** Οι δόσεις είναι δάνειο. Αν δεν μπορείς να το πληρώσεις όλο τώρα, είναι πολύ ακριβό για σένα.\n\n**13.** Κράτα το κινητό σου 4 χρόνια. Ένα νέο μοντέλο κάθε χρόνο είναι 1.000 € πεταμένα.\n\n**14.** Το ενοίκιο δεν πρέπει ποτέ να ξεπερνά το ένα τρίτο του μισθού σου.\n\n**15.** Ζήτα αύξηση κάθε 12 μήνες, με μια λίστα με τα αποτελέσματά σου. Αν δεν ζητήσεις, δεν παίρνεις."
+  },
+  {
+   "image": "images/source/7708533024299699489/5.jpg",
+   "efface": [
+    [
+     166,
+     157,
+     880,
+     796
+    ]
+   ],
+   "bloc": {
+    "x": 184,
+    "y": 175,
+    "largeur": 856,
+    "taille": 41,
+    "pas": 1.146,
+    "para": 32,
+    "ancre": "haut"
+   },
+   "fr": "**16.** Budget cadeaux de 300 € par an, Noël compris. Une fois dépensé, tu offres du temps.\n\n**17.** Au resto, chacun paie ce qu’il a pris. Pas de partage égal quand tu as pris une salade.\n\n**18.** Dis « pas ce mois-ci, j’ai pas le budget ». Les vrais amis proposeront autre chose.\n\n**19.** Ne te porte jamais garant pour un ami. Ni pour son appart, ni pour son crédit.\n\n**20.** Un mariage qui te coûte plus de 300 € entre le voyage, la tenue et le cadeau ? Tu as le droit de ne pas y aller.\n\n**21.** Arrête de suivre le train de vie d’amis qui gagnent deux fois plus que toi.",
+   "en": "**16.** A $300 gift budget a year, Christmas included. Once it’s gone, give your time.\n\n**17.** At restaurants, everyone pays for what they ordered. No splitting the bill evenly if you had a salad.\n\n**18.** Say “not this month, it’s not in my budget.” Real friends will suggest something else.\n\n**19.** Never co-sign for a friend. Not for rent, not for a loan.\n\n**20.** A wedding that costs you more than $300 between travel, outfit and gift? You have the right not to go.\n\n**21.** Stop trying to keep up with friends who earn twice what you do.",
+   "sr": "**16.** Budžet za poklone od 35.000 dinara godišnje, uključujući praznike. Kad ga potrošiš, poklanjaj svoje vreme.\n\n**17.** U restoranu svako plaća ono što je naručio. Bez deljenja računa na jednako ako si uzela salatu.\n\n**18.** Reci „ovog meseca ne, nemam budžet”. Pravi prijatelji će predložiti nešto drugo.\n\n**19.** Nikad ne budi žirant prijatelju. Ni za kiriju, ni za kredit.\n\n**20.** Venčanje koje te košta više od 35.000 dinara za put, haljinu i poklon? Imaš pravo da ne odeš.\n\n**21.** Prestani da pratiš prijatelje koji zarađuju duplo više od tebe.",
+   "hu": "**16.** Évi 120 000 forint ajándékkeret, a karácsonnyal együtt. Ha elfogyott, az idődet add ajándékba.\n\n**17.** Az étteremben mindenki azt fizeti, amit evett. Ne fizess egyenlő részt, ha te csak salátát ettél.\n\n**18.** Mondd ki: „ebben a hónapban nem, nincs rá keretem.” Az igazi barátok mást ajánlanak.\n\n**19.** Soha ne vállalj kezességet egy barátodért. Se albérletre, se hitelre.\n\n**20.** Egy esküvő, ami útra, ruhára és ajándékra több mint 120 000 forintodba kerül? Jogod van nem elmenni.\n\n**21.** Ne próbálj lépést tartani azokkal a barátaiddal, akik kétszer annyit keresnek.",
+   "it": "**16.** Budget regali di 300 € l’anno, Natale compreso. Finiti quelli, regali il tuo tempo.\n\n**17.** Al ristorante ognuno paga quello che ha preso. Niente conto alla romana se hai preso un’insalata.\n\n**18.** Di’ «questo mese no, non ho budget». Gli amici veri ti proporranno altro.\n\n**19.** Non fare mai da garante a un amico. Né per l’affitto, né per un prestito.\n\n**20.** Un matrimonio che ti costa più di 300 € tra viaggio, vestito e regalo? Hai il diritto di non andarci.\n\n**21.** Smetti di stare dietro agli amici che guadagnano il doppio di te.",
+   "pt-BR": "**16.** Orçamento de presentes de R$ 1.500 por ano, Natal incluído. Acabou, presenteie com o seu tempo.\n\n**17.** No restaurante, cada um paga o que pediu. Nada de dividir a conta igual se você pediu uma salada.\n\n**18.** Diga “este mês não, não está no meu orçamento”. Amigos de verdade vão sugerir outra coisa.\n\n**19.** Nunca seja fiadora de um amigo. Nem para aluguel, nem para empréstimo.\n\n**20.** Um casamento que te custa mais de R$ 1.500 entre viagem, roupa e presente? Você tem o direito de não ir.\n\n**21.** Pare de tentar acompanhar os amigos que ganham o dobro de você.",
+   "el": "**16.** Προϋπολογισμός 300 € τον χρόνο για δώρα, μαζί με τα Χριστούγεννα. Όταν τελειώσει, δίνεις τον χρόνο σου.\n\n**17.** Στο εστιατόριο ο καθένας πληρώνει ό,τι παρήγγειλε. Όχι μοιρασιά στα ίσα αν εσύ έφαγες μια σαλάτα.\n\n**18.** Πες «όχι αυτόν τον μήνα, δεν είναι στον προϋπολογισμό μου». Οι αληθινές φίλες θα προτείνουν κάτι άλλο.\n\n**19.** Ποτέ μην μπαίνεις εγγυήτρια για μια φίλη. Ούτε για ενοίκιο, ούτε για δάνειο.\n\n**20.** Ένας γάμος που σου κοστίζει πάνω από 300 € με ταξίδι, ρούχο και δώρο; Έχεις δικαίωμα να μην πας.\n\n**21.** Σταμάτα να ακολουθείς φίλους που βγάζουν τα διπλά από σένα."
+  },
+  {
+   "image": "images/source/7708533024299699489/6.jpg",
+   "efface": [
+    [
+     76,
+     174,
+     970,
+     749
+    ]
+   ],
+   "bloc": {
+    "x": 94,
+    "y": 192,
+    "largeur": 946,
+    "taille": 41,
+    "pas": 1.146,
+    "para": 32,
+    "ancre": "haut"
+   },
+   "fr": "**22.** Pas de carte de magasin ni de crédit renouvelable. Les taux dépassent souvent 20 %.\n\n**23.** Change de banque si tu paies plus de 2 € de frais par mois.\n\n**24.** Achète d’occasion d’abord. Meubles, vélo, console, le neuf seulement si tu ne trouves rien.\n\n**25.** Ne dis jamais à personne combien tu as de côté. Même pas à ton copain.\n\n**26.** À ton premier vrai salaire, garde le même train de vie pendant 6 mois.\n\n**27.** Mets 10 € de côté par semaine dès 18 ans. À 25 ans, ça fait 3 640 €, sans y penser.",
+   "en": "**22.** No store cards and no carrying a credit card balance. The interest is often over 20%.\n\n**23.** Switch banks if you pay more than $2 a month in fees.\n\n**24.** Buy used first. Furniture, bikes, consoles: new only if you can’t find anything.\n\n**25.** Never tell anyone how much you have saved. Not even your boyfriend.\n\n**26.** With your first real paycheck, keep the same lifestyle for 6 months.\n\n**27.** Put $10 a week aside from 18. At 25 you have $3,640, without thinking about it.",
+   "sr": "**22.** Bez kartica prodavnica i bez revolving kartica. Kamata često ide preko 20 %.\n\n**23.** Promeni banku ako plaćaš više od 250 dinara mesečno za održavanje računa.\n\n**24.** Prvo kupuj polovno. Nameštaj, bicikl, konzolu: novo samo ako ništa ne nađeš.\n\n**25.** Nikad nikome ne govori koliko imaš ušteđeno. Čak ni dečku.\n\n**26.** Sa prvom pravom platom zadrži isti način života 6 meseci.\n\n**27.** Od 18. godine stavljaj na stranu 1.200 dinara nedeljno. Sa 25 imaš 436.800 dinara, bez razmišljanja.",
+   "hu": "**22.** Se áruházi hitelkártya, se hitelkártya-tartozás. A kamat sokszor 20 % fölött van.\n\n**23.** Válts bankot, ha havonta több mint 800 forint számlavezetési díjat fizetsz.\n\n**24.** Először használtat vegyél. Bútor, bicikli, konzol: újat csak akkor, ha semmit nem találsz.\n\n**25.** Soha ne mondd el senkinek, mennyi pénzt tettél félre. Még a barátodnak sem.\n\n**26.** Az első igazi fizetésednél 6 hónapig maradj ugyanannál az életszínvonalnál.\n\n**27.** 18 éves kortól tegyél félre hetente 4 000 forintot. 25 évesen majdnem 1,5 millió forintod lesz, gondolkodás nélkül.",
+   "it": "**22.** Niente carte revolving né carte dei negozi. Gli interessi arrivano spesso al 20 %.\n\n**23.** Cambia banca se paghi più di 2 € al mese di canone.\n\n**24.** Compra prima l’usato. Mobili, bici, console, il nuovo solo se non trovi niente.\n\n**25.** Non dire mai a nessuno quanto hai da parte. Nemmeno al tuo ragazzo.\n\n**26.** Al primo vero stipendio, tieni lo stesso tenore di vita per 6 mesi.\n\n**27.** Metti da parte 10 € a settimana dai 18 anni. A 25 hai 3.640 €, senza pensarci.",
+   "pt-BR": "**22.** Nada de cartão de loja nem de rotativo do cartão. Os juros passam fácil de 10% ao mês.\n\n**23.** Troque de banco se você paga mais de R$ 10 por mês de tarifa.\n\n**24.** Compre usado primeiro. Móveis, bicicleta, videogame: novo só se não achar nada.\n\n**25.** Nunca conte a ninguém quanto você tem guardado. Nem para o seu namorado.\n\n**26.** No primeiro salário de verdade, mantenha o mesmo padrão de vida por 6 meses.\n\n**27.** Guarde R$ 50 por semana desde os 18. Aos 25 você tem R$ 18.200, sem nem pensar.",
+   "el": "**22.** Καμία κάρτα καταστήματος και κανένα υπόλοιπο στην πιστωτική. Ο τόκος ξεπερνά συχνά το 20%.\n\n**23.** Άλλαξε τράπεζα αν πληρώνεις πάνω από 2 € τον μήνα σε χρεώσεις.\n\n**24.** Αγόραζε πρώτα μεταχειρισμένα. Έπιπλα, ποδήλατο, κονσόλα: καινούρια μόνο αν δεν βρεις τίποτα.\n\n**25.** Μην πεις ποτέ σε κανέναν πόσα έχεις μαζέψει. Ούτε στο αγόρι σου.\n\n**26.** Με τον πρώτο αληθινό μισθό, κράτα τον ίδιο τρόπο ζωής για 6 μήνες.\n\n**27.** Βάζε στην άκρη 10 € την εβδομάδα από τα 18. Στα 25 έχεις 3.640 €, χωρίς να το σκεφτείς."
+  },
+  {
+   "image": "images/source/7708533024299699489/7.jpg",
+   "efface": [
+    [
+     60,
+     57,
+     975,
+     553
+    ]
+   ],
+   "bloc": {
+    "x": 78,
+    "y": 75,
+    "bas": 592,
+    "largeur": 951,
+    "taille": 57.5,
+    "pas": 1.16,
+    "para": 65,
+    "ancre": "haut"
+   },
+   "fr": "À 25 ans, avec le même salaire, certains\nont 5 000 € de côté et d’autres 5 000 €\nde dettes. Personne ne t’explique la\ndifférence avant qu’il soit trop tard. Elle\ntient dans cette liste.\n\n**Enregistre-la, et dis-moi laquelle tu ne\nsuivrais jamais.**",
+   "en": "At 25, on the same paycheck, some people have $5,000 saved and others $5,000 of debt. Nobody explains the difference until it’s too late. It’s all in this list.\n\n**Save it and tell me which one you’d never follow.**",
+   "sr": "Sa 25 godina, sa istom platom, neko ima 600.000 dinara ušteđevine, a neko 600.000 dinara duga. Niko ti ne objasni razliku dok ne bude kasno. Sve je u ovom spisku.\n\n**Sačuvaj ga i reci mi koje nikad ne bi poštovala.**",
+   "hu": "25 évesen, ugyanakkora fizetésből, van, akinek 2 millió forint megtakarítása van, és van, akinek 2 millió forint adóssága. Senki nem magyarázza el a különbséget, amíg nem túl késő. Az egész ebben a listában van.\n\n**Mentsd el, és írd meg, melyiket nem tartanád be soha.**",
+   "it": "A 25 anni, con lo stesso stipendio, c’è chi ha 5.000 € da parte e chi 5.000 € di debiti. Nessuno ti spiega la differenza finché non è troppo tardi. Sta tutta in questa lista.\n\n**Salvala e dimmi quale non seguiresti mai.**",
+   "pt-BR": "Aos 25, com o mesmo salário, tem quem tenha R$ 25 mil guardados e quem tenha R$ 25 mil de dívida. Ninguém te explica a diferença até ser tarde demais. Está toda nesta lista.\n\n**Salve e me diga qual você nunca seguiria.**",
+   "el": "Στα 25, με τον ίδιο μισθό, κάποιες έχουν 5.000 € οικονομίες και άλλες 5.000 € χρέη. Κανείς δεν εξηγεί τη διαφορά μέχρι να είναι αργά. Είναι όλη σε αυτή τη λίστα.\n\n**Αποθήκευσέ το και πες μου ποιον δεν θα ακολουθούσες ποτέ.**"
+  }
+ ]
+}

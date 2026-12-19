@@ -14,7 +14,12 @@
   "pt-BR": "Como fazer as pessoas amarem conversar com você",
   "es-419": "Cómo hacer que a la gente le encante hablar contigo",
   "pl": "Jak sprawić, żeby ludzie uwielbiali z tobą rozmawiać",
-  "cs": "Jak zařídit, aby si s tebou lidé rádi povídali"
+  "cs": "Jak zařídit, aby si s tebou lidé rádi povídali",
+  "sk": "Ako docieliť, aby sa ľudia radi rozprávali s tebou",
+  "tr": "İnsanlar Seninle Konuşmayı Nasıl Sevsin",
+  "hu": "Hogyan szeressenek veled az emberek beszélgetni",
+  "sr": "Kako učiniti da ljudi vole da razgovaraju s tobom",
+  "el": "Πώς να σε αγαπούν οι άνθρωποι όταν μιλάς"
  },
  "legendes": {
   "en": "A better question gets a better conversation.\n\n#psychology #charisma #socialskills #communication #conversation",
@@ -24,7 +29,12 @@
   "pt-BR": "Uma pergunta melhor dá uma conversa melhor.\n\n#psicologia #carisma #habilidadessociais #comunicacao #conversa",
   "es-419": "Una mejor pregunta da una mejor conversación.\n\n#psicologia #carisma #habilidadessociales #comunicacion #conversacion",
   "pl": "Lepsze pytanie to lepsza rozmowa.\n\n#psychologia #charyzma #umiejetnoscispoleczne #komunikacja #rozmowa",
-  "cs": "Lepší otázka znamená lepší rozhovor.\n\n#psychologie #charisma #socialniinteligence #komunikace #rozhovor"
+  "cs": "Lepší otázka znamená lepší rozhovor.\n\n#psychologie #charisma #socialniinteligence #komunikace #rozhovor",
+  "sk": "Lepšia otázka prinesie lepší rozhovor.\n\n#psychologia #charizma #socialnezrucnosti #komunikacia #rozhovor",
+  "tr": "Daha iyi bir soru, daha iyi bir sohbet getirir.\n\n#psikoloji #karizma #sosyalbecerler #iletisim #sohbet",
+  "hu": "Egy jobb kérdés jobb beszélgetést hoz.\n\n#pszichologia #karizma #tarsasagikeszsegek #kommunikacio #beszelgetes",
+  "sr": "Bolje pitanje donosi bolji razgovor.\n\n#psihologija #harizma #drustvenevestine #komunikacija #razgovor",
+  "el": "Μια καλύτερη ερώτηση φέρνει καλύτερη κουβέντα.\n\n#psychology #charisma #socialskills #communication #conversation"
  },
  "musique": {
   "titre": "son original - Trendformusic",
@@ -84,6 +94,21 @@
    },
    "cs": {
     "titre": "Jak zařídit, aby si s tebou lidé {rádi povídali}"
+   },
+   "sk": {
+    "titre": "Ako docieliť, aby sa ľudia {radi rozprávali} s tebou"
+   },
+   "tr": {
+    "titre": "İnsanlar Seninle {Konuşmayı Sevsin} Diye Ne Yapmalı"
+   },
+   "hu": {
+    "titre": "Hogyan szeressenek az emberek {veled beszélgetni}"
+   },
+   "sr": {
+    "titre": "Kako učiniti da ljudi {vole da razgovaraju s tobom}"
+   },
+   "el": {
+    "titre": "Πώς να κάνεις τους ανθρώπους να {αγαπούν να σου μιλάνε}"
    }
   },
   {
@@ -167,6 +192,56 @@
      "Ne proto, že jsou lidé nudní. Ale proto, že jsou nudné otázky.",
      "Na „jak se máš?“ přijde pokaždé odpověď na autopilota.",
      "[Takhle získáš skutečnou odpověď.]"
+    ]
+   },
+   "sk": {
+    "surtitre": "UPOZORNENIE",
+    "titre": "PREČÍTAJ SI TO, KÝM TO POUŽIJEŠ",
+    "avant": [
+     "Väčšina rozhovorov zomrie v prvých tridsiatich sekundách.",
+     "Nie preto, že ľudia sú nudní. Ale preto, že otázky sú.",
+     "„Ako sa máš?“ dostane zakaždým odpoveď na autopilota.",
+     "[Takto dostaneš skutočnú.]"
+    ]
+   },
+   "tr": {
+    "surtitre": "UYARI",
+    "titre": "KULLANMADAN ÖNCE BUNU OKU",
+    "avant": [
+     "Çoğu sohbet ilk otuz saniyede ölür.",
+     "İnsanlar sıkıcı olduğu için değil. Sorular sıkıcı olduğu için.",
+     "“Nasılsın?” her seferinde otomatik bir cevap getirir.",
+     "[Gerçek bir cevap almanın yolu şu.]"
+    ]
+   },
+   "hu": {
+    "surtitre": "FIGYELEM",
+    "titre": "OLVASD EL, MIELŐTT HASZNÁLNOD",
+    "avant": [
+     "A legtöbb beszélgetés az első harminc másodpercben meghal.",
+     "Nem azért, mert az emberek unalmasak. Hanem mert a kérdések azok.",
+     "A „Hogy vagy?” mindig automatikus választ kap.",
+     "[Így kapsz igazit.]"
+    ]
+   },
+   "sr": {
+    "surtitre": "UPOZORENJE",
+    "titre": "PROČITAJ OVO PRE NEGO ŠTO PRIMENIŠ",
+    "avant": [
+     "Većina razgovora umre u prvih trideset sekundi.",
+     "Ne zato što su ljudi dosadni. Nego zato što su pitanja dosadna.",
+     "„Kako si?“ svaki put dobije automatski odgovor.",
+     "[Evo kako da dobiješ pravi.]"
+    ]
+   },
+   "el": {
+    "surtitre": "ΠΡΟΕΙΔΟΠΟΙΗΣΗ",
+    "titre": "ΔΙΑΒΑΣΕ ΤΟ ΠΡΙΝ ΤΟ ΧΡΗΣΙΜΟΠΟΙΗΣΕΙΣ",
+    "avant": [
+     "Οι περισσότερες κουβέντες πεθαίνουν στα πρώτα τριάντα δευτερόλεπτα.",
+     "Όχι επειδή οι άνθρωποι είναι βαρετοί. Αλλά επειδή οι ερωτήσεις είναι.",
+     "Το «Τι κάνεις;» παίρνει κάθε φορά απάντηση στον αυτόματο πιλότο.",
+     "[Να πώς θα πάρεις μια αληθινή.]"
     ]
    }
   },
@@ -260,6 +335,61 @@
     "apres": [
      "{Lepší otázka znamená lepší rozhovor.}"
     ]
+   },
+   "sk": {
+    "titre": "VYNECHAJ {„AKO SA MÁŠ?“}",
+    "avant": [
+     "Každý odpovie „dobre, a ty?“ bez rozmýšľania.",
+     "Skús: „čo bolo najlepšie na tvojom týždni?“",
+     "Ľudia ožijú, keď otázka vyžaduje skutočnú odpoveď."
+    ],
+    "apres": [
+     "{Lepšia otázka prinesie lepší rozhovor.}"
+    ]
+   },
+   "tr": {
+    "titre": "{“NASILSIN?”} DEMEYİ BIRAK",
+    "avant": [
+     "Herkes düşünmeden “iyiyim, sen?” der.",
+     "Şunu dene: “haftanın en güzel kısmı neydi?”",
+     "Gerçek bir cevap isteyen soru insanların gözünü parlatır."
+    ],
+    "apres": [
+     "{Daha iyi bir soru, daha iyi bir sohbet getirir.}"
+    ]
+   },
+   "hu": {
+    "titre": "HAGYD EL A {„HOGY VAGY?”} KÉRDÉST",
+    "avant": [
+     "Mindenki gondolkodás nélkül azt feleli, hogy „jól, te?”.",
+     "Próbáld ezt: „mi volt a hét legjobb része?”",
+     "Az emberek felragyognak, ha a kérdésre valódi válasz kell."
+    ],
+    "apres": [
+     "{Egy jobb kérdés jobb beszélgetést hoz.}"
+    ]
+   },
+   "sr": {
+    "titre": "PRESKOČI {„KAKO SI?“}",
+    "avant": [
+     "Svi odgovore „dobro, a ti?“ bez razmišljanja.",
+     "Probaj: „šta je bilo najbolje u tvojoj nedelji?“",
+     "Ljudi se zasijaju kad pitanje traži pravi odgovor."
+    ],
+    "apres": [
+     "{Bolje pitanje donosi bolji razgovor.}"
+    ]
+   },
+   "el": {
+    "titre": "ΠΑΡΑΛΕΙΨΕ ΤΟ {«ΤΙ ΚΑΝΕΙΣ;»}",
+    "avant": [
+     "Όλοι απαντούν «καλά, εσύ;» χωρίς σκέψη.",
+     "Δοκίμασε: «ποιο ήταν το καλύτερο κομμάτι της εβδομάδας σου;»",
+     "Οι άνθρωποι λάμπουν όταν μια ερώτηση θέλει αληθινή απάντηση."
+    ],
+    "apres": [
+     "{Μια καλύτερη ερώτηση φέρνει καλύτερη κουβέντα.}"
+    ]
    }
   },
   {
@@ -351,6 +481,61 @@
     ],
     "apres": [
      "{Hlavní téma je scénář. Odbočka je člověk.}"
+    ]
+   },
+   "sk": {
+    "titre": "CHYŤ SA {ODBOČKY}",
+    "avant": [
+     "Spomenú vedľajší detail. „...keď som býval v Lisabone.“",
+     "Choď za tým: „počkaj, ty si býval v Lisabone? ako to?“",
+     "Odbočky sú miesto, kde sa skrývajú skutočné príbehy."
+    ],
+    "apres": [
+     "{Hlavná téma je scenár. Odbočka je človek.}"
+    ]
+   },
+   "tr": {
+    "titre": "{YAN KONUYU} TAKİP ET",
+    "avant": [
+     "Küçük bir ayrıntıdan söz ederler. “...Lizbon’da yaşadığımda.”",
+     "Oraya git: “dur, Lizbon’da mı yaşadın? nasıl oldu?”",
+     "Gerçek hikâyeler yan konularda saklanır."
+    ],
+    "apres": [
+     "{Ana konu senaryodur. Yan konu insanın kendisidir.}"
+    ]
+   },
+   "hu": {
+    "titre": "KÖVESD {AZ ELKALANDOZÁST}",
+    "avant": [
+     "Megemlítenek egy mellékes részletet. „...amikor Lisszabonban laktam.”",
+     "Menj utána: „várj, te Lisszabonban laktál? hogyhogy?”",
+     "Az igazi történetek az elkalandozásokban bújnak meg."
+    ],
+    "apres": [
+     "{A fő téma a forgatókönyv. Az elkalandozás maga az ember.}"
+    ]
+   },
+   "sr": {
+    "titre": "PRATI {ISKRETANJE}",
+    "avant": [
+     "Spomenu usputni detalj. „...kad sam živeo u Lisabonu.“",
+     "Idi tamo: „čekaj, živeo si u Lisabonu? kako to?“",
+     "Prave priče kriju se u skretanjima."
+    ],
+    "apres": [
+     "{Glavna tema je scenario. Skretanje je osoba.}"
+    ]
+   },
+   "el": {
+    "titre": "ΑΚΟΛΟΥΘΗΣΕ {ΤΗΝ ΠΑΡΕΚΒΑΣΗ}",
+    "avant": [
+     "Αναφέρουν μια δευτερεύουσα λεπτομέρεια. «...όταν ζούσα στη Λισαβόνα.»",
+     "Πήγαινε εκεί: «στάσου, έζησες στη Λισαβόνα; πώς έτυχε;»",
+     "Οι αληθινές ιστορίες κρύβονται στις παρεκβάσεις."
+    ],
+    "apres": [
+     "{Το κύριο θέμα είναι το σενάριο. Η παρέκβαση είναι ο άνθρωπος.}"
     ]
    }
   },
@@ -444,6 +629,61 @@
     "apres": [
      "{Tvoje reakce je odměna za to, že se otevřeli.}"
     ]
+   },
+   "sk": {
+    "titre": "REAGUJ {TVÁROU}",
+    "avant": [
+     "Nechaj obočie pohybovať sa. Smej sa, keď je to vtipné. Stiahni tvár, keď to bolí.",
+     "Prázdna tvár spôsobí, že ľudia zastanú v pol vete.",
+     "Ľudia hovoria ďalej tvári, ktorá počúva."
+    ],
+    "apres": [
+     "{Tvoja reakcia je odmena za to, že sa otvorili.}"
+    ]
+   },
+   "tr": {
+    "titre": "{YÜZÜNLE} TEPKİ VER",
+    "avant": [
+     "Kaşların oynasın. Komikse gül. Acıtıyorsa yüzünü buruştur.",
+     "Boş bir yüz insanları cümlenin ortasında susturur.",
+     "İnsanlar dinleyen bir yüze anlatmaya devam eder."
+    ],
+    "apres": [
+     "{Tepkin, içini açmalarının ödülüdür.}"
+    ]
+   },
+   "hu": {
+    "titre": "REAGÁLJ {AZ ARCODDAL}",
+    "avant": [
+     "Hagyd mozogni a szemöldököd. Nevess, ha vicces. Rezzenj össze, ha fáj.",
+     "Egy üres arc mondat közben elnémítja az embereket.",
+     "Az emberek egy hallgató arcnak mesélnek tovább."
+    ],
+    "apres": [
+     "{A reakciód a jutalom azért, hogy megnyíltak.}"
+    ]
+   },
+   "sr": {
+    "titre": "REAGUJ {LICEM}",
+    "avant": [
+     "Pusti da ti se obrve pomeraju. Smej se kad je smešno. Trgni se kad boli.",
+     "Prazno lice zaustavlja ljude usred rečenice.",
+     "Ljudi nastavljaju da pričaju licu koje sluša."
+    ],
+    "apres": [
+     "{Tvoja reakcija je nagrada što su se otvorili.}"
+    ]
+   },
+   "el": {
+    "titre": "ΑΝΤΙΔΡΑΣΕ {ΜΕ ΤΟ ΠΡΟΣΩΠΟ ΣΟΥ}",
+    "avant": [
+     "Άφησε τα φρύδια σου να κινούνται. Γέλα όταν είναι αστείο. Συσπάσου όταν πονάει.",
+     "Ένα άδειο πρόσωπο κάνει τους ανθρώπους να σταματούν στη μέση της πρότασης.",
+     "Οι άνθρωποι συνεχίζουν να μιλούν σε ένα πρόσωπο που ακούει."
+    ],
+    "apres": [
+     "{Η αντίδρασή σου είναι η ανταμοιβή που άνοιξαν την καρδιά τους.}"
+    ]
    }
   },
   {
@@ -534,6 +774,61 @@
     "apres": [
      "Každý den si přečtu jednu lekci na {Sophia.} Zvědavé lidi je snadné si zapamatovat.",
      "{Dobří mluvčí si vyměňují. Nevyslýchají.}"
+    ]
+   },
+   "sk": {
+    "titre": "{PRINES NIEČO} NAZAD",
+    "avant": [
+     "Rozhovory ostávajú živé, keď máš na oplátku pár zvláštnych faktov.",
+     "Počúvanie plus jeden dobrý fakt prekoná desať zdvorilých otázok."
+    ],
+    "apres": [
+     "Každý deň si prečítam jednu lekciu na {Sophia.} Zvedaví ľudia sa ľahko zapamätajú.",
+     "{Dobrí rozprávači si vymieňajú. Nevypočúvajú.}"
+    ]
+   },
+   "tr": {
+    "titre": "{KARŞILIK OLARAK} BİR ŞEY GETİR",
+    "avant": [
+     "Karşılığında verecek birkaç garip bilgin varsa sohbet canlı kalır.",
+     "Dinlemek artı iyi bir bilgi, on kibar sorudan iyidir."
+    ],
+    "apres": [
+     "Her gün {Sophia} üzerinden bir ders okuyorum. Meraklı insanlar akılda kalır.",
+     "{İyi sohbet edenler takas eder. Röportaj yapmaz.}"
+    ]
+   },
+   "hu": {
+    "titre": "{HOZZ VISSZA} VALAMIT",
+    "avant": [
+     "A beszélgetés életben marad, ha van pár különös tény, amit cserébe adhatsz.",
+     "A hallgatás meg egy jó tény többet ér tíz udvarias kérdésnél."
+    ],
+    "apres": [
+     "Minden nap olvasok egy leckét a {Sophia} appon. A kíváncsi emberekre könnyű emlékezni.",
+     "{A jó beszélgetők cserélnek. Nem kérdezősködnek.}"
+    ]
+   },
+   "sr": {
+    "titre": "{DONESI NEŠTO} NAZAD",
+    "avant": [
+     "Razgovori ostaju živi kad imaš nekoliko neobičnih činjenica da ponudiš zauzvrat.",
+     "Slušanje plus jedna dobra činjenica vredi više od deset učtivih pitanja."
+    ],
+    "apres": [
+     "Svaki dan pročitam po jednu lekciju na {Sophia.} Radoznali ljudi se lako pamte.",
+     "{Dobri sagovornici razmenjuju. Ne vode intervju.}"
+    ]
+   },
+   "el": {
+    "titre": "{ΦΕΡΕ ΚΑΤΙ} ΠΙΣΩ",
+    "avant": [
+     "Οι κουβέντες μένουν ζωντανές όταν έχεις μερικά παράξενα στοιχεία να δώσεις ως αντάλλαγμα.",
+     "Η ακρόαση συν ένα καλό στοιχείο κερδίζει δέκα ευγενικές ερωτήσεις."
+    ],
+    "apres": [
+     "Διαβάζω ένα μάθημα τη μέρα στο {Sophia.} Οι περίεργοι άνθρωποι θυμούνται εύκολα.",
+     "{Οι καλοί συζητητές ανταλλάσσουν. Δεν παίρνουν συνέντευξη.}"
     ]
    }
   },
@@ -626,6 +921,61 @@
     ],
     "apres": [
      "{Zkus v dalším rozhovoru jednu skutečnou otázku.}"
+    ]
+   },
+   "sk": {
+    "titre": "SKONČI {NA NICH} (ULOŽ SI TO)",
+    "avant": [
+     "Tvoja posledná veta je to, čo si odnesú domov.",
+     "„Rád som si to vypočul.“ „Nabudúce mi povedz, ako to skončilo.“",
+     "Ľudia si pamätajú, ako rozhovor skončil."
+    ],
+    "apres": [
+     "{Skús v ďalšom rozhovore jednu skutočnú otázku.}"
+    ]
+   },
+   "tr": {
+    "titre": "{ONLARLA} BİTİR (BUNU KAYDET)",
+    "avant": [
+     "Son cümlen, eve götürdükleri şeydir.",
+     "“Bunu dinlemeyi çok sevdim.” “Bir dahaki sefere nasıl bittiğini anlat.”",
+     "İnsanlar bir sohbetin nasıl bittiğini hatırlar."
+    ],
+    "apres": [
+     "{Bir sonraki sohbetinde gerçek bir soru dene.}"
+    ]
+   },
+   "hu": {
+    "titre": "ZÁRD {RÓLUK} (MENTSD EL)",
+    "avant": [
+     "Az utolsó mondatod az, amit hazavisznek.",
+     "„Imádtam ezt hallani.” „Mesélj legközelebb, hogyan végződik.”",
+     "Az emberek arra emlékeznek, hogyan ért véget a beszélgetés."
+    ],
+    "apres": [
+     "{Próbálj ki egy valódi kérdést a következő beszélgetésedben.}"
+    ]
+   },
+   "sr": {
+    "titre": "ZAVRŠI {NA NJIMA} (SAČUVAJ OVO)",
+    "avant": [
+     "Tvoja poslednja rečenica je ono što nose kući.",
+     "„Prija mi da to slušam.“ „Ispričaj mi sledeći put kako se završilo.“",
+     "Ljudi pamte kako se razgovor završio."
+    ],
+    "apres": [
+     "{Probaj jedno pravo pitanje u sledećem razgovoru.}"
+    ]
+   },
+   "el": {
+    "titre": "ΤΕΛΕΙΩΣΕ {ΜΕ ΑΥΤΟΥΣ} (ΚΡΑΤΑ ΤΟ)",
+    "avant": [
+     "Η τελευταία σου φράση είναι αυτό που παίρνουν σπίτι.",
+     "«Μου άρεσε πολύ να το ακούω.» «Πες μου την επόμενη φορά πώς τελείωσε.»",
+     "Οι άνθρωποι θυμούνται πώς τελείωσε μια κουβέντα."
+    ],
+    "apres": [
+     "{Δοκίμασε μια αληθινή ερώτηση στην επόμενη κουβέντα σου.}"
     ]
    }
   }

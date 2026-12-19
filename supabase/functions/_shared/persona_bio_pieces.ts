@@ -41,6 +41,7 @@ export const VILLES: Readonly<Record<string, readonly (readonly [string, string 
   lv: [["Rīga", "🇱🇻"], ["Daugavpils", "🇱🇻"], ["Liepāja", "🇱🇻"], ["Jelgava", "🇱🇻"]],
   ja: [["東京", "🇯🇵"], ["大阪", "🇯🇵"], ["京都", "🇯🇵"], ["福岡", "🇯🇵"], ["札幌", "🇯🇵"]],
   ko: [["서울", "🇰🇷"], ["부산", "🇰🇷"], ["대구", "🇰🇷"], ["인천", "🇰🇷"]],
+  "zh-TW": [["台北", "🇹🇼"], ["台中", "🇹🇼"], ["高雄", "🇹🇼"], ["台南", "🇹🇼"], ["新竹", "🇹🇼"], ["桃園", "🇹🇼"]],
 };
 
 /** Des études, comme on les écrit dans une bio (sans accord au genre). */
@@ -77,6 +78,7 @@ export const ETUDES: Readonly<Record<string, readonly string[]>> = {
   lv: ["psiholoģija", "tiesības", "medicīna", "arhitektūra", "ekonomika", "dizains"],
   ja: ["心理学", "法学部", "医学部", "建築", "経済学部", "デザイン"],
   ko: ["심리학", "법학", "의대", "건축", "경제학", "디자인"],
+  "zh-TW": ["心理系", "法律系", "醫學系", "建築系", "經濟系", "設計系"],
 };
 
 /** Centres d'intérêt, en emojis (les mêmes dans toutes les langues). */

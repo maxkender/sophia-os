@@ -1,0 +1,253 @@
+{
+  "source_id": "fb-011",
+  "compte": "intellectuelathlete",
+  "source": {
+    "url": "https://www.tiktok.com/@intellectuelathlete/photo/7718867665510599975",
+    "vues": 10100,
+    "publie_le": "2026-12-13",
+    "accroche": "Day 106 of Lifemaxxing"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@intellectuelathlete/photo/7718867665510599975",
+  "titre": "Day 106 of Lifemaxxing #lifemaxxing #lockin #studentlife #productivity #selfimprovement",
+  "langue_source": "en",
+  "musique_titre": "original sound",
+  "musique_url": "https://www.tiktok.com/music/original-sound-7705906172754184991",
+  "inspirations": [],
+  "notes": "Remake d un post de @intellectuelathlete (10,1 k, 13/12, 11 slides, en tête de « Posts prouvés à refaire »), en MODE TEXTE. Ses photos recadrées en 9:16, son texte jaune effacé (masque jaune). Sa couverture (Albert Einstein) : son texte laissait des traces sur le pull, donc sur l image propre une bibliothèque de la banque (08417aeb) ; la référence garde sa slide. Sa slide « Goal of the day » (ses écrans : une appli de chat IA, une appli Pomodoro, la marque de l écran) : sur l image propre une photo de la banque (03271551, l appli du téléphone et le dock floutés), la référence garde sa slide. Floutés : la barre des tâches (database design), le logo Netflix (pause). Ne sont pas reprises : sa fin (Einstein, son texte laissait des contours ; « decent day / not enough productive » passe sur la dernière slide), sa capture Zetamac, ses captures d applis (minuteur, statistiques, temps d écran) et sa slide exam prep (Claude Code et d autres applis à l écran). Slide 4, au milieu de sa journée : la slide Calyra (slide_app), une activité, sur une planche steak et oeufs au plat de la banque (109c90be), SANS logo ni capture ; « Tracked my macros! » est réécrit par l OS dans chaque langue avec l angle actif du label.",
+  "images": {
+    "images/source/7718867665510599975/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@intellectuelathlete/photo/7718867665510599975",
+      "slide": 1
+    },
+    "images/source/7718867665510599975/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@intellectuelathlete/photo/7718867665510599975",
+      "slide": 3
+    },
+    "images/source/7718867665510599975/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@intellectuelathlete/photo/7718867665510599975",
+      "slide": 4
+    },
+    "images/source/7718867665510599975/9.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@intellectuelathlete/photo/7718867665510599975",
+      "slide": 9
+    },
+    "images/source/7718867665510599975/10.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@intellectuelathlete/photo/7718867665510599975",
+      "slide": 10
+    },
+    "images/banque/bureau-laptop-tablette-carnet.jpg": {
+      "source": "banque",
+      "banque": "03271551-eaa5-484f-a0d2-41f5a75f98f4"
+    },
+    "images/banque/planche-steak-oeufs-marbre.jpg": {
+      "source": "banque",
+      "banque": "109c90be-b1a2-4e76-bb5f-e3b764dbfecd"
+    },
+    "images/banque/bibliotheque-sombre.jpg": {
+      "source": "banque",
+      "banque": "08417aeb-ed9c-4701-b52e-9ce880628a38"
+    }
+  },
+  "slides": [
+    {
+      "position": 1,
+      "image": "images/source/7718867665510599975/1.jpg",
+      "zones": [
+        {
+          "id": "photo",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            1080,
+            1920
+          ],
+          "src": "images/banque/bibliotheque-sombre.jpg",
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "Day 106 of\nLifemaxxing\ndecent day",
+      "legende_banque": "a dark old library with tall wooden bookshelves, wall lamps and a leather sofa",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-011/1.jpg",
+      "media_id": "5845318a-31a3-4341-b04d-1ff09da98fc4"
+    },
+    {
+      "position": 2,
+      "image": "images/source/7718867665510599975/3.jpg",
+      "zones": [
+        {
+          "id": "photo",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            1080,
+            1920
+          ],
+          "src": "images/banque/bureau-laptop-tablette-carnet.jpg",
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "telephone",
+          "type": "flou",
+          "box": [
+            520,
+            860,
+            440,
+            560
+          ],
+          "doux": 14,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "dock",
+          "type": "flou",
+          "box": [
+            0,
+            330,
+            1080,
+            230
+          ],
+          "doux": 12,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "dock-coin",
+          "type": "flou",
+          "box": [
+            0,
+            400,
+            300,
+            150
+          ],
+          "doux": 12,
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "Goal of the day\n6h lock-in",
+      "legende_banque": "a laptop, a tablet with handwritten notes and open notebooks full of maths on a desk",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-011/2.jpg",
+      "media_id": "e041ea64-46f1-4076-a4bc-309284496a2d"
+    },
+    {
+      "position": 3,
+      "image": "images/source/7718867665510599975/4.jpg",
+      "zones": [
+        {
+          "id": "texte",
+          "type": "masque",
+          "box": [
+            320,
+            910,
+            460,
+            100
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "barre-taches",
+          "type": "flou",
+          "box": [
+            150,
+            530,
+            720,
+            70
+          ],
+          "doux": 8
+        }
+      ],
+      "texte_overlay": "+3h database design",
+      "legende_banque": "a tablet with a hand-drawn database diagram under a monitor and a backlit keyboard, a stylus beside it, at night",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-011/3.jpg",
+      "media_id": "8dfd2911-35f7-4625-9567-2ccb7e5bff0c"
+    },
+    {
+      "position": 4,
+      "image": "images/banque/planche-steak-oeufs-marbre.jpg",
+      "zones": [],
+      "slide_app": true,
+      "texte_overlay": "Tracked my macros!",
+      "legende_banque": "a steak with herb butter and two fried eggs on a marble board, avocado on the side",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-011/4.jpg",
+      "media_id": "f091bcee-c985-4be5-bf95-2f91122106f4"
+    },
+    {
+      "position": 5,
+      "image": "images/source/7718867665510599975/9.jpg",
+      "zones": [
+        {
+          "id": "texte",
+          "type": "efface",
+          "box": [
+            350,
+            600,
+            360,
+            140
+          ],
+          "efface": "motif",
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "netflix",
+          "type": "flou",
+          "box": [
+            770,
+            810,
+            190,
+            110
+          ],
+          "doux": 10
+        }
+      ],
+      "texte_overlay": "break",
+      "legende_banque": "a laptop screen in the dark showing a film scene of a man in a hood in a forest",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-011/5.jpg",
+      "media_id": "b8925655-4709-4d4f-b183-a08138ecfe41"
+    },
+    {
+      "position": 6,
+      "image": "images/source/7718867665510599975/10.jpg",
+      "zones": [
+        {
+          "id": "texte",
+          "type": "masque",
+          "box": [
+            310,
+            910,
+            460,
+            110
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "+15min before sleep\ndecent day\nnot enough productive",
+      "legende_banque": "a hand holding an old paperback open at a page of French text in dim light",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-011/6.jpg",
+      "media_id": "726aabbf-317b-4f59-8b10-895d14dd8702"
+    }
+  ]
+}

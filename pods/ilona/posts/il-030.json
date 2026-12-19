@@ -1,0 +1,655 @@
+{
+ "id": "il-030",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ilona.pdt/photo/7702819740435172641",
+  "vues": 3763,
+  "publie_le": "2026-10-31",
+  "accroche": "estos tips te ayudarán a tener un GLOW UP:"
+ },
+ "titre": {
+  "es": "estos tips te ayudarán a tener un GLOW UP:",
+  "en": "these tips will help you GLOW UP:",
+  "hu": "ezek a tippek segítenek, hogy GLOW UPod legyen:",
+  "sr": "ovi saveti će ti pomoći da imaš GLOW UP:",
+  "it": "questi consigli ti aiuteranno ad avere un GLOW UP:",
+  "pt-BR": "essas dicas vão te ajudar a ter um GLOW UP:",
+  "ro": "aceste sfaturi te vor ajuta să ai un GLOW UP:"
+ },
+ "legendes": {
+  "es": "#glowup #skincare #habitos #rutina",
+  "en": "#glowup #skincare #habits #routine",
+  "hu": "#glowup #skincare #szokások #rutin",
+  "sr": "#glowup #negakože #navike #rutina",
+  "it": "#glowup #skincare #abitudini #routine",
+  "pt-BR": "#glowup #skincare #habitos #rotina",
+  "ro": "#glowup #skincare #obiceiuri #rutina"
+ },
+ "musique": {
+  "titre": "Cloonee x Prospa_Good_Girl.mp3",
+  "url": "https://www.tiktok.com/music/cloonee-x-prospa_good_girl-mp3-7672453357759384342"
+ },
+ "notes": "Remake de son post à 3,8 k vues (31/10). Sa couverture (son visage, un sac de marque) remplacée par une photo de la banque (une fille de dos sur une plage au coucher du soleil) ; sa slide 6 (une barre de chocolat dont la marque est gravée partout) remplacée par une photo de la banque (des cookies au chocolat) ; sa slide 5 (une capture de son appli de skincare) retirée ; la slide Calyra ajoutée à la fin : un bouillon de légumes de la banque, la vraie carte de l'appli.",
+ "images": {
+  "images/source/7702819740435172641/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7702819740435172641",
+   "slide": 1
+  },
+  "images/banque/fille-robe-rouge-mer.jpg": {
+   "source": "banque",
+   "banque": "04772578-31b5-43d3-9ed5-e411ae27850d"
+  },
+  "images/source/7702819740435172641/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7702819740435172641",
+   "slide": 2
+  },
+  "images/source/7702819740435172641/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7702819740435172641",
+   "slide": 3
+  },
+  "images/source/7702819740435172641/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7702819740435172641",
+   "slide": 4
+  },
+  "images/source/7702819740435172641/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7702819740435172641",
+   "slide": 6
+  },
+  "images/banque/cookies-chocolat.jpg": {
+   "source": "banque",
+   "banque": "1400edc0-55d2-4462-8e4b-1e9b294e88c5"
+  },
+  "images/source/7702819740435172641/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7702819740435172641",
+   "slide": 7
+  },
+  "images/banque/bouillon-legumes.jpg": {
+   "source": "banque",
+   "banque": "782f97d8-5137-4e63-89d1-ae86bbd02dd1"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7702819740435172641/1.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/fille-robe-rouge-mer.jpg"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      171,
+      869,
+      739,
+      163
+     ],
+     "ecrire": [
+      137,
+      885,
+      806,
+      391
+     ],
+     "taille": 61.9,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "estos tips te ayudarán a tener un GLOW UP:"
+   },
+   "en": {
+    "t": "these tips will help you GLOW UP:"
+   },
+   "hu": {
+    "t": "ezek a tippek segítenek, hogy GLOW UPod legyen:"
+   },
+   "sr": {
+    "t": "ovi saveti će ti pomoći da imaš GLOW UP:"
+   },
+   "it": {
+    "t": "questi consigli ti aiuteranno ad avere un GLOW UP:"
+   },
+   "pt-BR": {
+    "t": "essas dicas vão te ajudar a ter um GLOW UP:"
+   },
+   "ro": {
+    "t": "aceste sfaturi te vor ajuta să ai un GLOW UP:"
+   }
+  },
+  {
+   "image": "images/source/7702819740435172641/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      214,
+      879,
+      651,
+      145
+     ],
+     "ecrire": [
+      180,
+      895,
+      718,
+      373
+     ],
+     "taille": 54.1,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      247,
+      1377,
+      586,
+      97
+     ],
+     "ecrire": [
+      213,
+      1393,
+      654,
+      325
+     ],
+     "taille": 31.4,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "500 ml de agua de coco todas las mañanas",
+    "s": "desde entonces tengo la cara mucho menos hinchada"
+   },
+   "en": {
+    "t": "500 ml of coconut water every morning",
+    "s": "since then my face is way less puffy"
+   },
+   "hu": {
+    "t": "500 ml kókuszvíz minden reggel",
+    "s": "azóta sokkal kevésbé puffadt az arcom"
+   },
+   "sr": {
+    "t": "500 ml kokosove vode svako jutro",
+    "s": "od tada mi je lice mnogo manje natečeno"
+   },
+   "it": {
+    "t": "500 ml di acqua di cocco ogni mattina",
+    "s": "da allora ho il viso molto meno gonfio"
+   },
+   "pt-BR": {
+    "t": "500 ml de água de coco toda manhã",
+    "s": "desde então meu rosto fica bem menos inchado"
+   },
+   "ro": {
+    "t": "500 ml de apă de cocos în fiecare dimineață",
+    "s": "de atunci fața mea e mult mai puțin umflată"
+   }
+  },
+  {
+   "image": "images/source/7702819740435172641/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      233,
+      876,
+      613,
+      152
+     ],
+     "ecrire": [
+      199,
+      892,
+      680,
+      380
+     ],
+     "taille": 56.2,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      386,
+      1355,
+      523,
+      95
+     ],
+     "ecrire": [
+      352,
+      1371,
+      590,
+      323
+     ],
+     "taille": 29.9,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "subir las escaleras de dos en dos",
+    "s": "así trabajas los glúteos si empujas con los talones"
+   },
+   "en": {
+    "t": "taking the stairs two at a time",
+    "s": "it works your glutes if you push through your heels"
+   },
+   "hu": {
+    "t": "két lépcsőfokonként menni fel",
+    "s": "így a fenekedet is edzed, ha a sarkaddal tolod"
+   },
+   "sr": {
+    "t": "penjati se uz stepenice po dve",
+    "s": "tako radiš gluteus ako se odgurneš petama"
+   },
+   "it": {
+    "t": "salire le scale due gradini alla volta",
+    "s": "così alleni i glutei se spingi con i talloni"
+   },
+   "pt-BR": {
+    "t": "subir a escada de dois em dois",
+    "s": "assim você trabalha o glúteo se empurrar com os calcanhares"
+   },
+   "ro": {
+    "t": "să urci scările câte două",
+    "s": "așa îți lucrezi fesierii dacă împingi din călcâie"
+   }
+  },
+  {
+   "image": "images/source/7702819740435172641/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      259,
+      904,
+      574,
+      88
+     ],
+     "ecrire": [
+      225,
+      920,
+      642,
+      316
+     ],
+     "taille": 60.7,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      287,
+      1338,
+      728,
+      103
+     ],
+     "ecrire": [
+      310,
+      1354,
+      740,
+      331
+     ],
+     "taille": 50.1,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "dormir boca arriba",
+    "s": "desde entonces noto mi cara mucho más simétrica"
+   },
+   "en": {
+    "t": "sleeping on my back",
+    "s": "since then my face looks way more symmetrical"
+   },
+   "hu": {
+    "t": "a hátamon alszom",
+    "s": "azóta sokkal szimmetrikusabbnak látom az arcom"
+   },
+   "sr": {
+    "t": "spavam na leđima",
+    "s": "od tada mi lice deluje mnogo simetričnije"
+   },
+   "it": {
+    "t": "dormire a pancia in su",
+    "s": "da allora vedo il mio viso molto più simmetrico"
+   },
+   "pt-BR": {
+    "t": "dormir de barriga pra cima",
+    "s": "desde então sinto meu rosto bem mais simétrico"
+   },
+   "ro": {
+    "t": "dorm pe spate",
+    "s": "de atunci îmi văd fața mult mai simetrică"
+   }
+  },
+  {
+   "image": "images/source/7702819740435172641/6.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/cookies-chocolat.jpg"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      202,
+      874,
+      676,
+      155
+     ],
+     "ecrire": [
+      168,
+      890,
+      744,
+      383
+     ],
+     "taille": 59.5,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "comer dulces solo una vez al mes"
+   },
+   "en": {
+    "t": "sweets only once a month"
+   },
+   "hu": {
+    "t": "édességet csak havonta egyszer"
+   },
+   "sr": {
+    "t": "slatkiši samo jednom mesečno"
+   },
+   "it": {
+    "t": "dolci solo una volta al mese"
+   },
+   "pt-BR": {
+    "t": "doce só uma vez por mês"
+   },
+   "ro": {
+    "t": "dulciuri doar o dată pe lună"
+   }
+  },
+  {
+   "image": "images/source/7702819740435172641/7.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      235,
+      879,
+      611,
+      146
+     ],
+     "ecrire": [
+      201,
+      895,
+      678,
+      374
+     ],
+     "taille": 54.1,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "ensalada de zanahoria todos los días"
+   },
+   "en": {
+    "t": "carrot salad every day"
+   },
+   "hu": {
+    "t": "répasaláta minden nap"
+   },
+   "sr": {
+    "t": "salata od šargarepe svaki dan"
+   },
+   "it": {
+    "t": "insalata di carote tutti i giorni"
+   },
+   "pt-BR": {
+    "t": "salada de cenoura todo dia"
+   },
+   "ro": {
+    "t": "salată de morcovi în fiecare zi"
+   }
+  },
+  {
+   "image": "images/banque/bouillon-legumes.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      150,
+      180,
+      780,
+      300
+     ],
+     "taille": 44,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      180,
+      400,
+      720,
+      140
+     ],
+     "taille": 32,
+     "pas": 1.3
+    },
+    {
+     "id": "carte",
+     "type": "calyra",
+     "box": [
+      600,
+      1060,
+      420,
+      820
+     ],
+     "rotation": 6
+    }
+   ],
+   "es": {
+    "t": "come tu skincare: ahora sigo mis macros con la app Calyra",
+    "s": "lo que comes también se ve en tu piel",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "t": "eat your skincare: now i track my macros with the Calyra app",
+    "s": "what you eat shows on your skin too",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "edd meg a skincare-ed: most a Calyra alkalmazással követem a makróimat",
+    "s": "amit eszel, az a bőrödön is látszik",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "jedi svoj skincare: sada pratim makroe uz aplikaciju Calyra",
+    "s": "ono što jedeš vidi se i na tvojoj koži",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "mangia la tua skincare: ora traccio i miei macro con l'app Calyra",
+    "s": "quello che mangi si vede anche sulla pelle",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "coma seu skincare: agora acompanho meus macros com o app Calyra",
+    "s": "o que você come também aparece na sua pele",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "ro": {
+    "t": "mănâncă-ți skincare-ul: acum îmi urmăresc macro-urile cu aplicația Calyra",
+    "s": "ce mănânci se vede și pe pielea ta",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   }
+  }
+ ]
+}

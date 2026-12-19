@@ -1,0 +1,512 @@
+{
+ "id": "ty-012",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@typisktadhd/photo/7458784271138852118",
+  "vues": 122500,
+  "publie_le": "2025-01-11",
+  "accroche": "5 VANLIGA ADHD PROBLEM HEMMA"
+ },
+ "titre": {
+  "sv": "5 vanliga ADHD problem hemma",
+  "en": "5 common ADHD problems at home",
+  "hu": "5 gyakori ADHD gond otthon",
+  "tr": "Evde 5 yaygin DEHB sorunu",
+  "sr": "5 čestih ADHD problema kod kuće",
+  "it": "5 problemi ADHD tipici a casa",
+  "pt-BR": "5 problemas TDAH comuns em casa"
+ },
+ "legendes": {
+  "sv": "Någon mer som har dessa problem? 😅 #adhd #adhdcheck #adhdawareness #adhdsverige",
+  "en": "Anyone else have these problems? 😅 #adhd #adhdcheck #adhdawareness #fyp",
+  "hu": "Valaki más is küzd ezekkel? 😅 #adhd #adhdcheck #fyp #magyar",
+  "tr": "Bu sorunları yaşayan başka biri var mı? 😅 #dehb #adhd #keşfet #fyp",
+  "sr": "Ima li još neko ove probleme? 😅 #adhd #adhdcheck #fyp #srbija",
+  "it": "Qualcun altro ha questi problemi? 😅 #adhd #adhdcheck #perte #fyp",
+  "pt-BR": "Mais alguém tem esses problemas? 😅 #tdah #adhd #fyp #paravoce"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7296627417131633441"
+ },
+ "notes": "Son post du 11/01/2025 (123 k), en 1080 × 1920 : couverture en capitales manuscrites (gardées en sv, Fredoka penchée ailleurs ; son « ADHD » gardé sauf tr « DEHB », pt-BR « TDAH »), 5 paragraphes, son « @typisktadhd » bleu effacé. Sa slide bleu clair « Om du vill veta mer… hemsida! » devient la slide Artura (comme ty-005).",
+ "images": {
+  "images/source/7458784271138852118/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7458784271138852118",
+   "slide": 1
+  },
+  "images/source/7458784271138852118/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7458784271138852118",
+   "slide": 2
+  },
+  "images/source/7458784271138852118/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7458784271138852118",
+   "slide": 3
+  },
+  "images/source/7458784271138852118/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7458784271138852118",
+   "slide": 4
+  },
+  "images/source/7458784271138852118/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7458784271138852118",
+   "slide": 5
+  },
+  "images/source/7458784271138852118/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7458784271138852118",
+   "slide": 6
+  },
+  "images/source/7458784271138852118/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7458784271138852118",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7458784271138852118/1.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 126,
+     "pas": 126,
+     "couleur": "#6a959c",
+     "cx": 540,
+     "largeur": 900,
+     "base": 366,
+     "ancre": "haut",
+     "min": 220,
+     "max": 400,
+     "zone": [
+      200,
+      238,
+      680,
+      145
+     ],
+     "police": "main",
+     "garder": "5 VANLIGA"
+    },
+    {
+     "id": "m",
+     "taille": 170,
+     "pas": 170,
+     "couleur": "#6a959c",
+     "cx": 528,
+     "largeur": 980,
+     "base": 567,
+     "ancre": "haut",
+     "min": 400,
+     "max": 605,
+     "zone": [
+      290,
+      404,
+      480,
+      178
+     ],
+     "police": "main",
+     "garder": "ADHD"
+    },
+    {
+     "id": "b",
+     "taille": 110,
+     "pas": 110,
+     "couleur": "#6a969d",
+     "cx": 543,
+     "largeur": 980,
+     "base": 726,
+     "ancre": "haut",
+     "min": 600,
+     "max": 760,
+     "zone": [
+      60,
+      615,
+      960,
+      128
+     ],
+     "police": "main",
+     "garder": "PROBLEM HEMMA"
+    }
+   ],
+   "sv": {
+    "t": "5 VANLIGA",
+    "m": "ADHD",
+    "b": "PROBLEM HEMMA"
+   },
+   "en": {
+    "t": "5 COMMON",
+    "m": "ADHD",
+    "b": "PROBLEMS AT HOME"
+   },
+   "hu": {
+    "t": "5 GYAKORI",
+    "m": "ADHD",
+    "b": "GOND OTTHON"
+   },
+   "tr": {
+    "t": "EVDE 5 YAYGIN",
+    "m": "DEHB",
+    "b": "SORUNU"
+   },
+   "sr": {
+    "t": "5 ČESTIH",
+    "m": "ADHD",
+    "b": "PROBLEMA KOD KUĆE"
+   },
+   "it": {
+    "t": "5 PROBLEMI",
+    "m": "ADHD",
+    "b": "TIPICI A CASA"
+   },
+   "pt-BR": {
+    "t": "5 PROBLEMAS",
+    "m": "TDAH",
+    "b": "COMUNS EM CASA"
+   }
+  },
+  {
+   "image": "images/source/7458784271138852118/2.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 68.5,
+     "pas": 95.5,
+     "couleur": "#fdfbf5",
+     "cx": 545,
+     "largeur": 870,
+     "base": 433,
+     "ancre": "haut",
+     "min": 260,
+     "max": 904,
+     "zone": [
+      60,
+      370,
+      960,
+      460
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Du går in för att ta en snabb dusch, men börjar tänka på något helt annat och inser plötsligt att du stått där i 30 minuter."
+   },
+   "en": {
+    "t": "You go in for a quick shower, but start thinking about something else and suddenly realize you've been standing there for 30 minutes."
+   },
+   "hu": {
+    "t": "Bemész egy gyors zuhanyra, de valami egészen másra kezdesz gondolni, és hirtelen rájössz, hogy már 30 perce ott állsz."
+   },
+   "tr": {
+    "t": "Hızlı bir duş için giriyorsun ama bambaşka bir şey düşünmeye başlıyorsun ve birden 30 dakikadır orada durduğunu fark ediyorsun."
+   },
+   "sr": {
+    "t": "Uđeš na brzo tuširanje, ali počneš da razmišljaš o nečemu sasvim drugom i odjednom shvatiš da tu stojiš već 30 minuta."
+   },
+   "it": {
+    "t": "Entri per una doccia veloce, ma inizi a pensare a tutt'altro e all'improvviso ti accorgi che sei lì da 30 minuti."
+   },
+   "pt-BR": {
+    "t": "Você entra para um banho rápido, mas começa a pensar em outra coisa e de repente percebe que está ali há 30 minutos."
+   },
+   "effacer": [
+    [
+     100,
+     1590,
+     440,
+     92
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7458784271138852118/3.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 68.5,
+     "pas": 95,
+     "couleur": "#fdfbf5",
+     "cx": 540,
+     "largeur": 870,
+     "base": 399,
+     "ancre": "haut",
+     "min": 260,
+     "max": 885,
+     "zone": [
+      60,
+      335,
+      960,
+      475
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Du ska städa men börjar scrolla på telefonen istället och plötsligt har en timme gått och rummet är fortfarande stökigt"
+   },
+   "en": {
+    "t": "You're supposed to clean but start scrolling on your phone instead, and suddenly an hour has passed and the room is still messy"
+   },
+   "hu": {
+    "t": "Takarítani akarsz, de helyette a telefonodon görgetsz, és hirtelen eltelik egy óra, a szoba pedig még mindig rendetlen"
+   },
+   "tr": {
+    "t": "Ortalığı toplayacakken telefonda gezinmeye başlıyorsun ve bir anda bir saat geçmiş, oda hâlâ dağınık"
+   },
+   "sr": {
+    "t": "Treba da sređuješ, ali umesto toga skroluješ po telefonu i odjednom prođe sat vremena, a soba je i dalje u neredu"
+   },
+   "it": {
+    "t": "Dovresti mettere in ordine ma inizi a scrollare il telefono, e all'improvviso è passata un'ora e la stanza è ancora in disordine"
+   },
+   "pt-BR": {
+    "t": "Você vai arrumar, mas começa a rolar o celular, e de repente passou uma hora e o quarto continua bagunçado"
+   },
+   "effacer": [
+    [
+     100,
+     1590,
+     440,
+     92
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7458784271138852118/4.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 68.5,
+     "pas": 95,
+     "couleur": "#fdfbf5",
+     "cx": 538,
+     "largeur": 860,
+     "base": 411,
+     "ancre": "haut",
+     "min": 260,
+     "max": 880,
+     "zone": [
+      60,
+      347,
+      960,
+      460
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Viktiga saker som nycklar, plånbok eller telefonen försvinner alltid, trots att man \"lade dem på ett bra ställe\"."
+   },
+   "en": {
+    "t": "Important things like keys, wallet or phone always disappear, even though you \"put them in a good place\"."
+   },
+   "hu": {
+    "t": "A fontos dolgok, mint a kulcs, a pénztárca vagy a telefon, mindig eltűnnek, pedig „jó helyre tetted őket”."
+   },
+   "tr": {
+    "t": "Anahtar, cüzdan ya da telefon gibi önemli şeyler hep kayboluyor, oysa onları \"iyi bir yere koymuştun\"."
+   },
+   "sr": {
+    "t": "Važne stvari poput ključeva, novčanika ili telefona uvek nestanu, iako su bile „na dobrom mestu”."
+   },
+   "it": {
+    "t": "Le cose importanti come chiavi, portafoglio o telefono spariscono sempre, anche se le avevi messe \"in un posto sicuro\"."
+   },
+   "pt-BR": {
+    "t": "Coisas importantes como chaves, carteira ou celular sempre somem, mesmo você tendo colocado \"num lugar bom\"."
+   },
+   "effacer": [
+    [
+     100,
+     1590,
+     440,
+     92
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7458784271138852118/5.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 68.5,
+     "pas": 95,
+     "couleur": "#fdfbf5",
+     "cx": 540,
+     "largeur": 875,
+     "base": 436,
+     "ancre": "haut",
+     "min": 260,
+     "max": 920,
+     "zone": [
+      60,
+      372,
+      960,
+      475
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Du lämnar kläder överallt. Jackan i hallen, strumporna i soffan, tröjan i köket, det ser ut som du flyttat ut garderoben till hela huset."
+   },
+   "en": {
+    "t": "You leave clothes everywhere. The jacket in the hallway, the socks on the couch, the sweater in the kitchen, it looks like you moved your closet into the whole house."
+   },
+   "hu": {
+    "t": "Mindenhol ruhát hagysz. Kabát az előszobában, zokni a kanapén, pulóver a konyhában, mintha a szekrényed szétköltözött volna."
+   },
+   "tr": {
+    "t": "Kıyafetlerini her yerde bırakıyorsun. Ceket koridorda, çoraplar kanepede, kazak mutfakta; sanki bütün dolabı eve yaymışsın gibi."
+   },
+   "sr": {
+    "t": "Ostavljaš odeću svuda. Jakna u hodniku, čarape na kauču, džemper u kuhinji, izgleda kao da se ceo ormar preselio po kući."
+   },
+   "it": {
+    "t": "Lasci i vestiti ovunque. La giacca nell'ingresso, i calzini sul divano, il maglione in cucina, sembra che tu abbia sparso l'armadio per tutta la casa."
+   },
+   "pt-BR": {
+    "t": "Você deixa roupa em todo lugar. A jaqueta no corredor, as meias no sofá, o moletom na cozinha, parece que você espalhou o guarda-roupa pela casa toda."
+   },
+   "effacer": [
+    [
+     100,
+     1590,
+     440,
+     92
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7458784271138852118/6.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 68.5,
+     "pas": 95.3,
+     "couleur": "#fdfbf5",
+     "cx": 540,
+     "largeur": 860,
+     "base": 357,
+     "ancre": "haut",
+     "min": 260,
+     "max": 960,
+     "zone": [
+      60,
+      293,
+      960,
+      650
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Du går och hämtar nya glas och tallrikar till ditt rum varje gång men glömmer att lämna tillbaka allt, så rummet ser ut som en samlingsplats för glas och tallrikar."
+   },
+   "en": {
+    "t": "You keep bringing new glasses and plates to your room but forget to take everything back, so your room looks like a collection point for glasses and plates."
+   },
+   "hu": {
+    "t": "Mindig új poharakat és tányérokat viszel a szobádba, de elfelejted visszavinni őket, így a szobád úgy néz ki, mint egy pohár- és tányérgyűjtő hely."
+   },
+   "tr": {
+    "t": "Odana sürekli yeni bardak ve tabak götürüyorsun ama geri götürmeyi unutuyorsun, oda bardak ve tabak deposuna dönüyor."
+   },
+   "sr": {
+    "t": "Stalno nosiš nove čaše i tanjire u sobu, ali zaboraviš da ih vratiš, pa soba izgleda kao skladište čaša i tanjira."
+   },
+   "it": {
+    "t": "Porti sempre bicchieri e piatti nuovi in camera ma ti dimentichi di riportarli, così la stanza sembra un deposito di bicchieri e piatti."
+   },
+   "pt-BR": {
+    "t": "Você sempre leva copos e pratos novos pro quarto, mas esquece de devolver, e o quarto vira um depósito de copos e pratos."
+   },
+   "effacer": [
+    [
+     100,
+     1590,
+     440,
+     92
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7458784271138852118/7.jpg",
+   "app": true,
+   "logo": {
+    "x": 18,
+    "y": 1330,
+    "taille": 200
+   },
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 126,
+     "pas": 170,
+     "couleur": "#f7fdfd",
+     "cx": 525,
+     "largeur": 900,
+     "base": 494,
+     "ancre": "haut",
+     "min": 360,
+     "max": 720,
+     "zone": [
+      80,
+      388,
+      900,
+      310
+     ],
+     "souligne": [
+      3,
+      14
+     ]
+    },
+    {
+     "id": "x",
+     "taille": 73,
+     "pas": 96,
+     "couleur": "#f8fdfe",
+     "cx": 523,
+     "largeur": 960,
+     "base": 830,
+     "ancre": "haut",
+     "min": 740,
+     "max": 1136,
+     "zone": [
+      80,
+      768,
+      900,
+      280
+     ],
+     "accent": "#024eaa"
+    }
+   ],
+   "sv": {
+    "t": "Det som hjälpte mig",
+    "x": "Att lära mig om *konst* hjälpte mig att minska min *ångest*. Jag använder appen *Artura*: varje dag en målning och dess historia."
+   },
+   "en": {
+    "t": "What helped me",
+    "x": "Learning about *art* helped me reduce my *anxiety*. I use the *Artura* app: one painting and its story a day."
+   },
+   "hu": {
+    "t": "Ami nekem segített",
+    "x": "A *művészetről* tanulni segített csökkenteni a *szorongásomat*. Az *Artura* appot használom: minden nap egy festmény és a története."
+   },
+   "tr": {
+    "t": "Bana iyi gelen şey",
+    "x": "*Sanat* hakkında öğrenmek *kaygımı* azaltmama yardımcı oldu. *Artura* uygulamasını kullanıyorum: her gün bir tablo ve hikâyesi."
+   },
+   "sr": {
+    "t": "Šta mi je pomoglo",
+    "x": "Učenje o *umetnosti* mi je pomoglo da smanjim *anksioznost*. Koristim aplikaciju *Artura*: jedna slika i njena priča svaki dan."
+   },
+   "it": {
+    "t": "Cosa mi ha aiutato",
+    "x": "Imparare a conoscere l'*arte* mi ha aiutato a ridurre la mia *ansia*. Uso l'app *Artura*: ogni giorno un dipinto e la sua storia."
+   },
+   "pt-BR": {
+    "t": "O que me ajudou",
+    "x": "Aprender sobre *arte* me ajudou a diminuir minha *ansiedade*. Uso o app *Artura*: uma pintura e a história dela por dia."
+   }
+  }
+ ]
+}

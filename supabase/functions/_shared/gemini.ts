@@ -474,6 +474,8 @@ export const LANGUES: Record<string, string> = {
   lv: "letton",
   ja: "japonais",
   ko: "coréen",
+  // 18/12 : Taïwan. Caractères TRADITIONNELS et vocabulaire taïwanais, jamais le chinois simplifié du continent.
+  "zh-TW": "chinois traditionnel de Taïwan (繁體中文, vocabulaire taïwanais, jamais de caractères simplifiés)",
 };
 
 export type TraductionSlideshow = {

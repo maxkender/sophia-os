@@ -1,0 +1,440 @@
+{
+ "id": "rc-045",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7594896971710680340",
+  "vues": 149400,
+  "publie_le": "2026-01-20",
+  "accroche": "kesin alınıp diyete başladı diyor ama"
+ },
+ "titre": {
+  "es": "lo hago por mí",
+  "en": "i'm doing it for me",
+  "hu": "magamért csinálom",
+  "sr": "radim to zbog sebe",
+  "it": "lo faccio per me",
+  "ro": "o fac pentru mine",
+  "pt-BR": "eu faço isso por mim"
+ },
+ "legendes": {
+  "es": "y nadie más 🤍\n\n#dieta #comidasaludable #bajardepeso #recetassanas #habitossaludables",
+  "en": "and no one else 🤍\n\n#healthyeating #weightloss #mealideas #healthyhabits #healthyswaps",
+  "hu": "és senki másért 🤍\n\n#dieta #egeszseges #fogyas #etelotletek #egeszsegeseletmod",
+  "sr": "i ni zbog koga drugog 🤍\n\n#dijeta #zdravahrana #mrsavljenje #idejezaobrok #zdravenavike",
+  "it": "e per nessun altro 🤍\n\n#dieta #mangiaresano #dimagrire #ideepasti #abitudinisane",
+  "ro": "și pentru nimeni altcineva 🤍\n\n#dieta #mancaresanatoasa #slabire #ideidemancare #obiceiurisanatoase",
+  "pt-BR": "e por mais ninguém 🤍\n\n#dieta #comidasaudavel #emagrecimento #ideiasderefeicao #habitossaudaveis"
+ },
+ "musique": {
+  "titre": "orijinal ses",
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7594896971710680340"
+ },
+ "notes": "Remake de son post à 149,4 k vues (@diyetteyz, 2 collages de quatre photos : ses plats d'avant, puis ses repas d'après), SANS IA : ses photos au pixel près, ses phrases en étiquettes blanches de TikTok qui couvrent chacune de ses lignes. « kesin alınıp diyete başladı diyor ama » / « bilmiyor ki istediğim kıyafetleri giyip aynada daha güzel hissetmek için diyet yapıyorum » (le miroir, les vêtements) réécrites sans honte du corps : « creen que empecé por despecho, pero » / « no saben que lo hago por mí, para sentirme bien y con energía cada día ». Le flacon de marque flouté en doux (slide 2). Slide Calyra AJOUTÉE à la fin (un bol de fraises et myrtilles de la banque, la vraie capture, libellés traduits). Musique : pas relevée, le lien du post en tient lieu. (Slides prises dans le cache.)",
+ "images": {
+  "images/source/7594896971710680340/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7594896971710680340",
+   "slide": 1
+  },
+  "images/source/7594896971710680340/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7594896971710680340",
+   "slide": 2
+  },
+  "images/banque/fresas-arandanos.jpg": {
+   "source": "banque",
+   "banque": "1a201319-74a7-4e5c-8adc-fa3063a2558e"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7594896971710680340/1.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      308,
+      898,
+      464,
+      64
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      308,
+      953,
+      464,
+      64
+     ],
+     "taille": 32
+    }
+   ],
+   "es": {
+    "t1": "creen que empecé",
+    "t2": "por despecho, pero"
+   },
+   "en": {
+    "t1": "they think i started",
+    "t2": "out of spite, but"
+   },
+   "hu": {
+    "t1": "azt hiszik,",
+    "t2": "dacból kezdtem, de"
+   },
+   "sr": {
+    "t1": "misle da sam počela",
+    "t2": "iz inata, ali"
+   },
+   "it": {
+    "t1": "pensano che abbia iniziato",
+    "t2": "per ripicca, ma"
+   },
+   "ro": {
+    "t1": "cred că am început",
+    "t2": "din ciudă, dar"
+   },
+   "pt-BR": {
+    "t1": "acham que eu comecei",
+    "t2": "por despeito, mas"
+   }
+  },
+  {
+   "image": "images/source/7594896971710680340/2.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      0,
+      980,
+      150,
+      270
+     ],
+     "doux": 14
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      260,
+      818,
+      560,
+      58
+     ],
+     "taille": 30
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      260,
+      872,
+      560,
+      60
+     ],
+     "taille": 30
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      260,
+      928,
+      560,
+      62
+     ],
+     "taille": 30
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      260,
+      984,
+      560,
+      60
+     ],
+     "taille": 30
+    },
+    {
+     "id": "t5",
+     "type": "etiquette",
+     "box": [
+      260,
+      1042,
+      560,
+      62
+     ],
+     "taille": 30
+    }
+   ],
+   "es": {
+    "t1": "no saben",
+    "t2": "que lo hago por mí,",
+    "t3": "para sentirme bien",
+    "t4": "y con energía",
+    "t5": "cada día"
+   },
+   "en": {
+    "t1": "they don't know",
+    "t2": "i do it for me,",
+    "t3": "to feel good",
+    "t4": "and full of energy",
+    "t5": "every day"
+   },
+   "hu": {
+    "t1": "nem tudják,",
+    "t2": "hogy magamért csinálom,",
+    "t3": "hogy jól érezzem magam,",
+    "t4": "és tele legyek energiával",
+    "t5": "minden nap"
+   },
+   "sr": {
+    "t1": "ne znaju",
+    "t2": "da to radim zbog sebe,",
+    "t3": "da se osećam dobro",
+    "t4": "i puna energije",
+    "t5": "svaki dan"
+   },
+   "it": {
+    "t1": "non sanno",
+    "t2": "che lo faccio per me,",
+    "t3": "per stare bene",
+    "t4": "e piena di energia",
+    "t5": "ogni giorno"
+   },
+   "ro": {
+    "t1": "nu știu",
+    "t2": "că o fac pentru mine,",
+    "t3": "ca să mă simt bine",
+    "t4": "și plină de energie",
+    "t5": "în fiecare zi"
+   },
+   "pt-BR": {
+    "t1": "não sabem",
+    "t2": "que eu faço por mim,",
+    "t3": "pra me sentir bem",
+    "t4": "e cheia de energia",
+    "t5": "todo dia"
+   }
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1918
+   ],
+   "zones": [
+    {
+     "id": "fond",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1918
+     ],
+     "src": "images/banque/fresas-arandanos.jpg"
+    },
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      80,
+      140,
+      920,
+      200
+     ],
+     "taille": 50
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      560,
+      420,
+      460,
+      950
+     ],
+     "rotation": 5
+    },
+    {
+     "id": "s",
+     "type": "etiquette",
+     "box": [
+      70,
+      1480,
+      940,
+      300
+     ],
+     "taille": 46
+    }
+   ],
+   "es": {
+    "j": "mi primer paso: saber qué hay en mi plato",
+    "s": "la app Calyra estima las calorías y los macros con una sola foto del plato",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "j": "my first step: knowing what's on my plate",
+    "s": "the Calyra app estimates the calories and macros from one photo of the plate",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "j": "az első lépésem: tudni, mi van a tányéromon",
+    "s": "a Calyra alkalmazás egyetlen fotóból megbecsüli a tányér kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "j": "moj prvi korak: da znam šta mi je u tanjiru",
+    "s": "aplikacija Calyra procenjuje kalorije i makroe iz jedne slike tanjira",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "j": "il mio primo passo: sapere cosa c'è nel piatto",
+    "s": "l’app Calyra stima calorie e macro da una sola foto del piatto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "j": "primul meu pas: să știu ce am în farfurie",
+    "s": "aplicația Calyra estimează caloriile și macronutrienții dintr-o singură poză a farfuriei",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "j": "meu primeiro passo: saber o que tem no meu prato",
+    "s": "o app Calyra estima as calorias e os macros com uma só foto do prato",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

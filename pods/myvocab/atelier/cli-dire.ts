@@ -40,6 +40,9 @@ type Textes = {
   essai: string;
   paires: Paire[];
   pub: string;
+  /** Gabarit « sans » : l'étiquette de sa carte blanche (« INSTEAD ») et la phrase de la carte de sa couverture (« Say it better. »). */
+  etiquette?: string;
+  sous?: string;
 };
 type Spec = {
   id: string;
@@ -59,7 +62,7 @@ type Spec = {
   /** L'écran de Bovary posé dans son téléphone. */
   ecran: string;
   /** Ses mises en page mesurées : « vert » (ses posts du 15 au 17/11) ou « lavande » (fin novembre, début décembre). */
-  gabarit: keyof typeof GABARITS;
+  gabarit: keyof typeof GABARITS | "sans";
   /** Sa pub : ses lignes (taille, base de la première, pas, encre) ; `centrer` : une ligne de moins que chez elle descend d'un demi-pas. */
   pub: { taille: number; base: number; pas: number; couleur: string; lignesSiennes?: number };
   /** Ses pubs à deux téléphones : l'écran du second [x, y, l, h] (son bas peut sortir de la slide), le rayon de ses coins, l'écran de Bovary qu'il reçoit. */
@@ -103,7 +106,8 @@ if (!id) throw new Error("usage : node atelier/cli-dire.ts <id>  (posts/<id>.tex
 const spec = JSON.parse(readFileSync(join(RACINE, "posts", `${id}.textes.json`), "utf8")) as Spec;
 const manque = LANGUES.filter((l) => !spec.textes[l] || !spec.titre[l] || !spec.legendes[l]);
 if (manque.length) throw new Error(`${id} : textes manquants en ${manque.join(", ")}`);
-const G = GABARITS[spec.gabarit];
+const SANS = spec.gabarit === "sans";
+const G = GABARITS[spec.gabarit === "sans" ? "vert" : spec.gabarit];
 if (!G) throw new Error(`${id} : gabarit « ${spec.gabarit} » inconnu (${Object.keys(GABARITS).join(", ")})`);
 const dossier = `images/source/${spec.source.tid}`;
 const url = `https://www.tiktok.com/@myvocab/photo/${spec.source.tid}`;
@@ -124,6 +128,47 @@ const couverture: Slide = {
   ...(spec.couverture.quadrillage ? { recopier: [{ zone: [0, 470, 1080, 410] as Box, dy: -QUADRILLAGE_5_PAS }] } : {}),
   ...parLangue((t) => ({ lignes: t.couverture, mot: t.mot })),
 };
+
+// ——— Sa troisième variante, en DM Sans (« Instead of / saying… » et sa carte
+// vert pâle « Say it better. » ; ses cartes « INSTEAD » / « TRY THIS », sans
+// prononciation), mesurée le 18/12 sur son 90 k : titre DM Sans 700, 76,8 px,
+// −0,03 em, base 279 ; « INSTEAD » 600, 22,3 px, +0,08 em, base 450 ; phrase
+// banale 400, 43,3 px, −0,025 em, 85 px plus bas ; la carte blanche finit
+// 91 px sous elle, la vert pâle (#dceadb) commence 131 px sous elle ; « TRY
+// THIS » 196 px sous elle ; phrase soutenue Cormorant 500, 60,4 px, vert
+// #174937, 101 px plus bas, pas 70 ; la carte finit 114 px sous elle ; la
+// définition (400, 34 px, −0,02 em, marge 90) 206 px sous elle. ———
+const couvertureSans: Slide = {
+  image: `${dossier}/1.jpg`,
+  garder: ["en"],
+  blocs: [
+    { id: "lignes", police: "sansTitre", taille: 117, pas: 130, espacement: -0.04, couleur: "#212622", x: 85, largeur: 900, base: 640, ancre: "bas", min: 150, max: 700, zone: [70, 400, 940, 290] },
+    { id: "sous", police: "soutenueSans", taille: 95.8, pas: 105, couleur: "#134a39", x: 135, largeur: 820, base: 858, min: 750, max: 935, zone: [120, 760, 860, 165] },
+  ],
+  ...parLangue((t) => ({ lignes: t.couverture, sous: t.sous ?? "" })),
+};
+const blocsSans: Bloc[] = [
+  { id: "titre", police: "sansTitre", taille: 76.8, pas: 88, espacement: -0.03, couleur: "#212621", x: 87, largeur: 900, base: 279, min: 160, max: 345 },
+  { id: "etiquette", police: "sansEtiquette", taille: 22.3, pas: 26, espacement: 0.08, couleur: "#6b706b", x: 125, largeur: 830, base: 450, min: 410, max: 470 },
+  { id: "banale", police: "sans", taille: 43.3, pas: 54, espacement: -0.025, couleur: "#232723", x: 125, largeur: 830, suit: "etiquette", ecart: 85, base: 0, min: 470, max: 680 },
+  { id: "essai", police: "sansEtiquette", taille: 22.3, pas: 26, espacement: 0.08, couleur: "#1d4634", x: 125, largeur: 830, suit: "banale", ecart: 196, base: 0, min: 600, max: 1300 },
+  { id: "soutenue", police: "soutenueSans", taille: 60.4, pas: 70, couleur: "#174937", x: 126, largeur: 830, suit: "essai", ecart: 101, base: 0, min: 600, max: 1300 },
+  { id: "definition", police: "sans", taille: 34, pas: 44, espacement: -0.02, couleur: "#2a2923", x: 90, largeur: 880, suit: "soutenue", ecart: 206, base: 0, min: 900, max: 1290 },
+];
+const direSans = (n: number): Slide => ({
+  image: `${dossier}/${n}.jpg`,
+  garder: ["en"],
+  effacer: [[40, 170, 1000, 1000]],
+  cartes: [
+    { x: 86, l: 908, rayon: 22, couleur: "#fffef9", haut: 394, bas: { bloc: "banale", ecart: 91 } },
+    { x: 86, l: 908, rayon: 22, couleur: "#dceadb", haut: { bloc: "banale", ecart: 131 }, bas: { bloc: "soutenue", ecart: 114 } },
+  ],
+  blocs: blocsSans,
+  ...parLangue((t) => {
+    const p = t.paires[n - 2];
+    return { titre: t.titre, etiquette: t.etiquette ?? "", banale: p.banale, essai: t.essai, soutenue: p.soutenue, definition: p.definition };
+  }),
+});
 
 // ——— Ses slides « Instead of saying… » ———
 const blocsDire: Bloc[] = [
@@ -150,12 +195,17 @@ const dire = (n: number): Slide => ({
 });
 
 // ——— Sa slide de pub, devenue LA slide Bovary ———
+const nPub = spec.textes.en.paires.length + 2;
 const [tx, ty, tl, th] = spec.telephone;
 const [kx, ky] = spec.carte;
 const pub: Slide = {
-  image: `${dossier}/5.jpg`,
+  image: `${dossier}/${nPub}.jpg`,
   app: true,
-  blocs: [{ id: "pub", police: "fraunces", taille: spec.pub.taille, pas: spec.pub.pas, couleur: spec.pub.couleur, cx: 540, largeur: 940, base: spec.pub.base, min: 80, max: ty - 12, zone: [60, 100, 960, 175], ...(spec.pub.lignesSiennes ? { lignesSiennes: spec.pub.lignesSiennes } : {}) }],
+  blocs: [
+    SANS
+      ? { id: "pub", police: "sansPub", taille: spec.pub.taille, pas: spec.pub.pas, couleur: spec.pub.couleur, x: 78, largeur: 930, base: spec.pub.base, min: 80, max: ty - 12, zone: [60, 100, 960, ty - 110] }
+      : { id: "pub", police: "fraunces", taille: spec.pub.taille, pas: spec.pub.pas, couleur: spec.pub.couleur, cx: 540, largeur: 940, base: spec.pub.base, min: 80, max: ty - 12, zone: [60, 100, 960, 175], ...(spec.pub.lignesSiennes ? { lignesSiennes: spec.pub.lignesSiennes } : {}) },
+  ],
   ...(spec.pub.lignesSiennes ? { centrer: true } : {}),
   effacer: [
     // Son téléphone entier (ses coins dépassent des nôtres), puis son icône et les lignes de sa carte.
@@ -186,7 +236,7 @@ const pub: Slide = {
   ...parLangue((t) => ({ pub: t.pub })),
 };
 
-const slides = [couverture, dire(2), dire(3), dire(4), pub];
+const slides = [SANS ? couvertureSans : couverture, ...spec.textes.en.paires.map((_, i) => (SANS ? direSans : dire)(i + 2)), pub];
 const post = {
   id: spec.id,
   format: "remake",

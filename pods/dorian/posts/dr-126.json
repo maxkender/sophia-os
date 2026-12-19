@@ -1,0 +1,347 @@
+{
+ "id": "dr-126",
+ "format": "liste",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7698772918972534036",
+  "vues": 5400,
+  "publie_le": "2026-10-20",
+  "accroche": "6 ML Projects That Will Make You Terrifyingly Good at Data Science"
+ },
+ "titre": {
+  "en": "6 ML projects that will make you terrifyingly good at data science",
+  "hu": "6 ML projekt, amitől ijesztően jó leszel az adattudományban",
+  "sr": "6 ML projekata za vrhunski data science",
+  "hr": "6 ML projekata za vrhunski data science",
+  "lt": "6 ML projektai, po kurių būsi baisiai geras duomenyse",
+  "es-419": "6 proyectos de ML para dominar la ciencia de datos"
+ },
+ "legendes": {
+  "en": "#machinelearning #lockedin #computerscience #coding",
+  "hu": "#machinelearning #lockedin #informatika #kódolás",
+  "sr": "#machinelearning #lockedin #informatika #programiranje",
+  "hr": "#machinelearning #lockedin #informatika #programiranje",
+  "lt": "#machinelearning #lockedin #informatika #programavimas",
+  "es-419": "#machinelearning #lockedin #informática #programación"
+ },
+ "musique": {
+  "titre": "original sound - Dorian",
+  "url": "https://www.tiktok.com/music/original-sound-dorian-0"
+ },
+ "notes": "Remake du post prouvé de @dorian.frog (« 6 ML Projects That Will Make You Terrifyingly Good at Data Science », 5,4 k vues, 20/10) : ses six projets (difficulté /47, « what you learn ») réécrits ; pas de slide d'appli chez lui : l'item Sophia « Knowing more » entre au milieu (4e), téléphone « quiz ». Images Seedream sans visage ni marque (sa boîte Gmail devient une boîte aux lettres). En, hu, sr, hr, lt, es-419.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "6 ML projects that will make you terrifyingly good at data science",
+    "image": "images/cerveau-07.jpg",
+    "legende": "(from beginner to pro)",
+    "taille": 60
+   },
+   "hu": {
+    "titre": "6 ML projekt, amitől ijesztően jó leszel az adattudományban",
+    "image": "images/cerveau-08.jpg",
+    "legende": "(kezdőtől profiig)"
+   },
+   "sr": {
+    "titre": "6 ML projekata za vrhunski data science",
+    "image": "images/cerveau-09.jpg",
+    "legende": "(od početnika do profija)"
+   },
+   "hr": {
+    "titre": "6 ML projekata za vrhunski data science",
+    "image": "images/cerveau-10.jpg",
+    "legende": "(od početnika do profića)"
+   },
+   "lt": {
+    "titre": "6 ML projektai, po kurių būsi baisiai geras duomenyse",
+    "image": "images/cerveau-11.jpg",
+    "legende": "(nuo pradedančiojo iki profesionalo)"
+   },
+   "es-419": {
+    "titre": "6 proyectos de ML para dominar la ciencia de datos",
+    "image": "images/cerveau-12.jpg",
+    "legende": "(de principiante a pro)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "house price predictor",
+    "difficulte": "12/47",
+    "texte": "you'll learn: linear regression, data cleaning, feature engineering, evaluating prediction errors",
+    "image": "images/maison-banlieue.jpg"
+   },
+   "hu": {
+    "titre": "ingatlanár-előrejelző",
+    "difficulte": "12/47",
+    "texte": "amit tanulsz: lineáris regresszió, adattisztítás, feature engineering, előrejelzési hibák értékelése",
+    "image": "images/maison-banlieue.jpg"
+   },
+   "sr": {
+    "titre": "predviđanje cena kuća",
+    "difficulte": "12/47",
+    "texte": "naučićeš: linearna regresija, čišćenje podataka, feature engineering, procena grešaka predviđanja",
+    "image": "images/maison-banlieue.jpg"
+   },
+   "hr": {
+    "titre": "predviđanje cijena kuća",
+    "difficulte": "12/47",
+    "texte": "naučit ćeš: linearna regresija, čišćenje podataka, feature engineering, procjena pogrešaka predviđanja",
+    "image": "images/maison-banlieue.jpg"
+   },
+   "lt": {
+    "titre": "būsto kainų prognozė",
+    "difficulte": "12/47",
+    "texte": "išmoksi: tiesinė regresija, duomenų valymas, požymių inžinerija, prognozės klaidų vertinimas",
+    "image": "images/maison-banlieue.jpg"
+   },
+   "es-419": {
+    "titre": "predictor de precios de casas",
+    "difficulte": "12/47",
+    "texte": "vas a aprender: regresión lineal, limpieza de datos, feature engineering, evaluar errores de predicción",
+    "image": "images/maison-banlieue.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "spam email detector",
+    "difficulte": "17/47",
+    "texte": "you'll learn: tf-idf, naive bayes, classification, text preprocessing, false positives",
+    "image": "images/boite-lettres-pleine.jpg"
+   },
+   "hu": {
+    "titre": "spamszűrő",
+    "difficulte": "17/47",
+    "texte": "amit tanulsz: tf-idf, naiv bayes, osztályozás, szöveg-előfeldolgozás, téves riasztások",
+    "image": "images/boite-lettres-pleine.jpg"
+   },
+   "sr": {
+    "titre": "detektor spam mejlova",
+    "difficulte": "17/47",
+    "texte": "naučićeš: tf-idf, naivni bajes, klasifikacija, obrada teksta, lažno pozitivni",
+    "image": "images/boite-lettres-pleine.jpg"
+   },
+   "hr": {
+    "titre": "detektor spam mailova",
+    "difficulte": "17/47",
+    "texte": "naučit ćeš: tf-idf, naivni bayes, klasifikacija, obrada teksta, lažno pozitivni",
+    "image": "images/boite-lettres-pleine.jpg"
+   },
+   "lt": {
+    "titre": "šlamšto filtras",
+    "difficulte": "17/47",
+    "texte": "išmoksi: tf-idf, naivusis bajeso, klasifikavimas, teksto apdorojimas, klaidingi teigiami",
+    "image": "images/boite-lettres-pleine.jpg"
+   },
+   "es-419": {
+    "titre": "detector de spam",
+    "difficulte": "17/47",
+    "texte": "vas a aprender: tf-idf, naive bayes, clasificación, preprocesamiento de texto, falsos positivos",
+    "image": "images/boite-lettres-pleine.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "black-and-white photo colorizer",
+    "difficulte": "28/47",
+    "texte": "you'll learn: color spaces, image preprocessing, pretrained deep-learning models, convolutional neural networks",
+    "image": "images/photo-mi-couleur.jpg"
+   },
+   "hu": {
+    "titre": "fekete-fehér fotók színezése",
+    "difficulte": "28/47",
+    "texte": "amit tanulsz: színterek, kép-előfeldolgozás, előtanított deep learning modellek, konvolúciós neurális hálók",
+    "image": "images/photo-mi-couleur.jpg"
+   },
+   "sr": {
+    "titre": "bojenje crno-belih fotografija",
+    "difficulte": "28/47",
+    "texte": "naučićeš: prostori boja, obrada slika, pretrenirani deep learning modeli, konvolucione neuronske mreže",
+    "image": "images/photo-mi-couleur.jpg"
+   },
+   "hr": {
+    "titre": "bojanje crno-bijelih fotografija",
+    "difficulte": "28/47",
+    "texte": "naučit ćeš: prostori boja, obrada slika, pretrenirani deep learning modeli, konvolucijske neuronske mreže",
+    "image": "images/photo-mi-couleur.jpg"
+   },
+   "lt": {
+    "titre": "nespalvotų nuotraukų spalvinimas",
+    "difficulte": "28/47",
+    "texte": "išmoksi: spalvų erdvės, vaizdų apdorojimas, iš anksto apmokyti modeliai, konvoliuciniai neuroniniai tinklai",
+    "image": "images/photo-mi-couleur.jpg"
+   },
+   "es-419": {
+    "titre": "colorear fotos en blanco y negro",
+    "difficulte": "28/47",
+    "texte": "vas a aprender: espacios de color, preprocesamiento de imágenes, modelos de deep learning preentrenados, redes neuronales convolucionales",
+    "image": "images/photo-mi-couleur.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "Knowing more",
+    "difficulte": "4/47",
+    "citation": "the best data scientists know a little about everything.",
+    "texte": "i read one short course a day on the sophia app, written by real university professors",
+    "telephone": "quiz"
+   },
+   "hu": {
+    "titre": "Többet tudni",
+    "difficulte": "4/47",
+    "citation": "a legjobb adattudósok mindenhez értenek egy kicsit.",
+    "texte": "naponta elolvasok egy rövid kurzust a sophia appban, valódi egyetemi tanárok írják",
+    "telephone": "quiz"
+   },
+   "sr": {
+    "titre": "Znati više",
+    "difficulte": "4/47",
+    "citation": "najbolji data scientisti znaju pomalo o svemu.",
+    "texte": "svaki dan pročitam jedan kratak kurs u aplikaciji sophia, koji pišu pravi univerzitetski profesori",
+    "telephone": "quiz"
+   },
+   "hr": {
+    "titre": "Znati više",
+    "difficulte": "4/47",
+    "citation": "najbolji data scientisti znaju pomalo o svemu.",
+    "texte": "svaki dan pročitam jedan kratki tečaj u aplikaciji sophia, koji pišu pravi sveučilišni profesori",
+    "telephone": "quiz"
+   },
+   "lt": {
+    "titre": "Žinoti daugiau",
+    "difficulte": "4/47",
+    "citation": "geriausi duomenų mokslininkai išmano po truputį apie viską.",
+    "texte": "kasdien perskaitau vieną trumpą kursą programėlėje sophia, kurį parašė tikri universiteto profesoriai",
+    "telephone": "quiz"
+   },
+   "es-419": {
+    "titre": "Saber más",
+    "difficulte": "4/47",
+    "citation": "los mejores científicos de datos saben un poco de todo.",
+    "texte": "leo un curso corto al día en la app sophia, escrito por profesores universitarios de verdad",
+    "telephone": "quiz"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "real-time object detection app",
+    "difficulte": "32/47",
+    "texte": "you'll learn: object detection, bounding boxes, confidence scores, running models on video",
+    "image": "images/boites-detection.jpg"
+   },
+   "hu": {
+    "titre": "valós idejű tárgyfelismerő app",
+    "difficulte": "32/47",
+    "texte": "amit tanulsz: tárgyfelismerés, befoglaló dobozok, megbízhatósági értékek, modellek futtatása videón",
+    "image": "images/boites-detection.jpg"
+   },
+   "sr": {
+    "titre": "aplikacija za prepoznavanje objekata uživo",
+    "difficulte": "32/47",
+    "texte": "naučićeš: detekcija objekata, okviri, nivoi pouzdanosti, pokretanje modela na videu",
+    "image": "images/boites-detection.jpg"
+   },
+   "hr": {
+    "titre": "aplikacija za prepoznavanje objekata uživo",
+    "difficulte": "32/47",
+    "texte": "naučit ćeš: detekcija objekata, okviri, razine pouzdanosti, pokretanje modela na videu",
+    "image": "images/boites-detection.jpg"
+   },
+   "lt": {
+    "titre": "objektų atpažinimas realiu laiku",
+    "difficulte": "32/47",
+    "texte": "išmoksi: objektų aptikimas, ribojantys stačiakampiai, patikimumo balai, modeliai vaizdo įraše",
+    "image": "images/boites-detection.jpg"
+   },
+   "es-419": {
+    "titre": "app de detección de objetos en tiempo real",
+    "difficulte": "32/47",
+    "texte": "vas a aprender: detección de objetos, cajas delimitadoras, niveles de confianza, modelos sobre video",
+    "image": "images/boites-detection.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "fake news classifier",
+    "difficulte": "35/47",
+    "texte": "you'll learn: dataset bias, text classification, feature engineering, model evaluation",
+    "image": "images/journaux-question.jpg"
+   },
+   "hu": {
+    "titre": "álhírfelismerő",
+    "difficulte": "35/47",
+    "texte": "amit tanulsz: adathalmaz-torzítás, szövegosztályozás, feature engineering, modellértékelés",
+    "image": "images/journaux-question.jpg"
+   },
+   "sr": {
+    "titre": "klasifikator lažnih vesti",
+    "difficulte": "35/47",
+    "texte": "naučićeš: pristrasnost podataka, klasifikacija teksta, feature engineering, procena modela",
+    "image": "images/journaux-question.jpg"
+   },
+   "hr": {
+    "titre": "klasifikator lažnih vijesti",
+    "difficulte": "35/47",
+    "texte": "naučit ćeš: pristranost podataka, klasifikacija teksta, feature engineering, procjena modela",
+    "image": "images/journaux-question.jpg"
+   },
+   "lt": {
+    "titre": "melagingų naujienų klasifikatorius",
+    "difficulte": "35/47",
+    "texte": "išmoksi: duomenų šališkumas, teksto klasifikavimas, požymių inžinerija, modelio vertinimas",
+    "image": "images/journaux-question.jpg"
+   },
+   "es-419": {
+    "titre": "clasificador de noticias falsas",
+    "difficulte": "35/47",
+    "texte": "vas a aprender: sesgo en los datos, clasificación de texto, feature engineering, evaluación de modelos",
+    "image": "images/journaux-question.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "multiple object tracker",
+    "difficulte": "39/47",
+    "texte": "you'll learn: object detection, tracking algorithms, persistent object ids, matching detections between frames",
+    "image": "images/salon-detection.jpg"
+   },
+   "hu": {
+    "titre": "több tárgy követése",
+    "difficulte": "39/47",
+    "texte": "amit tanulsz: tárgyfelismerés, követési algoritmusok, állandó azonosítók, észlelések párosítása képkockák között",
+    "image": "images/salon-detection.jpg"
+   },
+   "sr": {
+    "titre": "praćenje više objekata",
+    "difficulte": "39/47",
+    "texte": "naučićeš: detekcija objekata, algoritmi praćenja, stalni id objekata, uparivanje detekcija između kadrova",
+    "image": "images/salon-detection.jpg"
+   },
+   "hr": {
+    "titre": "praćenje više objekata",
+    "difficulte": "39/47",
+    "texte": "naučit ćeš: detekcija objekata, algoritmi praćenja, trajni id objekata, uparivanje detekcija između kadrova",
+    "image": "images/salon-detection.jpg"
+   },
+   "lt": {
+    "titre": "kelių objektų sekimas",
+    "difficulte": "39/47",
+    "texte": "išmoksi: objektų aptikimas, sekimo algoritmai, pastovūs objektų id, aptikimų siejimas tarp kadrų",
+    "image": "images/salon-detection.jpg"
+   },
+   "es-419": {
+    "titre": "rastreador de varios objetos",
+    "difficulte": "39/47",
+    "texte": "vas a aprender: detección de objetos, algoritmos de seguimiento, ids persistentes, emparejar detecciones entre cuadros",
+    "image": "images/salon-detection.jpg"
+   }
+  }
+ ]
+}

@@ -21,7 +21,12 @@
     "pl": "jak być ciekawszym (według neuronauki)",
     "sr": "kako da budeš zanimljiviji (prema neuronauci)",
     "el": "πώς να γίνεις πιο ενδιαφέρων (σύμφωνα με τη νευροεπιστήμη)",
-    "tr": "daha ilginç olmanın yolu (sinirbilime göre)"
+    "tr": "daha ilginç olmanın yolu (sinirbilime göre)",
+    "hr": "kako biti zanimljiviji (prema neuroznanosti)",
+    "sk": "ako byť zaujímavejší (podľa neurovedy)",
+    "fi": "miten olla kiinnostavampi (neurotieteen mukaan)",
+    "lt": "kaip būti įdomesniu (pagal neuromokslą)",
+    "lv": "kā būt interesantākam (pēc neirozinātnes)"
   },
   "legendes": {
     "es": "#conversacion #carisma #confianza #habitos #exito",
@@ -37,7 +42,12 @@
     "pl": "#rozmowa #charyzma #pewnosc #nawyki #sukces",
     "sr": "#razgovor #karizma #samopouzdanje #navike #uspeh",
     "el": "#συζήτηση #χάρισμα #αυτοπεποίθηση #συνήθειες #επιτυχία",
-    "tr": "#sohbet #karizma #ozguven #aliskanlik #basari"
+    "tr": "#sohbet #karizma #ozguven #aliskanlik #basari",
+    "hr": "#razgovor #karizma #samopouzdanje #navike #uspjeh",
+    "sk": "#rozhovor #karizma #sebavedomie #navyky #uspech",
+    "fi": "#keskustelu #karisma #itseluottamus #tavat #menestys",
+    "lt": "#pokalbis #charizma #pasitikejimas #iprociai #sekme",
+    "lv": "#saruna #harisma #pasapzina #ieradumi #panakumi"
   },
   "musique": {
     "titre": "original sound - star3d",
@@ -136,6 +146,31 @@
         "haut": "daha ilginç olmanın",
         "mot": "YOLU",
         "note": "(sinirbilime göre)"
+      },
+      "hr": {
+        "haut": "kako biti",
+        "mot": "ZANIMLJIVIJI",
+        "note": "(prema neuroznanosti)"
+      },
+      "sk": {
+        "haut": "ako byť",
+        "mot": "ZAUJÍMAVEJŠÍ",
+        "note": "(podľa neurovedy)"
+      },
+      "fi": {
+        "haut": "miten olla",
+        "mot": "KIINNOSTAVAMPI",
+        "note": "(neurotieteen mukaan)"
+      },
+      "lt": {
+        "haut": "kaip būti",
+        "mot": "ĮDOMESNIU",
+        "note": "(pagal neuromokslą)"
+      },
+      "lv": {
+        "haut": "kā būt",
+        "mot": "INTERESANTĀKAM",
+        "note": "(pēc neirozinātnes)"
       }
     },
     {
@@ -260,6 +295,46 @@
           "harvard'da binlerce sohbeti ve hızlı tanışmayı incelediler: **daha çok soru** soran, özellikle **devam soruları** soran daha çok sevildi.",
           "ilginç olmak, **ilgilenmek** demek."
         ]
+      },
+      "hr": {
+        "titre": "nije u priči.",
+        "paragraphes": [
+          "misliš da, da bi se svidio, moraš **pričati sjajne stvari**.",
+          "na harvardu su analizirali tisuće razgovora i brzih spojeva: tko je postavljao **više pitanja**, osobito **potpitanja**, više se sviđao.",
+          "biti zanimljiv znači **zanimati se**."
+        ]
+      },
+      "sk": {
+        "titre": "nie je to v príbehu.",
+        "paragraphes": [
+          "myslíš si, že aby si sa páčil, musíš **rozprávať skvelé veci**.",
+          "na harvarde analyzovali tisíce rozhovorov a rýchlych zoznámení: kto kládol **viac otázok**, najmä **doplňujúcich**, sa páčil viac.",
+          "byť zaujímavý znamená **zaujímať sa**."
+        ]
+      },
+      "fi": {
+        "titre": "ei ole tarinoissa.",
+        "paragraphes": [
+          "luulet, että pitääksesi sinun täytyy **kertoa upeita juttuja**.",
+          "harvardissa analysoitiin tuhansia keskusteluja ja pikatreffejä: se, joka esitti **enemmän kysymyksiä**, erityisesti **jatkokysymyksiä**, tuli pidetyksi enemmän.",
+          "kiinnostava olo tarkoittaa **kiinnostumista**."
+        ]
+      },
+      "lt": {
+        "titre": "ne pasakojime.",
+        "paragraphes": [
+          "manai, kad norėdamas patikti turi **pasakoti puikius dalykus**.",
+          "harvarde išanalizavo tūkstančius pokalbių ir greitų pasimatymų: kas uždavė **daugiau klausimų**, ypač **tęsiamųjų**, labiau patiko.",
+          "būti įdomiam reiškia **domėtis**."
+        ]
+      },
+      "lv": {
+        "titre": "tas nav stāstā.",
+        "paragraphes": [
+          "tu domā, ka, lai patiktu, jāstāsta **spožas lietas**.",
+          "hārvardā analizēja tūkstošiem sarunu un ātro iepazīšanos: kas uzdeva **vairāk jautājumu**, īpaši **turpinājuma jautājumus**, patika vairāk.",
+          "būt interesantam nozīmē **interesēties**."
+        ]
       }
     },
     {
@@ -383,6 +458,46 @@
           "bazıları kendinden bahsedebilmek için **biraz paradan bile vazgeçti**.",
           "karşındakinin konuşmasına izin ver: **ona bir ödül veriyorsun**."
         ]
+      },
+      "hr": {
+        "titre": "svi to vole",
+        "paragraphes": [
+          "u drugoj harvardskoj studiji, govorenje o sebi aktiviralo je **sustav nagrade**, kao hrana ili novac.",
+          "neki su se čak **odricali malo novca** da bi mogli pričati o sebi.",
+          "pusti drugoga da priča: **daješ mu nagradu**."
+        ]
+      },
+      "sk": {
+        "titre": "všetci to milujú",
+        "paragraphes": [
+          "v inej harvardskej štúdii rozprávanie o sebe aktivovalo **okruh odmeny**, ako jedlo alebo peniaze.",
+          "niektorí sa dokonca **vzdali trochy peňazí**, aby mohli hovoriť o sebe.",
+          "nechaj hovoriť druhého: **dávaš mu odmenu**."
+        ]
+      },
+      "fi": {
+        "titre": "kaikki rakastavat sitä",
+        "paragraphes": [
+          "toisessa harvardin tutkimuksessa itsestään puhuminen aktivoi **palkitsemispiirin**, kuten ruoka tai raha.",
+          "jotkut jopa **luopuivat vähän rahasta** voidakseen puhua itsestään.",
+          "anna toisen puhua: **annat hänelle palkinnon**."
+        ]
+      },
+      "lt": {
+        "titre": "visi tai mėgsta",
+        "paragraphes": [
+          "kitame harvardo tyime kalbėjimas apie save aktyvavo **atlygio grandinę**, kaip maistas ar pinigai.",
+          "kai kurie net **atsisakė šiek tiek pinigų**, kad galėtų kalbėti apie save.",
+          "leisk kitam kalbėti: **duodi jam atlygį**."
+        ]
+      },
+      "lv": {
+        "titre": "visi to mīl",
+        "paragraphes": [
+          "citā hārvardas pētījumā runāšana par sevi aktivizēja **atlīdzības ķēdi**, kā ēdiens vai nauda.",
+          "daži pat **atteicās no nedaudz naudas**, lai varētu runāt par sevi.",
+          "ļauj otram runāt: **tu viņam dod balvu**."
+        ]
       }
     },
     {
@@ -502,6 +617,46 @@
           "sıra sana geldiğinde **çok şey bilmek** yardımcı olur.",
           "metroda **Sophia uygulamasında 10 dakikalık bir ders** yapıyorum, sonunda bir test: tarih, felsefe, bilim ya da ekonomi.",
           "böylece sonraki sohbet için hep **yeni bir hikâyem** var."
+        ]
+      },
+      "hr": {
+        "titre": "imaj što reći",
+        "paragraphes": [
+          "a kad dođeš na red, pomaže **znati o mnogo čemu**.",
+          "u metrou radim **lekciju od 10 minuta u aplikaciji Sophia** s kvizom na kraju: povijest, filozofija, znanost ili ekonomija.",
+          "tako uvijek imam **novu priču** za sljedeći razgovor."
+        ]
+      },
+      "sk": {
+        "titre": "maj čo povedať",
+        "paragraphes": [
+          "a keď prídeš na rad, pomáha **vedieť o mnohých veciach**.",
+          "v metre robím **desaťminútovú lekciu v aplikácii Sophia** s kvízom na konci: história, filozofia, veda alebo ekonómia.",
+          "tak mám vždy **nový príbeh** na ďalší rozhovor."
+        ]
+      },
+      "fi": {
+        "titre": "pidä jotain kerrottavaa",
+        "paragraphes": [
+          "ja kun on sinun vuorosi, auttaa **tietää monesta asiasta**.",
+          "metrossa teen **10 minuutin oppitunnin Sophia-sovelluksessa**, lopussa tietovisa: historiaa, filosofiaa, tiedettä tai taloutta.",
+          "näin minulla on aina **uusi tarina** seuraavaan keskusteluun."
+        ]
+      },
+      "lt": {
+        "titre": "turėk, ką pasakyti",
+        "paragraphes": [
+          "o kai ateina tavo eilė, padeda **žinoti daug dalykų**.",
+          "metro atlieku **10 minučių pamoką Sophia programėlėje**, pabaigoje viktorina: istorija, filosofija, mokslas ar ekonomika.",
+          "taip visada turiu **naują istoriją** kitam pokalbiui."
+        ]
+      },
+      "lv": {
+        "titre": "ņem līdzi ko pastāstīt",
+        "paragraphes": [
+          "un, kad pienāk tava kārta, palīdz **zināt daudz lietu**.",
+          "metro es veicu **10 minūšu nodarbību Sophia lietotnē** ar viktorīnu beigās: vēsture, filozofija, zinātne vai ekonomika.",
+          "tā man vienmēr ir **jauns stāsts** nākamajai sarunai."
         ]
       }
     },
@@ -626,6 +781,46 @@
           "1997'de new york'ta yabancı çiftler 45 dakika boyunca sırayla **giderek kişiselleşen 36 soru** sordu.",
           "yalnızca yüzeysel şeylerden konuşanlara göre **çok daha yakın** hissettiler.",
           "«nasılsın?» yerine **«haftanın en güzel yanı neydi?»** diye sor."
+        ]
+      },
+      "hr": {
+        "titre": "pitaj dublje.",
+        "paragraphes": [
+          "1997. u new yorku parovi nepoznatih ljudi naizmjence su postavljali **36 sve osobnijih pitanja** tijekom 45 minuta.",
+          "završili su osjećajući se **puno bliže** od onih koji su pričali samo o površnim stvarima.",
+          "zamijeni „kako si?“ s **„što je bilo najbolje u tvom tjednu?“**."
+        ]
+      },
+      "sk": {
+        "titre": "pýtaj sa hlbšie.",
+        "paragraphes": [
+          "v roku 1997 v new yorku dvojice cudzích ľudí striedavo kládli **36 čoraz osobnejších otázok** počas 45 minút.",
+          "skončili s pocitom, že sú si **oveľa bližšie**, než tí, čo hovorili len o povrchných veciach.",
+          "zameň „ako sa máš?“ za **„čo bolo najlepšie na tvojom týždni?“**."
+        ]
+      },
+      "fi": {
+        "titre": "kysy syvemmin.",
+        "paragraphes": [
+          "vuonna 1997 new yorkissa tuntemattomien parit esittivät vuorotellen **36 yhä henkilökohtaisempaa kysymystä** 45 minuutin ajan.",
+          "he tunsivat olonsa **paljon läheisemmäksi** kuin ne, jotka puhuivat vain pinnallisista asioista.",
+          "vaihda «mitä kuuluu?» kysymykseen **«mikä oli viikkosi paras asia?»**."
+        ]
+      },
+      "lt": {
+        "titre": "klausk giliau.",
+        "paragraphes": [
+          "1997 m. niujorke nepažįstamų žmonių poros paeiliui uždavė **36 vis asmeniškesnius klausimus** per 45 minutes.",
+          "jie jautėsi **daug artimesni** nei tie, kurie kalbėjo tik apie paviršutiniškus dalykus.",
+          "pakeisk «kaip sekasi?» į **«kas buvo geriausia tavo savaitėje?»**."
+        ]
+      },
+      "lv": {
+        "titre": "jautā dziļāk.",
+        "paragraphes": [
+          "1997. gadā ņujorkā svešinieku pāri pārmaiņus uzdeva **36 aizvien personiskākus jautājumus** 45 minūtes.",
+          "viņi jutās **daudz tuvāki** nekā tie, kas runāja tikai par virspusējām lietām.",
+          "nomaini «kā klājas?» pret **«kas bija labākais tavā nedēļā?»**."
         ]
       }
     },
@@ -760,6 +955,51 @@
           "bir soru daha sor ve **anlatmalarına izin ver**.",
           "hangisini önce deneyeceksin? yorumlara numarasını yaz.",
           "kaydet, **bir sonraki sohbetin için**."
+        ]
+      },
+      "hr": {
+        "titre": "pitaj i slušaj.",
+        "paragraphes": [
+          "ljudi ne pamte riječi: **pamte kako su bili saslušani**.",
+          "postavi još jedno pitanje i **pusti ih da pričaju**.",
+          "koju ćeš prvu isprobati? napiši broj u komentaru.",
+          "spremi za **svoj sljedeći razgovor**."
+        ]
+      },
+      "sk": {
+        "titre": "pýtaj sa a počúvaj.",
+        "paragraphes": [
+          "ľudia si nepamätajú, čo si povedal: **pamätajú si, ako si ich počúval**.",
+          "polož ešte jednu otázku a **nechaj ich rozprávať**.",
+          "ktorú vyskúšaš ako prvú? napíš číslo do komentára.",
+          "ulož si to na **svoj ďalší rozhovor**."
+        ]
+      },
+      "fi": {
+        "titre": "kysy ja kuuntele.",
+        "paragraphes": [
+          "ihmiset eivät muista sanojasi: **he muistavat, miten kuuntelit heitä**.",
+          "kysy vielä yksi kysymys ja **anna heidän kertoa**.",
+          "minkä kokeilet ensin? kommentoi numero.",
+          "tallenna **seuraavaa keskusteluasi** varten."
+        ]
+      },
+      "lt": {
+        "titre": "klausk ir klausyk.",
+        "paragraphes": [
+          "žmonės neprisimena tavo žodžių: **jie prisimena, kaip jų klausei**.",
+          "užduok dar vieną klausimą ir **leisk jiems papasakoti**.",
+          "kurį išbandysi pirmą? parašyk numerį komentaruose.",
+          "išsaugok **kitam pokalbiui**."
+        ]
+      },
+      "lv": {
+        "titre": "jautā un klausies.",
+        "paragraphes": [
+          "cilvēki neatceras, ko tu teici: **viņi atceras, kā tu viņus uzklausīji**.",
+          "uzdod vēl vienu jautājumu un **ļauj viņiem pastāstīt**.",
+          "kuru izmēģināsi pirmo? uzraksti numuru komentāros.",
+          "saglabā **savai nākamajai sarunai**."
         ]
       }
     }

@@ -1,0 +1,313 @@
+{
+ "id": "sw-013",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@swannapp/photo/7713287348779257121",
+  "vues": 18500,
+  "publie_le": "2026-11-28",
+  "accroche": "Moi quand j’insulte mon manager par mail et qu’il me répond « Merci ! »"
+ },
+ "titre": {
+  "en": "Me when I insult my manager by email and he replies “Thanks!”",
+  "tr": "Müdürüme mailde hakaret edip “Teşekkürler!” cevabını aldığımda",
+  "hu": "Én, amikor e-mailben sértegetem a főnökömet, és azt feleli: „Köszönöm!”",
+  "pt-BR": "Eu quando xingo meu chefe por e-mail e ele responde “Obrigado!”",
+  "sr": "Ja kad šefa uvredim mejlom, a on odgovori „Hvala!”",
+  "it": "Io quando insulto il mio capo via mail e lui risponde «Grazie!»",
+  "pl": "Ja, gdy obrażam szefa w mailu, a on odpisuje „Dziękuję!”"
+ },
+ "legendes": {
+  "en": "Save it for your next reply-all. Public domain artworks (The Met). #vocabulary #englishwords #worklife #booktok",
+  "tr": "Bir sonraki “tümünü yanıtla” için kaydet. Kamu malı eserler (The Met). #kelime #türkçe #işhayatı #edebiyat",
+  "hu": "Mentsd el a következő „válasz mindenkinek”-hez. Közkincs műalkotások (The Met). #szókincs #magyarnyelv #irodaélet #szavak",
+  "pt-BR": "Salva para o próximo “responder a todos”. Obras em domínio público (The Met). #vocabulário #portugues #trabalho #palavras",
+  "sr": "Sačuvaj za sledeće „odgovori svima”. Dela u javnom domenu (The Met). #rečnik #srpskijezik #posao #reči",
+  "it": "Salvalo per il prossimo «rispondi a tutti». Opere di pubblico dominio (The Met). #vocabolario #linguaitaliana #lavoro #parole",
+  "pl": "Zapisz na następne „odpowiedz wszystkim”. Dzieła z domeny publicznej (The Met). #słownictwo #językpolski #praca #słowa"
+ },
+ "musique": {
+  "titre": "The Final Act of a Divided Mind · edivieira",
+  "url": "https://www.tiktok.com/music/The-Final-Act-of-a-Divided-Mind-7604943082875996177"
+ },
+ "notes": "Son post du 28/11 (18,5 k) « Moi quand j'insulte mon manager par mail et qu'il me répond « Merci ! » », à sa variante « manager » du format pique : la couverture-mème (MON MANAGER / MOI) sur La Diseuse de bonne aventure de Georges de La Tour (elle prend Le Tricheur, du même peintre), puis quatre piques au mot rare surligné et leur note « Traduction : … » sur des portraits du Met assombris. Dans chaque langue, des mots DE la langue sur ses idées (byzantin, spécieux, sentencieux, faconde). Sa pub du milieu (« Swann est disponible ») tombe ; sa pub finale devient la slide Bovary, son texte exact (celui de sw-006). Musique : celle de ses deux meilleurs posts.",
+ "images": {
+  "images/fonds/met-436838.jpg": {
+   "source": "met",
+   "objet": 436838,
+   "titre": "The Fortune-Teller",
+   "artiste": "Georges de La Tour",
+   "date": "probably 1630s",
+   "url": "https://www.metmuseum.org/art/collection/search/436838"
+  },
+  "images/fonds/met-436624.jpg": {
+   "source": "met",
+   "objet": 436624,
+   "titre": "Portrait of a Woman",
+   "artiste": "Frans Hals",
+   "date": "ca. 1650, reworked probably 18th century",
+   "url": "https://www.metmuseum.org/art/collection/search/436624"
+  },
+  "images/fonds/met-437420.jpg": {
+   "source": "met",
+   "objet": 437420,
+   "titre": "Rembrandt's Son Titus (1641–1668)",
+   "artiste": "Rembrandt",
+   "date": "",
+   "url": "https://www.metmuseum.org/art/collection/search/437420"
+  },
+  "images/fonds/met-436000.jpg": {
+   "source": "met",
+   "objet": 436000,
+   "titre": "Madame Frederic Breyer (Fanny Hélène Van Bruyssel, 1830–1894)",
+   "artiste": "Gustave Courbet",
+   "date": "1858",
+   "url": "https://www.metmuseum.org/art/collection/search/436000"
+  },
+  "images/fonds/met-436008.jpg": {
+   "source": "met",
+   "objet": 436008,
+   "titre": "Alphonse Promayet (1822–1872)",
+   "artiste": "Gustave Courbet",
+   "date": "1851",
+   "url": "https://www.metmuseum.org/art/collection/search/436008"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "traitement": "sombre",
+   "etiquettes": [
+    {
+     "x": 200,
+     "y": 72
+    },
+    {
+     "x": 560,
+     "y": 72
+    }
+   ],
+   "fond": "images/fonds/met-436838.jpg",
+   "en": {
+    "titre": "Me when I insult\nmy manager\nby email and\nhe replies\n[“Thanks!”]",
+    "etiquettes": [
+     "MY MANAGER",
+     "ME"
+    ]
+   },
+   "tr": {
+    "titre": "Müdürüme mailde\nhakaret edip\nşu cevabı aldığımda:\n[“Teşekkürler!”]",
+    "etiquettes": [
+     "MÜDÜRÜM",
+     "BEN"
+    ]
+   },
+   "hu": {
+    "titre": "Én, amikor e-mailben\nsértegetem\na főnökömet,\nés azt feleli:\n[„Köszönöm!”]",
+    "etiquettes": [
+     "A FŐNÖKÖM",
+     "ÉN"
+    ]
+   },
+   "pt-BR": {
+    "titre": "Eu quando\nxingo meu chefe\npor e-mail\ne ele responde\n[“Obrigado!”]",
+    "etiquettes": [
+     "MEU CHEFE",
+     "EU"
+    ]
+   },
+   "sr": {
+    "titre": "Ja kad šefa\nuvredim mejlom,\na on odgovori\n[„Hvala!”]",
+    "etiquettes": [
+     "MOJ ŠEF",
+     "JA"
+    ]
+   },
+   "it": {
+    "titre": "Io quando\ninsulto il mio capo\nvia mail\ne lui risponde\n[«Grazie!»]",
+    "etiquettes": [
+     "IL MIO CAPO",
+     "IO"
+    ]
+   },
+   "pl": {
+    "titre": "Ja, gdy obrażam\nszefa w mailu,\na on odpisuje\n[„Dziękuję!”]",
+    "etiquettes": [
+     "MÓJ SZEF",
+     "JA"
+    ]
+   }
+  },
+  {
+   "type": "pique",
+   "traitement": "sombre",
+   "avecNote": true,
+   "y": 900,
+   "fond": "images/fonds/met-436624.jpg",
+   "en": {
+    "texte": "“Thanks for this [byzantine] debate. An hour well spent.”",
+    "note": "Byzantine: lost in pointless subtleties. Translation: we wasted an hour."
+   },
+   "tr": {
+    "texte": "“Bu [kılı kırk yaran] tartışma için teşekkürler. İyi değerlendirilmiş bir saat.”",
+    "note": "Kılı kırk yarmak: önemsiz ayrıntılarda boğulmak. Tercümesi: bir saatimiz gitti."
+   },
+   "hu": {
+    "texte": "„Köszönöm ezt a [bizantinus] vitát. Egy jól eltöltött óra.”",
+    "note": "Bizantinus: haszontalan finomságokban elvesző. Fordítás: elment egy óránk."
+   },
+   "pt-BR": {
+    "texte": "“Obrigado por esse debate [bizantino]. Uma hora muito bem gasta.”",
+    "note": "Bizantino: que se perde em sutilezas sem interesse. Tradução: perdemos uma hora."
+   },
+   "sr": {
+    "texte": "„Hvala na ovoj [vizantijskoj] raspravi. Dobro utrošen sat.”",
+    "note": "Vizantijski: koji se gubi u besmislenim tananostima. Prevod: izgubili smo sat."
+   },
+   "it": {
+    "texte": "«Grazie per questo dibattito [bizantino]. Un’ora ben spesa.»",
+    "note": "Bizantino: che si perde in sottigliezze inutili. Traduzione: abbiamo perso un’ora."
+   },
+   "pl": {
+    "texte": "„Dziękuję za tę [bizantyjską] dyskusję. Dobrze spędzona godzina.”",
+    "note": "Bizantyjski: gubiący się w jałowych subtelnościach. Tłumaczenie: straciliśmy godzinę."
+   }
+  },
+  {
+   "type": "pique",
+   "traitement": "sombre",
+   "avecNote": true,
+   "y": 900,
+   "fond": "images/fonds/met-437420.jpg",
+   "en": {
+    "texte": "“Your argument is brilliant. A bit [specious], perhaps.”",
+    "note": "Specious: having the look of truth without the substance. Translation: it’s wrong."
+   },
+   "tr": {
+    "texte": "“Argümanın parlak. Biraz [mugalatalı], belki.”",
+    "note": "Mugalata: doğru gibi görünüp aslında yanıltan söz. Tercümesi: yanlış."
+   },
+   "hu": {
+    "texte": "„Briliáns érv. Talán kissé [álokos].”",
+    "note": "Álokos: igaznak látszik, de nincs mögötte tartalom. Fordítás: ez nem igaz."
+   },
+   "pt-BR": {
+    "texte": "“Seu argumento é brilhante. Um pouco [especioso], talvez.”",
+    "note": "Especioso: que tem aparência de verdade, sem o fundo. Tradução: está errado."
+   },
+   "sr": {
+    "texte": "„Tvoj argument je briljantan. Možda malo [sofistički].”",
+    "note": "Sofistički: koji izgleda istinito, a nema suštinu. Prevod: netačno je."
+   },
+   "it": {
+    "texte": "«Il tuo argomento è brillante. Un po’ [specioso], forse.»",
+    "note": "Specioso: che ha l’apparenza del vero senza la sostanza. Traduzione: è falso."
+   },
+   "pl": {
+    "texte": "„Twój argument jest błyskotliwy. Może trochę [sofistyczny].”",
+    "note": "Sofistyczny: pozornie prawdziwy, ale bez pokrycia. Tłumaczenie: to nieprawda."
+   }
+  },
+  {
+   "type": "pique",
+   "traitement": "sombre",
+   "avecNote": true,
+   "y": 900,
+   "fond": "images/fonds/met-436000.jpg",
+   "en": {
+    "texte": "“I’ve duly noted this [sententious] reminder.”",
+    "note": "Sententious: stating the obvious in a solemn tone. Translation: thanks, we knew."
+   },
+   "tr": {
+    "texte": "“Bu [nasihatvari] hatırlatmayı not ettim.”",
+    "note": "Nasihatvari: herkesin bildiğini ağırbaşlı bir tonla söyleyen. Tercümesi: sağ ol, biliyorduk."
+   },
+   "hu": {
+    "texte": "„Feljegyeztem ezt a [szentenciózus] emlékeztetőt.”",
+    "note": "Szentenciózus: közhelyet mond ünnepélyes hangon. Fordítás: kösz, tudtuk."
+   },
+   "pt-BR": {
+    "texte": "“Anotei bem esse lembrete [sentencioso].”",
+    "note": "Sentencioso: que diz uma banalidade em tom solene. Tradução: valeu, a gente sabia."
+   },
+   "sr": {
+    "texte": "„Zabeležio sam ovaj [mudroslovni] podsetnik.”",
+    "note": "Mudroslovan: koji banalnost izgovara svečanim tonom. Prevod: hvala, znali smo."
+   },
+   "it": {
+    "texte": "«Ho preso nota di questo promemoria [sentenzioso].»",
+    "note": "Sentenzioso: che dice una banalità con tono solenne. Traduzione: grazie, lo sapevamo."
+   },
+   "pl": {
+    "texte": "„Przyjąłem do wiadomości to [sentencjonalne] przypomnienie.”",
+    "note": "Sentencjonalny: wygłaszający banał poważnym tonem. Tłumaczenie: dzięki, wiedzieliśmy."
+   }
+  },
+  {
+   "type": "pique",
+   "traitement": "sombre",
+   "avecNote": true,
+   "y": 900,
+   "fond": "images/fonds/met-436008.jpg",
+   "en": {
+    "texte": "“Always a pleasure to enjoy your [loquacity] in meetings.”",
+    "note": "Loquacity: an unstoppable flow of words. Translation: you talk too much."
+   },
+   "tr": {
+    "texte": "“Toplantılarda [lafazanlığından] faydalanmak her zaman bir zevk.”",
+    "note": "Lafazan: durmadan ve boş konuşan. Tercümesi: çok konuşuyorsun."
+   },
+   "hu": {
+    "texte": "„Mindig öröm a [szóáradatodat] élvezni a megbeszéléseken.”",
+    "note": "Szóáradat: kifogyhatatlan beszédfolyam. Fordítás: túl sokat beszélsz."
+   },
+   "pt-BR": {
+    "texte": "“Sempre um prazer aproveitar a sua [facúndia] nas reuniões.”",
+    "note": "Facúndia: fluxo de palavras inesgotável. Tradução: você fala demais."
+   },
+   "sr": {
+    "texte": "„Uvek je zadovoljstvo uživati u tvojoj [rečitosti] na sastancima.”",
+    "note": "Rečitost: neiscrpna bujica reči. Prevod: previše pričaš."
+   },
+   "it": {
+    "texte": "«È sempre un piacere godersi la tua [facondia] in riunione.»",
+    "note": "Facondia: flusso inesauribile di parole. Traduzione: parli troppo."
+   },
+   "pl": {
+    "texte": "„Zawsze miło posłuchać twojej [swady] na zebraniach.”",
+    "note": "Swada: niewyczerpany potok słów. Tłumaczenie: za dużo gadasz."
+   }
+  },
+  {
+   "type": "app",
+   "mise": "dispo",
+   "en": {
+    "titre": "Bovary is available",
+    "corps": "Download the app to learn a new word every day"
+   },
+   "tr": {
+    "titre": "Bovary artık mevcut",
+    "corps": "Her gün yeni bir kelime öğrenmek için uygulamayı indir"
+   },
+   "hu": {
+    "titre": "A Bovary elérhető",
+    "corps": "Töltsd le az appot, és tanulj minden nap egy új szót"
+   },
+   "pt-BR": {
+    "titre": "O Bovary está disponível",
+    "corps": "Baixe o app para aprender uma palavra nova todo dia"
+   },
+   "sr": {
+    "titre": "Bovary je dostupan",
+    "corps": "Preuzmi aplikaciju i uči novu reč svakog dana"
+   },
+   "it": {
+    "titre": "Bovary è disponibile",
+    "corps": "Scarica l'app per imparare una parola nuova ogni giorno"
+   },
+   "pl": {
+    "titre": "Bovary jest dostępne",
+    "corps": "Pobierz aplikację, by codziennie uczyć się nowego słowa"
+   }
+  }
+ ]
+}

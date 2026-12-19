@@ -199,6 +199,20 @@ la pub `mise: "dispo"` (« Swann est disponible »). Fonds du 18/12 : 436628,
 437878, 437747, 437926 (sw-007), 436656, 437875, 437874, 436617, 436620,
 436623 (sw-008), 437749, 436579, 435887, 437464, 437748, 436626 (sw-009).
 
+**Ajouts du 19/12** (en-tête de `atelier/slides.ts`) : le **3:4** (`hauteur:
+1440` dans le post, `npm run fond -- <objet> --3x4`) avec ses cartes
+inclinées (`inclinaison`, `numero` : « MOT N° x » traduit) ; le gabarit
+**`traduction`** (étiquette rouge, phrase TikTok, étiquette bleue, phrase
+classique sur bloc bleu, note) ; la **carte collage** (`grande`, `collage` :
+lettres découpées dans le tableau du fond ; la marque n'y est pas, comme
+chez elle) ; la couverture **`boites`** (capitales sur boîtes blanches) ;
+`traitement: "couleur"` vaut aussi pour les cartes. Fonds du 19/12 : 812761,
+812772, 812779, 831064, 393290, 393293 (sw-010, en 3:4), 437869, 436625,
+436582, 436588, 436583, 436622 (sw-011), 270956, 436530, 459095, 437998,
+436524, 459094 (sw-012), 436838, 436624, 437420, 436000, 436008 (sw-013).
+L'API du Met renvoie parfois HTTP 403 quand on enchaîne : attends une minute
+et espace les appels.
+
 (Historique) Son format « 5 façons de dire … sans être vulgaire » (son 380 k) n'était pas
 encore dans le moteur : ajoute un type de slide (le tableau en couleur plein
 cadre, sans sépia, la pique en grand Montserrat ExtraBold blanc centré avec
@@ -243,15 +257,13 @@ plus long, avant de livrer.
    (« manager », 40 k, `7714865126528060711`, pique avec note), **sw-008**
    (« du coup », 34 k, `7713948605358411047`, mot à consigne), **sw-009**
    (série à 27 k, `7713548721119677735`, mot sur tableaux assombris).
-   **En premier le 19/12**, trois gabarits à monter (sautés le 18/12) : son
-   14 k (`7716693760071028007` : cartes inclinées en **3:4** (1080 × 1440)
-   avec l'étiquette « MOT N° x », numéros dans le désordre ; il faut que le
-   moteur et `npm run fond` sachent le 3:4) ; son 21 k « Le langage TikTok
-   traduit en français de Molière » (`7714239411298241825` : étiquette
-   rouge « EN LANGAGE TIKTOK », la phrase, une flèche, étiquette bleue « EN
-   FRANÇAIS DE MOLIÈRE », la phrase en Cormorant sur un bloc bleu, la note) ;
-   son 39 k (`7705755047258279200` : cartes sur fonds de couleur, le mot en
-   lettres découpées façon collage). Puis la liste de `npm run boite`. Jamais deux fois le même
+   Faits le 19/12 : **sw-010** (14 k, `7716693760071028007`, cartes
+   inclinées en 3:4), **sw-011** (« langage TikTok », 21 k,
+   `7714239411298241825`, gabarit traduction), **sw-012** (39 k,
+   `7705755047258279200`, carte collage), **sw-013** (« Moi quand j'insulte
+   mon manager », 18,5 k, `7713287348779257121`, pique « manager »). Puis la
+   liste de `npm run boite` (ses « Moi quand je… » et « Si tu es cultivé… »
+   relevés le 19/12 : `npm run veille -- --urls …`). Jamais deux fois le même
    post. Seuls ses diaporamas comptent.
 3. **Le lundi et le jeudi**, le relevé des comptes modèles fait entrer ses
    nouveaux posts dans la liste (`pods/manifestes.mjs`).

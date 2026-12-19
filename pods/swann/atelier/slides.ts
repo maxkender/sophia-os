@@ -60,6 +60,12 @@
 //   Cormorant Garamond sur son bloc bleu foncé (`moliere`), sa note (`note`) ;
 //   le tout centré sur 673, sur le tableau assombri ; `etiquettes` (comme la
 //   couverture) pour ses légendes de mème (« ICARE ») ;
+// - sa carte « collage » (son 39 k, ajoutée le 19/12) : `grande: true`
+//   agrandit la carte (850 px de large, presque toute la slide) et `collage:
+//   true` compose le mot en lettres découpées, chaque tuile prise dans le
+//   tableau du fond lui-même (désaturé, éclairci ou assombri), police,
+//   inclinaison et hauteur variées ; sa couverture `boites: true` : le titre
+//   en capitales noires sur des boîtes blanches, une par ligne ;
 // - `mise: "dispo"` sur la slide `app` : SA pub de ce format (« Swann est
 //   disponible / Télécharge l'app pour apprendre un nouveau mot chaque
 //   jour », ses badges), sans bouton : `bouton` n'est pas demandé.
@@ -71,7 +77,7 @@
 // sur le bandeau bleu. Un texte qui sort de ses bornes est réduit, jusqu'à
 // 80 % ; au-delà, le rendu s'arrête : raccourcis-le.
 
-import { createCanvas, loadImage, Path2D, type SKRSContext2D } from "@napi-rs/canvas";
+import { createCanvas, loadImage, Path2D, type Image, type SKRSContext2D } from "@napi-rs/canvas";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { retirerMetadonnees } from "./metadonnees.ts";
@@ -108,6 +114,11 @@ export type Slide = {
   /** Slide `carte` de ses posts en 3:4 : l'inclinaison de la carte (degrés, + = sens horaire) et son numéro (« MOT N° 5 »). */
   inclinaison?: number;
   numero?: number;
+  /** Slide `carte` : agrandie (sa carte « collage ») et son mot en lettres découpées. */
+  grande?: boolean;
+  collage?: boolean;
+  /** Couverture : le titre en capitales noires sur boîtes blanches (dernière ligne sur `y`). */
+  boites?: boolean;
   /** Slide `mot` : sa consigne (« Au lieu de …, dis : ») au-dessus du mot, à la place de la nature. */
   consigne?: boolean;
   /** Slide `pique` : avec sa note dessous (champ `note`). */
@@ -593,6 +604,88 @@ function traduction(ctx: SKRSContext2D, t: TexteTraduction, quoi: string) {
   ctx.restore();
 }
 
+// ——— Sa carte « collage » ———
+
+/** Un tirage pseudo-aléatoire fixe (le même mot donne toujours le même collage). */
+function hasard(graine: string) {
+  let h = 2166136261;
+  for (const c of graine) h = Math.imul(h ^ c.charCodeAt(0), 16777619);
+  return () => {
+    h = Math.imul(h ^ (h >>> 15), 2246822507);
+    h = Math.imul(h ^ (h >>> 13), 3266489909);
+    return ((h ^= h >>> 16) >>> 0) / 4294967296;
+  };
+}
+/** Son mot en lettres découpées : une tuile par lettre (un morceau du tableau du fond), sa lettre dans une police au hasard, noire sur clair, blanche sur sombre. Centré, ligne 557, 560 px au plus. */
+function motCollage(ctx: SKRSContext2D, mot: string, img: Image, quoi: string) {
+  const r = hasard(mot);
+  const polices: Police[] = ["titre", "extra", "texte", "italiqueGras", "marque", "gras"];
+  const lettres = [...mot].map((c) => ({ c, police: polices[Math.floor(r() * polices.length)], dy: (r() - 0.5) * 14, rot: (r() - 0.5) * 0.12, sx: r(), sy: r(), clair: r() < 0.6, k: 0.92 + r() * 0.16 }));
+  const largeur = (t: number) => lettres.reduce((a, l) => a + (l.c === " " ? t * 0.3 : mesure(ctx, l.c, { police: l.police, taille: t * l.k }) + t * 0.16), 0);
+  let t = 112;
+  while (largeur(t) > 560 && t > 50) t -= 2;
+  if (largeur(t) > 560) throw new Error(`${quoi} (mot) : « ${mot} » trop long pour son collage`);
+  let x = 540 - largeur(t) / 2;
+  for (const l of lettres) {
+    if (l.c === " ") { x += t * 0.3; continue; }
+    const st: Style = { police: l.police, taille: t * l.k };
+    const w = mesure(ctx, l.c, st) + t * 0.16;
+    const h = t * 1.08;
+    ctx.save();
+    ctx.translate(x + w / 2, 557 - t * 0.36 + l.dy);
+    ctx.rotate(l.rot);
+    // La tuile : un morceau du tableau, désaturé.
+    const tw = img.width * 0.12, th = (tw * h) / w;
+    const c = createCanvas(Math.ceil(w), Math.ceil(h));
+    const cx = c.getContext("2d");
+    cx.drawImage(img, l.sx * (img.width - tw), l.sy * (img.height - th), tw, th, 0, 0, w, h);
+    const d = cx.getImageData(0, 0, c.width, c.height);
+    for (let i = 0; i < d.data.length; i += 4) {
+      const g = 0.299 * d.data[i] + 0.587 * d.data[i + 1] + 0.114 * d.data[i + 2];
+      for (let j = 0; j < 3; j++) {
+        const v = g + 0.35 * (d.data[i + j] - g);
+        d.data[i + j] = l.clair ? 150 + v * 0.42 : 20 + v * 0.35;
+      }
+    }
+    cx.putImageData(d, 0, 0);
+    ctx.shadowColor = "rgba(0,0,0,0.25)";
+    ctx.shadowBlur = 4;
+    ctx.drawImage(c, -w / 2, -h / 2);
+    ctx.shadowColor = "transparent";
+    regler(ctx, st);
+    ctx.fillStyle = l.clair ? "#1A1714" : "#F6F1E8";
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillText(l.c, 0, 2);
+    ctx.letterSpacing = "0px";
+    ctx.restore();
+    x += w;
+  }
+  ctx.textBaseline = "alphabetic";
+  ctx.textAlign = "left";
+}
+/** Sa couverture « boîtes » : capitales en Montserrat ExtraBold 62 px noires, chaque ligne sur sa boîte blanche (pas de 72), la dernière sur `y`. */
+function couvertureBoites(ctx: SKRSContext2D, t: TexteCouverture, derniere: number, quoi: string) {
+  const s: Style = { police: "extra", taille: 62 };
+  const lignes = t.titre.split("\n");
+  let k = 1;
+  while (Math.max(...lignes.map((l) => mesure(ctx, l, { ...s, taille: s.taille * k }))) > 940 && k > 0.7) k -= 0.02;
+  const st = { ...s, taille: s.taille * k };
+  if (Math.max(...lignes.map((l) => mesure(ctx, l, st))) > 940) throw new Error(`${quoi} : titre trop long`);
+  lignes.forEach((l, i) => {
+    const b = derniere - (lignes.length - 1 - i) * 72 * k;
+    const w = mesure(ctx, l, st);
+    ctx.fillStyle = "#FFFFFF";
+    ctx.fillRect(Math.round(540 - w / 2 - 12), Math.round(b - 54 * k), Math.round(w + 24), Math.round(70 * k));
+    regler(ctx, st);
+    ctx.fillStyle = "#111111";
+    ctx.textAlign = "center";
+    ctx.fillText(l, 540, b);
+    ctx.letterSpacing = "0px";
+  });
+  ctx.textAlign = "left";
+}
+
 // ——— Son format « carte » ———
 
 /** Son label « MOT » en haut de la carte, dans la langue. */
@@ -646,7 +739,7 @@ function ecrireRiche(ctx: SKRSContext2D, l: Ligne, s: Style, sFort: Style, x: nu
  * pas de 52, 566 px) dès 851 ; la citation en Nunito italique (32 px, pas de
  * 47, 520 px) centrée, 97 px sous la définition.
  */
-function carte(ctx: SKRSContext2D, t: TexteMot, langue: string, quoi: string) {
+function carte(ctx: SKRSContext2D, t: TexteMot, langue: string, quoi: string, collage?: Image) {
   const X = 195, Y = 284, W = 690, Hc = 1038;
   ctx.save();
   ctx.shadowColor = "rgba(20,14,8,0.45)";
@@ -681,6 +774,9 @@ function carte(ctx: SKRSContext2D, t: TexteMot, langue: string, quoi: string) {
   ctx.moveTo(793, 364); ctx.quadraticCurveTo(801, 359, 809, 361); ctx.lineTo(809, 387); ctx.quadraticCurveTo(801, 385, 793, 390); ctx.closePath();
   ctx.stroke();
   ctx.restore();
+  if (collage) {
+    motCollage(ctx, t.mot, collage, quoi);
+  } else {
   // Le mot, lettre à lettre, en couleurs, resserré comme le sien (85 % de la chasse).
   const SERRE = 0.85;
   if (t.mot.includes("[") || t.mot.includes("\n")) throw new Error(`${quoi} (mot) : pas de crochets ni de retour dans le mot`);
@@ -701,6 +797,7 @@ function carte(ctx: SKRSContext2D, t: TexteMot, langue: string, quoi: string) {
     if (c !== " ") i++;
   }
   ctx.restore();
+  }
   // La nature.
   const sN: Style = { police: "italique", taille: 30 };
   if (mesure(ctx, t.nature, sN) > 566) throw new Error(`${quoi} (nature) : trop longue`);
@@ -879,11 +976,15 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, qualite 
     const img = await loadImage(readFileSync(f));
     if (img.width !== L || img.height !== H) throw new Error(`${s.fond} : ${img.width} × ${img.height}, pas ${L} × ${H} (npm run fond)`);
     ctx.drawImage(img, 0, 0);
-    if (s.type === "carte" || s.traitement === "clair") clair(ctx);
+    if (s.traitement === "couleur") {
+      /* le tableau tel quel (ses fonds de couleur) */
+    } else if (s.type === "carte" || s.traitement === "clair") clair(ctx);
     else if (s.traitement === "sombre") sombre(ctx);
-    else if (s.type !== "pique" && s.traitement !== "couleur") sepia(ctx);
-    await marque(ctx);
-    if (s.type === "couverture") {
+    else if (s.type !== "pique") sepia(ctx);
+    // Sa grande carte recouvre sa marque : chez elle, elle n'y est pas.
+    if (!s.grande) await marque(ctx);
+    if (s.type === "couverture" && s.boites) couvertureBoites(ctx, t as TexteCouverture, s.y ?? 1000, quoi);
+    else if (s.type === "couverture") {
       couverture(ctx, t as TexteCouverture, quoi, s.bandeau === "corail" ? CORAIL : BLEU, !!s.haut, s.y ?? 1188);
       if (s.etiquettes) etiquettes(ctx, ((t as { etiquettes?: string[] }).etiquettes ?? []), s.etiquettes, quoi);
     } else if (s.type === "pique") pique(ctx, t as TextePique, s.y ?? 1035, quoi, !!s.avecNote);
@@ -901,6 +1002,14 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, qualite 
       carte(ctx, t as TexteMot, langue, quoi);
       ctx.restore();
       if (s.numero) numeroCarte(ctx, NUMERO[langue](s.numero));
+    } else if (s.type === "carte" && s.grande) {
+      // Sa carte « collage » : agrandie à 850 px, centrée sur 668.
+      ctx.save();
+      ctx.translate(540, 668);
+      ctx.scale(1.23, 1.23);
+      ctx.translate(-540, -803);
+      carte(ctx, t as TexteMot, langue, quoi, s.collage ? img : undefined);
+      ctx.restore();
     } else if (s.type === "carte") carte(ctx, t as TexteMot, langue, quoi);
     else mot(ctx, t as TexteMot, langue, quoi, !!s.consigne);
   }

@@ -1,0 +1,390 @@
+{
+ "id": "sw-012",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@swannapp/photo/7705755047258279200",
+  "vues": 38800,
+  "publie_le": "2026-11-08",
+  "accroche": "5 mots que seuls les gens cultivés connaissent"
+ },
+ "titre": {
+  "en": "5 words only cultured people know",
+  "tr": "Sadece kültürlü insanların bildiği 5 kelime",
+  "hu": "5 szó, amit csak a művelt emberek ismernek",
+  "pt-BR": "5 palavras que só pessoas cultas conhecem",
+  "sr": "5 reči koje znaju samo obrazovani ljudi",
+  "it": "5 parole che solo le persone colte conoscono",
+  "pl": "5 słów, które znają tylko oczytani ludzie"
+ },
+ "legendes": {
+  "en": "How many did you know out of 5? Drop your score in the comments and save the post. Public domain artworks (The Met). #vocabulary #englishwords #wordsoftheday #booktok",
+  "tr": "Kaç tanesini biliyordun? Puanını yorumlara yaz ve gönderiyi kaydet. Kamu malı eserler (The Met). #kelime #türkçe #kelimedağarcığı #genelkültür",
+  "hu": "Hányat ismertél az 5-ből? Írd meg kommentben, és mentsd el a posztot. Közkincs műalkotások (The Met). #szókincs #magyarnyelv #műveltség #szavak",
+  "pt-BR": "Quantas você conhecia das 5? Diga sua nota nos comentários e salve o post. Obras em domínio público (The Met). #vocabulário #portugues #culturageral #palavras",
+  "sr": "Koliko si ih znao od 5? Napiši rezultat u komentaru i sačuvaj objavu. Dela u javnom domenu (The Met). #rečnik #srpskijezik #opštakultura #reči",
+  "it": "Quante ne conoscevi su 5? Scrivi il tuo punteggio nei commenti e salva il post. Opere di pubblico dominio (The Met). #vocabolario #linguaitaliana #culturagenerale #parole",
+  "pl": "Ile z 5 znałeś? Napisz wynik w komentarzu i zapisz post. Dzieła z domeny publicznej (The Met). #słownictwo #językpolski #wiedzaogólna #słowa"
+ },
+ "musique": {
+  "titre": "The Final Act of a Divided Mind · edivieira",
+  "url": "https://www.tiktok.com/music/The-Final-Act-of-a-Divided-Mind-7604943082875996177"
+ },
+ "notes": "Son post du 08/11 (39 k) « 5 mots que seuls les gens cultivés connaissent » (Entregent, Alacrité, Morigéner, Thébaïde, Résipiscence), à sa carte « collage » (ajoutée au moteur le 19/12 : la grande carte, le mot en lettres découpées, chaque tuile prise dans le tableau du fond) sur des fonds de couleur du Met (Van Gogh, Henri-Edmond Cross) ; sa couverture sur le Baudelaire de Carjat (le même portrait que chez elle, Met, domaine public), titre en capitales sur boîtes blanches. Dans chaque langue, des mots DE la langue sur ses idées. Sa pub (« Swann est disponible ») devient la slide Bovary, son texte exact. Musique : celle de ses deux meilleurs posts.",
+ "images": {
+  "images/fonds/met-270956.jpg": {
+   "source": "met",
+   "objet": 270956,
+   "titre": "Charles Baudelaire",
+   "artiste": "Etienne Carjat",
+   "date": "ca. 1863",
+   "url": "https://www.metmuseum.org/art/collection/search/270956"
+  },
+  "images/fonds/met-436530.jpg": {
+   "source": "met",
+   "objet": 436530,
+   "titre": "Oleanders",
+   "artiste": "Vincent van Gogh",
+   "date": "1888",
+   "url": "https://www.metmuseum.org/art/collection/search/436530"
+  },
+  "images/fonds/met-459095.jpg": {
+   "source": "met",
+   "objet": 459095,
+   "titre": "Pines Along the Shore",
+   "artiste": "Henri-Edmond Cross (Henri-Edmond Delacroix)",
+   "date": "1896",
+   "url": "https://www.metmuseum.org/art/collection/search/459095"
+  },
+  "images/fonds/met-437998.jpg": {
+   "source": "met",
+   "objet": 437998,
+   "titre": "Olive Trees",
+   "artiste": "Vincent van Gogh",
+   "date": "1889",
+   "url": "https://www.metmuseum.org/art/collection/search/437998"
+  },
+  "images/fonds/met-436524.jpg": {
+   "source": "met",
+   "objet": 436524,
+   "titre": "Sunflowers",
+   "artiste": "Vincent van Gogh",
+   "date": "1887",
+   "url": "https://www.metmuseum.org/art/collection/search/436524"
+  },
+  "images/fonds/met-459094.jpg": {
+   "source": "met",
+   "objet": 459094,
+   "titre": "Valley with Fir (Shade on the Mountain)",
+   "artiste": "Henri-Edmond Cross (Henri-Edmond Delacroix)",
+   "date": "1909",
+   "url": "https://www.metmuseum.org/art/collection/search/459094"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "boites": true,
+   "traitement": "couleur",
+   "y": 1130,
+   "fond": "images/fonds/met-270956.jpg",
+   "en": {
+    "titre": "5 WORDS ONLY\nCULTURED PEOPLE\nKNOW"
+   },
+   "tr": {
+    "titre": "SADECE KÜLTÜRLÜ\nİNSANLARIN BİLDİĞİ\n5 KELİME"
+   },
+   "hu": {
+    "titre": "5 SZÓ, AMIT CSAK\nA MŰVELT EMBEREK\nISMERNEK"
+   },
+   "pt-BR": {
+    "titre": "5 PALAVRAS QUE SÓ\nPESSOAS CULTAS\nCONHECEM"
+   },
+   "sr": {
+    "titre": "5 REČI KOJE ZNAJU\nSAMO OBRAZOVANI\nLJUDI"
+   },
+   "it": {
+    "titre": "5 PAROLE CHE SOLO\nLE PERSONE COLTE\nCONOSCONO"
+   },
+   "pl": {
+    "titre": "5 SŁÓW, KTÓRE ZNAJĄ\nTYLKO OCZYTANI\nLUDZIE"
+   }
+  },
+  {
+   "type": "carte",
+   "grande": true,
+   "collage": true,
+   "traitement": "couleur",
+   "fond": "images/fonds/met-436530.jpg",
+   "en": {
+    "mot": "Savoir-faire",
+    "nature": "noun",
+    "def": "The knack of making yourself count in society and playing on your connections.",
+    "cit": "“No degree, but so much [savoir-faire] that she landed every meeting.”"
+   },
+   "tr": {
+    "mot": "Cerbeze",
+    "nature": "isim",
+    "def": "Lafı yerinde söyleyip insanları etkileme, kendini kabul ettirme ustalığı.",
+    "cit": "“Diploması yok ama öyle bir [cerbezesi] var ki bütün randevuları kopardı.”"
+   },
+   "hu": {
+    "mot": "Talpraesettség",
+    "nature": "főnév",
+    "def": "Ügyesség abban, hogy érvényesüljön a társaságban, és kihasználja a kapcsolatait.",
+    "cit": "„Diploma nélkül, de nagy [talpraesettséggel] minden találkozót megszerzett.”"
+   },
+   "pt-BR": {
+    "mot": "Traquejo",
+    "nature": "substantivo masculino",
+    "def": "Habilidade de se fazer valer em sociedade e de usar as próprias relações.",
+    "cit": "“Sem diploma, mas com muito [traquejo], conseguiu todas as reuniões.”"
+   },
+   "sr": {
+    "mot": "Snalažljivost",
+    "nature": "imenica",
+    "def": "Veština da se istakneš u društvu i iskoristiš veze.",
+    "cit": "„Bez diplome, ali s mnogo [snalažljivosti], dobila je sve sastanke.”"
+   },
+   "it": {
+    "mot": "Savoir-faire",
+    "nature": "sostantivo maschile",
+    "def": "L’arte di farsi valere in società e di giocare con le proprie relazioni.",
+    "cit": "«Senza laurea ma con molto [savoir-faire], ha ottenuto tutti gli appuntamenti.»"
+   },
+   "pl": {
+    "mot": "Obycie",
+    "nature": "rzeczownik",
+    "def": "Umiejętność bywania w towarzystwie i korzystania ze znajomości.",
+    "cit": "„Bez dyplomu, ale z ogromnym [obyciem] załatwiła wszystkie spotkania.”"
+   }
+  },
+  {
+   "type": "carte",
+   "grande": true,
+   "collage": true,
+   "traitement": "couleur",
+   "fond": "images/fonds/met-459095.jpg",
+   "en": {
+    "mot": "Alacrity",
+    "nature": "noun",
+    "def": "Lively, cheerful eagerness, full of drive.",
+    "cit": "“She was back at work on Monday with an [alacrity] that wore us all out.”"
+   },
+   "tr": {
+    "mot": "Şetaret",
+    "nature": "isim",
+    "def": "Canlı, coşkulu, insanı sürükleyen neşe.",
+    "cit": "“Pazartesi işe öyle bir [şetaretle] döndü ki hepimizi yordu.”"
+   },
+   "hu": {
+    "mot": "Elevenség",
+    "nature": "főnév",
+    "def": "Élénk, magával ragadó jókedv, tele lendülettel.",
+    "cit": "„Hétfőn olyan [elevenséggel] tért vissza a munkába, hogy mindannyian belefáradtunk.”"
+   },
+   "pt-BR": {
+    "mot": "Alacridade",
+    "nature": "substantivo feminino",
+    "def": "Alegria viva e contagiante, cheia de disposição.",
+    "cit": "“Voltou ao trabalho na segunda com uma [alacridade] que esgotou todo mundo.”"
+   },
+   "sr": {
+    "mot": "Živahnost",
+    "nature": "imenica",
+    "def": "Živa, zarazna veselost puna poleta.",
+    "cit": "„U ponedeljak se vratila na posao sa [živahnošću] koja nas je sve iscrpla.”"
+   },
+   "it": {
+    "mot": "Alacrità",
+    "nature": "sostantivo femminile",
+    "def": "Prontezza vivace e allegra, piena di slancio.",
+    "cit": "«È tornata al lavoro lunedì con un’[alacrità] che ci ha sfiniti tutti.»"
+   },
+   "pl": {
+    "mot": "Werwa",
+    "nature": "rzeczownik",
+    "def": "Żywa, zaraźliwa wesołość pełna energii.",
+    "cit": "„W poniedziałek wróciła do pracy z [werwą], która nas wszystkich wykończyła.”"
+   }
+  },
+  {
+   "type": "carte",
+   "grande": true,
+   "collage": true,
+   "traitement": "couleur",
+   "fond": "images/fonds/met-437998.jpg",
+   "en": {
+    "mot": "Upbraid",
+    "nature": "verb",
+    "def": "To scold someone while lecturing them on their conduct.",
+    "cit": "“My mother [upbraided] me for an hour over ten minutes’ lateness.”"
+   },
+   "tr": {
+    "mot": "Tekdir etmek",
+    "nature": "fiil",
+    "def": "Birini ahlak dersi vererek azarlamak.",
+    "cit": "“Annem on dakikalık gecikme için beni bir saat [tekdir etti].”"
+   },
+   "hu": {
+    "mot": "Kioktat",
+    "nature": "ige",
+    "def": "Megszid valakit, és erkölcsi leckét tart neki.",
+    "cit": "„Anyám egy órán át [kioktatott] tíz perc késés miatt.”"
+   },
+   "pt-BR": {
+    "mot": "Admoestar",
+    "nature": "verbo transitivo",
+    "def": "Repreender alguém, dando-lhe lição de moral.",
+    "cit": "“Minha mãe me [admoestou] durante uma hora por dez minutos de atraso.”"
+   },
+   "sr": {
+    "mot": "Prekoravati",
+    "nature": "glagol",
+    "def": "Koriti nekoga držeći mu pridike.",
+    "cit": "„Majka me je sat vremena [prekoravala] zbog deset minuta kašnjenja.”"
+   },
+   "it": {
+    "mot": "Redarguire",
+    "nature": "verbo transitivo",
+    "def": "Rimproverare qualcuno facendogli la morale.",
+    "cit": "«Mia madre mi ha [redarguita] per un’ora per dieci minuti di ritardo.»"
+   },
+   "pl": {
+    "mot": "Strofować",
+    "nature": "czasownik",
+    "def": "Upominać kogoś, prawiąc mu morały.",
+    "cit": "„Mama [strofowała] mnie przez godzinę za dziesięć minut spóźnienia.”"
+   }
+  },
+  {
+   "type": "carte",
+   "grande": true,
+   "collage": true,
+   "traitement": "couleur",
+   "fond": "images/fonds/met-436524.jpg",
+   "en": {
+    "mot": "Hermitage",
+    "nature": "noun",
+    "def": "A secluded, peaceful place where one lives in retreat.",
+    "cit": "“That house deep in the woods has become his [hermitage].”"
+   },
+   "tr": {
+    "mot": "Uzlet",
+    "nature": "isim",
+    "def": "İnsanlardan uzak, sakin ve yalnız yaşanan yer ya da hâl.",
+    "cit": "“Ormanın derinliğindeki o ev onun [uzlet] köşesi oldu.”"
+   },
+   "hu": {
+    "mot": "Remetelak",
+    "nature": "főnév",
+    "def": "Elhagyatott, csendes hely, ahol visszavonultan él az ember.",
+    "cit": "„Az erdő mélyén álló ház lett a [remetelaka].”"
+   },
+   "pt-BR": {
+    "mot": "Tebaida",
+    "nature": "substantivo feminino",
+    "def": "Lugar isolado e tranquilo onde se leva uma vida retirada.",
+    "cit": "“Aquela casa no meio do mato virou a sua [tebaida].”"
+   },
+   "sr": {
+    "mot": "Isposnica",
+    "nature": "imenica",
+    "def": "Usamljeno, mirno mesto gde se živi povučeno od sveta.",
+    "cit": "„Ta kuća duboko u šumi postala je njegova [isposnica].”"
+   },
+   "it": {
+    "mot": "Tebaide",
+    "nature": "sostantivo femminile",
+    "def": "Luogo isolato e tranquillo in cui si conduce una vita ritirata.",
+    "cit": "«Quella casa in fondo al bosco è diventata la sua [tebaide].»"
+   },
+   "pl": {
+    "mot": "Pustelnia",
+    "nature": "rzeczownik",
+    "def": "Odludne, spokojne miejsce, gdzie wiedzie się życie z dala od świata.",
+    "cit": "„Ten dom w głębi lasu stał się jego [pustelnią].”"
+   }
+  },
+  {
+   "type": "carte",
+   "grande": true,
+   "collage": true,
+   "traitement": "couleur",
+   "fond": "images/fonds/met-459094.jpg",
+   "en": {
+    "mot": "Contrition",
+    "nature": "noun",
+    "def": "Admission of one’s fault, with the will to make amends.",
+    "cit": "“After three days of silence, he showed up full of [contrition], with flowers.”"
+   },
+   "tr": {
+    "mot": "Nedamet",
+    "nature": "isim",
+    "def": "Hatasını kabul edip pişmanlık duyma, düzelme isteği.",
+    "cit": "“Üç gün sustuktan sonra [nedametle], elinde çiçeklerle geldi.”"
+   },
+   "hu": {
+    "mot": "Bűnbánat",
+    "nature": "főnév",
+    "def": "Saját vétkünk beismerése, a jóvátétel szándékával.",
+    "cit": "„Három nap hallgatás után [bűnbánattal] és virággal jött.”"
+   },
+   "pt-BR": {
+    "mot": "Resipiscência",
+    "nature": "substantivo feminino",
+    "def": "Reconhecimento da própria culpa, com a vontade de se emendar.",
+    "cit": "“Depois de três dias de silêncio, deu mostras de [resipiscência] e trouxe flores.”"
+   },
+   "sr": {
+    "mot": "Pokajanje",
+    "nature": "imenica",
+    "def": "Priznanje sopstvene krivice, uz želju da se popraviš.",
+    "cit": "„Posle tri dana ćutanja došao je s [pokajanjem] i cvećem.”"
+   },
+   "it": {
+    "mot": "Resipiscenza",
+    "nature": "sostantivo femminile",
+    "def": "Riconoscimento della propria colpa, con la volontà di emendarsi.",
+    "cit": "«Dopo tre giorni di silenzio, è tornato a [resipiscenza] con dei fiori.»"
+   },
+   "pl": {
+    "mot": "Skrucha",
+    "nature": "rzeczownik",
+    "def": "Uznanie własnej winy połączone z chęcią poprawy.",
+    "cit": "„Po trzech dniach milczenia przyszedł ze [skruchą] i z kwiatami.”"
+   }
+  },
+  {
+   "type": "app",
+   "mise": "dispo",
+   "en": {
+    "titre": "Bovary is available",
+    "corps": "Download the app to learn a new word every day"
+   },
+   "tr": {
+    "titre": "Bovary artık mevcut",
+    "corps": "Her gün yeni bir kelime öğrenmek için uygulamayı indir"
+   },
+   "hu": {
+    "titre": "A Bovary elérhető",
+    "corps": "Töltsd le az appot, és tanulj minden nap egy új szót"
+   },
+   "pt-BR": {
+    "titre": "O Bovary está disponível",
+    "corps": "Baixe o app para aprender uma palavra nova todo dia"
+   },
+   "sr": {
+    "titre": "Bovary je dostupan",
+    "corps": "Preuzmi aplikaciju i uči novu reč svakog dana"
+   },
+   "it": {
+    "titre": "Bovary è disponibile",
+    "corps": "Scarica l'app per imparare una parola nuova ogni giorno"
+   },
+   "pl": {
+    "titre": "Bovary jest dostępne",
+    "corps": "Pobierz aplikację, by codziennie uczyć się nowego słowa"
+   }
+  }
+ ]
+}

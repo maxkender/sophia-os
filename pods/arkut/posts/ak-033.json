@@ -1,0 +1,225 @@
+{
+  "id": "ak-033",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@arkutstudios/photo/7699260448427756814",
+    "vues": 102200,
+    "publie_le": "2026-10-21",
+    "accroche": "who are you when nobody's watching"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@arkutstudios/photo/7699260448427756814",
+  "titre": {
+    "en": "who are you when nobody’s watching",
+    "sr": "ko si kad te niko ne gleda",
+    "hu": "ki vagy, amikor senki sem figyel",
+    "it": "chi sei quando nessuno ti guarda",
+    "pt-BR": "quem é você quando ninguém está olhando",
+    "ro": "cine ești când nu te vede nimeni",
+    "el": "ποιος είσαι όταν κανείς δεν σε βλέπει"
+  },
+  "legendes": {
+    "en": "#niche #targetaudience #moodboard #lamborghini #nadal",
+    "sr": "#niche #targetaudience #moodboard #lamborghini #nadal",
+    "hu": "#niche #targetaudience #moodboard #lamborghini #nadal",
+    "it": "#niche #targetaudience #moodboard #lamborghini #nadal",
+    "pt-BR": "#niche #targetaudience #moodboard #lamborghini #nadal",
+    "ro": "#niche #targetaudience #moodboard #lamborghini #nadal",
+    "el": "#niche #targetaudience #moodboard #lamborghini #nadal"
+  },
+  "musique": {
+    "titre": "Free",
+    "url": "https://www.tiktok.com/music/free-243468673670098944"
+  },
+  "images": {
+    "images/source/7699260448427756814/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7699260448427756814",
+      "slide": 1
+    },
+    "images/source/7699260448427756814/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7699260448427756814",
+      "slide": 2
+    },
+    "images/source/7699260448427756814/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7699260448427756814",
+      "slide": 3
+    },
+    "images/source/7699260448427756814/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7699260448427756814",
+      "slide": 4
+    },
+    "images/source/7699260448427756814/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7699260448427756814",
+      "slide": 5
+    },
+    "images/source/7699260448427756814/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7699260448427756814",
+      "slide": 6
+    },
+    "images/source/7699260448427756814/7.jpg": {
+      "source": "sa slide 7",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7699260448427756814",
+      "slide": 7
+    },
+    "images/source/7699260448427756814/8.jpg": {
+      "source": "sa slide 8",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7699260448427756814",
+      "slide": 8
+    },
+    "images/tableaux/coates-new-york-harbor.jpg": {
+      "source": "Bay and Harbor of New York from Bedlow's Island, Edmund C. Coates (1850–60), The Met, domaine public",
+      "met": "https://www.metmuseum.org/art/collection/search/10491"
+    }
+  },
+  "notes": "Remake de son post à 102 k vues (21/10), ses 8 photos au pixel près. Ses slides sont des photos brutes en 4:3 : `npm run source` les pose dans sa bande sur son fond blanc 9:16, son format habituel. Sa carte orange (slide 1, feutre noir) : son texte retiré sans IA (texte sombre) et réécrit en Mynerve capitales noires épaissies. Son sous-titre (slide 5, Jodorowsky, célébrité permise) retiré par recopie de motifs et réécrit. Sa slide 4 (le widget météo « New York 20° Cloudy », du texte d'écran en anglais) devient la slide Artura : « Bay and Harbor of New York » d'Edmund C. Coates (le Met, domaine public) avec « Cloudy in New York, so I'm learning art on Artura. ». Nadal en 7 (célébrité permise), ses logos floutés.",
+  "slides": [
+    {
+      "image": "images/source/7699260448427756814/1.jpg",
+      "effacer": {
+        "zone": [
+          40,
+          690,
+          1000,
+          560
+        ],
+        "seuil": 80,
+        "dilate": 6,
+        "sombre": true
+      },
+      "texte": {
+        "style": "libre",
+        "police": "Mynerve",
+        "couleur": "#0a0a0a",
+        "alignement": "centre",
+        "taille": 120,
+        "epais": 6,
+        "largeur": 960,
+        "interligne": 1.4,
+        "capitales": true,
+        "textes": {
+          "en": "Who are you\nwhen nobody's\nwatching?",
+          "sr": "Ko si\nkad te niko\nne gleda?",
+          "hu": "Ki vagy,\namikor senki\nsem figyel?",
+          "it": "Chi sei\nquando nessuno\nti guarda?",
+          "pt-BR": "Quem é você\nquando ninguém\nestá olhando?",
+          "ro": "Cine ești\ncând nu te\nvede nimeni?",
+          "el": "Ποιος είσαι\nόταν κανείς\nδεν σε βλέπει;"
+        }
+      },
+      "fond": "images/fond/7699260448427756814/1.jpg"
+    },
+    {
+      "image": "images/source/7699260448427756814/2.jpg"
+    },
+    {
+      "image": "images/source/7699260448427756814/3.jpg"
+    },
+    {
+      "image": "images/source/7699260448427756814/4.jpg",
+      "artura": true,
+      "tableau": {
+        "src": "images/tableaux/coates-new-york-harbor.jpg",
+        "cadre": [
+          0.5,
+          0.5,
+          0.92
+        ]
+      },
+      "texte": {
+        "style": "sous-titre",
+        "textes": {
+          "en": "Cloudy in New York, so I'm learning art on Artura.",
+          "sr": "Oblačno je u Njujorku, pa učim umetnost na Arturi.",
+          "hu": "Felhős New York, úgyhogy művészetet tanulok az Arturán.",
+          "it": "Nuvoloso a New York, così imparo l'arte su Artura.",
+          "pt-BR": "Nublado em Nova York, então estou aprendendo arte no Artura.",
+          "ro": "E înnorat în New York, așa că învăț artă pe Artura.",
+          "el": "Συννεφιά στη Νέα Υόρκη, οπότε μαθαίνω τέχνη στο Artura."
+        }
+      }
+    },
+    {
+      "image": "images/source/7699260448427756814/5.jpg",
+      "effacer": {
+        "zone": [
+          195,
+          1050,
+          610,
+          125
+        ],
+        "seuil": 205,
+        "dilate": 8,
+        "methode": "texture"
+      },
+      "texte": {
+        "style": "sous-titre",
+        "taille": 50,
+        "y": 1158,
+        "x": 500,
+        "textes": {
+          "en": "Birds born in a cage think\nflying is an illness.",
+          "sr": "Ptice rođene u kavezu misle\nda je letenje bolest.",
+          "hu": "A kalitkában született madarak\nbetegségnek hiszik a repülést.",
+          "it": "Gli uccelli nati in gabbia pensano\nche volare sia una malattia.",
+          "pt-BR": "Pássaros nascidos na gaiola acham\nque voar é uma doença.",
+          "ro": "Păsările născute în colivie cred\ncă zborul e o boală.",
+          "el": "Τα πουλιά που γεννήθηκαν σε κλουβί\nνομίζουν πως το πέταγμα είναι αρρώστια."
+        }
+      },
+      "fond": "images/fond/7699260448427756814/5.jpg"
+    },
+    {
+      "image": "images/source/7699260448427756814/6.jpg"
+    },
+    {
+      "image": "images/source/7699260448427756814/7.jpg",
+      "flous": [
+        [
+          455,
+          838,
+          60,
+          32
+        ],
+        [
+          198,
+          770,
+          100,
+          330
+        ],
+        [
+          552,
+          1172,
+          92,
+          84
+        ],
+        [
+          845,
+          1210,
+          45,
+          50
+        ],
+        [
+          765,
+          720,
+          70,
+          280
+        ],
+        [
+          985,
+          975,
+          95,
+          390
+        ]
+      ]
+    },
+    {
+      "image": "images/source/7699260448427756814/8.jpg"
+    }
+  ]
+}

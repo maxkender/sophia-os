@@ -195,6 +195,11 @@ sortie affichée.
    la teinte), `dilate` 12 à 14 et `lisser` 18 à 22 (flou large qui efface
    les traces sur le dégradé), puis Mynerve rouge épaissie (`epais` 16), en
    trois lignes courtes dans chaque langue.
+   Faits le 19/12 : **ak-033** « who are you when nobody's watching »,
+   **ak-034** « now it's a day's pay ». Ses photos brutes en 4:3 sont
+   posées par `npm run source` dans la bande (y 555, h 810) sur fond blanc.
+   Sur la slide Artura, choisir un tableau sombre au bas de la bande : une
+   phrase blanche sur de l'écume claire ne se lit pas (Homer « Moonlight »).
    Jamais deux fois le même post. Seuls ses diaporamas comptent.
    Un sous-titre en italique : `italique: true`.
    Son feutre épais : `epais` (contour de la même couleur) sur `libre` ; un

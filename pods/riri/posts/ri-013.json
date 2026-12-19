@@ -1,0 +1,450 @@
+{
+ "id": "ri-013",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ririlvrx/photo/7514736919880813846",
+  "vues": 124100,
+  "publie_le": "2025-06-11",
+  "accroche": "Need help with your eye brows? I got you !!"
+ },
+ "titre": {
+  "en": "Need help with your eye brows? I got you !!",
+  "hu": "Segítség kell a szemöldöködhöz? Segítek !!",
+  "tr": "Kaşların için yardım mı lazım? Al sana !!",
+  "sr": "Treba ti pomoć oko obrva? Tu sam !!",
+  "it": "Ti serve aiuto con le sopracciglia? Ci penso io !!",
+  "pt-BR": "Quer ajuda com as sobrancelhas? Deixa comigo !!",
+  "pl": "Potrzebujesz pomocy z brwiami? Pomogę !!"
+ },
+ "legendes": {
+  "en": "brow glow up tips 🤎 #eyebrows #browgrowth #glowup #glowuptips #fyp",
+  "hu": "szemöldök glow up tippek 🤎 #szemöldök #glowup #tippek #szépség #fyp",
+  "tr": "kaş glow up ipuçları 🤎 #kaş #kaşbakımı #glowup #ipuçları #keşfet",
+  "sr": "saveti za glow up obrva 🤎 #obrve #glowup #saveti #lepota #fyp",
+  "it": "consigli glow up per le sopracciglia 🤎 #sopracciglia #glowup #consigli #beauty #perte",
+  "pt-BR": "dicas de glow up pras sobrancelhas 🤎 #sobrancelhas #glowup #dicas #beleza #fyp",
+  "pl": "porady glow up dla brwi 🤎 #brwi #glowup #porady #uroda #dlaciebie"
+ },
+ "musique": {
+  "titre": "undressed by sombr out march 21st",
+  "url": "https://www.tiktok.com/music/undressed-by-sombr-out-march-21st-7476593757761178399"
+ },
+ "notes": "Routine du 19/12. Son « Need help with your eye brows? I got you !! » (124 k) : sa couverture, sa slide d'huile de pousse maison (ses flacons gardés, son texte traduit ; sa faute « castrol » corrigée), LA slide Calyra (angle du label), sa slide « Regrow your eyebrows » (ses quatre conseils en zigzag). Ses slides 4 à 8, d'autres comptes et sites, retirées : la slide Calyra passe donc avant sa dernière slide. Son pseudo effacé.",
+ "images": {
+  "images/source/7514736919880813846/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7514736919880813846",
+   "slide": 1
+  },
+  "images/source/7514736919880813846/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7514736919880813846",
+   "slide": 2
+  },
+  "images/source/7514736919880813846/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7514736919880813846",
+   "slide": 3
+  },
+  "images/banque/oeufs-poches-avocat.jpg": {
+   "source": "banque de l'OS (photo réelle, œufs pochés et avocat)",
+   "banque": "bd60db84-bcd9-484a-933b-12698098d749"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7514736919880813846/1.jpg",
+   "effacer": [
+    [
+     380,
+     838,
+     320,
+     42
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 75,
+     "pas": 84,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 980,
+     "base": 1022,
+     "ancre": "bas",
+     "min": 600,
+     "max": 1300,
+     "zone": [
+      60,
+      879,
+      960,
+      170
+     ]
+    }
+   ],
+   "en": {
+    "titre": "Need help with your\neye brows? I got you !!"
+   },
+   "hu": {
+    "titre": "Segítség kell a\nszemöldöködhöz? Segítek !!"
+   },
+   "tr": {
+    "titre": "Kaşların için yardım\nmı lazım? Al sana !!"
+   },
+   "sr": {
+    "titre": "Treba ti pomoć oko\nobrva? Tu sam !!"
+   },
+   "it": {
+    "titre": "Ti serve aiuto con\nle sopracciglia?\nCi penso io !!"
+   },
+   "pt-BR": {
+    "titre": "Quer ajuda com as\nsobrancelhas?\nDeixa comigo !!"
+   },
+   "pl": {
+    "titre": "Potrzebujesz pomocy\nz brwiami? Pomogę !!"
+   }
+  },
+  {
+   "image": "images/source/7514736919880813846/2.jpg",
+   "effacer": [
+    [
+     380,
+     146,
+     320,
+     40
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "texte",
+     "taille": 72,
+     "pas": 78.75,
+     "couleur": "#030303",
+     "cx": 530,
+     "largeur": 760,
+     "base": 825,
+     "ancre": "haut",
+     "min": 680,
+     "max": 1335,
+     "zone": [
+      130,
+      760,
+      830,
+      410
+     ]
+    }
+   ],
+   "en": {
+    "texte": "Make a diy brow\ngrowth oil, using just\ncastor oil, coconut\noil, vitamin e oil and\nrosemary oil"
+   },
+   "hu": {
+    "texte": "Készíts házi szemöldöknövesztő olajat ricinusolajból, kókuszolajból, E-vitamin-olajból és rozmaringolajból"
+   },
+   "tr": {
+    "texte": "Sadece hint yağı, hindistan cevizi yağı, E vitamini yağı ve biberiye yağıyla evde kaş uzatma yağı yap"
+   },
+   "sr": {
+    "texte": "Napravi domaće ulje za rast obrva od ricinusovog, kokosovog, ulja vitamina E i ulja ruzmarina"
+   },
+   "it": {
+    "texte": "Prepara un olio fai da te per le sopracciglia con olio di ricino, di cocco, di vitamina E e di rosmarino"
+   },
+   "pt-BR": {
+    "texte": "Faça um óleo caseiro para as sobrancelhas só com óleo de rícino, de coco, de vitamina E e de alecrim"
+   },
+   "pl": {
+    "texte": "Zrób domowy olejek na porost brwi z olejem rycynowym, kokosowym, witaminą E i rozmarynem"
+   }
+  },
+  {
+   "image": "blanc",
+   "app": true,
+   "photos": [
+    {
+     "src": "images/banque/oeufs-poches-avocat.jpg",
+     "cadre": [
+      290,
+      420,
+      500,
+      560
+     ],
+     "recadrage": [
+      100,
+      150,
+      840,
+      940
+     ],
+     "rayon": 34
+    }
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 80,
+     "pas": 87,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 940,
+     "base": 260,
+     "ancre": "haut",
+     "min": 150,
+     "max": 400,
+     "zone": [
+      60,
+      190,
+      960,
+      10
+     ]
+    },
+    {
+     "id": "phrase",
+     "taille": 62,
+     "pas": 74,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 900,
+     "base": 1470,
+     "ancre": "haut",
+     "min": 1400,
+     "max": 1840,
+     "zone": [
+      60,
+      1410,
+      960,
+      10
+     ]
+    }
+   ],
+   "calyra": {
+    "x": 210,
+    "y": 905,
+    "largeur": 660,
+    "colonne": "proteines",
+    "carte": {
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "tr": {
+      "calories": "Kalori",
+      "proteines": "Protein",
+      "lipides": "Yağ",
+      "glucides": "Karbonhidrat"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     },
+     "pl": {
+      "calories": "Kalorie",
+      "proteines": "Białko",
+      "lipides": "Tłuszcze",
+      "glucides": "Węglowodany"
+     }
+    }
+   },
+   "en": {
+    "titre": "Glow up from\nthe inside",
+    "phrase": "i track my protein with the Calyra app: i take a photo of my plate and it estimates the calories and macros"
+   },
+   "hu": {
+    "titre": "Glow up\nbelülről",
+    "phrase": "a Calyra alkalmazással követem a fehérjét: lefotózom a tányérom, és megbecsüli a kalóriát és a makrókat"
+   },
+   "tr": {
+    "titre": "İçeriden\nglow up",
+    "phrase": "proteinimi Calyra uygulamasıyla takip ediyorum: tabağımın fotoğrafını çekiyorum, kaloriyi ve makroları tahmin ediyor"
+   },
+   "sr": {
+    "titre": "Glow up\niznutra",
+    "phrase": "pratim proteine uz aplikaciju Calyra: slikam tanjir, a ona proceni kalorije i makroe"
+   },
+   "it": {
+    "titre": "Il glow up parte\nda dentro",
+    "phrase": "tengo d’occhio le proteine con l’app Calyra: fotografo il piatto e lei stima calorie e macro"
+   },
+   "pt-BR": {
+    "titre": "Glow up de\ndentro pra fora",
+    "phrase": "eu acompanho minha proteína com o app Calyra: tiro uma foto do prato e ele estima as calorias e os macros"
+   },
+   "pl": {
+    "titre": "Glow up\nod środka",
+    "phrase": "śledzę białko w aplikacji Calyra: robię zdjęcie talerza, a ona szacuje kalorie i makro"
+   }
+  },
+  {
+   "image": "images/source/7514736919880813846/3.jpg",
+   "effacer": [
+    [
+     380,
+     146,
+     320,
+     40
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 70,
+     "pas": 77,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 900,
+     "base": 258,
+     "ancre": "haut",
+     "min": 195,
+     "max": 440,
+     "zone": [
+      150,
+      200,
+      780,
+      160
+     ]
+    },
+    {
+     "id": "p1",
+     "taille": 52,
+     "pas": 55,
+     "couleur": "#030303",
+     "cx": 366,
+     "largeur": 600,
+     "base": 522,
+     "ancre": "haut",
+     "min": 470,
+     "max": 605,
+     "zone": [
+      40,
+      470,
+      1000,
+      1340
+     ]
+    },
+    {
+     "id": "p2",
+     "taille": 49,
+     "pas": 55.4,
+     "couleur": "#030303",
+     "cx": 720,
+     "largeur": 520,
+     "base": 660,
+     "ancre": "haut",
+     "min": 600,
+     "max": 1015,
+     "zone": [
+      40,
+      470,
+      1000,
+      1340
+     ]
+    },
+    {
+     "id": "p3",
+     "taille": 57,
+     "pas": 64.25,
+     "couleur": "#030303",
+     "cx": 337,
+     "largeur": 540,
+     "base": 1066,
+     "ancre": "haut",
+     "min": 990,
+     "max": 1425,
+     "zone": [
+      40,
+      470,
+      1000,
+      1340
+     ]
+    },
+    {
+     "id": "p4",
+     "taille": 56,
+     "pas": 64.4,
+     "couleur": "#030303",
+     "cx": 702,
+     "largeur": 600,
+     "base": 1472,
+     "ancre": "haut",
+     "min": 1420,
+     "max": 1850,
+     "zone": [
+      40,
+      470,
+      1000,
+      1340
+     ]
+    }
+   ],
+   "en": {
+    "titre": "Regrow your\neyebrows",
+    "p1": "1. Don’t pluck or wax",
+    "p2": "2. Grow them in rows:\nAllow hairs closest to\nthe bottom of the\nexisting brow to grow\nin, and soon you will\nhave a new row",
+    "p3": "3. Exfoliate:\nExfoliating with a\nbaby or soft\ntoothbrush helps to\nexfoliate the area",
+    "p4": "4. Try brow serum:\nThere are tons of lash\nand brow serums to\nchoose from to help\ngive your hair growth\na boost"
+   },
+   "hu": {
+    "titre": "Növeszd vissza\na szemöldököd",
+    "p1": "1. Ne szedd és ne gyantázd",
+    "p2": "2. Sorokban:\nhagyd kinőni az alsó szálakat, így új sor nő",
+    "p3": "3. Hámlasztás:\negy baba- vagy puha fogkefe segít hámlasztani a területet",
+    "p4": "4. Szemöldökszérum:\nrengeteg pilla- és szemöldökszérum közül választhatsz, hogy lendületet adj a növekedésnek"
+   },
+   "tr": {
+    "titre": "Kaşlarını yeniden\nuzat",
+    "p1": "1. Alma ve ağda yapma",
+    "p2": "2. Sıra sıra uzat:\nalt kenardaki kılları bırak, yeni bir sıra çıksın",
+    "p3": "3. Peeling:\nbebek ya da yumuşak bir diş fırçası bölgeyi arındırmaya yardımcı olur",
+    "p4": "4. Kaş serumu dene:\nkılların uzamasına destek olacak bir sürü kirpik ve kaş serumu var"
+   },
+   "sr": {
+    "titre": "Neka ti obrve\nponovo izrastu",
+    "p1": "1. Ne čupaj i ne depiliraj",
+    "p2": "2. U redovima:\npusti donje dlačice da izrastu i dobićeš novi red",
+    "p3": "3. Piling:\nbebi ili mekana četkica za zube pomaže da se ta zona ispilinguje",
+    "p4": "4. Probaj serum za obrve:\nima mnogo seruma za trepavice i obrve koji mogu da podstaknu rast dlačica"
+   },
+   "it": {
+    "titre": "Fai ricrescere\nle sopracciglia",
+    "p1": "1. Niente pinzetta né ceretta",
+    "p2": "2. A file:\nlascia crescere i peli in basso e avrai una nuova fila",
+    "p3": "3. Esfolia:\nuno spazzolino per bambini o morbido aiuta a esfoliare la zona",
+    "p4": "4. Prova un siero:\nci sono tantissimi sieri per ciglia e sopracciglia per dare una spinta alla crescita"
+   },
+   "pt-BR": {
+    "titre": "Faça suas\nsobrancelhas crescerem",
+    "p1": "1. Não tire nem faça cera",
+    "p2": "2. Em fileiras:\ndeixe os fios de baixo crescerem e terá uma nova fileira",
+    "p3": "3. Esfolie:\numa escova de dentes infantil ou macia ajuda a esfoliar a área",
+    "p4": "4. Use um sérum:\ntem vários séruns de cílios e sobrancelhas para dar um empurrão no crescimento"
+   },
+   "pl": {
+    "titre": "Odbuduj\nswoje brwi",
+    "p1": "1. Nie wyrywaj i nie depiluj",
+    "p2": "2. Rzędami:\npozwól odrosnąć dolnym włoskom, a będziesz mieć nowy rząd",
+    "p3": "3. Złuszczaj:\nmiękka lub dziecięca szczoteczka pomoże złuszczyć skórę",
+    "p4": "4. Wypróbuj serum do brwi:\njest mnóstwo serum do rzęs i brwi, które wspomogą porost włosków"
+   }
+  }
+ ]
+}

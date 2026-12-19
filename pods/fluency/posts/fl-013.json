@@ -1,0 +1,812 @@
+{
+ "id": "fl-013",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@fluencytok/photo/7717763997109439766",
+  "vues": 79800,
+  "publie_le": "2026-12-10",
+  "accroche": "The hardest lines spoken in history, ranked"
+ },
+ "titre": {
+  "en": "The hardest lines spoken in history, ranked",
+  "tr": "Tarihin en sert sözleri, sıralı",
+  "hu": "A történelem legkeményebb mondatai, rangsorolva",
+  "pt-BR": "As frases mais duras da história, ranqueadas",
+  "sr": "Najoštrije rečenice u istoriji, rangirane",
+  "it": "Le frasi più dure della storia, in classifica",
+  "pl": "Najostrzejsze zdania w historii – ranking"
+ },
+ "legendes": {
+  "en": "The hardest lines spoken in history, ranked #intelligence #presenting #speeches #persuasion #socialskills",
+  "tr": "Tarihin en sert sözleri, sıralı #intelligence #presenting #speeches #persuasion #socialskills",
+  "hu": "A történelem legkeményebb mondatai, rangsorolva #intelligence #presenting #speeches #persuasion #socialskills",
+  "pt-BR": "As frases mais duras da história, ranqueadas #intelligence #presenting #speeches #persuasion #socialskills",
+  "sr": "Najoštrije rečenice u istoriji, rangirane #intelligence #presenting #speeches #persuasion #socialskills",
+  "it": "Le frasi più dure della storia, in classifica #intelligence #presenting #speeches #persuasion #socialskills",
+  "pl": "Najostrzejsze zdania w historii – ranking #intelligence #presenting #speeches #persuasion #socialskills"
+ },
+ "musique": {
+  "titre": "son original",
+  "url": "https://www.tiktok.com/music/son-original-7203432977001368326"
+ },
+ "notes": "Remake de son post du 10/12 (80 k), l'autre version de « The hardest lines spoken in history » (Xiang Yu, Diogène, Khalid ibn al-Walid, Alexandre, Taizong). Ses 7 slides gardées, ses textes réécrits ; sa slide 5 (pub Rhetoric) devient LA slide Bovary : son texte exact (« with Bovary »), une capture de Bovary (« topics »), sa carte App Store refaite.",
+ "images": {
+  "images/source/7717763997109439766/1.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717763997109439766",
+   "slide": 1
+  },
+  "images/source/7717763997109439766/2.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717763997109439766",
+   "slide": 2
+  },
+  "images/source/7717763997109439766/3.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717763997109439766",
+   "slide": 3
+  },
+  "images/source/7717763997109439766/4.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717763997109439766",
+   "slide": 4
+  },
+  "images/source/7717763997109439766/5.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717763997109439766",
+   "slide": 5
+  },
+  "images/source/7717763997109439766/6.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717763997109439766",
+   "slide": 6
+  },
+  "images/source/7717763997109439766/7.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717763997109439766",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7717763997109439766/1.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58,
+     "pas": 61,
+     "espacement": -0.05,
+     "couleur": "#1f1f1f",
+     "cx": 538.5,
+     "largeur": 860,
+     "base": 325.5,
+     "min": 226,
+     "max": 442,
+     "zone": [
+      212,
+      275,
+      653,
+      133
+     ]
+    }
+   ],
+   "evite": [
+    [
+     229,
+     450,
+     622,
+     676
+    ]
+   ],
+   "en": {
+    "titre": "The hardest lines spoken in\nhistory, ranked"
+   },
+   "tr": {
+    "titre": "Tarihin en sert sözleri, sıralı"
+   },
+   "hu": {
+    "titre": "A történelem legkeményebb mondatai, rangsorolva"
+   },
+   "pt-BR": {
+    "titre": "As frases mais duras da história, ranqueadas"
+   },
+   "sr": {
+    "titre": "Najoštrije rečenice u istoriji, rangirane"
+   },
+   "it": {
+    "titre": "Le frasi più dure della storia, in classifica"
+   },
+   "pl": {
+    "titre": "Najostrzejsze zdania w historii – ranking"
+   }
+  },
+  {
+   "image": "images/source/7717763997109439766/2.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 323.8,
+     "min": 214,
+     "max": 1265,
+     "zone": [
+      98,
+      273,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 465,
+     "base": 412.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      378,
+      474,
+      241
+     ],
+     "suit": "titre",
+     "ecart": 88.3
+    },
+    {
+     "id": "b2",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 455,
+     "base": 694.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      660,
+      445,
+      147
+     ],
+     "gras": true,
+     "suit": "b1",
+     "ecart": 92.8
+    }
+   ],
+   "evite": [
+    [
+     588,
+     544,
+     403,
+     698
+    ]
+   ],
+   "en": {
+    "titre": "5 - Xiang Yu",
+    "b1": "The Chinese warlord\nreportedly composed these\nwords as his empire\ncollapsed around him in 202\nBC.",
+    "b2": "“My strength uprooted\nmountains, my spirit\novermastered the world.”"
+   },
+   "tr": {
+    "titre": "5 - Xiang Yu",
+    "b1": "Çinli savaş lordunun, imparatorluğu MÖ 202’de etrafında çökerken bu sözleri yazdığı anlatılır:",
+    "b2": "“Gücüm dağları yerinden söktü, ruhum dünyaya hükmetti.”"
+   },
+   "hu": {
+    "titre": "5 - Xiang Yu",
+    "b1": "A kínai hadúr állítólag akkor írta e sorokat, amikor i. e. 202-ben összeomlott a birodalma:",
+    "b2": "„Erőm hegyeket tépett ki, szellemem a világ fölé emelkedett.”"
+   },
+   "pt-BR": {
+    "titre": "5 - Xiang Yu",
+    "b1": "O senhor da guerra chinês teria escrito estas palavras enquanto seu império desabava, em 202 a.C.:",
+    "b2": "“Minha força arrancava montanhas, meu espírito dominava o mundo.”"
+   },
+   "sr": {
+    "titre": "5 - Sjang Ju",
+    "b1": "Kineski vojskovođa je navodno napisao ove reči dok mu se carstvo rušilo 202. godine pre nove ere:",
+    "b2": "„Snaga mi je čupala planine, duh mi je nadvisivao svet.“"
+   },
+   "it": {
+    "titre": "5 - Xiang Yu",
+    "b1": "Il signore della guerra cinese avrebbe composto queste parole mentre il suo impero crollava, nel 202 a.C.:",
+    "b2": "“La mia forza sradicava montagne, il mio spirito dominava il mondo.”"
+   },
+   "pl": {
+    "titre": "5 - Xiang Yu",
+    "b1": "Chiński wódz miał ułożyć te słowa, gdy w 202 r. p.n.e. jego imperium rozpadało się wokół niego:",
+    "b2": "„Moja siła wyrywała góry, mój duch przewyższał świat.”"
+   }
+  },
+  {
+   "image": "images/source/7717763997109439766/3.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 339.8,
+     "min": 230,
+     "max": 1265,
+     "zone": [
+      98,
+      289,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 645,
+     "base": 413.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      379,
+      657,
+      241
+     ],
+     "suit": "titre",
+     "ecart": 73.3
+    },
+    {
+     "id": "b2",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 645,
+     "base": 695.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      661,
+      545,
+      53
+     ],
+     "gras": true,
+     "suit": "b1",
+     "ecart": 92.8
+    }
+   ],
+   "evite": [
+    [
+     345,
+     736,
+     627,
+     506
+    ]
+   ],
+   "en": {
+    "titre": "4 - Diogenes",
+    "b1": "Alexander the Great once asked\nDiogenes whether he feared him.\nDiogenes asked whether Alexander\nconsidered himself a good or bad thing.\nAlexander answered good.",
+    "b2": "“Who then fears what is good?”"
+   },
+   "tr": {
+    "titre": "4 - Diyojen",
+    "b1": "Büyük İskender bir gün Diyojen’e ondan korkup korkmadığını sordu. Diyojen, İskender’in kendini iyi mi kötü mü saydığını sordu. İskender “iyi” dedi.",
+    "b2": "“O hâlde iyi olandan kim korkar?”"
+   },
+   "hu": {
+    "titre": "4 - Diogenész",
+    "b1": "Nagy Sándor egyszer megkérdezte Diogenészt, fél-e tőle. Diogenész visszakérdezett: jónak vagy rossznak tartja-e magát. Sándor azt felelte: jónak.",
+    "b2": "„Akkor ki félne attól, ami jó?”"
+   },
+   "pt-BR": {
+    "titre": "4 - Diógenes",
+    "b1": "Alexandre, o Grande, certa vez perguntou a Diógenes se ele o temia. Diógenes quis saber se Alexandre se considerava algo bom ou ruim. Alexandre respondeu: bom.",
+    "b2": "“Então quem teme o que é bom?”"
+   },
+   "sr": {
+    "titre": "4 - Diogen",
+    "b1": "Aleksandar Veliki je jednom pitao Diogena da li ga se boji. Diogen je pitao da li sebe smatra nečim dobrim ili lošim. Aleksandar je odgovorio: dobrim.",
+    "b2": "„Ko se onda boji onoga što je dobro?“"
+   },
+   "it": {
+    "titre": "4 - Diogene",
+    "b1": "Alessandro Magno chiese una volta a Diogene se avesse paura di lui. Diogene gli chiese se si considerasse un bene o un male. Alessandro rispose: un bene.",
+    "b2": "“E chi teme ciò che è buono?”"
+   },
+   "pl": {
+    "titre": "4 - Diogenes",
+    "b1": "Aleksander Wielki zapytał kiedyś Diogenesa, czy się go boi. Diogenes zapytał, czy Aleksander uważa się za coś dobrego, czy złego. Ten odparł: dobrego.",
+    "b2": "„Któż więc boi się tego, co dobre?”"
+   }
+  },
+  {
+   "image": "images/source/7717763997109439766/4.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 366.8,
+     "min": 257,
+     "max": 1265,
+     "zone": [
+      98,
+      316,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 525,
+     "base": 450.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      416,
+      520,
+      241
+     ],
+     "suit": "titre",
+     "ecart": 83.3
+    },
+    {
+     "id": "b2",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 560,
+     "base": 732.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      698,
+      539,
+      91
+     ],
+     "gras": true,
+     "suit": "b1",
+     "ecart": 92.8
+    }
+   ],
+   "evite": [
+    [
+     521,
+     791,
+     452,
+     451
+    ]
+   ],
+   "en": {
+    "titre": "3 - Khalid ibn al-Walid",
+    "b1": "After surviving countless\nbattles, the commander known\nas the Sword of Allah found\nhimself dying of illness. His\nreported words:",
+    "b2": "“Yet, here I am, I die on my bed\njust as the camel dies!”"
+   },
+   "tr": {
+    "titre": "3 - Halid bin Velid",
+    "b1": "Sayısız savaştan sağ çıkan “Allah’ın Kılıcı” lakaplı komutan, hastalıktan ölüyordu. Son sözleri:",
+    "b2": "“İşte yatağımda ölüyorum, tıpkı bir deve gibi!”"
+   },
+   "hu": {
+    "titre": "3 - Hálid ibn al-Valíd",
+    "b1": "Számtalan csata után az „Allah kardjaként” ismert hadvezér betegségben haldoklott. Szavai:",
+    "b2": "„És íme, ágyamban halok meg, ahogy a teve!”"
+   },
+   "pt-BR": {
+    "titre": "3 - Khalid ibn al-Walid",
+    "b1": "Depois de incontáveis batalhas, o comandante chamado Espada de Alá morria de doença. Suas palavras:",
+    "b2": "“E aqui estou, morrendo na cama como um camelo!”"
+   },
+   "sr": {
+    "titre": "3 - Halid ibn el-Velid",
+    "b1": "Posle bezbroj bitaka, vojskovođa zvan Alahov mač umirao je od bolesti. Njegove reči:",
+    "b2": "„Evo me, umirem u krevetu kao kamila!“"
+   },
+   "it": {
+    "titre": "3 - Khalid ibn al-Walid",
+    "b1": "Dopo innumerevoli battaglie, il comandante detto Spada di Allah stava morendo di malattia. Le sue parole:",
+    "b2": "“Eccomi qui, muoio nel mio letto come un cammello!”"
+   },
+   "pl": {
+    "titre": "3 - Chalid ibn al-Walid",
+    "b1": "Po niezliczonych bitwach dowódca zwany Mieczem Allaha umierał na chorobę. Jego słowa:",
+    "b2": "„A jednak umieram w łóżku, jak wielbłąd!”"
+   }
+  },
+  {
+   "image": "images/source/7717763997109439766/5.jpg",
+   "app": true,
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 319.8,
+     "min": 210,
+     "max": 360,
+     "zone": [
+      98,
+      269,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 430,
+     "base": 397.1,
+     "min": 150,
+     "max": 518,
+     "zone": [
+      98,
+      363,
+      427,
+      147
+     ]
+    }
+   ],
+   "evite": [
+    [
+     569,
+     469,
+     385,
+     773
+    ],
+    [
+     78,
+     528,
+     462,
+     168
+    ]
+   ],
+   "effacer": [
+    [
+     561,
+     461,
+     401,
+     789
+    ],
+    [
+     97,
+     543,
+     143,
+     143
+    ],
+    [
+     247,
+     545,
+     283,
+     62
+    ]
+   ],
+   "capture": {
+    "ecran": "07_topics.jpg",
+    "cadre": [
+     569,
+     469,
+     385,
+     713
+    ],
+    "recadrage": [
+     67,
+     452,
+     510,
+     944
+    ]
+   },
+   "magasin": {
+    "icone": [
+     101.3,
+     546.7,
+     134.4,
+     134.4
+    ],
+    "x": 255.3,
+    "baseNom": 570.5,
+    "baseSous": 596.1,
+    "tailleNom": 24.7,
+    "tailleSous": 16.8,
+    "largeur": 267.7,
+    "basMax": 641.9
+   },
+   "en": {
+    "titre": "Learn to speak like you mean it",
+    "b1": "Practise speaking, improvisation and persuasion with Bovary."
+   },
+   "tr": {
+    "titre": "İnanarak konuşmayı öğren",
+    "b1": "Konuşmayı, doğaçlamayı ve ikna etmeyi Bovary ile çalış."
+   },
+   "hu": {
+    "titre": "Tanulj meg meggyőződéssel beszélni",
+    "b1": "Gyakorold a beszédet, az improvizációt és a meggyőzést a Bovaryval."
+   },
+   "pt-BR": {
+    "titre": "Aprenda a falar com convicção",
+    "b1": "Pratique fala, improvisação e persuasão com o Bovary."
+   },
+   "sr": {
+    "titre": "Nauči da govoriš s uverenjem",
+    "b1": "Vežbaj govor, improvizaciju i ubeđivanje uz Bovary."
+   },
+   "it": {
+    "titre": "Impara a parlare con convinzione",
+    "b1": "Esercitati a parlare, improvvisare e persuadere con Bovary."
+   },
+   "pl": {
+    "titre": "Naucz się mówić z przekonaniem",
+    "b1": "Ćwicz mówienie, improwizację i perswazję z Bovary."
+   }
+  },
+  {
+   "image": "images/source/7717763997109439766/6.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 319.8,
+     "min": 210,
+     "max": 1265,
+     "zone": [
+      98,
+      269,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 665,
+     "base": 412.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      378,
+      645,
+      147
+     ],
+     "suit": "titre",
+     "ecart": 92.3
+    },
+    {
+     "id": "b2",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 660,
+     "base": 600.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      566,
+      657,
+      194
+     ],
+     "gras": true,
+     "suit": "b1",
+     "ecart": 93.4
+    }
+   ],
+   "evite": [
+    [
+     303,
+     764,
+     669,
+     478
+    ]
+   ],
+   "en": {
+    "titre": "2 - Alexander the Great",
+    "b1": "When the Persian king Darius III wrote\nto Alexander proposing peace between\nthem as equals, Alexander replied:",
+    "b2": "“When next you write to me, however,\naddress me not as an equal, but as\nlord of Asia and of all that belongs to\nyou.”"
+   },
+   "tr": {
+    "titre": "2 - Büyük İskender",
+    "b1": "Pers kralı III. Darius, İskender’e eşit şartlarda barış önerdiğinde İskender şöyle cevap verdi:",
+    "b2": "“Bana bir daha yazdığında eşitin gibi değil, Asya’nın ve sana ait her şeyin efendisi gibi hitap et.”"
+   },
+   "hu": {
+    "titre": "2 - Nagy Sándor",
+    "b1": "Amikor III. Dareiosz perzsa király egyenrangú félként békét ajánlott Sándornak, Sándor így felelt:",
+    "b2": "„Ha legközelebb írsz, ne egyenrangúként szólíts meg, hanem Ázsia és minden vagyonod uraként.”"
+   },
+   "pt-BR": {
+    "titre": "2 - Alexandre, o Grande",
+    "b1": "Quando o rei persa Dario III escreveu a Alexandre propondo paz entre iguais, Alexandre respondeu:",
+    "b2": "“Da próxima vez que me escrever, não me trate como igual, mas como senhor da Ásia e de tudo o que é seu.”"
+   },
+   "sr": {
+    "titre": "2 - Aleksandar Veliki",
+    "b1": "Kada je persijski kralj Darije III predložio Aleksandru mir kao među jednakima, Aleksandar je odgovorio:",
+    "b2": "„Kad mi sledeći put pišeš, ne obraćaj mi se kao sebi ravnom, već kao gospodaru Azije i svega što je tvoje.“"
+   },
+   "it": {
+    "titre": "2 - Alessandro Magno",
+    "b1": "Quando il re persiano Dario III scrisse ad Alessandro proponendo una pace tra pari, Alessandro rispose:",
+    "b2": "“La prossima volta non scrivermi come a un pari, ma come al signore dell’Asia e di tutto ciò che possiedi.”"
+   },
+   "pl": {
+    "titre": "2 - Aleksander Wielki",
+    "b1": "Gdy perski król Dariusz III zaproponował Aleksandrowi pokój jak równy z równym, Aleksander odpowiedział:",
+    "b2": "„Gdy znów napiszesz, nie zwracaj się do mnie jak do równego, lecz jak do pana Azji i wszystkiego, co twoje.”"
+   }
+  },
+  {
+   "image": "images/source/7717763997109439766/7.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 291.8,
+     "min": 182,
+     "max": 1265,
+     "zone": [
+      98,
+      241,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 830,
+     "base": 385.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      351,
+      809,
+      147
+     ],
+     "suit": "titre",
+     "ecart": 93.3
+    },
+    {
+     "id": "b2",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 830,
+     "base": 573.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      539,
+      805,
+      46
+     ],
+     "gras": true,
+     "suit": "b1",
+     "ecart": 93.4
+    }
+   ],
+   "evite": [
+    [
+     470,
+     634,
+     502,
+     608
+    ]
+   ],
+   "effacer": [
+    [
+     98,
+     585,
+     345,
+     48
+    ]
+   ],
+   "en": {
+    "titre": "1 - Emperor Taizong",
+    "b1": "After losing his most outspoken adviser, the\nemperor of China reflected on the importance of\nhaving someone who challenged him.",
+    "b2": "“With a man as a mirror, one can see one's own\nrights and wrongs.”"
+   },
+   "tr": {
+    "titre": "1 - İmparator Taizong",
+    "b1": "En açık sözlü danışmanını kaybettikten sonra Çin imparatoru, kendisine karşı çıkan birinin önemini düşündü.",
+    "b2": "“İnsanı ayna yapan, kendi doğrusunu ve yanlışını görür.”"
+   },
+   "hu": {
+    "titre": "1 - Taj-cung császár",
+    "b1": "Legszókimondóbb tanácsadója halála után a kínai császár arról elmélkedett, milyen fontos, hogy valaki ellentmondjon neki.",
+    "b2": "„Ha egy ember a tükröd, látod a saját jóidat és hibáidat.”"
+   },
+   "pt-BR": {
+    "titre": "1 - Imperador Taizong",
+    "b1": "Depois de perder seu conselheiro mais franco, o imperador da China refletiu sobre a importância de ter alguém que o contestasse.",
+    "b2": "“Com um homem como espelho, vemos nossos acertos e erros.”"
+   },
+   "sr": {
+    "titre": "1 - Car Taidzung",
+    "b1": "Pošto je izgubio najotvorenijeg savetnika, kineski car je razmišljao o tome koliko je važno imati nekoga ko mu se suprotstavlja.",
+    "b2": "„Kad ti je čovek ogledalo, vidiš svoja dobra i loša dela.“"
+   },
+   "it": {
+    "titre": "1 - L’imperatore Taizong",
+    "b1": "Perso il consigliere più schietto, l’imperatore cinese rifletté su quanto conti chi ti contraddice.",
+    "b2": "“Con un uomo per specchio, vedi i tuoi meriti e i tuoi torti.”"
+   },
+   "pl": {
+    "titre": "1 - Cesarz Taizong",
+    "b1": "Po stracie najszczerszego doradcy cesarz Chin rozmyślał, jak ważny jest ktoś, kto się sprzeciwia.",
+    "b2": "„Mając człowieka za zwierciadło, widzi się własne racje i błędy.”"
+   }
+  }
+ ]
+}

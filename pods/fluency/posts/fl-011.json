@@ -1,0 +1,881 @@
+{
+ "id": "fl-011",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@fluencytok/photo/7717281513879915798",
+  "vues": 136800,
+  "publie_le": "2026-12-09",
+  "accroche": "The hardest lines ever spoken in history, ranked."
+ },
+ "titre": {
+  "en": "The hardest lines ever spoken in history, ranked.",
+  "tr": "Tarihte söylenmiş en sert sözler, sıralı.",
+  "hu": "A történelem legkeményebb mondatai, rangsorolva.",
+  "pt-BR": "As frases mais duras já ditas na história, ranqueadas.",
+  "sr": "Najoštrije rečenice ikada izgovorene u istoriji, rangirane.",
+  "it": "Le frasi più dure della storia, in classifica.",
+  "pl": "Najostrzejsze słowa w historii – ranking."
+ },
+ "legendes": {
+  "en": "The hardest lines ever spoken in history, ranked. #intelligence #presenting #speeches #persuasion #socialskills",
+  "tr": "Tarihte söylenmiş en sert sözler, sıralı. #intelligence #presenting #speeches #persuasion #socialskills",
+  "hu": "A történelem legkeményebb mondatai, rangsorolva. #intelligence #presenting #speeches #persuasion #socialskills",
+  "pt-BR": "As frases mais duras já ditas na história, ranqueadas. #intelligence #presenting #speeches #persuasion #socialskills",
+  "sr": "Najoštrije rečenice ikada izgovorene u istoriji, rangirane. #intelligence #presenting #speeches #persuasion #socialskills",
+  "it": "Le frasi più dure della storia, in classifica. #intelligence #presenting #speeches #persuasion #socialskills",
+  "pl": "Najostrzejsze słowa w historii – ranking. #intelligence #presenting #speeches #persuasion #socialskills"
+ },
+ "musique": {
+  "titre": "Return to Zero Beztebya (Slowed Reverb Instr.)",
+  "url": "https://www.tiktok.com/music/return-to-zero-beztebya-slowed-reverb-instr-7293648114715592706"
+ },
+ "notes": "Remake de son post du 09/12 (137 k), son autre gabarit : ses titres en DM Sans, ses paragraphes en Canva Sans (non libre) refaits en Open Sans, la plus proche des polices libres. Sa slide 6 (pub Rhetoric) devient LA slide Bovary : son titre, le texte exact d'une autre de ses pubs (la sienne vante une fonction que Bovary n'a pas), une capture de Bovary, sa carte App Store refaite.",
+ "images": {
+  "images/source/7717281513879915798/1.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717281513879915798",
+   "slide": 1
+  },
+  "images/source/7717281513879915798/2.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717281513879915798",
+   "slide": 2
+  },
+  "images/source/7717281513879915798/3.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717281513879915798",
+   "slide": 3
+  },
+  "images/source/7717281513879915798/4.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717281513879915798",
+   "slide": 4
+  },
+  "images/source/7717281513879915798/5.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717281513879915798",
+   "slide": 5
+  },
+  "images/source/7717281513879915798/6.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717281513879915798",
+   "slide": 6
+  },
+  "images/source/7717281513879915798/7.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717281513879915798",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7717281513879915798/1.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 57.5,
+     "pas": 69,
+     "espacement": 0,
+     "couleur": "#1f1f1f",
+     "police": "dm",
+     "x": 174,
+     "largeur": 820,
+     "base": 365,
+     "min": 262,
+     "max": 484,
+     "zone": [
+      164,
+      311,
+      820,
+      140
+     ]
+    }
+   ],
+   "evite": [
+    [
+     172,
+     492,
+     656,
+     656
+    ]
+   ],
+   "en": {
+    "titre": "The hardest lines ever spoken\nin history, ranked."
+   },
+   "tr": {
+    "titre": "Tarihte söylenmiş en sert sözler, sıralı."
+   },
+   "hu": {
+    "titre": "A történelem legkeményebb mondatai, rangsorolva."
+   },
+   "pt-BR": {
+    "titre": "As frases mais duras já ditas na história, ranqueadas."
+   },
+   "sr": {
+    "titre": "Najoštrije rečenice ikada izgovorene u istoriji, rangirane."
+   },
+   "it": {
+    "titre": "Le frasi più dure della storia, in classifica."
+   },
+   "pl": {
+    "titre": "Najostrzejsze słowa w historii – ranking."
+   }
+  },
+  {
+   "image": "images/source/7717281513879915798/2.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 56.8,
+     "pas": 69,
+     "espacement": 0,
+     "police": "dm",
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 316,
+     "min": 203,
+     "max": 1265,
+     "zone": [
+      98,
+      262,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 38.1,
+     "pas": 50,
+     "espacement": 0,
+     "police": "os",
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 665,
+     "base": 427,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      389,
+      673,
+      153
+     ],
+     "suit": "titre",
+     "ecart": 111
+    },
+    {
+     "id": "b2",
+     "taille": 36.7,
+     "pas": 50,
+     "espacement": 0,
+     "police": "os",
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 665,
+     "base": 627,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      589,
+      678,
+      153
+     ],
+     "gras": true,
+     "suit": "b1",
+     "ecart": 100
+    }
+   ],
+   "evite": [
+    [
+     304,
+     758,
+     668,
+     484
+    ]
+   ],
+   "en": {
+    "titre": "5 - Cato the Elder",
+    "b1": "When asked why other Romans had\nstatues erected in their honour but\nhe didn't, Cato reportedly replied:",
+    "b2": "“I would much rather have men ask\nwhy I have no statue, than why I\nhave one.”"
+   },
+   "tr": {
+    "titre": "5 - Yaşlı Cato",
+    "b1": "Neden heykeli olmadığı sorulduğunda Cato’nun şöyle dediği anlatılır:",
+    "b2": "“Heykelim neden yok diye sorulmasını, neden var diye sorulmasına yeğlerim.”"
+   },
+   "hu": {
+    "titre": "5 - Idősebb Cato",
+    "b1": "Amikor megkérdezték, miért állítottak más rómaiaknak szobrot, neki pedig nem, Cato állítólag így felelt:",
+    "b2": "„Inkább kérdezzék, miért nincs szobrom, mint azt, miért van.”"
+   },
+   "pt-BR": {
+    "titre": "5 - Catão, o Velho",
+    "b1": "Quando perguntaram por que outros romanos tinham estátuas e ele não, Catão teria respondido:",
+    "b2": "“Prefiro que perguntem por que não tenho estátua do que por que tenho.”"
+   },
+   "sr": {
+    "titre": "5 - Katon Stariji",
+    "b1": "Kada su ga pitali zašto drugi Rimljani imaju statue u svoju čast, a on nema, Katon je navodno odgovorio:",
+    "b2": "„Više volim da ljudi pitaju zašto nemam statuu nego zašto je imam.“"
+   },
+   "it": {
+    "titre": "5 - Catone il Censore",
+    "b1": "Quando gli chiesero perché altri romani avevano statue e lui no, Catone avrebbe risposto:",
+    "b2": "“Preferisco che mi si chieda perché non ho una statua, piuttosto che perché ne ho una.”"
+   },
+   "pl": {
+    "titre": "5 - Katon Starszy",
+    "b1": "Zapytany, dlaczego inni Rzymianie mają posągi na swoją cześć, a on nie, Katon miał odpowiedzieć:",
+    "b2": "„Wolę, by pytano, czemu nie mam posągu, niż czemu go mam.”"
+   }
+  },
+  {
+   "image": "images/source/7717281513879915798/3.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 56.8,
+     "pas": 69,
+     "espacement": 0,
+     "police": "dm",
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 316,
+     "min": 203,
+     "max": 1265,
+     "zone": [
+      98,
+      262,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 38.1,
+     "pas": 50,
+     "espacement": 0,
+     "police": "os",
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 492,
+     "base": 408,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      370,
+      508,
+      203
+     ],
+     "suit": "titre",
+     "ecart": 92
+    },
+    {
+     "id": "b2",
+     "taille": 36.7,
+     "pas": 50,
+     "espacement": 0,
+     "police": "os",
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 492,
+     "base": 658,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      620,
+      493,
+      103
+     ],
+     "gras": true,
+     "suit": "b1",
+     "ecart": 100
+    }
+   ],
+   "evite": [
+    [
+     297,
+     770,
+     674,
+     472
+    ]
+   ],
+   "en": {
+    "titre": "4 - Emperor Vespasian",
+    "b1": "As the Roman emperor lay\ndying in 79 AD, he\nreportedly attempted to\nrise to his feet, declaring:",
+    "b2": "“An emperor ought to die\nstanding.”"
+   },
+   "tr": {
+    "titre": "4 - İmparator Vespasianus",
+    "b1": "Roma imparatorunun MS 79’da ölürken ayağa kalkmaya çalışıp şöyle dediği anlatılır:",
+    "b2": "“Bir imparator ayakta ölmeli.”"
+   },
+   "hu": {
+    "titre": "4 - Vespasianus császár",
+    "b1": "A római császár i. sz. 79-ben a halálos ágyán állítólag megpróbált felállni, és így szólt:",
+    "b2": "„Egy császárnak állva kell meghalnia.”"
+   },
+   "pt-BR": {
+    "titre": "4 - Imperador Vespasiano",
+    "b1": "Em seu leito de morte, em 79 d.C., o imperador romano teria tentado se levantar, dizendo:",
+    "b2": "“Um imperador deve morrer de pé.”"
+   },
+   "sr": {
+    "titre": "4 - Car Vespazijan",
+    "b1": "Dok je umirao 79. godine nove ere, rimski car je navodno pokušao da ustane, rekavši:",
+    "b2": "„Car treba da umre stojeći.“"
+   },
+   "it": {
+    "titre": "4 - L’imperatore Vespasiano",
+    "b1": "Sul letto di morte, nel 79 d.C., l’imperatore romano avrebbe tentato di alzarsi, dicendo:",
+    "b2": "“Un imperatore deve morire in piedi.”"
+   },
+   "pl": {
+    "titre": "4 - Cesarz Wespazjan",
+    "b1": "Umierając w 79 r. n.e., rzymski cesarz miał spróbować wstać, mówiąc:",
+    "b2": "„Cesarz powinien umierać na stojąco.”"
+   }
+  },
+  {
+   "image": "images/source/7717281513879915798/4.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 56.8,
+     "pas": 69,
+     "espacement": 0,
+     "police": "dm",
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 316,
+     "min": 203,
+     "max": 1265,
+     "zone": [
+      98,
+      262,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 38.1,
+     "pas": 50,
+     "espacement": 0,
+     "police": "os",
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 505,
+     "base": 394,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      356,
+      517,
+      253
+     ],
+     "suit": "titre",
+     "ecart": 78
+    },
+    {
+     "id": "b2",
+     "taille": 36.7,
+     "pas": 50,
+     "espacement": 0,
+     "police": "os",
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 500,
+     "base": 694,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      656,
+      515,
+      153
+     ],
+     "gras": true,
+     "suit": "b1",
+     "ecart": 100
+    }
+   ],
+   "evite": [
+    [
+     242,
+     878,
+     730,
+     365
+    ]
+   ],
+   "en": {
+    "titre": "3 - Epictetus",
+    "b1": "Born into slavery, the Stoic\nphilosopher explained that\neven someone who\ncontrolled his body could\nnot control his mind.",
+    "b2": "“You will fetter my leg, but\nnot Zeus himself can get\nthe better of my free will.”"
+   },
+   "tr": {
+    "titre": "3 - Epiktetos",
+    "b1": "Köle doğan Stoacı filozofa göre, bedenini yöneten biri bile zihnini yönetemezdi.",
+    "b2": "“Bacağımı zincirleyebilirsin ama özgür irademi Zeus bile yenemez.”"
+   },
+   "hu": {
+    "titre": "3 - Epiktétosz",
+    "b1": "A rabszolgának született sztoikus filozófus elmagyarázta: aki a testét uralja, az sem uralhatja az elméjét.",
+    "b2": "„Megbilincselheted a lábamat, de a szabad akaratomat maga Zeusz sem győzheti le.”"
+   },
+   "pt-BR": {
+    "titre": "3 - Epicteto",
+    "b1": "Nascido escravo, o filósofo estoico explicou que nem quem controlava seu corpo podia controlar sua mente.",
+    "b2": "“Você pode acorrentar minha perna, mas nem Zeus pode vencer meu livre-arbítrio.”"
+   },
+   "sr": {
+    "titre": "3 - Epiktet",
+    "b1": "Rođen kao rob, stoički filozof je objasnio da ni onaj ko vlada njegovim telom ne može da vlada njegovim umom.",
+    "b2": "„Možeš da mi okuješ nogu, ali moju slobodnu volju ni sam Zevs ne može da savlada.“"
+   },
+   "it": {
+    "titre": "3 - Epitteto",
+    "b1": "Nato schiavo, il filosofo stoico spiegò che nemmeno chi controllava il suo corpo poteva controllare la sua mente.",
+    "b2": "“Puoi incatenarmi la gamba, ma la mia volontà non la vince neppure Zeus.”"
+   },
+   "pl": {
+    "titre": "3 - Epiktet",
+    "b1": "Urodzony jako niewolnik filozof stoicki tłumaczył, że nawet ten, kto panuje nad jego ciałem, nie zapanuje nad jego umysłem.",
+    "b2": "„Możesz skuć mi nogę, ale mojej wolnej woli nie pokona nawet sam Zeus.”"
+   }
+  },
+  {
+   "image": "images/source/7717281513879915798/5.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 56.8,
+     "pas": 69,
+     "espacement": 0,
+     "police": "dm",
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 286,
+     "min": 173,
+     "max": 1265,
+     "zone": [
+      98,
+      232,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 38.1,
+     "pas": 50,
+     "espacement": 0,
+     "police": "os",
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 840,
+     "base": 373,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      335,
+      817,
+      103
+     ],
+     "suit": "titre",
+     "ecart": 87
+    },
+    {
+     "id": "b2",
+     "taille": 36.7,
+     "pas": 50,
+     "espacement": 0,
+     "police": "os",
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 940,
+     "base": 523,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      485,
+      928,
+      53
+     ],
+     "gras": true,
+     "suit": "b1",
+     "ecart": 100
+    },
+    {
+     "id": "b3",
+     "taille": 38.1,
+     "pas": 50,
+     "espacement": 0,
+     "police": "os",
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 840,
+     "base": 623,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      585,
+      353,
+      53
+     ],
+     "suit": "b2",
+     "ecart": 100
+    },
+    {
+     "id": "b4",
+     "taille": 36.7,
+     "pas": 50,
+     "espacement": 0,
+     "police": "os",
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 940,
+     "base": 723,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      685,
+      791,
+      53
+     ],
+     "gras": true,
+     "suit": "b3",
+     "ecart": 100
+    }
+   ],
+   "evite": [
+    [
+     350,
+     755,
+     622,
+     487
+    ]
+   ],
+   "en": {
+    "titre": "2 - Alexander the Great",
+    "b1": "When Darius III offered Alexander generous\npeace terms, his general Parmenion said:",
+    "b2": "“If I were Alexander, I would accept these terms.”",
+    "b3": "Alexander replied:",
+    "b4": "“And so indeed would I, were I Parmenio.”"
+   },
+   "tr": {
+    "titre": "2 - Büyük İskender",
+    "b1": "III. Darius cömert bir barış önerince general Parmenion şöyle dedi:",
+    "b2": "“İskender olsaydım bu şartları kabul ederdim.”",
+    "b3": "İskender şöyle cevap verdi:",
+    "b4": "“Ben de Parmenion olsaydım öyle yapardım.”"
+   },
+   "hu": {
+    "titre": "2 - Nagy Sándor",
+    "b1": "Amikor III. Dareiosz nagyvonalú békét ajánlott, Parmenión hadvezér így szólt:",
+    "b2": "„Ha Sándor lennék, elfogadnám a feltételeket.”",
+    "b3": "Sándor így felelt:",
+    "b4": "„Én is, ha Parmenión lennék.”"
+   },
+   "pt-BR": {
+    "titre": "2 - Alexandre, o Grande",
+    "b1": "Quando Dario III ofereceu uma paz generosa, o general Parmênio disse:",
+    "b2": "“Se eu fosse Alexandre, aceitaria estes termos.”",
+    "b3": "Alexandre respondeu:",
+    "b4": "“Eu também, se fosse Parmênio.”"
+   },
+   "sr": {
+    "titre": "2 - Aleksandar Veliki",
+    "b1": "Kada je Darije III ponudio velikodušan mir, general Parmenion je rekao:",
+    "b2": "„Da sam Aleksandar, prihvatio bih ove uslove.“",
+    "b3": "Aleksandar je odgovorio:",
+    "b4": "„I ja bih, da sam Parmenion.“"
+   },
+   "it": {
+    "titre": "2 - Alessandro Magno",
+    "b1": "Quando Dario III offrì una pace generosa, il generale Parmenione disse:",
+    "b2": "“Se fossi Alessandro, accetterei queste condizioni.”",
+    "b3": "Alessandro rispose:",
+    "b4": "“Anch’io, se fossi Parmenione.”"
+   },
+   "pl": {
+    "titre": "2 - Aleksander Wielki",
+    "b1": "Gdy Dariusz III zaoferował hojny pokój, wódz Parmenion powiedział:",
+    "b2": "„Na miejscu Aleksandra przyjąłbym te warunki.”",
+    "b3": "Aleksander odpowiedział:",
+    "b4": "„Ja też, gdybym był Parmenionem.”"
+   }
+  },
+  {
+   "image": "images/source/7717281513879915798/6.jpg",
+   "app": true,
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 56.8,
+     "pas": 69,
+     "espacement": 0,
+     "police": "dm",
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 316,
+     "min": 203,
+     "max": 398,
+     "zone": [
+      98,
+      262,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 38.1,
+     "pas": 50,
+     "espacement": 0,
+     "police": "os",
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 491,
+     "largeur": 530,
+     "base": 439,
+     "min": 150,
+     "max": 735,
+     "zone": [
+      481,
+      401,
+      530,
+      253
+     ]
+    }
+   ],
+   "evite": [
+    [
+     108,
+     401,
+     334,
+     689
+    ],
+    [
+     489,
+     745,
+     460,
+     167
+    ]
+   ],
+   "effacer": [
+    [
+     100,
+     393,
+     350,
+     705
+    ],
+    [
+     508,
+     760,
+     143,
+     143
+    ],
+    [
+     657,
+     762,
+     282,
+     61
+    ]
+   ],
+   "capture": {
+    "ecran": "04_games.jpg",
+    "cadre": [
+     108,
+     401,
+     334,
+     618
+    ],
+    "recadrage": [
+     67,
+     452,
+     510,
+     944
+    ]
+   },
+   "magasin": {
+    "icone": [
+     512.2,
+     763.6,
+     133.6,
+     133.6
+    ],
+    "x": 665.3,
+    "baseNom": 787.2,
+    "baseSous": 812.7,
+    "tailleNom": 24.6,
+    "tailleSous": 16.7,
+    "largeur": 266.7,
+    "basMax": 858.2
+   },
+   "en": {
+    "titre": "Train your verbal fluency",
+    "b1": "Practise speaking, improvisation and persuasion with Bovary."
+   },
+   "tr": {
+    "titre": "Sözel akıcılığını çalıştır",
+    "b1": "Konuşmayı, doğaçlamayı ve ikna etmeyi Bovary ile çalış."
+   },
+   "hu": {
+    "titre": "Fejleszd a beszédkészséged",
+    "b1": "Gyakorold a beszédet, az improvizációt és a meggyőzést a Bovaryval."
+   },
+   "pt-BR": {
+    "titre": "Treine sua fluência verbal",
+    "b1": "Pratique fala, improvisação e persuasão com o Bovary."
+   },
+   "sr": {
+    "titre": "Treniraj verbalnu tečnost",
+    "b1": "Vežbaj govor, improvizaciju i ubeđivanje uz Bovary."
+   },
+   "it": {
+    "titre": "Allena la tua fluidità verbale",
+    "b1": "Esercitati a parlare, improvvisare e persuadere con Bovary."
+   },
+   "pl": {
+    "titre": "Trenuj swoją płynność słowną",
+    "b1": "Ćwicz mówienie, improwizację i perswazję z Bovary."
+   }
+  },
+  {
+   "image": "images/source/7717281513879915798/7.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 56.8,
+     "pas": 69,
+     "espacement": 0,
+     "police": "dm",
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 295,
+     "min": 182,
+     "max": 1265,
+     "zone": [
+      98,
+      241,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 38.1,
+     "pas": 50,
+     "espacement": 0,
+     "police": "os",
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 650,
+     "base": 365,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      327,
+      658,
+      153
+     ],
+     "suit": "titre",
+     "ecart": 70
+    },
+    {
+     "id": "b2",
+     "taille": 36.7,
+     "pas": 50,
+     "espacement": 0,
+     "police": "os",
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 660,
+     "base": 565,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      527,
+      669,
+      94
+     ],
+     "gras": true,
+     "suit": "b1",
+     "ecart": 100
+    }
+   ],
+   "evite": [
+    [
+     513,
+     630,
+     459,
+     612
+    ]
+   ],
+   "en": {
+    "titre": "1 - Archimedes",
+    "b1": "After discovering the power of\nleverage, the Greek mathematician\nreportedly declared:",
+    "b2": "“Give me a place to stand and I will\nmove the earth.”"
+   },
+   "tr": {
+    "titre": "1 - Arşimet",
+    "b1": "Kaldıracı keşfeden Yunan matematikçi şöyle demiş:",
+    "b2": "“Bana bir dayanak noktası verin, dünyayı yerinden oynatayım.”"
+   },
+   "hu": {
+    "titre": "1 - Arkhimédész",
+    "b1": "Az emelő erejét felfedezve a görög matematikus állítólag így szólt:",
+    "b2": "„Adjatok egy szilárd pontot, és kimozdítom a világot!”"
+   },
+   "pt-BR": {
+    "titre": "1 - Arquimedes",
+    "b1": "Depois de descobrir o poder da alavanca, o matemático grego teria declarado:",
+    "b2": "“Dê-me um ponto de apoio e moverei o mundo.”"
+   },
+   "sr": {
+    "titre": "1 - Arhimed",
+    "b1": "Pošto je otkrio moć poluge, grčki matematičar je navodno izjavio:",
+    "b2": "„Dajte mi oslonac i pomeriću Zemlju.“"
+   },
+   "it": {
+    "titre": "1 - Archimede",
+    "b1": "Dopo aver scoperto la potenza della leva, il matematico greco avrebbe dichiarato:",
+    "b2": "“Datemi un punto d’appoggio e vi solleverò il mondo.”"
+   },
+   "pl": {
+    "titre": "1 - Archimedes",
+    "b1": "Po odkryciu siły dźwigni grecki matematyk miał oświadczyć:",
+    "b2": "„Dajcie mi punkt podparcia, a poruszę Ziemię.”"
+   }
+  }
+ ]
+}

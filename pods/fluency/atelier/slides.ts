@@ -75,6 +75,8 @@ export type Bloc = {
   max: number;
   /** La zone de SON texte, effacée (repeinte de son fond) avant d'écrire le nôtre. */
   zone: Box;
+  /** Sa police quand ce n'est pas la Hanken Grotesk : « os » (ses paragraphes en Canva Sans, refaits en Open Sans), « dm » (ses titres en DM Sans). */
+  police?: "os" | "dm";
 };
 /** Sa carte noire de l'App Store, refaite pour Bovary : l'icône (cadre), le nom et le sous-titre de la fiche (marge, lignes de base, tailles, largeur, bas permis au-dessus de son nuage). */
 export type Magasin = { icone: Box; x: number; baseNom: number; baseSous: number; tailleNom: number; tailleSous: number; largeur: number; basMax: number };
@@ -200,7 +202,9 @@ function lireMarques(t: string, gras: boolean): Car[] {
 }
 
 function regler(ctx: SKRSContext2D, b: Bloc, taille: number, gras: boolean) {
-  ctx.font = `${taille}px "${gras ? POLICE.gras : POLICE.texte}"`;
+  const os = b.police === "os";
+  const nom = b.police === "dm" ? POLICE.dm : gras ? (os ? POLICE.osGras : POLICE.gras) : os ? POLICE.os : POLICE.texte;
+  ctx.font = `${taille}px "${nom}"`;
   // Le gras de ses citations n'est pas serré.
   ctx.letterSpacing = `${(gras ? Math.max(0, b.espacement ?? 0) : (b.espacement ?? 0)) * taille}px`;
 }

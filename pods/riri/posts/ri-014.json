@@ -1,0 +1,635 @@
+{
+ "id": "ri-014",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ririlvrx/photo/7513630717251734806",
+  "vues": 124500,
+  "publie_le": "2025-06-08",
+  "accroche": "Want your curls to be like this?"
+ },
+ "titre": {
+  "en": "Want your curls to be like this?",
+  "hu": "Ilyen fürtöket szeretnél?",
+  "tr": "Buklelerin böyle olsun mu istiyorsun?",
+  "sr": "Želiš ovakve kovrdže?",
+  "it": "Vuoi dei ricci così?",
+  "pt-BR": "Quer cachos assim?",
+  "pl": "Chcesz takie loki?"
+ },
+ "legendes": {
+  "en": "my curly hair routine ➰ #curlyhair #curlyhairroutine #glowup #haircare #fyp",
+  "hu": "a göndör haj rutinom ➰ #göndörhaj #hajrutin #glowup #hajápolás #fyp",
+  "tr": "kıvırcık saç rutinim ➰ #kıvırcıksaç #saçrutini #glowup #saçbakımı #keşfet",
+  "sr": "moja rutina za kovrdžavu kosu ➰ #kovrdže #negakose #glowup #rutina #fyp",
+  "it": "la mia routine per i ricci ➰ #capellicci #ricci #glowup #haircare #perte",
+  "pt-BR": "minha rotina de cachos ➰ #cachos #cabelocacheado #glowup #rotina #fyp",
+  "pl": "moja rutyna do loków ➰ #loki #kręconewłosy #glowup #pielęgnacja #dlaciebie"
+ },
+ "musique": {
+  "titre": "I will be watching you",
+  "url": "https://www.tiktok.com/music/i-will-be-watching-you-7456817705721301766"
+ },
+ "notes": "Routine du 19/12. Son « Want your curls to be like this? » (125 k) : sa couverture et ses sept étapes (ses photos et ses produits gardés au pixel près, ses titres réécrits ; son « 4. » en double renuméroté de 1 à 7), LA slide Calyra au milieu (angle du label). Son pseudo effacé.",
+ "images": {
+  "images/source/7513630717251734806/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7513630717251734806",
+   "slide": 1
+  },
+  "images/source/7513630717251734806/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7513630717251734806",
+   "slide": 2
+  },
+  "images/source/7513630717251734806/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7513630717251734806",
+   "slide": 3
+  },
+  "images/source/7513630717251734806/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7513630717251734806",
+   "slide": 4
+  },
+  "images/source/7513630717251734806/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7513630717251734806",
+   "slide": 5
+  },
+  "images/source/7513630717251734806/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7513630717251734806",
+   "slide": 6
+  },
+  "images/source/7513630717251734806/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7513630717251734806",
+   "slide": 7
+  },
+  "images/source/7513630717251734806/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7513630717251734806",
+   "slide": 8
+  },
+  "images/banque/oeufs-avocat-assiette.jpg": {
+   "source": "banque de l'OS (photo réelle, œufs au plat, avocat)",
+   "banque": "15f414b1-7931-4f55-b87a-796a6fe9aadf"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7513630717251734806/1.jpg",
+   "effacer": [
+    [
+     380,
+     548,
+     320,
+     42
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 63,
+     "pas": 71,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 900,
+     "base": 709,
+     "ancre": "bas",
+     "min": 400,
+     "max": 790,
+     "zone": [
+      150,
+      589,
+      780,
+      130
+     ]
+    }
+   ],
+   "en": {
+    "titre": "Want your curls\nto be like this?"
+   },
+   "hu": {
+    "titre": "Ilyen fürtöket\nszeretnél?"
+   },
+   "tr": {
+    "titre": "Buklelerin böyle\nolsun mu istiyorsun?"
+   },
+   "sr": {
+    "titre": "Želiš ovakve\nkovrdže?"
+   },
+   "it": {
+    "titre": "Vuoi dei ricci\ncosì?"
+   },
+   "pt-BR": {
+    "titre": "Quer cachos\nassim?"
+   },
+   "pl": {
+    "titre": "Chcesz takie\nloki?"
+   }
+  },
+  {
+   "image": "images/source/7513630717251734806/2.jpg",
+   "effacer": [
+    [
+     380,
+     385,
+     320,
+     42
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 64,
+     "pas": 72,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 900,
+     "base": 526,
+     "ancre": "haut",
+     "min": 460,
+     "max": 830,
+     "zone": [
+      150,
+      472,
+      780,
+      285
+     ]
+    }
+   ],
+   "en": {
+    "titre": "1. Spray water on\nyour hair until it’s\ndripping wet and\nthen brush"
+   },
+   "hu": {
+    "titre": "1. Spriccelj vizet a hajadra, amíg csöpögősen vizes nem lesz, aztán fésüld át"
+   },
+   "tr": {
+    "titre": "1. Saçın sırılsıklam olana kadar su sık, sonra tara"
+   },
+   "sr": {
+    "titre": "1. Prskaj kosu vodom dok ne bude potpuno mokra, pa je raščešljaj"
+   },
+   "it": {
+    "titre": "1. Spruzza acqua sui capelli finché non gocciolano, poi spazzola"
+   },
+   "pt-BR": {
+    "titre": "1. Borrife água no cabelo até ficar encharcado e depois escove"
+   },
+   "pl": {
+    "titre": "1. Spryskaj włosy wodą, aż będą ociekać, a potem je rozczesz"
+   }
+  },
+  {
+   "image": "images/source/7513630717251734806/3.jpg",
+   "effacer": [
+    [
+     380,
+     385,
+     320,
+     42
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 70,
+     "pas": 76,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 940,
+     "base": 616,
+     "ancre": "haut",
+     "min": 530,
+     "max": 730,
+     "zone": [
+      100,
+      550,
+      880,
+      80
+     ]
+    }
+   ],
+   "en": {
+    "titre": "2. Leave in hair mask"
+   },
+   "hu": {
+    "titre": "2. Öblítés nélküli hajpakolás"
+   },
+   "tr": {
+    "titre": "2. Durulanmayan saç maskesi"
+   },
+   "sr": {
+    "titre": "2. Maska za kosu bez ispiranja"
+   },
+   "it": {
+    "titre": "2. Maschera senza risciacquo"
+   },
+   "pt-BR": {
+    "titre": "2. Máscara sem enxágue"
+   },
+   "pl": {
+    "titre": "2. Maska bez spłukiwania"
+   }
+  },
+  {
+   "image": "images/source/7513630717251734806/4.jpg",
+   "effacer": [
+    [
+     380,
+     452,
+     320,
+     42
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 67,
+     "pas": 78,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 900,
+     "base": 562,
+     "ancre": "haut",
+     "min": 490,
+     "max": 725,
+     "zone": [
+      150,
+      500,
+      780,
+      165
+     ]
+    }
+   ],
+   "en": {
+    "titre": "3. Curl cream\n(don’t scrunch yet)"
+   },
+   "hu": {
+    "titre": "3. Göndörítő krém\n(még ne gyűrd)"
+   },
+   "tr": {
+    "titre": "3. Bukle kremi\n(henüz sıkıştırma)"
+   },
+   "sr": {
+    "titre": "3. Krema za kovrdže\n(još ne gužvaj)"
+   },
+   "it": {
+    "titre": "3. Crema per ricci\n(non strizzare ancora)"
+   },
+   "pt-BR": {
+    "titre": "3. Creme de cachos\n(não amasse ainda)"
+   },
+   "pl": {
+    "titre": "3. Krem do loków\n(jeszcze nie ugniataj)"
+   }
+  },
+  {
+   "image": "blanc",
+   "app": true,
+   "photos": [
+    {
+     "src": "images/banque/oeufs-avocat-assiette.jpg",
+     "cadre": [
+      290,
+      420,
+      500,
+      560
+     ],
+     "recadrage": [
+      0,
+      330,
+      756,
+      847
+     ],
+     "rayon": 34
+    }
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 80,
+     "pas": 87,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 940,
+     "base": 260,
+     "ancre": "haut",
+     "min": 150,
+     "max": 400,
+     "zone": [
+      60,
+      190,
+      960,
+      10
+     ]
+    },
+    {
+     "id": "phrase",
+     "taille": 62,
+     "pas": 74,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 900,
+     "base": 1470,
+     "ancre": "haut",
+     "min": 1400,
+     "max": 1840,
+     "zone": [
+      60,
+      1410,
+      960,
+      10
+     ]
+    }
+   ],
+   "calyra": {
+    "x": 210,
+    "y": 905,
+    "largeur": 660,
+    "colonne": "proteines",
+    "carte": {
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "tr": {
+      "calories": "Kalori",
+      "proteines": "Protein",
+      "lipides": "Yağ",
+      "glucides": "Karbonhidrat"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     },
+     "pl": {
+      "calories": "Kalorie",
+      "proteines": "Białko",
+      "lipides": "Tłuszcze",
+      "glucides": "Węglowodany"
+     }
+    }
+   },
+   "en": {
+    "titre": "Glow up from\nthe inside",
+    "phrase": "i track my protein with the Calyra app: i take a photo of my plate and it estimates the calories and macros"
+   },
+   "hu": {
+    "titre": "Glow up\nbelülről",
+    "phrase": "a Calyra alkalmazással követem a fehérjét: lefotózom a tányérom, és megbecsüli a kalóriát és a makrókat"
+   },
+   "tr": {
+    "titre": "İçeriden\nglow up",
+    "phrase": "proteinimi Calyra uygulamasıyla takip ediyorum: tabağımın fotoğrafını çekiyorum, kaloriyi ve makroları tahmin ediyor"
+   },
+   "sr": {
+    "titre": "Glow up\niznutra",
+    "phrase": "pratim proteine uz aplikaciju Calyra: slikam tanjir, a ona proceni kalorije i makroe"
+   },
+   "it": {
+    "titre": "Il glow up parte\nda dentro",
+    "phrase": "tengo d’occhio le proteine con l’app Calyra: fotografo il piatto e lei stima calorie e macro"
+   },
+   "pt-BR": {
+    "titre": "Glow up de\ndentro pra fora",
+    "phrase": "eu acompanho minha proteína com o app Calyra: tiro uma foto do prato e ele estima as calorias e os macros"
+   },
+   "pl": {
+    "titre": "Glow up\nod środka",
+    "phrase": "śledzę białko w aplikacji Calyra: robię zdjęcie talerza, a ona szacuje kalorie i makro"
+   }
+  },
+  {
+   "image": "images/source/7513630717251734806/5.jpg",
+   "effacer": [
+    [
+     380,
+     452,
+     320,
+     42
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 68,
+     "pas": 78,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 900,
+     "base": 565,
+     "ancre": "haut",
+     "min": 490,
+     "max": 650,
+     "zone": [
+      150,
+      500,
+      780,
+      78
+     ]
+    }
+   ],
+   "en": {
+    "titre": "4. Hair mousse"
+   },
+   "hu": {
+    "titre": "4. Hajhab"
+   },
+   "tr": {
+    "titre": "4. Saç köpüğü"
+   },
+   "sr": {
+    "titre": "4. Pena za kosu"
+   },
+   "it": {
+    "titre": "4. Mousse per capelli"
+   },
+   "pt-BR": {
+    "titre": "4. Mousse para cabelo"
+   },
+   "pl": {
+    "titre": "4. Pianka do włosów"
+   }
+  },
+  {
+   "image": "images/source/7513630717251734806/6.jpg",
+   "effacer": [
+    [
+     380,
+     385,
+     320,
+     42
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 74,
+     "pas": 81,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 900,
+     "base": 519,
+     "ancre": "haut",
+     "min": 440,
+     "max": 710,
+     "zone": [
+      150,
+      450,
+      780,
+      175
+     ]
+    }
+   ],
+   "en": {
+    "titre": "5. Hair gel\n(Scrunch a lot)"
+   },
+   "hu": {
+    "titre": "5. Hajzselé\n(gyűrd sokat)"
+   },
+   "tr": {
+    "titre": "5. Saç jölesi\n(bolca sıkıştır)"
+   },
+   "sr": {
+    "titre": "5. Gel za kosu\n(gužvaj dosta)"
+   },
+   "it": {
+    "titre": "5. Gel per capelli\n(strizza tanto)"
+   },
+   "pt-BR": {
+    "titre": "5. Gel de cabelo\n(amasse bastante)"
+   },
+   "pl": {
+    "titre": "5. Żel do włosów\n(mocno ugniataj)"
+   }
+  },
+  {
+   "image": "images/source/7513630717251734806/7.jpg",
+   "effacer": [
+    [
+     380,
+     400,
+     320,
+     42
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 80,
+     "pas": 84,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 940,
+     "base": 557,
+     "ancre": "haut",
+     "min": 470,
+     "max": 690,
+     "zone": [
+      100,
+      485,
+      880,
+      100
+     ]
+    }
+   ],
+   "en": {
+    "titre": "6. Diffuse or hair dry"
+   },
+   "hu": {
+    "titre": "6. Diffúzor vagy hajszárító"
+   },
+   "tr": {
+    "titre": "6. Difüzör ya da fön"
+   },
+   "sr": {
+    "titre": "6. Difuzer ili fen"
+   },
+   "it": {
+    "titre": "6. Diffusore o phon"
+   },
+   "pt-BR": {
+    "titre": "6. Difusor ou secador"
+   },
+   "pl": {
+    "titre": "6. Dyfuzor lub suszarka"
+   }
+  },
+  {
+   "image": "images/source/7513630717251734806/8.jpg",
+   "effacer": [
+    [
+     380,
+     465,
+     320,
+     42
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 79,
+     "pas": 84,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 900,
+     "base": 596,
+     "ancre": "haut",
+     "min": 505,
+     "max": 705,
+     "zone": [
+      150,
+      520,
+      780,
+      90
+     ]
+    }
+   ],
+   "en": {
+    "titre": "7. Hair oil"
+   },
+   "hu": {
+    "titre": "7. Hajolaj"
+   },
+   "tr": {
+    "titre": "7. Saç yağı"
+   },
+   "sr": {
+    "titre": "7. Ulje za kosu"
+   },
+   "it": {
+    "titre": "7. Olio per capelli"
+   },
+   "pt-BR": {
+    "titre": "7. Óleo capilar"
+   },
+   "pl": {
+    "titre": "7. Olejek do włosów"
+   }
+  }
+ ]
+}

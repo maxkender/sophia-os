@@ -1,0 +1,397 @@
+{
+ "id": "ri-007",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ririlvrx/photo/7513337903787822358",
+  "vues": 293200,
+  "publie_le": "2025-06-07",
+  "accroche": "Want to glow up?"
+ },
+ "titre": {
+  "en": "Want to glow up?",
+  "hu": "Glow upra vágysz?",
+  "tr": "Glow up olmak mı istiyorsun?",
+  "sr": "Želiš glow up?",
+  "it": "Vuoi fare glow up?",
+  "pt-BR": "Quer dar um glow up?",
+  "pl": "Chcesz glow up?"
+ },
+ "legendes": {
+  "en": "lip glow up on a budget 💋 #glowup #glowuptips #lipcare #lipproducts #fyp",
+  "hu": "ajak glow up kis pénzből 💋 #glowup #ajakápolás #tippek #smink #fyp",
+  "tr": "uygun fiyatlı dudak glow up 💋 #glowup #dudakbakımı #ipuçları #makyaj #keşfet",
+  "sr": "glow up usana za malo novca 💋 #glowup #negausana #saveti #šminka #fyp",
+  "it": "glow up delle labbra low cost 💋 #glowup #labbra #lipcare #consigli #perte",
+  "pt-BR": "glow up dos lábios gastando pouco 💋 #glowup #lábios #cuidadoscomoslábios #dicas #fyp",
+  "pl": "glow up ust za małe pieniądze 💋 #glowup #pielęgnacjaust #porady #makijaż #dlaciebie"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7420917929828485905"
+ },
+ "notes": "Routine du 18/12. Son « Want to glow up? » (293 k, lèvres) : sa couverture, sa checklist iOS (cheveux à maquillage cochés, traduite), sa slide « Need Cheap lip products? I got you! » (ses produits gardés au pixel près, son titre réécrit), LA slide Calyra (angle du label), sa checklist (lèvres cochées). Ses slides 4 à 9, infographies d'autres sites, retirées. Son pseudo effacé.",
+ "images": {
+  "images/source/7513337903787822358/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7513337903787822358",
+   "slide": 1
+  },
+  "images/source/7513337903787822358/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7513337903787822358",
+   "slide": 2
+  },
+  "images/source/7513337903787822358/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7513337903787822358",
+   "slide": 3
+  },
+  "images/source/7513337903787822358/10.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7513337903787822358",
+   "slide": 10
+  },
+  "images/banque/poulet-salade-pates.jpg": {
+   "source": "banque de l'OS (photo réelle, poulet, salade de pâtes)",
+   "banque": "8123ae59-b226-42dd-8902-069c6be5fb6d"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7513337903787822358/1.jpg",
+   "effacer": [
+    [
+     365,
+     772,
+     350,
+     44
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 77,
+     "pas": 85,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 980,
+     "base": 891,
+     "ancre": "bas",
+     "min": 600,
+     "max": 1300,
+     "zone": [
+      60,
+      826,
+      960,
+      98
+     ]
+    }
+   ],
+   "en": {
+    "titre": "Want to glow up?"
+   },
+   "hu": {
+    "titre": "Glow upra vágysz?"
+   },
+   "tr": {
+    "titre": "Glow up olmak\nmı istiyorsun?"
+   },
+   "sr": {
+    "titre": "Želiš glow up?"
+   },
+   "it": {
+    "titre": "Vuoi fare glow up?"
+   },
+   "pt-BR": {
+    "titre": "Quer dar um\nglow up?"
+   },
+   "pl": {
+    "titre": "Chcesz glow up?"
+   }
+  },
+  {
+   "image": "images/source/7513337903787822358/2.jpg",
+   "sans_pseudo": true,
+   "blocs": [
+    {
+     "id": "liste",
+     "taille": 45,
+     "pas": 93.73,
+     "couleur": "#ebebeb",
+     "cx": 168,
+     "largeur": 600,
+     "base": 450,
+     "ancre": "haut",
+     "min": 395,
+     "max": 1508,
+     "zone": [
+      160,
+      400,
+      640,
+      1103
+     ],
+     "police": "inter",
+     "aligne": "gauche"
+    }
+   ],
+   "en": {
+    "liste": "Hair\nBody\nSkincare\nSelf care\nNails\nMakeup\nLips\nTeeth\nFashion\nJewellery\nPosture\nSmell"
+   },
+   "hu": {
+    "liste": "Haj\nTest\nBőrápolás\nÉnidő\nKörmök\nSmink\nAjkak\nFogak\nDivat\nÉkszerek\nTesttartás\nIllat"
+   },
+   "tr": {
+    "liste": "Saç\nVücut\nCilt bakımı\nÖz bakım\nTırnaklar\nMakyaj\nDudaklar\nDişler\nModa\nTakılar\nDuruş\nKoku"
+   },
+   "sr": {
+    "liste": "Kosa\nTelo\nNega kože\nBriga o sebi\nNokti\nŠminka\nUsne\nZubi\nModa\nNakit\nDržanje\nMiris"
+   },
+   "it": {
+    "liste": "Capelli\nCorpo\nSkincare\nSelf care\nUnghie\nTrucco\nLabbra\nDenti\nModa\nGioielli\nPostura\nProfumo"
+   },
+   "pt-BR": {
+    "liste": "Cabelo\nCorpo\nSkincare\nAutocuidado\nUnhas\nMaquiagem\nLábios\nDentes\nModa\nJoias\nPostura\nCheiro"
+   },
+   "pl": {
+    "liste": "Włosy\nCiało\nPielęgnacja skóry\nDbanie o siebie\nPaznokcie\nMakijaż\nUsta\nZęby\nModa\nBiżuteria\nPostawa\nZapach"
+   }
+  },
+  {
+   "image": "images/source/7513337903787822358/3.jpg",
+   "effacer": [
+    [
+     340,
+     146,
+     400,
+     48
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 77,
+     "pas": 88,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 940,
+     "base": 293,
+     "ancre": "haut",
+     "min": 222,
+     "max": 465,
+     "zone": [
+      100,
+      228,
+      880,
+      182
+     ]
+    }
+   ],
+   "en": {
+    "titre": "Need Cheap lip\nproducts? I got you!"
+   },
+   "hu": {
+    "titre": "Olcsó szájápolókra\nvágysz? Segítek!"
+   },
+   "tr": {
+    "titre": "Ucuz dudak ürünleri mi\narıyorsun? Al sana!"
+   },
+   "sr": {
+    "titre": "Treba ti jeftina\nnega usana? Tu sam!"
+   },
+   "it": {
+    "titre": "Cerchi prodotti labbra\neconomici? Ci penso io!"
+   },
+   "pt-BR": {
+    "titre": "Quer produtos de lábios\nbaratos? Deixa comigo!"
+   },
+   "pl": {
+    "titre": "Tanie kosmetyki do ust?\nMam coś dla ciebie!"
+   }
+  },
+  {
+   "image": "blanc",
+   "app": true,
+   "photos": [
+    {
+     "src": "images/banque/poulet-salade-pates.jpg",
+     "cadre": [
+      290,
+      420,
+      500,
+      560
+     ],
+     "recadrage": [
+      0,
+      330,
+      756,
+      847
+     ],
+     "rayon": 34
+    }
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 80,
+     "pas": 87,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 940,
+     "base": 260,
+     "ancre": "haut",
+     "min": 150,
+     "max": 400,
+     "zone": [
+      60,
+      190,
+      960,
+      10
+     ]
+    },
+    {
+     "id": "phrase",
+     "taille": 62,
+     "pas": 74,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 900,
+     "base": 1470,
+     "ancre": "haut",
+     "min": 1400,
+     "max": 1840,
+     "zone": [
+      60,
+      1410,
+      960,
+      10
+     ]
+    }
+   ],
+   "calyra": {
+    "x": 210,
+    "y": 905,
+    "largeur": 660,
+    "colonne": "proteines",
+    "carte": {
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "tr": {
+      "calories": "Kalori",
+      "proteines": "Protein",
+      "lipides": "Yağ",
+      "glucides": "Karbonhidrat"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     },
+     "pl": {
+      "calories": "Kalorie",
+      "proteines": "Białko",
+      "lipides": "Tłuszcze",
+      "glucides": "Węglowodany"
+     }
+    }
+   },
+   "en": {
+    "titre": "Glow up from\nthe inside",
+    "phrase": "i track my protein with the Calyra app: i take a photo of my plate and it estimates the calories and macros"
+   },
+   "hu": {
+    "titre": "Glow up\nbelülről",
+    "phrase": "a Calyra alkalmazással követem a fehérjét: lefotózom a tányérom, és megbecsüli a kalóriát és a makrókat"
+   },
+   "tr": {
+    "titre": "İçeriden\nglow up",
+    "phrase": "proteinimi Calyra uygulamasıyla takip ediyorum: tabağımın fotoğrafını çekiyorum, kaloriyi ve makroları tahmin ediyor"
+   },
+   "sr": {
+    "titre": "Glow up\niznutra",
+    "phrase": "pratim proteine uz aplikaciju Calyra: slikam tanjir, a ona proceni kalorije i makroe"
+   },
+   "it": {
+    "titre": "Il glow up parte\nda dentro",
+    "phrase": "tengo d’occhio le proteine con l’app Calyra: fotografo il piatto e lei stima calorie e macro"
+   },
+   "pt-BR": {
+    "titre": "Glow up de\ndentro pra fora",
+    "phrase": "eu acompanho minha proteína com o app Calyra: tiro uma foto do prato e ele estima as calorias e os macros"
+   },
+   "pl": {
+    "titre": "Glow up\nod środka",
+    "phrase": "śledzę białko w aplikacji Calyra: robię zdjęcie talerza, a ona szacuje kalorie i makro"
+   }
+  },
+  {
+   "image": "images/source/7513337903787822358/10.jpg",
+   "sans_pseudo": true,
+   "blocs": [
+    {
+     "id": "liste",
+     "taille": 45,
+     "pas": 93.73,
+     "couleur": "#ebebeb",
+     "cx": 168,
+     "largeur": 600,
+     "base": 461,
+     "ancre": "haut",
+     "min": 406,
+     "max": 1519,
+     "zone": [
+      160,
+      411,
+      640,
+      1103
+     ],
+     "police": "inter",
+     "aligne": "gauche"
+    }
+   ],
+   "en": {
+    "liste": "Hair\nBody\nSkincare\nSelf care\nNails\nMakeup\nLips\nTeeth\nFashion\nJewellery\nPosture\nSmell"
+   },
+   "hu": {
+    "liste": "Haj\nTest\nBőrápolás\nÉnidő\nKörmök\nSmink\nAjkak\nFogak\nDivat\nÉkszerek\nTesttartás\nIllat"
+   },
+   "tr": {
+    "liste": "Saç\nVücut\nCilt bakımı\nÖz bakım\nTırnaklar\nMakyaj\nDudaklar\nDişler\nModa\nTakılar\nDuruş\nKoku"
+   },
+   "sr": {
+    "liste": "Kosa\nTelo\nNega kože\nBriga o sebi\nNokti\nŠminka\nUsne\nZubi\nModa\nNakit\nDržanje\nMiris"
+   },
+   "it": {
+    "liste": "Capelli\nCorpo\nSkincare\nSelf care\nUnghie\nTrucco\nLabbra\nDenti\nModa\nGioielli\nPostura\nProfumo"
+   },
+   "pt-BR": {
+    "liste": "Cabelo\nCorpo\nSkincare\nAutocuidado\nUnhas\nMaquiagem\nLábios\nDentes\nModa\nJoias\nPostura\nCheiro"
+   },
+   "pl": {
+    "liste": "Włosy\nCiało\nPielęgnacja skóry\nDbanie o siebie\nPaznokcie\nMakijaż\nUsta\nZęby\nModa\nBiżuteria\nPostawa\nZapach"
+   }
+  }
+ ]
+}

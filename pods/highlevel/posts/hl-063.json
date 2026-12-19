@@ -40,7 +40,8 @@
     "fr": "Épouse-la si elle a ces 10 green flags.",
     "fi": "Nai hänet, jos hänellä on nämä 10 vihreää lippua.",
     "bg": "Ожени се за нея, ако има тези 10 зелени флага.",
-    "sv": "Gift dig med henne om hon har de här 10 gröna flaggorna."
+    "sv": "Gift dig med henne om hon har de här 10 gröna flaggorna.",
+    "ro": "Căsătorește-te cu ea dacă are aceste 10 semne verzi."
   },
   "legendes": {
     "en": "#greenflagsinwomen #tipsformen #datingadvice ",
@@ -61,7 +62,8 @@
     "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
     "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
     "bg": "#срещи #съветизамъже #връзки ",
-    "sv": "#dejtingtips #tipsförkillar #relationer "
+    "sv": "#dejtingtips #tipsförkillar #relationer ",
+    "ro": "#sfaturipentrubarbati #relatii #intalniri "
   },
   "slides": [
     {
@@ -122,6 +124,9 @@
       },
       "sv": {
         "titre": "GIFT DIG MED HENNE\nOM HON HAR DE HÄR\n10 GRÖNA FLAGGORNA."
+      },
+      "ro": {
+        "titre": "CĂSĂTOREȘTE-TE CU EA\nDACĂ ARE ACESTE\n10 SEMNE VERZI."
       }
     },
     {
@@ -295,6 +300,15 @@
           "**Lugn är en gåva.**",
           "**2. Hon står på din sida.**",
           "Hon litar på ditt omdöme,\nän innan hon hört hela historien."
+        ]
+      },
+      "ro": {
+        "titre": "1. Îți face viața liniștită.",
+        "paragraphes": [
+          "Vii acasă și respiri ușurat.",
+          "**Liniștea e un dar.**",
+          "**2. E de partea ta.**",
+          "Are încredere în judecata ta,\nchiar înainte să audă toată povestea."
         ]
       }
     },
@@ -470,6 +484,15 @@
           "**4. Hon står för sina misstag.**",
           "Hon kan säga ”Jag hade fel.”"
         ]
+      },
+      "ro": {
+        "titre": "3. E sinceră.",
+        "paragraphes": [
+          "Fără minciuni, fără jocuri.",
+          "**Adevărul dă siguranță.**",
+          "**4. Își asumă greșelile.**",
+          "Poate spune „am greșit”."
+        ]
       }
     },
     {
@@ -643,6 +666,15 @@
           "**Hon ber dig aldrig bli mindre.**",
           "**6. Hon har egna mål.**",
           "Hon arbetar på sig själv också."
+        ]
+      },
+      "ro": {
+        "titre": "5. Îți respectă misiunea.",
+        "paragraphes": [
+          "Îți susține concentrarea.",
+          "**Nu-ți cere niciodată să te micșorezi.**",
+          "**6. Are propriile scopuri.**",
+          "Lucrează și ea la sine."
         ]
       }
     },
@@ -819,6 +851,15 @@
         "apres": [
           "Jag visste ingenting om konst. Artura fixade det, en målning om dagen."
         ]
+      },
+      "ro": {
+        "titre": "7. E curioasă despre lume.",
+        "avant": [
+          "Van Gogh a pictat-o pe doamna Ginoux,\ncare conducea o cafenea în Arles.\nÎntreab-o pe cine ar picta ea."
+        ],
+        "apres": [
+          "Nu știam nimic despre artă. Artura a rezolvat asta, câte un tablou pe zi."
+        ]
       }
     },
     {
@@ -993,6 +1034,15 @@
           "**9. Hon är snäll mot alla.**",
           "Servitören, din mamma, en främling."
         ]
+      },
+      "ro": {
+        "titre": "8. Arată afecțiune.",
+        "paragraphes": [
+          "O îmbrățișare, un bilet, o mână pe brațul tău.",
+          "**Te simți dorit.**",
+          "**9. E bună cu toată lumea.**",
+          "Chelnerul, mama ta, un străin."
+        ]
       }
     },
     {
@@ -1128,6 +1178,13 @@
         "paragraphes": [
           "Gemensamma mål. Hon vill att du lyckas.",
           "**Hon bromsar dig inte.**\n**Hon lyfter dig.**"
+        ]
+      },
+      "ro": {
+        "titre": "10. Vrea să crească împreună cu tine.",
+        "paragraphes": [
+          "Scopuri comune. Vrea ca tu să reușești.",
+          "**Nu te trage în jos.**\n**Te ridică.**"
         ]
       }
     },
@@ -1265,6 +1322,13 @@
           "Gröna flaggor skriker inte.\nDe dyker upp varje dag.",
           "**Hitta henne. Var sedan också hennes gröna flagga.**"
         ]
+      },
+      "ro": {
+        "titre": "Regula din spatele tuturor",
+        "paragraphes": [
+          "Semnele verzi nu strigă.\nApar în fiecare zi.",
+          "**Găsește-o. Apoi fii și tu semnul ei verde.**"
+        ]
       }
     },
     {
@@ -1362,6 +1426,11 @@
         "gras": "Följ mig",
         "milieu": " så att du inte missar",
         "suite": "vad som kommer härnäst."
+      },
+      "ro": {
+        "gras": "Urmărește-mă",
+        "milieu": " ca să nu ratezi",
+        "suite": "ce urmează."
       }
     }
   ]

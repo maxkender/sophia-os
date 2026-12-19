@@ -1,0 +1,464 @@
+{
+ "id": "ps-048",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@helidoe/photo/7573442529585138966",
+  "vues": 14000,
+  "publie_le": "2025-11-16",
+  "accroche": "interesting journal prompts"
+ },
+ "titre": {
+  "en": "interesting journal prompts",
+  "hu": "érdekes naplóírási ötletek",
+  "sr": "zanimljive teme za dnevnik",
+  "it": "spunti interessanti per il diario",
+  "ro": "idei interesante pentru jurnal",
+  "pt-BR": "ideias interessantes para o diário",
+  "tr": "ilginç günlük soruları"
+ },
+ "legendes": {
+  "en": "save this for your next journaling session\n\n#journalprompts #writing #diary",
+  "hu": "mentsd el a következő naplóíráshoz\n\n#naplóírás #írás #napló",
+  "sr": "sačuvaj ovo za sledeće pisanje dnevnika\n\n#dnevnik #pisanje #temezadnevnik",
+  "it": "salvalo per la prossima volta che scrivi nel diario\n\n#spuntidiario #scrittura #diario",
+  "ro": "salvează asta pentru următoarea zi de jurnal\n\n#jurnal #scris #ideipentrujurnal",
+  "pt-BR": "salve para a próxima vez que for escrever no diário\n\n#diario #escrita #ideiasparadiario",
+  "tr": "bir sonraki günlük yazışın için kaydet\n\n#günlük #yazmak #günlüksoruları"
+ },
+ "musique": {
+  "titre": "Roseblood (sa musique)",
+  "url": "https://www.tiktok.com/music/roseblood-275232834083041280"
+ },
+ "images": {
+  "images/source/7570296051882593558/1.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 1
+  },
+  "images/fond/couverture-oct8.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 1
+  },
+  "images/source/7556716656752397590/2.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 2
+  },
+  "images/fond/livres.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 2
+  },
+  "images/source/7558113111946038551/3.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 3
+  },
+  "images/fond/baroque.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  },
+  "images/source/7560793699752348950/2.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 2
+  },
+  "images/source/7556716656752397590/4.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 4
+  },
+  "images/source/7558113111946038551/4.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 4
+  },
+  "images/source/7560793699752348950/3.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 3
+  }
+ },
+ "notes": "Remake de son post du 16/11/2025 (14 k vues, « interesting journal prompts »), de la liste des posts prouvés. Ses deux photos (des carnets illustrés de tableaux, sa page manuscrite) ne se nettoient pas sans IA : sa couverture devient celle du 8/11 et sa liste de onze questions est posée sur ses fonds propres, deux questions par slide, sans « which movies/books would you like to live in? ». La slide Sophia est placée au milieu de sa liste (5e sur 7), jamais la dernière. SANS IA : ses vieux livres du 2/10 et du 13/10, son salon baroque.",
+ "slides": [
+  {
+   "image": "images/source/7570296051882593558/1.jpg",
+   "fond": "images/fond/couverture-oct8.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      150,
+      925,
+      790,
+      180
+     ]
+    },
+    {
+     "id": "marque",
+     "type": "flou",
+     "box": [
+      995,
+      95,
+      85,
+      115
+     ]
+    },
+    {
+     "id": "enseigne",
+     "type": "flou",
+     "box": [
+      855,
+      115,
+      70,
+      60
+     ]
+    },
+    {
+     "id": "eleves",
+     "type": "flou",
+     "box": [
+      120,
+      1810,
+      200,
+      110
+     ]
+    }
+   ],
+   "en": {
+    "c": "interesting\njournal prompts"
+   },
+   "hu": {
+    "c": "érdekes\nnaplóírási ötletek"
+   },
+   "sr": {
+    "c": "zanimljive teme\nza dnevnik"
+   },
+   "it": {
+    "c": "spunti interessanti\nper il diario"
+   },
+   "ro": {
+    "c": "idei interesante\npentru jurnal"
+   },
+   "pt-BR": {
+    "c": "ideias interessantes\npara o diário"
+   },
+   "tr": {
+    "c": "ilginç\ngünlük soruları"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/2.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      520
+     ]
+    }
+   ],
+   "en": {
+    "d": "analyse your favourite songs\n\nwrite about your favourite memory you experienced alone"
+   },
+   "hu": {
+    "d": "elemezd a kedvenc dalaidat\n\nírj a kedvenc emlékedről, amit egyedül éltél át"
+   },
+   "sr": {
+    "d": "analiziraj svoje omiljene pesme\n\npiši o svojoj omiljenoj uspomeni koju si doživela sama"
+   },
+   "it": {
+    "d": "analizza le tue canzoni preferite\n\nscrivi del tuo ricordo preferito vissuto da sola"
+   },
+   "ro": {
+    "d": "analizează-ți melodiile preferate\n\nscrie despre amintirea ta preferată trăită singură"
+   },
+   "pt-BR": {
+    "d": "analise suas músicas favoritas\n\nescreva sobre a sua lembrança favorita vivida sozinha"
+   },
+   "tr": {
+    "d": "en sevdiğin şarkıları çözümle\n\ntek başına yaşadığın en sevdiğin anıyı yaz"
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/3.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      520
+     ]
+    }
+   ],
+   "en": {
+    "d": "if money weren't an issue, what would your ideal day look like?\n\nlist very specific, beautiful things found in nature"
+   },
+   "hu": {
+    "d": "ha a pénz nem számítana, milyen lenne az ideális napod?\n\nsorolj fel nagyon konkrét, gyönyörű dolgokat a természetből"
+   },
+   "sr": {
+    "d": "da novac nije problem, kako bi izgledao tvoj idealan dan?\n\nnabroj vrlo konkretne, lepe stvari iz prirode"
+   },
+   "it": {
+    "d": "se i soldi non fossero un problema, come sarebbe la tua giornata ideale?\n\nelenca cose belle e molto precise che si trovano in natura"
+   },
+   "ro": {
+    "d": "dacă banii n-ar conta, cum ar arăta ziua ta ideală?\n\nfă o listă cu lucruri foarte precise și frumoase din natură"
+   },
+   "pt-BR": {
+    "d": "se dinheiro não fosse problema, como seria o seu dia ideal?\n\nliste coisas bem específicas e lindas da natureza"
+   },
+   "tr": {
+    "d": "para sorun olmasaydı ideal günün nasıl olurdu?\n\ndoğada bulunan çok belirli, güzel şeyleri listele"
+   }
+  },
+  {
+   "image": "images/source/7560793699752348950/2.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      520,
+      880,
+      720
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      560,
+      840,
+      520
+     ]
+    }
+   ],
+   "en": {
+    "d": "quotes you remember by heart\n\nwrite a list of pretty names"
+   },
+   "hu": {
+    "d": "idézetek, amelyeket fejből tudsz\n\nírj egy listát szép nevekből"
+   },
+   "sr": {
+    "d": "citati koje znaš napamet\n\nnapiši spisak lepih imena"
+   },
+   "it": {
+    "d": "citazioni che ricordi a memoria\n\nscrivi una lista di nomi belli"
+   },
+   "ro": {
+    "d": "citate pe care le știi pe de rost\n\nscrie o listă de nume frumoase"
+   },
+   "pt-BR": {
+    "d": "citações que você sabe de cor\n\nescreva uma lista de nomes bonitos"
+   },
+   "tr": {
+    "d": "ezbere bildiğin alıntılar\n\ngüzel isimlerden bir liste yaz"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/4.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      455,
+      525,
+      170,
+      170
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "write about what you learned today",
+    "d": "I use the Sophia app: short lessons written by teachers (history, philosophy, science), with a quiz after each one. Ten minutes a day."
+   },
+   "hu": {
+    "t": "írj arról, amit ma tanultál",
+    "d": "A Sophia alkalmazást használom: tanárok által írt rövid leckék (történelem, filozófia, tudomány), mindegyik után egy kvízzel. Napi tíz perc."
+   },
+   "sr": {
+    "t": "piši o onome što si danas naučila",
+    "d": "Koristim aplikaciju Sophia: kratke lekcije koje su napisali nastavnici (istorija, filozofija, nauka), sa kvizom posle svake. Deset minuta dnevno."
+   },
+   "it": {
+    "t": "scrivi di ciò che hai imparato oggi",
+    "d": "Uso l'app Sophia: brevi lezioni scritte da insegnanti (storia, filosofia, scienze), con un quiz dopo ognuna. Dieci minuti al giorno."
+   },
+   "ro": {
+    "t": "scrie despre ce ai învățat azi",
+    "d": "Folosesc aplicația Sophia: lecții scurte scrise de profesori (istorie, filozofie, științe), cu un test scurt după fiecare. Zece minute pe zi."
+   },
+   "pt-BR": {
+    "t": "escreva sobre o que você aprendeu hoje",
+    "d": "Eu uso o app Sophia: aulas curtas escritas por professores (história, filosofia, ciências), com um quiz depois de cada uma. Dez minutos por dia."
+   },
+   "tr": {
+    "t": "bugün öğrendiğin şeyi yaz",
+    "d": "Sophia uygulamasını kullanıyorum: öğretmenlerin yazdığı kısa dersler (tarih, felsefe, bilim) ve her birinin ardından kısa bir test. Günde on dakika."
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/4.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      520
+     ]
+    }
+   ],
+   "en": {
+    "d": "what do you believe in?\n\nwrite about the most vivid dream you've had"
+   },
+   "hu": {
+    "d": "miben hiszel?\n\nírj a legélénkebb álmodról"
+   },
+   "sr": {
+    "d": "u šta veruješ?\n\npiši o najživljem snu koji si sanjala"
+   },
+   "it": {
+    "d": "in cosa credi?\n\nscrivi del sogno più vivido che hai fatto"
+   },
+   "ro": {
+    "d": "în ce crezi?\n\nscrie despre cel mai viu vis pe care l-ai avut"
+   },
+   "pt-BR": {
+    "d": "em que você acredita?\n\nescreva sobre o sonho mais vívido que você já teve"
+   },
+   "tr": {
+    "d": "neye inanıyorsun?\n\ngördüğün en canlı rüyayı yaz"
+   }
+  },
+  {
+   "image": "images/source/7560793699752348950/3.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      520,
+      880,
+      720
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      560,
+      840,
+      520
+     ]
+    }
+   ],
+   "en": {
+    "d": "things you notice that other people don't\n\nare you where you need to be right now?"
+   },
+   "hu": {
+    "d": "amit te észreveszel, mások viszont nem\n\nott vagy most, ahol lenned kell?"
+   },
+   "sr": {
+    "d": "stvari koje primećuješ, a drugi ne\n\nda li si sada tamo gde treba da budeš?"
+   },
+   "it": {
+    "d": "cose che noti e gli altri no\n\nsei dove dovresti essere, adesso?"
+   },
+   "ro": {
+    "d": "lucruri pe care le observi și alții nu\n\nești acum acolo unde trebuie să fii?"
+   },
+   "pt-BR": {
+    "d": "coisas que você nota e os outros não\n\nvocê está onde precisa estar agora?"
+   },
+   "tr": {
+    "d": "başkalarının fark etmediği, senin fark ettiğin şeyler\n\nşu an olman gereken yerde misin?"
+   }
+  }
+ ]
+}

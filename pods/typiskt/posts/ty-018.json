@@ -1,0 +1,725 @@
+{
+ "id": "ty-018",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@typisktadhd/photo/7468804995488419074",
+  "vues": 74700,
+  "publie_le": "2025-02-07",
+  "accroche": "ADHD vs ICKE-ADHD Hemma"
+ },
+ "titre": {
+  "sv": "ADHD vs icke-ADHD hemma",
+  "en": "ADHD vs non-ADHD at home",
+  "hu": "ADHD vs nem ADHD otthon",
+  "tr": "Evde DEHB vs DEHB'siz",
+  "sr": "ADHD vs bez ADHD kod kuće",
+  "it": "ADHD vs non ADHD a casa",
+  "pt-BR": "TDAH vs sem TDAH em casa"
+ },
+ "legendes": {
+  "sv": "ADHD vs icke-ADHD hemma! 🌟🏠 #adhd #adhdawareness #adhdproblems #adhdsvenska",
+  "en": "ADHD vs non-ADHD at home! 🌟🏠 #adhd #adhdawareness #adhdproblems #fyp",
+  "hu": "ADHD vs nem ADHD otthon! 🌟🏠 #adhd #adhdcheck #fyp #magyar",
+  "tr": "Evde DEHB vs DEHB'siz! 🌟🏠 #dehb #adhd #keşfet #fyp",
+  "sr": "ADHD vs bez ADHD kod kuće! 🌟🏠 #adhd #adhdcheck #fyp #srbija",
+  "it": "ADHD vs non ADHD a casa! 🌟🏠 #adhd #adhdcheck #perte #fyp",
+  "pt-BR": "TDAH vs sem TDAH em casa! 🌟🏠 #tdah #adhd #fyp #paravoce"
+ },
+ "musique": {
+  "titre": "hotline bling",
+  "url": "https://www.tiktok.com/music/hotline-bling-7214235640157637381"
+ },
+ "notes": "Son post du 07/02/2025 (75 k), en 1080 × 1920 : couverture « ADHD vs ICKE-ADHD / Hemma » (comme ty-005), 3 slides « titre souligné, pastilles, deux colonnes », son « @typisktadhd » effacé. « TikTok » (slide 4, à droite) remplacé par « mobilen » (une autre appli nommée). Sa slide bleu clair « … Finns i bion! » devient la slide Artura (comme ty-008).",
+ "images": {
+  "images/source/7468804995488419074/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7468804995488419074",
+   "slide": 1
+  },
+  "images/source/7468804995488419074/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7468804995488419074",
+   "slide": 2
+  },
+  "images/source/7468804995488419074/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7468804995488419074",
+   "slide": 3
+  },
+  "images/source/7468804995488419074/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7468804995488419074",
+   "slide": 4
+  },
+  "images/source/7468804995488419074/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7468804995488419074",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7468804995488419074/1.jpg",
+   "blocs": [
+    {
+     "id": "a",
+     "taille": 157,
+     "pas": 157,
+     "couleur": "#6a959c",
+     "cx": 551,
+     "largeur": 700,
+     "base": 381,
+     "ancre": "haut",
+     "min": 230,
+     "max": 420,
+     "zone": [
+      320,
+      228,
+      470,
+      168
+     ],
+     "police": "main",
+     "garder": "ADHD"
+    },
+    {
+     "id": "n",
+     "taille": 129,
+     "pas": 129,
+     "couleur": "#6a959c",
+     "cx": 565,
+     "largeur": 900,
+     "base": 676,
+     "ancre": "haut",
+     "min": 540,
+     "max": 712,
+     "zone": [
+      200,
+      550,
+      760,
+      140
+     ],
+     "police": "main",
+     "garder": "ICKE-ADHD"
+    },
+    {
+     "id": "s",
+     "taille": 124,
+     "pas": 124,
+     "couleur": "#6a969e",
+     "cx": 551,
+     "largeur": 900,
+     "base": 834,
+     "ancre": "haut",
+     "min": 720,
+     "max": 900,
+     "zone": [
+      280,
+      735,
+      540,
+      130
+     ],
+     "souligne": [
+      5,
+      12
+     ],
+     "garder": "Hemma"
+    }
+   ],
+   "sv": {
+    "a": "ADHD",
+    "n": "ICKE-ADHD",
+    "s": "Hemma"
+   },
+   "en": {
+    "a": "ADHD",
+    "n": "NON-ADHD",
+    "s": "At home"
+   },
+   "hu": {
+    "a": "ADHD",
+    "n": "NEM ADHD",
+    "s": "Otthon"
+   },
+   "tr": {
+    "a": "DEHB",
+    "n": "DEHB'SİZ",
+    "s": "Evde"
+   },
+   "sr": {
+    "a": "ADHD",
+    "n": "BEZ ADHD",
+    "s": "Kod kuće"
+   },
+   "it": {
+    "a": "ADHD",
+    "n": "NON ADHD",
+    "s": "A casa"
+   },
+   "pt-BR": {
+    "a": "TDAH",
+    "n": "SEM TDAH",
+    "s": "Em casa"
+   }
+  },
+  {
+   "image": "images/source/7468804995488419074/2.jpg",
+   "effacer": [
+    [
+     118,
+     1530,
+     420,
+     92
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "h",
+     "taille": 80,
+     "pas": 112,
+     "couleur": "#fefcf7",
+     "cx": 549,
+     "largeur": 860,
+     "base": 292,
+     "ancre": "haut",
+     "min": 140,
+     "max": 390,
+     "zone": [
+      100,
+      215,
+      880,
+      105
+     ],
+     "souligne": [
+      3,
+      8
+     ]
+    },
+    {
+     "id": "a",
+     "taille": 57,
+     "pas": 57,
+     "couleur": "#121212",
+     "cx": 344,
+     "largeur": 320,
+     "base": 488,
+     "ancre": "haut",
+     "min": 415,
+     "max": 500,
+     "zone": [
+      180,
+      425,
+      325,
+      70
+     ],
+     "police": "main",
+     "garder": "ICKE-ADHD"
+    },
+    {
+     "id": "b",
+     "taille": 65,
+     "pas": 65,
+     "couleur": "#121212",
+     "cx": 797,
+     "largeur": 300,
+     "base": 485,
+     "ancre": "haut",
+     "min": 415,
+     "max": 500,
+     "zone": [
+      630,
+      422,
+      330,
+      76
+     ],
+     "police": "main",
+     "garder": "ADHD"
+    },
+    {
+     "id": "l",
+     "taille": 50.5,
+     "pas": 70,
+     "couleur": "#fdfbf3",
+     "cx": 335,
+     "largeur": 380,
+     "base": 642,
+     "ancre": "haut",
+     "min": 540,
+     "max": 945,
+     "zone": [
+      50,
+      556,
+      495,
+      378
+     ]
+    },
+    {
+     "id": "r",
+     "taille": 50.5,
+     "pas": 70.5,
+     "couleur": "#fdfbf3",
+     "cx": 758,
+     "largeur": 440,
+     "base": 659,
+     "ancre": "haut",
+     "min": 540,
+     "max": 960,
+     "zone": [
+      548,
+      556,
+      482,
+      387
+     ]
+    }
+   ],
+   "sv": {
+    "h": "Att gå och lägga sig",
+    "a": "ICKE-ADHD",
+    "b": "ADHD",
+    "l": "Stänger av skärmen och brukar gå och lägga sig som vanligt.",
+    "r": "\"ska bara kolla en grej\" men fastnar två timmar senare och är fortfarande vaken."
+   },
+   "en": {
+    "h": "Going to bed",
+    "a": "NON-ADHD",
+    "b": "ADHD",
+    "l": "Turns off the screen and goes to bed as usual.",
+    "r": "\"just gonna check one thing\" but gets stuck and is still awake two hours later."
+   },
+   "hu": {
+    "h": "Lefekvés",
+    "a": "NEM ADHD",
+    "b": "ADHD",
+    "l": "Kikapcsolja a képernyőt, és a szokásos időben lefekszik.",
+    "r": "„csak megnézek egy dolgot” – de ott ragad, és két óra múlva is ébren van."
+   },
+   "tr": {
+    "h": "Yatmak",
+    "a": "DEHB'SİZ",
+    "b": "DEHB",
+    "l": "Ekranı kapatıp her zamanki gibi yatar.",
+    "r": "\"sadece bir şeye bakacağım\" der ama takılır, iki saat sonra hâlâ uyanıktır."
+   },
+   "sr": {
+    "h": "Odlazak na spavanje",
+    "a": "BEZ ADHD",
+    "b": "ADHD",
+    "l": "Ugasi ekran i legne kao i obično.",
+    "r": "„samo da proverim nešto” ali se zaglavi i dva sata kasnije je i dalje budan."
+   },
+   "it": {
+    "h": "Andare a letto",
+    "a": "NON ADHD",
+    "b": "ADHD",
+    "l": "Spegne lo schermo e va a letto come al solito.",
+    "r": "\"controllo solo una cosa\" ma si blocca e due ore dopo è ancora sveglio."
+   },
+   "pt-BR": {
+    "h": "Ir dormir",
+    "a": "SEM TDAH",
+    "b": "TDAH",
+    "l": "Desliga a tela e vai dormir como sempre.",
+    "r": "\"só vou ver uma coisa\" mas fica preso e duas horas depois ainda está acordado."
+   }
+  },
+  {
+   "image": "images/source/7468804995488419074/3.jpg",
+   "effacer": [
+    [
+     118,
+     1530,
+     420,
+     92
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "h",
+     "taille": 80,
+     "pas": 112,
+     "couleur": "#fefcf7",
+     "cx": 549,
+     "largeur": 860,
+     "base": 228,
+     "ancre": "haut",
+     "min": 140,
+     "max": 390,
+     "zone": [
+      100,
+      150,
+      880,
+      215
+     ],
+     "souligne": [
+      3,
+      8
+     ]
+    },
+    {
+     "id": "a",
+     "taille": 57,
+     "pas": 57,
+     "couleur": "#121212",
+     "cx": 344,
+     "largeur": 320,
+     "base": 488,
+     "ancre": "haut",
+     "min": 415,
+     "max": 500,
+     "zone": [
+      180,
+      425,
+      325,
+      70
+     ],
+     "police": "main",
+     "garder": "ICKE-ADHD"
+    },
+    {
+     "id": "b",
+     "taille": 65,
+     "pas": 65,
+     "couleur": "#121212",
+     "cx": 797,
+     "largeur": 300,
+     "base": 485,
+     "ancre": "haut",
+     "min": 415,
+     "max": 500,
+     "zone": [
+      630,
+      422,
+      330,
+      76
+     ],
+     "police": "main",
+     "garder": "ADHD"
+    },
+    {
+     "id": "l",
+     "taille": 50.5,
+     "pas": 70,
+     "couleur": "#fdfbf3",
+     "cx": 324,
+     "largeur": 396,
+     "base": 623,
+     "ancre": "haut",
+     "min": 540,
+     "max": 975,
+     "zone": [
+      50,
+      556,
+      495,
+      378
+     ]
+    },
+    {
+     "id": "r",
+     "taille": 50.5,
+     "pas": 70,
+     "couleur": "#fdfbf3",
+     "cx": 767,
+     "largeur": 405,
+     "base": 623,
+     "ancre": "haut",
+     "min": 540,
+     "max": 975,
+     "zone": [
+      548,
+      556,
+      482,
+      387
+     ]
+    }
+   ],
+   "sv": {
+    "h": "Att svara på meddelanden",
+    "a": "ICKE-ADHD",
+    "b": "ADHD",
+    "l": "Svarar ofta direkt eller inom en rimlig tid utan problem.",
+    "r": "Läser och tänker \"svarar sen\", men glömmer bort det i dagar eller veckor."
+   },
+   "en": {
+    "h": "Replying to messages",
+    "a": "NON-ADHD",
+    "b": "ADHD",
+    "l": "Often replies right away or within a reasonable time, no problem.",
+    "r": "Reads it and thinks \"I'll reply later\", but forgets for days or weeks."
+   },
+   "hu": {
+    "h": "Üzenetekre válaszolni",
+    "a": "NEM ADHD",
+    "b": "ADHD",
+    "l": "Általában azonnal vagy hamar válaszol, gond nélkül.",
+    "r": "Elolvassa, és azt gondolja: „majd válaszolok”, aztán napokig vagy hetekig elfelejti."
+   },
+   "tr": {
+    "h": "Mesajlara cevap vermek",
+    "a": "DEHB'SİZ",
+    "b": "DEHB",
+    "l": "Genelde hemen ya da makul bir sürede sorunsuz cevap verir.",
+    "r": "Okur ve \"sonra cevap veririm\" der ama günlerce, haftalarca unutur."
+   },
+   "sr": {
+    "h": "Odgovaranje na poruke",
+    "a": "BEZ ADHD",
+    "b": "ADHD",
+    "l": "Obično odgovori odmah ili u razumnom roku, bez problema.",
+    "r": "Pročita i pomisli „odgovoriću kasnije”, ali zaboravi danima ili nedeljama."
+   },
+   "it": {
+    "h": "Rispondere ai messaggi",
+    "a": "NON ADHD",
+    "b": "ADHD",
+    "l": "Di solito risponde subito o in tempi ragionevoli, senza problemi.",
+    "r": "Legge e pensa \"rispondo dopo\", ma se ne dimentica per giorni o settimane."
+   },
+   "pt-BR": {
+    "h": "Responder mensagens",
+    "a": "SEM TDAH",
+    "b": "TDAH",
+    "l": "Costuma responder na hora ou num tempo razoável, sem problema.",
+    "r": "Lê e pensa \"respondo depois\", mas esquece por dias ou semanas."
+   }
+  },
+  {
+   "image": "images/source/7468804995488419074/4.jpg",
+   "effacer": [
+    [
+     118,
+     1530,
+     420,
+     92
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "h",
+     "taille": 80,
+     "pas": 112,
+     "couleur": "#fefcf7",
+     "cx": 549,
+     "largeur": 860,
+     "base": 292,
+     "ancre": "haut",
+     "min": 140,
+     "max": 390,
+     "zone": [
+      100,
+      215,
+      880,
+      105
+     ],
+     "souligne": [
+      3,
+      8
+     ]
+    },
+    {
+     "id": "a",
+     "taille": 57,
+     "pas": 57,
+     "couleur": "#121212",
+     "cx": 344,
+     "largeur": 320,
+     "base": 488,
+     "ancre": "haut",
+     "min": 415,
+     "max": 500,
+     "zone": [
+      180,
+      425,
+      325,
+      70
+     ],
+     "police": "main",
+     "garder": "ICKE-ADHD"
+    },
+    {
+     "id": "b",
+     "taille": 65,
+     "pas": 65,
+     "couleur": "#121212",
+     "cx": 797,
+     "largeur": 300,
+     "base": 485,
+     "ancre": "haut",
+     "min": 415,
+     "max": 500,
+     "zone": [
+      630,
+      422,
+      330,
+      76
+     ],
+     "police": "main",
+     "garder": "ADHD"
+    },
+    {
+     "id": "l",
+     "taille": 50.5,
+     "pas": 70,
+     "couleur": "#fdfbf3",
+     "cx": 324,
+     "largeur": 420,
+     "base": 611,
+     "ancre": "haut",
+     "min": 540,
+     "max": 925,
+     "zone": [
+      50,
+      556,
+      495,
+      371
+     ]
+    },
+    {
+     "id": "r",
+     "taille": 50.5,
+     "pas": 70,
+     "couleur": "#fdfbf3",
+     "cx": 765,
+     "largeur": 410,
+     "base": 612,
+     "ancre": "haut",
+     "min": 540,
+     "max": 935,
+     "zone": [
+      548,
+      556,
+      482,
+      381
+     ]
+    }
+   ],
+   "sv": {
+    "h": "Matlagning",
+    "a": "ICKE-ADHD",
+    "b": "ADHD",
+    "l": "Håller koll på allt och avslutar matlagningen utan problem.",
+    "r": "Börjar laga mat men fastnar på mobilen så att maten aldrig blir klar."
+   },
+   "en": {
+    "h": "Cooking",
+    "a": "NON-ADHD",
+    "b": "ADHD",
+    "l": "Keeps track of everything and finishes cooking without a problem.",
+    "r": "Starts cooking but gets stuck on the phone, so the food never gets done."
+   },
+   "hu": {
+    "h": "Főzés",
+    "a": "NEM ADHD",
+    "b": "ADHD",
+    "l": "Mindenre figyel, és gond nélkül befejezi a főzést.",
+    "r": "Elkezd főzni, de a telefonján ragad, így az étel sosem készül el."
+   },
+   "tr": {
+    "h": "Yemek yapmak",
+    "a": "DEHB'SİZ",
+    "b": "DEHB",
+    "l": "Her şeyi takip eder ve yemeği sorunsuz bitirir.",
+    "r": "Yemek yapmaya başlar ama telefona dalar, yemek hiç bitmez."
+   },
+   "sr": {
+    "h": "Kuvanje",
+    "a": "BEZ ADHD",
+    "b": "ADHD",
+    "l": "Prati sve i bez problema završi kuvanje.",
+    "r": "Počne da kuva, ali se zaglavi na telefonu, pa jelo nikad ne bude gotovo."
+   },
+   "it": {
+    "h": "Cucinare",
+    "a": "NON ADHD",
+    "b": "ADHD",
+    "l": "Tiene tutto sotto controllo e finisce di cucinare senza problemi.",
+    "r": "Inizia a cucinare ma si incastra sul telefono, così il cibo non è mai pronto."
+   },
+   "pt-BR": {
+    "h": "Cozinhar",
+    "a": "SEM TDAH",
+    "b": "TDAH",
+    "l": "Acompanha tudo e termina de cozinhar sem problema.",
+    "r": "Começa a cozinhar, mas fica preso no celular e a comida nunca fica pronta."
+   }
+  },
+  {
+   "image": "images/source/7468804995488419074/5.jpg",
+   "app": true,
+   "logo": {
+    "x": 18,
+    "y": 1330,
+    "taille": 200
+   },
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 126,
+     "pas": 170,
+     "couleur": "#f7fdfd",
+     "cx": 525,
+     "largeur": 900,
+     "base": 373,
+     "ancre": "haut",
+     "min": 240,
+     "max": 600,
+     "zone": [
+      80,
+      265,
+      920,
+      310
+     ],
+     "souligne": [
+      3,
+      14
+     ]
+    },
+    {
+     "id": "x",
+     "taille": 73,
+     "pas": 96,
+     "couleur": "#f8fdfe",
+     "cx": 523,
+     "largeur": 960,
+     "base": 700,
+     "ancre": "haut",
+     "min": 625,
+     "max": 1132,
+     "zone": [
+      60,
+      630,
+      960,
+      395
+     ],
+     "accent": "#024eaa"
+    }
+   ],
+   "sv": {
+    "t": "Det som hjälpte mig",
+    "x": "Att lära mig om *konst* hjälpte mig att minska min *ångest*. Jag använder appen *Artura*: varje dag en målning och dess historia."
+   },
+   "en": {
+    "t": "What helped me",
+    "x": "Learning about *art* helped me reduce my *anxiety*. I use the *Artura* app: one painting and its story a day."
+   },
+   "hu": {
+    "t": "Ami nekem segített",
+    "x": "A *művészetről* tanulni segített csökkenteni a *szorongásomat*. Az *Artura* appot használom: minden nap egy festmény és a története."
+   },
+   "tr": {
+    "t": "Bana iyi gelen şey",
+    "x": "*Sanat* hakkında öğrenmek *kaygımı* azaltmama yardımcı oldu. *Artura* uygulamasını kullanıyorum: her gün bir tablo ve hikâyesi."
+   },
+   "sr": {
+    "t": "Šta mi je pomoglo",
+    "x": "Učenje o *umetnosti* mi je pomoglo da smanjim *anksioznost*. Koristim aplikaciju *Artura*: jedna slika i njena priča svaki dan."
+   },
+   "it": {
+    "t": "Cosa mi ha aiutato",
+    "x": "Imparare a conoscere l'*arte* mi ha aiutato a ridurre la mia *ansia*. Uso l'app *Artura*: ogni giorno un dipinto e la sua storia."
+   },
+   "pt-BR": {
+    "t": "O que me ajudou",
+    "x": "Aprender sobre *arte* me ajudou a diminuir minha *ansiedade*. Uso o app *Artura*: uma pintura e a história dela por dia."
+   }
+  }
+ ]
+}

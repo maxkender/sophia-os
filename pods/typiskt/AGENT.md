@@ -184,6 +184,10 @@ plus long, avant de livrer.
    (`7454524945637346582`, 9:16, la nuit heure par heure), ty-014
    (`7516471251846614294`) et ty-015 (`7448239187570003222`, ADHD vs icke-ADHD
    9:16, pastilles sans bord).
+   Le 19/12 : ty-016 (`7643565539167669526`), ty-017 (`7523953799677906198`),
+   ty-018 (`7468804995488419074`, 9:16 « titre souligné, pastilles, colonnes »,
+   « TikTok » remplacé par « mobilen ») et ty-019 (`7430467840756501793`, 9:16,
+   couverture bleu foncé). Un mot trop long pour une colonne : reformule.
    Puis la liste de `npm run boite`. Un post sans sa slide
    de pub en dernier : ajoute la slide Artura à la fin, sur le modèle de sa
    slide bleue d'un autre post (sa provenance dans `images`). Jamais deux

@@ -1,0 +1,315 @@
+{
+  "id": "ak-032",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@arkutstudios/photo/7707463701653130509",
+    "vues": 68800,
+    "publie_le": "2026-11-13",
+    "accroche": "dream out loud"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@arkutstudios/photo/7707463701653130509",
+  "titre": {
+    "en": "dream out loud",
+    "sr": "sanjaj naglas",
+    "hu": "álmodj hangosan",
+    "it": "sogna ad alta voce",
+    "pt-BR": "sonhe alto",
+    "ro": "visează cu voce tare",
+    "el": "ονειρέψου δυνατά"
+  },
+  "legendes": {
+    "en": "#niche #targetaudience #moodboard #ferrari #yacht",
+    "sr": "#niche #targetaudience #moodboard #ferrari #yacht",
+    "hu": "#niche #targetaudience #moodboard #ferrari #yacht",
+    "it": "#niche #targetaudience #moodboard #ferrari #yacht",
+    "pt-BR": "#niche #targetaudience #moodboard #ferrari #yacht",
+    "ro": "#niche #targetaudience #moodboard #ferrari #yacht",
+    "el": "#niche #targetaudience #moodboard #ferrari #yacht"
+  },
+  "musique": {
+    "titre": "Personal",
+    "url": "https://www.tiktok.com/music/personal-7434089885411952657"
+  },
+  "images": {
+    "images/source/7707463701653130509/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7707463701653130509",
+      "slide": 1
+    },
+    "images/source/7707463701653130509/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7707463701653130509",
+      "slide": 2
+    },
+    "images/source/7707463701653130509/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7707463701653130509",
+      "slide": 3
+    },
+    "images/source/7707463701653130509/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7707463701653130509",
+      "slide": 4
+    },
+    "images/source/7707463701653130509/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7707463701653130509",
+      "slide": 5
+    },
+    "images/source/7707463701653130509/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7707463701653130509",
+      "slide": 6
+    },
+    "images/source/7707463701653130509/7.jpg": {
+      "source": "sa slide 7",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7707463701653130509",
+      "slide": 7
+    },
+    "images/source/7707463701653130509/8.jpg": {
+      "source": "sa slide 8",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7707463701653130509",
+      "slide": 8
+    },
+    "images/source/7707463701653130509/9.jpg": {
+      "source": "sa slide 9",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7707463701653130509",
+      "slide": 9
+    },
+    "images/tableaux/seurat-grande-jatte-study.jpg": {
+      "source": "Study for \"A Sunday on La Grande Jatte\", Georges Seurat (1884), The Met, domaine public",
+      "met": "https://www.metmuseum.org/art/collection/search/437658"
+    }
+  },
+  "notes": "Remake de son post à 69 k vues (13/11), ses 9 slides au pixel près. Sa carte (slide 1, « TRUST YOUR GUT » au pinceau rouge sur un halo cyan) : ses lettres retirées sans IA (masque par la teinte) et réécrites en Mynerve capitales rouges épaissies. Sa carte violette (slide 5) : couverte d'un aplat de son violet et réécrite en Inter gras à sa couleur. Sa slide 3 (une villa la nuit) devient la slide Artura : l'étude pour « Un dimanche à la Grande Jatte » de Seurat (le Met, domaine public) avec « Dream out loud, in color: Seurat on Artura today. ». Federer en 6 (célébrité permise), ses logos floutés ; le titre du film à l'écran (slide 7) flouté.",
+  "slides": [
+    {
+      "image": "images/source/7707463701653130509/1.jpg",
+      "effacer": {
+        "zone": [
+          0,
+          557,
+          1080,
+          806
+        ],
+        "rouge": true,
+        "saturation": 50,
+        "dilate": 14,
+        "lisser": 22
+      },
+      "texte": {
+        "style": "libre",
+        "police": "Mynerve",
+        "couleur": "#f40707",
+        "alignement": "centre",
+        "taille": 190,
+        "epais": 16,
+        "largeur": 900,
+        "interligne": 0.98,
+        "capitales": true,
+        "textes": {
+          "en": "Trust\nyour gut",
+          "sr": "Veruj\nsvom\nosećaju",
+          "hu": "Hallgass\naz\nösztönödre",
+          "it": "Fidati\ndel tuo\nistinto",
+          "pt-BR": "Confie\nno seu\ninstinto",
+          "ro": "Ascultă-ți\ninstinctul",
+          "el": "Εμπιστέψου\nτο ένστικτο"
+        }
+      },
+      "fond": "images/fond/7707463701653130509/1.jpg"
+    },
+    {
+      "image": "images/source/7707463701653130509/2.jpg"
+    },
+    {
+      "image": "images/source/7707463701653130509/3.jpg",
+      "artura": true,
+      "tableau": {
+        "src": "images/tableaux/seurat-grande-jatte-study.jpg",
+        "cadre": [
+          0.5,
+          0.5,
+          0.92
+        ]
+      },
+      "texte": {
+        "style": "sous-titre",
+        "textes": {
+          "en": "Dream out loud, in color: Seurat on Artura today.",
+          "sr": "Sanjaj naglas, u boji: danas Sera na Arturi.",
+          "hu": "Álmodj hangosan, színesben: ma Seurat az Arturán.",
+          "it": "Sogna ad alta voce, a colori: oggi Seurat su Artura.",
+          "pt-BR": "Sonhe alto, em cores: hoje é Seurat no Artura.",
+          "ro": "Visează cu voce tare, în culori: azi Seurat pe Artura.",
+          "el": "Ονειρέψου δυνατά, με χρώματα: σήμερα Σερά στο Artura."
+        }
+      }
+    },
+    {
+      "image": "images/source/7707463701653130509/4.jpg"
+    },
+    {
+      "image": "images/source/7707463701653130509/5.jpg",
+      "aplat": {
+        "couleur": "#170d26",
+        "zone": [
+          0,
+          557,
+          1080,
+          806
+        ]
+      },
+      "texte": {
+        "style": "libre",
+        "police": "InterGras",
+        "couleur": "#a93e85",
+        "x": 79,
+        "taille": 172,
+        "largeur": 900,
+        "interligne": 1.0,
+        "y": 840,
+        "textes": {
+          "en": "dream out\nloud.",
+          "sr": "sanjaj\nnaglas.",
+          "hu": "álmodj\nhangosan.",
+          "it": "sogna ad\nalta voce.",
+          "pt-BR": "sonhe\nalto.",
+          "ro": "visează cu\nvoce tare.",
+          "el": "ονειρέψου\nδυνατά."
+        }
+      }
+    },
+    {
+      "image": "images/source/7707463701653130509/6.jpg",
+      "flous": [
+        [
+          295,
+          885,
+          75,
+          45
+        ],
+        [
+          295,
+          885,
+          75,
+          45
+        ],
+        [
+          295,
+          885,
+          75,
+          45
+        ],
+        [
+          365,
+          855,
+          55,
+          50
+        ],
+        [
+          365,
+          855,
+          55,
+          50
+        ],
+        [
+          365,
+          855,
+          55,
+          50
+        ],
+        [
+          190,
+          1262,
+          45,
+          35
+        ],
+        [
+          190,
+          1262,
+          45,
+          35
+        ],
+        [
+          455,
+          1040,
+          160,
+          200
+        ],
+        [
+          455,
+          1040,
+          160,
+          200
+        ],
+        [
+          455,
+          1040,
+          160,
+          200
+        ]
+      ]
+    },
+    {
+      "image": "images/source/7707463701653130509/7.jpg",
+      "flous": [
+        [
+          640,
+          880,
+          210,
+          60
+        ],
+        [
+          640,
+          880,
+          210,
+          60
+        ],
+        [
+          640,
+          880,
+          210,
+          60
+        ],
+        [
+          675,
+          982,
+          140,
+          18
+        ],
+        [
+          675,
+          982,
+          140,
+          18
+        ],
+        [
+          615,
+          858,
+          260,
+          85
+        ],
+        [
+          615,
+          858,
+          260,
+          85
+        ],
+        [
+          615,
+          858,
+          260,
+          85
+        ]
+      ]
+    },
+    {
+      "image": "images/source/7707463701653130509/8.jpg"
+    },
+    {
+      "image": "images/source/7707463701653130509/9.jpg"
+    }
+  ]
+}

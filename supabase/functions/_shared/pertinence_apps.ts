@@ -244,12 +244,27 @@ export async function chargerMinimumsPertinence(
 }
 
 /**
- * Éligible au pool de l'application : note d'import ≥ seuil, ou import forcé.
+ * Éligible au pool de l'application.
  *
- * `pertinence` (application + score de pertinence) : hors Sophia, il faut EN
- * PLUS un score ≥ PERTINENCE_MIN_HORS_SOPHIA, import forcé compris — forcer
- * l'import passe outre les vues et la piste, pas le sujet. Sophia, ou appel
- * sans `pertinence` : la règle d'avant, inchangée.
+ * 19/12 (Max) : plus de second seuil de note par application. La seule porte
+ * est la note d'import (pertinence, vues et piste), calculée une fois sur la
+ * meilleure application (`assurerTierImport`). Un contenu entré est servi par
+ * chaque application de ses labels où elle peut se placer : le plancher de
+ * pertinence (`pertinenceSuffisante`, 50), import forcé compris — forcer passe
+ * outre les vues et la piste, pas le sujet.
+ *
+ * Avant, chaque application exigeait EN PLUS sa propre note ≥ seuil. Pour un
+ * même post, vues et piste sont les mêmes d'une application à l'autre : ce
+ * second seuil ne filtrait donc que sur la pertinence, qui ne prédit pas les
+ * gagnants (imports jugés en 75 jours : 34 % de gagnants sous 70 de
+ * pertinence, 29 % à 90 et plus) quand les vues le font (16 % sous 10 k vues,
+ * 43 % au-delà d'un million). Il bloquait des imports valides : les 37 qui
+ * restaient à tester sur classic_girl_run, renotés pour Calyra le 01/12 à
+ * 60,6–62,8 après 63,2–63,6 pour Atala.
+ *
+ * Sophia n'a pas de plancher : sa note la gardait seule, elle la garde, et le
+ * plancher des autres applications suffit aussi. Appel sans `pertinence` :
+ * la règle d'avant (note ≥ seuil, ou import forcé).
  */
 export function eligibiliteDepuisNote(
   note: number,
@@ -257,13 +272,12 @@ export function eligibiliteDepuisNote(
   force: boolean,
   pertinence?: { applicationId: string; score: number; minimum?: number },
 ): boolean {
-  if (
-    pertinence &&
-    !pertinenceSuffisante(pertinence.applicationId, pertinence.score, { minimum: pertinence.minimum, note })
-  ) {
-    return false;
+  const noteSuffit = force || (Number.isFinite(note) && note >= seuil);
+  if (!pertinence) return noteSuffit;
+  if (pertinence.applicationId === ID_SOPHIA) {
+    return noteSuffit || (Number.isFinite(pertinence.score) && pertinence.score >= PERTINENCE_MIN_HORS_SOPHIA);
   }
-  return force || (Number.isFinite(note) && note >= seuil);
+  return pertinenceSuffisante(pertinence.applicationId, pertinence.score, { minimum: pertinence.minimum, note });
 }
 
 /**

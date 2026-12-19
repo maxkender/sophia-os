@@ -532,9 +532,13 @@ Deno.test("plancher hors Sophia : 49 refusé même bien noté, 50 accepté ; tie
   const base = { applicationId: UNSWIPE, note: 80, seuil: 55, forcee: false };
   assertEquals(motifsNonEligible({ ...base, score: PERTINENCE_MIN_HORS_SOPHIA - 1 }), ["pertinence_sous_plancher"]);
   assertEquals(motifsNonEligible({ ...base, score: PERTINENCE_MIN_HORS_SOPHIA }), []);
-  assertEquals(motifsNonEligible({ ...base, score: 80, note: 40 }), ["note_sous_seuil"]);
+  // 19/12 : plus de seuil de note hors Sophia, seul le plancher de pertinence écarte.
+  assertEquals(motifsNonEligible({ ...base, score: 80, note: 40 }), []);
   assertEquals(motifsNonEligible({ ...base, score: 80, note: 40, forcee: true }), []);
-  assertEquals(motifsNonEligible({ ...base, score: 10, note: 40 }), ["pertinence_sous_plancher", "note_sous_seuil"]);
+  assertEquals(motifsNonEligible({ ...base, score: 10, note: 40 }), ["pertinence_sous_plancher"]);
+  const sophia = { ...base, applicationId: ID_SOPHIA };
+  assertEquals(motifsNonEligible({ ...sophia, score: 20, note: 40 }), ["note_sous_seuil"]);
+  assertEquals(motifsNonEligible({ ...sophia, score: 80, note: 40 }), []);
   assertEquals(tierEntree(true, 72), { tier: "A", passages: 4 });
   assertEquals(tierEntree(true, 61), { tier: "B", passages: 2 });
   assertEquals(tierEntree(true, 56), { tier: "C", passages: 1 });

@@ -180,7 +180,7 @@ Deno.test("finalisation sans Sophia : raison de la gagnante, préfixée de son n
   assertEquals(fin, { score: 77, raison: "[Unswipe] scroll" });
 });
 
-Deno.test("éligibilité : note ≥ seuil, ou import forcé", () => {
+Deno.test("éligibilité : sans application, note ≥ seuil ou import forcé ; avec, le plancher de pertinence seul", () => {
   assert(eligibiliteDepuisNote(55, 55, false));
   assert(!eligibiliteDepuisNote(54.99, 55, false));
   assert(eligibiliteDepuisNote(10, 55, true));
@@ -193,12 +193,15 @@ Deno.test("éligibilité : note ≥ seuil, ou import forcé", () => {
   assert(!eligibiliteDepuisNote(10, 55, true, unswipe(10)), "forcé : le plancher tient");
   assert(eligibiliteDepuisNote(10, 55, true, unswipe(60)), "forcé + pertinence suffisante");
   assert(!eligibiliteDepuisNote(80, 55, false, unswipe(Number.NaN)));
-  assert(!eligibiliteDepuisNote(54, 55, false, unswipe(90)), "le seuil de note tient toujours");
-  // Sophia : jamais de plancher — la règle d'avant, à l'identique.
+  // 19/12 : plus de second seuil de note par application, seule la porte d'import décide.
+  assert(eligibiliteDepuisNote(54, 55, false, unswipe(90)), "note sous le seuil, pertinence suffisante");
+  assert(eligibiliteDepuisNote(60.6, 63, false, unswipe(85)), "classic_girl_run renoté pour Calyra");
+  // Sophia : jamais de plancher ; sa note la garde, et une pertinence d'au moins 50 aussi.
   const sophia = (score: number) => ({ applicationId: ID_SOPHIA, score });
   assert(eligibiliteDepuisNote(80, 55, false, sophia(0)));
   assert(eligibiliteDepuisNote(10, 55, true, sophia(0)));
-  assert(!eligibiliteDepuisNote(54, 55, false, sophia(100)));
+  assert(eligibiliteDepuisNote(54, 55, false, sophia(100)), "note sous le seuil, pertinence suffisante");
+  assert(!eligibiliteDepuisNote(54, 55, false, sophia(20)), "note et pertinence trop basses");
   assert(pertinenceSuffisante(ID_SOPHIA, Number.NaN));
   assert(!pertinenceSuffisante(ID_UNSWIPE, 49));
 });
@@ -798,7 +801,9 @@ Deno.test("rattrapage : note la file (plus récents d'abord) sans toucher aux co
   ]);
   const lignes = base.table("contenu_pertinences");
   const neuf = lignes.find((l) => l.contenu_id === "neuf")!;
-  assertEquals([neuf.score, neuf.note, neuf.eligible, neuf.prompt_cle], [90, 45, false, "pertinence_unswipe"]);
+  // 19/12 : note 45 sous le seuil (55), mais le contenu est déjà importé et
+  // l'application peut s'y placer (pertinence 90) : il entre dans son pool.
+  assertEquals([neuf.score, neuf.note, neuf.eligible, neuf.prompt_cle], [90, 45, true, "pertinence_unswipe"]);
   assertStrictEquals(neuf.angles, null);
   // Import forcé : note planchée au seuil (55) comme la note Sophia d'un
   // import forcé — le tier d'entrée (0270) en dépend. Mais pertinence 20 <

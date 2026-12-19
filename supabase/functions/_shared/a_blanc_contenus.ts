@@ -279,7 +279,14 @@ export function motifsNonEligible(args: {
 }): MotifNonEligible[] {
   const motifs: MotifNonEligible[] = [];
   if (!pertinenceSuffisante(args.applicationId, args.score)) motifs.push("pertinence_sous_plancher");
-  if (!args.forcee && !(Number.isFinite(args.note) && args.note >= args.seuil)) motifs.push("note_sous_seuil");
+  // 19/12 : plus de seuil de note par application, sauf Sophia sous le plancher de pertinence.
+  const noteSuffit = args.forcee || (Number.isFinite(args.note) && args.note >= args.seuil);
+  if (
+    args.applicationId === ID_SOPHIA && !noteSuffit &&
+    !(Number.isFinite(args.score) && args.score >= PERTINENCE_MIN_HORS_SOPHIA)
+  ) {
+    motifs.push("note_sous_seuil");
+  }
   return motifs;
 }
 

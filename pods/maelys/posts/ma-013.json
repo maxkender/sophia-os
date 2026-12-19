@@ -19,7 +19,8 @@
     "de": "seltsame gewohnheiten, die eigentlich depression sind",
     "el": "παράξενες συνήθειες που στην πραγματικότητα είναι κατάθλιψη",
     "es-419": "hábitos raros que en realidad son depresión",
-    "tr": "aslında depresyon olan garip alışkanlıklar"
+    "tr": "aslında depresyon olan garip alışkanlıklar",
+    "sk": "zvláštne zvyky, ktoré sú v skutočnosti depresia"
   },
   "legendes": {
     "fr": "courage <3\n\n#santementale #pourtoi",
@@ -33,7 +34,8 @@
     "de": "kopf hoch <3\n\n#mentalegesundheit #fyp",
     "el": "κουράγιο <3\n\n#ψυχικήυγεία #fyp",
     "es-419": "ánimo <3\n\n#saludmental #parati",
-    "tr": "güçlü kal <3\n\n#ruhsağlığı #keşfet"
+    "tr": "güçlü kal <3\n\n#ruhsağlığı #keşfet",
+    "sk": "drž sa <3\n\n#dusevnezdravie #fyp"
   },
   "musique": {
     "titre": "Heart To Heart - Mac DeMarco",
@@ -143,6 +145,9 @@
       },
       "tr": {
         "t": "aslında depresyon olan garip alışkanlıklar"
+      },
+      "sk": {
+        "t": "zvláštne zvyky, ktoré sú v skutočnosti depresia"
       }
     },
     {
@@ -207,6 +212,10 @@
       "tr": {
         "t": "1.postanı ve maillerini\nartık açmamak",
         "c": "mektuplar birikiyor, bildirimler de. _hepsini açmak imkânsız görünüyor_."
+      },
+      "sk": {
+        "t": "1.neotvárať poštu ani maily",
+        "c": "listy sa hromadia, notifikácie tiež. _otvoriť to všetko sa zdá nemožné_."
       }
     },
     {
@@ -271,6 +280,10 @@
       "tr": {
         "t": "2.uyanıkken bile\nyataktan çıkmamak",
         "c": "çoktandır uyanıksın ama _kalkmak_\n_imkânsız geliyor_."
+      },
+      "sk": {
+        "t": "2.zostať v posteli,\naj keď si hore",
+        "c": "si hore už dlho, ale _vstať sa zdá nemožné_."
       }
     },
     {
@@ -335,6 +348,10 @@
       "tr": {
         "t": "3.her gün aynı şeyi yemek",
         "c": "ne yiyeceğini seçmek çok yoruyor, o yüzden _artık düşünmüyorsun bile_."
+      },
+      "sk": {
+        "t": "3.jesť každý deň to isté",
+        "c": "vybrať si jedlo ťa stojí priveľa síl, tak\n_už nepremýšľaš_."
       }
     },
     {
@@ -399,6 +416,10 @@
       "tr": {
         "t": "4.sürekli özür dilemek",
         "c": "_sırf var olarak rahatsız ettiğini_ hissediyorsun."
+      },
+      "sk": {
+        "t": "4.stále sa ospravedlňovať",
+        "c": "máš pocit, že _obťažuješ len tým, že existuješ_."
       }
     },
     {
@@ -469,6 +490,10 @@
       "tr": {
         "t": "5.sevdiğin şeylere artık bir şey hissetmemek",
         "c": "dizilerin ya da müziğin bile _seni_\n_artık etkilemiyor_.\n\nben kafamdan çıkmak için Artura uygulamasını kullanıyorum: sanatı öğrenerek kaygıyı azaltmak için yaratıldı, her seferinde bir tablo. ve _bana_\n_iyi geliyor_."
+      },
+      "sk": {
+        "t": "5.necítiť nič pri tom, čo\nsi milovala",
+        "c": "ani tvoje seriály či hudba _ťa už_\n_nechávajú chladnou_.\n\nja, aby som sa dostala z hlavy, používam aplikáciu Artura: vznikla na to, aby znižovala úzkosť cez učenie o umení, jeden obraz po druhom. a _pomáha mi to_."
       }
     },
     {
@@ -533,6 +558,10 @@
       "tr": {
         "t": "6.zaman algını kaybetmek",
         "c": "günler birbirine karışıyor, _bugün hangi_\n_gün bilmiyorsun_."
+      },
+      "sk": {
+        "t": "6.strácať pojem o čase",
+        "c": "dni sa ti zlievajú, _nevieš, aký je deň_."
       }
     },
     {
@@ -597,6 +626,10 @@
       "tr": {
         "t": "7.refleks olarak\n“iyiyim” demek",
         "c": "çünkü ne hissettiğini anlatmak _çok fazla_\n_enerji ister_."
+      },
+      "sk": {
+        "t": "7.hovoriť „v pohode“\nzo zvyku",
+        "c": "lebo vysvetľovať, čo cítiš, _by stálo_\n_priveľa energie_."
       }
     },
     {
@@ -656,6 +689,9 @@
       },
       "tr": {
         "c": "zor günler için kaydet\nve takip et <3"
+      },
+      "sk": {
+        "c": "ulož si to na ťažké dni\na sleduj ma <3"
       }
     }
   ],

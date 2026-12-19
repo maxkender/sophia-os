@@ -14,7 +14,13 @@
     "sr": "šta tvoja anksioznost pokušava da ti kaže",
     "it": "cosa sta cercando di dirti la tua ansia",
     "pt-BR": "o que a sua ansiedade tá tentando te dizer",
-    "ro": "ce încearcă anxietatea ta să-ți spună"
+    "ro": "ce încearcă anxietatea ta să-ți spună",
+    "cs": "co se ti snaží říct tvoje úzkost",
+    "de": "was deine angst dir sagen will",
+    "el": "τι προσπαθεί να σου πει το άγχος σου",
+    "es-419": "lo que tu ansiedad intenta decirte",
+    "sk": "čo sa ti snaží povedať tvoja úzkosť",
+    "tr": "kaygının sana söylemeye çalıştığı şeyler"
   },
   "legendes": {
     "fr": "courage <3\n\n#santementale #anxiete #pourtoi",
@@ -23,7 +29,13 @@
     "sr": "drži se <3\n\n#mentalnozdravlje #anksioznost #fyp",
     "it": "forza <3\n\n#salutementale #ansia #perte",
     "pt-BR": "força <3\n\n#saudemental #ansiedade #fyp",
-    "ro": "curaj <3\n\n#sanatatemintala #anxietate #fyp"
+    "ro": "curaj <3\n\n#sanatatemintala #anxietate #fyp",
+    "cs": "drž se <3\n\n#dusevnizdravi #uzkost #fyp",
+    "de": "kopf hoch <3\n\n#mentalegesundheit #angst #fyp",
+    "el": "κουράγιο <3\n\n#ψυχικήυγεία #άγχος #fyp",
+    "es-419": "ánimo <3\n\n#saludmental #ansiedad #parati",
+    "sk": "drž sa <3\n\n#dusevnezdravie #uzkost #fyp",
+    "tr": "güçlü kal <3\n\n#ruhsağlığı #kaygı #keşfet"
   },
   "musique": {
     "titre": "Heart To Heart - Mac DeMarco",
@@ -128,6 +140,30 @@
       "ro": {
         "t": "ce încearcă anxietatea ta să-ți spună",
         "s": "de la o fată căreia i-au\ntrebuit 3 ani să-și\nînțeleagă corpul"
+      },
+      "cs": {
+        "t": "co se ti snaží říct\ntvoje úzkost",
+        "s": "od holky, které trvalo\n3 roky pochopit\nsvoje tělo"
+      },
+      "de": {
+        "t": "was deine angst dir\nsagen will",
+        "s": "von einem mädchen,\ndas 3 jahre lang\nihren körper\nverstehen lernte"
+      },
+      "el": {
+        "t": "τι προσπαθεί να σου πει το άγχος σου",
+        "s": "από ένα κορίτσι\nπου χρειάστηκε\n3 χρόνια για\nνα καταλάβει\nτο σώμα του"
+      },
+      "es-419": {
+        "t": "lo que tu ansiedad\nintenta decirte",
+        "s": "de una chica\nque tardó\n3 años en entender\nsu cuerpo"
+      },
+      "sk": {
+        "t": "čo sa ti snaží povedať\ntvoja úzkosť",
+        "s": "od dievčaťa,\nktorému trvalo\n3 roky pochopiť\nsvoje telo"
+      },
+      "tr": {
+        "t": "kaygının sana söylemeye çalıştığı şeyler",
+        "s": "vücudunu anlaması\n3 yıl süren\nbir kızdan"
       }
     },
     {
@@ -172,6 +208,30 @@
       "ro": {
         "t": "1.te trezești cu\nmaxilarul încleștat",
         "c": "ți-ai purtat stresul toată noaptea. _ziua de ieri nu s-a terminat în mintea ta_."
+      },
+      "cs": {
+        "t": "1.ráno se budíš se\nzaťatou čelistí",
+        "c": "nesla jsi stres celou noc. _tvůj včerejší den v hlavě ještě neskončil_."
+      },
+      "de": {
+        "t": "1.du wachst mit verspanntem kiefer auf",
+        "c": "du hast deinen stress die ganze nacht getragen. _dein gestriger tag ist in deinem kopf noch_\n_nicht vorbei_."
+      },
+      "el": {
+        "t": "1.ξυπνάς με\nσφιγμένο σαγόνι",
+        "c": "κουβαλούσες το στρες σου όλη νύχτα. _η χθεσινή σου μέρα δεν έχει τελειώσει στο μυαλό σου_."
+      },
+      "es-419": {
+        "t": "1.te despiertas con la mandíbula apretada",
+        "c": "cargaste tu estrés toda la noche. _tu día de ayer no ha terminado en tu cabeza_."
+      },
+      "sk": {
+        "t": "1.ráno sa budíš so\nzaťatou čeľusťou",
+        "c": "niesla si stres celú noc. _tvoj včerajší deň sa ti v hlave ešte neskončil_."
+      },
+      "tr": {
+        "t": "1.çenen\nkenetlenmiş uyanıyorsun",
+        "c": "bütün gece stresini taşıdın. _dünkü günün kafanda hâlâ bitmedi_."
       }
     },
     {
@@ -216,6 +276,30 @@
       "ro": {
         "t": "2.te trezești la 4 dimineața fără motiv",
         "c": "corpul tău dă alarma prea devreme. _crede că e o problemă de rezolvat_."
+      },
+      "cs": {
+        "t": "2.budíš se ve 4 ráno\nbez důvodu",
+        "c": "tvoje tělo spustí poplach moc brzo. _myslí si, že je potřeba něco vyřešit_."
+      },
+      "de": {
+        "t": "2.du wachst ohne grund um 4 uhr auf",
+        "c": "dein körper schlägt zu früh alarm. _er glaubt, es gibt ein problem zu lösen_."
+      },
+      "el": {
+        "t": "2.ξυπνάς στις 4 χωρίς λόγο",
+        "c": "το σώμα σου σημαίνει συναγερμό πολύ νωρίς. _νομίζει ότι υπάρχει πρόβλημα να λυθεί_."
+      },
+      "es-419": {
+        "t": "2.te despiertas a las 4\nsin razón",
+        "c": "tu cuerpo da la alarma demasiado temprano. _cree que hay un problema que resolver_."
+      },
+      "sk": {
+        "t": "2.budíš sa o 4 ráno\nbez dôvodu",
+        "c": "tvoje telo spustí poplach priskoro. _myslí si, že treba niečo vyriešiť_."
+      },
+      "tr": {
+        "t": "2.sebepsiz yere sabah\n4’te uyanıyorsun",
+        "c": "vücudun alarmı çok erken çalıyor. _çözülmesi gereken bir sorun olduğunu sanıyor_."
       }
     },
     {
@@ -260,6 +344,30 @@
       "ro": {
         "t": "3.te doare burta înainte de\no întâlnire",
         "c": "burta reacționează înaintea minții. _a simțit miza înaintea ta_."
+      },
+      "cs": {
+        "t": "3.bolí tě břicho\npřed schůzkou",
+        "c": "tvoje břicho reaguje dřív než hlava. _vycítilo, o co jde, dřív než ty_."
+      },
+      "de": {
+        "t": "3.du hast bauchweh vor einem termin",
+        "c": "dein bauch reagiert vor deinem kopf. _er hat gespürt, worum es geht, bevor du es wusstest_."
+      },
+      "el": {
+        "t": "3.πονάει η κοιλιά σου πριν από ένα ραντεβού",
+        "c": "η κοιλιά σου αντιδρά πριν από το μυαλό σου. _ένιωσε τι διακυβεύεται πριν από σένα_."
+      },
+      "es-419": {
+        "t": "3.te duele la panza antes de una cita",
+        "c": "tu panza reacciona antes que tu cabeza. _sintió lo que estaba en juego antes que tú_."
+      },
+      "sk": {
+        "t": "3.bolí ťa brucho\npred stretnutím",
+        "c": "tvoje brucho reaguje skôr ako hlava. _vycítilo, o čo ide, skôr ako ty_."
+      },
+      "tr": {
+        "t": "3.bir randevudan önce karnın ağrıyor",
+        "c": "karnın kafandan önce tepki veriyor. _neyin önemli olduğunu senden önce sezdi_."
       }
     },
     {
@@ -310,6 +418,30 @@
       "ro": {
         "t": "4.începi să rumegi cum se stinge lumina",
         "c": "mintea profită de liniște ca să scoată totul la suprafață. eu, ca să ies din capul meu, folosesc aplicația Artura: a fost creată ca să reducă anxietatea prin învățarea artei, câte un tablou pe rând. și la mine a funcționat."
+      },
+      "cs": {
+        "t": "4.přemítáš, jakmile\nzhasne světlo",
+        "c": "tvoje hlava využije ticho, aby všechno vytáhla. já, abych se dostala z hlavy, používám aplikaci Artura: vznikla, aby snižovala úzkost díky poznávání umění, jeden obraz po druhém.\na u mě to fungovalo."
+      },
+      "de": {
+        "t": "4.du grübelst, sobald das licht ausgeht",
+        "c": "dein kopf nutzt die stille, um alles hochzuholen. ich nutze, um aus meinem kopf rauszukommen, die app Artura: sie wurde entwickelt, um angst durch das kennenlernen von kunst zu reduzieren, ein gemälde nach dem anderen.\nund bei mir hat’s funktioniert."
+      },
+      "el": {
+        "t": "4.αναμασάς σκέψεις μόλις σβήσει το φως",
+        "c": "το μυαλό σου εκμεταλλεύεται τη σιωπή για να τα βγάλει όλα στην επιφάνεια. εγώ, για να βγω από το μυαλό μου, χρησιμοποιώ την εφαρμογή Artura: δημιουργήθηκε για να μειώνει το άγχος μαθαίνοντας για την τέχνη, έναν πίνακα τη φορά.\nκαι σε μένα έπιασε."
+      },
+      "es-419": {
+        "t": "4.le das vueltas a todo en cuanto se apaga la luz",
+        "c": "tu cabeza aprovecha el silencio para sacarlo todo. yo, para salir de mi cabeza, uso la app Artura: fue creada para reducir la ansiedad aprendiendo sobre arte, una pintura a la vez.\ny a mí me funcionó."
+      },
+      "sk": {
+        "t": "4.premýšľaš dookola, len čo zhasne svetlo",
+        "c": "tvoja hlava využije ticho, aby všetko vytiahla. ja, aby som sa dostala z hlavy, používam aplikáciu Artura: vznikla na to, aby znižovala úzkosť cez učenie o umení, jeden obraz po druhom.\na u mňa to zabralo."
+      },
+      "tr": {
+        "t": "4.ışık söner sönmez kafanda evirip çeviriyorsun",
+        "c": "kafan sessizliği her şeyi yüzeye çıkarmak için kullanıyor. ben kafamdan çıkmak için Artura uygulamasını kullanıyorum: sanatı öğrenerek kaygıyı azaltmak için yaratıldı, her seferinde\nbir tablo.\nve bende işe yaradı."
       }
     },
     {
@@ -354,6 +486,30 @@
       "ro": {
         "t": "5.dai scroll și nu te poți opri",
         "c": "fugi de un gând. _cât timp ecranul vorbește,_\n_el tace_."
+      },
+      "cs": {
+        "t": "5.scrolluješ\na nedokážeš přestat",
+        "c": "utíkáš před jednou myšlenkou. _dokud mluví obrazovka, ona mlčí_."
+      },
+      "de": {
+        "t": "5.du scrollst und kannst nicht aufhören",
+        "c": "du fliehst vor einem gedanken. _solange der bildschirm redet, schweigt er_."
+      },
+      "el": {
+        "t": "5.σκρολάρεις χωρίς να μπορείς να σταματήσεις",
+        "c": "αποφεύγεις μια σκέψη. _όσο μιλάει η οθόνη, εκείνη σωπαίνει_."
+      },
+      "es-419": {
+        "t": "5.scrolleas sin poder parar",
+        "c": "huyes de un pensamiento. _mientras la pantalla habla, él se calla_."
+      },
+      "sk": {
+        "t": "5.scrolluješ a nevieš prestať",
+        "c": "utekáš pred jednou myšlienkou. _kým hovorí obrazovka, ona mlčí_."
+      },
+      "tr": {
+        "t": "5.duramadan kaydırıyorsun",
+        "c": "bir düşünceden kaçıyorsun. _ekran konuştukça_\n_o susuyor_."
       }
     },
     {
@@ -398,6 +554,30 @@
       "ro": {
         "t": "6.te enervezi din orice",
         "c": "rezervorul tău e plin de mult. _lucrul ăla mic e doar picătura în plus_."
+      },
+      "cs": {
+        "t": "6.rozčílíš se kvůli maličkosti",
+        "c": "tvoje nádrž je plná už dlouho. _ta maličkost je jen poslední kapka_."
+      },
+      "de": {
+        "t": "6.du regst dich über kleinigkeiten auf",
+        "c": "dein tank ist schon lange voll. _diese kleinigkeit ist nur der tropfen zu viel_."
+      },
+      "el": {
+        "t": "6.εκνευρίζεσαι για το τίποτα",
+        "c": "η δεξαμενή σου είναι γεμάτη εδώ και καιρό. _αυτό το μικρό είναι απλώς η σταγόνα που ξεχείλισε_."
+      },
+      "es-419": {
+        "t": "6.te enojas por\ncualquier cosa",
+        "c": "tu tanque está lleno desde hace mucho. _esa cosita es solo la gota que derramó el vaso_."
+      },
+      "sk": {
+        "t": "6.rozčúliš sa pre maličkosť",
+        "c": "tvoja nádrž je plná už dlho. _tá maličkosť je len posledná kvapka_."
+      },
+      "tr": {
+        "t": "6.ufacık\nşeylere sinirleniyorsun",
+        "c": "deposun çoktandır dolu. _o küçük şey sadece bardağı taşıran damla_."
       }
     },
     {
@@ -443,6 +623,30 @@
       "ro": {
         "t": "7.ești epuizată fără să fi făcut nimic",
         "c": "să rumegi toată ziua te stoarce. _mintea ta a muncit, chiar dacă trupul nu_."
+      },
+      "cs": {
+        "t": "7.jsi vyčerpaná, i když jsi\nnic nedělala",
+        "c": "přemítat celý den vyčerpává. _tvoje hlava pracovala, i když tělo ne_."
+      },
+      "de": {
+        "t": "7.du bist erschöpft, ohne etwas getan zu haben",
+        "c": "den ganzen tag grübeln zehrt. _dein kopf hat gearbeitet, auch wenn dein körper es nicht hat_."
+      },
+      "el": {
+        "t": "7.είσαι εξαντλημένη χωρίς να έχεις κάνει τίποτα",
+        "c": "το να αναμασάς όλη μέρα σε φθείρει. _το μυαλό σου δούλεψε, ακόμα κι αν το σώμα όχι_."
+      },
+      "es-419": {
+        "t": "7.estás agotada sin haber hecho nada",
+        "c": "darle vueltas todo el día desgasta. _tu cabeza trabajó aunque tu cuerpo no_."
+      },
+      "sk": {
+        "t": "7.si vyčerpaná, aj keď si\nnič nerobila",
+        "c": "premýšľať celý deň vyčerpáva. _tvoja hlava pracovala, aj keď telo nie_."
+      },
+      "tr": {
+        "t": "7.hiçbir şey\nyapmadan tükenmişsin",
+        "c": "bütün gün kafada evirip çevirmek yıpratıyor. _vücudun çalışmasa da kafan çalıştı_."
       }
     },
     {
@@ -499,6 +703,30 @@
       "ro": {
         "c": "corpul tău nu e împotriva ta,\nte avertizează.",
         "e": "salvează și dă follow <3"
+      },
+      "cs": {
+        "c": "tvoje tělo se na tebe nezlobí,\nvaruje tě.",
+        "e": "ulož si to a sleduj mě <3"
+      },
+      "de": {
+        "c": "dein körper ist dir nicht böse, er\nwarnt dich.",
+        "e": "speichern und folgen <3"
+      },
+      "el": {
+        "c": "το σώμα σου δεν σου θυμώνει, σε\nπροειδοποιεί.",
+        "e": "αποθήκευσε και κάνε follow <3"
+      },
+      "es-419": {
+        "c": "tu cuerpo no está enojado contigo,\nte avisa.",
+        "e": "guarda y sígueme <3"
+      },
+      "sk": {
+        "c": "tvoje telo sa na teba nehnevá,\nvaruje ťa.",
+        "e": "ulož si to a sleduj ma <3"
+      },
+      "tr": {
+        "c": "vücudun sana kızgın değil,\nseni uyarıyor.",
+        "e": "kaydet ve takip et <3"
       }
     }
   ]

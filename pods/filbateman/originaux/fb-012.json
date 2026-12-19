@@ -1,0 +1,155 @@
+{
+  "source_id": "fb-012",
+  "compte": "intellectuelathlete",
+  "source": {
+    "url": "https://www.tiktok.com/@intellectuelathlete/photo/7718471866834292007",
+    "vues": 10600,
+    "publie_le": "2026-12-12",
+    "accroche": "Day 105 of Lifemaxxing"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@intellectuelathlete/photo/7718471866834292007",
+  "titre": "Day 105 of Lifemaxxing #lifemaxxing #lockin #studentlife #productivity #selfimprovement",
+  "langue_source": "en",
+  "musique_titre": "original sound",
+  "musique_url": "https://www.tiktok.com/music/original-sound-7677952963674999574",
+  "inspirations": [],
+  "notes": "Remake d un post de @intellectuelathlete (10,6 k, 12/12, 13 slides, en tête de « Posts prouvés à refaire »), en MODE TEXTE. Ses photos recadrées en 9:16, son texte jaune effacé (masque jaune). Sa couverture (un acteur assis contre un mur, un échiquier) reprise. Sa gym (sa salle déjà livrée dans fb-004, fb-005 et fb-007) : sur l image propre une photo de la banque (0622311a), la référence garde sa slide. Ne sont pas reprises : ses captures d applis (sommeil, Zetamac, minuteur, statistiques), ses écrans (Pomodoro, Docker, chess.com), sa slide lecture (sa page déjà livrée dans fb-011), sa slide clavier et carnet (déjà livrée dans fb-004) et sa fin (son texte coupé au bord, sur le visage) : « good day / see y all tomorrow » passe sur la dernière slide. Sa slide « morning session » (son texte sur le clavier ne s efface pas proprement) n est pas reprise, son texte passe sur la slide gym. Slide 3, juste après la gym : la slide Calyra (slide_app), une activité de sa journée, sur une planche steak et oeufs pochés de la banque (0367ae5a), SANS logo ni capture ; « Tracked my macros! » est réécrit par l OS dans chaque langue avec l angle actif du label.",
+  "images": {
+    "images/source/7718471866834292007/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@intellectuelathlete/photo/7718471866834292007",
+      "slide": 1
+    },
+    "images/source/7718471866834292007/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@intellectuelathlete/photo/7718471866834292007",
+      "slide": 7
+    },
+    "images/source/7718471866834292007/10.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@intellectuelathlete/photo/7718471866834292007",
+      "slide": 10
+    },
+    "images/banque/sol-halteres-baskets.jpg": {
+      "source": "banque",
+      "banque": "0622311a-d089-4729-b700-311f09d30aec"
+    },
+    "images/banque/planche-steak-oeufs-poches.jpg": {
+      "source": "banque",
+      "banque": "0367ae5a-e632-4fbf-bcd1-7c2dbd699ae2"
+    }
+  },
+  "slides": [
+    {
+      "position": 1,
+      "image": "images/source/7718471866834292007/1.jpg",
+      "zones": [
+        {
+          "id": "texte",
+          "type": "masque",
+          "box": [
+            200,
+            750,
+            680,
+            200
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "Day 105 of\nLifemaxxing\ndecent day",
+      "legende_banque": "a black and white photo of a young man in a shirt sitting on the floor against a wall, a chessboard and pieces in front",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-012/1.jpg",
+      "media_id": "3b228ea0-7679-413a-8bd7-41f5243273dc"
+    },
+    {
+      "position": 2,
+      "image": "images/source/7718471866834292007/10.jpg",
+      "zones": [
+        {
+          "id": "photo",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            1080,
+            1920
+          ],
+          "src": "images/banque/sol-halteres-baskets.jpg",
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "baskets",
+          "type": "flou",
+          "box": [
+            90,
+            1150,
+            700,
+            520
+          ],
+          "doux": 8,
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "morning session, goal of the day : 7h\nchest + triceps",
+      "legende_banque": "looking down at white sneakers next to a pair of dumbbells and a black bench on a gym floor",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-012/2.jpg",
+      "media_id": "3558806c-fd55-464d-a39b-a50c1090747c"
+    },
+    {
+      "position": 3,
+      "image": "images/banque/planche-steak-oeufs-poches.jpg",
+      "zones": [],
+      "slide_app": true,
+      "texte_overlay": "Tracked my macros!",
+      "legende_banque": "a sliced medium rare steak and two poached eggs on a wooden board",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-012/3.jpg",
+      "media_id": "641fa55a-5994-49cb-a884-eba07e965b30"
+    },
+    {
+      "position": 4,
+      "image": "images/source/7718471866834292007/7.jpg",
+      "zones": [
+        {
+          "id": "texte",
+          "type": "masque",
+          "box": [
+            100,
+            1090,
+            480,
+            80
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "point",
+          "type": "efface",
+          "box": [
+            920,
+            920,
+            110,
+            60
+          ],
+          "efface": "motif",
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "small walk + break\ngood day\nsee y'all tomorrow",
+      "legende_banque": "a park path at golden hour with a lamp post, benches, and a big tree with autumn leaves",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-012/4.jpg",
+      "media_id": "5bb93f3a-8322-4951-9277-8888a2cc7d9d"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+ "id": "tg-123",
+ "source": {
+  "url": "https://www.tiktok.com/@thementalhealthmouse/photo/7707567953763421473",
+  "vues": 188000,
+  "publie_le": "2026-11-13",
+  "accroche": "5 examples of abnormal behaviour (part 2)"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @thementalhealthmouse (gabarit carte, ses illustrations remplacées, sa souris jamais reprise) : « 5 Examples of Abnormal Behaviour (Part 2) », 188000 vues (18/12). Slide Calyra (repas 0273b7ce, sans logo ni « pro tip ») et slide Artura (tableau a-sommet) ajoutées ; ses items gardés.",
+ "titre": {
+  "en": "5 Examples of Abnormal Behaviour (Part 2)"
+ },
+ "legendes": {
+  "en": "#psychology #behaviour #mentalhealth #ocd #pica"
+ },
+ "banque": {
+  "images/banque/repas-123.jpg": "0273b7ce-1fd2-475a-9917-f6fb07c81dd7",
+  "images/banque/a-sommet.jpg": "3c0331f5-5588-47c7-9a45-c5639474724a"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/ic123-0.jpg",
+   "en": {
+    "titre": "5 Examples of Abnormal Behaviour (Part 2)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic123-1.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Eating Non-Food Objects",
+    "accroche": "",
+    "colonne": [
+     "¶ Repeatedly eating things that aren't food, like soil, chalk or paper.",
+     "¶ It differs from normal eating because of a persistent urge to consume things with no nutritional value. It's known as pica."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-123.jpg",
+   "cadrage": {
+    "y": 0.1
+   },
+   "en": {
+    "nom": "Noticing What You Eat",
+    "accroche": "",
+    "colonne": [
+     "¶ Paying attention to your plate helps you notice patterns.",
+     "Normal eating is varied and flexible.",
+     "I look at my meals with the calyra app, to see the pattern without judging it."
+    ],
+    "chute": "Curiosity beats judgement."
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic123-3.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Obsessive Hand Washing",
+    "accroche": "",
+    "colonne": [
+     "¶ Washing hands again and again because of an overwhelming fear of germs.",
+     "¶ It differs from normal hygiene because the person feels forced to wash even when already clean, and it can interfere with daily life."
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic123-4.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Extreme Suspicion of Others",
+    "accroche": "",
+    "colonne": [
+     "¶ Constantly believing others are watching, following or plotting against you without enough evidence.",
+     "¶ It differs from normal caution because it persists even when presented with evidence."
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-sommet.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Trusting Your Eyes",
+    "accroche": "",
+    "colonne": [
+     "¶ Looking closely at a painting can calm a busy, suspicious mind.",
+     "Notice what's really there, one detail at a time.",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic123-6.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Excessive Repetitive Movements",
+    "accroche": "",
+    "colonne": [
+     "¶ Repeatedly rocking, pacing or moving the hands without an obvious purpose.",
+     "¶ It differs from ordinary habits when it is persistent, hard to control or interferes with normal activities."
+    ],
+    "chute": "Only a professional can tell what's behind a behaviour."
+   }
+  }
+ ],
+ "gabarit": "carte"
+}

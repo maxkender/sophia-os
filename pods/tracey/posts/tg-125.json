@@ -1,0 +1,144 @@
+{
+ "id": "tg-125",
+ "source": {
+  "url": "https://www.tiktok.com/@thementalhealthmouse/photo/7715215878966529319",
+  "vues": 39800,
+  "publie_le": "2026-12-03",
+  "accroche": "5 mental health disorders involving anhedonia"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @thementalhealthmouse (gabarit carte, ses illustrations remplacées, sa souris jamais reprise) : « 5 Mental Health Disorders Involving Anhedonia », 39800 vues (18/12). Slide Calyra (repas 4dd5f74d, sans logo ni « pro tip ») et slide Artura (tableau a-riviere) ajoutées ; ses items gardés.",
+ "titre": {
+  "en": "5 Mental Health Disorders Involving Anhedonia"
+ },
+ "legendes": {
+  "en": "#anhedonia #depression #mentalhealth #psychology #brain"
+ },
+ "banque": {
+  "images/banque/repas-125.jpg": "4dd5f74d-6507-427e-a4f3-90a4307e879b",
+  "images/banque/a-riviere.jpg": "09180745-9f10-42a7-b420-fc6a7294aefc"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/ic125-0.jpg",
+   "en": {
+    "titre": "5 Mental Health Disorders Involving Anhedonia"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic125-1.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Schizophrenia",
+    "accroche": "",
+    "colonne": [
+     "¶ Anhedonia is a reduced ability to feel pleasure or interest in things you'd normally enjoy.",
+     "It's one of the negative symptoms of schizophrenia.",
+     "Everyday pleasures can be hard to feel."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-125.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Food Can Lose Its Taste Too",
+    "accroche": "",
+    "colonne": [
+     "¶ When pleasure fades, meals can feel flat.",
+     "Eating regularly still matters.",
+     "I look at my meals with the calyra app, and add a little colour or crunch."
+    ],
+    "chute": "Small flavours can help."
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic125-3.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Bipolar Disorder",
+    "accroche": "",
+    "colonne": [
+     "It can occur during depressive episodes.",
+     "Loss of interest, motivation and enjoyment, with sadness or emptiness."
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic125-4.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Major Depressive Disorder (MDD)",
+    "accroche": "",
+    "colonne": [
+     "One of the two core symptoms of major depression.",
+     "Losing interest or pleasure in things once enjoyed, and emotional emptiness."
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-riviere.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Finding Pleasure Again, Slowly",
+    "accroche": "",
+    "colonne": [
+     "¶ Pleasure often returns in small amounts.",
+     "A painting a day is a gentle place to start.",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic125-6.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Post-Traumatic Stress Disorder (PTSD)",
+    "accroche": "",
+    "colonne": [
+     "People may feel emotionally numb and disconnected.",
+     "Unable to enjoy activities they once found pleasurable."
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic125-7.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Persistent Depressive Disorder (Dysthymia)",
+    "accroche": "",
+    "colonne": [
+     "A long-term form of depression.",
+     "Persistent lack of enjoyment, low motivation and reduced interest."
+    ],
+    "chute": "If this sounds like you, talk to a professional."
+   }
+  }
+ ],
+ "gabarit": "carte"
+}

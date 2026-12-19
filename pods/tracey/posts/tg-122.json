@@ -1,0 +1,148 @@
+{
+ "id": "tg-122",
+ "source": {
+  "url": "https://www.tiktok.com/@thementalhealthmouse/photo/7705710462255582496",
+  "vues": 216000,
+  "publie_le": "2026-11-08",
+  "accroche": "5 disorders that can convince you you're a bad person"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @thementalhealthmouse (gabarit carte, ses illustrations remplacées, sa souris jamais reprise) : « 5 Disorders That Can Convince You You're A Bad Person », 216000 vues (18/12). Slide Calyra (repas 49d47fe7, sans logo ni « pro tip ») et slide Artura (tableau a-nuit-etoilee) ajoutées ; ses items gardés.",
+ "titre": {
+  "en": "5 Disorders That Can Convince You You're A Bad Person"
+ },
+ "legendes": {
+  "en": "#ocd #depression #cptsd #socialanxiety #bpd"
+ },
+ "banque": {
+  "images/banque/repas-122.jpg": "49d47fe7-5ebd-4200-91be-83a805687a39",
+  "images/banque/a-nuit-etoilee.jpg": "0385e92f-6af1-4c57-96e6-cbbe250fce6a"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/ic122-0.jpg",
+   "en": {
+    "titre": "5 Disorders That Can Convince You You're A Bad Person"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic122-1.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Obsessive-Compulsive Disorder (OCD)",
+    "accroche": "",
+    "colonne": [
+     "Constantly questioning whether you're a good person.",
+     "Feeling guilty about unwanted thoughts.",
+     "Replaying conversations, looking for proof you did something wrong."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-122.jpg",
+   "cadrage": {
+    "y": 0.1
+   },
+   "en": {
+    "nom": "Guilt Over Food",
+    "accroche": "",
+    "colonne": [
+     "¶ Guilt can follow us to the table too.",
+     "Food isn't good or bad, it's information.",
+     "I look at my plate with the calyra app as a neutral number, not a verdict."
+    ],
+    "chute": "Kindness works better than punishment."
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic122-3.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Depression",
+    "accroche": "",
+    "colonne": [
+     "Believing you're a burden to everyone.",
+     "Feeling undeserving of love or happiness.",
+     "Seeing every mistake as proof that you're worthless."
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic122-4.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Complex PTSD (C-PTSD)",
+    "accroche": "",
+    "colonne": [
+     "Feeling guilty for having needs or setting boundaries.",
+     "Blaming yourself for other people's behaviour.",
+     "Believing you're difficult to love because of past experiences."
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-nuit-etoilee.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "A Kinder Voice",
+    "accroche": "",
+    "colonne": [
+     "¶ Looking at art is practice at seeing without judging.",
+     "A painting doesn't get graded, and neither do you.",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic122-6.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Social Anxiety Disorder",
+    "accroche": "",
+    "colonne": [
+     "Constantly worrying that people secretly dislike you.",
+     "Replaying conversations and criticising everything you said.",
+     "Feeling like you're annoying, awkward or unwanted."
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic122-7.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Borderline Personality Disorder (BPD)",
+    "accroche": "",
+    "colonne": [
+     "Feeling overwhelming shame after emotional reactions.",
+     "Believing you're toxic or unlovable after disagreements.",
+     "Struggling to maintain a stable sense of self-worth."
+    ],
+    "chute": "A disorder can convince you you're a bad person. It doesn't make it true. A professional can help."
+   }
+  }
+ ],
+ "gabarit": "carte"
+}

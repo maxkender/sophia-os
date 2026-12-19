@@ -1,0 +1,139 @@
+{
+ "id": "tg-124",
+ "source": {
+  "url": "https://www.tiktok.com/@thementalhealthmouse/photo/7704283346649566496",
+  "vues": 249000,
+  "publie_le": "2026-11-04",
+  "accroche": "traits common in people with bipolar disorder"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @thementalhealthmouse (gabarit carte, ses illustrations remplacées, sa souris jamais reprise) : « Traits Common In People With Bipolar Disorder », 249000 vues (18/12). Slide Calyra (repas 1514e720, sans logo ni « pro tip ») et slide Artura (tableau a-port) ajoutées ; ses items gardés.",
+ "titre": {
+  "en": "Traits Common In People With Bipolar Disorder"
+ },
+ "legendes": {
+  "en": "#bipolar #traits #mentalhealth #psychology #mood"
+ },
+ "banque": {
+  "images/banque/repas-124.jpg": "1514e720-da1c-4ece-b8d4-01ee10537ddd",
+  "images/banque/a-port.jpg": "095ccf2f-34fd-492c-a2f8-8949cb06833b"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/ic124-0.jpg",
+   "en": {
+    "titre": "Traits Common In People With Bipolar Disorder"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic124-1.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Thinking and Communication Traits",
+    "accroche": "",
+    "colonne": [
+     "Racing thoughts: feeling mentally overwhelmed.",
+     "Excessive talking: talking rapidly or interrupting.",
+     "Distractibility: changing subjects, losing focus.",
+     "Grandiose thinking: an exaggerated belief in one's abilities.",
+     "Overthinking during depressive episodes."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-124.jpg",
+   "cadrage": {
+    "y": 0.05
+   },
+   "en": {
+    "nom": "Regular Meals Help Routines",
+    "accroche": "",
+    "colonne": [
+     "¶ Routine matters a lot when moods swing.",
+     "Eating at regular times gives the day a steady rhythm.",
+     "I check my meals with the calyra app, so a busy or low day still has a plate in it."
+    ],
+    "chute": "Small routines are anchors."
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic124-3.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Relationship Traits",
+    "accroche": "",
+    "colonne": [
+     "Intense affection during certain periods.",
+     "Sudden emotional withdrawal during depressive episodes.",
+     "Impulsive relationship decisions.",
+     "High involvement followed by withdrawal."
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-port.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "A Steady Daily Habit",
+    "accroche": "",
+    "colonne": [
+     "¶ A small daily ritual can anchor a changing mood.",
+     "One painting a day is an easy one.",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic124-5.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Lifestyle and Decision-Making Traits",
+    "accroche": "",
+    "colonne": [
+     "Reduced need for sleep during elevated moods.",
+     "Excessive spending or impulsive purchases.",
+     "Starting many plans but struggling to finish.",
+     "Social extremes: very sociable, then avoiding people.",
+     "Difficulty keeping routines."
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic124-6.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Emotional and Behavioral Traits",
+    "accroche": "",
+    "colonne": [
+     "Sudden personality shifts.",
+     "Extreme sensitivity to rejection.",
+     "Unpredictable moods.",
+     "Intense confidence during elevated moods.",
+     "Unusual irritability."
+    ],
+    "chute": "These are not a diagnosis. Only a professional can tell."
+   }
+  }
+ ],
+ "gabarit": "carte"
+}

@@ -19,7 +19,8 @@
     "de": "die lügen, die dir deine angst erzählt",
     "el": "τα ψέματα που σου λέει το άγχος σου",
     "es-419": "las mentiras que te cuenta tu ansiedad",
-    "tr": "kaygının sana söylediği yalanlar"
+    "tr": "kaygının sana söylediği yalanlar",
+    "sk": "klamstvá, ktoré ti hovorí tvoja úzkosť"
   },
   "legendes": {
     "fr": "courage <3\n\n#santementale #anxiete #pourtoi",
@@ -33,7 +34,8 @@
     "de": "kopf hoch <3\n\n#mentalegesundheit #angst #fyp",
     "el": "κουράγιο <3\n\n#ψυχικήυγεία #άγχος #fyp",
     "es-419": "ánimo <3\n\n#saludmental #ansiedad #parati",
-    "tr": "güçlü kal <3\n\n#ruhsağlığı #kaygı #keşfet"
+    "tr": "güçlü kal <3\n\n#ruhsağlığı #kaygı #keşfet",
+    "sk": "drž sa <3\n\n#dusevnezdravie #uzkost #fyp"
   },
   "musique": {
     "titre": "original sound",
@@ -158,6 +160,10 @@
       "tr": {
         "t": "kaygının sana\nsöylediği yalanlar",
         "s": "her şeye inanmış\nbir kızdan"
+      },
+      "sk": {
+        "t": "klamstvá, ktoré ti hovorí tvoja úzkosť",
+        "s": "od dievčaťa, ktoré\nverilo všetkému"
       }
     },
     {
@@ -222,6 +228,10 @@
       "tr": {
         "t": "1.“herkes beni yargılıyor”",
         "c": "aslında herkes kendi hayatıyla meşgul. _kimse seni sandığın gibi_ analiz etmiyor."
+      },
+      "sk": {
+        "t": "1.„všetci ma súdia“",
+        "c": "v skutočnosti má každý dosť svojho života. _nikto ťa nerozoberá_ tak, ako si myslíš."
       }
     },
     {
@@ -286,6 +296,10 @@
       "tr": {
         "t": "2.“düşünmeyi bırakırsam bir şey olacak”",
         "c": "en kötüsünü hayal etmek seni hiçbir\nşeyden korumadı.\n\n_sadece kaygılandırıyor_."
+      },
+      "sk": {
+        "t": "2.„keď na to prestanem myslieť, niečo sa stane“",
+        "c": "predstavovať si to najhoršie ťa nikdy pred\nničím neochránilo.\n\n_len ťa to stresuje_."
       }
     },
     {
@@ -350,6 +364,10 @@
       "tr": {
         "t": "3.“hayır dersem hayal kırıklığı yaratırım”",
         "c": "hayır demek kendine saygı duymaktır. _doğru insanlar kalır_."
+      },
+      "sk": {
+        "t": "3.„keď poviem nie,\nsklamem ich“",
+        "c": "povedať nie znamená rešpektovať seba. _tí správni ľudia zostanú_."
       }
     },
     {
@@ -420,6 +438,10 @@
       "tr": {
         "t": "4.“kafamda evirip çevirmek işe yarar”",
         "c": "evirip çevirmek hiçbir şeyi çözmez, seni daha\nda kaygılandırır.\n\nben kafamdan çıkmak için _Artura uygulamasını_ kullanıyorum: sanatı öğrenerek kaygıyı azaltmak için yaratıldı, her seferinde bir tablo. ve bende\nişe yaradı."
+      },
+      "sk": {
+        "t": "4.„premýšľanie dookola\nmi pomôže“",
+        "c": "premýšľanie dookola nič nevyrieši, len ťa to ešte viac znepokojí.\n\nja, aby som sa dostala z hlavy, používam _aplikáciu Artura_: vznikla na to, aby znižovala úzkosť cez učenie o umení, jeden obraz po druhom. a u mňa to zabralo."
       }
     },
     {
@@ -484,6 +506,10 @@
       "tr": {
         "t": "5.“cevap vermediler,\nbana kızgınlar”",
         "c": "muhtemelen sadece meşguller. _sessizlik bir sitem değildir_."
+      },
+      "sk": {
+        "t": "5.„neodpísali mi, hnevajú sa na mňa“",
+        "c": "ten človek má asi len veľa práce. _ticho nie_\n_je výčitka_."
       }
     },
     {
@@ -548,6 +574,10 @@
       "tr": {
         "t": "6.“her şeyi\nhemen çözmeliyim”",
         "c": "yarına kadar bekleyebilir. _aciliyeti_\n_kaygın uyduruyor_."
+      },
+      "sk": {
+        "t": "6.„musím všetko\nvyriešiť hneď“",
+        "c": "môže to počkať do zajtra. _naliehavosť si vymýšľa tvoja úzkosť_."
       }
     },
     {
@@ -612,6 +642,10 @@
       "tr": {
         "t": "7.“kalbim çok hızlı atıyor, bana bir şey oluyor”",
         "c": "sadece stres yüzünden hızlanan vücudun.\n_yine sakinleşecek_."
+      },
+      "sk": {
+        "t": "7.„srdce mi búši, niečo sa\nmi deje“",
+        "c": "to len tvoje telo sa rozbehlo kvôli stresu. _zase sa to upokojí_."
       }
     },
     {
@@ -671,6 +705,9 @@
       },
       "tr": {
         "c": "bunu unutma <3\nkaydet ve takip et"
+      },
+      "sk": {
+        "c": "pamätaj si to <3\nulož si to a sleduj ma"
       }
     }
   ]

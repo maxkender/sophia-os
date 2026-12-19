@@ -19,7 +19,8 @@
     "de": "die seltsamen angstsymptome, die dir niemand erklärt",
     "el": "τα περίεργα συμπτώματα του άγχους που κανείς δεν σου εξηγεί",
     "es-419": "los síntomas raros de la ansiedad que nadie te explica",
-    "tr": "kimsenin sana anlatmadığı garip kaygı belirtileri"
+    "tr": "kimsenin sana anlatmadığı garip kaygı belirtileri",
+    "sk": "zvláštne príznaky úzkosti, ktoré ti nikto nevysvetlí"
   },
   "legendes": {
     "fr": "t'es pas folle, c'est ton anxiété <3\n\n#santementale #anxiete #pourtoi",
@@ -33,7 +34,8 @@
     "de": "du bist nicht verrückt, das ist deine angst <3\n\n#mentalegesundheit #angst #fyp",
     "el": "δεν είσαι τρελή, είναι το άγχος σου <3\n\n#ψυχικήυγεία #άγχος #fyp",
     "es-419": "no estás loca, es tu ansiedad <3\n\n#saludmental #ansiedad #parati",
-    "tr": "deli değilsin, bu senin kaygın <3\n\n#ruhsağlığı #kaygı #keşfet"
+    "tr": "deli değilsin, bu senin kaygın <3\n\n#ruhsağlığı #kaygı #keşfet",
+    "sk": "nie si blázon, to je tvoja úzkosť <3\n\n#dusevnezdravie #uzkost #fyp"
   },
   "musique": {
     "titre": "original sound - susi",
@@ -143,6 +145,9 @@
       },
       "tr": {
         "t": "kimsenin sana anlatmadığı garip kaygı belirtileri"
+      },
+      "sk": {
+        "t": "zvláštne príznaky úzkosti, ktoré ti nikto nevysvetlí"
       }
     },
     {
@@ -207,6 +212,10 @@
       "tr": {
         "t": "1.üşümeden\ntitremek",
         "c": "sıcakta bile biraz titriyorsun: vücudun\n_alarmda kalmış_."
+      },
+      "sk": {
+        "t": "1.triaška,\naj keď ti nie je zima",
+        "c": "trochu sa trasieš, aj v teple: tvoje telo _zostalo v pohotovosti_."
       }
     },
     {
@@ -271,6 +280,10 @@
       "tr": {
         "t": "2.boğazda sıkışma",
         "c": "yutkunurken bir şey takılıyormuş gibi, _her şey yolundayken bile_."
+      },
+      "sk": {
+        "t": "2.stiahnuté hrdlo",
+        "c": "akoby sa ti niečo zaseklo pri prehĺtaní, _aj keď je všetko v poriadku_."
       }
     },
     {
@@ -335,6 +348,10 @@
       "tr": {
         "t": "3.kendi kendine\nsallanan bacaklar",
         "c": "otururken durmadan ayağını vuruyorsun: _vücudun boşalmaya çalışıyor_."
+      },
+      "sk": {
+        "t": "3.nohy, ktoré sa hýbu samy",
+        "c": "keď sedíš, stále podupkávaš: _tvoje telo sa_\n_snaží vybiť_."
       }
     },
     {
@@ -399,6 +416,10 @@
       "tr": {
         "t": "4.terleyen eller",
         "c": "ellerin _en ufak streste_ terliyor, basit bir mesaj\niçin bile."
+      },
+      "sk": {
+        "t": "4.spotené ruky",
+        "c": "ruky sa ti potia _pri najmenšom strese_, aj kvôli obyčajnej správe."
       }
     },
     {
@@ -469,6 +490,10 @@
       "tr": {
         "t": "5.dönüp duran düşünceler",
         "c": "aynı konuşmayı kafanda _tekrar_\n_tekrar_ oynatıyorsun.\n\nkafamı boşaltmak için Artura uygulamasını kullanıyorum: sanatı öğrenerek kaygıyı azaltmak için yaratıldı, her seferinde bir tablo. ve bende\nişe yaradı."
+      },
+      "sk": {
+        "t": "5.myšlienky, ktoré sa\ntočia dokola",
+        "c": "prehrávaš si v hlave ten istý rozhovor\n_stále dokola_.\n\naby som si vyčistila hlavu, používam aplikáciu Artura: vznikla na to, aby znižovala úzkosť cez učenie o umení, jeden obraz po druhom. a u mňa to zabralo."
       }
     },
     {
@@ -533,6 +558,10 @@
       "tr": {
         "t": "6.insanlarla görüştükten sonra yorgunluk",
         "c": "arkadaşlarla bir öğleden sonra seni _bir günlük spordan daha çok_ yoruyor."
+      },
+      "sk": {
+        "t": "6.únava po stretnutí s ľuďmi",
+        "c": "popoludnie s kamarátkami ťa vyčerpá _viac ako deň športu_."
       }
     },
     {
@@ -597,6 +626,10 @@
       "tr": {
         "t": "7.huzursuz geceler",
         "c": "_hiç uyumamış gibi_ uyanıyorsun, kafan hâlâ dolu."
+      },
+      "sk": {
+        "t": "7.nepokojné noci",
+        "c": "budíš sa s pocitom, že _si vôbec nespala_, a hlavu máš stále plnú."
       }
     },
     {
@@ -656,6 +689,9 @@
       },
       "tr": {
         "c": "deli değilsin, bu senin kaygın\nkaydet ve takip et <3"
+      },
+      "sk": {
+        "c": "nie si blázon, to je tvoja úzkosť\nulož si to a sleduj ma <3"
       }
     }
   ],

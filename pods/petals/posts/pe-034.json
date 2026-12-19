@@ -1,0 +1,573 @@
+{
+  "id": "pe-034",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@petalsofemily/photo/7622841032413039902",
+    "vues": 510200,
+    "publie_le": "2026-03-30",
+    "accroche": "rules of letting go that rewired how i think permanently"
+  },
+  "titre": {
+    "en": "rules of letting go that rewired how i think permanently",
+    "hu": "az elengedés szabályai, amelyek átírták, ahogy gondolkodom",
+    "sr": "pravila puštanja koja su promenila kako razmišljam",
+    "it": "regole del lasciar andare che hanno cambiato come penso",
+    "pt-BR": "regras de deixar ir que mudaram como eu penso",
+    "ro": "reguli ale renunțării care mi-au schimbat felul de a gândi",
+    "el": "κανόνες του αφήματος που άλλαξαν τον τρόπο που σκέφτομαι"
+  },
+  "legendes": {
+    "en": "#rules #tips #detachment",
+    "hu": "#szabályok #tippek #elengedés",
+    "sr": "#pravila #saveti #odvajanje",
+    "it": "#regole #consigli #distacco",
+    "pt-BR": "#regras #dicas #desapego",
+    "ro": "#reguli #sfaturi #detașare",
+    "el": "#κανόνες #συμβουλές #απόσταση"
+  },
+  "musique": {
+    "titre": "dark fantasy II",
+    "url": "https://www.tiktok.com/music/dark-fantasy-ii-7509847622104254480"
+  },
+  "notes": "@petalsofemily, coquillages pleine page, texte « Classique » de TikTok blanc, effacé par retouche par exemples ; le tableau de la slide Artura sous un léger voile",
+  "images": {
+    "images/source/7622841032413039902/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7622841032413039902",
+      "slide": 1
+    },
+    "images/source/7622841032413039902/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7622841032413039902",
+      "slide": 2
+    },
+    "images/source/7622841032413039902/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7622841032413039902",
+      "slide": 3
+    },
+    "images/source/7622841032413039902/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7622841032413039902",
+      "slide": 4
+    },
+    "images/source/7622841032413039902/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7622841032413039902",
+      "slide": 5
+    },
+    "images/source/7622841032413039902/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7622841032413039902",
+      "slide": 6
+    },
+    "images/source/7622841032413039902/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7622841032413039902",
+      "slide": 7
+    }
+  },
+  "oeuvres": {
+    "images/oeuvres/hammershoi-lune.jpg": {
+      "musee": "The Met",
+      "id": "441933",
+      "titre": "Moonlight, Strandgade 30",
+      "artiste": "Vilhelm Hammershøi",
+      "date": "1900–1906",
+      "url": "https://www.metmuseum.org/art/collection/search/441933"
+    }
+  },
+  "slides": [
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 66,
+          "base": 644.1,
+          "taille": 34.85,
+          "pas": 50,
+          "largeur": 650,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 66,
+          "apres": "t",
+          "ecart": 87.1,
+          "taille": 28.9,
+          "pas": 40.8,
+          "largeur": 650,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "effaceBlanc": [
+        [
+          50,
+          602,
+          641,
+          243
+        ]
+      ],
+      "image": "images/source/7622841032413039902/1.jpg",
+      "en": {
+        "t": "rules of letting go that rewired how i think permanently",
+        "c": "(the truths you only understand after they already cost you something)"
+      },
+      "hu": {
+        "t": "az elengedés szabályai, amelyek végleg átírták, ahogy gondolkodom",
+        "c": "(az igazságok, amelyeket csak akkor értesz meg, amikor már kerültek valamibe)"
+      },
+      "sr": {
+        "t": "pravila puštanja koja su zauvek promenila kako razmišljam",
+        "c": "(istine koje razumeš tek kad te već nešto koštaju)"
+      },
+      "it": {
+        "t": "regole del lasciar andare che hanno cambiato per sempre come penso",
+        "c": "(le verità che capisci solo dopo che ti sono già costate qualcosa)"
+      },
+      "pt-BR": {
+        "t": "regras de deixar ir que mudaram para sempre o jeito como eu penso",
+        "c": "(as verdades que você só entende depois que já te custaram alguma coisa)"
+      },
+      "ro": {
+        "t": "reguli ale renunțării care mi-au schimbat definitiv felul de a gândi",
+        "c": "(adevărurile pe care le înțelegi abia după ce te-au costat ceva)"
+      },
+      "el": {
+        "t": "κανόνες του αφήματος που άλλαξαν για πάντα τον τρόπο που σκέφτομαι",
+        "c": "(οι αλήθειες που καταλαβαίνεις μόνο αφού σου έχουν ήδη κοστίσει κάτι)"
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 53,
+          "base": 645.1,
+          "taille": 34.85,
+          "pas": 50,
+          "largeur": 650,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 53,
+          "apres": "t",
+          "ecart": 87.1,
+          "taille": 28.9,
+          "pas": 40.8,
+          "largeur": 650,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "effaceBlanc": [
+        [
+          37,
+          603,
+          669,
+          653
+        ]
+      ],
+      "image": "images/source/7622841032413039902/2.jpg",
+      "en": {
+        "t": "rule 1: the person who does not need the conversation to end a certain way is the one who owns it",
+        "c": "every connection has a power structure whether you see it or not. the one who can sit in silence without panicking is the one who dictates the rhythm. that is not manipulation, that is gravity. when you stop clinging to people out of terror of the empty space they would leave behind, you suddenly stop tolerating treatment that shrinks you. letting go is not about becoming cold. it is about refusing to set yourself on fire just because someone else controls the thermostat."
+      },
+      "hu": {
+        "t": "1. szabály: aki nem igényli, hogy egy beszélgetés egy bizonyos módon érjen véget, az irányítja",
+        "c": "minden kapcsolatnak van hatalmi szerkezete, akár látod, akár nem. aki pánik nélkül el tud ülni a csendben, az diktálja a ritmust. ez nem manipuláció, ez gravitáció. amikor abbahagyod, hogy az általuk hagyott üres tértől rettegve kapaszkodj az emberekbe, hirtelen nem tűröd tovább azt a bánásmódot, ami összezsugorít. az elengedés nem arról szól, hogy hideg leszel. arról szól, hogy nem gyújtod fel magad csak azért, mert valaki más kezeli a termosztátot."
+      },
+      "sr": {
+        "t": "pravilo 1: ona kojoj ne treba da se razgovor završi na određen način je ona koja ga vodi",
+        "c": "svaka veza ima strukturu moći, videla je ili ne. ona koja može da sedi u tišini bez panike je ona koja diktira ritam. to nije manipulacija, to je gravitacija. kad prestaneš da se držiš ljudi iz straha od praznine koju bi ostavili, odjednom prestaneš da trpiš ponašanje koje te smanjuje. puštanje nije postajanje hladnom. to je odbijanje da zapališ sebe samo zato što neko drugi drži termostat."
+      },
+      "it": {
+        "t": "regola 1: chi non ha bisogno che una conversazione finisca in un certo modo è chi la guida",
+        "c": "ogni legame ha una struttura di potere, che tu la veda o no. chi riesce a stare nel silenzio senza panico è chi detta il ritmo. non è manipolazione, è gravità. quando smetti di aggrapparti alle persone per il terrore del vuoto che lascerebbero, all'improvviso smetti di tollerare un trattamento che ti rimpicciolisce. lasciar andare non significa diventare fredda. significa rifiutarti di darti fuoco solo perché qualcun altro controlla il termostato."
+      },
+      "pt-BR": {
+        "t": "regra 1: quem não precisa que a conversa termine de um certo jeito é quem manda nela",
+        "c": "toda conexão tem uma estrutura de poder, você enxergando ou não. quem consegue ficar no silêncio sem entrar em pânico é quem dita o ritmo. isso não é manipulação, é gravidade. quando você para de se agarrar às pessoas por pavor do espaço vazio que elas deixariam, de repente para de tolerar um tratamento que te diminui. deixar ir não é ficar fria. é se recusar a pôr fogo em si mesma só porque outra pessoa controla o termostato."
+      },
+      "ro": {
+        "t": "regula 1: cea care nu are nevoie ca o conversație să se termine într-un anumit fel e cea care o conduce",
+        "c": "orice legătură are o structură de putere, fie că o vezi, fie că nu. cea care poate sta în tăcere fără să intre în panică e cea care dictează ritmul. asta nu e manipulare, e gravitație. când nu te mai agăți de oameni din groaza golului pe care l-ar lăsa, brusc nu mai tolerezi un tratament care te micșorează. renunțarea nu înseamnă să devii rece. înseamnă să refuzi să-ți dai foc doar pentru că altcineva controlează termostatul."
+      },
+      "el": {
+        "t": "κανόνας 1: αυτή που δεν χρειάζεται μια κουβέντα να τελειώσει με συγκεκριμένο τρόπο είναι αυτή που την ορίζει",
+        "c": "κάθε σύνδεση έχει μια δομή εξουσίας, είτε τη βλέπεις είτε όχι. αυτή που μπορεί να κάθεται στη σιωπή χωρίς πανικό είναι αυτή που ορίζει τον ρυθμό. αυτό δεν είναι χειραγώγηση, είναι βαρύτητα. όταν σταματάς να κρατιέσαι από ανθρώπους από τρόμο για το κενό που θα άφηναν, ξαφνικά σταματάς να ανέχεσαι συμπεριφορές που σε μικραίνουν. το άφημα δεν είναι ψυχρότητα. είναι να αρνείσαι να βάλεις φωτιά στον εαυτό σου μόνο και μόνο επειδή κάποιος άλλος ελέγχει τον θερμοστάτη."
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 37,
+          "base": 118.1,
+          "taille": 34.85,
+          "pas": 50,
+          "largeur": 645,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 37,
+          "apres": "t",
+          "ecart": 87.1,
+          "taille": 28.9,
+          "pas": 40.8,
+          "largeur": 652,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "effaceBlanc": [
+        [
+          21,
+          76,
+          679,
+          701
+        ]
+      ],
+      "image": "images/source/7622841032413039902/3.jpg",
+      "en": {
+        "t": "rule 2: your worst decisions will always trace back to a feeling that did not last",
+        "c": "the desperation at 2am has an expiration date. the jealousy that made you say something unforgivable will be gone by the weekend but the wreckage will still be standing. emotions are visitors not residents but most people hand them the keys to the house anyway. real detachment is not ignoring what you feel. it is building a gap between the feeling and the action. let the storm pass through your chest without letting it rewrite your plans. your emotions deserve to be heard but they do not deserve to be obeyed."
+      },
+      "hu": {
+        "t": "2. szabály: a legrosszabb döntéseid mindig egy olyan érzésig vezetnek vissza, ami nem tartott",
+        "c": "a hajnali kettes kétségbeesésnek van lejárati ideje. a féltékenység, amitől valami megbocsáthatatlant mondtál, hétvégére elmúlik, de a romok még állni fognak. az érzelmek látogatók, nem lakók, a legtöbben mégis odaadják nekik a ház kulcsait. az igazi elengedés nem az, hogy figyelmen kívül hagyod, amit érzel. hanem hogy rést építesz az érzés és a tett közé. hagyd, hogy a vihar átvonuljon a mellkasodon, de ne írja át a terveidet. az érzelmeid megérdemlik, hogy meghallgasd őket, de azt nem, hogy engedelmeskedj nekik."
+      },
+      "sr": {
+        "t": "pravilo 2: tvoje najgore odluke uvek će voditi do osećanja koje nije potrajalo",
+        "c": "očaj u 2 ujutru ima rok trajanja. ljubomora zbog koje si rekla nešto neoprostivo nestaće do vikenda, ali ruševine će i dalje stajati. emocije su posetioci, a ne stanari, ali većina ljudi im svejedno preda ključeve kuće. pravo odvajanje nije ignorisanje onoga što osećaš. to je pravljenje razmaka između osećanja i postupka. pusti da ti oluja prođe kroz grudi, a da ne prepravi tvoje planove. tvoje emocije zaslužuju da budu saslušane, ali ne zaslužuju da ih slušaš naslepo."
+      },
+      "it": {
+        "t": "regola 2: le tue decisioni peggiori risaliranno sempre a un'emozione che non è durata",
+        "c": "la disperazione delle 2 di notte ha una data di scadenza. la gelosia che ti ha fatto dire qualcosa di imperdonabile sparirà entro il weekend, ma le macerie resteranno in piedi. le emozioni sono ospiti, non inquiline, eppure la maggior parte delle persone consegna loro comunque le chiavi di casa. il vero distacco non è ignorare ciò che senti. è costruire uno spazio tra l'emozione e l'azione. lascia che la tempesta ti attraversi il petto senza lasciarle riscrivere i tuoi piani. le tue emozioni meritano di essere ascoltate, ma non meritano obbedienza."
+      },
+      "pt-BR": {
+        "t": "regra 2: suas piores decisões sempre vão voltar a um sentimento que não durou",
+        "c": "o desespero das 2 da manhã tem prazo de validade. o ciúme que te fez dizer algo imperdoável vai passar até o fim de semana, mas os destroços vão continuar de pé. emoções são visitas, não moradoras, mas a maioria das pessoas entrega a chave da casa mesmo assim. desapego de verdade não é ignorar o que você sente. é construir um espaço entre o sentimento e a ação. deixe a tempestade passar pelo seu peito sem deixar que ela reescreva seus planos. suas emoções merecem ser ouvidas, mas não merecem ser obedecidas."
+      },
+      "ro": {
+        "t": "regula 2: cele mai proaste decizii ale tale vor duce mereu înapoi la o emoție care n-a durat",
+        "c": "disperarea de la 2 noaptea are o dată de expirare. gelozia care te-a făcut să spui ceva de neiertat va dispărea până în weekend, dar ruinele vor rămâne în picioare. emoțiile sunt musafiri, nu locatari, dar cei mai mulți oameni le dau oricum cheile casei. detașarea adevărată nu înseamnă să ignori ce simți. înseamnă să construiești un spațiu între emoție și acțiune. lasă furtuna să-ți treacă prin piept fără s-o lași să-ți rescrie planurile. emoțiile tale merită să fie auzite, dar nu merită să fie ascultate orbește."
+      },
+      "el": {
+        "t": "κανόνας 2: οι χειρότερες αποφάσεις σου θα οδηγούν πάντα πίσω σε ένα συναίσθημα που δεν κράτησε",
+        "c": "η απόγνωση στις 2 τα ξημερώματα έχει ημερομηνία λήξης. η ζήλια που σε έκανε να πεις κάτι ασυγχώρητο θα έχει φύγει ως το σαββατοκύριακο, αλλά τα συντρίμμια θα στέκονται ακόμα. τα συναισθήματα είναι επισκέπτες, όχι ένοικοι, όμως οι περισσότεροι τους δίνουν έτσι κι αλλιώς τα κλειδιά του σπιτιού. η αληθινή απόσταση δεν είναι να αγνοείς τι νιώθεις. είναι να χτίζεις ένα κενό ανάμεσα στο συναίσθημα και την πράξη. άφησε την καταιγίδα να περάσει από το στήθος σου χωρίς να την αφήσεις να ξαναγράψει τα σχέδιά σου. τα συναισθήματά σου αξίζουν να ακουστούν, αλλά δεν αξίζουν τυφλή υπακοή."
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 29,
+          "base": 119.1,
+          "taille": 34.85,
+          "pas": 50,
+          "largeur": 651,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 29,
+          "apres": "t",
+          "ecart": 87.1,
+          "taille": 28.9,
+          "pas": 40.8,
+          "largeur": 651,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "effaceBlanc": [
+        [
+          13,
+          77,
+          680,
+          700
+        ]
+      ],
+      "image": "images/source/7622841032413039902/4.jpg",
+      "en": {
+        "t": "rule 3: how someone treats your absence is the only honest review of your presence",
+        "c": "promises are weightless. anyone can say i miss you. anyone can call you important between the hours that are convenient for them. but pull back and the mask comes off without anyone realizing they are even wearing one. silence is not a weapon it is a mirror. the people who reach into the quiet to find you are the ones who actually noticed you were there in the first place. the ones who let the silence stretch without flinching were never holding on. they were just standing nearby."
+      },
+      "hu": {
+        "t": "3. szabály: ahogy valaki a távollétedet kezeli, az az egyetlen őszinte értékelés a jelenlétedről",
+        "c": "az ígéreteknek nincs súlyuk. bárki mondhatja, hogy hiányzol. bárki nevezhet fontosnak azokban az órákban, amelyek neki kényelmesek. de húzódj hátrébb, és lehull a maszk, anélkül hogy bárki észrevenné, hogy viselte. a csend nem fegyver, hanem tükör. akik belenyúlnak a csendbe, hogy megtaláljanak, azok vették észre igazán, hogy ott vagy. akik rezzenéstelenül hagyják nyúlni a csendet, sosem kapaszkodtak beléd. csak a közelben álltak."
+      },
+      "sr": {
+        "t": "pravilo 3: kako neko tretira tvoje odsustvo jedina je iskrena ocena tvog prisustva",
+        "c": "obećanja ne teže ništa. svako može da kaže nedostaješ mi. svako može da te nazove važnom u satima koji mu odgovaraju. ali povuci se i maska pada, a da niko i ne primeti da ju je nosio. tišina nije oružje, to je ogledalo. oni koji posegnu u tišinu da te pronađu su oni koji su stvarno primetili da si uopšte bila tu. oni koji puštaju da se tišina razvuče bez trzaja nikad se nisu držali. samo su stajali u blizini."
+      },
+      "it": {
+        "t": "regola 3: come qualcuno tratta la tua assenza è l'unica recensione onesta della tua presenza",
+        "c": "le promesse non pesano nulla. chiunque può dire mi manchi. chiunque può chiamarti importante nelle ore che gli fanno comodo. ma fai un passo indietro e la maschera cade senza che nessuno si accorga nemmeno di indossarla. il silenzio non è un'arma, è uno specchio. chi allunga la mano nel silenzio per trovarti è chi si era davvero accorto che c'eri fin dall'inizio. chi lascia che il silenzio si allunghi senza battere ciglio non ti stava tenendo. stava solo lì vicino."
+      },
+      "pt-BR": {
+        "t": "regra 3: como alguém trata a sua ausência é a única avaliação honesta da sua presença",
+        "c": "promessas não pesam nada. qualquer um pode dizer sinto sua falta. qualquer um pode te chamar de importante nas horas que lhe convêm. mas se afaste e a máscara cai sem que ninguém perceba que estava usando uma. o silêncio não é uma arma, é um espelho. quem estende a mão no silêncio para te encontrar é quem realmente notou que você estava lá desde o começo. quem deixa o silêncio se estender sem piscar nunca estava segurando. só estava por perto."
+      },
+      "ro": {
+        "t": "regula 3: felul în care cineva îți tratează absența e singura recenzie sinceră a prezenței tale",
+        "c": "promisiunile nu cântăresc nimic. oricine poate spune mi-e dor de tine. oricine te poate numi importantă în orele care îi convin. dar retrage-te și masca pică fără ca cineva să-și dea seama măcar că o purta. tăcerea nu e o armă, e o oglindă. cei care întind mâna în liniște ca să te găsească sunt cei care chiar au observat că erai acolo de la început. cei care lasă tăcerea să se întindă fără să tresară nu s-au ținut niciodată de tine. doar stăteau prin preajmă."
+      },
+      "el": {
+        "t": "κανόνας 3: ο τρόπος που κάποιος αντιμετωπίζει την απουσία σου είναι η μόνη ειλικρινής κριτική της παρουσίας σου",
+        "c": "οι υποσχέσεις δεν ζυγίζουν τίποτα. ο καθένας μπορεί να πει μου λείπεις. ο καθένας μπορεί να σε πει σημαντική τις ώρες που τον βολεύουν. όμως τραβήξου πίσω και η μάσκα πέφτει χωρίς κανείς να καταλάβει καν ότι τη φορούσε. η σιωπή δεν είναι όπλο, είναι καθρέφτης. όσοι απλώνουν το χέρι μέσα στην ησυχία για να σε βρουν είναι αυτοί που πραγματικά πρόσεξαν ότι ήσουν εκεί από την αρχή. όσοι αφήνουν τη σιωπή να απλώνεται χωρίς να τρεμοπαίξουν δεν σε κρατούσαν ποτέ. απλώς στέκονταν κοντά."
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 35,
+          "base": 644.1,
+          "taille": 34.85,
+          "pas": 50,
+          "largeur": 651,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 35,
+          "apres": "t",
+          "ecart": 87.1,
+          "taille": 28.9,
+          "pas": 40.8,
+          "largeur": 651,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "effaceBlanc": [
+        [
+          19,
+          602,
+          687,
+          742
+        ]
+      ],
+      "image": "images/source/7622841032413039902/5.jpg",
+      "en": {
+        "t": "rule 4: you are not grieving what happened you are grieving the version of the future you already believed in",
+        "c": "the pain is never really about the loss itself. it is about the story you had already finished writing in your mind. you pictured the ending so vividly that when reality handed you a different one it felt like something was stolen from you. but nothing was taken because it never existed outside your imagination. releasing your grip on the outcome does not mean you care less. it means you stop making your peace of mind a hostage to circumstances you were never in control of. want everything. need nothing to go exactly as planned."
+      },
+      "hu": {
+        "t": "4. szabály: nem azt gyászolod, ami történt, hanem a jövő azon változatát, amiben már hittél",
+        "c": "a fájdalom sosem igazán magáról a veszteségről szól. arról a történetről szól, amit a fejedben már megírtál. olyan élénken elképzelted a véget, hogy amikor a valóság egy másikat adott, úgy érezted, elloptak tőled valamit. de semmit sem vettek el, mert sosem létezett a képzeleteden kívül. ha elengeded a kimenetelt, az nem jelenti, hogy kevésbé érdekel. azt jelenti, hogy a lelki békédet nem teszed túszává olyan körülményeknek, amelyeket sosem irányítottál. akarj mindent. ne legyen szükséged arra, hogy bármi pontosan a terv szerint menjen."
+      },
+      "sr": {
+        "t": "pravilo 4: ne tuguješ za onim što se desilo, tuguješ za verzijom budućnosti u koju si već verovala",
+        "c": "bol nikad zapravo nije o samom gubitku. o priči je koju si već dopisala u glavi. kraj si zamislila tako živo da ti se, kad ti je stvarnost dala drugi, činilo da ti je nešto ukradeno. ali ništa nije oduzeto, jer nikad nije postojalo van tvoje mašte. kad popustiš stisak oko ishoda, to ne znači da ti je manje stalo. znači da prestaješ da držiš svoj mir kao taoca okolnosti koje nikad nisi kontrolisala. želi sve. nemoj da ti treba da išta ide tačno po planu."
+      },
+      "it": {
+        "t": "regola 4: non stai piangendo ciò che è successo, stai piangendo la versione del futuro in cui credevi già",
+        "c": "il dolore non riguarda mai davvero la perdita in sé. riguarda la storia che avevi già finito di scrivere nella tua testa. avevi immaginato il finale così vividamente che quando la realtà te ne ha dato un altro ti è sembrato che ti avessero rubato qualcosa. ma niente ti è stato tolto, perché non è mai esistito fuori dalla tua immaginazione. allentare la presa sul risultato non significa che ti importi meno. significa smettere di tenere la tua pace in ostaggio di circostanze che non hai mai controllato. desidera tutto. non aver bisogno che niente vada esattamente come previsto."
+      },
+      "pt-BR": {
+        "t": "regra 4: você não está de luto pelo que aconteceu, está de luto pela versão do futuro em que já acreditava",
+        "c": "a dor nunca é de fato sobre a perda em si. é sobre a história que você já tinha terminado de escrever na cabeça. você imaginou o final de forma tão viva que, quando a realidade te deu outro, pareceu que algo tinha sido roubado de você. mas nada foi tirado, porque nunca existiu fora da sua imaginação. soltar o resultado não significa que você se importa menos. significa parar de fazer da sua paz refém de circunstâncias que você nunca controlou. queira tudo. não precise que nada saia exatamente como planejado."
+      },
+      "ro": {
+        "t": "regula 4: nu jelești ce s-a întâmplat, jelești versiunea viitorului în care credeai deja",
+        "c": "durerea nu e niciodată cu adevărat despre pierdere în sine. e despre povestea pe care o terminaseși deja de scris în minte. ți-ai imaginat finalul atât de viu încât, când realitatea ți-a dat altul, ai simțit că ți s-a furat ceva. dar nu ți s-a luat nimic, pentru că n-a existat niciodată în afara imaginației tale. să-ți slăbești strânsoarea pe rezultat nu înseamnă că îți pasă mai puțin. înseamnă că nu-ți mai faci liniștea ostatica unor împrejurări pe care nu le-ai controlat niciodată. vrea totul. să nu ai nevoie ca nimic să meargă exact cum ai plănuit."
+      },
+      "el": {
+        "t": "κανόνας 4: δεν πενθείς αυτό που συνέβη, πενθείς την εκδοχή του μέλλοντος που ήδη πίστευες",
+        "c": "ο πόνος δεν αφορά ποτέ πραγματικά την ίδια την απώλεια. αφορά την ιστορία που είχες ήδη τελειώσει να γράφεις στο μυαλό σου. φαντάστηκες το τέλος τόσο ζωντανά που όταν η πραγματικότητα σου έδωσε άλλο, ένιωσες σαν να σου έκλεψαν κάτι. όμως τίποτα δεν σου πήραν, γιατί δεν υπήρξε ποτέ έξω από τη φαντασία σου. το να χαλαρώνεις το σφίξιμο στο αποτέλεσμα δεν σημαίνει ότι νοιάζεσαι λιγότερο. σημαίνει ότι σταματάς να κάνεις τη γαλήνη σου όμηρο σε συνθήκες που ποτέ δεν έλεγχες. να θέλεις τα πάντα. να μη χρειάζεσαι τίποτα να πάει ακριβώς όπως το σχεδίασες."
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 30,
+          "base": 119.1,
+          "taille": 34.85,
+          "pas": 50,
+          "largeur": 660,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 30,
+          "apres": "t",
+          "ecart": 87.1,
+          "taille": 28.9,
+          "pas": 40.8,
+          "largeur": 660,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "app": true,
+      "oeuvre": {
+        "de": "images/oeuvres/hammershoi-lune.jpg",
+        "a": [
+          0,
+          0,
+          1080,
+          1440
+        ],
+        "cadrage": [
+          0.55,
+          0.5
+        ],
+        "rogne": 0.012,
+        "voile": 0.3
+      },
+      "image": "images/source/7622841032413039902/6.jpg",
+      "en": {
+        "t": "rule 5: you cannot release what you have never allowed yourself to fully hold",
+        "c": "most people confuse suppression with strength. they shove everything down and call it moving on but underneath the composure the weight is still sitting there untouched. you have to look directly at the thing you are trying to drop. name it. sit with how much it actually mattered. otherwise you are not detaching you are just hiding with better posture. i started giving every single night to the Artura app, one painting at a time, and it was the first time my mind had something of its own to hold instead of the grip. (slowly i'm becoming an expert in something that's only mine, but anything that gets the noise out of your head and in front of your eyes works)"
+      },
+      "hu": {
+        "t": "5. szabály: nem engedheted el azt, amit sosem engedtél meg magadnak, hogy teljesen a kezedben tarts",
+        "c": "a legtöbben összekeverik az elfojtást az erővel. mindent lenyomnak, és továbblépésnek hívják, de a nyugodt felszín alatt a súly érintetlenül ott ül. egyenesen rá kell nézned arra, amit el akarsz engedni. nevezd meg. maradj azzal, mennyire számított valójában. különben nem elengedsz, csak jobb tartással bujkálsz. elkezdtem minden egyes estémet az Artura appnak adni, egyszerre egy festményt, és ez volt az első alkalom, hogy az elmémnek volt valami sajátja, amibe kapaszkodhatott a szorítás helyett. (lassan szakértője leszek valaminek, ami csak az enyém, de bármi működik, ami kiviszi a zajt a fejedből, és a szemed elé teszi)"
+      },
+      "sr": {
+        "t": "pravilo 5: ne možeš da pustiš ono što sebi nikad nisi dozvolila da potpuno držiš",
+        "c": "većina ljudi meša potiskivanje sa snagom. sve guraju unutra i zovu to idenjem dalje, ali ispod smirenosti teret i dalje stoji netaknut. moraš direktno da pogledaš ono što pokušavaš da pustiš. imenuj ga. ostani sa tim koliko je zaista značilo. inače se ne odvajaš, samo se kriješ sa boljim držanjem. počela sam svako veče da dajem aplikaciji Artura, jednu po jednu sliku, i to je bio prvi put da je moj um imao nešto svoje da drži umesto stiska. (polako postajem stručnjakinja za nešto što je samo moje, ali radi sve što ti izvuče buku iz glave i stavi je pred oči)"
+      },
+      "it": {
+        "t": "regola 5: non puoi lasciar andare ciò che non ti sei mai concessa di tenere davvero",
+        "c": "la maggior parte delle persone confonde la repressione con la forza. spingono tutto giù e lo chiamano andare avanti, ma sotto la compostezza il peso è ancora lì, intatto. devi guardare dritto la cosa che stai cercando di lasciare. dalle un nome. resta con quanto è contata davvero. altrimenti non ti stai staccando, ti stai solo nascondendo con una postura migliore. ho iniziato a dedicare ogni singola sera all'app Artura, un dipinto alla volta, ed è stata la prima volta che la mia mente aveva qualcosa di suo da tenere al posto della presa. (piano piano divento esperta di qualcosa che è solo mio, ma funziona qualsiasi cosa che ti tolga il rumore dalla testa e te lo metta davanti agli occhi)"
+      },
+      "pt-BR": {
+        "t": "regra 5: você não consegue soltar o que nunca se permitiu segurar por inteiro",
+        "c": "a maioria das pessoas confunde repressão com força. empurram tudo para baixo e chamam isso de seguir em frente, mas por baixo da compostura o peso continua lá, intocado. você precisa olhar direto para a coisa que está tentando largar. dê um nome. fique com o quanto aquilo realmente importou. senão você não está se desapegando, só está se escondendo com uma postura melhor. comecei a dar cada noite ao app Artura, uma pintura de cada vez, e foi a primeira vez que minha mente teve algo só dela para segurar no lugar do aperto. (aos poucos estou virando especialista em algo que é só meu, mas qualquer coisa que tire o barulho da sua cabeça e coloque na frente dos seus olhos funciona)"
+      },
+      "ro": {
+        "t": "regula 5: nu poți lăsa să plece ceva ce nu ți-ai permis niciodată să ții cu adevărat",
+        "c": "cei mai mulți oameni confundă reprimarea cu puterea. îndeasă totul înăuntru și îi spun mers mai departe, dar sub calm greutatea stă tot acolo, neatinsă. trebuie să te uiți direct la lucrul pe care încerci să-l lași. numește-l. stai cu cât a contat de fapt. altfel nu te detașezi, doar te ascunzi cu o postură mai bună. am început să-i dau fiecare seară aplicației Artura, câte un tablou, și a fost prima dată când mintea mea a avut ceva al ei de ținut în locul strânsorii. (încet devin expertă în ceva ce e doar al meu, dar merge orice îți scoate zgomotul din cap și ți-l pune în fața ochilor)"
+      },
+      "el": {
+        "t": "κανόνας 5: δεν μπορείς να αφήσεις κάτι που ποτέ δεν επέτρεψες στον εαυτό σου να κρατήσει ολόκληρο",
+        "c": "οι περισσότεροι μπερδεύουν την καταπίεση με τη δύναμη. τα σπρώχνουν όλα μέσα και το λένε προχωράω, αλλά κάτω από την ψυχραιμία το βάρος κάθεται ακόμα εκεί ανέγγιχτο. πρέπει να κοιτάξεις κατευθείαν αυτό που προσπαθείς να αφήσεις. ονόμασέ το. μείνε με το πόσο πραγματικά μέτρησε. αλλιώς δεν απομακρύνεσαι, απλώς κρύβεσαι με καλύτερη στάση. άρχισα να δίνω κάθε βράδυ στην εφαρμογή Artura, έναν πίνακα τη φορά, και ήταν η πρώτη φορά που το μυαλό μου είχε κάτι δικό του να κρατά αντί για το σφίξιμο. (σιγά σιγά γίνομαι ειδική σε κάτι μόνο δικό μου, αλλά ό,τι βγάζει τον θόρυβο από το κεφάλι σου και τον φέρνει μπροστά στα μάτια σου δουλεύει)"
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 33,
+          "base": 119.1,
+          "taille": 34.85,
+          "pas": 50,
+          "largeur": 650,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 33,
+          "apres": "t",
+          "ecart": 87.1,
+          "taille": 28.9,
+          "pas": 40.8,
+          "largeur": 650,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "effaceBlanc": [
+        [
+          16,
+          77,
+          676,
+          832
+        ]
+      ],
+      "image": "images/source/7622841032413039902/7.jpg",
+      "en": {
+        "t": "rule 6: the person you become after releasing everything heavy is the person you were always supposed to be",
+        "c": "there is a version of you on the other side of every attachment you are white-knuckling right now. not a version that feels less but a version that is no longer moved by everything. they choose people from desire not desperation. they leave rooms without writing a speech about it first. they sit with uncertainty and do not crumble. you will not find that person by gripping harder or replaying the same situations for the hundredth time. you find them the moment you open your hands and let the thing you have been suffocating finally breathe without you."
+      },
+      "hu": {
+        "t": "6. szabály: az, akivé az elengedés után válsz, az, akinek mindig is lenned kellett",
+        "c": "létezik egy változatod minden olyan kötődés túloldalán, amibe most görcsösen kapaszkodsz. nem egy olyan változat, amelyik kevesebbet érez, hanem amelyiket már nem mozdít meg minden. vágyból választ embereket, nem kétségbeesésből. kimegy a szobákból anélkül, hogy előbb beszédet írna róla. elviseli a bizonytalanságot, és nem omlik össze. nem fogod megtalálni úgy, hogy erősebben szorítasz, vagy századszor is visszajátszod ugyanazokat a helyzeteket. abban a pillanatban találod meg, amikor kinyitod a kezed, és hagyod, hogy amit eddig fojtogattál, végre nélküled lélegezzen."
+      },
+      "sr": {
+        "t": "pravilo 6: osoba koja postaneš kad pustiš sve teško je osoba koja je uvek trebalo da budeš",
+        "c": "postoji verzija tebe s druge strane svake vezanosti koje se sada grčevito držiš. ne verzija koja oseća manje, nego verzija koju više ne pomera sve. ona bira ljude iz želje, a ne iz očaja. izlazi iz prostorija a da prvo ne napiše govor o tome. sedi sa neizvesnošću i ne raspada se. nećeš je naći tako što ćeš jače stezati ili po stoti put vrteti iste situacije. naćićeš je onog trena kad otvoriš šake i pustiš ono što si gušila da konačno diše bez tebe."
+      },
+      "it": {
+        "t": "regola 6: la persona che diventi dopo aver lasciato tutto ciò che pesa è quella che dovevi sempre essere",
+        "c": "esiste una versione di te dall'altra parte di ogni attaccamento a cui ti stai aggrappando con le nocche bianche. non una versione che sente meno, ma una che non si lascia più smuovere da tutto. sceglie le persone per desiderio, non per disperazione. esce dalle stanze senza prima scrivere un discorso. sta nell'incertezza e non crolla. non la troverai stringendo più forte o rivivendo le stesse situazioni per la centesima volta. la trovi nel momento in cui apri le mani e lasci che ciò che stavi soffocando finalmente respiri senza di te."
+      },
+      "pt-BR": {
+        "t": "regra 6: a pessoa que você se torna depois de soltar tudo o que pesa é a pessoa que você sempre deveria ser",
+        "c": "existe uma versão de você do outro lado de cada apego que você está segurando com os dedos brancos agora. não uma versão que sente menos, mas uma que não é mais movida por tudo. ela escolhe pessoas por desejo, não por desespero. sai de lugares sem antes escrever um discurso sobre isso. fica com a incerteza e não desmorona. você não vai encontrá-la apertando mais forte ou repassando as mesmas situações pela centésima vez. você a encontra no momento em que abre as mãos e deixa aquilo que estava sufocando finalmente respirar sem você."
+      },
+      "ro": {
+        "t": "regula 6: cea care devii după ce lași tot ce e greu e cea care trebuia să fii dintotdeauna",
+        "c": "există o versiune a ta de cealaltă parte a fiecărui atașament de care te agăți acum cu toată puterea. nu o versiune care simte mai puțin, ci una pe care n-o mai mișcă orice. ea alege oameni din dorință, nu din disperare. pleacă din camere fără să scrie mai întâi un discurs despre asta. stă cu incertitudinea și nu se prăbușește. n-o vei găsi strângând mai tare sau reluând aceleași situații pentru a suta oară. o găsești în clipa în care îți deschizi mâinile și lași lucrul pe care l-ai sufocat să respire în sfârșit fără tine."
+      },
+      "el": {
+        "t": "κανόνας 6: αυτή που γίνεσαι αφού αφήσεις ό,τι βαρύ είναι αυτή που έπρεπε πάντα να είσαι",
+        "c": "υπάρχει μια εκδοχή σου στην άλλη πλευρά κάθε προσκόλλησης που κρατάς τώρα με σφιγμένες γροθιές. όχι μια εκδοχή που νιώθει λιγότερα, αλλά μια που δεν τη συγκινούν πια τα πάντα. διαλέγει ανθρώπους από επιθυμία, όχι από απόγνωση. φεύγει από δωμάτια χωρίς να γράψει πρώτα λόγο γι' αυτό. μένει με την αβεβαιότητα και δεν καταρρέει. δεν θα τη βρεις σφίγγοντας πιο πολύ ή ξαναπαίζοντας τις ίδιες καταστάσεις για εκατοστή φορά. τη βρίσκεις τη στιγμή που ανοίγεις τα χέρια σου και αφήνεις αυτό που έπνιγες να ανασάνει επιτέλους χωρίς εσένα."
+      }
+    }
+  ]
+}

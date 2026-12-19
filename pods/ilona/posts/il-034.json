@@ -1,0 +1,541 @@
+{
+ "id": "il-034",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ilona.pdt/photo/7692807277539085600",
+  "vues": 3465,
+  "publie_le": "2026-10-04",
+  "accroche": "Estos 3 trucos para el acné que me dio mi DERMATÓLOGO:"
+ },
+ "titre": {
+  "es": "Estos 3 trucos para el acné que me dio mi DERMATÓLOGO:",
+  "en": "These 3 acne tricks my DERMATOLOGIST gave me:",
+  "hu": "Ezt a 3 aknés trükköt a BŐRGYÓGYÁSZOM adta:",
+  "sr": "Ova 3 trika za akne mi je dao moj DERMATOLOG:",
+  "it": "Questi 3 trucchi per l'acne che mi ha dato il mio DERMATOLOGO:",
+  "pt-BR": "Esses 3 truques pra acne que meu DERMATOLOGISTA me deu:",
+  "ro": "Aceste 3 trucuri pentru acnee pe care mi le-a dat DERMATOLOGUL meu:"
+ },
+ "legendes": {
+  "es": "#acne #skincare #rutina #tips",
+  "en": "#acne #skincare #routine #tips",
+  "hu": "#akne #skincare #rutin #tippek",
+  "sr": "#akne #negakože #rutina #saveti",
+  "it": "#acne #skincare #routine #consigli",
+  "pt-BR": "#acne #skincare #rotina #dicas",
+  "ro": "#acnee #skincare #rutina #sfaturi"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7315852279827172128"
+ },
+ "notes": "Remake de son post à 3,5 k vues (04/10). Sa couverture (son visage) remplacée par une photo de la banque (une fille qui court au lever du soleil) et son titre passé de 5 à 3 trucs ; sa slide 2 (son visage avant) retirée ; sa slide 5 (des flacons de marque sur toute la moitié basse) retirée ; sa slide 6 (une capture d'Adermio) retirée ; la slide Calyra ajoutée à la fin : une salade maïs-tomates de la banque, la vraie carte de l'appli.",
+ "images": {
+  "images/source/7692807277539085600/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7692807277539085600",
+   "slide": 1
+  },
+  "images/banque/fille-montagne-aube.jpg": {
+   "source": "banque",
+   "banque": "3437b87e-5cb2-4bcf-825f-295b6ff5a61a"
+  },
+  "images/source/7692807277539085600/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7692807277539085600",
+   "slide": 3
+  },
+  "images/source/7692807277539085600/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7692807277539085600",
+   "slide": 4
+  },
+  "images/source/7692807277539085600/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7692807277539085600",
+   "slide": 7
+  },
+  "images/banque/salade-mais-tomates.jpg": {
+   "source": "banque",
+   "banque": "0bbfbdcd-0aa9-493b-a358-64afb578e0d2"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7692807277539085600/1.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/fille-montagne-aube.jpg"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      151,
+      1119,
+      778,
+      115
+     ],
+     "ecrire": [
+      117,
+      1135,
+      846,
+      343
+     ],
+     "taille": 37.8,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "Estos 3 trucos para el acné que me dio mi DERMATÓLOGO:"
+   },
+   "en": {
+    "t": "These 3 acne tricks my DERMATOLOGIST gave me:"
+   },
+   "hu": {
+    "t": "Ezt a 3 aknés trükköt a BŐRGYÓGYÁSZOM adta:"
+   },
+   "sr": {
+    "t": "Ova 3 trika za akne mi je dao moj DERMATOLOG:"
+   },
+   "it": {
+    "t": "Questi 3 trucchi per l'acne che mi ha dato il mio DERMATOLOGO:"
+   },
+   "pt-BR": {
+    "t": "Esses 3 truques pra acne que meu DERMATOLOGISTA me deu:"
+   },
+   "ro": {
+    "t": "Aceste 3 trucuri pentru acnee pe care mi le-a dat DERMATOLOGUL meu:"
+   }
+  },
+  {
+   "image": "images/source/7692807277539085600/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      139,
+      981,
+      802,
+      108
+     ],
+     "ecrire": [
+      105,
+      997,
+      870,
+      336
+     ],
+     "taille": 37.6,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      160,
+      1251,
+      761,
+      57
+     ],
+     "ecrire": [
+      126,
+      1267,
+      828,
+      285
+     ],
+     "taille": 28.2,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "Los omega-3 fueron la clave para reducir la inflamación desde el interior",
+    "s": "(Pescado azul, frutos secos y semillas, suplementos...)"
+   },
+   "en": {
+    "t": "Omega-3s were the key to reducing inflammation from the inside",
+    "s": "(Oily fish, nuts and seeds, supplements...)"
+   },
+   "hu": {
+    "t": "Az omega-3 volt a kulcs a gyulladás belülről való csökkentéséhez",
+    "s": "(Zsíros halak, olajos magvak, étrend-kiegészítők...)"
+   },
+   "sr": {
+    "t": "Omega-3 su bile ključ za smanjenje upale iznutra",
+    "s": "(Masna riba, orašasti plodovi i semenke, suplementi...)"
+   },
+   "it": {
+    "t": "Gli omega-3 sono stati la chiave per ridurre l'infiammazione dall'interno",
+    "s": "(Pesce azzurro, frutta secca e semi, integratori...)"
+   },
+   "pt-BR": {
+    "t": "Os ômega-3 foram a chave pra reduzir a inflamação por dentro",
+    "s": "(Peixes gordos, castanhas e sementes, suplementos...)"
+   },
+   "ro": {
+    "t": "Omega-3 a fost cheia pentru a reduce inflamația din interior",
+    "s": "(Pește gras, nuci și semințe, suplimente...)"
+   }
+  },
+  {
+   "image": "images/source/7692807277539085600/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      206,
+      853,
+      667,
+      68
+     ],
+     "ecrire": [
+      172,
+      869,
+      734,
+      296
+     ],
+     "taille": 45.2,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      143,
+      996,
+      793,
+      94
+     ],
+     "ecrire": [
+      109,
+      1012,
+      860,
+      322
+     ],
+     "taille": 29.3,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "fundas de almohada de SEDA",
+    "s": "reduce la fricción con tu piel y por tanto la inflamación mecánica"
+   },
+   "en": {
+    "t": "SILK pillowcases",
+    "s": "they reduce friction on your skin and so mechanical inflammation"
+   },
+   "hu": {
+    "t": "SELYEM párnahuzat",
+    "s": "csökkenti a bőröd súrlódását, így a mechanikai gyulladást is"
+   },
+   "sr": {
+    "t": "SVILENE jastučnice",
+    "s": "smanjuju trenje sa kožom, a time i mehaničku upalu"
+   },
+   "it": {
+    "t": "federe di SETA",
+    "s": "riducono l'attrito con la pelle e quindi l'infiammazione meccanica"
+   },
+   "pt-BR": {
+    "t": "fronhas de SEDA",
+    "s": "reduzem o atrito com a pele e, com isso, a inflamação mecânica"
+   },
+   "ro": {
+    "t": "fețe de pernă din MĂTASE",
+    "s": "reduc frecarea cu pielea și deci inflamația mecanică"
+   }
+  },
+  {
+   "image": "images/source/7692807277539085600/7.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      257,
+      905,
+      572,
+      65
+     ],
+     "ecrire": [
+      223,
+      921,
+      640,
+      293
+     ],
+     "taille": 38.1,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      107,
+      1213,
+      873,
+      89
+     ],
+     "ecrire": [
+      73,
+      1229,
+      940,
+      317
+     ],
+     "taille": 29.1,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "y por último: comer NATURAL",
+    "s": "prioriza alimentos no procesados para cuidar tu microbiota y reducir la inflamación"
+   },
+   "en": {
+    "t": "and lastly: eat NATURAL",
+    "s": "prioritize unprocessed foods to take care of your gut and reduce inflammation"
+   },
+   "hu": {
+    "t": "és végül: egyél TERMÉSZETESEN",
+    "s": "válassz feldolgozatlan ételeket, hogy vigyázz a bélflórádra és csökkentsd a gyulladást"
+   },
+   "sr": {
+    "t": "i na kraju: jedi PRIRODNO",
+    "s": "biraj neprerađenu hranu da čuvaš mikrobiotu i smanjiš upalu"
+   },
+   "it": {
+    "t": "e infine: mangiare NATURALE",
+    "s": "preferisci cibi non lavorati per prenderti cura del microbiota e ridurre l'infiammazione"
+   },
+   "pt-BR": {
+    "t": "e por último: comer NATURAL",
+    "s": "priorize alimentos não processados pra cuidar da sua microbiota e reduzir a inflamação"
+   },
+   "ro": {
+    "t": "și în final: mănâncă NATURAL",
+    "s": "alege alimente neprocesate ca să ai grijă de microbiotă și să reduci inflamația"
+   }
+  },
+  {
+   "image": "images/banque/salade-mais-tomates.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      150,
+      180,
+      780,
+      300
+     ],
+     "taille": 44,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      180,
+      400,
+      720,
+      140
+     ],
+     "taille": 32,
+     "pas": 1.3
+    },
+    {
+     "id": "carte",
+     "type": "calyra",
+     "box": [
+      600,
+      1060,
+      420,
+      820
+     ],
+     "rotation": 6
+    }
+   ],
+   "es": {
+    "t": "come tu skincare: ahora sigo mis macros con la app Calyra",
+    "s": "lo que comes también se ve en tu piel",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "t": "eat your skincare: now i track my macros with the Calyra app",
+    "s": "what you eat shows on your skin too",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "edd meg a skincare-ed: most a Calyra alkalmazással követem a makróimat",
+    "s": "amit eszel, az a bőrödön is látszik",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "jedi svoj skincare: sada pratim makroe uz aplikaciju Calyra",
+    "s": "ono što jedeš vidi se i na tvojoj koži",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "mangia la tua skincare: ora traccio i miei macro con l'app Calyra",
+    "s": "quello che mangi si vede anche sulla pelle",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "coma seu skincare: agora acompanho meus macros com o app Calyra",
+    "s": "o que você come também aparece na sua pele",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "ro": {
+    "t": "mănâncă-ți skincare-ul: acum îmi urmăresc macro-urile cu aplicația Calyra",
+    "s": "ce mănânci se vede și pe pielea ta",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   }
+  }
+ ]
+}

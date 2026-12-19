@@ -1,0 +1,659 @@
+{
+ "id": "fl-014",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@fluencytok/photo/7718088078534921494",
+  "vues": 57800,
+  "publie_le": "2026-12-11",
+  "accroche": "Ways to speak with elegance and authority, ranked"
+ },
+ "titre": {
+  "en": "Ways to speak with elegance and authority, ranked",
+  "tr": "Zarafet ve otoriteyle konuşmanın yolları, sıralı",
+  "hu": "Hogyan beszélj eleganciával és tekintéllyel – rangsorolva",
+  "pt-BR": "Formas de falar com elegância e autoridade, ranqueadas",
+  "sr": "Načini da govoriš elegantno i autoritativno, rangirani",
+  "it": "Modi per parlare con eleganza e autorevolezza, in classifica",
+  "pl": "Jak mówić z elegancją i autorytetem – ranking"
+ },
+ "legendes": {
+  "en": "Ways to speak with elegance and authority, ranked #intelligence #presenting #speeches #persuasion #socialskills",
+  "tr": "Zarafet ve otoriteyle konuşmanın yolları, sıralı #intelligence #presenting #speeches #persuasion #socialskills",
+  "hu": "Hogyan beszélj eleganciával és tekintéllyel – rangsorolva #intelligence #presenting #speeches #persuasion #socialskills",
+  "pt-BR": "Formas de falar com elegância e autoridade, ranqueadas #intelligence #presenting #speeches #persuasion #socialskills",
+  "sr": "Načini da govoriš elegantno i autoritativno, rangirani #intelligence #presenting #speeches #persuasion #socialskills",
+  "it": "Modi per parlare con eleganza e autorevolezza, in classifica #intelligence #presenting #speeches #persuasion #socialskills",
+  "pl": "Jak mówić z elegancją i autorytetem – ranking #intelligence #presenting #speeches #persuasion #socialskills"
+ },
+ "musique": {
+  "titre": "Return to Zero Beztebya (Slowed Reverb Instr.)",
+  "url": "https://www.tiktok.com/music/return-to-zero-beztebya-slowed-reverb-instr-7293648114715592706"
+ },
+ "notes": "Remake de son post du 11/12 (58 k). Ses 7 slides gardées, ses textes réécrits ; sa slide 5 (pub Rhetoric) devient LA slide Bovary : son texte exact (« with Bovary »), une capture de Bovary (« word detail »), sa carte App Store refaite.",
+ "images": {
+  "images/source/7718088078534921494/1.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7718088078534921494",
+   "slide": 1
+  },
+  "images/source/7718088078534921494/2.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7718088078534921494",
+   "slide": 2
+  },
+  "images/source/7718088078534921494/3.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7718088078534921494",
+   "slide": 3
+  },
+  "images/source/7718088078534921494/4.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7718088078534921494",
+   "slide": 4
+  },
+  "images/source/7718088078534921494/5.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7718088078534921494",
+   "slide": 5
+  },
+  "images/source/7718088078534921494/6.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7718088078534921494",
+   "slide": 6
+  },
+  "images/source/7718088078534921494/7.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7718088078534921494",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7718088078534921494/1.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58,
+     "pas": 61,
+     "espacement": -0.05,
+     "couleur": "#1f1f1f",
+     "cx": 539.0,
+     "largeur": 860,
+     "base": 389.5,
+     "min": 290,
+     "max": 489,
+     "zone": [
+      196,
+      339,
+      686,
+      133
+     ]
+    }
+   ],
+   "evite": [
+    [
+     212,
+     497,
+     655,
+     655
+    ]
+   ],
+   "en": {
+    "titre": "Ways to speak with elegance\nand authority, ranked"
+   },
+   "tr": {
+    "titre": "Zarafet ve otoriteyle konuşmanın yolları, sıralı"
+   },
+   "hu": {
+    "titre": "Hogyan beszélj eleganciával és tekintéllyel – rangsorolva"
+   },
+   "pt-BR": {
+    "titre": "Formas de falar com elegância e autoridade, ranqueadas"
+   },
+   "sr": {
+    "titre": "Načini da govoriš elegantno i autoritativno, rangirani"
+   },
+   "it": {
+    "titre": "Modi per parlare con eleganza e autorevolezza, in classifica"
+   },
+   "pl": {
+    "titre": "Jak mówić z elegancją i autorytetem – ranking"
+   }
+  },
+  {
+   "image": "images/source/7718088078534921494/2.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 287.8,
+     "min": 178,
+     "max": 1265,
+     "zone": [
+      98,
+      237,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 660,
+     "base": 372.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      338,
+      656,
+      241
+     ],
+     "suit": "titre",
+     "ecart": 84.3
+    }
+   ],
+   "evite": [
+    [
+     375,
+     645,
+     597,
+     597
+    ]
+   ],
+   "en": {
+    "titre": "5 - Become more precise",
+    "b1": "Instead of using five sentences to\nexplain something, find the one\nsentence that captures exactly what\nyou mean. Precision is more impressive\nthan complexity."
+   },
+   "tr": {
+    "titre": "5 - Daha net ol",
+    "b1": "Bir şeyi açıklamak için beş cümle kullanmak yerine, tam olarak ne demek istediğini anlatan tek cümleyi bul. Netlik, karmaşıklıktan daha etkileyicidir."
+   },
+   "hu": {
+    "titre": "5 - Légy pontosabb",
+    "b1": "Ahelyett, hogy öt mondatban magyaráznál el valamit, találd meg azt az egyet, amely pontosan kifejezi, mire gondolsz. A pontosság lenyűgözőbb a bonyolultságnál."
+   },
+   "pt-BR": {
+    "titre": "5 - Seja mais preciso",
+    "b1": "Em vez de usar cinco frases para explicar algo, encontre a única frase que diz exatamente o que você quer dizer. Precisão impressiona mais que complexidade."
+   },
+   "sr": {
+    "titre": "5 - Budi precizniji",
+    "b1": "Umesto da nešto objašnjavaš u pet rečenica, pronađi jednu koja tačno kaže šta misliš. Preciznost je impresivnija od složenosti."
+   },
+   "it": {
+    "titre": "5 - Sii più preciso",
+    "b1": "Invece di usare cinque frasi per spiegare qualcosa, trova l’unica frase che dice esattamente ciò che intendi. La precisione colpisce più della complessità."
+   },
+   "pl": {
+    "titre": "5 - Mów precyzyjniej",
+    "b1": "Zamiast tłumaczyć coś w pięciu zdaniach, znajdź jedno, które dokładnie oddaje, co masz na myśli. Precyzja robi większe wrażenie niż złożoność."
+   }
+  },
+  {
+   "image": "images/source/7718088078534921494/3.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 290.8,
+     "min": 181,
+     "max": 1265,
+     "zone": [
+      98,
+      240,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 620,
+     "base": 376.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      342,
+      544,
+      194
+     ],
+     "suit": "titre",
+     "ecart": 85.3
+    }
+   ],
+   "evite": [
+    [
+     352,
+     621,
+     620,
+     621
+    ]
+   ],
+   "en": {
+    "titre": "4 - Stop unnecessarily apologising",
+    "b1": "Replace “Sorry, can I just say\nsomething?” with “I'd like to add\nsomething.” You don't need to\napologise for contributing."
+   },
+   "tr": {
+    "titre": "4 - Gereksiz yere özür dilemeyi bırak",
+    "b1": "“Pardon, bir şey söyleyebilir miyim?” yerine “Bir şey eklemek istiyorum.” de. Katkıda bulunduğun için özür dilemene gerek yok."
+   },
+   "hu": {
+    "titre": "4 - Ne kérj feleslegesen bocsánatot",
+    "b1": "A „Bocs, mondhatnék valamit?” helyett mondd: „Szeretnék hozzátenni valamit.” Nem kell bocsánatot kérned azért, mert hozzászólsz."
+   },
+   "pt-BR": {
+    "titre": "4 - Pare de pedir desculpas sem motivo",
+    "b1": "Troque “Desculpa, posso falar uma coisa?” por “Quero acrescentar algo.” Você não precisa pedir desculpas por contribuir."
+   },
+   "sr": {
+    "titre": "4 - Prestani nepotrebno da se izvinjavaš",
+    "b1": "Umesto „Izvini, mogu li nešto da kažem?“ reci „Želeo bih nešto da dodam.“ Ne moraš da se izvinjavaš što doprinosiš."
+   },
+   "it": {
+    "titre": "4 - Smetti di scusarti senza motivo",
+    "b1": "Sostituisci “Scusa, posso dire una cosa?” con “Vorrei aggiungere una cosa.” Non devi scusarti per il tuo contributo."
+   },
+   "pl": {
+    "titre": "4 - Przestań niepotrzebnie przepraszać",
+    "b1": "Zamiast „Przepraszam, mogę coś powiedzieć?” mów „Chciałbym coś dodać.” Nie musisz przepraszać za to, że zabierasz głos."
+   }
+  },
+  {
+   "image": "images/source/7718088078534921494/4.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 333.8,
+     "min": 224,
+     "max": 1265,
+     "zone": [
+      98,
+      283,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 620,
+     "base": 423.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      389,
+      547,
+      194
+     ],
+     "suit": "titre",
+     "ecart": 89.3
+    }
+   ],
+   "evite": [
+    [
+     383,
+     653,
+     589,
+     589
+    ]
+   ],
+   "en": {
+    "titre": "3 - Develop a measured delivery",
+    "b1": "Pause between important points.\nFinish your sentences without\nrushing. Allow people time to\nappreciate what you're saying."
+   },
+   "tr": {
+    "titre": "3 - Ölçülü bir konuşma tarzı geliştir",
+    "b1": "Önemli noktalar arasında dur. Cümlelerini acele etmeden bitir. İnsanlara söylediğini takdir etmeleri için zaman tanı."
+   },
+   "hu": {
+    "titre": "3 - Alakíts ki megfontolt előadásmódot",
+    "b1": "Tarts szünetet a fontos gondolatok között. Kapkodás nélkül fejezd be a mondataidat. Hagyj időt, hogy értékeljék, amit mondasz."
+   },
+   "pt-BR": {
+    "titre": "3 - Desenvolva uma fala pausada",
+    "b1": "Faça pausas entre os pontos importantes. Termine as frases sem pressa. Dê tempo para as pessoas apreciarem o que você diz."
+   },
+   "sr": {
+    "titre": "3 - Razvij odmeren način govora",
+    "b1": "Pravi pauze između važnih tačaka. Završavaj rečenice bez žurbe. Daj ljudima vremena da cene ono što govoriš."
+   },
+   "it": {
+    "titre": "3 - Sviluppa un eloquio misurato",
+    "b1": "Fai una pausa tra i punti importanti. Finisci le frasi senza fretta. Lascia alle persone il tempo di apprezzare ciò che dici."
+   },
+   "pl": {
+    "titre": "3 - Wypracuj spokojny sposób mówienia",
+    "b1": "Rób pauzy między ważnymi punktami. Kończ zdania bez pośpiechu. Daj ludziom czas, by docenili to, co mówisz."
+   }
+  },
+  {
+   "image": "images/source/7718088078534921494/5.jpg",
+   "app": true,
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 329.8,
+     "min": 220,
+     "max": 417,
+     "zone": [
+      98,
+      279,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 430,
+     "base": 454.1,
+     "min": 150,
+     "max": 670,
+     "zone": [
+      98,
+      420,
+      429,
+      194
+     ]
+    }
+   ],
+   "evite": [
+    [
+     572,
+     455,
+     366,
+     747
+    ],
+    [
+     78,
+     680,
+     462,
+     168
+    ]
+   ],
+   "effacer": [
+    [
+     564,
+     447,
+     382,
+     763
+    ],
+    [
+     97,
+     695,
+     143,
+     143
+    ],
+    [
+     247,
+     697,
+     283,
+     62
+    ]
+   ],
+   "capture": {
+    "ecran": "03_word-detail.jpg",
+    "cadre": [
+     572,
+     455,
+     366,
+     677
+    ],
+    "recadrage": [
+     67,
+     452,
+     510,
+     944
+    ]
+   },
+   "magasin": {
+    "icone": [
+     101.3,
+     698.7,
+     134.4,
+     134.4
+    ],
+    "x": 255.3,
+    "baseNom": 722.5,
+    "baseSous": 748.1,
+    "tailleNom": 24.7,
+    "tailleSous": 16.8,
+    "largeur": 267.7,
+    "basMax": 793.9
+   },
+   "en": {
+    "titre": "Get better at speaking in 30 days",
+    "b1": "Practise speaking, improvisation, presenting and persuasion with Bovary."
+   },
+   "tr": {
+    "titre": "30 günde daha iyi konuş",
+    "b1": "Konuşmayı, doğaçlamayı, sunum yapmayı ve ikna etmeyi Bovary ile çalış."
+   },
+   "hu": {
+    "titre": "Beszélj jobban 30 nap alatt",
+    "b1": "Gyakorold a beszédet, az improvizációt, a prezentálást és a meggyőzést a Bovaryval."
+   },
+   "pt-BR": {
+    "titre": "Fale melhor em 30 dias",
+    "b1": "Pratique fala, improvisação, apresentações e persuasão com o Bovary."
+   },
+   "sr": {
+    "titre": "Govori bolje za 30 dana",
+    "b1": "Vežbaj govor, improvizaciju, prezentovanje i ubeđivanje uz Bovary."
+   },
+   "it": {
+    "titre": "Parla meglio in 30 giorni",
+    "b1": "Esercitati a parlare, improvvisare, presentare e persuadere con Bovary."
+   },
+   "pl": {
+    "titre": "Mów lepiej w 30 dni",
+    "b1": "Ćwicz mówienie, improwizację, prezentowanie i perswazję z Bovary."
+   }
+  },
+  {
+   "image": "images/source/7718088078534921494/6.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 334.8,
+     "min": 225,
+     "max": 1265,
+     "zone": [
+      98,
+      284,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 620,
+     "base": 411.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      377,
+      591,
+      194
+     ],
+     "suit": "titre",
+     "ecart": 76.3
+    }
+   ],
+   "evite": [
+    [
+     352,
+     623,
+     620,
+     619
+    ]
+   ],
+   "en": {
+    "titre": "2 - Disagree gracefully",
+    "b1": "“I understand your perspective, but\nI see it differently.” You can\nchallenge someone's reasoning\nwithout attacking their character."
+   },
+   "tr": {
+    "titre": "2 - Zarafetle karşı çık",
+    "b1": "“Bakış açını anlıyorum ama ben farklı görüyorum.” Birinin mantığına, karakterine saldırmadan itiraz edebilirsin."
+   },
+   "hu": {
+    "titre": "2 - Ellenkezz elegánsan",
+    "b1": "„Értem, amit mondasz, de én másképp látom.” Megkérdőjelezheted valaki érvelését anélkül, hogy a személyét támadnád."
+   },
+   "pt-BR": {
+    "titre": "2 - Discorde com elegância",
+    "b1": "“Entendo seu ponto de vista, mas vejo de outra forma.” Você pode questionar o raciocínio de alguém sem atacar o caráter da pessoa."
+   },
+   "sr": {
+    "titre": "2 - Ne slaži se elegantno",
+    "b1": "„Razumem tvoju perspektivu, ali ja to vidim drugačije.“ Možeš da osporiš nečije rezonovanje, a da ne napadaš njegov karakter."
+   },
+   "it": {
+    "titre": "2 - Dissenti con eleganza",
+    "b1": "“Capisco il tuo punto di vista, ma la vedo diversamente.” Puoi contestare il ragionamento di qualcuno senza attaccarne il carattere."
+   },
+   "pl": {
+    "titre": "2 - Nie zgadzaj się z klasą",
+    "b1": "„Rozumiem twój punkt widzenia, ale widzę to inaczej.” Możesz podważyć czyjeś rozumowanie, nie atakując jego charakteru."
+   }
+  },
+  {
+   "image": "images/source/7718088078534921494/7.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 334.8,
+     "min": 225,
+     "max": 1265,
+     "zone": [
+      98,
+      284,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 660,
+     "base": 413.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      379,
+      660,
+      194
+     ],
+     "suit": "titre",
+     "ecart": 78.3
+    }
+   ],
+   "evite": [
+    [
+     251,
+     761,
+     721,
+     481
+    ]
+   ],
+   "en": {
+    "titre": "1 - Speak with warmth",
+    "b1": "Authority doesn't require coldness. The\nability to be approachable while\nremaining assertive is an incredibly\nvaluable social skill."
+   },
+   "tr": {
+    "titre": "1 - Sıcaklıkla konuş",
+    "b1": "Otorite soğukluk gerektirmez. Kararlı kalırken ulaşılabilir olabilmek inanılmaz derecede değerli bir sosyal beceridir."
+   },
+   "hu": {
+    "titre": "1 - Beszélj melegséggel",
+    "b1": "A tekintélyhez nem kell ridegség. Határozottnak és mégis megközelíthetőnek lenni hihetetlenül értékes társas készség."
+   },
+   "pt-BR": {
+    "titre": "1 - Fale com calor humano",
+    "b1": "Autoridade não exige frieza. Ser acessível sem deixar de ser assertivo é uma habilidade social incrivelmente valiosa."
+   },
+   "sr": {
+    "titre": "1 - Govori toplo",
+    "b1": "Autoritet ne zahteva hladnoću. Biti pristupačan, a ostati odlučan, neverovatno je vredna društvena veština."
+   },
+   "it": {
+    "titre": "1 - Parla con calore",
+    "b1": "L’autorevolezza non richiede freddezza. Saper essere accessibili restando assertivi è un’abilità sociale preziosissima."
+   },
+   "pl": {
+    "titre": "1 - Mów z ciepłem",
+    "b1": "Autorytet nie wymaga chłodu. Umiejętność bycia przystępnym przy zachowaniu stanowczości to niezwykle cenna umiejętność społeczna."
+   }
+  }
+ ]
+}

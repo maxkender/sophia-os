@@ -13,12 +13,12 @@ DECAL = {"T": 39.8, "C": 25.1}
 HASHTAGS = "#intelligence #presenting #speeches #persuasion #socialskills"
 
 
-def T(top, n=1, x=108, largeur=915):
-    return dict(k="T", top=top, n=n, x=x, largeur=largeur)
+def T(top, n=1, x=108, largeur=915, st=None):
+    return dict(k="T", top=top, n=n, x=x, largeur=largeur, st=st)
 
 
-def C(top, n, x1, largeur, gras=False, x=108, zh=None):
-    return dict(k="C", top=top, n=n, x=x, x1=x1, largeur=largeur, gras=gras, zh=zh)
+def C(top, n, x1, largeur, gras=False, x=108, zh=None, st=None):
+    return dict(k="C", top=top, n=n, x=x, x1=x1, largeur=largeur, gras=gras, zh=zh, st=st)
 
 
 def couverture(top, x0, x1, image_haut, cx=None, n=2):
@@ -37,12 +37,15 @@ def blocs(specs, evite, chaine=True, max_bas=1265):
     out, prec = [], None
     for i, s in enumerate(specs):
         ident = ["titre", "b1", "b2", "b3", "b4"][i]
-        st = TITRE if s["k"] == "T" else CORPS
-        base = round(s["top"] + DECAL[s["k"]], 1)
+        perso = dict(s.get("st") or {})  # un autre gabarit (police, taille, pas, décalage de la ligne de base)
+        decal = perso.pop("decal", DECAL[s["k"]])
+        st = dict(TITRE if s["k"] == "T" else CORPS, **perso)
+        base = round(s["top"] + decal, 1)
+        p = st["pas"] if s.get("st") else (61 if s["k"] == "T" else 47)
         if s["k"] == "T":
-            zone = [98, s["top"] - 11, 930, (s["n"] - 1) * 61 + 72]
+            zone = [98, s["top"] - 11, 930, round((s["n"] - 1) * p + 72)]
         else:
-            zone = [s["x"] - 10, s["top"] - 9, s["x1"] - s["x"] + 22, s.get("zh") or round((s["n"] - 1) * 47 + 53)]
+            zone = [s["x"] - 10, s["top"] - 9, s["x1"] - s["x"] + 22, s.get("zh") or round((s["n"] - 1) * p + 53)]
         for e in evite:
             if _inter(zone, e):
                 raise SystemExit(f"zone {zone} touche son image {e}")

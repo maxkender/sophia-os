@@ -126,4 +126,5 @@ Regarde **toujours** la planche, puis **chaque slide en taille réelle** avec l'
 - **18/12** : remakes at-071 (« ton 1er 5 km : les do & don'ts », 21,8 k) et at-072 (« si je reprenais la course à zéro », 24,8 k, en grille : « ce que je ferais » / « ce que je mangerais » avec le logo de Calyra / « ce que j'éviterais »).
 - **Grec : jamais le signe ′ (minutes)**, ni aucun glyphe absent de Fira Mono : il sort en carré vide. Écris « λεπτά » ou « λ. ». at-054, at-069 et at-070 avaient ce défaut dans leur deck grec : corrigés et redéposés en grec seul le 18/12 (`--complement --langues el`), l'ancien deck grec validé reste à retirer par Adrien ou Max. Vérifie le grec en taille réelle quand un chiffre porte une unité.
 - **Grille** : la légende Calyra fait 3 lignes ; pose le logo sur la **rangée du bas** (index 6 à 8), sinon sa 3e ligne touche l'image du dessous.
+- **19/12** : remakes at-073 (« courir et manger selon ton cycle », 17 k, l'assiette selon les phases) et at-074 (« ton 1er 10 km », 19,1 k). Proches de at-053 et at-001, refaits quand même (règle du 14/12).
 

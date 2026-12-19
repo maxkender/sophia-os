@@ -245,3 +245,8 @@ Ce qui marche chez lui : titres « 10/10 … (neuroscience backed / niche editio
 ### Notes de routine (18/12)
 - Langues du label au 18/12 : fr, en, es, de, it, tr, hr, el, fi, da, lt, lv (pl, sk, pt-BR ne sont plus dans la liste de `npm run boite`).
 - Posts @detourdares / @trydetour en 1080 × 1440 : gabarit générique `page()` de `posts/remakes-18-12.schema.py` (titre, sous-titres, photo d'origine recadrée sous le texte) ; la boîte de la photo se trouve avec `photobox` (lignes à plus de 600 pixels non blancs). Les lieux de Melbourne sont rendus génériques (« ta ville », « le quartier chinois », « la jetée »).
+
+### Notes de routine (19/12)
+- pt-BR est revenu dans les langues du label le 19/12 (es-419 aussi listé côté comptes).
+- @studybuddy893 : ses posts prouvés plus anciens ne sont pas dans les 10 derniers ; `npm run sources -- --compte studybuddy893 --max 100 --banque` les a ajoutés au manifeste.
+- Rattrapage d'un remake fait en générateur : `posts/7704819370152725781.langues.py` charge le générateur du jour sans sa boucle finale et ajoute les nouvelles langues.

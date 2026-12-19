@@ -1,0 +1,389 @@
+{
+ "post_id": "7716685291821600021",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 156,
+      "y": 118,
+      "l": 257,
+      "h": 257,
+      "source": "sources/7716685291821600021_1.jpg",
+      "boite": [
+       156,
+       118,
+       257,
+       257
+      ]
+     },
+     {
+      "t": "image",
+      "x": 465,
+      "y": 112,
+      "l": 268,
+      "h": 268,
+      "source": "sources/7716685291821600021_1.jpg",
+      "boite": [
+       465,
+       112,
+       268,
+       268
+      ]
+     },
+     {
+      "t": "image",
+      "x": 786,
+      "y": 118,
+      "l": 257,
+      "h": 257,
+      "source": "sources/7716685291821600021_1.jpg",
+      "boite": [
+       786,
+       118,
+       257,
+       257
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 80,
+      "y": 440,
+      "l": 1040,
+      "taille": 72,
+      "texte": "Petits mensonges qui vont ruiner ta vie",
+      "align": "centre",
+      "interligne": 1.12
+     },
+     {
+      "t": "texte",
+      "x": 80,
+      "y": 640,
+      "l": 1040,
+      "taille": 32,
+      "texte": "(édition fac)",
+      "align": "centre"
+     },
+     {
+      "t": "image",
+      "x": 330,
+      "y": 740,
+      "l": 540,
+      "h": 800,
+      "source": "sources/os_00fb9dca.jpg"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 1080,
+      "taille": 66,
+      "texte": "Tu ne vas PAS « LIRE ÇA PLUS TARD » !",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 430,
+      "l": 1080,
+      "taille": 34,
+      "texte": "T'as enregistré cet article, mis ce thread en favori et pris des notes en cours. Maintenant tout ça prend la poussière quelque part. Soyons honnêtes, tu ne vas sûrement jamais rien relire. Arrête d'accumuler ce que tu veux apprendre et prends vraiment le temps de le faire.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 553,
+      "y": 1151,
+      "l": 596,
+      "h": 399,
+      "source": "sources/7716685291821600021_2.jpg",
+      "boite": [
+       553,
+       1151,
+       596,
+       399
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 1080,
+      "taille": 66,
+      "texte": "« Je commencerai quand je serai motivé. »",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 430,
+      "l": 1080,
+      "taille": 34,
+      "texte": "Pas besoin d'être inspiré pour ouvrir ton manuel, écrire ce devoir ou t'entraîner. Parfois, il faut juste commencer. Attendre l'humeur parfaite, c'est une manière pratique de passer trois heures à ne rien faire du tout.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 529,
+      "y": 1135,
+      "l": 620,
+      "h": 415,
+      "source": "sources/7716685291821600021_3.jpg",
+      "boite": [
+       529,
+       1135,
+       620,
+       415
+      ]
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 1080,
+      "taille": 66,
+      "texte": "« Je travaille mieux sous pression. »",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 430,
+      "l": 1080,
+      "taille": 34,
+      "texte": "Non, t'aimes juste l'adrénaline d'échapper de justesse aux conséquences. Finir un devoir à 3 h du matin ne veut pas dire que la panique, le sommeil pourri et le travail bâclé étaient nécessaires. T'aurais pu faire pareil sans transformer ta vie en urgence.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 529,
+      "y": 1135,
+      "l": 620,
+      "h": 415,
+      "source": "sources/7716685291821600021_4.jpg",
+      "boite": [
+       529,
+       1135,
+       620,
+       415
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 1080,
+      "taille": 66,
+      "texte": "« Je regarde juste mon tel une [[minute. »]]",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 430,
+      "l": 560,
+      "taille": 34,
+      "texte": "Une notif devient un message, qui devient une vidéo, qui devient on ne sait comment une vidéo sur pourquoi les perroquets ne devraient pas avoir la liberté d'expression.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 744,
+      "l": 560,
+      "taille": 34,
+      "texte": "Si tu veux moins scroller, remplace ça par 5 min par jour sur [[l'appli Sophia.]] Aujourd'hui : pourquoi camus imagine sisyphe heureux.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 660,
+      "y": 430,
+      "l": 480,
+      "h": 578,
+      "source": "assets/sophia/fr/lecon.jpg",
+      "boite": [
+       0,
+       120,
+       739,
+       890
+      ]
+     },
+     {
+      "t": "image",
+      "x": 60,
+      "y": 1240,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 1080,
+      "taille": 66,
+      "texte": "« J'ai [[largement le temps. »]]",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 350,
+      "l": 1080,
+      "taille": 34,
+      "texte": "Ce devoir est pour dans deux semaines, donc forcément, ça peut attendre. Puis tu clignes des yeux, quelques cours, un peu de scroll, et la date limite c'est demain. Moi, je découpe le travail en parties faciles et difficiles, et je fais les difficiles d'abord.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 546,
+      "y": 1117,
+      "l": 583,
+      "h": 414,
+      "source": "sources/7716685291821600021_6.jpg",
+      "boite": [
+       546,
+       1117,
+       583,
+       414
+      ]
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 1080,
+      "taille": 66,
+      "texte": "« J'ai compris. Pas besoin de [[m'entraîner. »]]",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 430,
+      "l": 1080,
+      "taille": 34,
+      "texte": "Reconnaître un truc dans tes notes ne veut pas dire que tu sais l'expliquer sans regarder. Tu suis chaque exemple en cours et t'as l'impression de maîtriser. Puis l'examen change un peu la formulation et c'est comme si tu découvrais le cours.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 546,
+      "y": 1117,
+      "l": 583,
+      "h": 414,
+      "source": "sources/7716685291821600021_7.jpg",
+      "boite": [
+       546,
+       1117,
+       583,
+       414
+      ]
+     }
+    ]
+   }
+  },
+  "8": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 1080,
+      "taille": 66,
+      "texte": "« Je rattraperai [[ce week-end. »]]",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 350,
+      "l": 540,
+      "taille": 34,
+      "texte": "Tu repousses tout toute la semaine, comme si le samedi et le dimanche avaient un stockage illimité pour les tâches pas finies. Puis tu fais la grasse mat', tu vois tes potes, tu regardes un truc et tu te rappelles que t'es humain. Lundi arrive, et tout t'attend encore.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 640,
+      "y": 685,
+      "l": 493,
+      "h": 734,
+      "source": "sources/7716685291821600021_8.jpg",
+      "boite": [
+       640,
+       685,
+       493,
+       734
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

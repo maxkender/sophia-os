@@ -1,0 +1,305 @@
+{
+ "post_id": "7704636119345941782",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 200,
+      "l": 936,
+      "taille": 62,
+      "texte": "6 Nischen-Gewohnheiten, für die Lehrkräfte dich heimlich lieben",
+      "interligne": 1.18
+     },
+     {
+      "t": "image",
+      "x": 167,
+      "y": 504,
+      "l": 744,
+      "h": 640,
+      "source": "sources/7704636119345941782_1.jpg",
+      "boite": [
+       167,
+       504,
+       744,
+       640
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 300,
+      "y": 1164,
+      "l": 480,
+      "taille": 26,
+      "texte": "(speicher das)",
+      "align": "centre"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "setz dich nach vorne oder in die Mitte"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 430,
+      "l": 936,
+      "taille": 30,
+      "texte": "Lehrkräfte reden vor allem mit denen, die sie sehen. und du konzentrierst dich viel besser, wenn niemand vor dir sitzt, den du beobachten kannst.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 488,
+      "y": 602,
+      "l": 519,
+      "h": 668,
+      "source": "sources/7704636119345941782_2.jpg",
+      "boite": [
+       488,
+       602,
+       519,
+       668
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "stell eine echte Frage pro Stunde"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 936,
+      "taille": 30,
+      "texte": "nicht, um zu beeindrucken. eine echte Frage zeigt, dass du mitdenkst, und die Antwort bleibt auch bei dir viel besser hängen.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 536,
+      "l": 470,
+      "taille": 30,
+      "texte": "meine Fragen kommen oft aus 5 Minuten in [[der Sophia-App]] am Abend davor. heute: wie der Urknall ablief",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 590,
+      "y": 536,
+      "l": 420,
+      "h": 506,
+      "source": "assets/sophia/de/lecon.jpg",
+      "boite": [
+       0,
+       150,
+       924,
+       1113
+      ]
+     },
+     {
+      "t": "image",
+      "x": 72,
+      "y": 916,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "grüß im Flur"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 520,
+      "taille": 30,
+      "texte": "Lehrkräfte sind auch Menschen. ein einfaches „Hallo“ außerhalb des Unterrichts bringt viel, wenn deine Note gerade auf der Kippe steht.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 586,
+      "y": 590,
+      "l": 421,
+      "h": 750,
+      "source": "sources/7704636119345941782_4.jpg",
+      "boite": [
+       586,
+       590,
+       421,
+       750
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "gib Sachen einen Tag früher ab"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 520,
+      "taille": 30,
+      "texte": "nur einen Tag. das sagt „mir ist das wichtig“ lauter als jede Zusatzaufgabe.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 632,
+      "y": 395,
+      "l": 375,
+      "h": 524,
+      "source": "sources/7704636119345941782_5.jpg",
+      "boite": [
+       632,
+       395,
+       375,
+       524
+      ]
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "frag, wie eine perfekte Antwort aussieht"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 430,
+      "l": 520,
+      "taille": 30,
+      "texte": "„was würden Sie in einer Antwort mit voller Punktzahl sehen wollen?“ Lehrkräfte erklären gern ihre Bewertung. jetzt weißt du genau, was du schreiben musst.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 631,
+      "y": 670,
+      "l": 376,
+      "h": 670,
+      "source": "sources/7704636119345941782_6.jpg",
+      "boite": [
+       631,
+       670,
+       376,
+       670
+      ]
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "sag danke nach einer guten Stunde"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 520,
+      "taille": 30,
+      "texte": "fast niemand macht das. es dauert 5 Sekunden und sie merken es sich das ganze Jahr.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 632,
+      "y": 395,
+      "l": 372,
+      "h": 489,
+      "source": "sources/7704636119345941782_7.jpg",
+      "boite": [
+       632,
+       395,
+       372,
+       489
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

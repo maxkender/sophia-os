@@ -1,0 +1,10649 @@
+{
+ "id": "fg-023",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@fitgirlglowup/photo/7705043291917618462",
+  "vues": 4898,
+  "publie_le": "2026-11-06",
+  "accroche": "“WHY AREN'T MY GLUTES ROUND?” · 5 exercises, at home or at the gym"
+ },
+ "titre": {
+  "en": "why aren't my glutes round? 5 exercises to fix it",
+  "hu": "miért nem kerek a fenekem? 5 gyakorlat",
+  "sr": "zašto mi gluteusi nisu okrugli? 5 vežbi",
+  "it": "perché i miei glutei non sono tondi? 5 esercizi",
+  "ro": "de ce nu am fesieri rotunzi? 5 exerciții",
+  "pt-BR": "por que o bumbum fica reto? 5 exercícios",
+  "tr": "kalçam neden yuvarlak değil? 5 egzersiz"
+ },
+ "legendes": {
+  "en": "at home or at the gym, all 5 have a version for you 🤍\n\n#gluteworkout #glutes #booty #gymgirl #workoutplan",
+  "hu": "otthon vagy edzőteremben, mind az 5-nek van verziója 🤍\n\n#farizom #fenékedzés #edzésterv #fitness #fitlány",
+  "sr": "kod kuće ili u teretani, svih 5 ima verziju za tebe 🤍\n\n#gluteus #treningzadupe #planteninga #fitness #fitgirl",
+  "it": "a casa o in palestra, tutti e 5 hanno la tua versione 🤍\n\n#glutei #allenamentoglutei #schedaallenamento #fitness #gymgirl",
+  "ro": "acasă sau la sală, toate 5 au o variantă pentru tine 🤍\n\n#fesieri #antrenamentfesieri #planantrenament #fitness #gymgirl",
+  "pt-BR": "em casa ou na academia, os 5 têm uma versão pra você 🤍\n\n#gluteos #treinodegluteo #treino #fitness #treinofeminino",
+  "tr": "evde ya da salonda, 5'inin de sana uygun bir versiyonu var 🤍\n\n#kalça #kalçaantrenmanı #antrenmanplanı #fitness #gymgirl"
+ },
+ "musique": {
+  "titre": "Obsessed",
+  "url": "https://www.tiktok.com/music/son-222501275937034240"
+ },
+ "notes": "Son post « WHY AREN'T MY GLUTES ROUND? » : sa couverture aux deux silhouettes et ses cinq exercices (à la maison et à la salle, sa clé, son conseil, pourquoi), sur son papier rose pâle. Ses slides en 4:5 mises en 9:16 sans IA (`npm run reprendre -- 7705043291917618462 --etendre`) ; ses textes relevés sur son rouge seul (outils/fg023.py), effacés sur son papier ou dans ses pastilles, réécrits en Anton (étiré à sa chasse, zone par zone) et Inter 600. Sa slide Gymeo (sa dernière) devient la slide Calyra en 4e sur 7 : la vraie capture posée à l'angle de son téléphone, son titre et ses deux paragraphes réécrits sur les repas (témoignage « I use the Calyra app »), sa citation en Playfair italique, ses six rubriques et sa bulle réécrites.",
+ "images": {
+  "images/siennes/7705043291917618462/1.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7705043291917618462",
+   "slide": 1
+  },
+  "images/siennes/7705043291917618462/2.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7705043291917618462",
+   "slide": 2
+  },
+  "images/siennes/7705043291917618462/3.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7705043291917618462",
+   "slide": 3
+  },
+  "images/siennes/7705043291917618462/7.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7705043291917618462",
+   "slide": 7
+  },
+  "images/siennes/7705043291917618462/4.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7705043291917618462",
+   "slide": 4
+  },
+  "images/siennes/7705043291917618462/5.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7705043291917618462",
+   "slide": 5
+  },
+  "images/siennes/7705043291917618462/6.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7705043291917618462",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/siennes/7705043291917618462/1.jpg",
+   "zones": [
+    {
+     "id": "titre_e1",
+     "type": "efface",
+     "box": [
+      142,
+      434,
+      827,
+      124
+     ],
+     "fond": "#FDF3EA"
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#E4463C",
+     "lignes": 2,
+     "taille": 128.7,
+     "tailles": {
+      "en": 128.7,
+      "hu": 120.7,
+      "sr": 114.5,
+      "it": 105.1,
+      "ro": 126.4,
+      "pt-BR": 108.8,
+      "tr": 102.0
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 0.992,
+     "box": [
+      120,
+      314,
+      860,
+      257
+     ],
+     "lisse": true,
+     "efface": [
+      130,
+      309,
+      814,
+      124
+     ]
+    },
+    {
+     "id": "e0_e1",
+     "type": "efface",
+     "box": [
+      60,
+      911,
+      166,
+      38
+     ],
+     "fond": "#FEF0E8"
+    },
+    {
+     "id": "e0",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#CD463E",
+     "lignes": 2,
+     "taille": 36.4,
+     "tailles": {
+      "en": 36.4,
+      "hu": 36.4,
+      "sr": 36.4,
+      "it": 36.4,
+      "ro": 36.4,
+      "pt-BR": 36.4,
+      "tr": 36.4
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.1,
+     "box": [
+      63,
+      874,
+      161,
+      78
+     ],
+     "etire": 1.032,
+     "masque": "#CD463E",
+     "efface": [
+      57,
+      868,
+      77,
+      44
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#CD453D",
+     "lignes": 2,
+     "taille": 36.8,
+     "tailles": {
+      "en": 36.8,
+      "hu": 36.8,
+      "sr": 36.8,
+      "it": 36.8,
+      "ro": 36.8,
+      "pt-BR": 36.8,
+      "tr": 36.8
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.078,
+     "box": [
+      64,
+      1023,
+      160,
+      78
+     ],
+     "etire": 1.074,
+     "lisse": true,
+     "efface": [
+      57,
+      1017,
+      131,
+      85
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#CF453E",
+     "lignes": 2,
+     "taille": 36.4,
+     "tailles": {
+      "en": 36.4,
+      "hu": 33.9,
+      "sr": 36.4,
+      "it": 34.6,
+      "ro": 36.4,
+      "pt-BR": 36.4,
+      "tr": 35.0
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.1,
+     "box": [
+      63,
+      1183,
+      161,
+      78
+     ],
+     "etire": 1.04,
+     "lisse": true,
+     "efface": [
+      57,
+      1177,
+      171,
+      84
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#CD443C",
+     "lignes": 2,
+     "taille": 36.4,
+     "tailles": {
+      "en": 36.4,
+      "hu": 36.4,
+      "sr": 36.4,
+      "it": 36.4,
+      "ro": 36.4,
+      "pt-BR": 36.4,
+      "tr": 36.4
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.072,
+     "box": [
+      872,
+      881,
+      166,
+      77
+     ],
+     "etire": 1.038,
+     "lisse": true,
+     "efface": [
+      866,
+      875,
+      177,
+      83
+     ]
+    },
+    {
+     "id": "e4_e1",
+     "type": "efface",
+     "box": [
+      868,
+      1068,
+      97,
+      44
+     ],
+     "masque": "#CD443D"
+    },
+    {
+     "id": "e4",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#CC443C",
+     "lignes": 2,
+     "taille": 36.9,
+     "tailles": {
+      "en": 36.9,
+      "hu": 36.9,
+      "sr": 36.9,
+      "it": 36.9,
+      "ro": 36.9,
+      "pt-BR": 35.1,
+      "tr": 33.7
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.056,
+     "box": [
+      874,
+      1035,
+      164,
+      78
+     ],
+     "etire": 1.075,
+     "masque": "#CC443C",
+     "efface": [
+      868,
+      1028,
+      160,
+      45
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#D0473D",
+     "lignes": 2,
+     "taille": 36.2,
+     "tailles": {
+      "en": 36.2,
+      "hu": 32.8,
+      "sr": 36.2,
+      "it": 36.2,
+      "ro": 36.2,
+      "pt-BR": 36.2,
+      "tr": 34.3
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.095,
+     "box": [
+      904,
+      1197,
+      134,
+      77
+     ],
+     "etire": 1.036,
+     "lisse": true,
+     "efface": [
+      898,
+      1191,
+      80,
+      83
+     ]
+    }
+   ],
+   "en": {
+    "titre": "“WHY AREN’T MY\nGLUTES ROUND?”",
+    "e0": "LESS\nROUNDNESS",
+    "e1": "FLATTER\nGLUTES",
+    "e2": "LOW\nACTIVATION",
+    "e3": "MORE\nROUNDNESS",
+    "e4": "STRONGER\nGLUTE",
+    "e5": "FIRM\nLEGS"
+   },
+   "hu": {
+    "titre": "„MIÉRT NEM KEREK\nA FENEKEM?”",
+    "e0": "KEVÉSBÉ\nKEREK",
+    "e1": "LAPOSABB\nFAR",
+    "e2": "GYENGE\nIZOMMUNKA",
+    "e3": "KEREKEBB\nFORMA",
+    "e4": "ERŐSEBB\nFAR",
+    "e5": "FESZESEBB\nCOMB"
+   },
+   "sr": {
+    "titre": "„ZAŠTO MI GLUTEUSI\nNISU OKRUGLI?”",
+    "e0": "MANJE\nOBLINA",
+    "e1": "RAVNIJI\nGLUTEUS",
+    "e2": "SLABA\nAKTIVACIJA",
+    "e3": "VIŠE\nOBLINA",
+    "e4": "JAČI\nGLUTEUS",
+    "e5": "ČVRSTE\nNOGE"
+   },
+   "it": {
+    "titre": "“PERCHÉ I MIEI GLUTEI\nNON SONO TONDI?”",
+    "e0": "MENO\nTONDI",
+    "e1": "GLUTEI\nPIATTI",
+    "e2": "POCA\nATTIVAZIONE",
+    "e3": "PIÙ\nTONDI",
+    "e4": "GLUTEI\nFORTI",
+    "e5": "GAMBE\nTONICHE"
+   },
+   "ro": {
+    "titre": "„DE CE NU AM\nFESIERI ROTUNZI?”",
+    "e0": "MAI PUȚIN\nROTUNZI",
+    "e1": "FESIERI\nPLAȚI",
+    "e2": "SLABĂ\nACTIVARE",
+    "e3": "MAI\nROTUNZI",
+    "e4": "FESIERI\nMAI TARI",
+    "e5": "PICIOARE\nFERME"
+   },
+   "pt-BR": {
+    "titre": "“POR QUE O BUMBUM\nFICA RETO?”",
+    "e0": "MENOS\nCURVAS",
+    "e1": "GLÚTEOS\nRETOS",
+    "e2": "ATIVAÇÃO\nFRACA",
+    "e3": "MAIS\nCURVAS",
+    "e4": "GLÚTEO\nMAIS FORTE",
+    "e5": "PERNAS\nFIRMES"
+   },
+   "tr": {
+    "titre": "“NEDEN POPOM\nYUVARLAK OLMUYOR?”",
+    "e0": "DAHA AZ\nYUVARLAK",
+    "e1": "DAHA DÜZ\nKALÇA",
+    "e2": "AKTİVASYON\nDÜŞÜK",
+    "e3": "DAHA\nYUVARLAK",
+    "e4": "DAHA GÜÇLÜ\nKALÇA",
+    "e5": "SIKI\nBACAKLAR"
+   }
+  },
+  {
+   "image": "images/siennes/7705043291917618462/2.jpg",
+   "zones": [
+    {
+     "id": "titre_fond",
+     "type": "efface",
+     "fond": "#FDF4EE",
+     "box": [
+      195,
+      413,
+      681,
+      124
+     ]
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#DE332A",
+     "lignes": 1,
+     "taille": 128.4,
+     "tailles": {
+      "en": 128.4,
+      "hu": 128.4,
+      "sr": 121.6,
+      "it": 128.4,
+      "ro": 128.4,
+      "pt-BR": 94.4,
+      "tr": 102.7
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      120,
+      402,
+      840,
+      128
+     ],
+     "etire": 1.049,
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#DE332A"
+    },
+    {
+     "id": "maison",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#FFFCFB",
+     "lignes": 1,
+     "taille": 50.0,
+     "tailles": {
+      "en": 50.0,
+      "hu": 50.0,
+      "sr": 50.0,
+      "it": 50.0,
+      "ro": 50.0,
+      "pt-BR": 50.0,
+      "tr": 50.0
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      100,
+      594,
+      440,
+      51
+     ],
+     "etire": 1.165,
+     "efface": [
+      181,
+      594,
+      209,
+      58
+     ],
+     "lisse": "rangees"
+    },
+    {
+     "id": "salle",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#FFFBFB",
+     "lignes": 1,
+     "taille": 51.1,
+     "tailles": {
+      "en": 51.1,
+      "hu": 51.1,
+      "sr": 51.1,
+      "it": 51.1,
+      "ro": 51.1,
+      "pt-BR": 51.1,
+      "tr": 51.1
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      560,
+      594,
+      480,
+      52
+     ],
+     "etire": 1.114,
+     "efface": [
+      673,
+      594,
+      266,
+      59
+     ],
+     "lisse": "rangees"
+    },
+    {
+     "id": "p0",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#BD453F",
+     "lignes": 2,
+     "taille": 30.9,
+     "tailles": {
+      "en": 30.9,
+      "hu": 30.9,
+      "sr": 30.9,
+      "it": 30.9,
+      "ro": 30.9,
+      "pt-BR": 30.9,
+      "tr": 30.9
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.147,
+     "box": [
+      151,
+      688,
+      377,
+      68
+     ],
+     "etire": 0.965,
+     "lisse": true,
+     "efface": [
+      143,
+      679,
+      355,
+      81
+     ]
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#BD413C",
+     "lignes": 2,
+     "taille": 29.1,
+     "tailles": {
+      "en": 29.1,
+      "hu": 29.1,
+      "sr": 29.1,
+      "it": 25.5,
+      "ro": 29.1,
+      "pt-BR": 28.5,
+      "tr": 28.1
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.288,
+     "box": [
+      152,
+      777,
+      376,
+      68
+     ],
+     "etire": 1.039,
+     "lisse": true,
+     "efface": [
+      144,
+      769,
+      358,
+      81
+     ]
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#BF423E",
+     "lignes": 2,
+     "taille": 30.9,
+     "tailles": {
+      "en": 30.9,
+      "hu": 30.9,
+      "sr": 30.9,
+      "it": 30.9,
+      "ro": 30.9,
+      "pt-BR": 30.9,
+      "tr": 30.9
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.116,
+     "box": [
+      664,
+      688,
+      392,
+      67
+     ],
+     "etire": 0.959,
+     "lisse": true,
+     "efface": [
+      656,
+      679,
+      336,
+      81
+     ]
+    },
+    {
+     "id": "p3",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#BC3F3A",
+     "lignes": 2,
+     "taille": 30.5,
+     "tailles": {
+      "en": 30.5,
+      "hu": 30.5,
+      "sr": 30.5,
+      "it": 30.5,
+      "ro": 30.5,
+      "pt-BR": 30.5,
+      "tr": 30.5
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.155,
+     "box": [
+      664,
+      778,
+      392,
+      67
+     ],
+     "etire": 0.976,
+     "lisse": true,
+     "efface": [
+      656,
+      769,
+      404,
+      81
+     ]
+    },
+    {
+     "id": "cle",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#CE2B27",
+     "lignes": 1,
+     "taille": 52.3,
+     "tailles": {
+      "en": 52.3,
+      "hu": 52.3,
+      "sr": 52.3,
+      "it": 52.3,
+      "ro": 52.3,
+      "pt-BR": 52.3,
+      "tr": 52.3
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      182,
+      1191,
+      334,
+      53
+     ],
+     "etire": 1.092,
+     "lisse": true,
+     "efface": [
+      174,
+      1191,
+      92,
+      61
+     ]
+    },
+    {
+     "id": "cle_t",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#B33838",
+     "lignes": 3,
+     "taille": 27.2,
+     "tailles": {
+      "en": 27.2,
+      "hu": 27.2,
+      "sr": 27.2,
+      "it": 27.2,
+      "ro": 27.2,
+      "pt-BR": 27.2,
+      "tr": 27.2
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.115,
+     "box": [
+      182,
+      1255,
+      334,
+      89
+     ],
+     "etire": 0.911,
+     "lisse": true,
+     "efface": [
+      174,
+      1247,
+      324,
+      102
+     ]
+    },
+    {
+     "id": "conseil",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#D1322B",
+     "lignes": 1,
+     "taille": 52.3,
+     "tailles": {
+      "en": 52.3,
+      "hu": 52.3,
+      "sr": 52.3,
+      "it": 52.3,
+      "ro": 52.3,
+      "pt-BR": 52.3,
+      "tr": 52.3
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      710,
+      1191,
+      322,
+      53
+     ],
+     "etire": 1.118,
+     "lisse": true,
+     "efface": [
+      702,
+      1191,
+      80,
+      61
+     ]
+    },
+    {
+     "id": "conseil_t",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#B13C3C",
+     "lignes": 3,
+     "taille": 25.5,
+     "tailles": {
+      "en": 25.5,
+      "hu": 25.5,
+      "sr": 25.5,
+      "it": 25.5,
+      "ro": 25.5,
+      "pt-BR": 25.5,
+      "tr": 25.5
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.179,
+     "box": [
+      715,
+      1257,
+      317,
+      87
+     ],
+     "etire": 0.979,
+     "lisse": true,
+     "efface": [
+      707,
+      1248,
+      302,
+      101
+     ]
+    },
+    {
+     "id": "pq",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#D22A27",
+     "lignes": 1,
+     "taille": 58.0,
+     "tailles": {
+      "en": 58.0,
+      "hu": 58.0,
+      "sr": 58.0,
+      "it": 58.0,
+      "ro": 58.0,
+      "pt-BR": 58.0,
+      "tr": 58.0
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      209,
+      1401,
+      821,
+      58
+     ],
+     "etire": 1.066,
+     "lisse": true,
+     "efface": [
+      201,
+      1401,
+      483,
+      67
+     ]
+    },
+    {
+     "id": "pq_t",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#B23A38",
+     "lignes": 2,
+     "taille": 25.5,
+     "tailles": {
+      "en": 25.5,
+      "hu": 24.0,
+      "sr": 24.2,
+      "it": 25.5,
+      "ro": 25.5,
+      "pt-BR": 25.5,
+      "tr": 24.5
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.333,
+     "box": [
+      204,
+      1479,
+      826,
+      61
+     ],
+     "lisse": true,
+     "efface": [
+      196,
+      1470,
+      816,
+      75
+     ]
+    }
+   ],
+   "en": {
+    "titre": "GLUTE BRIDGE",
+    "maison": "AT HOME",
+    "salle": "AT THE GYM",
+    "p0": "Activates the glute with\nno equipment.",
+    "p1": "Perfect to start, or for a\nday without the gym.",
+    "p2": "With a barbell you can\nkeep adding weight.",
+    "p3": "This is where you have\nthe most room to progress.",
+    "cle": "KEY",
+    "cle_t": "Squeeze the glute hard at\nthe top, without arching\nyour lower back.",
+    "conseil": "TIP",
+    "conseil_t": "Start at home to master\nthe technique before\nadding load.",
+    "pq": "WHY THIS EXERCISE?",
+    "pq_t": "The glute bridge activates the glute max directly, with or without\nequipment — ideal for progressing gradually."
+   },
+   "hu": {
+    "titre": "FARIZOM HÍD",
+    "maison": "OTTHON",
+    "salle": "EDZŐTEREMBEN",
+    "p0": "Aktiválja a farizmot\neszköz nélkül.",
+    "p1": "Ideális kezdésnek, vagy\nedzőterem nélküli napra.",
+    "p2": "Rúddal folyamatosan\nnövelheted a súlyt.",
+    "p3": "Itt van a legtöbb\nlehetőséged fejlődni.",
+    "cle": "A LÉNYEG",
+    "cle_t": "Fent szorítsd meg erősen\na farizmot, de ne homoríts\na deréknál.",
+    "conseil": "TIPP",
+    "conseil_t": "Kezdd otthon, hogy\nelsajátítsd a technikát,\nmielőtt súlyt adsz.",
+    "pq": "MIÉRT EZ A GYAKORLAT?",
+    "pq_t": "A csípőemelés közvetlenül dolgoztatja a nagy farizmot, eszközzel vagy\nanélkül: ideális a fokozatos fejlődéshez."
+   },
+   "sr": {
+    "titre": "MOST ZA GLUTEUS",
+    "maison": "KOD KUĆE",
+    "salle": "U TERETANI",
+    "p0": "Aktivira gluteus\nbez opreme.",
+    "p1": "Savršen za početak ili\nza dan bez teretane.",
+    "p2": "Sa šipkom možeš\nstalno dodavati težinu.",
+    "p3": "Ovde imaš najviše\nprostora za napredak.",
+    "cle": "KLJUČNO",
+    "cle_t": "Snažno stegni gluteus\nna vrhu, bez savijanja\ndonjeg dela leđa.",
+    "conseil": "SAVET",
+    "conseil_t": "Počni kod kuće da\nsavladaš tehniku pre\nnego što dodaš teg.",
+    "pq": "ZAŠTO OVA VEŽBA?",
+    "pq_t": "Most za gluteus direktno aktivira veliki gluteus, sa opremom ili bez nje,\nidealno za postepeni napredak."
+   },
+   "it": {
+    "titre": "PONTE GLUTEI",
+    "maison": "A CASA",
+    "salle": "IN PALESTRA",
+    "p0": "Attiva il gluteo\nsenza attrezzi.",
+    "p1": "Perfetto per iniziare o\nper un giorno senza palestra.",
+    "p2": "Con il bilanciere puoi\naumentare il carico.",
+    "p3": "Qui hai più margine\nper progredire.",
+    "cle": "CHIAVE",
+    "cle_t": "Stringi forte il gluteo\nin alto, senza inarcare\nla zona lombare.",
+    "conseil": "CONSIGLIO",
+    "conseil_t": "Inizia a casa per\nimparare la tecnica prima\ndi aggiungere carico.",
+    "pq": "PERCHÉ QUESTO ESERCIZIO?",
+    "pq_t": "Il ponte attiva direttamente il grande gluteo, con o senza attrezzi:\nideale per progredire gradualmente."
+   },
+   "ro": {
+    "titre": "PUNTE FESIERĂ",
+    "maison": "ACASĂ",
+    "salle": "LA SALĂ",
+    "p0": "Activează fesierul\nfără echipament.",
+    "p1": "Perfect ca început sau\npentru o zi fără sală.",
+    "p2": "Cu haltera poți\nadăuga mereu greutate.",
+    "p3": "Aici ai cel mai mult\nloc de progres.",
+    "cle": "ESENȚIAL",
+    "cle_t": "Strânge bine fesierul\nsus, fără să arcuiești\nzona lombară.",
+    "conseil": "SFAT",
+    "conseil_t": "Începe acasă ca să\nstăpânești tehnica înainte\nde a pune greutate.",
+    "pq": "DE CE ACEST EXERCIȚIU?",
+    "pq_t": "Puntea activează direct fesierul mare, cu sau fără echipament,\nideal pentru un progres treptat."
+   },
+   "pt-BR": {
+    "titre": "ELEVAÇÃO PÉLVICA",
+    "maison": "EM CASA",
+    "salle": "NA ACADEMIA",
+    "p0": "Ativa o glúteo\nsem equipamento.",
+    "p1": "Perfeito pra começar ou\npra um dia sem academia.",
+    "p2": "Com a barra você pode\nir aumentando o peso.",
+    "p3": "É aqui que você tem\nmais espaço pra evoluir.",
+    "cle": "O SEGREDO",
+    "cle_t": "Contraia bem o glúteo\nem cima, sem arquear\na lombar.",
+    "conseil": "DICA",
+    "conseil_t": "Comece em casa pra\ndominar a técnica antes\nde colocar carga.",
+    "pq": "POR QUE ESTE EXERCÍCIO?",
+    "pq_t": "A elevação pélvica ativa o glúteo máximo direto, com ou sem\nequipamento: ideal pra evoluir aos poucos."
+   },
+   "tr": {
+    "titre": "KALÇA KÖPRÜSÜ",
+    "maison": "EVDE",
+    "salle": "SALONDA",
+    "p0": "Ekipmansız\nkalçayı çalıştırır.",
+    "p1": "Başlangıç için ya da\nsalonsuz bir gün için ideal.",
+    "p2": "Halterle ağırlığı\nartırmaya devam edersin.",
+    "p3": "En çok gelişme alanı\nburada.",
+    "cle": "ANAHTAR",
+    "cle_t": "Tepede kalçanı iyice sık,\nbelini çukurlaştırmadan.",
+    "conseil": "İPUCU",
+    "conseil_t": "Yük eklemeden önce\ntekniği öğrenmek için\nevde başla.",
+    "pq": "NEDEN BU EGZERSİZ?",
+    "pq_t": "Kalça köprüsü büyük kalça kasını doğrudan çalıştırır, ekipmanla ya da\nekipmansız: kademeli ilerlemek için ideal."
+   }
+  },
+  {
+   "image": "images/siennes/7705043291917618462/3.jpg",
+   "zones": [
+    {
+     "id": "titre_fond",
+     "type": "efface",
+     "fond": "#FEF4ED",
+     "box": [
+      331,
+      423,
+      406,
+      139
+     ]
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#E63B34",
+     "lignes": 1,
+     "taille": 139.2,
+     "tailles": {
+      "en": 139.2,
+      "hu": 139.2,
+      "sr": 111.4,
+      "it": 139.2,
+      "ro": 131.1,
+      "pt-BR": 124.3,
+      "tr": 139.2
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      120,
+      403,
+      840,
+      139
+     ],
+     "etire": 1.233,
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#E63B34"
+    },
+    {
+     "id": "maison",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#FFFCFC",
+     "lignes": 1,
+     "taille": 46.6,
+     "tailles": {
+      "en": 46.6,
+      "hu": 46.6,
+      "sr": 46.6,
+      "it": 46.6,
+      "ro": 46.6,
+      "pt-BR": 46.6,
+      "tr": 46.6
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      100,
+      582,
+      440,
+      47
+     ],
+     "etire": 1.217,
+     "efface": [
+      192,
+      582,
+      204,
+      55
+     ],
+     "lisse": "rangees"
+    },
+    {
+     "id": "salle",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#FFFCFD",
+     "lignes": 1,
+     "taille": 47.7,
+     "tailles": {
+      "en": 47.7,
+      "hu": 47.7,
+      "sr": 47.7,
+      "it": 47.7,
+      "ro": 47.7,
+      "pt-BR": 47.7,
+      "tr": 47.7
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      560,
+      582,
+      480,
+      48
+     ],
+     "etire": 1.217,
+     "efface": [
+      665,
+      582,
+      271,
+      56
+     ],
+     "lisse": "rangees"
+    },
+    {
+     "id": "p0",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#BC424E",
+     "lignes": 2,
+     "taille": 27.6,
+     "tailles": {
+      "en": 27.6,
+      "hu": 27.6,
+      "sr": 27.6,
+      "it": 27.6,
+      "ro": 27.6,
+      "pt-BR": 27.6,
+      "tr": 27.6
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.177,
+     "box": [
+      145,
+      668,
+      383,
+      62
+     ],
+     "etire": 0.977,
+     "lisse": true,
+     "efface": [
+      137,
+      660,
+      329,
+      75
+     ]
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#B53E51",
+     "lignes": 2,
+     "taille": 25.9,
+     "tailles": {
+      "en": 25.9,
+      "hu": 25.9,
+      "sr": 25.9,
+      "it": 25.9,
+      "ro": 25.9,
+      "pt-BR": 23.4,
+      "tr": 25.9
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.221,
+     "box": [
+      145,
+      751,
+      383,
+      59
+     ],
+     "lisse": true,
+     "efface": [
+      137,
+      742,
+      366,
+      73
+     ]
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#B73C51",
+     "lignes": 2,
+     "taille": 27.3,
+     "tailles": {
+      "en": 27.3,
+      "hu": 27.3,
+      "sr": 27.3,
+      "it": 27.3,
+      "ro": 27.3,
+      "pt-BR": 27.3,
+      "tr": 27.3
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.184,
+     "box": [
+      662,
+      669,
+      394,
+      61
+     ],
+     "lisse": true,
+     "efface": [
+      654,
+      660,
+      330,
+      75
+     ]
+    },
+    {
+     "id": "p3",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#B53C53",
+     "lignes": 2,
+     "taille": 26.3,
+     "tailles": {
+      "en": 26.3,
+      "hu": 26.3,
+      "sr": 26.3,
+      "it": 26.3,
+      "ro": 26.3,
+      "pt-BR": 26.3,
+      "tr": 26.3
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.201,
+     "box": [
+      662,
+      750,
+      394,
+      60
+     ],
+     "etire": 1.046,
+     "lisse": true,
+     "efface": [
+      654,
+      741,
+      338,
+      73
+     ]
+    },
+    {
+     "id": "cle",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#DE3B38",
+     "lignes": 1,
+     "taille": 54.7,
+     "tailles": {
+      "en": 54.7,
+      "hu": 54.7,
+      "sr": 54.7,
+      "it": 54.7,
+      "ro": 54.7,
+      "pt-BR": 54.7,
+      "tr": 54.7
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      191,
+      1266,
+      321,
+      55
+     ],
+     "etire": 1.087,
+     "lisse": true,
+     "efface": [
+      183,
+      1266,
+      95,
+      63
+     ]
+    },
+    {
+     "id": "cle_t",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#B23A57",
+     "lignes": 3,
+     "taille": 25.3,
+     "tailles": {
+      "en": 25.3,
+      "hu": 25.3,
+      "sr": 25.3,
+      "it": 25.3,
+      "ro": 25.3,
+      "pt-BR": 25.3,
+      "tr": 25.3
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.165,
+     "box": [
+      190,
+      1333,
+      322,
+      86
+     ],
+     "etire": 0.971,
+     "lisse": true,
+     "efface": [
+      182,
+      1325,
+      297,
+      98
+     ]
+    },
+    {
+     "id": "conseil",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#D63A39",
+     "lignes": 1,
+     "taille": 55.8,
+     "tailles": {
+      "en": 55.8,
+      "hu": 55.8,
+      "sr": 55.8,
+      "it": 55.8,
+      "ro": 55.8,
+      "pt-BR": 55.8,
+      "tr": 55.8
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      705,
+      1268,
+      325,
+      56
+     ],
+     "etire": 1.097,
+     "lisse": true,
+     "efface": [
+      697,
+      1268,
+      83,
+      64
+     ]
+    },
+    {
+     "id": "conseil_t",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#B63952",
+     "lignes": 2,
+     "taille": 28.3,
+     "tailles": {
+      "en": 28.3,
+      "hu": 25.9,
+      "sr": 28.3,
+      "it": 28.3,
+      "ro": 28.3,
+      "pt-BR": 28.3,
+      "tr": 28.3
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.13,
+     "box": [
+      709,
+      1337,
+      321,
+      62
+     ],
+     "etire": 0.973,
+     "lisse": true,
+     "efface": [
+      701,
+      1328,
+      252,
+      75
+     ]
+    },
+    {
+     "id": "pq",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#D23540",
+     "lignes": 1,
+     "taille": 53.4,
+     "tailles": {
+      "en": 53.4,
+      "hu": 53.4,
+      "sr": 53.4,
+      "it": 53.4,
+      "ro": 53.4,
+      "pt-BR": 53.4,
+      "tr": 53.4
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      200,
+      1465,
+      830,
+      54
+     ],
+     "etire": 1.083,
+     "lisse": true,
+     "efface": [
+      192,
+      1464,
+      453,
+      63
+     ]
+    },
+    {
+     "id": "pq_t",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#B33B56",
+     "lignes": 2,
+     "taille": 26.3,
+     "tailles": {
+      "en": 26.3,
+      "hu": 25.8,
+      "sr": 26.3,
+      "it": 26.3,
+      "ro": 26.1,
+      "pt-BR": 25.8,
+      "tr": 26.3
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.193,
+     "box": [
+      202,
+      1531,
+      828,
+      59
+     ],
+     "lisse": true,
+     "efface": [
+      194,
+      1522,
+      821,
+      73
+     ]
+    }
+   ],
+   "en": {
+    "titre": "SQUAT",
+    "maison": "AT HOME",
+    "salle": "AT THE GYM",
+    "p0": "Your own bodyweight is\nalready enough.",
+    "p1": "Lower only as far as you\ncan keep your back straight.",
+    "p2": "With a barbell you can\nload much more weight.",
+    "p3": "It’s the exercise with the\nmost room to improve.",
+    "cle": "KEY",
+    "cle_t": "Keep your chest up and\nyour knees in line with\nyour toes.",
+    "conseil": "TIP",
+    "conseil_t": "Add depth before\nyou add load.",
+    "pq": "WHY THIS EXERCISE?",
+    "pq_t": "The squat is the base movement with the most room to improve\nas you progress from bodyweight to barbell."
+   },
+   "hu": {
+    "titre": "GUGGOLÁS",
+    "maison": "OTTHON",
+    "salle": "EDZŐTEREMBEN",
+    "p0": "A saját testsúlyod\nis elég.",
+    "p1": "Csak addig menj le, amíg\negyenes marad a hátad.",
+    "p2": "Rúddal sokkal több\nsúlyt tehetsz fel.",
+    "p3": "Ebben a gyakorlatban\nfejlődhetsz a legtöbbet.",
+    "cle": "A LÉNYEG",
+    "cle_t": "Tartsd fent a mellkasod,\na térded a lábujjaid\nvonalában.",
+    "conseil": "TIPP",
+    "conseil_t": "Előbb a mélységet növeld,\naztán a súlyt.",
+    "pq": "MIÉRT EZ A GYAKORLAT?",
+    "pq_t": "A guggolás az az alapmozdulat, amelyben a legtöbbet fejlődhetsz,\nahogy a saját testsúlytól eljutsz a rúdig."
+   },
+   "sr": {
+    "titre": "ČUČANJ",
+    "maison": "KOD KUĆE",
+    "salle": "U TERETANI",
+    "p0": "Tvoja telesna težina\nje dovoljna.",
+    "p1": "Spusti se samo dok\nleđa ostaju prava.",
+    "p2": "Sa šipkom možeš\nmnogo više opteretiti.",
+    "p3": "To je vežba sa najviše\nprostora za napredak.",
+    "cle": "KLJUČNO",
+    "cle_t": "Grudi gore, a kolena\nu liniji sa prstima\nna nogama.",
+    "conseil": "SAVET",
+    "conseil_t": "Prvo dubina,\npa onda teg.",
+    "pq": "ZAŠTO OVA VEŽBA?",
+    "pq_t": "Čučanj je osnovni pokret sa najviše prostora za napredak,\nod sopstvene težine do šipke."
+   },
+   "it": {
+    "titre": "SQUAT",
+    "maison": "A CASA",
+    "salle": "IN PALESTRA",
+    "p0": "Il tuo peso corporeo\nbasta già.",
+    "p1": "Scendi solo finché\nla schiena resta dritta.",
+    "p2": "Con il bilanciere puoi\ncaricare molto di più.",
+    "p3": "È l’esercizio con più\nmargine di crescita.",
+    "cle": "CHIAVE",
+    "cle_t": "Petto in alto e\nginocchia in linea\ncon le punte dei piedi.",
+    "conseil": "CONSIGLIO",
+    "conseil_t": "Prima la profondità,\npoi il carico.",
+    "pq": "PERCHÉ QUESTO ESERCIZIO?",
+    "pq_t": "Lo squat è il movimento base con più margine di crescita,\ndal corpo libero al bilanciere."
+   },
+   "ro": {
+    "titre": "GENUFLEXIUNE",
+    "maison": "ACASĂ",
+    "salle": "LA SALĂ",
+    "p0": "Greutatea corpului tău\ne de ajuns.",
+    "p1": "Coboară doar cât îți\npoți ține spatele drept.",
+    "p2": "Cu haltera poți pune\nmult mai multă greutate.",
+    "p3": "E exercițiul cu cel mai\nmult loc de progres.",
+    "cle": "ESENȚIAL",
+    "cle_t": "Pieptul sus și genunchii\nîn linie cu vârfurile\npicioarelor.",
+    "conseil": "SFAT",
+    "conseil_t": "Întâi adâncimea,\napoi greutatea.",
+    "pq": "DE CE ACEST EXERCIȚIU?",
+    "pq_t": "Genuflexiunea e mișcarea de bază cu cel mai mult loc de progres,\nde la greutatea corpului la halteră."
+   },
+   "pt-BR": {
+    "titre": "AGACHAMENTO",
+    "maison": "EM CASA",
+    "salle": "NA ACADEMIA",
+    "p0": "O peso do seu corpo\njá é suficiente.",
+    "p1": "Desça só até onde\nconsegue manter as costas retas.",
+    "p2": "Com a barra dá pra\ncolocar bem mais peso.",
+    "p3": "É o exercício com mais\nespaço pra evoluir.",
+    "cle": "O SEGREDO",
+    "cle_t": "Peito para cima e\njoelhos alinhados\ncom os pés.",
+    "conseil": "DICA",
+    "conseil_t": "Primeiro a amplitude,\ndepois a carga.",
+    "pq": "POR QUE ESTE EXERCÍCIO?",
+    "pq_t": "O agachamento é o movimento base com mais espaço pra evoluir,\ndo peso do corpo até a barra."
+   },
+   "tr": {
+    "titre": "SQUAT",
+    "maison": "EVDE",
+    "salle": "SALONDA",
+    "p0": "Kendi vücut ağırlığın\nyeterli.",
+    "p1": "Sırtın düz kaldığı\nkadar aşağı in.",
+    "p2": "Halterle çok daha fazla\nağırlık yükleyebilirsin.",
+    "p3": "En çok gelişme alanı\nolan egzersiz bu.",
+    "cle": "ANAHTAR",
+    "cle_t": "Göğsünü dik tut,\ndizlerin ayak uçlarınla\naynı hizada olsun.",
+    "conseil": "İPUCU",
+    "conseil_t": "Önce derinlik,\nsonra ağırlık.",
+    "pq": "NEDEN BU EGZERSİZ?",
+    "pq_t": "Squat, vücut ağırlığından haltere geçerken en çok\ngelişme alanı olan temel harekettir."
+   }
+  },
+  {
+   "image": "images/siennes/7705043291917618462/7.jpg",
+   "zones": [
+    {
+     "id": "coque1077",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1077,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1076",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1076,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1075",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1075,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1074",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1074,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1073",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1073,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1072",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1072,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1071",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1071,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1070",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1070,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1069",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1069,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1068",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1068,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1067",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1067,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1066",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1066,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1065",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1065,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1064",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1064,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1063",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1063,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1062",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1062,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1061",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1061,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1060",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1060,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1059",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1059,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1058",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1058,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1057",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1057,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1056",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1056,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1055",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1055,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1054",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1054,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1053",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1053,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1052",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1052,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1051",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1051,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1050",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1050,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1049",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1049,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1048",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1048,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1047",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1047,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1046",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1046,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1045",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1045,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1044",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1044,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1043",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1043,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1042",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1042,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1041",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1041,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1040",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1040,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1039",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1039,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1038",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1038,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1037",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1037,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1036",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1036,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1035",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1035,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1034",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1034,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1033",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1033,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1032",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1032,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1031",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1031,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1030",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1030,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1029",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1029,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1028",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1028,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1027",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1027,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1026",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1026,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1025",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1025,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1024",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1024,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1023",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1023,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1022",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1022,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1021",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1021,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1020",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1020,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1019",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1019,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1018",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1018,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1017",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1017,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1016",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1016,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1015",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1015,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1014",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1014,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1013",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1013,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1012",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1012,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1011",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1011,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1010",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1010,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1009",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1009,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1008",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1008,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1007",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1007,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1006",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1006,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1005",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1005,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1004",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1004,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1003",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1003,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1002",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1002,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1001",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1001,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque1000",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      1000,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque999",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      999,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque998",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      998,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque997",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      997,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque996",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      996,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque995",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      995,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque994",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      994,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque993",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      993,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque992",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      992,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque991",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      991,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque990",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      990,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque989",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      989,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque988",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      988,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque987",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      987,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque986",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      986,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque985",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      985,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque984",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      984,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque983",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      983,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque982",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      982,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque981",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      981,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque980",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      980,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque979",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      979,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque978",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      978,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque977",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      977,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque976",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      976,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque975",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      975,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque974",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      974,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque973",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      973,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque972",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      972,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque971",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      971,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque970",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      970,
+      401,
+      1,
+      45
+     ]
+    },
+    {
+     "id": "coque969",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      969,
+      401,
+      1,
+      45
+     ]
+    },
+    {
+     "id": "coque968",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      968,
+      401,
+      1,
+      45
+     ]
+    },
+    {
+     "id": "coque967",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      967,
+      401,
+      1,
+      45
+     ]
+    },
+    {
+     "id": "coque966",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      966,
+      401,
+      1,
+      45
+     ]
+    },
+    {
+     "id": "coque965",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      965,
+      402,
+      1,
+      44
+     ]
+    },
+    {
+     "id": "coque964",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      964,
+      402,
+      1,
+      44
+     ]
+    },
+    {
+     "id": "coque963",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      963,
+      402,
+      1,
+      44
+     ]
+    },
+    {
+     "id": "coque962",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      962,
+      402,
+      1,
+      44
+     ]
+    },
+    {
+     "id": "coque961",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      961,
+      402,
+      1,
+      44
+     ]
+    },
+    {
+     "id": "coque960",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      960,
+      402,
+      1,
+      44
+     ]
+    },
+    {
+     "id": "coque959",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      959,
+      402,
+      1,
+      44
+     ]
+    },
+    {
+     "id": "coque958",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      958,
+      402,
+      1,
+      44
+     ]
+    },
+    {
+     "id": "coque957",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      957,
+      402,
+      1,
+      44
+     ]
+    },
+    {
+     "id": "coque956",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      956,
+      402,
+      1,
+      44
+     ]
+    },
+    {
+     "id": "coque955",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      955,
+      402,
+      1,
+      44
+     ]
+    },
+    {
+     "id": "coque954",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      954,
+      402,
+      1,
+      44
+     ]
+    },
+    {
+     "id": "coque953",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      953,
+      402,
+      1,
+      44
+     ]
+    },
+    {
+     "id": "coque952",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      952,
+      402,
+      1,
+      44
+     ]
+    },
+    {
+     "id": "coque951",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      951,
+      402,
+      1,
+      44
+     ]
+    },
+    {
+     "id": "coque950",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      950,
+      402,
+      1,
+      44
+     ]
+    },
+    {
+     "id": "coque949",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      949,
+      402,
+      1,
+      44
+     ]
+    },
+    {
+     "id": "coque948",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      948,
+      403,
+      1,
+      43
+     ]
+    },
+    {
+     "id": "coque947",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      947,
+      403,
+      1,
+      43
+     ]
+    },
+    {
+     "id": "coque946",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      946,
+      403,
+      1,
+      43
+     ]
+    },
+    {
+     "id": "coque945",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      945,
+      403,
+      1,
+      43
+     ]
+    },
+    {
+     "id": "coque944",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      944,
+      403,
+      1,
+      43
+     ]
+    },
+    {
+     "id": "coque943",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      943,
+      403,
+      1,
+      43
+     ]
+    },
+    {
+     "id": "coque942",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      942,
+      403,
+      1,
+      43
+     ]
+    },
+    {
+     "id": "coque941",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      941,
+      403,
+      1,
+      43
+     ]
+    },
+    {
+     "id": "coque940",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      940,
+      403,
+      1,
+      43
+     ]
+    },
+    {
+     "id": "coque939",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      939,
+      403,
+      1,
+      43
+     ]
+    },
+    {
+     "id": "coque938",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      938,
+      403,
+      1,
+      43
+     ]
+    },
+    {
+     "id": "coque937",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      937,
+      403,
+      1,
+      43
+     ]
+    },
+    {
+     "id": "coque936",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      936,
+      403,
+      1,
+      43
+     ]
+    },
+    {
+     "id": "coque935",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      935,
+      403,
+      1,
+      43
+     ]
+    },
+    {
+     "id": "coque934",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      934,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque933",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      933,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque932",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      932,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque931",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      931,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque930",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      930,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque929",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      929,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque928",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      928,
+      403,
+      1,
+      43
+     ]
+    },
+    {
+     "id": "coque927",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      927,
+      403,
+      1,
+      43
+     ]
+    },
+    {
+     "id": "coque926",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      926,
+      403,
+      1,
+      43
+     ]
+    },
+    {
+     "id": "coque925",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      925,
+      403,
+      1,
+      43
+     ]
+    },
+    {
+     "id": "coque924",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      924,
+      403,
+      1,
+      43
+     ]
+    },
+    {
+     "id": "coque923",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      923,
+      404,
+      1,
+      42
+     ]
+    },
+    {
+     "id": "coque922",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      922,
+      404,
+      1,
+      42
+     ]
+    },
+    {
+     "id": "coque921",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      921,
+      404,
+      1,
+      42
+     ]
+    },
+    {
+     "id": "coque920",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      920,
+      404,
+      1,
+      42
+     ]
+    },
+    {
+     "id": "coque919",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      919,
+      404,
+      1,
+      42
+     ]
+    },
+    {
+     "id": "coque918",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      918,
+      404,
+      1,
+      42
+     ]
+    },
+    {
+     "id": "coque917",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      917,
+      404,
+      1,
+      42
+     ]
+    },
+    {
+     "id": "coque916",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      916,
+      404,
+      1,
+      42
+     ]
+    },
+    {
+     "id": "coque915",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      915,
+      404,
+      1,
+      42
+     ]
+    },
+    {
+     "id": "coque914",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      914,
+      404,
+      1,
+      42
+     ]
+    },
+    {
+     "id": "coque913",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      913,
+      404,
+      1,
+      42
+     ]
+    },
+    {
+     "id": "coque912",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      912,
+      404,
+      1,
+      42
+     ]
+    },
+    {
+     "id": "coque911",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      911,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque910",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      910,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque909",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      909,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque908",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      908,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque907",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      907,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque906",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      906,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque905",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      905,
+      404,
+      1,
+      42
+     ]
+    },
+    {
+     "id": "coque904",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      904,
+      405,
+      1,
+      41
+     ]
+    },
+    {
+     "id": "coque903",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      903,
+      405,
+      1,
+      41
+     ]
+    },
+    {
+     "id": "coque902",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      902,
+      405,
+      1,
+      41
+     ]
+    },
+    {
+     "id": "coque901",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      901,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque900",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      900,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque899",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      899,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque898",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      898,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque897",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      897,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque896",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      896,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque895",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      895,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque894",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      894,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque893",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      893,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque892",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      892,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque891",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      891,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque890",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      890,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque889",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      889,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque888",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      888,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque887",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      887,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque886",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      886,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque885",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      885,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque884",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      884,
+      406,
+      1,
+      40
+     ]
+    },
+    {
+     "id": "coque883",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      883,
+      406,
+      1,
+      40
+     ]
+    },
+    {
+     "id": "coque882",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      882,
+      406,
+      1,
+      40
+     ]
+    },
+    {
+     "id": "coque881",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      881,
+      406,
+      1,
+      40
+     ]
+    },
+    {
+     "id": "coque880",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      880,
+      406,
+      1,
+      40
+     ]
+    },
+    {
+     "id": "coque879",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      879,
+      406,
+      1,
+      40
+     ]
+    },
+    {
+     "id": "coque878",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      878,
+      406,
+      1,
+      40
+     ]
+    },
+    {
+     "id": "coque877",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      877,
+      406,
+      1,
+      40
+     ]
+    },
+    {
+     "id": "coque876",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      876,
+      406,
+      1,
+      40
+     ]
+    },
+    {
+     "id": "coque875",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      875,
+      406,
+      1,
+      40
+     ]
+    },
+    {
+     "id": "coque874",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      874,
+      407,
+      1,
+      39
+     ]
+    },
+    {
+     "id": "coque873",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      873,
+      407,
+      1,
+      39
+     ]
+    },
+    {
+     "id": "coque872",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      872,
+      407,
+      1,
+      39
+     ]
+    },
+    {
+     "id": "coque871",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      871,
+      407,
+      1,
+      39
+     ]
+    },
+    {
+     "id": "coque870",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      870,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque869",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      869,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque868",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      868,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque867",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      867,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque866",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      866,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque865",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      865,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque864",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      864,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque863",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      863,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque862",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      862,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque861",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      861,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque860",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      860,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque859",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      859,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque858",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      858,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque857",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      857,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque856",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      856,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque855",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      855,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque854",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      854,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque853",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      853,
+      408,
+      1,
+      38
+     ]
+    },
+    {
+     "id": "coque852",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      852,
+      408,
+      1,
+      38
+     ]
+    },
+    {
+     "id": "coque851",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      851,
+      408,
+      1,
+      38
+     ]
+    },
+    {
+     "id": "coque850",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      850,
+      408,
+      1,
+      38
+     ]
+    },
+    {
+     "id": "coque849",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      849,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque848",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      848,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque847",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      847,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque846",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      846,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque845",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      845,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque844",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      844,
+      409,
+      1,
+      37
+     ]
+    },
+    {
+     "id": "coque843",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      843,
+      409,
+      1,
+      37
+     ]
+    },
+    {
+     "id": "coque842",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      842,
+      409,
+      1,
+      37
+     ]
+    },
+    {
+     "id": "coque841",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      841,
+      410,
+      1,
+      36
+     ]
+    },
+    {
+     "id": "coque840",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      840,
+      410,
+      1,
+      36
+     ]
+    },
+    {
+     "id": "coque839",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      839,
+      410,
+      1,
+      36
+     ]
+    },
+    {
+     "id": "coque838",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      838,
+      410,
+      1,
+      36
+     ]
+    },
+    {
+     "id": "coque837",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      837,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque836",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      836,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque835",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      835,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque834",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      834,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque833",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      833,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque832",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      832,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque831",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      831,
+      411,
+      1,
+      35
+     ]
+    },
+    {
+     "id": "coque830",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      830,
+      411,
+      1,
+      35
+     ]
+    },
+    {
+     "id": "coque829",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      829,
+      411,
+      1,
+      35
+     ]
+    },
+    {
+     "id": "coque828",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      828,
+      411,
+      1,
+      35
+     ]
+    },
+    {
+     "id": "coque827",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      827,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque826",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      826,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque825",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      825,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque824",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      824,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque823",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      823,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque822",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      822,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque821",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      821,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque820",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      820,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque819",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      819,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque818",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      818,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque817",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      817,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque816",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      816,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque815",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      815,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque814",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      814,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque813",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      813,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque812",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      812,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque811",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      811,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque810",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      810,
+      400,
+      1,
+      46
+     ]
+    },
+    {
+     "id": "coque809",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      809,
+      413,
+      1,
+      33
+     ]
+    },
+    {
+     "id": "coque808",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      808,
+      414,
+      1,
+      32
+     ]
+    },
+    {
+     "id": "coque807",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      807,
+      414,
+      1,
+      32
+     ]
+    },
+    {
+     "id": "coque806",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      806,
+      414,
+      1,
+      32
+     ]
+    },
+    {
+     "id": "coque805",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      805,
+      414,
+      1,
+      32
+     ]
+    },
+    {
+     "id": "coque804",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      804,
+      414,
+      1,
+      32
+     ]
+    },
+    {
+     "id": "coque803",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      803,
+      414,
+      1,
+      32
+     ]
+    },
+    {
+     "id": "coque802",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      802,
+      414,
+      1,
+      32
+     ]
+    },
+    {
+     "id": "coque801",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      801,
+      415,
+      1,
+      31
+     ]
+    },
+    {
+     "id": "coque800",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      800,
+      415,
+      1,
+      31
+     ]
+    },
+    {
+     "id": "pointe_fond",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      736,
+      412,
+      64,
+      35
+     ]
+    },
+    {
+     "id": "telephone1",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      644,
+      428,
+      94,
+      18
+     ]
+    },
+    {
+     "id": "telephone0",
+     "type": "efface",
+     "fond": "#FDEEE7",
+     "box": [
+      644,
+      446,
+      434,
+      684
+     ]
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#DC4D45",
+     "lignes": 4,
+     "taille": 93.8,
+     "tailles": {
+      "en": 91.7,
+      "hu": 93.8,
+      "sr": 93.8,
+      "it": 79.9,
+      "ro": 93.8,
+      "pt-BR": 88.3,
+      "tr": 84.7
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.071,
+     "box": [
+      43,
+      351,
+      607,
+      396
+     ],
+     "etire": 0.924,
+     "lisse": true,
+     "efface": [
+      35,
+      348,
+      615,
+      394
+     ]
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#20110F",
+     "lignes": 5,
+     "taille": 25.3,
+     "tailles": {
+      "en": 25.3,
+      "hu": 25.3,
+      "sr": 25.3,
+      "it": 25.3,
+      "ro": 25.3,
+      "pt-BR": 25.3,
+      "tr": 25.3
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.193,
+     "box": [
+      48,
+      792,
+      592,
+      148
+     ],
+     "etire": 0.958,
+     "lisse": true,
+     "efface": [
+      40,
+      784,
+      591,
+      160
+     ]
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#1E0F0D",
+     "lignes": 5,
+     "taille": 24.5,
+     "tailles": {
+      "en": 24.5,
+      "hu": 24.5,
+      "sr": 24.5,
+      "it": 24.5,
+      "ro": 24.5,
+      "pt-BR": 24.5,
+      "tr": 24.5
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.225,
+     "box": [
+      48,
+      960,
+      592,
+      146
+     ],
+     "policeAccent": "sansGras",
+     "accent": "#DC4D45",
+     "lisse": true,
+     "efface": [
+      40,
+      951,
+      573,
+      160
+     ]
+    },
+    {
+     "id": "cit_e1",
+     "type": "efface",
+     "box": [
+      158,
+      1172,
+      699,
+      55
+     ],
+     "masque": "#C95148"
+    },
+    {
+     "id": "cit",
+     "type": "texte",
+     "police": "playfairI",
+     "couleur": "#C75148",
+     "lignes": 2,
+     "taille": 46.3,
+     "tailles": {
+      "en": 46.3,
+      "hu": 46.3,
+      "sr": 46.3,
+      "it": 46.3,
+      "ro": 46.3,
+      "pt-BR": 46.3,
+      "tr": 46.3
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 0.983,
+     "box": [
+      164,
+      1134,
+      741,
+      93
+     ],
+     "etire": 0.907,
+     "masque": "#C75148",
+     "efface": [
+      158,
+      1120,
+      753,
+      63
+     ]
+    },
+    {
+     "id": "r0t",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#C64D46",
+     "lignes": 1,
+     "taille": 31.8,
+     "tailles": {
+      "en": 31.8,
+      "hu": 31.8,
+      "sr": 31.8,
+      "it": 31.8,
+      "ro": 31.8,
+      "pt-BR": 31.8,
+      "tr": 31.8
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      154,
+      1257,
+      200,
+      32
+     ],
+     "lisse": true,
+     "efface": [
+      146,
+      1254,
+      194,
+      44
+     ]
+    },
+    {
+     "id": "r0d",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#1F1513",
+     "lignes": 2,
+     "taille": 20.3,
+     "tailles": {
+      "en": 20.3,
+      "hu": 19.1,
+      "sr": 20.3,
+      "it": 20.3,
+      "ro": 20.3,
+      "pt-BR": 19.5,
+      "tr": 20.3
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.136,
+     "box": [
+      154,
+      1306,
+      200,
+      45
+     ],
+     "etire": 0.951,
+     "lisse": true,
+     "efface": [
+      146,
+      1297,
+      172,
+      59
+     ]
+    },
+    {
+     "id": "r1t",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#C84D46",
+     "lignes": 2,
+     "taille": 27.6,
+     "tailles": {
+      "en": 27.6,
+      "hu": 27.6,
+      "sr": 27.6,
+      "it": 27.6,
+      "ro": 27.6,
+      "pt-BR": 27.6,
+      "tr": 27.6
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.114,
+     "box": [
+      509,
+      1253,
+      193,
+      60
+     ],
+     "etire": 1.201,
+     "lisse": true,
+     "efface": [
+      503,
+      1247,
+      140,
+      67
+     ]
+    },
+    {
+     "id": "r1d_e1",
+     "type": "efface",
+     "box": [
+      503,
+      1333,
+      157,
+      30
+     ],
+     "masque": "#231614"
+    },
+    {
+     "id": "r1d",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#211613",
+     "lignes": 2,
+     "taille": 18.9,
+     "tailles": {
+      "en": 18.9,
+      "hu": 18.9,
+      "sr": 18.9,
+      "it": 18.9,
+      "ro": 18.9,
+      "pt-BR": 18.9,
+      "tr": 18.9
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.161,
+     "box": [
+      509,
+      1318,
+      193,
+      43
+     ],
+     "etire": 0.963,
+     "masque": "#211613",
+     "efface": [
+      503,
+      1311,
+      186,
+      30
+     ]
+    },
+    {
+     "id": "r2t",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#C75149",
+     "lignes": 2,
+     "taille": 27.3,
+     "tailles": {
+      "en": 27.3,
+      "hu": 27.3,
+      "sr": 27.3,
+      "it": 27.3,
+      "ro": 27.3,
+      "pt-BR": 27.3,
+      "tr": 27.3
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.1,
+     "box": [
+      848,
+      1252,
+      214,
+      59
+     ],
+     "etire": 1.187,
+     "lisse": true,
+     "efface": [
+      842,
+      1246,
+      166,
+      66
+     ]
+    },
+    {
+     "id": "r2d",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#211714",
+     "lignes": 2,
+     "taille": 19.0,
+     "tailles": {
+      "en": 19.0,
+      "hu": 19.0,
+      "sr": 19.0,
+      "it": 19.0,
+      "ro": 19.0,
+      "pt-BR": 19.0,
+      "tr": 19.0
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.196,
+     "box": [
+      849,
+      1315,
+      213,
+      43
+     ],
+     "etire": 0.922,
+     "lisse": true,
+     "efface": [
+      843,
+      1309,
+      217,
+      53
+     ]
+    },
+    {
+     "id": "r3t",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#C54D46",
+     "lignes": 2,
+     "taille": 28.4,
+     "tailles": {
+      "en": 28.4,
+      "hu": 28.4,
+      "sr": 28.4,
+      "it": 28.4,
+      "ro": 28.4,
+      "pt-BR": 28.4,
+      "tr": 28.4
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.126,
+     "box": [
+      160,
+      1397,
+      194,
+      62
+     ],
+     "etire": 1.155,
+     "lisse": true,
+     "efface": [
+      153,
+      1390,
+      139,
+      71
+     ]
+    },
+    {
+     "id": "r3d",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#201513",
+     "lignes": 2,
+     "taille": 21.4,
+     "tailles": {
+      "en": 21.4,
+      "hu": 20.6,
+      "sr": 21.4,
+      "it": 21.4,
+      "ro": 21.0,
+      "pt-BR": 21.4,
+      "tr": 19.8
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.115,
+     "box": [
+      161,
+      1463,
+      193,
+      47
+     ],
+     "etire": 0.919,
+     "lisse": true,
+     "efface": [
+      155,
+      1457,
+      172,
+      56
+     ]
+    },
+    {
+     "id": "r4t",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#C44741",
+     "lignes": 2,
+     "taille": 27.8,
+     "tailles": {
+      "en": 27.8,
+      "hu": 27.8,
+      "sr": 26.5,
+      "it": 27.8,
+      "ro": 27.8,
+      "pt-BR": 27.8,
+      "tr": 27.8
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.114,
+     "box": [
+      514,
+      1397,
+      188,
+      61
+     ],
+     "etire": 1.181,
+     "lisse": true,
+     "efface": [
+      507,
+      1389,
+      149,
+      70
+     ]
+    },
+    {
+     "id": "r4d",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#211613",
+     "lignes": 2,
+     "taille": 19.7,
+     "tailles": {
+      "en": 19.7,
+      "hu": 19.7,
+      "sr": 19.7,
+      "it": 19.4,
+      "ro": 19.7,
+      "pt-BR": 19.7,
+      "tr": 19.7
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.191,
+     "box": [
+      515,
+      1462,
+      187,
+      45
+     ],
+     "etire": 0.923,
+     "lisse": true,
+     "efface": [
+      508,
+      1455,
+      192,
+      56
+     ]
+    },
+    {
+     "id": "r5t",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#C64D46",
+     "lignes": 2,
+     "taille": 28.2,
+     "tailles": {
+      "en": 28.2,
+      "hu": 28.2,
+      "sr": 28.2,
+      "it": 28.2,
+      "ro": 28.2,
+      "pt-BR": 28.2,
+      "tr": 28.2
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.126,
+     "box": [
+      857,
+      1396,
+      205,
+      62
+     ],
+     "etire": 1.154,
+     "lisse": true,
+     "efface": [
+      850,
+      1389,
+      114,
+      70
+     ]
+    },
+    {
+     "id": "r5d_e1",
+     "type": "efface",
+     "box": [
+      850,
+      1480,
+      215,
+      30
+     ],
+     "lisse": true
+    },
+    {
+     "id": "r5d",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#1F1613",
+     "lignes": 2,
+     "taille": 18.8,
+     "tailles": {
+      "en": 18.8,
+      "hu": 18.8,
+      "sr": 18.8,
+      "it": 18.8,
+      "ro": 18.8,
+      "pt-BR": 18.8,
+      "tr": 18.8
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.242,
+     "box": [
+      855,
+      1463,
+      207,
+      44
+     ],
+     "masque": "#1F1613",
+     "efface": [
+      849,
+      1456,
+      187,
+      27
+     ]
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      689,
+      440,
+      340,
+      670
+     ],
+     "rotation": 7.6
+    },
+    {
+     "id": "bulle_e0",
+     "type": "efface",
+     "masque": "#DC4D45",
+     "box": [
+      740,
+      310,
+      238,
+      52
+     ]
+    },
+    {
+     "id": "bulle_e1",
+     "type": "efface",
+     "masque": "#DC4D45",
+     "box": [
+      762,
+      359,
+      200,
+      39
+     ]
+    },
+    {
+     "id": "bulle",
+     "type": "texte",
+     "police": "barlowGras",
+     "couleur": "#DC4D45",
+     "lignes": 2,
+     "taille": 50,
+     "align": "centre",
+     "vertical": "centre",
+     "pas": 0.86,
+     "box": [
+      742,
+      300,
+      236,
+      106
+     ],
+     "rotation": -5,
+     "tailles": {
+      "en": 50,
+      "hu": 50,
+      "sr": 35.7,
+      "it": 50,
+      "ro": 42.2,
+      "pt-BR": 36.9,
+      "tr": 39.2
+     }
+    },
+    {
+     "id": "pointe412_0",
+     "type": "original",
+     "box": [
+      735,
+      412,
+      6,
+      1
+     ]
+    },
+    {
+     "id": "pointe412_52",
+     "type": "original",
+     "box": [
+      787,
+      412,
+      14,
+      1
+     ]
+    },
+    {
+     "id": "pointe413_0",
+     "type": "original",
+     "box": [
+      735,
+      413,
+      9,
+      1
+     ]
+    },
+    {
+     "id": "pointe413_51",
+     "type": "original",
+     "box": [
+      786,
+      413,
+      10,
+      1
+     ]
+    },
+    {
+     "id": "pointe414_0",
+     "type": "original",
+     "box": [
+      735,
+      414,
+      15,
+      1
+     ]
+    },
+    {
+     "id": "pointe414_51",
+     "type": "original",
+     "box": [
+      786,
+      414,
+      8,
+      1
+     ]
+    },
+    {
+     "id": "pointe414_62",
+     "type": "original",
+     "box": [
+      797,
+      414,
+      4,
+      1
+     ]
+    },
+    {
+     "id": "pointe415_2",
+     "type": "original",
+     "box": [
+      737,
+      415,
+      21,
+      1
+     ]
+    },
+    {
+     "id": "pointe415_50",
+     "type": "original",
+     "box": [
+      785,
+      415,
+      16,
+      1
+     ]
+    },
+    {
+     "id": "pointe416_6",
+     "type": "original",
+     "box": [
+      741,
+      416,
+      18,
+      1
+     ]
+    },
+    {
+     "id": "pointe416_49",
+     "type": "original",
+     "box": [
+      784,
+      416,
+      17,
+      1
+     ]
+    },
+    {
+     "id": "pointe417_10",
+     "type": "original",
+     "box": [
+      745,
+      417,
+      15,
+      1
+     ]
+    },
+    {
+     "id": "pointe417_49",
+     "type": "original",
+     "box": [
+      784,
+      417,
+      17,
+      1
+     ]
+    },
+    {
+     "id": "pointe418_19",
+     "type": "original",
+     "box": [
+      754,
+      418,
+      7,
+      1
+     ]
+    },
+    {
+     "id": "pointe418_48",
+     "type": "original",
+     "box": [
+      783,
+      418,
+      6,
+      1
+     ]
+    },
+    {
+     "id": "pointe419_20",
+     "type": "original",
+     "box": [
+      755,
+      419,
+      6,
+      1
+     ]
+    },
+    {
+     "id": "pointe419_48",
+     "type": "original",
+     "box": [
+      783,
+      419,
+      6,
+      1
+     ]
+    },
+    {
+     "id": "pointe420_20",
+     "type": "original",
+     "box": [
+      755,
+      420,
+      7,
+      1
+     ]
+    },
+    {
+     "id": "pointe420_47",
+     "type": "original",
+     "box": [
+      782,
+      420,
+      6,
+      1
+     ]
+    },
+    {
+     "id": "pointe421_21",
+     "type": "original",
+     "box": [
+      756,
+      421,
+      6,
+      1
+     ]
+    },
+    {
+     "id": "pointe421_47",
+     "type": "original",
+     "box": [
+      782,
+      421,
+      6,
+      1
+     ]
+    },
+    {
+     "id": "pointe422_22",
+     "type": "original",
+     "box": [
+      757,
+      422,
+      6,
+      1
+     ]
+    },
+    {
+     "id": "pointe422_47",
+     "type": "original",
+     "box": [
+      782,
+      422,
+      5,
+      1
+     ]
+    },
+    {
+     "id": "pointe423_22",
+     "type": "original",
+     "box": [
+      757,
+      423,
+      7,
+      1
+     ]
+    },
+    {
+     "id": "pointe423_46",
+     "type": "original",
+     "box": [
+      781,
+      423,
+      6,
+      1
+     ]
+    },
+    {
+     "id": "pointe424_21",
+     "type": "original",
+     "box": [
+      756,
+      424,
+      9,
+      1
+     ]
+    },
+    {
+     "id": "pointe424_46",
+     "type": "original",
+     "box": [
+      781,
+      424,
+      6,
+      1
+     ]
+    },
+    {
+     "id": "pointe425_19",
+     "type": "original",
+     "box": [
+      754,
+      425,
+      11,
+      1
+     ]
+    },
+    {
+     "id": "pointe425_46",
+     "type": "original",
+     "box": [
+      781,
+      425,
+      5,
+      1
+     ]
+    },
+    {
+     "id": "pointe426_17",
+     "type": "original",
+     "box": [
+      752,
+      426,
+      14,
+      1
+     ]
+    },
+    {
+     "id": "pointe426_46",
+     "type": "original",
+     "box": [
+      781,
+      426,
+      5,
+      1
+     ]
+    },
+    {
+     "id": "pointe427_16",
+     "type": "original",
+     "box": [
+      751,
+      427,
+      8,
+      1
+     ]
+    },
+    {
+     "id": "pointe427_26",
+     "type": "original",
+     "box": [
+      761,
+      427,
+      6,
+      1
+     ]
+    },
+    {
+     "id": "pointe427_46",
+     "type": "original",
+     "box": [
+      781,
+      427,
+      5,
+      1
+     ]
+    },
+    {
+     "id": "pointe428_27",
+     "type": "original",
+     "box": [
+      762,
+      428,
+      6,
+      1
+     ]
+    },
+    {
+     "id": "pointe428_46",
+     "type": "original",
+     "box": [
+      781,
+      428,
+      5,
+      1
+     ]
+    },
+    {
+     "id": "pointe429_28",
+     "type": "original",
+     "box": [
+      763,
+      429,
+      6,
+      1
+     ]
+    },
+    {
+     "id": "pointe429_46",
+     "type": "original",
+     "box": [
+      781,
+      429,
+      5,
+      1
+     ]
+    },
+    {
+     "id": "pointe430_29",
+     "type": "original",
+     "box": [
+      764,
+      430,
+      6,
+      1
+     ]
+    },
+    {
+     "id": "pointe430_46",
+     "type": "original",
+     "box": [
+      781,
+      430,
+      4,
+      1
+     ]
+    },
+    {
+     "id": "pointe431_30",
+     "type": "original",
+     "box": [
+      765,
+      431,
+      6,
+      1
+     ]
+    },
+    {
+     "id": "pointe431_46",
+     "type": "original",
+     "box": [
+      781,
+      431,
+      4,
+      1
+     ]
+    },
+    {
+     "id": "pointe432_30",
+     "type": "original",
+     "box": [
+      765,
+      432,
+      7,
+      1
+     ]
+    },
+    {
+     "id": "pointe432_45",
+     "type": "original",
+     "box": [
+      780,
+      432,
+      5,
+      1
+     ]
+    },
+    {
+     "id": "pointe433_31",
+     "type": "original",
+     "box": [
+      766,
+      433,
+      7,
+      1
+     ]
+    },
+    {
+     "id": "pointe433_45",
+     "type": "original",
+     "box": [
+      780,
+      433,
+      5,
+      1
+     ]
+    },
+    {
+     "id": "pointe434_32",
+     "type": "original",
+     "box": [
+      767,
+      434,
+      6,
+      1
+     ]
+    },
+    {
+     "id": "pointe434_45",
+     "type": "original",
+     "box": [
+      780,
+      434,
+      5,
+      1
+     ]
+    },
+    {
+     "id": "pointe435_33",
+     "type": "original",
+     "box": [
+      768,
+      435,
+      6,
+      1
+     ]
+    },
+    {
+     "id": "pointe435_45",
+     "type": "original",
+     "box": [
+      780,
+      435,
+      5,
+      1
+     ]
+    },
+    {
+     "id": "pointe436_34",
+     "type": "original",
+     "box": [
+      769,
+      436,
+      7,
+      1
+     ]
+    },
+    {
+     "id": "pointe436_46",
+     "type": "original",
+     "box": [
+      781,
+      436,
+      4,
+      1
+     ]
+    },
+    {
+     "id": "pointe437_35",
+     "type": "original",
+     "box": [
+      770,
+      437,
+      7,
+      1
+     ]
+    },
+    {
+     "id": "pointe437_46",
+     "type": "original",
+     "box": [
+      781,
+      437,
+      4,
+      1
+     ]
+    },
+    {
+     "id": "pointe438_36",
+     "type": "original",
+     "box": [
+      771,
+      438,
+      6,
+      1
+     ]
+    },
+    {
+     "id": "pointe438_46",
+     "type": "original",
+     "box": [
+      781,
+      438,
+      4,
+      1
+     ]
+    },
+    {
+     "id": "pointe439_37",
+     "type": "original",
+     "box": [
+      772,
+      439,
+      6,
+      1
+     ]
+    },
+    {
+     "id": "pointe439_46",
+     "type": "original",
+     "box": [
+      781,
+      439,
+      5,
+      1
+     ]
+    },
+    {
+     "id": "pointe440_38",
+     "type": "original",
+     "box": [
+      773,
+      440,
+      7,
+      1
+     ]
+    },
+    {
+     "id": "pointe440_46",
+     "type": "original",
+     "box": [
+      781,
+      440,
+      5,
+      1
+     ]
+    },
+    {
+     "id": "pointe441_39",
+     "type": "original",
+     "box": [
+      774,
+      441,
+      7,
+      1
+     ]
+    },
+    {
+     "id": "pointe441_46",
+     "type": "original",
+     "box": [
+      781,
+      441,
+      5,
+      1
+     ]
+    },
+    {
+     "id": "pointe442_40",
+     "type": "original",
+     "box": [
+      775,
+      442,
+      7,
+      1
+     ]
+    },
+    {
+     "id": "pointe442_46",
+     "type": "original",
+     "box": [
+      781,
+      442,
+      5,
+      1
+     ]
+    },
+    {
+     "id": "pointe443_42",
+     "type": "original",
+     "box": [
+      777,
+      443,
+      10,
+      1
+     ]
+    },
+    {
+     "id": "pointe444_43",
+     "type": "original",
+     "box": [
+      778,
+      444,
+      9,
+      1
+     ]
+    },
+    {
+     "id": "pointe445_44",
+     "type": "original",
+     "box": [
+      779,
+      445,
+      8,
+      1
+     ]
+    },
+    {
+     "id": "pointe446_45",
+     "type": "original",
+     "box": [
+      780,
+      446,
+      7,
+      1
+     ]
+    },
+    {
+     "id": "bulle_bas860",
+     "type": "original",
+     "box": [
+      860,
+      400,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas861",
+     "type": "original",
+     "box": [
+      861,
+      400,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas862",
+     "type": "original",
+     "box": [
+      862,
+      400,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas863",
+     "type": "original",
+     "box": [
+      863,
+      400,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas864",
+     "type": "original",
+     "box": [
+      864,
+      400,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas865",
+     "type": "original",
+     "box": [
+      865,
+      400,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas866",
+     "type": "original",
+     "box": [
+      866,
+      400,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas867",
+     "type": "original",
+     "box": [
+      867,
+      400,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas868",
+     "type": "original",
+     "box": [
+      868,
+      399,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas869",
+     "type": "original",
+     "box": [
+      869,
+      399,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas870",
+     "type": "original",
+     "box": [
+      870,
+      399,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas871",
+     "type": "original",
+     "box": [
+      871,
+      399,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas872",
+     "type": "original",
+     "box": [
+      872,
+      399,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas873",
+     "type": "original",
+     "box": [
+      873,
+      399,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas874",
+     "type": "original",
+     "box": [
+      874,
+      399,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas875",
+     "type": "original",
+     "box": [
+      875,
+      399,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas876",
+     "type": "original",
+     "box": [
+      876,
+      399,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas877",
+     "type": "original",
+     "box": [
+      877,
+      399,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas878",
+     "type": "original",
+     "box": [
+      878,
+      399,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas879",
+     "type": "original",
+     "box": [
+      879,
+      399,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas880",
+     "type": "original",
+     "box": [
+      880,
+      399,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas881",
+     "type": "original",
+     "box": [
+      881,
+      398,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas882",
+     "type": "original",
+     "box": [
+      882,
+      398,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas883",
+     "type": "original",
+     "box": [
+      883,
+      398,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas884",
+     "type": "original",
+     "box": [
+      884,
+      398,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas885",
+     "type": "original",
+     "box": [
+      885,
+      398,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas886",
+     "type": "original",
+     "box": [
+      886,
+      398,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas887",
+     "type": "original",
+     "box": [
+      887,
+      398,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas888",
+     "type": "original",
+     "box": [
+      888,
+      398,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas889",
+     "type": "original",
+     "box": [
+      889,
+      398,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas890",
+     "type": "original",
+     "box": [
+      890,
+      398,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas891",
+     "type": "original",
+     "box": [
+      891,
+      398,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas892",
+     "type": "original",
+     "box": [
+      892,
+      398,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas893",
+     "type": "original",
+     "box": [
+      893,
+      398,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas894",
+     "type": "original",
+     "box": [
+      894,
+      398,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas895",
+     "type": "original",
+     "box": [
+      895,
+      398,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas896",
+     "type": "original",
+     "box": [
+      896,
+      398,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas897",
+     "type": "original",
+     "box": [
+      897,
+      397,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas898",
+     "type": "original",
+     "box": [
+      898,
+      397,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas899",
+     "type": "original",
+     "box": [
+      899,
+      397,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas900",
+     "type": "original",
+     "box": [
+      900,
+      397,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas901",
+     "type": "original",
+     "box": [
+      901,
+      397,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas902",
+     "type": "original",
+     "box": [
+      902,
+      397,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas903",
+     "type": "original",
+     "box": [
+      903,
+      397,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas904",
+     "type": "original",
+     "box": [
+      904,
+      397,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas905",
+     "type": "original",
+     "box": [
+      905,
+      397,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas906",
+     "type": "original",
+     "box": [
+      906,
+      397,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas907",
+     "type": "original",
+     "box": [
+      907,
+      397,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas908",
+     "type": "original",
+     "box": [
+      908,
+      397,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas909",
+     "type": "original",
+     "box": [
+      909,
+      397,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas910",
+     "type": "original",
+     "box": [
+      910,
+      396,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas911",
+     "type": "original",
+     "box": [
+      911,
+      396,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas912",
+     "type": "original",
+     "box": [
+      912,
+      396,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas913",
+     "type": "original",
+     "box": [
+      913,
+      396,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas914",
+     "type": "original",
+     "box": [
+      914,
+      396,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas915",
+     "type": "original",
+     "box": [
+      915,
+      396,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas916",
+     "type": "original",
+     "box": [
+      916,
+      396,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas917",
+     "type": "original",
+     "box": [
+      917,
+      396,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas918",
+     "type": "original",
+     "box": [
+      918,
+      396,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas919",
+     "type": "original",
+     "box": [
+      919,
+      396,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas920",
+     "type": "original",
+     "box": [
+      920,
+      396,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas921",
+     "type": "original",
+     "box": [
+      921,
+      396,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas922",
+     "type": "original",
+     "box": [
+      922,
+      396,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas923",
+     "type": "original",
+     "box": [
+      923,
+      396,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas924",
+     "type": "original",
+     "box": [
+      924,
+      396,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas925",
+     "type": "original",
+     "box": [
+      925,
+      396,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas926",
+     "type": "original",
+     "box": [
+      926,
+      396,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas927",
+     "type": "original",
+     "box": [
+      927,
+      396,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas928",
+     "type": "original",
+     "box": [
+      928,
+      396,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas929",
+     "type": "original",
+     "box": [
+      929,
+      396,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas930",
+     "type": "original",
+     "box": [
+      930,
+      396,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas931",
+     "type": "original",
+     "box": [
+      931,
+      396,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas932",
+     "type": "original",
+     "box": [
+      932,
+      396,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas933",
+     "type": "original",
+     "box": [
+      933,
+      396,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas934",
+     "type": "original",
+     "box": [
+      934,
+      396,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas935",
+     "type": "original",
+     "box": [
+      935,
+      395,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas936",
+     "type": "original",
+     "box": [
+      936,
+      395,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas937",
+     "type": "original",
+     "box": [
+      937,
+      395,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas938",
+     "type": "original",
+     "box": [
+      938,
+      395,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas939",
+     "type": "original",
+     "box": [
+      939,
+      395,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas940",
+     "type": "original",
+     "box": [
+      940,
+      395,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas941",
+     "type": "original",
+     "box": [
+      941,
+      395,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas942",
+     "type": "original",
+     "box": [
+      942,
+      395,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas943",
+     "type": "original",
+     "box": [
+      943,
+      395,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas944",
+     "type": "original",
+     "box": [
+      944,
+      395,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas945",
+     "type": "original",
+     "box": [
+      945,
+      395,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas946",
+     "type": "original",
+     "box": [
+      946,
+      395,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas947",
+     "type": "original",
+     "box": [
+      947,
+      395,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas948",
+     "type": "original",
+     "box": [
+      948,
+      395,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas949",
+     "type": "original",
+     "box": [
+      949,
+      395,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas950",
+     "type": "original",
+     "box": [
+      950,
+      395,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas951",
+     "type": "original",
+     "box": [
+      951,
+      395,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas952",
+     "type": "original",
+     "box": [
+      952,
+      395,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas953",
+     "type": "original",
+     "box": [
+      953,
+      395,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas954",
+     "type": "original",
+     "box": [
+      954,
+      395,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas955",
+     "type": "original",
+     "box": [
+      955,
+      395,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas956",
+     "type": "original",
+     "box": [
+      956,
+      395,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas957",
+     "type": "original",
+     "box": [
+      957,
+      395,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas958",
+     "type": "original",
+     "box": [
+      958,
+      395,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas959",
+     "type": "original",
+     "box": [
+      959,
+      395,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas960",
+     "type": "original",
+     "box": [
+      960,
+      395,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas961",
+     "type": "original",
+     "box": [
+      961,
+      395,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas962",
+     "type": "original",
+     "box": [
+      962,
+      394,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas963",
+     "type": "original",
+     "box": [
+      963,
+      394,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas964",
+     "type": "original",
+     "box": [
+      964,
+      394,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas965",
+     "type": "original",
+     "box": [
+      965,
+      394,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas966",
+     "type": "original",
+     "box": [
+      966,
+      394,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas967",
+     "type": "original",
+     "box": [
+      967,
+      394,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas968",
+     "type": "original",
+     "box": [
+      968,
+      394,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas969",
+     "type": "original",
+     "box": [
+      969,
+      393,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas970",
+     "type": "original",
+     "box": [
+      970,
+      393,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas971",
+     "type": "original",
+     "box": [
+      971,
+      393,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas972",
+     "type": "original",
+     "box": [
+      972,
+      393,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas973",
+     "type": "original",
+     "box": [
+      973,
+      392,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas974",
+     "type": "original",
+     "box": [
+      974,
+      392,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas975",
+     "type": "original",
+     "box": [
+      975,
+      392,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas976",
+     "type": "original",
+     "box": [
+      976,
+      392,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas977",
+     "type": "original",
+     "box": [
+      977,
+      391,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas978",
+     "type": "original",
+     "box": [
+      978,
+      391,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas979",
+     "type": "original",
+     "box": [
+      979,
+      390,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas980",
+     "type": "original",
+     "box": [
+      980,
+      390,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas981",
+     "type": "original",
+     "box": [
+      981,
+      389,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas982",
+     "type": "original",
+     "box": [
+      982,
+      389,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas983",
+     "type": "original",
+     "box": [
+      983,
+      388,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas984",
+     "type": "original",
+     "box": [
+      984,
+      388,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_haut728",
+     "type": "original",
+     "box": [
+      728,
+      324,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut729",
+     "type": "original",
+     "box": [
+      729,
+      323,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_haut730",
+     "type": "original",
+     "box": [
+      730,
+      323,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut731",
+     "type": "original",
+     "box": [
+      731,
+      322,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_haut732",
+     "type": "original",
+     "box": [
+      732,
+      321,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_haut733",
+     "type": "original",
+     "box": [
+      733,
+      321,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut734",
+     "type": "original",
+     "box": [
+      734,
+      320,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_haut735",
+     "type": "original",
+     "box": [
+      735,
+      320,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut736",
+     "type": "original",
+     "box": [
+      736,
+      319,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_haut737",
+     "type": "original",
+     "box": [
+      737,
+      319,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut738",
+     "type": "original",
+     "box": [
+      738,
+      319,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut739",
+     "type": "original",
+     "box": [
+      739,
+      318,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_haut740",
+     "type": "original",
+     "box": [
+      740,
+      318,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut741",
+     "type": "original",
+     "box": [
+      741,
+      318,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut742",
+     "type": "original",
+     "box": [
+      742,
+      317,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_haut743",
+     "type": "original",
+     "box": [
+      743,
+      317,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut744",
+     "type": "original",
+     "box": [
+      744,
+      316,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_haut745",
+     "type": "original",
+     "box": [
+      745,
+      316,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_haut746",
+     "type": "original",
+     "box": [
+      746,
+      316,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut747",
+     "type": "original",
+     "box": [
+      747,
+      316,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut748",
+     "type": "original",
+     "box": [
+      748,
+      315,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut749",
+     "type": "original",
+     "box": [
+      749,
+      315,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut750",
+     "type": "original",
+     "box": [
+      750,
+      315,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut751",
+     "type": "original",
+     "box": [
+      751,
+      315,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut752",
+     "type": "original",
+     "box": [
+      752,
+      314,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut753",
+     "type": "original",
+     "box": [
+      753,
+      314,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut754",
+     "type": "original",
+     "box": [
+      754,
+      314,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut755",
+     "type": "original",
+     "box": [
+      755,
+      313,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut756",
+     "type": "original",
+     "box": [
+      756,
+      313,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut757",
+     "type": "original",
+     "box": [
+      757,
+      313,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut758",
+     "type": "original",
+     "box": [
+      758,
+      313,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut759",
+     "type": "original",
+     "box": [
+      759,
+      313,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut760",
+     "type": "original",
+     "box": [
+      760,
+      312,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut761",
+     "type": "original",
+     "box": [
+      761,
+      312,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut762",
+     "type": "original",
+     "box": [
+      762,
+      312,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut763",
+     "type": "original",
+     "box": [
+      763,
+      311,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_haut764",
+     "type": "original",
+     "box": [
+      764,
+      311,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut765",
+     "type": "original",
+     "box": [
+      765,
+      311,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut766",
+     "type": "original",
+     "box": [
+      766,
+      311,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut767",
+     "type": "original",
+     "box": [
+      767,
+      311,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut768",
+     "type": "original",
+     "box": [
+      768,
+      311,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut769",
+     "type": "original",
+     "box": [
+      769,
+      310,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut770",
+     "type": "original",
+     "box": [
+      770,
+      310,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut771",
+     "type": "original",
+     "box": [
+      771,
+      310,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut772",
+     "type": "original",
+     "box": [
+      772,
+      310,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut773",
+     "type": "original",
+     "box": [
+      773,
+      309,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_haut774",
+     "type": "original",
+     "box": [
+      774,
+      309,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut775",
+     "type": "original",
+     "box": [
+      775,
+      309,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut776",
+     "type": "original",
+     "box": [
+      776,
+      309,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut777",
+     "type": "original",
+     "box": [
+      777,
+      309,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut778",
+     "type": "original",
+     "box": [
+      778,
+      309,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut779",
+     "type": "original",
+     "box": [
+      779,
+      309,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_haut780",
+     "type": "original",
+     "box": [
+      780,
+      308,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut781",
+     "type": "original",
+     "box": [
+      781,
+      308,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut782",
+     "type": "original",
+     "box": [
+      782,
+      308,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut783",
+     "type": "original",
+     "box": [
+      783,
+      308,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut784",
+     "type": "original",
+     "box": [
+      784,
+      307,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut785",
+     "type": "original",
+     "box": [
+      785,
+      307,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut786",
+     "type": "original",
+     "box": [
+      786,
+      307,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut787",
+     "type": "original",
+     "box": [
+      787,
+      307,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut788",
+     "type": "original",
+     "box": [
+      788,
+      307,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut789",
+     "type": "original",
+     "box": [
+      789,
+      307,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut790",
+     "type": "original",
+     "box": [
+      790,
+      307,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut791",
+     "type": "original",
+     "box": [
+      791,
+      307,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut792",
+     "type": "original",
+     "box": [
+      792,
+      306,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut793",
+     "type": "original",
+     "box": [
+      793,
+      306,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut794",
+     "type": "original",
+     "box": [
+      794,
+      306,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut795",
+     "type": "original",
+     "box": [
+      795,
+      306,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut796",
+     "type": "original",
+     "box": [
+      796,
+      306,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut797",
+     "type": "original",
+     "box": [
+      797,
+      305,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_haut798",
+     "type": "original",
+     "box": [
+      798,
+      305,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_haut799",
+     "type": "original",
+     "box": [
+      799,
+      305,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_bas786",
+     "type": "original",
+     "box": [
+      786,
+      414,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas787",
+     "type": "original",
+     "box": [
+      787,
+      412,
+      1,
+      7
+     ]
+    },
+    {
+     "id": "bulle_bas788",
+     "type": "original",
+     "box": [
+      788,
+      411,
+      1,
+      8
+     ]
+    },
+    {
+     "id": "bulle_bas789",
+     "type": "original",
+     "box": [
+      789,
+      410,
+      1,
+      9
+     ]
+    },
+    {
+     "id": "bulle_bas790",
+     "type": "original",
+     "box": [
+      790,
+      410,
+      1,
+      9
+     ]
+    },
+    {
+     "id": "bulle_bas791",
+     "type": "original",
+     "box": [
+      791,
+      410,
+      1,
+      9
+     ]
+    },
+    {
+     "id": "bulle_bas792",
+     "type": "original",
+     "box": [
+      792,
+      409,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_bas793",
+     "type": "original",
+     "box": [
+      793,
+      409,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_bas794",
+     "type": "original",
+     "box": [
+      794,
+      409,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_bas795",
+     "type": "original",
+     "box": [
+      795,
+      409,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas796",
+     "type": "original",
+     "box": [
+      796,
+      409,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas797",
+     "type": "original",
+     "box": [
+      797,
+      409,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas798",
+     "type": "original",
+     "box": [
+      798,
+      408,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_bas799",
+     "type": "original",
+     "box": [
+      799,
+      408,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_bas800",
+     "type": "original",
+     "box": [
+      800,
+      408,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_bas801",
+     "type": "original",
+     "box": [
+      801,
+      408,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_bas802",
+     "type": "original",
+     "box": [
+      802,
+      408,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas803",
+     "type": "original",
+     "box": [
+      803,
+      407,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_bas804",
+     "type": "original",
+     "box": [
+      804,
+      407,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_bas805",
+     "type": "original",
+     "box": [
+      805,
+      407,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_bas806",
+     "type": "original",
+     "box": [
+      806,
+      407,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_bas807",
+     "type": "original",
+     "box": [
+      807,
+      407,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_bas808",
+     "type": "original",
+     "box": [
+      808,
+      407,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_bas809",
+     "type": "original",
+     "box": [
+      809,
+      407,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas810",
+     "type": "original",
+     "box": [
+      810,
+      407,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas811",
+     "type": "original",
+     "box": [
+      811,
+      407,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas812",
+     "type": "original",
+     "box": [
+      812,
+      406,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_bas813",
+     "type": "original",
+     "box": [
+      813,
+      406,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_bas814",
+     "type": "original",
+     "box": [
+      814,
+      406,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_bas815",
+     "type": "original",
+     "box": [
+      815,
+      406,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas816",
+     "type": "original",
+     "box": [
+      816,
+      406,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas817",
+     "type": "original",
+     "box": [
+      817,
+      406,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas818",
+     "type": "original",
+     "box": [
+      818,
+      406,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas819",
+     "type": "original",
+     "box": [
+      819,
+      406,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas820",
+     "type": "original",
+     "box": [
+      820,
+      406,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas821",
+     "type": "original",
+     "box": [
+      821,
+      405,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_bas822",
+     "type": "original",
+     "box": [
+      822,
+      405,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_bas823",
+     "type": "original",
+     "box": [
+      823,
+      405,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_bas824",
+     "type": "original",
+     "box": [
+      824,
+      405,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_bas825",
+     "type": "original",
+     "box": [
+      825,
+      405,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas826",
+     "type": "original",
+     "box": [
+      826,
+      405,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas827",
+     "type": "original",
+     "box": [
+      827,
+      405,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas828",
+     "type": "original",
+     "box": [
+      828,
+      405,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas829",
+     "type": "original",
+     "box": [
+      829,
+      405,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas830",
+     "type": "original",
+     "box": [
+      830,
+      405,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas831",
+     "type": "original",
+     "box": [
+      831,
+      404,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_bas832",
+     "type": "original",
+     "box": [
+      832,
+      404,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas833",
+     "type": "original",
+     "box": [
+      833,
+      404,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas834",
+     "type": "original",
+     "box": [
+      834,
+      404,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas835",
+     "type": "original",
+     "box": [
+      835,
+      404,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas836",
+     "type": "original",
+     "box": [
+      836,
+      404,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas837",
+     "type": "original",
+     "box": [
+      837,
+      404,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas838",
+     "type": "original",
+     "box": [
+      838,
+      403,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_bas839",
+     "type": "original",
+     "box": [
+      839,
+      403,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_bas840",
+     "type": "original",
+     "box": [
+      840,
+      403,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_bas841",
+     "type": "original",
+     "box": [
+      841,
+      403,
+      1,
+      6
+     ]
+    },
+    {
+     "id": "bulle_bas842",
+     "type": "original",
+     "box": [
+      842,
+      403,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas843",
+     "type": "original",
+     "box": [
+      843,
+      403,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas844",
+     "type": "original",
+     "box": [
+      844,
+      403,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas845",
+     "type": "original",
+     "box": [
+      845,
+      403,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas846",
+     "type": "original",
+     "box": [
+      846,
+      403,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas847",
+     "type": "original",
+     "box": [
+      847,
+      403,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas848",
+     "type": "original",
+     "box": [
+      848,
+      403,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas849",
+     "type": "original",
+     "box": [
+      849,
+      403,
+      1,
+      4
+     ]
+    },
+    {
+     "id": "bulle_bas850",
+     "type": "original",
+     "box": [
+      850,
+      403,
+      1,
+      4
+     ]
+    },
+    {
+     "id": "bulle_bas851",
+     "type": "original",
+     "box": [
+      851,
+      403,
+      1,
+      4
+     ]
+    },
+    {
+     "id": "bulle_bas852",
+     "type": "original",
+     "box": [
+      852,
+      402,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas853",
+     "type": "original",
+     "box": [
+      853,
+      402,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas854",
+     "type": "original",
+     "box": [
+      854,
+      402,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas855",
+     "type": "original",
+     "box": [
+      855,
+      402,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas856",
+     "type": "original",
+     "box": [
+      856,
+      402,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas857",
+     "type": "original",
+     "box": [
+      857,
+      402,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas858",
+     "type": "original",
+     "box": [
+      858,
+      402,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "bulle_bas859",
+     "type": "original",
+     "box": [
+      859,
+      402,
+      1,
+      5
+     ]
+    }
+   ],
+   "en": {
+    "titre": "WHY, EVEN THOUGH\nI TRAINED GLUTES\nALL WEEK, WEREN’T\nTHEY GROWING?",
+    "p1": "I trained glutes almost every day, but I ate\nwithout paying attention: I never knew if I\nwas getting enough protein, and my shape\ndidn’t change.",
+    "p2": "Everything changed when I started looking at\nmy plate. I use the *Calyra* app: one photo\nof each meal, and I see my calories and\nprotein for the day. Now my meals keep\nup with my training.",
+    "cit": "Muscle is built in the gym,\nand it grows at the table.",
+    "r0t": "ONE PHOTO",
+    "r0d": "I snap my plate,\nthe meal is logged.",
+    "r1t": "CALORIES\nESTIMATED",
+    "r1d": "For every meal,\nin a few seconds.",
+    "r2t": "DAILY\nPROTEIN",
+    "r2d": "I see if I ate\nenough to train.",
+    "r3t": "MEAL\nHISTORY",
+    "r3d": "Every meal I logged,\nday by day.",
+    "r4t": "CARBS\nAND FAT",
+    "r4d": "Next to my protein,\nmeal by meal.",
+    "r5t": "MY WHOLE\nDAY",
+    "r5d": "All my meals\nin one place.",
+    "bulle": "My meals\nin one app",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "titre": "MIÉRT NEM NŐTT\nA FENEKEM, PEDIG\nMINDEN NAP\nEDZETTEM?",
+    "p1": "Szinte minden nap edzettem a farizmom,\nde figyelmetlenül ettem: sosem tudtam,\nmegvan-e a napi fehérjém, és a formám\nnem változott.",
+    "p2": "Minden megváltozott, amikor figyelni\nkezdtem a tányéromra. A *Calyra* alkalmazást\nhasználom: egy fotó minden étkezésről, és\nlátom a napi kalóriát és fehérjét. Az\nétkezésem lépést tart az edzéssel.",
+    "cit": "Az izom az edzőteremben épül,\nés az asztalnál nő.",
+    "r0t": "EGY FOTÓ",
+    "r0d": "Lefotózom a tányérom,\nés rögzül az étel.",
+    "r1t": "KALÓRIA",
+    "r1d": "Minden étkezésnél,\npár másodperc alatt.",
+    "r2t": "FEHÉRJE\nMINDEN NAP",
+    "r2d": "Látom, ettem-e\neleget az edzéshez.",
+    "r3t": "ELŐZMÉNYEK",
+    "r3d": "Minden rögzített étel,\nnapról napra.",
+    "r4t": "MAKRÓK",
+    "r4d": "A fehérje mellett,\nétkezésenként.",
+    "r5t": "AZ EGÉSZ\nNAPOM",
+    "r5d": "Minden étkezésem\negy helyen.",
+    "bulle": "Étkezéseim\negy appban",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "titre": "ZAŠTO GLUTEUSI\nNISU RASLI IAKO\nSAM IH TRENIRALA\nSVAKI DAN?",
+    "p1": "Trenirala sam gluteuse skoro svaki dan,\nali sam jela bez razmišljanja: nisam znala\nda li unosim dovoljno proteina, a oblik\nmi se nije menjao.",
+    "p2": "Sve se promenilo kad sam počela da gledam\nšta mi je na tanjiru. Koristim aplikaciju\n*Calyra*: jedna slika svakog obroka i vidim\nkalorije i proteine za taj dan. Sada ishrana\nprati moj trening.",
+    "cit": "Mišić se gradi u teretani,\na raste za stolom.",
+    "r0t": "JEDNA SLIKA",
+    "r0d": "Slikam tanjir\ni obrok je upisan.",
+    "r1t": "KALORIJE\nOBROKA",
+    "r1d": "Za svaki obrok,\nza par sekundi.",
+    "r2t": "PROTEINI\nZA DAN",
+    "r2d": "Vidim da li sam\njela dovoljno.",
+    "r3t": "ISTORIJA\nOBROKA",
+    "r3d": "Svaki upisan obrok,\ndan po dan.",
+    "r4t": "UGLJENI HIDRATI\nI MASTI",
+    "r4d": "Pored proteina,\nobrok po obrok.",
+    "r5t": "CEO MOJ\nDAN",
+    "r5d": "Svi moji obroci\nna jednom mestu.",
+    "bulle": "Svi obroci\nu jednoj aplikaciji",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "titre": "PERCHÉ I GLUTEI\nNON CRESCEVANO\nANCHE SE LI ALLENAVO\nOGNI GIORNO?",
+    "p1": "Allenavo i glutei quasi ogni giorno, ma\nmangiavo senza fare attenzione: non sapevo\nmai se prendevo abbastanza proteine, e la\nmia forma non cambiava.",
+    "p2": "Tutto è cambiato quando ho iniziato a\nguardare il piatto. Uso l’app *Calyra*: una\nfoto di ogni pasto e vedo calorie e proteine\ndella giornata. Adesso quello che mangio va\nal passo con l’allenamento.",
+    "cit": "Il muscolo si costruisce in palestra\ne cresce a tavola.",
+    "r0t": "UNA FOTO",
+    "r0d": "Fotografo il piatto\ne il pasto è salvato.",
+    "r1t": "CALORIE\nSTIMATE",
+    "r1d": "Per ogni pasto,\nin pochi secondi.",
+    "r2t": "PROTEINE\nDEL GIORNO",
+    "r2d": "Vedo se ho mangiato\nabbastanza.",
+    "r3t": "STORICO\nDEI PASTI",
+    "r3d": "Ogni pasto salvato,\ngiorno per giorno.",
+    "r4t": "CARBOIDRATI\nE GRASSI",
+    "r4d": "Accanto alle proteine,\npasto per pasto.",
+    "r5t": "TUTTA LA\nGIORNATA",
+    "r5d": "Tutti i miei pasti\nin un posto.",
+    "bulle": "I miei pasti\nin un’app",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "titre": "DE CE NU AU\nCRESCUT FESIERII\nCU ANTRENAMENT\nZILNIC?",
+    "p1": "Îmi antrenam fesierii aproape zilnic, dar\nmâncam fără atenție: nu știam niciodată\ndacă iau destule proteine, iar forma mea\nnu se schimba.",
+    "p2": "Totul s-a schimbat când am început să mă\nuit în farfurie. Folosesc aplicația *Calyra*:\no poză la fiecare masă și văd caloriile și\nproteinele zilei. Acum mesele țin pasul\ncu antrenamentul.",
+    "cit": "Mușchiul se construiește la sală\nși crește la masă.",
+    "r0t": "O POZĂ",
+    "r0d": "Fac o poză farfuriei\nși masa e notată.",
+    "r1t": "CALORII\nESTIMATE",
+    "r1d": "Pentru fiecare masă,\nîn câteva secunde.",
+    "r2t": "PROTEINE\nZILNICE",
+    "r2d": "Văd dacă am mâncat\ndestul.",
+    "r3t": "ISTORICUL\nMESELOR",
+    "r3d": "Fiecare masă notată,\nzi de zi.",
+    "r4t": "GRĂSIMI ȘI\nCARBOHIDRAȚI",
+    "r4d": "Lângă proteine,\nmasă cu masă.",
+    "r5t": "TOATĂ\nZIUA",
+    "r5d": "Toate mesele mele\nîntr-un loc.",
+    "bulle": "Mesele mele\nîntr-o aplicație",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "titre": "POR QUE O BUMBUM\nSEGUIA IGUAL SE\nEU TREINAVA\nTODO DIA?",
+    "p1": "Eu treinava glúteo quase todo dia, mas\ncomia sem prestar atenção: nunca sabia se\nestava comendo proteína suficiente, e meu\ncorpo não mudava.",
+    "p2": "Tudo mudou quando comecei a olhar\npro meu prato. Uso o app *Calyra*: uma foto\nde cada refeição e vejo as calorias e a\nproteína do dia. Agora minha alimentação\nacompanha meu treino.",
+    "cit": "O músculo se constrói na academia\ne cresce à mesa.",
+    "r0t": "UMA FOTO",
+    "r0d": "Fotografo o prato\ne a refeição fica salva.",
+    "r1t": "CALORIAS\nESTIMADAS",
+    "r1d": "Em cada refeição,\nem poucos segundos.",
+    "r2t": "PROTEÍNA\nDO DIA",
+    "r2d": "Vejo se comi\no suficiente.",
+    "r3t": "REFEIÇÕES\nPASSADAS",
+    "r3d": "Cada refeição salva,\ndia a dia.",
+    "r4t": "CARBOIDRATO\nE GORDURA",
+    "r4d": "Junto da proteína,\nrefeição a refeição.",
+    "r5t": "MEU DIA\nINTEIRO",
+    "r5d": "Todas as refeições\nnum só lugar.",
+    "bulle": "Minhas refeições\nnum só app",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "titre": "HER GÜN\nANTRENMAN YAPTIM,\nAMA POPOM NEDEN\nAYNI KALDI?",
+    "p1": "Neredeyse her gün kalça çalışıyordum ama\nne yediğime dikkat etmiyordum: yeterince\nprotein alıp almadığımı hiç bilmiyordum ve\nvücudum değişmiyordu.",
+    "p2": "Tabağıma bakmaya başlayınca her şey\ndeğişti. *Calyra* uygulamasını kullanıyorum:\nher öğünün bir fotoğrafı ve günün kalori\nve proteinini görüyorum. Artık beslenmem\nantrenmanıma ayak uyduruyor.",
+    "cit": "Kas salonda yapılır,\nsofrada büyür.",
+    "r0t": "BİR FOTOĞRAF",
+    "r0d": "Tabağımı çekerim,\nöğün kaydedilir.",
+    "r1t": "KALORİ",
+    "r1d": "Her öğün için,\nbirkaç saniyede.",
+    "r2t": "PROTEİN",
+    "r2d": "Yeterince yedim mi,\ngörürüm.",
+    "r3t": "ÖĞÜN GEÇMİŞİ",
+    "r3d": "Kaydettiğim her öğün,\ngün gün.",
+    "r4t": "MAKROLAR",
+    "r4d": "Proteinin yanında,\nöğün öğün.",
+    "r5t": "BÜTÜN GÜNÜM",
+    "r5d": "Tüm öğünlerim\ntek bir yerde.",
+    "bulle": "Öğünlerim\ntek uygulamada",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   }
+  },
+  {
+   "image": "images/siennes/7705043291917618462/4.jpg",
+   "zones": [
+    {
+     "id": "titre_fond",
+     "type": "efface",
+     "fond": "#FEF4EE",
+     "box": [
+      339,
+      418,
+      406,
+      122
+     ]
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#E0433B",
+     "lignes": 1,
+     "taille": 137.5,
+     "tailles": {
+      "en": 137.5,
+      "hu": 110.0,
+      "sr": 137.5,
+      "it": 137.5,
+      "ro": 137.5,
+      "pt-BR": 137.5,
+      "tr": 137.5
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      120,
+      405,
+      840,
+      137
+     ],
+     "etire": 1.265,
+     "efface": [
+      339,
+      538,
+      406,
+      12
+     ],
+     "masque": "#E0433B"
+    },
+    {
+     "id": "maison",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#FFFDFE",
+     "lignes": 1,
+     "taille": 45.5,
+     "tailles": {
+      "en": 45.5,
+      "hu": 45.5,
+      "sr": 45.5,
+      "it": 45.5,
+      "ro": 45.5,
+      "pt-BR": 45.5,
+      "tr": 45.5
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      100,
+      583,
+      440,
+      46
+     ],
+     "etire": 1.193,
+     "efface": [
+      203,
+      582,
+      196,
+      54
+     ],
+     "lisse": "rangees"
+    },
+    {
+     "id": "salle",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#FFFDFE",
+     "lignes": 1,
+     "taille": 47.7,
+     "tailles": {
+      "en": 47.7,
+      "hu": 47.7,
+      "sr": 47.7,
+      "it": 47.7,
+      "ro": 47.7,
+      "pt-BR": 47.7,
+      "tr": 47.7
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      560,
+      581,
+      480,
+      48
+     ],
+     "etire": 1.179,
+     "efface": [
+      677,
+      581,
+      263,
+      56
+     ],
+     "lisse": "rangees"
+    },
+    {
+     "id": "p0",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#BC3457",
+     "lignes": 2,
+     "taille": 31.2,
+     "tailles": {
+      "en": 31.2,
+      "hu": 31.2,
+      "sr": 31.2,
+      "it": 31.2,
+      "ro": 31.2,
+      "pt-BR": 31.2,
+      "tr": 31.2
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.124,
+     "box": [
+      156,
+      666,
+      372,
+      68
+     ],
+     "etire": 0.909,
+     "lisse": true,
+     "efface": [
+      148,
+      658,
+      359,
+      81
+     ]
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#BB3055",
+     "lignes": 2,
+     "taille": 30.4,
+     "tailles": {
+      "en": 30.4,
+      "hu": 30.4,
+      "sr": 30.4,
+      "it": 30.4,
+      "ro": 30.4,
+      "pt-BR": 30.4,
+      "tr": 30.4
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.122,
+     "box": [
+      157,
+      751,
+      371,
+      66
+     ],
+     "etire": 0.948,
+     "lisse": true,
+     "efface": [
+      149,
+      741,
+      356,
+      75
+     ]
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#BD3456",
+     "lignes": 2,
+     "taille": 31.3,
+     "tailles": {
+      "en": 31.3,
+      "hu": 31.3,
+      "sr": 31.3,
+      "it": 31.3,
+      "ro": 31.3,
+      "pt-BR": 31.3,
+      "tr": 31.3
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.131,
+     "box": [
+      677,
+      667,
+      379,
+      68
+     ],
+     "etire": 0.955,
+     "lisse": true,
+     "efface": [
+      669,
+      658,
+      247,
+      81
+     ]
+    },
+    {
+     "id": "p3",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#BA2E53",
+     "lignes": 2,
+     "taille": 32.1,
+     "tailles": {
+      "en": 32.1,
+      "hu": 32.1,
+      "sr": 32.1,
+      "it": 32.1,
+      "ro": 32.1,
+      "pt-BR": 32.1,
+      "tr": 32.1
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.087,
+     "box": [
+      678,
+      750,
+      378,
+      69
+     ],
+     "etire": 0.907,
+     "lisse": true,
+     "efface": [
+      671,
+      742,
+      258,
+      79
+     ]
+    },
+    {
+     "id": "cle",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#DD3B39",
+     "lignes": 1,
+     "taille": 53.5,
+     "tailles": {
+      "en": 53.5,
+      "hu": 53.5,
+      "sr": 53.5,
+      "it": 53.5,
+      "ro": 53.5,
+      "pt-BR": 53.5,
+      "tr": 53.5
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      181,
+      1261,
+      339,
+      54
+     ],
+     "etire": 1.195,
+     "lisse": true,
+     "efface": [
+      174,
+      1262,
+      99,
+      60
+     ]
+    },
+    {
+     "id": "cle_t_e1",
+     "type": "efface",
+     "box": [
+      179,
+      1354,
+      282,
+      24
+     ],
+     "fond": "#FEF4EF"
+    },
+    {
+     "id": "cle_t_e2",
+     "type": "efface",
+     "box": [
+      173,
+      1381,
+      198,
+      39
+     ],
+     "lisse": true
+    },
+    {
+     "id": "cle_t",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#B62B50",
+     "lignes": 3,
+     "taille": 26.4,
+     "tailles": {
+      "en": 26.4,
+      "hu": 26.4,
+      "sr": 26.4,
+      "it": 25.4,
+      "ro": 26.4,
+      "pt-BR": 25.3,
+      "tr": 26.4
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.168,
+     "box": [
+      181,
+      1326,
+      339,
+      90
+     ],
+     "etire": 0.955,
+     "masque": "#B62B50",
+     "efface": [
+      176,
+      1318,
+      269,
+      39
+     ]
+    },
+    {
+     "id": "conseil",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#D52D33",
+     "lignes": 1,
+     "taille": 53.5,
+     "tailles": {
+      "en": 53.5,
+      "hu": 53.5,
+      "sr": 53.5,
+      "it": 53.5,
+      "ro": 53.5,
+      "pt-BR": 53.5,
+      "tr": 53.5
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      705,
+      1263,
+      327,
+      54
+     ],
+     "etire": 1.179,
+     "lisse": true,
+     "efface": [
+      697,
+      1263,
+      85,
+      62
+     ]
+    },
+    {
+     "id": "conseil_t",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#B7244C",
+     "lignes": 3,
+     "taille": 28.3,
+     "tailles": {
+      "en": 28.3,
+      "hu": 26.2,
+      "sr": 28.3,
+      "it": 28.3,
+      "ro": 28.3,
+      "pt-BR": 28.3,
+      "tr": 27.6
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.077,
+     "box": [
+      707,
+      1327,
+      325,
+      91
+     ],
+     "etire": 0.914,
+     "lisse": true,
+     "efface": [
+      701,
+      1320,
+      313,
+      100
+     ]
+    },
+    {
+     "id": "pq",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#D4403D",
+     "lignes": 1,
+     "taille": 54.5,
+     "tailles": {
+      "en": 54.5,
+      "hu": 54.5,
+      "sr": 54.5,
+      "it": 54.5,
+      "ro": 54.5,
+      "pt-BR": 54.5,
+      "tr": 54.5
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      202,
+      1459,
+      828,
+      55
+     ],
+     "etire": 1.067,
+     "lisse": true,
+     "efface": [
+      194,
+      1459,
+      456,
+      64
+     ]
+    },
+    {
+     "id": "pq_t",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#B8274E",
+     "lignes": 2,
+     "taille": 28.1,
+     "tailles": {
+      "en": 28.1,
+      "hu": 28.1,
+      "sr": 28.1,
+      "it": 28.1,
+      "ro": 28.1,
+      "pt-BR": 28.1,
+      "tr": 28.1
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.132,
+     "box": [
+      202,
+      1528,
+      828,
+      62
+     ],
+     "etire": 0.942,
+     "lisse": true,
+     "efface": [
+      194,
+      1519,
+      798,
+      75
+     ]
+    }
+   ],
+   "en": {
+    "titre": "LUNGE",
+    "maison": "AT HOME",
+    "salle": "AT THE GYM",
+    "p0": "The forward step already\nchallenges the glute.",
+    "p1": "Keep your torso upright,\ndon’t lean it.",
+    "p2": "Dumbbells raise\nthe difficulty.",
+    "p3": "Alternate legs on\neach rep.",
+    "cle": "KEY",
+    "cle_t": "Lower straight down,\ndon’t let the front knee\npass your toes.",
+    "conseil": "TIP",
+    "conseil_t": "Control the way down\nmore than the way up to\nfeel the glute more.",
+    "pq": "WHY THIS EXERCISE?",
+    "pq_t": "The lunge demands balance and single-leg work, which helps\ncorrect differences between the two glutes."
+   },
+   "hu": {
+    "titre": "KITÖRÉS",
+    "maison": "OTTHON",
+    "salle": "EDZŐTEREMBEN",
+    "p0": "Már az előrelépés is\ndolgoztatja a farizmot.",
+    "p1": "Tartsd egyenesen\na törzsed, ne dőlj.",
+    "p2": "A kézisúlyzó\nnehezíti.",
+    "p3": "Válts lábat\nminden ismétlésnél.",
+    "cle": "A LÉNYEG",
+    "cle_t": "Egyenesen ereszkedj le,\nés az első térd ne menjen\na lábujjak elé.",
+    "conseil": "TIPP",
+    "conseil_t": "A lefelé utat jobban\nkontrolláld, mint a felfelét,\nígy jobban érzed a farizmot.",
+    "pq": "MIÉRT EZ A GYAKORLAT?",
+    "pq_t": "A kitörés egyensúlyt és egylábas munkát kíván, ami segít\nkiegyenlíteni a két farizom közti különbséget."
+   },
+   "sr": {
+    "titre": "ISKORAK",
+    "maison": "KOD KUĆE",
+    "salle": "U TERETANI",
+    "p0": "Već iskorak napred\nizaziva gluteus.",
+    "p1": "Drži trup uspravno,\nne naginji ga.",
+    "p2": "Bučice povećavaju\ntežinu.",
+    "p3": "Menjaj nogu\nu svakom ponavljanju.",
+    "cle": "KLJUČNO",
+    "cle_t": "Spuštaj se pravo dole,\nprednje koleno ne sme\npreći prste.",
+    "conseil": "SAVET",
+    "conseil_t": "Kontroliši spuštanje\nviše nego podizanje\nda bolje osetiš gluteus.",
+    "pq": "ZAŠTO OVA VEŽBA?",
+    "pq_t": "Iskorak traži ravnotežu i rad jednom nogom, što pomaže\nda ispraviš razlike između dva gluteusa."
+   },
+   "it": {
+    "titre": "AFFONDO",
+    "maison": "A CASA",
+    "salle": "IN PALESTRA",
+    "p0": "Il passo in avanti\nsfida già il gluteo.",
+    "p1": "Tieni il busto dritto,\nnon inclinarlo.",
+    "p2": "I manubri alzano\nla difficoltà.",
+    "p3": "Alterna le gambe\na ogni ripetizione.",
+    "cle": "CHIAVE",
+    "cle_t": "Scendi dritta,\nsenza che il ginocchio avanti\nsuperi le punte.",
+    "conseil": "CONSIGLIO",
+    "conseil_t": "Controlla la discesa\npiù della salita per\nsentire di più il gluteo.",
+    "pq": "PERCHÉ QUESTO ESERCIZIO?",
+    "pq_t": "L’affondo chiede equilibrio e lavoro su una gamba, che aiuta\na correggere le differenze tra i due glutei."
+   },
+   "ro": {
+    "titre": "FANDARE",
+    "maison": "ACASĂ",
+    "salle": "LA SALĂ",
+    "p0": "Pasul în față deja\nsolicită fesierul.",
+    "p1": "Ține trunchiul drept,\nnu-l înclina.",
+    "p2": "Ganterele cresc\ndificultatea.",
+    "p3": "Alternează picioarele\nla fiecare repetare.",
+    "cle": "ESENȚIAL",
+    "cle_t": "Coboară drept în jos,\nfără ca genunchiul din față\nsă treacă de vârfuri.",
+    "conseil": "SFAT",
+    "conseil_t": "Controlează coborârea\nmai mult decât urcarea ca\nsă simți mai bine fesierul.",
+    "pq": "DE CE ACEST EXERCIȚIU?",
+    "pq_t": "Fandarea cere echilibru și lucru pe un picior, ceea ce ajută\nla corectarea diferențelor dintre cei doi fesieri."
+   },
+   "pt-BR": {
+    "titre": "AVANÇO",
+    "maison": "EM CASA",
+    "salle": "NA ACADEMIA",
+    "p0": "O passo à frente já\ndesafia o glúteo.",
+    "p1": "Mantenha o tronco reto,\nsem inclinar.",
+    "p2": "Os halteres aumentam\na dificuldade.",
+    "p3": "Alterne as pernas\na cada repetição.",
+    "cle": "O SEGREDO",
+    "cle_t": "Desça reto,\nsem deixar o joelho da frente\npassar dos pés.",
+    "conseil": "DICA",
+    "conseil_t": "Controle a descida\nmais do que a subida pra\nsentir mais o glúteo.",
+    "pq": "POR QUE ESTE EXERCÍCIO?",
+    "pq_t": "O avanço exige equilíbrio e trabalho unilateral, o que ajuda\na corrigir diferenças entre os dois glúteos."
+   },
+   "tr": {
+    "titre": "LUNGE",
+    "maison": "EVDE",
+    "salle": "SALONDA",
+    "p0": "Öne adım atmak bile\nkalçayı zorlar.",
+    "p1": "Gövdeni dik tut,\neğilme.",
+    "p2": "Dambıllar zorluğu\nartırır.",
+    "p3": "Her tekrarda\nbacak değiştir.",
+    "cle": "ANAHTAR",
+    "cle_t": "Dik bir şekilde in,\nöndeki diz ayak uçlarını\ngeçmesin.",
+    "conseil": "İPUCU",
+    "conseil_t": "Kalçanı daha iyi hissetmek\niçin inişi çıkıştan\ndaha kontrollü yap.",
+    "pq": "NEDEN BU EGZERSİZ?",
+    "pq_t": "Lunge denge ve tek bacak çalışması ister, bu da iki kalça\narasındaki farkları düzeltmeye yardım eder."
+   }
+  },
+  {
+   "image": "images/siennes/7705043291917618462/5.jpg",
+   "zones": [
+    {
+     "id": "titre_fond",
+     "type": "efface",
+     "fond": "#FDF6F0",
+     "box": [
+      134,
+      414,
+      816,
+      130
+     ]
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#D1291D",
+     "lignes": 1,
+     "taille": 134.1,
+     "tailles": {
+      "en": 134.1,
+      "hu": 134.1,
+      "sr": 116.8,
+      "it": 132.0,
+      "ro": 132.1,
+      "pt-BR": 134.1,
+      "tr": 133.7
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      130,
+      403,
+      820,
+      134
+     ],
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#D1291D"
+    },
+    {
+     "id": "maison",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#FFFDFE",
+     "lignes": 1,
+     "taille": 46.6,
+     "tailles": {
+      "en": 46.6,
+      "hu": 46.6,
+      "sr": 46.6,
+      "it": 46.6,
+      "ro": 46.6,
+      "pt-BR": 46.6,
+      "tr": 46.6
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      100,
+      599,
+      440,
+      47
+     ],
+     "etire": 1.157,
+     "efface": [
+      203,
+      599,
+      195,
+      55
+     ],
+     "lisse": "rangees"
+    },
+    {
+     "id": "salle",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#FFFDFE",
+     "lignes": 1,
+     "taille": 46.6,
+     "tailles": {
+      "en": 46.6,
+      "hu": 46.6,
+      "sr": 46.6,
+      "it": 46.6,
+      "ro": 46.6,
+      "pt-BR": 46.6,
+      "tr": 46.6
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      560,
+      599,
+      480,
+      47
+     ],
+     "etire": 1.148,
+     "efface": [
+      684,
+      599,
+      251,
+      55
+     ],
+     "lisse": "rangees"
+    },
+    {
+     "id": "p0",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#C93654",
+     "lignes": 2,
+     "taille": 29.7,
+     "tailles": {
+      "en": 29.7,
+      "hu": 29.7,
+      "sr": 29.7,
+      "it": 29.7,
+      "ro": 29.7,
+      "pt-BR": 29.7,
+      "tr": 29.7
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.085,
+     "box": [
+      227,
+      687,
+      309,
+      64
+     ],
+     "etire": 0.924,
+     "lisse": true,
+     "efface": [
+      219,
+      677,
+      238,
+      72
+     ]
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#C93554",
+     "lignes": 3,
+     "taille": 30.1,
+     "tailles": {
+      "en": 30.1,
+      "hu": 30.1,
+      "sr": 30.1,
+      "it": 30.1,
+      "ro": 30.1,
+      "pt-BR": 30.1,
+      "tr": 30.1
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.083,
+     "box": [
+      228,
+      769,
+      308,
+      97
+     ],
+     "etire": 0.907,
+     "lisse": true,
+     "efface": [
+      220,
+      761,
+      261,
+      110
+     ]
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#C93755",
+     "lignes": 2,
+     "taille": 29.2,
+     "tailles": {
+      "en": 29.2,
+      "hu": 29.2,
+      "sr": 29.2,
+      "it": 27.2,
+      "ro": 26.9,
+      "pt-BR": 28.7,
+      "tr": 29.2
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.129,
+     "box": [
+      691,
+      687,
+      267,
+      64
+     ],
+     "etire": 0.973,
+     "lisse": true,
+     "efface": [
+      683,
+      679,
+      256,
+      71
+     ]
+    },
+    {
+     "id": "p3_e1",
+     "type": "efface",
+     "box": [
+      688,
+      798,
+      259,
+      41
+     ],
+     "masque": "#C83654"
+    },
+    {
+     "id": "p3",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#C93353",
+     "lignes": 2,
+     "taille": 30.2,
+     "tailles": {
+      "en": 30.2,
+      "hu": 30.2,
+      "sr": 25.1,
+      "it": 26.6,
+      "ro": 27.9,
+      "pt-BR": 26.3,
+      "tr": 30.2
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.059,
+     "box": [
+      693,
+      773,
+      265,
+      64
+     ],
+     "etire": 0.951,
+     "masque": "#C93353",
+     "efface": [
+      687,
+      766,
+      265,
+      41
+     ]
+    },
+    {
+     "id": "cle",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#D83338",
+     "lignes": 1,
+     "taille": 54.7,
+     "tailles": {
+      "en": 54.7,
+      "hu": 54.7,
+      "sr": 54.7,
+      "it": 54.7,
+      "ro": 54.7,
+      "pt-BR": 54.7,
+      "tr": 54.7
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      172,
+      1255,
+      348,
+      55
+     ],
+     "etire": 1.3,
+     "masque": "#D83338",
+     "efface": [
+      166,
+      1257,
+      108,
+      59
+     ]
+    },
+    {
+     "id": "cle_t_e1",
+     "type": "efface",
+     "box": [
+      193,
+      1338,
+      215,
+      39
+     ],
+     "masque": "#C43653"
+    },
+    {
+     "id": "cle_t_e2",
+     "type": "efface",
+     "box": [
+      193,
+      1369,
+      226,
+      39
+     ],
+     "masque": "#C23654"
+    },
+    {
+     "id": "cle_t",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#C33453",
+     "lignes": 3,
+     "taille": 27.6,
+     "tailles": {
+      "en": 27.6,
+      "hu": 27.6,
+      "sr": 27.6,
+      "it": 27.6,
+      "ro": 27.6,
+      "pt-BR": 27.6,
+      "tr": 27.6
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.111,
+     "box": [
+      198,
+      1315,
+      322,
+      90
+     ],
+     "etire": 0.966,
+     "masque": "#C33453",
+     "efface": [
+      192,
+      1308,
+      240,
+      39
+     ]
+    },
+    {
+     "id": "conseil",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#DA333C",
+     "lignes": 1,
+     "taille": 50.0,
+     "tailles": {
+      "en": 50.0,
+      "hu": 50.0,
+      "sr": 50.0,
+      "it": 50.0,
+      "ro": 50.0,
+      "pt-BR": 50.0,
+      "tr": 50.0
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      711,
+      1255,
+      321,
+      51
+     ],
+     "etire": 1.115,
+     "lisse": true,
+     "efface": [
+      704,
+      1256,
+      75,
+      57
+     ]
+    },
+    {
+     "id": "conseil_t_e1",
+     "type": "efface",
+     "box": [
+      713,
+      1343,
+      223,
+      30
+     ],
+     "fond": "#FEF4EE"
+    },
+    {
+     "id": "conseil_t_e2",
+     "type": "efface",
+     "box": [
+      710,
+      1369,
+      132,
+      39
+     ],
+     "masque": "#C33352"
+    },
+    {
+     "id": "conseil_t",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#C23655",
+     "lignes": 3,
+     "taille": 27.4,
+     "tailles": {
+      "en": 27.4,
+      "hu": 27.4,
+      "sr": 27.4,
+      "it": 27.4,
+      "ro": 27.4,
+      "pt-BR": 27.4,
+      "tr": 27.4
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.127,
+     "box": [
+      715,
+      1315,
+      317,
+      91
+     ],
+     "etire": 0.976,
+     "fond": "#FDF5F0",
+     "efface": [
+      711,
+      1311,
+      283,
+      28
+     ]
+    },
+    {
+     "id": "pq",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#D9303C",
+     "lignes": 1,
+     "taille": 54.5,
+     "tailles": {
+      "en": 54.5,
+      "hu": 54.5,
+      "sr": 54.5,
+      "it": 54.5,
+      "ro": 54.5,
+      "pt-BR": 54.5,
+      "tr": 54.5
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      209,
+      1444,
+      821,
+      55
+     ],
+     "etire": 1.06,
+     "lisse": true,
+     "efface": [
+      201,
+      1444,
+      453,
+      64
+     ]
+    },
+    {
+     "id": "pq_t",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#C73454",
+     "lignes": 2,
+     "taille": 28.6,
+     "tailles": {
+      "en": 28.6,
+      "hu": 28.6,
+      "sr": 28.6,
+      "it": 28.6,
+      "ro": 28.6,
+      "pt-BR": 28.6,
+      "tr": 28.6
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.155,
+     "box": [
+      209,
+      1513,
+      821,
+      63
+     ],
+     "lisse": true,
+     "efface": [
+      201,
+      1504,
+      645,
+      77
+     ]
+    }
+   ],
+   "en": {
+    "titre": "GLUTE KICKBACK",
+    "maison": "AT HOME",
+    "salle": "AT THE GYM",
+    "p0": "All you need is a\nresistance band.",
+    "p1": "Squeeze at the top\nbefore lowering\nthe leg.",
+    "p2": "The cable keeps\nconstant tension.",
+    "p3": "You can adjust the\nload little by little.",
+    "cle": "KEY",
+    "cle_t": "Drive the leg back\nwithout arching\nyour lower back.",
+    "conseil": "TIP",
+    "conseil_t": "Pause for one second\nat the top before\nlowering.",
+    "pq": "WHY THIS EXERCISE?",
+    "pq_t": "It isolates the glute max with constant tension,\ngreat for feeling the contraction better."
+   },
+   "hu": {
+    "titre": "HÁTRARÚGÁS",
+    "maison": "OTTHON",
+    "salle": "EDZŐTEREMBEN",
+    "p0": "Csak egy\nerősítő gumi kell.",
+    "p1": "Fent szoríts,\nmielőtt leengeded\na lábad.",
+    "p2": "A kábel állandó\nfeszültséget tart.",
+    "p3": "A súlyt apránként\nállíthatod.",
+    "cle": "A LÉNYEG",
+    "cle_t": "Told hátra a lábad\nhomorítás\nnélkül.",
+    "conseil": "TIPP",
+    "conseil_t": "Fent tarts egy\nmásodpercet, mielőtt\nleengeded.",
+    "pq": "MIÉRT EZ A GYAKORLAT?",
+    "pq_t": "Állandó feszültséggel különíti el a nagy farizmot,\nígy jobban érzed az összehúzódást."
+   },
+   "sr": {
+    "titre": "ZABACIVANJE NOGE",
+    "maison": "KOD KUĆE",
+    "salle": "U TERETANI",
+    "p0": "Dovoljna ti je\nelastična traka.",
+    "p1": "Stegni na vrhu\npre nego što\nspustiš nogu.",
+    "p2": "Sajla drži\nstalnu napetost.",
+    "p3": "Teg možeš\npodešavati postepeno.",
+    "cle": "KLJUČNO",
+    "cle_t": "Gurni nogu nazad\nbez savijanja\ndonjeg dela leđa.",
+    "conseil": "SAVET",
+    "conseil_t": "Zadrži sekund\nna vrhu pre\nspuštanja.",
+    "pq": "ZAŠTO OVA VEŽBA?",
+    "pq_t": "Izoluje veliki gluteus uz stalnu napetost,\nodlično da bolje osetiš kontrakciju."
+   },
+   "it": {
+    "titre": "KICKBACK GLUTEI",
+    "maison": "A CASA",
+    "salle": "IN PALESTRA",
+    "p0": "Ti basta\nun elastico.",
+    "p1": "Stringi in alto\nprima di abbassare\nla gamba.",
+    "p2": "Il cavo mantiene\nla tensione costante.",
+    "p3": "Puoi regolare il carico\npoco alla volta.",
+    "cle": "CHIAVE",
+    "cle_t": "Spingi la gamba indietro\nsenza inarcare\nla zona lombare.",
+    "conseil": "CONSIGLIO",
+    "conseil_t": "Fermati un secondo\nin alto prima\ndi scendere.",
+    "pq": "PERCHÉ QUESTO ESERCIZIO?",
+    "pq_t": "Isola il grande gluteo con tensione costante,\nottimo per sentire meglio la contrazione."
+   },
+   "ro": {
+    "titre": "KICKBACK FESIER",
+    "maison": "ACASĂ",
+    "salle": "LA SALĂ",
+    "p0": "Îți trebuie doar\no bandă elastică.",
+    "p1": "Strânge sus\nînainte să cobori\npiciorul.",
+    "p2": "Cablul păstrează\ntensiunea constantă.",
+    "p3": "Poți ajusta greutatea\npuțin câte puțin.",
+    "cle": "ESENȚIAL",
+    "cle_t": "Împinge piciorul înapoi\nfără să arcuiești\nzona lombară.",
+    "conseil": "SFAT",
+    "conseil_t": "Oprește-te o secundă\nsus înainte\nsă cobori.",
+    "pq": "DE CE ACEST EXERCIȚIU?",
+    "pq_t": "Izolează fesierul mare cu tensiune constantă,\nbun ca să simți mai bine contracția."
+   },
+   "pt-BR": {
+    "titre": "COICE",
+    "maison": "EM CASA",
+    "salle": "NA ACADEMIA",
+    "p0": "Você só precisa\nde um elástico.",
+    "p1": "Contraia em cima\nantes de descer\na perna.",
+    "p2": "O cabo mantém\na tensão constante.",
+    "p3": "Dá pra ajustar a carga\naos poucos.",
+    "cle": "O SEGREDO",
+    "cle_t": "Leve a perna para trás\nsem arquear\na lombar.",
+    "conseil": "DICA",
+    "conseil_t": "Segure um segundo\nem cima antes\nde descer.",
+    "pq": "POR QUE ESTE EXERCÍCIO?",
+    "pq_t": "Isola o glúteo máximo com tensão constante,\nótimo pra sentir melhor a contração."
+   },
+   "tr": {
+    "titre": "KALÇA KICKBACK",
+    "maison": "EVDE",
+    "salle": "SALONDA",
+    "p0": "Tek ihtiyacın\nbir direnç bandı.",
+    "p1": "Bacağını indirmeden\nönce tepede\nsık.",
+    "p2": "Kablo sabit\ngerilim sağlar.",
+    "p3": "Ağırlığı azar azar\nayarlayabilirsin.",
+    "cle": "ANAHTAR",
+    "cle_t": "Bacağını geriye it,\nbelini\nçukurlaştırma.",
+    "conseil": "İPUCU",
+    "conseil_t": "İndirmeden önce\ntepede bir saniye\nbekle.",
+    "pq": "NEDEN BU EGZERSİZ?",
+    "pq_t": "Büyük kalça kasını sabit gerilimle izole eder,\nkasılmayı daha iyi hissetmek için harika."
+   }
+  },
+  {
+   "image": "images/siennes/7705043291917618462/6.jpg",
+   "zones": [
+    {
+     "id": "titre_fond",
+     "type": "efface",
+     "fond": "#FDF1EE",
+     "box": [
+      237,
+      415,
+      590,
+      128
+     ]
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#E33424",
+     "lignes": 1,
+     "taille": 135.2,
+     "tailles": {
+      "en": 135.2,
+      "hu": 135.2,
+      "sr": 135.2,
+      "it": 135.2,
+      "ro": 135.2,
+      "pt-BR": 135.2,
+      "tr": 108.2
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      120,
+      401,
+      840,
+      135
+     ],
+     "etire": 1.066,
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#E33424"
+    },
+    {
+     "id": "maison",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#FFFBFB",
+     "lignes": 1,
+     "taille": 40.9,
+     "tailles": {
+      "en": 40.9,
+      "hu": 40.9,
+      "sr": 40.9,
+      "it": 40.9,
+      "ro": 40.9,
+      "pt-BR": 40.9,
+      "tr": 40.9
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      100,
+      563,
+      440,
+      41
+     ],
+     "etire": 1.3,
+     "efface": [
+      194,
+      562,
+      197,
+      50
+     ],
+     "lisse": "rangees"
+    },
+    {
+     "id": "salle",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#FFFCFC",
+     "lignes": 1,
+     "taille": 43.2,
+     "tailles": {
+      "en": 43.2,
+      "hu": 43.2,
+      "sr": 43.2,
+      "it": 43.2,
+      "ro": 43.2,
+      "pt-BR": 43.2,
+      "tr": 43.2
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      560,
+      561,
+      480,
+      44
+     ],
+     "etire": 1.3,
+     "efface": [
+      667,
+      560,
+      263,
+      52
+     ],
+     "lisse": "rangees"
+    },
+    {
+     "id": "p0",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#CA464D",
+     "lignes": 2,
+     "taille": 28.8,
+     "tailles": {
+      "en": 28.8,
+      "hu": 28.8,
+      "sr": 28.8,
+      "it": 28.8,
+      "ro": 28.8,
+      "pt-BR": 28.8,
+      "tr": 28.8
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.133,
+     "box": [
+      147,
+      639,
+      381,
+      63
+     ],
+     "lisse": true,
+     "efface": [
+      139,
+      631,
+      277,
+      76
+     ]
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#C9464F",
+     "lignes": 2,
+     "taille": 29.1,
+     "tailles": {
+      "en": 29.1,
+      "hu": 29.1,
+      "sr": 29.1,
+      "it": 29.1,
+      "ro": 29.1,
+      "pt-BR": 29.1,
+      "tr": 29.1
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.127,
+     "box": [
+      148,
+      719,
+      380,
+      64
+     ],
+     "etire": 1.037,
+     "lisse": true,
+     "efface": [
+      140,
+      710,
+      291,
+      77
+     ]
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#C5444F",
+     "lignes": 2,
+     "taille": 29.5,
+     "tailles": {
+      "en": 29.5,
+      "hu": 29.5,
+      "sr": 29.5,
+      "it": 29.5,
+      "ro": 29.5,
+      "pt-BR": 29.5,
+      "tr": 29.5
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.097,
+     "box": [
+      658,
+      639,
+      398,
+      63
+     ],
+     "lisse": true,
+     "efface": [
+      650,
+      630,
+      318,
+      77
+     ]
+    },
+    {
+     "id": "p3",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#C63E50",
+     "lignes": 2,
+     "taille": 28.6,
+     "tailles": {
+      "en": 28.6,
+      "hu": 28.6,
+      "sr": 28.6,
+      "it": 28.6,
+      "ro": 28.6,
+      "pt-BR": 28.6,
+      "tr": 28.6
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.11,
+     "box": [
+      659,
+      719,
+      397,
+      62
+     ],
+     "etire": 1.05,
+     "lisse": true,
+     "efface": [
+      651,
+      710,
+      353,
+      70
+     ]
+    },
+    {
+     "id": "cle",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#D83E33",
+     "lignes": 1,
+     "taille": 38.4,
+     "tailles": {
+      "en": 38.4,
+      "hu": 38.4,
+      "sr": 38.4,
+      "it": 38.4,
+      "ro": 38.4,
+      "pt-BR": 38.4,
+      "tr": 38.4
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      185,
+      1266,
+      327,
+      39
+     ],
+     "etire": 1.3,
+     "lisse": true,
+     "efface": [
+      178,
+      1265,
+      85,
+      47
+     ]
+    },
+    {
+     "id": "cle_t",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#B63553",
+     "lignes": 3,
+     "taille": 25.0,
+     "tailles": {
+      "en": 25.0,
+      "hu": 25.0,
+      "sr": 25.0,
+      "it": 25.0,
+      "ro": 25.0,
+      "pt-BR": 25.0,
+      "tr": 25.0
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.157,
+     "box": [
+      190,
+      1316,
+      322,
+      85
+     ],
+     "etire": 0.977,
+     "lisse": true,
+     "efface": [
+      183,
+      1308,
+      296,
+      96
+     ]
+    },
+    {
+     "id": "conseil",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#DA3C31",
+     "lignes": 1,
+     "taille": 39.5,
+     "tailles": {
+      "en": 39.5,
+      "hu": 39.5,
+      "sr": 39.5,
+      "it": 39.5,
+      "ro": 39.5,
+      "pt-BR": 39.5,
+      "tr": 39.5
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      696,
+      1267,
+      336,
+      40
+     ],
+     "etire": 1.295,
+     "lisse": true,
+     "efface": [
+      688,
+      1265,
+      72,
+      50
+     ]
+    },
+    {
+     "id": "conseil_t",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#B63751",
+     "lignes": 2,
+     "taille": 24.1,
+     "tailles": {
+      "en": 24.1,
+      "hu": 24.1,
+      "sr": 24.1,
+      "it": 24.1,
+      "ro": 24.1,
+      "pt-BR": 24.1,
+      "tr": 24.1
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.34,
+     "box": [
+      704,
+      1318,
+      328,
+      58
+     ],
+     "lisse": true,
+     "efface": [
+      696,
+      1311,
+      314,
+      70
+     ]
+    },
+    {
+     "id": "pq",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#D83429",
+     "lignes": 1,
+     "taille": 46.6,
+     "tailles": {
+      "en": 46.6,
+      "hu": 46.6,
+      "sr": 46.6,
+      "it": 46.6,
+      "ro": 46.6,
+      "pt-BR": 46.6,
+      "tr": 46.6
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      199,
+      1436,
+      831,
+      47
+     ],
+     "etire": 1.142,
+     "lisse": true,
+     "efface": [
+      191,
+      1435,
+      418,
+      57
+     ]
+    },
+    {
+     "id": "pq_t",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#B83156",
+     "lignes": 2,
+     "taille": 27.8,
+     "tailles": {
+      "en": 27.8,
+      "hu": 27.8,
+      "sr": 27.8,
+      "it": 27.8,
+      "ro": 27.8,
+      "pt-BR": 27.8,
+      "tr": 27.8
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.129,
+     "box": [
+      202,
+      1499,
+      828,
+      61
+     ],
+     "lisse": true,
+     "efface": [
+      194,
+      1490,
+      699,
+      74
+     ]
+    }
+   ],
+   "en": {
+    "titre": "ABDUCTION",
+    "maison": "AT HOME",
+    "salle": "AT THE GYM",
+    "p0": "A band around the\nankles is enough.",
+    "p1": "Lift the leg without\nswaying your hip.",
+    "p2": "The machine isolates\nthe glute med better.",
+    "p3": "Lean your torso slightly\nforward.",
+    "cle": "KEY",
+    "cle_t": "Keep your hip stable,\ndon’t sway your torso to\nlift the leg.",
+    "conseil": "TIP",
+    "conseil_t": "Control the return, don’t\nlet the leg drop suddenly.",
+    "pq": "WHY THIS EXERCISE?",
+    "pq_t": "It works the glute med, key for adding more shape\nand stability to the hip."
+   },
+   "hu": {
+    "titre": "ABDUKCIÓ",
+    "maison": "OTTHON",
+    "salle": "EDZŐTEREMBEN",
+    "p0": "Elég egy gumi\na bokád körül.",
+    "p1": "Emeld a lábad,\nne billegtesd a csípőd.",
+    "p2": "A gép jobban elszigeteli\na középső farizmot.",
+    "p3": "Dőlj kicsit\nelőre.",
+    "cle": "A LÉNYEG",
+    "cle_t": "Tartsd stabilan a csípőd,\nne lendítsd a törzsed\na lábemeléshez.",
+    "conseil": "TIPP",
+    "conseil_t": "Kontrolláld a visszautat,\nne ejtsd le hirtelen a lábad.",
+    "pq": "MIÉRT EZ A GYAKORLAT?",
+    "pq_t": "A középső farizmot dolgoztatja, ez a kulcsa\na csípő formájának és stabilitásának."
+   },
+   "sr": {
+    "titre": "ABDUKCIJA",
+    "maison": "KOD KUĆE",
+    "salle": "U TERETANI",
+    "p0": "Dovoljna je traka\noko članaka.",
+    "p1": "Podigni nogu\nbez njihanja kuka.",
+    "p2": "Mašina bolje izoluje\nsrednji gluteus.",
+    "p3": "Nagni trup\nmalo napred.",
+    "cle": "KLJUČNO",
+    "cle_t": "Drži kuk stabilnim,\nne njiši trup da\npodigneš nogu.",
+    "conseil": "SAVET",
+    "conseil_t": "Kontroliši povratak,\nne puštaj nogu naglo.",
+    "pq": "ZAŠTO OVA VEŽBA?",
+    "pq_t": "Radi srednji gluteus, ključan za lepši oblik\ni stabilnost kuka."
+   },
+   "it": {
+    "titre": "ABDUZIONE",
+    "maison": "A CASA",
+    "salle": "IN PALESTRA",
+    "p0": "Basta un elastico\nintorno alle caviglie.",
+    "p1": "Solleva la gamba\nsenza oscillare l’anca.",
+    "p2": "La macchina isola meglio\nil medio gluteo.",
+    "p3": "Inclina il busto\nleggermente in avanti.",
+    "cle": "CHIAVE",
+    "cle_t": "Tieni l’anca stabile,\nnon oscillare il busto\nper alzare la gamba.",
+    "conseil": "CONSIGLIO",
+    "conseil_t": "Controlla il ritorno,\nnon far cadere la gamba.",
+    "pq": "PERCHÉ QUESTO ESERCIZIO?",
+    "pq_t": "Lavora il medio gluteo, chiave per dare più forma\ne stabilità all’anca."
+   },
+   "ro": {
+    "titre": "ABDUCȚIE",
+    "maison": "ACASĂ",
+    "salle": "LA SALĂ",
+    "p0": "Ajunge o bandă\nîn jurul gleznelor.",
+    "p1": "Ridică piciorul\nfără să legeni șoldul.",
+    "p2": "Aparatul izolează mai bine\nfesierul mijlociu.",
+    "p3": "Apleacă puțin\ntrunchiul în față.",
+    "cle": "ESENȚIAL",
+    "cle_t": "Ține șoldul stabil,\nnu legăna trunchiul ca\nsă ridici piciorul.",
+    "conseil": "SFAT",
+    "conseil_t": "Controlează revenirea,\nnu lăsa piciorul să cadă.",
+    "pq": "DE CE ACEST EXERCIȚIU?",
+    "pq_t": "Lucrează fesierul mijlociu, cheia pentru mai multă formă\nși stabilitate a șoldului."
+   },
+   "pt-BR": {
+    "titre": "ABDUÇÃO",
+    "maison": "EM CASA",
+    "salle": "NA ACADEMIA",
+    "p0": "Basta um elástico\nnos tornozelos.",
+    "p1": "Levante a perna\nsem balançar o quadril.",
+    "p2": "A máquina isola melhor\no glúteo médio.",
+    "p3": "Incline o tronco\num pouco à frente.",
+    "cle": "O SEGREDO",
+    "cle_t": "Mantenha o quadril firme,\nsem balançar o tronco\npra subir a perna.",
+    "conseil": "DICA",
+    "conseil_t": "Controle a volta,\nsem deixar a perna cair.",
+    "pq": "POR QUE ESTE EXERCÍCIO?",
+    "pq_t": "Trabalha o glúteo médio, chave pra dar mais forma\ne estabilidade ao quadril."
+   },
+   "tr": {
+    "titre": "ABDÜKSİYON",
+    "maison": "EVDE",
+    "salle": "SALONDA",
+    "p0": "Ayak bileklerinde\nbir bant yeterli.",
+    "p1": "Kalçanı sallamadan\nbacağını kaldır.",
+    "p2": "Makine orta kalça kasını\ndaha iyi izole eder.",
+    "p3": "Gövdeni hafifçe\nöne eğ.",
+    "cle": "ANAHTAR",
+    "cle_t": "Kalçanı sabit tut,\nbacağı kaldırmak için\ngövdeni sallama.",
+    "conseil": "İPUCU",
+    "conseil_t": "Dönüşü kontrol et,\nbacağını aniden bırakma.",
+    "pq": "NEDEN BU EGZERSİZ?",
+    "pq_t": "Orta kalça kasını çalıştırır; kalçaya daha fazla şekil\nve denge kazandırmanın anahtarı."
+   }
+  }
+ ]
+}

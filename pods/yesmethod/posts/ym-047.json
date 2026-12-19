@@ -1,0 +1,551 @@
+{
+ "id": "ym-047",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@theyesmethod/photo/7590026474552331542",
+  "vues": 74000,
+  "publie_le": "2025-12-31",
+  "accroche": "Treating yourself in 2025 / Treating yourself in 2026"
+ },
+ "titre": {
+  "en": "Treating yourself in 2025 / Treating yourself in 2026",
+  "hu": "Kényeztetés 2025-ben / Kényeztetés 2026-ben",
+  "sr": "Častiš sebe u 2025. / Častiš sebe u 2026.",
+  "it": "Coccolarsi nel 2025 / Coccolarsi nel 2026",
+  "ro": "Te răsfeți în 2025 / Te răsfeți în 2026",
+  "pt-BR": "Se mimar em 2025 / Se mimar em 2026",
+  "tr": "2025’te kendini şımartmak / 2026’te kendini şımartmak"
+ },
+ "legendes": {
+  "en": "new year, new idea of a treat ✨\n\n#selfcare #weightlossjourney #healthyhabits #mindseteating #glowup",
+  "hu": "új év, új jutalom ✨\n\n#onfejlesztes #fogyas #egeszsegesszokasok #onszeretet #glowup",
+  "sr": "nova godina, nova nagrada ✨\n\n#brigaosebi #mrsavljenje #zdravenavike #motivacija #glowup",
+  "it": "anno nuovo, nuovo premio ✨\n\n#prendersicuradise #dimagrire #abitudinisane #motivazione #glowup",
+  "ro": "an nou, răsfăț nou ✨\n\n#ingrijirepersonala #slabire #obiceiurisanatoase #motivatie #glowup",
+  "pt-BR": "ano novo, mimo novo ✨\n\n#autocuidado #emagrecimento #habitossaudaveis #motivacao #glowup",
+  "tr": "yeni yıl, yeni ödül ✨\n\n#kendinebakım #zayıflama #sağlıklıalışkanlıklar #motivasyon #glowup"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/smarthome-7578253418536487698"
+ },
+ "notes": "Post prouvé (règle du 9/12 : tous les posts, marques comprises) : « Treating yourself in 2025 / in 2026 » (74 k, 31/12/2025), le gabarit de ym-026. Remake SANS IA : ses 3 slides gardées, le verre à marque flouté, ses textes repeints à son rose uni et réécrits dans chaque langue sans marque (« Costa Medium Hot Chocolate » devient « Medium hot chocolate », « Lush San San Bath Fizz » « Bath bomb »), ses calories et prix gardés ; sa liste de conseils (slide 3) comme ym-026. Slide Calyra en 3e (images/source/7588124463682604310/3.jpg).",
+ "images": {
+  "images/source/7590026474552331542/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7590026474552331542",
+   "slide": 1
+  },
+  "images/source/7590026474552331542/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7590026474552331542",
+   "slide": 2
+  },
+  "images/source/7590026474552331542/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7590026474552331542",
+   "slide": 3
+  },
+  "images/source/7588124463682604310/3.jpg": {
+   "source": "sa slide (fond rose uni, sous la slide Calyra)",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7588124463682604310",
+   "slide": 3
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7590026474552331542/1.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      140,
+      470,
+      250,
+      470
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      140,
+      470,
+      250,
+      470
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      140,
+      470,
+      250,
+      470
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      80,
+      80,
+      450,
+      320
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      560,
+      80,
+      470,
+      320
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      110,
+      1080,
+      430,
+      95
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      610,
+      1080,
+      330,
+      95
+     ]
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      80,
+      90,
+      450,
+      300
+     ],
+     "taille": 72,
+     "pas": 1.0,
+     "largeur": 470
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      560,
+      90,
+      470,
+      300
+     ],
+     "taille": 72,
+     "pas": 1.0,
+     "largeur": 470
+    },
+    {
+     "id": "c",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      110,
+      1082,
+      430,
+      92
+     ],
+     "taille": 40,
+     "pas": 0.95,
+     "largeur": 440
+    },
+    {
+     "id": "d",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      600,
+      1082,
+      350,
+      92
+     ],
+     "taille": 40,
+     "pas": 0.95,
+     "largeur": 360
+    }
+   ],
+   "en": {
+    "a": "Treating\nyourself in\n2025",
+    "b": "Treating\nyourself in\n2026",
+    "c": "Medium hot\nchocolate",
+    "d": "Bath bomb"
+   },
+   "hu": {
+    "a": "Kényeztetés\n2025-ben",
+    "b": "Kényeztetés\n2026-ben",
+    "c": "Közepes\nforró csoki",
+    "d": "Fürdőbomba"
+   },
+   "sr": {
+    "a": "Častiš sebe\nu 2025.",
+    "b": "Častiš sebe\nu 2026.",
+    "c": "Srednja topla\nčokolada",
+    "d": "Bombica za kupku"
+   },
+   "it": {
+    "a": "Coccolarsi\nnel 2025",
+    "b": "Coccolarsi\nnel 2026",
+    "c": "Cioccolata\ncalda media",
+    "d": "Bomba da bagno"
+   },
+   "ro": {
+    "a": "Te răsfeți\nîn 2025",
+    "b": "Te răsfeți\nîn 2026",
+    "c": "Ciocolată\ncaldă medie",
+    "d": "Bombă de baie"
+   },
+   "pt-BR": {
+    "a": "Se mimar\nem 2025",
+    "b": "Se mimar\nem 2026",
+    "c": "Chocolate\nquente médio",
+    "d": "Bomba de banho"
+   },
+   "tr": {
+    "a": "2025’te\nkendini\nşımartmak",
+    "b": "2026’te\nkendini\nşımartmak",
+    "c": "Orta boy\nsıcak çikolata",
+    "d": "Banyo bombası"
+   }
+  },
+  {
+   "image": "images/source/7590026474552331542/2.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      40,
+      440,
+      1000,
+      460
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      60,
+      460,
+      960,
+      420
+     ],
+     "taille": 76,
+     "pas": 1.27,
+     "largeur": 960
+    }
+   ],
+   "en": {
+    "t": "This is your sign to write a list of treats you’d love to have in 2026 that aren’t food/drink"
+   },
+   "hu": {
+    "t": "Ez a jel, hogy írj egy listát azokról a 2026-os jutalmakról, amik nem étel vagy ital"
+   },
+   "sr": {
+    "t": "Ovo je tvoj znak da napišeš listu nagrada za 2026. koje voliš, a nisu hrana ni piće"
+   },
+   "it": {
+    "t": "Questo è il tuo segnale per scrivere una lista di premi per il 2026 che non sono cibo né bevande"
+   },
+   "ro": {
+    "t": "Acesta e semnul tău să scrii o listă de răsfățuri pentru 2026 care nu sunt mâncare sau băutură"
+   },
+   "pt-BR": {
+    "t": "Esse é o seu sinal pra escrever uma lista de mimos pra 2026 que não são comida nem bebida"
+   },
+   "tr": {
+    "t": "Bu, 2026 için yiyecek ya da içecek olmayan ödüllerin listesini yazman için işaret"
+   }
+  },
+  {
+   "image": "images/source/7588124463682604310/3.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      16,
+      330,
+      1048,
+      700
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      120,
+      1048,
+      240
+     ],
+     "taille": 82,
+     "pas": 1.2,
+     "largeur": 1040
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      90,
+      420,
+      900,
+      390
+     ]
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      16,
+      880,
+      1048,
+      250
+     ],
+     "taille": 58,
+     "pas": 1.36,
+     "largeur": 1000
+    }
+   ],
+   "en": {
+    "t": "How I check my day:\nmy plates",
+    "b": "I snap my plate in the Calyra app: it estimates the calories, protein, carbs and fat for me.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "hu": {
+    "t": "Így ellenőrzöm a napom: a tányéraimmal",
+    "b": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "sr": {
+    "t": "Ovako proveravam svoj dan: tanjirima",
+    "b": "Slikam tanjir u aplikaciji Calyra: ona mi proceni kalorije, proteine, ugljene hidrate i masti.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "it": {
+    "t": "Così controllo la mia giornata: i miei piatti",
+    "b": "Fotografo il piatto con l'app Calyra: stima per me calorie, proteine, carboidrati e grassi.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "Așa îmi verific ziua: farfuriile mele",
+    "b": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile, proteinele, carbohidrații și grăsimile.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "pt-BR": {
+    "t": "Assim eu confiro meu dia: meus pratos",
+    "b": "Tiro foto do prato no app Calyra: ele estima as calorias, proteínas, carboidratos e gorduras pra mim.",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos"
+    }
+   },
+   "tr": {
+    "t": "Günümü böyle kontrol ediyorum: tabaklarım",
+    "b": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kaloriyi, proteini, karbonhidratı ve yağı benim için tahmin ediyor.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7590026474552331542/3.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      40,
+      265,
+      1000,
+      890
+     ]
+    },
+    {
+     "id": "t0",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      40,
+      240,
+      1000,
+      140
+     ],
+     "taille": 50,
+     "pas": 1.3,
+     "largeur": 960
+    },
+    {
+     "id": "t1",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      40,
+      405,
+      1000,
+      140
+     ],
+     "taille": 50,
+     "pas": 1.3,
+     "largeur": 960
+    },
+    {
+     "id": "t2",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      40,
+      603,
+      1000,
+      140
+     ],
+     "taille": 50,
+     "pas": 1.3,
+     "largeur": 960
+    },
+    {
+     "id": "t3",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      40,
+      800,
+      1000,
+      140
+     ],
+     "taille": 50,
+     "pas": 1.3,
+     "largeur": 960
+    },
+    {
+     "id": "t4",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      40,
+      998,
+      1000,
+      140
+     ],
+     "taille": 50,
+     "pas": 1.3,
+     "largeur": 960
+    }
+   ],
+   "en": {
+    "t0": "Keep the list in your phone",
+    "t1": "Use it when cravings are really about comfort, not hunger",
+    "t2": "Pick one after a consistent week, not a perfect one",
+    "t3": "Let treats support your goals instead of sabotaging them",
+    "t4": "Remember: rewards don’t have to be edible to be satisfying"
+   },
+   "hu": {
+    "t0": "Tartsd a listát a telefonodban",
+    "t1": "Akkor használd, amikor a sóvárgás vigaszról szól, nem éhségről",
+    "t2": "Egy kitartó hét után válassz egyet, ne egy tökéletes után",
+    "t3": "A jutalmak segítsék a céljaidat, ne rontsák el őket",
+    "t4": "Ne feledd: egy jutalomnak nem kell ehetőnek lennie, hogy jólessen"
+   },
+   "sr": {
+    "t0": "Drži listu u telefonu",
+    "t1": "Koristi je kad ti zapravo\ntreba uteha, a ne hrana",
+    "t2": "Izaberi jednu posle dosledne\nnedelje, ne savršene",
+    "t3": "Neka nagrade podrže tvoje ciljeve umesto da ih sabotiraju",
+    "t4": "Zapamti: nagrada ne mora\nda se jede da bi prijala"
+   },
+   "it": {
+    "t0": "Tieni la lista nel telefono",
+    "t1": "Usala quando la voglia è di\nconforto, non di fame",
+    "t2": "Scegline uno dopo una settimana costante, non perfetta",
+    "t3": "Fai in modo che i premi aiutino i tuoi obiettivi invece di sabotarli",
+    "t4": "Ricorda: un premio non deve essere commestibile per darti soddisfazione"
+   },
+   "ro": {
+    "t0": "Păstrează lista în telefon",
+    "t1": "Folosește-o când pofta e de fapt nevoie de confort, nu foame",
+    "t2": "Alege unul după o săptămână constantă, nu una perfectă",
+    "t3": "Lasă răsfățurile să-ți susțină obiectivele, nu să le saboteze",
+    "t4": "Ține minte: o recompensă nu trebuie să fie comestibilă ca să te bucure"
+   },
+   "pt-BR": {
+    "t0": "Guarde a lista no celular",
+    "t1": "Use quando a vontade for de conforto, não de fome",
+    "t2": "Escolha um depois de uma semana constante, não perfeita",
+    "t3": "Deixe os mimos ajudarem suas metas em vez de sabotá-las",
+    "t4": "Lembre: uma recompensa não precisa ser comestível pra satisfazer"
+   },
+   "tr": {
+    "t0": "Listeyi telefonunda tut",
+    "t1": "İsteğin aslında açlık değil teselli olduğunda kullan",
+    "t2": "Mükemmel değil, istikrarlı bir haftanın ardından birini seç",
+    "t3": "Ödüller hedeflerini sabote etmesin, desteklesin",
+    "t4": "Unutma: bir ödülün tatmin etmesi için yenebilir olması gerekmez"
+   }
+  }
+ ]
+}

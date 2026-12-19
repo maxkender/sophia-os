@@ -1,0 +1,758 @@
+{
+ "id": "cp-023",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@corpseprize/photo/7699543188012420374",
+  "vues": 353100,
+  "publie_le": "2026-10-22",
+  "accroche": "unique journaling prompts for the romantics"
+ },
+ "titre": {
+  "en": "unique journaling prompts for the romantics",
+  "hu": "különleges naplóötletek a romantikusoknak",
+  "sr": "neobične teme za dnevnik za romantičare",
+  "it": "spunti di journaling originali per le romantiche",
+  "pt-BR": "ideias diferentes pro diário pros românticos",
+  "ro": "idei de jurnal originale pentru romantici",
+  "tr": "romantikler için farklı günlük fikirleri"
+ },
+ "legendes": {
+  "en": "for the hopeless romantics who journal\n\n#love #hopelessromantic #journalprompts #journalingprompts #journaling",
+  "hu": "a reménytelen romantikusoknak, akik naplót írnak\n\n#szerelem #romantikus #naplóírás #naplóötletek #inspiráció",
+  "sr": "za beznadežne romantičare koji vode dnevnik\n\n#ljubav #romantika #dnevnik #idejezadnevnik #inspiracija",
+  "it": "per le romantiche senza speranza che tengono un diario\n\n#amore #romantica #journaling #diario #ispirazione",
+  "pt-BR": "pros românticos incuráveis que escrevem diário\n\n#amor #romantica #journaling #diario #inspiracao",
+  "ro": "pentru romanticii incurabili care țin un jurnal\n\n#dragoste #romantic #jurnal #ideidejurnal #inspiratie",
+  "tr": "günlük tutan umutsuz romantikler için\n\n#aşk #romantik #günlük #günlükfikirleri #ilham"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7544871952779954945"
+ },
+ "couleurs": {
+  "fond": "#FAFAFA",
+  "titre": "#030303",
+  "sous": "#030303"
+ },
+ "notes": "Preuve : « unique journaling prompts for the romantics » (353,1 k vues, publié le 22/10, 7699543188012420374), en tête des posts prouvés de la boîte du 19/12. Remake SANS IA de ses 7 slides, ses textes effacés et réécrits à ses tailles et lignes de base (mesurées à 1-2 px). Slide 3 : son carnet à photos de célébrités (Courtney Love, Kurt Cobain) et son carnet au portrait connu retirés. Slide 6 (son 5) : « (lana reference) » devenu « (a love archive) », sa photo aux paroles de chanson manuscrites retirée. Ses pages manuscrites anglaises lisibles (recette de la slide 2, citation de la slide 4, lettre de la slide 8) légèrement floutées. Slide d’appli en 5 : Sophia avec SON enveloppe (slide 7), « read the great love stories » ; Artura sur « The Love Letter » de Fragonard (début des années 1770, The Met 436322), « collect paintings about love ». Traduit à la main.",
+ "images": {
+  "images/source/7699543188012420374/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7699543188012420374",
+   "slide": 1
+  },
+  "images/source/7699543188012420374/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7699543188012420374",
+   "slide": 2
+  },
+  "images/source/7699543188012420374/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7699543188012420374",
+   "slide": 3
+  },
+  "images/source/7699543188012420374/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7699543188012420374",
+   "slide": 4
+  },
+  "images/source/7699543188012420374/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7699543188012420374",
+   "slide": 5
+  },
+  "images/source/7699543188012420374/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7699543188012420374",
+   "slide": 6
+  },
+  "images/source/7699543188012420374/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7699543188012420374",
+   "slide": 7
+  }
+ },
+ "oeuvres": {
+  "images/oeuvres/fragonard-lettre-amour.jpg": {
+   "musee": "The Met",
+   "id": "436322",
+   "titre": "The Love Letter",
+   "artiste": "Jean Honoré Fragonard",
+   "date": "early 1770s",
+   "url": "https://www.metmuseum.org/art/collection/search/436322"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7699543188012420374/1.jpg",
+   "efface": [
+    [
+     40,
+     536,
+     770,
+     159
+    ],
+    [
+     40,
+     695,
+     600,
+     125
+    ]
+   ],
+   "obstacles": [
+    [
+     80,
+     40,
+     920,
+     470
+    ],
+    [
+     640,
+     690,
+     360,
+     540
+    ]
+   ],
+   "bloc": {
+    "x": 48.4,
+    "base": 617,
+    "titre": 101.2,
+    "pas": 99,
+    "sous": 61.2,
+    "pasSous": 60,
+    "xSous": 58.6,
+    "ecart": 82,
+    "bas": 900,
+    "droite": 1000,
+    "droiteSous": 1000,
+    "sousMin": 44,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "unique journaling\nprompts",
+    "sous": "for the romantics"
+   },
+   "hu": {
+    "titre": "különleges naplóötletek",
+    "sous": "a romantikusoknak"
+   },
+   "sr": {
+    "titre": "neobične teme za dnevnik",
+    "sous": "za romantičare"
+   },
+   "it": {
+    "titre": "spunti di journaling originali",
+    "sous": "per le romantiche"
+   },
+   "pt-BR": {
+    "titre": "ideias diferentes pro diário",
+    "sous": "pros românticos"
+   },
+   "ro": {
+    "titre": "idei de jurnal originale",
+    "sous": "pentru romantici"
+   },
+   "tr": {
+    "titre": "farklı günlük fikirleri",
+    "sous": "romantikler için"
+   }
+  },
+  {
+   "image": "images/source/7699543188012420374/2.jpg",
+   "retouches": [
+    {
+     "type": "flou",
+     "box": [
+      560,
+      60,
+      425,
+      410
+     ],
+     "rayon": 2
+    }
+   ],
+   "efface": [
+    [
+     30,
+     500,
+     935,
+     398
+    ]
+   ],
+   "obstacles": [
+    [
+     530,
+     30,
+     480,
+     465
+    ],
+    [
+     0,
+     906,
+     380,
+     420
+    ]
+   ],
+   "bloc": {
+    "x": 38.6,
+    "base": 577,
+    "titre": 89.8,
+    "pas": 87,
+    "sous": 65.2,
+    "pasSous": 66,
+    "xSous": 41.6,
+    "ecart": 64,
+    "bas": 904,
+    "droite": 1000,
+    "droiteSous": 1000,
+    "sousMin": 44,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "love spell recipe\nto make you fall\nin love",
+    "sous": "a specific fantasy, a gift, a date\nidea, a trait, glasses, etc"
+   },
+   "hu": {
+    "titre": "szerelmi bájital receptje, hogy beleszeress",
+    "sous": "egy konkrét fantázia, egy ajándék, egy randiötlet, egy tulajdonság, szemüveg, stb."
+   },
+   "sr": {
+    "titre": "recept za ljubavnu čaroliju da se zaljubiš",
+    "sous": "određena fantazija, poklon, ideja za izlazak, osobina, naočare, itd."
+   },
+   "it": {
+    "titre": "ricetta di un incantesimo d’amore per farti innamorare",
+    "sous": "una fantasia precisa, un regalo, un’idea per un appuntamento, un tratto, gli occhiali, ecc."
+   },
+   "pt-BR": {
+    "titre": "receita de feitiço de amor pra você se apaixonar",
+    "sous": "uma fantasia específica, um presente, uma ideia de encontro, um traço, óculos, etc."
+   },
+   "ro": {
+    "titre": "rețetă de vrajă de dragoste ca să te îndrăgostești",
+    "sous": "o fantezie anume, un cadou, o idee de întâlnire, o trăsătură, ochelari etc."
+   },
+   "tr": {
+    "titre": "seni âşık edecek bir aşk büyüsü tarifi",
+    "sous": "belirli bir fantezi, bir hediye, bir randevu fikri, bir özellik, gözlük vb."
+   }
+  },
+  {
+   "image": "images/source/7699543188012420374/3.jpg",
+   "efface": [
+    [
+     25,
+     490,
+     600,
+     410
+    ],
+    [
+     620,
+     521,
+     405,
+     379
+    ],
+    [
+     90,
+     60,
+     545,
+     400
+    ],
+    [
+     65,
+     920,
+     490,
+     380
+    ]
+   ],
+   "obstacles": [
+    [
+     620,
+     25,
+     420,
+     470
+    ],
+    [
+     610,
+     920,
+     400,
+     390
+    ]
+   ],
+   "bloc": {
+    "x": 29.4,
+    "base": 578,
+    "titre": 102.2,
+    "pas": 97,
+    "sous": 51.5,
+    "pasSous": 51.3,
+    "xSous": 36.2,
+    "ecart": 54,
+    "bas": 905,
+    "droite": 1040,
+    "droiteSous": 1000,
+    "sousMin": 38,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "‘if I wrote a romance\nnovel…’",
+    "sous": "subgenre, plot, ending, characters,\nsetting, what would you do differently\nfrom other romances, title, aesthetics,\nfirst line, page count, quotes, etc"
+   },
+   "hu": {
+    "titre": "‘ha romantikus regényt írnék…’",
+    "sous": "alműfaj, cselekmény, befejezés, szereplők, helyszín, mit csinálnál másképp, mint a többi romantikus regény, cím, hangulat, első mondat, oldalszám, idézetek, stb."
+   },
+   "sr": {
+    "titre": "‘kad bih napisala ljubavni roman…’",
+    "sous": "podžanr, radnja, kraj, likovi, mesto radnje, šta bi uradila drugačije od drugih ljubavnih romana, naslov, estetika, prva rečenica, broj strana, citati, itd."
+   },
+   "it": {
+    "titre": "‘se scrivessi un romanzo d’amore…’",
+    "sous": "sottogenere, trama, finale, personaggi, ambientazione, cosa faresti di diverso dagli altri romanzi rosa, titolo, estetica, prima frase, numero di pagine, citazioni, ecc."
+   },
+   "pt-BR": {
+    "titre": "‘se eu escrevesse um romance…’",
+    "sous": "subgênero, enredo, final, personagens, cenário, o que você faria diferente dos outros romances, título, estética, primeira frase, número de páginas, citações, etc."
+   },
+   "ro": {
+    "titre": "‘dacă aș scrie un roman de dragoste…’",
+    "sous": "subgen, intrigă, final, personaje, decor, ce ai face altfel decât în alte romane de dragoste, titlu, estetică, prima frază, număr de pagini, citate etc."
+   },
+   "tr": {
+    "titre": "‘bir aşk romanı yazsaydım…’",
+    "sous": "alt tür, olay örgüsü, son, karakterler, mekân, diğer aşk romanlarından neyi farklı yapardın, başlık, estetik, ilk cümle, sayfa sayısı, alıntılar vb."
+   }
+  },
+  {
+   "image": "images/source/7699543188012420374/4.jpg",
+   "retouches": [
+    {
+     "type": "flou",
+     "box": [
+      625,
+      1045,
+      400,
+      250
+     ],
+     "rayon": 3
+    }
+   ],
+   "efface": [
+    [
+     35,
+     460,
+     830,
+     222
+    ],
+    [
+     35,
+     682,
+     560,
+     55
+    ]
+   ],
+   "obstacles": [
+    [
+     430,
+     95,
+     540,
+     340
+    ],
+    [
+     605,
+     678,
+     430,
+     640
+    ],
+    [
+     80,
+     805,
+     480,
+     420
+    ]
+   ],
+   "bloc": {
+    "x": 40.6,
+    "base": 533,
+    "titre": 90.2,
+    "pas": 87.5,
+    "bas": 800,
+    "droite": 1000,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "love poem to the city\nthat keeps calling\nfor you"
+   },
+   "hu": {
+    "titre": "szerelmes vers a városnak, amely folyton hív"
+   },
+   "sr": {
+    "titre": "ljubavna pesma gradu koji te stalno doziva"
+   },
+   "it": {
+    "titre": "poesia d’amore alla città che continua a chiamarti"
+   },
+   "pt-BR": {
+    "titre": "poema de amor pra cidade que não para de te chamar"
+   },
+   "ro": {
+    "titre": "poezie de dragoste pentru orașul care te tot cheamă"
+   },
+   "tr": {
+    "titre": "seni çağırıp duran şehre bir aşk şiiri"
+   }
+  },
+  {
+   "image": "fond",
+   "colle": [
+    {
+     "de": "images/source/7699543188012420374/7.jpg",
+     "box": [
+      66,
+      30,
+      474,
+      474
+     ],
+     "a": [
+      530,
+      40
+     ],
+     "echelle": 1.0
+    }
+   ],
+   "oeuvre": {
+    "artura": {
+     "de": "images/oeuvres/fragonard-lettre-amour.jpg",
+     "a": [
+      550,
+      40,
+      430,
+      480
+     ],
+     "angle": 2
+    }
+   },
+   "appli": {
+    "box": [
+     100,
+     120,
+     260,
+     340
+    ]
+   },
+   "obstacles": [],
+   "bloc": {
+    "x": 56.4,
+    "base": 617,
+    "titre": 101,
+    "pas": 99,
+    "sous": 54.5,
+    "pasSous": 54.5,
+    "xSous": 62,
+    "ecart": 80,
+    "droite": 1040,
+    "droiteSous": 1045,
+    "sousMin": 40,
+    "min": 0.6,
+    "bas": 1300
+   },
+   "en": {
+    "sophia": {
+     "titre": "read the great love stories",
+     "sous": "from ancient myths to classic novels, one short lesson at a time. i use the Sophia app for it: short lessons written by teachers, a quiz after each one, ten minutes a day"
+    },
+    "artura": {
+     "titre": "collect paintings about love",
+     "sous": "and write what each one makes you feel. i use the Artura app: one masterpiece a day and the story behind it, in a few minutes"
+    }
+   },
+   "hu": {
+    "sophia": {
+     "titre": "ismerd meg a nagy szerelmes történeteket",
+     "sous": "az ókori mítoszoktól a klasszikus regényekig, leckéről leckére. én a Sophia appot használom hozzá: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc"
+    },
+    "artura": {
+     "titre": "gyűjts szerelemről szóló festményeket",
+     "sous": "és írd le, mit érzel mindegyiknél. én az Artura appot használom: napi egy remekmű és a története, pár perc alatt"
+    }
+   },
+   "sr": {
+    "sophia": {
+     "titre": "upoznaj velike ljubavne priče",
+     "sous": "od antičkih mitova do klasičnih romana, lekciju po lekciju. ja za to koristim aplikaciju Sophia: kratke lekcije koje pišu nastavnici, kviz posle svake, deset minuta dnevno"
+    },
+    "artura": {
+     "titre": "skupljaj slike o ljubavi",
+     "sous": "i zapiši šta osećaš uz svaku. ja koristim aplikaciju Artura: jedno remek-delo dnevno i priča iza njega, za nekoliko minuta"
+    }
+   },
+   "it": {
+    "sophia": {
+     "titre": "scopri le grandi storie d’amore",
+     "sous": "dai miti antichi ai romanzi classici, una breve lezione alla volta. io uso l'app Sophia: brevi lezioni scritte da insegnanti, un quiz dopo ognuna, dieci minuti al giorno"
+    },
+    "artura": {
+     "titre": "colleziona quadri sull’amore",
+     "sous": "e scrivi cosa ti fa provare ognuno. io uso l'app Artura: un capolavoro al giorno e la storia che c'è dietro, in pochi minuti"
+    }
+   },
+   "pt-BR": {
+    "sophia": {
+     "titre": "conheça as grandes histórias de amor",
+     "sous": "dos mitos antigos aos romances clássicos, uma aula curta de cada vez. eu uso o app Sophia pra isso: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia"
+    },
+    "artura": {
+     "titre": "colecione pinturas sobre o amor",
+     "sous": "e escreva o que cada uma te faz sentir. eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos"
+    }
+   },
+   "ro": {
+    "sophia": {
+     "titre": "descoperă marile povești de dragoste",
+     "sous": "de la miturile antice la romanele clasice, câte o lecție scurtă. eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi"
+    },
+    "artura": {
+     "titre": "colecționează picturi despre dragoste",
+     "sous": "și scrie ce simți la fiecare. eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute"
+    }
+   },
+   "tr": {
+    "sophia": {
+     "titre": "büyük aşk hikâyelerini keşfet",
+     "sous": "antik mitlerden klasik romanlara, kısa derslerle. ben Sophia uygulamasını kullanıyorum: öğretmenlerin yazdığı kısa dersler, her dersten sonra bir test, günde on dakika"
+    },
+    "artura": {
+     "titre": "aşk temalı tablolar biriktir",
+     "sous": "ve her birinin sana ne hissettirdiğini yaz. ben Artura uygulamasını kullanıyorum: her gün bir başyapıt ve arkasındaki hikâye, birkaç dakikada"
+    }
+   }
+  },
+  {
+   "image": "images/source/7699543188012420374/5.jpg",
+   "efface": [
+    [
+     40,
+     470,
+     1000,
+     510
+    ],
+    [
+     650,
+     30,
+     430,
+     550
+    ],
+    [
+     40,
+     980,
+     550,
+     25
+    ]
+   ],
+   "obstacles": [
+    [
+     140,
+     55,
+     530,
+     400
+    ],
+    [
+     595,
+     994,
+     470,
+     320
+    ]
+   ],
+   "bloc": {
+    "x": 55.2,
+    "base": 577,
+    "titre": 114.3,
+    "pas": 110,
+    "sous": 54.8,
+    "pasSous": 54.7,
+    "xSous": 61.7,
+    "ecart": 68,
+    "bas": 998,
+    "droite": 1000,
+    "droiteSous": 1000,
+    "sousMin": 40,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "boyfriend box\n(a love archive)",
+    "sous": "write about every former lover\nand your favourite memories with\nthem and lessons they taught you.\nadd pictures and glue in any\nevidence you have left of them"
+   },
+   "hu": {
+    "titre": "exdoboz (egy szerelmi archívum)",
+    "sous": "írj minden korábbi szerelmedről, a kedvenc közös emlékeitekről és arról, mit tanultál tőlük. tegyél bele képeket, és ragassz be minden emléket, ami maradt tőlük"
+   },
+   "sr": {
+    "titre": "kutija bivših (ljubavna arhiva)",
+    "sous": "piši o svakoj bivšoj ljubavi, omiljenim uspomenama s njima i lekcijama koje su te naučili. dodaj slike i zalepi svaki trag koji ti je ostao od njih"
+   },
+   "it": {
+    "titre": "la scatola degli ex (un archivio d’amore)",
+    "sous": "scrivi di ogni ex, dei tuoi ricordi preferiti con loro e delle lezioni che ti hanno insegnato. aggiungi foto e incolla ogni prova che ti è rimasta di loro"
+   },
+   "pt-BR": {
+    "titre": "caixa dos ex (um arquivo do amor)",
+    "sous": "escreva sobre cada ex, suas memórias favoritas com eles e as lições que eles te ensinaram. adicione fotos e cole qualquer prova que sobrou deles"
+   },
+   "ro": {
+    "titre": "cutia foștilor (o arhivă a iubirii)",
+    "sous": "scrie despre fiecare fost iubit, amintirile tale preferate cu el și lecțiile pe care ți le-a dat. adaugă poze și lipește orice dovadă care ți-a rămas de la ei"
+   },
+   "tr": {
+    "titre": "eski sevgililer kutusu (bir aşk arşivi)",
+    "sous": "her eski sevgilini, onlarla en sevdiğin anıları ve sana öğrettiklerini yaz. fotoğraflar ekle ve onlardan kalan her izi yapıştır"
+   }
+  },
+  {
+   "image": "images/source/7699543188012420374/6.jpg",
+   "efface": [
+    [
+     50,
+     476,
+     610,
+     370
+    ],
+    [
+     660,
+     494,
+     300,
+     352
+    ]
+   ],
+   "obstacles": [
+    [
+     170,
+     25,
+     840,
+     444
+    ],
+    [
+     440,
+     880,
+     540,
+     400
+    ]
+   ],
+   "bloc": {
+    "x": 62.3,
+    "base": 553,
+    "titre": 104.8,
+    "pas": 101,
+    "sous": 53.9,
+    "pasSous": 54.5,
+    "xSous": 61.7,
+    "ecart": 69,
+    "bas": 875,
+    "droite": 1000,
+    "droiteSous": 1000,
+    "sousMin": 40,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "your definition\nof love",
+    "sous": "is it a feeling? an action? why do\nyou think that? how has your view\nof it changed over the years?"
+   },
+   "hu": {
+    "titre": "a te definíciód a szerelemről",
+    "sous": "érzés? cselekvés? miért gondolod így? hogyan változott a nézőpontod az évek során?"
+   },
+   "sr": {
+    "titre": "tvoja definicija ljubavi",
+    "sous": "da li je to osećaj? delo? zašto tako misliš? kako se tvoj pogled na nju menjao kroz godine?"
+   },
+   "it": {
+    "titre": "la tua definizione di amore",
+    "sous": "è un sentimento? un’azione? perché la pensi così? come è cambiata la tua idea negli anni?"
+   },
+   "pt-BR": {
+    "titre": "a sua definição de amor",
+    "sous": "é um sentimento? uma ação? por que você pensa assim? como a sua visão mudou com os anos?"
+   },
+   "ro": {
+    "titre": "definiția ta pentru iubire",
+    "sous": "e un sentiment? o acțiune? de ce crezi asta? cum s-a schimbat părerea ta de-a lungul anilor?"
+   },
+   "tr": {
+    "titre": "senin aşk tanımın",
+    "sous": "bir duygu mu? bir eylem mi? neden böyle düşünüyorsun? yıllar içinde bakışın nasıl değişti?"
+   }
+  },
+  {
+   "image": "images/source/7699543188012420374/7.jpg",
+   "retouches": [
+    {
+     "type": "flou",
+     "box": [
+      670,
+      690,
+      340,
+      580
+     ],
+     "rayon": 3
+    }
+   ],
+   "efface": [
+    [
+     50,
+     540,
+     900,
+     125
+    ],
+    [
+     50,
+     665,
+     600,
+     70
+    ]
+   ],
+   "obstacles": [
+    [
+     60,
+     25,
+     480,
+     480
+    ],
+    [
+     645,
+     660,
+     375,
+     640
+    ]
+   ],
+   "bloc": {
+    "x": 56.4,
+    "base": 617,
+    "titre": 101.1,
+    "pas": 99,
+    "bas": 1300,
+    "droite": 1000,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "letter to your future\nlover"
+   },
+   "hu": {
+    "titre": "levél a jövőbeli szerelmednek"
+   },
+   "sr": {
+    "titre": "pismo budućoj ljubavi"
+   },
+   "it": {
+    "titre": "lettera al tuo futuro amore"
+   },
+   "pt-BR": {
+    "titre": "carta pro seu futuro amor"
+   },
+   "ro": {
+    "titre": "scrisoare pentru viitoarea ta iubire"
+   },
+   "tr": {
+    "titre": "gelecekteki sevgiline mektup"
+   }
+  }
+ ]
+}

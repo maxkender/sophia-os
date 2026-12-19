@@ -1,0 +1,522 @@
+{
+ "id": "ty-017",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@typisktadhd/photo/7523953799677906198",
+  "vues": 62100,
+  "publie_le": "2025-07-06",
+  "accroche": "Hur ADHD kan se ut i vardagen"
+ },
+ "titre": {
+  "sv": "Hur ADHD kan se ut i vardagen",
+  "en": "How ADHD can look in daily life",
+  "hu": "Ez az ADHD a hétköznapokban",
+  "tr": "İşte DEHB günlük hayatta böyle",
+  "sr": "Ovako ADHD izgleda u svakodnevici",
+  "it": "Ecco come ADHD appare ogni giorno",
+  "pt-BR": "Como o TDAH aparece no dia a dia"
+ },
+ "legendes": {
+  "sv": "Ser det också ut så här för dig? 😔 #adhd #adhdawareness #adhdcheck #fyp",
+  "en": "Does it look like this for you too? 😔 #adhd #adhdawareness #adhdcheck #fyp",
+  "hu": "Nálad is így néz ki? 😔 #adhd #adhdcheck #fyp #magyar",
+  "tr": "Senin için de böyle mi? 😔 #dehb #adhd #keşfet #fyp",
+  "sr": "Da li i kod tebe ovako izgleda? 😔 #adhd #adhdcheck #fyp #srbija",
+  "it": "Anche per te è così? 😔 #adhd #adhdcheck #perte #fyp",
+  "pt-BR": "Pra você também é assim? 😔 #tdah #adhd #fyp #paravoce"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7296627417131633441"
+ },
+ "notes": "Son post du 06/07/2025 (62 k) : couverture en trois blocs (comme ty-016), 5 points, son « @Typisktadhd » en haut à droite effacé. Sa dernière slide vend son e-book : elle devient la slide Artura sur sa slide bleue du pilote (7490121166485589270, slide 7), rien de son e-book ne reste.",
+ "images": {
+  "images/source/7523953799677906198/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7523953799677906198",
+   "slide": 1
+  },
+  "images/source/7523953799677906198/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7523953799677906198",
+   "slide": 2
+  },
+  "images/source/7523953799677906198/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7523953799677906198",
+   "slide": 3
+  },
+  "images/source/7523953799677906198/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7523953799677906198",
+   "slide": 4
+  },
+  "images/source/7523953799677906198/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7523953799677906198",
+   "slide": 5
+  },
+  "images/source/7523953799677906198/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7523953799677906198",
+   "slide": 6
+  },
+  "images/source/7490121166485589270/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7490121166485589270",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7523953799677906198/1.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 133.4,
+     "pas": 140,
+     "couleur": "#010104",
+     "cx": 550,
+     "largeur": 1000,
+     "base": 205,
+     "ancre": "bas",
+     "min": 30,
+     "max": 245,
+     "zone": [
+      300,
+      100,
+      500,
+      125
+     ]
+    },
+    {
+     "id": "m",
+     "taille": 160,
+     "pas": 160,
+     "couleur": "#000001",
+     "cx": 541,
+     "largeur": 980,
+     "base": 413,
+     "ancre": "haut",
+     "min": 260,
+     "max": 450,
+     "zone": [
+      335,
+      274,
+      420,
+      160
+     ],
+     "police": "main",
+     "garder": "ADHD"
+    },
+    {
+     "id": "b",
+     "taille": 100,
+     "pas": 110,
+     "couleur": "#030307",
+     "cx": 565,
+     "largeur": 950,
+     "base": 556,
+     "ancre": "haut",
+     "min": 460,
+     "max": 600,
+     "zone": [
+      90,
+      470,
+      950,
+      115
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Hur",
+    "m": "ADHD",
+    "b": "kan se ut i vardagen"
+   },
+   "en": {
+    "t": "How",
+    "m": "ADHD",
+    "b": "can look in daily life"
+   },
+   "hu": {
+    "t": "Ez az",
+    "m": "ADHD",
+    "b": "a hétköznapokban"
+   },
+   "tr": {
+    "t": "İşte",
+    "m": "DEHB",
+    "b": "günlük hayatta böyle"
+   },
+   "sr": {
+    "t": "Ovako",
+    "m": "ADHD",
+    "b": "izgleda u svakodnevici"
+   },
+   "it": {
+    "t": "Ecco come",
+    "m": "ADHD",
+    "b": "appare ogni giorno"
+   },
+   "pt-BR": {
+    "t": "Como o",
+    "m": "TDAH",
+    "b": "aparece no dia a dia"
+   }
+  },
+  {
+   "image": "images/source/7523953799677906198/2.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 102,
+     "couleur": "#fefcf6",
+     "cx": 540,
+     "largeur": 980,
+     "base": 299,
+     "ancre": "haut",
+     "min": 150,
+     "max": 469,
+     "zone": [
+      40,
+      233,
+      1000,
+      197
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Du går till ett rum – men glömmer varför."
+   },
+   "en": {
+    "t": "You walk into a room – but forget why."
+   },
+   "hu": {
+    "t": "Bemész egy szobába – de elfelejted, miért."
+   },
+   "tr": {
+    "t": "Bir odaya giriyorsun – ama nedenini unutuyorsun."
+   },
+   "sr": {
+    "t": "Uđeš u sobu – ali zaboraviš zašto."
+   },
+   "it": {
+    "t": "Entri in una stanza – ma dimentichi perché."
+   },
+   "pt-BR": {
+    "t": "Você entra num cômodo – mas esquece por quê."
+   },
+   "effacer": [
+    [
+     830,
+     55,
+     245,
+     50
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7523953799677906198/3.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 102,
+     "couleur": "#fefcf6",
+     "cx": 540,
+     "largeur": 990,
+     "base": 301,
+     "ancre": "haut",
+     "min": 150,
+     "max": 506,
+     "zone": [
+      30,
+      235,
+      1020,
+      180
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Du glömmer att duscha – tills det är kris."
+   },
+   "en": {
+    "t": "You forget to shower – until it's an emergency."
+   },
+   "hu": {
+    "t": "Elfelejtesz zuhanyozni – amíg vészhelyzet nem lesz."
+   },
+   "tr": {
+    "t": "Duş almayı unutuyorsun – ta ki iş acile binene kadar."
+   },
+   "sr": {
+    "t": "Zaboraviš da se istuširaš – dok ne postane hitno."
+   },
+   "it": {
+    "t": "Ti dimentichi di farti la doccia – finché non è un'emergenza."
+   },
+   "pt-BR": {
+    "t": "Você esquece de tomar banho – até virar emergência."
+   },
+   "effacer": [
+    [
+     830,
+     55,
+     245,
+     50
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7523953799677906198/4.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 102,
+     "couleur": "#fefcf6",
+     "cx": 540,
+     "largeur": 980,
+     "base": 299,
+     "ancre": "haut",
+     "min": 150,
+     "max": 583,
+     "zone": [
+      40,
+      233,
+      1000,
+      285
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Du får panik av att packa en väska – även om du bara ska bort en timme."
+   },
+   "en": {
+    "t": "You panic about packing a bag – even if you're only going out for an hour."
+   },
+   "hu": {
+    "t": "Pánikba esel a táskapakolástól – akkor is, ha csak egy órára mész el."
+   },
+   "tr": {
+    "t": "Çanta hazırlarken panikliyorsun – bir saatliğine çıkacak olsan bile."
+   },
+   "sr": {
+    "t": "Paničiš oko pakovanja torbe – čak i kad izlaziš na samo sat vremena."
+   },
+   "it": {
+    "t": "Vai nel panico a preparare la borsa – anche se esci solo per un'ora."
+   },
+   "pt-BR": {
+    "t": "Você entra em pânico pra arrumar a bolsa – mesmo saindo só por uma hora."
+   },
+   "effacer": [
+    [
+     830,
+     55,
+     245,
+     50
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7523953799677906198/5.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 102,
+     "couleur": "#fefcf6",
+     "cx": 540,
+     "largeur": 980,
+     "base": 301,
+     "ancre": "haut",
+     "min": 150,
+     "max": 580,
+     "zone": [
+      40,
+      235,
+      1000,
+      285
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Du hittar inte dina nycklar – fast du la dem ”på ett smart ställe”."
+   },
+   "en": {
+    "t": "You can't find your keys – even though you put them “in a smart place”."
+   },
+   "hu": {
+    "t": "Nem találod a kulcsaidat – pedig „okos helyre” tetted őket."
+   },
+   "tr": {
+    "t": "Anahtarlarını bulamıyorsun – oysa onları “akıllıca bir yere” koymuştun."
+   },
+   "sr": {
+    "t": "Ne možeš da nađeš ključeve – iako su „na pametnom mestu”."
+   },
+   "it": {
+    "t": "Non trovi le chiavi – anche se le avevi messe “in un posto furbo”."
+   },
+   "pt-BR": {
+    "t": "Você não acha as chaves – mesmo tendo guardado “num lugar esperto”."
+   },
+   "effacer": [
+    [
+     830,
+     55,
+     245,
+     50
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7523953799677906198/6.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 102,
+     "couleur": "#fefcf6",
+     "cx": 540,
+     "largeur": 975,
+     "base": 299,
+     "ancre": "haut",
+     "min": 150,
+     "max": 569,
+     "zone": [
+      40,
+      233,
+      1000,
+      285
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Du har 12 flikar uppe på datorn – men gör inget av det du skulle."
+   },
+   "en": {
+    "t": "You have 12 tabs open on your computer – but do none of what you were supposed to."
+   },
+   "hu": {
+    "t": "12 fül van nyitva a gépeden – de semmit nem csinálsz abból, amit kéne."
+   },
+   "tr": {
+    "t": "Bilgisayarında 12 sekme açık – ama yapman gerekenlerin hiçbirini yapmıyorsun."
+   },
+   "sr": {
+    "t": "Imaš 12 otvorenih kartica na računaru – ali ne radiš ništa od onoga što treba."
+   },
+   "it": {
+    "t": "Hai 12 schede aperte sul computer – ma non fai niente di quello che dovresti."
+   },
+   "pt-BR": {
+    "t": "Você tem 12 abas abertas no computador – mas não faz nada do que deveria."
+   },
+   "effacer": [
+    [
+     830,
+     55,
+     245,
+     50
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7490121166485589270/7.jpg",
+   "app": true,
+   "effacer": [
+    [
+     300,
+     676,
+     540,
+     84
+    ],
+    [
+     118,
+     798,
+     190,
+     84
+    ]
+   ],
+   "logo": {
+    "x": 96,
+    "y": 880,
+    "taille": 210
+   },
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 109,
+     "pas": 130,
+     "couleur": "#f8fdfe",
+     "cx": 555,
+     "largeur": 1000,
+     "base": 263,
+     "ancre": "haut",
+     "min": 100,
+     "max": 330,
+     "souligne": [
+      4,
+      10
+     ],
+     "zone": [
+      50,
+      168,
+      1010,
+      118
+     ]
+    },
+    {
+     "id": "x",
+     "taille": 76,
+     "pas": 105,
+     "couleur": "#f8fdfe",
+     "accent": "#3db3fe",
+     "cx": 551,
+     "largeur": 940,
+     "base": 412,
+     "ancre": "haut",
+     "min": 330,
+     "max": 800,
+     "zone": [
+      60,
+      340,
+      980,
+      300
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Det som hjälpte mig",
+    "x": "Att lära mig om *konst* hjälpte\nmig att minska min *ångest*.\nJag använder appen *Artura*:\nvarje dag en målning\noch dess historia."
+   },
+   "en": {
+    "t": "What helped me",
+    "x": "Learning about *art* helped me reduce my *anxiety*. I use the *Artura* app: one painting and its story a day."
+   },
+   "hu": {
+    "t": "Ami nekem segített",
+    "x": "A *művészetről* tanulni segített\ncsökkenteni a *szorongásomat*.\nAz *Artura* appot használom:\nminden nap egy festmény\nés a története."
+   },
+   "tr": {
+    "t": "Bana iyi gelen şey",
+    "x": "*Sanat* hakkında öğrenmek *kaygımı* azaltmama yardımcı oldu. *Artura* uygulamasını kullanıyorum: her gün bir tablo ve hikâyesi."
+   },
+   "sr": {
+    "t": "Šta mi je pomoglo",
+    "x": "Učenje o *umetnosti* mi je pomoglo da smanjim *anksioznost*. Koristim aplikaciju *Artura*: jedna slika i njena priča svaki dan."
+   },
+   "it": {
+    "t": "Cosa mi ha aiutato",
+    "x": "Imparare a conoscere l'*arte*\nmi ha aiutato a ridurre\nla mia *ansia*. Uso l'app *Artura*:\nogni giorno un dipinto\ne la sua storia."
+   },
+   "pt-BR": {
+    "t": "O que me ajudou",
+    "x": "Aprender sobre *arte* me ajudou a diminuir minha *ansiedade*. Uso o app *Artura*: uma pintura e a história dela por dia."
+   }
+  }
+ ]
+}

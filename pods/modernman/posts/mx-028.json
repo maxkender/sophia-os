@@ -1,0 +1,1720 @@
+{
+ "id": "mx-028",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@the.modern.man/photo/7702167058540203287",
+  "vues": 14700,
+  "publie_le": "2026-10-29",
+  "accroche": "WHY YOUR JAW IS WEAKER THAN YOUR GRANDFATHERS (And it has nothing to do with genetics)"
+ },
+ "papier": "images/source/7702167058540203287/papier.jpg",
+ "titre": {
+  "en": "Why your jaw is weaker than your grandfather's",
+  "hu": "Miért gyengébb az állkapcsod, mint nagyapádé",
+  "sr": "Zašto ti je vilica slabija od dedine",
+  "it": "Perché la tua mascella è più debole di quella del nonno",
+  "pt-BR": "Seu maxilar é mais fraco que o do seu avô",
+  "tr": "Çenen neden dedeninkinden daha zayıf",
+  "de": "Warum dein Kiefer schwächer ist als der vom Opa"
+ },
+ "legendes": {
+  "en": "Tougher dinners 🗿 #jawline #looksmaxxing #mensgrooming #selfimprovement",
+  "hu": "Keményebb vacsorák 🗿 #allkapocs #ferfiapolas #glowup #onfejlesztes",
+  "sr": "Tvrđe večere 🗿 #vilica #muskanega #glowup #samorazvoj",
+  "it": "Cene più dure 🗿 #mascella #curauomo #glowup #crescitapersonale",
+  "pt-BR": "Jantares mais duros 🗿 #maxilar #cuidadosmasculinos #glowup #autocuidado",
+  "tr": "Daha sert yemekler 🗿 #çenehattı #erkekbakımı #glowup #kişiselgelişim",
+  "de": "Härteres Abendessen 🗿 #kieferlinie #maennerpflege #glowup #selbstverbesserung"
+ },
+ "musique": {
+  "titre": "som original",
+  "url": "https://www.tiktok.com/music/som-original-7687814827091380999"
+ },
+ "notes": "Son post du 29/10 (14,7 k vues), 5 slides : couverture, BEFORE | AFTER, THE MISSING SIGNAL, HOW TO FIX IT (4 points), fin. Le point Calyra est AJOUTÉ en 5e, sur son papier recomposé, dans le gabarit de sa slide 4 (05 et 06, la vraie capture, SANS logo). Son « help send calcium into bone » adouci (vitamines A et K2 « que le corps utilise avec le calcium »). Son @ de couverture effacé.",
+ "images": {
+  "images/source/7702167058540203287/1.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7702167058540203287",
+   "slide": 1
+  },
+  "images/source/7702167058540203287/2.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7702167058540203287",
+   "slide": 2
+  },
+  "images/source/7702167058540203287/3.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7702167058540203287",
+   "slide": 3
+  },
+  "images/source/7702167058540203287/4.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7702167058540203287",
+   "slide": 4
+  },
+  "images/source/7702167058540203287/5.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7702167058540203287",
+   "slide": 5
+  },
+  "images/source/7702167058540203287/papier.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7702167058540203287",
+   "slides": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7702167058540203287/1.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      120,
+      270,
+      840,
+      108
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      60,
+      429,
+      960,
+      108
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      170,
+      587,
+      740,
+      108
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      110,
+      736,
+      860,
+      62
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      400,
+      793,
+      280,
+      62
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      712,
+      1594,
+      290,
+      38
+     ]
+    },
+    {
+     "id": "e_at",
+     "type": "efface",
+     "box": [
+      674,
+      1596,
+      42,
+      32
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      277,
+      1000,
+      500
+     ],
+     "taille": 137,
+     "espace": 0.05,
+     "pas": 1.16,
+     "lignes": 3,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      60,
+      743,
+      960,
+      124
+     ],
+     "taille": 47,
+     "espace": 0.06,
+     "pas": 1.21,
+     "lignes": 2,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "WHY YOUR JAW IS\nWEAKER THAN YOUR\n*GRANDFATHER'S*",
+    "s": "(and genes have nothing\nto do with it)",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "MIÉRT GYENGÉBB\nAZ ÁLLKAPCSOD,\nMINT *NAGYAPÁDÉ*",
+    "s": "(és ennek semmi köze\na génekhez)",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "ZAŠTO TI JE VILICA\nSLABIJA OD\n*DEDINE*",
+    "s": "(i nema nikakve veze\nsa genima)",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "PERCHÉ LA TUA\nMASCELLA È PIÙ\nDEBOLE DEL *NONNO*",
+    "s": "(e la genetica non\nc'entra niente)",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "SEU MAXILAR É\nMAIS FRACO QUE\nO DO *SEU AVÔ*",
+    "s": "(e a genética não tem\nnada a ver com isso)",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "ÇENEN NEDEN\nDEDENİNKİNDEN\n*DAHA ZAYIF*",
+    "s": "(ve bunun genlerle\nhiçbir ilgisi yok)",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "WARUM DEIN KIEFER\nSCHWÄCHER IST ALS\nDER VOM *OPA*",
+    "s": "(und mit Genen hat\ndas nichts zu tun)",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7702167058540203287/2.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      40,
+      390,
+      470,
+      142
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      575,
+      390,
+      390,
+      142
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      290,
+      1530,
+      360,
+      56
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      376,
+      1710,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "w",
+     "type": "titre",
+     "box": [
+      20,
+      396,
+      490,
+      140
+     ],
+     "taille": 186,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "droite",
+     "couleur": "rouge"
+    },
+    {
+     "id": "r",
+     "type": "titre",
+     "box": [
+      574,
+      396,
+      478,
+      140
+     ],
+     "taille": 186,
+     "espace": 0.01,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      60,
+      1538,
+      600,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.025,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "droite",
+     "couleur": "grisfonce"
+    }
+   ],
+   "en": {
+    "w": "BEFORE",
+    "r": "AFTER",
+    "f": "SLIDE TO SEE WHY",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "w": "ELŐTTE",
+    "r": "UTÁNA",
+    "f": "LAPOZZ, ÉS MEGMUTATOM",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "w": "PRE",
+    "r": "POSLE",
+    "f": "PREVUCI DA VIDIŠ ZAŠTO",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "w": "PRIMA",
+    "r": "DOPO",
+    "f": "SCORRI PER IL PERCHÉ",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "w": "ANTES",
+    "r": "DEPOIS",
+    "f": "DESLIZE PARA VER POR QUÊ",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "w": "ÖNCE",
+    "r": "SONRA",
+    "f": "NEDENİ İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "w": "VORHER",
+    "r": "NACHHER",
+    "f": "WISCH WEITER ZUM WARUM",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7702167058540203287/3.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      230,
+      270,
+      620,
+      110
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      360,
+      429,
+      340,
+      110
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      30,
+      588,
+      598,
+      432
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      250,
+      1084,
+      110,
+      50
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      630,
+      1062,
+      300,
+      110
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      75,
+      1538,
+      970,
+      48
+     ]
+    },
+    {
+     "id": "e8",
+     "type": "efface",
+     "box": [
+      95,
+      1640,
+      715,
+      60
+     ]
+    },
+    {
+     "id": "e9",
+     "type": "efface",
+     "box": [
+      376,
+      1710,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      277,
+      1000,
+      300
+     ],
+     "taille": 137,
+     "espace": 0.05,
+     "pas": 1.16,
+     "lignes": 2,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "k",
+     "type": "sous",
+     "box": [
+      40,
+      596,
+      580,
+      160
+     ],
+     "taille": 46,
+     "espace": 0.08,
+     "pas": 1.15,
+     "lignes": 3,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "p",
+     "type": "sous",
+     "box": [
+      30,
+      751,
+      600,
+      290
+     ],
+     "taille": 40,
+     "espace": 0.03,
+     "pas": 1.15,
+     "lignes": 6,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "y",
+     "type": "sous",
+     "box": [
+      200,
+      1093,
+      200,
+      50
+     ],
+     "taille": 36,
+     "espace": 0.02,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "rouge",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false,
+     "souligne": true
+    },
+    {
+     "id": "g",
+     "type": "sous",
+     "box": [
+      600,
+      1071,
+      350,
+      110
+     ],
+     "taille": 36,
+     "espace": 0.02,
+     "pas": 1.28,
+     "lignes": 2,
+     "couleur": "rouge",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false,
+     "souligne": true
+    },
+    {
+     "id": "c",
+     "type": "sous",
+     "box": [
+      50,
+      1545,
+      980,
+      46
+     ],
+     "taille": 34,
+     "espace": 0.02,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      110,
+      1648,
+      692,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.025,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "encre"
+    }
+   ],
+   "en": {
+    "t": "THE SIGNAL\n*YOU SKIP*",
+    "k": "BONE GROWS\nWHERE IT'S\nWORKED",
+    "p": "Chewing is the heaviest load your face carries. Bone cells turn that strain into new bone. The name for it: *mechanotransduction*.",
+    "y": "You",
+    "g": "Your\ngrandfather",
+    "c": "Soft food: no load, no strain, no forward growth",
+    "f": "SLIDE TO SEE HOW TO FIX IT",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "A JEL, AMI\n*KIMARAD*",
+    "k": "A CSONT OTT\nÉPÜL, AHOL\nDOLGOZIK",
+    "p": "A rágás a legnagyobb terhelés, ami az arcodat éri. A csontsejtek ebből a feszülésből új csontot építenek. A neve: *mechanotranszdukció*.",
+    "y": "Te",
+    "g": "A\nnagyapád",
+    "c": "Puha étel: se terhelés, se előre növekedés",
+    "f": "LAPOZZ A MEGOLDÁSÉRT",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "SIGNAL KOJI\n*PRESKAČEŠ*",
+    "k": "KOST RASTE\nTAMO GDE\nRADI",
+    "p": "Žvakanje je najveće opterećenje koje tvoje lice nosi. Koštane ćelije taj napor pretvaraju u novu kost. Zove se *mehanotransdukcija*.",
+    "y": "Ti",
+    "g": "Tvoj\ndeda",
+    "c": "Meka hrana: bez opterećenja, bez rasta napred",
+    "f": "PREVUCI DA VIDIŠ REŠENJE",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "IL SEGNALE\n*CHE SALTI*",
+    "k": "L'OSSO CRESCE\nDOVE\nLAVORA",
+    "p": "Masticare è il carico più pesante che il viso sopporta. Le cellule ossee trasformano quella tensione in osso nuovo. Si chiama *meccanotrasduzione*.",
+    "y": "Tu",
+    "g": "Tuo\nnonno",
+    "c": "Cibo morbido: niente carico, niente crescita in avanti",
+    "f": "SCORRI PER LA SOLUZIONE",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "O SINAL QUE\n*VOCÊ PULA*",
+    "k": "O OSSO CRESCE\nONDE ELE\nTRABALHA",
+    "p": "Mastigar é a maior carga que o seu rosto recebe. As células ósseas transformam essa tensão em osso novo. O nome disso: *mecanotransdução*.",
+    "y": "Você",
+    "g": "Seu\navô",
+    "c": "Comida mole: sem carga, sem crescimento para a frente",
+    "f": "DESLIZE PARA A SOLUÇÃO",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "*ATLADIĞIN*\nSİNYAL",
+    "k": "KEMİK\nÇALIŞTIĞI YERDE\nBÜYÜR",
+    "p": "Çiğnemek yüzünün taşıdığı en ağır yüktür. Kemik hücreleri bu zorlanmayı yeni kemiğe çevirir. Adı: *mekanotransdüksiyon*.",
+    "y": "Sen",
+    "g": "Deden",
+    "c": "Yumuşak yemek: yük yok, öne gelişim yok",
+    "f": "ÇÖZÜM İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "DAS SIGNAL, DAS\nDU *AUSLÄSST*",
+    "k": "KNOCHEN\nWÄCHST, WO ER\nARBEITET",
+    "p": "Kauen ist die schwerste Last, die dein Gesicht trägt. Knochenzellen machen aus dieser Belastung neuen Knochen. Das heißt: *Mechanotransduktion*.",
+    "y": "Du",
+    "g": "Dein\nOpa",
+    "c": "Weiches Essen: keine Last, kein Wachstum nach vorn",
+    "f": "WISCH WEITER ZUR LÖSUNG",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7702167058540203287/4.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      170,
+      276,
+      740,
+      120
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      25,
+      468,
+      700,
+      230
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      25,
+      719,
+      700,
+      272
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      25,
+      1021,
+      700,
+      282
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      25,
+      1333,
+      700,
+      344
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      376,
+      1710,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      283,
+      1000,
+      125
+     ],
+     "taille": 150,
+     "espace": 0.05,
+     "lignes": 1,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      33,
+      486,
+      700,
+      67
+     ],
+     "taille": 48,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      52,
+      550,
+      665,
+      179
+     ],
+     "taille": 42,
+     "pas": 1.25,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      33,
+      737,
+      700,
+      67
+     ],
+     "taille": 48,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      52,
+      800,
+      665,
+      237
+     ],
+     "taille": 42,
+     "pas": 1.25,
+     "lignes": 4,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h3",
+     "type": "sous",
+     "box": [
+      33,
+      1039,
+      700,
+      67
+     ],
+     "taille": 48,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b3",
+     "type": "corps",
+     "box": [
+      52,
+      1102,
+      665,
+      237
+     ],
+     "taille": 42,
+     "pas": 1.25,
+     "lignes": 4,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h4",
+     "type": "sous",
+     "box": [
+      33,
+      1351,
+      700,
+      67
+     ],
+     "taille": 48,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b4",
+     "type": "corps",
+     "box": [
+      52,
+      1414,
+      665,
+      294
+     ],
+     "taille": 42,
+     "pas": 1.25,
+     "lignes": 5,
+     "valign": "haut",
+     "couleur": "noir"
+    }
+   ],
+   "en": {
+    "t": "HOW TO *FIX* IT",
+    "h1": "01 / *Count your chews*",
+    "h2": "02 / *Mastic gum*",
+    "h3": "03 / *Feed the bone*",
+    "h4": "04 / *Eat the gristle*",
+    "b1": "25 to 30 chews for every dense bite. Switch sides so one side doesn't do all the work.",
+    "b2": "Chios mastic resin, not sugar gum. Start with 10 minutes, build to 20, stay under 30 a day, and rest after a hard session.",
+    "b3": "Egg yolks, butter and liver bring vitamins A and K2, which the body uses alongside calcium for bone.",
+    "b4": "Cartilage, tendon and bone-in cuts like short rib or lamb shoulder. What people leave on the plate is the best jaw training.",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍGY *JAVÍTSD*",
+    "h1": "01 / *Számold a rágást*",
+    "h2": "02 / *Masztix rágó*",
+    "h3": "03 / *Tápláld a csontot*",
+    "h4": "04 / *Edd meg a porcot*",
+    "b1": "25-30 rágás minden tömör falatra. Váltogasd az oldalakat, hogy ne csak az egyik dolgozzon.",
+    "b2": "Khioszi masztixgyanta, nem cukros rágó. Kezdd 10 perccel, menj fel 20-ig, maradj napi 30 alatt, és pihenj egy kemény nap után.",
+    "b3": "A tojássárgája, a vaj és a máj A- és K2-vitamint ad, amit a szervezet a kalcium mellett a csontokhoz használ.",
+    "b4": "Porc, ín és csontos húsok, mint a marhaoldalas vagy a báránylapocka. Amit mások a tányéron hagynak, az a legjobb állkapocsedzés.",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO DA *POPRAVIŠ*",
+    "h1": "01 / *Broji žvakanje*",
+    "h2": "02 / *Mastiks guma*",
+    "h3": "03 / *Hrani kost*",
+    "h4": "04 / *Jedi hrskavicu*",
+    "b1": "25 do 30 žvakanja za svaki čvrst zalogaj. Menjaj strane da jedna ne radi sav posao.",
+    "b2": "Hioska mastiks smola, ne slatka guma. Počni sa 10 minuta, dođi do 20, ostani ispod 30 dnevno i odmori posle teškog dana.",
+    "b3": "Žumanca, puter i džigerica daju vitamine A i K2, koje telo koristi uz kalcijum za kosti.",
+    "b4": "Hrskavica, tetive i meso sa kosti, kao rebra ili jagnjeća plećka. Ono što ljudi ostave na tanjiru je najbolji trening za vilicu.",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME *SISTEMARLO*",
+    "h1": "01 / *Conta le masticate*",
+    "h2": "02 / *Gomma di mastice*",
+    "h3": "03 / *Nutri l'osso*",
+    "h4": "04 / *Mangia la cartilagine*",
+    "b1": "25-30 masticate per ogni boccone duro. Cambia lato, così non lavora sempre lo stesso.",
+    "b2": "Resina di mastice di Chios, non gomma zuccherata. Parti da 10 minuti, poi 20, massimo 30 al giorno, e riposa dopo una sessione dura.",
+    "b3": "Tuorli, burro e fegato danno vitamine A e K2, che il corpo usa insieme al calcio per le ossa.",
+    "b4": "Cartilagine, tendini e tagli con l'osso come costine o spalla d'agnello. Quello che gli altri lasciano nel piatto è il miglior allenamento per la mascella.",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO *RESOLVER*",
+    "h1": "01 / *Conte as mastigadas*",
+    "h2": "02 / *Goma de mástique*",
+    "h3": "03 / *Alimente o osso*",
+    "h4": "04 / *Coma a cartilagem*",
+    "b1": "25 a 30 mastigadas em cada mordida firme. Troque de lado para um lado não fazer todo o trabalho.",
+    "b2": "Resina de mástique de Quios, não chiclete. Comece com 10 minutos, chegue a 20, máximo 30 por dia, e descanse após um dia pesado.",
+    "b3": "Gema, manteiga e fígado trazem vitaminas A e K2, que o corpo usa junto com o cálcio nos ossos.",
+    "b4": "Cartilagem, tendão e cortes com osso, como costela ou paleta de cordeiro. O que as pessoas deixam no prato é o melhor treino de maxilar.",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "NASIL *DÜZELTİLİR*",
+    "h1": "01 / *Çiğnemeyi say*",
+    "h2": "02 / *Damla sakızı*",
+    "h3": "03 / *Kemiği besle*",
+    "h4": "04 / *Kıkırdağı ye*",
+    "b1": "Her sert lokma için 25-30 çiğneme. Taraf değiştir ki tüm işi tek taraf yapmasın.",
+    "b2": "Sakız adası reçinesi, şekerli sakız değil. 10 dakikayla başla, 20'ye çık, günde 30'un altında kal ve zor bir günden sonra dinlen.",
+    "b3": "Yumurta sarısı, tereyağı ve ciğer A ve K2 vitamini verir; vücut bunları kalsiyumla birlikte kemik için kullanır.",
+    "b4": "Kıkırdak, tendon ve kemikli etler: kaburga ya da kuzu kol. İnsanların tabakta bıraktığı kısım en iyi çene antrenmanıdır.",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SO *PACKST* DU ES AN",
+    "h1": "01 / *Kau gründlich*",
+    "h2": "02 / *Mastix-Kaugummi*",
+    "h3": "03 / *Füttere den Knochen*",
+    "h4": "04 / *Iss den Knorpel*",
+    "b1": "25 bis 30 Mal kauen bei jedem festen Bissen. Wechsle die Seite, damit nicht eine alles macht.",
+    "b2": "Mastixharz aus Chios, kein Zuckerkaugummi. Start mit 10 Minuten, dann 20, maximal 30 am Tag, Pause nach einem harten Tag.",
+    "b3": "Eigelb, Butter und Leber liefern Vitamin A und K2, die der Körper zusammen mit Calcium für die Knochen nutzt.",
+    "b4": "Knorpel, Sehnen und Fleisch am Knochen wie Short Rib oder Lammschulter. Was andere auf dem Teller lassen, ist das beste Kiefertraining.",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "ajoutee": true,
+   "fond": "images/source/7702167058540203287/papier.jpg",
+   "zones": [
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      283,
+      1000,
+      125
+     ],
+     "taille": 150,
+     "espace": 0.05,
+     "lignes": 1,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      33,
+      486,
+      580,
+      67
+     ],
+     "taille": 48,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      52,
+      550,
+      575,
+      237
+     ],
+     "taille": 42,
+     "pas": 1.25,
+     "lignes": 4,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      33,
+      810,
+      580,
+      67
+     ],
+     "taille": 48,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      52,
+      874,
+      575,
+      352
+     ],
+     "taille": 42,
+     "pas": 1.25,
+     "lignes": 6,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      660,
+      470,
+      420,
+      1040
+     ],
+     "rotation": -3
+    }
+   ],
+   "en": {
+    "t": "YOUR *PLATE*",
+    "h1": "05 / *Chew real food*",
+    "b1": "Swap one soft meal a day for something you have to chew: steak, raw carrots, crusty bread.",
+    "h2": "06 / *Know your plate*",
+    "b2": "I snap my meals in the Calyra app: it estimates the calories, protein, carbs and fat from the photo.",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "A *TÁNYÉROD*",
+    "h1": "05 / *Egyél rágós ételt*",
+    "b1": "Naponta egy puha étkezést cserélj valamire, amit rágni kell: steak, nyers répa, ropogós kenyér.",
+    "h2": "06 / *Tudd, mit eszel*",
+    "b2": "Lefotózom az ételeimet a Calyra alkalmazásban: a fotóból megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "TVOJ *TANJIR*",
+    "h1": "05 / *Jedi pravu hranu*",
+    "b1": "Jedan mek obrok dnevno zameni nečim što moraš da žvaćeš: biftek, sirova šargarepa, hrskav hleb.",
+    "h2": "06 / *Znaj šta jedeš*",
+    "b2": "Slikam obroke u aplikaciji Calyra: sa fotografije procenjuje kalorije, proteine, ugljene hidrate i masti.",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "IL TUO *PIATTO*",
+    "h1": "05 / *Mastica cibo vero*",
+    "b1": "Cambia un pasto morbido al giorno con qualcosa da masticare: bistecca, carote crude, pane croccante.",
+    "h2": "06 / *Sappi cosa mangi*",
+    "b2": "Fotografo i miei pasti con l'app Calyra: dalla foto stima calorie, proteine, carboidrati e grassi.",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "SEU *PRATO*",
+    "h1": "05 / *Comida de mastigar*",
+    "b1": "Troque uma refeição mole por dia por algo que precise mastigar: bife, cenoura crua, pão casquinha.",
+    "h2": "06 / *Saiba o que come*",
+    "b2": "Fotografo minhas refeições no app Calyra: pela foto, ele estima as calorias, proteínas, carboidratos e gorduras.",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "t": "SENİN *TABAĞIN*",
+    "h1": "05 / *Gerçek yemek çiğne*",
+    "b1": "Günde bir yumuşak öğünü çiğnemen gereken bir şeyle değiştir: biftek, çiğ havuç, kıtır ekmek.",
+    "h2": "06 / *Tabağını bil*",
+    "b2": "Öğünlerimi Calyra uygulamasıyla fotoğraflıyorum: fotoğraftan kaloriyi, proteini, karbonhidratı ve yağı tahmin ediyor.",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   },
+   "de": {
+    "t": "DEIN *TELLER*",
+    "h1": "05 / *Kau echtes Essen*",
+    "b1": "Tausch eine weiche Mahlzeit am Tag gegen etwas zum Kauen: Steak, rohe Karotten, knuspriges Brot.",
+    "h2": "06 / *Kenne deinen Teller*",
+    "b2": "Ich fotografiere meine Mahlzeiten mit der Calyra-App: Sie schätzt anhand des Fotos Kalorien, Protein, Kohlenhydrate und Fett.",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER",
+    "carte": {
+     "mois": "Februar 2026",
+     "jours": [
+      "MO",
+      "DI",
+      "MI",
+      "DO",
+      "FR",
+      "SA",
+      "SO"
+     ],
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate",
+     "micronutriments": "Mikronährstoffe",
+     "voir_tout": "Alle",
+     "calcium": "Calcium"
+    }
+   }
+  },
+  {
+   "image": "images/source/7702167058540203287/5.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      150,
+      463,
+      780,
+      108
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      120,
+      623,
+      840,
+      108
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      155,
+      781,
+      770,
+      108
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      175,
+      940,
+      730,
+      108
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      140,
+      1173,
+      790,
+      56
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      445,
+      1243,
+      175,
+      56
+     ]
+    },
+    {
+     "id": "e8",
+     "type": "efface",
+     "box": [
+      395,
+      1420,
+      310,
+      58
+     ]
+    },
+    {
+     "id": "e9",
+     "type": "efface",
+     "box": [
+      130,
+      1516,
+      820,
+      70
+     ]
+    },
+    {
+     "id": "e10",
+     "type": "efface",
+     "box": [
+      435,
+      1612,
+      215,
+      58
+     ]
+    },
+    {
+     "id": "e11",
+     "type": "efface",
+     "box": [
+      376,
+      1710,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      470,
+      1000,
+      640
+     ],
+     "taille": 136,
+     "espace": 0.01,
+     "pas": 1.17,
+     "lignes": 4,
+     "valign": "haut"
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      80,
+      1178,
+      920,
+      140
+     ],
+     "taille": 40,
+     "espace": 0.08,
+     "pas": 1.75,
+     "lignes": 2,
+     "couleur": "rouge",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "fo",
+     "type": "sous",
+     "box": [
+      100,
+      1475,
+      880,
+      200
+     ],
+     "taille": 56,
+     "espace": 0.07,
+     "pas": 1.7,
+     "lignes": 2,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "YOUR GRANDFATHER\nDIDN'T HAVE BETTER\nGENES. HE HAD\nTOUGHER DINNERS",
+    "r": "(SAVE THIS FOR\nYOUR NEXT MEAL)",
+    "fo": "FOLLOW\n*FOR MORE*",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "A NAGYAPÁDNAK\nNEM VOLTAK JOBB\nGÉNJEI. KEMÉNYEBB\nVOLT A VACSORÁJA",
+    "r": "(MENTSD EL\nA KÖVETKEZŐ ÉTKEZÉSRE)",
+    "fo": "KÖVESS\n*TÖBBÉRT*",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "TVOJ DEDA NIJE\nIMAO BOLJE GENE.\nIMAO JE TVRĐE\nVEČERE",
+    "r": "(SAČUVAJ OVO\nZA SLEDEĆI OBROK)",
+    "fo": "ZAPRATI\n*ZA JOŠ*",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "TUO NONNO NON\nAVEVA GENI MIGLIORI.\nAVEVA CENE\nPIÙ DURE",
+    "r": "(SALVALO PER\nIL PROSSIMO PASTO)",
+    "fo": "SEGUI\n*PER ALTRO*",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "SEU AVÔ NÃO TINHA\nGENES MELHORES.\nTINHA JANTARES\nMAIS DUROS",
+    "r": "(SALVE PARA\nA PRÓXIMA REFEIÇÃO)",
+    "fo": "SIGA\n*PARA MAIS*",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "DEDENİN DAHA İYİ\nGENLERİ YOKTU.\nDAHA SERT\nYEMEKLERİ VARDI",
+    "r": "(BİR SONRAKİ ÖĞÜN\nİÇİN KAYDET)",
+    "fo": "DAHA FAZLASI İÇİN\n*TAKİP ET*",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "DEIN OPA HATTE\nKEINE BESSEREN GENE.\nER HATTE HÄRTERES\nABENDESSEN",
+    "r": "(SPEICHERN FÜR\nDIE NÄCHSTE MAHLZEIT)",
+    "fo": "FOLG MIR\n*FÜR MEHR*",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  }
+ ]
+}

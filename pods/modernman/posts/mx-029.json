@@ -1,0 +1,1632 @@
+{
+ "id": "mx-029",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@the.modern.man/photo/7706266165554859286",
+  "vues": 12800,
+  "publie_le": "2026-11-09",
+  "accroche": "HOW TO SMELL GOOD ENOUGH FOR COMPLIMENTS (Where you spray matters more than what you spray)"
+ },
+ "papier": "images/source/7706266165554859286/papier.jpg",
+ "titre": {
+  "en": "How to smell good enough for compliments",
+  "hu": "Így lesz olyan jó illatod, hogy megdicsérjenek",
+  "sr": "Kako da mirišeš tako dobro za komplimente",
+  "it": "Come profumare bene e ricevere complimenti",
+  "pt-BR": "Como cheirar tão bem que ganha elogios",
+  "tr": "İltifat alacak kadar güzel kokmanın yolu",
+  "de": "So riechst du gut genug für Komplimente"
+ },
+ "legendes": {
+  "en": "Skin first, bottle second 🗿 #fragrance #mensgrooming #glowup #selfimprovement",
+  "hu": "Előbb a bőr, aztán az üveg 🗿 #parfum #ferfiapolas #glowup #onfejlesztes",
+  "sr": "Prvo koža, pa bočica 🗿 #parfem #muskanega #glowup #samorazvoj",
+  "it": "Prima la pelle, poi la boccetta 🗿 #profumo #curauomo #glowup #crescitapersonale",
+  "pt-BR": "Primeiro a pele, depois o frasco 🗿 #perfume #cuidadosmasculinos #glowup #autocuidado",
+  "tr": "Önce cilt, sonra şişe 🗿 #parfüm #erkekbakımı #glowup #kişiselgelişim",
+  "de": "Erst die Haut, dann der Flakon 🗿 #duft #maennerpflege #glowup #selbstverbesserung"
+ },
+ "musique": {
+  "titre": "som original",
+  "url": "https://www.tiktok.com/music/som-original-7634298962501700370"
+ },
+ "notes": "Son post du 09/11 (12,8 k vues), 5 slides : couverture, BEFORE | AFTER, WHAT ACTUALLY FADES IT?, HOW TO FIX IT (4 points), fin. Le point Calyra est AJOUTÉ en 5e, sur son papier recomposé, dans le gabarit de sa slide 4 (05 et 06, la vraie capture, SANS logo). Ses marques (Heinz, Lattafa Khamrah) et son prix retirés du texte, effacées ou floutées sur les produits ; son @ de couverture effacé.",
+ "images": {
+  "images/source/7706266165554859286/1.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7706266165554859286",
+   "slide": 1
+  },
+  "images/source/7706266165554859286/2.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7706266165554859286",
+   "slide": 2
+  },
+  "images/source/7706266165554859286/3.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7706266165554859286",
+   "slide": 3
+  },
+  "images/source/7706266165554859286/4.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7706266165554859286",
+   "slide": 4
+  },
+  "images/source/7706266165554859286/5.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7706266165554859286",
+   "slide": 5
+  },
+  "images/source/7706266165554859286/papier.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7706266165554859286",
+   "slides": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7706266165554859286/1.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      150,
+      260,
+      780,
+      118
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      60,
+      436,
+      960,
+      118
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      160,
+      612,
+      760,
+      118
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      160,
+      775,
+      760,
+      60
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      150,
+      832,
+      780,
+      60
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      0,
+      1350,
+      375,
+      42
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      266,
+      1000,
+      540
+     ],
+     "taille": 150,
+     "espace": 0.05,
+     "pas": 1.173,
+     "lignes": 3,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      60,
+      782,
+      960,
+      124
+     ],
+     "taille": 47,
+     "espace": 0.06,
+     "pas": 1.21,
+     "lignes": 2,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "HOW TO *SMELL*\n*GOOD* ENOUGH FOR\nCOMPLIMENTS",
+    "s": "(where you put it matters\nmore than what you buy)",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍGY LESZ OLYAN\n*JÓ ILLATOD*, HOGY\nMEGDICSÉRJENEK",
+    "s": "(az számít, hová fújod,\nnem az, mit veszel)",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO DA *MIRIŠEŠ*\n*TAKO DOBRO*\nZA KOMPLIMENTE",
+    "s": "(važnije je gde staviš\nnego šta kupiš)",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME *PROFUMARE*\n*BENE* E RICEVERE\nCOMPLIMENTI",
+    "s": "(conta dove lo metti\npiù di cosa compri)",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO *CHEIRAR*\n*TÃO BEM* QUE\nGANHA ELOGIOS",
+    "s": "(onde você passa importa\nmais do que o que compra)",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "İLTİFAT ALACAK\nKADAR *GÜZEL*\n*KOKMANIN* YOLU",
+    "s": "(nereye sıktığın, ne aldığından\ndaha önemli)",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SO *RIECHST* DU\n*GUT* GENUG FÜR\nKOMPLIMENTE",
+    "s": "(wohin du sprühst, zählt\nmehr als was du kaufst)",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7706266165554859286/2.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      40,
+      390,
+      470,
+      142
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      575,
+      390,
+      390,
+      142
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      290,
+      1530,
+      360,
+      56
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      376,
+      1710,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "w",
+     "type": "titre",
+     "box": [
+      20,
+      396,
+      490,
+      140
+     ],
+     "taille": 186,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "droite",
+     "couleur": "rouge"
+    },
+    {
+     "id": "r",
+     "type": "titre",
+     "box": [
+      574,
+      396,
+      478,
+      140
+     ],
+     "taille": 186,
+     "espace": 0.01,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      60,
+      1538,
+      600,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.025,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "droite",
+     "couleur": "grisfonce"
+    }
+   ],
+   "en": {
+    "w": "BEFORE",
+    "r": "AFTER",
+    "f": "SLIDE TO SEE WHY",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "w": "ELŐTTE",
+    "r": "UTÁNA",
+    "f": "LAPOZZ, MUTATOM, MIÉRT",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "w": "PRE",
+    "r": "POSLE",
+    "f": "PREVUCI DA VIDIŠ ZAŠTO",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "w": "PRIMA",
+    "r": "DOPO",
+    "f": "SCORRI PER IL PERCHÉ",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "w": "ANTES",
+    "r": "DEPOIS",
+    "f": "DESLIZE PARA VER POR QUÊ",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "w": "ÖNCE",
+    "r": "SONRA",
+    "f": "NEDENİ İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "w": "VORHER",
+    "r": "NACHHER",
+    "f": "WISCH WEITER ZUM WARUM",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7706266165554859286/3.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      150,
+      276,
+      780,
+      108
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      300,
+      434,
+      480,
+      108
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      70,
+      1048,
+      940,
+      306
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      70,
+      1408,
+      940,
+      186
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      95,
+      1618,
+      715,
+      62
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      376,
+      1710,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      283,
+      1000,
+      300
+     ],
+     "taille": 137,
+     "espace": 0.05,
+     "pas": 1.16,
+     "lignes": 2,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "p",
+     "type": "sous",
+     "box": [
+      50,
+      1056,
+      980,
+      310
+     ],
+     "taille": 50,
+     "espace": 0.06,
+     "pas": 1.2,
+     "lignes": 5,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "q",
+     "type": "sous",
+     "box": [
+      50,
+      1416,
+      980,
+      190
+     ],
+     "taille": 50,
+     "espace": 0.06,
+     "pas": 1.2,
+     "lignes": 3,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": true,
+     "accent2": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      110,
+      1626,
+      692,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.025,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "encre"
+    }
+   ],
+   "en": {
+    "t": "WHY YOUR SCENT\n*FADES* SO FAST",
+    "p": "On dry skin, fragrance is gone within hours. Meanwhile *skin bacteria* turn *apocrine sweat* into sour compounds stronger than any cologne.",
+    "q": "Start with the base: ~moisturised skin~ keeps fragrance on for *hours longer*.",
+    "f": "SLIDE TO SEE HOW TO FIX IT",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "MIÉRT ILLAN EL\n*ILYEN GYORSAN*?",
+    "p": "Száraz bőrön az illat órák alatt eltűnik. Közben a *bőrbaktériumok* az *apokrin verítéket* savanyú vegyületekké bontják, amelyek minden kölnit legyőznek.",
+    "q": "Kezdd az alappal: a ~hidratált bőr~ *órákkal tovább* tartja az illatot.",
+    "f": "LAPOZZ A MEGOLDÁSÉRT",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "ZAŠTO MIRIS\n*TAKO BRZO* NESTANE",
+    "p": "Na suvoj koži parfem nestane za nekoliko sati. U međuvremenu *bakterije na koži* pretvaraju *apokrini znoj* u kisela jedinjenja jača od bilo kog parfema.",
+    "q": "Kreni od osnove: ~hidrirana koža~ drži miris *satima duže*.",
+    "f": "PREVUCI DA VIDIŠ REŠENJE",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "PERCHÉ IL PROFUMO\n*SVANISCE* SUBITO",
+    "p": "Sulla pelle secca il profumo sparisce in poche ore. Intanto i *batteri della pelle* trasformano il *sudore apocrino* in composti acidi più forti di qualsiasi colonia.",
+    "q": "Parti dalla base: la ~pelle idratata~ tiene il profumo *ore in più*.",
+    "f": "SCORRI PER LA SOLUZIONE",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "POR QUE O PERFUME\n*SOME* TÃO RÁPIDO",
+    "p": "Na pele seca, o perfume some em horas. Enquanto isso, *bactérias da pele* transformam o *suor apócrino* em compostos azedos mais fortes que qualquer colônia.",
+    "q": "Comece pela base: ~pele hidratada~ segura o perfume por *horas a mais*.",
+    "f": "DESLIZE PARA A SOLUÇÃO",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "KOKUN NEDEN\n*ÇABUK* GEÇİYOR",
+    "p": "Kuru ciltte parfüm birkaç saatte kaybolur. Bu arada *cilt bakterileri* *apokrin teri* her kolonyadan güçlü ekşi bileşiklere çevirir.",
+    "q": "Temelden başla: ~nemli cilt~ kokuyu *saatlerce daha* tutar.",
+    "f": "ÇÖZÜM İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "WARUM DEIN DUFT\n*SO SCHNELL* WEG IST",
+    "p": "Auf trockener Haut ist der Duft in wenigen Stunden weg. Gleichzeitig machen *Hautbakterien* aus *apokrinem Schweiß* saure Stoffe, die jedes Parfum schlagen.",
+    "q": "Fang bei der Basis an: ~gepflegte Haut~ hält den Duft *Stunden länger*.",
+    "f": "WISCH WEITER ZUR LÖSUNG",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7706266165554859286/4.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      180,
+      273,
+      720,
+      108
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      38,
+      467,
+      740,
+      290
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      38,
+      785,
+      740,
+      245
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      38,
+      1104,
+      740,
+      245
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      38,
+      1423,
+      740,
+      245
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      376,
+      1710,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      280,
+      1000,
+      110
+     ],
+     "taille": 137,
+     "espace": 0.05,
+     "lignes": 1,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "fl1",
+     "type": "flou",
+     "box": [
+      840,
+      1198,
+      96,
+      80
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      822,
+      1462,
+      56,
+      62
+     ],
+     "teinte": "clair"
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      832,
+      1540,
+      42,
+      20
+     ],
+     "teinte": "clair"
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      49,
+      485,
+      700,
+      68
+     ],
+     "taille": 49,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      50,
+      554,
+      720,
+      248
+     ],
+     "taille": 44,
+     "pas": 1.25,
+     "lignes": 4,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      49,
+      803,
+      700,
+      68
+     ],
+     "taille": 49,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      50,
+      873,
+      720,
+      187
+     ],
+     "taille": 44,
+     "pas": 1.25,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h3",
+     "type": "sous",
+     "box": [
+      49,
+      1122,
+      700,
+      68
+     ],
+     "taille": 49,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b3",
+     "type": "corps",
+     "box": [
+      50,
+      1192,
+      720,
+      187
+     ],
+     "taille": 44,
+     "pas": 1.25,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h4",
+     "type": "sous",
+     "box": [
+      49,
+      1441,
+      700,
+      68
+     ],
+     "taille": 49,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b4",
+     "type": "corps",
+     "box": [
+      50,
+      1511,
+      720,
+      187
+     ],
+     "taille": 44,
+     "pas": 1.25,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    }
+   ],
+   "en": {
+    "t": "HOW TO *FIX* IT",
+    "h1": "01 / *Spray early*",
+    "h2": "02 / *Mist your hairbrush*",
+    "h3": "03 / *Vinegar in the wash*",
+    "h4": "04 / *Warm scents*",
+    "b1": "Top notes burn off in about 15 minutes. Spray 30 minutes before you go out, so people smell the heart, not the alcohol.",
+    "b2": "Spray the bristles from 20 cm and brush through. Hair is porous and carries scent for hours.",
+    "b3": "Gym tees trap odour bacteria that detergent misses. Add 100 ml of white vinegar to a 40°C wash.",
+    "b4": "Vanilla, amber and spice read as warm and get the most compliments. It doesn't take an expensive bottle.",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍGY *JAVÍTSD*",
+    "h1": "01 / *Fújd korán*",
+    "h2": "02 / *Fújd a hajkefére*",
+    "h3": "03 / *Ecet a mosásba*",
+    "h4": "04 / *Meleg illatok*",
+    "b1": "A fejjegyek kb. 15 perc alatt elillannak. Fújd 30 perccel indulás előtt, így a szívjegyet érzik, nem az alkoholt.",
+    "b2": "Fújd a sörtékre 20 cm-ről, és fésüld át a hajad. A haj porózus, órákig hordja az illatot.",
+    "b3": "Az edzőpólóban bent maradnak a szagbaktériumok. Tégy 100 ml fehér ecetet a 40 fokos mosásba.",
+    "b4": "A vanília, a borostyán és a fűszer melegnek hat, és ezek kapják a legtöbb dicséretet. Nem kell hozzá drága üveg.",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO DA *POPRAVIŠ*",
+    "h1": "01 / *Prskaj ranije*",
+    "h2": "02 / *Poprskaj četku*",
+    "h3": "03 / *Sirće u pranje*",
+    "h4": "04 / *Topli mirisi*",
+    "b1": "Gornje note ispare za oko 15 minuta. Poprskaj se 30 minuta pre izlaska, da ljudi osete srce, a ne alkohol.",
+    "b2": "Poprskaj vlakna sa 20 cm i počešljaj se. Kosa je porozna i satima nosi miris.",
+    "b3": "Majice za teretanu zadržavaju bakterije koje deterdžent ne skine. Dodaj 100 ml belog sirćeta u pranje na 40°C.",
+    "b4": "Vanila, ambra i začini deluju toplo i dobijaju najviše komplimenata. Ne treba ti skupa bočica.",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME *SISTEMARLO*",
+    "h1": "01 / *Spruzza presto*",
+    "h2": "02 / *Profuma la spazzola*",
+    "h3": "03 / *Aceto in lavatrice*",
+    "h4": "04 / *Note calde*",
+    "b1": "Le note di testa svaniscono in circa 15 minuti. Spruzza 30 minuti prima di uscire, così sentono il cuore, non l'alcol.",
+    "b2": "Spruzza le setole da 20 cm e pettinati. I capelli sono porosi e portano il profumo per ore.",
+    "b3": "Le magliette della palestra trattengono batteri. Aggiungi 100 ml di aceto bianco a un lavaggio a 40°C.",
+    "b4": "Vaniglia, ambra e spezie sembrano calde e ricevono più complimenti. Non serve una boccetta costosa.",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO *RESOLVER*",
+    "h1": "01 / *Borrife cedo*",
+    "h2": "02 / *Perfume na escova*",
+    "h3": "03 / *Vinagre na lavagem*",
+    "h4": "04 / *Notas quentes*",
+    "b1": "As notas de saída somem em uns 15 minutos. Borrife 30 minutos antes de sair, para sentirem o coração, não o álcool.",
+    "b2": "Borrife as cerdas a 20 cm e escove o cabelo. O cabelo é poroso e carrega o perfume por horas.",
+    "b3": "Camisetas de academia prendem bactérias de odor. Coloque 100 ml de vinagre branco na lavagem a 40°C.",
+    "b4": "Baunilha, âmbar e especiarias parecem quentes e ganham mais elogios. Não precisa de um frasco caro.",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "NASIL *DÜZELTİLİR*",
+    "h1": "01 / *Erken sık*",
+    "h2": "02 / *Fırçaya sık*",
+    "h3": "03 / *Yıkamaya sirke*",
+    "h4": "04 / *Sıcak notalar*",
+    "b1": "Üst notalar yaklaşık 15 dakikada uçar. Çıkmadan 30 dakika önce sık, insanlar alkolü değil kalbi koklasın.",
+    "b2": "Fırçanın kıllarına 20 cm'den sık ve saçını tara. Saç gözeneklidir, kokuyu saatlerce taşır.",
+    "b3": "Spor tişörtleri deterjanın almadığı bakterileri tutar. 40°C yıkamaya 100 ml beyaz sirke ekle.",
+    "b4": "Vanilya, amber ve baharat sıcak hissettirir ve en çok iltifatı alır. Pahalı bir şişe gerekmez.",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SO *PACKST* DU ES AN",
+    "h1": "01 / *Früh sprühen*",
+    "h2": "02 / *Die Haarbürste*",
+    "h3": "03 / *Essig in die Wäsche*",
+    "h4": "04 / *Warme Düfte*",
+    "b1": "Kopfnoten verfliegen in etwa 15 Minuten. Sprüh 30 Minuten vor dem Losgehen, dann riechen andere das Herz, nicht den Alkohol.",
+    "b2": "Sprüh die Borsten aus 20 cm an und bürste durch. Haar ist porös und trägt den Duft stundenlang.",
+    "b3": "Sportshirts halten Bakterien, die das Waschmittel nicht löst. Gib 100 ml weißen Essig in eine 40-Grad-Wäsche.",
+    "b4": "Vanille, Amber und Gewürze wirken warm und ernten die meisten Komplimente. Teuer muss es nicht sein.",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "ajoutee": true,
+   "fond": "images/source/7706266165554859286/papier.jpg",
+   "zones": [
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      280,
+      1000,
+      110
+     ],
+     "taille": 137,
+     "espace": 0.05,
+     "lignes": 1,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      49,
+      485,
+      580,
+      68
+     ],
+     "taille": 49,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      50,
+      554,
+      575,
+      248
+     ],
+     "taille": 44,
+     "pas": 1.25,
+     "lignes": 4,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      49,
+      803,
+      580,
+      68
+     ],
+     "taille": 49,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      50,
+      873,
+      575,
+      369
+     ],
+     "taille": 44,
+     "pas": 1.25,
+     "lignes": 6,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      660,
+      470,
+      420,
+      1040
+     ],
+     "rotation": -3
+    }
+   ],
+   "en": {
+    "t": "YOUR *PLATE*",
+    "h1": "05 / *Watch the garlic*",
+    "b1": "Garlic, onion and alcohol come back out through your sweat for hours after a meal.",
+    "h2": "06 / *Know your plate*",
+    "b2": "I snap my meals in the Calyra app: it estimates the calories, protein, carbs and fat from the photo.",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "A *TÁNYÉROD*",
+    "h1": "05 / *A fokhagyma*",
+    "b1": "A fokhagyma, a hagyma és az alkohol étkezés után órákig a verítékeddel jön ki.",
+    "h2": "06 / *Tudd, mit eszel*",
+    "b2": "Lefotózom az ételeimet a Calyra alkalmazásban: a fotóból megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "TVOJ *TANJIR*",
+    "h1": "05 / *Pazi na beli luk*",
+    "b1": "Beli luk, crni luk i alkohol satima posle obroka izlaze kroz tvoj znoj.",
+    "h2": "06 / *Znaj šta jedeš*",
+    "b2": "Slikam obroke u aplikaciji Calyra: sa fotografije procenjuje kalorije, proteine, ugljene hidrate i masti.",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "IL TUO *PIATTO*",
+    "h1": "05 / *Occhio all'aglio*",
+    "b1": "Aglio, cipolla e alcol tornano fuori dal sudore per ore dopo un pasto.",
+    "h2": "06 / *Sappi cosa mangi*",
+    "b2": "Fotografo i miei pasti con l'app Calyra: dalla foto stima calorie, proteine, carboidrati e grassi.",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "SEU *PRATO*",
+    "h1": "05 / *Cuidado com o alho*",
+    "b1": "Alho, cebola e álcool voltam pelo suor por horas depois da refeição.",
+    "h2": "06 / *Saiba o que come*",
+    "b2": "Fotografo minhas refeições no app Calyra: pela foto, ele estima as calorias, proteínas, carboidratos e gorduras.",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "t": "SENİN *TABAĞIN*",
+    "h1": "05 / *Sarımsağa dikkat*",
+    "b1": "Sarımsak, soğan ve alkol yemekten sonra saatlerce terinle dışarı çıkar.",
+    "h2": "06 / *Tabağını bil*",
+    "b2": "Öğünlerimi Calyra uygulamasıyla fotoğraflıyorum: fotoğraftan kaloriyi, proteini, karbonhidratı ve yağı tahmin ediyor.",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   },
+   "de": {
+    "t": "DEIN *TELLER*",
+    "h1": "05 / *Vorsicht, Knoblauch*",
+    "b1": "Knoblauch, Zwiebeln und Alkohol kommen nach dem Essen noch stundenlang über den Schweiß heraus.",
+    "h2": "06 / *Kenne deinen Teller*",
+    "b2": "Ich fotografiere meine Mahlzeiten mit der Calyra-App: Sie schätzt anhand des Fotos Kalorien, Protein, Kohlenhydrate und Fett.",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER",
+    "carte": {
+     "mois": "Februar 2026",
+     "jours": [
+      "MO",
+      "DI",
+      "MI",
+      "DO",
+      "FR",
+      "SA",
+      "SO"
+     ],
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate",
+     "micronutriments": "Mikronährstoffe",
+     "voir_tout": "Alle",
+     "calcium": "Calcium"
+    }
+   }
+  },
+  {
+   "image": "images/source/7706266165554859286/5.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      300,
+      613,
+      470,
+      108
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      200,
+      772,
+      680,
+      108
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      150,
+      931,
+      770,
+      108
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      225,
+      1173,
+      620,
+      56
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      360,
+      1243,
+      345,
+      56
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      395,
+      1420,
+      310,
+      58
+     ]
+    },
+    {
+     "id": "e8",
+     "type": "efface",
+     "box": [
+      130,
+      1516,
+      820,
+      70
+     ]
+    },
+    {
+     "id": "e9",
+     "type": "efface",
+     "box": [
+      435,
+      1612,
+      215,
+      58
+     ]
+    },
+    {
+     "id": "e10",
+     "type": "efface",
+     "box": [
+      376,
+      1710,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      620,
+      1000,
+      480
+     ],
+     "taille": 136,
+     "espace": 0.01,
+     "pas": 1.17,
+     "lignes": 3,
+     "valign": "haut"
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      80,
+      1178,
+      920,
+      140
+     ],
+     "taille": 40,
+     "espace": 0.08,
+     "pas": 1.75,
+     "lignes": 2,
+     "couleur": "rouge",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "fo",
+     "type": "sous",
+     "box": [
+      100,
+      1475,
+      880,
+      200
+     ],
+     "taille": 56,
+     "espace": 0.07,
+     "pas": 1.7,
+     "lignes": 2,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "THE SKIN\nCOUNTS MORE\nTHAN THE BOTTLE",
+    "r": "(TELL US YOUR\nGO-TO SCENT)",
+    "fo": "FOLLOW\n*FOR MORE*",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "A BŐR TÖBBET\nSZÁMÍT, MINT\nAZ ÜVEG",
+    "r": "(ÍRD MEG A\nKEDVENC ILLATOD)",
+    "fo": "KÖVESS\n*TÖBBÉRT*",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KOŽA JE\nVAŽNIJA\nOD BOČICE",
+    "r": "(NAPIŠI SVOJ\nOMILJENI MIRIS)",
+    "fo": "ZAPRATI\n*ZA JOŠ*",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "LA PELLE\nCONTA PIÙ\nDELLA BOCCETTA",
+    "r": "(SCRIVI IL TUO\nPROFUMO PREFERITO)",
+    "fo": "SEGUI\n*PER ALTRO*",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "A PELE\nIMPORTA MAIS\nQUE O FRASCO",
+    "r": "(CONTA AQUI SEU\nPERFUME FAVORITO)",
+    "fo": "SIGA\n*PARA MAIS*",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "CİLT\nŞİŞEDEN DAHA\nÖNEMLİ",
+    "r": "(EN SEVDİĞİN\nKOKUYU YAZ)",
+    "fo": "DAHA FAZLASI İÇİN\n*TAKİP ET*",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "DIE HAUT\nZÄHLT MEHR\nALS DER FLAKON",
+    "r": "(SCHREIB UNS DEINEN\nLIEBLINGSDUFT)",
+    "fo": "FOLG MIR\n*FÜR MEHR*",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  }
+ ]
+}

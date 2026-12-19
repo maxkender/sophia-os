@@ -1,0 +1,1608 @@
+{
+ "id": "mx-027",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@the.modern.man/photo/7704036888335650070",
+  "vues": 17100,
+  "publie_le": "2026-11-03",
+  "accroche": "HOW TO LOOK BETTER IN 5 MINUTES (Most men skip the part that matters)"
+ },
+ "papier": "images/source/7704036888335650070/papier.jpg",
+ "titre": {
+  "en": "How to look better in 5 minutes",
+  "hu": "Így nézel ki jobban 5 perc alatt",
+  "sr": "Kako da izgledaš bolje za 5 minuta",
+  "it": "Come sembrare più in forma in 5 minuti",
+  "pt-BR": "Como ficar mais bonito em 5 minutos",
+  "tr": "5 dakikada nasıl daha iyi görünürsün",
+  "de": "So siehst du in 5 Minuten besser aus"
+ },
+ "legendes": {
+  "en": "Edges first 🗿 #glowup #mensgrooming #morningroutine #selfimprovement",
+  "hu": "Először a szélek 🗿 #glowup #ferfiapolas #reggelirutin #onfejlesztes",
+  "sr": "Prvo ivice 🗿 #glowup #muskanega #jutarnjarutina #samorazvoj",
+  "it": "Prima i bordi 🗿 #glowup #curauomo #routinemattutina #crescitapersonale",
+  "pt-BR": "Primeiro as bordas 🗿 #glowup #cuidadosmasculinos #rotinamatinal #autocuidado",
+  "tr": "Önce kenarlar 🗿 #glowup #erkekbakımı #sabahrutini #kişiselgelişim",
+  "de": "Erst die Ränder 🗿 #glowup #maennerpflege #morgenroutine #selbstverbesserung"
+ },
+ "musique": {
+  "titre": "son original",
+  "url": "https://www.tiktok.com/music/son-original-7695102454219672353"
+ },
+ "notes": "Son post du 03/11 (17,1 k vues), 5 slides : couverture, BEFORE | AFTER, FACES GET READ OUTSIDE-IN, HOW TO FIX IT (4 points), fin. Le point Calyra est AJOUTÉ en 5e, sur son papier recomposé, dans le gabarit de sa slide 4 (05 et 06, la vraie capture, SANS logo). Ses marques (La Roche-Posay, Tweezerman, Hanz de Fuko) retirées du texte et effacées des produits ; son @ de couverture effacé.",
+ "images": {
+  "images/source/7704036888335650070/1.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7704036888335650070",
+   "slide": 1
+  },
+  "images/source/7704036888335650070/2.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7704036888335650070",
+   "slide": 2
+  },
+  "images/source/7704036888335650070/3.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7704036888335650070",
+   "slide": 3
+  },
+  "images/source/7704036888335650070/4.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7704036888335650070",
+   "slide": 4
+  },
+  "images/source/7704036888335650070/5.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7704036888335650070",
+   "slide": 5
+  },
+  "images/source/7704036888335650070/papier.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7704036888335650070",
+   "slides": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7704036888335650070/1.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      170,
+      240,
+      740,
+      124
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      330,
+      425,
+      420,
+      120
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      170,
+      606,
+      740,
+      124
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      190,
+      755,
+      700,
+      60
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      330,
+      814,
+      420,
+      58
+     ]
+    },
+    {
+     "id": "e_at",
+     "type": "efface",
+     "box": [
+      645,
+      1776,
+      330,
+      38
+     ],
+     "efface": [
+      0,
+      40
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      246,
+      1000,
+      560
+     ],
+     "taille": 157,
+     "espace": 0.05,
+     "pas": 1.166,
+     "lignes": 3,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      60,
+      761,
+      960,
+      124
+     ],
+     "taille": 47,
+     "espace": 0.06,
+     "pas": 1.255,
+     "lignes": 2,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "HOW TO LOOK\nBETTER\nIN *5 MINUTES*",
+    "s": "(the part most men skip\nmatters most)",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍGY NÉZEL KI\nJOBBAN\n*5 PERC ALATT*",
+    "s": "(amit a legtöbb férfi kihagy,\naz számít a legjobban)",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO DA IZGLEDAŠ\nBOLJE\nZA *5 MINUTA*",
+    "s": "(deo koji većina muškaraca\npreskoči je najvažniji)",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME SEMBRARE\nPIÙ IN FORMA\nIN *5 MINUTI*",
+    "s": "(la parte che quasi tutti saltano\nè quella che conta)",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO FICAR\nMAIS BONITO\nEM *5 MINUTOS*",
+    "s": "(a parte que quase todo homem\npula é a que importa)",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "5 DAKİKADA\nNASIL DAHA İYİ\n*GÖRÜNÜRSÜN*",
+    "s": "(çoğu erkeğin atladığı kısım\nen önemlisi)",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SO SIEHST DU\nIN *5 MINUTEN*\nBESSER AUS",
+    "s": "(der Teil, den die meisten\nauslassen, zählt am meisten)",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7704036888335650070/2.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      40,
+      390,
+      470,
+      142
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      575,
+      390,
+      390,
+      142
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      290,
+      1530,
+      360,
+      56
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      376,
+      1710,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "w",
+     "type": "titre",
+     "box": [
+      20,
+      396,
+      490,
+      140
+     ],
+     "taille": 186,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "droite",
+     "couleur": "rouge"
+    },
+    {
+     "id": "r",
+     "type": "titre",
+     "box": [
+      574,
+      396,
+      478,
+      140
+     ],
+     "taille": 186,
+     "espace": 0.01,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      60,
+      1538,
+      600,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.025,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "droite",
+     "couleur": "grisfonce"
+    }
+   ],
+   "en": {
+    "w": "BEFORE",
+    "r": "AFTER",
+    "f": "SLIDE TO SEE HOW",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "w": "ELŐTTE",
+    "r": "UTÁNA",
+    "f": "LAPOZZ, ÉS MEGMUTATOM",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "w": "PRE",
+    "r": "POSLE",
+    "f": "PREVUCI DA VIDIŠ KAKO",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "w": "PRIMA",
+    "r": "DOPO",
+    "f": "SCORRI PER IL COME",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "w": "ANTES",
+    "r": "DEPOIS",
+    "f": "DESLIZE PARA VER COMO",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "w": "ÖNCE",
+    "r": "SONRA",
+    "f": "NASIL OLDUĞUNU GÖR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "w": "VORHER",
+    "r": "NACHHER",
+    "f": "WISCH WEITER ZUM WIE",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7704036888335650070/3.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      150,
+      276,
+      780,
+      108
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      250,
+      435,
+      580,
+      108
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      60,
+      1056,
+      970,
+      546
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      95,
+      1626,
+      715,
+      62
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      376,
+      1710,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      283,
+      1000,
+      300
+     ],
+     "taille": 137,
+     "espace": 0.05,
+     "pas": 1.16,
+     "lignes": 2,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "p",
+     "type": "sous",
+     "box": [
+      40,
+      1064,
+      1000,
+      560
+     ],
+     "taille": 50,
+     "espace": 0.06,
+     "pas": 1.2,
+     "lignes": 9,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": true,
+     "accent2": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      110,
+      1634,
+      692,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.025,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "encre"
+    }
+   ],
+   "en": {
+    "t": "WE *READ* FACES\nFROM THE EDGES",
+    "p": "People read a face from the edges in: hairline, brows, then skin. Stray *brow hairs* blur the frame around your eyes, and oily *sebum* scatters light so skin looks dull. A cold rinse tightens ~blood vessels~, so less fluid sits under the *eyes*.",
+    "f": "SLIDE FOR THE 5-MINUTE FIX",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "AZ ARCOT *KÍVÜLRŐL*\nBEFELÉ OLVASSUK",
+    "p": "Az arcot a szélei felől olvassuk: hajvonal, szemöldök, aztán a bőr. A kósza *szemöldökszálak* elmossák a szemed keretét, a *faggyú* szórja a fényt, így a bőr fakó. A hideg öblítés összehúzza az ~ereket~, kevesebb folyadék marad a *szemed* alatt.",
+    "f": "LAPOZZ A MEGOLDÁSÉRT",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "LICE SE *ČITA*\nOD IVICA",
+    "p": "Lice se čita od ivica ka sredini: linija kose, obrve, pa koža. Raštrkane *dlačice obrva* mute okvir oko očiju, a masni *sebum* rasipa svetlost pa koža deluje umorno. Hladno ispiranje skuplja ~krvne sudove~, pa se manje tečnosti zadržava ispod *očiju*.",
+    "f": "PREVUCI ZA REŠENJE",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "IL VISO SI *LEGGE*\nDAI BORDI",
+    "p": "Un viso si legge dai bordi: attaccatura, sopracciglia, poi la pelle. I *peli ribelli* delle sopracciglia sfocano la cornice degli occhi, e il *sebo* sparge la luce: la pelle sembra spenta. Un risciacquo freddo restringe i ~vasi~, così meno liquido resta sotto gli *occhi*.",
+    "f": "SCORRI PER LA SOLUZIONE",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "O ROSTO É *LIDO*\nPELAS BORDAS",
+    "p": "Um rosto é lido de fora para dentro: cabelo, sobrancelhas, depois a pele. *Pelos soltos* na sobrancelha borram a moldura dos olhos, e a *oleosidade* espalha a luz, deixando a pele cansada. Um enxágue frio contrai os ~vasos~, e menos líquido fica embaixo dos *olhos*.",
+    "f": "DESLIZE PARA A SOLUÇÃO",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "YÜZ *KENARLARDAN*\nOKUNUR",
+    "p": "Yüz kenarlardan içe doğru okunur: saç çizgisi, kaşlar, sonra cilt. Dağınık *kaş telleri* göz çerçeveni bulanıklaştırır, yağlı *sebum* ışığı dağıtır ve cilt yorgun görünür. Soğuk su ~damarları~ daraltır, *gözlerinin* altında daha az sıvı kalır.",
+    "f": "ÇÖZÜM İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "GESICHTER LIEST MAN\nVON DEN *RÄNDERN*",
+    "p": "Ein Gesicht liest man von außen nach innen: Haaransatz, Brauen, dann die Haut. Lose *Brauenhaare* verwischen den Rahmen um die Augen, und öliger *Talg* streut das Licht, die Haut wirkt müde. Kaltes Abspülen zieht die ~Blutgefäße~ zusammen, so sammelt sich weniger Flüssigkeit unter den *Augen*.",
+    "f": "WEITER ZUM 5-MINUTEN-FIX",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7704036888335650070/4.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      160,
+      275,
+      760,
+      124
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      38,
+      482,
+      762,
+      250
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      38,
+      800,
+      762,
+      240
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      38,
+      1118,
+      762,
+      240
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      38,
+      1437,
+      762,
+      235
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      376,
+      1710,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      282,
+      1000,
+      125
+     ],
+     "taille": 157,
+     "espace": 0.05,
+     "lignes": 1,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      856,
+      898,
+      96,
+      24
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      856,
+      946,
+      80,
+      24
+     ]
+    },
+    {
+     "id": "m3",
+     "type": "masque",
+     "box": [
+      852,
+      1226,
+      78,
+      24
+     ]
+    },
+    {
+     "id": "m4",
+     "type": "masque",
+     "box": [
+      815,
+      1486,
+      182,
+      84
+     ]
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      48,
+      500,
+      700,
+      67
+     ],
+     "taille": 48,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      48,
+      573,
+      735,
+      172
+     ],
+     "taille": 39.5,
+     "pas": 1.278,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      48,
+      819,
+      700,
+      67
+     ],
+     "taille": 48,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      48,
+      891,
+      735,
+      172
+     ],
+     "taille": 39.5,
+     "pas": 1.278,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h3",
+     "type": "sous",
+     "box": [
+      48,
+      1137,
+      700,
+      67
+     ],
+     "taille": 48,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b3",
+     "type": "corps",
+     "box": [
+      48,
+      1210,
+      735,
+      172
+     ],
+     "taille": 39.5,
+     "pas": 1.278,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h4",
+     "type": "sous",
+     "box": [
+      48,
+      1455,
+      700,
+      67
+     ],
+     "taille": 48,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b4",
+     "type": "corps",
+     "box": [
+      48,
+      1532,
+      735,
+      172
+     ],
+     "taille": 39.5,
+     "pas": 1.278,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    }
+   ],
+   "en": {
+    "t": "HOW TO *FIX* IT",
+    "h1": "01 / *Cold-water rinse*",
+    "h2": "02 / *Moisturise + SPF*",
+    "h3": "03 / *Tidy the brows*",
+    "h4": "04 / *Hair in 2 min*",
+    "b1": "60 seconds of cold water on your face. Cold tightens blood vessels, so less fluid pools under the eyes.",
+    "b2": "A light moisturiser, then a sheer SPF 50. Less shine now, slower UV ageing later.",
+    "b3": "Slanted tweezers, stray hairs only: between and under the brows, never the top line.",
+    "b4": "Towel-dry to about 80%, then a pea-sized bit of matte clay, worked from front to back.",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍGY *JAVÍTSD*",
+    "h1": "01 / *Hideg vizes öblítés*",
+    "h2": "02 / *Hidratáló + SPF*",
+    "h3": "03 / *Rendezd a szemöldököt*",
+    "h4": "04 / *Haj 2 perc alatt*",
+    "b1": "60 másodperc hideg víz az arcodra. A hideg összehúzza az ereket, így kevesebb folyadék gyűlik a szemed alá.",
+    "b2": "Könnyű hidratáló, utána egy vékony SPF 50. Most kevesebb fény, később lassabb UV-öregedés.",
+    "b3": "Ferde csipesz, csak a kósza szálak: a szemöldök között és alatt, a felső vonalhoz soha.",
+    "b4": "Törölközővel kb. 80%-ig szárítsd, aztán borsónyi matt agyag, elölről hátrafelé eldolgozva.",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO DA *POPRAVIŠ*",
+    "h1": "01 / *Hladna voda*",
+    "h2": "02 / *Krema + SPF*",
+    "h3": "03 / *Sredi obrve*",
+    "h4": "04 / *Kosa za 2 min*",
+    "b1": "60 sekundi hladne vode na lice. Hladnoća skuplja krvne sudove, pa se manje tečnosti skuplja ispod očiju.",
+    "b2": "Lagana krema, pa tanak sloj SPF 50. Manje sjaja sada, sporije starenje od UV zraka kasnije.",
+    "b3": "Kose pincete, samo zalutale dlačice: između i ispod obrva, nikad gornja linija.",
+    "b4": "Osuši peškirom do oko 80%, pa malo mat gline veličine graška, od napred ka nazad.",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME *SISTEMARLO*",
+    "h1": "01 / *Risciacquo freddo*",
+    "h2": "02 / *Crema + SPF*",
+    "h3": "03 / *Sistema le sopracciglia*",
+    "h4": "04 / *Capelli in 2 min*",
+    "b1": "60 secondi di acqua fredda sul viso. Il freddo restringe i vasi, così meno liquido si accumula sotto gli occhi.",
+    "b2": "Una crema leggera, poi un velo di SPF 50. Meno lucido adesso, invecchiamento da UV più lento dopo.",
+    "b3": "Pinzetta obliqua, solo i peli ribelli: tra e sotto le sopracciglia, mai la linea superiore.",
+    "b4": "Tampona con l'asciugamano fino all'80% circa, poi un po' di argilla opaca, da davanti verso dietro.",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO *RESOLVER*",
+    "h1": "01 / *Enxágue gelado*",
+    "h2": "02 / *Hidratante + FPS*",
+    "h3": "03 / *Ajeite a sobrancelha*",
+    "h4": "04 / *Cabelo em 2 min*",
+    "b1": "60 segundos de água fria no rosto. O frio contrai os vasos, e menos líquido se acumula embaixo dos olhos.",
+    "b2": "Um hidratante leve, depois uma camada fina de FPS 50. Menos brilho agora, envelhecimento por UV mais lento depois.",
+    "b3": "Pinça chanfrada, só os pelos soltos: entre e embaixo das sobrancelhas, nunca a linha de cima.",
+    "b4": "Seque com a toalha até uns 80% e use uma ervilha de pomada matte, da frente para trás.",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "NASIL *DÜZELTİLİR*",
+    "h1": "01 / *Soğuk su*",
+    "h2": "02 / *Nemlendirici + SPF*",
+    "h3": "03 / *Kaşlarını topla*",
+    "h4": "04 / *2 dakikada saç*",
+    "b1": "Yüzüne 60 saniye soğuk su. Soğuk damarları daraltır, gözlerinin altında daha az sıvı birikir.",
+    "b2": "Hafif bir nemlendirici, sonra ince bir kat SPF 50. Şimdi daha az parlama, sonra daha yavaş UV yaşlanması.",
+    "b3": "Eğik cımbız, sadece dağınık teller: kaşların arası ve altı, üst çizgi asla.",
+    "b4": "Havluyla yüzde 80 kadar kurula, sonra bezelye kadar mat kil, önden arkaya.",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SO *GEHT ES*",
+    "h1": "01 / *Kalt abspülen*",
+    "h2": "02 / *Creme + LSF*",
+    "h3": "03 / *Brauen ordnen*",
+    "h4": "04 / *Haare in 2 Min.*",
+    "b1": "60 Sekunden kaltes Wasser ins Gesicht. Kälte zieht die Gefäße zusammen, unter den Augen sammelt sich weniger Flüssigkeit.",
+    "b2": "Eine leichte Creme, dann eine dünne Schicht LSF 50. Jetzt weniger Glanz, später langsamere UV-Alterung.",
+    "b3": "Schräge Pinzette, nur lose Härchen: zwischen und unter den Brauen, nie die obere Linie.",
+    "b4": "Mit dem Handtuch zu etwa 80% trocknen, dann erbsengroß matte Clay, von vorne nach hinten.",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "ajoutee": true,
+   "fond": "images/source/7704036888335650070/papier.jpg",
+   "zones": [
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      282,
+      1000,
+      125
+     ],
+     "taille": 157,
+     "espace": 0.05,
+     "lignes": 1,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      48,
+      500,
+      580,
+      67
+     ],
+     "taille": 48,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      48,
+      573,
+      580,
+      228
+     ],
+     "taille": 39.5,
+     "pas": 1.278,
+     "lignes": 4,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      48,
+      819,
+      580,
+      67
+     ],
+     "taille": 48,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      48,
+      891,
+      580,
+      339
+     ],
+     "taille": 39.5,
+     "pas": 1.278,
+     "lignes": 6,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      660,
+      470,
+      420,
+      1040
+     ],
+     "rotation": -3
+    }
+   ],
+   "en": {
+    "t": "YOUR *PLATE*",
+    "h1": "05 / *Go easy on late salt*",
+    "b1": "A salty dinner shows up as a puffy face the next morning. Keep the evening meal lighter on salt.",
+    "h2": "06 / *Know your plate*",
+    "b2": "I snap my meals in the Calyra app: it estimates the calories, protein, carbs and fat from the photo.",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "A *TÁNYÉROD*",
+    "h1": "05 / *Este kevesebb só*",
+    "b1": "A sós vacsora reggel puffadt arcként látszik. Az esti étkezés legyen kevésbé sós.",
+    "h2": "06 / *Tudd, mit eszel*",
+    "b2": "Lefotózom az ételeimet a Calyra alkalmazásban: a fotóból megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "TVOJ *TANJIR*",
+    "h1": "05 / *Manje soli uveče*",
+    "b1": "Slana večera se ujutru vidi kao naduvano lice. Neka večernji obrok bude manje slan.",
+    "h2": "06 / *Znaj šta jedeš*",
+    "b2": "Slikam obroke u aplikaciji Calyra: sa fotografije procenjuje kalorije, proteine, ugljene hidrate i masti.",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "IL TUO *PIATTO*",
+    "h1": "05 / *Poco sale la sera*",
+    "b1": "Una cena salata si vede la mattina dopo come un viso gonfio. Tieni il pasto serale meno salato.",
+    "h2": "06 / *Sappi cosa mangi*",
+    "b2": "Fotografo i miei pasti con l'app Calyra: dalla foto stima calorie, proteine, carboidrati e grassi.",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "SEU *PRATO*",
+    "h1": "05 / *Menos sal à noite*",
+    "b1": "Um jantar salgado aparece como rosto inchado na manhã seguinte. Deixe a refeição da noite com menos sal.",
+    "h2": "06 / *Saiba o que come*",
+    "b2": "Fotografo minhas refeições no app Calyra: pela foto, ele estima as calorias, proteínas, carboidratos e gorduras.",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "t": "SENİN *TABAĞIN*",
+    "h1": "05 / *Akşam tuzu azalt*",
+    "b1": "Tuzlu bir akşam yemeği ertesi sabah şiş bir yüz olarak görünür. Akşam öğününde tuzu azalt.",
+    "h2": "06 / *Tabağını bil*",
+    "b2": "Öğünlerimi Calyra uygulamasıyla fotoğraflıyorum: fotoğraftan kaloriyi, proteini, karbonhidratı ve yağı tahmin ediyor.",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   },
+   "de": {
+    "t": "DEIN *TELLER*",
+    "h1": "05 / *Abends wenig Salz*",
+    "b1": "Ein salziges Abendessen zeigt sich am nächsten Morgen als aufgedunsenes Gesicht. Iss abends weniger salzig.",
+    "h2": "06 / *Kenne deinen Teller*",
+    "b2": "Ich fotografiere meine Mahlzeiten mit der Calyra-App: Sie schätzt anhand des Fotos Kalorien, Protein, Kohlenhydrate und Fett.",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER",
+    "carte": {
+     "mois": "Februar 2026",
+     "jours": [
+      "MO",
+      "DI",
+      "MI",
+      "DO",
+      "FR",
+      "SA",
+      "SO"
+     ],
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate",
+     "micronutriments": "Mikronährstoffe",
+     "voir_tout": "Alle",
+     "calcium": "Calcium"
+    }
+   }
+  },
+  {
+   "image": "images/source/7704036888335650070/5.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      220,
+      674,
+      640,
+      108
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      190,
+      833,
+      700,
+      108
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      320,
+      992,
+      440,
+      108
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      175,
+      1216,
+      710,
+      56
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      395,
+      1286,
+      270,
+      56
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      395,
+      1420,
+      310,
+      58
+     ]
+    },
+    {
+     "id": "e8",
+     "type": "efface",
+     "box": [
+      130,
+      1516,
+      820,
+      70
+     ]
+    },
+    {
+     "id": "e9",
+     "type": "efface",
+     "box": [
+      435,
+      1612,
+      215,
+      58
+     ]
+    },
+    {
+     "id": "e10",
+     "type": "efface",
+     "box": [
+      376,
+      1710,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      681,
+      1000,
+      480
+     ],
+     "taille": 136,
+     "espace": 0.01,
+     "pas": 1.17,
+     "lignes": 3,
+     "valign": "haut"
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      80,
+      1221,
+      920,
+      140
+     ],
+     "taille": 40,
+     "espace": 0.08,
+     "pas": 1.75,
+     "lignes": 2,
+     "couleur": "rouge",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "fo",
+     "type": "sous",
+     "box": [
+      100,
+      1475,
+      880,
+      200
+     ],
+     "taille": 56,
+     "espace": 0.07,
+     "pas": 1.7,
+     "lignes": 2,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "START AT THE\nEDGES. THE FACE\nFOLLOWS.",
+    "r": "(SAVE THIS FOR\nTOMORROW MORNING)",
+    "fo": "FOLLOW\n*FOR MORE*",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "KEZDD A\nSZÉLEKNÉL. AZ ARC\nKÖVETI.",
+    "r": "(MENTSD EL\nHOLNAP REGGELRE)",
+    "fo": "KÖVESS\n*TÖBBÉRT*",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KRENI OD\nIVICA. LICE\nSLEDI.",
+    "r": "(SAČUVAJ OVO\nZA SUTRA UJUTRU)",
+    "fo": "ZAPRATI\n*ZA JOŠ*",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "PARTI DAI\nBORDI. IL VISO\nSEGUE.",
+    "r": "(SALVALO PER\nDOMANI MATTINA)",
+    "fo": "SEGUI\n*PER ALTRO*",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMECE PELAS\nBORDAS. O ROSTO\nACOMPANHA.",
+    "r": "(SALVE PARA\nAMANHÃ DE MANHÃ)",
+    "fo": "SIGA\n*PARA MAIS*",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "KENARLARDAN\nBAŞLA. YÜZ\nARKADAN GELİR.",
+    "r": "(YARIN SABAH İÇİN\nKAYDET)",
+    "fo": "DAHA FAZLASI İÇİN\n*TAKİP ET*",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "FANG AN DEN\nRÄNDERN AN. DAS\nGESICHT FOLGT.",
+    "r": "(SPEICHERN FÜR\nMORGEN FRÜH)",
+    "fo": "FOLG MIR\n*FÜR MEHR*",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  }
+ ]
+}

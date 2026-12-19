@@ -14,7 +14,12 @@
     "sr": "čudni simptomi anksioznosti koje ti niko ne objasni",
     "it": "i sintomi strani dell'ansia che nessuno ti spiega",
     "pt-BR": "os sintomas estranhos da ansiedade que ninguém te explica",
-    "ro": "simptomele ciudate ale anxietății pe care nimeni nu ți le explică"
+    "ro": "simptomele ciudate ale anxietății pe care nimeni nu ți le explică",
+    "cs": "divné příznaky úzkosti, které ti nikdo nevysvětlí",
+    "de": "die seltsamen angstsymptome, die dir niemand erklärt",
+    "el": "τα περίεργα συμπτώματα του άγχους που κανείς δεν σου εξηγεί",
+    "es-419": "los síntomas raros de la ansiedad que nadie te explica",
+    "tr": "kimsenin sana anlatmadığı garip kaygı belirtileri"
   },
   "legendes": {
     "fr": "t'es pas folle, c'est ton anxiété <3\n\n#santementale #anxiete #pourtoi",
@@ -23,7 +28,12 @@
     "sr": "nisi luda, to je tvoja anksioznost <3\n\n#mentalnozdravlje #anksioznost #fyp",
     "it": "non sei pazza, è la tua ansia <3\n\n#salutementale #ansia #perte",
     "pt-BR": "você não está louca, é a sua ansiedade <3\n\n#saudemental #ansiedade #fyp",
-    "ro": "nu ești nebună, e anxietatea ta <3\n\n#sanatatemintala #anxietate #fyp"
+    "ro": "nu ești nebună, e anxietatea ta <3\n\n#sanatatemintala #anxietate #fyp",
+    "cs": "nejsi blázen, to je tvoje úzkost <3\n\n#dusevnizdravi #uzkost #fyp",
+    "de": "du bist nicht verrückt, das ist deine angst <3\n\n#mentalegesundheit #angst #fyp",
+    "el": "δεν είσαι τρελή, είναι το άγχος σου <3\n\n#ψυχικήυγεία #άγχος #fyp",
+    "es-419": "no estás loca, es tu ansiedad <3\n\n#saludmental #ansiedad #parati",
+    "tr": "deli değilsin, bu senin kaygın <3\n\n#ruhsağlığı #kaygı #keşfet"
   },
   "musique": {
     "titre": "original sound - susi",
@@ -99,7 +109,7 @@
         }
       ],
       "fr": {
-        "t": "les symptômes bizarres de l'anxiété que personne ne t'explique"
+        "t": "les symptômes bizarres de l'anxiété que personne\nne t'explique"
       },
       "en": {
         "t": "the weird symptoms of anxiety that nobody explains to you"
@@ -118,6 +128,21 @@
       },
       "ro": {
         "t": "simptomele ciudate ale anxietății pe care nimeni nu ți le explică"
+      },
+      "cs": {
+        "t": "divné příznaky úzkosti, které ti nikdo nevysvětlí"
+      },
+      "de": {
+        "t": "die seltsamen angstsymptome, die dir niemand erklärt"
+      },
+      "el": {
+        "t": "τα περίεργα συμπτώματα του άγχους που κανείς δεν σου εξηγεί"
+      },
+      "es-419": {
+        "t": "los síntomas raros de la ansiedad que nadie\nte explica"
+      },
+      "tr": {
+        "t": "kimsenin sana anlatmadığı garip kaygı belirtileri"
       }
     },
     {
@@ -162,6 +187,26 @@
       "ro": {
         "t": "1.frisoanele fără să-ți fie frig",
         "c": "tremuri puțin, chiar și la căldură: corpul tău _a rămas în alertă_."
+      },
+      "cs": {
+        "t": "1.třes,\naniž by ti byla zima",
+        "c": "trochu se třeseš, i v teple: tvoje tělo _zůstalo v pohotovosti_."
+      },
+      "de": {
+        "t": "1.zittern,\nohne zu frieren",
+        "c": "du zitterst ein bisschen, selbst im warmen: dein körper _ist im alarmmodus geblieben_."
+      },
+      "el": {
+        "t": "1.ρίγη\nχωρίς να κρυώνεις",
+        "c": "τρέμεις λίγο, ακόμα και στη ζέστη: το σώμα σου _έμεινε σε επιφυλακή_."
+      },
+      "es-419": {
+        "t": "1.los escalofríos\nsin tener frío",
+        "c": "tiemblas un poco, aunque haga calor: tu cuerpo _se quedó en alerta_."
+      },
+      "tr": {
+        "t": "1.üşümeden\ntitremek",
+        "c": "sıcakta bile biraz titriyorsun: vücudun\n_alarmda kalmış_."
       }
     },
     {
@@ -206,6 +251,26 @@
       "ro": {
         "t": "2.gâtul strâns",
         "c": "de parcă s-ar bloca ceva când înghiți, _deși totul_\n_e bine_."
+      },
+      "cs": {
+        "t": "2.sevřené hrdlo",
+        "c": "jako by se ti něco zaseklo při polykání, _i když je všechno v pořádku_."
+      },
+      "de": {
+        "t": "2.ein enger hals",
+        "c": "als würde beim schlucken etwas feststecken, _obwohl alles gut ist_."
+      },
+      "el": {
+        "t": "2.ο σφιγμένος λαιμός",
+        "c": "σαν κάτι να κολλάει όταν καταπίνεις, _ενώ όλα πάνε καλά_."
+      },
+      "es-419": {
+        "t": "2.la garganta apretada",
+        "c": "como si algo se atorara al tragar, _aunque todo esté bien_."
+      },
+      "tr": {
+        "t": "2.boğazda sıkışma",
+        "c": "yutkunurken bir şey takılıyormuş gibi, _her şey yolundayken bile_."
       }
     },
     {
@@ -250,6 +315,26 @@
       "ro": {
         "t": "3.picioarele care se\nmișcă singure",
         "c": "când stai jos, bați din picior non-stop: _corpul tău încearcă să se elibereze_."
+      },
+      "cs": {
+        "t": "3.nohy, které se hýbou samy",
+        "c": "když sedíš, pořád podupáváš: _tvoje tělo se_\n_snaží vybít_."
+      },
+      "de": {
+        "t": "3.beine, die von\nallein zappeln",
+        "c": "im sitzen wippst du ständig mit dem fuß: _dein körper will druck ablassen_."
+      },
+      "el": {
+        "t": "3.τα πόδια που κουνιούνται μόνα τους",
+        "c": "όταν κάθεσαι, χτυπάς το πόδι ασταμάτητα: _το σώμα σου θέλει να ξεσπάσει_."
+      },
+      "es-419": {
+        "t": "3.las piernas que se mueven solas",
+        "c": "sentada, mueves el pie sin parar: _tu cuerpo busca soltar la tensión_."
+      },
+      "tr": {
+        "t": "3.kendi kendine\nsallanan bacaklar",
+        "c": "otururken durmadan ayağını vuruyorsun: _vücudun boşalmaya çalışıyor_."
       }
     },
     {
@@ -294,6 +379,26 @@
       "ro": {
         "t": "4.palmele transpirate",
         "c": "palmele ți se umezesc _la cel mai mic stres_, chiar și pentru un simplu mesaj."
+      },
+      "cs": {
+        "t": "4.zpocené ruce",
+        "c": "ruce se ti potí _při sebemenším stresu_, i kvůli obyčejné zprávě."
+      },
+      "de": {
+        "t": "4.schwitzige hände",
+        "c": "deine hände werden _beim kleinsten stress_ feucht, sogar wegen einer einfachen nachricht."
+      },
+      "el": {
+        "t": "4.τα ιδρωμένα χέρια",
+        "c": "τα χέρια σου ιδρώνουν _με το παραμικρό στρες_, ακόμα και για ένα απλό μήνυμα."
+      },
+      "es-419": {
+        "t": "4.las manos sudadas",
+        "c": "tus manos sudan _con el mínimo estrés_, hasta por un simple mensaje."
+      },
+      "tr": {
+        "t": "4.terleyen eller",
+        "c": "ellerin _en ufak streste_ terliyor, basit bir mesaj\niçin bile."
       }
     },
     {
@@ -344,6 +449,26 @@
       "ro": {
         "t": "5.gândurile care se învârt\nîn cerc",
         "c": "rejoci aceeași conversație _iar și iar_ în minte.\n\nca să-mi golesc mintea, folosesc aplicația Artura: a fost creată ca să reducă anxietatea prin învățarea artei, câte un tablou pe rând. și la mine a funcționat."
+      },
+      "cs": {
+        "t": "5.myšlenky, které se\ntočí dokola",
+        "c": "přehráváš si v hlavě ten samý rozhovor\n_pořád dokola_.\n\nabych si vyčistila hlavu, používám aplikaci Artura: vznikla, aby snižovala úzkost díky poznávání umění, jeden obraz po druhém. a u mě\nto fungovalo."
+      },
+      "de": {
+        "t": "5.gedanken, die sich im kreis drehen",
+        "c": "du spielst dasselbe gespräch _immer und immer wieder_ im kopf durch.\n\nich nutze, um meinen kopf freizukriegen, die app Artura: sie wurde entwickelt, um angst durch das kennenlernen von kunst zu reduzieren, ein gemälde nach dem anderen. und bei mir\nhat’s funktioniert."
+      },
+      "el": {
+        "t": "5.οι σκέψεις που γυρίζουν σε κύκλους",
+        "c": "ξαναπαίζεις την ίδια συζήτηση _ξανά και ξανά_ στο μυαλό σου.\n\nγια να αδειάζω το μυαλό μου, χρησιμοποιώ την εφαρμογή Artura: δημιουργήθηκε για να μειώνει το άγχος μαθαίνοντας για την τέχνη, έναν πίνακα τη φορά. και σε μένα έπιασε."
+      },
+      "es-419": {
+        "t": "5.los pensamientos que\ndan vueltas",
+        "c": "repites la misma conversación _una y otra vez_ en tu cabeza.\n\npara vaciar mi cabeza, uso la app Artura: fue creada para reducir la ansiedad aprendiendo sobre arte, una pintura a la vez. y a mí\nme funcionó."
+      },
+      "tr": {
+        "t": "5.dönüp duran düşünceler",
+        "c": "aynı konuşmayı kafanda _tekrar_\n_tekrar_ oynatıyorsun.\n\nkafamı boşaltmak için Artura uygulamasını kullanıyorum: sanatı öğrenerek kaygıyı azaltmak için yaratıldı, her seferinde bir tablo. ve bende\nişe yaradı."
       }
     },
     {
@@ -388,6 +513,26 @@
       "ro": {
         "t": "6.oboseala după ce ai\nvăzut oameni",
         "c": "o după-amiază cu prietenii te epuizează _mai mult decât o zi de sport_."
+      },
+      "cs": {
+        "t": "6.únava po setkání s lidmi",
+        "c": "odpoledne s kamarády tě vyčerpá _víc než_\n_den sportu_."
+      },
+      "de": {
+        "t": "6.müde, nachdem du leute getroffen hast",
+        "c": "ein nachmittag mit freundinnen erschöpft dich _mehr als ein tag sport_."
+      },
+      "el": {
+        "t": "6.η κούραση αφού\nδεις κόσμο",
+        "c": "ένα απόγευμα με φίλους σε εξαντλεί _περισσότερο από μια μέρα γυμναστικής_."
+      },
+      "es-419": {
+        "t": "6.el cansancio después de ver gente",
+        "c": "una tarde con amigas te agota _más que un día de ejercicio_."
+      },
+      "tr": {
+        "t": "6.insanlarla görüştükten sonra yorgunluk",
+        "c": "arkadaşlarla bir öğleden sonra seni _bir günlük spordan daha çok_ yoruyor."
       }
     },
     {
@@ -432,6 +577,26 @@
       "ro": {
         "t": "7.nopțile agitate",
         "c": "te trezești cu impresia _că nici n-ai dormit_, cu mintea încă plină."
+      },
+      "cs": {
+        "t": "7.neklidné noci",
+        "c": "budíš se s pocitem, že _jsi vůbec nespala_, a hlavu máš pořád plnou."
+      },
+      "de": {
+        "t": "7.unruhige nächte",
+        "c": "du wachst auf und hast das gefühl, _gar nicht geschlafen zu haben_, der kopf noch voll."
+      },
+      "el": {
+        "t": "7.τα ανήσυχα βράδια",
+        "c": "ξυπνάς με την αίσθηση ότι _δεν κοιμήθηκες καθόλου_, με το κεφάλι ακόμα γεμάτο."
+      },
+      "es-419": {
+        "t": "7.las noches inquietas",
+        "c": "te despiertas sintiendo que _no dormiste nada_, con la cabeza todavía llena."
+      },
+      "tr": {
+        "t": "7.huzursuz geceler",
+        "c": "_hiç uyumamış gibi_ uyanıyorsun, kafan hâlâ dolu."
       }
     },
     {
@@ -476,6 +641,21 @@
       },
       "ro": {
         "c": "nu ești nebună, e anxietatea ta\nsalvează și dă follow <3"
+      },
+      "cs": {
+        "c": "nejsi blázen, to je tvoje úzkost\nulož si to a sleduj mě <3"
+      },
+      "de": {
+        "c": "du bist nicht verrückt, das ist\ndeine angst\nspeichern und folgen <3"
+      },
+      "el": {
+        "c": "δεν είσαι τρελή, είναι το άγχος σου\nαποθήκευσε και κάνε follow <3"
+      },
+      "es-419": {
+        "c": "no estás loca, es tu ansiedad\nguarda y sígueme <3"
+      },
+      "tr": {
+        "c": "deli değilsin, bu senin kaygın\nkaydet ve takip et <3"
       }
     }
   ],

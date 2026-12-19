@@ -577,8 +577,8 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
         x = b.x + (b.largeur - w) / 2;
       }
       const y = haut + asc0 + pos[i];
-      if (li.surligne) {
-        // Son marqueur jaune : une bande multipliée sur le papier (son grain reste dessous).
+      if (li.surligne && li.mots.some((m) => m.mot.trim())) {
+        // Son marqueur jaune (jamais sur une ligne vide : un trait jaune sous la bande, 19/12) : une bande multipliée sur le papier (son grain reste dessous).
         let w = 0;
         for (const [j, m] of li.mots.entries()) {
           ctx.font = fonte(m.gras, li.taille);

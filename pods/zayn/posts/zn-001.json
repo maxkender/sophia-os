@@ -16,7 +16,9 @@
   "pt-BR": "Como acabar com o inchaço do rosto",
   "tr": "Yüz şişkinliği nasıl geçer",
   "sk": "Ako na opuchnutú tvár",
-  "fr": "Comment dégonfler son visage"
+  "fr": "Comment dégonfler son visage",
+  "cs": "Jak na oteklý obličej",
+  "de": "Gegen ein verquollenes Gesicht"
  },
  "legendes": {
   "en": "5 minutes a day for a less puffy face 🔥 #face #debloat #morningroutine #faceexercises #glowup",
@@ -27,7 +29,9 @@
   "pt-BR": "5 minutos por dia para um rosto menos inchado 🔥 #rosto #exerciciosfaciais #rotinamatinal #glowup #autocuidado",
   "tr": "Daha az şiş bir yüz için günde 5 dakika 🔥 #yüz #yüzegzersizleri #sabahrutini #glowup #kişiselgelişim",
   "sk": "5 minút denne pre menej opuchnutú tvár 🔥 #tvar #rannarutina #cvikynatvar #glowup #debloat",
-  "fr": "5 minutes par jour pour un visage moins gonflé 🔥 #visage #routinematin #exercicesvisage #glowup #debloat"
+  "fr": "5 minutes par jour pour un visage moins gonflé 🔥 #visage #routinematin #exercicesvisage #glowup #debloat",
+  "cs": "5 minut denně pro méně oteklý obličej 🔥 #oblicej #debloat #rannirutina #cvicenioblicej #glowup",
+  "de": "5 Minuten am Tag für ein weniger aufgedunsenes Gesicht 🔥 #gesicht #debloat #morgenroutine #gesichtsyoga #glowup"
  },
  "musique": {
   "titre": "original sound",
@@ -109,6 +113,12 @@
    },
    "fr": {
     "t": "Comment dégonfler\nson visage"
+   },
+   "cs": {
+    "t": "Jak na\noteklý obličej"
+   },
+   "de": {
+    "t": "Gegen ein\nverquollenes Gesicht"
    }
   },
   {
@@ -339,6 +349,28 @@
     "s3": "3 × 15s",
     "p4": "Pression des joues",
     "s4": "3 × 20s (chaque côté)"
+   },
+   "cs": {
+    "t": "Tváře",
+    "p1": "Zadržení vzduchu",
+    "s1": "3 × 30s",
+    "p2": "Zvednutí brady",
+    "s2": "3 × 15s",
+    "p3": "Rybí obličej",
+    "s3": "3 × 15s",
+    "p4": "Tlak na tváře",
+    "s4": "3 × 20s (každá strana)"
+   },
+   "de": {
+    "t": "Wangen",
+    "p1": "Luft anhalten",
+    "s1": "3 × 30s",
+    "p2": "Kinn heben",
+    "s2": "3 × 15s",
+    "p3": "Fischgesicht",
+    "s3": "3 × 15s",
+    "p4": "Wangen drücken",
+    "s4": "3 × 20s (jede Seite)"
    }
   },
   {
@@ -569,6 +601,28 @@
     "s3": "3 × 20s",
     "p4": "Résistance mâchoire",
     "s4": "3 × 15s (chaque côté)"
+   },
+   "cs": {
+    "t": "Čelist",
+    "p1": "Zvednutí brady",
+    "s1": "3 × 15s",
+    "p2": "Čelist dopředu",
+    "s2": "3 × 15s",
+    "p3": "Sevření čelisti",
+    "s3": "3 × 20s",
+    "p4": "Odpor čelisti",
+    "s4": "3 × 15s (každá strana)"
+   },
+   "de": {
+    "t": "Kiefer",
+    "p1": "Kinn heben",
+    "s1": "3 × 15s",
+    "p2": "Kiefer nach vorn",
+    "s2": "3 × 15s",
+    "p3": "Kiefer anspannen",
+    "s3": "3 × 20s",
+    "p4": "Kiefer gegen Widerstand",
+    "s4": "3 × 15s (jede Seite)"
    }
   },
   {
@@ -969,6 +1023,62 @@
      "voir_tout": "Tout voir",
      "calcium": "Calcium"
     }
+   },
+   "cs": {
+    "t1": "SLEDUJ",
+    "t2": "SVÉ JÍDLO",
+    "nom": "CALYRA",
+    "avec": "S APLIKACÍ CALYRA",
+    "i1": "VYFOŤ SI\nTALÍŘ",
+    "i2": "KALORIE\nA MAKRA",
+    "i3": "DENÍK\nJÍDEL",
+    "carte": {
+     "mois": "únor 2026",
+     "jours": [
+      "PO",
+      "ÚT",
+      "ST",
+      "ČT",
+      "PÁ",
+      "SO",
+      "NE"
+     ],
+     "calories": "Kalorie",
+     "proteines": "Bílkoviny",
+     "lipides": "Tuky",
+     "glucides": "Sacharidy",
+     "micronutriments": "Mikroživiny",
+     "voir_tout": "Vše",
+     "calcium": "Vápník"
+    }
+   },
+   "de": {
+    "t1": "TRACKE",
+    "t2": "DEINE MAHLZEITEN",
+    "nom": "CALYRA",
+    "avec": "MIT DER CALYRA-APP",
+    "i1": "FOTOGRAFIERE\nDEINEN TELLER",
+    "i2": "KALORIEN\n& MAKROS",
+    "i3": "ESSENS-\nTAGEBUCH",
+    "carte": {
+     "mois": "Februar 2026",
+     "jours": [
+      "MO",
+      "DI",
+      "MI",
+      "DO",
+      "FR",
+      "SA",
+      "SO"
+     ],
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate",
+     "micronutriments": "Mikronährstoffe",
+     "voir_tout": "Alle",
+     "calcium": "Calcium"
+    }
    }
   },
   {
@@ -1209,6 +1319,28 @@
     "s3": "3 × 15 rép.",
     "p4": "Cercles des yeux",
     "s4": "3 × 10 rép. (chaque sens)"
+   },
+   "cs": {
+    "t": "Oči",
+    "p1": "Stisknutí očí",
+    "s1": "3 × 10s",
+    "p2": "Pohled vlevo a vpravo",
+    "s2": "3 × 15 opak.",
+    "p3": "Pohled nahoru a dolů",
+    "s3": "3 × 15 opak.",
+    "p4": "Kroužení očima",
+    "s4": "3 × 10 opak. (každý směr)"
+   },
+   "de": {
+    "t": "Augen",
+    "p1": "Augen zukneifen",
+    "s1": "3 × 10s",
+    "p2": "Nach links & rechts",
+    "s2": "3 × 15 Wdh.",
+    "p3": "Nach oben & unten",
+    "s3": "3 × 15 Wdh.",
+    "p4": "Augenkreisen",
+    "s4": "3 × 10 Wdh. (jede Richtung)"
    }
   },
   {
@@ -1438,6 +1570,28 @@
     "p3": "Grand sourire",
     "s3": "3 × 15s",
     "p4": "Lèvres pincées",
+    "s4": "3 × 15s"
+   },
+   "cs": {
+    "t": "Ústa",
+    "p1": "Tvar O",
+    "s1": "3 × 15s",
+    "p2": "Nafouknuté tváře",
+    "s2": "3 × 10s",
+    "p3": "Široký úsměv",
+    "s3": "3 × 15s",
+    "p4": "Stisknutí rtů",
+    "s4": "3 × 15s"
+   },
+   "de": {
+    "t": "Mund",
+    "p1": "O-Form",
+    "s1": "3 × 15s",
+    "p2": "Wangen aufblasen",
+    "s2": "3 × 10s",
+    "p3": "Breites Lächeln",
+    "s3": "3 × 15s",
+    "p4": "Lippen pressen",
     "s4": "3 × 15s"
    }
   }

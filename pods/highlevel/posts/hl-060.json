@@ -40,7 +40,8 @@
     "fr": "Signes d'une femme de haute valeur.",
     "fi": "Korkean arvon naisen merkit.",
     "bg": "Признаци на жена с висока стойност.",
-    "sv": "Tecken på en kvinna med högt värde."
+    "sv": "Tecken på en kvinna med högt värde.",
+    "ro": "Semnele unei femei de calitate."
   },
   "legendes": {
     "en": "#adviceformen #women #relationshipgoals #datingadvice ",
@@ -61,7 +62,8 @@
     "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
     "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
     "bg": "#срещи #съветизамъже #връзки ",
-    "sv": "#dejtingtips #tipsförkillar #relationer "
+    "sv": "#dejtingtips #tipsförkillar #relationer ",
+    "ro": "#sfaturipentrubarbati #relatii #intalniri "
   },
   "slides": [
     {
@@ -122,6 +124,9 @@
       },
       "sv": {
         "titre": "TECKEN PÅ EN\nKVINNA MED HÖGT\nVÄRDE."
+      },
+      "ro": {
+        "titre": "SEMNELE UNEI FEMEI\nDE CALITATE."
       }
     },
     {
@@ -257,6 +262,13 @@
         "paragraphes": [
           "Hon jagar inte och tävlar inte\nom uppmärksamhet.",
           "**Krav drar till sig krav.**"
+        ]
+      },
+      "ro": {
+        "titre": "1. Are respect de sine",
+        "paragraphes": [
+          "Nu aleargă după atenție\nși nu concurează pentru ea.",
+          "**Standardele atrag standarde.**"
         ]
       }
     },
@@ -394,6 +406,13 @@
           "Hon säger ”mitt fel” och menar det.\nInga ursäkter.",
           "**Ansvar är sällsynt.**"
         ]
+      },
+      "ro": {
+        "titre": "2. Își asumă greșelile",
+        "paragraphes": [
+          "Spune „am greșit” și chiar o simte.\nFără scuze.",
+          "**Responsabilitatea e rară.**"
+        ]
       }
     },
     {
@@ -529,6 +548,13 @@
         "paragraphes": [
           "Vänner, mål, hobbyer.\nDu lägger till, du fyller inte.",
           "**Självständighet är attraktivt.**"
+        ]
+      },
+      "ro": {
+        "titre": "3. Are propria viață",
+        "paragraphes": [
+          "Prieteni, scopuri, pasiuni.\nTu adaugi la ea, nu o umpli.",
+          "**Independența atrage.**"
         ]
       }
     },
@@ -666,6 +692,13 @@
           "Hennes ord stämmer med hennes handlingar.\nInga spel för att testa dig.",
           "**Konsekvens bygger förtroende.**"
         ]
+      },
+      "ro": {
+        "titre": "4. E consecventă",
+        "paragraphes": [
+          "Cuvintele ei se potrivesc faptelor.\nFără jocuri ca să te testeze.",
+          "**Consecvența construiește încredere.**"
+        ]
       }
     },
     {
@@ -801,6 +834,13 @@
         "paragraphes": [
           "Något fel? Hon säger det.\nIngen tystnad som straff.",
           "**Lugna samtal vinner.**"
+        ]
+      },
+      "ro": {
+        "titre": "5. Vorbește deschis",
+        "paragraphes": [
+          "Ceva nu e bine? Spune.\nFără tratament tăcut.",
+          "**Conversațiile calme câștigă.**"
         ]
       }
     },
@@ -977,6 +1017,15 @@
         "apres": [
           "Jag visste ingenting om konst. Artura fixade det, en målning om dagen."
         ]
+      },
+      "ro": {
+        "titre": "6. Iubește să învețe",
+        "avant": [
+          "Labille-Guiard s-a pictat predând\nla două eleve, în 1785.\nI-ar plăcea povestea asta."
+        ],
+        "apres": [
+          "Nu știam nimic despre artă. Artura a rezolvat asta, câte un tablou pe zi."
+        ]
       }
     },
     {
@@ -1112,6 +1161,13 @@
         "paragraphes": [
           "Era problem stannar mellan er.",
           "**Lojalitet ser ut som diskretion.**"
+        ]
+      },
+      "ro": {
+        "titre": "7. Păstrează lucrurile private",
+        "paragraphes": [
+          "Problemele voastre rămân între voi.",
+          "**Loialitatea arată ca discreție.**"
         ]
       }
     },
@@ -1249,6 +1305,13 @@
           "Du är lugnare runt henne.\nMer fokuserad.",
           "**Behåll henne. Matcha henne.**"
         ]
+      },
+      "ro": {
+        "titre": "8. Scoate ce e mai bun din tine",
+        "paragraphes": [
+          "Ești mai calm lângă ea.\nMai concentrat.",
+          "**Păstreaz-o. Fii la nivelul ei.**"
+        ]
       }
     },
     {
@@ -1385,6 +1448,13 @@
           "En kvinna med högt värde\nbehöver inte dig.\nHon väljer dig. Stor skillnad.",
           "**Var en man värd att välja.**"
         ]
+      },
+      "ro": {
+        "titre": "Regula din spatele tuturor",
+        "paragraphes": [
+          "O femeie de calitate\nnu are nevoie de tine.\nTe alege. Mare diferență.",
+          "**Fii un bărbat care merită ales.**"
+        ]
       }
     },
     {
@@ -1482,6 +1552,11 @@
         "gras": "Följ mig",
         "milieu": " så att du inte missar",
         "suite": "vad som kommer härnäst."
+      },
+      "ro": {
+        "gras": "Urmărește-mă",
+        "milieu": " ca să nu ratezi",
+        "suite": "ce urmează."
       }
     }
   ]

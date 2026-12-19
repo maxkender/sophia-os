@@ -10,10 +10,22 @@
     "accroche": "The secret to relentless productivity"
   },
   "titre": {
-    "en": "the secret to relentless productivity"
+    "en": "the secret to relentless productivity",
+    "it": "Il segreto di una produttività instancabile",
+    "pt-BR": "o segredo da produtividade sem trégua",
+    "fr": "Le secret d'une productivité sans relâche",
+    "de": "Das Geheimnis unermüdlicher Produktivität",
+    "sv": "Hemligheten bakom outtröttlig produktivitet",
+    "tr": "Yorulmak Bilmeyen Üretkenliğin Sırrı"
   },
   "legendes": {
-    "en": "productivity isn't about doing more at once. here's what the brain needs to keep going.\n\nsave this and try one of these this week.\n\n#productivity #focus #habits #neuroscience #studytok"
+    "en": "productivity isn't about doing more at once. here's what the brain needs to keep going.\n\nsave this and try one of these this week.\n\n#productivity #focus #habits #neuroscience #studytok",
+    "it": "La produttività non significa fare di più tutto insieme. Ecco di cosa ha bisogno il cervello per andare avanti.\n\nSalvalo e prova una di queste idee questa settimana.\n\n#produttività #concentrazione #abitudini #neuroscienze #studytok",
+    "pt-BR": "produtividade não é fazer mais coisas ao mesmo tempo. veja do que o cérebro precisa para não parar.\n\nsalve este post e teste uma destas dicas esta semana.\n\n#produtividade #foco #hábitos #neurociência #studytok",
+    "fr": "La productivité, ce n'est pas faire plus de choses en même temps. Voici ce dont le cerveau a besoin pour tenir dans la durée.\n\nEnregistre ça et essaie l'un de ces conseils cette semaine.\n\n#productivité #concentration #habitudes #neurosciences #studytok",
+    "de": "Produktivität heißt nicht, mehr auf einmal zu tun. Das braucht das Gehirn, um dranzubleiben.\n\nSpeicher dir das und probier diese Woche eine dieser Methoden aus.\n\n#produktivitat #fokus #gewohnheiten #neurowissenschaft #studytok",
+    "sv": "Produktivitet handlar inte om att göra mer på en gång. Så här fungerar hjärnan när den ska hålla i.\n\nSpara det här och testa ett av tipsen den här veckan.\n\n#produktivitet #fokus #vanor #neurovetenskap #studytok",
+    "tr": "Üretkenlik, aynı anda daha fazlasını yapmak demek değil. Beynin devam edebilmek için neye ihtiyacı olduğunu burada bulabilirsin.\n\nBunu kaydet ve bu hafta bunlardan birini dene.\n\n#üretkenlik #odak #alışkanlıklar #nörobilim #studytok"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -36,6 +48,54 @@
           "relentless",
           "productivity"
         ]
+      },
+      "it": {
+        "lignes": [
+          "Il segreto",
+          "di una",
+          "produttività",
+          "instancabile"
+        ]
+      },
+      "pt-BR": {
+        "lignes": [
+          "O segredo",
+          "de uma",
+          "produtividade",
+          "sem trégua"
+        ]
+      },
+      "fr": {
+        "lignes": [
+          "Le secret",
+          "d'une",
+          "productivité",
+          "sans relâche"
+        ]
+      },
+      "de": {
+        "lignes": [
+          "Das Geheimnis",
+          "unermüdlicher",
+          "Produktivität",
+          "ohne Ende"
+        ]
+      },
+      "sv": {
+        "lignes": [
+          "Hemligheten",
+          "bakom",
+          "outtröttlig",
+          "produktivitet"
+        ]
+      },
+      "tr": {
+        "lignes": [
+          "Yorulmak",
+          "bilmeyen",
+          "üretkenliğin",
+          "formülü"
+        ]
       }
     },
     {
@@ -52,7 +112,37 @@
         {
           "image": "images/source/v2-synapse.jpg"
         }
-      ]
+      ],
+      "it": {
+        "titre": "Basi Biologiche",
+        "intro": "Una produttività costante dipende dalle funzioni esecutive, gestite dalla corteccia prefrontale. Passa da un compito all'altro e tiene a mente gli obiettivi, e si affida alla dopamina per mantenere la motivazione quando non c'è una ricompensa immediata.",
+        "suite": "Lavora in blocchi profondi e riduci i cambi di attività. Meno interruzioni significano meno carico su questi sistemi, quindi lo sforzo dura più a lungo dei brevi scatti che stancano."
+      },
+      "pt-BR": {
+        "titre": "Base Biológica",
+        "intro": "A produtividade constante depende da função executiva, comandada pelo córtex pré-frontal. Ele alterna entre tarefas e mantém os objetivos em mente, e conta com a sinalização da dopamina para sustentar a motivação quando não há recompensa rápida.",
+        "suite": "Trabalhe em blocos profundos e reduza a troca de tarefas. Menos interrupções significam menos carga sobre esses sistemas, e o esforço dura mais do que em rajadas curtas e cansativas."
+      },
+      "fr": {
+        "titre": "Bases Biologiques",
+        "intro": "Une productivité stable repose sur les fonctions exécutives, pilotées par le cortex préfrontal. Il passe d'une tâche à l'autre et garde les objectifs en tête, et il s'appuie sur la dopamine pour maintenir la motivation quand la récompense n'est pas immédiate.",
+        "suite": "Travaille par longs blocs et limite les changements de tâche. Moins d'interruptions, c'est moins de charge pour ces systèmes : l'effort dure plus longtemps que des élans courts et épuisants."
+      },
+      "de": {
+        "titre": "Biologische Basis",
+        "intro": "Stetige Produktivität hängt von den exekutiven Funktionen ab, die der präfrontale Kortex steuert. Er wechselt zwischen Aufgaben und behält Ziele im Kopf, und er stützt sich auf Dopamin-Signale, um die Motivation zu halten, wenn keine schnelle Belohnung winkt.",
+        "suite": "Arbeite in tiefen Blöcken und wechsle seltener die Aufgabe. Weniger Unterbrechungen entlasten diese Systeme, sodass die Kraft länger reicht als bei kurzen, ermüdenden Schüben."
+      },
+      "sv": {
+        "titre": "Biologisk grund",
+        "intro": "Jämn produktivitet bygger på exekutiva funktioner, som styrs av prefrontala hjärnbarken. Den växlar mellan uppgifter och håller mål i minnet, och den är beroende av dopaminsignaler för att hålla motivationen uppe när belöningen dröjer.",
+        "suite": "Arbeta i långa, djupa pass och undvik att hoppa mellan uppgifter. Färre avbrott ger mindre belastning på de här systemen, så orken räcker längre än med korta, tröttande sprintar."
+      },
+      "tr": {
+        "titre": "Biyolojik Temel",
+        "intro": "İstikrarlı üretkenlik, prefrontal korteksin yönettiği yürütücü işlevlere bağlıdır. Görevler arasında geçiş yapar, hedefleri akılda tutar ve hızlı bir ödül yokken motivasyonu korumak için dopamin sinyaline dayanır.",
+        "suite": "Derin bloklarla çalış ve görev değiştirmeyi azalt. Daha az kesinti, bu sistemlere daha az yük demek; böylece çaba, kısa ve yorucu patlamalardan daha uzun sürer."
+      }
     },
     {
       "type": "point",
@@ -68,7 +158,37 @@
         {
           "image": "images/source/v2-courbe.jpg"
         }
-      ]
+      ],
+      "it": {
+        "titre": "Gestire il Carico Neurale",
+        "intro": "La memoria di lavoro è piccola. Tiene attive le informazioni mentre filtra le distrazioni, e il multitasking costante costringe il cervello a riorganizzarsi di continuo, così si combina meno in un'ora.",
+        "suite": "Fai un solo compito impegnativo alla volta. Finire una cosa prima di iniziare la successiva fa risparmiare energia e protegge la qualità del tuo lavoro nelle sessioni lunghe."
+      },
+      "pt-BR": {
+        "titre": "Gerindo a Carga Neural",
+        "intro": "A memória de trabalho é pequena. Ela guarda a informação ativa enquanto filtra as distrações, e o multitarefa constante obriga o cérebro a se reconfigurar o tempo todo, então se faz menos por hora.",
+        "suite": "Faça uma tarefa exigente de cada vez. Terminar uma coisa antes de começar a próxima poupa energia e protege a qualidade do seu trabalho em sessões longas."
+      },
+      "fr": {
+        "titre": "Gérer la Charge Neuronale",
+        "intro": "La mémoire de travail est petite. Elle garde l'information active tout en filtrant les distractions, et le multitâche permanent oblige le cerveau à se reconfigurer sans cesse : on accomplit donc moins par heure.",
+        "suite": "Fais une seule tâche exigeante à la fois. Finir une chose avant d'en commencer une autre économise de l'énergie et protège la qualité de ton travail sur de longues séances."
+      },
+      "de": {
+        "titre": "Neuronale Last steuern",
+        "intro": "Das Arbeitsgedächtnis ist klein. Es hält aktive Informationen und filtert zugleich Ablenkungen heraus. Ständiges Multitasking zwingt das Gehirn, sich immer wieder neu einzustellen, sodass pro Stunde weniger geschafft wird.",
+        "suite": "Mach jeweils eine anspruchsvolle Aufgabe. Eins zu beenden, bevor du das nächste beginnst, spart Energie und schützt die Qualität deiner Arbeit über lange Sitzungen."
+      },
+      "sv": {
+        "titre": "Neural belastning",
+        "intro": "Arbetsminnet är litet. Det håller aktuell information medan det filtrerar bort distraktioner, och ständig multitasking tvingar hjärnan att ställa om sig om och om igen, så mindre blir gjort per timme.",
+        "suite": "Gör en krävande sak i taget. Att bli klar med en uppgift innan du börjar nästa sparar energi och skyddar kvaliteten i ditt arbete under långa pass."
+      },
+      "tr": {
+        "titre": "Sinirsel Yükü Yönetmek",
+        "intro": "Çalışma belleği küçüktür. Etkin bilgiyi tutarken dikkat dağıtıcıları da süzer; sürekli çoklu görev ise beyni durmadan yeniden ayarlanmaya zorlar, bu yüzden saat başına daha az iş çıkar.",
+        "suite": "Bir seferde tek bir zorlu işle ilgilen. Sıradakine geçmeden önce birini bitirmek enerji kazandırır ve uzun oturumlarda işinin kalitesini korur."
+      }
     },
     {
       "type": "sophia",
@@ -76,6 +196,36 @@
         "titre": "One Lesson a Night",
         "intro": "I don't research all of this from scratch. Every night I do one short lesson on Sophia: history, philosophy, science, geopolitics, literature, economics.",
         "suite": "They're written by actual professors, with a little quiz after. It is ten minutes of focus I look forward to."
+      },
+      "it": {
+        "titre": "Una Lezione a Notte",
+        "intro": "Non ricerco tutto questo da zero. Ogni sera faccio una breve lezione su Sophia: storia, filosofia, scienza, geopolitica, letteratura, economia.",
+        "suite": "Sono scritte da veri professori, con un piccolo quiz alla fine. Sono dieci minuti di concentrazione che aspetto con piacere."
+      },
+      "pt-BR": {
+        "titre": "Uma Lição por Noite",
+        "intro": "Eu não pesquiso tudo isso do zero. Toda noite faço uma lição curta no Sophia: história, filosofia, ciência, geopolítica, literatura, economia.",
+        "suite": "São escritas por professores de verdade, com um quizinho no final. São dez minutos de foco que eu espero com vontade."
+      },
+      "fr": {
+        "titre": "Une Leçon Par Soir",
+        "intro": "Je ne cherche pas tout ça moi-même à partir de zéro. Chaque soir, je fais une courte leçon sur Sophia : histoire, philosophie, science, géopolitique, littérature, économie.",
+        "suite": "Elles sont écrites par de vrais professeurs, avec un petit quiz ensuite. C'est dix minutes de concentration que j'attends avec plaisir."
+      },
+      "de": {
+        "titre": "Eine Lektion pro Nacht",
+        "intro": "Ich recherchiere das alles nicht von Grund auf selbst. Jede Nacht mache ich eine kurze Lektion auf Sophia: Geschichte, Philosophie, Wissenschaft, Geopolitik, Literatur, Wirtschaft.",
+        "suite": "Sie werden von echten Professoren geschrieben, mit einem kleinen Quiz danach. Es sind zehn Minuten Konzentration, auf die ich mich freue."
+      },
+      "sv": {
+        "titre": "En lektion per kväll",
+        "intro": "Jag researchar inte allt det här från grunden. Varje kväll gör jag en kort lektion på Sophia: historia, filosofi, vetenskap, geopolitik, litteratur, ekonomi.",
+        "suite": "De är skrivna av riktiga professorer, med ett litet quiz efteråt. Det är tio minuters fokus som jag ser fram emot."
+      },
+      "tr": {
+        "titre": "Her Gece Bir Ders",
+        "intro": "Bunların hepsini sıfırdan araştırmıyorum. Her gece Sophia üzerinden kısa bir ders yapıyorum: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+        "suite": "Dersleri gerçek profesörler yazıyor ve sonunda küçük bir quiz var. Dört gözle beklediğim on dakikalık bir odak."
       }
     },
     {
@@ -89,7 +239,37 @@
         {
           "image": "images/source/w3-irm.jpg"
         }
-      ]
+      ],
+      "it": {
+        "titre": "Rendimento Sostenibile",
+        "intro": "Il cervello lavora a cicli: periodi di sforzo intenso seguiti da riposo. Il riposo non è tempo sprecato, permette al cervello di recuperare così il blocco successivo è altrettanto lucido.",
+        "suite": "Pianifica le pause come le riunioni. Brevi pause durante il giorno e abbastanza sonno evitano che la concentrazione scivoli negli errori dopo qualche giorno."
+      },
+      "pt-BR": {
+        "titre": "Produção Sustentável",
+        "intro": "O cérebro trabalha em ciclos: períodos de esforço intenso seguidos de descanso. Descansar não é perder tempo, é o que permite ao cérebro se recuperar para que o próximo bloco seja tão afiado quanto o anterior.",
+        "suite": "Agende pausas como se fossem reuniões. Pausas curtas ao longo do dia e sono suficiente impedem que o seu foco escorregue para erros depois de alguns dias."
+      },
+      "fr": {
+        "titre": "Un Rendement Durable",
+        "intro": "Le cerveau fonctionne par cycles : des périodes d'effort intense suivies de repos. Le repos n'est pas du temps perdu, il permet au cerveau de récupérer pour que le bloc suivant soit aussi net.",
+        "suite": "Planifie tes pauses comme des réunions. De courtes pauses dans la journée et assez de sommeil évitent que ta concentration ne glisse vers les erreurs au bout de quelques jours."
+      },
+      "de": {
+        "titre": "Nachhaltige Leistung",
+        "intro": "Das Gehirn arbeitet in Zyklen: Phasen intensiver Anstrengung, dann Ruhe. Ruhe ist keine verlorene Zeit, sie lässt das Gehirn sich erholen, damit der nächste Block genauso scharf wird.",
+        "suite": "Plane Pausen wie Termine. Kurze Pausen im Tagesverlauf und genug Schlaf verhindern, dass dein Fokus nach ein paar Tagen in Fehler abrutscht."
+      },
+      "sv": {
+        "titre": "Hållbar prestation",
+        "intro": "Hjärnan arbetar i cykler: perioder av intensiv ansträngning följda av vila. Vila är inte bortkastad tid, den låter hjärnan återhämta sig så att nästa pass blir lika skarpt.",
+        "suite": "Boka in pauser som möten. Korta uppehåll under dagen och tillräckligt med sömn hindrar fokuset från att glida över i slarvfel efter några dagar."
+      },
+      "tr": {
+        "titre": "Sürdürülebilir Verim",
+        "intro": "Beyin döngülerle çalışır: yoğun çaba dönemleri ve ardından dinlenme. Dinlenme boşa giden zaman değildir; beynin toparlanmasını sağlar, böylece sıradaki blok da aynı keskinlikte olur.",
+        "suite": "Molaları toplantı gibi planla. Gün içindeki kısa duraklar ve yeterli uyku, birkaç gün sonra odağının hatalara kaymasını önler."
+      }
     },
     {
       "type": "point",
@@ -97,6 +277,36 @@
         "titre": "Protecting Deep Work",
         "intro": "Pick the hours when u think best and guard them. A phone on the desk, even face down, quietly pulls on attention.",
         "suite": "Put the phone in another room for one block a day, and notice how much easier it is to stay with the task."
+      },
+      "it": {
+        "titre": "Proteggere il Lavoro Profondo",
+        "intro": "Scegli le ore in cui pensi meglio e difendile. Un telefono sulla scrivania, anche a faccia in giù, attira l'attenzione in silenzio.",
+        "suite": "Metti il telefono in un'altra stanza per un blocco al giorno e nota quanto è più facile restare sul compito."
+      },
+      "pt-BR": {
+        "titre": "Protegendo o Trabalho Profundo",
+        "intro": "Escolha as horas em que você pensa melhor e proteja-as. Um celular em cima da mesa, mesmo virado para baixo, puxa a atenção em silêncio.",
+        "suite": "Deixe o celular em outro cômodo durante um bloco por dia e perceba como fica mais fácil manter-se na tarefa."
+      },
+      "fr": {
+        "titre": "Protéger le Travail Profond",
+        "intro": "Choisis les heures où tu réfléchis le mieux et protège-les. Un téléphone sur le bureau, même retourné, attire discrètement l'attention.",
+        "suite": "Mets le téléphone dans une autre pièce pendant un bloc par jour, et vois à quel point il devient plus facile de rester sur la tâche."
+      },
+      "de": {
+        "titre": "Tiefe Arbeit schützen",
+        "intro": "Such dir die Stunden aus, in denen du am besten denkst, und verteidige sie. Ein Handy auf dem Schreibtisch, selbst mit dem Display nach unten, zieht leise an der Aufmerksamkeit.",
+        "suite": "Leg das Handy für einen Block am Tag in ein anderes Zimmer und achte darauf, wie viel leichter es fällt, bei der Aufgabe zu bleiben."
+      },
+      "sv": {
+        "titre": "Skydda djuparbetet",
+        "intro": "Välj de timmar då du tänker bäst och vakta dem. En telefon på skrivbordet, även med skärmen nedåt, drar tyst i uppmärksamheten.",
+        "suite": "Lägg telefonen i ett annat rum under ett pass om dagen och märk hur mycket lättare det blir att stanna kvar i uppgiften."
+      },
+      "tr": {
+        "titre": "Derin Çalışmayı Korumak",
+        "intro": "En iyi düşündüğün saatleri seç ve onları koru. Masadaki telefon, ters çevrilmiş olsa bile, dikkati sessizce kendine çeker.",
+        "suite": "Günde bir blok boyunca telefonu başka bir odaya bırak ve göreve bağlı kalmanın ne kadar kolaylaştığına bak."
       }
     },
     {
@@ -105,6 +315,36 @@
         "titre": "Ending the Day Well",
         "intro": "Writing down tomorrow's top task before u stop lets the mind let go of work. It also makes starting the next morning far easier.",
         "suite": "Spend two minutes listing three priorities, then close the laptop. Real rest makes the next day's effort possible."
+      },
+      "it": {
+        "titre": "Chiudere Bene la Giornata",
+        "intro": "Scrivere il compito principale di domani prima di fermarti permette alla mente di staccarsi dal lavoro. Rende anche molto più facile iniziare la mattina dopo.",
+        "suite": "Dedica due minuti a elencare tre priorità, poi chiudi il portatile. Un vero riposo rende possibile lo sforzo del giorno dopo."
+      },
+      "pt-BR": {
+        "titre": "Terminando Bem o Dia",
+        "intro": "Anotar a principal tarefa de amanhã antes de parar ajuda a mente a largar o trabalho. Também torna muito mais fácil começar na manhã seguinte.",
+        "suite": "Gaste dois minutos listando três prioridades e feche o notebook. O descanso de verdade torna possível o esforço do dia seguinte."
+      },
+      "fr": {
+        "titre": "Bien Finir la Journée",
+        "intro": "Noter la tâche prioritaire de demain avant de t'arrêter permet à l'esprit de lâcher le travail. Cela rend aussi le démarrage du lendemain bien plus facile.",
+        "suite": "Prends deux minutes pour lister trois priorités, puis ferme l'ordinateur. Un vrai repos rend possible l'effort du jour suivant."
+      },
+      "de": {
+        "titre": "Den Tag gut beenden",
+        "intro": "Wenn du die wichtigste Aufgabe für morgen aufschreibst, bevor du Schluss machst, kann der Kopf die Arbeit loslassen. Der Start am nächsten Morgen fällt dir dann auch viel leichter.",
+        "suite": "Nimm dir zwei Minuten, um drei Prioritäten aufzulisten, und klapp dann den Laptop zu. Echte Erholung macht die Anstrengung des nächsten Tages erst möglich."
+      },
+      "sv": {
+        "titre": "Avsluta dagen väl",
+        "intro": "Att skriva ner morgondagens viktigaste uppgift innan du slutar gör det lättare för hjärnan att släppa jobbet. Det gör också starten nästa morgon mycket enklare.",
+        "suite": "Ägna två minuter åt att lista tre prioriteringar och stäng sedan datorn. Riktig vila gör nästa dags insats möjlig."
+      },
+      "tr": {
+        "titre": "Günü İyi Bitirmek",
+        "intro": "Durmadan önce yarının en önemli işini yazmak, zihnin işi bırakabilmesini sağlar. Ayrıca ertesi sabah başlamayı çok daha kolay hâle getirir.",
+        "suite": "İki dakika ayırıp üç öncelik yaz, sonra laptopu kapat. Gerçek dinlenme, ertesi günün çabasını mümkün kılar."
       }
     }
   ]

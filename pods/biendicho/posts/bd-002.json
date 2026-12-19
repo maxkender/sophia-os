@@ -1,0 +1,516 @@
+{
+ "id": "bd-002",
+ "format": "remake",
+ "gabarit": "carte",
+ "source": {
+  "url": "https://www.tiktok.com/@biendicho.app/photo/7701981850750815495",
+  "vues": 208100,
+  "publie_le": "2026-10-29",
+  "accroche": "Habla más elegante: deja de decir «muy» (6 palabras que dicen lo mismo, pero mejor)"
+ },
+ "titre": {
+  "es": "Deja de decir «muy»",
+  "en": "Stop saying “very”",
+  "tr": "“Çok” demeyi bırak",
+  "hu": "Ne mondd, hogy „nagyon”",
+  "pt-BR": "Pare de dizer “muito”",
+  "sr": "Ne govori „veoma“",
+  "it": "Smetti di dire «molto»"
+ },
+ "legendes": {
+  "es": "¿Cuál es tu favorita?\n#español #vocabulario #hablarbien #palabrasbonitas",
+  "en": "Which one's your favorite?\n#vocabulary #english #wordsmatter #speakwell",
+  "tr": "En sevdiğin hangisi?\n#türkçe #kelime #kelimedağarcığı #güzelkonuşmak",
+  "hu": "Melyik a kedvenced?\n#magyar #szókincs #magyarnyelv #szavak",
+  "pt-BR": "Qual é a sua favorita?\n#português #vocabulário #falarbem #palavras",
+  "sr": "Koja ti je omiljena?\n#srpski #rečnik #lepreči #jezik",
+  "it": "Qual è la tua preferita?\n#italiano #vocabolario #parlarebene #parole"
+ },
+ "musique": {
+  "titre": "Minuet",
+  "url": "https://www.tiktok.com/music/minuet-6722903727709095938"
+ },
+ "notes": "Sa carte à 208 k (29/10) : couverture, six « muy + adjectif » remplacés par un mot soutenu (définition RAE, exemple), sa slide de marque devenue la slide Bovary (son texte, « Descarga Bovary para hablar cada día mejor », l'icône et le badge). L'espagnol garde ses textes mot pour mot ; chaque langue prend « très + adjectif » DE la langue et six mots soutenus vrais de cette langue, avec la source de son dictionnaire (Merriam-Webster, TDK, Magyar értelmező kéziszótár, Houaiss, Rečnik Matice srpske, Treccani).",
+ "images": {},
+ "slides": [
+  {
+   "type": "portada",
+   "es": {
+    "ante": "Habla más elegante:",
+    "titulo": "deja de decir\n«muy»",
+    "sub": "6 palabras que dicen lo mismo, pero mejor."
+   },
+   "en": {
+    "ante": "Speak more elegantly:",
+    "titulo": "stop saying\n“very”",
+    "sub": "6 words that say the same thing, but better."
+   },
+   "tr": {
+    "ante": "Daha zarif konuş:",
+    "titulo": "“çok” demeyi\nbırak",
+    "sub": "Aynı şeyi söyleyen, ama daha güzel söyleyen 6 kelime."
+   },
+   "hu": {
+    "ante": "Beszélj elegánsabban:",
+    "titulo": "ne mondd,\nhogy „nagyon”",
+    "sub": "6 szó, ami ugyanazt mondja, csak szebben."
+   },
+   "pt-BR": {
+    "ante": "Fale com mais elegância:",
+    "titulo": "pare de dizer\n“muito”",
+    "sub": "6 palavras que dizem o mesmo, só que melhor."
+   },
+   "sr": {
+    "ante": "Govori otmenije:",
+    "titulo": "ne govori\n„veoma“",
+    "sub": "6 reči koje kažu isto, ali lepše."
+   },
+   "it": {
+    "ante": "Parla con più stile:",
+    "titulo": "smetti di dire\n«molto»",
+    "sub": "6 parole che dicono lo stesso, ma meglio."
+   }
+  },
+  {
+   "type": "palabra",
+   "es": {
+    "num": "1",
+    "envez": "«muy limpio»",
+    "palabra": "Impoluto",
+    "silabas": "im·po·lu·to  ·  adjetivo",
+    "def": "Limpio, sin una sola mancha.",
+    "ejemplo": "«Dejó la cocina impoluta.»",
+    "fuente": "Definición basada en el Diccionario de la RAE"
+   },
+   "en": {
+    "num": "1",
+    "envez": "“very clean”",
+    "palabra": "Immaculate",
+    "silabas": "im·mac·u·late  ·  adjective",
+    "def": "Perfectly clean, without a single stain.",
+    "ejemplo": "“She left the kitchen immaculate.”",
+    "fuente": "Definition based on the Merriam-Webster Dictionary"
+   },
+   "tr": {
+    "num": "1",
+    "envez": "“çok temiz”",
+    "palabra": "Lekesiz",
+    "silabas": "le·ke·siz  ·  sıfat",
+    "def": "Hiç lekesi olmayan, tertemiz.",
+    "ejemplo": "“Mutfağı lekesiz bıraktı.”",
+    "fuente": "TDK Güncel Türkçe Sözlük'e dayanan tanım"
+   },
+   "hu": {
+    "num": "1",
+    "envez": "„nagyon tiszta”",
+    "palabra": "Makulátlan",
+    "silabas": "ma·ku·lát·lan  ·  melléknév",
+    "def": "Hibátlanul tiszta, egyetlen folt nélkül.",
+    "ejemplo": "„Makulátlan konyhát hagyott maga után.”",
+    "fuente": "A Magyar értelmező kéziszótár alapján"
+   },
+   "pt-BR": {
+    "num": "1",
+    "envez": "“muito limpo”",
+    "palabra": "Imaculado",
+    "silabas": "i·ma·cu·la·do  ·  adjetivo",
+    "def": "Limpíssimo, sem uma única mancha.",
+    "ejemplo": "“Deixou a cozinha imaculada.”",
+    "fuente": "Definição baseada no Dicionário Houaiss"
+   },
+   "sr": {
+    "num": "1",
+    "envez": "„veoma čisto“",
+    "palabra": "Besprekoran",
+    "silabas": "bes·pre·ko·ran  ·  pridev",
+    "def": "Bez ijedne mane ili mrlje.",
+    "ejemplo": "„Ostavila je kuhinju besprekornom.“",
+    "fuente": "Definicija prema Rečniku Matice srpske"
+   },
+   "it": {
+    "num": "1",
+    "envez": "«molto pulito»",
+    "palabra": "Immacolato",
+    "silabas": "im·ma·co·la·to  ·  aggettivo",
+    "def": "Pulitissimo, senza una sola macchia.",
+    "ejemplo": "«Ha lasciato la cucina immacolata.»",
+    "fuente": "Definizione basata sul Vocabolario Treccani"
+   }
+  },
+  {
+   "type": "palabra",
+   "es": {
+    "num": "2",
+    "envez": "«muy callado»",
+    "palabra": "Taciturno",
+    "silabas": "ta·ci·tur·no  ·  adjetivo",
+    "def": "Callado y de pocas palabras; a veces, también melancólico.",
+    "ejemplo": "«Desde que volvió del viaje anda taciturno.»",
+    "fuente": "Definición basada en el Diccionario de la RAE"
+   },
+   "en": {
+    "num": "2",
+    "envez": "“very quiet”",
+    "palabra": "Taciturn",
+    "silabas": "tac·i·turn  ·  adjective",
+    "def": "Quiet and of few words; at times, also gloomy.",
+    "ejemplo": "“He's been taciturn since he got back from the trip.”",
+    "fuente": "Definition based on the Merriam-Webster Dictionary"
+   },
+   "tr": {
+    "num": "2",
+    "envez": "“çok sessiz”",
+    "palabra": "Suskun",
+    "silabas": "sus·kun  ·  sıfat",
+    "def": "Az konuşan, sessiz; bazen de hüzünlü.",
+    "ejemplo": "“Yolculuktan döndüğünden beri suskun.”",
+    "fuente": "TDK Güncel Türkçe Sözlük'e dayanan tanım"
+   },
+   "hu": {
+    "num": "2",
+    "envez": "„nagyon csendes”",
+    "palabra": "Szűkszavú",
+    "silabas": "szűk·sza·vú  ·  melléknév",
+    "def": "Kevés beszédű, hallgatag; néha borongós is.",
+    "ejemplo": "„Mióta hazajött az útról, szűkszavú.”",
+    "fuente": "A Magyar értelmező kéziszótár alapján"
+   },
+   "pt-BR": {
+    "num": "2",
+    "envez": "“muito calado”",
+    "palabra": "Taciturno",
+    "silabas": "ta·ci·tur·no  ·  adjetivo",
+    "def": "Calado e de poucas palavras; às vezes, também melancólico.",
+    "ejemplo": "“Desde que voltou da viagem, anda taciturno.”",
+    "fuente": "Definição baseada no Dicionário Houaiss"
+   },
+   "sr": {
+    "num": "2",
+    "envez": "„veoma tih“",
+    "palabra": "Mučaljiv",
+    "silabas": "mu·ča·ljiv  ·  pridev",
+    "def": "Ćutljiv, škrt na rečima; ponekad i setan.",
+    "ejemplo": "„Otkako se vratio s puta, mučaljiv je.“",
+    "fuente": "Definicija prema Rečniku Matice srpske"
+   },
+   "it": {
+    "num": "2",
+    "envez": "«molto silenzioso»",
+    "palabra": "Taciturno",
+    "silabas": "ta·ci·tur·no  ·  aggettivo",
+    "def": "Silenzioso e di poche parole; a volte anche malinconico.",
+    "ejemplo": "«Da quando è tornato dal viaggio è taciturno.»",
+    "fuente": "Definizione basata sul Vocabolario Treccani"
+   }
+  },
+  {
+   "type": "palabra",
+   "es": {
+    "num": "3",
+    "envez": "«muy hablador»",
+    "palabra": "Locuaz",
+    "silabas": "lo·cuaz  ·  adjetivo",
+    "def": "Que habla mucho y con facilidad.",
+    "ejemplo": "«Con dos cafés encima se pone locuaz.»",
+    "fuente": "Definición basada en el Diccionario de la RAE"
+   },
+   "en": {
+    "num": "3",
+    "envez": "“very talkative”",
+    "palabra": "Loquacious",
+    "silabas": "lo·qua·cious  ·  adjective",
+    "def": "Talking a lot, and with ease.",
+    "ejemplo": "“Two coffees in, he gets loquacious.”",
+    "fuente": "Definition based on the Merriam-Webster Dictionary"
+   },
+   "tr": {
+    "num": "3",
+    "envez": "“çok konuşkan”",
+    "palabra": "Hoşsohbet",
+    "silabas": "hoş·soh·bet  ·  sıfat",
+    "def": "Konuşması tatlı ve akıcı olan.",
+    "ejemplo": "“İki kahveden sonra pek hoşsohbet oluyor.”",
+    "fuente": "TDK Güncel Türkçe Sözlük'e dayanan tanım"
+   },
+   "hu": {
+    "num": "3",
+    "envez": "„nagyon beszédes”",
+    "palabra": "Bőbeszédű",
+    "silabas": "bő·be·szé·dű  ·  melléknév",
+    "def": "Aki sokat és könnyen beszél.",
+    "ejemplo": "„Két kávé után bőbeszédű lesz.”",
+    "fuente": "A Magyar értelmező kéziszótár alapján"
+   },
+   "pt-BR": {
+    "num": "3",
+    "envez": "“muito falante”",
+    "palabra": "Loquaz",
+    "silabas": "lo·quaz  ·  adjetivo",
+    "def": "Que fala muito e com facilidade.",
+    "ejemplo": "“Depois de dois cafés, fica loquaz.”",
+    "fuente": "Definição baseada no Dicionário Houaiss"
+   },
+   "sr": {
+    "num": "3",
+    "envez": "„veoma pričljiv“",
+    "palabra": "Rečit",
+    "silabas": "re·čit  ·  pridev",
+    "def": "Koji govori mnogo i s lakoćom.",
+    "ejemplo": "„Posle dve kafe postane rečit.“",
+    "fuente": "Definicija prema Rečniku Matice srpske"
+   },
+   "it": {
+    "num": "3",
+    "envez": "«molto chiacchierone»",
+    "palabra": "Loquace",
+    "silabas": "lo·qua·ce  ·  aggettivo",
+    "def": "Che parla molto e con facilità.",
+    "ejemplo": "«Dopo due caffè diventa loquace.»",
+    "fuente": "Definizione basata sul Vocabolario Treccani"
+   }
+  },
+  {
+   "type": "palabra",
+   "es": {
+    "num": "4",
+    "envez": "«muy feliz»",
+    "palabra": "Exultante",
+    "silabas": "e·xul·tan·te  ·  adjetivo",
+    "def": "Que no puede contener su alegría.",
+    "ejemplo": "«Salió exultante de la entrevista.»",
+    "fuente": "Definición basada en el Diccionario de la RAE"
+   },
+   "en": {
+    "num": "4",
+    "envez": "“very happy”",
+    "palabra": "Elated",
+    "silabas": "e·lat·ed  ·  adjective",
+    "def": "So happy you can't contain it.",
+    "ejemplo": "“She left the interview elated.”",
+    "fuente": "Definition based on the Merriam-Webster Dictionary"
+   },
+   "tr": {
+    "num": "4",
+    "envez": "“çok mutlu”",
+    "palabra": "Bahtiyar",
+    "silabas": "bah·ti·yar  ·  sıfat",
+    "def": "Mutlu, mesut; sevinci yüzünden okunan.",
+    "ejemplo": "“Görüşmeden bahtiyar çıktı.”",
+    "fuente": "TDK Güncel Türkçe Sözlük'e dayanan tanım"
+   },
+   "hu": {
+    "num": "4",
+    "envez": "„nagyon boldog”",
+    "palabra": "Ujjongó",
+    "silabas": "uj·jon·gó  ·  melléknév",
+    "def": "Aki nem tudja visszafogni az örömét.",
+    "ejemplo": "„Ujjongó arccal jött ki az interjúról.”",
+    "fuente": "A Magyar értelmező kéziszótár alapján"
+   },
+   "pt-BR": {
+    "num": "4",
+    "envez": "“muito feliz”",
+    "palabra": "Exultante",
+    "silabas": "e·xul·tan·te  ·  adjetivo",
+    "def": "Que não consegue conter a alegria.",
+    "ejemplo": "“Saiu exultante da entrevista.”",
+    "fuente": "Definição baseada no Dicionário Houaiss"
+   },
+   "sr": {
+    "num": "4",
+    "envez": "„veoma srećan“",
+    "palabra": "Ushićen",
+    "silabas": "us·hi·ćen  ·  pridev",
+    "def": "Koji ne može da obuzda radost.",
+    "ejemplo": "„Izašao je ushićen sa razgovora.“",
+    "fuente": "Definicija prema Rečniku Matice srpske"
+   },
+   "it": {
+    "num": "4",
+    "envez": "«molto felice»",
+    "palabra": "Esultante",
+    "silabas": "e·sul·tan·te  ·  aggettivo",
+    "def": "Che non riesce a contenere la propria gioia.",
+    "ejemplo": "«È uscita esultante dal colloquio.»",
+    "fuente": "Definizione basata sul Vocabolario Treccani"
+   }
+  },
+  {
+   "type": "palabra",
+   "es": {
+    "num": "5",
+    "envez": "«muy enamorado»",
+    "palabra": "Prendado",
+    "silabas": "pren·da·do  ·  adjetivo",
+    "def": "Enamorado, cautivado por alguien o por algo.",
+    "ejemplo": "«Quedó prendado de ella desde el primer día.»",
+    "fuente": "Definición basada en el Diccionario de la RAE"
+   },
+   "en": {
+    "num": "5",
+    "envez": "“very in love”",
+    "palabra": "Smitten",
+    "silabas": "smit·ten  ·  adjective",
+    "def": "Deeply taken with someone or something.",
+    "ejemplo": "“He was smitten with her from day one.”",
+    "fuente": "Definition based on the Merriam-Webster Dictionary"
+   },
+   "tr": {
+    "num": "5",
+    "envez": "“çok âşık”",
+    "palabra": "Meftun",
+    "silabas": "mef·tun  ·  sıfat",
+    "def": "Gönül vermiş, tutkun.",
+    "ejemplo": "“İlk günden ona meftun oldu.”",
+    "fuente": "TDK Güncel Türkçe Sözlük'e dayanan tanım"
+   },
+   "hu": {
+    "num": "5",
+    "envez": "„nagyon szerelmes”",
+    "palabra": "Elbűvölt",
+    "silabas": "el·bű·völt  ·  melléknév",
+    "def": "Akit valaki vagy valami rabul ejtett.",
+    "ejemplo": "„Az első naptól elbűvölten nézte a lányt.”",
+    "fuente": "A Magyar értelmező kéziszótár alapján"
+   },
+   "pt-BR": {
+    "num": "5",
+    "envez": "“muito apaixonado”",
+    "palabra": "Embevecido",
+    "silabas": "em·be·ve·ci·do  ·  adjetivo",
+    "def": "Encantado, cativado por alguém ou algo.",
+    "ejemplo": "“Ficou embevecido por ela desde o primeiro dia.”",
+    "fuente": "Definição baseada no Dicionário Houaiss"
+   },
+   "sr": {
+    "num": "5",
+    "envez": "„veoma zaljubljen“",
+    "palabra": "Opčinjen",
+    "silabas": "op·či·njen  ·  pridev",
+    "def": "Zanesen, očaran nekim ili nečim.",
+    "ejemplo": "„Bio je opčinjen njome od prvog dana.“",
+    "fuente": "Definicija prema Rečniku Matice srpske"
+   },
+   "it": {
+    "num": "5",
+    "envez": "«molto innamorato»",
+    "palabra": "Invaghito",
+    "silabas": "in·va·ghi·to  ·  aggettivo",
+    "def": "Innamorato, attratto da qualcuno o qualcosa.",
+    "ejemplo": "«Si è invaghito di lei dal primo giorno.»",
+    "fuente": "Definizione basata sul Vocabolario Treccani"
+   }
+  },
+  {
+   "type": "palabra",
+   "es": {
+    "num": "6",
+    "envez": "«muy obvio»",
+    "palabra": "Palmario",
+    "silabas": "pal·ma·rio  ·  adjetivo",
+    "def": "Claro, evidente; que salta a la vista.",
+    "ejemplo": "«La diferencia era palmaria.»",
+    "fuente": "Definición basada en el Diccionario de la RAE"
+   },
+   "en": {
+    "num": "6",
+    "envez": "“very obvious”",
+    "palabra": "Manifest",
+    "silabas": "man·i·fest  ·  adjective",
+    "def": "Clear and evident; plain to see.",
+    "ejemplo": "“The difference was manifest.”",
+    "fuente": "Definition based on the Merriam-Webster Dictionary"
+   },
+   "tr": {
+    "num": "6",
+    "envez": "“çok belli”",
+    "palabra": "Aşikâr",
+    "silabas": "a·şi·kâr  ·  sıfat",
+    "def": "Açık, belli, ortada.",
+    "ejemplo": "“Aradaki fark aşikârdı.”",
+    "fuente": "TDK Güncel Türkçe Sözlük'e dayanan tanım"
+   },
+   "hu": {
+    "num": "6",
+    "envez": "„nagyon nyilvánvaló”",
+    "palabra": "Kézenfekvő",
+    "silabas": "ké·zen·fek·vő  ·  melléknév",
+    "def": "Világos, nyilvánvaló; szembeötlő.",
+    "ejemplo": "„A különbség kézenfekvő volt.”",
+    "fuente": "A Magyar értelmező kéziszótár alapján"
+   },
+   "pt-BR": {
+    "num": "6",
+    "envez": "“muito óbvio”",
+    "palabra": "Patente",
+    "silabas": "pa·ten·te  ·  adjetivo",
+    "def": "Claro, evidente; que salta aos olhos.",
+    "ejemplo": "“A diferença era patente.”",
+    "fuente": "Definição baseada no Dicionário Houaiss"
+   },
+   "sr": {
+    "num": "6",
+    "envez": "„veoma očigledno“",
+    "palabra": "Razvidan",
+    "silabas": "raz·vi·dan  ·  pridev",
+    "def": "Jasan, očigledan; koji upada u oči.",
+    "ejemplo": "„Razlika je bila razvidna.“",
+    "fuente": "Definicija prema Rečniku Matice srpske"
+   },
+   "it": {
+    "num": "6",
+    "envez": "«molto ovvio»",
+    "palabra": "Lampante",
+    "silabas": "lam·pan·te  ·  aggettivo",
+    "def": "Chiaro, evidente; che salta agli occhi.",
+    "ejemplo": "«La differenza era lampante.»",
+    "fuente": "Definizione basata sul Vocabolario Treccani"
+   }
+  },
+  {
+   "type": "app",
+   "es": {
+    "titulo": "Envíaselo a esa persona que anda prendada.",
+    "linea": "O a quien todavía dice «muy» para todo.",
+    "boton": "Guárdalo para tu próxima plática",
+    "pie": "Descarga Bovary para hablar cada día mejor"
+   },
+   "en": {
+    "titulo": "Send this to your smitten friend.",
+    "linea": "Or to anyone who still says “very” about everything.",
+    "boton": "Save it for your next chat",
+    "pie": "Download Bovary to speak better every day"
+   },
+   "tr": {
+    "titulo": "Bunu meftun olan o kişiye gönder.",
+    "linea": "Ya da hâlâ her şeye “çok” diyene.",
+    "boton": "Bir sonraki sohbetin için kaydet",
+    "pie": "Her gün daha güzel konuşmak için Bovary'yi indir"
+   },
+   "hu": {
+    "titulo": "Küldd el annak, akit épp elbűvölt valaki.",
+    "linea": "Vagy annak, aki még mindig mindenre azt mondja: „nagyon”.",
+    "boton": "Mentsd el a következő beszélgetésedhez",
+    "pie": "Töltsd le a Bovaryt, hogy minden nap szebben beszélj"
+   },
+   "pt-BR": {
+    "titulo": "Manda pra essa pessoa que anda embevecida.",
+    "linea": "Ou pra quem ainda diz “muito” pra tudo.",
+    "boton": "Salva pro seu próximo papo",
+    "pie": "Baixe o Bovary para falar melhor a cada dia"
+   },
+   "sr": {
+    "titulo": "Pošalji ovo onome ko je opčinjen.",
+    "linea": "Ili onome ko još za sve kaže „veoma“.",
+    "boton": "Sačuvaj za sledeći razgovor",
+    "pie": "Preuzmi Bovary da svakog dana govoriš lepše"
+   },
+   "it": {
+    "titulo": "Mandalo a chi si è invaghito.",
+    "linea": "O a chi dice ancora «molto» per tutto.",
+    "boton": "Salvalo per la tua prossima chiacchierata",
+    "pie": "Scarica Bovary per parlare meglio ogni giorno"
+   }
+  }
+ ]
+}

@@ -14,7 +14,12 @@
   "pt-BR": "Como fazer estranhos gostarem de você",
   "es-419": "Cómo caerle bien a los desconocidos",
   "pl": "Jak sprawić, żeby obcy cię polubili",
-  "cs": "Jak si získat cizí lidi"
+  "cs": "Jak si získat cizí lidi",
+  "sk": "Ako docieliť, aby sa cudzincom páčilo, kto si",
+  "tr": "Yabancıların Senden Hoşlanmasını Nasıl Sağlarsın",
+  "hu": "Hogyan kedveljenek meg az idegenek",
+  "sr": "Kako učiniti da te nepoznati ljudi vole",
+  "el": "Πώς να σε συμπαθούν οι άγνωστοι"
  },
  "legendes": {
   "en": "Strangers relax the second they see an exit.\n\n#psychology #socialskills #socialanxiety #communication #confidence",
@@ -24,7 +29,12 @@
   "pt-BR": "Estranhos relaxam no segundo em que veem uma saída.\n\n#psicologia #habilidadessociais #ansiedadesocial #comunicacao #confianca",
   "es-419": "Los desconocidos se relajan en cuanto ven una salida.\n\n#psicologia #habilidadessociales #ansiedadsocial #comunicacion #confianza",
   "pl": "Obcy rozluźniają się w sekundzie, w której widzą wyjście.\n\n#psychologia #umiejetnoscispoleczne #lekspoleczny #komunikacja #pewnosc",
-  "cs": "Cizí lidé se uvolní ve vteřině, kdy vidí východ.\n\n#psychologie #socialniskills #socialniuzkost #komunikace #sebevedomi"
+  "cs": "Cizí lidé se uvolní ve vteřině, kdy vidí východ.\n\n#psychologie #socialniskills #socialniuzkost #komunikace #sebevedomi",
+  "sk": "Cudzinci sa uvoľnia v momente, keď uvidia východ.\n\n#psychologia #socialnezrucnosti #socialnaurizkost #komunikacia #sebavedomie",
+  "tr": "Yabancılar çıkışı gördükleri anda rahatlar.\n\n#psikoloji #sosyalbecerler #sosyalkaygi #iletisim #ozguven",
+  "hu": "Az idegenek abban a pillanatban ellazulnak, amikor meglátják a kijáratot.\n\n#pszichologia #tarsasagikeszsegek #tarsasagiszorongas #kommunikacio #onbizalom",
+  "sr": "Nepoznati se opuste čim vide izlaz.\n\n#psihologija #drustvenevestine #drustvenaanksioznost #komunikacija #samopouzdanje",
+  "el": "Οι άγνωστοι χαλαρώνουν τη στιγμή που βλέπουν μια έξοδο.\n\n#psychology #socialskills #socialanxiety #communication #confidence"
  },
  "musique": {
   "titre": "Kinda Like It That Way - Snow Strippers",
@@ -84,6 +94,21 @@
    },
    "cs": {
     "titre": "Jak si získat {cizí lidi}"
+   },
+   "sk": {
+    "titre": "Ako docieliť, aby ťa {cudzinci mali radi}"
+   },
+   "tr": {
+    "titre": "{Yabancıların Senden Hoşlanmasını} Nasıl Sağlarsın"
+   },
+   "hu": {
+    "titre": "Hogyan {kedveljenek meg} az idegenek"
+   },
+   "sr": {
+    "titre": "Kako učiniti da te {nepoznati ljudi vole}"
+   },
+   "el": {
+    "titre": "Πώς να σε {συμπαθούν οι άγνωστοι}"
    }
   },
   {
@@ -160,6 +185,51 @@
      "Chlap, který [cvičil agenty FBI,] jak rozmluvit cizí lidi, dává jeden tah na vrchol svého seznamu.",
      "Je to jedna věta. Zní, jako bys [zrovna odcházel,] a přesně proto funguje.",
      "[Pozor. Jakmile se s tebou uvolní, nebudou chtít, abys šel.]"
+    ]
+   },
+   "sk": {
+    "surtitre": "UPOZORNENIE",
+    "titre": "PREČÍTAJ SI TO, KÝM TO POUŽIJEŠ",
+    "avant": [
+     "Chlap, ktorý kedysi [cvičil agentov FBI,] ako rozhovoriť cudzincov, dáva na vrch zoznamu jeden ťah.",
+     "Je to jedna veta. Znie, akoby si [chcel odísť,] a práve preto funguje.",
+     "[Pozor. Keď sa pri tebe uvoľnia, nebudú chcieť, aby si odišiel.]"
+    ]
+   },
+   "tr": {
+    "surtitre": "UYARI",
+    "titre": "KULLANMADAN ÖNCE BUNU OKU",
+    "avant": [
+     "Bir zamanlar yabancıları konuşturmak için [FBI ajanlarını eğiten] adam listesinin en başına tek bir hamle koyuyor.",
+     "Tek bir cümle. [Gitmeye çalışıyormuşsun] gibi geliyor ve işe yaramasının sebebi tam da bu.",
+     "[Dikkat. Yanında rahatladıkları an, gitmeni istemezler.]"
+    ]
+   },
+   "hu": {
+    "surtitre": "FIGYELEM",
+    "titre": "OLVASD EL, MIELŐTT HASZNÁLNOD",
+    "avant": [
+     "Az a fickó, aki valaha [FBI-ügynököket tanított] arra, hogyan szólaltassanak meg idegeneket, egy lépést tesz a lista elejére.",
+     "Egyetlen mondat. Úgy hangzik, mintha [indulni akarnál,] és éppen ezért működik.",
+     "[Vigyázz. Amint ellazulnak melletted, nem fogják akarni, hogy elmenj.]"
+    ]
+   },
+   "sr": {
+    "surtitre": "UPOZORENJE",
+    "titre": "PROČITAJ OVO PRE NEGO ŠTO PRIMENIŠ",
+    "avant": [
+     "Čovek koji je nekad [obučavao agente FBI-ja] kako da nateraju nepoznate da pričaju stavlja jedan potez na vrh liste.",
+     "To je jedna rečenica. Zvuči kao da [pokušavaš da odeš,] i baš zato deluje.",
+     "[Oprez. Kad se opuste pored tebe, neće hteti da odeš.]"
+    ]
+   },
+   "el": {
+    "surtitre": "ΠΡΟΕΙΔΟΠΟΙΗΣΗ",
+    "titre": "ΔΙΑΒΑΣΕ ΤΟ ΠΡΙΝ ΤΟ ΧΡΗΣΙΜΟΠΟΙΗΣΕΙΣ",
+    "avant": [
+     "Ο τύπος που κάποτε [εκπαίδευε πράκτορες του FBI] να κάνουν τους αγνώστους να μιλούν βάζει μία κίνηση στην κορυφή της λίστας του.",
+     "Είναι μία πρόταση. Ακούγεται σαν να [προσπαθείς να φύγεις,] και γι' αυτό ακριβώς δουλεύει.",
+     "[Προσοχή. Μόλις χαλαρώσουν δίπλα σου, δεν θα θέλουν να φύγεις.]"
     ]
    }
   },
@@ -262,6 +332,66 @@
      "{Nemá tě nerad. Jen nevidí východ.}",
      "Tak mu ho dáš, hned na začátku."
     ]
+   },
+   "sk": {
+    "titre": "PREČO SA CUDZINCI PRED TEBOU {ZATVÁRAJÚ}",
+    "avant": [
+     "Podídeš k niekomu a začneš sa rozprávať. Priateľsky, nič zlé na tom nie je.",
+     "Jemu však v hlave uviazla jedna otázka. Ako dlho to bude trvať?",
+     "Tak sa ďalej usmieva a hľadá {cestu von.}"
+    ],
+    "apres": [
+     "{Nie je to tým, že ťa nemá rád. Len nevidí východ.}",
+     "Tak mu jeden podáš hneď na začiatku."
+    ]
+   },
+   "tr": {
+    "titre": "YABANCILAR SANA NEDEN {KAPANIR}",
+    "avant": [
+     "Birine yaklaşıp konuşmaya başlarsın. Dostça, yanlış bir şey yok.",
+     "Ama aklı tek bir soruya takılır. Bu ne kadar sürecek?",
+     "O yüzden gülümsemeye devam eder ve bir {çıkış yolu} arar."
+    ],
+    "apres": [
+     "{Senden hoşlanmıyor değil. Sadece çıkışı göremiyor.}",
+     "O yüzden daha en başta ona bir tane veriyorsun."
+    ]
+   },
+   "hu": {
+    "titre": "MIÉRT {ZÁRKÓZNAK EL} AZ IDEGENEK",
+    "avant": [
+     "Odamész valakihez, és elkezdesz beszélni. Barátságosan, ebben nincs semmi rossz.",
+     "A fejében viszont egy kérdés ragad meg. Meddig fog ez tartani?",
+     "Úgyhogy mosolyog tovább, és keres egy {kiutat.}"
+    ],
+    "apres": [
+     "{Nem utál téged. Csak nem látja a kijáratot.}",
+     "Úgyhogy rögtön az elején adsz neki egyet."
+    ]
+   },
+   "sr": {
+    "titre": "ZAŠTO SE NEPOZNATI {ZATVARAJU} PRED TOBOM",
+    "avant": [
+     "Priđeš nekome i počneš da pričaš. Prijateljski, nema ništa loše u tome.",
+     "Ali u glavi mu je zaglavilo jedno pitanje. Koliko će ovo trajati?",
+     "Pa se i dalje smeška i traži {izlaz.}"
+    ],
+    "apres": [
+     "{Ne zamera ti. Samo ne vidi izlaz.}",
+     "Pa mu ga ponudiš odmah na početku."
+    ]
+   },
+   "el": {
+    "titre": "ΓΙΑΤΙ ΟΙ ΑΓΝΩΣΤΟΙ {ΚΛΕΙΝΟΥΝ} ΣΤΟΝ ΕΑΥΤΟ ΤΟΥΣ",
+    "avant": [
+     "Πλησιάζεις κάποιον και αρχίζεις να μιλάς. Φιλικά, τίποτα κακό.",
+     "Όμως το μυαλό του έχει κολλήσει σε μια ερώτηση. Πόσο θα κρατήσει αυτό;",
+     "Έτσι συνεχίζει να χαμογελά και ψάχνει μια {διέξοδο.}"
+    ],
+    "apres": [
+     "{Δεν σε αντιπαθεί. Απλώς δεν βλέπει την έξοδο.}",
+     "Έτσι του δίνεις μία από την αρχή."
+    ]
    }
   },
   {
@@ -362,6 +492,66 @@
     "apres": [
      "{Řekni to jednou a nech to být. Kdo se nejvíc vysvětluje, ten tomu NEJMÉNĚ věří.}",
      "Je ještě jedna věc, kterou skoro každý dělá úplně na konci..."
+    ]
+   },
+   "sk": {
+    "titre": "DAJ IM {VÝCHOD}",
+    "avant": [
+     "Pred čímkoľvek iným tomu daj koniec.",
+     "„hej, o chvíľu musím bežať, ale rýchla otázka...“",
+     "Sleduj, ako im klesnú ramená. Je tu {východ,} tak ho prestanú hľadať."
+    ],
+    "apres": [
+     "{Povedz to raz a nechaj to tak. Kto vysvetľuje najviac, tomu veria NAJMENEJ.}",
+     "Je tu ešte jedna vec, ktorú robí takmer každý na úplnom konci..."
+    ]
+   },
+   "tr": {
+    "titre": "ONLARA BİR {ÇIKIŞ} VER",
+    "avant": [
+     "Her şeyden önce ona bir son koy.",
+     "“hey, bir dakika sonra koşmam lazım ama çabuk bir soru...”",
+     "Omuzlarının düşüşünü izle. Artık bir {çıkış} var, o yüzden aramayı bırakırlar."
+    ],
+    "apres": [
+     "{Bir kez söyle ve öyle bırak. En çok açıklayana en AZ inanılır.}",
+     "Neredeyse herkesin en sonda yaptığı bir şey daha var..."
+    ]
+   },
+   "hu": {
+    "titre": "ADJ NEKIK EGY {KIJÁRATOT}",
+    "avant": [
+     "Mindenek előtt tegyél pontot a végére.",
+     "„hé, egy perc múlva rohannom kell, de egy gyors kérdés...”",
+     "Nézd, ahogy leesik a válluk. Van már {kijárat,} így nem keresik tovább."
+    ],
+    "apres": [
+     "{Mondd el egyszer, és hagyd. Aki a legtöbbet magyarázkodik, annak hisznek a LEGKEVESEBBET.}",
+     "Van még valami, amit szinte mindenki megtesz a legvégén..."
+    ]
+   },
+   "sr": {
+    "titre": "DAJ IM {IZLAZ}",
+    "avant": [
+     "Pre svega, stavi tome kraj.",
+     "„hej, moram da trčim za minut, ali brzo pitanje...“",
+     "Gledaj kako im se spuste ramena. Sad postoji {izlaz,} pa prestaju da ga traže."
+    ],
+    "apres": [
+     "{Reci to jednom i pusti. Onome ko najviše objašnjava veruje se NAJMANJE.}",
+     "Ima još nešto što skoro svi urade sasvim na kraju..."
+    ]
+   },
+   "el": {
+    "titre": "ΔΩΣΤΟΥΣ ΜΙΑ {ΕΞΟΔΟ}",
+    "avant": [
+     "Πριν από οτιδήποτε άλλο, βάλε ένα τέλος.",
+     "«ε, σε ένα λεπτό πρέπει να φύγω τρέχοντας, αλλά μια γρήγορη ερώτηση...»",
+     "Δες τους ώμους τους να πέφτουν. Υπάρχει μια {έξοδος} τώρα, οπότε σταματούν να ψάχνουν."
+    ],
+    "apres": [
+     "{Πες το μία φορά και άφησέ το. Όποιος εξηγεί περισσότερο, τον πιστεύουν ΛΙΓΟΤΕΡΟ.}",
+     "Υπάρχει κάτι ακόμα που σχεδόν όλοι κάνουν στο τέλος..."
     ]
    }
   },
@@ -464,6 +654,66 @@
     "apres": [
      "{Východ je uvolní. Tvoje tempo rozhodne, jestli ti to uvěří.}"
     ]
+   },
+   "sk": {
+    "titre": "POVEDZ TO {POMALY}",
+    "avant": [
+     "Keď si nervózny, hovoríš rýchlo a rýchlo znie, akoby si {niečo chcel.}",
+     "Povedz tú istú vetu na polovičnú rýchlosť, s malým úsmevom.",
+     "Pomalé znie ako niekto, kto nemusí nič dokazovať.",
+     "Takému sa cudzinci otvárajú."
+    ],
+    "apres": [
+     "{Východ ich uvoľní. Tvoje tempo rozhodne, či tomu uveria.}"
+    ]
+   },
+   "tr": {
+    "titre": "{YAVAŞ} SÖYLE",
+    "avant": [
+     "Gergin olunca hızlı konuşursun ve hızlı, {bir şey istiyormuşsun} gibi duyulur.",
+     "Aynı cümleyi yarı hızda, hafif bir gülümsemeyle söyle.",
+     "Yavaş, kanıtlayacak bir şeyi olmayan biri gibi duyulur.",
+     "Yabancılar böyle birine açılır."
+    ],
+    "apres": [
+     "{Çıkış onları rahatlatır. Hızın buna inanıp inanmadıklarını belirler.}"
+    ]
+   },
+   "hu": {
+    "titre": "MONDD {LASSAN}",
+    "avant": [
+     "Ha ideges vagy, gyorsan beszélsz, és a gyors úgy hangzik, mintha {akarnál valamit.}",
+     "Mondd ugyanazt a mondatot fele sebességgel, egy kis mosollyal.",
+     "A lassú olyasvalakinek hangzik, akinek semmit sem kell bizonyítania.",
+     "Az idegenek az ilyen embernek nyílnak meg."
+    ],
+    "apres": [
+     "{A kijárat ellazítja őket. A tempód dönti el, elhiszik-e.}"
+    ]
+   },
+   "sr": {
+    "titre": "REČI TO {SPORO}",
+    "avant": [
+     "Kad si nervozan, pričaš brzo, a brzo zvuči kao da {nešto želiš.}",
+     "Reci istu rečenicu upola sporije, uz mali osmeh.",
+     "Sporo zvuči kao neko ko nema šta da dokazuje.",
+     "Takvom se nepoznati otvaraju."
+    ],
+    "apres": [
+     "{Izlaz ih opušta. Tvoje tempo odlučuje da li će poverovati.}"
+    ]
+   },
+   "el": {
+    "titre": "ΠΕΣ ΤΟ {ΑΡΓΑ}",
+    "avant": [
+     "Όταν είσαι αγχωμένος μιλάς γρήγορα και το γρήγορο ακούγεται σαν να {θέλεις κάτι.}",
+     "Πες την ίδια πρόταση με μισή ταχύτητα, με ένα μικρό χαμόγελο.",
+     "Το αργό ακούγεται σαν κάποιον που δεν έχει τίποτα να αποδείξει.",
+     "Σε τέτοιον άνθρωπο ανοίγονται οι άγνωστοι."
+    ],
+    "apres": [
+     "{Η έξοδος τους χαλαρώνει. Η ταχύτητά σου αποφασίζει αν το πιστέψουν.}"
+    ]
    }
   },
   {
@@ -554,6 +804,61 @@
     "apres": [
      "Každý den si přečtu jednu lekci na {Sophia.} Zvědaví lidé se snadno pamatují.",
      "{Snadno se s ním mluví, snadno se pamatuje.}"
+    ]
+   },
+   "sk": {
+    "titre": "{PRINIES} NIEČO NA ROZPRÁVANIE",
+    "avant": [
+     "Keď sa uvoľnia, rozhovor potrebuje kam ísť.",
+     "Zvláštny fakt alebo malý príbeh dá cudzincovi niečo, na čo sa ľahko odpovedá."
+    ],
+    "apres": [
+     "Každý deň si prečítam jednu lekciu na {Sophia.} Zvedaví ľudia sa ľahko zapamätajú.",
+     "{Ľahko sa s tebou rozpráva, ľahko sa na teba spomína.}"
+    ]
+   },
+   "tr": {
+    "titre": "KONUŞACAK {BİR ŞEY GETİR}",
+    "avant": [
+     "Rahatladıklarında sohbetin gidecek bir yeri olması gerekir.",
+     "Garip bir bilgi ya da küçük bir hikâye, yabancıya cevaplaması kolay bir şey verir."
+    ],
+    "apres": [
+     "Her gün {Sophia} üzerinden bir ders okuyorum. Meraklı insanlar akılda kalır.",
+     "{Konuşması kolay, hatırlaması kolay.}"
+    ]
+   },
+   "hu": {
+    "titre": "{HOZZ} VALAMIT, AMIRŐL BESZÉLHETTEK",
+    "avant": [
+     "Ha ellazultak, a beszélgetésnek kell egy irány.",
+     "Egy furcsa tény vagy egy kis történet könnyen megválaszolható dolgot ad az idegennek."
+    ],
+    "apres": [
+     "Minden nap olvasok egy leckét a {Sophia} appon. A kíváncsi emberekre könnyű emlékezni.",
+     "{Könnyű veled beszélgetni, könnyű rád emlékezni.}"
+    ]
+   },
+   "sr": {
+    "titre": "{DONESI} NEŠTO O ČEMU SE PRIČA",
+    "avant": [
+     "Kad se opuste, razgovoru treba da ide negde.",
+     "Čudna činjenica ili mala priča daju nepoznatom nešto na šta lako može da odgovori."
+    ],
+    "apres": [
+     "Svaki dan pročitam po jednu lekciju na {Sophia.} Radoznali ljudi se lako pamte.",
+     "{Lako je pričati s tobom, lako te je zapamtiti.}"
+    ]
+   },
+   "el": {
+    "titre": "{ΦΕΡΕ} ΚΑΤΙ ΓΙΑ ΝΑ ΜΙΛΗΣΕΤΕ",
+    "avant": [
+     "Όταν χαλαρώσουν, η κουβέντα χρειάζεται κάπου να πάει.",
+     "Ένα περίεργο στοιχείο ή μια μικρή ιστορία δίνει στον άγνωστο κάτι εύκολο να απαντήσει."
+    ],
+    "apres": [
+     "Διαβάζω ένα μάθημα τη μέρα στο {Sophia.} Οι περίεργοι άνθρωποι θυμούνται εύκολα.",
+     "{Εύκολος στην κουβέντα, εύκολος στη μνήμη.}"
     ]
    }
   },
@@ -655,6 +960,66 @@
     "apres": [
      "{Nikdo se neuvolní u někoho, od koho nemůže odejít. Dej mu východ a přestane ho hledat.}",
      "Vzpomeň si na toho jednoho člověka, u kterého vždycky ztuhneš. Příště začni {východem.}"
+    ]
+   },
+   "sk": {
+    "titre": "ULOŽ SI TO PRE {ĎALŠIEHO CUDZINCA}",
+    "avant": [
+     "Na večierku: „hej, nemôžem tu byť dlho, ale odkiaľ poznáš všetkých tu?“",
+     "V práci: „mám dve minúty pred ďalšou vecou, aký bol víkend?“",
+     "Povedz to pomaly. Ak si povedal dve minúty, nezostávaj hodinu."
+    ],
+    "apres": [
+     "{Pri nikom, pred kým sa nedá ujsť, sa nikto neuvoľní. Daj im cestu von a prestanú ju hľadať.}",
+     "Spomeň si na jedného človeka, pri ktorom vždy stuhneš. Nabudúce začni {východom.}"
+    ]
+   },
+   "tr": {
+    "titre": "BUNU {BİR SONRAKİ YABANCI} İÇİN KAYDET",
+    "avant": [
+     "Bir partide: “hey, uzun kalamayacağım ama burada herkesi nereden tanıyorsun?”",
+     "İşte: “bir sonraki işimden önce iki dakikam var, hafta sonu nasıldı?”",
+     "Yavaş söyle. İki dakika dediysen bir saat kalma."
+    ],
+    "apres": [
+     "{Kaçamayacağı birinin yanında kimse rahatlamaz. Ona bir çıkış ver, aramayı bırakır.}",
+     "Karşısında hep donup kaldığın tek kişiyi düşün. Bir dahaki sefere {çıkışla} başla."
+    ]
+   },
+   "hu": {
+    "titre": "MENTSD EL A {KÖVETKEZŐ IDEGENHEZ}",
+    "avant": [
+     "Bulin: „hé, nem maradhatok sokáig, de honnan ismersz itt mindenkit?”",
+     "Munkahelyen: „két percem van a következő dolgom előtt, milyen volt a hétvégéd?”",
+     "Mondd lassan. Ha két percet mondtál, ne maradj egy órát."
+    ],
+    "apres": [
+     "{Senki sem lazul el valaki mellett, akitől nem tud elszabadulni. Adj nekik kiutat, és abbahagyják a keresést.}",
+     "Gondolj arra az egy emberre, aki mellett mindig lefagysz. Legközelebb {kijárattal} kezdj."
+    ]
+   },
+   "sr": {
+    "titre": "SAČUVAJ OVO ZA {SLEDEĆEG NEPOZNATOG}",
+    "avant": [
+     "Na žurci: „hej, ne mogu dugo da ostanem, ali odakle poznaješ sve ovde?“",
+     "Na poslu: „imam dva minuta pre sledeće obaveze, kakav ti je bio vikend?“",
+     "Reci to sporo. Ako si rekao dva minuta, ne ostaj sat."
+    ],
+    "apres": [
+     "{Niko se ne opušta pored nekoga od koga ne može da pobegne. Daj im izlaz i prestaće da ga traže.}",
+     "Misli na osobu pored koje uvek ukočiš. Sledeći put počni s {izlazom.}"
+    ]
+   },
+   "el": {
+    "titre": "ΚΡΑΤΑ ΤΟ ΓΙΑ ΤΟΝ {ΕΠΟΜΕΝΟ ΑΓΝΩΣΤΟ}",
+    "avant": [
+     "Σε ένα πάρτι: «ε, δεν μπορώ να μείνω πολύ, αλλά από πού ξέρεις όλους εδώ;»",
+     "Στη δουλειά: «έχω δύο λεπτά πριν από το επόμενό μου, πώς πήγε το Σαββατοκύριακο;»",
+     "Πες το αργά. Αν είπες δύο λεπτά, μην μείνεις μία ώρα."
+    ],
+    "apres": [
+     "{Κανείς δεν χαλαρώνει δίπλα σε κάποιον που δεν μπορεί να ξεφύγει. Δώσε τους μια διέξοδο και σταματούν να ψάχνουν.}",
+     "Σκέψου τον ένα άνθρωπο που πάντα παγώνεις μπροστά του. Την επόμενη φορά ξεκίνα με {έξοδο.}"
     ]
    }
   }

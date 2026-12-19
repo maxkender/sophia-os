@@ -1,0 +1,265 @@
+{
+ "id": "dr-125",
+ "format": "liste",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7701850773570833685",
+  "vues": 10000,
+  "publie_le": "2026-10-28",
+  "accroche": "5 things they didn't teach you about Marie Curie in school"
+ },
+ "titre": {
+  "en": "5 things they didn't teach you about Marie Curie in school",
+  "de": "5 Dinge über Marie Curie, die die Schule verschweigt",
+  "it": "5 cose su Marie Curie che a scuola non ti hanno detto",
+  "pt-BR": "5 coisas sobre Marie Curie que a escola não te contou",
+  "tr": "okulda Marie Curie hakkında öğretmedikleri 5 şey",
+  "nl": "5 dingen over Marie Curie die je op school niet leerde"
+ },
+ "legendes": {
+  "en": "#mariecurie #historytok #college #randomfacts",
+  "de": "#mariecurie #geschichte #wissen #fakten",
+  "it": "#mariecurie #storia #curiosità #scienza",
+  "pt-BR": "#mariecurie #história #curiosidades #ciência",
+  "tr": "#mariecurie #tarih #bilgi #bilim",
+  "nl": "#mariecurie #geschiedenis #weetjes #wetenschap"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7562908702547266320"
+ },
+ "notes": "Remake du post prouvé de @dorian.frog (« 5 things they didn't teach you about Marie Curie in school », 10 k vues, 28/10) : ses cinq faits gardés et vérifiés (radium dans ses poches, « petites Curies » de 14-18, polonium nommé d'après la Pologne, deux Nobel en physique et en chimie, carnets encore radioactifs) ; sa dernière slide « follow me » devient l'item Sophia au milieu (3e), téléphone « cours ». Aucune photo d'elle (pas de visage de célébrité) : images Seedream. En, de, it, pt-BR, tr, nl.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 things they didn't teach you about Marie Curie in school",
+    "image": "images/cerveau-36.jpg",
+    "legende": "(historytok)"
+   },
+   "de": {
+    "titre": "5 Dinge über Marie Curie, die die Schule verschweigt",
+    "image": "images/cerveau-01.jpg",
+    "legende": "(historytok)"
+   },
+   "it": {
+    "titre": "5 cose su Marie Curie che a scuola non ti hanno detto",
+    "image": "images/cerveau-03.jpg",
+    "legende": "(historytok)"
+   },
+   "pt-BR": {
+    "titre": "5 coisas sobre Marie Curie que a escola não te contou",
+    "image": "images/cerveau-04.jpg",
+    "legende": "(historytok)"
+   },
+   "tr": {
+    "titre": "okulda Marie Curie hakkında öğretmedikleri 5 şey",
+    "image": "images/cerveau-05.jpg",
+    "legende": "(historytok)"
+   },
+   "nl": {
+    "titre": "5 dingen over Marie Curie die je op school niet leerde",
+    "image": "images/cerveau-06.jpg",
+    "legende": "(historytok)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Radioactive pocket",
+    "texte": "marie curie kept radioactive samples in her desk drawer and carried tubes of radium around in her pockets.\n\nshe wrote that they glowed in the dark.",
+    "image": "images/fiole-poche.jpg"
+   },
+   "de": {
+    "titre": "Radioaktive Taschen",
+    "texte": "marie curie bewahrte radioaktive proben in ihrer schreibtischschublade auf und trug röhrchen mit radium in ihren taschen.\n\nsie schrieb, dass sie im dunkeln leuchteten.",
+    "image": "images/fiole-poche.jpg"
+   },
+   "it": {
+    "titre": "Tasche radioattive",
+    "texte": "marie curie teneva campioni radioattivi nel cassetto della scrivania e portava provette di radio in tasca.\n\nscrisse che brillavano al buio.",
+    "image": "images/fiole-poche.jpg"
+   },
+   "pt-BR": {
+    "titre": "Bolso radioativo",
+    "texte": "marie curie guardava amostras radioativas na gaveta da escrivaninha e andava com tubos de rádio nos bolsos.\n\nela escreveu que eles brilhavam no escuro.",
+    "image": "images/fiole-poche.jpg"
+   },
+   "tr": {
+    "titre": "Radyoaktif cep",
+    "texte": "marie curie radyoaktif örnekleri masasının çekmecesinde tutar, radyum tüplerini cebinde taşırdı.\n\nkaranlıkta parladıklarını yazmıştı.",
+    "image": "images/fiole-poche.jpg"
+   },
+   "nl": {
+    "titre": "Radioactieve zakken",
+    "texte": "marie curie bewaarde radioactieve monsters in haar bureaula en droeg buisjes radium in haar zakken.\n\nze schreef dat ze in het donker gloeiden.",
+    "image": "images/fiole-poche.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "WWI X-ray vans",
+    "texte": "when world war i broke out, curie helped set up mobile x-ray units to examine wounded soldiers.\n\nshe even learned to drive so she could take the equipment closer to the front.",
+    "image": "images/ambulance-1915.jpg"
+   },
+   "de": {
+    "titre": "Röntgenwagen im Ersten Weltkrieg",
+    "texte": "als der erste weltkrieg ausbrach, half curie, mobile röntgenwagen aufzubauen, um verwundete soldaten zu untersuchen.\n\nsie lernte sogar autofahren, um die geräte näher an die front zu bringen.",
+    "image": "images/ambulance-1915.jpg"
+   },
+   "it": {
+    "titre": "Furgoni a raggi X nella Grande Guerra",
+    "texte": "allo scoppio della prima guerra mondiale, curie aiutò a creare unità mobili a raggi x per esaminare i soldati feriti.\n\nimparò persino a guidare per portare l'attrezzatura più vicino al fronte.",
+    "image": "images/ambulance-1915.jpg"
+   },
+   "pt-BR": {
+    "titre": "Vans de raio-x na Primeira Guerra",
+    "texte": "quando a primeira guerra mundial começou, curie ajudou a criar unidades móveis de raio-x para examinar soldados feridos.\n\nela até aprendeu a dirigir pra levar o equipamento mais perto do front.",
+    "image": "images/ambulance-1915.jpg"
+   },
+   "tr": {
+    "titre": "1. Dünya Savaşı'nda röntgen arabaları",
+    "texte": "birinci dünya savaşı başlayınca curie, yaralı askerleri muayene etmek için seyyar röntgen birimleri kurulmasına yardım etti.\n\ncihazları cepheye yaklaştırmak için araba kullanmayı bile öğrendi.",
+    "image": "images/ambulance-1915.jpg"
+   },
+   "nl": {
+    "titre": "Röntgenwagens in WO I",
+    "texte": "toen de eerste wereldoorlog uitbrak, hielp curie mobiele röntgenwagens op te zetten om gewonde soldaten te onderzoeken.\n\nze leerde zelfs autorijden om de apparatuur dichter bij het front te brengen.",
+    "image": "images/ambulance-1915.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "One lesson a day on Sophia",
+    "texte": "10 minutes, a lesson written by an actual professor, then a quiz so it sticks. history and science, without the textbook.",
+    "telephone": "cours"
+   },
+   "de": {
+    "titre": "Eine Lektion am Tag auf Sophia",
+    "texte": "10 minuten, eine lektion von einem echten professor, dann ein quiz, damit es hängen bleibt. geschichte und wissenschaft, ohne schulbuch.",
+    "telephone": "cours"
+   },
+   "it": {
+    "titre": "Una lezione al giorno su Sophia",
+    "texte": "10 minuti, una lezione scritta da un vero professore, poi un quiz così resta. storia e scienza, senza manuale.",
+    "telephone": "cours"
+   },
+   "pt-BR": {
+    "titre": "Uma lição por dia no Sophia",
+    "texte": "10 minutos, uma aula escrita por um professor de verdade, depois um quiz pra fixar. história e ciência, sem livro didático.",
+    "telephone": "cours"
+   },
+   "tr": {
+    "titre": "Sophia'da günde bir ders",
+    "texte": "10 dakika, gerçek bir profesörün yazdığı bir ders, sonra akılda kalsın diye bir quiz. ders kitabı olmadan tarih ve bilim.",
+    "telephone": "cours"
+   },
+   "nl": {
+    "titre": "Elke dag een les op Sophia",
+    "texte": "10 minuten, een les geschreven door een echte professor, en dan een quiz zodat het blijft hangen. geschiedenis en wetenschap, zonder studieboek.",
+    "telephone": "cours"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Discovered two elements",
+    "texte": "marie curie helped discover two chemical elements: polonium and radium.\n\nshe named polonium after poland, her homeland, which didn't even exist as an independent country at the time.",
+    "image": "images/echantillons-labo.jpg"
+   },
+   "de": {
+    "titre": "Zwei Elemente entdeckt",
+    "texte": "marie curie half, zwei chemische elemente zu entdecken: polonium und radium.\n\npolonium benannte sie nach polen, ihrer heimat, die damals nicht einmal ein unabhängiges land war.",
+    "image": "images/echantillons-labo.jpg"
+   },
+   "it": {
+    "titre": "Ha scoperto due elementi",
+    "texte": "marie curie contribuì a scoprire due elementi chimici: il polonio e il radio.\n\nchiamò il polonio così per la polonia, la sua patria, che all'epoca non esisteva nemmeno come paese indipendente.",
+    "image": "images/echantillons-labo.jpg"
+   },
+   "pt-BR": {
+    "titre": "Descobriu dois elementos",
+    "texte": "marie curie ajudou a descobrir dois elementos químicos: o polônio e o rádio.\n\nela deu ao polônio o nome da polônia, sua terra natal, que na época nem existia como país independente.",
+    "image": "images/echantillons-labo.jpg"
+   },
+   "tr": {
+    "titre": "İki element keşfetti",
+    "texte": "marie curie iki kimyasal elementin keşfine katkı yaptı: polonyum ve radyum.\n\npolonyuma, o dönem bağımsız bir ülke bile olmayan memleketi polonya'nın adını verdi.",
+    "image": "images/echantillons-labo.jpg"
+   },
+   "nl": {
+    "titre": "Twee elementen ontdekt",
+    "texte": "marie curie hielp twee chemische elementen ontdekken: polonium en radium.\n\nze noemde polonium naar polen, haar vaderland, dat toen niet eens een onafhankelijk land was.",
+    "image": "images/echantillons-labo.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Two Nobel Prizes",
+    "texte": "she won the nobel prize in physics in 1903 and in chemistry in 1911.\n\nshe was the first woman to win a nobel prize, and she's still the only person to win in two different sciences.",
+    "image": "images/medailles-or.jpg"
+   },
+   "de": {
+    "titre": "Zwei Nobelpreise",
+    "texte": "sie gewann 1903 den nobelpreis für physik und 1911 den für chemie.\n\nsie war die erste frau mit einem nobelpreis und ist bis heute der einzige mensch, der ihn in zwei verschiedenen naturwissenschaften gewann.",
+    "image": "images/medailles-or.jpg"
+   },
+   "it": {
+    "titre": "Due premi Nobel",
+    "texte": "vinse il nobel per la fisica nel 1903 e quello per la chimica nel 1911.\n\nfu la prima donna a vincere un nobel ed è ancora l'unica persona premiata in due scienze diverse.",
+    "image": "images/medailles-or.jpg"
+   },
+   "pt-BR": {
+    "titre": "Dois prêmios Nobel",
+    "texte": "ela ganhou o nobel de física em 1903 e o de química em 1911.\n\nfoi a primeira mulher a ganhar um nobel e ainda é a única pessoa premiada em duas ciências diferentes.",
+    "image": "images/medailles-or.jpg"
+   },
+   "tr": {
+    "titre": "İki Nobel ödülü",
+    "texte": "1903'te fizik, 1911'de kimya nobel ödülünü kazandı.\n\nnobel kazanan ilk kadındı ve hâlâ iki farklı bilim dalında kazanan tek kişi.",
+    "image": "images/medailles-or.jpg"
+   },
+   "nl": {
+    "titre": "Twee Nobelprijzen",
+    "texte": "ze won de nobelprijs voor natuurkunde in 1903 en die voor scheikunde in 1911.\n\nze was de eerste vrouw met een nobelprijs en is nog steeds de enige die hem in twee verschillende wetenschappen won.",
+    "image": "images/medailles-or.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Radioactive notebooks",
+    "texte": "her notebooks and lab records are still radioactive today.\n\nthey're kept in lead-lined boxes, and researchers who want to read them have to wear protective gear.",
+    "image": "images/carnet-labo.jpg"
+   },
+   "de": {
+    "titre": "Radioaktive Notizbücher",
+    "texte": "ihre notizbücher und laborunterlagen sind bis heute radioaktiv.\n\nsie liegen in bleiausgekleideten kisten, und wer sie lesen will, muss schutzkleidung tragen.",
+    "image": "images/carnet-labo.jpg"
+   },
+   "it": {
+    "titre": "Quaderni radioattivi",
+    "texte": "i suoi quaderni e registri di laboratorio sono radioattivi ancora oggi.\n\nsono conservati in scatole foderate di piombo, e chi vuole leggerli deve indossare protezioni.",
+    "image": "images/carnet-labo.jpg"
+   },
+   "pt-BR": {
+    "titre": "Cadernos radioativos",
+    "texte": "os cadernos e registros de laboratório dela continuam radioativos até hoje.\n\nficam em caixas revestidas de chumbo, e quem quer lê-los precisa usar roupa de proteção.",
+    "image": "images/carnet-labo.jpg"
+   },
+   "tr": {
+    "titre": "Radyoaktif defterler",
+    "texte": "defterleri ve laboratuvar kayıtları bugün hâlâ radyoaktif.\n\nkurşun kaplı kutularda saklanıyorlar ve okumak isteyen araştırmacılar koruyucu kıyafet giymek zorunda.",
+    "image": "images/carnet-labo.jpg"
+   },
+   "nl": {
+    "titre": "Radioactieve schriften",
+    "texte": "haar schriften en labverslagen zijn vandaag nog radioactief.\n\nze liggen in met lood beklede dozen, en wie ze wil lezen moet beschermende kleding dragen.",
+    "image": "images/carnet-labo.jpg"
+   }
+  }
+ ]
+}

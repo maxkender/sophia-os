@@ -1,0 +1,550 @@
+{
+ "id": "at-074",
+ "style": "objets",
+ "source": {
+  "url": "https://www.tiktok.com/@hannah.run5/photo/7703594269969370400",
+  "vues": 19100,
+  "publie_le": "2026-11-02",
+  "accroche": "ton 1er 10 km : / les do & don’ts"
+ },
+ "titre": {
+  "en": "your first 10k do and don’ts",
+  "fr": "ton 1er 10 km : les do & don’ts",
+  "de": "deine ersten 10 km: die do & don’ts",
+  "it": "i tuoi primi 10 km: i do & don’ts",
+  "es-419": "tus primeros 10 km: los do & don’ts",
+  "hu": "az első 10 km-ed: a do & don’ts",
+  "ro": "primii tăi 10 km: do & don’ts",
+  "tr": "ilk 10 km’n: do & don’ts",
+  "el": "τα πρώτα σου 10 χλμ: τα do & don’ts"
+ },
+ "legendes": {
+  "en": "#runningtips #running #girlswhorun #10k #firstrace",
+  "fr": "#runningtips #running #girlswhorun #courseapied #10k",
+  "de": "#laufen #10km #running #girlswhorun #lauftipps",
+  "it": "#corsa #10km #running #girlswhorun #consiglirunning",
+  "es-419": "#correr #10k #running #girlswhorun #tipsderunning",
+  "hu": "#futás #10km #running #girlswhorun #futótippek",
+  "ro": "#alergare #10km #running #girlswhorun #sfaturi",
+  "tr": "#koşu #10km #running #girlswhorun #koşuipuçları",
+  "el": "#τρέξιμο #10χλμ #running #girlswhorun #runningtips"
+ },
+ "musique": {
+  "titre": "Run Boy Run - Instrumental",
+  "url": "https://www.tiktok.com/music/run-boy-run-instrumental-6929219807355078657"
+ },
+ "notes": "Remake de « ton 1er 10 km : les do & don'ts » (@hannah.run5, 19,1 k, 02/11), 2e de la liste du 19/12, slides relevées avec Apify : son gabarit exact (l'entraînement, la veille, le matin, la course ; 3 Do et 2 Don't), ses conseils, sa page Pacewell retirée, aucune marque (les siennes : Apple, Asics, Maurten, Red Bull, Garmin). Proche de at-001 (« first 10k ») : refait quand même (règle du 14/12). Carte Calyra au milieu des « Do » du matin (slide 4), à la place de son petit café. Pas d'angle de placement (relevé du 19/12).",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-longue.png",
+   "en": {
+    "titre": "your first 10k\ndo and don’ts"
+   },
+   "fr": {
+    "titre": "ton 1er 10 km :\nles do & don’ts"
+   },
+   "de": {
+    "titre": "deine ersten 10 km:\ndie do & don’ts"
+   },
+   "it": {
+    "titre": "i tuoi primi 10 km:\ni do & don’ts"
+   },
+   "es-419": {
+    "titre": "tus primeros 10 km:\nlos do & don’ts"
+   },
+   "hu": {
+    "titre": "az első 10 km-ed:\na do & don’ts"
+   },
+   "ro": {
+    "titre": "primii tăi 10 km:\ndo & don’ts"
+   },
+   "tr": {
+    "titre": "ilk 10 km’n:\ndo & don’ts"
+   },
+   "el": {
+    "titre": "τα πρώτα σου 10 χλμ:\nτα do & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/carnet.png",
+    "images/objets/chaussures.png",
+    "images/objets/kettlebell.png"
+   ],
+   "dont": [
+    "images/objets/reveil.png",
+    "images/objets/chrono.png"
+   ],
+   "en": {
+    "titre": "the training",
+    "do": [
+     "3 runs\na week",
+     "one longer\nrun",
+     "strength\nwork"
+    ],
+    "dont": [
+     "skipping\nrest days",
+     "every run\nflat out"
+    ]
+   },
+   "fr": {
+    "titre": "l’entraînement",
+    "do": [
+     "3 sorties\npar semaine",
+     "une sortie\nplus longue",
+     "du renfo"
+    ],
+    "dont": [
+     "zapper\nle repos",
+     "chaque sortie\nà fond"
+    ]
+   },
+   "de": {
+    "titre": "das training",
+    "do": [
+     "3 läufe\npro woche",
+     "ein längerer\nlauf",
+     "kraft-\ntraining"
+    ],
+    "dont": [
+     "ruhetage\nauslassen",
+     "jeder lauf\nvollgas"
+    ]
+   },
+   "it": {
+    "titre": "l’allenamento",
+    "do": [
+     "3 corse a\nsettimana",
+     "una corsa\npiù lunga",
+     "rinforzo"
+    ],
+    "dont": [
+     "saltare il\nriposo",
+     "ogni corsa\nal massimo"
+    ]
+   },
+   "es-419": {
+    "titre": "el entrenamiento",
+    "do": [
+     "3 salidas\npor semana",
+     "una salida\nmás larga",
+     "fuerza"
+    ],
+    "dont": [
+     "saltarte el\ndescanso",
+     "cada salida\na tope"
+    ]
+   },
+   "hu": {
+    "titre": "az edzés",
+    "do": [
+     "heti 3\nfutás",
+     "egy hosszabb\nfutás",
+     "erősítés"
+    ],
+    "dont": [
+     "kihagyni a\npihenőt",
+     "minden futás\nmaxon"
+    ]
+   },
+   "ro": {
+    "titre": "antrenamentul",
+    "do": [
+     "3 ture pe\nsăptămână",
+     "o tură\nmai lungă",
+     "forță"
+    ],
+    "dont": [
+     "să sari\npeste pauză",
+     "fiecare tură\nla maxim"
+    ]
+   },
+   "tr": {
+    "titre": "antrenman",
+    "do": [
+     "haftada\n3 koşu",
+     "bir uzun\nkoşu",
+     "kuvvet\nçalışması"
+    ],
+    "dont": [
+     "dinlenmeyi\natlamak",
+     "her koşu\ntam gaz"
+    ]
+   },
+   "el": {
+    "titre": "η προπόνηση",
+    "do": [
+     "3 τρεξίματα\nτη βδομάδα",
+     "ένα\nμεγαλύτερο",
+     "ενδυνάμωση"
+    ],
+    "dont": [
+     "να μην\nξεκουράζεσαι",
+     "κάθε τρέξιμο\nστο φουλ"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/pates.png",
+    "images/objets/tenue.png",
+    "images/objets/masque.png"
+   ],
+   "dont": [
+    "images/objets/burger.png",
+    "images/objets/boite-chaussures.png"
+   ],
+   "en": {
+    "titre": "the night before",
+    "do": [
+     "pasta for\ndinner",
+     "bib pinned\non your kit",
+     "in bed\nby 10 pm"
+    ],
+    "dont": [
+     "a big\nburger",
+     "brand-new\nshoes"
+    ]
+   },
+   "fr": {
+    "titre": "la veille",
+    "do": [
+     "des pâtes",
+     "dossard\naccroché",
+     "au lit\nà 22 h"
+    ],
+    "dont": [
+     "un gros\nburger",
+     "des baskets\nneuves"
+    ]
+   },
+   "de": {
+    "titre": "der abend davor",
+    "do": [
+     "nudeln",
+     "startnummer\nangesteckt",
+     "um 22 uhr\nim bett"
+    ],
+    "dont": [
+     "ein großer\nburger",
+     "brandneue\nschuhe"
+    ]
+   },
+   "it": {
+    "titre": "la sera prima",
+    "do": [
+     "la pasta",
+     "pettorale\nattaccato",
+     "a letto\nalle 22"
+    ],
+    "dont": [
+     "un hamburger\nenorme",
+     "scarpe\nnuove"
+    ]
+   },
+   "es-419": {
+    "titre": "la noche antes",
+    "do": [
+     "pasta",
+     "dorsal\npuesto",
+     "en la cama\na las 22"
+    ],
+    "dont": [
+     "hamburguesa\nenorme",
+     "tenis\nnuevos"
+    ]
+   },
+   "hu": {
+    "titre": "előző este",
+    "do": [
+     "tészta",
+     "rajtszám\nfeltűzve",
+     "22-kor\nágyban"
+    ],
+    "dont": [
+     "nagy\nhamburger",
+     "vadonatúj\ncipő"
+    ]
+   },
+   "ro": {
+    "titre": "seara dinainte",
+    "do": [
+     "paste",
+     "numărul\nprins",
+     "în pat\nla 22"
+    ],
+    "dont": [
+     "un burger\nmare",
+     "pantofi\nnoi"
+    ]
+   },
+   "tr": {
+    "titre": "önceki akşam",
+    "do": [
+     "makarna",
+     "göğüs numarası\ntakılı",
+     "saat 22’de\nyatakta"
+    ],
+    "dont": [
+     "büyük\nhamburger",
+     "yepyeni\nayakkabı"
+    ]
+   },
+   "el": {
+    "titre": "το βράδυ πριν",
+    "do": [
+     "ζυμαρικά",
+     "αριθμός\nκαρφιτσωμένος",
+     "στο κρεβάτι\nστις 10"
+    ],
+    "dont": [
+     "μεγάλο\nburger",
+     "ολοκαίνουργια\nπαπούτσια"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/banane.png",
+    "calyra",
+    "images/objets/montre.png"
+   ],
+   "dont": [
+    "images/objets/gel.png",
+    "images/objets/canette.png"
+   ],
+   "en": {
+    "titre": "race morning",
+    "do": [
+     "breakfast\n2 h before",
+     "your macros in\nthe calyra app",
+     "arrive\nearly"
+    ],
+    "dont": [
+     "an untested\ngel",
+     "energy\ndrinks"
+    ]
+   },
+   "fr": {
+    "titre": "le matin",
+    "do": [
+     "petit-déj\n2 h avant",
+     "tes macros via\nl’appli calyra",
+     "arriver\nen avance"
+    ],
+    "dont": [
+     "un gel\njamais testé",
+     "un energy\ndrink"
+    ]
+   },
+   "de": {
+    "titre": "der morgen",
+    "do": [
+     "frühstück\n2 std vorher",
+     "makros in der\ncalyra-app",
+     "früh\nda sein"
+    ],
+    "dont": [
+     "ein neues\ngel",
+     "energy-\ndrinks"
+    ]
+   },
+   "it": {
+    "titre": "la mattina",
+    "do": [
+     "colazione\n2 h prima",
+     "i tuoi macro\nnell’app calyra",
+     "arriva\nin anticipo"
+    ],
+    "dont": [
+     "un gel mai\nprovato",
+     "energy\ndrink"
+    ]
+   },
+   "es-419": {
+    "titre": "la mañana",
+    "do": [
+     "desayuno\n2 h antes",
+     "tus macros en\nla app calyra",
+     "llega\ntemprano"
+    ],
+    "dont": [
+     "un gel que\nno probaste",
+     "bebidas\nenergéticas"
+    ]
+   },
+   "hu": {
+    "titre": "reggel",
+    "do": [
+     "reggeli 2\nórával előtte",
+     "makrók a\ncalyra\nalkalmazásban",
+     "érj oda\nkorán"
+    ],
+    "dont": [
+     "nem tesztelt\nzselé",
+     "energiaital"
+    ]
+   },
+   "ro": {
+    "titre": "dimineața",
+    "do": [
+     "mic dejun\ncu 2 h înainte",
+     "macro-urile în\naplicația\ncalyra",
+     "ajungi\ndin timp"
+    ],
+    "dont": [
+     "un gel\nnetestat",
+     "energizante"
+    ]
+   },
+   "tr": {
+    "titre": "sabah",
+    "do": [
+     "2 saat önce\nkahvaltı",
+     "makrolar\ncalyra\nuygulamasında",
+     "erken\nvar"
+    ],
+    "dont": [
+     "denenmemiş\njel",
+     "enerji\niçeceği"
+    ]
+   },
+   "el": {
+    "titre": "το πρωί",
+    "do": [
+     "πρωινό\n2 ώρες πριν",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "έλα\nνωρίς"
+    ],
+    "dont": [
+     "τζελ που δεν\nδοκίμασες",
+     "ενεργειακό\nποτό"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/tortue.png",
+    "images/objets/gobelet.png",
+    "images/objets/medaille.png"
+   ],
+   "dont": [
+    "images/objets/cone.png",
+    "images/objets/telephone.png"
+   ],
+   "en": {
+    "titre": "the race",
+    "do": [
+     "slow until\nkm 5",
+     "drink at\nevery station",
+     "smile at\nthe finish"
+    ],
+    "dont": [
+     "following the\nfast ones",
+     "your phone\nevery km"
+    ]
+   },
+   "fr": {
+    "titre": "la course",
+    "do": [
+     "lent jusqu’au\n5e km",
+     "boire à\nchaque ravito",
+     "sourire à\nl’arrivée"
+    ],
+    "dont": [
+     "suivre les\nplus rapides",
+     "ton tél\nà chaque km"
+    ]
+   },
+   "de": {
+    "titre": "das rennen",
+    "do": [
+     "langsam\nbis km 5",
+     "trinken an\njeder station",
+     "im ziel\nlächeln"
+    ],
+    "dont": [
+     "den schnellen\nfolgen",
+     "jeden km\naufs handy"
+    ]
+   },
+   "it": {
+    "titre": "la gara",
+    "do": [
+     "piano fino\nal km 5",
+     "bevi a ogni\nristoro",
+     "sorridi\nall’arrivo"
+    ],
+    "dont": [
+     "seguire le\npiù veloci",
+     "il telefono\na ogni km"
+    ]
+   },
+   "es-419": {
+    "titre": "la carrera",
+    "do": [
+     "lento hasta\nel km 5",
+     "bebe en cada\nabastecimiento",
+     "sonríe en\nla meta"
+    ],
+    "dont": [
+     "seguir a las\nrápidas",
+     "el celular\ncada km"
+    ]
+   },
+   "hu": {
+    "titre": "a verseny",
+    "do": [
+     "lassan az\n5. km-ig",
+     "igyál minden\nfrissítőnél",
+     "mosolyogj\na célban"
+    ],
+    "dont": [
+     "a gyorsakat\nkövetni",
+     "telefon minden\nkm-nél"
+    ]
+   },
+   "ro": {
+    "titre": "cursa",
+    "do": [
+     "încet până\nla km 5",
+     "bea la\nfiecare punct",
+     "zâmbește\nla final"
+    ],
+    "dont": [
+     "să le urmezi\npe cele rapide",
+     "telefonul\nla fiecare km"
+    ]
+   },
+   "tr": {
+    "titre": "yarış",
+    "do": [
+     "5. km’ye\nkadar yavaş",
+     "her istasyonda\niç",
+     "bitişte\ngülümse"
+    ],
+    "dont": [
+     "hızlıları\ntakip etmek",
+     "her km’de\ntelefon"
+    ]
+   },
+   "el": {
+    "titre": "ο αγώνας",
+    "do": [
+     "αργά ως\nτο 5ο χλμ",
+     "πίνε σε\nκάθε σταθμό",
+     "χαμογέλα\nστο τέρμα"
+    ],
+    "dont": [
+     "να ακολουθείς\nτις γρήγορες",
+     "το κινητό\nκάθε χλμ"
+    ]
+   }
+  }
+ ]
+}

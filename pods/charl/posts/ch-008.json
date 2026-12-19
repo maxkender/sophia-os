@@ -14,7 +14,13 @@
     "de": "so weckst du deine neugier (laut neurowissenschaft)",
     "ro": "cum să-ți trezești curiozitatea (după neuroștiință)",
     "hu": "hogyan ébreszd fel a kíváncsiságod (az idegtudomány szerint)",
-    "es-419": "cómo despertar tu curiosidad (según la neurociencia)"
+    "es-419": "cómo despertar tu curiosidad (según la neurociencia)",
+    "hr": "kako probuditi svoju znatiželju (prema neuroznanosti)",
+    "sk": "ako prebudiť svoju zvedavosť (podľa neurovedy)",
+    "fi": "miten herättää uteliaisuutesi (neurotieteen mukaan)",
+    "lt": "kaip pažadinti savo smalsumą (pagal neuromokslą)",
+    "lv": "kā pamodināt savu zinātkāri (pēc neirozinātnes)",
+    "en": "how to awaken your curiosity (according to neuroscience)"
   },
   "legendes": {
     "es": "#curiosidad #aprender #cultura #habitos #productividad",
@@ -24,7 +30,13 @@
     "de": "#neugier #lernen #wissen #gewohnheiten #produktivitaet",
     "ro": "#curiozitate #invatat #cultura #obiceiuri #productivitate",
     "hu": "#kivancsisag #tanulas #kultura #szokasok #produktivitas",
-    "es-419": "#curiosidad #aprender #cultura #habitos #productividad"
+    "es-419": "#curiosidad #aprender #cultura #habitos #productividad",
+    "hr": "#znatizelja #ucenje #kultura #navike #produktivnost",
+    "sk": "#zvedavost #ucenie #kultura #navyky #produktivita",
+    "fi": "#uteliaisuus #oppiminen #kulttuuri #tavat #tuottavuus",
+    "lt": "#smalsumas #mokymasis #kultura #iprociai #produktyvumas",
+    "lv": "#zinatkare #macisanas #kultura #ieradumi #produktivitate",
+    "en": "#curiosity #learning #culture #habits #productivity"
   },
   "musique": {
     "titre": "original sound - Zenoz✞",
@@ -103,6 +115,36 @@
         "haut": "cómo despertar tu",
         "mot": "CURIOSIDAD",
         "note": "(según la neurociencia)"
+      },
+      "hr": {
+        "haut": "kako probuditi svoju",
+        "mot": "ZNATIŽELJU",
+        "note": "(prema neuroznanosti)"
+      },
+      "sk": {
+        "haut": "ako prebudiť svoju",
+        "mot": "ZVEDAVOSŤ",
+        "note": "(podľa neurovedy)"
+      },
+      "fi": {
+        "haut": "miten herättää",
+        "mot": "UTELIAISUUTESI",
+        "note": "(neurotieteen mukaan)"
+      },
+      "lt": {
+        "haut": "kaip pažadinti savo",
+        "mot": "SMALSUMĄ",
+        "note": "(pagal neuromokslą)"
+      },
+      "lv": {
+        "haut": "kā pamodināt savu",
+        "mot": "ZINĀTKĀRI",
+        "note": "(pēc neirozinātnes)"
+      },
+      "en": {
+        "haut": "how to awaken your",
+        "mot": "CURIOSITY",
+        "note": "(according to neuroscience)"
       }
     },
     {
@@ -179,6 +221,54 @@
           "el psicólogo **george loewenstein** explicó que la curiosidad nace cuando notas **un hueco** entre lo que sabes y lo que te gustaría saber.",
           "si nunca aprendes nada nuevo, **no ves los huecos**."
         ]
+      },
+      "hr": {
+        "titre": "praznina.",
+        "paragraphes": [
+          "kao dijete pitao si sve. sada **ništa te ne zanima**.",
+          "psiholog **george loewenstein** objasnio je da znatiželja nastaje kad primijetiš **prazninu** između onoga što znaš i onoga što bi htio znati.",
+          "ako nikad ne naučiš ništa novo, **ne vidiš praznine**."
+        ]
+      },
+      "sk": {
+        "titre": "medzera.",
+        "paragraphes": [
+          "ako dieťa si sa pýtal na všetko. teraz ťa **nič nezaujíma**.",
+          "psychológ **george loewenstein** vysvetlil, že zvedavosť vzniká, keď si všimneš **medzeru** medzi tým, čo vieš, a tým, čo by si chcel vedieť.",
+          "ak sa nikdy nenaučíš nič nové, **medzery nevidíš**."
+        ]
+      },
+      "fi": {
+        "titre": "aukko.",
+        "paragraphes": [
+          "lapsena kysyit kaikesta. nyt **mikään ei kiinnosta**.",
+          "psykologi **george loewenstein** selitti, että uteliaisuus syntyy, kun huomaat **aukon** sen välillä, mitä tiedät ja mitä haluaisit tietää.",
+          "jos et koskaan opi mitään uutta, **et näe aukkoja**."
+        ]
+      },
+      "lt": {
+        "titre": "spraga.",
+        "paragraphes": [
+          "vaikystėje klausei visko. dabar **niekas nedomina**.",
+          "psichologas **george loewenstein** paaiškino, kad smalsumas gimsta, kai pastebi **spragą** tarp to, ką žinai, ir to, ką norėtum žinoti.",
+          "jei niekada neišmoksti nieko naujo, **spragų nematai**."
+        ]
+      },
+      "lv": {
+        "titre": "robs.",
+        "paragraphes": [
+          "bērnībā tu jautāji visu. tagad **nekas neinteresē**.",
+          "psihologs **george loewenstein** paskaidroja, ka zinātkāre rodas, kad pamani **robu** starp to, ko zini, un to, ko vēlētos zināt.",
+          "ja nekad neapgūsti neko jaunu, **robus neredzi**."
+        ]
+      },
+      "en": {
+        "titre": "the gap.",
+        "paragraphes": [
+          "as a kid you asked about everything. now **nothing makes you curious**.",
+          "psychologist **george loewenstein** explained that curiosity is born when you notice **a gap** between what you know and what you'd like to know.",
+          "if you never learn anything new, **you don't see the gaps**."
+        ]
       }
     },
     {
@@ -254,6 +344,54 @@
           "y también cosas que no tenían nada que ver, porque se activaban **el circuito de la recompensa y la memoria**.",
           "**un cerebro curioso** aprende casi sin esfuerzo."
         ]
+      },
+      "hr": {
+        "titre": "više pamtiš",
+        "paragraphes": [
+          "u studiji sveučilišta u kaliforniji, davis, ljudi su **bolje pamtili odgovor** kad ih je pitanje zanimalo.",
+          "i stvari koje nisu imale veze s tim, jer su se aktivirali **krug nagrade i pamćenje**.",
+          "**znatiželjan mozak** uči gotovo bez truda."
+        ]
+      },
+      "sk": {
+        "titre": "pamätáš si viac",
+        "paragraphes": [
+          "v štúdii kalifornskej univerzity v davise si ľudia **lepšie pamätali odpoveď**, keď ich otázka zaujímala.",
+          "a aj veci, ktoré s tým nemali nič spoločné, lebo sa aktivovali **okruh odmeny a pamäť**.",
+          "**zvedavý mozog** sa učí takmer bez námahy."
+        ]
+      },
+      "fi": {
+        "titre": "muistat enemmän",
+        "paragraphes": [
+          "kalifornian yliopiston davisin tutkimuksessa ihmiset **muistivat vastauksen paremmin**, kun kysymys kiinnosti heitä.",
+          "ja myös asioita, jotka eivät liittyneet siihen, koska aktivoituivat **palkitsemispiiri ja muisti**.",
+          "**utelias aivot** oppivat melkein vaivatta."
+        ]
+      },
+      "lt": {
+        "titre": "daugiau prisimeni",
+        "paragraphes": [
+          "kalifornijos universiteto deivio tyrime žmonės **geriau prisiminė atsakymą**, kai klausimas juos domino.",
+          "taip pat ir dalykus, kurie su tuo nieko bendra neturėjo, nes suveikė **atlygio grandinė ir atmintis**.",
+          "**smalsios smegenys** mokosi beveik be pastangų."
+        ]
+      },
+      "lv": {
+        "titre": "vairāk atceries",
+        "paragraphes": [
+          "kalifornijas universitātes deivisas pētījumā cilvēki **labāk atcerējās atbildi**, kad jautājums viņus interesēja.",
+          "un arī lietas, kam ar to nebija nekāda sakara, jo aktivizējās **atlīdzības ķēde un atmiņa**.",
+          "**zinātkāras smadzenes** mācās gandrīz bez piepūles."
+        ]
+      },
+      "en": {
+        "titre": "you remember more",
+        "paragraphes": [
+          "in a study at the university of california, davis, people **remembered an answer better** when the question made them curious.",
+          "and also things that had nothing to do with it, because **the reward circuit and memory** were activated.",
+          "**a curious brain** learns almost effortlessly."
+        ]
       }
     },
     {
@@ -325,6 +463,54 @@
           "la curiosidad se alimenta con **cosas nuevas**, no con el mismo feed de siempre.",
           "por la noche, en vez de abrir tiktok, hago **la lección del día en Sophia**: cada día un tema distinto, de la historia a la economía.",
           "**10 minutos y un quiz**, y casi siempre me quedo con una pregunta nueva."
+        ]
+      },
+      "hr": {
+        "titre": "jedno pitanje dnevno",
+        "paragraphes": [
+          "znatiželja se hrani **novim stvarima**, a ne istim feedom.",
+          "navečer umjesto da otvorim tiktok radim **lekciju dana u aplikaciji Sophia**: svaki dan druga tema, od povijesti do ekonomije.",
+          "**10 minuta i kviz**, i gotovo uvijek ostanem s novim pitanjem."
+        ]
+      },
+      "sk": {
+        "titre": "jedna otázka denne",
+        "paragraphes": [
+          "zvedavosť sa živí **novými vecami**, nie stále tým istým feedom.",
+          "večer namiesto otvárania tiktoku robím **lekciu dňa v aplikácii Sophia**: každý deň iná téma, od histórie po ekonómiu.",
+          "**10 minút a kvíz** a takmer vždy mi ostane nová otázka."
+        ]
+      },
+      "fi": {
+        "titre": "yksi kysymys päivässä",
+        "paragraphes": [
+          "uteliaisuus ruokkiutuu **uusista asioista**, ei samasta syötteestä.",
+          "iltaisin tiktokin avaamisen sijaan teen **päivän oppitunnin Sophia-sovelluksessa**: joka päivä eri aihe, historiasta talouteen.",
+          "**10 minuuttia ja tietovisa**, ja melkein aina jää uusi kysymys."
+        ]
+      },
+      "lt": {
+        "titre": "klausimas per dieną",
+        "paragraphes": [
+          "smalsumas maitinasi **naujais dalykais**, o ne tuo pačiu srautu.",
+          "vakare užuot atsidaręs tiktok atlieku **dienos pamoką Sophia programėlėje**: kasdien kita tema, nuo istorijos iki ekonomikos.",
+          "**10 minučių ir viktorina**, ir beveik visada lieka naujas klausimas."
+        ]
+      },
+      "lv": {
+        "titre": "viens jautājums dienā",
+        "paragraphes": [
+          "zinātkāre barojas ar **jaunām lietām**, nevis ar to pašu barotni.",
+          "vakarā tiktok vietā es veicu **dienas nodarbību Sophia lietotnē**: katru dienu cita tēma, no vēstures līdz ekonomikai.",
+          "**10 minūtes un viktorīna**, un gandrīz vienmēr paliek jauns jautājums."
+        ]
+      },
+      "en": {
+        "titre": "one question a day",
+        "paragraphes": [
+          "curiosity feeds on **new things**, not on the same old feed.",
+          "at night, instead of opening tiktok, i do **the lesson of the day in the Sophia app**: a different topic each day, from history to economics.",
+          "**10 minutes and a quiz**, and almost always i end up with a new question."
         ]
       }
     },
@@ -401,6 +587,54 @@
           "en caltech vieron que la curiosidad es más fuerte cuando **casi sabes la respuesta**: ni nada, ni todo.",
           "saber un poco de muchos temas **abre más preguntas** que no saber nada.",
           "apunta cada día **una pregunta** que no sepas responder y búscala."
+        ]
+      },
+      "hr": {
+        "titre": "znaj malo.",
+        "paragraphes": [
+          "na caltechu su vidjeli da je znatiželja najjača kad **gotovo znaš odgovor**: ni ništa, ni sve.",
+          "znati malo o mnogo tema **otvara više pitanja** nego ne znati ništa.",
+          "zapiši svaki dan **jedno pitanje** na koje ne znaš odgovoriti i potraži ga."
+        ]
+      },
+      "sk": {
+        "titre": "vedz trochu.",
+        "paragraphes": [
+          "na caltechu zistili, že zvedavosť je najsilnejšia, keď **takmer poznáš odpoveď**: ani nič, ani všetko.",
+          "vedieť trochu z mnohých tém **otvára viac otázok** než nevedieť nič.",
+          "zapíš si každý deň **jednu otázku**, na ktorú nevieš odpovedať, a hľadaj ju."
+        ]
+      },
+      "fi": {
+        "titre": "tiedä vähän.",
+        "paragraphes": [
+          "caltechissa nähtiin, että uteliaisuus on vahvimmillaan, kun **melkein tiedät vastauksen**: ei ei mitään, ei kaikkea.",
+          "vähän tietäminen monesta aiheesta **avaa enemmän kysymyksiä** kuin ei tietäminen mistään.",
+          "kirjoita joka päivä **yksi kysymys**, johon et osaa vastata, ja etsi vastaus."
+        ]
+      },
+      "lt": {
+        "titre": "žinok šiek tiek.",
+        "paragraphes": [
+          "caltech pastebėjo, kad smalsumas stipriausias, kai **beveik žinai atsakymą**: nei nieko, nei visko.",
+          "šiek tiek žinoti iš daugelio temų **atveria daugiau klausimų** nei nežinoti nieko.",
+          "kasdien užsirašyk **vieną klausimą**, į kurį nežinai atsakymo, ir jo ieškok."
+        ]
+      },
+      "lv": {
+        "titre": "zini mazliet.",
+        "paragraphes": [
+          "kaltehā redzēja, ka zinātkāre ir visspēcīgākā, kad **gandrīz zini atbildi**: ne neko, ne visu.",
+          "mazliet zināt par daudzām tēmām **atver vairāk jautājumu** nekā nezināt neko.",
+          "pieraksti katru dienu **vienu jautājumu**, uz ko nezini atbildi, un meklē to."
+        ]
+      },
+      "en": {
+        "titre": "know a little.",
+        "paragraphes": [
+          "at caltech they saw that curiosity is strongest when you **almost know the answer**: not nothing, not everything.",
+          "knowing a little about many topics **opens more questions** than knowing nothing.",
+          "write down **one question** a day that you can't answer and look it up."
         ]
       }
     },
@@ -481,6 +715,60 @@
           "cada respuesta abre **otra pregunta**: deja que te lleve.",
           "¿cuál vas a probar primero? comenta el número.",
           "guárdalo y escribe **tu primera pregunta abajo**."
+        ]
+      },
+      "hr": {
+        "titre": "još si znatiželjan.",
+        "paragraphes": [
+          "samo već dugo **ne daješ ništa novo**.",
+          "svaki odgovor otvara **novo pitanje**: pusti da te vodi.",
+          "koju ćeš prvu isprobati? napiši broj u komentaru.",
+          "spremi i napiši **svoje prvo pitanje ispod**."
+        ]
+      },
+      "sk": {
+        "titre": "stále si zvedavý.",
+        "paragraphes": [
+          "len už dlho **nedávaš nič nové**.",
+          "každá odpoveď otvára **ďalšiu otázku**: nechaj sa viesť.",
+          "ktorú vyskúšaš ako prvú? napíš číslo do komentára.",
+          "ulož si to a napíš **svoju prvú otázku dole**."
+        ]
+      },
+      "fi": {
+        "titre": "olet yhä utelias.",
+        "paragraphes": [
+          "vain jo pitkään **et ole antanut sille mitään uutta**.",
+          "jokainen vastaus avaa **toisen kysymyksen**: anna sen viedä.",
+          "minkä kokeilet ensin? kommentoi numero.",
+          "tallenna ja kirjoita **ensimmäinen kysymyksesi alle**."
+        ]
+      },
+      "lt": {
+        "titre": "vis dar smalsus.",
+        "paragraphes": [
+          "tiesiog jau seniai **nieko naujo nedavei**.",
+          "kiekvienas atsakymas atveria **kitą klausimą**: leisk jam vesti.",
+          "kurį išbandysi pirmą? parašyk numerį komentaruose.",
+          "išsaugok ir parašyk **savo pirmą klausimą žemiau**."
+        ]
+      },
+      "lv": {
+        "titre": "tu joprojām esi zinātkārs.",
+        "paragraphes": [
+          "vienkārši jau sen **neko jaunu nedod**.",
+          "katra atbilde atver **citu jautājumu**: ļauj tam vadīt.",
+          "kuru izmēģināsi pirmo? uzraksti numuru komentāros.",
+          "saglabā un uzraksti **savu pirmo jautājumu zemāk**."
+        ]
+      },
+      "en": {
+        "titre": "you're still curious.",
+        "paragraphes": [
+          "it's just been a while since **you gave it anything new**.",
+          "every answer opens **another question**: let it lead you.",
+          "which one will you try first? comment the number.",
+          "save it and write **your first question below**."
         ]
       }
     }

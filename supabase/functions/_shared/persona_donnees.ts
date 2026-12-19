@@ -175,6 +175,11 @@ export const NOMS_PAR_LANGUE: Record<string, JeuDeNoms> = {
     prenomsF: ["seoyeon", "jiwoo", "haeun", "seoa", "jiyoo", "chaewon", "minseo", "yuna", "sohee", "jimin", "dahyun", "yeji", "soyeon", "hayoon", "subin", "yerin", "eunji", "minji", "yujin", "jiyeon", "hyejin", "soyoung", "nayeon", "chaeyoung", "seulgi", "jisoo", "yeseo", "haerin", "arin", "bora", "dasom", "eunbi", "gaeun", "hana", "jiah", "sua", "yoona", "somin", "hyewon", "minju"],
     noms: ["kim", "lee", "park", "choi", "jung", "kang", "cho", "yoon", "jang", "lim", "shin", "han", "oh", "seo", "kwon", "hwang", "ahn", "song", "ryu", "hong"],
   },
+  "zh-TW": {
+    prenomsH: ["chengen", "weijie", "chiahao", "junhao", "chihao", "tsungyu", "pohan", "chunhsien", "kuanyu", "yuhsiang", "chienhung", "minghsuan", "tinghao", "shihhao", "weilun", "chiawei", "yenchen", "kaiwen", "haoyu", "yuanchieh", "tzuhao", "pinhsun", "chunwei", "shengyu", "yuhao", "chenghan", "wenhsiang", "chihwei", "yaoting", "hungyi", "chiehyu", "yungchen", "poyu", "tsungwei", "yuchieh", "kunlin", "chihming", "jiahao", "zhiwei", "yuxiang"],
+    prenomsF: ["yuting", "shuting", "yating", "hsinyi", "peiyu", "yihsuan", "chiaying", "tzuyu", "wanting", "yuchen", "hsiaowen", "minghui", "peishan", "yiting", "chingwen", "yunhsuan", "huiyu", "chiayi", "szuyu", "wenhsin", "yenni", "pinyu", "shihan", "yuhan", "hsinyu", "chiahui", "meiling", "yawen", "ijung", "tingyu", "yuwen", "chenyu", "shuhui", "yuhsin", "chihching", "pinhsuan", "ruoyu", "xinyi", "ziyu", "annie"],
+    noms: ["chen", "lin", "huang", "chang", "lee", "wang", "wu", "liu", "tsai", "yang", "hsu", "cheng", "hsieh", "kuo", "hung", "chiu", "tseng", "liao", "lai", "chou"],
+  },
 };
 
 /** Mots du @ par thème × langue. */
@@ -212,6 +217,7 @@ export const MOTS_PAR_THEME: Record<ThemeMots, Record<string, string[]>> = {
     lv: ["disciplina", "fokuss", "ambicijas", "speks", "griba", "limenis", "izaugsme", "lideris", "merkis", "progress", "drosme", "neatlaidiba", "energija", "ieradumi", "uzvaretajs", "raksturs"],
     ja: ["kiritsu", "shuchu", "yashin", "chikara", "ishi", "level", "seicho", "leader", "doryoku", "shinpo", "yuki", "mokuhyo", "konjo", "energy", "shukan", "shori"],
     ko: ["gyuyul", "jipjung", "yamang", "him", "uiji", "level", "seongjang", "leader", "noryeok", "baljeon", "yonggi", "mokpyo", "kkeungi", "energy", "seupgwan", "seungni"],
+    "zh-TW": ["zilu", "zhuanzhu", "yexin", "liliang", "yizhi", "level", "chengzhang", "leader", "nuli", "jinbu", "yongqi", "mubiao", "jianchi", "energy", "xiguan", "shengli"],
   },
   smart_girl: {
     fr: ["cultive", "savoir", "lit", "apprend", "inspire", "curiosite", "eclaire", "pense", "ideas", "livres", "lectrice", "bouquins", "curieuse", "mots", "esprit", "culture"],
@@ -246,6 +252,7 @@ export const MOTS_PAR_THEME: Record<ThemeMots, Record<string, string[]>> = {
     lv: ["zinkariga", "lasa", "macas", "gudra", "gramatas", "idejas", "gudriba", "doma", "zinasanas", "studijas", "lasitaja", "prats", "piezimes", "biblioteka", "vardi", "kultura"],
     ja: ["kouki", "dokusho", "manabi", "kashikoi", "hon", "idea", "chie", "kangaeru", "chishiki", "benkyo", "dokushoka", "kokoro", "note", "toshokan", "kotoba", "bunka"],
     ko: ["hogisim", "dokseo", "baeum", "ttokttok", "chaek", "idea", "jihye", "saenggak", "jisik", "gongbu", "dokja", "maeum", "note", "doseogwan", "mal", "munhwa"],
+    "zh-TW": ["haoqi", "yuedu", "xuexi", "congming", "shu", "idea", "zhihui", "sikao", "zhishi", "dushu", "duzhe", "xinling", "note", "tushuguan", "wenzi", "wenhua"],
   },
   clean_girl: {
     fr: ["douce", "naturel", "glow", "simple", "calme", "soft", "pure", "zen", "fresh", "light", "routine", "matcha", "cocooning", "serenite", "bienetre", "lumiere"],
@@ -280,6 +287,7 @@ export const MOTS_PAR_THEME: Record<ThemeMots, Record<string, string[]>> = {
     lv: ["maiga", "dabiska", "glow", "vienkarsa", "mieriga", "svaiga", "tira", "viegla", "soft", "clean", "rutina", "matcha", "harmonija", "gaisma", "lidzsvars", "miers"],
     ja: ["yawaraka", "shizen", "glow", "simple", "odayaka", "sawayaka", "junsui", "karui", "soft", "clean", "routine", "matcha", "chowa", "hikari", "balance", "yasuragi"],
     ko: ["budeureo", "jayeon", "glow", "simple", "pyeonan", "sangkwae", "sunsu", "gabyeoun", "soft", "clean", "routine", "matcha", "johwa", "bit", "balance", "pyeonghwa"],
+    "zh-TW": ["rouhe", "ziran", "glow", "simple", "anjing", "qingshuang", "chunjing", "qingying", "soft", "clean", "routine", "matcha", "hexie", "guang", "balance", "pingjing"],
   },
   cinema: {
     fr: ["cinema", "scene", "film", "plan", "ecran", "cadre", "story", "take", "reel", "cut"],
@@ -314,6 +322,7 @@ export const MOTS_PAR_THEME: Record<ThemeMots, Record<string, string[]>> = {
     lv: ["kino", "aina", "filma", "kadrs", "ekrans", "stasts", "take", "montaza", "shot", "reel"],
     ja: ["eiga", "scene", "film", "koma", "screen", "monogatari", "take", "henshu", "shot", "reel"],
     ko: ["yeonghwa", "scene", "film", "jangmyeon", "screen", "iyagi", "take", "pyeonjip", "shot", "reel"],
+    "zh-TW": ["dianying", "scene", "film", "jingtou", "screen", "gushi", "take", "jianji", "shot", "reel"],
   },
   anciens: {
     fr: ["histoire", "antique", "mythe", "legende", "savoir", "epoque", "relique", "ancien", "memoire", "heritage"],
@@ -348,6 +357,7 @@ export const MOTS_PAR_THEME: Record<ThemeMots, Record<string, string[]>> = {
     lv: ["vesture", "antika", "mits", "legenda", "relikvija", "laikmets", "mantojums", "atmina", "klasika", "pagatne"],
     ja: ["rekishi", "kodai", "shinwa", "densetsu", "ibutsu", "jidai", "isan", "kioku", "koten", "mukashi"],
     ko: ["yeoksa", "godae", "sinhwa", "jeonseol", "yumul", "sidae", "yusan", "gieok", "gojeon", "yennal"],
+    "zh-TW": ["lishi", "gudai", "shenhua", "chuanshuo", "wenwu", "shidai", "yichan", "jiyi", "gudian", "congqian"],
   },
   default: {
     fr: ["cultive", "savoir", "culture", "evolue", "grandit", "apprend", "progresse", "developpe", "inspire", "eclaire", "curiosite", "idees", "esprit", "decouvre", "connaissance", "reflexion"],
@@ -382,6 +392,7 @@ export const MOTS_PAR_THEME: Record<ThemeMots, Record<string, string[]>> = {
     lv: ["kultura", "izaugsme", "zinasanas", "attistas", "macas", "domasana", "attistiba", "iedvesmo", "uzlabo", "gudriba", "zinkare", "idejas", "prats", "atklaj", "fakti", "macibas"],
     ja: ["kyoyo", "seicho", "chishiki", "shinka", "manabu", "shiko", "hatten", "inspire", "kaizen", "chie", "kokishin", "aidea", "kokoro", "hakken", "jijitsu", "manabi"],
     ko: ["gyoyang", "seongjang", "jisik", "jinhwa", "baeuda", "sago", "baljeon", "inspire", "gaeseon", "jihye", "hogisim", "aidieo", "maeum", "balgyeon", "sasil", "gyohun"],
+    "zh-TW": ["zhishi", "chengzhang", "xuexi", "jinhua", "sikao", "sixiang", "fazhan", "inspire", "gaishan", "zhihui", "haoqi", "idea", "xinling", "faxian", "shishi", "rensheng"],
   },
   etude: {
     fr: ["revisions", "etudes", "notes", "fiches", "partiels", "campus", "cours", "etudie", "biblio", "examens"],
@@ -416,6 +427,7 @@ export const MOTS_PAR_THEME: Record<ThemeMots, Record<string, string[]>> = {
     lv: ["macibas", "macas", "piezimes", "eksameni", "universitate", "kampuss", "atkartosana", "lekcijas", "biblioteka", "studijas"],
     ja: ["benkyo", "gakushu", "note", "shiken", "daigaku", "campus", "fukushu", "jugyo", "toshokan", "juken"],
     ko: ["gongbu", "hakseup", "note", "siheom", "daehak", "campus", "bokseup", "sueop", "doseogwan", "suneung"],
+    "zh-TW": ["dushu", "xuexi", "note", "kaoshi", "daxue", "campus", "fuxi", "shangke", "tushuguan", "xuece"],
   },
   carriere: {
     fr: ["carriere", "emploi", "recrute", "entretien", "boulot", "job", "taf", "embauche", "parcours", "cv"],
@@ -450,6 +462,7 @@ export const MOTS_PAR_THEME: Record<ThemeMots, Record<string, string[]>> = {
     lv: ["karjera", "darbs", "intervija", "birojs", "cv", "profesija", "alga", "atlase", "paaugstinajums", "panakumi"],
     ja: ["career", "shigoto", "mensetsu", "tenshoku", "office", "rirekisho", "shokugyo", "kyuryo", "saiyo", "shusse"],
     ko: ["career", "jikjang", "myeonjeop", "chwieop", "office", "iryeokseo", "jigeop", "wolgeup", "chaeyong", "seungjin"],
+    "zh-TW": ["career", "gongzuo", "mianshi", "zhichang", "office", "jianli", "zhiye", "xinshui", "zhaopin", "shengqian"],
   },
   psycho: {
     fr: ["psycho", "psychologie", "esprit", "cerveau", "mental", "emotions", "pensees", "comportement", "inconscient", "faits"],
@@ -484,6 +497,7 @@ export const MOTS_PAR_THEME: Record<ThemeMots, Record<string, string[]>> = {
     lv: ["psiho", "psihologija", "prats", "smadzenes", "mentals", "emocijas", "domas", "uzvediba", "zemapzina", "fakti"],
     ja: ["shinri", "shinrigaku", "kokoro", "nou", "mental", "kanjo", "shiko", "kodo", "muishiki", "jijitsu"],
     ko: ["simni", "simnihak", "maeum", "noe", "mental", "gamjeong", "saenggak", "haengdong", "muuisik", "sasil"],
+    "zh-TW": ["xinli", "xinlixue", "xinling", "danao", "mental", "qingxu", "sixiang", "xingwei", "qianyishi", "shishi"],
   },
   philo: {
     fr: ["stoique", "sagesse", "philo", "pensees", "citations", "calme", "serenite", "ame", "reflexions", "lettres"],
@@ -518,6 +532,7 @@ export const MOTS_PAR_THEME: Record<ThemeMots, Record<string, string[]>> = {
     lv: ["stoikis", "gudriba", "filozofija", "domas", "citati", "miers", "rams", "dvesele", "pardomas", "vestules"],
     ja: ["stoic", "chie", "tetsugaku", "shiko", "meigen", "odayaka", "heion", "tamashii", "naisei", "tegami"],
     ko: ["stoic", "jihye", "cheolhak", "saenggak", "myeongeon", "goyo", "pyeongon", "yeonghon", "seongchal", "pyeonji"],
+    "zh-TW": ["stoic", "zhihui", "zhexue", "sikao", "mingyan", "pingjing", "anning", "linghun", "xingsi", "shuxin"],
   },  running: {
     fr: ["court", "courir", "footing", "foulees", "kilometres", "semi", "allure", "sortielongue", "jogging", "baskets"],
     en: ["runs", "running", "runner", "miles", "pace", "strides", "marathon", "trails", "jogs", "laps"],
@@ -551,6 +566,7 @@ export const MOTS_PAR_THEME: Record<ThemeMots, Record<string, string[]>> = {
     lv: ["skrien", "skriesana", "skrejejs", "temps", "kilometri", "maratons", "pusmaratons", "trenins", "botas", "riksis"],
     ja: ["hashiru", "ran", "jogingu", "pesu", "kiro", "marason", "hafumarason", "renshu", "asaran", "ranna"],
     ko: ["dallinda", "dalligi", "reoning", "joging", "peiseu", "kilo", "maraton", "hapeu", "hullyeon", "reoneo"],
+    "zh-TW": ["paobu", "manpao", "running", "jogging", "peisu", "gongli", "malasong", "banma", "xunlian", "runner"],
   },
   art: {
     fr: ["art", "peinture", "tableaux", "musee", "galerie", "pinceau", "toile", "chefdoeuvre", "louvre", "aquarelle", "croquis", "esquisse", "artiste", "beauxarts", "orsay", "pastel"],
@@ -585,6 +601,7 @@ export const MOTS_PAR_THEME: Record<ThemeMots, Record<string, string[]>> = {
     lv: ["maksla", "glezna", "gleznas", "muzejs", "galerija", "ota", "audekls", "sedevrs", "skices", "akvarelis", "krasas"],
     ja: ["bijutsu", "aato", "kaiga", "bijutsukan", "gyararii", "fude", "kyanbasu", "meisaku", "suisai", "sukecchi", "iro"],
     ko: ["misul", "aateu", "geurim", "hoehwa", "misulgwan", "gaelleori", "kaenbeoseu", "myeongjak", "suchae", "seukechi", "saek"],
+    "zh-TW": ["meishu", "yishu", "huihua", "huahua", "meishuguan", "hualang", "huabu", "mingzuo", "shuicai", "sumiao", "secai"],
   },
   nutrition: {
     fr: ["fit", "salle", "muscu", "sport", "healthy", "recettes", "cuisine", "assiette", "proteines", "mealprep", "equilibre", "petitdej"],
@@ -619,6 +636,7 @@ export const MOTS_PAR_THEME: Record<ThemeMots, Record<string, string[]>> = {
     lv: ["fit", "fitness", "zale", "veseliba", "receptes", "virtuve", "proteins", "trenins", "ediens", "forma"],
     ja: ["fit", "jimu", "kenko", "reshipi", "gohan", "tanpaku", "kintore", "jisui", "tsukurioki", "shokuji"],
     ko: ["fit", "helseu", "geongang", "resipi", "bap", "danbaek", "undong", "sikdan", "milpeurep", "yori"],
+    "zh-TW": ["fit", "jianshen", "jiankang", "shipu", "chifan", "danbaizhi", "yundong", "yinshi", "mealprep", "liaoli"],
   },
 };
 

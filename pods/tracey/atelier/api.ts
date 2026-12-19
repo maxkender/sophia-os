@@ -18,7 +18,7 @@ export const APPLICATIONS = [
  * boite` (0654, 0781 : les langues prêtes) ; une langue s'ajoute ici seulement
  * quand chaque slide est écrite dans cette langue.
  */
-export const LANGUES = ["en", "el", "es-419", "it", "fr", "hu", "sr", "pt-BR", "de", "bg", "ro", "tr", "lv", "cs"] as const;
+export const LANGUES = ["en", "el", "es-419", "it", "fr", "hu", "sr", "pt-BR", "de", "bg", "ro", "tr", "lv", "cs", "sk", "es", "hr", "fi", "nl", "pl", "lt"] as const;
 /** La langue du deck de base déposé (l'OS l'exige dans `decks`). */
 export const LANGUE_SOURCE = "en";
 

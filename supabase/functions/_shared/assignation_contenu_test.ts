@@ -3726,6 +3726,68 @@ Deno.test("BLEO ombre + suivrePlanBleo (répétition à blanc) : le plan est sui
   });
 });
 
+/**
+ * 1139 : un livré sans deck Unswipe, au plan d'un créneau Unswipe. `place` : la
+ * réservation de 14 h l'y a mis comme livré de la tribu (cercle 3).
+ */
+function baseLivreTribu(place: boolean) {
+  const base = baseLivree({ compte: { parts_applications: { unswipe: 100 } } });
+  return {
+    ...base,
+    reglages: [{ cle: "bleo", valeur: { mode: "actif" } }],
+    bleo_runs: [
+      { id: "run-1", jour_vise: JOUR, demarre_le: "2026-10-02T12:00:00Z", fini_le: "2026-10-02T12:00:20Z", erreur: null },
+    ],
+    bleo_ombre_passages: [{
+      run_id: "run-1",
+      compte_id: "k1",
+      creneau: 1,
+      contenu_id: idContenu(0),
+      langue: "fr",
+      application_id: UNSWIPE,
+      file_bleo: "valeur",
+      categorie: "recolte",
+      valeur_tirage: 1.2,
+    }],
+    bleo_chauds_places: place ? [{ run_id: "run-1", compte_id: "k1", contenu_id: idContenu(0), cercle: 3 }] : [],
+  };
+}
+
+const deckUnswipeDuPod = (contenuId: string) =>
+  contenuId === idContenu(1)
+    ? { statut: "pret" as const, slides: DECK, hashtags: "#pod" }
+    : { statut: "ineligible" as const, raison: "contenu livré : pas de deck unswipe en fr" };
+
+Deno.test("BLEO 1139 : un livré de la tribu sans deck de l'appli du compte part avec son deck d'origine", async () => {
+  await avecDecks(deckUnswipeDuPod, async (appels) => {
+    const base = baseLivreTribu(true);
+    const { client, journal } = fauxMoteur(base);
+
+    const detail = await assignerCompteJour(client, base.comptes[0], JOUR, REGLAGES, {});
+
+    assertEquals(detail.ids.length, 1);
+    const [passage] = insertsPassages(journal);
+    assertEquals(passage.contenu_id, idContenu(0));
+    assertEquals(passage.bras, "bleo");
+    assertEquals(passage.application_id, UNSWIPE, "le passage garde l'appli du créneau");
+    assertEquals(appels.application, [idContenu(0)], "le deck de l'appli est cherché d'abord");
+    assertEquals(appels.sophia, [idContenu(0)], "puis le deck d'origine, tel quel");
+  });
+});
+
+Deno.test("BLEO 1139 : hors livrés de la tribu, un livré sans deck de l'appli rend toujours son créneau", async () => {
+  await avecDecks(deckUnswipeDuPod, async (appels) => {
+    const base = baseLivreTribu(false);
+    const { client, journal } = fauxMoteur(base);
+
+    await assignerCompteJour(client, base.comptes[0], JOUR, REGLAGES, {});
+
+    const [passage] = insertsPassages(journal);
+    assert(passage.contenu_id !== idContenu(0), "le créneau n'est pas servi avec le deck d'origine");
+    assert(!appels.sophia.includes(idContenu(0)));
+  });
+});
+
 // ---------------------------------------------------------------------------
 // Matérialisation : l'image source d'une slide concurrente n'est jamais reprise.
 // ---------------------------------------------------------------------------

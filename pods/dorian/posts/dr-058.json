@@ -10,12 +10,32 @@
  "titre": {
   "en": "Iceberg of old money hobbies",
   "tr": "Köklü zenginlerin hobi buzdağı",
-  "sv": "Isberget av gamla pengars hobbyer"
+  "sv": "Isberget av gamla pengars hobbyer",
+  "de": "Eisberg der Old-Money-Hobbys",
+  "es-419": "Iceberg de hobbies de old money",
+  "hr": "Santa leda hobija starog novca",
+  "hu": "Az old money hobbik jéghegye",
+  "it": "Iceberg degli hobby da old money",
+  "lt": "Senųjų pinigų pomėgių ledkalnis",
+  "lv": "Vecās naudas hobiju aisbergs",
+  "nl": "IJsberg van old money-hobby's",
+  "pt-BR": "Iceberg de hobbies de old money",
+  "sr": "Santa leda hobija starog novca"
  },
  "legendes": {
   "en": "#iceberg #hobbies #oldmoney #lockedin #selfimprovement",
   "tr": "#buzdağı #hobi #oldmoney #kişiselgelişim",
-  "sv": "#isberg #hobbyer #oldmoney #självutveckling"
+  "sv": "#isberg #hobbyer #oldmoney #självutveckling",
+  "de": "#eisberg #hobbys #oldmoney #selbstverbesserung",
+  "es-419": "#iceberg #hobbies #oldmoney #superación",
+  "hr": "#santaleda #hobiji #oldmoney #samorazvoj",
+  "hu": "#jéghegy #hobbik #oldmoney #önfejlesztés",
+  "it": "#iceberg #hobby #oldmoney #crescitapersonale",
+  "lt": "#ledkalnis #pomėgiai #oldmoney #saviugda",
+  "lv": "#aisbergs #hobiji #oldmoney #pašattīstība",
+  "nl": "#ijsberg #hobbys #oldmoney #zelfontwikkeling",
+  "pt-BR": "#iceberg #hobbies #oldmoney #autodesenvolvimento",
+  "sr": "#santaleda #hobiji #oldmoney #samorazvoj"
  },
  "musique": {
   "titre": "original sound - Spëāķèř",
@@ -38,6 +58,56 @@
    "sv": {
     "haut": "Isberget av",
     "bas": "gamla pengars hobbyer",
+    "variante": 4
+   },
+   "de": {
+    "haut": "Eisberg der",
+    "bas": "Old-Money-Hobbys",
+    "variante": 0
+   },
+   "es-419": {
+    "haut": "Iceberg de hobbies",
+    "bas": "de old money",
+    "variante": 1
+   },
+   "hr": {
+    "haut": "Santa leda hobija",
+    "bas": "starog novca",
+    "variante": 2
+   },
+   "hu": {
+    "haut": "Az old money",
+    "bas": "hobbik jéghegye",
+    "variante": 3
+   },
+   "it": {
+    "haut": "Iceberg degli hobby",
+    "bas": "da old money",
+    "variante": 4
+   },
+   "lt": {
+    "haut": "Senųjų pinigų",
+    "bas": "pomėgių ledkalnis",
+    "variante": 0
+   },
+   "lv": {
+    "haut": "Vecās naudas",
+    "bas": "hobiju aisbergs",
+    "variante": 1
+   },
+   "nl": {
+    "haut": "IJsberg van",
+    "bas": "old money-hobby's",
+    "variante": 2
+   },
+   "pt-BR": {
+    "haut": "Iceberg de hobbies",
+    "bas": "de old money",
+    "variante": 3
+   },
+   "sr": {
+    "haut": "Santa leda hobija",
+    "bas": "starog novca",
     "variante": 4
    }
   },
@@ -280,6 +350,796 @@
      ]
     ],
     "question": "håller inte med?"
+   },
+   "de": {
+    "etages": [
+     [
+      {
+       "t": "tennis",
+       "image": "images/objets/raquette.png"
+      },
+      {
+       "t": "golf",
+       "image": "images/objets/golf.png"
+      },
+      {
+       "t": "schach",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "lesen",
+       "image": "images/objets/pile-livres.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia jeden tag",
+       "image": "sophia"
+      },
+      {
+       "t": "reiten",
+       "image": "images/objets/selle.png"
+      },
+      {
+       "t": "rudern",
+       "image": "images/objets/aviron.png"
+      },
+      {
+       "t": "klavier",
+       "image": "images/objets/piano.png"
+      }
+     ],
+     [
+      {
+       "t": "segeln",
+       "image": "images/objets/maquette-bateau.png"
+      },
+      {
+       "t": "rosen züchten",
+       "image": "images/objets/rose.png"
+      },
+      {
+       "t": "fechten",
+       "image": "images/objets/fleuret.png"
+      },
+      {
+       "t": "bridge",
+       "image": "images/objets/cartes.png"
+      }
+     ],
+     [
+      {
+       "t": "alte karten",
+       "image": "images/objets/globe-ancien.png"
+      },
+      {
+       "t": "latein lernen",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "briefe schreiben",
+       "image": "images/objets/lettre-cachet.png"
+      }
+     ],
+     [
+      {
+       "t": "eigene bibliothek",
+       "image": "images/objets/etagere.png"
+      }
+     ]
+    ],
+    "question": "nicht einverstanden?"
+   },
+   "es-419": {
+    "etages": [
+     [
+      {
+       "t": "tenis",
+       "image": "images/objets/raquette.png"
+      },
+      {
+       "t": "golf",
+       "image": "images/objets/golf.png"
+      },
+      {
+       "t": "ajedrez",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "leer",
+       "image": "images/objets/pile-livres.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia a diario",
+       "image": "sophia"
+      },
+      {
+       "t": "equitación",
+       "image": "images/objets/selle.png"
+      },
+      {
+       "t": "remo",
+       "image": "images/objets/aviron.png"
+      },
+      {
+       "t": "piano",
+       "image": "images/objets/piano.png"
+      }
+     ],
+     [
+      {
+       "t": "vela",
+       "image": "images/objets/maquette-bateau.png"
+      },
+      {
+       "t": "cultivar rosas",
+       "image": "images/objets/rose.png"
+      },
+      {
+       "t": "esgrima",
+       "image": "images/objets/fleuret.png"
+      },
+      {
+       "t": "bridge",
+       "image": "images/objets/cartes.png"
+      }
+     ],
+     [
+      {
+       "t": "mapas antiguos",
+       "image": "images/objets/globe-ancien.png"
+      },
+      {
+       "t": "aprender latín",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "escribir cartas",
+       "image": "images/objets/lettre-cachet.png"
+      }
+     ],
+     [
+      {
+       "t": "biblioteca propia",
+       "image": "images/objets/etagere.png"
+      }
+     ]
+    ],
+    "question": "¿no estás de acuerdo?"
+   },
+   "hr": {
+    "etages": [
+     [
+      {
+       "t": "tenis",
+       "image": "images/objets/raquette.png"
+      },
+      {
+       "t": "golf",
+       "image": "images/objets/golf.png"
+      },
+      {
+       "t": "šah",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "čitanje",
+       "image": "images/objets/pile-livres.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia svaki dan",
+       "image": "sophia"
+      },
+      {
+       "t": "jahanje",
+       "image": "images/objets/selle.png"
+      },
+      {
+       "t": "veslanje",
+       "image": "images/objets/aviron.png"
+      },
+      {
+       "t": "klavir",
+       "image": "images/objets/piano.png"
+      }
+     ],
+     [
+      {
+       "t": "jedrenje",
+       "image": "images/objets/maquette-bateau.png"
+      },
+      {
+       "t": "uzgoj ruža",
+       "image": "images/objets/rose.png"
+      },
+      {
+       "t": "mačevanje",
+       "image": "images/objets/fleuret.png"
+      },
+      {
+       "t": "bridž",
+       "image": "images/objets/cartes.png"
+      }
+     ],
+     [
+      {
+       "t": "stare karte",
+       "image": "images/objets/globe-ancien.png"
+      },
+      {
+       "t": "učenje latinskog",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "pisanje pisama",
+       "image": "images/objets/lettre-cachet.png"
+      }
+     ],
+     [
+      {
+       "t": "privatna knjižnica",
+       "image": "images/objets/etagere.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   },
+   "hu": {
+    "etages": [
+     [
+      {
+       "t": "tenisz",
+       "image": "images/objets/raquette.png"
+      },
+      {
+       "t": "golf",
+       "image": "images/objets/golf.png"
+      },
+      {
+       "t": "sakk",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "olvasás",
+       "image": "images/objets/pile-livres.png"
+      }
+     ],
+     [
+      {
+       "t": "napi sophia",
+       "image": "sophia"
+      },
+      {
+       "t": "lovaglás",
+       "image": "images/objets/selle.png"
+      },
+      {
+       "t": "evezés",
+       "image": "images/objets/aviron.png"
+      },
+      {
+       "t": "zongora",
+       "image": "images/objets/piano.png"
+      }
+     ],
+     [
+      {
+       "t": "vitorlázás",
+       "image": "images/objets/maquette-bateau.png"
+      },
+      {
+       "t": "rózsák",
+       "image": "images/objets/rose.png"
+      },
+      {
+       "t": "vívás",
+       "image": "images/objets/fleuret.png"
+      },
+      {
+       "t": "bridzs",
+       "image": "images/objets/cartes.png"
+      }
+     ],
+     [
+      {
+       "t": "régi térképek",
+       "image": "images/objets/globe-ancien.png"
+      },
+      {
+       "t": "latin",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "levélírás",
+       "image": "images/objets/lettre-cachet.png"
+      }
+     ],
+     [
+      {
+       "t": "saját könyvtár",
+       "image": "images/objets/etagere.png"
+      }
+     ]
+    ],
+    "question": "nem értesz egyet?"
+   },
+   "it": {
+    "etages": [
+     [
+      {
+       "t": "tennis",
+       "image": "images/objets/raquette.png"
+      },
+      {
+       "t": "golf",
+       "image": "images/objets/golf.png"
+      },
+      {
+       "t": "scacchi",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "leggere",
+       "image": "images/objets/pile-livres.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia ogni giorno",
+       "image": "sophia"
+      },
+      {
+       "t": "equitazione",
+       "image": "images/objets/selle.png"
+      },
+      {
+       "t": "canottaggio",
+       "image": "images/objets/aviron.png"
+      },
+      {
+       "t": "pianoforte",
+       "image": "images/objets/piano.png"
+      }
+     ],
+     [
+      {
+       "t": "vela",
+       "image": "images/objets/maquette-bateau.png"
+      },
+      {
+       "t": "coltivare rose",
+       "image": "images/objets/rose.png"
+      },
+      {
+       "t": "scherma",
+       "image": "images/objets/fleuret.png"
+      },
+      {
+       "t": "bridge",
+       "image": "images/objets/cartes.png"
+      }
+     ],
+     [
+      {
+       "t": "mappe antiche",
+       "image": "images/objets/globe-ancien.png"
+      },
+      {
+       "t": "imparare il latino",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "scrivere lettere",
+       "image": "images/objets/lettre-cachet.png"
+      }
+     ],
+     [
+      {
+       "t": "una biblioteca privata",
+       "image": "images/objets/etagere.png"
+      }
+     ]
+    ],
+    "question": "non sei d'accordo?"
+   },
+   "lt": {
+    "etages": [
+     [
+      {
+       "t": "tenisas",
+       "image": "images/objets/raquette.png"
+      },
+      {
+       "t": "golfas",
+       "image": "images/objets/golf.png"
+      },
+      {
+       "t": "šachmatai",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "skaitymas",
+       "image": "images/objets/pile-livres.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia kasdien",
+       "image": "sophia"
+      },
+      {
+       "t": "jojimas",
+       "image": "images/objets/selle.png"
+      },
+      {
+       "t": "irklavimas",
+       "image": "images/objets/aviron.png"
+      },
+      {
+       "t": "pianinas",
+       "image": "images/objets/piano.png"
+      }
+     ],
+     [
+      {
+       "t": "buriavimas",
+       "image": "images/objets/maquette-bateau.png"
+      },
+      {
+       "t": "rožių auginimas",
+       "image": "images/objets/rose.png"
+      },
+      {
+       "t": "fechtavimas",
+       "image": "images/objets/fleuret.png"
+      },
+      {
+       "t": "bridžas",
+       "image": "images/objets/cartes.png"
+      }
+     ],
+     [
+      {
+       "t": "seni žemėlapiai",
+       "image": "images/objets/globe-ancien.png"
+      },
+      {
+       "t": "lotynų kalba",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "laiškų rašymas",
+       "image": "images/objets/lettre-cachet.png"
+      }
+     ],
+     [
+      {
+       "t": "asmeninė biblioteka",
+       "image": "images/objets/etagere.png"
+      }
+     ]
+    ],
+    "question": "nesutinki?"
+   },
+   "lv": {
+    "etages": [
+     [
+      {
+       "t": "teniss",
+       "image": "images/objets/raquette.png"
+      },
+      {
+       "t": "golfs",
+       "image": "images/objets/golf.png"
+      },
+      {
+       "t": "šahs",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "lasīšana",
+       "image": "images/objets/pile-livres.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia katru dienu",
+       "image": "sophia"
+      },
+      {
+       "t": "jāšana",
+       "image": "images/objets/selle.png"
+      },
+      {
+       "t": "airēšana",
+       "image": "images/objets/aviron.png"
+      },
+      {
+       "t": "klavieres",
+       "image": "images/objets/piano.png"
+      }
+     ],
+     [
+      {
+       "t": "burāšana",
+       "image": "images/objets/maquette-bateau.png"
+      },
+      {
+       "t": "rožu audzēšana",
+       "image": "images/objets/rose.png"
+      },
+      {
+       "t": "paukošana",
+       "image": "images/objets/fleuret.png"
+      },
+      {
+       "t": "bridžs",
+       "image": "images/objets/cartes.png"
+      }
+     ],
+     [
+      {
+       "t": "senas kartes",
+       "image": "images/objets/globe-ancien.png"
+      },
+      {
+       "t": "latīņu valoda",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "vēstules",
+       "image": "images/objets/lettre-cachet.png"
+      }
+     ],
+     [
+      {
+       "t": "privāta bibliotēka",
+       "image": "images/objets/etagere.png"
+      }
+     ]
+    ],
+    "question": "nepiekrīti?"
+   },
+   "nl": {
+    "etages": [
+     [
+      {
+       "t": "tennis",
+       "image": "images/objets/raquette.png"
+      },
+      {
+       "t": "golf",
+       "image": "images/objets/golf.png"
+      },
+      {
+       "t": "schaken",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "lezen",
+       "image": "images/objets/pile-livres.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia elke dag",
+       "image": "sophia"
+      },
+      {
+       "t": "paardrijden",
+       "image": "images/objets/selle.png"
+      },
+      {
+       "t": "roeien",
+       "image": "images/objets/aviron.png"
+      },
+      {
+       "t": "piano",
+       "image": "images/objets/piano.png"
+      }
+     ],
+     [
+      {
+       "t": "zeilen",
+       "image": "images/objets/maquette-bateau.png"
+      },
+      {
+       "t": "rozen kweken",
+       "image": "images/objets/rose.png"
+      },
+      {
+       "t": "schermen",
+       "image": "images/objets/fleuret.png"
+      },
+      {
+       "t": "bridge",
+       "image": "images/objets/cartes.png"
+      }
+     ],
+     [
+      {
+       "t": "oude kaarten",
+       "image": "images/objets/globe-ancien.png"
+      },
+      {
+       "t": "latijn leren",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "brieven schrijven",
+       "image": "images/objets/lettre-cachet.png"
+      }
+     ],
+     [
+      {
+       "t": "eigen bibliotheek",
+       "image": "images/objets/etagere.png"
+      }
+     ]
+    ],
+    "question": "niet mee eens?"
+   },
+   "pt-BR": {
+    "etages": [
+     [
+      {
+       "t": "tênis",
+       "image": "images/objets/raquette.png"
+      },
+      {
+       "t": "golfe",
+       "image": "images/objets/golf.png"
+      },
+      {
+       "t": "xadrez",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "ler",
+       "image": "images/objets/pile-livres.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia todo dia",
+       "image": "sophia"
+      },
+      {
+       "t": "hipismo",
+       "image": "images/objets/selle.png"
+      },
+      {
+       "t": "remo",
+       "image": "images/objets/aviron.png"
+      },
+      {
+       "t": "piano",
+       "image": "images/objets/piano.png"
+      }
+     ],
+     [
+      {
+       "t": "vela",
+       "image": "images/objets/maquette-bateau.png"
+      },
+      {
+       "t": "cultivar rosas",
+       "image": "images/objets/rose.png"
+      },
+      {
+       "t": "esgrima",
+       "image": "images/objets/fleuret.png"
+      },
+      {
+       "t": "bridge",
+       "image": "images/objets/cartes.png"
+      }
+     ],
+     [
+      {
+       "t": "mapas antigos",
+       "image": "images/objets/globe-ancien.png"
+      },
+      {
+       "t": "aprender latim",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "escrever cartas",
+       "image": "images/objets/lettre-cachet.png"
+      }
+     ],
+     [
+      {
+       "t": "biblioteca própria",
+       "image": "images/objets/etagere.png"
+      }
+     ]
+    ],
+    "question": "discorda?"
+   },
+   "sr": {
+    "etages": [
+     [
+      {
+       "t": "tenis",
+       "image": "images/objets/raquette.png"
+      },
+      {
+       "t": "golf",
+       "image": "images/objets/golf.png"
+      },
+      {
+       "t": "šah",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "čitanje",
+       "image": "images/objets/pile-livres.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia svaki dan",
+       "image": "sophia"
+      },
+      {
+       "t": "jahanje",
+       "image": "images/objets/selle.png"
+      },
+      {
+       "t": "veslanje",
+       "image": "images/objets/aviron.png"
+      },
+      {
+       "t": "klavir",
+       "image": "images/objets/piano.png"
+      }
+     ],
+     [
+      {
+       "t": "jedrenje",
+       "image": "images/objets/maquette-bateau.png"
+      },
+      {
+       "t": "gajenje ruža",
+       "image": "images/objets/rose.png"
+      },
+      {
+       "t": "mačevanje",
+       "image": "images/objets/fleuret.png"
+      },
+      {
+       "t": "bridž",
+       "image": "images/objets/cartes.png"
+      }
+     ],
+     [
+      {
+       "t": "stare mape",
+       "image": "images/objets/globe-ancien.png"
+      },
+      {
+       "t": "učenje latinskog",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "pisanje pisama",
+       "image": "images/objets/lettre-cachet.png"
+      }
+     ],
+     [
+      {
+       "t": "privatna biblioteka",
+       "image": "images/objets/etagere.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
    }
   }
  ]

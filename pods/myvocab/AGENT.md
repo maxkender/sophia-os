@@ -210,10 +210,19 @@ plus long, avant de livrer.
    (376 k, `7708659348636962079`), **mv-003** (296 k), **mv-004** (205 k),
    gabarit vert ; **mv-005** (106 k), **mv-006** (66 k), gabarit lavande, pub
    à deux téléphones (le second reçoit `05_widget`). Suivants : `npm run
-   boite` (le 90 k `7707579281190309150` est une TROISIÈME variante : titre
-   en sans-serif gras, carte blanche « INSTEAD », carte vert pâle, phrase
-   soutenue en Cormorant vert, 6 slides et pub en sans-serif : son gabarit
-   reste à monter ; le 41 k `7713982396160347405` est au gabarit lavande).
+   boite`. Le 18/12 : **mv-007** (41 k, lavande), **mv-008** (90 k,
+   `7707579281190309150`, sa TROISIÈME variante en DM Sans : gabarit « sans »,
+   carte « INSTEAD », carte vert pâle, Cormorant vert, 6 slides), **mv-009**
+   (47 k, vert). **En chantier** : ses listes de mots sur VIEUX PAPIER
+   (93 k `7699758213033397534`, 12 k `7717483085985500446`, couverture sur
+   un tableau de Van Gogh avec un encadré crème, slides de mots sur papier
+   texturé, pub sur papier). Son papier a du grain : un aplat se verrait.
+   Ses slides de mots d'un même post partagent exactement le même papier :
+   `node atelier/papier.mjs` le reconstitue, mais un fantôme de son mot reste
+   (comblement à corriger en luminosité). Ils passent en PREMIER le 19/12.
+   Après eux, le 55 k `7705331753178778911` (« Stop using the same words over
+   and over », cartes « Instead of “very happy” → Elated », encore un autre
+   format).
 
    **Son format « Instead of saying… » se fait avec `node atelier/cli-dire.ts
    mv-NNN`** : tu écris `posts/mv-NNN.textes.json` (comme mv-002 à mv-006 :

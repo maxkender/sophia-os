@@ -1,0 +1,387 @@
+{
+ "id": "bn-059",
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@built.not.born61/photo/7717125854064626962",
+ "source": {
+  "url": "https://www.tiktok.com/@built.not.born61/photo/7717125854064626962",
+  "vues": 6500,
+  "publie_le": "2026-12-09",
+  "accroche": "Small habits that will change your life"
+ },
+ "titre": {
+  "en": "small habits that will change your life",
+  "hu": "apró szokások, amik megváltoztatják az életed",
+  "it": "piccole abitudini che ti cambieranno la vita",
+  "de": "kleine gewohnheiten, die dein leben verändern",
+  "el": "μικρές συνήθειες που θα αλλάξουν τη ζωή σου",
+  "ro": "obiceiuri mici care îți vor schimba viața",
+  "tr": "hayatını değiştirecek küçük alışkanlıklar",
+  "es-419": "pequeños hábitos que cambiarán tu vida",
+  "pl": "małe nawyki, które zmienią twoje życie",
+  "sr": "male navike koje će ti promeniti život"
+ },
+ "legendes": {
+  "en": "start with one today #habits #growth #mindset #tipsformen #selfimprovement",
+  "hu": "kezdd ma eggyel #habits #growth #mindset #tipsformen #selfimprovement",
+  "it": "inizia oggi da una #habits #growth #mindset #tipsformen #selfimprovement",
+  "de": "fang heute mit einer an #habits #growth #mindset #tipsformen #selfimprovement",
+  "el": "ξεκίνα σήμερα με μία #habits #growth #mindset #tipsformen #selfimprovement",
+  "ro": "începe azi cu unul #habits #growth #mindset #tipsformen #selfimprovement",
+  "tr": "bugün birinden başla #habits #growth #mindset #tipsformen #selfimprovement",
+  "es-419": "empieza hoy con uno #habits #growth #mindset #tipsformen #selfimprovement",
+  "pl": "zacznij dziś od jednego #habits #growth #mindset #tipsformen #selfimprovement",
+  "sr": "počni danas sa jednom #habits #growth #mindset #tipsformen #selfimprovement"
+ },
+ "musique": {
+  "titre": "snowfall",
+  "url": "https://www.tiktok.com/music/snowfall-7043672073613936641"
+ },
+ "notes": "Remake (0986, règle du 6/12) du post prouvé « Small habits that will change your life » de @built.not.born61 (6,5 k vues, 2026-12-09) : son accroche et ses 5 habitudes, son son, notre gabarit numéroté (objets détourés Seedream, homme générique à la place de sa célébrité) et nos mots. La slide Calyra s'ajoute en 3e (pods/CALYRA.md). En 10 langues, traduites à la main.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/detoures/couverture-59.png",
+   "en": {
+    "titre": "SMALL HABITS THAT WILL\nCHANGE YOUR LIFE."
+   },
+   "hu": {
+    "titre": "APRÓ SZOKÁSOK,\nAMIK MEGVÁLTOZTATJÁK\nAZ ÉLETED."
+   },
+   "it": {
+    "titre": "PICCOLE ABITUDINI\nCHE TI CAMBIERANNO\nLA VITA."
+   },
+   "de": {
+    "titre": "KLEINE GEWOHNHEITEN,\nDIE DEIN LEBEN\nVERÄNDERN."
+   },
+   "el": {
+    "titre": "ΜΙΚΡΕΣ ΣΥΝΗΘΕΙΕΣ\nΠΟΥ ΘΑ ΑΛΛΑΞΟΥΝ\nΤΗ ΖΩΗ ΣΟΥ."
+   },
+   "ro": {
+    "titre": "OBICEIURI MICI\nCARE ÎȚI VOR\nSCHIMBA VIAȚA."
+   },
+   "tr": {
+    "titre": "HAYATINI\nDEĞİŞTİRECEK\nKÜÇÜK ALIŞKANLIKLAR."
+   },
+   "es-419": {
+    "titre": "PEQUEÑOS HÁBITOS\nQUE CAMBIARÁN\nTU VIDA."
+   },
+   "pl": {
+    "titre": "MAŁE NAWYKI,\nKTÓRE ZMIENIĄ\nTWOJE ŻYCIE."
+   },
+   "sr": {
+    "titre": "MALE NAVIKE\nKOJE ĆE TI\nPROMENITI ŽIVOT."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/pieces.png",
+   "mode": "objet",
+   "taille": 360,
+   "en": {
+    "titre": "1. Save a small amount regularly",
+    "texte": "Build financial discipline through consistency, not big amounts."
+   },
+   "hu": {
+    "titre": "1. Tegyél félre rendszeresen egy kicsit",
+    "texte": "A pénzügyi fegyelem a rendszerességből épül, nem a nagy összegekből."
+   },
+   "it": {
+    "titre": "1. Risparmia poco ma con regolarità",
+    "texte": "La disciplina finanziaria nasce dalla costanza, non dalle grandi somme."
+   },
+   "de": {
+    "titre": "1. Spar regelmäßig einen kleinen Betrag",
+    "texte": "Finanzielle Disziplin entsteht durch Beständigkeit, nicht durch große Summen."
+   },
+   "el": {
+    "titre": "1. Αποταμίευε λίγα, αλλά τακτικά",
+    "texte": "Η οικονομική πειθαρχία χτίζεται με συνέπεια, όχι με μεγάλα ποσά."
+   },
+   "ro": {
+    "titre": "1. Economisește puțin, dar regulat",
+    "texte": "Disciplina financiară se construiește prin consecvență, nu prin sume mari."
+   },
+   "tr": {
+    "titre": "1. Düzenli olarak biraz biriktir",
+    "texte": "Finansal disiplin büyük paralarla değil, düzenlilikle kurulur."
+   },
+   "es-419": {
+    "titre": "1. Ahorra poco, pero seguido",
+    "texte": "La disciplina financiera se construye con constancia, no con grandes montos."
+   },
+   "pl": {
+    "titre": "1. Oszczędzaj regularnie małe kwoty",
+    "texte": "Dyscyplinę finansową buduje regularność, nie duże kwoty."
+   },
+   "sr": {
+    "titre": "1. Redovno štedi malo",
+    "texte": "Finansijska disciplina gradi se doslednošću, ne velikim iznosima."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/haltere-glace.png",
+   "mode": "objet",
+   "taille": 440,
+   "en": {
+    "titre": "2. Do difficult things",
+    "texte": "Stop letting procrastination control your day."
+   },
+   "hu": {
+    "titre": "2. Csináld meg a nehéz dolgokat",
+    "texte": "Ne hagyd, hogy a halogatás irányítsa a napodat."
+   },
+   "it": {
+    "titre": "2. Fai le cose difficili",
+    "texte": "Smetti di lasciare che la procrastinazione controlli la tua giornata."
+   },
+   "de": {
+    "titre": "2. Mach die schweren Dinge",
+    "texte": "Lass nicht mehr zu, dass Aufschieben deinen Tag bestimmt."
+   },
+   "el": {
+    "titre": "2. Κάνε τα δύσκολα",
+    "texte": "Μην αφήνεις την αναβλητικότητα να ελέγχει τη μέρα σου."
+   },
+   "ro": {
+    "titre": "2. Fă lucrurile grele",
+    "texte": "Nu mai lăsa amânarea să-ți controleze ziua."
+   },
+   "tr": {
+    "titre": "2. Zor şeyleri yap",
+    "texte": "Ertelemenin gününü yönetmesine izin verme."
+   },
+   "es-419": {
+    "titre": "2. Haz las cosas difíciles",
+    "texte": "Deja que la procrastinación deje de controlar tu día."
+   },
+   "pl": {
+    "titre": "2. Rób trudne rzeczy",
+    "texte": "Przestań pozwalać, by prokrastynacja rządziła twoim dniem."
+   },
+   "sr": {
+    "titre": "2. Radi teške stvari",
+    "texte": "Ne dozvoli više da odlaganje upravlja tvojim danom."
+   }
+  },
+  {
+   "type": "conseil",
+   "calyra": true,
+   "image": "images/detoures/boite-repas-2.png",
+   "mode": "objet",
+   "taille": 440,
+   "en": {
+    "titre": "3. Know what you eat",
+    "texte": "Snap your meals on the Calyra app. A few seconds a day to see your calories and protein."
+   },
+   "hu": {
+    "titre": "3. Tudd, mit eszel",
+    "texte": "Fotózd le az étkezéseidet a Calyra alkalmazásban. Napi pár másodperc, és látod a kalóriát és a fehérjét."
+   },
+   "it": {
+    "titre": "3. Sappi cosa mangi",
+    "texte": "Fotografa i pasti nell'app Calyra. Pochi secondi al giorno per vedere calorie e proteine."
+   },
+   "de": {
+    "titre": "3. Wisse, was du isst",
+    "texte": "Fotografier deine Mahlzeiten in der Calyra-App. Ein paar Sekunden am Tag für Kalorien und Protein."
+   },
+   "el": {
+    "titre": "3. Να ξέρεις τι τρως",
+    "texte": "Φωτογράφισε τα γεύματά σου στην εφαρμογή Calyra. Λίγα δευτερόλεπτα τη μέρα για θερμίδες και πρωτεΐνη."
+   },
+   "ro": {
+    "titre": "3. Știi ce mănânci",
+    "texte": "Fotografiază-ți mesele în aplicația Calyra. Câteva secunde pe zi ca să vezi caloriile și proteinele."
+   },
+   "tr": {
+    "titre": "3. Ne yediğini bil",
+    "texte": "Öğünlerinin fotoğrafını Calyra uygulaması ile çek. Kalori ve proteinini görmek için günde birkaç saniye."
+   },
+   "es-419": {
+    "titre": "3. Sabe qué comes",
+    "texte": "Tómale foto a tus comidas en la app Calyra. Unos segundos al día para ver calorías y proteína."
+   },
+   "pl": {
+    "titre": "3. Wiedz, co jesz",
+    "texte": "Rób zdjęcia posiłków w aplikacji Calyra. Kilka sekund dziennie, by widzieć kalorie i białko."
+   },
+   "sr": {
+    "titre": "3. Znaj šta jedeš",
+    "texte": "Slikaj obroke u aplikaciji Calyra. Par sekundi dnevno da vidiš kalorije i proteine."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/carnet.png",
+   "mode": "objet",
+   "taille": 440,
+   "en": {
+    "titre": "4. Write down your thoughts",
+    "texte": "It helps you find better ideas and understand yourself."
+   },
+   "hu": {
+    "titre": "4. Írd le a gondolataidat",
+    "texte": "Segít jobb ötleteket találni és jobban megérteni magad."
+   },
+   "it": {
+    "titre": "4. Scrivi i tuoi pensieri",
+    "texte": "Ti aiuta a trovare idee migliori e a capirti meglio."
+   },
+   "de": {
+    "titre": "4. Schreib deine Gedanken auf",
+    "texte": "Es hilft dir, bessere Ideen zu finden und dich selbst zu verstehen."
+   },
+   "el": {
+    "titre": "4. Γράψε τις σκέψεις σου",
+    "texte": "Σε βοηθά να βρίσκεις καλύτερες ιδέες και να καταλαβαίνεις τον εαυτό σου."
+   },
+   "ro": {
+    "titre": "4. Scrie-ți gândurile",
+    "texte": "Te ajută să găsești idei mai bune și să te înțelegi mai bine."
+   },
+   "tr": {
+    "titre": "4. Düşüncelerini yaz",
+    "texte": "Daha iyi fikirler bulmana ve kendini anlamana yardım eder."
+   },
+   "es-419": {
+    "titre": "4. Escribe tus pensamientos",
+    "texte": "Te ayuda a tener mejores ideas y a entenderte mejor."
+   },
+   "pl": {
+    "titre": "4. Zapisuj swoje myśli",
+    "texte": "Pomaga znaleźć lepsze pomysły i lepiej zrozumieć siebie."
+   },
+   "sr": {
+    "titre": "4. Zapisuj svoje misli",
+    "texte": "Pomaže ti da nađeš bolje ideje i bolje razumeš sebe."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/main-stop.png",
+   "mode": "objet",
+   "taille": 400,
+   "en": {
+    "titre": "5. Learn to say no",
+    "texte": "Stop accepting commitments that go against your priorities."
+   },
+   "hu": {
+    "titre": "5. Tanulj meg nemet mondani",
+    "texte": "Ne vállalj olyat, ami ellentmond a prioritásaidnak."
+   },
+   "it": {
+    "titre": "5. Impara a dire di no",
+    "texte": "Smetti di accettare impegni contro le tue priorità."
+   },
+   "de": {
+    "titre": "5. Lern Nein zu sagen",
+    "texte": "Hör auf, Verpflichtungen anzunehmen, die gegen deine Prioritäten gehen."
+   },
+   "el": {
+    "titre": "5. Μάθε να λες όχι",
+    "texte": "Σταμάτα να δέχεσαι υποχρεώσεις που πάνε κόντρα στις προτεραιότητές σου."
+   },
+   "ro": {
+    "titre": "5. Învață să spui nu",
+    "texte": "Nu mai accepta angajamente care îți contrazic prioritățile."
+   },
+   "tr": {
+    "titre": "5. Hayır demeyi öğren",
+    "texte": "Önceliklerine ters düşen sorumlulukları kabul etmeyi bırak."
+   },
+   "es-419": {
+    "titre": "5. Aprende a decir que no",
+    "texte": "Deja de aceptar compromisos que van contra tus prioridades."
+   },
+   "pl": {
+    "titre": "5. Naucz się mówić nie",
+    "texte": "Przestań przyjmować zobowiązania sprzeczne z twoimi priorytetami."
+   },
+   "sr": {
+    "titre": "5. Nauči da kažeš ne",
+    "texte": "Prestani da prihvataš obaveze koje su protiv tvojih prioriteta."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/livre-ouvert.png",
+   "mode": "objet",
+   "taille": 460,
+   "en": {
+    "titre": "6. Learn one new word daily",
+    "texte": "It grows your vocabulary and makes you a better speaker."
+   },
+   "hu": {
+    "titre": "6. Tanulj naponta egy új szót",
+    "texte": "Bővíti a szókincsed, és jobb beszélővé tesz."
+   },
+   "it": {
+    "titre": "6. Impara una parola nuova al giorno",
+    "texte": "Amplia il tuo vocabolario e ti rende più bravo a parlare."
+   },
+   "de": {
+    "titre": "6. Lern jeden Tag ein neues Wort",
+    "texte": "Es erweitert deinen Wortschatz und macht dich zu einem besseren Redner."
+   },
+   "el": {
+    "titre": "6. Μάθε μια νέα λέξη κάθε μέρα",
+    "texte": "Μεγαλώνει το λεξιλόγιό σου και σε κάνει καλύτερο ομιλητή."
+   },
+   "ro": {
+    "titre": "6. Învață un cuvânt nou pe zi",
+    "texte": "Îți îmbogățește vocabularul și te face un vorbitor mai bun."
+   },
+   "tr": {
+    "titre": "6. Her gün yeni bir kelime öğren",
+    "texte": "Kelime hazneni genişletir ve seni daha iyi bir konuşmacı yapar."
+   },
+   "es-419": {
+    "titre": "6. Aprende una palabra nueva al día",
+    "texte": "Amplía tu vocabulario y te hace hablar mejor."
+   },
+   "pl": {
+    "titre": "6. Ucz się jednego nowego słowa dziennie",
+    "texte": "Poszerza słownictwo i sprawia, że lepiej mówisz."
+   },
+   "sr": {
+    "titre": "6. Nauči jednu novu reč dnevno",
+    "texte": "Širi ti rečnik i čini te boljim govornikom."
+   }
+  },
+  {
+   "type": "fin",
+   "image": "images/detoures/fin-27.png",
+   "en": {
+    "texte": "Follow for more"
+   },
+   "hu": {
+    "texte": "Kövess még többért"
+   },
+   "it": {
+    "texte": "Seguimi per altro"
+   },
+   "de": {
+    "texte": "Folge für mehr"
+   },
+   "el": {
+    "texte": "Ακολούθησε για άλλα"
+   },
+   "ro": {
+    "texte": "Urmărește pentru mai mult"
+   },
+   "tr": {
+    "texte": "Daha fazlası için takip et"
+   },
+   "es-419": {
+    "texte": "Sígueme para más"
+   },
+   "pl": {
+    "texte": "Obserwuj po więcej"
+   },
+   "sr": {
+    "texte": "Zaprati za još"
+   }
+  }
+ ]
+}

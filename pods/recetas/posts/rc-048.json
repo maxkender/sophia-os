@@ -1,0 +1,746 @@
+{
+ "id": "rc-048",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7623883272774520085",
+  "vues": 120700,
+  "publie_le": "2026-04-02",
+  "accroche": "Diyet yaparken yerine tercih etmeniz gerekenler"
+ },
+ "titre": {
+  "es": "lo que conviene elegir cuando estás a dieta",
+  "en": "what to choose instead when you're dieting",
+  "hu": "mit válassz helyette, ha diétázol",
+  "sr": "šta da izabereš umesto toga kad si na dijeti",
+  "it": "cosa scegliere al posto di quando sei a dieta",
+  "ro": "ce să alegi în schimb când ții dietă",
+  "pt-BR": "o que escolher no lugar quando você está de dieta"
+ },
+ "legendes": {
+  "es": "cambios fáciles que suman 🤍\n\n#dieta #comidasaludable #bajardepeso #recetassanas #habitossaludables",
+  "en": "easy swaps that add up 🤍\n\n#healthyeating #weightloss #mealideas #healthyhabits #healthyswaps",
+  "hu": "könnyű cserék, amik számítanak 🤍\n\n#dieta #egeszseges #fogyas #etelotletek #egeszsegeseletmod",
+  "sr": "lake zamene koje se računaju 🤍\n\n#dijeta #zdravahrana #mrsavljenje #idejezaobrok #zdravenavike",
+  "it": "cambi facili che fanno la differenza 🤍\n\n#dieta #mangiaresano #dimagrire #ideepasti #abitudinisane",
+  "ro": "schimbări ușoare care contează 🤍\n\n#dieta #mancaresanatoasa #slabire #ideidemancare #obiceiurisanatoase",
+  "pt-BR": "trocas fáceis que fazem diferença 🤍\n\n#dieta #comidasaudavel #emagrecimento #ideiasderefeicao #habitossaudaveis"
+ },
+ "musique": {
+  "titre": "orijinal ses",
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7623883272774520085"
+ },
+ "notes": "Remake de son post à 120,7 k vues (@diyetteyz, 02/04/2026, 5 slides de deux photos : « X yerine + Y »), SANS IA : ses photos au pixel près, ses lignes et ses « + » en étiquettes blanches de TikTok qui couvrent chacune la sienne. « Sütlü gereksiz kalorili kahveler » adouci en « cafés con leche y azúcar ». Le bocal de pâte à tartiner de marque flouté en doux (slide 4). Slide Calyra AJOUTÉE à la fin (des œufs durs de la banque, la vraie capture, libellés traduits). Musique : pas relevée, le lien du post en tient lieu. (Slides prises dans le cache.)",
+ "images": {
+  "images/source/7623883272774520085/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7623883272774520085",
+   "slide": 1
+  },
+  "images/source/7623883272774520085/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7623883272774520085",
+   "slide": 2
+  },
+  "images/source/7623883272774520085/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7623883272774520085",
+   "slide": 3
+  },
+  "images/source/7623883272774520085/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7623883272774520085",
+   "slide": 4
+  },
+  "images/source/7623883272774520085/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7623883272774520085",
+   "slide": 5
+  },
+  "images/banque/huevos-plato-azul.jpg": {
+   "source": "banque",
+   "banque": "749c8468-34ad-4183-8ae0-e5e24cb00f04"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7623883272774520085/1.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      192,
+      863,
+      696,
+      69
+     ],
+     "taille": 34
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      192,
+      923,
+      696,
+      66
+     ],
+     "taille": 34
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      400,
+      986,
+      280,
+      66
+     ],
+     "taille": 34
+    }
+   ],
+   "es": {
+    "t1": "Lo que conviene elegir",
+    "t2": "cuando estás a dieta",
+    "t3": "Parte 1"
+   },
+   "en": {
+    "t1": "What to choose instead",
+    "t2": "when you're dieting",
+    "t3": "Part 1"
+   },
+   "hu": {
+    "t1": "Mit válassz helyette,",
+    "t2": "ha diétázol",
+    "t3": "1. rész"
+   },
+   "sr": {
+    "t1": "Šta da izabereš umesto toga",
+    "t2": "kad si na dijeti",
+    "t3": "1. deo"
+   },
+   "it": {
+    "t1": "Cosa scegliere al posto di",
+    "t2": "quando sei a dieta",
+    "t3": "Parte 1"
+   },
+   "ro": {
+    "t1": "Ce să alegi în schimb",
+    "t2": "când ții dietă",
+    "t3": "Partea 1"
+   },
+   "pt-BR": {
+    "t1": "O que escolher no lugar",
+    "t2": "quando está de dieta",
+    "t3": "Parte 1"
+   }
+  },
+  {
+   "image": "images/source/7623883272774520085/2.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      226,
+      804,
+      627,
+      66
+     ],
+     "taille": 34
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      226,
+      870,
+      627,
+      62
+     ],
+     "taille": 34
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      500,
+      934,
+      80,
+      52
+     ],
+     "taille": 34
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      226,
+      987,
+      627,
+      70
+     ],
+     "taille": 34
+    }
+   ],
+   "es": {
+    "t1": "En vez de snacks",
+    "t2": "poco sanos",
+    "t3": "+",
+    "t4": "Un plato de fruta"
+   },
+   "en": {
+    "t1": "Instead of unhealthy",
+    "t2": "snacks",
+    "t3": "+",
+    "t4": "A fruit plate"
+   },
+   "hu": {
+    "t1": "Egészségtelen",
+    "t2": "nasi helyett",
+    "t3": "+",
+    "t4": "Egy tál gyümölcs"
+   },
+   "sr": {
+    "t1": "Umesto nezdravih",
+    "t2": "grickalica",
+    "t3": "+",
+    "t4": "Tanjir voća"
+   },
+   "it": {
+    "t1": "Invece di snack",
+    "t2": "poco sani",
+    "t3": "+",
+    "t4": "Un piatto di frutta"
+   },
+   "ro": {
+    "t1": "În loc de gustări",
+    "t2": "nesănătoase",
+    "t3": "+",
+    "t4": "O farfurie de fructe"
+   },
+   "pt-BR": {
+    "t1": "Em vez de petiscos",
+    "t2": "pouco saudáveis",
+    "t3": "+",
+    "t4": "Um prato de frutas"
+   }
+  },
+  {
+   "image": "images/source/7623883272774520085/3.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      232,
+      791,
+      614,
+      66
+     ],
+     "taille": 34
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      232,
+      857,
+      614,
+      66
+     ],
+     "taille": 34
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      500,
+      925,
+      80,
+      56
+     ],
+     "taille": 34
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      260,
+      987,
+      560,
+      66
+     ],
+     "taille": 34
+    }
+   ],
+   "es": {
+    "t1": "En vez de cafés",
+    "t2": "con leche y azúcar",
+    "t3": "+",
+    "t4": "Café solo"
+   },
+   "en": {
+    "t1": "Instead of coffees",
+    "t2": "with milk and sugar",
+    "t3": "+",
+    "t4": "Black coffee"
+   },
+   "hu": {
+    "t1": "Tejes, cukros",
+    "t2": "kávék helyett",
+    "t3": "+",
+    "t4": "Fekete kávé"
+   },
+   "sr": {
+    "t1": "Umesto kafe",
+    "t2": "sa mlekom i šećerom",
+    "t3": "+",
+    "t4": "Crna kafa"
+   },
+   "it": {
+    "t1": "Invece dei caffè",
+    "t2": "con latte e zucchero",
+    "t3": "+",
+    "t4": "Caffè nero"
+   },
+   "ro": {
+    "t1": "În loc de cafele",
+    "t2": "cu lapte și zahăr",
+    "t3": "+",
+    "t4": "Cafea neagră"
+   },
+   "pt-BR": {
+    "t1": "Em vez de cafés",
+    "t2": "com leite e açúcar",
+    "t3": "+",
+    "t4": "Café puro"
+   }
+  },
+  {
+   "image": "images/source/7623883272774520085/4.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      900,
+      250,
+      180,
+      240
+     ],
+     "doux": 14
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      191,
+      794,
+      719,
+      66
+     ],
+     "taille": 34
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      191,
+      857,
+      719,
+      66
+     ],
+     "taille": 34
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      500,
+      925,
+      80,
+      56
+     ],
+     "taille": 34
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      183,
+      989,
+      712,
+      66
+     ],
+     "taille": 34
+    },
+    {
+     "id": "t5",
+     "type": "etiquette",
+     "box": [
+      183,
+      1056,
+      712,
+      66
+     ],
+     "taille": 34
+    }
+   ],
+   "es": {
+    "t1": "En vez de desayunos",
+    "t2": "desequilibrados",
+    "t3": "+",
+    "t4": "Un plato de desayuno",
+    "t5": "medido y equilibrado"
+   },
+   "en": {
+    "t1": "Instead of unbalanced",
+    "t2": "breakfasts",
+    "t3": "+",
+    "t4": "A balanced breakfast",
+    "t5": "plate, in the right amount"
+   },
+   "hu": {
+    "t1": "Kiegyensúlyozatlan",
+    "t2": "reggelik helyett",
+    "t3": "+",
+    "t4": "Kiegyensúlyozott,",
+    "t5": "mértékletes reggeli"
+   },
+   "sr": {
+    "t1": "Umesto neizbalansiranih",
+    "t2": "doručaka",
+    "t3": "+",
+    "t4": "Izbalansiran tanjir",
+    "t5": "za doručak, u meri"
+   },
+   "it": {
+    "t1": "Invece di colazioni",
+    "t2": "squilibrate",
+    "t3": "+",
+    "t4": "Un piatto di colazione",
+    "t5": "equilibrato e misurato"
+   },
+   "ro": {
+    "t1": "În loc de micul dejun",
+    "t2": "dezechilibrat",
+    "t3": "+",
+    "t4": "O farfurie de mic dejun",
+    "t5": "echilibrată, cu măsură"
+   },
+   "pt-BR": {
+    "t1": "Em vez de cafés da manhã",
+    "t2": "desequilibrados",
+    "t3": "+",
+    "t4": "Um prato de café da manhã",
+    "t5": "equilibrado e na medida"
+   }
+  },
+  {
+   "image": "images/source/7623883272774520085/5.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      63,
+      865,
+      940,
+      67
+     ],
+     "taille": 34
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      500,
+      925,
+      80,
+      56
+     ],
+     "taille": 34
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      246,
+      981,
+      586,
+      66
+     ],
+     "taille": 34
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      246,
+      1045,
+      586,
+      66
+     ],
+     "taille": 34
+    }
+   ],
+   "es": {
+    "t1": "En vez de proteína sin medida",
+    "t2": "+",
+    "t3": "Un bowl de proteína",
+    "t4": "con verduras"
+   },
+   "en": {
+    "t1": "Instead of unmeasured protein",
+    "t2": "+",
+    "t3": "A protein bowl",
+    "t4": "with veggies"
+   },
+   "hu": {
+    "t1": "Mértéktelen fehérje helyett",
+    "t2": "+",
+    "t3": "Fehérjés tál",
+    "t4": "zöldséggel"
+   },
+   "sr": {
+    "t1": "Umesto proteina bez mere",
+    "t2": "+",
+    "t3": "Činija proteina",
+    "t4": "sa povrćem"
+   },
+   "it": {
+    "t1": "Invece di proteine senza misura",
+    "t2": "+",
+    "t3": "Una bowl di proteine",
+    "t4": "con verdure"
+   },
+   "ro": {
+    "t1": "În loc de proteine fără măsură",
+    "t2": "+",
+    "t3": "Un bol cu proteine",
+    "t4": "și legume"
+   },
+   "pt-BR": {
+    "t1": "Em vez de proteína sem medida",
+    "t2": "+",
+    "t3": "Um bowl de proteína",
+    "t4": "com legumes"
+   }
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1918
+   ],
+   "zones": [
+    {
+     "id": "fond",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1918
+     ],
+     "src": "images/banque/huevos-plato-azul.jpg"
+    },
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      80,
+      140,
+      920,
+      200
+     ],
+     "taille": 50
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      560,
+      420,
+      460,
+      950
+     ],
+     "rotation": 5
+    },
+    {
+     "id": "s",
+     "type": "etiquette",
+     "box": [
+      70,
+      1480,
+      940,
+      300
+     ],
+     "taille": 46
+    }
+   ],
+   "es": {
+    "j": "mi primer paso: saber qué hay en mi plato",
+    "s": "la app Calyra estima las calorías y los macros con una sola foto del plato",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "j": "my first step: knowing what's on my plate",
+    "s": "the Calyra app estimates the calories and macros from one photo of the plate",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "j": "az első lépésem: tudni, mi van a tányéromon",
+    "s": "a Calyra alkalmazás egyetlen fotóból megbecsüli a tányér kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "j": "moj prvi korak: da znam šta mi je u tanjiru",
+    "s": "aplikacija Calyra procenjuje kalorije i makroe iz jedne slike tanjira",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "j": "il mio primo passo: sapere cosa c'è nel piatto",
+    "s": "l’app Calyra stima calorie e macro da una sola foto del piatto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "j": "primul meu pas: să știu ce am în farfurie",
+    "s": "aplicația Calyra estimează caloriile și macronutrienții dintr-o singură poză a farfuriei",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "j": "meu primeiro passo: saber o que tem no meu prato",
+    "s": "o app Calyra estima as calorias e os macros com uma só foto do prato",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

@@ -180,7 +180,10 @@ plus long, avant de livrer.
    `7514369227839622422` (= ty-007), `7651265672760085782` (= ty-009),
    `7508810359680158998` (= ty-003), et `7637155278969965846` (les textes de
    ty-001 avec d'autres dessins). Avant d'en refaire un, compare ses slides
-   aux posts déjà faits.
+   aux posts déjà faits. Le 18/12 : ty-012 (`7458784271138852118`, 9:16), ty-013
+   (`7454524945637346582`, 9:16, la nuit heure par heure), ty-014
+   (`7516471251846614294`) et ty-015 (`7448239187570003222`, ADHD vs icke-ADHD
+   9:16, pastilles sans bord).
    Puis la liste de `npm run boite`. Un post sans sa slide
    de pub en dernier : ajoute la slide Artura à la fin, sur le modèle de sa
    slide bleue d'un autre post (sa provenance dans `images`). Jamais deux

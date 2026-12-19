@@ -133,3 +133,22 @@ def souder(post):
                         paras[k] = p[:i] + "\u00a0" + p[i + 1:]
                 s[l][b["id"]] = "\n".join(paras)
     return post
+
+
+# ——— Sa couverture « Want to glow up? » (son pseudo juste au-dessus du titre) ———
+COUVERTURE = {
+    "en": "Want to glow up?", "hu": "Glow upra vágysz?", "tr": "Glow up olmak\nmı istiyorsun?", "sr": "Želiš glow up?",
+    "it": "Vuoi fare glow up?", "pt-BR": "Quer dar um\nglow up?", "pl": "Chcesz glow up?",
+}
+
+
+def slide_couverture(image, textes_l=COUVERTURE):
+    s = {"image": image, "effacer": [[365, 772, 350, 44]], "blocs": [
+        bloc("titre", 77, 85, 891, [60, 826, 960, 98], 600, 1300, ancre="bas", largeur=980)]}
+    return textes(s, {l: {"titre": textes_l[l]} for l in LANGUES})
+
+
+def slide_telle_quelle(image):
+    """Un collage de produits repris ailleurs, gardé tel quel (ses photos, leurs étiquettes de produit), sans son pseudo."""
+    s = {"image": image, "sans_pseudo": True, "blocs": []}
+    return textes(s, {l: {} for l in LANGUES})

@@ -200,7 +200,12 @@ affichée.
    days » = promesse chiffrée ; ses menus de 3 jours sous 1 200 kcal = régime
    extrême) : le remplacer item par item n'en laisse rien. Signalé au chef des
    podz, décision d'Adrien ou de Max attendue (l'écarter, ou le refaire
-   autrement).
+   autrement) ; toujours en tête de liste et sans réponse le 18/12.
+   Le 18/12 **df-030** (« How Walking Helps Digestion »), **df-031** (« Flat
+   Belly Lunch Ideas ») et **df-032** (« When Bloating is Gone… »).
+   Une bande de `mesure` sous la phrase n'est pas forcément une étincelle :
+   c'est souvent la 3e ligne de sa phrase (« sooner. », df-030). Mets `bas`
+   juste au-dessus de SON illustration, jamais au-dessus de son texte.
    **Ses polices ajoutées le 15/12** (style `blocs`) : `main` (Patrick Hand,
    sa main), `pochoir` (Allerta Stencil), `bd` (Bangers, ses légendes en
    capitales penchées), `plume` (Mountains of Christmas, son titre à la plume),

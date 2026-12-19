@@ -1,0 +1,495 @@
+{
+ "id": "as-025",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@ascentialism/photo/7701567488231755021",
+  "vues": 3000,
+  "publie_le": "2026-10-28",
+  "accroche": "Feynman kept a notebook of what he didn't know"
+ },
+ "titre": {
+  "en": "Feynman kept a notebook of what he didn’t know",
+  "hu": "Feynman füzetet vezetett arról, amit nem tudott",
+  "sr": "Fajnman je vodio svesku o onome što nije znao",
+  "it": "Feynman teneva un quaderno di ciò che non sapeva",
+  "pt-BR": "Feynman mantinha um caderno do que ele não sabia",
+  "el": "Ο Φάινμαν κρατούσε τετράδιο με όσα δεν ήξερε",
+  "ro": "Feynman ținea un caiet cu ce nu știa"
+ },
+ "legendes": {
+  "en": "#feynman #polymath #darkacademia #selflearning #physics",
+  "hu": "#feynman #polihisztor #darkacademia #önképzés #fizika",
+  "sr": "#fajnman #polimata #darkacademia #samoučenje #fizika",
+  "it": "#feynman #polimata #darkacademia #autoapprendimento #fisica",
+  "pt-BR": "#feynman #polímata #darkacademia #autodidata #física",
+  "el": "#φάινμαν #πολυμάθεια #darkacademia #αυτομόρφωση #φυσική",
+  "ro": "#feynman #polimat #darkacademia #autodidact #fizica"
+ },
+ "musique": {
+  "titre": "Cathedral of Mist",
+  "url": "https://www.tiktok.com/music/cathedral-of-mist-7677357056508217354"
+ },
+ "notes": "Full test (original, aucune accroche reprise : boîte vide, plus de post prouvé à refaire) au format de @ascentialism, son gabarit essai sur noir (as-014, as-020) : sa couverture sur la photo de « The How To Learn Everything Guide » (titre blanc Instrument Serif), puis 5 pages sur SES pages noires de « Solomon’s Paradox » (tout son texte effacé, son ornement rouge gardé), titre Instrument Serif 68,6 px, texte Crimson Text 34,8 px justifié. Le fait : le « Notebook of Things I Don’t Know About » de Feynman à Princeton (James Gleick, Genius) et la leçon de son père sur le nom de l’oiseau (Feynman, « What Do You Care What Other People Think? »). La slide d’appli s’ajoute en 5e, SANS LOGO : Sophia « Fill the gaps a little every day », Artura « Look closer than the label ».",
+ "images": {
+  "images/source/7701567488231755021/2.jpg": {
+   "source": "sa slide (page noire de son post « Solomon’s Paradox » ; tout son texte effacé)",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7701567488231755021",
+   "slide": 2
+  },
+  "images/source/7701567488231755021/3.jpg": {
+   "source": "sa slide (page noire de son post « Solomon’s Paradox » ; tout son texte effacé)",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7701567488231755021",
+   "slide": 3
+  },
+  "images/source/7701567488231755021/4.jpg": {
+   "source": "sa slide (page noire de son post « Solomon’s Paradox » ; tout son texte effacé)",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7701567488231755021",
+   "slide": 4
+  },
+  "images/source/7701567488231755021/5.jpg": {
+   "source": "sa slide (page noire de son post « Solomon’s Paradox » ; tout son texte effacé)",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7701567488231755021",
+   "slide": 5
+  },
+  "images/source/7701567488231755021/6.jpg": {
+   "source": "sa slide (page noire de son post « Solomon’s Paradox » ; tout son texte effacé)",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7701567488231755021",
+   "slide": 6
+  },
+  "images/source/7697793225964227871/1.jpg": {
+   "source": "sa slide (photo de couverture de son post « The How To Learn Everything Guide » ; son titre retiré par npm run fond pour as-014)",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7697793225964227871",
+   "slide": 1
+  },
+  "images/source/7656205211509329183/5.jpg": {
+   "source": "sa slide (fond noir de son post « Rabbit Holes For Curious Minds », 20,1 k vues ; tout son texte effacé)",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7656205211509329183",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7697793225964227871/1.jpg",
+   "fond": "images/fond/7697793225964227871/1.jpg",
+   "efface": [],
+   "bloc": {
+    "x": 215,
+    "y": 414,
+    "largeur": 820,
+    "approche": -3,
+    "taille": 150,
+    "tailleTitre": 150,
+    "pas": 0.96,
+    "pasTitre": 0.96,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(250,248,244)",
+    "couleurTitre": "rgb(250,248,244)",
+    "ajuste": true,
+    "ombre": true,
+    "motSeul": true,
+    "limite": 1200
+   },
+   "en": "## Feynman\nkept a\nnotebook of\nwhat he\n*didn’t* know",
+   "hu": "## Feynman\nfüzetet\nvezetett\narról, amit\n*nem* tudott",
+   "sr": "## Fajnman\nje vodio\nsvesku o\nonome što\n*nije* znao",
+   "it": "## Feynman\nteneva un\nquaderno di\nciò che\n*non* sapeva",
+   "pt-BR": "## Feynman\nmantinha um\ncaderno do\nque ele\n*não* sabia",
+   "el": "## Ο Φάινμαν\nκρατούσε\nτετράδιο με\nόσα *δεν*\nήξερε",
+   "ro": "## Feynman\nținea un\ncaiet cu\nce *nu*\nștia"
+  },
+  {
+   "image": "images/source/7701567488231755021/2.jpg",
+   "efface": [
+    [
+     220,
+     330,
+     650,
+     249
+    ],
+    [
+     220,
+     627,
+     650,
+     301
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 330,
+    "bas": 545,
+    "largeur": 619,
+    "taille": 68.6,
+    "tailleTitre": 68.6,
+    "pas": 1.312,
+    "pasTitre": 1.312,
+    "para": 0,
+    "ancre": "bas",
+    "couleur": "rgb(242,242,243)",
+    "couleurTitre": "rgb(242,242,243)",
+    "police": "livre",
+    "titrePolice": "serif",
+    "justifie": true,
+    "justifieMax": 0.12,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "bloc2": {
+    "x": 232,
+    "y": 666,
+    "largeur": 615,
+    "taille": 34.8,
+    "tailleTitre": 34.8,
+    "pas": 1.149,
+    "pasTitre": 1.149,
+    "para": 40,
+    "ancre": "haut",
+    "couleur": "rgb(217,217,217)",
+    "couleurTitre": "rgb(217,217,217)",
+    "police": "livre",
+    "justifie": true,
+    "justifieMax": 3,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "## He wrote down what he didn’t know\n===\nAs a graduate student at Princeton, Richard Feynman opened a notebook and titled it “Notebook of Things I Don’t Know About.” He spent weeks taking each branch of physics apart and putting the pieces back together in his own words.",
+   "hu": "## Leírta, amit nem tudott\n===\nPrincetoni doktoranduszként Richard Feynman nyitott egy füzetet, és ezt írta rá: „Dolgok, amelyeket nem tudok”. Heteken át szedte szét a fizika minden ágát, és a saját szavaival rakta össze újra.",
+   "sr": "## Zapisivao je ono što ne zna\n===\nKao student doktorskih studija na Prinstonu, Ričard Fajnman je otvorio svesku i nazvao je „Sveska stvari koje ne znam”. Nedeljama je rastavljao svaku granu fizike i ponovo je sklapao svojim rečima.",
+   "it": "## Scriveva ciò che non sapeva\n===\nDa dottorando a Princeton, Richard Feynman aprì un quaderno e lo intitolò “Quaderno delle cose che non so”. Passò settimane a smontare ogni ramo della fisica e a rimontarne i pezzi con parole sue.",
+   "pt-BR": "## Ele anotava o que não sabia\n===\nComo aluno de pós-graduação em Princeton, Richard Feynman abriu um caderno e deu a ele o título “Caderno das coisas que eu não sei”. Passou semanas desmontando cada ramo da física e remontando as peças com as próprias palavras.",
+   "el": "## Κατέγραφε όσα δεν ήξερε\n===\nΩς μεταπτυχιακός φοιτητής στο Πρίνστον, ο Ρίτσαρντ Φάινμαν άνοιξε ένα τετράδιο και του έδωσε τίτλο «Τετράδιο με όσα δεν ξέρω». Πέρασε εβδομάδες διαλύοντας κάθε κλάδο της φυσικής και ξαναχτίζοντάς τον με τα δικά του λόγια.",
+   "ro": "## Își nota ce nu știa\n===\nCa doctorand la Princeton, Richard Feynman a deschis un caiet și l-a intitulat „Caietul lucrurilor pe care nu le știu”. A petrecut săptămâni desfăcând fiecare ramură a fizicii și refăcând-o cu propriile cuvinte."
+  },
+  {
+   "image": "images/source/7701567488231755021/3.jpg",
+   "efface": [
+    [
+     220,
+     330,
+     650,
+     339
+    ],
+    [
+     220,
+     717,
+     650,
+     333
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 330,
+    "bas": 635,
+    "largeur": 619,
+    "taille": 68.6,
+    "tailleTitre": 68.6,
+    "pas": 1.312,
+    "pasTitre": 1.312,
+    "para": 0,
+    "ancre": "bas",
+    "couleur": "rgb(242,242,243)",
+    "couleurTitre": "rgb(242,242,243)",
+    "police": "livre",
+    "titrePolice": "serif",
+    "justifie": true,
+    "justifieMax": 0.12,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "bloc2": {
+    "x": 232,
+    "y": 756,
+    "largeur": 615,
+    "taille": 34.8,
+    "tailleTitre": 34.8,
+    "pas": 1.149,
+    "pasTitre": 1.149,
+    "para": 40,
+    "ancre": "haut",
+    "couleur": "rgb(217,217,217)",
+    "couleurTitre": "rgb(217,217,217)",
+    "police": "livre",
+    "justifie": true,
+    "justifieMax": 3,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "## Knowing the name isn’t knowing the thing\n===\nHis father taught him this as a boy: you can know the name of a bird in every language and still know nothing about the bird. Real learning starts where the label ends.",
+   "hu": "## A nevét tudni nem ugyanaz, mint érteni\n===\nAz apja még gyerekkorában megtanította neki: egy madár nevét tudhatod minden nyelven, mégsem tudsz semmit a madárról. Az igazi tanulás ott kezdődik, ahol a címke véget ér.",
+   "sr": "## Znati ime nije isto što i znati stvar\n===\nOtac ga je još kao dečaka naučio: možeš znati ime ptice na svim jezicima, a da o samoj ptici ne znaš ništa. Pravo učenje počinje tamo gde se etiketa završava.",
+   "it": "## Sapere il nome non è sapere la cosa\n===\nSuo padre glielo insegnò da bambino: puoi conoscere il nome di un uccello in tutte le lingue e non sapere nulla dell’uccello. Il vero apprendimento comincia dove finisce l’etichetta.",
+   "pt-BR": "## Saber o nome não é saber a coisa\n===\nO pai dele ensinou isso quando ele era menino: você pode saber o nome de um pássaro em todas as línguas e não saber nada sobre o pássaro. O aprendizado de verdade começa onde o rótulo termina.",
+   "el": "## Να ξέρεις το όνομα δεν σημαίνει να ξέρεις το πράγμα\n===\nΟ πατέρας του τού το έμαθε από παιδί: μπορείς να ξέρεις το όνομα ενός πουλιού σε όλες τις γλώσσες και να μην ξέρεις τίποτα για το πουλί. Η πραγματική μάθηση αρχίζει εκεί που τελειώνει η ετικέτα.",
+   "ro": "## Să știi numele nu înseamnă să știi lucrul\n===\nTatăl lui l-a învățat asta de mic: poți ști numele unei păsări în toate limbile și să nu știi nimic despre pasăre. Învățarea adevărată începe acolo unde se termină eticheta."
+  },
+  {
+   "image": "images/source/7701567488231755021/4.jpg",
+   "efface": [
+    [
+     220,
+     330,
+     650,
+     249
+    ],
+    [
+     220,
+     627,
+     650,
+     341
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 330,
+    "bas": 545,
+    "largeur": 619,
+    "taille": 68.6,
+    "tailleTitre": 68.6,
+    "pas": 1.312,
+    "pasTitre": 1.312,
+    "para": 0,
+    "ancre": "bas",
+    "couleur": "rgb(242,242,243)",
+    "couleurTitre": "rgb(242,242,243)",
+    "police": "livre",
+    "titrePolice": "serif",
+    "justifie": true,
+    "justifieMax": 0.12,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "bloc2": {
+    "x": 232,
+    "y": 666,
+    "largeur": 615,
+    "taille": 34.8,
+    "tailleTitre": 34.8,
+    "pas": 1.149,
+    "pasTitre": 1.149,
+    "para": 40,
+    "ancre": "haut",
+    "couleur": "rgb(217,217,217)",
+    "couleurTitre": "rgb(217,217,217)",
+    "police": "livre",
+    "justifie": true,
+    "justifieMax": 3,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "## Write it out in plain words\n===\nRebuild each idea as if you were explaining it to a friend. Wherever you reach for jargon or skip a step, you’ve found a gap. That gap goes in the notebook.",
+   "hu": "## Írd le egyszerű szavakkal\n===\nÉpíts fel minden gondolatot újra, mintha egy barátodnak magyaráznád. Ahol szakszóhoz nyúlsz vagy átugrasz egy lépést, ott hiányt találtál. Az a hiány kerül a füzetbe.",
+   "sr": "## Zapiši to jednostavnim rečima\n===\nPonovo izgradi svaku ideju kao da je objašnjavaš prijatelju. Gde god posegneš za stručnim izrazom ili preskočiš korak, našao si rupu. Ta rupa ide u svesku.",
+   "it": "## Scrivilo con parole semplici\n===\nRicostruisci ogni idea come se la spiegassi a un amico. Ogni volta che ricorri al gergo o salti un passaggio, hai trovato una lacuna. Quella lacuna va nel quaderno.",
+   "pt-BR": "## Escreva com palavras simples\n===\nReconstrua cada ideia como se estivesse explicando para um amigo. Sempre que você apelar para o jargão ou pular uma etapa, achou uma lacuna. Essa lacuna vai para o caderno.",
+   "el": "## Γράψ’ το με απλά λόγια\n===\nΞαναχτίσε κάθε ιδέα σαν να την εξηγείς σε έναν φίλο. Όπου καταφεύγεις σε ορολογία ή πηδάς ένα βήμα, βρήκες ένα κενό. Αυτό το κενό μπαίνει στο τετράδιο.",
+   "ro": "## Scrie-o în cuvinte simple\n===\nRefă fiecare idee ca și cum i-ai explica-o unui prieten. Oriunde apelezi la jargon sau sari un pas, ai găsit un gol. Golul acela intră în caiet."
+  },
+  {
+   "image": "images/source/7656205211509329183/5.jpg",
+   "efface": [
+    [
+     150,
+     330,
+     800,
+     800
+    ]
+   ],
+   "incruste": [
+    {
+     "image": "images/source/7701567488231755021/2.jpg",
+     "zone": [
+      222,
+      580,
+      165,
+      40
+     ],
+     "vers": [
+      222,
+      580
+     ],
+     "mode": "ecart"
+    }
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 340,
+    "bas": 545,
+    "largeur": 619,
+    "taille": 68.6,
+    "tailleTitre": 68.6,
+    "pas": 1.312,
+    "pasTitre": 1.312,
+    "para": 0,
+    "ancre": "bas",
+    "couleur": "rgb(242,242,243)",
+    "couleurTitre": "rgb(242,242,243)",
+    "police": "livre",
+    "titrePolice": "serif",
+    "justifie": true,
+    "justifieMax": 0.12,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "bloc2": {
+    "x": 232,
+    "y": 666,
+    "largeur": 615,
+    "taille": 34.8,
+    "tailleTitre": 34.8,
+    "pas": 1.149,
+    "pasTitre": 1.149,
+    "para": 40,
+    "ancre": "haut",
+    "couleur": "rgb(217,217,217)",
+    "couleurTitre": "rgb(217,217,217)",
+    "police": "livre",
+    "justifie": true,
+    "justifieMax": 3,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "app": true,
+   "artura": {
+    "en": "## Look closer than the label\n===\nA painting’s title is just its name. The story is in the details. I use the Artura app: one masterpiece a day and the story behind it, in a few minutes.",
+    "hu": "## Nézz a címke mögé\n===\nEgy festmény címe csak a neve. A történet a részletekben van. Én az Artura appot használom: napi egy remekmű és a mögötte álló történet, pár perc alatt.",
+    "sr": "## Pogledaj iza etikete\n===\nNaslov slike je samo njeno ime. Priča je u detaljima. Ja koristim aplikaciju Artura: jedno remek-delo dnevno i priču iza njega, za par minuta.",
+    "it": "## Guarda oltre l’etichetta\n===\nIl titolo di un dipinto è solo il suo nome. La storia sta nei dettagli. Io uso l’app Artura: un capolavoro al giorno e la storia che c’è dietro, in pochi minuti.",
+    "pt-BR": "## Olhe além do rótulo\n===\nO título de uma pintura é só o nome dela. A história está nos detalhes. Eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos.",
+    "el": "## Κοίτα πέρα από την ετικέτα\n===\nΟ τίτλος ενός πίνακα είναι μόνο το όνομά του. Η ιστορία βρίσκεται στις λεπτομέρειες. Χρησιμοποιώ την εφαρμογή Artura: ένα αριστούργημα την ημέρα και την ιστορία πίσω του, σε λίγα λεπτά.",
+    "ro": "## Privește dincolo de etichetă\n===\nTitlul unui tablou e doar numele lui. Povestea e în detalii. Eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute."
+   },
+   "en": "## Fill the gaps a little every day\n===\nOnce you know what you don’t know, short daily lessons close the list fast. I use the Sophia app: short lessons written by teachers, a quiz after each one, ten minutes a day.",
+   "hu": "## Töltsd ki a hiányokat naponta egy kicsit\n===\nHa már tudod, mit nem tudsz, a rövid napi leckék gyorsan fogyasztják a listát. Én a Sophia appot használom: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc.",
+   "sr": "## Popunjavaj rupe pomalo svaki dan\n===\nKad znaš šta ne znaš, kratke dnevne lekcije brzo skraćuju listu. Ja koristim aplikaciju Sophia: kratke lekcije koje pišu profesori, kviz posle svake, deset minuta dnevno.",
+   "it": "## Colma le lacune un po’ ogni giorno\n===\nQuando sai cosa non sai, brevi lezioni quotidiane accorciano in fretta la lista. Io uso l’app Sophia: brevi lezioni scritte da professori, un quiz dopo ognuna, dieci minuti al giorno.",
+   "pt-BR": "## Preencha as lacunas um pouco por dia\n===\nQuando você sabe o que não sabe, aulas curtas todo dia encurtam a lista rápido. Eu uso o app Sophia: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia.",
+   "el": "## Γέμιζε τα κενά λίγο κάθε μέρα\n===\nΜόλις ξέρεις τι δεν ξέρεις, τα σύντομα καθημερινά μαθήματα μικραίνουν γρήγορα τη λίστα. Χρησιμοποιώ την εφαρμογή Sophia: σύντομα μαθήματα γραμμένα από καθηγητές, ένα κουίζ μετά από καθένα, δέκα λεπτά την ημέρα.",
+   "ro": "## Umple golurile câte puțin în fiecare zi\n===\nCând știi ce nu știi, lecțiile scurte de zi cu zi scurtează repede lista. Eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi."
+  },
+  {
+   "image": "images/source/7701567488231755021/5.jpg",
+   "efface": [
+    [
+     220,
+     330,
+     650,
+     340
+    ],
+    [
+     220,
+     718,
+     650,
+     256
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 330,
+    "bas": 635,
+    "largeur": 619,
+    "taille": 68.6,
+    "tailleTitre": 68.6,
+    "pas": 1.312,
+    "pasTitre": 1.312,
+    "para": 0,
+    "ancre": "bas",
+    "couleur": "rgb(242,242,243)",
+    "couleurTitre": "rgb(242,242,243)",
+    "police": "livre",
+    "titrePolice": "serif",
+    "justifie": true,
+    "justifieMax": 0.12,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "bloc2": {
+    "x": 232,
+    "y": 756,
+    "largeur": 615,
+    "taille": 34.8,
+    "tailleTitre": 34.8,
+    "pas": 1.149,
+    "pasTitre": 1.149,
+    "para": 40,
+    "ancre": "haut",
+    "couleur": "rgb(217,217,217)",
+    "couleurTitre": "rgb(217,217,217)",
+    "police": "livre",
+    "justifie": true,
+    "justifieMax": 3,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "## Close one entry at a time\n===\nEach week, pick one line from the list and work on it until it makes sense. Cross it out only when you can explain it to someone else without your notes.",
+   "hu": "## Egyszerre egy tételt zárj le\n===\nMinden héten válassz egy sort a listáról, és foglalkozz vele, amíg érthető nem lesz. Csak akkor húzd ki, ha jegyzetek nélkül el tudod magyarázni valaki másnak.",
+   "sr": "## Zatvaraj jednu stavku po jednu\n===\nSvake nedelje izaberi jedan red sa liste i radi na njemu dok ne postane jasan. Precrtaj ga tek kad ga možeš objasniti nekom drugom bez beleški.",
+   "it": "## Chiudi una voce alla volta\n===\nOgni settimana scegli una riga della lista e lavoraci finché non ha senso. Cancellala solo quando sai spiegarla a qualcun altro senza appunti.",
+   "pt-BR": "## Feche um item de cada vez\n===\nToda semana, escolha uma linha da lista e trabalhe nela até fazer sentido. Risque só quando conseguir explicá-la para outra pessoa sem as anotações.",
+   "el": "## Κλείνε μία γραμμή τη φορά\n===\nΚάθε εβδομάδα διάλεξε μία γραμμή από τη λίστα και δούλεψέ την ώσπου να βγάλει νόημα. Σβήσ’ την μόνο όταν μπορείς να την εξηγήσεις σε κάποιον χωρίς σημειώσεις.",
+   "ro": "## Închide câte un rând pe rând\n===\nÎn fiecare săptămână, alege un rând de pe listă și lucrează la el până are sens. Taie-l doar când îl poți explica altcuiva fără notițe."
+  },
+  {
+   "image": "images/source/7701567488231755021/6.jpg",
+   "efface": [
+    [
+     220,
+     330,
+     650,
+     250
+    ],
+    [
+     220,
+     628,
+     650,
+     260
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 330,
+    "bas": 545,
+    "largeur": 619,
+    "taille": 68.6,
+    "tailleTitre": 68.6,
+    "pas": 1.312,
+    "pasTitre": 1.312,
+    "para": 0,
+    "ancre": "bas",
+    "couleur": "rgb(242,242,243)",
+    "couleurTitre": "rgb(242,242,243)",
+    "police": "livre",
+    "titrePolice": "serif",
+    "justifie": true,
+    "justifieMax": 0.12,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "bloc2": {
+    "x": 232,
+    "y": 666,
+    "largeur": 615,
+    "taille": 34.8,
+    "tailleTitre": 34.8,
+    "pas": 1.149,
+    "pasTitre": 1.149,
+    "para": 40,
+    "ancre": "haut",
+    "couleur": "rgb(217,217,217)",
+    "couleurTitre": "rgb(217,217,217)",
+    "police": "livre",
+    "justifie": true,
+    "justifieMax": 3,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "## Start your own\n===\nTitle a page “Things I don’t know about.” Write one honest entry today. The list will grow faster than you expect, and that’s the point.",
+   "hu": "## Kezdd el a sajátod\n===\nÍrd egy lap tetejére: „Dolgok, amelyeket nem tudok”. Írj ma egy őszinte sort. A lista gyorsabban nő, mint gondolnád, és éppen ez a lényeg.",
+   "sr": "## Započni svoju\n===\nNa vrh strane napiši „Stvari koje ne znam”. Upiši danas jednu iskrenu stavku. Lista će rasti brže nego što očekuješ, i upravo je to poenta.",
+   "it": "## Inizia il tuo\n===\nIntitola una pagina “Cose che non so”. Scrivi oggi una voce onesta. La lista crescerà più in fretta di quanto pensi, ed è proprio questo il punto.",
+   "pt-BR": "## Comece o seu\n===\nDê a uma página o título “Coisas que eu não sei”. Escreva hoje um item sincero. A lista vai crescer mais rápido do que você imagina, e é justamente essa a ideia.",
+   "el": "## Ξεκίνα το δικό σου\n===\nΓράψε στην κορυφή μιας σελίδας «Όσα δεν ξέρω». Γράψε σήμερα μία ειλικρινή γραμμή. Η λίστα θα μεγαλώσει πιο γρήγορα απ’ όσο περιμένεις, κι αυτό ακριβώς είναι το ζητούμενο.",
+   "ro": "## Începe-ți propriul caiet\n===\nScrie în capul unei pagini „Lucruri pe care nu le știu”. Notează azi un rând sincer. Lista va crește mai repede decât crezi, și exact asta e ideea."
+  }
+ ]
+}

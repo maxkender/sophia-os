@@ -20,6 +20,10 @@ export const POLICE = {
   tiktok: "AW TikTok",
   /** Le secours des signes absents de nos polices (le « ∞ » de sa couverture) : DejaVu Sans Bold (licence libre, polices/LICENCE-DejaVu.txt). */
   secours: "AW DejaVu",
+  /** Ses consignes en caractères étroits (« eye workout ») : Oswald (SIL OFL 1.1, polices/OFL-Oswald.txt). */
+  oswald: "AW Oswald",
+  /** Son gros titre noir (« eye workout ») : Archivo Black (SIL OFL 1.1, polices/OFL-OpenSans-ArchivoBlack.txt). */
+  archivo: "AW Archivo",
 } as const;
 
 GlobalFonts.registerFromPath(join(DOSSIER, "Poppins-Bold.ttf"), POLICE.texte);
@@ -27,3 +31,5 @@ GlobalFonts.registerFromPath(join(DOSSIER, "Inter-500.ttf"), POLICE.carte);
 GlobalFonts.registerFromPath(join(DOSSIER, "Inter-700.ttf"), POLICE.carteGras);
 GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-SemiBold.ttf"), POLICE.tiktok);
 GlobalFonts.registerFromPath(join(DOSSIER, "DejaVuSans-Bold.ttf"), POLICE.secours);
+GlobalFonts.registerFromPath(join(DOSSIER, "Oswald-400.ttf"), POLICE.oswald);
+GlobalFonts.registerFromPath(join(DOSSIER, "ArchivoBlack-400.ttf"), POLICE.archivo);

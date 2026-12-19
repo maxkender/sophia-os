@@ -164,10 +164,11 @@ plus long, avant de livrer.
    opencv-contrib-python-headless`), qui écrit `<n>-net.jpg`, puis réécrites
    en TikTok Sans (`police: "tiktok"`, bloc à zone vide `[0, 0, 0, 0]`,
    `contour`, `surligne`) ; ses images de tailles diverses vont dans une toile
-   9:16 (`toile: [1080, 1920]`). **Chantiers, à faire en premier le 19/12** :
-   7583411406779763990 (5,5 M : textes sur schémas, sa pub Depuff entière, un
-   logo BetterMe à retirer) et 7469541334509178134 (8,1 M : tableau de
-   produits de marque à flouter ou remplacer). Un post sans pub : ajoute une case ou une
+   9:16 (`toile: [1080, 1920]`). **Fait le 19/12** : aw-009 (5,5 M), aw-010 (8,1 M, ses marques floutées
+   et renommées), aw-011 (2,7 M, case Calyra). **À faire en premier le
+   20/12** : 7448735024481832214 (7,5 M : sa pub Based entière devient la
+   slide Calyra ; son tableau « 5 Minute Plank » de 30 jours et son affiche
+   « BAD BREATH? » à traduire ; légendes sur photos à nettoyer). Un post sans pub : ajoute une case ou une
    slide Calyra au milieu, dans son style. Jamais deux fois le même post. Seuls
    ses diaporamas comptent.
 3. **Le lundi et le jeudi**, le relevé des comptes modèles fait entrer ses

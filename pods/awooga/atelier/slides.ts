@@ -64,7 +64,7 @@ export type Bloc = {
   largeur: number;
   /** La ligne de base de SA première ligne (`ancre: "haut"`, défaut) ou de SA dernière (`ancre: "bas"`). */
   base: number;
-  ancre?: "haut" | "bas";
+  ancre?: "haut" | "bas" | "milieu";
   /** Bornes du texte écrit : le haut de la première ligne ≥ `min`, le bas de la dernière ≤ `max`. */
   min: number;
   max: number;
@@ -77,7 +77,9 @@ export type Bloc = {
   /** Ses lignes alignées à gauche sur `cx` (ses légendes d'étapes), centrées par défaut. */
   aligne?: "gauche" | "droite";
   /** Sa police : Poppins Bold (défaut) ou « tiktok », la police des légendes TikTok. */
-  police?: "tiktok";
+  police?: "tiktok" | "oswald" | "archivo";
+  /** Son titre penché (« eye workout »). */
+  italique?: boolean;
   /** Ses légendes TikTok sur fond de couleur : chaque ligne posée sur un rectangle arrondi `[couleur, marge horizontale, marge verticale, rayon]` (à sa taille). */
   surligne?: [string, number, number, number];
 };
@@ -229,7 +231,7 @@ function lireMarques(t: string): Car[] {
   return out;
 }
 
-const fonte = (b: Bloc, taille: number) => `${taille}px "${b.police === "tiktok" ? POLICE.tiktok : POLICE.texte}", "${POLICE.secours}"`;
+const fonte = (b: Bloc, taille: number) => `${b.italique ? "italic " : ""}${taille}px "${b.police ? POLICE[b.police] : POLICE.texte}", "${POLICE.secours}"`;
 function mesure(ctx: SKRSContext2D, s: string, b: Bloc, taille: number): number {
   ctx.font = fonte(b, taille);
   return ctx.measureText(s).width;
@@ -316,7 +318,8 @@ function placer(ctx: SKRSContext2D, s: Slide, b: Bloc, langue: string, idPost: s
       continue; // un mot plus large que la ligne : on essaie plus petit
     }
     const n = lignes.length;
-    const base0 = (b.ancre ?? "haut") === "haut" ? b.base : b.base - (n - 1) * pas;
+    // « milieu » : `base` est la ligne de base du milieu du bloc (ses étiquettes centrées dans leur case, sur une ou deux lignes).
+    const base0 = (b.ancre ?? "haut") === "haut" ? b.base : b.ancre === "milieu" ? b.base - ((n - 1) * pas) / 2 : b.base - (n - 1) * pas;
     const haut = base0 - ASC * taille;
     const bas = base0 + (n - 1) * pas + DESC * taille;
     if (haut >= b.min && bas <= b.max) return { lignes, base0, pas, taille };

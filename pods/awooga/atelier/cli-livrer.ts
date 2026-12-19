@@ -71,13 +71,13 @@ if (!sApp.carteNoire && !sApp.calyra) throw new Error(`${id} : la slide Calyra p
 if (sApp.image === "blanc" && !sApp.photos?.length) throw new Error(`${id} : une slide Calyra entière porte une vraie photo de repas de la banque de l'OS (\`photos\`)`);
 // pods/CALYRA.md : « the Calyra app », « a Calyra alkalmazás », « Calyra uygulaması », « aplikacija Calyra », « l'app Calyra », « o app Calyra », « aplikacja Calyra ».
 const NOMME: Record<string, RegExp> = {
-  en: /\bthe Calyra app\b/i,
-  hu: /\bCalyra alkalmazás\w*/i,
-  tr: /\bCalyra uygulamas\w*/i,
-  sr: /\baplikacij\w* Calyra\b/i,
-  it: /\bl[’']app Calyra\b/i,
-  "pt-BR": /\bo app Calyra\b/i,
-  pl: /\baplikacj\w* Calyra\b/i,
+  en: /\bthe\s+Calyra\s+app\b/i,
+  hu: /\bCalyra\s+alkalmazás\w*/i,
+  tr: /\bCalyra\s+uygulamas\w*/i,
+  sr: /\baplikacij\w*\s+Calyra\b/i,
+  it: /\bl[’']app\s+Calyra\b/i,
+  "pt-BR": /\bo\s+app\s+Calyra\b/i,
+  pl: /\baplikacj\w*\s+Calyra\b/i,
 };
 const absente = langues.filter((l) => !(NOMME[l] ?? /Calyra/).test(textesSlide(sApp, l)));
 if (absente.length) throw new Error(`${id} : la phrase de la slide Calyra nomme « l'appli Calyra » dans la langue (pods/CALYRA.md) : ${absente.join(", ")}`);

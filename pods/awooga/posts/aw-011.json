@@ -1,0 +1,595 @@
+{
+ "id": "aw-011",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@awoogaworld/photo/7633919379457019158",
+  "vues": 2700000,
+  "publie_le": "2026-04-28",
+  "accroche": "Filters for a glow up"
+ },
+ "titre": {
+  "en": "Filters for a glow up",
+  "tr": "Glow up için filtreler",
+  "hu": "Filterek a glow uphoz",
+  "pt-BR": "Filtros pra dar um glow up",
+  "sr": "Filteri za glow up",
+  "it": "Filtri per un glow up",
+  "pl": "Filtry do glow upu"
+ },
+ "legendes": {
+  "en": "Filters for a glow up #glowup #glowuptips #jawline #marlon #eyebrowslit",
+  "tr": "Glow up için filtreler #glowup #glowuptips #jawline #marlon #eyebrowslit",
+  "hu": "Filterek a glow uphoz #glowup #glowuptips #jawline #marlon #eyebrowslit",
+  "pt-BR": "Filtros pra dar um glow up #glowup #glowuptips #jawline #marlon #eyebrowslit",
+  "sr": "Filteri za glow up #glowup #glowuptips #jawline #marlon #eyebrowslit",
+  "it": "Filtri per un glow up #glowup #glowuptips #jawline #marlon #eyebrowslit",
+  "pl": "Filtry do glow upu #glowup #glowuptips #jawline #marlon #eyebrowslit"
+ },
+ "musique": {
+  "titre": "son original",
+  "url": "https://www.tiktok.com/music/-7610249316754148103"
+ },
+ "notes": "Remake du 19/12. « Filters for a glow up » (2,7 M) : ses grilles « titre, sa carte de filtre TikTok = un visage » sur blanc, ses titres blancs cerclés de noir effacés sur son blanc et réécrits en TikTok Sans cerclé. Sa case de pub (slide 3, sous « Junk food = » : « DePuff AI, for personalized debloating tips », sa carte App Store, « (Link in bio) ») devient la case Calyra à la même place : « The Calyra app », « to track your protein & calories », une carte noire comme ses cartes de filtres (le logo de Calyra, « Calyra », une ligne grise), son « = » et son visage gardés (pas une célébrité). Ses cartes de filtres restent les siennes. cta A (case, comme aw-001).",
+ "images": {
+  "images/source/7633919379457019158/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7633919379457019158",
+   "slide": 1
+  },
+  "images/source/7633919379457019158/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7633919379457019158",
+   "slide": 2
+  },
+  "images/source/7633919379457019158/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7633919379457019158",
+   "slide": 3
+  },
+  "images/source/7633919379457019158/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7633919379457019158",
+   "slide": 4
+  },
+  "images/source/7633919379457019158/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7633919379457019158",
+   "slide": 5
+  },
+  "images/source/7633919379457019158/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7633919379457019158",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7633919379457019158/1.jpg",
+   "blocs": [
+    {
+     "id": "a",
+     "taille": 60.2,
+     "pas": 65,
+     "couleur": "#FFFFFF",
+     "cx": 250,
+     "largeur": 450,
+     "base": 214,
+     "ancre": "bas",
+     "min": 42,
+     "max": 257,
+     "zone": [
+      20,
+      159,
+      452,
+      69
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    },
+    {
+     "id": "b",
+     "taille": 60.2,
+     "pas": 65,
+     "couleur": "#FFFFFF",
+     "cx": 244,
+     "largeur": 450,
+     "base": 930,
+     "ancre": "bas",
+     "min": 735,
+     "max": 961,
+     "zone": [
+      20,
+      875,
+      452,
+      75
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    }
+   ],
+   "en": {
+    "a": "White teeth",
+    "b": "Jawline"
+   },
+   "tr": {
+    "a": "Beyaz dişler",
+    "b": "Çene hattı"
+   },
+   "hu": {
+    "a": "Fehér fogak",
+    "b": "Állkapocsvonal"
+   },
+   "pt-BR": {
+    "a": "Dentes brancos",
+    "b": "Maxilar marcado"
+   },
+   "sr": {
+    "a": "Beli zubi",
+    "b": "Izražena vilica"
+   },
+   "it": {
+    "a": "Denti bianchi",
+    "b": "Mascella definita"
+   },
+   "pl": {
+    "a": "Białe zęby",
+    "b": "Linia żuchwy"
+   }
+  },
+  {
+   "image": "images/source/7633919379457019158/2.jpg",
+   "blocs": [
+    {
+     "id": "a",
+     "taille": 60.2,
+     "pas": 65,
+     "couleur": "#FFFFFF",
+     "cx": 248,
+     "largeur": 450,
+     "base": 242,
+     "ancre": "bas",
+     "min": 42,
+     "max": 257,
+     "zone": [
+      20,
+      187,
+      452,
+      68
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    },
+    {
+     "id": "b",
+     "taille": 60.2,
+     "pas": 65,
+     "couleur": "#FFFFFF",
+     "cx": 240,
+     "largeur": 450,
+     "base": 940,
+     "ancre": "bas",
+     "min": 735,
+     "max": 961,
+     "zone": [
+      20,
+      885,
+      452,
+      67
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    }
+   ],
+   "en": {
+    "a": "Pale",
+    "b": "Tanned"
+   },
+   "tr": {
+    "a": "Açık ten",
+    "b": "Bronz ten"
+   },
+   "hu": {
+    "a": "Sápadt",
+    "b": "Barna bőr"
+   },
+   "pt-BR": {
+    "a": "Pálido",
+    "b": "Bronzeado"
+   },
+   "sr": {
+    "a": "Bled",
+    "b": "Preplanulo"
+   },
+   "it": {
+    "a": "Pallido",
+    "b": "Abbronzato"
+   },
+   "pl": {
+    "a": "Blada cera",
+    "b": "Opalenizna"
+   }
+  },
+  {
+   "image": "images/source/7633919379457019158/3.jpg",
+   "app": true,
+   "effacer": [
+    [
+     10,
+     966,
+     466,
+     250
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "a",
+     "taille": 60.2,
+     "pas": 65,
+     "couleur": "#FFFFFF",
+     "cx": 254,
+     "largeur": 450,
+     "base": 160,
+     "ancre": "bas",
+     "min": 42,
+     "max": 235,
+     "zone": [
+      20,
+      105,
+      452,
+      69
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    },
+    {
+     "id": "app",
+     "taille": 60.2,
+     "pas": 65,
+     "couleur": "#FFFFFF",
+     "cx": 240,
+     "largeur": 450,
+     "base": 841,
+     "ancre": "bas",
+     "min": 735,
+     "max": 856,
+     "zone": [
+      20,
+      786,
+      452,
+      69
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    },
+    {
+     "id": "pour",
+     "taille": 37.3,
+     "pas": 41,
+     "couleur": "#FFFFFF",
+     "cx": 240,
+     "largeur": 450,
+     "base": 900,
+     "ancre": "haut",
+     "min": 860,
+     "max": 966,
+     "zone": [
+      20,
+      860,
+      452,
+      108
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    }
+   ],
+   "carteNoire": {
+    "x": 15,
+    "y": 975,
+    "largeur": 453,
+    "hauteur": 176,
+    "ligne": {
+     "en": "Snap your plate: it estimates calories & macros",
+     "tr": "Tabağının fotoğrafı: kalori ve makro tahmini",
+     "hu": "Fotózd le a tányérod: kalória- és makróbecslés",
+     "pt-BR": "Foto do prato: estimativa de calorias e macros",
+     "sr": "Slikaj tanjir: procena kalorija i makroa",
+     "it": "Foto del piatto: stima di calorie e macro",
+     "pl": "Zdjęcie talerza: szacunek kalorii i makro"
+    }
+   },
+   "en": {
+    "a": "Junk food",
+    "app": "The Calyra app",
+    "pour": "to track your\nprotein & calories"
+   },
+   "tr": {
+    "a": "Abur cubur",
+    "app": "Calyra uygulaması",
+    "pour": "protein ve kalori\ntakibi için"
+   },
+   "hu": {
+    "a": "Gyorskaja",
+    "app": "A Calyra\nalkalmazás",
+    "pour": "a fehérje és a kalória\nkövetéséhez"
+   },
+   "pt-BR": {
+    "a": "Fast food",
+    "app": "O app Calyra",
+    "pour": "pra contar proteína\ne calorias"
+   },
+   "sr": {
+    "a": "Brza hrana",
+    "app": "Aplikacija Calyra",
+    "pour": "za praćenje proteina\ni kalorija"
+   },
+   "it": {
+    "a": "Cibo spazzatura",
+    "app": "L’app Calyra",
+    "pour": "per contare proteine\ne calorie"
+   },
+   "pl": {
+    "a": "Fast food",
+    "app": "Aplikacja Calyra",
+    "pour": "do liczenia białka\ni kalorii"
+   }
+  },
+  {
+   "image": "images/source/7633919379457019158/4.jpg",
+   "blocs": [
+    {
+     "id": "a",
+     "taille": 60.2,
+     "pas": 65,
+     "couleur": "#FFFFFF",
+     "cx": 250,
+     "largeur": 450,
+     "base": 237,
+     "ancre": "bas",
+     "min": 42,
+     "max": 257,
+     "zone": [
+      20,
+      182,
+      452,
+      69
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    },
+    {
+     "id": "b",
+     "taille": 60.2,
+     "pas": 65,
+     "couleur": "#FFFFFF",
+     "cx": 250,
+     "largeur": 450,
+     "base": 928,
+     "ancre": "bas",
+     "min": 735,
+     "max": 954,
+     "zone": [
+      20,
+      873,
+      452,
+      67
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    }
+   ],
+   "en": {
+    "a": "Blonde hair",
+    "b": "Buzz cut"
+   },
+   "tr": {
+    "a": "Sarı saç",
+    "b": "Asker tıraşı"
+   },
+   "hu": {
+    "a": "Szőke haj",
+    "b": "Gépi nyírás"
+   },
+   "pt-BR": {
+    "a": "Cabelo loiro",
+    "b": "Cabelo raspado"
+   },
+   "sr": {
+    "a": "Plava kosa",
+    "b": "Vojnička frizura"
+   },
+   "it": {
+    "a": "Capelli biondi",
+    "b": "Taglio militare"
+   },
+   "pl": {
+    "a": "Blond włosy",
+    "b": "Fryzura na jeża"
+   }
+  },
+  {
+   "image": "images/source/7633919379457019158/5.jpg",
+   "blocs": [
+    {
+     "id": "a",
+     "taille": 60.2,
+     "pas": 65,
+     "couleur": "#FFFFFF",
+     "cx": 248,
+     "largeur": 450,
+     "base": 249,
+     "ancre": "bas",
+     "min": 42,
+     "max": 262,
+     "zone": [
+      20,
+      194,
+      452,
+      68
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    },
+    {
+     "id": "b",
+     "taille": 60.2,
+     "pas": 65,
+     "couleur": "#FFFFFF",
+     "cx": 250,
+     "largeur": 450,
+     "base": 930,
+     "ancre": "bas",
+     "min": 735,
+     "max": 959,
+     "zone": [
+      20,
+      875,
+      452,
+      80
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    }
+   ],
+   "en": {
+    "a": "Mustache",
+    "b": "Blue eyes"
+   },
+   "tr": {
+    "a": "Bıyık",
+    "b": "Mavi gözler"
+   },
+   "hu": {
+    "a": "Bajusz",
+    "b": "Kék szemek"
+   },
+   "pt-BR": {
+    "a": "Bigode",
+    "b": "Olhos azuis"
+   },
+   "sr": {
+    "a": "Brkovi",
+    "b": "Plave oči"
+   },
+   "it": {
+    "a": "Baffi",
+    "b": "Occhi azzurri"
+   },
+   "pl": {
+    "a": "Wąsy",
+    "b": "Niebieskie oczy"
+   }
+  },
+  {
+   "image": "images/source/7633919379457019158/6.jpg",
+   "blocs": [
+    {
+     "id": "a",
+     "taille": 60.2,
+     "pas": 65,
+     "couleur": "#FFFFFF",
+     "cx": 244,
+     "largeur": 450,
+     "base": 221,
+     "ancre": "bas",
+     "min": 42,
+     "max": 243,
+     "zone": [
+      20,
+      166,
+      452,
+      77
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    },
+    {
+     "id": "b",
+     "taille": 60.2,
+     "pas": 65,
+     "couleur": "#FFFFFF",
+     "cx": 250,
+     "largeur": 450,
+     "base": 928,
+     "ancre": "bas",
+     "min": 735,
+     "max": 957,
+     "zone": [
+      20,
+      873,
+      452,
+      80
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    }
+   ],
+   "en": {
+    "a": "Eyebrow slit",
+    "b": "No eyebrows"
+   },
+   "tr": {
+    "a": "Kaş kesiği",
+    "b": "Kaşsız"
+   },
+   "hu": {
+    "a": "Szemöldökvágás",
+    "b": "Szemöldök\nnélkül"
+   },
+   "pt-BR": {
+    "a": "Sobrancelha\nriscada",
+    "b": "Sem\nsobrancelha"
+   },
+   "sr": {
+    "a": "Zarez na obrvi",
+    "b": "Bez obrva"
+   },
+   "it": {
+    "a": "Taglio\nsopracciglio",
+    "b": "Senza\nsopracciglia"
+   },
+   "pl": {
+    "a": "Nacięcie brwi",
+    "b": "Bez brwi"
+   }
+  }
+ ]
+}

@@ -82,6 +82,7 @@ const CODES_ISO_PAYS: Record<string, string> = {
   lv: "lv", // Lettonie
   jp: "ja", // Japon ; JA n'est pas un code pays
   kr: "ko", // Corée du Sud ; KO n'est pas un code pays
+  tw: "zh-TW", // Taïwan (18/12) : chinois traditionnel
 };
 
 /** Nom de pays (normalisé) → langue OS. Inclut les abréviations non-ISO. */
@@ -160,6 +161,8 @@ const NOMS_PAYS: Record<string, string> = {
   "south korea": "ko",
   "republic of korea": "ko",
   "korea republic of": "ko",
+  taiwan: "zh-TW",
+  "taiwan province of china": "zh-TW",
 };
 
 /**

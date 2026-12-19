@@ -51,6 +51,7 @@ const ALIAS_ISO: Record<string, readonly string[]> = {
   holland: ["NL"],
   korea: ["KR"],
   "south korea": ["KR"],
+  taiwan: ["TW"],
   // Les créateurs russophones : pas un pays, les trois grands pays russophones
   // (même choix que la carte).
   "russian speaking": ["RU", "BY", "KZ"],
@@ -88,7 +89,7 @@ export const LANGUE_PAR_PAYS: Readonly<Record<string, string>> = {
   TR: "tr", IL: "he", AE: "ar", SA: "ar", EG: "ar", LB: "ar",
   RU: "ru", BY: "ru", KZ: "ru", UA: "uk",
   US: "en", GB: "en", IE: "en", AU: "en", NZ: "en", CA: "en",
-  JP: "ja", KR: "ko",
+  JP: "ja", KR: "ko", TW: "zh-TW",
 };
 
 /** Minuscules, sans accents ni ponctuation : « Russian-speaking » → « russian speaking ». */
@@ -365,7 +366,7 @@ export function idCohorteRuul(valeur: unknown): string | null {
 const LANGUES_UN_SEUL_MARCHE = new Set([
   "fr", "de", "it", "es", "pt", "pt-BR", "cs", "nl", "el", "hu", "pl", "ro",
   "sv", "tr", "da", "no", "hr", "sl", "sk", "sr", "he", "fi", "et", "bg",
-  "lt", "lv", "ja", "ko",
+  "lt", "lv", "ja", "ko", "zh-TW",
 ]);
 
 /**

@@ -34,6 +34,29 @@
 // - `mise: "serree"` sur la slide `app` : SA pub de ce format (le titre, le
 //   bouton juste dessous, le texte, puis les badges), resserrée vers le haut.
 //
+// Son format « pique » (ajouté le 18/12, ses « 5 façons de dire … sans être
+// vulgaire ») :
+// - `pique` : le tableau EN COULEUR, plein cadre (sans sépia), et sa pique en
+//   Montserrat ExtraBold blanc (76 px, pas de 81, 760 px au plus), centrée,
+//   avec une ombre ; `y` = la ligne de base de sa dernière ligne (1035 par
+//   défaut, mesuré sur ses slides ; elle la remonte selon le tableau) ;
+// - `traitement: "couleur"` et `bandeau: "corail"` sur la couverture : le
+//   tableau en couleur et le mot sur SON bandeau corail (#F76540) ;
+// - sa variante « manager » (« 5 façons de dire à ton manager… ») : dans la
+//   pique, le mot rare entre crochets sur SON bandeau bleu, et `avecNote: true`
+//   ajoute sa note dessous (« Mot : définition. Traduction : … », Montserrat
+//   Bold 35 px, pas de 41) ; `traitement: "sombre"` assombrit le tableau comme
+//   chez elle ; sa couverture a son titre EN HAUT (`haut: true`, 82 px) et ses
+//   étiquettes de mème sur bandeau bleu (`etiquettes: [{ x, y }]` sur la
+//   slide, leurs textes dans la langue : `etiquettes: ["MOI", …]`) ;
+// - `consigne: true` sur une slide `mot` (son « Arrête de dire « du coup » ») :
+//   la `nature` devient SA consigne au-dessus du mot (« Au lieu de « … »,
+//   dis : », Montserrat Bold 38 px, 130 px au-dessus de la ligne du mot), la
+//   définition (son exemple, passages sur bandeau) 115 px sous le mot ;
+// - `mise: "dispo"` sur la slide `app` : SA pub de ce format (« Swann est
+//   disponible / Télécharge l'app pour apprendre un nouveau mot chaque
+//   jour », ses badges), sans bouton : `bouton` n'est pas demandé.
+//
 // Sur chaque slide sauf la pub, en haut à droite, SA marque (son cygne et
 // « Swann ») devient celle de Bovary : son icône et « Bovary ».
 //
@@ -60,12 +83,25 @@ const POMME = "assets/icones/apple.svg";
 export type TexteCouverture = { titre: string };
 export type TexteMot = { mot: string; nature: string; def: string; cit: string };
 export type TexteApp = { titre: string; bouton: string; corps: string };
+export type TextePique = { texte: string; note?: string };
 export type Slide = {
-  type: "couverture" | "mot" | "carte" | "app";
-  /** Couverture du format « carte » : le fond en couleur adoucie. */
-  traitement?: "clair";
-  /** Slide `app` du format « carte » : sa mise en page resserrée. */
-  mise?: "serree";
+  type: "couverture" | "mot" | "carte" | "pique" | "app";
+  /** Couverture : le fond en couleur adoucie (format « carte ») ou en couleur pleine (format « pique »). */
+  traitement?: "clair" | "couleur" | "sombre";
+  /** Couverture : le titre en haut (sa variante « manager »). */
+  haut?: boolean;
+  /** Couverture : ses étiquettes de mème (le centre de chacune ; leurs textes dans la langue). */
+  etiquettes?: { x: number; y: number }[];
+  /** Slide `mot` : sa consigne (« Au lieu de …, dis : ») au-dessus du mot, à la place de la nature. */
+  consigne?: boolean;
+  /** Slide `pique` : avec sa note dessous (champ `note`). */
+  avecNote?: boolean;
+  /** Couverture du format « pique » : son bandeau corail. */
+  bandeau?: "corail";
+  /** Slide `pique` (ou couverture) : la ligne de base de la dernière ligne. */
+  y?: number;
+  /** Slide `app` : sa mise en page du format « carte » (serree) ou « pique » (dispo, sans bouton). */
+  mise?: "serree" | "dispo";
   /** Le fond (images/fonds/met-<objet>.jpg, `npm run fond`) ; pas pour `app`. */
   fond?: string;
   /** Les textes, par langue. */
@@ -101,17 +137,20 @@ export const BADGE: Record<string, { haut: string; bas: string }> = {
   pl: { haut: "Pobierz z", bas: "App Store" },
 };
 
-const CHAMPS = { couverture: ["titre"], mot: ["mot", "nature", "def", "cit"], carte: ["mot", "nature", "def", "cit"], app: ["titre", "bouton", "corps"] } as const;
+const CHAMPS = { couverture: ["titre"], mot: ["mot", "nature", "def", "cit"], carte: ["mot", "nature", "def", "cit"], pique: ["texte"], app: ["titre", "bouton", "corps"] } as const;
 
 export function lirePost(id: string): Post {
   return JSON.parse(readFileSync(join(RACINE, "posts", `${id}.json`), "utf8")) as Post;
 }
 export const estSlideApp = (s: Slide) => s.type === "app";
+/** Les champs d'une slide (la pub « dispo » n'a pas de bouton). */
+const champs = (s: Slide): readonly string[] =>
+  s.type === "app" && s.mise === "dispo" ? ["titre", "corps"] : s.type === "pique" && s.avecNote ? ["texte", "note"] : CHAMPS[s.type];
 const textes = (s: Slide, langue: string) => (s[langue] ?? {}) as Record<string, string>;
 /** Les textes d'une slide dans une langue, sans les crochets. */
 export function textesSlide(s: Slide, langue: string): string {
   const t = textes(s, langue);
-  return CHAMPS[s.type]
+  return champs(s)
     .map((c) => (t[c] ?? "").replace(/[[\]]/g, ""))
     .join("\n");
 }
@@ -122,7 +161,7 @@ export function languesCompletes(post: Post): string[] {
       (post.titre[l] ?? "").trim() !== "" &&
       (post.legendes[l] ?? "").trim() !== "" &&
       post.slides.every((s) => s.type !== "app" || !!BADGE[l]) &&
-      post.slides.every((s) => CHAMPS[s.type].every((c) => typeof textes(s, l)[c] === "string" && textes(s, l)[c].trim() !== "")),
+      post.slides.every((s) => champs(s).every((c) => typeof textes(s, l)[c] === "string" && textes(s, l)[c].trim() !== "")),
   );
 }
 
@@ -202,7 +241,7 @@ function morceaux(l: Ligne): { t: string; b: boolean }[] {
 /** Le bandeau bleu : au-dessus et au-dessous de la ligne de base, et de chaque côté, en em (mesuré sur ses slides). */
 type Bandeau = { haut: number; bas: number; cote: number };
 /** Écrit une ligne centrée sur `cx`, ses bandeaux d'abord. */
-function ecrireLigne(ctx: SKRSContext2D, l: Ligne, s: Style, cx: number, base: number, couleur: string, bandeau?: Bandeau) {
+function ecrireLigne(ctx: SKRSContext2D, l: Ligne, s: Style, cx: number, base: number, couleur: string, bandeau?: Bandeau, fondBandeau = BLEU) {
   if (!l.length) return;
   const total = mesure(ctx, chaine(l), s);
   const x0 = cx - total / 2;
@@ -218,7 +257,7 @@ function ecrireLigne(ctx: SKRSContext2D, l: Ligne, s: Style, cx: number, base: n
         const debut = m.t.length - m.t.trimStart().length;
         const avant = ctx.measureText(m.t.slice(0, debut)).width;
         const plein = mesure(ctx, m.t.trim(), s);
-        ctx.fillStyle = BLEU;
+        ctx.fillStyle = fondBandeau;
         ctx.fillRect(Math.round(x + avant - bandeau.cote * s.taille), Math.round(base - bandeau.haut * s.taille), Math.round(plein + 2 * bandeau.cote * s.taille), Math.round((bandeau.haut + bandeau.bas) * s.taille));
       }
       x += w;
@@ -278,6 +317,17 @@ function clair(ctx: SKRSContext2D) {
   }
   ctx.putImageData(d, 0, 0);
 }
+/** Sa variante « manager » : le tableau en couleur, assombri (≈ 75 %, mesuré sur ses slides). */
+function sombre(ctx: SKRSContext2D) {
+  const d = ctx.getImageData(0, 0, L, H);
+  const p = d.data;
+  for (let i = 0; i < p.length; i += 4) {
+    p[i] *= 0.74;
+    p[i + 1] *= 0.74;
+    p[i + 2] *= 0.74;
+  }
+  ctx.putImageData(d, 0, 0);
+}
 function rectArrondi(ctx: SKRSContext2D, x: number, y: number, l: number, h: number, r: number) {
   ctx.beginPath();
   ctx.moveTo(x + r, y);
@@ -315,13 +365,14 @@ const BANDEAU_MOT: Bandeau = { haut: 0.99, bas: 0.35, cote: 0.34 };
 const BANDEAU_DEF: Bandeau = { haut: 0.94, bas: 0.27, cote: 0.19 };
 
 /** Sa couverture : 101 px, pas de 106 ; la ligne sur bandeau prend 14 px de plus au-dessus et 20 au-dessous ; la dernière ligne de base sur 1188. */
-function couverture(ctx: SKRSContext2D, t: TexteCouverture, quoi: string) {
+function couverture(ctx: SKRSContext2D, t: TexteCouverture, quoi: string, fondBandeau = BLEU, haut = false, derniere = 1188) {
+  if (haut) return couvertureHaut(ctx, t, quoi);
   const s: Style = { police: "extra", taille: 101 };
   const { lignes, k } = ajuster(ctx, t.titre, s, 900, 6, quoi);
   const st = { ...s, taille: s.taille * k };
   const bandeau = (l: Ligne) => l.some((c) => c.b);
   const bases: number[] = [];
-  let y = 1188;
+  let y = derniere;
   for (let i = lignes.length - 1; i >= 0; i--) {
     bases[i] = y;
     const pas = 106 * k + (bandeau(lignes[i]) ? 14 * k : 0) + (i > 0 && bandeau(lignes[i - 1]) ? 20 * k : 0);
@@ -331,8 +382,43 @@ function couverture(ctx: SKRSContext2D, t: TexteCouverture, quoi: string) {
   ctx.save();
   ctx.shadowColor = "rgba(0,0,0,0.25)";
   ctx.shadowBlur = 10;
-  lignes.forEach((l, i) => ecrireLigne(ctx, l, st, 540, bases[i], BLANC, BANDEAU_TITRE));
+  lignes.forEach((l, i) => ecrireLigne(ctx, l, st, 540, bases[i], BLANC, BANDEAU_TITRE, fondBandeau));
   ctx.restore();
+}
+
+/** Sa couverture « manager » : le titre en haut (82 px, pas de 92, première ligne de base sur 290), le mot entre crochets sur son bandeau bleu. */
+function couvertureHaut(ctx: SKRSContext2D, t: TexteCouverture, quoi: string) {
+  const s: Style = { police: "extra", taille: 82 };
+  const { lignes, k } = ajuster(ctx, t.titre, s, 940, 5, quoi);
+  const st = { ...s, taille: s.taille * k };
+  const bandeau = (l: Ligne) => l.some((c) => c.b);
+  let y = 290 + (bandeau(lignes[0]) ? 11 * k : 0);
+  ctx.save();
+  ctx.shadowColor = "rgba(0,0,0,0.45)";
+  ctx.shadowBlur = 12;
+  lignes.forEach((l, i) => {
+    if (i > 0) y += 92 * k + (bandeau(l) ? 11 * k : 0) + (bandeau(lignes[i - 1]) ? 16 * k : 0);
+    ecrireLigne(ctx, l, st, 540, y, BLANC, BANDEAU_TITRE);
+  });
+  ctx.restore();
+  if (y > 760) throw new Error(`${quoi} : le titre du haut descend trop bas : raccourcis-le`);
+}
+/** Ses étiquettes de mème (« MOI », « MES COLLÈGUES ») : Montserrat ExtraBold 34 px blanc sur bandeau bleu, centrées sur (x, y). */
+function etiquettes(ctx: SKRSContext2D, textes: string[], places: { x: number; y: number }[], quoi: string) {
+  if (textes.length !== places.length) throw new Error(`${quoi} : ${places.length} étiquette(s) sur la slide, ${textes.length} texte(s)`);
+  const s: Style = { police: "extra", taille: 34 };
+  textes.forEach((t, i) => {
+    const w = mesure(ctx, t, s);
+    const { x, y } = places[i];
+    const x0 = Math.min(Math.max(x - w / 2, 24), L - 24 - w);
+    ctx.fillStyle = BLEU;
+    ctx.fillRect(Math.round(x0 - 12), Math.round(y - 30), Math.round(w + 24), 44);
+    regler(ctx, s);
+    ctx.fillStyle = BLANC;
+    ctx.textAlign = "left";
+    ctx.fillText(t, x0, y + 4);
+    ctx.letterSpacing = "0px";
+  });
 }
 
 /**
@@ -342,33 +428,67 @@ function couverture(ctx: SKRSContext2D, t: TexteCouverture, quoi: string) {
  * 46,5, coupée à 760 px) ; le groupe (du haut du bandeau du mot à la dernière
  * ligne de base de la citation) centré sur 670.
  */
-function mot(ctx: SKRSContext2D, t: TexteMot, langue: string, quoi: string) {
+function mot(ctx: SKRSContext2D, t: TexteMot, langue: string, quoi: string, consigne = false) {
   const sMot: Style = { police: "extra", taille: 83 };
   const sNat: Style = { police: "gras", taille: 35, espacement: 0.15 };
   const sDef: Style = { police: "gras", taille: 58.7 };
   const sCit: Style = { police: "gras", taille: 38.7 };
   const m = ajuster(ctx, `[${t.mot}]`, sMot, 880, 1, `${quoi} (mot)`);
-  const n = ajuster(ctx, t.nature.toLocaleUpperCase(langue), sNat, 900, 1, `${quoi} (nature)`);
+  const sCons: Style = { police: "gras", taille: 38 };
+  const n = consigne ? ajuster(ctx, t.nature, sCons, 900, 1, `${quoi} (consigne)`) : ajuster(ctx, t.nature.toLocaleUpperCase(langue), sNat, 900, 1, `${quoi} (nature)`);
   const d = ajuster(ctx, t.def, sDef, 840, 5, `${quoi} (définition)`);
   const c = ajuster(ctx, t.cit, sCit, 760, 3, `${quoi} (citation)`);
   const kd = d.k, kc = c.k;
   // Les lignes de base, depuis celle du mot (0).
-  const bNat = 78;
-  const bDef = bNat + 87;
+  const bNat = consigne ? -130 : 78;
+  const bDef = consigne ? 115 : bNat + 87;
   const bCit = bDef + (d.lignes.length - 1) * 65 * kd + 74;
   const fin = bCit + (c.lignes.length - 1) * 46.5 * kc;
-  const haut = -BANDEAU_MOT.haut * sMot.taille * m.k;
+  const haut = consigne ? bNat - METRIQUES.gras.asc * sCons.taille * n.k : -BANDEAU_MOT.haut * sMot.taille * m.k;
   const base = Math.round(670 - (haut + fin) / 2);
   if (base + haut < 190 || base + fin > H - 80) throw new Error(`${quoi} : trop de texte pour sa slide : raccourcis la définition ou la citation`);
   ctx.save();
   ctx.shadowColor = "rgba(0,0,0,0.3)";
   ctx.shadowBlur = 8;
   ecrireLigne(ctx, m.lignes[0], { ...sMot, taille: sMot.taille * m.k }, 540, base, BLANC, BANDEAU_MOT);
-  ecrireLigne(ctx, n.lignes[0], { ...sNat, taille: sNat.taille * n.k }, 540, base + bNat, "#F2EFEA");
+  if (consigne) ecrireLigne(ctx, n.lignes[0], { ...sCons, taille: sCons.taille * n.k }, 540, base + bNat, BLANC);
+  else ecrireLigne(ctx, n.lignes[0], { ...sNat, taille: sNat.taille * n.k }, 540, base + bNat, "#F2EFEA");
   d.lignes.forEach((l, i) => ecrireLigne(ctx, l, { ...sDef, taille: sDef.taille * kd }, 540, base + bDef + i * 65 * kd, BLANC, BANDEAU_DEF));
   c.lignes.forEach((l, i) => ecrireLigne(ctx, l, { ...sCit, taille: sCit.taille * kc }, 540, base + bCit + i * 46.5 * kc, "#F4F2EE"));
   ctx.restore();
 }
+
+// ——— Son format « pique » ———
+
+/** Son corail (bandeau de la couverture), mesuré sur sa slide. */
+const CORAIL = "#F76540";
+/** Sa pique : Montserrat ExtraBold blanc 76 px, pas de 81, coupée à 760 px, centrée, dernière ligne sur `y` (1035). */
+function pique(ctx: SKRSContext2D, t: TextePique, y: number, quoi: string, avecNote = false) {
+  const s: Style = { police: "extra", taille: 76 };
+  const { lignes, k } = ajuster(ctx, t.texte, s, 760, 5, quoi);
+  const st = { ...s, taille: s.taille * k };
+  const pas = 81 * k;
+  const b0 = y - (lignes.length - 1) * pas;
+  if (b0 - METRIQUES.extra.asc * st.taille < 200) throw new Error(`${quoi} : la pique monte trop haut : baisse \`y\` ou raccourcis-la`);
+  if (y + METRIQUES.extra.desc * st.taille > H - 40) throw new Error(`${quoi} : la pique descend trop bas`);
+  ctx.save();
+  ctx.shadowColor = "rgba(0,0,0,0.55)";
+  ctx.shadowBlur = 16;
+  ctx.shadowOffsetY = 2;
+  lignes.forEach((l, i) => ecrireLigne(ctx, l, st, 540, b0 + i * pas, BLANC, BANDEAU_PIQUE));
+  if (avecNote) {
+    if (!t.note) throw new Error(`${quoi} : pas de note`);
+    const sN: Style = { police: "gras", taille: 35 };
+    const n = ajuster(ctx, t.note, sN, 880, 4, `${quoi} (note)`);
+    const pn = 41 * n.k;
+    const n0 = y + 62;
+    if (n0 + (n.lignes.length - 1) * pn > H - 50) throw new Error(`${quoi} : la note descend trop bas : remonte \`y\``);
+    n.lignes.forEach((l, i) => ecrireLigne(ctx, l, { ...sN, taille: sN.taille * n.k }, 540, n0 + i * pn, BLANC));
+  }
+  ctx.restore();
+}
+/** Le bandeau bleu du mot rare dans sa pique (mesuré sur sa variante « manager »). */
+const BANDEAU_PIQUE: Bandeau = { haut: 0.95, bas: 0.29, cote: 0.12 };
 
 // ——— Son format « carte » ———
 
@@ -532,8 +652,9 @@ async function badge(ctx: SKRSContext2D, y: number, langue: string) {
  * en Nunito 800 (40,2 px, pas de 52, première ligne 811, coupé à 620 px) ; un
  * badge App Store au milieu de la place de ses deux badges.
  */
-async function app(ctx: SKRSContext2D, t: TexteApp, langue: string, quoi: string, serree = false) {
+async function app(ctx: SKRSContext2D, t: TexteApp, langue: string, quoi: string, serree = false, dispo = false) {
   if (serree) return appSerree(ctx, t, langue, quoi);
+  if (dispo) return appDispo(ctx, t, langue, quoi);
   degrade(ctx);
   await icone(ctx, 476, 113, 128);
   ctx.save();
@@ -595,6 +716,28 @@ async function appSerree(ctx: SKRSContext2D, t: TexteApp, langue: string, quoi: 
   await badge(ctx, yBadge, langue);
 }
 
+/**
+ * Sa pub du format « pique » (« Swann est disponible ») : l'icône (128 px en
+ * 216) ; le titre en Cormorant Garamond 500 (100,5 px) sur la ligne 505 ; le
+ * texte en Nunito 800 (40,2 px, pas de 52) dès 620 ; un badge App Store au
+ * milieu de la place de ses deux badges (dès 850).
+ */
+async function appDispo(ctx: SKRSContext2D, t: TexteApp, langue: string, quoi: string) {
+  degrade(ctx);
+  await icone(ctx, 476, 216, 128);
+  ctx.save();
+  const sT: Style = { police: "titre", taille: 100.5 };
+  const ti = ajuster(ctx, t.titre, sT, 900, 2, `${quoi} (titre)`);
+  const pas = 100 * ti.k;
+  ti.lignes.forEach((l, i) => ecrireLigne(ctx, l, { ...sT, taille: sT.taille * ti.k }, 540, 505 - (ti.lignes.length - 1 - i) * pas, "#F8F6F2"));
+  const sC: Style = { police: "nunito", taille: 40.2 };
+  const co = ajuster(ctx, t.corps, sC, 720, 3, `${quoi} (texte)`);
+  co.lignes.forEach((l, i) => ecrireLigne(ctx, l, { ...sC, taille: sC.taille * co.k }, 540, 620 + i * 52 * co.k, "#F5F6F4"));
+  const finCorps = 620 + (co.lignes.length - 1) * 52 * co.k;
+  ctx.restore();
+  await badge(ctx, Math.max(850, Math.round(finCorps + 110)), langue);
+}
+
 /** Rend une slide dans une langue : JPEG 1080 × 1350, sans métadonnées. */
 export async function rendreSlide(post: Post, s: Slide, langue: string, qualite = 92): Promise<Buffer> {
   const c = createCanvas(L, H);
@@ -603,7 +746,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, qualite 
   const quoi = `${post.id} ${langue} slide ${post.slides.indexOf(s) + 1}`;
   const t = textes(s, langue);
   if (s.type === "app") {
-    await app(ctx, t as TexteApp, langue, quoi, s.mise === "serree");
+    await app(ctx, t as TexteApp, langue, quoi, s.mise === "serree", s.mise === "dispo");
   } else {
     if (!s.fond) throw new Error(`${quoi} : pas de fond`);
     const f = join(RACINE, s.fond);
@@ -612,11 +755,15 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, qualite 
     if (img.width !== L || img.height !== H) throw new Error(`${s.fond} : ${img.width} × ${img.height}, pas ${L} × ${H} (npm run fond)`);
     ctx.drawImage(img, 0, 0);
     if (s.type === "carte" || s.traitement === "clair") clair(ctx);
-    else sepia(ctx);
+    else if (s.traitement === "sombre") sombre(ctx);
+    else if (s.type !== "pique" && s.traitement !== "couleur") sepia(ctx);
     await marque(ctx);
-    if (s.type === "couverture") couverture(ctx, t as TexteCouverture, quoi);
+    if (s.type === "couverture") {
+      couverture(ctx, t as TexteCouverture, quoi, s.bandeau === "corail" ? CORAIL : BLEU, !!s.haut, s.y ?? 1188);
+      if (s.etiquettes) etiquettes(ctx, ((t as { etiquettes?: string[] }).etiquettes ?? []), s.etiquettes, quoi);
+    } else if (s.type === "pique") pique(ctx, t as TextePique, s.y ?? 1035, quoi, !!s.avecNote);
     else if (s.type === "carte") carte(ctx, t as TexteMot, langue, quoi);
-    else mot(ctx, t as TexteMot, langue, quoi);
+    else mot(ctx, t as TexteMot, langue, quoi, !!s.consigne);
   }
   return retirerMetadonnees(c.toBuffer("image/jpeg", qualite));
 }

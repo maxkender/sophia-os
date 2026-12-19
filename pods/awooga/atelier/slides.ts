@@ -74,10 +74,20 @@ export type Bloc = {
   zone: Box;
   /** Son texte cerclé (ses légendes TikTok blanches cerclées de noir) : `[couleur, épaisseur du trait en px à sa taille]`. */
   contour?: [string, number];
+  /** Ses lignes alignées à gauche sur `cx` (ses légendes d'étapes), centrées par défaut. */
+  aligne?: "gauche" | "droite";
+  /** Sa police : Poppins Bold (défaut) ou « tiktok », la police des légendes TikTok. */
+  police?: "tiktok";
+  /** Ses légendes TikTok sur fond de couleur : chaque ligne posée sur un rectangle arrondi `[couleur, marge horizontale, marge verticale, rayon]` (à sa taille). */
+  surligne?: [string, number, number, number];
 };
 export type Slide = {
   /** Sa slide (images/source/<son post>/<n>.jpg) : gardée entière, seuls ses textes changent ; « blanc » : une slide Calyra entière, sur son crème (`fond`). */
   image: string;
+  /** Ses images de tailles diverses (une photo, un schéma) : posées au milieu d'une toile noire `[largeur, hauteur]` (1080 × 1920, le cadre de TikTok), réduites si elles dépassent. */
+  toile?: [number, number];
+  /** La hauteur d'une slide « blanc » (1440 par défaut ; 1920 dans une toile 9:16). */
+  hauteur?: number;
   /** La couleur d'une slide « blanc » (son crème par défaut). */
   fond?: string;
   /** Son fond en dégradé (ses podiums gris) : chaque zone est repeinte du dégradé de son pourtour (interpolé), pas d'une couleur unie. */
@@ -87,6 +97,8 @@ export type Slide = {
   /** La case Calyra : une carte noire comme ses cartes de filtres (coin, largeur, hauteur), le logo de Calyra, « Calyra », une ligne grise par langue. */
   carteNoire?: { x: number; y: number; largeur: number; hauteur: number; ligne: Record<string, string> };
   blocs: Bloc[];
+  /** Une marque lisible sur une de ses images (un flacon, un tube) : floutée sur place, `[x, y, l, h, rayon du flou]`. */
+  flou?: [number, number, number, number, number][];
   /** D'autres zones à lui, effacées de la même façon (sa pub d'appli, son « (LINK IN BIO) »). */
   effacer?: Box[];
   /** La slide Calyra : de vraies photos de la banque de l'OS (cadre [x, y, l, h], recadrage, coins arrondis). */
@@ -127,7 +139,7 @@ const ids = (s: Slide) => s.blocs.map((b) => b.id);
 export function textesSlide(s: Slide, langue: string): string {
   const t = (s[langue] ?? {}) as Record<string, string>;
   return ids(s)
-    .map((i) => (t[i] ?? "").replace(/\*/g, ""))
+    .map((i) => (t[i] ?? "").replace(/\*/g, "").replace(/\u00a0/g, " "))
     .join("\n");
 }
 /** Une langue est complète quand le titre, la légende et chaque texte de chaque slide sont écrits. */
@@ -217,7 +229,7 @@ function lireMarques(t: string): Car[] {
   return out;
 }
 
-const fonte = (_b: Bloc, taille: number) => `${taille}px "${POLICE.texte}"`;
+const fonte = (b: Bloc, taille: number) => `${taille}px "${b.police === "tiktok" ? POLICE.tiktok : POLICE.texte}", "${POLICE.secours}"`;
 function mesure(ctx: SKRSContext2D, s: string, b: Bloc, taille: number): number {
   ctx.font = fonte(b, taille);
   return ctx.measureText(s).width;
@@ -260,7 +272,7 @@ function ecrire(ctx: SKRSContext2D, ligne: Ligne, b: Bloc, base: number, taille:
   if (!ligne.length) return;
   const s = chaine(ligne);
   const largeur = mesure(ctx, s, b, taille);
-  const x0 = b.cx - largeur / 2;
+  const x0 = b.aligne === "gauche" ? b.cx : b.aligne === "droite" ? b.cx - largeur : b.cx - largeur / 2;
   ctx.save();
   ctx.font = fonte(b, taille);
   ctx.textBaseline = "alphabetic";
@@ -450,7 +462,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, qualite 
   const blanc = s.image === "blanc";
   const sienne = blanc ? null : await loadImage(join(RACINE, s.image));
   if (sienne && sienne.width !== L) throw new Error(`${s.image} : ${sienne.width} de large, pas ${L} (npm run source)`);
-  const hauteur = sienne ? sienne.height : H;
+  const hauteur = sienne ? sienne.height : (s.hauteur ?? H);
   const c = createCanvas(L, hauteur);
   const ctx = c.getContext("2d");
   ctx.imageSmoothingQuality = "high";
@@ -458,16 +470,27 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, qualite 
   ctx.fillRect(0, 0, L, hauteur);
   if (sienne) ctx.drawImage(sienne, 0, 0);
   // D'abord tout effacer (sur SA slide intacte), puis poser et écrire.
-  const zones = [...(s.effacer ?? []), ...s.blocs.map((b) => b.zone)];
+  // Une zone vide ([0, 0, 0, 0]) : son texte est déjà retiré de sa slide (une légende posée sur une photo, nettoyée par atelier/nettoyer.py).
+  const zones = [...(s.effacer ?? []), ...s.blocs.map((b) => b.zone)].filter((z) => z[2] > 0 && z[3] > 0);
   if (s.degrade) {
-    const patchs = zones.map((z) => degradeAutour(ctx, z));
-    zones.forEach((z, i) => ctx.putImageData(patchs[i], z[0], z[1]));
+    // Une à une : une zone posée sur une autre (sa pub, puis un texte) prend le pourtour déjà effacé.
+    for (const z of zones) ctx.putImageData(degradeAutour(ctx, z), z[0], z[1]);
   } else {
     const couleurs = zones.map((z) => fondAutour(ctx, z));
     zones.forEach((z, i) => {
       ctx.fillStyle = couleurs[i];
       ctx.fillRect(z[0], z[1], z[2], z[3]);
     });
+  }
+  for (const [fx, fy, fl, fh, r] of s.flou ?? []) {
+    if (!sienne) break;
+    ctx.save();
+    ctx.beginPath();
+    ctx.rect(fx, fy, fl, fh);
+    ctx.clip();
+    ctx.filter = `blur(${r}px)`;
+    ctx.drawImage(sienne, 0, 0);
+    ctx.restore();
   }
   for (const p of s.photos ?? []) {
     const img = await loadImage(readFileSync(join(RACINE, p.src)));
@@ -482,9 +505,32 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, qualite 
   }
   for (const b of s.blocs) {
     const p = placer(ctx, s, b, langue, post.id);
+    if (b.surligne) {
+      const [coul, mx, my, r] = b.surligne;
+      const k = p.taille / b.taille;
+      ctx.fillStyle = coul;
+      p.lignes.forEach((l, i) => {
+        const w = mesure(ctx, chaine(l), b, p.taille);
+        const base = p.base0 + i * p.pas;
+        rectArrondi(ctx, (b.aligne === "gauche" ? b.cx : b.aligne === "droite" ? b.cx - w : b.cx - w / 2) - mx * k, base - ASC * p.taille - my * k, w + 2 * mx * k, (ASC + DESC) * p.taille + 2 * my * k, r * k);
+        ctx.fill();
+      });
+    }
     p.lignes.forEach((l, i) => ecrire(ctx, l, b, p.base0 + i * p.pas, p.taille));
   }
   if (s.carteNoire) await carteNoire(ctx, s.carteNoire, langue);
   if (s.calyra) await carteCalyra(ctx, s.calyra, langue);
+  if (s.toile) {
+    const [tl, th] = s.toile;
+    const t = createCanvas(tl, th);
+    const tx = t.getContext("2d");
+    tx.imageSmoothingQuality = "high";
+    tx.fillStyle = "#000000";
+    tx.fillRect(0, 0, tl, th);
+    const k = Math.min(1, tl / c.width, th / c.height);
+    const l = c.width * k, h = c.height * k;
+    tx.drawImage(c, (tl - l) / 2, (th - h) / 2, l, h);
+    return retirerMetadonnees(t.toBuffer("image/jpeg", qualite));
+  }
   return retirerMetadonnees(c.toBuffer("image/jpeg", qualite));
 }

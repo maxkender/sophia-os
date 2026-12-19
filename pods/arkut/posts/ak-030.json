@@ -1,0 +1,275 @@
+{
+  "id": "ak-030",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@arkutstudios/photo/7707815739717192974",
+    "vues": 69300,
+    "publie_le": "2026-11-14",
+    "accroche": "your dreams don't live at home"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@arkutstudios/photo/7707815739717192974",
+  "titre": {
+    "en": "your dreams don’t live at home",
+    "sr": "tvoji snovi ne žive kod kuće",
+    "hu": "az álmaid nem otthon laknak",
+    "it": "i tuoi sogni non vivono a casa",
+    "pt-BR": "seus sonhos não moram em casa",
+    "ro": "visurile tale nu locuiesc acasă",
+    "el": "τα όνειρά σου δεν μένουν στο σπίτι"
+  },
+  "legendes": {
+    "en": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "sr": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "hu": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "it": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "pt-BR": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "ro": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "el": "#niche #targetaudience #ferrari #nyc #moodboard"
+  },
+  "musique": {
+    "titre": "Life Is Real",
+    "url": "https://www.tiktok.com/music/life-is-real-7656611707432306689"
+  },
+  "images": {
+    "images/source/7707815739717192974/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7707815739717192974",
+      "slide": 1
+    },
+    "images/source/7707815739717192974/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7707815739717192974",
+      "slide": 2
+    },
+    "images/source/7707815739717192974/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7707815739717192974",
+      "slide": 3
+    },
+    "images/source/7707815739717192974/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7707815739717192974",
+      "slide": 4
+    },
+    "images/source/7707815739717192974/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7707815739717192974",
+      "slide": 6
+    },
+    "images/source/7707815739717192974/7.jpg": {
+      "source": "sa slide 7",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7707815739717192974",
+      "slide": 7
+    },
+    "images/source/7707815739717192974/8.jpg": {
+      "source": "sa slide 8",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7707815739717192974",
+      "slide": 8
+    },
+    "images/tableaux/kensett-hudson-river.jpg": {
+      "source": "Hudson River Scene, John Frederick Kensett (1857), The Met, domaine public",
+      "met": "https://www.metmuseum.org/art/collection/search/11310"
+    }
+  },
+  "notes": "Remake de son post à 69 k vues (14/11). Sa carte (slide 1, lettres rouges au pinceau sur un halo cyan) : ses lettres retirées sans IA (npm run fond, masque par la teinte) et réécrites en Mynerve capitales rouges épaissies. Sa slide 5 (« YOUR DREAMS DON'T LIVE AT HOME » dessiné sur New York) ne se traduit pas : elle est sautée. Sa slide 4 (une fenêtre sur Paris) devient la slide Artura : « Hudson River Scene » de Kensett (le Met, domaine public) avec « Dreaming beyond the window: one painting a day on Artura. ». L'enseigne Rolex et BNP Paribas (slide 8) floutées. 7 slides au lieu de 8.",
+  "slides": [
+    {
+      "image": "images/source/7707815739717192974/1.jpg",
+      "effacer": {
+        "zone": [
+          0,
+          557,
+          1080,
+          806
+        ],
+        "rouge": true,
+        "saturation": 60,
+        "dilate": 12,
+        "lisser": 18
+      },
+      "texte": {
+        "style": "libre",
+        "police": "Mynerve",
+        "couleur": "#f40707",
+        "alignement": "centre",
+        "taille": 150,
+        "epais": 16,
+        "largeur": 900,
+        "interligne": 0.98,
+        "capitales": true,
+        "textes": {
+          "en": "Live your\nlife to the\nfullest",
+          "sr": "Živi svoj\nživot punim\nplućima",
+          "hu": "Éld az\néleted\nteljesen",
+          "it": "Vivi la tua\nvita al\nmassimo",
+          "pt-BR": "Viva sua\nvida ao\nmáximo",
+          "ro": "Trăiește-ți\nviața din\nplin",
+          "el": "Ζήσε τη\nζωή σου\nστο έπακρο"
+        }
+      },
+      "fond": "images/fond/7707815739717192974/1.jpg"
+    },
+    {
+      "image": "images/source/7707815739717192974/2.jpg"
+    },
+    {
+      "image": "images/source/7707815739717192974/3.jpg"
+    },
+    {
+      "image": "images/source/7707815739717192974/4.jpg",
+      "artura": true,
+      "tableau": {
+        "src": "images/tableaux/kensett-hudson-river.jpg",
+        "cadre": [
+          0.5,
+          0.5,
+          0.9
+        ]
+      },
+      "texte": {
+        "style": "sous-titre",
+        "textes": {
+          "en": "Dreaming beyond the window: one painting a day on Artura.",
+          "sr": "Sanjam dalje od prozora: jedna slika dnevno na Arturi.",
+          "hu": "Az ablakon túl álmodom: napi egy festmény az Arturán.",
+          "it": "Sognare oltre la finestra: un quadro al giorno su Artura.",
+          "pt-BR": "Sonhando além da janela: uma pintura por dia no Artura.",
+          "ro": "Visez dincolo de fereastră: un tablou pe zi pe Artura.",
+          "el": "Ονειρεύομαι πέρα από το παράθυρο: ένας πίνακας την ημέρα στο Artura."
+        }
+      }
+    },
+    {
+      "image": "images/source/7707815739717192974/6.jpg"
+    },
+    {
+      "image": "images/source/7707815739717192974/7.jpg"
+    },
+    {
+      "image": "images/source/7707815739717192974/8.jpg",
+      "flous": [
+        [
+          230,
+          1135,
+          150,
+          42
+        ],
+        [
+          230,
+          1135,
+          150,
+          42
+        ],
+        [
+          230,
+          1135,
+          150,
+          42
+        ],
+        [
+          405,
+          1132,
+          250,
+          52
+        ],
+        [
+          405,
+          1132,
+          250,
+          52
+        ],
+        [
+          405,
+          1132,
+          250,
+          52
+        ],
+        [
+          675,
+          1138,
+          100,
+          42
+        ],
+        [
+          675,
+          1138,
+          100,
+          42
+        ],
+        [
+          675,
+          1138,
+          100,
+          42
+        ],
+        [
+          215,
+          1162,
+          210,
+          18
+        ],
+        [
+          215,
+          1162,
+          210,
+          18
+        ],
+        [
+          230,
+          1117,
+          110,
+          14
+        ],
+        [
+          230,
+          1117,
+          110,
+          14
+        ],
+        [
+          735,
+          1117,
+          110,
+          14
+        ],
+        [
+          735,
+          1117,
+          110,
+          14
+        ],
+        [
+          780,
+          1150,
+          60,
+          40
+        ],
+        [
+          780,
+          1150,
+          60,
+          40
+        ],
+        [
+          385,
+          1128,
+          300,
+          58
+        ],
+        [
+          385,
+          1128,
+          300,
+          58
+        ],
+        [
+          385,
+          1128,
+          300,
+          58
+        ]
+      ]
+    }
+  ]
+}

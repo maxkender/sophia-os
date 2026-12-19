@@ -1,0 +1,699 @@
+{
+ "id": "aw-008",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@awoogaworld/photo/7472107539912477974",
+  "vues": 10700000,
+  "publie_le": "2025-02-16",
+  "accroche": "find your face shape with the filter"
+ },
+ "titre": {
+  "en": "Find your face shape with the filter",
+  "tr": "Filtreyle yüz şeklini bul",
+  "hu": "Találd meg az arcformád a filterrel",
+  "pt-BR": "Descubra seu formato de rosto com o filtro",
+  "sr": "Pronađi oblik lica pomoću filtera",
+  "it": "Scopri la forma del tuo viso col filtro",
+  "pl": "Poznaj kształt twarzy z filtrem"
+ },
+ "legendes": {
+  "en": "Find your face shape with the filter #glowup #menshair #hairstyle #faceshape #faceshapehairstyle #glowuptips",
+  "tr": "Filtreyle yüz şeklini bul #glowup #menshair #hairstyle #faceshape #faceshapehairstyle #glowuptips",
+  "hu": "Találd meg az arcformád a filterrel #glowup #menshair #hairstyle #faceshape #faceshapehairstyle #glowuptips",
+  "pt-BR": "Descubra seu formato de rosto com o filtro #glowup #menshair #hairstyle #faceshape #faceshapehairstyle #glowuptips",
+  "sr": "Pronađi oblik lica pomoću filtera #glowup #menshair #hairstyle #faceshape #faceshapehairstyle #glowuptips",
+  "it": "Scopri la forma del tuo viso col filtro #glowup #menshair #hairstyle #faceshape #faceshapehairstyle #glowuptips",
+  "pl": "Poznaj kształt twarzy z filtrem #glowup #menshair #hairstyle #faceshape #faceshapehairstyle #glowuptips"
+ },
+ "musique": {
+  "titre": "son original",
+  "url": "https://www.tiktok.com/music/original-sound-7430879607877929729"
+ },
+ "notes": "Remake du 18/12 (chantier du 17/12). « find your face shape with the filter » (10,7 M) : ses collages de coupes par forme de visage, ses légendes TikTok blanches cerclées de noir retirées par retouche OpenCV (atelier/nettoyer.py) et réécrites en TikTok Sans ; les étiquettes de forme de ses vignettes réécrites sur leur fond ; sa carte de filtre MyFaceShape gardée, sa légende orange réécrite. Sa slide 6 entière, sa pub Based Bodyworks (une marque, « on amazon »), devient la slide Calyra entière : une vraie photo de repas de la banque, sa légende TikTok en 1re personne, la vraie carte de l’appli. « Surfer Curtains » reste en anglais (on le cherche ainsi). cta B (photo de l’assiette).",
+ "images": {
+  "images/source/7472107539912477974/1-net.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7472107539912477974",
+   "slide": 1
+  },
+  "images/source/7472107539912477974/2-net.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7472107539912477974",
+   "slide": 2
+  },
+  "images/source/7472107539912477974/3-net.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7472107539912477974",
+   "slide": 3
+  },
+  "images/source/7472107539912477974/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7472107539912477974",
+   "slide": 4
+  },
+  "images/source/7472107539912477974/5-net.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7472107539912477974",
+   "slide": 5
+  },
+  "images/source/7472107539912477974/7-net.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7472107539912477974",
+   "slide": 7
+  },
+  "images/source/7472107539912477974/8-net.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7472107539912477974",
+   "slide": 8
+  },
+  "images/banque/steak-oeuf-avocat-planche.jpg": {
+   "source": "banque",
+   "banque": "2c30253f-dd40-4afc-bf67-df6e191ed61e"
+  }
+ },
+ "slides": [
+  {
+   "blocs": [
+    {
+     "id": "a",
+     "taille": 81.9,
+     "pas": 102,
+     "couleur": "#FFFFFF",
+     "cx": 540,
+     "largeur": 980,
+     "base": 655,
+     "ancre": "haut",
+     "min": 560,
+     "max": 800,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    },
+    {
+     "id": "b",
+     "taille": 100.9,
+     "pas": 80,
+     "couleur": "#FFFFFF",
+     "cx": 540,
+     "largeur": 900,
+     "base": 1300,
+     "ancre": "bas",
+     "min": 1200,
+     "max": 1330,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    }
+   ],
+   "image": "images/source/7472107539912477974/1-net.jpg",
+   "en": {
+    "a": "Best hairstyles for\ndifferent face shapes",
+    "b": ">>>>>>"
+   },
+   "tr": {
+    "a": "Farklı yüz şekilleri için\nen iyi saç modelleri",
+    "b": ">>>>>>"
+   },
+   "hu": {
+    "a": "A legjobb frizurák\nkülönböző arcformákhoz",
+    "b": ">>>>>>"
+   },
+   "pt-BR": {
+    "a": "Melhores cortes para\ncada formato de rosto",
+    "b": ">>>>>>"
+   },
+   "sr": {
+    "a": "Najbolje frizure za\nrazličite oblike lica",
+    "b": ">>>>>>"
+   },
+   "it": {
+    "a": "I tagli migliori per\nogni forma del viso",
+    "b": ">>>>>>"
+   },
+   "pl": {
+    "a": "Najlepsze fryzury do\nróżnych kształtów twarzy",
+    "b": ">>>>>>"
+   }
+  },
+  {
+   "blocs": [
+    {
+     "id": "c",
+     "taille": 62.9,
+     "pas": 80,
+     "couleur": "#FFFFFF",
+     "cx": 540,
+     "largeur": 1000,
+     "base": 560,
+     "ancre": "bas",
+     "min": 480,
+     "max": 578,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    },
+    {
+     "id": "f",
+     "taille": 24,
+     "pas": 28,
+     "couleur": "#222222",
+     "cx": 540,
+     "largeur": 190,
+     "base": 830,
+     "ancre": "bas",
+     "min": 806,
+     "max": 840,
+     "zone": [
+      440,
+      806,
+      200,
+      32
+     ],
+     "police": "tiktok"
+    }
+   ],
+   "image": "images/source/7472107539912477974/2-net.jpg",
+   "en": {
+    "c": "90s Mod cut",
+    "f": "Round"
+   },
+   "tr": {
+    "c": "90’lar mod kesimi",
+    "f": "Yuvarlak"
+   },
+   "hu": {
+    "c": "90-es mod frizura",
+    "f": "Kerek"
+   },
+   "pt-BR": {
+    "c": "Corte mod anos 90",
+    "f": "Redondo"
+   },
+   "sr": {
+    "c": "Mod frizura iz 90-ih",
+    "f": "Okruglo"
+   },
+   "it": {
+    "c": "Taglio mod anni ’90",
+    "f": "Rotondo"
+   },
+   "pl": {
+    "c": "Fryzura mod z lat 90.",
+    "f": "Okrągła"
+   }
+  },
+  {
+   "blocs": [
+    {
+     "id": "c",
+     "taille": 62.9,
+     "pas": 80,
+     "couleur": "#FFFFFF",
+     "cx": 540,
+     "largeur": 1000,
+     "base": 560,
+     "ancre": "bas",
+     "min": 480,
+     "max": 578,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    },
+    {
+     "id": "f",
+     "taille": 24,
+     "pas": 28,
+     "couleur": "#222222",
+     "cx": 540,
+     "largeur": 190,
+     "base": 823,
+     "ancre": "bas",
+     "min": 797,
+     "max": 833,
+     "zone": [
+      440,
+      797,
+      200,
+      34
+     ],
+     "police": "tiktok"
+    }
+   ],
+   "image": "images/source/7472107539912477974/3-net.jpg",
+   "en": {
+    "c": "Buzz cut",
+    "f": "Rectangular"
+   },
+   "tr": {
+    "c": "Asker tıraşı",
+    "f": "Dikdörtgen"
+   },
+   "hu": {
+    "c": "Gépi nyírás",
+    "f": "Téglalap"
+   },
+   "pt-BR": {
+    "c": "Cabelo raspado",
+    "f": "Retangular"
+   },
+   "sr": {
+    "c": "Vojnička frizura",
+    "f": "Pravougaono"
+   },
+   "it": {
+    "c": "Taglio militare",
+    "f": "Rettangolare"
+   },
+   "pl": {
+    "c": "Fryzura na jeża",
+    "f": "Prostokątna"
+   }
+  },
+  {
+   "blocs": [
+    {
+     "id": "a",
+     "taille": 91.5,
+     "pas": 108,
+     "couleur": "#FFFFFF",
+     "cx": 550,
+     "largeur": 860,
+     "base": 965,
+     "ancre": "haut",
+     "min": 890,
+     "max": 1250,
+     "zone": [
+      90,
+      884,
+      925,
+      368
+     ],
+     "police": "tiktok",
+     "surligne": [
+      "#FD933F",
+      22,
+      12,
+      14
+     ]
+    }
+   ],
+   "image": "images/source/7472107539912477974/4.jpg",
+   "en": {
+    "a": "Find out your face\nshape with the\n‘myfaceshape’ filter"
+   },
+   "tr": {
+    "a": "Yüz şeklini\n‘myfaceshape’\nfiltresiyle öğren"
+   },
+   "hu": {
+    "a": "Tudd meg az arcformád\na ‘myfaceshape’\nfilterrel"
+   },
+   "pt-BR": {
+    "a": "Descubra seu formato\nde rosto com o filtro\n‘myfaceshape’"
+   },
+   "sr": {
+    "a": "Saznaj oblik lica\npomoću filtera\n‘myfaceshape’"
+   },
+   "it": {
+    "a": "Scopri la forma\ndel tuo viso col\nfiltro ‘myfaceshape’"
+   },
+   "pl": {
+    "a": "Poznaj kształt twarzy\nz filtrem\n‘myfaceshape’"
+   }
+  },
+  {
+   "blocs": [
+    {
+     "id": "c",
+     "taille": 62.9,
+     "pas": 80,
+     "couleur": "#FFFFFF",
+     "cx": 540,
+     "largeur": 1000,
+     "base": 560,
+     "ancre": "bas",
+     "min": 480,
+     "max": 578,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    },
+    {
+     "id": "f",
+     "taille": 24,
+     "pas": 28,
+     "couleur": "#222222",
+     "cx": 540,
+     "largeur": 190,
+     "base": 820,
+     "ancre": "bas",
+     "min": 795,
+     "max": 830,
+     "zone": [
+      440,
+      795,
+      200,
+      33
+     ],
+     "police": "tiktok"
+    }
+   ],
+   "image": "images/source/7472107539912477974/5-net.jpg",
+   "en": {
+    "c": "Middle Part",
+    "f": "Diamond"
+   },
+   "tr": {
+    "c": "Ortadan ayrık",
+    "f": "Elmas"
+   },
+   "hu": {
+    "c": "Középválasz",
+    "f": "Gyémánt"
+   },
+   "pt-BR": {
+    "c": "Risca no meio",
+    "f": "Diamante"
+   },
+   "sr": {
+    "c": "Razdeljak na sredini",
+    "f": "Dijamant"
+   },
+   "it": {
+    "c": "Riga in mezzo",
+    "f": "Diamante"
+   },
+   "pl": {
+    "c": "Przedziałek na środku",
+    "f": "Diament"
+   }
+  },
+  {
+   "fond": "#000000",
+   "app": true,
+   "photos": [
+    {
+     "src": "images/banque/steak-oeuf-avocat-planche.jpg",
+     "cadre": [
+      0,
+      0,
+      1080,
+      1440
+     ],
+     "recadrage": [
+      0,
+      196,
+      756,
+      1008
+     ]
+    }
+   ],
+   "blocs": [
+    {
+     "id": "a",
+     "taille": 54,
+     "pas": 72,
+     "couleur": "#FFFFFF",
+     "cx": 540,
+     "largeur": 1000,
+     "base": 150,
+     "ancre": "haut",
+     "min": 90,
+     "max": 420,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    }
+   ],
+   "calyra": {
+    "x": 240,
+    "y": 985,
+    "largeur": 600,
+    "colonne": "proteines",
+    "carte": {
+     "tr": {
+      "calories": "Kalori",
+      "proteines": "Protein",
+      "lipides": "Yağ",
+      "glucides": "Karbonhidrat"
+     },
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pl": {
+      "calories": "Kalorie",
+      "proteines": "Białko",
+      "lipides": "Tłuszcze",
+      "glucides": "Węglowodany"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     }
+    }
+   },
+   "image": "blanc",
+   "en": {
+    "a": "I eat enough protein:\nI snap my plate with the Calyra app"
+   },
+   "tr": {
+    "a": "yeterince protein yiyorum:\ntabağımın fotoğrafını\nCalyra uygulamasıyla çekiyorum"
+   },
+   "hu": {
+    "a": "elég fehérjét eszem:\na tányérom lefotózom\na Calyra alkalmazással"
+   },
+   "pt-BR": {
+    "a": "como proteína suficiente:\nfotografo o prato com o app Calyra"
+   },
+   "sr": {
+    "a": "jedem dovoljno proteina:\nslikam tanjir u aplikaciji Calyra"
+   },
+   "it": {
+    "a": "mangio abbastanza proteine:\nfotografo il piatto con l’app Calyra"
+   },
+   "pl": {
+    "a": "jem dość białka:\nrobię zdjęcie talerza\nw aplikacji Calyra"
+   }
+  },
+  {
+   "blocs": [
+    {
+     "id": "c",
+     "taille": 62.9,
+     "pas": 80,
+     "couleur": "#FFFFFF",
+     "cx": 540,
+     "largeur": 1000,
+     "base": 560,
+     "ancre": "bas",
+     "min": 480,
+     "max": 578,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    },
+    {
+     "id": "f",
+     "taille": 24,
+     "pas": 28,
+     "couleur": "#222222",
+     "cx": 540,
+     "largeur": 190,
+     "base": 820,
+     "ancre": "bas",
+     "min": 795,
+     "max": 830,
+     "zone": [
+      440,
+      795,
+      200,
+      33
+     ],
+     "police": "tiktok"
+    }
+   ],
+   "image": "images/source/7472107539912477974/7-net.jpg",
+   "en": {
+    "c": "Messy Fringe",
+    "f": "Oval"
+   },
+   "tr": {
+    "c": "Dağınık kakül",
+    "f": "Oval"
+   },
+   "hu": {
+    "c": "Kócos frufru",
+    "f": "Ovális"
+   },
+   "pt-BR": {
+    "c": "Franja bagunçada",
+    "f": "Oval"
+   },
+   "sr": {
+    "c": "Raščupane šiške",
+    "f": "Ovalno"
+   },
+   "it": {
+    "c": "Frangia spettinata",
+    "f": "Ovale"
+   },
+   "pl": {
+    "c": "Rozczochrana grzywka",
+    "f": "Owalna"
+   }
+  },
+  {
+   "blocs": [
+    {
+     "id": "c",
+     "taille": 62.9,
+     "pas": 80,
+     "couleur": "#FFFFFF",
+     "cx": 540,
+     "largeur": 1000,
+     "base": 560,
+     "ancre": "bas",
+     "min": 480,
+     "max": 578,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    },
+    {
+     "id": "f",
+     "taille": 24,
+     "pas": 28,
+     "couleur": "#222222",
+     "cx": 540,
+     "largeur": 190,
+     "base": 820,
+     "ancre": "bas",
+     "min": 795,
+     "max": 830,
+     "zone": [
+      440,
+      795,
+      200,
+      33
+     ],
+     "police": "tiktok"
+    }
+   ],
+   "image": "images/source/7472107539912477974/8-net.jpg",
+   "en": {
+    "c": "Surfer Curtains",
+    "f": "Triangle"
+   },
+   "tr": {
+    "c": "Surfer Curtains",
+    "f": "Üçgen"
+   },
+   "hu": {
+    "c": "Surfer Curtains",
+    "f": "Háromszög"
+   },
+   "pt-BR": {
+    "c": "Surfer Curtains",
+    "f": "Triangular"
+   },
+   "sr": {
+    "c": "Surfer Curtains",
+    "f": "Trougao"
+   },
+   "it": {
+    "c": "Surfer Curtains",
+    "f": "Triangolare"
+   },
+   "pl": {
+    "c": "Surfer Curtains",
+    "f": "Trójkątna"
+   }
+  }
+ ]
+}

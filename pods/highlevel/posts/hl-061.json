@@ -40,7 +40,8 @@
     "fr": "Le gentil contre le bad boy.",
     "fi": "Kiltti kaveri vs. pahis poika.",
     "bg": "Добрият тип срещу лошото момче.",
-    "sv": "Snäll kille vs. bad boy."
+    "sv": "Snäll kille vs. bad boy.",
+    "ro": "Băiatul cumsecade versus băiatul rău."
   },
   "legendes": {
     "en": "#datingadvice #lifelessons #tipsformen #niceguy #badboy ",
@@ -61,7 +62,8 @@
     "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
     "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
     "bg": "#срещи #съветизамъже #връзки ",
-    "sv": "#dejtingtips #tipsförkillar #relationer "
+    "sv": "#dejtingtips #tipsförkillar #relationer ",
+    "ro": "#sfaturipentrubarbati #relatii #intalniri "
   },
   "slides": [
     {
@@ -122,6 +124,9 @@
       },
       "sv": {
         "titre": "SNÄLL KILLE\nVS.\nBAD BOY."
+      },
+      "ro": {
+        "titre": "BĂIATUL CUMSECADE\nVERSUS\nBĂIATUL RĂU."
       }
     },
     {
@@ -257,6 +262,13 @@
         "paragraphes": [
           "**Snäll kille:**\n”Hej, jag tycker att du är\nverkligen vacker.”",
           "**Bad boy:**\n”Du har ett härligt skratt.\nVad är historien bakom?”"
+        ]
+      },
+      "ro": {
+        "titre": "Primele cuvinte.",
+        "paragraphes": [
+          "**Băiatul cumsecade:**\n„Salut, cred că ești\ncu adevărat frumoasă.”",
+          "**Băiatul rău:**\n„Ai un râs superb.\nCare e povestea lui?”"
         ]
       }
     },
@@ -394,6 +406,13 @@
           "**Snäll kille:**\n”Vill du kanske träffa\nmig senare?”",
           "**Bad boy:**\n”Lördag, klockan 20.\nJag känner till ett ställe.”"
         ]
+      },
+      "ro": {
+        "titre": "O inviți la o întâlnire.",
+        "paragraphes": [
+          "**Băiatul cumsecade:**\n„Ai vrea să ne vedem\nmai târziu, poate?”",
+          "**Băiatul rău:**\n„Sâmbătă, ora 8.\nCunosc un loc.”"
+        ]
       }
     },
     {
@@ -530,6 +549,13 @@
           "**Snäll kille:**\n”Kan jag få ditt\nnummer, gumman?”",
           "**Bad boy:**\n”Skriv in ditt nummer.\nJag hör av mig om lördag.”"
         ]
+      },
+      "ro": {
+        "titre": "Numărul ei.",
+        "paragraphes": [
+          "**Băiatul cumsecade:**\n„Pot să primesc numărul\ntău, dragă?”",
+          "**Băiatul rău:**\n„Scrie-ți numărul.\nÎți scriu despre sâmbătă.”"
+        ]
       }
     },
     {
@@ -665,6 +691,13 @@
         "paragraphes": [
           "**Snäll kille:**\n”Pratar du\nmed andra killar?”",
           "**Bad boy:**\n”Jag tävlar inte.\nJag dyker bara upp.”"
+        ]
+      },
+      "ro": {
+        "titre": "Alți băieți.",
+        "paragraphes": [
+          "**Băiatul cumsecade:**\n„Vorbești\ncu alți băieți?”",
+          "**Băiatul rău:**\n„Nu concurez.\nDoar apar.”"
         ]
       }
     },
@@ -860,6 +893,16 @@
         "apres": [
           "Jag lär mig en målning om dagen i Artura, så jag har alltid en berättelse redo."
         ]
+      },
+      "ro": {
+        "titre": "Vorbind despre artă.",
+        "avant": [
+          "**Băiatul cumsecade:** „Îți place arta?”",
+          "**Băiatul rău:** „Courbet a pictat un prieten,\nun muzician. Vrei povestea?”"
+        ],
+        "apres": [
+          "Învăț un tablou pe zi pe Artura, așa că am mereu o poveste pregătită."
+        ]
       }
     },
     {
@@ -995,6 +1038,13 @@
         "paragraphes": [
           "**Snäll kille:**\n”Varför tar du så\nlång tid på dig att svara?”",
           "**Bad boy:**\n”Ingen brådska.\nSkriv när du har tid.”"
+        ]
+      },
+      "ro": {
+        "titre": "Răspunsuri lente.",
+        "paragraphes": [
+          "**Băiatul cumsecade:**\n„De ce îți ia atât de mult\nsă răspunzi?”",
+          "**Băiatul rău:**\n„Fără grabă.\nScrie-mi când ești liberă.”"
         ]
       }
     },
@@ -1132,6 +1182,13 @@
           "**Snäll kille:**\n”Jag är ledig\nnär du vill.”",
           "**Bad boy:**\n”Jag är ledig fredag efter sju.”"
         ]
+      },
+      "ro": {
+        "titre": "Programul lui.",
+        "paragraphes": [
+          "**Băiatul cumsecade:**\n„Sunt disponibil\noricând ești tu.”",
+          "**Băiatul rău:**\n„Sunt liber vineri după 7.”"
+        ]
       }
     },
     {
@@ -1267,6 +1324,13 @@
         "paragraphes": [
           "**Snäll kille:**\n”Vad gör du?\nVar är du?\nMed vem?”",
           "**Bad boy:**\n”Ha kul i kväll.\nBerätta imorgon.”"
+        ]
+      },
+      "ro": {
+        "titre": "Seara ei în oraș.",
+        "paragraphes": [
+          "**Băiatul cumsecade:**\n„Ce faci?\nUnde ești?\nCu cine ești?”",
+          "**Băiatul rău:**\n„Distrează-te diseară.\nPovestește-mi mâine.”"
         ]
       }
     },
@@ -1404,6 +1468,13 @@
           "Bad boyn hon gillar är inte dum.\nHan är bara inte behövande.",
           "**En snäll kille ber om lov.**\n**En självsäker man gör en plan.**"
         ]
+      },
+      "ro": {
+        "titre": "Regula din spatele tuturor",
+        "paragraphes": [
+          "Băiatul rău care îi place nu e rău.\nPur și simplu nu e dependent.",
+          "**Băiatul cumsecade cere permisiunea.**\n**Un om încrezător face un plan.**"
+        ]
       }
     },
     {
@@ -1501,6 +1572,11 @@
         "gras": "Följ mig",
         "milieu": " så att du inte missar",
         "suite": "vad som kommer härnäst."
+      },
+      "ro": {
+        "gras": "Urmărește-mă",
+        "milieu": " ca să nu ratezi",
+        "suite": "ce urmează."
       }
     }
   ]

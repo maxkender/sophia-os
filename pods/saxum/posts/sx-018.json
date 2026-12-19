@@ -1,0 +1,708 @@
+{
+  "id": "sx-018",
+  "format": "original",
+  "source": {
+    "url": "https://www.tiktok.com/@sharp_skincare/photo/7588155577512086798",
+    "vues": 302400,
+    "publie_le": "2025-12-26",
+    "accroche": "it's easy to loose face fat"
+  },
+  "remake_de": "https://www.tiktok.com/@sharp_skincare/photo/7588155577512086798",
+  "titre": "losing face fat is easier than you think 🧊 #glowuptips #menskincaretips #skinhealth #selfcare #faceFat",
+  "musique": {
+    "titre": "son original",
+    "url": "https://www.tiktok.com/music/son-original-7499349212452047638"
+  },
+  "type_bleo": "full_test",
+  "notes": "MODE TEXTE. 3e remake de @sharp_skincare, son 3e post le plus vu, « it's easy to loose face fat » (302 k vues, 26/12/2025), avec son gabarit (atelier/gabarits). Ses 7 étapes sont gardées, avec leurs puces en anglais. Ses images sont surtout des infographies couvertes de texte, et ses photos du bas sont sous ses puces. On garde donc ses photos propres : la couverture, le lit pour « Sleep », la piste et le vélo pour « Cardio », l'illustration du chin tuck, le rouleau de glace. Pour les étapes sans photo propre, on prend nos grilles déjà propres : ses assiettes du matin pour « Calorie Deficit », sa gourde (sx-013) pour « Hydration », son profil de cou (sx-017) pour « Posture & Neck ». La slide de l'appli est en 5e.",
+  "images": {
+    "images/source/7588155577512086798/1.jpg": {
+      "source": "sharp_skincare",
+      "url": "https://www.tiktok.com/@sharp_skincare/photo/7588155577512086798",
+      "slide": 1
+    },
+    "images/source/7691742207736368416/5.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7691742207736368416",
+      "slide": 5
+    },
+    "images/source/7704759396911287585/2.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7704759396911287585",
+      "slide": 2
+    },
+    "images/source/7588155577512086798/4.jpg": {
+      "source": "sharp_skincare",
+      "url": "https://www.tiktok.com/@sharp_skincare/photo/7588155577512086798",
+      "slide": 4
+    },
+    "images/source/7588155577512086798/5.jpg": {
+      "source": "sharp_skincare",
+      "url": "https://www.tiktok.com/@sharp_skincare/photo/7588155577512086798",
+      "slide": 5
+    },
+    "images/source/7588155577512086798/6.jpg": {
+      "source": "sharp_skincare",
+      "url": "https://www.tiktok.com/@sharp_skincare/photo/7588155577512086798",
+      "slide": 6
+    },
+    "images/source/7588155577512086798/7.jpg": {
+      "source": "sharp_skincare",
+      "url": "https://www.tiktok.com/@sharp_skincare/photo/7588155577512086798",
+      "slide": 7
+    },
+    "images/source/7585679417750457614/2.jpg": {
+      "source": "sharp_skincare",
+      "url": "https://www.tiktok.com/@sharp_skincare/photo/7585679417750457614",
+      "slide": 2
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7588155577512086798/1.jpg",
+      "zones": [
+        {
+          "id": "tl-haut",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            35.61,
+            0
+          ],
+          "echelle": 0.8681
+        },
+        {
+          "id": "tr-haut",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            575.61,
+            0
+          ],
+          "echelle": 0.8681
+        },
+        {
+          "id": "bl-bas",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            45.74,
+            842
+          ],
+          "echelle": 0.8306
+        },
+        {
+          "id": "br-bas",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            585.74,
+            842
+          ],
+          "echelle": 0.8306
+        },
+        {
+          "id": "bl-propre",
+          "type": "image",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "src": "images/source/7588155577512086798/cellule-nuit.jpg"
+        }
+      ],
+      "texte": "it's easy to lose\nface fat",
+      "reference": "images/source/7588155577512086798/1.jpg",
+      "banque": {
+        "legende": "four photo grid of young men with sharp jawlines: drinking water from a bottle, slicked-back hair, a mirror selfie, a shirtless torso",
+        "media_id": "282352b0-4a89-4117-9622-1dab0670d593"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-018/1.jpg"
+    },
+    {
+      "image": "images/source/7691742207736368416/5.jpg",
+      "zones": [
+        {
+          "id": "tl-zoom",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            599.4,
+            799.2
+          ],
+          "echelle": 0.78
+        },
+        {
+          "id": "tr-zoom",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            59.4,
+            799.2
+          ],
+          "echelle": 0.78
+        },
+        {
+          "id": "br",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            0
+          ],
+          "depuis": "rendu"
+        },
+        {
+          "id": "bl",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            0
+          ],
+          "depuis": "rendu"
+        }
+      ],
+      "texte": "Calorie Deficit\n• You can't spot-reduce fat, only overall.\n• Stay 300-500 kcal below maintenance.\n• Focus on clean food, high protein, fewer sugars.\n• As body fat drops, facial fat goes first.\n• Consistency > extremes.",
+      "reference": "images/source/7691742207736368416/5.jpg",
+      "banque": {
+        "legende": "four photo grid: close-ups of healthy breakfast plates with avocado toast, scrambled eggs, spinach and berries",
+        "media_id": "4e75176f-276f-4a72-bdf6-a059525449d5"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-018/2.jpg"
+    },
+    {
+      "image": "images/source/7704759396911287585/2.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "Hydration & Sodium\n• Most \"face fat\" is water retention.\n• Drink 2.5-3L of water daily, reduce sodium.\n• Avoid processed foods, add potassium (bananas, spinach).\n• Hydrated skin = tighter, defined look.\n• Your jawline hides under bloat.",
+      "reference": "images/source/7704759396911287585/2.jpg",
+      "banque": {
+        "legende": "four photo grid: a frosted reusable water bottle with time markings on white bed sheets and held in a hand outdoors",
+        "media_id": "b3f11c11-5e03-4b9d-b7dc-d1f8e3283b31"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-018/3.jpg"
+    },
+    {
+      "image": "images/source/7588155577512086798/4.jpg",
+      "zones": [
+        {
+          "id": "tl-zoom",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            615.6,
+            78.3
+          ],
+          "echelle": 0.72
+        },
+        {
+          "id": "tr-haut",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            556.88,
+            0
+          ],
+          "echelle": 0.9375
+        },
+        {
+          "id": "br",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            0
+          ],
+          "depuis": "rendu"
+        },
+        {
+          "id": "bl",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            0
+          ],
+          "depuis": "rendu"
+        }
+      ],
+      "texte": "Sleep & Hormones\n• Sleep 7-9h, that's when cortisol drops.\n• High stress = puffy face, low testosterone.\n• No screens 1h before bed, keep it dark & cool.\n• Balance hormones = less puffiness.\n• Rest is underrated fat loss.",
+      "reference": "images/source/7588155577512086798/4.jpg",
+      "banque": {
+        "legende": "four photo grid: a shirtless man waking up in a white bed by a big window with a city view",
+        "media_id": "0252fc50-aa42-4ec7-be7e-65c6234ef510"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-018/4.jpg"
+    },
+    {
+      "image": "images/source/7691742207736368416/5.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "Eat healthy and track your carbs",
+      "reference": "images/source/7691742207736368416/5.jpg",
+      "app": true,
+      "calyra": {
+        "box": [
+          90,
+          1000,
+          400,
+          650
+        ],
+        "rotation": -3,
+        "carte": {
+          "mois": "February 2026",
+          "jours": [
+            "MON",
+            "TUE",
+            "WED",
+            "THU",
+            "FRI",
+            "SAT",
+            "SUN"
+          ],
+          "calories": "Calories",
+          "proteines": "Protein",
+          "lipides": "Fat",
+          "glucides": "Carbs",
+          "micronutriments": "Micronutrients",
+          "voir_tout": "See all",
+          "calcium": "Calcium"
+        }
+      },
+      "banque": {
+        "legende": "four photo grid of healthy breakfasts: avocado toast with scrambled eggs and cherry tomatoes, eggs with spinach and berries, with a phone showing a calorie and macro tracking screen",
+        "media_id": "677d0b53-1602-4d07-a4f0-c965ee38250b"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-018/5.jpg"
+    },
+    {
+      "image": "images/source/7588155577512086798/5.jpg",
+      "zones": [
+        {
+          "id": "tl-haut",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            16.88,
+            0
+          ],
+          "echelle": 0.9375
+        },
+        {
+          "id": "tr-haut",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            556.88,
+            0
+          ],
+          "echelle": 0.9375
+        },
+        {
+          "id": "br",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            0
+          ],
+          "depuis": "rendu"
+        },
+        {
+          "id": "bl",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            0
+          ],
+          "depuis": "rendu"
+        }
+      ],
+      "texte": "Cardio\n• Cardio defines your shape, it doesn't destroy it.\n• Do 3-4 weekly sessions: incline walk, sprints, or cycling.\n• Best post-workout or on rest days for fat burn.\n• Keep it 20-40 minutes, consistent, not exhausting.\n• It reveals muscle tone and keeps your look sharp.",
+      "reference": "images/source/7588155577512086798/5.jpg",
+      "banque": {
+        "legende": "four photo grid: a shirtless man running on a red track, and a shirtless man riding a bike",
+        "media_id": "7efe9f08-f1bc-4d5f-8f9d-202176d73389"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-018/6.jpg"
+    },
+    {
+      "image": "images/source/7588155577512086798/6.jpg",
+      "zones": [
+        {
+          "id": "tl-haut",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            16.88,
+            0
+          ],
+          "echelle": 0.9375
+        },
+        {
+          "id": "tr-zoom",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            81,
+            85.5
+          ],
+          "echelle": 0.7
+        },
+        {
+          "id": "br",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            0
+          ],
+          "depuis": "rendu"
+        },
+        {
+          "id": "bl",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            0
+          ],
+          "depuis": "rendu"
+        }
+      ],
+      "texte": "Chin Tuck Exercise\n• Bring the chin straight back 1-2 cm (not down).\n• Imagine a string pulling the crown up.\n• Do 3 sets x 10 slow reps daily.\n• Decompresses neck, reduces double-chin.\n• Foundation for a sharp jawline.",
+      "reference": "images/source/7588155577512086798/6.jpg",
+      "banque": {
+        "legende": "four illustrations of a man doing a chin tuck against a wall",
+        "media_id": "99407a60-6f7a-49d5-8ec6-9d1bce9cd59a"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-018/7.jpg"
+    },
+    {
+      "image": "images/source/7588155577512086798/7.jpg",
+      "zones": [
+        {
+          "id": "tl-zoom",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            615.6,
+            78.3
+          ],
+          "echelle": 0.72
+        },
+        {
+          "id": "tr-haut",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            556.88,
+            0
+          ],
+          "echelle": 0.9375
+        },
+        {
+          "id": "tl-propre",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "src": "images/source/7588155577512086798/cellule-rouleau-1.jpg"
+        },
+        {
+          "id": "tr-propre",
+          "type": "image",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "src": "images/source/7588155577512086798/cellule-rouleau-2.jpg"
+        },
+        {
+          "id": "br",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            0
+          ],
+          "depuis": "rendu"
+        },
+        {
+          "id": "bl",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            0
+          ],
+          "depuis": "rendu"
+        }
+      ],
+      "texte": "Facial Circulation\n• Cold water splash or ice roller every morning.\n• Improves lymph flow & tightens skin.\n• Use gua sha 3-4x/week with oil.\n• Better circulation = less swelling.\n• Sharp features come from good blood flow.",
+      "reference": "images/source/7588155577512086798/7.jpg",
+      "banque": {
+        "legende": "four photo grid: a shirtless young man holding up a blue ice roller",
+        "media_id": "d7936277-376f-4f05-ba45-c6e487f0e578"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-018/8.jpg"
+    },
+    {
+      "image": "images/source/7585679417750457614/2.jpg",
+      "zones": [
+        {
+          "id": "tl-bas",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            61.75,
+            890
+          ],
+          "echelle": 0.7639
+        },
+        {
+          "id": "tr-zoom",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            120,
+            960
+          ],
+          "echelle": 0.62
+        },
+        {
+          "id": "br",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            0
+          ],
+          "depuis": "rendu"
+        },
+        {
+          "id": "bl",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            0
+          ],
+          "depuis": "rendu"
+        }
+      ],
+      "texte": "Posture & Neck\n• Keep neck straight, shoulders back.\n• Bad posture makes your chin fold forward.\n• Train upper back, traps, and neck flexors.\n• Better posture = visible jaw angle.\n• It's an instant transformation.",
+      "reference": "images/source/7585679417750457614/2.jpg",
+      "banque": {
+        "legende": "four photo grid: the side profile of a young man with a straight neck and a sharp jawline",
+        "media_id": "433f9d3b-f796-40c9-b6be-c71b5a1ed494"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-018/9.jpg"
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+{
+ "id": "mv-008",
+ "source": {
+  "tid": "7707579281190309150",
+  "vues": 90300,
+  "publie_le": "2026-11-13",
+  "accroche": "everyday phrases to make your vocabulary more expressive"
+ },
+ "titre": {
+  "en": "everyday phrases to make your vocabulary more expressive",
+  "tr": "Kelime dağarcığını daha etkileyici kılacak gündelik ifadeler",
+  "hu": "Hétköznapi kifejezések, hogy a szókincsed kifejezőbb legyen",
+  "pt-BR": "Frases do dia a dia para deixar seu vocabulário mais expressivo",
+  "sr": "Svakodnevni izrazi da tvoj rečnik bude izražajniji",
+  "it": "Frasi quotidiane per rendere il tuo vocabolario più espressivo",
+  "pl": "Codzienne zwroty, by twoje słownictwo było bardziej wyraziste"
+ },
+ "legendes": {
+  "en": "everyday phrases to make your vocabulary more expressive #vocabulary #booktok #writing #learnontiktok #words",
+  "tr": "Kelime dağarcığını daha etkileyici kılacak gündelik ifadeler #vocabulary #booktok #writing #learnontiktok #words",
+  "hu": "Hétköznapi kifejezések, hogy a szókincsed kifejezőbb legyen #vocabulary #booktok #writing #learnontiktok #words",
+  "pt-BR": "Frases do dia a dia para deixar seu vocabulário mais expressivo #vocabulary #booktok #writing #learnontiktok #words",
+  "sr": "Svakodnevni izrazi da tvoj rečnik bude izražajniji #vocabulary #booktok #writing #learnontiktok #words",
+  "it": "Frasi quotidiane per rendere il tuo vocabolario più espressivo #vocabulary #booktok #writing #learnontiktok #words",
+  "pl": "Codzienne zwroty, by twoje słownictwo było bardziej wyraziste #vocabulary #booktok #writing #learnontiktok #words"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7676636625253714702"
+ },
+ "notes": "Remake de son 90 k (« Instead of saying… », sa troisième variante en DM Sans, carte vert pâle « Say it better. », 6 slides ; gabarit « sans » d'atelier/cli-dire.ts). En anglais, ses slides 1 à 5 telles quelles ; ailleurs, ses textes réécrits (DM Sans, Cormorant vert), un mot soutenu DE la langue par carte (au féminin là où la phrase parle d'elle : label genre femme). Sa slide 6 (pub « Discover new words every day. Expand your vocabulary with MyVocab. ») devient LA slide Bovary : son texte exact, 03_word-detail dans son téléphone, sa carte App Store refaite.",
+ "couverture": {
+  "quadrillage": false,
+  "couleurMot": "#000000"
+ },
+ "couleurs": {
+  "carte": "#dceadb",
+  "essai": "#1d4634",
+  "prononciation": "#000000"
+ },
+ "telephone": [
+  77,
+  364,
+  408,
+  881
+ ],
+ "carte": [
+  540,
+  526,
+  385,
+  148
+ ],
+ "ecran": "03_word-detail.jpg",
+ "gabarit": "sans",
+ "pub": {
+  "taille": 54.15,
+  "base": 172,
+  "pas": 64,
+  "couleur": "#302820"
+ },
+ "textes": {
+  "en": {
+   "couverture": "Instead of\nsaying...",
+   "sous": "Say it better.",
+   "mot": "",
+   "titre": "Instead of saying...",
+   "essai": "TRY THIS",
+   "etiquette": "INSTEAD",
+   "pub": "Discover new words every day.\nExpand your vocabulary with Bovary.",
+   "paires": [
+    {
+     "banale": "“I have mixed feelings about it.”",
+     "soutenue": "“I’m ambivalent.”",
+     "prononciation": "",
+     "definition": "Having conflicting feelings about something."
+    },
+    {
+     "banale": "“That explanation seems hard to believe.”",
+     "soutenue": "“That sounds implausible.”",
+     "prononciation": "",
+     "definition": "Unlikely to be true or convincing."
+    },
+    {
+     "banale": "“She notices what everyone else misses.”",
+     "soutenue": "“She’s perceptive.”",
+     "prononciation": "",
+     "definition": "Quick to notice and understand subtle details."
+    },
+    {
+     "banale": "“He changes his mind all the time.”",
+     "soutenue": "“He’s fickle.”",
+     "prononciation": "",
+     "definition": "Often changing opinions, feelings, or loyalties."
+    }
+   ]
+  },
+  "tr": {
+   "couverture": "Bunu söylemek\nyerine...",
+   "sous": "Daha iyi söyle.",
+   "mot": "",
+   "titre": "Bunu söylemek yerine...",
+   "essai": "ŞUNU DENE",
+   "etiquette": "BUNUN YERİNE",
+   "pub": "Her gün yeni kelimeler keşfet.\nKelime hazineni Bovary ile genişlet.",
+   "paires": [
+    {
+     "banale": "“Bu konuda karışık duygular içindeyim.”",
+     "soutenue": "“İkircikli hissediyorum.”",
+     "prononciation": "",
+     "definition": "Bir şey hakkında çelişkili duygular taşımak."
+    },
+    {
+     "banale": "“Bu açıklamaya inanmak zor.”",
+     "soutenue": "“Bu, muhal görünüyor.”",
+     "prononciation": "",
+     "definition": "Doğru ya da inandırıcı olması pek olası değil."
+    },
+    {
+     "banale": "“Herkesin kaçırdığını o fark ediyor.”",
+     "soutenue": "“O, feraset sahibi.”",
+     "prononciation": "",
+     "definition": "İnce ayrıntıları çabucak fark edip anlayan."
+    },
+    {
+     "banale": "“Sürekli fikir değiştiriyor.”",
+     "soutenue": "“Maymun iştahlı biri.”",
+     "prononciation": "",
+     "definition": "Fikirlerini, duygularını ya da bağlılıklarını sık sık değiştiren."
+    }
+   ]
+  },
+  "hu": {
+   "couverture": "Ne azt\nmondd...",
+   "sous": "Mondd szebben.",
+   "mot": "",
+   "titre": "Ne azt mondd...",
+   "essai": "MONDD INKÁBB",
+   "etiquette": "EZ HELYETT",
+   "pub": "Fedezz fel minden nap új szavakat.\nBővítsd a szókincsed a Bovaryvel.",
+   "paires": [
+    {
+     "banale": "„Vegyes érzéseim vannak ezzel kapcsolatban.”",
+     "soutenue": "„Ambivalens vagyok.”",
+     "prononciation": "",
+     "definition": "Ellentmondásos érzései vannak valamivel kapcsolatban."
+    },
+    {
+     "banale": "„Ezt a magyarázatot nehéz elhinni.”",
+     "soutenue": "„Ez valószerűtlenül hangzik.”",
+     "prononciation": "",
+     "definition": "Nem valószínű, hogy igaz vagy meggyőző."
+    },
+    {
+     "banale": "„Észreveszi, amit mindenki más elszalaszt.”",
+     "soutenue": "„Éleslátó.”",
+     "prononciation": "",
+     "definition": "Gyorsan észreveszi és megérti a finom részleteket."
+    },
+    {
+     "banale": "„Folyton meggondolja magát.”",
+     "soutenue": "„Állhatatlan.”",
+     "prononciation": "",
+     "definition": "Gyakran változtatja véleményét, érzéseit vagy hűségét."
+    }
+   ]
+  },
+  "pt-BR": {
+   "couverture": "Em vez\nde dizer...",
+   "sous": "Diga melhor.",
+   "mot": "",
+   "titre": "Em vez de dizer...",
+   "essai": "TENTE ISTO",
+   "etiquette": "EM VEZ DE",
+   "pub": "Descubra palavras novas todo dia.\nAmplie seu vocabulário com o Bovary.",
+   "paires": [
+    {
+     "banale": "“Tenho sentimentos confusos sobre isso.”",
+     "soutenue": "“Estou ambivalente.”",
+     "prononciation": "",
+     "definition": "Ter sentimentos contraditórios sobre algo."
+    },
+    {
+     "banale": "“Essa explicação é difícil de acreditar.”",
+     "soutenue": "“Isso soa inverossímil.”",
+     "prononciation": "",
+     "definition": "Pouco provável de ser verdade ou convincente."
+    },
+    {
+     "banale": "“Ela percebe o que todo mundo deixa passar.”",
+     "soutenue": "“Ela é perspicaz.”",
+     "prononciation": "",
+     "definition": "Rápida em notar e entender detalhes sutis."
+    },
+    {
+     "banale": "“Ele muda de ideia o tempo todo.”",
+     "soutenue": "“Ele é volúvel.”",
+     "prononciation": "",
+     "definition": "Que muda com frequência de opinião, sentimento ou lealdade."
+    }
+   ]
+  },
+  "sr": {
+   "couverture": "Umesto da\nkažeš...",
+   "sous": "Reci to bolje.",
+   "mot": "",
+   "titre": "Umesto da kažeš...",
+   "essai": "PROBAJ OVO",
+   "etiquette": "UMESTO",
+   "pub": "Otkrivaj nove reči svakog dana.\nProširi svoj rečnik uz Bovary.",
+   "paires": [
+    {
+     "banale": "„Imam pomešana osećanja u vezi s tim.“",
+     "soutenue": "„Ambivalentna sam.“",
+     "prononciation": "",
+     "definition": "Ima protivrečna osećanja prema nečemu."
+    },
+    {
+     "banale": "„Teško je poverovati u to objašnjenje.“",
+     "soutenue": "„To zvuči neverodostojno.“",
+     "prononciation": "",
+     "definition": "Malo verovatno da je istinito ili ubedljivo."
+    },
+    {
+     "banale": "„Primećuje ono što drugima promakne.“",
+     "soutenue": "„Ona je pronicljiva.“",
+     "prononciation": "",
+     "definition": "Brzo primećuje i razume suptilne detalje."
+    },
+    {
+     "banale": "„Stalno se predomišlja.“",
+     "soutenue": "„On je prevrtljiv.“",
+     "prononciation": "",
+     "definition": "Često menja mišljenje, osećanja ili odanost."
+    }
+   ]
+  },
+  "it": {
+   "couverture": "Invece\ndi dire...",
+   "sous": "Dillo meglio.",
+   "mot": "",
+   "titre": "Invece di dire...",
+   "essai": "PROVA QUESTO",
+   "etiquette": "INVECE DI",
+   "pub": "Scopri parole nuove ogni giorno.\nAmplia il tuo vocabolario con Bovary.",
+   "paires": [
+    {
+     "banale": "«Ho sentimenti contrastanti al riguardo.»",
+     "soutenue": "«Sono ambivalente.»",
+     "prononciation": "",
+     "definition": "Avere sentimenti contrastanti su qualcosa."
+    },
+    {
+     "banale": "«Quella spiegazione è difficile da credere.»",
+     "soutenue": "«Sembra inverosimile.»",
+     "prononciation": "",
+     "definition": "Difficilmente vero o convincente."
+    },
+    {
+     "banale": "«Nota ciò che a tutti sfugge.»",
+     "soutenue": "«È perspicace.»",
+     "prononciation": "",
+     "definition": "Pronta a cogliere e capire i dettagli sottili."
+    },
+    {
+     "banale": "«Cambia idea di continuo.»",
+     "soutenue": "«È volubile.»",
+     "prononciation": "",
+     "definition": "Cambia spesso opinioni, sentimenti o lealtà."
+    }
+   ]
+  },
+  "pl": {
+   "couverture": "Zamiast\nmówić...",
+   "sous": "Powiedz to lepiej.",
+   "mot": "",
+   "titre": "Zamiast mówić...",
+   "essai": "SPRÓBUJ TEGO",
+   "etiquette": "ZAMIAST",
+   "pub": "Odkrywaj nowe słowa każdego dnia.\nPoszerz swoje słownictwo z Bovary.",
+   "paires": [
+    {
+     "banale": "„Mam co do tego mieszane uczucia.”",
+     "soutenue": "„Jestem ambiwalentna.”",
+     "prononciation": "",
+     "definition": "Mający sprzeczne uczucia wobec czegoś."
+    },
+    {
+     "banale": "„Trudno uwierzyć w to wyjaśnienie.”",
+     "soutenue": "„To brzmi nieprawdopodobnie.”",
+     "prononciation": "",
+     "definition": "Mało prawdopodobne, by było prawdziwe lub przekonujące."
+    },
+    {
+     "banale": "„Zauważa to, co innym umyka.”",
+     "soutenue": "„Jest przenikliwa.”",
+     "prononciation": "",
+     "definition": "Szybko dostrzega i rozumie subtelne szczegóły."
+    },
+    {
+     "banale": "„Ciągle zmienia zdanie.”",
+     "soutenue": "„Jest zmienny.”",
+     "prononciation": "",
+     "definition": "Często zmieniający opinie, uczucia lub lojalność."
+    }
+   ]
+  }
+ }
+}

@@ -18,7 +18,10 @@
   "pt-BR": "descubra seu tipo de corpo: o plano mesomorfo completo",
   "tr": "vücut tipini tanı: eksiksiz mezomorf planı",
   "el": "βρες τον σωματότυπό σου: όλο το πλάνο του μεσόμορφου",
-  "sk": "zisti svoj typ postavy: celý plán pre mezomorfa"
+  "sk": "zisti svoj typ postavy: celý plán pre mezomorfa",
+  "fr": "découvre ta morphologie : le plan mésomorphe complet",
+  "de": "finde deinen Körpertyp: der ganze Mesomorph-Plan",
+  "cs": "zjisti svůj typ postavy: celý plán pro mezomorfa"
  },
  "legendes": {
   "en": "fingers just touch on the wrist test? 💗 that's the mesomorph: 3 keys, what to eat and 4 days of training, all in one post. save it for your next gym day\n\n#mesomorph #bodytype #gymgirl #fitnesstips #workoutplan",
@@ -29,7 +32,10 @@
   "pt-BR": "os dedos mal se tocam no teste do pulso? 💗 é o mesomorfo: 3 chaves, o que comer e 4 dias de treino, tudo num post só. salva pro próximo dia de academia\n\n#mesomorfo #tipodecorpo #academia #fitness #treino",
   "tr": "bilek testinde parmakların tam değiyor mu? 💗 bu mezomorf: 3 anahtar, ne yemen gerektiği ve 4 günlük antrenman, hepsi tek gönderide. bir sonraki salon günün için kaydet\n\n#mezomorf #vücuttipi #spor #fitness #antrenman",
   "el": "στο τεστ του καρπού τα δάχτυλα μόλις αγγίζουν; 💗 αυτός είναι ο μεσόμορφος: 3 κλειδιά, τι να τρως και 4 μέρες προπόνησης, όλα σε ένα post. αποθήκευσέ το για την επόμενη μέρα γυμναστηρίου\n\n#μεσομορφος #σωματοτυπος #gymgirl #fitnesstips #πρόγραμμαπροπόνησης",
-  "sk": "pri teste zápästia sa prsty len dotknú? 💗 to je mezomorf: 3 kľúče, čo jesť a 4 dni tréningu, všetko v jednom poste. ulož si to na ďalší deň vo fitku\n\n#mezomorf #typpostavy #gymgirl #fitnesstipy #treningovyplan"
+  "sk": "pri teste zápästia sa prsty len dotknú? 💗 to je mezomorf: 3 kľúče, čo jesť a 4 dni tréningu, všetko v jednom poste. ulož si to na ďalší deň vo fitku\n\n#mezomorf #typpostavy #gymgirl #fitnesstipy #treningovyplan",
+  "fr": "au test du poignet, les doigts se touchent juste ? 💗 c’est le mésomorphe : 3 clés, quoi manger et 4 jours d’entraînement, tout dans un seul post. enregistre-le pour ta prochaine séance\n\n#mesomorphe #morphologie #gymgirl #conseilsfitness #programmesport",
+  "de": "beim Handgelenktest berühren sich die Finger gerade so? 💗 das ist der Mesomorph: 3 Schlüssel, was du isst und 4 Trainingstage, alles in einem Post. speicher es dir für deinen nächsten Gym-Tag\n\n#mesomorph #körpertyp #gymgirl #fitnesstipps #trainingsplan",
+  "cs": "při testu zápěstí se prsty jen dotknou? 💗 to je mezomorf: 3 klíče, co jíst a 4 dny tréninku, všechno v jednom postu. ulož si to na další den v posilovně\n\n#mezomorf #typpostavy #gymgirl #fitnesstipy #treninkovyplan"
  },
  "musique": {
   "titre": "audio originale",
@@ -226,6 +232,24 @@
    },
    "sk": {
     "t": "ZISTI SVOJ\n{TYP} POSTAVY",
+    "e1": "EKTOMORF",
+    "e2": "MEZOMORF",
+    "e3": "ENDOMORF"
+   },
+   "fr": {
+    "t": "DÉCOUVRE TA\n{MORPHOLOGIE}",
+    "e1": "ECTOMORPHE",
+    "e2": "MÉSOMORPHE",
+    "e3": "ENDOMORPHE"
+   },
+   "de": {
+    "t": "FINDE DEINEN\nKÖRPER{TYP}",
+    "e1": "EKTOMORPH",
+    "e2": "MESOMORPH",
+    "e3": "ENDOMORPH"
+   },
+   "cs": {
+    "t": "ZJISTI SVŮJ\n{TYP} POSTAVY",
     "e1": "EKTOMORF",
     "e2": "MEZOMORF",
     "e3": "ENDOMORF"
@@ -524,6 +548,39 @@
     "c1": "prekrývajú sa",
     "c2": "len sa dotknú",
     "c3": "nestretnú sa"
+   },
+   "fr": {
+    "h": "D’ABORD, UN PETIT TEST",
+    "t": "Attrape ton {poignet}",
+    "s": "fais-en le tour avec le pouce et le majeur, à l’endroit le plus fin",
+    "e1": "ECTOMORPHE",
+    "e2": "MÉSOMORPHE",
+    "e3": "ENDOMORPHE",
+    "c1": "ils se chevauchent",
+    "c2": "ils se touchent juste",
+    "c3": "ils ne se touchent pas"
+   },
+   "de": {
+    "h": "ZUERST EIN KURZER TEST",
+    "t": "Greif dein {Handgelenk}",
+    "s": "umfasse es mit Daumen und Mittelfinger an der schmalsten Stelle",
+    "e1": "EKTOMORPH",
+    "e2": "MESOMORPH",
+    "e3": "ENDOMORPH",
+    "c1": "sie überlappen",
+    "c2": "sie berühren sich",
+    "c3": "sie treffen sich nicht"
+   },
+   "cs": {
+    "h": "NEJDŘÍV RYCHLÝ TEST",
+    "t": "Chyť si {zápěstí}",
+    "s": "obejmi ho palcem a prostředníčkem v nejužším místě",
+    "e1": "EKTOMORF",
+    "e2": "MEZOMORF",
+    "e3": "ENDOMORF",
+    "c1": "překrývají se",
+    "c2": "jen se dotknou",
+    "c3": "nesetkají se"
    }
   },
   {
@@ -825,6 +882,39 @@
     "d1": "dáš všetky opakovania? nabudúce o 2 kg viac",
     "d2": "žiadne objemovanie ani drastická diéta: 25–30 g bielkovín na jedlo",
     "d3": "dva 20-minútové tréningy týždenne nedovolia tuku pribúdať"
+   },
+   "fr": {
+    "h": "LES DOIGTS SE TOUCHENT ?",
+    "t": "Méso{morphe}",
+    "s": "prend du muscle vite, stocke aussi le gras vite",
+    "i1": "Muscu 4 jours,\nde plus en plus lourd",
+    "i2": "Mange pour\nmaintenir",
+    "i3": "Un peu\nde cardio",
+    "d1": "tu fais toutes les répétitions ? la prochaine fois, 2 kg de plus",
+    "d2": "ni prise de masse ni régime express : 25–30 g de protéines par repas",
+    "d3": "deux séances de 20 minutes par semaine empêchent le gras de s’installer"
+   },
+   "de": {
+    "h": "FINGER BERÜHREN SICH?",
+    "t": "Meso{morph}",
+    "s": "baut schnell Muskeln und Fett auf",
+    "i1": "4 Tage Kraft,\nimmer schwerer",
+    "i2": "Essen zum\nHalten",
+    "i3": "Etwas\nCardio",
+    "d1": "schaffst du alle Wiederholungen? nächstes Mal 2 kg mehr",
+    "d2": "kein Bulk und keine Crash-Diät: 25–30 g Eiweiß pro Mahlzeit",
+    "d3": "zwei 20-Minuten-Einheiten pro Woche halten das Fett in Schach"
+   },
+   "cs": {
+    "h": "PRSTY SE JEN DOTKNOU?",
+    "t": "Mezo{morf}",
+    "s": "rychle nabírá svaly, ale i tuk",
+    "i1": "4 dny posiluj,\nčím dál těžší",
+    "i2": "Jez na\nudržení",
+    "i3": "Trochu\nkardia",
+    "d1": "dáš všechna opakování? příště o 2 kg víc",
+    "d2": "žádné objemování ani drastická dieta: 25–30 g bílkovin na jídlo",
+    "d3": "dva 20minutové tréninky týdně nedovolí tuku přibývat"
    }
   },
   {
@@ -1240,6 +1330,51 @@
     "n3": "olivový olej, avokádo, vajcia",
     "tip": "váha stúpa 2 týždne po sebe? trochu zmenši sacharidy, bielkoviny nechaj rovnaké",
     "g1": "1,6–2,2 g na kilogram telesnej hmotnosti"
+   },
+   "fr": {
+    "h": "MÉSOMORPHE · CLÉ 2",
+    "t": "Mange pour {maintenir}",
+    "s": "assez pour nourrir tes séances, pas assez pour prendre du gras",
+    "k1": "PROTÉINES",
+    "k2": "GLUCIDES",
+    "k3": "BONNES GRAISSES",
+    "g2": "un poing de glucides\nà chaque repas",
+    "g3": "dose l’huile à la cuillère :\n1 c. à s. ≈ 120 kcal",
+    "n1": "viande, yaourt grec, saumon",
+    "n2": "pommes de terre, riz, fruits",
+    "n3": "huile d’olive, avocat, œufs",
+    "tip": "le poids monte 2 semaines de suite ? un peu moins de glucides, autant de protéines",
+    "g1": "1,6–2,2 g par kg de poids de corps"
+   },
+   "de": {
+    "h": "MESOMORPH · SCHLÜSSEL 2",
+    "t": "Essen zum {Halten}",
+    "s": "genug für dein Training, nicht genug, um Fett zuzulegen",
+    "k1": "EIWEISS",
+    "k2": "KOHLENHYDRATE",
+    "k3": "GESUNDE FETTE",
+    "g2": "eine Faust Kohlenhydrate\nzu jeder Mahlzeit",
+    "g3": "Öl mit dem Löffel:\n1 EL ≈ 120 kcal",
+    "n1": "Fleisch, griechischer Joghurt, Lachs",
+    "n2": "Kartoffeln, Reis, Obst",
+    "n3": "Olivenöl, Avocado, Eier",
+    "tip": "das Gewicht steigt 2 Wochen in Folge? etwas weniger Kohlenhydrate, gleich viel Eiweiß",
+    "g1": "1,6–2,2 g pro kg Körpergewicht"
+   },
+   "cs": {
+    "h": "MEZOMORF · KLÍČ 2",
+    "t": "Jez na {udržení}",
+    "s": "dost na energii do tréninku, ne tolik, abys přibírala tuk",
+    "k1": "BÍLKOVINY",
+    "k2": "SACHARIDY",
+    "k3": "ZDRAVÉ TUKY",
+    "g2": "pěst sacharidů\nke každému jídlu",
+    "g3": "olej odměřuj lžící:\n1 lžíce má asi 120 kcal",
+    "n1": "maso, řecký jogurt, losos",
+    "n2": "brambory, rýže, ovoce",
+    "n3": "olivový olej, avokádo, vejce",
+    "tip": "váha stoupá 2 týdny po sobě? trochu míň sacharidů, bílkoviny stejně",
+    "g1": "1,6–2,2 g na kilogram tělesné hmotnosti"
    }
   },
   {
@@ -1806,6 +1941,102 @@
      "voir_tout": "Zobraziť všetko",
      "calcium": "Vápnik"
     }
+   },
+   "fr": {
+    "h": "MÉSOMORPHE ? C’EST POUR TOI",
+    "t": "Ce plan ne marchera pas\n{si tu estimes tes assiettes…}",
+    "p": "tu manges un peu plus chaque jour sans t’en rendre compte. Le mésomorphe prend du muscle vite et du gras tout aussi vite : les portions au jugé s’additionnent.",
+    "k1": "PROTÉINES",
+    "x1": "Pour que chaque repas nourrisse ton entraînement.",
+    "k2": "PROGRÈS",
+    "x2": "Pour voir ce que ta semaine donne au total.",
+    "k3": "HISTORIQUE",
+    "x3": "Pour voir ce que tu manges vraiment.",
+    "b": "C’est pour ça que j’utilise **l’appli Calyra** : une photo de mon assiette affiche les calories, les protéines, les glucides et les lipides.",
+    "fin": "Une photo. {Tes macros.}",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Tout voir",
+     "calcium": "Calcium"
+    }
+   },
+   "de": {
+    "h": "MESOMORPH? DAS IST FÜR DICH",
+    "t": "Dieser Plan klappt nicht,\n{wenn du deine Teller schätzt…}",
+    "p": "du isst jeden Tag ein bisschen mehr, ohne es zu merken. Ein Mesomorph baut schnell Muskeln auf und legt genauso schnell Fett zu: geschätzte Portionen summieren sich.",
+    "k1": "EIWEISS",
+    "x1": "Damit jede Mahlzeit dein Training versorgt.",
+    "k2": "FORTSCHRITT",
+    "x2": "Damit du siehst, was sich in deiner Woche summiert.",
+    "k3": "VERLAUF",
+    "x3": "Damit du siehst, was du wirklich isst.",
+    "b": "Deshalb nutze ich **die Calyra-App**: Ein Foto von meinem Teller zeigt Kalorien, Eiweiß, Kohlenhydrate und Fett.",
+    "fin": "Ein Foto. {Deine Makros.}",
+    "carte": {
+     "mois": "Februar 2026",
+     "jours": [
+      "MO",
+      "DI",
+      "MI",
+      "DO",
+      "FR",
+      "SA",
+      "SO"
+     ],
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate",
+     "micronutriments": "Mikronährstoffe",
+     "voir_tout": "Alle anzeigen",
+     "calcium": "Kalzium"
+    }
+   },
+   "cs": {
+    "h": "MEZOMORF? TOHLE JE PRO TEBE",
+    "t": "Tenhle plán nebude fungovat,\n{když talíře jen odhaduješ…}",
+    "p": "každý den sníš o trochu víc, ani si toho nevšimneš. Mezomorf nabírá svaly rychle a tuk stejně rychle: porce od oka se nasčítají.",
+    "k1": "BÍLKOVINY",
+    "x1": "Aby každé jídlo živilo tvůj trénink.",
+    "k2": "POKROK",
+    "x2": "Abys viděla, co se za týden nasčítá.",
+    "k3": "HISTORIE",
+    "x3": "Abys viděla, co opravdu jíš.",
+    "b": "Proto používám **aplikaci Calyra**: jedna fotka talíře mi ukáže kalorie, bílkoviny, sacharidy a tuky.",
+    "fin": "Jedna fotka. {Tvoje makra.}",
+    "carte": {
+     "mois": "únor 2026",
+     "jours": [
+      "PO",
+      "ÚT",
+      "ST",
+      "ČT",
+      "PÁ",
+      "SO",
+      "NE"
+     ],
+     "calories": "Kalorie",
+     "proteines": "Bílkoviny",
+     "lipides": "Tuky",
+     "glucides": "Sacharidy",
+     "micronutriments": "Mikroživiny",
+     "voir_tout": "Zobrazit vše",
+     "calcium": "Vápník"
+    }
    }
   },
   {
@@ -2245,6 +2476,54 @@
     "tip": "dala si horné číslo v každej sérii? budúci týždeň ťažšie",
     "x1": "GOBLET DREP",
     "x2": "RUMUNSKÝ MŔTVY ŤAH",
+    "x3": "LEG PRESS",
+    "x4": "VÝSTUPY S JEDNORUČKAMI",
+    "x5": "VÝPONY",
+    "r1": "4 × 8–10",
+    "r2": "4 × 8–10",
+    "r3": "3 × 10–12",
+    "r4": "3 × 10 na nohu",
+    "r5": "3 × 12–15"
+   },
+   "fr": {
+    "h": "PLAN MÉSOMORPHE · JOUR 1",
+    "t": "Jambes + {fessiers}",
+    "s": "objectif : plus de force et de forme",
+    "tip": "tu atteins le haut de la fourchette à chaque série ? plus lourd la semaine prochaine",
+    "x1": "GOBLET SQUAT",
+    "x2": "SOULEVÉ DE TERRE ROUMAIN",
+    "x3": "PRESSE À CUISSES",
+    "x4": "MONTÉES AVEC HALTÈRES",
+    "x5": "MOLLETS",
+    "r1": "4 × 8–10",
+    "r2": "4 × 8–10",
+    "r3": "3 × 10–12",
+    "r4": "3 × 10 par jambe",
+    "r5": "3 × 12–15"
+   },
+   "de": {
+    "h": "MESOMORPH-PLAN · TAG 1",
+    "t": "Beine + {Po}",
+    "s": "Ziel: stärker werden und Form aufbauen",
+    "tip": "schaffst du in jedem Satz die obere Zahl? nächste Woche schwerer",
+    "x1": "GOBLET SQUAT",
+    "x2": "RUMÄNISCHES KREUZHEBEN",
+    "x3": "BEINPRESSE",
+    "x4": "STEP-UPS MIT KURZHANTELN",
+    "x5": "WADENHEBEN",
+    "r1": "4 × 8–10",
+    "r2": "4 × 8–10",
+    "r3": "3 × 10–12",
+    "r4": "3 × 10 pro Bein",
+    "r5": "3 × 12–15"
+   },
+   "cs": {
+    "h": "PLÁN PRO MEZOMORFA · DEN 1",
+    "t": "Nohy + {zadek}",
+    "s": "cíl: víc síly a hezčí tvary",
+    "tip": "dáš v každé sérii horní číslo? příští týden těžší",
+    "x1": "GOBLET DŘEP",
+    "x2": "RUMUNSKÝ MRTVÝ TAH",
     "x3": "LEG PRESS",
     "x4": "VÝSTUPY S JEDNORUČKAMI",
     "x5": "VÝPONY",
@@ -2700,6 +2979,54 @@
     "r3": "3 × 10–12",
     "r4": "3 × 8–10",
     "r5": "3 × 12–15"
+   },
+   "fr": {
+    "h": "PLAN MÉSOMORPHE · JOUR 2",
+    "t": "Haut du {corps}",
+    "s": "objectif : dos, pecs et épaules",
+    "tip": "prends 90 secondes à 2 minutes entre les séries, pour garder la charge",
+    "x1": "TIRAGE VERTICAL",
+    "x2": "DÉVELOPPÉ INCLINÉ HALTÈRES",
+    "x3": "TIRAGE HORIZONTAL ASSIS",
+    "x4": "DÉVELOPPÉ ÉPAULES HALTÈRES",
+    "x5": "ÉLÉVATIONS LATÉRALES",
+    "r1": "4 × 8–10",
+    "r2": "3 × 8–10",
+    "r3": "3 × 10–12",
+    "r4": "3 × 8–10",
+    "r5": "3 × 12–15"
+   },
+   "de": {
+    "h": "MESOMORPH-PLAN · TAG 2",
+    "t": "Ober{körper}",
+    "s": "Ziel: Rücken, Brust und Schultern",
+    "tip": "nimm dir 90 Sekunden bis 2 Minuten zwischen den Sätzen, damit das Gewicht oben bleibt",
+    "x1": "LATZUG",
+    "x2": "SCHRÄGBANKDRÜCKEN MIT KURZHANTELN",
+    "x3": "RUDERN AM KABEL SITZEND",
+    "x4": "SCHULTERDRÜCKEN MIT KURZHANTELN",
+    "x5": "SEITHEBEN",
+    "r1": "4 × 8–10",
+    "r2": "3 × 8–10",
+    "r3": "3 × 10–12",
+    "r4": "3 × 8–10",
+    "r5": "3 × 12–15"
+   },
+   "cs": {
+    "h": "PLÁN PRO MEZOMORFA · DEN 2",
+    "t": "Horní {část těla}",
+    "s": "cíl: záda, hrudník a ramena",
+    "tip": "mezi sériemi si dej 90 sekund až 2 minuty, aby váha zůstala vysoko",
+    "x1": "STAHOVÁNÍ KLADKY",
+    "x2": "TLAK JEDNORUČEK NA ŠIKMÉ LAVICI",
+    "x3": "VESLOVÁNÍ VSEDĚ",
+    "x4": "TLAK NAD HLAVU S JEDNORUČKAMI",
+    "x5": "UPAŽOVÁNÍ",
+    "r1": "4 × 8–10",
+    "r2": "3 × 8–10",
+    "r3": "3 × 10–12",
+    "r4": "3 × 8–10",
+    "r5": "3 × 12–15"
    }
   },
   {
@@ -3147,6 +3474,54 @@
     "r3": "3 × 10 na stranu",
     "r4": "3 × 12",
     "r5": "2 × 25 s na stranu"
+   },
+   "fr": {
+    "h": "PLAN MÉSOMORPHE · JOUR 3",
+    "t": "Cardio + {gainage}",
+    "s": "objectif : cardio régulier et abdos solides",
+    "tip": "ajoute une 2e marche de 20 minutes un jour off et ton cardio est fait",
+    "x1": "MARCHE INCLINÉE",
+    "x2": "PLANCHE SUR LES AVANT-BRAS",
+    "x3": "DEAD BUG",
+    "x4": "CRUNCH INVERSÉ",
+    "x5": "PLANCHE LATÉRALE",
+    "r1": "20 min, à bon rythme",
+    "r2": "3 × 30–40 s",
+    "r3": "3 × 10 par côté",
+    "r4": "3 × 12",
+    "r5": "2 × 25 s par côté"
+   },
+   "de": {
+    "h": "MESOMORPH-PLAN · TAG 3",
+    "t": "Cardio + {Core}",
+    "s": "Ziel: gleichmäßiges Cardio und starker Bauch",
+    "tip": "geh an einem freien Tag ein zweites Mal 20 Minuten spazieren, und dein Cardio ist erledigt",
+    "x1": "GEHEN MIT STEIGUNG",
+    "x2": "UNTERARMSTÜTZ",
+    "x3": "DEAD BUG",
+    "x4": "REVERSE CRUNCH",
+    "x5": "SEITSTÜTZ",
+    "r1": "20 Min., zügiges Tempo",
+    "r2": "3 × 30–40 s",
+    "r3": "3 × 10 pro Seite",
+    "r4": "3 × 12",
+    "r5": "2 × 25 s pro Seite"
+   },
+   "cs": {
+    "h": "PLÁN PRO MEZOMORFA · DEN 3",
+    "t": "Kardio + {střed těla}",
+    "s": "cíl: stálé kardio a silné břicho",
+    "tip": "přidej druhou 20minutovou procházku ve volný den a kardio máš hotové",
+    "x1": "CHŮZE DO KOPCE",
+    "x2": "PLANK NA PŘEDLOKTÍCH",
+    "x3": "DEAD BUG",
+    "x4": "OBRÁCENÉ SKLAPOVAČKY",
+    "x5": "BOČNÍ PLANK",
+    "r1": "20 min, svižným tempem",
+    "r2": "3 × 30–40 s",
+    "r3": "3 × 10 na stranu",
+    "r4": "3 × 12",
+    "r5": "2 × 25 s na stranu"
    }
   },
   {
@@ -3589,6 +3964,54 @@
     "x3": "PREDKOPÁVANIE",
     "x4": "ZÁNOŽ NA KLADKE",
     "x5": "SUMO DREP",
+    "r1": "4 × 8–10",
+    "r2": "3 × 8–10 na nohu",
+    "r3": "3 × 12–15",
+    "r4": "3 × 12–15 na nohu",
+    "r5": "3 × 10–12"
+   },
+   "fr": {
+    "h": "PLAN MÉSOMORPHE · JOUR 4",
+    "t": "Fessiers + {quadriceps}",
+    "s": "objectif : des fessiers plus ronds, des jambes plus fortes",
+    "tip": "dors 7 à 9 h : c’est là que le muscle se construit",
+    "x1": "HIP THRUST",
+    "x2": "SQUAT BULGARE",
+    "x3": "LEG EXTENSION",
+    "x4": "KICKBACK POULIE",
+    "x5": "SQUAT SUMO",
+    "r1": "4 × 8–10",
+    "r2": "3 × 8–10 par jambe",
+    "r3": "3 × 12–15",
+    "r4": "3 × 12–15 par jambe",
+    "r5": "3 × 10–12"
+   },
+   "de": {
+    "h": "MESOMORPH-PLAN · TAG 4",
+    "t": "Po + {Oberschenkel}",
+    "s": "Ziel: runderer Po, stärkere Beine",
+    "tip": "schlaf 7–9 Stunden: dann wachsen die Muskeln",
+    "x1": "HIP THRUST",
+    "x2": "BULGARISCHE KNIEBEUGE",
+    "x3": "BEINSTRECKER",
+    "x4": "KABEL-KICKBACK",
+    "x5": "SUMO-KNIEBEUGE",
+    "r1": "4 × 8–10",
+    "r2": "3 × 8–10 pro Bein",
+    "r3": "3 × 12–15",
+    "r4": "3 × 12–15 pro Bein",
+    "r5": "3 × 10–12"
+   },
+   "cs": {
+    "h": "PLÁN PRO MEZOMORFA · DEN 4",
+    "t": "Zadek + {stehna}",
+    "s": "cíl: kulatější zadek, silnější nohy",
+    "tip": "spi 7–9 hodin: tehdy svaly rostou",
+    "x1": "HIP THRUST",
+    "x2": "BULHARSKÝ DŘEP",
+    "x3": "PŘEDKOPÁVÁNÍ",
+    "x4": "ZÁNOŽ NA KLADCE",
+    "x5": "SUMO DŘEP",
     "r1": "4 × 8–10",
     "r2": "3 × 8–10 na nohu",
     "r3": "3 × 12–15",

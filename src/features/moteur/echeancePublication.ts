@@ -95,6 +95,7 @@ export const FUSEAU_PAYS: Readonly<Record<string, string>> = Object.freeze({
   IN: "Asia/Kolkata",
   JP: "Asia/Tokyo",
   KR: "Asia/Seoul",
+  TW: "Asia/Taipei",
   NZ: "Pacific/Auckland",
 });
 

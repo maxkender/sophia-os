@@ -671,7 +671,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
       if (z.bulle) {
         // Sa bulle : un rectangle blanc arrondi par ligne, le texte noir dessus, sans contour.
         const lg = m.actualBoundingBoxLeft + m.actualBoundingBoxRight;
-        const px = r.taille * 0.3, haut = r.taille * 1.18, y0 = base0 + i * r.taille * pas - r.taille * 0.92;
+        const px = r.taille * 0.3, haut = Math.max(r.taille * 1.18, r.taille * pas + 1), y0 = base0 + i * r.taille * pas - r.taille * 0.92 - (haut - r.taille * 1.18) / 2;
         ctx.save();
         ctx.fillStyle = "#FFFFFF";
         ctx.beginPath();

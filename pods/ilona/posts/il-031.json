@@ -1,0 +1,676 @@
+{
+ "id": "il-031",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ilona.pdt/photo/7689458585247517984",
+  "vues": 3952,
+  "publie_le": "2026-09-25",
+  "accroche": "estas son las cosas que tienes que HACER sí o sí si tienes acné:"
+ },
+ "titre": {
+  "es": "estas son las cosas que tienes que HACER sí o sí si tienes acné:",
+  "en": "these are the things you HAVE to DO if you have acne:",
+  "hu": "ezeket MINDENKÉPP CSINÁLD, ha aknés vagy:",
+  "sr": "ovo MORAŠ da RADIŠ ako imaš akne:",
+  "it": "queste sono le cose che DEVI FARE per forza se hai l'acne:",
+  "pt-BR": "essas são as coisas que você TEM que FAZER se tem acne:",
+  "ro": "astea sunt lucrurile pe care TREBUIE să le FACI dacă ai acnee:"
+ },
+ "legendes": {
+  "es": "#acne #skincare #rutina #tips",
+  "en": "#acne #skincare #routine #tips",
+  "hu": "#akne #skincare #rutin #tippek",
+  "sr": "#akne #negakože #rutina #saveti",
+  "it": "#acne #skincare #routine #consigli",
+  "pt-BR": "#acne #skincare #rotina #dicas",
+  "ro": "#acnee #skincare #rutina #sfaturi"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7289079807730944770"
+ },
+ "notes": "Remake de son post à 4 k vues (25/09), dans SON style « bulle » (texte noir sur bulle blanche) : ses lettres effacées ligne par ligne (ses bulles blanches gardées) et réécrites dans des bulles à sa taille. Sa couverture (son visage) remplacée par une photo de la banque (une fille de dos au bord de la mer) ; les marques de son nettoyant (slide 2) et de son spray (slide 3) floutées ; sa slide 5 (une capture de son appli de skincare) retirée ; la slide Calyra ajoutée à la fin : une assiette de poulet et chou de la banque, la vraie carte de l'appli.",
+ "images": {
+  "images/source/7689458585247517984/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7689458585247517984",
+   "slide": 1
+  },
+  "images/banque/fille-coucher-plage.jpg": {
+   "source": "banque",
+   "banque": "0cdf1391-a4ec-4472-bdf3-1c11bf386690"
+  },
+  "images/source/7689458585247517984/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7689458585247517984",
+   "slide": 2
+  },
+  "images/source/7689458585247517984/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7689458585247517984",
+   "slide": 3
+  },
+  "images/source/7689458585247517984/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7689458585247517984",
+   "slide": 4
+  },
+  "images/source/7689458585247517984/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7689458585247517984",
+   "slide": 6
+  },
+  "images/banque/poulet-chou.jpg": {
+   "source": "banque",
+   "banque": "791b9e0c-73ba-483c-a466-67cee1926b4e"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7689458585247517984/1.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/fille-coucher-plage.jpg"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      134,
+      1159,
+      807,
+      237
+     ],
+     "ecrire": [
+      100,
+      1175,
+      874,
+      465
+     ],
+     "taille": 49.9,
+     "pas": 1.3,
+     "efface": "rien",
+     "bulle": true
+    }
+   ],
+   "es": {
+    "t": "estas son las cosas que tienes que HACER sí o sí si tienes acné:"
+   },
+   "en": {
+    "t": "these are the things you HAVE to DO if you have acne:"
+   },
+   "hu": {
+    "t": "ezeket MINDENKÉPP CSINÁLD, ha aknés vagy:"
+   },
+   "sr": {
+    "t": "ovo MORAŠ da RADIŠ ako imaš akne:"
+   },
+   "it": {
+    "t": "queste sono le cose che DEVI FARE per forza se hai l'acne:"
+   },
+   "pt-BR": {
+    "t": "essas são as coisas que você TEM que FAZER se tem acne:"
+   },
+   "ro": {
+    "t": "astea sunt lucrurile pe care TREBUIE să le FACI dacă ai acnee:"
+   }
+  },
+  {
+   "image": "images/source/7689458585247517984/2.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      150,
+      760,
+      620,
+      1000
+     ]
+    },
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      216,
+      454,
+      648,
+      62
+     ],
+     "efface": "sombre"
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      216,
+      522,
+      650,
+      64
+     ],
+     "efface": "sombre"
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      426,
+      594,
+      228,
+      57
+     ],
+     "efface": "sombre"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      120,
+      441,
+      840,
+      240
+     ],
+     "ecrire": [
+      215,
+      459,
+      650,
+      420
+     ],
+     "taille": 52,
+     "pas": 1.27,
+     "efface": "rien",
+     "bulle": true
+    }
+   ],
+   "es": {
+    "t": "usa un limpiador SUAVE para no dañar tu barrera cutánea"
+   },
+   "en": {
+    "t": "use a GENTLE cleanser so you don't damage your skin barrier"
+   },
+   "hu": {
+    "t": "használj GYENGÉD arctisztítót, hogy ne sértsd a bőröd védőrétegét"
+   },
+   "sr": {
+    "t": "koristi BLAGO sredstvo za umivanje da ne oštetiš barijeru kože"
+   },
+   "it": {
+    "t": "usa un detergente DELICATO per non danneggiare la barriera cutanea"
+   },
+   "pt-BR": {
+    "t": "use um sabonete SUAVE pra não danificar a barreira da pele"
+   },
+   "ro": {
+    "t": "folosește un gel de curățare BLÂND ca să nu-ți strici bariera pielii"
+   }
+  },
+  {
+   "image": "images/source/7689458585247517984/3.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      300,
+      380,
+      560,
+      1250
+     ]
+    },
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      166,
+      864,
+      745,
+      64
+     ],
+     "efface": "sombre"
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      209,
+      929,
+      659,
+      67
+     ],
+     "efface": "sombre"
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      434,
+      994,
+      212,
+      59
+     ],
+     "efface": "sombre"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      120,
+      853,
+      840,
+      240
+     ],
+     "ecrire": [
+      168,
+      871,
+      745,
+      420
+     ],
+     "taille": 50,
+     "pas": 1.3,
+     "efface": "rien",
+     "bulle": true
+    }
+   ],
+   "es": {
+    "t": "el agua termal es SUFICIENTE para limpiarte la piel por la mañana"
+   },
+   "en": {
+    "t": "thermal water is ENOUGH to cleanse your skin in the morning"
+   },
+   "hu": {
+    "t": "reggel a termálvíz\nis ELÉG a bőröd\ntisztításához"
+   },
+   "sr": {
+    "t": "termalna voda je\nDOVOLJNA za čišćenje\nkože ujutru"
+   },
+   "it": {
+    "t": "l'acqua termale\nBASTA per pulire\nla pelle la mattina"
+   },
+   "pt-BR": {
+    "t": "água termal é\nSUFICIENTE pra limpar\na pele de manhã"
+   },
+   "ro": {
+    "t": "apa termală e\nSUFICIENTĂ ca să-ți\ncureți pielea dimineața"
+   }
+  },
+  {
+   "image": "images/source/7689458585247517984/4.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      104,
+      869,
+      872,
+      59
+     ],
+     "efface": "sombre"
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      179,
+      934,
+      719,
+      62
+     ],
+     "efface": "sombre"
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      234,
+      996,
+      610,
+      55
+     ],
+     "efface": "sombre"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      120,
+      857,
+      840,
+      240
+     ],
+     "ecrire": [
+      105,
+      875,
+      870,
+      420
+     ],
+     "taille": 48,
+     "pas": 1.31,
+     "efface": "rien",
+     "bulle": true
+    }
+   ],
+   "es": {
+    "t": "consumir OMEGA 3 de forma regular es fundamental para reducir la inflamación desde dentro"
+   },
+   "en": {
+    "t": "eating OMEGA 3 regularly is key to reducing inflammation from the inside"
+   },
+   "hu": {
+    "t": "az OMEGA-3 rendszeres fogyasztása kulcsfontosságú a gyulladás belülről való csökkentéséhez"
+   },
+   "sr": {
+    "t": "redovno unošenje\nOMEGA 3 je ključno za\nsmanjenje upale iznutra"
+   },
+   "it": {
+    "t": "assumere OMEGA 3 regolarmente è fondamentale per ridurre l'infiammazione da dentro"
+   },
+   "pt-BR": {
+    "t": "consumir ÔMEGA 3 com regularidade é fundamental pra reduzir a inflamação por dentro"
+   },
+   "ro": {
+    "t": "să consumi OMEGA 3 regulat e esențial ca să reduci inflamația din interior"
+   }
+  },
+  {
+   "image": "images/source/7689458585247517984/6.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      134,
+      874,
+      810,
+      62
+     ],
+     "efface": "sombre"
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      242,
+      936,
+      596,
+      55
+     ],
+     "efface": "sombre"
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      276,
+      994,
+      528,
+      54
+     ],
+     "efface": "sombre"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      120,
+      862,
+      840,
+      240
+     ],
+     "ecrire": [
+      135,
+      880,
+      810,
+      420
+     ],
+     "taille": 46,
+     "pas": 1.3,
+     "efface": "rien",
+     "bulle": true
+    }
+   ],
+   "es": {
+    "t": "y por último, usa fundas de almohada de SEDA porque reducen la microfricción con tu piel"
+   },
+   "en": {
+    "t": "and lastly, use SILK pillowcases because they reduce friction on your skin"
+   },
+   "hu": {
+    "t": "és végül: használj SELYEM párnahuzatot, mert csökkenti a bőröd súrlódását"
+   },
+   "sr": {
+    "t": "i na kraju, koristi\nSVILENE jastučnice jer\nsmanjuju trenje sa kožom"
+   },
+   "it": {
+    "t": "e infine, usa federe di SETA perché riducono la microfrizione con la pelle"
+   },
+   "pt-BR": {
+    "t": "e por último, use\nfronhas de SEDA porque\nreduzem o atrito com a pele"
+   },
+   "ro": {
+    "t": "și în final, folosește fețe de pernă din MĂTASE, pentru că reduc frecarea cu pielea"
+   }
+  },
+  {
+   "image": "images/banque/poulet-chou.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      150,
+      180,
+      780,
+      300
+     ],
+     "taille": 44,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      180,
+      400,
+      720,
+      140
+     ],
+     "taille": 32,
+     "pas": 1.3
+    },
+    {
+     "id": "carte",
+     "type": "calyra",
+     "box": [
+      600,
+      1060,
+      420,
+      820
+     ],
+     "rotation": 6
+    }
+   ],
+   "es": {
+    "t": "come tu skincare: ahora sigo mis macros con la app Calyra",
+    "s": "lo que comes también se ve en tu piel",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "t": "eat your skincare: now i track my macros with the Calyra app",
+    "s": "what you eat shows on your skin too",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "edd meg a skincare-ed: most a Calyra alkalmazással követem a makróimat",
+    "s": "amit eszel, az a bőrödön is látszik",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "jedi svoj skincare: sada pratim makroe uz aplikaciju Calyra",
+    "s": "ono što jedeš vidi se i na tvojoj koži",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "mangia la tua skincare: ora traccio i miei macro con l'app Calyra",
+    "s": "quello che mangi si vede anche sulla pelle",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "coma seu skincare: agora acompanho meus macros com o app Calyra",
+    "s": "o que você come também aparece na sua pele",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "ro": {
+    "t": "mănâncă-ți skincare-ul: acum îmi urmăresc macro-urile cu aplicația Calyra",
+    "s": "ce mănânci se vede și pe pielea ta",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   }
+  }
+ ]
+}

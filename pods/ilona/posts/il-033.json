@@ -1,0 +1,749 @@
+{
+ "id": "il-033",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ilona.pdt/photo/7686113149795306784",
+  "vues": 4518,
+  "publie_le": "2026-09-16",
+  "accroche": "“el acné es una ENFERMEDAD, no puedes hacer nada al respecto”"
+ },
+ "titre": {
+  "es": "“el acné es una ENFERMEDAD, no puedes hacer nada al respecto”",
+  "en": "“acne is a DISEASE, there's nothing you can do about it”",
+  "hu": "„az akne BETEGSÉG, semmit sem tehetsz ellene”",
+  "sr": "„akne su BOLEST, ne možeš ništa da uradiš povodom toga”",
+  "it": "“l'acne è una MALATTIA, non puoi farci niente”",
+  "pt-BR": "“acne é uma DOENÇA, você não pode fazer nada a respeito”",
+  "ro": "„acneea e o BOALĂ, nu poți face nimic în privința ei”"
+ },
+ "legendes": {
+  "es": "#acne #skincare #rutina #tips",
+  "en": "#acne #skincare #routine #tips",
+  "hu": "#akne #skincare #rutin #tippek",
+  "sr": "#akne #negakože #rutina #saveti",
+  "it": "#acne #skincare #routine #consigli",
+  "pt-BR": "#acne #skincare #rotina #dicas",
+  "ro": "#acnee #skincare #rutina #sfaturi"
+ },
+ "musique": {
+  "titre": "Prod Knownhated",
+  "url": "https://www.tiktok.com/music/prod-knownhated-7394117261118409514"
+ },
+ "notes": "Remake de son post à 4,5 k vues (16/09). Sa couverture (son visage) remplacée par une photo de la banque (une fille qui court, de dos) ; sa slide 2 (son visage avant, « mi piel hace solo 4 meses ») retirée ; les marques floutées (disque de fonte et logo du short de la slide 4, tube de crème solaire de la slide 5, flacons de la slide 6) ; sa slide 7 (une capture d'Adermio) retirée ; la slide Calyra ajoutée à la fin : une salade aux œufs durs de la banque, la vraie carte de l'appli.",
+ "images": {
+  "images/source/7686113149795306784/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7686113149795306784",
+   "slide": 1
+  },
+  "images/banque/fille-course-chouchou.jpg": {
+   "source": "banque",
+   "banque": "1b153c05-e1b9-428f-8ed1-6819b559bd16"
+  },
+  "images/source/7686113149795306784/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7686113149795306784",
+   "slide": 3
+  },
+  "images/source/7686113149795306784/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7686113149795306784",
+   "slide": 4
+  },
+  "images/source/7686113149795306784/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7686113149795306784",
+   "slide": 5
+  },
+  "images/source/7686113149795306784/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7686113149795306784",
+   "slide": 6
+  },
+  "images/source/7686113149795306784/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7686113149795306784",
+   "slide": 8
+  },
+  "images/banque/salade-oeufs-durs.jpg": {
+   "source": "banque",
+   "banque": "093af593-1a75-46ae-8cb0-41bc54cb3d8c"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7686113149795306784/1.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/fille-course-chouchou.jpg"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      173,
+      1053,
+      734,
+      111
+     ],
+     "ecrire": [
+      139,
+      1069,
+      802,
+      339
+     ],
+     "taille": 35.5,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "“el acné es una ENFERMEDAD, no puedes hacer nada al respecto”"
+   },
+   "en": {
+    "t": "“acne is a DISEASE, there's nothing you can do about it”"
+   },
+   "hu": {
+    "t": "„az akne BETEGSÉG, semmit sem tehetsz ellene”"
+   },
+   "sr": {
+    "t": "„akne su BOLEST, ne možeš ništa da uradiš povodom toga”"
+   },
+   "it": {
+    "t": "“l'acne è una MALATTIA, non puoi farci niente”"
+   },
+   "pt-BR": {
+    "t": "“acne é uma DOENÇA, você não pode fazer nada a respeito”"
+   },
+   "ro": {
+    "t": "„acneea e o BOALĂ, nu poți face nimic în privința ei”"
+   }
+  },
+  {
+   "image": "images/source/7686113149795306784/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      227,
+      872,
+      626,
+      171
+     ],
+     "ecrire": [
+      193,
+      888,
+      694,
+      399
+     ],
+     "taille": 41.3,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      92,
+      1428,
+      896,
+      97
+     ],
+     "ecrire": [
+      58,
+      1444,
+      964,
+      325
+     ],
+     "taille": 29.5,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "porque entendí que el acné se trata primero desde el INTERIOR",
+    "s": "> come alimentos antiinflamatorios en cada comida y prioriza alimentos ricos en probióticos"
+   },
+   "en": {
+    "t": "because i understood that acne is treated from the INSIDE first",
+    "s": "> eat anti-inflammatory foods at every meal and prioritize foods rich in probiotics"
+   },
+   "hu": {
+    "t": "mert megértettem, hogy az aknét először BELÜLRŐL kell kezelni",
+    "s": "> minden étkezésnél egyél gyulladáscsökkentő ételeket, és részesítsd előnyben a probiotikumokban gazdag ételeket"
+   },
+   "sr": {
+    "t": "jer sam shvatila da se akne prvo leče IZNUTRA",
+    "s": "> jedi antiinflamatornu hranu uz svaki obrok i daj prednost hrani bogatoj probioticima"
+   },
+   "it": {
+    "t": "perché ho capito che l'acne si cura prima dall'INTERNO",
+    "s": "> mangia cibi antinfiammatori a ogni pasto e dai priorità ai cibi ricchi di probiotici"
+   },
+   "pt-BR": {
+    "t": "porque entendi que a acne se trata primeiro por DENTRO",
+    "s": "> coma alimentos anti-inflamatórios em cada refeição e priorize alimentos ricos em probióticos"
+   },
+   "ro": {
+    "t": "pentru că am înțeles că acneea se tratează mai întâi din INTERIOR",
+    "s": "> mănâncă alimente antiinflamatoare la fiecare masă și prioritizează alimentele bogate în probiotice"
+   }
+  },
+  {
+   "image": "images/source/7686113149795306784/4.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      0,
+      60,
+      700,
+      620
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      440,
+      1465,
+      170,
+      90
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      220,
+      903,
+      638,
+      111
+     ],
+     "ecrire": [
+      186,
+      919,
+      706,
+      339
+     ],
+     "taille": 39.0,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      103,
+      1159,
+      902,
+      101
+     ],
+     "ecrire": [
+      55,
+      1175,
+      970,
+      329
+     ],
+     "taille": 30.7,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "que no, el deporte no te provoca MÁS acné",
+    "s": "> al contrario, el deporte reduce tu nivel de cortisol (estrés) y mejora tu circulación subcutánea"
+   },
+   "en": {
+    "t": "that no, working out doesn't give you MORE acne",
+    "s": "> on the contrary, exercise lowers your cortisol (stress) and improves circulation under your skin"
+   },
+   "hu": {
+    "t": "hogy nem, a sporttól nem lesz TÖBB pattanásod",
+    "s": "> épp ellenkezőleg: a sport csökkenti a kortizolszintedet (stressz), és javítja a bőr alatti keringést"
+   },
+   "sr": {
+    "t": "da ne, sport ti ne izaziva VIŠE akni",
+    "s": "> naprotiv, sport smanjuje nivo kortizola (stres) i poboljšava potkožnu cirkulaciju"
+   },
+   "it": {
+    "t": "che no, lo sport non ti fa venire PIÙ acne",
+    "s": "> al contrario, lo sport abbassa il cortisolo (stress) e migliora la circolazione sottocutanea"
+   },
+   "pt-BR": {
+    "t": "que não, o esporte não te dá MAIS acne",
+    "s": "> pelo contrário, o esporte reduz seu nível de cortisol (estresse) e melhora sua circulação subcutânea"
+   },
+   "ro": {
+    "t": "că nu, sportul nu îți face MAI MULTĂ acnee",
+    "s": "> dimpotrivă, sportul îți scade nivelul de cortizol (stres) și îmbunătățește circulația subcutanată"
+   }
+  },
+  {
+   "image": "images/source/7686113149795306784/5.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      240,
+      150,
+      600,
+      740
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      296,
+      900,
+      486,
+      117
+     ],
+     "ecrire": [
+      262,
+      916,
+      554,
+      345
+     ],
+     "taille": 39.9,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      189,
+      1163,
+      699,
+      99
+     ],
+     "ecrire": [
+      155,
+      1179,
+      766,
+      327
+     ],
+     "taille": 26.5,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "que sí, la crema solar es OBLIGATORIA",
+    "s": "> el sol no mejora tu piel, es tu piel la que se engrosa temporalmente y el problema empeora"
+   },
+   "en": {
+    "t": "that yes, sunscreen is a MUST",
+    "s": "> the sun doesn't improve your skin, your skin just thickens for a while and the problem gets worse"
+   },
+   "hu": {
+    "t": "hogy igen, a naptej KÖTELEZŐ",
+    "s": "> a nap nem javít a bőrödön, csak átmenetileg megvastagszik, és a probléma rosszabb lesz"
+   },
+   "sr": {
+    "t": "da, krema za sunčanje je OBAVEZNA",
+    "s": "> sunce ne poboljšava kožu, koža se samo privremeno zadeblja i problem se pogoršava"
+   },
+   "it": {
+    "t": "che sì, la crema solare è OBBLIGATORIA",
+    "s": "> il sole non migliora la pelle, è la pelle che si ispessisce per un po' e il problema peggiora"
+   },
+   "pt-BR": {
+    "t": "que sim, o protetor solar é OBRIGATÓRIO",
+    "s": "> o sol não melhora sua pele, é a pele que engrossa temporariamente e o problema piora"
+   },
+   "ro": {
+    "t": "că da, crema de protecție solară e OBLIGATORIE",
+    "s": "> soarele nu îți îmbunătățește pielea, doar se îngroașă temporar și problema se agravează"
+   }
+  },
+  {
+   "image": "images/source/7686113149795306784/6.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      50,
+      190,
+      600,
+      640
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      0,
+      1390,
+      270,
+      420
+     ]
+    },
+    {
+     "id": "f3",
+     "type": "flou",
+     "box": [
+      360,
+      1010,
+      140,
+      150
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      151,
+      906,
+      777,
+      112
+     ],
+     "ecrire": [
+      117,
+      922,
+      844,
+      340
+     ],
+     "taille": 34.8,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      151,
+      1162,
+      777,
+      61
+     ],
+     "ecrire": [
+      117,
+      1178,
+      844,
+      289
+     ],
+     "taille": 29.3,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "que sí, lo más importante es elegir una rutina adaptada a TU tipo de piel",
+    "s": "> una rutina mal elegida puede empeorar tu situación"
+   },
+   "en": {
+    "t": "that yes, the most important thing is choosing a routine made for YOUR skin type",
+    "s": "> the wrong routine can make things worse"
+   },
+   "hu": {
+    "t": "hogy igen, a legfontosabb a TE bőrtípusodhoz illő rutint választani",
+    "s": "> egy rosszul megválasztott rutin ronthat a helyzeteden"
+   },
+   "sr": {
+    "t": "da, najvažnije je izabrati rutinu prilagođenu TVOM tipu kože",
+    "s": "> loše izabrana rutina može da pogorša stanje"
+   },
+   "it": {
+    "t": "che sì, la cosa più importante è scegliere una routine adatta al TUO tipo di pelle",
+    "s": "> una routine scelta male può peggiorare la situazione"
+   },
+   "pt-BR": {
+    "t": "que sim, o mais importante é escolher uma rotina adaptada ao SEU tipo de pele",
+    "s": "> uma rotina mal escolhida pode piorar sua situação"
+   },
+   "ro": {
+    "t": "că da, cel mai important e să alegi o rutină potrivită pentru tipul TĂU de piele",
+    "s": "> o rutină aleasă greșit îți poate agrava situația"
+   }
+  },
+  {
+   "image": "images/source/7686113149795306784/8.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      94,
+      906,
+      891,
+      106
+     ],
+     "ecrire": [
+      60,
+      922,
+      958,
+      334
+     ],
+     "taille": 35.5,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      130,
+      1232,
+      820,
+      99
+     ],
+     "ecrire": [
+      96,
+      1248,
+      888,
+      327
+     ],
+     "taille": 28.9,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "y por último entendí que el acné también podía ser MECÁNICO",
+    "s": "> cambia regularmente tus toallas, fundas de almohada y todo lo que toque tu rostro"
+   },
+   "en": {
+    "t": "and lastly i understood that acne can also be MECHANICAL",
+    "s": "> change your towels, pillowcases and everything that touches your face regularly"
+   },
+   "hu": {
+    "t": "és végül megértettem, hogy az akne MECHANIKAI is lehet",
+    "s": "> rendszeresen cseréld a törölközőidet, párnahuzataidat és mindent, ami az arcodhoz ér"
+   },
+   "sr": {
+    "t": "i na kraju sam shvatila da akne mogu biti i MEHANIČKE",
+    "s": "> redovno menjaj peškire, jastučnice i sve što dodiruje tvoje lice"
+   },
+   "it": {
+    "t": "e infine ho capito che l'acne può essere anche MECCANICA",
+    "s": "> cambia spesso asciugamani, federe e tutto ciò che tocca il tuo viso"
+   },
+   "pt-BR": {
+    "t": "e por último entendi que a acne também podia ser MECÂNICA",
+    "s": "> troque regularmente suas toalhas, fronhas e tudo o que toca seu rosto"
+   },
+   "ro": {
+    "t": "și în final am înțeles că acneea poate fi și MECANICĂ",
+    "s": "> schimbă des prosoapele, fețele de pernă și tot ce îți atinge fața"
+   }
+  },
+  {
+   "image": "images/banque/salade-oeufs-durs.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      150,
+      180,
+      780,
+      300
+     ],
+     "taille": 44,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      180,
+      400,
+      720,
+      140
+     ],
+     "taille": 32,
+     "pas": 1.3
+    },
+    {
+     "id": "carte",
+     "type": "calyra",
+     "box": [
+      600,
+      1060,
+      420,
+      820
+     ],
+     "rotation": 6
+    }
+   ],
+   "es": {
+    "t": "come tu skincare: ahora sigo mis macros con la app Calyra",
+    "s": "lo que comes también se ve en tu piel",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "t": "eat your skincare: now i track my macros with the Calyra app",
+    "s": "what you eat shows on your skin too",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "edd meg a skincare-ed: most a Calyra alkalmazással követem a makróimat",
+    "s": "amit eszel, az a bőrödön is látszik",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "jedi svoj skincare: sada pratim makroe uz aplikaciju Calyra",
+    "s": "ono što jedeš vidi se i na tvojoj koži",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "mangia la tua skincare: ora traccio i miei macro con l'app Calyra",
+    "s": "quello che mangi si vede anche sulla pelle",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "coma seu skincare: agora acompanho meus macros com o app Calyra",
+    "s": "o que você come também aparece na sua pele",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "ro": {
+    "t": "mănâncă-ți skincare-ul: acum îmi urmăresc macro-urile cu aplicația Calyra",
+    "s": "ce mănânci se vede și pe pielea ta",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   }
+  }
+ ]
+}

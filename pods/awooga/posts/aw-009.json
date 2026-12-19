@@ -1,0 +1,851 @@
+{
+ "id": "aw-009",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@awoogaworld/photo/7583411406779763990",
+  "vues": 5500000,
+  "publie_le": "2025-12-13",
+  "accroche": "Mens glow up tips"
+ },
+ "titre": {
+  "en": "Mens glow up tips",
+  "tr": "Erkekler için glow up tüyoları",
+  "hu": "Glow up tippek férfiaknak",
+  "pt-BR": "Dicas de glow up masculino",
+  "sr": "Glow up saveti za muškarce",
+  "it": "Consigli glow up da uomo",
+  "pl": "Porady glow up dla facetów"
+ },
+ "legendes": {
+  "en": "Mens glow up tips #glowup #mensglowup #glowuptips #mewing #faceshape",
+  "tr": "Erkekler için glow up tüyoları #glowup #mensglowup #glowuptips #mewing #faceshape",
+  "hu": "Glow up tippek férfiaknak #glowup #mensglowup #glowuptips #mewing #faceshape",
+  "pt-BR": "Dicas de glow up masculino #glowup #mensglowup #glowuptips #mewing #faceshape",
+  "sr": "Glow up saveti za muškarce #glowup #mensglowup #glowuptips #mewing #faceshape",
+  "it": "Consigli glow up da uomo #glowup #mensglowup #glowuptips #mewing #faceshape",
+  "pl": "Porady glow up dla facetów #glowup #mensglowup #glowuptips #mewing #faceshape"
+ },
+ "musique": {
+  "titre": "son original",
+  "url": "https://www.tiktok.com/music/original-sound-7472865561416944415"
+ },
+ "notes": "Remake du 19/12 (chantier du 17/12, deux fois repoussé). « Mens glow up tips » (5,5 M) : ses légendes posées sur ses photos et ses schémas retirées par retouche OpenCV (atelier/nettoyer.py, ses consignes grises avec --gris) et réécrites (TikTok Sans cerclé de noir, ses consignes en Oswald, son titre « eye workout » en Archivo Black penché) ; ses cases vertes et rouge refaites sur son blanc. Sa slide 4 entière, sa pub Depuff AI (ses deux téléphones, « Link in bio », ses badges de stores), devient la slide Calyra sur son noir : « THE CALYRA APP » en capitales blanches comme son titre, sa ligne, une vraie photo de repas de la banque, la vraie carte de l’appli. Le logo BetterMe (une autre appli) de sa dernière slide retiré. cta A (case dans son style).",
+ "images": {
+  "images/source/7583411406779763990/1-net.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7583411406779763990",
+   "slide": 1
+  },
+  "images/source/7583411406779763990/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7583411406779763990",
+   "slide": 2
+  },
+  "images/source/7583411406779763990/3-net.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7583411406779763990",
+   "slide": 3
+  },
+  "images/source/7583411406779763990/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7583411406779763990",
+   "slide": 5
+  },
+  "images/source/7583411406779763990/6-net.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7583411406779763990",
+   "slide": 6
+  },
+  "images/source/7583411406779763990/7-net.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7583411406779763990",
+   "slide": 7
+  },
+  "images/banque/poulet-citron-riz-courgette.jpg": {
+   "source": "banque",
+   "banque": "6aaa70af-3c09-473d-a911-bc3825dbf5eb"
+  }
+ },
+ "slides": [
+  {
+   "blocs": [
+    {
+     "id": "a",
+     "taille": 82.5,
+     "pas": 105,
+     "couleur": "#FFFFFF",
+     "cx": 540,
+     "largeur": 900,
+     "base": 700,
+     "ancre": "haut",
+     "min": 610,
+     "max": 830,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    }
+   ],
+   "image": "images/source/7583411406779763990/1-net.jpg",
+   "en": {
+    "a": "Glow Up Tips for\nMen in 2026"
+   },
+   "tr": {
+    "a": "2026’da erkekler için\nglow up tüyoları"
+   },
+   "hu": {
+    "a": "Glow up tippek\nférfiaknak 2026-ban"
+   },
+   "pt-BR": {
+    "a": "Dicas de glow up\npra homens em 2026"
+   },
+   "sr": {
+    "a": "Glow up saveti za\nmuškarce u 2026."
+   },
+   "it": {
+    "a": "Consigli glow up\nper uomini nel 2026"
+   },
+   "pl": {
+    "a": "Porady glow up\ndla facetów w 2026"
+   }
+  },
+  {
+   "effacer": [
+    [
+     100,
+     48,
+     880,
+     292
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "a",
+     "taille": 71.9,
+     "pas": 80,
+     "couleur": "#FFFFFF",
+     "cx": 540,
+     "largeur": 900,
+     "base": 140,
+     "ancre": "bas",
+     "min": 60,
+     "max": 160,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    },
+    {
+     "id": "b",
+     "taille": 52.7,
+     "pas": 70,
+     "couleur": "#FFFFFF",
+     "cx": 542,
+     "largeur": 860,
+     "base": 238,
+     "ancre": "haut",
+     "min": 172,
+     "max": 336,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "surligne": [
+      "#78BF5F",
+      18,
+      8,
+      10
+     ]
+    }
+   ],
+   "image": "images/source/7583411406779763990/2.jpg",
+   "en": {
+    "a": "Start Mewing bro.",
+    "b": "Do this and chin tucks to make\nyour jawline SHARP"
+   },
+   "tr": {
+    "a": "Mewing’e başla kanka.",
+    "b": "Bunu ve çene geri çekmeyi yap,\nçene hattın KESKİNLEŞSİN"
+   },
+   "hu": {
+    "a": "Kezdj mewingelni, tesó.",
+    "b": "Csináld ezt és az állbehúzást,\nhogy ÉLES legyen az állkapcsod"
+   },
+   "pt-BR": {
+    "a": "Começa o mewing, mano.",
+    "b": "Faz isso e o chin tuck pra deixar\nsua mandíbula MARCADA"
+   },
+   "sr": {
+    "a": "Počni mewing, brate.",
+    "b": "Radi ovo i uvlačenje brade\nda ti vilica bude OŠTRA"
+   },
+   "it": {
+    "a": "Inizia il mewing, bro.",
+    "b": "Fai questo e i chin tuck per\nuna mascella SCOLPITA"
+   },
+   "pl": {
+    "a": "Zacznij mewing, stary.",
+    "b": "Rób to i cofanie brody,\nżeby mieć OSTRĄ żuchwę"
+   }
+  },
+  {
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 106.8,
+     "pas": 120,
+     "couleur": "#111111",
+     "cx": 540,
+     "largeur": 760,
+     "base": 182,
+     "ancre": "bas",
+     "min": 40,
+     "max": 214,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "archivo",
+     "italique": true
+    },
+    {
+     "id": "p1",
+     "taille": 21,
+     "pas": 28,
+     "couleur": "#3B3B3B",
+     "cx": 190,
+     "largeur": 335,
+     "base": 387,
+     "ancre": "haut",
+     "min": 357,
+     "max": 485,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "oswald",
+     "aligne": "gauche"
+    },
+    {
+     "id": "p2",
+     "taille": 21,
+     "pas": 28,
+     "couleur": "#3B3B3B",
+     "cx": 575,
+     "largeur": 330,
+     "base": 387,
+     "ancre": "haut",
+     "min": 357,
+     "max": 485,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "oswald",
+     "aligne": "gauche"
+    },
+    {
+     "id": "p3",
+     "taille": 21,
+     "pas": 28,
+     "couleur": "#3B3B3B",
+     "cx": 188,
+     "largeur": 345,
+     "base": 642,
+     "ancre": "haut",
+     "min": 612,
+     "max": 745,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "oswald",
+     "aligne": "gauche"
+    },
+    {
+     "id": "p4",
+     "taille": 21,
+     "pas": 28,
+     "couleur": "#3B3B3B",
+     "cx": 572,
+     "largeur": 330,
+     "base": 642,
+     "ancre": "haut",
+     "min": 612,
+     "max": 745,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "oswald",
+     "aligne": "gauche"
+    },
+    {
+     "id": "p5",
+     "taille": 21,
+     "pas": 28,
+     "couleur": "#3B3B3B",
+     "cx": 185,
+     "largeur": 350,
+     "base": 897,
+     "ancre": "haut",
+     "min": 867,
+     "max": 970,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "oswald",
+     "aligne": "gauche"
+    },
+    {
+     "id": "p6",
+     "taille": 21,
+     "pas": 28,
+     "couleur": "#3B3B3B",
+     "cx": 568,
+     "largeur": 330,
+     "base": 897,
+     "ancre": "haut",
+     "min": 867,
+     "max": 970,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "oswald",
+     "aligne": "gauche"
+    },
+    {
+     "id": "h",
+     "taille": 72.1,
+     "pas": 80,
+     "couleur": "#FFFFFF",
+     "cx": 540,
+     "largeur": 900,
+     "base": 982,
+     "ancre": "bas",
+     "min": 900,
+     "max": 1010,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    }
+   ],
+   "image": "images/source/7583411406779763990/3-net.jpg",
+   "en": {
+    "t": "eye workout",
+    "p1": "1. Look up and hold for 3 seconds then look down and hold for another 3 seconds. Repeat 3 times in total.",
+    "p2": "2. Look right and hold for 3 seconds then look left and hold for another 3 seconds. Repeat 3 times in total.",
+    "p3": "3. Look to the top left corner of your eye and hold for 3 seconds. Look to the top right and hold for another 3 seconds. Repeat 3 times.",
+    "p4": "4. Rotate your eyeballs 3 times to the right and then 3 times to the left. Blink several times to relax.",
+    "p5": "5. Close your eyes tight and hold for 10 seconds. Relax.",
+    "p6": "6. Open your eyes wide and hold for 10 seconds. Blink repeatedly to relax.",
+    "h": "get hunter eyes."
+   },
+   "tr": {
+    "t": "göz egzersizi",
+    "p1": "1. Yukarı bak ve 3 saniye tut, sonra aşağı bak ve 3 saniye daha tut. Toplam 3 kez tekrarla.",
+    "p2": "2. Sağa bak ve 3 saniye tut, sonra sola bak ve 3 saniye daha tut. Toplam 3 kez tekrarla.",
+    "p3": "3. Gözünün sol üst köşesine bak ve 3 saniye tut. Sağ üste bak ve 3 saniye daha tut. 3 kez tekrarla.",
+    "p4": "4. Gözlerini 3 kez sağa, sonra 3 kez sola döndür. Rahatlamak için birkaç kez göz kırp.",
+    "p5": "5. Gözlerini sıkıca kapat ve 10 saniye tut. Gevşe.",
+    "p6": "6. Gözlerini kocaman aç ve 10 saniye tut. Gevşemek için göz kırp.",
+    "h": "avcı gözlerine sahip ol."
+   },
+   "hu": {
+    "t": "szemtorna",
+    "p1": "1. Nézz fel, tartsd 3 másodpercig, majd nézz le, és tartsd újabb 3 másodpercig. Összesen 3-szor.",
+    "p2": "2. Nézz jobbra, tartsd 3 másodpercig, majd nézz balra újabb 3 másodpercig. Összesen 3-szor.",
+    "p3": "3. Nézz a bal felső sarokba, és tartsd 3 másodpercig. Nézz a jobb felsőbe újabb 3 másodpercig. 3-szor.",
+    "p4": "4. Forgasd a szemed 3-szor jobbra, majd 3-szor balra. Pislogj néhányat, hogy ellazulj.",
+    "p5": "5. Hunyd be erősen a szemed 10 másodpercre. Lazíts.",
+    "p6": "6. Nyisd nagyra a szemed 10 másodpercre. Pislogj többször.",
+    "h": "legyen vadászszemed."
+   },
+   "pt-BR": {
+    "t": "treino dos olhos",
+    "p1": "1. Olhe para cima por 3 segundos, depois para baixo por mais 3 segundos. Repita 3 vezes no total.",
+    "p2": "2. Olhe para a direita por 3 segundos, depois para a esquerda por mais 3. Repita 3 vezes no total.",
+    "p3": "3. Olhe para o canto superior esquerdo por 3 segundos. Depois para o superior direito por mais 3. Repita 3 vezes.",
+    "p4": "4. Gire os olhos 3 vezes para a direita e 3 vezes para a esquerda. Pisque várias vezes para relaxar.",
+    "p5": "5. Feche bem os olhos por 10 segundos. Relaxe.",
+    "p6": "6. Abra bem os olhos por 10 segundos. Pisque várias vezes.",
+    "h": "tenha olhar de caçador."
+   },
+   "sr": {
+    "t": "vežbe za oči",
+    "p1": "1. Pogledaj gore i drži 3 sekunde, pa dole i drži još 3 sekunde. Ponovi ukupno 3 puta.",
+    "p2": "2. Pogledaj desno i drži 3 sekunde, pa levo i drži još 3 sekunde. Ponovi ukupno 3 puta.",
+    "p3": "3. Pogledaj u gornji levi ugao i drži 3 sekunde. Pa u gornji desni još 3 sekunde. Ponovi 3 puta.",
+    "p4": "4. Zarotiraj oči 3 puta udesno, pa 3 puta ulevo. Trepni nekoliko puta da se opustiš.",
+    "p5": "5. Čvrsto zatvori oči na 10 sekundi. Opusti se.",
+    "p6": "6. Širom otvori oči na 10 sekundi. Trepći da se opustiš.",
+    "h": "dobij lovačke oči."
+   },
+   "it": {
+    "t": "esercizi occhi",
+    "p1": "1. Guarda in alto per 3 secondi, poi in basso per altri 3 secondi. Ripeti 3 volte in tutto.",
+    "p2": "2. Guarda a destra per 3 secondi, poi a sinistra per altri 3 secondi. Ripeti 3 volte in tutto.",
+    "p3": "3. Guarda in alto a sinistra per 3 secondi. Poi in alto a destra per altri 3 secondi. Ripeti 3 volte.",
+    "p4": "4. Ruota gli occhi 3 volte a destra e poi 3 volte a sinistra. Sbatti le palpebre per rilassarti.",
+    "p5": "5. Chiudi forte gli occhi per 10 secondi. Rilassati.",
+    "p6": "6. Spalanca gli occhi per 10 secondi. Sbatti le palpebre.",
+    "h": "ottieni gli hunter eyes."
+   },
+   "pl": {
+    "t": "trening oczu",
+    "p1": "1. Spójrz w górę na 3 sekundy, potem w dół na kolejne 3 sekundy. Powtórz łącznie 3 razy.",
+    "p2": "2. Spójrz w prawo na 3 sekundy, potem w lewo na kolejne 3 sekundy. Powtórz łącznie 3 razy.",
+    "p3": "3. Spójrz w lewy górny róg na 3 sekundy. Potem w prawy górny na kolejne 3 sekundy. Powtórz 3 razy.",
+    "p4": "4. Obróć gałki oczne 3 razy w prawo, a potem 3 razy w lewo. Zamrugaj kilka razy, by się rozluźnić.",
+    "p5": "5. Mocno zamknij oczy na 10 sekund. Rozluźnij się.",
+    "p6": "6. Szeroko otwórz oczy na 10 sekund. Zamrugaj kilka razy.",
+    "h": "zdobądź oczy łowcy."
+   }
+  },
+  {
+   "fond": "#000000",
+   "app": true,
+   "photos": [
+    {
+     "src": "images/banque/poulet-citron-riz-courgette.jpg",
+     "cadre": [
+      190,
+      310,
+      700,
+      540
+     ],
+     "recadrage": [
+      0,
+      40,
+      756,
+      583
+     ],
+     "rayon": 28
+    }
+   ],
+   "blocs": [
+    {
+     "id": "app",
+     "taille": 56,
+     "pas": 66,
+     "couleur": "#FFFFFF",
+     "cx": 540,
+     "largeur": 960,
+     "base": 160,
+     "ancre": "bas",
+     "min": 60,
+     "max": 180,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "s",
+     "taille": 34,
+     "pas": 44,
+     "couleur": "#FFFFFF",
+     "cx": 540,
+     "largeur": 900,
+     "base": 228,
+     "ancre": "haut",
+     "min": 195,
+     "max": 290,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok"
+    }
+   ],
+   "calyra": {
+    "x": 240,
+    "y": 985,
+    "largeur": 600,
+    "colonne": "proteines",
+    "carte": {
+     "tr": {
+      "calories": "Kalori",
+      "proteines": "Protein",
+      "lipides": "Yağ",
+      "glucides": "Karbonhidrat"
+     },
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pl": {
+      "calories": "Kalorie",
+      "proteines": "Białko",
+      "lipides": "Tłuszcze",
+      "glucides": "Węglowodany"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     }
+    }
+   },
+   "image": "blanc",
+   "en": {
+    "app": "THE CALYRA APP",
+    "s": "Snap your plate: it estimates\ncalories & macros"
+   },
+   "tr": {
+    "app": "CALYRA UYGULAMASI",
+    "s": "Tabağının fotoğrafını çek:\nkalori ve makroları tahmin eder"
+   },
+   "hu": {
+    "app": "A CALYRA ALKALMAZÁS",
+    "s": "Fotózd le a tányérod:\nmegbecsüli a kalóriát és a makrókat"
+   },
+   "pt-BR": {
+    "app": "O APP CALYRA",
+    "s": "Foto do prato: ele estima\ncalorias e macros"
+   },
+   "sr": {
+    "app": "APLIKACIJA CALYRA",
+    "s": "Slikaj tanjir: procenjuje\nkalorije i makroe"
+   },
+   "it": {
+    "app": "L’APP CALYRA",
+    "s": "Foto del piatto: stima\ncalorie e macro"
+   },
+   "pl": {
+    "app": "APLIKACJA CALYRA",
+    "s": "Zdjęcie talerza: szacuje\nkalorie i makro"
+   }
+  },
+  {
+   "effacer": [
+    [
+     140,
+     452,
+     812,
+     268
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "a",
+     "taille": 63.9,
+     "pas": 84,
+     "couleur": "#FFFFFF",
+     "cx": 542,
+     "largeur": 860,
+     "base": 525,
+     "ancre": "haut",
+     "min": 462,
+     "max": 640,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "surligne": [
+      "#E84040",
+      18,
+      8,
+      10
+     ]
+    },
+    {
+     "id": "u",
+     "taille": 46.0,
+     "pas": 50,
+     "couleur": "#FFFFFF",
+     "cx": 540,
+     "largeur": 700,
+     "base": 700,
+     "ancre": "bas",
+     "min": 650,
+     "max": 716,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    }
+   ],
+   "image": "images/source/7583411406779763990/5.jpg",
+   "en": {
+    "a": "Get a haircut that suits\nyour face shape.",
+    "u": "(use this filter)"
+   },
+   "tr": {
+    "a": "Yüz şekline uyan\nbir saç kesimi seç.",
+    "u": "(bu filtreyi kullan)"
+   },
+   "hu": {
+    "a": "Válassz az arcformádhoz\nillő frizurát.",
+    "u": "(használd ezt a filtert)"
+   },
+   "pt-BR": {
+    "a": "Faça um corte que combine\ncom o formato do rosto.",
+    "u": "(usa esse filtro)"
+   },
+   "sr": {
+    "a": "Izaberi frizuru koja\nodgovara obliku lica.",
+    "u": "(koristi ovaj filter)"
+   },
+   "it": {
+    "a": "Scegli un taglio adatto\nalla forma del viso.",
+    "u": "(usa questo filtro)"
+   },
+   "pl": {
+    "a": "Wybierz fryzurę pasującą\ndo kształtu twarzy.",
+    "u": "(użyj tego filtra)"
+   }
+  },
+  {
+   "blocs": [
+    {
+     "id": "b",
+     "taille": 52.5,
+     "pas": 50,
+     "couleur": "#222222",
+     "cx": 515,
+     "largeur": 260,
+     "base": 611,
+     "ancre": "bas",
+     "min": 560,
+     "max": 625,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "oswald"
+    },
+    {
+     "id": "g",
+     "taille": 50.0,
+     "pas": 50,
+     "couleur": "#222222",
+     "cx": 521,
+     "largeur": 260,
+     "base": 1227,
+     "ancre": "bas",
+     "min": 1176,
+     "max": 1240,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "oswald"
+    },
+    {
+     "id": "s",
+     "taille": 73.3,
+     "pas": 80,
+     "couleur": "#FFFFFF",
+     "cx": 455,
+     "largeur": 520,
+     "base": 1310,
+     "ancre": "bas",
+     "min": 1236,
+     "max": 1345,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    }
+   ],
+   "image": "images/source/7583411406779763990/6-net.jpg",
+   "en": {
+    "b": "BAD",
+    "g": "GOOD",
+    "s": "shave correctly"
+   },
+   "tr": {
+    "b": "KÖTÜ",
+    "g": "İYİ",
+    "s": "doğru tıraş ol"
+   },
+   "hu": {
+    "b": "ROSSZ",
+    "g": "JÓ",
+    "s": "borotválkozz jól"
+   },
+   "pt-BR": {
+    "b": "ERRADO",
+    "g": "CERTO",
+    "s": "barbeie certo"
+   },
+   "sr": {
+    "b": "LOŠE",
+    "g": "DOBRO",
+    "s": "brij se pravilno"
+   },
+   "it": {
+    "b": "SBAGLIATO",
+    "g": "GIUSTO",
+    "s": "raditi bene"
+   },
+   "pl": {
+    "b": "ŹLE",
+    "g": "DOBRZE",
+    "s": "gol się dobrze"
+   }
+  },
+  {
+   "blocs": [
+    {
+     "id": "c",
+     "taille": 67.3,
+     "pas": 80,
+     "couleur": "#FFFFFF",
+     "cx": 540,
+     "largeur": 980,
+     "base": 150,
+     "ancre": "bas",
+     "min": 70,
+     "max": 175,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    },
+    {
+     "id": "t",
+     "taille": 50,
+     "pas": 66,
+     "couleur": "#1A1A1A",
+     "cx": 537,
+     "largeur": 900,
+     "base": 255,
+     "ancre": "haut",
+     "min": 195,
+     "max": 335,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "image": "images/source/7583411406779763990/7-net.jpg",
+   "en": {
+    "c": "fix your weak ahhh posture",
+    "t": "4 WEEKS\nBETTER POSTURE CHALLENGE"
+   },
+   "tr": {
+    "c": "o zayıf duruşunu düzelt",
+    "t": "4 HAFTA\nDÜZGÜN DURUŞ MEYDAN OKUMASI"
+   },
+   "hu": {
+    "c": "javítsd ki a gyenge tartásod",
+    "t": "4 HETES\nJOBB TARTÁS KIHÍVÁS"
+   },
+   "pt-BR": {
+    "c": "arruma essa postura fraca",
+    "t": "4 SEMANAS\nDESAFIO DA POSTURA"
+   },
+   "sr": {
+    "c": "popravi to slabo držanje",
+    "t": "4 NEDELJE\nIZAZOV ZA BOLJE DRŽANJE"
+   },
+   "it": {
+    "c": "sistema quella postura debole",
+    "t": "4 SETTIMANE\nSFIDA POSTURA MIGLIORE"
+   },
+   "pl": {
+    "c": "popraw tę słabą postawę",
+    "t": "4 TYGODNIE\nWYZWANIE: LEPSZA POSTAWA"
+   }
+  }
+ ]
+}

@@ -3,7 +3,7 @@
 prolonge la photo autour (inpainting de Telea, ou FSR pour une grande case).
 
 Usage :
-  python3 atelier/nettoyer.py <sa slide> <sortie> [--blanc x,y,l,h] [--noir x,y,l,h]
+  python3 atelier/nettoyer.py <sa slide> <sortie> [--blanc x,y,l,h] [--noir x,y,l,h] [--gris x,y,l,h]
          [--couleur x,y,l,h,r,g,b,tolérance] [--plein x,y,l,h] [--glyphes x,y,l,h] [--marge 5] [--fsr]
 
 Il faut opencv-contrib-python-headless (pip). La slide nettoyée reste SA slide
@@ -35,6 +35,9 @@ while i < len(args):
         m = (box.min(2) > 185)
     elif a == "--noir":
         m = (box.max(2) < 75)
+    elif a == "--gris":
+        # Ses petites consignes grises sur un fond clair.
+        m = (box.max(2) < 180)
     elif a == "--couleur":
         b, g, r, t = v[6], v[5], v[4], v[7]
         m = (np.abs(box - np.array([b, g, r])).max(2) < t)

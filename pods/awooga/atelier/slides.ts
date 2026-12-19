@@ -77,7 +77,9 @@ export type Bloc = {
   /** Ses lignes alignées à gauche sur `cx` (ses légendes d'étapes), centrées par défaut. */
   aligne?: "gauche" | "droite";
   /** Sa police : Poppins Bold (défaut) ou « tiktok », la police des légendes TikTok. */
-  police?: "tiktok";
+  police?: "tiktok" | "oswald" | "archivo";
+  /** Son titre penché (« eye workout »). */
+  italique?: boolean;
   /** Ses légendes TikTok sur fond de couleur : chaque ligne posée sur un rectangle arrondi `[couleur, marge horizontale, marge verticale, rayon]` (à sa taille). */
   surligne?: [string, number, number, number];
 };
@@ -229,7 +231,7 @@ function lireMarques(t: string): Car[] {
   return out;
 }
 
-const fonte = (b: Bloc, taille: number) => `${taille}px "${b.police === "tiktok" ? POLICE.tiktok : POLICE.texte}", "${POLICE.secours}"`;
+const fonte = (b: Bloc, taille: number) => `${b.italique ? "italic " : ""}${taille}px "${b.police ? POLICE[b.police] : POLICE.texte}", "${POLICE.secours}"`;
 function mesure(ctx: SKRSContext2D, s: string, b: Bloc, taille: number): number {
   ctx.font = fonte(b, taille);
   return ctx.measureText(s).width;

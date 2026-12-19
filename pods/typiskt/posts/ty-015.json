@@ -1,0 +1,608 @@
+{
+ "id": "ty-015",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@typisktadhd/photo/7448239187570003222",
+  "vues": 91200,
+  "publie_le": "2024-12-14",
+  "accroche": "ADHD vs ICKE-ADHD"
+ },
+ "titre": {
+  "sv": "ADHD vs icke-ADHD",
+  "en": "ADHD vs non-ADHD",
+  "hu": "ADHD vs nem ADHD",
+  "tr": "DEHB vs DEHB'siz",
+  "sr": "ADHD vs bez ADHD",
+  "it": "ADHD vs non ADHD",
+  "pt-BR": "TDAH vs sem TDAH"
+ },
+ "legendes": {
+  "sv": "ADHD vs icke-ADHD! 🌟 #adhd #adhdtiktok #adhdcheck #adhdawareness",
+  "en": "ADHD vs non-ADHD! 🌟 #adhd #adhdtiktok #adhdcheck #fyp",
+  "hu": "ADHD vs nem ADHD! 🌟 #adhd #adhdcheck #fyp #magyar",
+  "tr": "DEHB vs DEHB'siz! 🌟 #dehb #adhd #keşfet #fyp",
+  "sr": "ADHD vs bez ADHD! 🌟 #adhd #adhdcheck #fyp #srbija",
+  "it": "ADHD vs non ADHD! 🌟 #adhd #adhdcheck #perte #fyp",
+  "pt-BR": "TDAH vs sem TDAH! 🌟 #tdah #adhd #fyp #paravoce"
+ },
+ "musique": {
+  "titre": "hotline bling",
+  "url": "https://www.tiktok.com/music/hotline-bling-7214235640157637381"
+ },
+ "notes": "Son post du 14/12/2024 (91 k), en 1080 × 1920, sur le gabarit de ty-005 : couverture « ADHD vs ICKE-ADHD » (ses mots manuscrits gardés en sv ; « ADHD » et « vs » gardés partout sauf tr « DEHB », pt-BR « TDAH »), 3 slides en deux colonnes sous ses pastilles sans bord (étiquettes réécrites dedans), son « @typisktadhd » effacé. Sa slide bleu clair devient la slide Artura (comme ty-005).",
+ "images": {
+  "images/source/7448239187570003222/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7448239187570003222",
+   "slide": 1
+  },
+  "images/source/7448239187570003222/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7448239187570003222",
+   "slide": 2
+  },
+  "images/source/7448239187570003222/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7448239187570003222",
+   "slide": 3
+  },
+  "images/source/7448239187570003222/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7448239187570003222",
+   "slide": 4
+  },
+  "images/source/7448239187570003222/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7448239187570003222",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7448239187570003222/1.jpg",
+   "blocs": [
+    {
+     "id": "a",
+     "taille": 170,
+     "pas": 170,
+     "couleur": "#6a959c",
+     "cx": 556,
+     "largeur": 700,
+     "base": 478,
+     "ancre": "haut",
+     "min": 315,
+     "max": 515,
+     "zone": [
+      320,
+      315,
+      470,
+      178
+     ],
+     "police": "main",
+     "garder": "ADHD"
+    },
+    {
+     "id": "n",
+     "taille": 140,
+     "pas": 140,
+     "couleur": "#6a959c",
+     "cx": 575,
+     "largeur": 860,
+     "base": 760,
+     "ancre": "haut",
+     "min": 610,
+     "max": 800,
+     "zone": [
+      200,
+      622,
+      750,
+      152
+     ],
+     "police": "main",
+     "garder": "ICKE-ADHD"
+    }
+   ],
+   "sv": {
+    "a": "ADHD",
+    "n": "ICKE-ADHD"
+   },
+   "en": {
+    "a": "ADHD",
+    "n": "NON-ADHD"
+   },
+   "hu": {
+    "a": "ADHD",
+    "n": "NEM ADHD"
+   },
+   "tr": {
+    "a": "DEHB",
+    "n": "DEHB'SİZ"
+   },
+   "sr": {
+    "a": "ADHD",
+    "n": "BEZ ADHD"
+   },
+   "it": {
+    "a": "ADHD",
+    "n": "NON ADHD"
+   },
+   "pt-BR": {
+    "a": "TDAH",
+    "n": "SEM TDAH"
+   }
+  },
+  {
+   "image": "images/source/7448239187570003222/2.jpg",
+   "effacer": [
+    [
+     118,
+     1530,
+     420,
+     92
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "a",
+     "taille": 57,
+     "pas": 57,
+     "couleur": "#121212",
+     "cx": 344,
+     "largeur": 320,
+     "base": 488,
+     "ancre": "haut",
+     "min": 415,
+     "max": 500,
+     "zone": [
+      180,
+      425,
+      325,
+      70
+     ],
+     "police": "main",
+     "garder": "ICKE-ADHD"
+    },
+    {
+     "id": "b",
+     "taille": 65,
+     "pas": 65,
+     "couleur": "#121212",
+     "cx": 780,
+     "largeur": 300,
+     "base": 485,
+     "ancre": "haut",
+     "min": 415,
+     "max": 500,
+     "zone": [
+      615,
+      422,
+      320,
+      76
+     ],
+     "police": "main",
+     "garder": "ADHD"
+    },
+    {
+     "id": "l",
+     "taille": 56,
+     "pas": 78,
+     "couleur": "#fdfbf3",
+     "cx": 339,
+     "largeur": 400,
+     "base": 612,
+     "ancre": "haut",
+     "min": 530,
+     "max": 860,
+     "zone": [
+      50,
+      548,
+      497,
+      310
+     ]
+    },
+    {
+     "id": "r",
+     "taille": 56,
+     "pas": 79,
+     "couleur": "#fdfbf3",
+     "cx": 774,
+     "largeur": 360,
+     "base": 650,
+     "ancre": "haut",
+     "min": 530,
+     "max": 855,
+     "zone": [
+      548,
+      548,
+      482,
+      300
+     ]
+    }
+   ],
+   "sv": {
+    "a": "ICKE-ADHD",
+    "b": "ADHD",
+    "l": "Det här är tråkigt men jag gör klart det ändå.",
+    "r": "Det här är för tråkigt jag orkar inte."
+   },
+   "en": {
+    "a": "NON-ADHD",
+    "b": "ADHD",
+    "l": "This is boring but I'll finish it anyway.",
+    "r": "This is too boring, I can't be bothered."
+   },
+   "hu": {
+    "a": "NEM ADHD",
+    "b": "ADHD",
+    "l": "Ez unalmas, de azért befejezem.",
+    "r": "Ez túl unalmas, nincs hozzá erőm."
+   },
+   "tr": {
+    "a": "DEHB'SİZ",
+    "b": "DEHB",
+    "l": "Bu sıkıcı ama yine de bitireceğim.",
+    "r": "Bu çok sıkıcı, hiç halim yok."
+   },
+   "sr": {
+    "a": "BEZ ADHD",
+    "b": "ADHD",
+    "l": "Ovo je dosadno, ali ću ipak završiti.",
+    "r": "Ovo je previše dosadno, nemam snage."
+   },
+   "it": {
+    "a": "NON ADHD",
+    "b": "ADHD",
+    "l": "È noioso ma lo finisco comunque.",
+    "r": "È troppo noioso, non ce la faccio."
+   },
+   "pt-BR": {
+    "a": "SEM TDAH",
+    "b": "TDAH",
+    "l": "Isso é chato, mas vou terminar mesmo assim.",
+    "r": "Isso é chato demais, não tenho energia."
+   }
+  },
+  {
+   "image": "images/source/7448239187570003222/3.jpg",
+   "effacer": [
+    [
+     118,
+     1530,
+     420,
+     92
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "a",
+     "taille": 57,
+     "pas": 57,
+     "couleur": "#121212",
+     "cx": 344,
+     "largeur": 320,
+     "base": 488,
+     "ancre": "haut",
+     "min": 415,
+     "max": 500,
+     "zone": [
+      180,
+      425,
+      325,
+      70
+     ],
+     "police": "main",
+     "garder": "ICKE-ADHD"
+    },
+    {
+     "id": "b",
+     "taille": 65,
+     "pas": 65,
+     "couleur": "#121212",
+     "cx": 780,
+     "largeur": 300,
+     "base": 485,
+     "ancre": "haut",
+     "min": 415,
+     "max": 500,
+     "zone": [
+      615,
+      422,
+      320,
+      76
+     ],
+     "police": "main",
+     "garder": "ADHD"
+    },
+    {
+     "id": "l",
+     "taille": 56,
+     "pas": 78,
+     "couleur": "#fdfbf3",
+     "cx": 339,
+     "largeur": 400,
+     "base": 612,
+     "ancre": "haut",
+     "min": 530,
+     "max": 860,
+     "zone": [
+      50,
+      548,
+      497,
+      310
+     ]
+    },
+    {
+     "id": "r",
+     "taille": 56,
+     "pas": 80,
+     "couleur": "#fdfbf3",
+     "cx": 774,
+     "largeur": 420,
+     "base": 648,
+     "ancre": "haut",
+     "min": 530,
+     "max": 855,
+     "zone": [
+      548,
+      548,
+      482,
+      300
+     ]
+    }
+   ],
+   "sv": {
+    "a": "ICKE-ADHD",
+    "b": "ADHD",
+    "l": "Nu ska jag spara mina pengar och inte köpa saker.",
+    "r": "Jag bara måste köpa dem här kläderna."
+   },
+   "en": {
+    "a": "NON-ADHD",
+    "b": "ADHD",
+    "l": "Now I'm saving my money and not buying things.",
+    "r": "I just have to buy these clothes."
+   },
+   "hu": {
+    "a": "NEM ADHD",
+    "b": "ADHD",
+    "l": "Most spórolok, és nem veszek semmit.",
+    "r": "Ezeket a ruhákat muszáj megvennem."
+   },
+   "tr": {
+    "a": "DEHB'SİZ",
+    "b": "DEHB",
+    "l": "Artık para biriktiriyorum, bir şey almıyorum.",
+    "r": "Bu kıyafetleri almak zorundayım."
+   },
+   "sr": {
+    "a": "BEZ ADHD",
+    "b": "ADHD",
+    "l": "Sad štedim i ništa ne kupujem.",
+    "r": "Ovu odeću prosto moram da kupim."
+   },
+   "it": {
+    "a": "NON ADHD",
+    "b": "ADHD",
+    "l": "Ora risparmio e non compro niente.",
+    "r": "Questi vestiti devo proprio comprarli."
+   },
+   "pt-BR": {
+    "a": "SEM TDAH",
+    "b": "TDAH",
+    "l": "Agora vou guardar dinheiro e não comprar nada.",
+    "r": "Eu só preciso comprar essas roupas."
+   }
+  },
+  {
+   "image": "images/source/7448239187570003222/4.jpg",
+   "effacer": [
+    [
+     118,
+     1530,
+     420,
+     92
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "a",
+     "taille": 57,
+     "pas": 57,
+     "couleur": "#121212",
+     "cx": 344,
+     "largeur": 320,
+     "base": 488,
+     "ancre": "haut",
+     "min": 415,
+     "max": 500,
+     "zone": [
+      180,
+      425,
+      325,
+      70
+     ],
+     "police": "main",
+     "garder": "ICKE-ADHD"
+    },
+    {
+     "id": "b",
+     "taille": 65,
+     "pas": 65,
+     "couleur": "#121212",
+     "cx": 780,
+     "largeur": 300,
+     "base": 485,
+     "ancre": "haut",
+     "min": 415,
+     "max": 500,
+     "zone": [
+      615,
+      422,
+      320,
+      76
+     ],
+     "police": "main",
+     "garder": "ADHD"
+    },
+    {
+     "id": "l",
+     "taille": 56,
+     "pas": 79,
+     "couleur": "#fdfbf3",
+     "cx": 339,
+     "largeur": 430,
+     "base": 604,
+     "ancre": "haut",
+     "min": 530,
+     "max": 860,
+     "zone": [
+      50,
+      548,
+      497,
+      310
+     ]
+    },
+    {
+     "id": "r",
+     "taille": 56,
+     "pas": 79,
+     "couleur": "#fdfbf3",
+     "cx": 780,
+     "largeur": 420,
+     "base": 683,
+     "ancre": "haut",
+     "min": 530,
+     "max": 815,
+     "zone": [
+      548,
+      548,
+      482,
+      300
+     ]
+    }
+   ],
+   "sv": {
+    "a": "ICKE-ADHD",
+    "b": "ADHD",
+    "l": "Jag följer receptet steg för steg tills maten är klar.",
+    "r": "Äh receptet är inte så viktigt."
+   },
+   "en": {
+    "a": "NON-ADHD",
+    "b": "ADHD",
+    "l": "I follow the recipe step by step until it's ready.",
+    "r": "Eh, the recipe doesn't matter."
+   },
+   "hu": {
+    "a": "NEM ADHD",
+    "b": "ADHD",
+    "l": "Lépésről lépésre követem a receptet.",
+    "r": "Á, a recept nem olyan fontos."
+   },
+   "tr": {
+    "a": "DEHB'SİZ",
+    "b": "DEHB",
+    "l": "Yemek hazır olana kadar tarife adım adım uyarım.",
+    "r": "Ah, tarif o kadar da önemli değil."
+   },
+   "sr": {
+    "a": "BEZ ADHD",
+    "b": "ADHD",
+    "l": "Pratim recept korak po korak dok jelo ne bude gotovo.",
+    "r": "Ma, recept nije toliko bitan."
+   },
+   "it": {
+    "a": "NON ADHD",
+    "b": "ADHD",
+    "l": "Seguo la ricetta passo dopo passo finché è pronto.",
+    "r": "Boh, la ricetta è un dettaglio."
+   },
+   "pt-BR": {
+    "a": "SEM TDAH",
+    "b": "TDAH",
+    "l": "Sigo a receita passo a passo até ficar pronto.",
+    "r": "Ah, a receita não é tão importante."
+   }
+  },
+  {
+   "image": "images/source/7448239187570003222/5.jpg",
+   "app": true,
+   "logo": {
+    "x": 18,
+    "y": 1330,
+    "taille": 200
+   },
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 126,
+     "pas": 170,
+     "couleur": "#f7fdfd",
+     "cx": 525,
+     "largeur": 900,
+     "base": 494,
+     "ancre": "haut",
+     "min": 360,
+     "max": 720,
+     "zone": [
+      80,
+      388,
+      900,
+      310
+     ],
+     "souligne": [
+      3,
+      14
+     ]
+    },
+    {
+     "id": "x",
+     "taille": 73,
+     "pas": 96,
+     "couleur": "#f8fdfe",
+     "cx": 523,
+     "largeur": 960,
+     "base": 830,
+     "ancre": "haut",
+     "min": 740,
+     "max": 1136,
+     "zone": [
+      80,
+      768,
+      900,
+      280
+     ],
+     "accent": "#024eaa"
+    }
+   ],
+   "sv": {
+    "t": "Det som hjälpte mig",
+    "x": "Att lära mig om *konst* hjälpte mig att minska min *ångest*. Jag använder appen *Artura*: varje dag en målning och dess historia."
+   },
+   "en": {
+    "t": "What helped me",
+    "x": "Learning about *art* helped me reduce my *anxiety*. I use the *Artura* app: one painting and its story a day."
+   },
+   "hu": {
+    "t": "Ami nekem segített",
+    "x": "A *művészetről* tanulni segített csökkenteni a *szorongásomat*. Az *Artura* appot használom: minden nap egy festmény és a története."
+   },
+   "tr": {
+    "t": "Bana iyi gelen şey",
+    "x": "*Sanat* hakkında öğrenmek *kaygımı* azaltmama yardımcı oldu. *Artura* uygulamasını kullanıyorum: her gün bir tablo ve hikâyesi."
+   },
+   "sr": {
+    "t": "Šta mi je pomoglo",
+    "x": "Učenje o *umetnosti* mi je pomoglo da smanjim *anksioznost*. Koristim aplikaciju *Artura*: jedna slika i njena priča svaki dan."
+   },
+   "it": {
+    "t": "Cosa mi ha aiutato",
+    "x": "Imparare a conoscere l'*arte* mi ha aiutato a ridurre la mia *ansia*. Uso l'app *Artura*: ogni giorno un dipinto e la sua storia."
+   },
+   "pt-BR": {
+    "t": "O que me ajudou",
+    "x": "Aprender sobre *arte* me ajudou a diminuir minha *ansiedade*. Uso o app *Artura*: uma pintura e a história dela por dia."
+   }
+  }
+ ]
+}

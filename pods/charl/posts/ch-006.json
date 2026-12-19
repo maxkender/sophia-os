@@ -20,7 +20,12 @@
     "en": "how to learn anything (faster)",
     "cs": "jak se naučit cokoliv (rychleji)",
     "pl": "jak nauczyć się czegokolwiek (szybciej)",
-    "tr": "nasıl öğrenilir her şey (daha hızlı)"
+    "tr": "nasıl öğrenilir her şey (daha hızlı)",
+    "hr": "kako naučiti bilo što (brže)",
+    "sk": "ako sa naučiť čokoľvek (rýchlejšie)",
+    "fi": "miten oppia mitä tahansa (nopeammin)",
+    "lt": "kaip išmokti bet ką (greičiau)",
+    "lv": "kā iemācīties jebko (ātrāk)"
   },
   "legendes": {
     "es": "#aprender #estudiar #memoria #productividad #disciplina",
@@ -36,7 +41,12 @@
     "en": "#learning #studying #memory #productivity #discipline",
     "cs": "#uceni #studium #pamet #produktivita #disciplina",
     "pl": "#nauka #studiowanie #pamiec #produktywnosc #dyscyplina",
-    "tr": "#ogrenme #calisma #hafiza #verimlilik #disiplin"
+    "tr": "#ogrenme #calisma #hafiza #verimlilik #disiplin",
+    "hr": "#ucenje #studiranje #pamcenje #produktivnost #disciplina",
+    "sk": "#ucenie #studium #pamat #produktivita #disciplina",
+    "fi": "#oppiminen #opiskelu #muisti #tuottavuus #kuri",
+    "lt": "#mokymasis #studijos #atmintis #produktyvumas #disciplina",
+    "lv": "#macisanas #studijas #atmina #produktivitate #disciplina"
   },
   "musique": {
     "titre": "original sound",
@@ -145,6 +155,31 @@
         "haut": "nasıl öğrenilir",
         "mot": "HER ŞEY",
         "note": "(daha hızlı)"
+      },
+      "hr": {
+        "haut": "kako naučiti",
+        "mot": "BILO ŠTO",
+        "note": "(brže)"
+      },
+      "sk": {
+        "haut": "ako sa naučiť",
+        "mot": "ČOKOĽVEK",
+        "note": "(rýchlejšie)"
+      },
+      "fi": {
+        "haut": "miten oppia",
+        "mot": "MITÄ TAHANSA",
+        "note": "(nopeammin)"
+      },
+      "lt": {
+        "haut": "kaip išmokti",
+        "mot": "BET KĄ",
+        "note": "(greičiau)"
+      },
+      "lv": {
+        "haut": "kā iemācīties",
+        "mot": "JEBKO",
+        "note": "(ātrāk)"
       }
     },
     {
@@ -269,6 +304,46 @@
           "st. louis'deki washington üniversitesinde öğrencilere bunu sonra **öğretmeleri gerekeceği** söylendi. **daha iyi ve daha düzenli** hatırladılar.",
           "yarın birine **anlatacakmış** gibi çalış."
         ]
+      },
+      "hr": {
+        "titre": "objasni to.",
+        "paragraphes": [
+          "pročitaš nešto, čini ti se posve jasno, a za dva dana ne bi umio **objasniti**.",
+          "u studiji sveučilišta washington u st. louisu studentima su rekli da će poslije **morati to predavati**. zapamtili su **bolje i urednije**.",
+          "uči kao da sutra moraš **objašnjavati nekome**."
+        ]
+      },
+      "sk": {
+        "titre": "vysvetli to.",
+        "paragraphes": [
+          "niečo prečítaš, zdá sa ti to jasné a o dva dni by si to nevedel **vysvetliť**.",
+          "v štúdii washingtonskej univerzity v st. louis povedali študentom, že to neskôr **budú musieť učiť**. zapamätali si to **lepšie a usporiadanejšie**.",
+          "uč sa, akoby si to mal zajtra **vysvetľovať niekomu**."
+        ]
+      },
+      "fi": {
+        "titre": "selitä se.",
+        "paragraphes": [
+          "luet jotain, se tuntuu täysin selvältä, eikä kahden päivän päästä osaisi **selittää sitä**.",
+          "st. louisin washingtonin yliopiston tutkimuksessa opiskelijoille kerrottiin, että heidän pitäisi myöhemmin **opettaa se**. he muistivat sen **paremmin ja jäsennellymmin**.",
+          "opiskele kuin huomenna pitäisi **selittää se jollekulle**."
+        ]
+      },
+      "lt": {
+        "titre": "paaiškink.",
+        "paragraphes": [
+          "ką nors perskaitai, atrodo aišku, o po dviejų dienų nebegalėtum **paaiškinti**.",
+          "sent luiso vašingtono universiteto tyime studentams pasakė, kad vėliau **turės tai išdėstyti**. jie prisiminė **geriau ir tvarkingiau**.",
+          "mokykis taip, lyg rytoj turėtum **paaiškinti kam nors**."
+        ]
+      },
+      "lv": {
+        "titre": "izskaidro to.",
+        "paragraphes": [
+          "tu kaut ko izlasi, tas šķiet pilnīgi skaidrs, bet pēc divām dienām nespētu to **izskaidrot**.",
+          "sentluisas vašingtonas universitātes pētījumā studentiem teica, ka vēlāk **viņiem tas būs jāmāca**. viņi atcerējās **labāk un kārtīgāk**.",
+          "mācies tā, it kā rīt tev tas būtu **jāizskaidro kādam**."
+        ]
       }
     },
     {
@@ -392,6 +467,46 @@
           "güney florida üniversitesinde bunları **karıştırmayı** denediler. bir hafta sonra **%63** doğru yaptılar. bloklar halinde çalışanlar %20.",
           "konuları karıştır: **daha zor**, ama kalıcı."
         ]
+      },
+      "hr": {
+        "titre": "izmiješaj sve",
+        "paragraphes": [
+          "obično vježbamo **jednu vrstu zadataka** dok je ne svladamo, pa prelazimo na sljedeću.",
+          "na sveučilištu južne floride probali su ih **izmiješati**. tjedan poslije pogađali su **63 %**. oni koji su vježbali u blokovima, 20 %.",
+          "miješaj teme: **teže je**, ali ostaje."
+        ]
+      },
+      "sk": {
+        "titre": "všetko pomiešaj",
+        "paragraphes": [
+          "zvyčajne cvičíme **jeden typ úloh**, kým ho nezvládneme, a potom prejdeme na ďalší.",
+          "na univerzite južnej floridy ich skúsili **pomiešať**. o týždeň neskôr odpovedali správne **v 63 %**. tí, čo cvičili po blokoch, v 20 %.",
+          "miešaj témy: **je to ťažšie**, ale zostane to."
+        ]
+      },
+      "fi": {
+        "titre": "sekoita kaikki",
+        "paragraphes": [
+          "harjoittelemme yleensä **yhtä tehtävätyyppiä**, kunnes hallitsemme sen, ja siirrymme seuraavaan.",
+          "etelä-floridan yliopistossa kokeiltiin **sekoittaa** ne. viikkoa myöhemmin he vastasivat oikein **63 %**. lohkoissa harjoitelleet 20 %.",
+          "sekoita aiheita: **se on vaikeampaa**, mutta se jää mieleen."
+        ]
+      },
+      "lt": {
+        "titre": "sumaišyk viską",
+        "paragraphes": [
+          "paprastai treniruojamės **vieną užduočių tipą**, kol jį įvaldome, tada pereiname prie kito.",
+          "pietų floridos universitete pabandė juos **sumaišyti**. po savaitės teisingai atsakė **63 %**. tie, kurie treniravosi blokais, 20 %.",
+          "maišyk temas: **sunkiau**, bet lieka."
+        ]
+      },
+      "lv": {
+        "titre": "sajauc visu",
+        "paragraphes": [
+          "parasti trenējamies **vienā uzdevumu veidā**, kamēr to apgūstam, tad pārejam uz nākamo.",
+          "dienvidfloridas universitātē mēģināja tos **sajaukt**. pēc nedēļas viņi pareizi atbildēja **63 %**. tie, kas trenējās blokos, 20 %.",
+          "jauc tēmas: **grūtāk**, bet paliek."
+        ]
       }
     },
     {
@@ -511,6 +626,46 @@
           "boş saatlere ihtiyacın yok. **her gün azıcık** yeter.",
           "metroda **Sophia uygulamasında 10 dakikalık bir ders** yapıyorum, sonunda bir test: bugün tarih, yarın ekonomi.",
           "her gün konu değiştirmek tam olarak **2. maddenin istediği**."
+        ]
+      },
+      "hr": {
+        "titre": "nova tema svaki dan",
+        "paragraphes": [
+          "ne trebaju ti slobodni sati. treba ti **malo svaki dan**.",
+          "u metrou radim **lekciju od 10 minuta u aplikaciji Sophia** s kvizom na kraju: danas povijest, sutra ekonomija.",
+          "mijenjati temu svaki dan upravo je **ono što traži točka 2**."
+        ]
+      },
+      "sk": {
+        "titre": "každý deň nová téma",
+        "paragraphes": [
+          "nepotrebuješ voľné hodiny. potrebuješ **trochu každý deň**.",
+          "v metre robím **desaťminútovú lekciu v aplikácii Sophia** s kvízom na konci: dnes história, zajtra ekonómia.",
+          "meniť tému každý deň je presne to, **čo žiada bod 2**."
+        ]
+      },
+      "fi": {
+        "titre": "joka päivä uusi aihe",
+        "paragraphes": [
+          "et tarvitse vapaita tunteja. tarvitset **vähän joka päivä**.",
+          "metrossa teen **10 minuutin oppitunnin Sophia-sovelluksessa**, lopussa tietovisa: tänään historiaa, huomenna taloutta.",
+          "aiheen vaihtaminen joka päivä on juuri se, **mitä kohta 2 vaatii**."
+        ]
+      },
+      "lt": {
+        "titre": "kasdien nauja tema",
+        "paragraphes": [
+          "nereikia laisvų valandų. reikia **truputį kiekvieną dieną**.",
+          "metro atlieku **10 minučių pamoką Sophia programėlėje**, pabaigoje viktorina: šiandien istorija, rytoj ekonomika.",
+          "keisti temą kiekvieną dieną – būtent **to ir reikalauja 2 punktas**."
+        ]
+      },
+      "lv": {
+        "titre": "katru dienu jauna tēma",
+        "paragraphes": [
+          "tev nevajag brīvas stundas. vajag **mazliet katru dienu**.",
+          "metro es veicu **10 minūšu nodarbību Sophia lietotnē** ar viktorīnu beigās: šodien vēsture, rīt ekonomika.",
+          "mainīt tēmu katru dienu ir tieši tas, **ko prasa 2. punkts**."
         ]
       }
     },
@@ -635,6 +790,46 @@
           "ucla'da **çalışmadan önce cevap vermeye çalışmanın**, yanılsan bile, cevabı sonra daha iyi hatırlattığını gördüler.",
           "hata, beyninin doldurmak istediği **bir boşluk** bırakır.",
           "bir konuyu okumadan önce **cevabı tahmin et**. yanılmak da öğrenmektir."
+        ]
+      },
+      "hr": {
+        "titre": "pogriješi prije.",
+        "paragraphes": [
+          "na uclau su vidjeli da **pokušaj odgovora prije učenja**, čak i ako pogriješiš, pomaže da poslije bolje zapamtiš odgovor.",
+          "pogreška ostavlja **prazninu** koju tvoj mozak želi popuniti.",
+          "prije nego pročitaš temu, **pogodi odgovor**. i pogreška je učenje."
+        ]
+      },
+      "sk": {
+        "titre": "pomýľ sa skôr.",
+        "paragraphes": [
+          "na ucla zistili, že **pokus odpovedať pred učením**, aj keď zlyháš, spôsobí, že si odpoveď neskôr lepšie pamätáš.",
+          "chyba zanechá **medzeru**, ktorú chce tvoj mozog vyplniť.",
+          "skôr než si prečítaš tému, **tipni si odpoveď**. zlyhať je tiež učiť sa."
+        ]
+      },
+      "fi": {
+        "titre": "erehdy ensin.",
+        "paragraphes": [
+          "uclassa havaittiin, että **vastausta yrittäminen ennen opiskelua**, vaikka erehtyisi, saa muistamaan vastauksen myöhemmin paremmin.",
+          "virhe jättää **aukon**, jonka aivosi haluavat täyttää.",
+          "ennen kuin luet aiheen, **arvaa vastaus**. epäonnistuminen on myös oppimista."
+        ]
+      },
+      "lt": {
+        "titre": "suklysk anksčiau.",
+        "paragraphes": [
+          "ucla pastebėjo, kad **bandymas atsakyti prieš mokantis**, net jei suklysti, padeda vėliau geriau prisiminti atsakymą.",
+          "klaida palieka **spragą**, kurią tavo smegenys nori užpildyti.",
+          "prieš skaitydamas temą, **atspėk atsakymą**. klysti irgi reiškia mokytis."
+        ]
+      },
+      "lv": {
+        "titre": "kļūdies agrāk.",
+        "paragraphes": [
+          "ucla redzēja, ka **mēģinājums atbildēt pirms mācīšanās**, pat ja kļūdies, palīdz vēlāk labāk atcerēties atbildi.",
+          "kļūda atstāj **robu**, ko tavas smadzenes grib aizpildīt.",
+          "pirms tēmas lasīšanas **uzmini atbildi**. arī kļūdīties ir mācīties."
         ]
       }
     },
@@ -769,6 +964,51 @@
           "anlat, karıştır ve erken yanıl: **beynin böyle öğrenir**.",
           "hangisini önce deneyeceksin? yorumlara numarasını yaz.",
           "kaydet ve **bu ay ne öğreneceğini** seç."
+        ]
+      },
+      "hr": {
+        "titre": "možeš sve naučiti.",
+        "paragraphes": [
+          "ne nedostaje ti talent: nedostaje ti **metoda**.",
+          "objasni, izmiješaj i pogriješi rano: **tako uči tvoj mozak**.",
+          "koju ćeš prvu isprobati? napiši broj u komentaru.",
+          "spremi i odaberi **što ćeš učiti ovaj mjesec**."
+        ]
+      },
+      "sk": {
+        "titre": "naučíš sa všetko.",
+        "paragraphes": [
+          "nechýba ti talent: chýba ti **metóda**.",
+          "vysvetľuj, miešaj a mýľ sa skoro: **tak sa učí tvoj mozog**.",
+          "ktorú vyskúšaš ako prvú? napíš číslo do komentára.",
+          "ulož si to a vyber, **čo sa naučíš tento mesiac**."
+        ]
+      },
+      "fi": {
+        "titre": "voit oppia kaiken.",
+        "paragraphes": [
+          "sinulta ei puutu lahjakkuutta: sinulta puuttuu **menetelmä**.",
+          "selitä, sekoita ja erehdy varhain: **näin aivosi oppivat**.",
+          "minkä kokeilet ensin? kommentoi numero.",
+          "tallenna ja valitse, **mitä opit tässä kuussa**."
+        ]
+      },
+      "lt": {
+        "titre": "gali išmokti viską.",
+        "paragraphes": [
+          "tau netrūksta talento: trūksta **metodo**.",
+          "aiškink, maišyk ir klysk anksti: **taip mokosi tavo smegenys**.",
+          "kurį išbandysi pirmą? parašyk numerį komentaruose.",
+          "išsaugok ir pasirink, **ką išmoksi šį mėnesį**."
+        ]
+      },
+      "lv": {
+        "titre": "tu vari iemācīties visu.",
+        "paragraphes": [
+          "tev netrūkst talanta: trūkst **metodes**.",
+          "skaidro, jauc un kļūdies agri: **tā mācās tavas smadzenes**.",
+          "kuru izmēģināsi pirmo? uzraksti numuru komentāros.",
+          "saglabā un izvēlies, **ko mācīsies šomēnes**."
         ]
       }
     }

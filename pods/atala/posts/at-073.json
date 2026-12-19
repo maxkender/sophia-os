@@ -1,0 +1,430 @@
+{
+ "id": "at-073",
+ "style": "objets",
+ "source": {
+  "url": "https://www.tiktok.com/@hannah.run5/photo/7709165099335814433",
+  "vues": 17000,
+  "publie_le": "2026-11-17",
+  "accroche": "courir et manger / selon ton cycle"
+ },
+ "titre": {
+  "en": "running & eating with your cycle do and don’ts",
+  "fr": "courir et manger selon ton cycle : les do & don’ts",
+  "de": "laufen & essen nach zyklus: die do & don’ts",
+  "it": "correre e mangiare col ciclo: i do & don’ts",
+  "es-419": "correr y comer según tu ciclo: los do & don’ts",
+  "hu": "futás és evés a ciklusodhoz: a do & don’ts",
+  "ro": "alergat și mâncat după ciclu: do & don’ts",
+  "tr": "döngüne göre koşu ve beslenme: do & don’ts",
+  "el": "τρέξιμο και φαγητό με τον κύκλο: τα do & don’ts"
+ },
+ "legendes": {
+  "en": "#running #menstrualcycle #nutrition #girlswhorun #runningtips",
+  "fr": "#courir #running #cycle #regle #courseapied",
+  "de": "#laufen #zyklus #ernährung #girlswhorun #lauftipps",
+  "it": "#corsa #ciclo #nutrizione #girlswhorun #consiglirunning",
+  "es-419": "#correr #ciclo #nutricion #girlswhorun #tipsderunning",
+  "hu": "#futás #ciklus #táplálkozás #girlswhorun #futótippek",
+  "ro": "#alergare #ciclu #nutritie #girlswhorun #sfaturi",
+  "tr": "#koşu #döngü #beslenme #girlswhorun #koşuipuçları",
+  "el": "#τρέξιμο #κύκλος #διατροφή #girlswhorun #runningtips"
+ },
+ "musique": {
+  "titre": "La Mentira",
+  "url": "https://www.tiktok.com/music/la-mentira-6705056394258679809"
+ },
+ "notes": "Remake de « courir et manger selon ton cycle » (@hannah.run5, 17 k, 17/11), 1er de la liste du 19/12, slides relevées avec Apify le 13/12 : son gabarit exact (tes règles, après tes règles, avant tes règles ; 3 Do et 2 Don't), ses conseils d'assiette (lentilles, chocolat noir, tisane gingembre ; protéines, banane ; glucides la veille, magnésium), rien de médical ; sa page Pacewell retirée, aucune marque (les siennes : Coca-Cola, Red Bull). Proche de at-053 (son « courir selon ton cycle ») : refait quand même (règle du 14/12), ici centré sur l'assiette. Carte Calyra au milieu des « Do » de « après tes règles » (slide 3), à la place de ses fruits rouges. Pas d'angle de placement (relevé du 19/12).",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-profil-2.png",
+   "en": {
+    "titre": "running & eating with your cycle\ndo and don’ts"
+   },
+   "fr": {
+    "titre": "courir et manger selon ton cycle :\nles do & don’ts"
+   },
+   "de": {
+    "titre": "laufen & essen nach zyklus:\ndie do & don’ts"
+   },
+   "it": {
+    "titre": "correre e mangiare col ciclo:\ni do & don’ts"
+   },
+   "es-419": {
+    "titre": "correr y comer según tu ciclo:\nlos do & don’ts"
+   },
+   "hu": {
+    "titre": "futás és evés a ciklusodhoz:\na do & don’ts"
+   },
+   "ro": {
+    "titre": "alergat și mâncat după ciclu:\ndo & don’ts"
+   },
+   "tr": {
+    "titre": "döngüne göre koşu ve beslenme:\ndo & don’ts"
+   },
+   "el": {
+    "titre": "τρέξιμο και φαγητό με τον κύκλο:\nτα do & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/soupe.png",
+    "images/objets/chocolat-noir.png",
+    "images/objets/the.png"
+   ],
+   "dont": [
+    "images/objets/cafes.png",
+    "images/objets/canette.png"
+   ],
+   "en": {
+    "titre": "your period",
+    "do": [
+     "lentils after\nyour run",
+     "dark\nchocolate",
+     "ginger\ntea"
+    ],
+    "dont": [
+     "running on\nan empty belly",
+     "sodas"
+    ]
+   },
+   "fr": {
+    "titre": "tes règles",
+    "do": [
+     "des lentilles\naprès courir",
+     "du chocolat\nnoir",
+     "tisane\ngingembre"
+    ],
+    "dont": [
+     "courir\nà jeun",
+     "les sodas"
+    ]
+   },
+   "de": {
+    "titre": "die periode",
+    "do": [
+     "linsen nach\ndem lauf",
+     "zartbitter-\nschokolade",
+     "ingwertee"
+    ],
+    "dont": [
+     "nüchtern\nlaufen",
+     "limonade"
+    ]
+   },
+   "it": {
+    "titre": "il ciclo",
+    "do": [
+     "lenticchie\ndopo la corsa",
+     "cioccolato\nfondente",
+     "tisana allo\nzenzero"
+    ],
+    "dont": [
+     "correre a\ndigiuno",
+     "le bibite\ngassate"
+    ]
+   },
+   "es-419": {
+    "titre": "tu periodo",
+    "do": [
+     "lentejas\ndespués",
+     "chocolate\namargo",
+     "té de\njengibre"
+    ],
+    "dont": [
+     "correr en\nayunas",
+     "los\nrefrescos"
+    ]
+   },
+   "hu": {
+    "titre": "a menzesz",
+    "do": [
+     "lencse\nfutás után",
+     "étcsoki",
+     "gyömbértea"
+    ],
+    "dont": [
+     "éhgyomorra\nfutni",
+     "üdítők"
+    ]
+   },
+   "ro": {
+    "titre": "ciclul",
+    "do": [
+     "linte după\nalergare",
+     "ciocolată\nneagră",
+     "ceai de\nghimbir"
+    ],
+    "dont": [
+     "alergat\nnemâncată",
+     "sucurile\nacidulate"
+    ]
+   },
+   "tr": {
+    "titre": "regl dönemi",
+    "do": [
+     "koşu sonrası\nmercimek",
+     "bitter\nçikolata",
+     "zencefil\nçayı"
+    ],
+    "dont": [
+     "aç karnına\nkoşmak",
+     "gazlı\niçecekler"
+    ]
+   },
+   "el": {
+    "titre": "η περίοδος",
+    "do": [
+     "φακές μετά\nτο τρέξιμο",
+     "μαύρη\nσοκολάτα",
+     "τσάι\nτζίντζερ"
+    ],
+    "dont": [
+     "τρέξιμο\nνηστική",
+     "αναψυκτικά"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/oeufs.png",
+    "calyra",
+    "images/objets/banane.png"
+   ],
+   "dont": [
+    "images/objets/assiette-vide.png",
+    "images/objets/bonbons.png"
+   ],
+   "en": {
+    "titre": "after your period",
+    "do": [
+     "protein after\nyour run",
+     "your macros in\nthe calyra app",
+     "a banana\nbefore"
+    ],
+    "dont": [
+     "skipping\nbreakfast",
+     "sugar\nrushes"
+    ]
+   },
+   "fr": {
+    "titre": "après tes règles",
+    "do": [
+     "des protéines\naprès courir",
+     "tes macros via\nl’appli calyra",
+     "une banane\navant"
+    ],
+    "dont": [
+     "sauter le\npetit-déj",
+     "les coups\nde sucre"
+    ]
+   },
+   "de": {
+    "titre": "nach der periode",
+    "do": [
+     "protein nach\ndem lauf",
+     "makros in der\ncalyra-app",
+     "eine banane\nvorher"
+    ],
+    "dont": [
+     "frühstück\nauslassen",
+     "zucker-\nschübe"
+    ]
+   },
+   "it": {
+    "titre": "dopo il ciclo",
+    "do": [
+     "proteine dopo\nla corsa",
+     "i tuoi macro\nnell’app calyra",
+     "una banana\nprima"
+    ],
+    "dont": [
+     "saltare la\ncolazione",
+     "picchi di\nzucchero"
+    ]
+   },
+   "es-419": {
+    "titre": "después de tu periodo",
+    "do": [
+     "proteína\ndespués",
+     "tus macros en\nla app calyra",
+     "un plátano\nantes"
+    ],
+    "dont": [
+     "saltarte el\ndesayuno",
+     "subidones\nde azúcar"
+    ]
+   },
+   "hu": {
+    "titre": "menzesz után",
+    "do": [
+     "fehérje\nfutás után",
+     "makrók a\ncalyra\nalkalmazásban",
+     "egy banán\nelőtte"
+    ],
+    "dont": [
+     "kihagyni\na reggelit",
+     "cukor-\nlöketek"
+    ]
+   },
+   "ro": {
+    "titre": "după ciclu",
+    "do": [
+     "proteine după\nalergare",
+     "macro-urile în\naplicația\ncalyra",
+     "o banană\nînainte"
+    ],
+    "dont": [
+     "fără\nmic dejun",
+     "valuri\nde zahăr"
+    ]
+   },
+   "tr": {
+    "titre": "regl sonrası",
+    "do": [
+     "koşu sonrası\nprotein",
+     "makrolar\ncalyra\nuygulamasında",
+     "önce bir\nmuz"
+    ],
+    "dont": [
+     "kahvaltıyı\natlamak",
+     "şeker\natakları"
+    ]
+   },
+   "el": {
+    "titre": "μετά την περίοδο",
+    "do": [
+     "πρωτεΐνη μετά\nτο τρέξιμο",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "μια μπανάνα\nπριν"
+    ],
+    "dont": [
+     "να μην τρως\nπρωινό",
+     "έξαρση\nζάχαρης"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/pates.png",
+    "images/objets/epinards.png",
+    "images/objets/yaourt.png"
+   ],
+   "dont": [
+    "images/objets/burger.png",
+    "images/objets/lait-chocolat.png"
+   ],
+   "en": {
+    "titre": "before your period",
+    "do": [
+     "slow carbs\nthe day before",
+     "leafy greens\nfor magnesium",
+     "a yogurt\nafter"
+    ],
+    "dont": [
+     "very salty\nmeals",
+     "a sugary\nlatte"
+    ]
+   },
+   "fr": {
+    "titre": "avant tes règles",
+    "do": [
+     "des glucides\nla veille",
+     "des légumes\nverts",
+     "un yaourt\naprès"
+    ],
+    "dont": [
+     "les plats\ntrès salés",
+     "un latte\nsucré"
+    ]
+   },
+   "de": {
+    "titre": "vor der periode",
+    "do": [
+     "carbs am\nabend davor",
+     "grünes\ngemüse",
+     "ein joghurt\ndanach"
+    ],
+    "dont": [
+     "sehr salziges\nessen",
+     "ein süßer\nlatte"
+    ]
+   },
+   "it": {
+    "titre": "prima del ciclo",
+    "do": [
+     "carboidrati\nla sera prima",
+     "verdure\na foglia",
+     "uno yogurt\ndopo"
+    ],
+    "dont": [
+     "piatti molto\nsalati",
+     "un latte\nzuccherato"
+    ]
+   },
+   "es-419": {
+    "titre": "antes de tu periodo",
+    "do": [
+     "carbos la\nnoche antes",
+     "verduras\nde hoja",
+     "un yogur\ndespués"
+    ],
+    "dont": [
+     "comida muy\nsalada",
+     "un latte\ndulce"
+    ]
+   },
+   "hu": {
+    "titre": "menzesz előtt",
+    "do": [
+     "szénhidrát\nelőző este",
+     "zöld\nleveles",
+     "joghurt\nutána"
+    ],
+    "dont": [
+     "nagyon sós\nételek",
+     "édes\nlatte"
+    ]
+   },
+   "ro": {
+    "titre": "înainte de ciclu",
+    "do": [
+     "carbo cu o\nseară înainte",
+     "legume\nverzi",
+     "un iaurt\ndupă"
+    ],
+    "dont": [
+     "mâncare\nfoarte sărată",
+     "un latte\ndulce"
+    ]
+   },
+   "tr": {
+    "titre": "regl öncesi",
+    "do": [
+     "önceki akşam\nkarbonhidrat",
+     "yeşil\nyapraklılar",
+     "sonra\nyoğurt"
+    ],
+    "dont": [
+     "çok tuzlu\nyemekler",
+     "şekerli\nlatte"
+    ]
+   },
+   "el": {
+    "titre": "πριν την περίοδο",
+    "do": [
+     "υδατάνθρακες\nτο βράδυ πριν",
+     "πράσινα\nφυλλώδη",
+     "γιαούρτι\nμετά"
+    ],
+    "dont": [
+     "πολύ αλμυρό\nφαγητό",
+     "γλυκό\nlatte"
+    ]
+   }
+  }
+ ]
+}

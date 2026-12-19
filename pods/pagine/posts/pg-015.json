@@ -1,270 +1,324 @@
 {
- "id": "pg-015",
- "format": "remake",
- "source": {
-  "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708534092551245089",
-  "vues": 96300,
-  "publie_le": "2026-11-15",
-  "accroche": "27 regole sui soldi che nessuno ti insegna prima dei 25 anni:"
- },
- "titre": {
-  "it": "27 regole sui soldi che nessuno ti insegna prima dei 25 anni",
-  "en": "27 money rules nobody teaches you before 25",
-  "hu": "27 pénzügyi szabály, amit senki nem tanít meg 25 éves korod előtt",
-  "sr": "27 pravila o novcu koja te niko ne nauči pre 25. godine",
-  "pt-BR": "27 regras sobre dinheiro que ninguém te ensina antes dos 25",
-  "ro": "27 de reguli despre bani pe care nu ți le spune nimeni înainte de 25 de ani",
-  "tr": "25 yaşından önce kimsenin öğretmediği 27 para kuralı"
- },
- "legendes": {
-  "it": "27 regole sui soldi che nessuno ti insegna prima dei 25 anni 💸 quale non seguiresti mai? #soldi #risparmio #consigli #vitadaadulti",
-  "en": "27 money rules nobody teaches you before 25 💸 which one would you never follow? #money #saving #moneytips #adulting",
-  "hu": "27 pénzügyi szabály, amit senki nem tanít meg 25 éves korod előtt 💸 melyiket nem tartanád be soha? #pénz #spórolás #tanácsok #felnőttlét",
-  "sr": "27 pravila o novcu koja te niko ne nauči pre 25. godine 💸 koje nikad ne bi poštovala? #novac #štednja #saveti #odraslost",
-  "pt-BR": "27 regras sobre dinheiro que ninguém te ensina antes dos 25 💸 qual você nunca seguiria? #dinheiro #economia #dicas #vidaadulta",
-  "ro": "27 de reguli despre bani pe care nu ți le spune nimeni înainte de 25 de ani 💸 pe care n-ai respecta-o niciodată? #bani #economii #sfaturi #viatadeadult",
-  "tr": "25 yaşından önce kimsenin öğretmediği 27 para kuralı 💸 hangisine asla uymazdın? #para #birikim #tavsiyeler #yetişkinlik"
- },
- "musique": {
-  "titre": "Night Trouble",
-  "url": "https://www.tiktok.com/music/night-trouble-6737391582615439361"
- },
- "notes": "Remake du 09/12 (manifeste, rang 3, 96 k ; la boîte en timeout). SES 7 pages au pixel près (veille du 09/12, slides via Apify), son texte effacé et réécrit à ses tailles (même gabarit que pg-006 : règles 40,7 px, interligne 1,155, 32 px entre deux règles ; couverture 50,3 px ; fin 56,5 px). Sa règle 7 (BedOut et la CAPTURE de son téléphone, page 3) devient la règle Sophia : la phrase vraie, sans logo ni capture (Adrien, 02/12) ; la capture est effacée avec son texte. Montants dans la monnaie de la langue (calculs refaits : 365 jours, 364 semaines). En italien, ses retours à la ligne. Son #bedout est retiré de la légende.",
- "images": {
-  "images/source/7708534092551245089/1.jpg": {
-   "source": "sa slide",
-   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708534092551245089",
-   "slide": 1
+  "id": "pg-015",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708534092551245089",
+    "vues": 96300,
+    "publie_le": "2026-11-15",
+    "accroche": "27 regole sui soldi che nessuno ti insegna prima dei 25 anni:"
   },
-  "images/source/7708534092551245089/2.jpg": {
-   "source": "sa slide",
-   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708534092551245089",
-   "slide": 2
+  "titre": {
+    "it": "27 regole sui soldi che nessuno ti insegna prima dei 25 anni",
+    "en": "27 money rules nobody teaches you before 25",
+    "hu": "27 pénzügyi szabály, amit senki nem tanít meg 25 éves korod előtt",
+    "sr": "27 pravila o novcu koja te niko ne nauči pre 25. godine",
+    "pt-BR": "27 regras sobre dinheiro que ninguém te ensina antes dos 25",
+    "ro": "27 de reguli despre bani pe care nu ți le spune nimeni înainte de 25 de ani",
+    "tr": "25 yaşından önce kimsenin öğretmediği 27 para kuralı",
+    "pl": "27 zasad dotyczących pieniędzy, których nikt cię nie uczy przed 25",
+    "el": "27 κανόνες για τα χρήματα που κανείς δεν σου μαθαίνει πριν τα 25",
+    "sk": "27 pravidiel o peniazoch, ktoré ťa nikto nenaučí pred 25",
+    "de": "27 Geldregeln, die dir vor 25 niemand beibringt",
+    "cs": "27 pravidel o penězích, která tě nikdo nenaučí před 25",
+    "lt": "27 pinigų taisyklės, kurių niekas neišmoko iki 25-erių"
   },
-  "images/source/7708534092551245089/3.jpg": {
-   "source": "sa slide",
-   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708534092551245089",
-   "slide": 3
+  "legendes": {
+    "it": "27 regole sui soldi che nessuno ti insegna prima dei 25 anni 💸 quale non seguiresti mai? #soldi #risparmio #consigli #vitadaadulti",
+    "en": "27 money rules nobody teaches you before 25 💸 which one would you never follow? #money #saving #moneytips #adulting",
+    "hu": "27 pénzügyi szabály, amit senki nem tanít meg 25 éves korod előtt 💸 melyiket nem tartanád be soha? #pénz #spórolás #tanácsok #felnőttlét",
+    "sr": "27 pravila o novcu koja te niko ne nauči pre 25. godine 💸 koje nikad ne bi poštovala? #novac #štednja #saveti #odraslost",
+    "pt-BR": "27 regras sobre dinheiro que ninguém te ensina antes dos 25 💸 qual você nunca seguiria? #dinheiro #economia #dicas #vidaadulta",
+    "ro": "27 de reguli despre bani pe care nu ți le spune nimeni înainte de 25 de ani 💸 pe care n-ai respecta-o niciodată? #bani #economii #sfaturi #viatadeadult",
+    "tr": "25 yaşından önce kimsenin öğretmediği 27 para kuralı 💸 hangisine asla uymazdın? #para #birikim #tavsiyeler #yetişkinlik",
+    "pl": "27 zasad dotyczących pieniędzy, których nikt cię nie uczy przed 25 💸 której nigdy byś nie przestrzegała? #pieniądze #oszczędzanie #finanse #dorosłość",
+    "el": "27 κανόνες για τα χρήματα που κανείς δεν σου μαθαίνει πριν τα 25 💸 ποιον δεν θα ακολουθούσες ποτέ; #χρήματα #αποταμίευση #οικονομικά #ενηλικίωση",
+    "sk": "27 pravidiel o peniazoch, ktoré ťa nikto nenaučí pred 25 💸 ktoré by si nikdy nedodržala? #peniaze #sporenie #financie #dospelosť",
+    "de": "27 Geldregeln, die dir vor 25 niemand beibringt 💸 welche würdest du nie befolgen? #geld #sparen #finanzen #erwachsenwerden",
+    "cs": "27 pravidel o penězích, která tě nikdo nenaučí před 25 💸 které bys nikdy nedodržela? #peníze #spoření #finance #dospělost",
+    "lt": "27 pinigų taisyklės, kurių niekas neišmoko iki 25-erių 💸 kurios niekada nesilaikytum? #pinigai #taupymas #finansai #suaugusiųjųgyvenimas"
   },
-  "images/source/7708534092551245089/4.jpg": {
-   "source": "sa slide",
-   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708534092551245089",
-   "slide": 4
+  "musique": {
+    "titre": "Night Trouble",
+    "url": "https://www.tiktok.com/music/night-trouble-6737391582615439361"
   },
-  "images/source/7708534092551245089/5.jpg": {
-   "source": "sa slide",
-   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708534092551245089",
-   "slide": 5
+  "notes": "Remake du 09/12 (manifeste, rang 3, 96 k ; la boîte en timeout). SES 7 pages au pixel près (veille du 09/12, slides via Apify), son texte effacé et réécrit à ses tailles (même gabarit que pg-006 : règles 40,7 px, interligne 1,155, 32 px entre deux règles ; couverture 50,3 px ; fin 56,5 px). Sa règle 7 (BedOut et la CAPTURE de son téléphone, page 3) devient la règle Sophia : la phrase vraie, sans logo ni capture (Adrien, 02/12) ; la capture est effacée avec son texte. Montants dans la monnaie de la langue (calculs refaits : 365 jours, 364 semaines). En italien, ses retours à la ligne. Son #bedout est retiré de la légende.",
+  "images": {
+    "images/source/7708534092551245089/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708534092551245089",
+      "slide": 1
+    },
+    "images/source/7708534092551245089/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708534092551245089",
+      "slide": 2
+    },
+    "images/source/7708534092551245089/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708534092551245089",
+      "slide": 3
+    },
+    "images/source/7708534092551245089/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708534092551245089",
+      "slide": 4
+    },
+    "images/source/7708534092551245089/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708534092551245089",
+      "slide": 5
+    },
+    "images/source/7708534092551245089/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708534092551245089",
+      "slide": 6
+    },
+    "images/source/7708534092551245089/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708534092551245089",
+      "slide": 7
+    }
   },
-  "images/source/7708534092551245089/6.jpg": {
-   "source": "sa slide",
-   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708534092551245089",
-   "slide": 6
-  },
-  "images/source/7708534092551245089/7.jpg": {
-   "source": "sa slide",
-   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708534092551245089",
-   "slide": 7
-  }
- },
- "slides": [
-  {
-   "image": "images/source/7708534092551245089/1.jpg",
-   "efface": [
-    [
-     91,
-     645,
-     728,
-     144
-    ]
-   ],
-   "bloc": {
-    "x": 109,
-    "y": 663,
-    "bas": 765,
-    "largeur": 732,
-    "taille": 50.3,
-    "pas": 1.133,
-    "para": 0,
-    "ancre": "centre"
-   },
-   "it": "**27 regole sui soldi** che nessuno ti\ninsegna prima dei 25 anni:",
-   "en": "**27 money rules** nobody teaches you before 25:",
-   "hu": "**27 pénzügyi szabály,** amit senki nem tanít meg 25 éves korod előtt:",
-   "sr": "**27 pravila o novcu** koja te niko ne nauči pre 25. godine:",
-   "pt-BR": "**27 regras sobre dinheiro** que ninguém te ensina antes dos 25:",
-   "ro": "**27 de reguli despre bani** pe care nu ți le spune nimeni înainte de 25 de ani:",
-   "tr": "25 yaşından önce kimsenin öğretmediği **27 para kuralı:**"
-  },
-  {
-   "image": "images/source/7708534092551245089/2.jpg",
-   "efface": [
-    [
-     29,
-     193,
-     992,
-     709
-    ]
-   ],
-   "bloc": {
-    "x": 47,
-    "y": 211,
-    "bas": 878,
-    "largeur": 993,
-    "taille": 40.7,
-    "pas": 1.155,
-    "para": 32,
-    "ancre": "centre"
-   },
-   "it": "**1.** Vivi con metà del tuo stipendio fino a 25 anni. L’altra\nmetà non si tocca.\n\n**2.** Zero vestiti nuovi per 3 mesi. Il tuo\narmadio basta e avanza.\n\n**3.** Segna ogni spesa per 30 giorni, anche il caffè da 1,20 €.\nTi vergognerai, ed è proprio questo il punto.\n\n**4.** Fai la spesa con la lista e la pancia piena.\nSpenderai il 20 % in meno.\n\n**5.** Cappuccino e cornetto al bar ogni mattina a 2,80 €\nsono 1.022 € l’anno.\n\n**6.** Paga le uscite in contanti. Finiti i 50 €, finita la serata.",
-   "en": "**1.** Live on half your paycheck until you’re 25. The other half stays untouched.\n\n**2.** No new clothes for 3 months. Your closet is more than enough.\n\n**3.** Write down every expense for 30 days, even the $2 coffee. You’ll be embarrassed, and that’s exactly the point.\n\n**4.** Shop for groceries with a list and a full stomach. You’ll spend 20% less.\n\n**5.** A $3 coffee and pastry every morning is $1,095 a year.\n\n**6.** Pay for nights out in cash. When the $50 is gone, the night is over.",
-   "hu": "**1.** 25 éves korodig élj a fizetésed feléből. A másik felét nem érinted.\n\n**2.** 3 hónapig semmi új ruha. A szekrényed bőven elég.\n\n**3.** 30 napig írj fel minden kiadást, az 500 forintos kávét is. Szégyellni fogod magad, és pont ez a lényeg.\n\n**4.** Bevásárolni listával és tele hassal menj. 20 %-kal kevesebbet költesz.\n\n**5.** Reggelente egy 1 100 forintos kávé és croissant évente 401 500 forint.\n\n**6.** A kimenőket készpénzzel fizesd. Ha elfogyott a 20 000 forint, vége az estének.",
-   "sr": "**1.** Do 25. godine živi od pola plate. Druga polovina se ne dira.\n\n**2.** Nula nove odeće 3 meseca. Tvoj ormar je više nego dovoljan.\n\n**3.** Zapisuj svaki trošak 30 dana, čak i kafu od 150 dinara. Biće te sramota, i upravo je to poenta.\n\n**4.** U kupovinu idi sa spiskom i punim stomakom. Potrošićeš 20 % manje.\n\n**5.** Kafa i kroasan svakog jutra po 330 dinara su 120.450 dinara godišnje.\n\n**6.** Izlaske plaćaj u kešu. Kad nestane 6.000 dinara, gotovo je veče.",
-   "pt-BR": "**1.** Viva com metade do seu salário até os 25. A outra metade não se toca.\n\n**2.** Zero roupa nova por 3 meses. Seu guarda-roupa dá e sobra.\n\n**3.** Anote cada gasto por 30 dias, até o cafezinho de R$ 6. Você vai ficar com vergonha, e é exatamente essa a ideia.\n\n**4.** Vá ao mercado com lista e de barriga cheia. Você vai gastar 20% menos.\n\n**5.** Café e pão de queijo na padaria toda manhã a R$ 15 dão R$ 5.475 por ano.\n\n**6.** Pague as saídas em dinheiro. Acabaram os R$ 250, acabou a noite.",
-   "ro": "**1.** Trăiește din jumătate din salariu până la 25 de ani. Cealaltă jumătate nu se atinge.\n\n**2.** Zero haine noi timp de 3 luni. Dulapul tău e mai mult decât suficient.\n\n**3.** Notează fiecare cheltuială timp de 30 de zile, chiar și cafeaua de 6 lei. O să-ți fie rușine, și exact asta e ideea.\n\n**4.** Fă cumpărăturile cu listă și cu burta plină. O să cheltui cu 20% mai puțin.\n\n**5.** Cafeaua și croissantul de 14 lei în fiecare dimineață înseamnă 5.110 lei pe an.\n\n**6.** Ieșirile plătește-le cash. Când s-au terminat cei 250 de lei, s-a terminat seara.",
-   "tr": "**1.** 25 yaşına kadar maaşının yarısıyla yaşa. Diğer yarısına dokunma.\n\n**2.** 3 ay boyunca sıfır yeni kıyafet. Dolabın fazlasıyla yeter.\n\n**3.** 30 gün boyunca her harcamayı yaz, 60 liralık kahveyi bile. Utanacaksın, olay da tam olarak bu.\n\n**4.** Markete listeyle ve tok karnına git. %20 daha az harcarsın.\n\n**5.** Her sabah 110 liralık kahve ve poğaça, yılda 40.150 lira eder.\n\n**6.** Dışarı çıkınca nakit öde. 2.000 lira bittiyse gece de bitti."
-  },
-  {
-   "image": "images/source/7708534092551245089/3.jpg",
-   "efface": [
-    [
-     60,
-     152,
-     933,
-     1066
-    ]
-   ],
-   "bloc": {
-    "x": 78,
-    "y": 170,
-    "bas": 1194,
-    "largeur": 937,
-    "taille": 40.7,
-    "pas": 1.155,
-    "para": 32,
-    "ancre": "haut",
-    "limite": 1194
-   },
-   "sophia": {},
-   "it": "**7.** Togli dieci minuti allo scroll e usali per imparare qualcosa. Io lo faccio con l’app Sophia: dieci minuti al giorno, brevi lezioni scritte da professori, e un quiz dopo ognuna.\n\n**8.** Preparati la schiscetta la domenica. Un pranzo fuori\ncosta 12 €, uno fatto in casa 3 €.\n\n**9.** Zero cibo a domicilio. Tra consegna e mancia, il tuo\nhamburger costa il doppio.",
-   "en": "**7.** Take ten minutes away from scrolling and use them to learn something. I do it with the Sophia app: ten minutes a day, short lessons written by teachers, and a quiz after each one.\n\n**8.** Pack your lunches on Sunday. Lunch out costs $15, one made at home $4.\n\n**9.** No food delivery. Between the fee and the tip, your burger costs double.",
-   "hu": "**7.** Vegyél el tíz percet a görgetéstől, és tanulj belőle valamit. Én a Sophia alkalmazással csinálom: napi tíz perc, tanárok által írt rövid leckék, és mindegyik után egy kvíz.\n\n**8.** Vasárnap készítsd el a heti ebédeidet. Egy ebéd étteremben 4 500 forint, otthon főzve 1 200.\n\n**9.** Semmi ételrendelés. A szállítási díjjal és a borravalóval a hamburgered duplájába kerül.",
-   "sr": "**7.** Uzmi deset minuta od skrolovanja i iskoristi ih da nešto naučiš. Ja to radim sa aplikacijom Sophia: deset minuta dnevno, kratke lekcije koje pišu profesori, i kviz posle svake.\n\n**8.** Spremi ručkove za posao u nedelju. Ručak napolju košta 1.400 dinara, napravljen kod kuće 350.\n\n**9.** Nula dostave hrane. Sa dostavom i bakšišem, tvoj burger košta duplo.",
-   "pt-BR": "**7.** Tire dez minutos da rolagem e use para aprender alguma coisa. Eu faço isso com o app Sophia: dez minutos por dia, aulas curtas escritas por professores, e um quiz depois de cada uma.\n\n**8.** Prepare a marmita no domingo. Um almoço fora custa R$ 50, um feito em casa R$ 15.\n\n**9.** Zero delivery. Entre taxa de entrega e gorjeta, seu hambúrguer custa o dobro.",
-   "ro": "**7.** Ia zece minute de la scroll și folosește-le ca să înveți ceva. Eu fac asta cu aplicația Sophia: zece minute pe zi, lecții scurte scrise de profesori, și un quiz după fiecare.\n\n**8.** Pregătește-ți caserolele duminica. Un prânz în oraș costă 60 de lei, unul făcut acasă 15.\n\n**9.** Zero mâncare la domiciliu. Între livrare și bacșiș, burgerul tău costă dublu.",
-   "tr": "**7.** Kaydırmaya giden on dakikayı al ve bir şey öğrenmek için kullan. Ben bunu Sophia uygulamasıyla yapıyorum: günde on dakika, öğretmenlerin yazdığı kısa dersler ve her birinin ardından bir test.\n\n**8.** Pazar günü haftanın yemeklerini hazırla. Dışarıda bir öğle yemeği 450 lira, evde yapılanı 120.\n\n**9.** Sıfır yemek siparişi. Teslimat ücreti ve bahşişle hamburgerin iki katına çıkar."
-  },
-  {
-   "image": "images/source/7708534092551245089/4.jpg",
-   "efface": [
-    [
-     60,
-     163,
-     974,
-     746
-    ]
-   ],
-   "bloc": {
-    "x": 78,
-    "y": 181,
-    "bas": 885,
-    "largeur": 962,
-    "taille": 40.7,
-    "pas": 1.155,
-    "para": 32,
-    "ancre": "centre"
-   },
-   "it": "**10.** Un solo abbonamento streaming alla volta. Cambi\nquando hai finito la serie.\n\n**11.** Cancella le app di shopping dal telefono. Le notifiche\ndelle offerte sono fatte apposta per te.\n\n**12.** Pagare a rate è un prestito. Se non puoi pagarlo tutto\nsubito, è troppo caro per te.\n\n**13.** Tieni il telefono 4 anni. Un modello nuovo ogni\nanno sono 1.000 € buttati.\n\n**14.** L’affitto non deve mai superare un terzo\ndel tuo stipendio.\n\n**15.** Chiedi un aumento ogni 12 mesi, con la lista dei tuoi\nrisultati. Chi non chiede non ottiene.",
-   "en": "**10.** One streaming subscription at a time. Switch when you’ve finished the show.\n\n**11.** Delete the shopping apps from your phone. Sale notifications are made exactly for you.\n\n**12.** Paying in installments is a loan. If you can’t pay for it all right now, it’s too expensive for you.\n\n**13.** Keep your phone for 4 years. A new model every year is $1,000 thrown away.\n\n**14.** Rent should never be more than a third of your paycheck.\n\n**15.** Ask for a raise every 12 months, with a list of your results. If you don’t ask, you don’t get.",
-   "hu": "**10.** Egyszerre csak egy streaming-előfizetés. Akkor válts, ha befejezted a sorozatot.\n\n**11.** Töröld a vásárlós appokat a telefonodról. Az akciós értesítéseket pont neked találták ki.\n\n**12.** A részletfizetés hitel. Ha nem tudod most egyben kifizetni, túl drága neked.\n\n**13.** Tartsd meg a telefonodat 4 évig. Minden évben egy új modell 400 000 forint kidobva.\n\n**14.** Az albérlet soha ne legyen több a fizetésed harmadánál.\n\n**15.** 12 havonta kérj fizetésemelést, az eredményeid listájával. Aki nem kér, nem kap.",
-   "sr": "**10.** Samo jedna striming pretplata u isto vreme. Menjaj kad završiš seriju.\n\n**11.** Obriši aplikacije za kupovinu sa telefona. Obaveštenja o popustima su napravljena baš za tebe.\n\n**12.** Plaćanje na rate je kredit. Ako ne možeš da platiš sve odmah, preskupo je za tebe.\n\n**13.** Drži telefon 4 godine. Novi model svake godine je 120.000 dinara bačeno.\n\n**14.** Kirija nikad ne sme da pređe trećinu tvoje plate.\n\n**15.** Traži povišicu svakih 12 meseci, sa spiskom svojih rezultata. Ko ne traži, ne dobije.",
-   "pt-BR": "**10.** Uma assinatura de streaming por vez. Troque quando terminar a série.\n\n**11.** Apague os apps de compras do celular. As notificações de promoção são feitas sob medida para você.\n\n**12.** Parcelar é um empréstimo. Se você não pode pagar tudo agora, é caro demais para você.\n\n**13.** Fique com o celular por 4 anos. Um modelo novo todo ano são R$ 5 mil jogados fora.\n\n**14.** O aluguel nunca deve passar de um terço do seu salário.\n\n**15.** Peça aumento a cada 12 meses, com a lista dos seus resultados. Quem não pede não ganha.",
-   "ro": "**10.** Un singur abonament de streaming odată. Schimbă când ai terminat serialul.\n\n**11.** Șterge aplicațiile de cumpărături de pe telefon. Notificările cu reduceri sunt făcute special pentru tine.\n\n**12.** Plata în rate e un împrumut. Dacă nu poți plăti tot acum, e prea scump pentru tine.\n\n**13.** Ține telefonul 4 ani. Un model nou în fiecare an înseamnă 5.000 de lei aruncați.\n\n**14.** Chiria nu trebuie să depășească niciodată o treime din salariu.\n\n**15.** Cere o mărire la fiecare 12 luni, cu lista rezultatelor tale. Cine nu cere nu primește.",
-   "tr": "**10.** Aynı anda tek bir dizi-film aboneliği. Diziyi bitirince değiştir.\n\n**11.** Alışveriş uygulamalarını telefonundan sil. İndirim bildirimleri tam senin için tasarlandı.\n\n**12.** Taksitle ödemek bir borçtur. Hepsini şimdi ödeyemiyorsan, senin için fazla pahalıdır.\n\n**13.** Telefonunu 4 yıl kullan. Her yıl yeni model, çöpe atılmış 40.000 lira demek.\n\n**14.** Kira asla maaşının üçte birini geçmemeli.\n\n**15.** Her 12 ayda bir, sonuçlarının listesiyle zam iste. İstemeyen alamaz."
-  },
-  {
-   "image": "images/source/7708534092551245089/5.jpg",
-   "efface": [
-    [
-     166,
-     157,
-     861,
-     802
-    ]
-   ],
-   "bloc": {
-    "x": 184,
-    "y": 175,
-    "bas": 935,
-    "largeur": 856,
-    "taille": 40.7,
-    "pas": 1.155,
-    "para": 32,
-    "ancre": "centre"
-   },
-   "it": "**16.** Budget regali di 300 € l’anno, Natale\ncompreso. Finiti quelli, regali il tuo tempo.\n\n**17.** Al ristorante ognuno paga quello che ha preso.\nNiente conto alla romana se hai preso un’insalata.\n\n**18.** Di’ «questo mese no, non ho budget». Gli\namici veri ti proporranno altro.\n\n**19.** Non fare mai da garante a un amico. Né per\nl’affitto, né per un prestito.\n\n**20.** Un matrimonio che ti costa più di\n300 € tra viaggio, vestito e regalo? Hai il\ndiritto di non andarci.\n\n**21.** Smetti di stare dietro agli amici che\nguadagnano il doppio di te.",
-   "en": "**16.** A $300 gift budget a year, Christmas included. Once it’s gone, give your time.\n\n**17.** At restaurants, everyone pays for what they ordered. No splitting the bill evenly if you had a salad.\n\n**18.** Say “not this month, it’s not in my budget.” Real friends will suggest something else.\n\n**19.** Never co-sign for a friend. Not for rent, not for a loan.\n\n**20.** A wedding that costs you more than $300 between travel, outfit and gift? You have the right not to go.\n\n**21.** Stop trying to keep up with friends who earn twice what you do.",
-   "hu": "**16.** Évi 120 000 forint ajándékkeret, a karácsonnyal együtt. Ha elfogyott, az idődet add ajándékba.\n\n**17.** Az étteremben mindenki azt fizeti, amit evett. Ne fizess egyenlő részt, ha te csak salátát ettél.\n\n**18.** Mondd ki: „ebben a hónapban nem, nincs rá keretem.” Az igazi barátok mást ajánlanak.\n\n**19.** Soha ne vállalj kezességet egy barátodért. Se albérletre, se hitelre.\n\n**20.** Egy esküvő, ami útra, ruhára és ajándékra több mint 120 000 forintodba kerül? Jogod van nem elmenni.\n\n**21.** Ne próbálj lépést tartani azokkal a barátaiddal, akik kétszer annyit keresnek.",
-   "sr": "**16.** Budžet za poklone od 35.000 dinara godišnje, uključujući praznike. Kad ga potrošiš, poklanjaj svoje vreme.\n\n**17.** U restoranu svako plaća ono što je naručio. Bez deljenja računa na jednako ako si uzela salatu.\n\n**18.** Reci „ovog meseca ne, nemam budžet”. Pravi prijatelji će predložiti nešto drugo.\n\n**19.** Nikad ne budi žirant prijatelju. Ni za kiriju, ni za kredit.\n\n**20.** Venčanje koje te košta više od 35.000 dinara za put, haljinu i poklon? Imaš pravo da ne odeš.\n\n**21.** Prestani da pratiš prijatelje koji zarađuju duplo više od tebe.",
-   "pt-BR": "**16.** Orçamento de presentes de R$ 1.500 por ano, Natal incluído. Acabou, presenteie com o seu tempo.\n\n**17.** No restaurante, cada um paga o que pediu. Nada de dividir a conta igual se você pediu uma salada.\n\n**18.** Diga “este mês não, não está no meu orçamento”. Amigos de verdade vão sugerir outra coisa.\n\n**19.** Nunca seja fiadora de um amigo. Nem para aluguel, nem para empréstimo.\n\n**20.** Um casamento que te custa mais de R$ 1.500 entre viagem, roupa e presente? Você tem o direito de não ir.\n\n**21.** Pare de tentar acompanhar os amigos que ganham o dobro de você.",
-   "ro": "**16.** Buget de cadouri de 1.500 de lei pe an, cu tot cu Crăciunul. Când s-a terminat, dăruiește-ți timpul.\n\n**17.** La restaurant, fiecare plătește ce a comandat. Nu împărți nota în mod egal dacă tu ai luat o salată.\n\n**18.** Spune „luna asta nu, nu am buget”. Prietenii adevărați o să-ți propună altceva.\n\n**19.** Nu te face niciodată garant pentru un prieten. Nici pentru chirie, nici pentru un împrumut.\n\n**20.** O nuntă care te costă peste 1.500 de lei între drum, ținută și dar? Ai dreptul să nu mergi.\n\n**21.** Nu mai încerca să ții pasul cu prietenii care câștigă dublu față de tine.",
-   "tr": "**16.** Yılbaşı dahil, yılda 12.000 liralık hediye bütçesi. Bittiğinde, zamanını hediye et.\n\n**17.** Restoranda herkes kendi siparişini öder. Sen salata yediysen hesabı eşit bölmek yok.\n\n**18.** “Bu ay olmaz, bütçem yok” de. Gerçek arkadaşlar başka bir şey önerir.\n\n**19.** Bir arkadaşına asla kefil olma. Ne kira için, ne kredi için.\n\n**20.** Yol, kıyafet ve hediyeyle sana 12.000 liradan fazlaya patlayan bir düğün mü? Gitmeme hakkın var.\n\n**21.** Senden iki kat fazla kazanan arkadaşlarına yetişmeye çalışmayı bırak."
-  },
-  {
-   "image": "images/source/7708534092551245089/6.jpg",
-   "efface": [
-    [
-     76,
-     174,
-     953,
-     708
-    ]
-   ],
-   "bloc": {
-    "x": 94,
-    "y": 192,
-    "bas": 858,
-    "largeur": 946,
-    "taille": 40.7,
-    "pas": 1.155,
-    "para": 32,
-    "ancre": "centre"
-   },
-   "it": "**22.** Niente carte revolving né carte dei negozi. Gli\ninteressi arrivano spesso al 20 %.\n\n**23.** Cambia banca se paghi più di 2 € al mese di canone.\n\n**24.** Compra prima l’usato. Mobili, bici, console, il\nnuovo solo se non trovi niente.\n\n**25.** Non dire mai a nessuno quanto hai da parte.\nNemmeno al tuo ragazzo.\n\n**26.** Al primo vero stipendio, tieni lo stesso tenore\ndi vita per 6 mesi.\n\n**27.** Metti da parte 10 € a settimana dai 18 anni. A 25 hai\n3.640 €, senza pensarci.",
-   "en": "**22.** No store cards and no carrying a credit card balance. The interest is often over 20%.\n\n**23.** Switch banks if you pay more than $2 a month in fees.\n\n**24.** Buy used first. Furniture, bikes, consoles: new only if you can’t find anything.\n\n**25.** Never tell anyone how much you have saved. Not even your boyfriend.\n\n**26.** With your first real paycheck, keep the same lifestyle for 6 months.\n\n**27.** Put $10 a week aside from 18. At 25 you have $3,640, without thinking about it.",
-   "hu": "**22.** Se áruházi hitelkártya, se hitelkártya-tartozás. A kamat sokszor 20 % fölött van.\n\n**23.** Válts bankot, ha havonta több mint 800 forint számlavezetési díjat fizetsz.\n\n**24.** Először használtat vegyél. Bútor, bicikli, konzol: újat csak akkor, ha semmit nem találsz.\n\n**25.** Soha ne mondd el senkinek, mennyi pénzt tettél félre. Még a barátodnak sem.\n\n**26.** Az első igazi fizetésednél 6 hónapig maradj ugyanannál az életszínvonalnál.\n\n**27.** 18 éves kortól tegyél félre hetente 4 000 forintot. 25 évesen majdnem 1,5 millió forintod lesz, gondolkodás nélkül.",
-   "sr": "**22.** Bez kartica prodavnica i bez revolving kartica. Kamata često ide preko 20 %.\n\n**23.** Promeni banku ako plaćaš više od 250 dinara mesečno za održavanje računa.\n\n**24.** Prvo kupuj polovno. Nameštaj, bicikl, konzolu: novo samo ako ništa ne nađeš.\n\n**25.** Nikad nikome ne govori koliko imaš ušteđeno. Čak ni dečku.\n\n**26.** Sa prvom pravom platom zadrži isti način života 6 meseci.\n\n**27.** Od 18. godine stavljaj na stranu 1.200 dinara nedeljno. Sa 25 imaš 436.800 dinara, bez razmišljanja.",
-   "pt-BR": "**22.** Nada de cartão de loja nem de rotativo do cartão. Os juros passam fácil de 10% ao mês.\n\n**23.** Troque de banco se você paga mais de R$ 10 por mês de tarifa.\n\n**24.** Compre usado primeiro. Móveis, bicicleta, videogame: novo só se não achar nada.\n\n**25.** Nunca conte a ninguém quanto você tem guardado. Nem para o seu namorado.\n\n**26.** No primeiro salário de verdade, mantenha o mesmo padrão de vida por 6 meses.\n\n**27.** Guarde R$ 50 por semana desde os 18. Aos 25 você tem R$ 18.200, sem nem pensar.",
-   "ro": "**22.** Fără carduri de magazin și fără carduri de credit cu sold restant. Dobânda trece des de 20%.\n\n**23.** Schimbă banca dacă plătești peste 10 lei pe lună comision de administrare.\n\n**24.** Cumpără întâi second-hand. Mobilă, biciclete, console: nou doar dacă nu găsești nimic.\n\n**25.** Nu spune niciodată nimănui cât ai pus deoparte. Nici măcar iubitului.\n\n**26.** La primul salariu adevărat, păstrează același stil de viață timp de 6 luni.\n\n**27.** Pune deoparte 50 de lei pe săptămână de la 18 ani. La 25 ai 18.200 de lei, fără să te gândești.",
-   "tr": "**22.** Mağaza kartı yok, kredi kartı borcunu devretmek yok. Faiz çoğu zaman yüksektir.\n\n**23.** Ayda 80 liradan fazla hesap ücreti ödüyorsan bankanı değiştir.\n\n**24.** Önce ikinci el al. Mobilya, bisiklet, oyun konsolu: yenisini ancak hiçbir şey bulamazsan.\n\n**25.** Ne kadar biriktirdiğini asla kimseye söyleme. Sevgiline bile.\n\n**26.** İlk gerçek maaşında 6 ay boyunca aynı yaşam tarzını sürdür.\n\n**27.** 18 yaşından itibaren haftada 400 lira kenara koy. 25 yaşında hiç düşünmeden 145.600 liran olur."
-  },
-  {
-   "image": "images/source/7708534092551245089/7.jpg",
-   "efface": [
-    [
-     60,
-     57,
-     899,
-     558
-    ]
-   ],
-   "bloc": {
-    "x": 79,
-    "y": 75,
-    "bas": 591,
-    "largeur": 902,
-    "taille": 56.5,
-    "pas": 1.186,
-    "para": 65,
-    "ancre": "centre"
-   },
-   "it": "A 25 anni, con lo stesso stipendio, c’è\nchi ha 5.000 € da parte e chi 5.000 €\ndi debiti. Nessuno ti spiega la\ndifferenza finché non è troppo tardi.\nSta tutta in questa lista.\n\n**Salvala e dimmi quale non\nseguiresti mai.**",
-   "en": "At 25, on the same paycheck, some people have $5,000 saved and others $5,000 of debt. Nobody explains the difference until it’s too late. It’s all in this list.\n\n**Save it and tell me which one you’d never follow.**",
-   "hu": "25 évesen, ugyanakkora fizetésből, van, akinek 2 millió forint megtakarítása van, és van, akinek 2 millió forint adóssága. Senki nem magyarázza el a különbséget, amíg nem túl késő. Az egész ebben a listában van.\n\n**Mentsd el, és írd meg, melyiket nem tartanád be soha.**",
-   "sr": "Sa 25 godina, sa istom platom, neko ima 600.000 dinara ušteđevine, a neko 600.000 dinara duga. Niko ti ne objasni razliku dok ne bude kasno. Sve je u ovom spisku.\n\n**Sačuvaj ga i reci mi koje nikad ne bi poštovala.**",
-   "pt-BR": "Aos 25, com o mesmo salário, tem quem tenha R$ 25 mil guardados e quem tenha R$ 25 mil de dívida. Ninguém te explica a diferença até ser tarde demais. Está toda nesta lista.\n\n**Salve e me diga qual você nunca seguiria.**",
-   "ro": "La 25 de ani, cu același salariu, unii au 25.000 de lei puși deoparte și alții 25.000 de lei datorii. Nimeni nu-ți explică diferența până nu e prea târziu. E toată în lista asta.\n\n**Salveaz-o și spune-mi pe care n-ai respecta-o niciodată.**",
-   "tr": "25 yaşında, aynı maaşla, kimi 200.000 lira biriktirmiş, kimi 200.000 lira borçlu. Çok geç olana kadar kimse farkı açıklamaz. Hepsi bu listede.\n\n**Kaydet ve hangisine asla uymayacağını söyle.**"
-  }
- ]
+  "slides": [
+    {
+      "image": "images/source/7708534092551245089/1.jpg",
+      "efface": [
+        [
+          91,
+          645,
+          728,
+          144
+        ]
+      ],
+      "bloc": {
+        "x": 109,
+        "y": 663,
+        "bas": 765,
+        "largeur": 732,
+        "taille": 50.3,
+        "pas": 1.133,
+        "para": 0,
+        "ancre": "centre"
+      },
+      "it": "**27 regole sui soldi** che nessuno ti\ninsegna prima dei 25 anni:",
+      "en": "**27 money rules** nobody teaches you before 25:",
+      "hu": "**27 pénzügyi szabály,** amit senki nem tanít meg 25 éves korod előtt:",
+      "sr": "**27 pravila o novcu** koja te niko ne nauči pre 25. godine:",
+      "pt-BR": "**27 regras sobre dinheiro** que ninguém te ensina antes dos 25:",
+      "ro": "**27 de reguli despre bani** pe care nu ți le spune nimeni înainte de 25 de ani:",
+      "tr": "25 yaşından önce kimsenin öğretmediği **27 para kuralı:**",
+      "pl": "**27 zasad dotyczących pieniędzy,** których nikt cię nie uczy przed 25:",
+      "el": "**27 κανόνες για τα χρήματα** που κανείς δεν σου μαθαίνει πριν τα 25:",
+      "sk": "**27 pravidiel o peniazoch,** ktoré ťa nikto nenaučí pred 25:",
+      "de": "**27 Geldregeln,** die dir vor 25 niemand beibringt:",
+      "cs": "**27 pravidel o penězích,** která tě nikdo nenaučí před 25:",
+      "lt": "**27 pinigų taisyklės,** kurių niekas neišmoko iki 25-erių:"
+    },
+    {
+      "image": "images/source/7708534092551245089/2.jpg",
+      "efface": [
+        [
+          29,
+          193,
+          992,
+          709
+        ]
+      ],
+      "bloc": {
+        "x": 47,
+        "y": 211,
+        "bas": 878,
+        "largeur": 993,
+        "taille": 40.7,
+        "pas": 1.155,
+        "para": 32,
+        "ancre": "centre"
+      },
+      "it": "**1.** Vivi con metà del tuo stipendio fino a 25 anni. L’altra\nmetà non si tocca.\n\n**2.** Zero vestiti nuovi per 3 mesi. Il tuo\narmadio basta e avanza.\n\n**3.** Segna ogni spesa per 30 giorni, anche il caffè da 1,20 €.\nTi vergognerai, ed è proprio questo il punto.\n\n**4.** Fai la spesa con la lista e la pancia piena.\nSpenderai il 20 % in meno.\n\n**5.** Cappuccino e cornetto al bar ogni mattina a 2,80 €\nsono 1.022 € l’anno.\n\n**6.** Paga le uscite in contanti. Finiti i 50 €, finita la serata.",
+      "en": "**1.** Live on half your paycheck until you’re 25. The other half stays untouched.\n\n**2.** No new clothes for 3 months. Your closet is more than enough.\n\n**3.** Write down every expense for 30 days, even the $2 coffee. You’ll be embarrassed, and that’s exactly the point.\n\n**4.** Shop for groceries with a list and a full stomach. You’ll spend 20% less.\n\n**5.** A $3 coffee and pastry every morning is $1,095 a year.\n\n**6.** Pay for nights out in cash. When the $50 is gone, the night is over.",
+      "hu": "**1.** 25 éves korodig élj a fizetésed feléből. A másik felét nem érinted.\n\n**2.** 3 hónapig semmi új ruha. A szekrényed bőven elég.\n\n**3.** 30 napig írj fel minden kiadást, az 500 forintos kávét is. Szégyellni fogod magad, és pont ez a lényeg.\n\n**4.** Bevásárolni listával és tele hassal menj. 20 %-kal kevesebbet költesz.\n\n**5.** Reggelente egy 1 100 forintos kávé és croissant évente 401 500 forint.\n\n**6.** A kimenőket készpénzzel fizesd. Ha elfogyott a 20 000 forint, vége az estének.",
+      "sr": "**1.** Do 25. godine živi od pola plate. Druga polovina se ne dira.\n\n**2.** Nula nove odeće 3 meseca. Tvoj ormar je više nego dovoljan.\n\n**3.** Zapisuj svaki trošak 30 dana, čak i kafu od 150 dinara. Biće te sramota, i upravo je to poenta.\n\n**4.** U kupovinu idi sa spiskom i punim stomakom. Potrošićeš 20 % manje.\n\n**5.** Kafa i kroasan svakog jutra po 330 dinara su 120.450 dinara godišnje.\n\n**6.** Izlaske plaćaj u kešu. Kad nestane 6.000 dinara, gotovo je veče.",
+      "pt-BR": "**1.** Viva com metade do seu salário até os 25. A outra metade não se toca.\n\n**2.** Zero roupa nova por 3 meses. Seu guarda-roupa dá e sobra.\n\n**3.** Anote cada gasto por 30 dias, até o cafezinho de R$ 6. Você vai ficar com vergonha, e é exatamente essa a ideia.\n\n**4.** Vá ao mercado com lista e de barriga cheia. Você vai gastar 20% menos.\n\n**5.** Café e pão de queijo na padaria toda manhã a R$ 15 dão R$ 5.475 por ano.\n\n**6.** Pague as saídas em dinheiro. Acabaram os R$ 250, acabou a noite.",
+      "ro": "**1.** Trăiește din jumătate din salariu până la 25 de ani. Cealaltă jumătate nu se atinge.\n\n**2.** Zero haine noi timp de 3 luni. Dulapul tău e mai mult decât suficient.\n\n**3.** Notează fiecare cheltuială timp de 30 de zile, chiar și cafeaua de 6 lei. O să-ți fie rușine, și exact asta e ideea.\n\n**4.** Fă cumpărăturile cu listă și cu burta plină. O să cheltui cu 20% mai puțin.\n\n**5.** Cafeaua și croissantul de 14 lei în fiecare dimineață înseamnă 5.110 lei pe an.\n\n**6.** Ieșirile plătește-le cash. Când s-au terminat cei 250 de lei, s-a terminat seara.",
+      "tr": "**1.** 25 yaşına kadar maaşının yarısıyla yaşa. Diğer yarısına dokunma.\n\n**2.** 3 ay boyunca sıfır yeni kıyafet. Dolabın fazlasıyla yeter.\n\n**3.** 30 gün boyunca her harcamayı yaz, 60 liralık kahveyi bile. Utanacaksın, olay da tam olarak bu.\n\n**4.** Markete listeyle ve tok karnına git. %20 daha az harcarsın.\n\n**5.** Her sabah 110 liralık kahve ve poğaça, yılda 40.150 lira eder.\n\n**6.** Dışarı çıkınca nakit öde. 2.000 lira bittiyse gece de bitti.",
+      "pl": "**1.** Żyj z połowy pensji do 25. roku życia. Druga połowa zostaje nietknięta.\n\n**2.** Żadnych nowych ubrań przez 3 miesiące. Twoja szafa w zupełności wystarczy.\n\n**3.** Zapisuj każdy wydatek przez 30 dni, nawet kawę za 8 zł. Będzie ci wstyd i właśnie o to chodzi.\n\n**4.** Rób zakupy z listą i z pełnym brzuchem. Wydasz o 20% mniej.\n\n**5.** Kawa i rogalik za 12 zł każdego ranka to 4380 zł rocznie.\n\n**6.** Za wyjścia płać gotówką. Kiedy 200 zł się skończy, wieczór też.",
+      "el": "**1.** Ζήσε με τον μισό σου μισθό μέχρι τα 25. Ο άλλος μισός δεν αγγίζεται.\n\n**2.** Καθόλου καινούρια ρούχα για 3 μήνες. Η ντουλάπα σου είναι υπεραρκετή.\n\n**3.** Γράψε κάθε έξοδο για 30 μέρες, ακόμα και τον καφέ των 2 €. Θα ντραπείς, και αυτό ακριβώς είναι το ζητούμενο.\n\n**4.** Ψώνιζε στο σούπερ μάρκετ με λίστα και με γεμάτο στομάχι. Θα ξοδέψεις 20% λιγότερα.\n\n**5.** Καφές και κρουασάν των 3 € κάθε πρωί κάνουν 1.095 € τον χρόνο.\n\n**6.** Τις εξόδους πλήρωνέ τες με μετρητά. Όταν τελειώσουν τα 50 €, τελειώνει και η βραδιά.",
+      "sk": "**1.** Do 25 rokov ži z polovice výplaty. Druhá polovica ostáva nedotknutá.\n\n**2.** 3 mesiace žiadne nové oblečenie. Tvoja skriňa úplne stačí.\n\n**3.** Zapisuj si každý výdavok 30 dní, aj kávu za 2 €. Bude ťa to hanbiť a presne o to ide.\n\n**4.** Nakupuj potraviny so zoznamom a s plným bruchom. Minieš o 20% menej.\n\n**5.** Káva a croissant za 3 € každé ráno je 1 095 € ročne.\n\n**6.** Večery vonku plať v hotovosti. Keď sa 50 € minie, večer sa končí.",
+      "de": "**1.** Leb bis 25 von der Hälfte deines Gehalts. Die andere Hälfte bleibt unangetastet.\n\n**2.** 3 Monate keine neuen Klamotten. Dein Kleiderschrank reicht völlig.\n\n**3.** Schreib 30 Tage lang jede Ausgabe auf, auch den Kaffee für 2 €. Es wird dir peinlich sein, und genau darum geht es.\n\n**4.** Geh mit Liste und vollem Magen einkaufen. Du gibst 20% weniger aus.\n\n**5.** Kaffee und Croissant für 3 € jeden Morgen sind 1.095 € im Jahr.\n\n**6.** Bezahl Abende draußen in bar. Wenn die 50 € weg sind, ist der Abend vorbei.",
+      "cs": "**1.** Do 25 žij z poloviny výplaty. Druhá polovina zůstává nedotčená.\n\n**2.** 3 měsíce žádné nové oblečení. Tvoje skříň úplně stačí.\n\n**3.** Zapisuj si 30 dní každý výdaj, i kafe za 50 Kč. Bude ti to trapné a přesně o to jde.\n\n**4.** Nakupuj se seznamem a s plným břichem. Utratíš o 20% méně.\n\n**5.** Kafe a croissant za 75 Kč každé ráno dělá 27 375 Kč ročně.\n\n**6.** Večery venku plať v hotovosti. Když dojde 1 200 Kč, večer končí.",
+      "lt": "**1.** Iki 25-erių gyvenk iš pusės algos. Kita pusė lieka nepaliesta.\n\n**2.** 3 mėnesius jokių naujų drabužių. Tavo spintos visiškai pakanka.\n\n**3.** 30 dienų užsirašyk kiekvieną išlaidą, net 2 € kavą. Bus gėda, ir būtent to reikia.\n\n**4.** Maisto pirk su sąrašu ir soti. Išleisi 20% mažiau.\n\n**5.** 3 € kava ir bandelė kiekvieną rytą per metus kainuoja 1 095 €.\n\n**6.** Už vakarus mieste mokėk grynaisiais. Kai baigiasi 50 €, baigiasi ir vakaras."
+    },
+    {
+      "image": "images/source/7708534092551245089/3.jpg",
+      "efface": [
+        [
+          60,
+          152,
+          933,
+          1066
+        ]
+      ],
+      "bloc": {
+        "x": 78,
+        "y": 170,
+        "bas": 1194,
+        "largeur": 937,
+        "taille": 40.7,
+        "pas": 1.155,
+        "para": 32,
+        "ancre": "haut",
+        "limite": 1194
+      },
+      "sophia": {},
+      "it": "**7.** Togli dieci minuti allo scroll e usali per imparare qualcosa. Io lo faccio con l’app Sophia: dieci minuti al giorno, brevi lezioni scritte da professori, e un quiz dopo ognuna.\n\n**8.** Preparati la schiscetta la domenica. Un pranzo fuori\ncosta 12 €, uno fatto in casa 3 €.\n\n**9.** Zero cibo a domicilio. Tra consegna e mancia, il tuo\nhamburger costa il doppio.",
+      "en": "**7.** Take ten minutes away from scrolling and use them to learn something. I do it with the Sophia app: ten minutes a day, short lessons written by teachers, and a quiz after each one.\n\n**8.** Pack your lunches on Sunday. Lunch out costs $15, one made at home $4.\n\n**9.** No food delivery. Between the fee and the tip, your burger costs double.",
+      "hu": "**7.** Vegyél el tíz percet a görgetéstől, és tanulj belőle valamit. Én a Sophia alkalmazással csinálom: napi tíz perc, tanárok által írt rövid leckék, és mindegyik után egy kvíz.\n\n**8.** Vasárnap készítsd el a heti ebédeidet. Egy ebéd étteremben 4 500 forint, otthon főzve 1 200.\n\n**9.** Semmi ételrendelés. A szállítási díjjal és a borravalóval a hamburgered duplájába kerül.",
+      "sr": "**7.** Uzmi deset minuta od skrolovanja i iskoristi ih da nešto naučiš. Ja to radim sa aplikacijom Sophia: deset minuta dnevno, kratke lekcije koje pišu profesori, i kviz posle svake.\n\n**8.** Spremi ručkove za posao u nedelju. Ručak napolju košta 1.400 dinara, napravljen kod kuće 350.\n\n**9.** Nula dostave hrane. Sa dostavom i bakšišem, tvoj burger košta duplo.",
+      "pt-BR": "**7.** Tire dez minutos da rolagem e use para aprender alguma coisa. Eu faço isso com o app Sophia: dez minutos por dia, aulas curtas escritas por professores, e um quiz depois de cada uma.\n\n**8.** Prepare a marmita no domingo. Um almoço fora custa R$ 50, um feito em casa R$ 15.\n\n**9.** Zero delivery. Entre taxa de entrega e gorjeta, seu hambúrguer custa o dobro.",
+      "ro": "**7.** Ia zece minute de la scroll și folosește-le ca să înveți ceva. Eu fac asta cu aplicația Sophia: zece minute pe zi, lecții scurte scrise de profesori, și un quiz după fiecare.\n\n**8.** Pregătește-ți caserolele duminica. Un prânz în oraș costă 60 de lei, unul făcut acasă 15.\n\n**9.** Zero mâncare la domiciliu. Între livrare și bacșiș, burgerul tău costă dublu.",
+      "tr": "**7.** Kaydırmaya giden on dakikayı al ve bir şey öğrenmek için kullan. Ben bunu Sophia uygulamasıyla yapıyorum: günde on dakika, öğretmenlerin yazdığı kısa dersler ve her birinin ardından bir test.\n\n**8.** Pazar günü haftanın yemeklerini hazırla. Dışarıda bir öğle yemeği 450 lira, evde yapılanı 120.\n\n**9.** Sıfır yemek siparişi. Teslimat ücreti ve bahşişle hamburgerin iki katına çıkar.",
+      "pl": "**7.** Zabierz dziesięć minut scrollowaniu i ucz się w nich czegoś. Robię to w aplikacji Sophia: dziesięć minut dziennie, krótkie lekcje pisane przez nauczycieli i quiz po każdej.\n\n**8.** Szykuj obiady do pracy w niedzielę. Obiad na mieście to 50 zł, domowy 15 zł.\n\n**9.** Żadnego jedzenia z dostawą. Z opłatą i napiwkiem twój burger kosztuje podwójnie.",
+      "el": "**7.** Κλέψε δέκα λεπτά από το σκρολάρισμα και μάθε κάτι. Εγώ το κάνω με την εφαρμογή Sophia: δέκα λεπτά την ημέρα, σύντομα μαθήματα γραμμένα από καθηγητές και ένα κουίζ μετά από το καθένα.\n\n**8.** Ετοίμαζε τα μεσημεριανά σου την Κυριακή. Ένα γεύμα έξω κοστίζει 15 €, ένα σπιτικό 4 €.\n\n**9.** Καθόλου ντελίβερι. Με τα έξοδα αποστολής και το φιλοδώρημα, το μπέργκερ σου κοστίζει διπλάσιο.",
+      "sk": "**7.** Zober scrollovaniu desať minút a nauč sa v nich niečo. Ja to robím v aplikácii Sophia: desať minút denne, krátke lekcie písané učiteľmi a po každej kvíz.\n\n**8.** Obedy do práce si priprav v nedeľu. Obed vonku stojí 15 €, domáci 4 €.\n\n**9.** Žiadne jedlo z donášky. S poplatkom a prepitným ťa burger stojí dvojnásobok.",
+      "de": "**7.** Nimm dem Scrollen zehn Minuten weg und lerne damit etwas. Ich mache es mit der App Sophia: zehn Minuten am Tag, kurze Lektionen von Lehrkräften und ein Quiz nach jeder.\n\n**8.** Bereite dein Mittagessen am Sonntag vor. Auswärts kostet es 15 €, selbst gemacht 4 €.\n\n**9.** Kein Lieferessen. Mit Gebühr und Trinkgeld kostet dein Burger das Doppelte.",
+      "cs": "**7.** Vezmi scrollování deset minut a nauč se v nich něco. Já to dělám v aplikaci Sophia: deset minut denně, krátké lekce psané učiteli a po každé kvíz.\n\n**8.** Obědy do práce si připrav v neděli. Oběd venku stojí 350 Kč, domácí 100 Kč.\n\n**9.** Žádné jídlo z rozvozu. S poplatkem a dýškem tě burger stojí dvojnásobek.",
+      "lt": "**7.** Atimk iš naršymo dešimt minučių ir per jas ko nors išmok. Aš tai darau su programėle Sophia: dešimt minučių per dieną, mokytojų parašytos trumpos pamokos ir viktorina po kiekvienos.\n\n**8.** Pietus darbui pasiruošk sekmadienį. Pietūs kavinėje kainuoja 15 €, naminiai 4 €.\n\n**9.** Jokio maisto į namus. Su mokesčiu ir arbatpinigiais tavo mėsainis kainuoja dvigubai."
+    },
+    {
+      "image": "images/source/7708534092551245089/4.jpg",
+      "efface": [
+        [
+          60,
+          163,
+          974,
+          746
+        ]
+      ],
+      "bloc": {
+        "x": 78,
+        "y": 181,
+        "bas": 885,
+        "largeur": 962,
+        "taille": 40.7,
+        "pas": 1.155,
+        "para": 32,
+        "ancre": "centre"
+      },
+      "it": "**10.** Un solo abbonamento streaming alla volta. Cambi\nquando hai finito la serie.\n\n**11.** Cancella le app di shopping dal telefono. Le notifiche\ndelle offerte sono fatte apposta per te.\n\n**12.** Pagare a rate è un prestito. Se non puoi pagarlo tutto\nsubito, è troppo caro per te.\n\n**13.** Tieni il telefono 4 anni. Un modello nuovo ogni\nanno sono 1.000 € buttati.\n\n**14.** L’affitto non deve mai superare un terzo\ndel tuo stipendio.\n\n**15.** Chiedi un aumento ogni 12 mesi, con la lista dei tuoi\nrisultati. Chi non chiede non ottiene.",
+      "en": "**10.** One streaming subscription at a time. Switch when you’ve finished the show.\n\n**11.** Delete the shopping apps from your phone. Sale notifications are made exactly for you.\n\n**12.** Paying in installments is a loan. If you can’t pay for it all right now, it’s too expensive for you.\n\n**13.** Keep your phone for 4 years. A new model every year is $1,000 thrown away.\n\n**14.** Rent should never be more than a third of your paycheck.\n\n**15.** Ask for a raise every 12 months, with a list of your results. If you don’t ask, you don’t get.",
+      "hu": "**10.** Egyszerre csak egy streaming-előfizetés. Akkor válts, ha befejezted a sorozatot.\n\n**11.** Töröld a vásárlós appokat a telefonodról. Az akciós értesítéseket pont neked találták ki.\n\n**12.** A részletfizetés hitel. Ha nem tudod most egyben kifizetni, túl drága neked.\n\n**13.** Tartsd meg a telefonodat 4 évig. Minden évben egy új modell 400 000 forint kidobva.\n\n**14.** Az albérlet soha ne legyen több a fizetésed harmadánál.\n\n**15.** 12 havonta kérj fizetésemelést, az eredményeid listájával. Aki nem kér, nem kap.",
+      "sr": "**10.** Samo jedna striming pretplata u isto vreme. Menjaj kad završiš seriju.\n\n**11.** Obriši aplikacije za kupovinu sa telefona. Obaveštenja o popustima su napravljena baš za tebe.\n\n**12.** Plaćanje na rate je kredit. Ako ne možeš da platiš sve odmah, preskupo je za tebe.\n\n**13.** Drži telefon 4 godine. Novi model svake godine je 120.000 dinara bačeno.\n\n**14.** Kirija nikad ne sme da pređe trećinu tvoje plate.\n\n**15.** Traži povišicu svakih 12 meseci, sa spiskom svojih rezultata. Ko ne traži, ne dobije.",
+      "pt-BR": "**10.** Uma assinatura de streaming por vez. Troque quando terminar a série.\n\n**11.** Apague os apps de compras do celular. As notificações de promoção são feitas sob medida para você.\n\n**12.** Parcelar é um empréstimo. Se você não pode pagar tudo agora, é caro demais para você.\n\n**13.** Fique com o celular por 4 anos. Um modelo novo todo ano são R$ 5 mil jogados fora.\n\n**14.** O aluguel nunca deve passar de um terço do seu salário.\n\n**15.** Peça aumento a cada 12 meses, com a lista dos seus resultados. Quem não pede não ganha.",
+      "ro": "**10.** Un singur abonament de streaming odată. Schimbă când ai terminat serialul.\n\n**11.** Șterge aplicațiile de cumpărături de pe telefon. Notificările cu reduceri sunt făcute special pentru tine.\n\n**12.** Plata în rate e un împrumut. Dacă nu poți plăti tot acum, e prea scump pentru tine.\n\n**13.** Ține telefonul 4 ani. Un model nou în fiecare an înseamnă 5.000 de lei aruncați.\n\n**14.** Chiria nu trebuie să depășească niciodată o treime din salariu.\n\n**15.** Cere o mărire la fiecare 12 luni, cu lista rezultatelor tale. Cine nu cere nu primește.",
+      "tr": "**10.** Aynı anda tek bir dizi-film aboneliği. Diziyi bitirince değiştir.\n\n**11.** Alışveriş uygulamalarını telefonundan sil. İndirim bildirimleri tam senin için tasarlandı.\n\n**12.** Taksitle ödemek bir borçtur. Hepsini şimdi ödeyemiyorsan, senin için fazla pahalıdır.\n\n**13.** Telefonunu 4 yıl kullan. Her yıl yeni model, çöpe atılmış 40.000 lira demek.\n\n**14.** Kira asla maaşının üçte birini geçmemeli.\n\n**15.** Her 12 ayda bir, sonuçlarının listesiyle zam iste. İstemeyen alamaz.",
+      "pl": "**10.** Jeden serwis streamingowy naraz. Zmieniasz, gdy skończysz serial.\n\n**11.** Usuń z telefonu aplikacje zakupowe. Powiadomienia o promocjach są stworzone właśnie dla ciebie.\n\n**12.** Raty to kredyt. Jeśli nie możesz zapłacić całości od razu, to dla ciebie za drogie.\n\n**13.** Używaj telefonu 4 lata. Nowy model co roku to 4000 zł wyrzucone w błoto.\n\n**14.** Czynsz nigdy nie powinien przekraczać jednej trzeciej pensji.\n\n**15.** Proś o podwyżkę co 12 miesięcy, z listą swoich wyników. Kto nie prosi, ten nie dostaje.",
+      "el": "**10.** Μία συνδρομή streaming τη φορά. Αλλάζεις όταν τελειώσεις τη σειρά.\n\n**11.** Σβήσε τις εφαρμογές αγορών από το κινητό. Οι ειδοποιήσεις για εκπτώσεις είναι φτιαγμένες ακριβώς για σένα.\n\n**12.** Οι δόσεις είναι δάνειο. Αν δεν μπορείς να το πληρώσεις όλο τώρα, είναι πολύ ακριβό για σένα.\n\n**13.** Κράτα το κινητό σου 4 χρόνια. Ένα νέο μοντέλο κάθε χρόνο είναι 1.000 € πεταμένα.\n\n**14.** Το ενοίκιο δεν πρέπει ποτέ να ξεπερνά το ένα τρίτο του μισθού σου.\n\n**15.** Ζήτα αύξηση κάθε 12 μήνες, με μια λίστα με τα αποτελέσματά σου. Αν δεν ζητήσεις, δεν παίρνεις.",
+      "sk": "**10.** Jedno streamovacie predplatné naraz. Zmeníš ho, keď dopozeráš seriál.\n\n**11.** Vymaž si z telefónu nákupné aplikácie. Upozornenia na zľavy sú robené presne na teba.\n\n**12.** Splátky sú pôžička. Ak to nevieš zaplatiť celé hneď, je to pre teba príliš drahé.\n\n**13.** Telefón si nechaj 4 roky. Nový model každý rok je 1 000 € vyhodených.\n\n**14.** Nájom by nikdy nemal byť viac ako tretina výplaty.\n\n**15.** Každých 12 mesiacov si pýtaj zvýšenie platu so zoznamom svojich výsledkov. Kto nepýta, nedostane.",
+      "de": "**10.** Ein Streaming-Abo auf einmal. Du wechselst, wenn die Serie zu Ende ist.\n\n**11.** Lösch die Shopping-Apps von deinem Handy. Rabatt-Benachrichtigungen sind genau für dich gemacht.\n\n**12.** Ratenzahlung ist ein Kredit. Wenn du nicht alles sofort zahlen kannst, ist es zu teuer für dich.\n\n**13.** Behalte dein Handy 4 Jahre. Jedes Jahr ein neues Modell sind 1.000 € zum Fenster hinaus.\n\n**14.** Die Miete sollte nie mehr als ein Drittel deines Gehalts sein.\n\n**15.** Bitte alle 12 Monate um eine Gehaltserhöhung, mit einer Liste deiner Ergebnisse. Wer nicht fragt, bekommt nichts.",
+      "cs": "**10.** Jedno streamovací předplatné naráz. Změníš ho, až dokoukáš seriál.\n\n**11.** Smaž si z telefonu nákupní aplikace. Upozornění na slevy jsou dělaná přesně na tebe.\n\n**12.** Splátky jsou půjčka. Když to nemůžeš zaplatit celé hned, je to pro tebe moc drahé.\n\n**13.** Nech si telefon 4 roky. Nový model každý rok je 25 000 Kč vyhozených.\n\n**14.** Nájem by nikdy neměl být víc než třetina výplaty.\n\n**15.** Každých 12 měsíců si řekni o přidání se seznamem svých výsledků. Kdo neříká, nedostane.",
+      "lt": "**10.** Viena transliacijų prenumerata vienu metu. Keiti, kai baigi serialą.\n\n**11.** Ištrink iš telefono apsipirkimo programėles. Pranešimai apie nuolaidas sukurti būtent tau.\n\n**12.** Mokėjimas dalimis yra paskola. Jei negali sumokėti visko iš karto, tau tai per brangu.\n\n**13.** Telefoną naudok 4 metus. Naujas modelis kasmet yra 1 000 € išmesta.\n\n**14.** Nuoma niekada neturėtų viršyti trečdalio algos.\n\n**15.** Kas 12 mėnesių prašyk didesnės algos, su savo rezultatų sąrašu. Kas neprašo, tas negauna."
+    },
+    {
+      "image": "images/source/7708534092551245089/5.jpg",
+      "efface": [
+        [
+          166,
+          157,
+          861,
+          802
+        ]
+      ],
+      "bloc": {
+        "x": 184,
+        "y": 175,
+        "bas": 935,
+        "largeur": 856,
+        "taille": 40.7,
+        "pas": 1.155,
+        "para": 32,
+        "ancre": "centre"
+      },
+      "it": "**16.** Budget regali di 300 € l’anno, Natale\ncompreso. Finiti quelli, regali il tuo tempo.\n\n**17.** Al ristorante ognuno paga quello che ha preso.\nNiente conto alla romana se hai preso un’insalata.\n\n**18.** Di’ «questo mese no, non ho budget». Gli\namici veri ti proporranno altro.\n\n**19.** Non fare mai da garante a un amico. Né per\nl’affitto, né per un prestito.\n\n**20.** Un matrimonio che ti costa più di\n300 € tra viaggio, vestito e regalo? Hai il\ndiritto di non andarci.\n\n**21.** Smetti di stare dietro agli amici che\nguadagnano il doppio di te.",
+      "en": "**16.** A $300 gift budget a year, Christmas included. Once it’s gone, give your time.\n\n**17.** At restaurants, everyone pays for what they ordered. No splitting the bill evenly if you had a salad.\n\n**18.** Say “not this month, it’s not in my budget.” Real friends will suggest something else.\n\n**19.** Never co-sign for a friend. Not for rent, not for a loan.\n\n**20.** A wedding that costs you more than $300 between travel, outfit and gift? You have the right not to go.\n\n**21.** Stop trying to keep up with friends who earn twice what you do.",
+      "hu": "**16.** Évi 120 000 forint ajándékkeret, a karácsonnyal együtt. Ha elfogyott, az idődet add ajándékba.\n\n**17.** Az étteremben mindenki azt fizeti, amit evett. Ne fizess egyenlő részt, ha te csak salátát ettél.\n\n**18.** Mondd ki: „ebben a hónapban nem, nincs rá keretem.” Az igazi barátok mást ajánlanak.\n\n**19.** Soha ne vállalj kezességet egy barátodért. Se albérletre, se hitelre.\n\n**20.** Egy esküvő, ami útra, ruhára és ajándékra több mint 120 000 forintodba kerül? Jogod van nem elmenni.\n\n**21.** Ne próbálj lépést tartani azokkal a barátaiddal, akik kétszer annyit keresnek.",
+      "sr": "**16.** Budžet za poklone od 35.000 dinara godišnje, uključujući praznike. Kad ga potrošiš, poklanjaj svoje vreme.\n\n**17.** U restoranu svako plaća ono što je naručio. Bez deljenja računa na jednako ako si uzela salatu.\n\n**18.** Reci „ovog meseca ne, nemam budžet”. Pravi prijatelji će predložiti nešto drugo.\n\n**19.** Nikad ne budi žirant prijatelju. Ni za kiriju, ni za kredit.\n\n**20.** Venčanje koje te košta više od 35.000 dinara za put, haljinu i poklon? Imaš pravo da ne odeš.\n\n**21.** Prestani da pratiš prijatelje koji zarađuju duplo više od tebe.",
+      "pt-BR": "**16.** Orçamento de presentes de R$ 1.500 por ano, Natal incluído. Acabou, presenteie com o seu tempo.\n\n**17.** No restaurante, cada um paga o que pediu. Nada de dividir a conta igual se você pediu uma salada.\n\n**18.** Diga “este mês não, não está no meu orçamento”. Amigos de verdade vão sugerir outra coisa.\n\n**19.** Nunca seja fiadora de um amigo. Nem para aluguel, nem para empréstimo.\n\n**20.** Um casamento que te custa mais de R$ 1.500 entre viagem, roupa e presente? Você tem o direito de não ir.\n\n**21.** Pare de tentar acompanhar os amigos que ganham o dobro de você.",
+      "ro": "**16.** Buget de cadouri de 1.500 de lei pe an, cu tot cu Crăciunul. Când s-a terminat, dăruiește-ți timpul.\n\n**17.** La restaurant, fiecare plătește ce a comandat. Nu împărți nota în mod egal dacă tu ai luat o salată.\n\n**18.** Spune „luna asta nu, nu am buget”. Prietenii adevărați o să-ți propună altceva.\n\n**19.** Nu te face niciodată garant pentru un prieten. Nici pentru chirie, nici pentru un împrumut.\n\n**20.** O nuntă care te costă peste 1.500 de lei între drum, ținută și dar? Ai dreptul să nu mergi.\n\n**21.** Nu mai încerca să ții pasul cu prietenii care câștigă dublu față de tine.",
+      "tr": "**16.** Yılbaşı dahil, yılda 12.000 liralık hediye bütçesi. Bittiğinde, zamanını hediye et.\n\n**17.** Restoranda herkes kendi siparişini öder. Sen salata yediysen hesabı eşit bölmek yok.\n\n**18.** “Bu ay olmaz, bütçem yok” de. Gerçek arkadaşlar başka bir şey önerir.\n\n**19.** Bir arkadaşına asla kefil olma. Ne kira için, ne kredi için.\n\n**20.** Yol, kıyafet ve hediyeyle sana 12.000 liradan fazlaya patlayan bir düğün mü? Gitmeme hakkın var.\n\n**21.** Senden iki kat fazla kazanan arkadaşlarına yetişmeye çalışmayı bırak.",
+      "pl": "**16.** Budżet na prezenty 1200 zł rocznie, razem ze świętami. Kiedy się skończy, dawaj swój czas.\n\n**17.** W restauracji każdy płaci za to, co zamówił. Żadnego dzielenia rachunku po równo, jeśli jadłaś sałatkę.\n\n**18.** Mów „nie w tym miesiącu, nie mam tego w budżecie”. Prawdziwe przyjaciółki zaproponują coś innego.\n\n**19.** Nigdy nie poręczaj za koleżankę. Ani najmu, ani kredytu.\n\n**20.** Wesele, które kosztuje cię ponad 1200 zł z podróżą, strojem i prezentem? Masz prawo nie iść.\n\n**21.** Przestań nadążać za znajomymi, którzy zarabiają dwa razy więcej niż ty.",
+      "el": "**16.** Προϋπολογισμός 300 € τον χρόνο για δώρα, μαζί με τα Χριστούγεννα. Όταν τελειώσει, δίνεις τον χρόνο σου.\n\n**17.** Στο εστιατόριο ο καθένας πληρώνει ό,τι παρήγγειλε. Όχι μοιρασιά στα ίσα αν εσύ έφαγες μια σαλάτα.\n\n**18.** Πες «όχι αυτόν τον μήνα, δεν είναι στον προϋπολογισμό μου». Οι αληθινές φίλες θα προτείνουν κάτι άλλο.\n\n**19.** Ποτέ μην μπαίνεις εγγυήτρια για μια φίλη. Ούτε για ενοίκιο, ούτε για δάνειο.\n\n**20.** Ένας γάμος που σου κοστίζει πάνω από 300 € με ταξίδι, ρούχο και δώρο; Έχεις δικαίωμα να μην πας.\n\n**21.** Σταμάτα να ακολουθείς φίλους που βγάζουν τα διπλά από σένα.",
+      "sk": "**16.** Rozpočet na darčeky 300 € ročne, aj s Vianocami. Keď sa minie, daruj svoj čas.\n\n**17.** V reštaurácii každý platí, čo si objednal. Žiadne delenie účtu napoly, ak si mala šalát.\n\n**18.** Povedz „tento mesiac nie, nemám to v rozpočte“. Skutočné kamarátky navrhnú niečo iné.\n\n**19.** Nikdy neručíš za kamarátku. Ani za nájom, ani za pôžičku.\n\n**20.** Svadba, ktorá ťa s cestou, šatami a darom stojí viac ako 300 €? Máš právo nejsť.\n\n**21.** Prestaň stíhať kamarátky, ktoré zarábajú dvakrát viac ako ty.",
+      "de": "**16.** 300 € Geschenkbudget im Jahr, Weihnachten inklusive. Wenn es weg ist, schenk deine Zeit.\n\n**17.** Im Restaurant zahlt jede, was sie bestellt hat. Kein Teilen durch alle, wenn du einen Salat hattest.\n\n**18.** Sag „diesen Monat nicht, das ist nicht in meinem Budget“. Echte Freundinnen schlagen etwas anderes vor.\n\n**19.** Bürge nie für eine Freundin. Nicht für die Miete, nicht für einen Kredit.\n\n**20.** Eine Hochzeit, die dich mit Reise, Outfit und Geschenk mehr als 300 € kostet? Du darfst absagen.\n\n**21.** Hör auf, mit Freunden mitzuhalten, die doppelt so viel verdienen wie du.",
+      "cs": "**16.** Rozpočet na dárky 7 500 Kč ročně, i s Vánocemi. Když dojde, daruj svůj čas.\n\n**17.** V restauraci každý platí, co si objednal. Žádné dělení účtu napůl, když jsi měla salát.\n\n**18.** Řekni „tento měsíc ne, nemám to v rozpočtu“. Opravdové kamarádky navrhnou něco jiného.\n\n**19.** Nikdy neruč za kamarádku. Ani za nájem, ani za půjčku.\n\n**20.** Svatba, která tě s cestou, šaty a dárkem stojí víc než 7 500 Kč? Máš právo nejít.\n\n**21.** Přestaň stíhat kamarády, kteří vydělávají dvakrát víc než ty.",
+      "lt": "**16.** Dovanoms 300 € per metus, kartu su Kalėdomis. Kai baigiasi, dovanok savo laiką.\n\n**17.** Restorane kiekviena moka už tai, ką užsisakė. Jokio dalijimo po lygiai, jei valgei salotas.\n\n**18.** Sakyk „ne šį mėnesį, to nėra mano biudžete“. Tikros draugės pasiūlys ką nors kita.\n\n**19.** Niekada nelaiduok už draugę. Nei už nuomą, nei už paskolą.\n\n**20.** Vestuvės, kurios su kelione, apranga ir dovana kainuoja daugiau nei 300 €? Turi teisę neiti.\n\n**21.** Liaukis vytis draugus, kurie uždirba dvigubai daugiau nei tu."
+    },
+    {
+      "image": "images/source/7708534092551245089/6.jpg",
+      "efface": [
+        [
+          76,
+          174,
+          953,
+          708
+        ]
+      ],
+      "bloc": {
+        "x": 94,
+        "y": 192,
+        "bas": 858,
+        "largeur": 946,
+        "taille": 40.7,
+        "pas": 1.155,
+        "para": 32,
+        "ancre": "centre"
+      },
+      "it": "**22.** Niente carte revolving né carte dei negozi. Gli\ninteressi arrivano spesso al 20 %.\n\n**23.** Cambia banca se paghi più di 2 € al mese di canone.\n\n**24.** Compra prima l’usato. Mobili, bici, console, il\nnuovo solo se non trovi niente.\n\n**25.** Non dire mai a nessuno quanto hai da parte.\nNemmeno al tuo ragazzo.\n\n**26.** Al primo vero stipendio, tieni lo stesso tenore\ndi vita per 6 mesi.\n\n**27.** Metti da parte 10 € a settimana dai 18 anni. A 25 hai\n3.640 €, senza pensarci.",
+      "en": "**22.** No store cards and no carrying a credit card balance. The interest is often over 20%.\n\n**23.** Switch banks if you pay more than $2 a month in fees.\n\n**24.** Buy used first. Furniture, bikes, consoles: new only if you can’t find anything.\n\n**25.** Never tell anyone how much you have saved. Not even your boyfriend.\n\n**26.** With your first real paycheck, keep the same lifestyle for 6 months.\n\n**27.** Put $10 a week aside from 18. At 25 you have $3,640, without thinking about it.",
+      "hu": "**22.** Se áruházi hitelkártya, se hitelkártya-tartozás. A kamat sokszor 20 % fölött van.\n\n**23.** Válts bankot, ha havonta több mint 800 forint számlavezetési díjat fizetsz.\n\n**24.** Először használtat vegyél. Bútor, bicikli, konzol: újat csak akkor, ha semmit nem találsz.\n\n**25.** Soha ne mondd el senkinek, mennyi pénzt tettél félre. Még a barátodnak sem.\n\n**26.** Az első igazi fizetésednél 6 hónapig maradj ugyanannál az életszínvonalnál.\n\n**27.** 18 éves kortól tegyél félre hetente 4 000 forintot. 25 évesen majdnem 1,5 millió forintod lesz, gondolkodás nélkül.",
+      "sr": "**22.** Bez kartica prodavnica i bez revolving kartica. Kamata često ide preko 20 %.\n\n**23.** Promeni banku ako plaćaš više od 250 dinara mesečno za održavanje računa.\n\n**24.** Prvo kupuj polovno. Nameštaj, bicikl, konzolu: novo samo ako ništa ne nađeš.\n\n**25.** Nikad nikome ne govori koliko imaš ušteđeno. Čak ni dečku.\n\n**26.** Sa prvom pravom platom zadrži isti način života 6 meseci.\n\n**27.** Od 18. godine stavljaj na stranu 1.200 dinara nedeljno. Sa 25 imaš 436.800 dinara, bez razmišljanja.",
+      "pt-BR": "**22.** Nada de cartão de loja nem de rotativo do cartão. Os juros passam fácil de 10% ao mês.\n\n**23.** Troque de banco se você paga mais de R$ 10 por mês de tarifa.\n\n**24.** Compre usado primeiro. Móveis, bicicleta, videogame: novo só se não achar nada.\n\n**25.** Nunca conte a ninguém quanto você tem guardado. Nem para o seu namorado.\n\n**26.** No primeiro salário de verdade, mantenha o mesmo padrão de vida por 6 meses.\n\n**27.** Guarde R$ 50 por semana desde os 18. Aos 25 você tem R$ 18.200, sem nem pensar.",
+      "ro": "**22.** Fără carduri de magazin și fără carduri de credit cu sold restant. Dobânda trece des de 20%.\n\n**23.** Schimbă banca dacă plătești peste 10 lei pe lună comision de administrare.\n\n**24.** Cumpără întâi second-hand. Mobilă, biciclete, console: nou doar dacă nu găsești nimic.\n\n**25.** Nu spune niciodată nimănui cât ai pus deoparte. Nici măcar iubitului.\n\n**26.** La primul salariu adevărat, păstrează același stil de viață timp de 6 luni.\n\n**27.** Pune deoparte 50 de lei pe săptămână de la 18 ani. La 25 ai 18.200 de lei, fără să te gândești.",
+      "tr": "**22.** Mağaza kartı yok, kredi kartı borcunu devretmek yok. Faiz çoğu zaman yüksektir.\n\n**23.** Ayda 80 liradan fazla hesap ücreti ödüyorsan bankanı değiştir.\n\n**24.** Önce ikinci el al. Mobilya, bisiklet, oyun konsolu: yenisini ancak hiçbir şey bulamazsan.\n\n**25.** Ne kadar biriktirdiğini asla kimseye söyleme. Sevgiline bile.\n\n**26.** İlk gerçek maaşında 6 ay boyunca aynı yaşam tarzını sürdür.\n\n**27.** 18 yaşından itibaren haftada 400 lira kenara koy. 25 yaşında hiç düşünmeden 145.600 liran olur.",
+      "pl": "**22.** Żadnych kart sklepowych i żadnego zadłużenia na karcie kredytowej. Odsetki często przekraczają 20%.\n\n**23.** Zmień bank, jeśli płacisz ponad 10 zł miesięcznie opłat.\n\n**24.** Najpierw kupuj używane. Meble, rower, konsola: nowe tylko wtedy, gdy nic nie znajdziesz.\n\n**25.** Nigdy nikomu nie mów, ile masz oszczędności. Nawet swojemu chłopakowi.\n\n**26.** Przy pierwszej prawdziwej pensji przez 6 miesięcy żyj tak samo jak wcześniej.\n\n**27.** Odkładaj 40 zł tygodniowo od 18. roku życia. W wieku 25 lat masz 14 560 zł, nawet o tym nie myśląc.",
+      "el": "**22.** Καμία κάρτα καταστήματος και κανένα υπόλοιπο στην πιστωτική. Ο τόκος ξεπερνά συχνά το 20%.\n\n**23.** Άλλαξε τράπεζα αν πληρώνεις πάνω από 2 € τον μήνα σε χρεώσεις.\n\n**24.** Αγόραζε πρώτα μεταχειρισμένα. Έπιπλα, ποδήλατο, κονσόλα: καινούρια μόνο αν δεν βρεις τίποτα.\n\n**25.** Μην πεις ποτέ σε κανέναν πόσα έχεις μαζέψει. Ούτε στο αγόρι σου.\n\n**26.** Με τον πρώτο αληθινό μισθό, κράτα τον ίδιο τρόπο ζωής για 6 μήνες.\n\n**27.** Βάζε στην άκρη 10 € την εβδομάδα από τα 18. Στα 25 έχεις 3.640 €, χωρίς να το σκεφτείς.",
+      "sk": "**22.** Žiadne obchodné karty a žiadny dlh na kreditke. Úrok je často vyšší ako 20%.\n\n**23.** Zmeň banku, ak platíš viac ako 2 € mesačne za poplatky.\n\n**24.** Najprv kupuj z druhej ruky. Nábytok, bicykel, konzolu: nové len vtedy, keď nič nenájdeš.\n\n**25.** Nikdy nikomu nehovor, koľko máš našetrené. Ani svojmu frajerovi.\n\n**26.** S prvou skutočnou výplatou ži 6 mesiacov rovnako ako predtým.\n\n**27.** Od 18 si odkladaj 10 € týždenne. V 25 máš 3 640 € bez toho, aby si na to myslela.",
+      "de": "**22.** Keine Kundenkarten mit Kredit und kein Minus auf der Kreditkarte. Die Zinsen liegen oft über 20%.\n\n**23.** Wechsle die Bank, wenn du mehr als 2 € im Monat an Gebühren zahlst.\n\n**24.** Kauf zuerst gebraucht. Möbel, Fahrrad, Konsole: neu nur, wenn du nichts findest.\n\n**25.** Sag nie jemandem, wie viel du gespart hast. Nicht einmal deinem Freund.\n\n**26.** Mit deinem ersten richtigen Gehalt lebst du 6 Monate lang weiter wie vorher.\n\n**27.** Leg ab 18 jede Woche 10 € zur Seite. Mit 25 hast du 3.640 €, ohne darüber nachzudenken.",
+      "cs": "**22.** Žádné obchodní karty a žádný dluh na kreditce. Úrok bývá přes 20%.\n\n**23.** Změň banku, když platíš víc než 50 Kč měsíčně za poplatky.\n\n**24.** Nejdřív kupuj z druhé ruky. Nábytek, kolo, konzoli: nové jen tehdy, když nic nenajdeš.\n\n**25.** Nikdy nikomu neříkej, kolik máš našetřeno. Ani svému klukovi.\n\n**26.** S první opravdovou výplatou žij 6 měsíců stejně jako předtím.\n\n**27.** Od 18 si odkládej 250 Kč týdně. Ve 25 máš 91 000 Kč, aniž bys na to myslela.",
+      "lt": "**22.** Jokių parduotuvių kortelių ir jokios skolos kreditinėje kortelėje. Palūkanos dažnai viršija 20%.\n\n**23.** Keisk banką, jei už paslaugas moki daugiau nei 2 € per mėnesį.\n\n**24.** Pirmiausia pirk naudotus daiktus. Baldus, dviratį, konsolę: naujus tik tada, kai nieko nerandi.\n\n**25.** Niekada niekam nesakyk, kiek esi sutaupiusi. Net savo vaikinui.\n\n**26.** Gavusi pirmą tikrą algą, 6 mėnesius gyvenk taip pat kaip anksčiau.\n\n**27.** Nuo 18-os kas savaitę atsidėk 10 €. 25-erių turėsi 3 640 €, net apie tai negalvodama."
+    },
+    {
+      "image": "images/source/7708534092551245089/7.jpg",
+      "efface": [
+        [
+          60,
+          57,
+          899,
+          558
+        ]
+      ],
+      "bloc": {
+        "x": 79,
+        "y": 75,
+        "bas": 591,
+        "largeur": 902,
+        "taille": 56.5,
+        "pas": 1.186,
+        "para": 65,
+        "ancre": "centre"
+      },
+      "it": "A 25 anni, con lo stesso stipendio, c’è\nchi ha 5.000 € da parte e chi 5.000 €\ndi debiti. Nessuno ti spiega la\ndifferenza finché non è troppo tardi.\nSta tutta in questa lista.\n\n**Salvala e dimmi quale non\nseguiresti mai.**",
+      "en": "At 25, on the same paycheck, some people have $5,000 saved and others $5,000 of debt. Nobody explains the difference until it’s too late. It’s all in this list.\n\n**Save it and tell me which one you’d never follow.**",
+      "hu": "25 évesen, ugyanakkora fizetésből, van, akinek 2 millió forint megtakarítása van, és van, akinek 2 millió forint adóssága. Senki nem magyarázza el a különbséget, amíg nem túl késő. Az egész ebben a listában van.\n\n**Mentsd el, és írd meg, melyiket nem tartanád be soha.**",
+      "sr": "Sa 25 godina, sa istom platom, neko ima 600.000 dinara ušteđevine, a neko 600.000 dinara duga. Niko ti ne objasni razliku dok ne bude kasno. Sve je u ovom spisku.\n\n**Sačuvaj ga i reci mi koje nikad ne bi poštovala.**",
+      "pt-BR": "Aos 25, com o mesmo salário, tem quem tenha R$ 25 mil guardados e quem tenha R$ 25 mil de dívida. Ninguém te explica a diferença até ser tarde demais. Está toda nesta lista.\n\n**Salve e me diga qual você nunca seguiria.**",
+      "ro": "La 25 de ani, cu același salariu, unii au 25.000 de lei puși deoparte și alții 25.000 de lei datorii. Nimeni nu-ți explică diferența până nu e prea târziu. E toată în lista asta.\n\n**Salveaz-o și spune-mi pe care n-ai respecta-o niciodată.**",
+      "tr": "25 yaşında, aynı maaşla, kimi 200.000 lira biriktirmiş, kimi 200.000 lira borçlu. Çok geç olana kadar kimse farkı açıklamaz. Hepsi bu listede.\n\n**Kaydet ve hangisine asla uymayacağını söyle.**",
+      "pl": "W wieku 25 lat, przy tej samej pensji, jedni mają 20 000 zł oszczędności, a inni 20 000 zł długu. Nikt nie tłumaczy różnicy, dopóki nie jest za późno. Wszystko jest na tej liście.\n\n**Zapisz i powiedz mi, której nigdy byś nie przestrzegała.**",
+      "el": "Στα 25, με τον ίδιο μισθό, κάποιες έχουν 5.000 € οικονομίες και άλλες 5.000 € χρέη. Κανείς δεν εξηγεί τη διαφορά μέχρι να είναι αργά. Είναι όλη σε αυτή τη λίστα.\n\n**Αποθήκευσέ το και πες μου ποιον δεν θα ακολουθούσες ποτέ.**",
+      "sk": "V 25, s tou istou výplatou, majú jedny našetrených 5 000 € a iné 5 000 € dlhov. Nikto ten rozdiel nevysvetlí, kým nie je neskoro. Celý je v tomto zozname.\n\n**Ulož si to a povedz mi, ktoré by si nikdy nedodržala.**",
+      "de": "Mit 25, beim gleichen Gehalt, haben die einen 5.000 € gespart und die anderen 5.000 € Schulden. Niemand erklärt den Unterschied, bis es zu spät ist. Er steht komplett in dieser Liste.\n\n**Speichere es und sag mir, welche du nie befolgen würdest.**",
+      "cs": "Ve 25, se stejnou výplatou, mají jedny našetřeno 125 000 Kč a jiné 125 000 Kč dluhů. Nikdo ten rozdíl nevysvětlí, dokud není pozdě. Celý je v tomto seznamu.\n\n**Ulož si to a napiš mi, které bys nikdy nedodržela.**",
+      "lt": "25-erių, su ta pačia alga, vienos turi 5 000 € santaupų, o kitos 5 000 € skolų. Niekas nepaaiškina skirtumo, kol nebūna per vėlu. Visas jis šiame sąraše.\n\n**Išsisaugok ir pasakyk, kurios niekada nesilaikytum.**"
+    }
+  ]
 }

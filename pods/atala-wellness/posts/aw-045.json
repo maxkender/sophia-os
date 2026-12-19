@@ -14,7 +14,8 @@
   "hu": "egyszerű módszerek a nassolhatnék ellen",
   "ro": "metode simple ca să ai mai puține pofte",
   "el": "απλοί τρόποι για λιγότερες λιγούρες",
-  "pt-BR": "jeitos simples de ter menos vontade de beliscar"
+  "pt-BR": "jeitos simples de ter menos vontade de beliscar",
+  "sk": "jednoduché spôsoby, ako mať menej chutí"
  },
  "legendes": {
   "en": "how to get fewer cravings… 🧘‍♀️ #wellness #cravings #healthyhabits #guthealth #thatgirl",
@@ -24,7 +25,8 @@
   "hu": "hogyan nassolj kevesebbet… 🧘‍♀️ #wellness #cravings #healthyhabits #guthealth #thatgirl",
   "ro": "cum să ai mai puține pofte… 🧘‍♀️ #wellness #cravings #healthyhabits #guthealth #thatgirl",
   "el": "πώς να έχεις λιγότερες λιγούρες… 🧘‍♀️ #wellness #cravings #healthyhabits #guthealth #thatgirl",
-  "pt-BR": "como ter menos vontade de beliscar… 🧘‍♀️ #wellness #cravings #healthyhabits #guthealth #thatgirl"
+  "pt-BR": "como ter menos vontade de beliscar… 🧘‍♀️ #wellness #cravings #healthyhabits #guthealth #thatgirl",
+  "sk": "ako mať menej chutí… 🧘‍♀️ #wellness #cravings #healthyhabits #guthealth #thatgirl"
  },
  "musique": {
   "titre": "save a prayer",
@@ -79,6 +81,10 @@
    "pt-BR": {
     "titre": "jeitos simples de ter menos vontade de beliscar",
     "note": "(que funcionam de verdade)"
+   },
+   "sk": {
+    "titre": "jednoduché spôsoby, ako mať menej chutí",
+    "note": "(ktoré naozaj fungujú)"
    }
   },
   {
@@ -155,6 +161,15 @@
      "passe o fio dental também, _já que está lá_"
     ],
     "chute": "boca mentolada, _cozinha fechada_"
+   },
+   "sk": {
+    "titre": "1. umy si zuby _po večeri_",
+    "intro": "zabije chuť na _ešte jedno sústo_",
+    "paragraphes": [
+     "mätová chuť povie mozgu, _že kuchyňa je zatvorená_",
+     "aj zubná niť, _keď už si tam_"
+    ],
+    "chute": "mätové ústa, _zatvorená kuchyňa_"
    }
   },
   {
@@ -231,6 +246,15 @@
      "um copo cheio, _depois decida_"
     ],
     "chute": "primeiro um gole, _lanche depois_"
+   },
+   "sk": {
+    "titre": "2. _najprv voda_",
+    "intro": "skôr než _siahneš po snacku_",
+    "paragraphes": [
+     "niekedy to, čo vyzerá ako hlad, _je len smäd_",
+     "plný pohár, _potom sa rozhodni_"
+    ],
+    "chute": "najprv dúšok, _snack neskôr_"
    }
   },
   {
@@ -307,6 +331,15 @@
      "uma tigelinha, _não o pacote_"
     ],
     "chute": "planeje, _aproveite_"
+   },
+   "sk": {
+    "titre": "3. mandle a _horká čokoláda_",
+    "intro": "snack, _ktorý si naplánuješ_",
+    "paragraphes": [
+     "mať pripravený dobrý snack je lepšie než _vyjedať špajzu o štvrtej_",
+     "malá miska, _nie celé vrecko_"
+    ],
+    "chute": "naplánuj, _vychutnaj_"
    }
   },
   {
@@ -447,6 +480,23 @@
      "lipides": "Gordura",
      "glucides": "Carboidratos"
     }
+   },
+   "sk": {
+    "titre": "4. jedz v _pravidelnom čase_",
+    "intro": "dlhé hladovanie _sa vypomstí o 3 hodiny_",
+    "paragraphes": [
+     "vajíčka, zelenina a trochu sacharidov na obed ma udržia _od zobkania celé popoludnie_",
+     "môj tip: jedna fotka v aplikácii Calyra mi ukáže _kalórie a makrá_ môjho taniera"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplikácia:",
+    "carte": {
+     "calories": "Kalórie",
+     "proteines": "Bielkoviny",
+     "lipides": "Tuky",
+     "glucides": "Sacharidy"
+    }
    }
   },
   {
@@ -523,6 +573,15 @@
      "uma volta no quarteirão, _sem celular_"
     ],
     "chute": "caminhe, _deixe passar_"
+   },
+   "sk": {
+    "titre": "5. _5-minútová prechádzka_",
+    "intro": "keď _príde chuť_",
+    "paragraphes": [
+     "v jednej štúdii krátka svižná chôdza _znížila chuť na čokoládu_",
+     "okolo bloku, _bez telefónu_"
+    ],
+    "chute": "prejdi sa, _nechaj to prejsť_"
    }
   },
   {
@@ -599,6 +658,15 @@
      "mesmo horário, _quarto escuro_"
     ],
     "chute": "durma mais, _belisque menos_"
+   },
+   "sk": {
+    "titre": "6. daj do poriadku _spánok_",
+    "intro": "jedna krátka noc _zmení všetko_",
+    "paragraphes": [
+     "po zlej noci mozog reaguje silnejšie na _veľmi kalorické jedlá_",
+     "rovnaký čas, _tmavá izba_"
+    ],
+    "chute": "viac spánku, _menej chutí_"
    }
   }
  ]

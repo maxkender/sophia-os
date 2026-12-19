@@ -14,7 +14,12 @@
     "sr": "tvoja anksioznost se pogoršava, a ti to ni ne vidiš",
     "it": "la tua ansia peggiora e non te ne accorgi nemmeno",
     "pt-BR": "sua ansiedade tá piorando e você nem percebe",
-    "ro": "anxietatea ta se agravează și nici nu vezi"
+    "ro": "anxietatea ta se agravează și nici nu vezi",
+    "cs": "tvoje úzkost se zhoršuje a ty to ani nevidíš",
+    "de": "deine angst wird schlimmer und du merkst es nicht mal",
+    "el": "το άγχος σου χειροτερεύει και δεν το βλέπεις καν",
+    "es-419": "tu ansiedad está empeorando y ni lo notas",
+    "tr": "kaygın kötüleşiyor ve sen farkında bile değilsin"
   },
   "legendes": {
     "fr": "courage <3\n\n#santementale #anxiete #pourtoi",
@@ -23,7 +28,12 @@
     "sr": "drži se <3\n\n#mentalnozdravlje #anksioznost #fyp",
     "it": "forza <3\n\n#salutementale #ansia #perte",
     "pt-BR": "força <3\n\n#saudemental #ansiedade #fyp",
-    "ro": "curaj <3\n\n#sanatatemintala #anxietate #fyp"
+    "ro": "curaj <3\n\n#sanatatemintala #anxietate #fyp",
+    "cs": "drž se <3\n\n#dusevnizdravi #uzkost #fyp",
+    "de": "kopf hoch <3\n\n#mentalegesundheit #angst #fyp",
+    "el": "κουράγιο <3\n\n#ψυχικήυγεία #άγχος #fyp",
+    "es-419": "ánimo <3\n\n#saludmental #ansiedad #parati",
+    "tr": "güçlü kal <3\n\n#ruhsağlığı #kaygı #keşfet"
   },
   "musique": {
     "titre": "Lullaby for Erik",
@@ -128,6 +138,26 @@
       "ro": {
         "t": "anxietatea ta se agravează și nici nu vezi",
         "s": "de la o fată care\na trecut prin asta"
+      },
+      "cs": {
+        "t": "tvoje úzkost se zhoršuje a ty to ani nevidíš",
+        "s": "od holky, která\ntím prošla"
+      },
+      "de": {
+        "t": "deine angst wird schlimmer und du merkst es nicht mal",
+        "s": "von einem\nmädchen, das es\nerlebt hat"
+      },
+      "el": {
+        "t": "το άγχος σου χειροτερεύει και δεν το βλέπεις καν",
+        "s": "από ένα κορίτσι που\nτο έχει περάσει"
+      },
+      "es-419": {
+        "t": "tu ansiedad está empeorando y ni lo notas",
+        "s": "de una chica que\npasó por eso"
+      },
+      "tr": {
+        "t": "kaygın kötüleşiyor ve sen farkında bile değilsin",
+        "s": "bunu yaşamış\nbir kızdan"
       }
     },
     {
@@ -172,6 +202,26 @@
       "ro": {
         "t": "1.simți tot timpul o apăsare în piept",
         "c": "de parcă te-ar strivi ceva, _chiar și când totul_\n_e bine_."
+      },
+      "cs": {
+        "t": "1.pořád cítíš tlak na hrudi",
+        "c": "jako by tě něco drtilo, _i když je všechno v pořádku_."
+      },
+      "de": {
+        "t": "1.du spürst ständig einen druck auf der brust",
+        "c": "als würde dich etwas erdrücken, _selbst wenn alles gut ist_."
+      },
+      "el": {
+        "t": "1.νιώθεις συνέχεια ένα βάρος στο στήθος",
+        "c": "σαν κάτι να σε πλακώνει, _ακόμα κι όταν όλα_\n_πάνε καλά_."
+      },
+      "es-419": {
+        "t": "1.sientes todo el tiempo una presión en el pecho",
+        "c": "como si algo te aplastara, _aunque todo esté bien_."
+      },
+      "tr": {
+        "t": "1.göğsünde sürekli bir\nbaskı hissediyorsun",
+        "c": "sanki bir şey seni eziyormuş gibi, _her şey yolundayken bile_."
       }
     },
     {
@@ -216,6 +266,26 @@
       "ro": {
         "t": "2.nu mai reușești să\niei decizii",
         "c": "ți-e atât de frică să nu alegi greșit încât _preferi să nu alegi deloc_."
+      },
+      "cs": {
+        "t": "2.už se\nnedokážeš rozhodnout",
+        "c": "tolik se bojíš špatné volby, že _radši_\n_nevolíš vůbec_."
+      },
+      "de": {
+        "t": "2.du kannst keine entscheidungen mehr treffen",
+        "c": "du hast so viel angst vor der falschen wahl, dass _du lieber gar nicht wählst_."
+      },
+      "el": {
+        "t": "2.δεν μπορείς πια να\nπάρεις αποφάσεις",
+        "c": "φοβάσαι τόσο τη λάθος επιλογή που _προτιμάς να μη διαλέξεις_."
+      },
+      "es-419": {
+        "t": "2.ya no logras\ntomar decisiones",
+        "c": "te da tanto miedo elegir mal que _prefieres_\n_no elegir_."
+      },
+      "tr": {
+        "t": "2.artık karar veremiyorsun",
+        "c": "yanlış seçim yapmaktan o kadar korkuyorsun ki _hiç seçmemeyi tercih ediyorsun_."
       }
     },
     {
@@ -260,6 +330,26 @@
       "ro": {
         "t": "3.plângi sau te enervezi fără să știi de ce",
         "c": "totul se adună înăuntru, și _până la urmă_\n_iese dintr-odată_."
+      },
+      "cs": {
+        "t": "3.brečíš nebo se zlobíš a nevíš proč",
+        "c": "všechno se v tobě hromadí a _nakonec to najednou vybouchne_."
+      },
+      "de": {
+        "t": "3.du weinst oder wirst wütend, ohne zu\nwissen warum",
+        "c": "alles staut sich in dir an, und _irgendwann bricht es auf einmal raus_."
+      },
+      "el": {
+        "t": "3.κλαις ή θυμώνεις χωρίς να ξέρεις γιατί",
+        "c": "όλα μαζεύονται μέσα σου, και _στο τέλος_\n_βγαίνουν μονομιάς_."
+      },
+      "es-419": {
+        "t": "3.lloras o te enojas sin saber por qué",
+        "c": "todo se acumula por dentro, y _termina saliendo de golpe_."
+      },
+      "tr": {
+        "t": "3.nedenini bilmeden ağlıyor ya da sinirleniyorsun",
+        "c": "her şey içinde birikiyor ve _sonunda bir_\n_anda patlıyor_."
       }
     },
     {
@@ -304,6 +394,26 @@
       "ro": {
         "t": "4.stai tot mai mult acasă",
         "c": "anulezi ieșirile pentru că _nu mai ai puterea să-ți înfrunți fricile_."
+      },
+      "cs": {
+        "t": "4.zůstáváš čím dál víc doma",
+        "c": "rušíš plány, protože _už nemáš sílu čelit_\n_svým strachům_."
+      },
+      "de": {
+        "t": "4.du bleibst immer öfter\nzu hause",
+        "c": "du sagst treffen ab, weil _du keine kraft mehr hast, dich deinen ängsten zu stellen_."
+      },
+      "el": {
+        "t": "4.μένεις όλο και πιο\nπολύ σπίτι",
+        "c": "ακυρώνεις εξόδους γιατί _δεν έχεις πια δύναμη να αντιμετωπίσεις τους φόβους σου_."
+      },
+      "es-419": {
+        "t": "4.te quedas cada vez más en casa",
+        "c": "cancelas planes porque _ya no tienes fuerza para enfrentar tus miedos_."
+      },
+      "tr": {
+        "t": "4.giderek daha çok\nevde kalıyorsun",
+        "c": "planları iptal ediyorsun çünkü _korkularınla yüzleşecek gücün kalmadı_."
       }
     },
     {
@@ -354,6 +464,26 @@
       "ro": {
         "t": "5.gândurile te neliniștesc\ntot timpul",
         "c": "dimineața când te trezești, ziua când ești afară, seara înainte de culcare, _te gândești prea mult fără oprire_.\n\npe mine mă ajută aplicația Artura: a fost creată ca să reducă anxietatea prin învățarea artei, câte un tablou pe rând. și la mine a funcționat."
+      },
+      "cs": {
+        "t": "5.tvoje myšlenky tě\npořád trápí",
+        "c": "ráno po probuzení, přes den venku, večer před spaním, _pořád přemýšlíš_.\n\nmně pomáhá aplikace Artura: vznikla, aby snižovala úzkost díky poznávání umění, jeden obraz po druhém. a u mě to fungovalo."
+      },
+      "de": {
+        "t": "5.deine gedanken machen dir ständig angst",
+        "c": "morgens beim aufwachen, tagsüber draußen, abends vorm schlafen, _du overthinkst_\n_ohne pause_.\n\nmir hilft die app Artura: sie wurde entwickelt, um angst durch das kennenlernen von kunst zu reduzieren, ein gemälde nach dem anderen. und bei mir hat’s funktioniert."
+      },
+      "el": {
+        "t": "5.οι σκέψεις σου σε αγχώνουν συνέχεια",
+        "c": "το πρωί που ξυπνάς, τη μέρα έξω, το βράδυ πριν κοιμηθείς, _υπεραναλύεις ασταμάτητα_.\n\nεμένα με βοηθάει η εφαρμογή Artura: δημιουργήθηκε για να μειώνει το άγχος μαθαίνοντας για την τέχνη, έναν πίνακα τη φορά. και σε μένα έπιασε."
+      },
+      "es-419": {
+        "t": "5.tus pensamientos te angustian todo el tiempo",
+        "c": "en la mañana al despertar, en el día afuera, en la noche antes de dormir, _sobrepiensas sin parar_.\n\na mí me ayuda la app Artura: fue creada para reducir la ansiedad aprendiendo sobre arte, una pintura a la vez. y a mí me funcionó."
+      },
+      "tr": {
+        "t": "5.düşüncelerin seni\nsürekli kaygılandırıyor",
+        "c": "sabah uyanınca, gün içinde dışarıda, akşam uyumadan önce, _durmadan kafana takıyorsun_.\n\nbana Artura uygulaması iyi geliyor: sanatı öğrenerek kaygıyı azaltmak için yaratıldı, her seferinde bir tablo. ve bende işe yaradı."
       }
     },
     {
@@ -398,6 +528,26 @@
       "ro": {
         "t": "6.încrederea ta în tine e în cădere liberă…",
         "c": "dar citește asta:"
+      },
+      "cs": {
+        "t": "6.tvoje sebevědomí padá volným pádem…",
+        "c": "ale přečti si tohle:"
+      },
+      "de": {
+        "t": "6.dein selbstvertrauen ist im freien fall…",
+        "c": "aber lies das:"
+      },
+      "el": {
+        "t": "6.η αυτοπεποίθησή σου πέφτει ελεύθερα…",
+        "c": "αλλά διάβασε αυτό:"
+      },
+      "es-419": {
+        "t": "6.tu confianza está en\ncaída libre…",
+        "c": "pero lee esto:"
+      },
+      "tr": {
+        "t": "6.özgüvenin\nserbest düşüşte…",
+        "c": "ama şunu oku:"
       }
     },
     {
@@ -416,7 +566,7 @@
         }
       ],
       "fr": {
-        "t": "tu peux être fière de ton parcours",
+        "t": "tu peux être fière de\nton parcours",
         "c": "tout ce que t'as réussi jusqu'ici, t'as tendance à l'oublier, mais tes erreurs t'angoissent.\n\npourtant t'as toujours fait de ton mieux, _même dans les moments durs_."
       },
       "en": {
@@ -442,6 +592,26 @@
       "ro": {
         "t": "poți fi mândră de drumul tău",
         "c": "ai tendința să uiți tot ce ai reușit până acum, dar greșelile te neliniștesc.\n\ntotuși, ai făcut mereu tot ce ai putut, _chiar și în momentele grele_."
+      },
+      "cs": {
+        "t": "můžeš být hrdá na\nsvou cestu",
+        "c": "všechno, co se ti zatím povedlo, máš sklon zapomínat, ale tvoje chyby tě trápí.\n\npřitom jsi vždycky dělala, co jsi mohla, _i v_\n_těžkých chvílích_."
+      },
+      "de": {
+        "t": "du kannst stolz auf deinen weg sein",
+        "c": "alles, was du bisher geschafft hast, vergisst du gern, aber deine fehler machen dir angst.\n\ndabei hast du immer dein bestes gegeben, _auch in harten momenten_."
+      },
+      "el": {
+        "t": "μπορείς να είσαι περήφανη για τη διαδρομή σου",
+        "c": "όσα έχεις καταφέρει ως τώρα τείνεις να τα ξεχνάς, αλλά τα λάθη σου σε αγχώνουν.\n\nκι όμως, έκανες πάντα ό,τι καλύτερο μπορούσες, _ακόμα και στις δύσκολες στιγμές_."
+      },
+      "es-419": {
+        "t": "puedes estar orgullosa de\ntu camino",
+        "c": "todo lo que has logrado hasta ahora, tiendes a olvidarlo, pero tus errores te angustian.\n\ny aun así siempre diste lo mejor de ti, _incluso en los momentos difíciles_."
+      },
+      "tr": {
+        "t": "yolculuğunla\ngurur duyabilirsin",
+        "c": "şimdiye kadar başardığın her şeyi unutmaya meyillisin ama hataların seni kaygılandırıyor.\n\noysa her zaman elinden gelenin en iyisini yaptın, _zor anlarda bile_."
       }
     },
     {
@@ -486,6 +656,21 @@
       },
       "ro": {
         "c": "salvează-l pentru zilele grele,\nși dă follow <3"
+      },
+      "cs": {
+        "c": "ulož si to na těžké dny\na sleduj mě <3"
+      },
+      "de": {
+        "c": "speicher es für schwere tage\nund folg mir <3"
+      },
+      "el": {
+        "c": "αποθήκευσέ το για τις δύσκολες\nμέρες και κάνε follow <3"
+      },
+      "es-419": {
+        "c": "guárdalo para los días\ndifíciles y sígueme <3"
+      },
+      "tr": {
+        "c": "zor günler için kaydet\nve takip et <3"
       }
     }
   ]

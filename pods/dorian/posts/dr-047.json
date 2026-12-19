@@ -15,7 +15,12 @@
   "it": "5 lingue che ti rendono umile in fretta",
   "nl": "5 talen die je snel nederig maken",
   "pt-BR": "5 idiomas que vão te deixar humilde rapidinho",
-  "tr": "seni çabucak alçakgönüllü yapacak 5 dil"
+  "tr": "seni çabucak alçakgönüllü yapacak 5 dil",
+  "es-419": "5 idiomas que te bajan los humos rápido",
+  "hr": "5 jezika koji će te brzo spustiti na zemlju",
+  "lt": "5 kalbos, kurios greitai nuleis tave ant žemės",
+  "lv": "5 valodas, kas tevi ātri noliks pie vietas",
+  "sr": "5 jezika koji će te brzo spustiti na zemlju"
  },
  "legendes": {
   "en": "#niche #languagelearning #polyglot #lockedin",
@@ -25,7 +30,12 @@
   "it": "#lingue #imparare #poliglotta #nicchia",
   "nl": "#talenleren #talen #polyglot #leren",
   "pt-BR": "#idiomas #aprender #poliglota #nicho",
-  "tr": "#dilöğrenmek #yabancıdil #poliglot #niş"
+  "tr": "#dilöğrenmek #yabancıdil #poliglot #niş",
+  "es-419": "#nicho #idiomas #políglota #lockedin",
+  "hr": "#niša #jezici #poliglot #lockedin",
+  "lt": "#niša #kalbos #poliglotas #lockedin",
+  "lv": "#niša #valodas #poliglots #lockedin",
+  "sr": "#niša #jezici #poliglota #lockedin"
  },
  "musique": {
   "titre": "original sound - KRIS",
@@ -74,6 +84,31 @@
     "titre": "seni çabucak alçakgönüllü yapacak 5 dil",
     "image": "images/cerveau-25.jpg",
     "legende": "(acıya göre sıralı)"
+   },
+   "es-419": {
+    "titre": "5 idiomas que te bajan los humos rápido",
+    "image": "images/cerveau-19.jpg",
+    "legende": "(ordenados por dolor)"
+   },
+   "hr": {
+    "titre": "5 jezika koji će te brzo spustiti na zemlju",
+    "image": "images/cerveau-20.jpg",
+    "legende": "(poredani po boli)"
+   },
+   "lt": {
+    "titre": "5 kalbos, kurios greitai nuleis tave ant žemės",
+    "image": "images/cerveau-21.jpg",
+    "legende": "(surikiuotos pagal skausmą)"
+   },
+   "lv": {
+    "titre": "5 valodas, kas tevi ātri noliks pie vietas",
+    "image": "images/cerveau-22.jpg",
+    "legende": "(sakārtotas pēc sāpēm)"
+   },
+   "sr": {
+    "titre": "5 jezika koji će te brzo spustiti na zemlju",
+    "image": "images/cerveau-23.jpg",
+    "legende": "(poređani po bolu)"
    }
   },
   {
@@ -125,6 +160,36 @@
     "difficulte": "30/50",
     "texte": "yedi hâl ve \"mutluluk\" demek olan \"szczęście\" gibi ünsüz kümeleri. abd dışişleri enstitüsü yaklaşık 1.100 ders saati hesaplıyor",
     "image": "images/cracovie.jpg"
+   },
+   "es-419": {
+    "titre": "Polaco",
+    "difficulte": "30/50",
+    "texte": "siete casos y grupos de consonantes como \"szczęście\", que significa felicidad. el foreign service institute de ee. uu. lo calcula en unas 1.100 horas de clase",
+    "image": "images/cracovie.jpg"
+   },
+   "hr": {
+    "titre": "Poljski",
+    "difficulte": "30/50",
+    "texte": "sedam padeža i skupine suglasnika poput „szczęście“, što znači sreća. američki foreign service institute procjenjuje oko 1100 sati nastave",
+    "image": "images/cracovie.jpg"
+   },
+   "lt": {
+    "titre": "Lenkų",
+    "difficulte": "30/50",
+    "texte": "septyni linksniai ir priebalsių grupės kaip „szczęście“, reiškiantis laimę. jav foreign service institute skaičiuoja apie 1100 pamokų valandų",
+    "image": "images/cracovie.jpg"
+   },
+   "lv": {
+    "titre": "Poļu",
+    "difficulte": "30/50",
+    "texte": "septiņi locījumi un līdzskaņu kopas kā „szczęście“, kas nozīmē laime. asv foreign service institute rēķina ap 1100 mācību stundu",
+    "image": "images/cracovie.jpg"
+   },
+   "sr": {
+    "titre": "Poljski",
+    "difficulte": "30/50",
+    "texte": "sedam padeža i grupe suglasnika poput „szczęście“, što znači sreća. američki foreign service institute procenjuje oko 1100 časova nastave",
+    "image": "images/cracovie.jpg"
    }
   },
   {
@@ -175,6 +240,36 @@
     "titre": "İzlandaca",
     "difficulte": "33/50",
     "texte": "o kadar az değişti ki izlandalılar ortaçağ destanlarını hâlâ okuyabiliyor. yeni kelimeler eski köklerden türüyor: bilgisayar \"tölva\", yani sayı kâhini",
+    "image": "images/islande.jpg"
+   },
+   "es-419": {
+    "titre": "Islandés",
+    "difficulte": "33/50",
+    "texte": "ha cambiado tan poco que los islandeses todavía pueden leer las sagas medievales. las palabras nuevas se arman con raíces viejas: computadora es \"tölva\", profetisa de números",
+    "image": "images/islande.jpg"
+   },
+   "hr": {
+    "titre": "Islandski",
+    "difficulte": "33/50",
+    "texte": "toliko se malo promijenio da islanđani još mogu čitati srednjovjekovne sage. nove riječi grade se od starih korijena: računalo je „tölva“, proročica brojeva",
+    "image": "images/islande.jpg"
+   },
+   "lt": {
+    "titre": "Islandų",
+    "difficulte": "33/50",
+    "texte": "pasikeitė taip mažai, kad islandai vis dar gali skaityti viduramžių sagas. nauji žodžiai kuriami iš senų šaknų: kompiuteris yra „tölva“, skaičių pranašė",
+    "image": "images/islande.jpg"
+   },
+   "lv": {
+    "titre": "Islandiešu",
+    "difficulte": "33/50",
+    "texte": "tā mainījusies tik maz, ka islandieši joprojām var lasīt viduslaiku sāgas. jaunus vārdus veido no senām saknēm: dators ir „tölva“, skaitļu pareģe",
+    "image": "images/islande.jpg"
+   },
+   "sr": {
+    "titre": "Islandski",
+    "difficulte": "33/50",
+    "texte": "toliko se malo promenio da islanđani i dalje mogu da čitaju srednjovekovne sage. nove reči se prave od starih korena: računar je „tölva“, proročica brojeva",
     "image": "images/islande.jpg"
    }
   },
@@ -228,6 +323,36 @@
     "difficulte": "4/50",
     "texte": "10 dakika, gerçek bir profesörün yazdığı bir ders, sonra akılda kalsın diye bir quiz. bu listedeki en kolay şey",
     "telephone": "cours"
+   },
+   "es-419": {
+    "titre": "Una lección al día en Sophia",
+    "difficulte": "4/50",
+    "texte": "10 minutos, una lección escrita por un profesor de verdad y luego un quiz para que se quede. lo más fácil de esta lista",
+    "telephone": "cours"
+   },
+   "hr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "difficulte": "4/50",
+    "texte": "10 minuta, lekcija koju je napisao pravi profesor, pa kviz da ostane. najlakše na ovom popisu",
+    "telephone": "cours"
+   },
+   "lt": {
+    "titre": "Viena pamoka per dieną su Sophia",
+    "difficulte": "4/50",
+    "texte": "10 minučių, tikro profesoriaus parašyta pamoka, tada viktorina, kad įsimintų. lengviausia šiame sąraše",
+    "telephone": "cours"
+   },
+   "lv": {
+    "titre": "Viena nodarbība dienā ar Sophia",
+    "difficulte": "4/50",
+    "texte": "10 minūtes, īsta profesora rakstīta nodarbība, tad tests, lai paliek prātā. vieglākais šajā sarakstā",
+    "telephone": "cours"
+   },
+   "sr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "difficulte": "4/50",
+    "texte": "10 minuta, lekcija koju je napisao pravi profesor, pa kviz da se zapamti. najlakša stvar na ovoj listi",
+    "telephone": "cours"
    }
   },
   {
@@ -278,6 +403,36 @@
     "titre": "Macarca",
     "difficulte": "38/50",
     "texte": "genelde 18 hâlle sayılıyor, bir de ünlü uyumu var: ekler kelimeye uyacak şekilde değişiyor. komşu dillerin hiçbiriyle akraba değil",
+    "image": "images/budapest.jpg"
+   },
+   "es-419": {
+    "titre": "Húngaro",
+    "difficulte": "38/50",
+    "texte": "se suele contar con 18 casos, más la armonía vocálica: las terminaciones cambian según la palabra. no tiene nada que ver con sus vecinos",
+    "image": "images/budapest.jpg"
+   },
+   "hr": {
+    "titre": "Mađarski",
+    "difficulte": "38/50",
+    "texte": "obično se broji 18 padeža, plus vokalna harmonija: nastavci se mijenjaju prema riječi. nije u srodstvu sa susjedima",
+    "image": "images/budapest.jpg"
+   },
+   "lt": {
+    "titre": "Vengrų",
+    "difficulte": "38/50",
+    "texte": "paprastai skaičiuojami 18 linksnių, plius balsių harmonija: galūnės keičiasi pagal žodį. ji visai negiminiška kaimynėms",
+    "image": "images/budapest.jpg"
+   },
+   "lv": {
+    "titre": "Ungāru",
+    "difficulte": "38/50",
+    "texte": "parasti skaita 18 locījumus, plus patskaņu harmonija: galotnes mainās atkarībā no vārda. tā nav radniecīga saviem kaimiņiem",
+    "image": "images/budapest.jpg"
+   },
+   "sr": {
+    "titre": "Mađarski",
+    "difficulte": "38/50",
+    "texte": "obično se broji 18 padeža, plus vokalna harmonija: nastavci se menjaju prema reči. nije u srodstvu sa susedima",
     "image": "images/budapest.jpg"
    }
   },
@@ -330,6 +485,36 @@
     "difficulte": "42/50",
     "texte": "kuzey standardında altı ton var. \"ma\" tona göre hayalet, anne, ama, at, pirinç fidesi ya da mezar demek olabiliyor",
     "image": "images/halong.jpg"
+   },
+   "es-419": {
+    "titre": "Vietnamita",
+    "difficulte": "42/50",
+    "texte": "el estándar del norte tiene seis tonos. \"ma\" puede ser fantasma, mamá, pero, caballo, plántula de arroz o tumba según el tono",
+    "image": "images/halong.jpg"
+   },
+   "hr": {
+    "titre": "Vijetnamski",
+    "difficulte": "42/50",
+    "texte": "sjeverni standard ima šest tonova. „ma“ može značiti duh, majka, ali, konj, rižina sadnica ili grob, ovisno o tonu",
+    "image": "images/halong.jpg"
+   },
+   "lt": {
+    "titre": "Vietnamiečių",
+    "difficulte": "42/50",
+    "texte": "šiaurinis standartas turi šešis tonus. „ma“ gali reikšti vaiduoklį, mamą, bet, arklį, ryžių daigą ar kapą, priklausomai nuo tono",
+    "image": "images/halong.jpg"
+   },
+   "lv": {
+    "titre": "Vjetnamiešu",
+    "difficulte": "42/50",
+    "texte": "ziemeļu standartā ir seši toņi. „ma“ var nozīmēt spoku, mammu, bet, zirgu, rīsa dēstu vai kapu atkarībā no toņa",
+    "image": "images/halong.jpg"
+   },
+   "sr": {
+    "titre": "Vijetnamski",
+    "difficulte": "42/50",
+    "texte": "severni standard ima šest tonova. „ma“ može da znači duh, majka, ali, konj, sadnica pirinča ili grob, zavisno od tona",
+    "image": "images/halong.jpg"
    }
   },
   {
@@ -380,6 +565,36 @@
     "titre": "Kantonca",
     "difficulte": "47/50",
     "texte": "genelde altı tonla öğretiliyor, günlük konuşma dili de yazılı standart çinceden farklı. yaklaşık 2.200 ders saati",
+    "image": "images/canton.jpg"
+   },
+   "es-419": {
+    "titre": "Cantonés",
+    "difficulte": "47/50",
+    "texte": "se enseña con seis tonos, y el habla diaria difiere del chino escrito estándar. unas 2.200 horas de clase",
+    "image": "images/canton.jpg"
+   },
+   "hr": {
+    "titre": "Kantonski",
+    "difficulte": "47/50",
+    "texte": "obično se uči sa šest tonova, a svakodnevni govor razlikuje se od standardnog pisanog kineskog. oko 2200 sati nastave",
+    "image": "images/canton.jpg"
+   },
+   "lt": {
+    "titre": "Kantoniečių",
+    "difficulte": "47/50",
+    "texte": "paprastai mokoma su šešiais tonais, o kasdienė šnekamoji kalba skiriasi nuo standartinės rašytinės kinų. apie 2200 pamokų valandų",
+    "image": "images/canton.jpg"
+   },
+   "lv": {
+    "titre": "Kantoniešu",
+    "difficulte": "47/50",
+    "texte": "parasti māca ar sešiem toņiem, un ikdienas runa atšķiras no standarta rakstītās ķīniešu valodas. ap 2200 mācību stundu",
+    "image": "images/canton.jpg"
+   },
+   "sr": {
+    "titre": "Kantonski",
+    "difficulte": "47/50",
+    "texte": "obično se uči sa šest tonova, a svakodnevni govor se razlikuje od standardnog pisanog kineskog. oko 2200 časova nastave",
     "image": "images/canton.jpg"
    }
   }

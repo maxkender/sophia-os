@@ -22,7 +22,7 @@ vi.mock("@/features/mellow/setup", async () => {
 import i18n from "@/locales";
 
 import { BoutonLangue } from "./BoutonLangue";
-import { langueAffichee, useLanguePosteur } from "./useLanguePosteur";
+import { langueAffichee, natifHorsMellow, useLanguePosteur } from "./useLanguePosteur";
 
 function Ecran() {
   const etat = useLanguePosteur();
@@ -65,8 +65,30 @@ describe("langue des écrans posteur (08/12)", () => {
       expect(screen.getByTestId("titre")).toHaveTextContent("Your TikTok identity");
       unmount();
     }
-    // Sa langue n'est même pas demandée.
-    expect(m.rpc).not.toHaveBeenCalled();
+    // Sa langue Join n'est même pas demandée (seulement son pays, pour Taïwan).
+    expect(m.rpc).not.toHaveBeenCalledWith("ma_langue_join");
+  });
+
+  it("18/12 : une recrue Upwork de Taïwan : en chinois traditionnel, avec le bouton « English / 繁體中文 »", async () => {
+    m.canal = "upwork";
+    m.rpc.mockImplementation(async (nom: string) => ({ data: nom === "mon_pays_paie" ? "TW" : null, error: null }));
+    rendu();
+    await waitFor(() => expect(i18n.language).toBe("zh-TW"));
+    expect(m.rpc).toHaveBeenCalledWith("mon_pays_paie");
+    await waitFor(() => expect(screen.getByTestId("titre")).toHaveTextContent("你的 TikTok 身分"));
+    const bouton = screen.getByTestId("bouton-langue");
+    expect(bouton).toHaveTextContent("繁體中文");
+    fireEvent.click(screen.getByRole("button", { name: "English" }));
+    await waitFor(() => expect(i18n.language).toBe("en"));
+  });
+
+  it("18/12 : un posteur pas Mellow dont le navigateur est en chinois traditionnel : zh-TW ; en simplifié : l'anglais", () => {
+    expect(natifHorsMellow(null, ["zh-TW", "en"])).toBe("zh-TW");
+    expect(natifHorsMellow(null, ["zh-Hant-HK"])).toBe("zh-TW");
+    expect(natifHorsMellow("tw", [])).toBe("zh-TW");
+    expect(natifHorsMellow("HK", ["en-US"])).toBe("zh-TW");
+    expect(natifHorsMellow(null, ["zh-CN"])).toBeNull();
+    expect(natifHorsMellow("KR", ["en-US"])).toBeNull();
   });
 
   it("un posteur Mellow hongrois : en hongrois, l'anglais pour une clé non traduite, et le bouton « English / Magyar »", async () => {

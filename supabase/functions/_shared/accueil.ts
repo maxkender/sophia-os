@@ -149,7 +149,7 @@ export function hmParRegle(pays: string | null, langue: string | null, hms: read
 export const LANGUE_DU_PAYS: Readonly<Record<string, string>> = {
   FR: "fr", BE: "fr", DE: "de", AT: "de", CH: "de", IT: "it", ES: "es", PT: "pt", BR: "pt-BR", CZ: "cs", NL: "nl", GR: "el",
   HU: "hu", PL: "pl", RO: "ro", SE: "sv", TR: "tr", DK: "da", NO: "no", HR: "hr", SI: "sl", SK: "sk", RS: "sr", ME: "sr", BA: "sr", IL: "he",
-  FI: "fi", EE: "et", BG: "bg", LT: "lt", LV: "lv", JP: "ja", KR: "ko",
+  FI: "fi", EE: "et", BG: "bg", LT: "lt", LV: "lv", JP: "ja", KR: "ko", TW: "zh-TW",
 };
 
 /** 12/11 : la raison d'un contrat dans un pays fermé (la carte pose une seule question). */
@@ -304,7 +304,9 @@ const CODES_PAYS = (() => {
     }
   }
   // Les noms qu'Upwork écrit autrement qu'Intl.
-  for (const [nom, code] of [["united states", "US"], ["usa", "US"], ["united kingdom", "GB"], ["uk", "GB"], ["czech republic", "CZ"], ["czechia", "CZ"], ["turkey", "TR"], ["turkiye", "TR"], ["russia", "RU"], ["south korea", "KR"], ["korea republic of", "KR"], ["vietnam", "VN"], ["viet nam", "VN"], ["macedonia", "MK"], ["north macedonia", "MK"], ["bosnia and herzegovina", "BA"], ["moldova", "MD"], ["palestinian territories", "PS"]] as const) {
+  for (const [nom, code] of [["united states", "US"], ["usa", "US"], ["united kingdom", "GB"], ["uk", "GB"], ["czech republic", "CZ"], ["czechia", "CZ"], ["turkey", "TR"], ["turkiye", "TR"], ["russia", "RU"], ["south korea", "KR"], ["korea republic of", "KR"], ["vietnam", "VN"], ["viet nam", "VN"], ["macedonia", "MK"], ["north macedonia", "MK"], ["bosnia and herzegovina", "BA"], ["moldova", "MD"], ["palestinian territories", "PS"],
+    // 18/12 : Taïwan, comme les Taïwanais l'écrivent (« ROC », « Republic of China », « Taiwan, Province of China » d'Intl).
+    ["taiwan roc", "TW"], ["roc", "TW"], ["r o c", "TW"], ["republic of china", "TW"], ["republic of china taiwan", "TW"], ["taiwan republic of china", "TW"], ["taiwan province of china", "TW"], ["chinese taipei", "TW"], ["taipei", "TW"]] as const) {
     m.set(nom, code);
   }
   return m;
@@ -314,6 +316,8 @@ const CODES_PAYS = (() => {
 export function codePays(v: string | null | undefined): string | null {
   const s = String(v ?? "").trim();
   if (!s) return null;
+  const cjk = paysEcritEnChinois(s);
+  if (cjk) return cjk;
   if (/^[A-Za-z]{2}$/.test(s)) return CODE_ACTUEL[s.toUpperCase()] ?? s.toUpperCase();
   return CODES_PAYS.get(normaliserNom(s)) ?? null;
 }
@@ -323,6 +327,8 @@ export function codePays(v: string | null | undefined): string | null {
  * réponse « I live in Greece »), s'il n'y en a qu'un ; sinon null.
  */
 export function paysDansTexte(texte: string | null | undefined): string | null {
+  const cjk = paysEcritEnChinois(texte);
+  if (cjk) return cjk;
   const t = ` ${normaliserNom(texte)} `;
   if (!t.trim()) return null;
   const trouves = new Set<string>();
@@ -330,7 +336,16 @@ export function paysDansTexte(texte: string | null | undefined): string | null {
     // « uk » / « usa » seulement comme mots ; les noms d'au moins 4 lettres partout.
     if ((nom.length >= 4 || ["uk", "usa"].includes(nom)) && t.includes(` ${nom} `)) trouves.add(code);
   }
+  // 18/12 : « Taiwan (Republic of China) », « Taipei, Taiwan ROC » : Taïwan, pas la Chine aussi.
+  if (trouves.has("TW") && !/\bpeople s republic\b/.test(t)) trouves.delete("CN");
   return trouves.size === 1 ? [...trouves][0] : null;
+}
+
+/** 18/12 : Taïwan écrit en caractères chinois (台灣, 臺灣, 台湾, 中華民國) ; le reste en chinois n'est pas lu. */
+function paysEcritEnChinois(texte: string | null | undefined): string | null {
+  const s = String(texte ?? "");
+  if (/[台臺][灣湾]|中華民國|中华民国/.test(s)) return "TW";
+  return null;
 }
 
 /**

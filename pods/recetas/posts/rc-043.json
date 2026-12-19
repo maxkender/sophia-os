@@ -1,0 +1,830 @@
+{
+ "id": "rc-043",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7576994573759696146",
+  "vues": 170500,
+  "publie_le": "2025-11-25",
+  "accroche": "kilo verirken değişen tercihlerim"
+ },
+ "titre": {
+  "es": "lo que cambié mientras bajaba de peso",
+  "en": "what i changed while losing weight",
+  "hu": "amin változtattam, amíg fogytam",
+  "sr": "šta sam promenila dok sam mršavila",
+  "it": "cosa ho cambiato mentre dimagrivo",
+  "ro": "ce am schimbat cât am slăbit",
+  "pt-BR": "o que eu mudei enquanto emagrecia"
+ },
+ "legendes": {
+  "es": "cambios pequeños, día a día 🤍\n\n#dieta #comidasaludable #bajardepeso #recetassanas #habitossaludables",
+  "en": "small changes, day by day 🤍\n\n#healthyeating #weightloss #mealideas #healthyhabits #healthyswaps",
+  "hu": "apró változások, napról napra 🤍\n\n#dieta #egeszseges #fogyas #etelotletek #egeszsegeseletmod",
+  "sr": "male promene, dan po dan 🤍\n\n#dijeta #zdravahrana #mrsavljenje #idejezaobrok #zdravenavike",
+  "it": "piccoli cambiamenti, giorno dopo giorno 🤍\n\n#dieta #mangiaresano #dimagrire #ideepasti #abitudinisane",
+  "ro": "schimbări mici, zi de zi 🤍\n\n#dieta #mancaresanatoasa #slabire #ideidemancare #obiceiurisanatoase",
+  "pt-BR": "pequenas mudanças, dia a dia 🤍\n\n#dieta #comidasaudavel #emagrecimento #ideiasderefeicao #habitossaudaveis"
+ },
+ "musique": {
+  "titre": "orijinal ses",
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7576994573759696146"
+ },
+ "notes": "Remake de son post à 170,5 k vues (@diyetteyz, 6 slides : la balance de 90,4 à 50,5 kg, puis « avant + après » en collages de quatre photos), SANS IA : ses photos au pixel près, ses lignes et ses « + » en étiquettes blanches de TikTok. Sa slide 2 (un pot de Nutella et le pot Form Natura, « kilo vermek ve saatlerce tok kalmak » : une pub de produit) laissée de côté. Slide 6 : la moitié du bas (la barre de marque à côté du café) remplacée par une photo de café de la banque ; « yağ ve ödem basmak » réécrit sans promesse. Marques floutées en doux : la balance (slide 1), le bocal de marque (slide 3), le logo de la télévision (slide 6). Slide Calyra AJOUTÉE à la fin (un bol de poulet et salade de la banque, la vraie capture, libellés traduits). Musique : pas relevée, le lien du post en tient lieu. (Slides prises dans le cache : @diyetteyz ne se relève plus chez Apify.)",
+ "images": {
+  "images/source/7576994573759696146/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7576994573759696146",
+   "slide": 1
+  },
+  "images/source/7576994573759696146/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7576994573759696146",
+   "slide": 3
+  },
+  "images/source/7576994573759696146/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7576994573759696146",
+   "slide": 4
+  },
+  "images/source/7576994573759696146/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7576994573759696146",
+   "slide": 5
+  },
+  "images/source/7576994573759696146/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7576994573759696146",
+   "slide": 6
+  },
+  "images/banque/pollo-ensalada-cama.jpg": {
+   "source": "banque",
+   "banque": "15836936-c620-43c3-ace4-1c89de48ca70"
+  },
+  "images/banque/cafe-taza.jpg": {
+   "source": "banque",
+   "banque": "1587c202-1ea9-4df5-8341-19d752ab6771"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7576994573759696146/1.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      300,
+      690,
+      300,
+      100
+     ],
+     "doux": 14
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      300,
+      1720,
+      330,
+      110
+     ],
+     "doux": 14
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      210,
+      884,
+      660,
+      74
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      210,
+      967,
+      660,
+      70
+     ],
+     "taille": 32
+    }
+   ],
+   "es": {
+    "t1": "lo que cambié",
+    "t2": "mientras bajaba de peso"
+   },
+   "en": {
+    "t1": "what i changed",
+    "t2": "while losing weight"
+   },
+   "hu": {
+    "t1": "amin változtattam,",
+    "t2": "amíg fogytam"
+   },
+   "sr": {
+    "t1": "šta sam promenila",
+    "t2": "dok sam mršavila"
+   },
+   "it": {
+    "t1": "cosa ho cambiato",
+    "t2": "mentre dimagrivo"
+   },
+   "ro": {
+    "t1": "ce am schimbat",
+    "t2": "cât am slăbit"
+   },
+   "pt-BR": {
+    "t1": "o que eu mudei",
+    "t2": "enquanto emagrecia"
+   }
+  },
+  {
+   "image": "images/source/7576994573759696146/3.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      920,
+      190,
+      160,
+      300
+     ],
+     "doux": 14
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      190,
+      789,
+      720,
+      70
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      190,
+      858,
+      720,
+      70
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      500,
+      934,
+      80,
+      60
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      198,
+      999,
+      685,
+      70
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t5",
+     "type": "etiquette",
+     "box": [
+      198,
+      1067,
+      685,
+      70
+     ],
+     "taille": 32
+    }
+   ],
+   "es": {
+    "t1": "sentarme a un desayuno enorme",
+    "t2": "y desequilibrado",
+    "t3": "+",
+    "t4": "preparar un plato equilibrado",
+    "t5": "y saber lo que como"
+   },
+   "en": {
+    "t1": "sitting down to a huge,",
+    "t2": "unbalanced breakfast",
+    "t3": "+",
+    "t4": "making a balanced plate",
+    "t5": "and knowing what i eat"
+   },
+   "hu": {
+    "t1": "leülni egy hatalmas,",
+    "t2": "kiegyensúlyozatlan reggelihez",
+    "t3": "+",
+    "t4": "kiegyensúlyozott tányért készíteni,",
+    "t5": "és tudni, mit eszem"
+   },
+   "sr": {
+    "t1": "sedanje za ogroman,",
+    "t2": "neizbalansiran doručak",
+    "t3": "+",
+    "t4": "pripremiti izbalansiran tanjir",
+    "t5": "i znati šta jedem"
+   },
+   "it": {
+    "t1": "sedermi a una colazione enorme",
+    "t2": "e squilibrata",
+    "t3": "+",
+    "t4": "preparare un piatto equilibrato",
+    "t5": "e sapere cosa mangio"
+   },
+   "ro": {
+    "t1": "să mă așez la un mic dejun uriaș",
+    "t2": "și dezechilibrat",
+    "t3": "+",
+    "t4": "să-mi fac o farfurie echilibrată",
+    "t5": "și să știu ce mănânc"
+   },
+   "pt-BR": {
+    "t1": "sentar num café da manhã enorme",
+    "t2": "e desequilibrado",
+    "t3": "+",
+    "t4": "montar um prato equilibrado",
+    "t5": "e saber o que eu como"
+   }
+  },
+  {
+   "image": "images/source/7576994573759696146/4.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      258,
+      768,
+      565,
+      70
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      175,
+      845,
+      731,
+      70
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      500,
+      934,
+      80,
+      60
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      226,
+      1009,
+      625,
+      73
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t5",
+     "type": "etiquette",
+     "box": [
+      226,
+      1086,
+      625,
+      70
+     ],
+     "taille": 32
+    }
+   ],
+   "es": {
+    "t1": "en vez de bandejas de reuniones",
+    "t2": "llenas de frituras",
+    "t3": "+",
+    "t4": "recetas caseras",
+    "t5": "para llevar"
+   },
+   "en": {
+    "t1": "instead of party platters",
+    "t2": "full of fried food",
+    "t3": "+",
+    "t4": "homemade recipes",
+    "t5": "to take with me"
+   },
+   "hu": {
+    "t1": "a sült ételekkel teli",
+    "t2": "vendégváró tálak helyett",
+    "t3": "+",
+    "t4": "házi receptek,",
+    "t5": "amiket magammal viszek"
+   },
+   "sr": {
+    "t1": "umesto poslužavnika za druženja",
+    "t2": "punih pržene hrane",
+    "t3": "+",
+    "t4": "domaći recepti",
+    "t5": "koje nosim sa sobom"
+   },
+   "it": {
+    "t1": "invece dei vassoi delle feste",
+    "t2": "pieni di fritti",
+    "t3": "+",
+    "t4": "ricette fatte in casa",
+    "t5": "da portare con me"
+   },
+   "ro": {
+    "t1": "în loc de platouri de petrecere",
+    "t2": "pline de prăjeli",
+    "t3": "+",
+    "t4": "rețete făcute acasă",
+    "t5": "pe care le iau cu mine"
+   },
+   "pt-BR": {
+    "t1": "em vez de bandejas de festa",
+    "t2": "cheias de fritura",
+    "t3": "+",
+    "t4": "receitas caseiras",
+    "t5": "pra levar"
+   }
+  },
+  {
+   "image": "images/source/7576994573759696146/5.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      225,
+      784,
+      631,
+      70
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      225,
+      858,
+      630,
+      70
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      500,
+      934,
+      80,
+      60
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      165,
+      999,
+      749,
+      70
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t5",
+     "type": "etiquette",
+     "box": [
+      165,
+      1073,
+      749,
+      70
+     ],
+     "taille": 32
+    }
+   ],
+   "es": {
+    "t1": "en vez de cenas",
+    "t2": "con mucha grasa",
+    "t3": "+",
+    "t4": "una cena con mucha proteína",
+    "t5": "y ligera"
+   },
+   "en": {
+    "t1": "instead of dinners",
+    "t2": "full of grease",
+    "t3": "+",
+    "t4": "a high-protein dinner",
+    "t5": "that's light"
+   },
+   "hu": {
+    "t1": "a nagyon zsíros",
+    "t2": "vacsorák helyett",
+    "t3": "+",
+    "t4": "fehérjedús",
+    "t5": "és könnyű vacsora"
+   },
+   "sr": {
+    "t1": "umesto večera",
+    "t2": "punih masnoće",
+    "t3": "+",
+    "t4": "večera bogata proteinima",
+    "t5": "i lagana"
+   },
+   "it": {
+    "t1": "invece di cene",
+    "t2": "piene di grassi",
+    "t3": "+",
+    "t4": "una cena ricca di proteine",
+    "t5": "e leggera"
+   },
+   "ro": {
+    "t1": "în loc de cine",
+    "t2": "pline de grăsime",
+    "t3": "+",
+    "t4": "o cină bogată în proteine",
+    "t5": "și ușoară"
+   },
+   "pt-BR": {
+    "t1": "em vez de jantares",
+    "t2": "cheios de gordura",
+    "t3": "+",
+    "t4": "um jantar rico em proteína",
+    "t5": "e leve"
+   }
+  },
+  {
+   "image": "images/source/7576994573759696146/6.jpg",
+   "zones": [
+    {
+     "id": "p",
+     "type": "image",
+     "box": [
+      0,
+      960,
+      1080,
+      960
+     ],
+     "src": "images/banque/cafe-taza.jpg"
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      230,
+      0,
+      220,
+      100
+     ],
+     "doux": 14
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      151,
+      801,
+      779,
+      70
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      151,
+      866,
+      779,
+      70
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      500,
+      934,
+      80,
+      60
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      250,
+      992,
+      573,
+      70
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t5",
+     "type": "etiquette",
+     "box": [
+      250,
+      1050,
+      573,
+      70
+     ],
+     "taille": 32
+    }
+   ],
+   "es": {
+    "t1": "en vez de papas fritas y refresco",
+    "t2": "a cada rato",
+    "t3": "+",
+    "t4": "un snack sano",
+    "t5": "y café sin azúcar"
+   },
+   "en": {
+    "t1": "instead of chips and soda",
+    "t2": "all the time",
+    "t3": "+",
+    "t4": "a healthy snack",
+    "t5": "and unsweetened coffee"
+   },
+   "hu": {
+    "t1": "chips és üdítő helyett",
+    "t2": "folyton",
+    "t3": "+",
+    "t4": "egy egészséges nasi",
+    "t5": "és cukor nélküli kávé"
+   },
+   "sr": {
+    "t1": "umesto čipsa i gaziranog soka",
+    "t2": "stalno",
+    "t3": "+",
+    "t4": "zdrava užina",
+    "t5": "i kafa bez šećera"
+   },
+   "it": {
+    "t1": "invece di patatine e bibite",
+    "t2": "a tutte le ore",
+    "t3": "+",
+    "t4": "uno spuntino sano",
+    "t5": "e caffè senza zucchero"
+   },
+   "ro": {
+    "t1": "în loc de chipsuri și suc",
+    "t2": "tot timpul",
+    "t3": "+",
+    "t4": "o gustare sănătoasă",
+    "t5": "și cafea fără zahăr"
+   },
+   "pt-BR": {
+    "t1": "em vez de batata frita e refri",
+    "t2": "toda hora",
+    "t3": "+",
+    "t4": "um lanche saudável",
+    "t5": "e café sem açúcar"
+   }
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1918
+   ],
+   "zones": [
+    {
+     "id": "fond",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1918
+     ],
+     "src": "images/banque/pollo-ensalada-cama.jpg"
+    },
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      80,
+      140,
+      920,
+      200
+     ],
+     "taille": 50
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      560,
+      420,
+      460,
+      950
+     ],
+     "rotation": 5
+    },
+    {
+     "id": "s",
+     "type": "etiquette",
+     "box": [
+      70,
+      1480,
+      940,
+      300
+     ],
+     "taille": 46
+    }
+   ],
+   "es": {
+    "j": "mi primer paso: saber qué hay en mi plato",
+    "s": "la app Calyra estima las calorías y los macros con una sola foto del plato",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "j": "my first step: knowing what's on my plate",
+    "s": "the Calyra app estimates the calories and macros from one photo of the plate",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "j": "az első lépésem: tudni, mi van a tányéromon",
+    "s": "a Calyra alkalmazás egyetlen fotóból megbecsüli a tányér kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "j": "moj prvi korak: da znam šta mi je u tanjiru",
+    "s": "aplikacija Calyra procenjuje kalorije i makroe iz jedne slike tanjira",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "j": "il mio primo passo: sapere cosa c'è nel piatto",
+    "s": "l’app Calyra stima calorie e macro da una sola foto del piatto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "j": "primul meu pas: să știu ce am în farfurie",
+    "s": "aplicația Calyra estimează caloriile și macronutrienții dintr-o singură poză a farfuriei",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "j": "meu primeiro passo: saber o que tem no meu prato",
+    "s": "o app Calyra estima as calorias e os macros com uma só foto do prato",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

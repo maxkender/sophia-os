@@ -1,0 +1,563 @@
+{
+ "id": "nh-047",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@jeniiii0214/photo/7719248587246341390",
+  "vues": 5900,
+  "publie_le": "2026-12-14",
+  "accroche": "5 innocent things that are quietly ruining your ability to read (neuroscience backed)"
+ },
+ "titre": {
+  "en": "5 innocent things that are quietly ruining your ability to read (neuroscience backed)",
+  "hu": "5 ártatlan dolog, ami csendben tönkreteszi az olvasási képességed (idegtudomány alapján)",
+  "sr": "5 nevinih stvari koje ti tiho uništavaju sposobnost čitanja (potvrđeno neuronaukom)",
+  "it": "5 cose innocenti che stanno rovinando la tua capacità di leggere (basato sulle neuroscienze)",
+  "ro": "5 lucruri nevinovate care îți strică încet capacitatea de a citi (susținut de neuroștiință)",
+  "pt-BR": "5 coisas inocentes que estão acabando com sua capacidade de ler (com base na neurociência)",
+  "tr": "okuma yeteneğini sessizce mahveden 5 masum şey (nörobilim destekli)"
+ },
+ "legendes": {
+  "en": "reading is a skill. save this.\n\n#selfimprovement #screentime #dopamine #discipline #lockedin",
+  "hu": "az olvasás készség. mentsd el.\n\n#önfejlesztés #képernyőidő #dopamin #fegyelem #fókusz",
+  "sr": "čitanje je veština. sačuvaj ovo.\n\n#samorazvoj #vremeekrana #dopamin #disciplina #fokus",
+  "it": "leggere è un'abilità. salvalo.\n\n#crescitapersonale #tempodischermo #dopamina #disciplina #focus",
+  "ro": "cititul e o abilitate. salvează asta.\n\n#dezvoltarepersonala #timpecran #dopamina #disciplina #focus",
+  "pt-BR": "ler é uma habilidade. salva isso.\n\n#autodesenvolvimento #tempodetela #dopamina #disciplina #foco",
+  "tr": "okumak bir beceridir. bunu kaydet.\n\n#kişiselgelişim #ekransüresi #dopamin #disiplin #odak"
+ },
+ "musique": {
+  "titre": "som original",
+  "url": "https://www.tiktok.com/music/som-original-7373091627471227654"
+ },
+ "images": {
+  "images/source/7719248587246341390/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7719248587246341390",
+   "slide": 1
+  },
+  "images/source/7719248587246341390/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7719248587246341390",
+   "slide": 2
+  },
+  "images/source/7719248587246341390/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7719248587246341390",
+   "slide": 3
+  },
+  "images/source/7719248587246341390/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7719248587246341390",
+   "slide": 4
+  },
+  "images/source/7719248587246341390/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7719248587246341390",
+   "slide": 5
+  },
+  "images/source/7719248587246341390/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7719248587246341390",
+   "slide": 6
+  },
+  "images/banque/tableau-homme-lit-livre.jpg": {
+   "source": "banque",
+   "banque": "2062d331-d8bc-4de1-bb85-ed24da999431"
+  },
+  "images/banque/homme-tel-blanc.jpg": {
+   "source": "banque",
+   "banque": "4704dfc0-1c0d-49f0-afa2-0169fe59ca9d"
+  },
+  "images/banque/bureau-nuit-ville.jpg": {
+   "source": "banque",
+   "banque": "07be87d8-55d7-455c-baa8-efbee0aa0dac"
+  },
+  "images/banque/homme-casque-fenetre.jpg": {
+   "source": "banque",
+   "banque": "583ea36c-f7c0-478a-af31-fafc2e0e45d6"
+  }
+ },
+ "notes": "Remake d'un post prouvé de la liste : @jeniiii0214, « 5 innocent things that are quietly ruining your ability to read » (5,9 k vues, 14/12). SANS IA : ses 6 slides au pixel près, ses textes réécrits (titres à gauche, mots soulignés gardés) dans les 7 langues. Label genre homme : ses photos de femmes remplacées par la banque, recadrées : couverture (un homme endormi sur son livre, un tableau), slide 2 (un homme et son téléphone), slide 3 (un bureau de nuit), slide 4 (un homme au casque) ; sa bibliothèque avec une tablette (slide 6, personne dessus) gardée. Sa slide 5 (Brainmaxx, capture et nom) devient la slide Sophia : logo et nom, phrase vraie (une leçon courte, écrite par des profs, un quiz après chaque leçon, 10 minutes par jour).",
+ "slides": [
+  {
+   "image": "images/source/7719248587246341390/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      70,
+      236,
+      960,
+      180
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      92,
+      422,
+      746,
+      584
+     ],
+     "src": "images/banque/tableau-homme-lit-livre.jpg"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "taille": 38,
+     "box": [
+      340,
+      1026,
+      500,
+      74
+     ]
+    }
+   ],
+   "en": {
+    "t": "5 innocent things that are quietly\nruining your _ability to read_",
+    "p": "(neuroscience backed)"
+   },
+   "hu": {
+    "t": "5 ártatlan dolog, ami csendben\ntönkreteszi _az olvasási képességed_",
+    "p": "(idegtudomány alapján)"
+   },
+   "sr": {
+    "t": "5 nevinih stvari koje ti tiho\nuništavaju _sposobnost čitanja_",
+    "p": "(potvrđeno neuronaukom)"
+   },
+   "it": {
+    "t": "5 cose innocenti che stanno\nrovinando _la tua capacità di leggere_",
+    "p": "(basato sulle neuroscienze)"
+   },
+   "ro": {
+    "t": "5 lucruri nevinovate care îți strică\nîncet _capacitatea de a citi_",
+    "p": "(susținut de neuroștiință)"
+   },
+   "pt-BR": {
+    "t": "5 coisas inocentes que estão\nacabando com _sua capacidade de ler_",
+    "p": "(com base na neurociência)"
+   },
+   "tr": {
+    "t": "_okuma yeteneğini_ sessizce\nmahveden 5 masum şey",
+    "p": "(nörobilim destekli)"
+   }
+  },
+  {
+   "image": "images/source/7719248587246341390/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      140
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      496,
+      470,
+      300
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      524,
+      488,
+      518,
+      626
+     ],
+     "src": "images/banque/homme-tel-blanc.jpg"
+    }
+   ],
+   "en": {
+    "t": "1. only reading _captions_",
+    "s": "two lines under a video is the longest thing you read all day. your brain forgets how to _hold a whole page_",
+    "c": "read 10 pages of a real book before bed"
+   },
+   "hu": {
+    "t": "1. csak _képaláírásokat_ olvasol",
+    "s": "egy videó alatti két sor a leghosszabb, amit egész nap elolvasol. az agyad elfelejti, hogyan _tartson meg egy egész oldalt_",
+    "c": "olvass 10 oldalt egy igazi könyvből lefekvés előtt"
+   },
+   "sr": {
+    "t": "1. čitaš samo _opise_",
+    "s": "dva reda ispod videa su najduže što pročitaš celog dana. mozak zaboravi kako da _zadrži celu stranu_",
+    "c": "pročitaj 10 strana prave knjige pre spavanja"
+   },
+   "it": {
+    "t": "1. leggere solo _didascalie_",
+    "s": "due righe sotto un video sono la cosa più lunga che leggi tutto il giorno. il cervello dimentica come _reggere una pagina intera_",
+    "c": "leggi 10 pagine di un libro vero prima di dormire"
+   },
+   "ro": {
+    "t": "1. citești doar _descrieri_",
+    "s": "două rânduri sub un video sunt cel mai lung lucru pe care-l citești toată ziua. creierul uită cum să _țină o pagină întreagă_",
+    "c": "citește 10 pagini dintr-o carte adevărată înainte de somn"
+   },
+   "pt-BR": {
+    "t": "1. só ler _legendas_",
+    "s": "duas linhas embaixo de um vídeo são a coisa mais longa que você lê o dia todo. seu cérebro esquece como _segurar uma página inteira_",
+    "c": "leia 10 páginas de um livro de verdade antes de dormir"
+   },
+   "tr": {
+    "t": "1. sadece _açıklama_ okumak",
+    "s": "bir videonun altındaki iki satır, gün boyu okuduğun en uzun şey. beynin _koca bir sayfayı tutmayı_ unutur",
+    "c": "yatmadan önce gerçek bir kitaptan 10 sayfa oku"
+   }
+  },
+  {
+   "image": "images/source/7719248587246341390/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      140
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      38,
+      488,
+      572,
+      452
+     ],
+     "src": "images/banque/bureau-nuit-ville.jpg"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      618,
+      488,
+      420,
+      300
+     ]
+    }
+   ],
+   "en": {
+    "t": "2. _summaries_ instead of books",
+    "s": "a 3 minute video of a 300 page book. you get the idea but never _the thinking_ that comes with reading it",
+    "c": "pick one book and finish it"
+   },
+   "hu": {
+    "t": "2. _összefoglalók_ könyvek helyett",
+    "s": "3 perces videó egy 300 oldalas könyvről. megkapod az ötletet, de sosem _a gondolkodást_, ami az olvasással jár",
+    "c": "válassz egy könyvet, és olvasd végig"
+   },
+   "sr": {
+    "t": "2. _sažeci_ umesto knjiga",
+    "s": "video od 3 minuta o knjizi od 300 strana. dobiješ ideju, ali nikad _razmišljanje_ koje dolazi s čitanjem",
+    "c": "izaberi jednu knjigu i pročitaj je do kraja"
+   },
+   "it": {
+    "t": "2. _riassunti_ invece dei libri",
+    "s": "un video di 3 minuti su un libro di 300 pagine. capisci l'idea ma mai _il pensiero_ che viene leggendolo",
+    "c": "scegli un libro e finiscilo"
+   },
+   "ro": {
+    "t": "2. _rezumate_ în loc de cărți",
+    "s": "un video de 3 minute despre o carte de 300 de pagini. prinzi ideea, dar niciodată _gândirea_ care vine odată cu cititul",
+    "c": "alege o carte și termin-o"
+   },
+   "pt-BR": {
+    "t": "2. _resumos_ em vez de livros",
+    "s": "um vídeo de 3 minutos de um livro de 300 páginas. você pega a ideia, mas nunca _o pensamento_ que vem com a leitura",
+    "c": "escolha um livro e termine"
+   },
+   "tr": {
+    "t": "2. kitap yerine _özetler_",
+    "s": "300 sayfalık bir kitabın 3 dakikalık videosu. fikri alırsın ama okumanın getirdiği _düşünmeyi_ asla",
+    "c": "bir kitap seç ve bitir"
+   }
+  },
+  {
+   "image": "images/source/7719248587246341390/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      560,
+      300
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      596,
+      488,
+      440,
+      626
+     ],
+     "src": "images/banque/homme-casque-fenetre.jpg"
+    }
+   ],
+   "en": {
+    "t": "3. reading with _noise on_",
+    "s": "a show in the background, a podcast in one ear. you read the same line four times and _blame the book_",
+    "c": "read in silence for 20 minutes"
+   },
+   "hu": {
+    "t": "3. olvasás _háttérzajjal_",
+    "s": "a háttérben egy sorozat, az egyik füledben egy podcast. négyszer olvasod el ugyanazt a sort, és _a könyvet hibáztatod_",
+    "c": "olvass csendben 20 percig"
+   },
+   "sr": {
+    "t": "3. čitanje _uz buku_",
+    "s": "serija u pozadini, podkast u jednom uhu. isti red pročitaš četiri puta i _okriviš knjigu_",
+    "c": "čitaj u tišini 20 minuta"
+   },
+   "it": {
+    "t": "3. leggere _col rumore_",
+    "s": "una serie in sottofondo, un podcast in un orecchio. leggi la stessa riga quattro volte e _dai la colpa al libro_",
+    "c": "leggi in silenzio per 20 minuti"
+   },
+   "ro": {
+    "t": "3. cititul _cu zgomot_",
+    "s": "un serial pe fundal, un podcast într-o ureche. citești același rând de patru ori și _dai vina pe carte_",
+    "c": "citește în liniște 20 de minute"
+   },
+   "pt-BR": {
+    "t": "3. ler _com barulho_",
+    "s": "uma série no fundo, um podcast num ouvido. você lê a mesma linha quatro vezes e _culpa o livro_",
+    "c": "leia em silêncio por 20 minutos"
+   },
+   "tr": {
+    "t": "3. _gürültüyle_ okumak",
+    "s": "arkada bir dizi, bir kulağında podcast. aynı satırı dört kez okursun ve _kitabı suçlarsın_",
+    "c": "20 dakika sessizlikte oku"
+   }
+  },
+  {
+   "image": "images/source/7719248587246341390/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      170
+     ]
+    },
+    {
+     "id": "s2",
+     "type": "sophia",
+     "box": [
+      38,
+      536,
+      476,
+      626
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      520,
+      536,
+      520,
+      620
+     ]
+    }
+   ],
+   "en": {
+    "t": "4. your phone _next to the book_",
+    "s": "you read a page, check one thing, come back and can't remember where you were. after a while your brain stops _even trying_",
+    "c": "when i couldn't get through a chapter, i swapped part of my scroll for one short lesson a day on the Sophia app: written by teachers, with a quiz after each one\n\nten minutes, and chapters _stopped feeling long_"
+   },
+   "hu": {
+    "t": "4. a telefonod _a könyv mellett_",
+    "s": "elolvasol egy oldalt, megnézel valamit, visszajössz, és nem tudod, hol tartottál. egy idő után az agyad _meg sem próbálja_",
+    "c": "amikor nem bírtam végigolvasni egy fejezetet, a görgetésem egy részét lecseréltem napi egy rövid leckére a Sophia alkalmazásban: tanárok írják, mindegyik után egy kvíz\n\ntíz perc, és a fejezetek _már nem tűnnek hosszúnak_"
+   },
+   "sr": {
+    "t": "4. telefon _pored knjige_",
+    "s": "pročitaš stranu, proveriš jednu stvar, vratiš se i ne sećaš se gde si stao. posle nekog vremena mozak _ni ne pokušava_",
+    "c": "kad nisam mogao da pročitam ni poglavlje, deo skrolovanja zamenio sam jednom kratkom lekcijom dnevno u aplikaciji Sophia: pišu ih profesori, sa kvizom posle svake\n\ndeset minuta, i poglavlja mi _više nisu duga_"
+   },
+   "it": {
+    "t": "4. il telefono _accanto al libro_",
+    "s": "leggi una pagina, controlli una cosa, torni e non ricordi dov'eri. dopo un po' il cervello _non ci prova nemmeno_",
+    "c": "quando non riuscivo a finire un capitolo, ho sostituito un po' di scroll con una lezione breve al giorno sull'app Sophia: scritte da professori, con un quiz dopo ognuna\n\ndieci minuti, e i capitoli _non mi sembrano più lunghi_"
+   },
+   "ro": {
+    "t": "4. telefonul _lângă carte_",
+    "s": "citești o pagină, verifici ceva, te întorci și nu mai știi unde ai rămas. după o vreme creierul _nici nu mai încearcă_",
+    "c": "când nu reușeam să termin un capitol, am înlocuit o parte din scroll cu o lecție scurtă pe zi în aplicația Sophia: scrise de profesori, cu un quiz după fiecare\n\nzece minute, și capitolele _nu mi se mai par lungi_"
+   },
+   "pt-BR": {
+    "t": "4. o celular _do lado do livro_",
+    "s": "você lê uma página, olha uma coisa, volta e não lembra onde estava. depois de um tempo seu cérebro _nem tenta mais_",
+    "c": "quando eu não conseguia terminar um capítulo, troquei parte do scroll por uma lição curta por dia no app Sophia: escritas por professores, com um quiz depois de cada uma\n\ndez minutos, e os capítulos _pararam de parecer longos_"
+   },
+   "tr": {
+    "t": "4. telefonun _kitabın yanında_",
+    "s": "bir sayfa okursun, bir şeye bakarsın, geri dönersin ve nerede kaldığını hatırlamazsın. bir süre sonra beynin _denemeyi bile bırakır_",
+    "c": "bir bölümü bile bitiremezken kaydırmamın bir kısmını Sophia uygulamasında günde bir kısa dersle değiştirdim: öğretmenlerin yazdığı dersler, her birinin ardından bir test\n\non dakika ve bölümler artık _uzun gelmiyor_"
+   }
+  },
+  {
+   "image": "images/source/7719248587246341390/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      520,
+      300
+     ]
+    }
+   ],
+   "en": {
+    "t": "5. quitting after _one page_",
+    "s": "the first 20 pages of any book are slow. the scroll trained you to quit _anything that's slow_",
+    "c": "give a book 30 pages before you decide"
+   },
+   "hu": {
+    "t": "5. feladod _egy oldal_ után",
+    "s": "minden könyv első 20 oldala lassú. a görgetés megtanított, hogy feladj _mindent, ami lassú_",
+    "c": "adj 30 oldalt egy könyvnek, mielőtt döntesz"
+   },
+   "sr": {
+    "t": "5. odustaneš posle _jedne strane_",
+    "s": "prvih 20 strana svake knjige je sporo. skrolovanje te je naučilo da odustaneš od _svega što je sporo_",
+    "c": "daj knjizi 30 strana pre nego što odlučiš"
+   },
+   "it": {
+    "t": "5. mollare dopo _una pagina_",
+    "s": "le prime 20 pagine di ogni libro sono lente. lo scroll ti ha insegnato a mollare _tutto ciò che è lento_",
+    "c": "dai a un libro 30 pagine prima di decidere"
+   },
+   "ro": {
+    "t": "5. renunți după _o pagină_",
+    "s": "primele 20 de pagini din orice carte sunt lente. scroll-ul te-a învățat să renunți la _orice e lent_",
+    "c": "dă-i unei cărți 30 de pagini înainte să decizi"
+   },
+   "pt-BR": {
+    "t": "5. desistir depois de _uma página_",
+    "s": "as primeiras 20 páginas de qualquer livro são lentas. o scroll te ensinou a desistir de _tudo que é lento_",
+    "c": "dê 30 páginas a um livro antes de decidir"
+   },
+   "tr": {
+    "t": "5. _tek sayfadan_ sonra bırakmak",
+    "s": "her kitabın ilk 20 sayfası yavaştır. kaydırmak sana _yavaş olan her şeyi_ bırakmayı öğretti",
+    "c": "karar vermeden önce bir kitaba 30 sayfa şans ver"
+   }
+  }
+ ]
+}

@@ -33,6 +33,12 @@ export interface LignePlanBleo {
   fileBleo: "juger" | "valeur" | "rappel";
   categorie: string | null;
   valeurTirage: number | null;
+  /**
+   * Livré A placé chez un autre label de sa tribu (cercle 3 de
+   * `bleo_chauds_places`, 1139) : sans deck pour l'appli du compte, minuit sert
+   * le deck d'origine tel quel (règle d'Adrien du 18/12).
+   */
+  livreTribu?: boolean;
 }
 
 /** Le plan du jour pour la flotte : le run officiel, s'il faut le suivre. */
@@ -91,6 +97,7 @@ export async function lirePlanBleoCompte(
     .order("creneau", { ascending: true })
     .limit(10);
   if (error) throw error;
+  const livresTribu = await lireLivresTribu(supabase, plan.runId, compteId);
   return (data ?? [])
     .filter((l) => l.contenu_id)
     .map((l) => ({
@@ -102,7 +109,29 @@ export async function lirePlanBleoCompte(
       fileBleo: l.file_bleo as LignePlanBleo["fileBleo"],
       categorie: (l.categorie as string | null) ?? null,
       valeurTirage: l.valeur_tirage == null ? null : Number(l.valeur_tirage),
+      ...(livresTribu.has(l.contenu_id as string) ? { livreTribu: true } : {}),
     }));
+}
+
+/**
+ * Les contenus que la réservation de 14 h a placés sur ce compte comme livrés
+ * de la tribu (cercle 3, 1139). Une lecture ratée rend un ensemble vide : ces
+ * créneaux suivent alors le circuit normal (deck de l'appli du compte, sinon
+ * remplaçant), comme avant 1139.
+ */
+async function lireLivresTribu(supabase: Supabase, runId: string, compteId: string): Promise<Set<string>> {
+  try {
+    const { data, error } = await supabase
+      .from("bleo_chauds_places")
+      .select("contenu_id")
+      .eq("run_id", runId)
+      .eq("compte_id", compteId)
+      .eq("cercle", 3);
+    if (error) return new Set();
+    return new Set((data ?? []).map((l) => l.contenu_id as string));
+  } catch {
+    return new Set();
+  }
 }
 
 /**

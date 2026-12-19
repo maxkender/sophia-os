@@ -40,7 +40,8 @@
     "fr": "7 signes cachés que tu es bien plus attirant.",
     "fi": "7 piilotettua merkkiä siitä, että olet paljon houkuttelevampi.",
     "bg": "7 скрити знака, че си много по-привлекателен.",
-    "sv": "7 dolda tecken på att du är mycket mer attraktiv."
+    "sv": "7 dolda tecken på att du är mycket mer attraktiv.",
+    "ro": "7 semne ascunse că ești mult mai atrăgător."
   },
   "legendes": {
     "en": "#lifeadvice #adviceformen #datingtips ",
@@ -61,7 +62,8 @@
     "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
     "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
     "bg": "#срещи #съветизамъже #връзки ",
-    "sv": "#dejtingtips #tipsförkillar #relationer "
+    "sv": "#dejtingtips #tipsförkillar #relationer ",
+    "ro": "#sfaturipentrubarbati #relatii #intalniri "
   },
   "slides": [
     {
@@ -122,6 +124,9 @@
       },
       "sv": {
         "titre": "7 DOLDA TECKEN\nPÅ ATT DU ÄR MYCKET\nMER ATTRAKTIV."
+      },
+      "ro": {
+        "titre": "7 SEMNE ASCUNSE CĂ\nEȘTI MULT MAI\nATRĂGĂTOR."
       }
     },
     {
@@ -257,6 +262,13 @@
         "paragraphes": [
           "Främlingar tittar inte bort.\nNågra ler före dig.",
           "De gillar det de ser."
+        ]
+      },
+      "ro": {
+        "titre": "1. Oamenii îți țin privirea",
+        "paragraphes": [
+          "Străinii nu privesc în altă parte.\nUnii zâmbesc înaintea ta.",
+          "Le place ce văd."
         ]
       }
     },
@@ -394,6 +406,13 @@
           "Frågar efter vägen.\nSmalltalk i kön.",
           "Du verkar lätt att prata med."
         ]
+      },
+      "ro": {
+        "titre": "2. Străinii vorbesc cu tine",
+        "paragraphes": [
+          "Cer indicații.\nDiscută în rând.",
+          "Pari ușor de abordat."
+        ]
       }
     },
     {
@@ -530,6 +549,13 @@
           "Om din stil, ditt dejtingliv.",
           "De skojar bara med dem\nde respekterar."
         ]
+      },
+      "ro": {
+        "titre": "3. Prietenii tăi te tachinează",
+        "paragraphes": [
+          "Despre stilul tău, despre viața ta amoroasă.",
+          "Glumesc doar cu cei\npe care îi respectă."
+        ]
       }
     },
     {
@@ -665,6 +691,13 @@
         "paragraphes": [
           "Ditt namn efter ett möte.\nNågot du sa för veckor sedan.",
           "Du lämnade ett avtryck."
+        ]
+      },
+      "ro": {
+        "titre": "4. Oamenii te țin minte",
+        "paragraphes": [
+          "Numele tău după o singură întâlnire.\nCeva ce ai spus acum săptămâni.",
+          "Ai lăsat o urmă."
         ]
       }
     },
@@ -860,6 +893,16 @@
         "apres": [
           "Jag lär mig en målning om dagen i Artura, så jag har alltid en berättelse redo."
         ]
+      },
+      "ro": {
+        "titre": "5. Te întreabă despre pasiuni",
+        "avant": [
+          "Vor părerea ta.\nAi mereu o poveste.",
+          "Homer a pictat marea de la casa\nlui de pe coasta Maine.\nȘtii de ce contează."
+        ],
+        "apres": [
+          "Învăț un tablou pe zi pe Artura, așa că am mereu o poveste pregătită."
+        ]
       }
     },
     {
@@ -995,6 +1038,13 @@
         "paragraphes": [
           "Hur du står. Dina uttryck.\nDin stil.",
           "Man kopierar dem man beundrar."
+        ]
+      },
+      "ro": {
+        "titre": "6. Oamenii te copiază",
+        "paragraphes": [
+          "Cum stai. Expresiile tale.\nStilul tău.",
+          "Oamenii copiază pe cine admiră."
         ]
       }
     },
@@ -1132,6 +1182,13 @@
           "Din stil. Ditt skratt.\nFolk säger inte det för ingenting.",
           "**Du är mer attraktiv**\n**än du tror.**"
         ]
+      },
+      "ro": {
+        "titre": "7. Complimente la întâmplare",
+        "paragraphes": [
+          "Stilul tău. Râsul tău.\nOamenii nu spun asta degeaba.",
+          "**Ești mai atrăgător**\n**decât crezi.**"
+        ]
       }
     },
     {
@@ -1268,6 +1325,13 @@
           "Attraktion är inte bara utseende.\nDet är hur folk känner sig runt dig.",
           "**En pojke väntar på att bli sedd.**\n**En man är värd att lägga märke till.**"
         ]
+      },
+      "ro": {
+        "titre": "Regula din spatele tuturor",
+        "paragraphes": [
+          "Atracția nu înseamnă doar aspect.\nÎnseamnă cum se simt oamenii lângă tine.",
+          "**Un băiat așteaptă să fie observat.**\n**Un bărbat merită observat.**"
+        ]
       }
     },
     {
@@ -1365,6 +1429,11 @@
         "gras": "Följ mig",
         "milieu": " så att du inte missar",
         "suite": "vad som kommer härnäst."
+      },
+      "ro": {
+        "gras": "Urmărește-mă",
+        "milieu": " ca să nu ratezi",
+        "suite": "ce urmează."
       }
     }
   ]

@@ -1,0 +1,271 @@
+{
+ "id": "vk-030",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@victoire.km24/photo/7704409914604670240",
+  "vues": 81500,
+  "publie_le": "2026-11-04",
+  "accroche": "40 règles que tes parents auraient dû t'apprendre :"
+ },
+ "titre": {
+  "fr": "40 règles que tes parents auraient dû t’apprendre",
+  "en": "40 rules your parents should have taught you",
+  "sr": "40 pravila koja su te roditelji morali naučiti",
+  "hu": "40 szabály, amit a szüleidnek meg kellett volna tanítaniuk",
+  "it": "40 regole che i tuoi genitori avrebbero dovuto insegnarti",
+  "pt-BR": "40 regras que seus pais deviam ter te ensinado",
+  "el": "40 κανόνες που έπρεπε να σου έχουν μάθει οι γονείς σου"
+ },
+ "legendes": {
+  "fr": "40 règles que tes parents auraient dû t’apprendre 📖 laquelle tu contestes ? #conseils #argent #developpementpersonnel #regles",
+  "en": "40 rules your parents should have taught you 📖 which one do you disagree with? #advice #money #selfgrowth #rules",
+  "sr": "40 pravila koja su te roditelji morali naučiti 📖 s kojim se ne slažeš? #saveti #novac #ličnirazvoj #pravila",
+  "hu": "40 szabály, amit a szüleidnek meg kellett volna tanítaniuk 📖 melyikkel nem értesz egyet? #tanácsok #pénz #önfejlesztés #szabályok",
+  "it": "40 regole che i tuoi genitori avrebbero dovuto insegnarti 📖 quale contesti? #consigli #soldi #crescitapersonale #regole",
+  "pt-BR": "40 regras que seus pais deviam ter te ensinado 📖 de qual você discorda? #conselhos #dinheiro #crescimentopessoal #regras",
+  "el": "40 κανόνες που έπρεπε να σου έχουν μάθει οι γονείς σου 📖 με ποιον διαφωνείς; #συμβουλές #χρήματα #προσωπικήανάπτυξη #κανόνες"
+ },
+ "musique": {
+  "titre": "solitude",
+  "url": "https://www.tiktok.com/music/solitude-7320062820836460545"
+ },
+ "notes": "Remake de son post « 40 règles que tes parents auraient dû t'apprendre » (81,5 k vues, 04/11), 7 slides sur son papier gris, le gabarit de vk-008, vk-027 et vk-029 (41 px, interligne 1,146, 32 px entre deux règles ; couverture 52 px ; fin 57,5 px). Sans IA : ses 7 slides à leur taille, son texte effacé (son papier refait) et réécrit en Liberation Serif. Sa règle 29 (« Lève-toi à 5 h, même en vacances », l'appli BedOut et son icône) devient la règle Sophia : « 29. Lis UN cours par jour, même en vacances », la phrase vraie, sans logo ni capture ; l'icône BedOut est effacée avec son texte. Jamais de conseil de santé : ses règles 20 (eau froide), 21 (légumes), 22 (sucre), 23 (étirements), 25 (douleur, médecin) et 33 (premiers secours) sont remplacées à la même place et dans la même forme (lit fait, budget du mois, zéro écran au petit-déj, 10 minutes de lecture, un souci au boulot, changer une roue) ; sa fin dit « l'argent, le travail » au lieu du sommeil.",
+ "images": {
+  "images/source/7704409914604670240/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7704409914604670240",
+   "slide": 1
+  },
+  "images/source/7704409914604670240/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7704409914604670240",
+   "slide": 2
+  },
+  "images/source/7704409914604670240/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7704409914604670240",
+   "slide": 3
+  },
+  "images/source/7704409914604670240/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7704409914604670240",
+   "slide": 4
+  },
+  "images/source/7704409914604670240/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7704409914604670240",
+   "slide": 5
+  },
+  "images/source/7704409914604670240/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7704409914604670240",
+   "slide": 6
+  },
+  "images/source/7704409914604670240/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7704409914604670240",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7704409914604670240/1.jpg",
+   "efface": [
+    [
+     89,
+     645,
+     760,
+     140
+    ]
+   ],
+   "bloc": {
+    "x": 107,
+    "y": 663,
+    "bas": 765,
+    "largeur": 720,
+    "taille": 52,
+    "pas": 1.08,
+    "para": 0,
+    "ancre": "centre"
+   },
+   "fr": "**40 règles** que tes parents auraient\ndû t’apprendre :",
+   "en": "**40 rules** your parents should have taught you:",
+   "sr": "**40 pravila** koja su te roditelji morali naučiti:",
+   "hu": "**40 szabály,** amit a szüleidnek meg kellett volna tanítaniuk:",
+   "it": "**40 regole** che i tuoi genitori avrebbero dovuto insegnarti:",
+   "pt-BR": "**40 regras** que seus pais deviam ter te ensinado:",
+   "el": "**40 κανόνες** που έπρεπε να σου έχουν μάθει οι γονείς σου:"
+  },
+  {
+   "image": "images/source/7704409914604670240/2.jpg",
+   "efface": [
+    [
+     29,
+     194,
+     990,
+     813
+    ]
+   ],
+   "bloc": {
+    "x": 47,
+    "y": 212,
+    "largeur": 993,
+    "taille": 41,
+    "pas": 1.146,
+    "para": 32,
+    "ancre": "haut"
+   },
+   "fr": "**1.** Le jour de la paie, divise ton salaire en 3 : factures, envies, épargne.\n\n**2.** Ne te porte jamais garant pour quelqu’un, même pas pour ton frère.\n\n**3.** Le week-end, paie en espèces. Tu dépenses beaucoup moins.\n\n**4.** Le paiement en 4 fois, c’est un crédit. Évite-le.\n\n**5.** Compare ton assurance et ton forfait chaque année.\n\n**6.** Achète d’occasion tout ce qui perd sa valeur en sortant du magasin.\n\n**7.** Garde tes fiches de paie et tes factures pendant 5 ans.\n\n**8.** Ne fais jamais les magasins quand tu es triste.",
+   "en": "**1.** On payday, split your paycheck in 3: bills, wants, savings.\n\n**2.** Never co-sign for anyone, not even your brother.\n\n**3.** On weekends, pay in cash. You spend a lot less.\n\n**4.** Buy now, pay later is a loan. Avoid it.\n\n**5.** Compare your insurance and your phone plan every year.\n\n**6.** Buy used anything that loses its value the moment it leaves the store.\n\n**7.** Keep your pay stubs and your bills for 5 years.\n\n**8.** Never go shopping when you’re sad.",
+   "sr": "**1.** Na dan plate podeli platu na 3: računi, želje, štednja.\n\n**2.** Nikad ne budi žirant nikome, čak ni bratu.\n\n**3.** Vikendom plaćaj gotovinom. Trošiš mnogo manje.\n\n**4.** Plaćanje na rate je kredit. Izbegavaj ga.\n\n**5.** Uporedi osiguranje i tarifu za telefon svake godine.\n\n**6.** Kupuj polovno sve što gubi vrednost čim izađe iz prodavnice.\n\n**7.** Čuvaj platne listiće i račune 5 godina.\n\n**8.** Nikad ne idi u kupovinu kad si tužna.",
+   "hu": "**1.** Fizetésnapon oszd három részre a fizetésed: számlák, vágyak, megtakarítás.\n\n**2.** Soha ne vállalj kezességet senkiért, még a bátyádért sem.\n\n**3.** Hétvégén fizess készpénzzel. Sokkal kevesebbet költesz.\n\n**4.** A részletfizetés is hitel. Kerüld.\n\n**5.** Minden évben hasonlítsd össze a biztosításod és a mobiltarifád.\n\n**6.** Használtan vegyél meg mindent, ami elveszíti az értékét, amint kilép a boltból.\n\n**7.** Őrizd meg a bérpapírjaidat és a számláidat 5 évig.\n\n**8.** Soha ne menj vásárolni, amikor szomorú vagy.",
+   "it": "**1.** Il giorno dello stipendio, dividilo in 3: bollette, desideri, risparmi.\n\n**2.** Non fare mai da garante a nessuno, nemmeno a tuo fratello.\n\n**3.** Nel weekend, paga in contanti. Spendi molto meno.\n\n**4.** Il pagamento a rate è un prestito. Evitalo.\n\n**5.** Confronta ogni anno la tua assicurazione e la tua tariffa del telefono.\n\n**6.** Compra usato tutto ciò che perde valore appena esce dal negozio.\n\n**7.** Conserva buste paga e bollette per 5 anni.\n\n**8.** Non fare mai shopping quando sei triste.",
+   "pt-BR": "**1.** No dia do pagamento, divida o salário em 3: contas, vontades, poupança.\n\n**2.** Nunca seja fiadora de ninguém, nem do seu irmão.\n\n**3.** No fim de semana, pague em dinheiro. Você gasta bem menos.\n\n**4.** Parcelar é um empréstimo. Evite.\n\n**5.** Compare seu seguro e seu plano de celular todo ano.\n\n**6.** Compre usado tudo o que perde valor assim que sai da loja.\n\n**7.** Guarde seus holerites e suas contas por 5 anos.\n\n**8.** Nunca vá às compras quando estiver triste.",
+   "el": "**1.** Τη μέρα της πληρωμής, χώρισε τον μισθό σου στα 3: λογαριασμοί, επιθυμίες, αποταμίευση.\n\n**2.** Μη γίνεις ποτέ εγγυήτρια για κανέναν, ούτε για τον αδερφό σου.\n\n**3.** Το Σαββατοκύριακο, πλήρωνε με μετρητά. Ξοδεύεις πολύ λιγότερα.\n\n**4.** Οι δόσεις είναι δάνειο. Απόφυγέ τες.\n\n**5.** Σύγκρινε κάθε χρόνο την ασφάλειά σου και το πρόγραμμα του κινητού σου.\n\n**6.** Αγόραζε μεταχειρισμένο ό,τι χάνει την αξία του μόλις βγει από το μαγαζί.\n\n**7.** Κράτα τις μισθοδοσίες και τους λογαριασμούς σου για 5 χρόνια.\n\n**8.** Μην πας ποτέ για ψώνια όταν είσαι στεναχωρημένη."
+  },
+  {
+   "image": "images/source/7704409914604670240/3.jpg",
+   "efface": [
+    [
+     60,
+     152,
+     975,
+     845
+    ]
+   ],
+   "bloc": {
+    "x": 78,
+    "y": 170,
+    "largeur": 962,
+    "taille": 41,
+    "pas": 1.146,
+    "para": 32,
+    "ancre": "haut"
+   },
+   "fr": "**9.** Ne va jamais chez quelqu’un les mains vides.\n\n**10.** Pour une vraie nouvelle, appelle. Pas de texto.\n\n**11.** Quand on te fait un compliment, dis juste « merci ».\n\n**12.** Ne dis jamais « je te l’avais dit ».\n\n**13.** Ne règle jamais une dispute par message.\n\n**14.** Note les anniversaires de tes proches, et appelle ce jour-là.\n\n**15.** Quand quelqu’un te montre qui il est, crois-le du premier coup.\n\n**16.** Rentre de soirée avant d’avoir à t’excuser le lendemain.\n\n**17.** Ne présente personne à tes parents avant 6 mois.",
+   "en": "**9.** Never go to someone’s home empty-handed.\n\n**10.** For real news, call. Not a text.\n\n**11.** When someone compliments you, just say “thank you”.\n\n**12.** Never say “I told you so”.\n\n**13.** Never settle an argument by text.\n\n**14.** Write down your loved ones’ birthdays, and call on the day.\n\n**15.** When someone shows you who they are, believe them the first time.\n\n**16.** Leave the party before you have to apologize the next day.\n\n**17.** Don’t introduce anyone to your parents before 6 months.",
+   "sr": "**9.** Nikad ne idi kod nekoga praznih ruku.\n\n**10.** Za pravu vest, pozovi. Ne poruka.\n\n**11.** Kad ti neko da kompliment, samo reci „hvala”.\n\n**12.** Nikad ne govori „rekla sam ti”.\n\n**13.** Nikad ne rešavaj svađu porukom.\n\n**14.** Zapiši rođendane svojih bliskih, i pozovi tog dana.\n\n**15.** Kad ti neko pokaže ko je, veruj mu iz prve.\n\n**16.** Vrati se sa žurke pre nego što bude trebalo da se izviniš sutradan.\n\n**17.** Ne upoznaj nikoga sa roditeljima pre 6 meseci.",
+   "hu": "**9.** Soha ne menj üres kézzel vendégségbe.\n\n**10.** Egy igazán fontos hírt hívásban mondj el. Ne üzenetben.\n\n**11.** Ha bókot kapsz, csak annyit mondj: „köszönöm”.\n\n**12.** Soha ne mondd: „megmondtam”.\n\n**13.** Soha ne rendezz le egy veszekedést üzenetben.\n\n**14.** Írd fel a szeretteid születésnapját, és aznap hívd fel őket.\n\n**15.** Ha valaki megmutatja, ki ő, elsőre hidd el neki.\n\n**16.** Gyere haza a buliból, mielőtt másnap bocsánatot kellene kérned.\n\n**17.** Senkit ne mutass be a szüleidnek 6 hónap előtt.",
+   "it": "**9.** Non andare mai a casa di qualcuno a mani vuote.\n\n**10.** Per una notizia vera, chiama. Non un messaggio.\n\n**11.** Quando ti fanno un complimento, di’ solo «grazie».\n\n**12.** Non dire mai «te l’avevo detto».\n\n**13.** Non risolvere mai una lite per messaggio.\n\n**14.** Segnati i compleanni delle persone care, e chiama quel giorno.\n\n**15.** Quando qualcuno ti mostra chi è, credici la prima volta.\n\n**16.** Torna dalla serata prima di doverti scusare il giorno dopo.\n\n**17.** Non presentare nessuno ai tuoi genitori prima di 6 mesi.",
+   "pt-BR": "**9.** Nunca vá à casa de alguém de mãos vazias.\n\n**10.** Para uma notícia de verdade, ligue. Nada de mensagem.\n\n**11.** Quando alguém te elogiar, diga só “obrigada”.\n\n**12.** Nunca diga “eu te avisei”.\n\n**13.** Nunca resolva uma briga por mensagem.\n\n**14.** Anote os aniversários das pessoas queridas, e ligue no dia.\n\n**15.** Quando alguém te mostrar quem é, acredite na primeira vez.\n\n**16.** Volte da festa antes de precisar pedir desculpas no dia seguinte.\n\n**17.** Não apresente ninguém aos seus pais antes de 6 meses.",
+   "el": "**9.** Μην πας ποτέ σε σπίτι κάποιου με άδεια χέρια.\n\n**10.** Για ένα πραγματικό νέο, τηλεφώνησε. Όχι μήνυμα.\n\n**11.** Όταν σου κάνουν κομπλιμέντο, πες απλώς «ευχαριστώ».\n\n**12.** Μην πεις ποτέ «σ’ το είπα».\n\n**13.** Μη λύνεις ποτέ έναν καβγά με μήνυμα.\n\n**14.** Σημείωσε τα γενέθλια των δικών σου, και πάρε τηλέφωνο εκείνη τη μέρα.\n\n**15.** Όταν κάποιος σου δείχνει ποιος είναι, πίστεψέ τον από την πρώτη φορά.\n\n**16.** Γύρνα από την έξοδο πριν χρειαστεί να ζητήσεις συγγνώμη την επόμενη μέρα.\n\n**17.** Μη γνωρίσεις κανέναν στους γονείς σου πριν από 6 μήνες."
+  },
+  {
+   "image": "images/source/7704409914604670240/4.jpg",
+   "efface": [
+    [
+     60,
+     163,
+     975,
+     939
+    ]
+   ],
+   "bloc": {
+    "x": 78,
+    "y": 181,
+    "largeur": 962,
+    "taille": 41,
+    "pas": 1.146,
+    "para": 32,
+    "ancre": "haut"
+   },
+   "fr": "**18.** Pas de téléphone à table, jamais. Même au resto avec tes potes.\n\n**19.** Ton téléphone dort dans la cuisine, pas dans ta chambre.\n\n**20.** Fais ton lit dès que tu te lèves, même le dimanche.\n\n**21.** Un budget au début de chaque mois, pas seulement « quand tu y penses ».\n\n**22.** Zéro écran au petit-déj. Ni téléphone, ni télé.\n\n**23.** 10 minutes de lecture avant de dormir.\n\n**24.** Éteins la télé à 22 h, même au milieu d’un épisode.\n\n**25.** Un souci au boulot qui dure plus de 2 semaines ? Parles-en à ton manager.\n\n**26.** Sors 20 minutes le matin, même quand il fait gris.",
+   "en": "**18.** No phone at the table, ever. Even at a restaurant with your friends.\n\n**19.** Your phone sleeps in the kitchen, not in your bedroom.\n\n**20.** Make your bed as soon as you get up, even on Sundays.\n\n**21.** A budget at the start of every month, not just “when you think of it”.\n\n**22.** No screens at breakfast. No phone, no TV.\n\n**23.** 10 minutes of reading before bed.\n\n**24.** Turn off the TV at 10 p.m., even in the middle of an episode.\n\n**25.** A problem at work that lasts more than 2 weeks? Talk to your manager.\n\n**26.** Go outside for 20 minutes in the morning, even when it’s gray.",
+   "sr": "**18.** Bez telefona za stolom, nikad. Čak ni u restoranu s društvom.\n\n**19.** Telefon spava u kuhinji, ne u tvojoj sobi.\n\n**20.** Namesti krevet čim ustaneš, čak i nedeljom.\n\n**21.** Budžet početkom svakog meseca, ne samo „kad se setiš”.\n\n**22.** Bez ekrana za doručkom. Ni telefon, ni televizor.\n\n**23.** 10 minuta čitanja pre spavanja.\n\n**24.** Ugasi televizor u 22 h, čak i usred epizode.\n\n**25.** Problem na poslu traje duže od 2 nedelje? Razgovaraj sa šefom.\n\n**26.** Izađi napolje na 20 minuta ujutru, čak i kad je sivo.",
+   "hu": "**18.** Nincs telefon az asztalnál, soha. Még az étteremben sem a barátaiddal.\n\n**19.** A telefonod a konyhában alszik, nem a hálószobádban.\n\n**20.** Ágyazz be, amint felkelsz, vasárnap is.\n\n**21.** Költségvetés minden hónap elején, nem csak „amikor eszedbe jut”.\n\n**22.** Nincs képernyő reggelinél. Se telefon, se tévé.\n\n**23.** 10 perc olvasás lefekvés előtt.\n\n**24.** Kapcsold ki a tévét este 10-kor, akár egy rész közepén is.\n\n**25.** Egy munkahelyi gond 2 hétnél tovább tart? Beszélj a főnököddel.\n\n**26.** Menj ki reggel 20 percre, akkor is, ha szürke az idő.",
+   "it": "**18.** Niente telefono a tavola, mai. Nemmeno al ristorante con gli amici.\n\n**19.** Il telefono dorme in cucina, non in camera tua.\n\n**20.** Rifai il letto appena ti alzi, anche la domenica.\n\n**21.** Un budget all’inizio di ogni mese, non solo «quando ci pensi».\n\n**22.** Zero schermi a colazione. Né telefono, né TV.\n\n**23.** 10 minuti di lettura prima di dormire.\n\n**24.** Spegni la TV alle 22, anche a metà episodio.\n\n**25.** Un problema al lavoro che dura più di 2 settimane? Parlane con il tuo responsabile.\n\n**26.** Esci 20 minuti la mattina, anche quando è grigio.",
+   "pt-BR": "**18.** Nada de celular na mesa, nunca. Nem no restaurante com os amigos.\n\n**19.** O celular dorme na cozinha, não no seu quarto.\n\n**20.** Arrume a cama assim que levantar, até no domingo.\n\n**21.** Um orçamento no começo de cada mês, não só “quando lembrar”.\n\n**22.** Zero tela no café da manhã. Nem celular, nem TV.\n\n**23.** 10 minutos de leitura antes de dormir.\n\n**24.** Desligue a TV às 22h, mesmo no meio de um episódio.\n\n**25.** Um problema no trabalho que dura mais de 2 semanas? Converse com seu gestor.\n\n**26.** Saia 20 minutos de manhã, mesmo quando o dia está cinza.",
+   "el": "**18.** Καθόλου κινητό στο τραπέζι, ποτέ. Ούτε στο εστιατόριο με τους φίλους σου.\n\n**19.** Το κινητό σου κοιμάται στην κουζίνα, όχι στο δωμάτιό σου.\n\n**20.** Στρώνε το κρεβάτι μόλις σηκώνεσαι, ακόμα και την Κυριακή.\n\n**21.** Ένας προϋπολογισμός στην αρχή κάθε μήνα, όχι μόνο «όταν το θυμηθείς».\n\n**22.** Καθόλου οθόνες στο πρωινό. Ούτε κινητό, ούτε τηλεόραση.\n\n**23.** 10 λεπτά διάβασμα πριν τον ύπνο.\n\n**24.** Κλείσε την τηλεόραση στις 10 το βράδυ, ακόμα και στη μέση ενός επεισοδίου.\n\n**25.** Ένα πρόβλημα στη δουλειά κρατάει πάνω από 2 εβδομάδες; Μίλα με τον προϊστάμενό σου.\n\n**26.** Βγες έξω 20 λεπτά το πρωί, ακόμα κι όταν έχει συννεφιά."
+  },
+  {
+   "image": "images/source/7704409914604670240/5.jpg",
+   "efface": [
+    [
+     164,
+     157,
+     880,
+     1018
+    ]
+   ],
+   "bloc": {
+    "x": 182,
+    "y": 175,
+    "largeur": 858,
+    "taille": 41,
+    "pas": 1.146,
+    "para": 32,
+    "ancre": "haut"
+   },
+   "sophia": {
+    "logo": [
+     0,
+     0,
+     0
+    ],
+    "nom": 0
+   },
+   "fr": "**27.** Ne lis pas tes mails pro après 19 h.\n\n**28.** Note chaque réussite au boulot. Tu t’en serviras pour ton augmentation.\n\n**29.** Lis UN cours par jour, même en vacances. Perso j’utilise l’appli Sophia : dix minutes par jour, de courtes leçons écrites par des profs, un quiz après chacune.\n\n**30.** Demande une augmentation chaque année, chiffres à l’appui.\n\n**31.** En entretien, ne dis jamais de mal de ton ancien patron.\n\n**32.** Si ça prend moins de 2 minutes, fais-le tout de suite.",
+   "en": "**27.** Don’t read work emails after 7 p.m.\n\n**28.** Write down every win at work. You’ll use it for your raise.\n\n**29.** Read ONE lesson a day, even on vacation. I use the Sophia app: ten minutes a day, short lessons written by teachers, a quiz after each one.\n\n**30.** Ask for a raise every year, with numbers to back it up.\n\n**31.** In an interview, never badmouth your old boss.\n\n**32.** If it takes less than 2 minutes, do it right away.",
+   "sr": "**27.** Ne čitaj poslovne mejlove posle 19 h.\n\n**28.** Zapiši svaki uspeh na poslu. Trebaće ti za povišicu.\n\n**29.** Čitaj JEDNU lekciju dnevno, čak i na odmoru. Ja koristim aplikaciju Sophia: deset minuta dnevno, kratke lekcije koje pišu profesori, kviz posle svake.\n\n**30.** Traži povišicu svake godine, sa brojkama u ruci.\n\n**31.** Na razgovoru za posao nikad ne govori loše o bivšem šefu.\n\n**32.** Ako traje manje od 2 minuta, uradi odmah.",
+   "hu": "**27.** Este 7 után ne olvasd a munkahelyi e-mailjeidet.\n\n**28.** Írj fel minden sikert a munkahelyeden. Jól jön majd a fizetésemelésnél.\n\n**29.** Olvass el napi EGY leckét, nyaraláskor is. Én a Sophia appot használom: napi tíz perc, tanárok által írt rövid leckék, mindegyik után egy kvíz.\n\n**30.** Kérj fizetésemelést minden évben, számokkal alátámasztva.\n\n**31.** Állásinterjún soha ne beszélj rosszat a volt főnöködről.\n\n**32.** Ha 2 percnél kevesebb, csináld meg azonnal.",
+   "it": "**27.** Non leggere le mail di lavoro dopo le 19.\n\n**28.** Annota ogni successo al lavoro. Ti servirà per l’aumento.\n\n**29.** Leggi UNA lezione al giorno, anche in vacanza. Io uso l’app Sophia: dieci minuti al giorno, brevi lezioni scritte da professori, un quiz dopo ognuna.\n\n**30.** Chiedi un aumento ogni anno, numeri alla mano.\n\n**31.** A un colloquio, non parlare mai male del tuo ex capo.\n\n**32.** Se ci vogliono meno di 2 minuti, fallo subito.",
+   "pt-BR": "**27.** Não leia e-mail de trabalho depois das 19h.\n\n**28.** Anote cada conquista no trabalho. Vai servir para o seu aumento.\n\n**29.** Leia UMA aula por dia, até nas férias. Eu uso o app Sophia: dez minutos por dia, aulas curtas escritas por professores, um quiz depois de cada uma.\n\n**30.** Peça aumento todo ano, com números na mão.\n\n**31.** Numa entrevista, nunca fale mal do seu ex-chefe.\n\n**32.** Se leva menos de 2 minutos, faça na hora.",
+   "el": "**27.** Μη διαβάζεις email δουλειάς μετά τις 7 το βράδυ.\n\n**28.** Σημείωνε κάθε επιτυχία στη δουλειά. Θα σου χρειαστεί για την αύξηση.\n\n**29.** Διάβαζε ΕΝΑ μάθημα την ημέρα, ακόμα και στις διακοπές. Εγώ χρησιμοποιώ την εφαρμογή Sophia: δέκα λεπτά την ημέρα, σύντομα μαθήματα γραμμένα από καθηγητές, ένα κουίζ μετά από το καθένα.\n\n**30.** Ζήτα αύξηση κάθε χρόνο, με αριθμούς στο χέρι.\n\n**31.** Σε συνέντευξη, μη μιλήσεις ποτέ άσχημα για τον πρώην προϊστάμενό σου.\n\n**32.** Αν παίρνει λιγότερο από 2 λεπτά, κάν’ το αμέσως."
+  },
+  {
+   "image": "images/source/7704409914604670240/6.jpg",
+   "efface": [
+    [
+     75,
+     174,
+     965,
+     945
+    ]
+   ],
+   "bloc": {
+    "x": 93,
+    "y": 192,
+    "largeur": 947,
+    "taille": 41,
+    "pas": 1.146,
+    "para": 32,
+    "ancre": "haut"
+   },
+   "fr": "**33.** Apprends à changer une roue. Ça prend un après-midi.\n\n**34.** Avant de dormir, range ta chambre. 5 minutes suffisent.\n\n**35.** Laisse un double de tes clés à quelqu’un de confiance.\n\n**36.** Demande à tes grands-parents de te raconter leur vie, et enregistre-les.\n\n**37.** Vis dans une autre ville au moins une fois.\n\n**38.** Ne laisse personne gérer ton argent à ta place, même la personne avec qui tu vis.\n\n**39.** Sache faire une machine, repasser une chemise et recoudre un bouton.\n\n**40.** Personne ne viendra te sauver. Ta vie, c’est à toi de la construire.",
+   "en": "**33.** Learn to change a tire. It takes one afternoon.\n\n**34.** Before bed, tidy your room. 5 minutes is enough.\n\n**35.** Leave a spare key with someone you trust.\n\n**36.** Ask your grandparents to tell you their life story, and record them.\n\n**37.** Live in another city at least once.\n\n**38.** Never let anyone manage your money for you, not even the person you live with.\n\n**39.** Know how to do laundry, iron a shirt and sew on a button.\n\n**40.** Nobody is coming to save you. Building your life is up to you.",
+   "sr": "**33.** Nauči da promeniš gumu. Treba ti jedno popodne.\n\n**34.** Pre spavanja pospremi sobu. 5 minuta je dovoljno.\n\n**35.** Ostavi rezervni ključ nekome kome veruješ.\n\n**36.** Zamoli bake i deke da ti ispričaju svoj život, i snimi ih.\n\n**37.** Živi u drugom gradu bar jednom.\n\n**38.** Nikad ne dozvoli da neko drugi upravlja tvojim novcem, čak ni osoba s kojom živiš.\n\n**39.** Znaj da uključiš veš mašinu, ispeglaš košulju i prišiješ dugme.\n\n**40.** Niko neće doći da te spasi. Svoj život gradiš sama.",
+   "hu": "**33.** Tanulj meg kereket cserélni. Egy délután az egész.\n\n**34.** Lefekvés előtt rakj rendet a szobádban. 5 perc elég.\n\n**35.** Hagyj egy pótkulcsot valakinél, akiben megbízol.\n\n**36.** Kérd meg a nagyszüleidet, hogy meséljék el az életüket, és vedd fel őket.\n\n**37.** Élj legalább egyszer egy másik városban.\n\n**38.** Soha ne hagyd, hogy más kezelje helyetted a pénzed, még az sem, akivel együtt élsz.\n\n**39.** Tudj mosást indítani, inget vasalni és gombot felvarrni.\n\n**40.** Senki sem jön megmenteni. Az életedet neked kell felépítened.",
+   "it": "**33.** Impara a cambiare una gomma. Ci vuole un pomeriggio.\n\n**34.** Prima di dormire, metti in ordine la camera. Bastano 5 minuti.\n\n**35.** Lascia una copia delle chiavi a qualcuno di fiducia.\n\n**36.** Chiedi ai tuoi nonni di raccontarti la loro vita, e registrali.\n\n**37.** Vivi in un’altra città almeno una volta.\n\n**38.** Non lasciare mai che qualcuno gestisca i tuoi soldi al posto tuo, nemmeno la persona con cui vivi.\n\n**39.** Sappi fare una lavatrice, stirare una camicia e ricucire un bottone.\n\n**40.** Nessuno verrà a salvarti. La tua vita tocca a te costruirla.",
+   "pt-BR": "**33.** Aprenda a trocar um pneu. Leva uma tarde.\n\n**34.** Antes de dormir, arrume o quarto. 5 minutos bastam.\n\n**35.** Deixe uma cópia da chave com alguém de confiança.\n\n**36.** Peça aos seus avós para contarem a vida deles, e grave.\n\n**37.** More em outra cidade pelo menos uma vez.\n\n**38.** Nunca deixe ninguém cuidar do seu dinheiro por você, nem a pessoa com quem você mora.\n\n**39.** Saiba lavar roupa, passar uma camisa e pregar um botão.\n\n**40.** Ninguém vai vir te salvar. Construir a sua vida é com você.",
+   "el": "**33.** Μάθε να αλλάζεις λάστιχο. Θέλει ένα απόγευμα.\n\n**34.** Πριν τον ύπνο, τακτοποίησε το δωμάτιό σου. Φτάνουν 5 λεπτά.\n\n**35.** Άφησε ένα αντικλείδι σε κάποιον που εμπιστεύεσαι.\n\n**36.** Ζήτα από τον παππού και τη γιαγιά σου να σου πουν τη ζωή τους, και ηχογράφησέ τους.\n\n**37.** Ζήσε σε άλλη πόλη τουλάχιστον μία φορά.\n\n**38.** Μην αφήσεις ποτέ κανέναν να διαχειρίζεται τα λεφτά σου στη θέση σου, ούτε τον άνθρωπο με τον οποίο ζεις.\n\n**39.** Να ξέρεις να βάζεις πλυντήριο, να σιδερώνεις ένα πουκάμισο και να ράβεις ένα κουμπί.\n\n**40.** Κανείς δεν θα έρθει να σε σώσει. Τη ζωή σου τη χτίζεις εσύ."
+  },
+  {
+   "image": "images/source/7704409914604670240/7.jpg",
+   "efface": [
+    [
+     60,
+     57,
+     960,
+     620
+    ]
+   ],
+   "bloc": {
+    "x": 78,
+    "y": 75,
+    "bas": 659,
+    "largeur": 951,
+    "taille": 57.5,
+    "pas": 1.16,
+    "para": 65,
+    "ancre": "haut"
+   },
+   "fr": "Tes parents t’ont appris à dire bonjour\net à finir ton assiette. Personne ne t’a\nexpliqué l’argent, le travail ou les\ngens qui te tirent vers le bas. Ce n’est\npas leur faute. Mais maintenant, c’est\nà toi de jouer.\n\n**Enregistre-les, et envoie-les à\nquelqu’un qui en a besoin.**",
+   "en": "Your parents taught you to say hello and to finish your plate. Nobody explained money, work or the people who drag you down. It’s not their fault. But now, it’s your turn.\n\n**Save these, and send them to someone who needs them.**",
+   "sr": "Roditelji su te naučili da se javiš i da pojedeš sve iz tanjira. Niko ti nije objasnio novac, posao ili ljude koji te vuku nadole. Nije to njihova krivica. Ali sada si ti na potezu.\n\n**Sačuvaj ih, i pošalji nekome kome trebaju.**",
+   "hu": "A szüleid megtanítottak köszönni és megenni mindent a tányérodról. A pénzt, a munkát és azokat, akik lehúznak, senki sem magyarázta el. Nem az ő hibájuk. De most te jössz.\n\n**Mentsd el, és küldd el valakinek, akinek szüksége van rá.**",
+   "it": "I tuoi genitori ti hanno insegnato a salutare e a finire il piatto. Nessuno ti ha spiegato i soldi, il lavoro o le persone che ti tirano giù. Non è colpa loro. Ma adesso tocca a te.\n\n**Salvale, e mandale a qualcuno che ne ha bisogno.**",
+   "pt-BR": "Seus pais te ensinaram a dar bom-dia e a raspar o prato. Ninguém te explicou dinheiro, trabalho ou as pessoas que te puxam para baixo. Não é culpa deles. Mas agora é com você.\n\n**Salve, e mande para alguém que precisa.**",
+   "el": "Οι γονείς σου σε έμαθαν να λες καλημέρα και να τελειώνεις το φαγητό σου. Κανείς δεν σου εξήγησε τα λεφτά, τη δουλειά ή τους ανθρώπους που σε τραβάνε προς τα κάτω. Δεν φταίνε εκείνοι. Αλλά τώρα είναι η σειρά σου.\n\n**Αποθήκευσέ τους, και στείλ’ τους σε κάποιον που τους χρειάζεται.**"
+  }
+ ]
+}

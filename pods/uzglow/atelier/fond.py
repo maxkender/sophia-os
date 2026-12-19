@@ -18,6 +18,8 @@ chaque slide du post qui a `effacer` ({ "zones": [...], "seuil": 100, "noir": 90
   - `[x, y, l, h, "texte", police, taille, x, y, "son texte"]` (ses lettres sur une photo
     sombre, où la détection prendrait aussi la photo) : le masque est son texte retracé dans
     sa police (fichier de polices/), à sa taille, ligne de base en (x, y), puis FSR ;
+  - `[x, y, l, h, "tout"]` (son @ dans une case noire sur une photo) : toute la zone refaite
+    par la même reconstruction FSR ;
   - `[x, y, l, h, "uni"]` (son texte dans un encadré de couleur unie) : la zone repeinte de
     la couleur médiane de ses pixels clairs ;
   - `[x, y, l, h, "copier", dy]` (son @ sur une photo de mer) : la zone recouverte par sa
@@ -72,6 +74,9 @@ for i, s in enumerate(post["slides"], start=1):
             m = img[y : y + h, x : x + l].astype(np.int32)
             sel = (m.max(axis=2) < noir) & (vois[y : y + h, x : x + l] - somme[y : y + h, x : x + l] > seuil)
             masque[y : y + h, x : x + l] = np.maximum(masque[y : y + h, x : x + l], sel.astype(np.uint8) * 255)
+        elif len(z) > 4 and z[4] == "tout":
+            # Son @ dans une case noire posée sur sa photo : toute la zone refaite par la FSR.
+            masque[y : y + h, x : x + l] = 255
         elif len(z) > 4 and z[4] == "clair":
             m = img[y : y + h, x : x + l].astype(np.int32)
             sel = (m.min(axis=2) > e.get("clair", 200)) & (somme[y : y + h, x : x + l] - vois[y : y + h, x : x + l] > seuil)

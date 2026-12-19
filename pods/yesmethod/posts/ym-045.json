@@ -1,0 +1,743 @@
+{
+ "id": "ym-045",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@theyesmethod/photo/7497305237078756630",
+  "vues": 131900,
+  "publie_le": "2025-04-25",
+  "accroche": "Girl Dinner, 500 kcal"
+ },
+ "titre": {
+  "en": "Girl dinner (500 kcal)",
+  "hu": "Csajos vacsora (500 kcal)",
+  "sr": "Devojačka večera (500 kcal)",
+  "it": "Cena da ragazza (500 kcal)",
+  "ro": "Cina de fată (500 kcal)",
+  "pt-BR": "Jantar de garota (500 kcal)",
+  "tr": "Kız akşam yemeği (500 kcal)"
+ },
+ "legendes": {
+  "en": "girl dinner for 500 kcal, five ways 🥗🍟\n\n#girldinner #caloriedeficit #weightloss #easydinner #caesarsalad",
+  "hu": "csajos vacsora 500 kcal-ból, ötféleképpen 🥗🍟\n\n#csajosvacsora #kaloriadeficit #fogyas #konnyuvacsora #caesarsalata",
+  "sr": "devojačka večera za 500 kcal, na pet načina 🥗🍟\n\n#vecera #kalorijskideficit #mrsavljenje #brzavecera #cezarsalata",
+  "it": "cena da ragazza da 500 kcal, in cinque modi 🥗🍟\n\n#girldinner #deficitcalorico #dimagrire #cenaveloce #insalatacaesar",
+  "ro": "cina de fată cu 500 kcal, în cinci feluri 🥗🍟\n\n#girldinner #deficitcaloric #slabire #cinarapida #salatacaesar",
+  "pt-BR": "jantar de garota com 500 kcal, de cinco jeitos 🥗🍟\n\n#girldinner #deficitcalorico #emagrecimento #jantarfacil #saladacaesar",
+  "tr": "500 kcal kız akşam yemeği, beş farklı şekilde 🥗🍟\n\n#girldinner #kaloriaçığı #zayıflama #kolayyemek #sezarsalata"
+ },
+ "musique": {
+  "titre": "Don't I Make It Look Easy",
+  "url": "https://www.tiktok.com/music/don-t-i-make-it-look-easy-7133330075423984430"
+ },
+ "notes": "Post prouvé (règle du 9/12 : tous les posts, marques comprises) : « Girl Dinner, 500 kcal or 1 Dinner Pleasure Plate » (131,9 k, 25/04/2025), sa salade César + frites dans 5 enseignes. Remake SANS IA : ses slides gardées, les emballages floutés, sa marque « The Yes Diet » effacée (`encre`) sur chaque slide, « or 1 Dinner Pleasure Plate » (sa méthode) retiré, chaque enseigne devenue « Option 1 » à « Option 5 », ses grammages de frites gardés. Slide Calyra en 4e (images/source/7588124463682604310/3.jpg, comme ym-021).",
+ "images": {
+  "images/source/7497305237078756630/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7497305237078756630",
+   "slide": 1
+  },
+  "images/source/7497305237078756630/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7497305237078756630",
+   "slide": 2
+  },
+  "images/source/7497305237078756630/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7497305237078756630",
+   "slide": 3
+  },
+  "images/source/7497305237078756630/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7497305237078756630",
+   "slide": 4
+  },
+  "images/source/7497305237078756630/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7497305237078756630",
+   "slide": 5
+  },
+  "images/source/7497305237078756630/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7497305237078756630",
+   "slide": 6
+  },
+  "images/source/7588124463682604310/3.jpg": {
+   "source": "sa slide (fond rose uni, sous la slide Calyra)",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7588124463682604310",
+   "slide": 3
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7497305237078756630/1.jpg",
+   "zones": [
+    {
+     "id": "ey",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      40,
+      35,
+      470,
+      70
+     ]
+    },
+    {
+     "id": "eg",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      500,
+      90,
+      575,
+      215
+     ]
+    },
+    {
+     "id": "g",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      500,
+      95,
+      570,
+      90
+     ],
+     "taille": 64,
+     "pas": 1.0,
+     "largeur": 600
+    },
+    {
+     "id": "k",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      560,
+      190,
+      460,
+      70
+     ],
+     "taille": 46,
+     "pas": 1.0,
+     "largeur": 500
+    }
+   ],
+   "en": {
+    "g": "Girl dinner",
+    "k": "500 kcal"
+   },
+   "hu": {
+    "g": "Csajos vacsora",
+    "k": "500 kcal"
+   },
+   "sr": {
+    "g": "Devojačka večera",
+    "k": "500 kcal"
+   },
+   "it": {
+    "g": "Cena da ragazza",
+    "k": "500 kcal"
+   },
+   "ro": {
+    "g": "Cina de fată",
+    "k": "500 kcal"
+   },
+   "pt-BR": {
+    "g": "Jantar de garota",
+    "k": "500 kcal"
+   },
+   "tr": {
+    "g": "Kız akşam yemeği",
+    "k": "500 kcal"
+   }
+  },
+  {
+   "image": "images/source/7497305237078756630/2.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      70,
+      255,
+      940,
+      935
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      70,
+      255,
+      940,
+      935
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      70,
+      255,
+      940,
+      935
+     ]
+    },
+    {
+     "id": "eh",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      150,
+      25,
+      780,
+      200
+     ]
+    },
+    {
+     "id": "ey",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      60,
+      1225,
+      480,
+      75
+     ]
+    },
+    {
+     "id": "h",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      150,
+      30,
+      780,
+      190
+     ],
+     "taille": 52,
+     "pas": 1.0,
+     "largeur": 800
+    }
+   ],
+   "en": {
+    "h": "Option 1\n1 chicken Caesar salad\n160 g fries"
+   },
+   "hu": {
+    "h": "1. lehetőség\n1 csirkés Caesar-saláta\n160 g hasábburgonya"
+   },
+   "sr": {
+    "h": "Opcija 1\n1 Cezar salata s piletinom\n160 g pomfrita"
+   },
+   "it": {
+    "h": "Opzione 1\n1 insalata Caesar con pollo\n160 g di patatine"
+   },
+   "ro": {
+    "h": "Varianta 1\n1 salată Caesar cu pui\n160 g de cartofi prăjiți"
+   },
+   "pt-BR": {
+    "h": "Opção 1\n1 salada Caesar de frango\n160 g de batata frita"
+   },
+   "tr": {
+    "h": "Seçenek 1\n1 tavuklu Sezar salata\n160 g patates kızartması"
+   }
+  },
+  {
+   "image": "images/source/7497305237078756630/3.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      80,
+      350,
+      940,
+      850
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      80,
+      350,
+      940,
+      850
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      80,
+      350,
+      940,
+      850
+     ]
+    },
+    {
+     "id": "eh",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      150,
+      25,
+      780,
+      200
+     ]
+    },
+    {
+     "id": "ey",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      60,
+      1225,
+      480,
+      75
+     ]
+    },
+    {
+     "id": "h",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      150,
+      30,
+      780,
+      190
+     ],
+     "taille": 52,
+     "pas": 1.0,
+     "largeur": 800
+    }
+   ],
+   "en": {
+    "h": "Option 2\n1 chicken Caesar salad\n65 g fries"
+   },
+   "hu": {
+    "h": "2. lehetőség\n1 csirkés Caesar-saláta\n65 g hasábburgonya"
+   },
+   "sr": {
+    "h": "Opcija 2\n1 Cezar salata s piletinom\n65 g pomfrita"
+   },
+   "it": {
+    "h": "Opzione 2\n1 insalata Caesar con pollo\n65 g di patatine"
+   },
+   "ro": {
+    "h": "Varianta 2\n1 salată Caesar cu pui\n65 g de cartofi prăjiți"
+   },
+   "pt-BR": {
+    "h": "Opção 2\n1 salada Caesar de frango\n65 g de batata frita"
+   },
+   "tr": {
+    "h": "Seçenek 2\n1 tavuklu Sezar salata\n65 g patates kızartması"
+   }
+  },
+  {
+   "image": "images/source/7588124463682604310/3.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      16,
+      330,
+      1048,
+      700
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      120,
+      1048,
+      240
+     ],
+     "taille": 82,
+     "pas": 1.2,
+     "largeur": 1040
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      90,
+      420,
+      900,
+      390
+     ]
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      16,
+      880,
+      1048,
+      250
+     ],
+     "taille": 58,
+     "pas": 1.36,
+     "largeur": 1000
+    }
+   ],
+   "en": {
+    "t": "How I check my day:\nmy plates",
+    "b": "I snap my plate in the Calyra app: it estimates the calories, protein, carbs and fat for me.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "hu": {
+    "t": "Így ellenőrzöm a napom: a tányéraimmal",
+    "b": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "sr": {
+    "t": "Ovako proveravam svoj dan: tanjirima",
+    "b": "Slikam tanjir u aplikaciji Calyra: ona mi proceni kalorije, proteine, ugljene hidrate i masti.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "it": {
+    "t": "Così controllo la mia giornata: i miei piatti",
+    "b": "Fotografo il piatto con l'app Calyra: stima per me calorie, proteine, carboidrati e grassi.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "Așa îmi verific ziua: farfuriile mele",
+    "b": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile, proteinele, carbohidrații și grăsimile.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "pt-BR": {
+    "t": "Assim eu confiro meu dia: meus pratos",
+    "b": "Tiro foto do prato no app Calyra: ele estima as calorias, proteínas, carboidratos e gorduras pra mim.",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos"
+    }
+   },
+   "tr": {
+    "t": "Günümü böyle kontrol ediyorum: tabaklarım",
+    "b": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kaloriyi, proteini, karbonhidratı ve yağı benim için tahmin ediyor.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7497305237078756630/4.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      90,
+      330,
+      880,
+      860
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      90,
+      330,
+      880,
+      860
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      90,
+      330,
+      880,
+      860
+     ]
+    },
+    {
+     "id": "eh",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      150,
+      25,
+      780,
+      200
+     ]
+    },
+    {
+     "id": "ey",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      60,
+      1225,
+      480,
+      75
+     ]
+    },
+    {
+     "id": "h",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      150,
+      30,
+      780,
+      190
+     ],
+     "taille": 52,
+     "pas": 1.0,
+     "largeur": 800
+    }
+   ],
+   "en": {
+    "h": "Option 3\n1 chicken Caesar salad\n90 g fries"
+   },
+   "hu": {
+    "h": "3. lehetőség\n1 csirkés Caesar-saláta\n90 g hasábburgonya"
+   },
+   "sr": {
+    "h": "Opcija 3\n1 Cezar salata s piletinom\n90 g pomfrita"
+   },
+   "it": {
+    "h": "Opzione 3\n1 insalata Caesar con pollo\n90 g di patatine"
+   },
+   "ro": {
+    "h": "Varianta 3\n1 salată Caesar cu pui\n90 g de cartofi prăjiți"
+   },
+   "pt-BR": {
+    "h": "Opção 3\n1 salada Caesar de frango\n90 g de batata frita"
+   },
+   "tr": {
+    "h": "Seçenek 3\n1 tavuklu Sezar salata\n90 g patates kızartması"
+   }
+  },
+  {
+   "image": "images/source/7497305237078756630/5.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      80,
+      300,
+      985,
+      890
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      80,
+      300,
+      985,
+      890
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      80,
+      300,
+      985,
+      890
+     ]
+    },
+    {
+     "id": "eh",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      150,
+      25,
+      780,
+      200
+     ]
+    },
+    {
+     "id": "ey",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      60,
+      1225,
+      480,
+      75
+     ]
+    },
+    {
+     "id": "h",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      150,
+      30,
+      780,
+      190
+     ],
+     "taille": 52,
+     "pas": 1.0,
+     "largeur": 800
+    }
+   ],
+   "en": {
+    "h": "Option 4\n1 chicken Caesar salad\n90 g fries"
+   },
+   "hu": {
+    "h": "4. lehetőség\n1 csirkés Caesar-saláta\n90 g hasábburgonya"
+   },
+   "sr": {
+    "h": "Opcija 4\n1 Cezar salata s piletinom\n90 g pomfrita"
+   },
+   "it": {
+    "h": "Opzione 4\n1 insalata Caesar con pollo\n90 g di patatine"
+   },
+   "ro": {
+    "h": "Varianta 4\n1 salată Caesar cu pui\n90 g de cartofi prăjiți"
+   },
+   "pt-BR": {
+    "h": "Opção 4\n1 salada Caesar de frango\n90 g de batata frita"
+   },
+   "tr": {
+    "h": "Seçenek 4\n1 tavuklu Sezar salata\n90 g patates kızartması"
+   }
+  },
+  {
+   "image": "images/source/7497305237078756630/6.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      60,
+      345,
+      1000,
+      860
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      60,
+      345,
+      1000,
+      860
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      60,
+      345,
+      1000,
+      860
+     ]
+    },
+    {
+     "id": "eh",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      150,
+      25,
+      780,
+      200
+     ]
+    },
+    {
+     "id": "ey",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      60,
+      1225,
+      480,
+      75
+     ]
+    },
+    {
+     "id": "h",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      150,
+      30,
+      780,
+      190
+     ],
+     "taille": 52,
+     "pas": 1.0,
+     "largeur": 800
+    }
+   ],
+   "en": {
+    "h": "Option 5\n1 chicken Caesar salad\n130 g fries"
+   },
+   "hu": {
+    "h": "5. lehetőség\n1 csirkés Caesar-saláta\n130 g hasábburgonya"
+   },
+   "sr": {
+    "h": "Opcija 5\n1 Cezar salata s piletinom\n130 g pomfrita"
+   },
+   "it": {
+    "h": "Opzione 5\n1 insalata Caesar con pollo\n130 g di patatine"
+   },
+   "ro": {
+    "h": "Varianta 5\n1 salată Caesar cu pui\n130 g de cartofi prăjiți"
+   },
+   "pt-BR": {
+    "h": "Opção 5\n1 salada Caesar de frango\n130 g de batata frita"
+   },
+   "tr": {
+    "h": "Seçenek 5\n1 tavuklu Sezar salata\n130 g patates kızartması"
+   }
+  }
+ ]
+}

@@ -202,7 +202,9 @@ affichée.
    podz, décision d'Adrien ou de Max attendue (l'écarter, ou le refaire
    autrement) ; toujours en tête de liste et sans réponse le 18/12.
    Le 18/12 **df-030** (« How Walking Helps Digestion »), **df-031** (« Flat
-   Belly Lunch Ideas ») et **df-032** (« When Bloating is Gone… »).
+   Belly Lunch Ideas ») et **df-032** (« When Bloating is Gone… ») ; le 19/12
+   (rythme 2) **df-033** (« Anti-Bloat Vegetables ») et **df-034** (« Best
+   Snacks When Bloated »). « Military Diet » toujours sans décision.
    Une bande de `mesure` sous la phrase n'est pas forcément une étincelle :
    c'est souvent la 3e ligne de sa phrase (« sooner. », df-030). Mets `bas`
    juste au-dessus de SON illustration, jamais au-dessus de son texte.

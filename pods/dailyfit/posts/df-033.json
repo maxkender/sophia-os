@@ -1,0 +1,436 @@
+{
+  "id": "df-033",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7620373944423582996",
+    "vues": 8500,
+    "publie_le": "2026-03-23",
+    "accroche": "Anti-Bloat Vegetables"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@dailyfitfoodies/photo/7620373944423582996",
+  "titre": {
+    "en": "Anti-Bloat Vegetables",
+    "sr": "Povrće protiv nadutosti",
+    "hu": "Puffadás elleni zöldségek",
+    "it": "Verdure anti-gonfiore",
+    "pt-BR": "Vegetais contra o inchaço",
+    "ro": "Legume anti-balonare",
+    "el": "Λαχανικά κατά του φουσκώματος"
+  },
+  "legendes": {
+    "en": "These vegetables support digestion and help reduce bloating when included in a balanced diet.\n\n#bloating #vegetables #guthealth",
+    "sr": "Ovo povrće podržava varenje i pomaže protiv nadutosti u uravnoteženoj ishrani.\n\n#nadutost #povrće #zdravljecreva",
+    "hu": "Ezek a zöldségek kiegyensúlyozott étrend részeként segítik az emésztést és csökkentik a puffadást.\n\n#puffadás #zöldségek #bélegészség",
+    "it": "Queste verdure aiutano la digestione e riducono il gonfiore in una dieta equilibrata.\n\n#gonfiore #verdure #saluteintestinale",
+    "pt-BR": "Esses vegetais ajudam a digestão e reduzem o inchaço numa alimentação equilibrada.\n\n#inchaço #vegetais #saudeintestinal",
+    "ro": "Aceste legume susțin digestia și ajută la reducerea balonării într-o dietă echilibrată.\n\n#balonare #legume #sanatateintestinala",
+    "el": "Αυτά τα λαχανικά βοηθούν την πέψη και μειώνουν το φούσκωμα σε μια ισορροπημένη διατροφή.\n\n#φούσκωμα #λαχανικά #υγείαεντέρου"
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7504076213972699959"
+  },
+  "images": {
+    "images/source/7620373944423582996/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7620373944423582996",
+      "slide": 1
+    },
+    "images/source/7620373944423582996/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7620373944423582996",
+      "slide": 2
+    },
+    "images/source/7620373944423582996/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7620373944423582996",
+      "slide": 3
+    },
+    "images/source/7620373944423582996/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7620373944423582996",
+      "slide": 4
+    },
+    "images/source/7616670308858219796/1.jpg": {
+      "source": "sa couverture « Morning Habits That Prevent Bloating » (son fond nu, sans illustration), vidée de son titre",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7616670308858219796",
+      "slide": 1
+    },
+    "images/source/7620373944423582996/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7620373944423582996",
+      "slide": 5
+    },
+    "images/source/7620373944423582996/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7620373944423582996",
+      "slide": 6
+    }
+  },
+  "notes": "Son « Anti-Bloat Vegetables » (8,5 k vues, 23/03). Ses 6 slides au pixel près, son texte retiré sans IA (FSR) et réécrit à ses polices. Un point ajouté au milieu (04, la slide Calyra) : « Tracking your carbs », suivre ses glucides une semaine pour voir un schéma, « I use the Calyra app », sur son fond nu (sa couverture « Morning Habits », sans illustration, vidée de son titre) avec la vraie carte calories et macros de l’appli, libellés traduits. Ses points 04 et 05 renumérotés 05 et 06. Aucune promesse ni conseil médical. 7 langues traduites à la main (19/12).",
+  "slides": [
+    {
+      "image": "images/source/7620373944423582996/1.jpg",
+      "effacer": {
+        "zones": [
+          [
+            100,
+            250,
+            880,
+            280
+          ]
+        ],
+        "seuil": 215,
+        "dilate": 7
+      },
+      "texte": {
+        "style": "couverture",
+        "haut": 264,
+        "bas": 518,
+        "titre": {
+          "en": "Anti-Bloat Vegetables",
+          "sr": "Povrće protiv nadutosti",
+          "hu": "Puffadás elleni zöldségek",
+          "it": "Verdure anti-gonfiore",
+          "pt-BR": "Vegetais contra o inchaço",
+          "ro": "Legume anti-balonare",
+          "el": "Λαχανικά κατά του φουσκώματος"
+        },
+        "mise": {
+          "taille": 132,
+          "largeur": 760,
+          "pas": 0.93,
+          "approche": -0.04
+        }
+      },
+      "fond": "images/fond/7620373944423582996/1.jpg"
+    },
+    {
+      "image": "images/source/7620373944423582996/2.jpg",
+      "effacer": {
+        "zones": [
+          [
+            60,
+            120,
+            960,
+            538
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "point",
+        "haut": 134,
+        "bas": 664,
+        "numero": "01",
+        "titre": {
+          "en": "Carrots",
+          "sr": "Šargarepa",
+          "hu": "Sárgarépa",
+          "it": "Carote",
+          "pt-BR": "Cenoura",
+          "ro": "Morcovi",
+          "el": "Καρότα"
+        },
+        "phrase": {
+          "en": "Easy to digest and gentle on the stomach especially when cooked",
+          "sr": "Lako se vari i blaga je za stomak, naročito kuvana",
+          "hu": "Könnyen emészthető és kíméli a gyomrot, főleg főve",
+          "it": "Facili da digerire e delicate sullo stomaco, soprattutto cotte",
+          "pt-BR": "Fácil de digerir e leve para o estômago, ainda mais cozida",
+          "ro": "Ușor de digerat și blânzi cu stomacul, mai ales gătiți",
+          "el": "Χωνεύονται εύκολα και είναι ήπια για το στομάχι, ειδικά μαγειρεμένα"
+        },
+        "mise": {
+          "taille_phrase": 48,
+          "largeur_phrase": 820,
+          "pas_phrase": 72,
+          "largeur_titre": 880
+        }
+      },
+      "fond": "images/fond/7620373944423582996/2.jpg"
+    },
+    {
+      "image": "images/source/7620373944423582996/3.jpg",
+      "effacer": {
+        "zones": [
+          [
+            60,
+            115,
+            960,
+            424
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "point",
+        "haut": 129,
+        "bas": 545,
+        "numero": "02",
+        "titre": {
+          "en": "Zucchini",
+          "sr": "Tikvice",
+          "hu": "Cukkini",
+          "it": "Zucchine",
+          "pt-BR": "Abobrinha",
+          "ro": "Dovlecei",
+          "el": "Κολοκυθάκια"
+        },
+        "phrase": {
+          "en": "Hydrating and light on the digestive system",
+          "sr": "Hidriraju i lagane su za varenje",
+          "hu": "Hidratál és könnyű az emésztésnek",
+          "it": "Idratanti e leggere per la digestione",
+          "pt-BR": "Hidrata e é leve para a digestão",
+          "ro": "Hidratează și sunt ușori pentru digestie",
+          "el": "Ενυδατώνουν και είναι ελαφριά για την πέψη"
+        },
+        "mise": {
+          "taille_phrase": 48,
+          "largeur_phrase": 820,
+          "pas_phrase": 72,
+          "largeur_titre": 880
+        }
+      },
+      "fond": "images/fond/7620373944423582996/3.jpg"
+    },
+    {
+      "image": "images/source/7620373944423582996/4.jpg",
+      "effacer": {
+        "zones": [
+          [
+            60,
+            95,
+            960,
+            489
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "point",
+        "haut": 109,
+        "bas": 590,
+        "numero": "03",
+        "titre": {
+          "en": "Potatoes",
+          "sr": "Krompir",
+          "hu": "Burgonya",
+          "it": "Patate",
+          "pt-BR": "Batata",
+          "ro": "Cartofi",
+          "el": "Πατάτες"
+        },
+        "phrase": {
+          "en": "Rich in potassium which helps balance sodium and reduce bloating",
+          "sr": "Bogat kalijumom, koji pomaže ravnoteži natrijuma i manjoj nadutosti",
+          "hu": "Sok benne a kálium, ami segít egyensúlyban tartani a nátriumot",
+          "it": "Ricche di potassio, che aiuta a bilanciare il sodio e ridurre il gonfiore",
+          "pt-BR": "Rica em potássio, que ajuda a equilibrar o sódio e reduzir o inchaço",
+          "ro": "Bogați în potasiu, care ajută la echilibrarea sodiului și a balonării",
+          "el": "Πλούσιες σε κάλιο, που βοηθά να ισορροπεί το νάτριο και το φούσκωμα"
+        },
+        "mise": {
+          "taille_phrase": 48,
+          "largeur_phrase": 820,
+          "pas_phrase": 72,
+          "largeur_titre": 880
+        }
+      },
+      "fond": "images/fond/7620373944423582996/4.jpg"
+    },
+    {
+      "image": "images/source/7616670308858219796/1.jpg",
+      "effacer": {
+        "zones": [
+          [
+            120,
+            440,
+            840,
+            580
+          ]
+        ],
+        "seuil": 215,
+        "dilate": 7,
+        "vide": true
+      },
+      "texte": {
+        "style": "point",
+        "haut": 109,
+        "bas": 760,
+        "numero": "04",
+        "titre": {
+          "en": "Tracking your carbs",
+          "sr": "Praćenje ugljenih hidrata",
+          "hu": "Szénhidrát követése",
+          "it": "Tracciare i carboidrati",
+          "pt-BR": "Registrar carboidratos",
+          "ro": "Notarea carbohidraților",
+          "el": "Καταγραφή υδατανθράκων"
+        },
+        "phrase": {
+          "en": "Track your carbs for a week to spot a pattern. I use the Calyra app.",
+          "sr": "Prati ugljene hidrate nedelju dana da uočiš obrazac. Ja koristim aplikaciju Calyra.",
+          "hu": "Kövesd egy hétig a szénhidrátot, hogy lásd, van-e minta. Én a Calyra alkalmazást használom.",
+          "it": "Traccia i carboidrati per una settimana per capire se c’è uno schema. Io uso l’app Calyra.",
+          "pt-BR": "Registre seus carboidratos por uma semana pra ver se tem um padrão. Eu uso o app Calyra.",
+          "ro": "Notează-ți carbohidrații o săptămână ca să vezi dacă apare un tipar. Eu folosesc aplicația Calyra.",
+          "el": "Κατέγραψε τους υδατάνθρακές σου για μια εβδομάδα για να δεις αν υπάρχει μοτίβο. Εγώ χρησιμοποιώ την εφαρμογή Calyra."
+        },
+        "mise": {
+          "taille_phrase": 48,
+          "largeur_phrase": 880,
+          "pas_phrase": 72,
+          "largeur_titre": 880
+        }
+      },
+      "calyra": {
+        "x": 160,
+        "y": 830,
+        "largeur": 760,
+        "carte": {
+          "en": {
+            "calories": "Calories",
+            "proteines": "Protein",
+            "lipides": "Fat",
+            "glucides": "Carbs"
+          },
+          "sr": {
+            "calories": "Kalorije",
+            "proteines": "Proteini",
+            "lipides": "Masti",
+            "glucides": "Ugljeni hidrati"
+          },
+          "hu": {
+            "calories": "Kalória",
+            "proteines": "Fehérje",
+            "lipides": "Zsír",
+            "glucides": "Szénhidrát"
+          },
+          "it": {
+            "calories": "Calorie",
+            "proteines": "Proteine",
+            "lipides": "Grassi",
+            "glucides": "Carboidrati"
+          },
+          "pt-BR": {
+            "calories": "Calorias",
+            "proteines": "Proteínas",
+            "lipides": "Gorduras",
+            "glucides": "Carboidratos"
+          },
+          "ro": {
+            "calories": "Calorii",
+            "proteines": "Proteine",
+            "lipides": "Grăsimi",
+            "glucides": "Carbohidrați"
+          },
+          "el": {
+            "calories": "Θερμίδες",
+            "proteines": "Πρωτεΐνες",
+            "lipides": "Λιπαρά",
+            "glucides": "Υδατάνθρακες"
+          }
+        }
+      },
+      "fond": "images/fond/7616670308858219796/1-vide.jpg"
+    },
+    {
+      "image": "images/source/7620373944423582996/5.jpg",
+      "effacer": {
+        "zones": [
+          [
+            60,
+            96,
+            960,
+            418
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "point",
+        "haut": 110,
+        "bas": 520,
+        "numero": "05",
+        "titre": {
+          "en": "Lettuce",
+          "sr": "Zelena salata",
+          "hu": "Saláta",
+          "it": "Lattuga",
+          "pt-BR": "Alface",
+          "ro": "Salată verde",
+          "el": "Μαρούλι"
+        },
+        "phrase": {
+          "en": "Light and easy to digest with low risk of gas",
+          "sr": "Lagana je i lako se vari, uz mali rizik od gasova",
+          "hu": "Könnyű, jól emészthető, és ritkán okoz gázt",
+          "it": "Leggera e facile da digerire, con poco rischio di gas",
+          "pt-BR": "Leve e fácil de digerir, com pouco risco de gases",
+          "ro": "Ușoară și ușor de digerat, cu risc mic de gaze",
+          "el": "Ελαφρύ και εύπεπτο, με μικρό κίνδυνο για αέρια"
+        },
+        "mise": {
+          "taille_phrase": 48,
+          "largeur_phrase": 820,
+          "pas_phrase": 72,
+          "largeur_titre": 880
+        }
+      },
+      "fond": "images/fond/7620373944423582996/5.jpg"
+    },
+    {
+      "image": "images/source/7620373944423582996/6.jpg",
+      "effacer": {
+        "zones": [
+          [
+            60,
+            95,
+            960,
+            405
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "point",
+        "haut": 109,
+        "bas": 506,
+        "numero": "06",
+        "titre": {
+          "en": "Asparagus",
+          "sr": "Špargla",
+          "hu": "Spárga",
+          "it": "Asparagi",
+          "pt-BR": "Aspargos",
+          "ro": "Sparanghel",
+          "el": "Σπαράγγια"
+        },
+        "phrase": {
+          "en": "Acts as a natural diuretic and supports gut health",
+          "sr": "Deluje kao prirodni diuretik i pomaže crevima",
+          "hu": "Természetes vízhajtó, és támogatja a beleket",
+          "it": "Agiscono come diuretico naturale e aiutano l’intestino",
+          "pt-BR": "Funciona como diurético natural e ajuda o intestino",
+          "ro": "Acționează ca diuretic natural și ajută intestinul",
+          "el": "Λειτουργούν ως φυσικό διουρητικό και βοηθούν το έντερο"
+        },
+        "mise": {
+          "taille_phrase": 48,
+          "largeur_phrase": 820,
+          "pas_phrase": 72,
+          "largeur_titre": 880
+        }
+      },
+      "fond": "images/fond/7620373944423582996/6.jpg"
+    }
+  ]
+}

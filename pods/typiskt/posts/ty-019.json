@@ -1,0 +1,491 @@
+{
+ "id": "ty-019",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@typisktadhd/photo/7430467840756501793",
+  "vues": 85500,
+  "publie_le": "2024-10-27",
+  "accroche": "ADHD & att sova"
+ },
+ "titre": {
+  "sv": "ADHD & att sova",
+  "en": "ADHD & sleep",
+  "hu": "ADHD & alvás",
+  "tr": "DEHB & uyku",
+  "sr": "ADHD & spavanje",
+  "it": "ADHD & il sonno",
+  "pt-BR": "TDAH & o sono"
+ },
+ "legendes": {
+  "sv": "Känner du igen dig? 🤔 #adhd #adhdcheck #adhdtiktok #adhdawareness",
+  "en": "Can you relate? 🤔 #adhd #adhdcheck #adhdtiktok #fyp",
+  "hu": "Magadra ismersz? 🤔 #adhd #adhdcheck #fyp #magyar",
+  "tr": "Kendini tanıdın mı? 🤔 #dehb #adhd #keşfet #fyp",
+  "sr": "Prepoznaješ li se? 🤔 #adhd #adhdcheck #fyp #srbija",
+  "it": "Ti ci ritrovi? 🤔 #adhd #adhdcheck #perte #fyp",
+  "pt-BR": "Você se identifica? 🤔 #tdah #adhd #fyp #paravoce"
+ },
+ "musique": {
+  "titre": "cry",
+  "url": "https://www.tiktok.com/music/cry-7106950703419624198"
+ },
+ "notes": "Son post du 27/10/2024 (86 k), en 1080 × 1920 : couverture bleu foncé « ADHD & att sova » (son « ADHD » orange, le reste blanc, en Bree), la nuit heure par heure (son heure noire soulignée, sa pensée en noir), son « @typisktadhd » effacé. Sa slide bleu clair devient la slide Artura (comme ty-005).",
+ "images": {
+  "images/source/7430467840756501793/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7430467840756501793",
+   "slide": 1
+  },
+  "images/source/7430467840756501793/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7430467840756501793",
+   "slide": 2
+  },
+  "images/source/7430467840756501793/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7430467840756501793",
+   "slide": 3
+  },
+  "images/source/7430467840756501793/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7430467840756501793",
+   "slide": 4
+  },
+  "images/source/7430467840756501793/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7430467840756501793",
+   "slide": 5
+  },
+  "images/source/7430467840756501793/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7430467840756501793",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7430467840756501793/1.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 125.3,
+     "pas": 174,
+     "couleur": "#f9feff",
+     "cx": 530,
+     "largeur": 860,
+     "base": 599,
+     "ancre": "haut",
+     "min": 470,
+     "max": 820,
+     "zone": [
+      200,
+      495,
+      700,
+      295
+     ],
+     "accent": "#f6bc6f"
+    }
+   ],
+   "sv": {
+    "t": "*ADHD* &\natt sova"
+   },
+   "en": {
+    "t": "*ADHD* &\nsleep"
+   },
+   "hu": {
+    "t": "*ADHD* &\nalvás"
+   },
+   "tr": {
+    "t": "*DEHB* &\nuyku"
+   },
+   "sr": {
+    "t": "*ADHD* &\nspavanje"
+   },
+   "it": {
+    "t": "*ADHD* &\nil sonno"
+   },
+   "pt-BR": {
+    "t": "*TDAH* &\no sono"
+   }
+  },
+  {
+   "image": "images/source/7430467840756501793/2.jpg",
+   "effacer": [
+    [
+     100,
+     1678,
+     440,
+     98
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "h",
+     "taille": 86,
+     "pas": 86,
+     "couleur": "#040202",
+     "cx": 559,
+     "largeur": 860,
+     "base": 530,
+     "ancre": "haut",
+     "min": 430,
+     "max": 570,
+     "zone": [
+      250,
+      455,
+      580,
+      100
+     ],
+     "souligne": [
+      3,
+      9
+     ]
+    },
+    {
+     "id": "t",
+     "taille": 70,
+     "pas": 100,
+     "couleur": "#070302",
+     "cx": 559,
+     "largeur": 450,
+     "base": 744,
+     "ancre": "haut",
+     "min": 674,
+     "max": 870,
+     "zone": [
+      150,
+      680,
+      820,
+      180
+     ]
+    }
+   ],
+   "sv": {
+    "h": "Kl 10:00",
+    "t": "Jag borde gå och sova nu"
+   },
+   "en": {
+    "h": "Time: 10:00",
+    "t": "I should go to sleep now"
+   },
+   "hu": {
+    "h": "Idő: 10:00",
+    "t": "Most már aludnom kéne"
+   },
+   "tr": {
+    "h": "Saat 10:00",
+    "t": "Artık uyumam lazım"
+   },
+   "sr": {
+    "h": "Vreme: 10:00",
+    "t": "Sad bi trebalo da spavam"
+   },
+   "it": {
+    "h": "Ore 10:00",
+    "t": "Dovrei andare a dormire"
+   },
+   "pt-BR": {
+    "h": "Hora: 10:00",
+    "t": "Eu deveria ir dormir agora"
+   }
+  },
+  {
+   "image": "images/source/7430467840756501793/3.jpg",
+   "effacer": [
+    [
+     100,
+     1678,
+     440,
+     98
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "h",
+     "taille": 86,
+     "pas": 86,
+     "couleur": "#040202",
+     "cx": 540,
+     "largeur": 860,
+     "base": 552,
+     "ancre": "haut",
+     "min": 452,
+     "max": 592,
+     "zone": [
+      250,
+      477,
+      580,
+      100
+     ],
+     "souligne": [
+      3,
+      9
+     ]
+    },
+    {
+     "id": "t",
+     "taille": 70,
+     "pas": 99,
+     "couleur": "#070302",
+     "cx": 540,
+     "largeur": 470,
+     "base": 747,
+     "ancre": "haut",
+     "min": 677,
+     "max": 1000,
+     "zone": [
+      150,
+      683,
+      800,
+      180
+     ]
+    }
+   ],
+   "sv": {
+    "h": "Kl 10:30",
+    "t": "Det går ju inte att sova"
+   },
+   "en": {
+    "h": "Time: 10:30",
+    "t": "I just can't fall asleep"
+   },
+   "hu": {
+    "h": "Idő: 10:30",
+    "t": "Egyszerűen nem tudok elaludni"
+   },
+   "tr": {
+    "h": "Saat 10:30",
+    "t": "Uyku bir türlü gelmiyor"
+   },
+   "sr": {
+    "h": "Vreme: 10:30",
+    "t": "Jednostavno ne mogu da zaspim"
+   },
+   "it": {
+    "h": "Ore 10:30",
+    "t": "Proprio non riesco a dormire"
+   },
+   "pt-BR": {
+    "h": "Hora: 10:30",
+    "t": "Simplesmente não consigo dormir"
+   }
+  },
+  {
+   "image": "images/source/7430467840756501793/4.jpg",
+   "effacer": [
+    [
+     100,
+     1678,
+     440,
+     98
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "h",
+     "taille": 86,
+     "pas": 86,
+     "couleur": "#040202",
+     "cx": 555,
+     "largeur": 860,
+     "base": 586,
+     "ancre": "haut",
+     "min": 486,
+     "max": 626,
+     "zone": [
+      250,
+      511,
+      580,
+      100
+     ],
+     "souligne": [
+      3,
+      9
+     ]
+    }
+   ],
+   "sv": {
+    "h": "Kl 12:00"
+   },
+   "en": {
+    "h": "Time: 12:00"
+   },
+   "hu": {
+    "h": "Idő: 12:00"
+   },
+   "tr": {
+    "h": "Saat 12:00"
+   },
+   "sr": {
+    "h": "Vreme: 12:00"
+   },
+   "it": {
+    "h": "Ore 12:00"
+   },
+   "pt-BR": {
+    "h": "Hora: 12:00"
+   }
+  },
+  {
+   "image": "images/source/7430467840756501793/5.jpg",
+   "effacer": [
+    [
+     100,
+     1678,
+     440,
+     98
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "h",
+     "taille": 86,
+     "pas": 86,
+     "couleur": "#040202",
+     "cx": 540,
+     "largeur": 860,
+     "base": 587,
+     "ancre": "haut",
+     "min": 487,
+     "max": 627,
+     "zone": [
+      250,
+      512,
+      580,
+      100
+     ],
+     "souligne": [
+      3,
+      9
+     ]
+    },
+    {
+     "id": "t",
+     "taille": 70,
+     "pas": 98,
+     "couleur": "#070302",
+     "cx": 557,
+     "largeur": 500,
+     "base": 771,
+     "ancre": "haut",
+     "min": 701,
+     "max": 940,
+     "zone": [
+      150,
+      707,
+      800,
+      180
+     ]
+    }
+   ],
+   "sv": {
+    "h": "Kl 2:30",
+    "t": "Oj vad mycket klockan är"
+   },
+   "en": {
+    "h": "Time: 2:30",
+    "t": "Wow, how late it is"
+   },
+   "hu": {
+    "h": "Idő: 2:30",
+    "t": "Hű, de késő van"
+   },
+   "tr": {
+    "h": "Saat 2:30",
+    "t": "Vay, saat ne kadar geç olmuş"
+   },
+   "sr": {
+    "h": "Vreme: 2:30",
+    "t": "Uh, koliko je sati"
+   },
+   "it": {
+    "h": "Ore 2:30",
+    "t": "Oddio, com'è tardi"
+   },
+   "pt-BR": {
+    "h": "Hora: 2:30",
+    "t": "Nossa, como está tarde"
+   }
+  },
+  {
+   "image": "images/source/7430467840756501793/6.jpg",
+   "app": true,
+   "logo": {
+    "x": 18,
+    "y": 1330,
+    "taille": 200
+   },
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 126,
+     "pas": 170,
+     "couleur": "#f7fdfd",
+     "cx": 525,
+     "largeur": 900,
+     "base": 494,
+     "ancre": "haut",
+     "min": 360,
+     "max": 720,
+     "zone": [
+      80,
+      388,
+      900,
+      310
+     ],
+     "souligne": [
+      3,
+      14
+     ]
+    },
+    {
+     "id": "x",
+     "taille": 73,
+     "pas": 96,
+     "couleur": "#f8fdfe",
+     "cx": 523,
+     "largeur": 960,
+     "base": 830,
+     "ancre": "haut",
+     "min": 740,
+     "max": 1136,
+     "zone": [
+      80,
+      768,
+      900,
+      280
+     ],
+     "accent": "#024eaa"
+    }
+   ],
+   "sv": {
+    "t": "Det som hjälpte mig",
+    "x": "Att lära mig om *konst* hjälpte mig att minska min *ångest*. Jag använder appen *Artura*: varje dag en målning och dess historia."
+   },
+   "en": {
+    "t": "What helped me",
+    "x": "Learning about *art* helped me reduce my *anxiety*. I use the *Artura* app: one painting and its story a day."
+   },
+   "hu": {
+    "t": "Ami nekem segített",
+    "x": "A *művészetről* tanulni segített csökkenteni a *szorongásomat*. Az *Artura* appot használom: minden nap egy festmény és a története."
+   },
+   "tr": {
+    "t": "Bana iyi gelen şey",
+    "x": "*Sanat* hakkında öğrenmek *kaygımı* azaltmama yardımcı oldu. *Artura* uygulamasını kullanıyorum: her gün bir tablo ve hikâyesi."
+   },
+   "sr": {
+    "t": "Šta mi je pomoglo",
+    "x": "Učenje o *umetnosti* mi je pomoglo da smanjim *anksioznost*. Koristim aplikaciju *Artura*: jedna slika i njena priča svaki dan."
+   },
+   "it": {
+    "t": "Cosa mi ha aiutato",
+    "x": "Imparare a conoscere l'*arte* mi ha aiutato a ridurre la mia *ansia*. Uso l'app *Artura*: ogni giorno un dipinto e la sua storia."
+   },
+   "pt-BR": {
+    "t": "O que me ajudou",
+    "x": "Aprender sobre *arte* me ajudou a diminuir minha *ansiedade*. Uso o app *Artura*: uma pintura e a história dela por dia."
+   }
+  }
+ ]
+}

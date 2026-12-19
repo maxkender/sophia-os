@@ -1,0 +1,522 @@
+{
+ "id": "ty-016",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@typisktadhd/photo/7643565539167669526",
+  "vues": 25400,
+  "publie_le": "2026-05-24",
+  "accroche": "Hur ADHD kan se ut"
+ },
+ "titre": {
+  "sv": "Hur ADHD kan se ut",
+  "en": "How ADHD can look",
+  "hu": "Ilyen lehet az ADHD a gyakorlatban",
+  "tr": "İşte DEHB böyle görünebilir",
+  "sr": "Ovako ADHD može da izgleda",
+  "it": "Ecco come ADHD può apparire",
+  "pt-BR": "Como o TDAH pode ser"
+ },
+ "legendes": {
+  "sv": "Hur ADHD kan se ut! #adhdcheck #fyp #adhd #adhdproblems",
+  "en": "How ADHD can look! #adhdcheck #fyp #adhd #adhdproblems",
+  "hu": "Ilyen lehet az ADHD a gyakorlatban! #adhd #adhdcheck #fyp #magyar",
+  "tr": "İşte DEHB böyle görünebilir! #dehb #adhd #keşfet #fyp",
+  "sr": "Ovako ADHD može da izgleda! #adhd #adhdcheck #fyp #srbija",
+  "it": "Ecco come ADHD può apparire! #adhd #adhdcheck #perte #fyp",
+  "pt-BR": "Como o TDAH pode ser! #tdah #adhd #fyp #paravoce"
+ },
+ "musique": {
+  "titre": "hotline bling",
+  "url": "https://www.tiktok.com/music/hotline-bling-7214235640157637381"
+ },
+ "notes": "Son post du 24/05/2026 (25 k) : couverture en trois blocs (« Hur », son « ADHD » manuscrit gardé sauf tr « DEHB », pt-BR « TDAH », « kan se ut »), 5 points, son « @Typisktadhd » en haut à droite effacé. Pas de slide de pub : la slide Artura est sa slide bleue du pilote (7490121166485589270, slide 7), ajoutée à la fin.",
+ "images": {
+  "images/source/7643565539167669526/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7643565539167669526",
+   "slide": 1
+  },
+  "images/source/7643565539167669526/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7643565539167669526",
+   "slide": 2
+  },
+  "images/source/7643565539167669526/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7643565539167669526",
+   "slide": 3
+  },
+  "images/source/7643565539167669526/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7643565539167669526",
+   "slide": 4
+  },
+  "images/source/7643565539167669526/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7643565539167669526",
+   "slide": 5
+  },
+  "images/source/7643565539167669526/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7643565539167669526",
+   "slide": 6
+  },
+  "images/source/7490121166485589270/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7490121166485589270",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7643565539167669526/1.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 168.6,
+     "pas": 168,
+     "couleur": "#020205",
+     "cx": 553,
+     "largeur": 1000,
+     "base": 172,
+     "ancre": "bas",
+     "min": 30,
+     "max": 205,
+     "zone": [
+      300,
+      50,
+      500,
+      140
+     ]
+    },
+    {
+     "id": "m",
+     "taille": 160,
+     "pas": 160,
+     "couleur": "#010103",
+     "cx": 552,
+     "largeur": 980,
+     "base": 389,
+     "ancre": "haut",
+     "min": 240,
+     "max": 425,
+     "zone": [
+      335,
+      248,
+      420,
+      160
+     ],
+     "police": "main",
+     "garder": "ADHD"
+    },
+    {
+     "id": "b",
+     "taille": 139.8,
+     "pas": 150,
+     "couleur": "#020306",
+     "cx": 554,
+     "largeur": 1000,
+     "base": 572,
+     "ancre": "haut",
+     "min": 450,
+     "max": 615,
+     "zone": [
+      200,
+      460,
+      680,
+      128
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Hur",
+    "m": "ADHD",
+    "b": "kan se ut"
+   },
+   "en": {
+    "t": "How",
+    "m": "ADHD",
+    "b": "can look"
+   },
+   "hu": {
+    "t": "Ilyen lehet az",
+    "m": "ADHD",
+    "b": "a gyakorlatban"
+   },
+   "tr": {
+    "t": "İşte",
+    "m": "DEHB",
+    "b": "böyle görünebilir"
+   },
+   "sr": {
+    "t": "Ovako",
+    "m": "ADHD",
+    "b": "može da izgleda"
+   },
+   "it": {
+    "t": "Ecco come",
+    "m": "ADHD",
+    "b": "può apparire"
+   },
+   "pt-BR": {
+    "t": "Como o",
+    "m": "TDAH",
+    "b": "pode ser"
+   }
+  },
+  {
+   "image": "images/source/7643565539167669526/2.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 102,
+     "couleur": "#fcfaf2",
+     "cx": 524,
+     "largeur": 940,
+     "base": 294,
+     "ancre": "haut",
+     "min": 150,
+     "max": 576,
+     "zone": [
+      40,
+      228,
+      1000,
+      297
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Du vet exakt vad du borde göra – men kan inte få kroppen att börja."
+   },
+   "en": {
+    "t": "You know exactly what you should do – but can't get your body to start."
+   },
+   "hu": {
+    "t": "Pontosan tudod, mit kéne csinálnod – de nem tudsz belekezdeni."
+   },
+   "tr": {
+    "t": "Ne yapman gerektiğini çok iyi biliyorsun – ama bir türlü başlayamıyorsun."
+   },
+   "sr": {
+    "t": "Tačno znaš šta bi trebalo da uradiš – ali ne možeš da nateraš telo da krene."
+   },
+   "it": {
+    "t": "Sai esattamente cosa dovresti fare – ma non riesci a far partire il corpo."
+   },
+   "pt-BR": {
+    "t": "Você sabe exatamente o que fazer – mas o corpo não começa."
+   },
+   "effacer": [
+    [
+     830,
+     55,
+     245,
+     50
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7643565539167669526/3.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 102,
+     "couleur": "#fcfaf2",
+     "cx": 540,
+     "largeur": 980,
+     "base": 280,
+     "ancre": "haut",
+     "min": 150,
+     "max": 601,
+     "zone": [
+      30,
+      214,
+      1020,
+      297
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Du kämpar hela dagen – men känner ändå att du inte gjort tillräckligt."
+   },
+   "en": {
+    "t": "You struggle all day – but still feel like you haven't done enough."
+   },
+   "hu": {
+    "t": "Egész nap küzdesz – mégis úgy érzed, nem csináltál eleget."
+   },
+   "tr": {
+    "t": "Bütün gün uğraşıyorsun – ama yine de yeterince yapmamış gibi hissediyorsun."
+   },
+   "sr": {
+    "t": "Ceo dan se boriš – ali ipak imaš osećaj da nije dovoljno urađeno."
+   },
+   "it": {
+    "t": "Lotti tutto il giorno – ma senti comunque di non aver fatto abbastanza."
+   },
+   "pt-BR": {
+    "t": "Você luta o dia todo – mas ainda sente que não fez o suficiente."
+   },
+   "effacer": [
+    [
+     830,
+     55,
+     245,
+     50
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7643565539167669526/4.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 102,
+     "couleur": "#fcfaf2",
+     "cx": 540,
+     "largeur": 980,
+     "base": 289,
+     "ancre": "haut",
+     "min": 150,
+     "max": 666,
+     "zone": [
+      40,
+      223,
+      1000,
+      287
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Du blir superpepp på en idé – och tappar intresset tio minuter senare."
+   },
+   "en": {
+    "t": "You get super hyped about an idea – and lose interest ten minutes later."
+   },
+   "hu": {
+    "t": "Teljesen fellelkesülsz egy ötlettől – aztán tíz perc múlva elveszted az érdeklődésed."
+   },
+   "tr": {
+    "t": "Bir fikre çok gaza geliyorsun – ve on dakika sonra ilgini kaybediyorsun."
+   },
+   "sr": {
+    "t": "Oduševiš se nekom idejom – i izgubiš interesovanje posle deset minuta."
+   },
+   "it": {
+    "t": "Ti gasi tantissimo per un'idea – e perdi interesse dieci minuti dopo."
+   },
+   "pt-BR": {
+    "t": "Você se empolga muito com uma ideia – e perde o interesse dez minutos depois."
+   },
+   "effacer": [
+    [
+     830,
+     55,
+     245,
+     50
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7643565539167669526/5.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 102,
+     "couleur": "#fcfaf2",
+     "cx": 540,
+     "largeur": 990,
+     "base": 290,
+     "ancre": "haut",
+     "min": 150,
+     "max": 540,
+     "zone": [
+      30,
+      224,
+      1020,
+      300
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Du går hemifrån – men måste gå tillbaka tre gånger för att du glömt något."
+   },
+   "en": {
+    "t": "You leave home – but have to go back three times because you forgot something."
+   },
+   "hu": {
+    "t": "Elindulsz otthonról – de háromszor vissza kell menned, mert elfelejtettél valamit."
+   },
+   "tr": {
+    "t": "Evden çıkıyorsun – ama bir şey unuttuğun için üç kez geri dönüyorsun."
+   },
+   "sr": {
+    "t": "Izađeš iz kuće – ali moraš tri puta da se vratiš jer ti nešto fali."
+   },
+   "it": {
+    "t": "Esci di casa – ma devi tornare indietro tre volte perché hai dimenticato qualcosa."
+   },
+   "pt-BR": {
+    "t": "Você sai de casa – mas precisa voltar três vezes porque esqueceu alguma coisa."
+   },
+   "effacer": [
+    [
+     830,
+     55,
+     245,
+     50
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7643565539167669526/6.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 102,
+     "couleur": "#fcfaf2",
+     "cx": 540,
+     "largeur": 1020,
+     "base": 290,
+     "ancre": "haut",
+     "min": 150,
+     "max": 557,
+     "zone": [
+      20,
+      224,
+      1040,
+      290
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Du vill höra av dig till någon – men glömmer, fast du tänkt på det hela veckan."
+   },
+   "en": {
+    "t": "You mean to reach out – but forget, even though you thought about it all week."
+   },
+   "hu": {
+    "t": "Szeretnél jelentkezni valakinél – de elfelejted, pedig egész héten erre gondoltál."
+   },
+   "tr": {
+    "t": "Birine haber vermek istiyorsun – ama unutuyorsun, oysa bütün hafta bunu düşündün."
+   },
+   "sr": {
+    "t": "Želiš da se javiš nekome – ali zaboraviš, iako ti je to celu nedelju bilo u glavi."
+   },
+   "it": {
+    "t": "Vuoi farti sentire – ma te ne dimentichi, anche se ci pensi da una settimana."
+   },
+   "pt-BR": {
+    "t": "Você quer falar com alguém – mas esquece, mesmo tendo pensado nisso a semana toda."
+   },
+   "effacer": [
+    [
+     830,
+     55,
+     245,
+     50
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7490121166485589270/7.jpg",
+   "app": true,
+   "effacer": [
+    [
+     300,
+     676,
+     540,
+     84
+    ],
+    [
+     118,
+     798,
+     190,
+     84
+    ]
+   ],
+   "logo": {
+    "x": 96,
+    "y": 880,
+    "taille": 210
+   },
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 109,
+     "pas": 130,
+     "couleur": "#f8fdfe",
+     "cx": 555,
+     "largeur": 1000,
+     "base": 263,
+     "ancre": "haut",
+     "min": 100,
+     "max": 330,
+     "souligne": [
+      4,
+      10
+     ],
+     "zone": [
+      50,
+      168,
+      1010,
+      118
+     ]
+    },
+    {
+     "id": "x",
+     "taille": 76,
+     "pas": 105,
+     "couleur": "#f8fdfe",
+     "accent": "#3db3fe",
+     "cx": 551,
+     "largeur": 940,
+     "base": 412,
+     "ancre": "haut",
+     "min": 330,
+     "max": 800,
+     "zone": [
+      60,
+      340,
+      980,
+      300
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Det som hjälpte mig",
+    "x": "Att lära mig om *konst* hjälpte\nmig att minska min *ångest*.\nJag använder appen *Artura*:\nvarje dag en målning\noch dess historia."
+   },
+   "en": {
+    "t": "What helped me",
+    "x": "Learning about *art* helped me reduce my *anxiety*. I use the *Artura* app: one painting and its story a day."
+   },
+   "hu": {
+    "t": "Ami nekem segített",
+    "x": "A *művészetről* tanulni segített\ncsökkenteni a *szorongásomat*.\nAz *Artura* appot használom:\nminden nap egy festmény\nés a története."
+   },
+   "tr": {
+    "t": "Bana iyi gelen şey",
+    "x": "*Sanat* hakkında öğrenmek *kaygımı* azaltmama yardımcı oldu. *Artura* uygulamasını kullanıyorum: her gün bir tablo ve hikâyesi."
+   },
+   "sr": {
+    "t": "Šta mi je pomoglo",
+    "x": "Učenje o *umetnosti* mi je pomoglo da smanjim *anksioznost*. Koristim aplikaciju *Artura*: jedna slika i njena priča svaki dan."
+   },
+   "it": {
+    "t": "Cosa mi ha aiutato",
+    "x": "Imparare a conoscere l'*arte*\nmi ha aiutato a ridurre\nla mia *ansia*. Uso l'app *Artura*:\nogni giorno un dipinto\ne la sua storia."
+   },
+   "pt-BR": {
+    "t": "O que me ajudou",
+    "x": "Aprender sobre *arte* me ajudou a diminuir minha *ansiedade*. Uso o app *Artura*: uma pintura e a história dela por dia."
+   }
+  }
+ ]
+}

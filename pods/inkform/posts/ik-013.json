@@ -18,7 +18,10 @@
   "pt-BR": "academia ou em casa? os mesmos músculos, dois jeitos de treinar",
   "tr": "salon mu ev mi? aynı kaslar, iki farklı antrenman",
   "el": "γυμναστήριο ή σπίτι; οι ίδιοι μύες, δύο τρόποι να τους δουλέψεις",
-  "sk": "fitko alebo doma? tie isté svaly, dva spôsoby, ako ich trénovať"
+  "sk": "fitko alebo doma? tie isté svaly, dva spôsoby, ako ich trénovať",
+  "fr": "salle ou maison ? les mêmes muscles, deux façons de les travailler",
+  "de": "Gym oder zu Hause? dieselben Muskeln, zwei Arten, sie zu trainieren",
+  "cs": "posilovna nebo doma? stejné svaly, dva způsoby, jak je trénovat"
  },
  "legendes": {
   "en": "no gym? no excuse 💗 glutes, back, quads and chest, at the gym or at home. save it for your next workout\n\n#gymtok #gymgirl #fitness #homeworkout #workoutplan",
@@ -29,7 +32,10 @@
   "pt-BR": "sem academia? sem desculpa 💗 glúteos, costas, quadríceps e peito, na academia ou em casa. salva pro próximo treino\n\n#academia #treino #treinoemcasa #fitness #gymgirl",
   "tr": "salon yok mu? bahane yok 💗 kalça, sırt, ön bacak ve göğüs, salonda ya da evde. bir sonraki antrenman için kaydet\n\n#fitness #spor #evdeantrenman #antrenmanprogramı #gymgirl",
   "el": "δεν έχεις γυμναστήριο; καμία δικαιολογία 💗 γλουτοί, πλάτη, τετρακέφαλοι και στήθος, στο γυμναστήριο ή στο σπίτι. αποθήκευσέ το για την επόμενη προπόνηση\n\n#gymtok #gymgirl #fitness #προπόνησηστοσπίτι #πρόγραμμαπροπόνησης",
-  "sk": "nemáš fitko? žiadna výhovorka 💗 zadok, chrbát, stehná a hruď, vo fitku alebo doma. ulož si to na ďalší tréning\n\n#gymtok #gymgirl #fitness #cviceniedoma #treningovyplan"
+  "sk": "nemáš fitko? žiadna výhovorka 💗 zadok, chrbát, stehná a hruď, vo fitku alebo doma. ulož si to na ďalší tréning\n\n#gymtok #gymgirl #fitness #cviceniedoma #treningovyplan",
+  "fr": "pas de salle ? pas d’excuse 💗 fessiers, dos, quadriceps et pecs, à la salle ou à la maison. enregistre-le pour ta prochaine séance\n\n#gymtok #gymgirl #fitness #sportalamaison #programmesport",
+  "de": "kein Gym? keine Ausrede 💗 Po, Rücken, Oberschenkel und Brust, im Gym oder zu Hause. speicher es dir fürs nächste Training\n\n#gymtok #gymgirl #fitness #homeworkout #trainingsplan",
+  "cs": "nemáš posilovnu? žádná výmluva 💗 zadek, záda, stehna a hrudník, v posilovně nebo doma. ulož si to na další trénink\n\n#gymtok #gymgirl #fitness #cvicenidoma #treninkovyplan"
  },
  "musique": {
   "titre": "audio originale",
@@ -236,6 +242,24 @@
     "g": "FITKO",
     "c": "{DOMA}",
     "h1": "FITKO",
+    "h2": "DOMA"
+   },
+   "fr": {
+    "g": "SALLE",
+    "c": "{À LA MAISON}",
+    "h1": "SALLE",
+    "h2": "À LA MAISON"
+   },
+   "de": {
+    "g": "GYM",
+    "c": "{ZU HAUSE}",
+    "h1": "GYM",
+    "h2": "ZU HAUSE"
+   },
+   "cs": {
+    "g": "POSILOVNA",
+    "c": "{DOMA}",
+    "h1": "POSILOVNA",
     "h2": "DOMA"
    }
   },
@@ -825,6 +849,60 @@
     "s4g": "na nohu",
     "s3d": "na nohu",
     "s4d": "na nohu"
+   },
+   "fr": {
+    "t": "FESSIERS",
+    "h1": "À LA SALLE",
+    "h2": "À LA MAISON",
+    "g1": "GOBLET SQUAT",
+    "g2": "HIP THRUST\nÀ LA BARRE",
+    "g3": "ABDUCTEURS\nÀ LA MACHINE",
+    "g4": "KICKBACK POULIE",
+    "g5": "SOULEVÉ DE TERRE ROUMAIN",
+    "d1": "SQUAT SUMO",
+    "d2": "PONT FESSIER\nÉLASTIQUE",
+    "d3": "DONKEY KICKS",
+    "d4": "FENTE ARRIÈRE",
+    "d5": "PONT FESSIER\nSUR UNE JAMBE",
+    "s4g": "par jambe",
+    "s3d": "par jambe",
+    "s4d": "par jambe"
+   },
+   "de": {
+    "t": "PO",
+    "h1": "IM GYM",
+    "h2": "ZU HAUSE",
+    "g1": "GOBLET SQUAT",
+    "g2": "HIP THRUST\nMIT LANGHANTEL",
+    "g3": "ABDUKTOREN\nAN DER MASCHINE",
+    "g4": "KABEL-KICKBACK",
+    "g5": "RUMÄNISCHES KREUZHEBEN",
+    "d1": "SUMO-KNIEBEUGE",
+    "d2": "GLUTE BRIDGE\nMIT BAND",
+    "d3": "DONKEY KICKS",
+    "d4": "RÜCKWÄRTS-AUSFALLSCHRITT",
+    "d5": "EINBEINIGE\nGLUTE BRIDGE",
+    "s4g": "pro Bein",
+    "s3d": "pro Bein",
+    "s4d": "pro Bein"
+   },
+   "cs": {
+    "t": "ZADEK",
+    "h1": "V POSILOVNĚ",
+    "h2": "DOMA",
+    "g1": "GOBLET DŘEP",
+    "g2": "HIP THRUST\nS ČINKOU",
+    "g3": "ABDUKTOR\nNA STROJI",
+    "g4": "ZÁNOŽ NA KLADCE",
+    "g5": "RUMUNSKÝ MRTVÝ TAH",
+    "d1": "SUMO DŘEP",
+    "d2": "MOST\nS GUMOU",
+    "d3": "KOPY VZAD",
+    "d4": "VÝPAD VZAD",
+    "d5": "MOST\nNA JEDNÉ NOZE",
+    "s4g": "na nohu",
+    "s3d": "na nohu",
+    "s4d": "na nohu"
    }
   },
   {
@@ -1308,6 +1386,51 @@
     "d3": "PULLOVER\nS BATOHOM",
     "d4": "BICEPSOVÝ ZDVIH S GUMOU",
     "d5": "ZDVIH S FĽAŠOU VODY"
+   },
+   "fr": {
+    "t": "DOS + {BICEPS}",
+    "h1": "À LA SALLE",
+    "h2": "À LA MAISON",
+    "g1": "TIRAGE VERTICAL",
+    "g2": "ROWING MACHINE",
+    "g3": "ROWING HALTÈRE\nUN BRAS",
+    "g4": "CURL BICEPS\nÀ LA BARRE",
+    "g5": "CURL MARTEAU",
+    "d1": "TIRAGE ÉLASTIQUE",
+    "d2": "SUPERMAN",
+    "d3": "PULLOVER\nAU SAC À DOS",
+    "d4": "CURL ÉLASTIQUE",
+    "d5": "CURL BOUTEILLE D’EAU"
+   },
+   "de": {
+    "t": "RÜCKEN + {BIZEPS}",
+    "h1": "IM GYM",
+    "h2": "ZU HAUSE",
+    "g1": "LATZUG",
+    "g2": "RUDERMASCHINE",
+    "g3": "EINARMIGES\nKURZHANTEL-RUDERN",
+    "g4": "BIZEPSCURL\nMIT LANGHANTEL",
+    "g5": "HAMMERCURLS",
+    "d1": "RUDERN MIT BAND",
+    "d2": "SUPERMAN",
+    "d3": "PULLOVER\nMIT RUCKSACK",
+    "d4": "BIZEPSCURL MIT BAND",
+    "d5": "CURLS MIT WASSERFLASCHE"
+   },
+   "cs": {
+    "t": "ZÁDA + {BICEPS}",
+    "h1": "V POSILOVNĚ",
+    "h2": "DOMA",
+    "g1": "STAHOVÁNÍ KLADKY",
+    "g2": "VESLOVÁNÍ NA STROJI",
+    "g3": "PŘÍTAH JEDNORUČKY\nJEDNOU RUKOU",
+    "g4": "BICEPSOVÝ ZDVIH\nS ČINKOU",
+    "g5": "KLADIVOVÝ ZDVIH",
+    "d1": "PŘÍTAH S GUMOU",
+    "d2": "SUPERMAN",
+    "d3": "PULLOVER\nS BATOHEM",
+    "d4": "BICEPSOVÝ ZDVIH S GUMOU",
+    "d5": "ZDVIH S LAHVÍ VODY"
    }
   },
   {
@@ -1905,6 +2028,57 @@
     "d5": "VÝSTUPY NA STOLIČKU",
     "s3d": "na nohu",
     "s5d": "na nohu"
+   },
+   "fr": {
+    "t": "QUADRICEPS",
+    "h1": "À LA SALLE",
+    "h2": "À LA MAISON",
+    "g1": "HACK SQUAT",
+    "g2": "PRESSE À CUISSES",
+    "g3": "LEG\nEXTENSION",
+    "g4": "FENTES MARCHÉES",
+    "g5": "SQUAT BULGARE",
+    "d1": "SQUAT AVEC PAUSE",
+    "d2": "SQUAT SAUTÉ",
+    "d3": "FENTE STATIQUE",
+    "d4": "CHAISE CONTRE LE MUR",
+    "d5": "MONTÉES SUR CHAISE",
+    "s3d": "par jambe",
+    "s5d": "par jambe"
+   },
+   "de": {
+    "t": "OBERSCHENKEL",
+    "h1": "IM GYM",
+    "h2": "ZU HAUSE",
+    "g1": "HACKENSCHMIDT",
+    "g2": "BEINPRESSE",
+    "g3": "BEIN-\nSTRECKER",
+    "g4": "AUSFALLSCHRITTE IM GEHEN",
+    "g5": "BULGARISCHE KNIEBEUGE",
+    "d1": "KNIEBEUGE MIT PAUSE",
+    "d2": "SPRUNGKNIEBEUGE",
+    "d3": "STATISCHER AUSFALLSCHRITT",
+    "d4": "WANDSITZEN",
+    "d5": "STEP-UPS AUF DEN STUHL",
+    "s3d": "pro Bein",
+    "s5d": "pro Bein"
+   },
+   "cs": {
+    "t": "STEHNA",
+    "h1": "V POSILOVNĚ",
+    "h2": "DOMA",
+    "g1": "HACK DŘEP",
+    "g2": "LEG PRESS",
+    "g3": "PŘEDKOPÁVÁNÍ\nNA STROJI",
+    "g4": "VÝPADY V CHŮZI",
+    "g5": "BULHARSKÝ DŘEP",
+    "d1": "DŘEP S PAUZOU",
+    "d2": "DŘEP S VÝSKOKEM",
+    "d3": "STATICKÝ VÝPAD",
+    "d4": "SED U ZDI",
+    "d5": "VÝSTUPY NA ŽIDLI",
+    "s3d": "na nohu",
+    "s5d": "na nohu"
    }
   },
   {
@@ -2272,6 +2446,81 @@
      "micronutriments": "Mikroživiny",
      "voir_tout": "Zobraziť všetko",
      "calcium": "Vápnik"
+    }
+   },
+   "fr": {
+    "pil": "AVANT DE COMMENCER",
+    "t": "Entraîne-toi à ta façon,\n{à la salle} ou à la maison",
+    "p": "où que tu t’entraînes, tes progrès dépendent aussi de ton assiette, et de savoir combien de protéines tu manges vraiment.",
+    "b": "C’est pour ça que j’utilise **l’appli Calyra** : une photo de mon assiette affiche les calories, les protéines, les glucides et les lipides, alors je sais si je mange assez pour progresser.",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Tout voir",
+     "calcium": "Calcium"
+    }
+   },
+   "de": {
+    "pil": "BEVOR DU STARTEST",
+    "t": "Trainier, wie du willst,\n{im Gym} oder zu Hause",
+    "p": "egal wo du trainierst: Dein Fortschritt hängt auch von deinem Teller ab und davon, wie viel Eiweiß du wirklich isst.",
+    "b": "Deshalb nutze ich **die Calyra-App**: Ein Foto von meinem Teller zeigt Kalorien, Eiweiß, Kohlenhydrate und Fett, so weiß ich, ob ich genug esse, um aufzubauen.",
+    "carte": {
+     "mois": "Februar 2026",
+     "jours": [
+      "MO",
+      "DI",
+      "MI",
+      "DO",
+      "FR",
+      "SA",
+      "SO"
+     ],
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate",
+     "micronutriments": "Mikronährstoffe",
+     "voir_tout": "Alle anzeigen",
+     "calcium": "Kalzium"
+    }
+   },
+   "cs": {
+    "pil": "NEŽ ZAČNEŠ",
+    "t": "Cvič po svém,\n{v posilovně} nebo doma",
+    "p": "ať trénuješ kdekoli, tvůj pokrok závisí i na talíři a na tom, jestli víš, kolik bílkovin opravdu sníš.",
+    "b": "Proto používám **aplikaci Calyra**: jedna fotka talíře mi ukáže kalorie, bílkoviny, sacharidy a tuky, takže vím, jestli jím dost na růst.",
+    "carte": {
+     "mois": "únor 2026",
+     "jours": [
+      "PO",
+      "ÚT",
+      "ST",
+      "ČT",
+      "PÁ",
+      "SO",
+      "NE"
+     ],
+     "calories": "Kalorie",
+     "proteines": "Bílkoviny",
+     "lipides": "Tuky",
+     "glucides": "Sacharidy",
+     "micronutriments": "Mikroživiny",
+     "voir_tout": "Zobrazit vše",
+     "calcium": "Vápník"
     }
    }
   },
@@ -2756,6 +3005,51 @@
     "d3": "ROZPAŽOVANIE\nS GUMOU",
     "d4": "DIPY NA STOLIČKE",
     "d5": "TRICEPSOVÉ EXTENZIE\nS GUMOU"
+   },
+   "fr": {
+    "t": "PECS + {TRICEPS}",
+    "h1": "À LA SALLE",
+    "h2": "À LA MAISON",
+    "g1": "DÉVELOPPÉ COUCHÉ",
+    "g2": "DÉVELOPPÉ INCLINÉ",
+    "g3": "ÉCARTÉS POULIE",
+    "g4": "DIPS À LA MACHINE",
+    "g5": "EXTENSION TRICEPS\nPOULIE",
+    "d1": "POMPES",
+    "d2": "DÉVELOPPÉ PECS\nÉLASTIQUE",
+    "d3": "ÉCARTÉS\nÉLASTIQUE",
+    "d4": "DIPS SUR CHAISE",
+    "d5": "EXTENSION TRICEPS\nÉLASTIQUE"
+   },
+   "de": {
+    "t": "BRUST + {TRIZEPS}",
+    "h1": "IM GYM",
+    "h2": "ZU HAUSE",
+    "g1": "BANKDRÜCKEN",
+    "g2": "SCHRÄGBANKDRÜCKEN",
+    "g3": "KABELZUG-FLYS",
+    "g4": "DIP-MASCHINE",
+    "g5": "TRIZEPSSTRECKEN\nAM KABEL",
+    "d1": "LIEGESTÜTZE",
+    "d2": "BRUSTPRESSE\nMIT BAND",
+    "d3": "FLYS\nMIT BAND",
+    "d4": "DIPS AN DER STUHLKANTE",
+    "d5": "TRIZEPSSTRECKEN\nMIT BAND"
+   },
+   "cs": {
+    "t": "HRUDNÍK + {TRICEPS}",
+    "h1": "V POSILOVNĚ",
+    "h2": "DOMA",
+    "g1": "BENCH PRESS",
+    "g2": "TLAK NA ŠIKMÉ LAVICI",
+    "g3": "ROZPAŽOVÁNÍ NA KLADCE",
+    "g4": "DIPY NA STROJI",
+    "g5": "TRICEPSOVÉ EXTENZE\nNA KLADCE",
+    "d1": "KLIKY",
+    "d2": "TLAK NA HRUĎ\nS GUMOU",
+    "d3": "ROZPAŽOVÁNÍ\nS GUMOU",
+    "d4": "DIPY NA ŽIDLI",
+    "d5": "TRICEPSOVÉ EXTENZE\nS GUMOU"
    }
   }
  ]

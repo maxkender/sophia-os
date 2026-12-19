@@ -12,7 +12,8 @@
   "de": "kleine hobbys, mit denen dir nie langweilig wird",
   "sk": "malé hobby, vďaka ktorým sa nikdy nenudíš",
   "sv": "små hobbys som gör att du aldrig blir uttråkad",
-  "hu": "apró hobbik, amikkel soha nem unatkozol"
+  "hu": "apró hobbik, amikkel soha nem unatkozol",
+  "sr": "mali hobiji zbog kojih ti nikad nije dosadno"
  },
  "legendes": {
   "en": "the small ones are the ones you actually keep. save one for this weekend <3 #girlblogger #selfimprovement #hobbies #learning #booktok",
@@ -26,7 +27,8 @@
   "de": "die kleinen sind die, die man wirklich behält. speicher dir eins fürs wochenende <3 #girlblogger #selbstverbesserung #hobbys #lernen #booktokdeutschland",
   "sk": "tie malé sú tie, ktoré si naozaj udržíš. ulož si jedno na tento víkend <3 #girlblogger #osobnyrozvoj #hobby #ucenie #booktok",
   "sv": "de små är de man faktiskt håller fast vid. spara en till helgen <3 #girlblogger #självutveckling #hobbys #lärande #booktoksverige",
-  "hu": "az apróakat tartod meg igazán. ments el egyet erre a hétvégére <3 #girlblogger #önfejlesztés #hobbik #tanulás #booktok"
+  "hu": "az apróakat tartod meg igazán. ments el egyet erre a hétvégére <3 #girlblogger #önfejlesztés #hobbik #tanulás #booktok",
+  "sr": "mali hobiji su oni koje stvarno zadržiš. sačuvaj jedan za ovaj vikend <3 #girlblogger #licnirazvoj #hobiji #ucenje #booktok"
  },
  "musique": {
   "titre": "Float in a Waking Dream",
@@ -104,6 +106,9 @@
    },
    "hu": {
     "titre": "apró hobbik,\namikkel soha\nnem unatkozol"
+   },
+   "sr": {
+    "titre": "mali hobiji zbog\nkojih ti nikad\nnije dosadno"
    }
   },
   {
@@ -200,6 +205,13 @@
     "paragraphes": [
      "Tanuld meg a tíz fő felhőtípust: gomolyfelhő, pehelyfelhő, rétegfelhő és a többi. valahányszor kint vagy, nézz fel és nevezz meg egyet.",
      "Az égbolt olvashatóvá válik, és elkezded megjósolni az esőt"
+    ]
+   },
+   "sr": {
+    "titre": "1. imena oblaka",
+    "paragraphes": [
+     "Nauči deset glavnih vrsta oblaka: kumulus, cirus, stratus i ostale. kad god si napolju, pogledaj gore i imenuj jedan.",
+     "Nebo postane nešto što umeš da čitaš, i počneš da predviđaš kišu"
     ]
    }
   },
@@ -298,6 +310,13 @@
      "Ülj le egy régi épület elé egy kis füzettel, és csak az ablakait rajzold le. aztán nézz utána, mikor épült.",
      "Mindenhol észreveszed a stílusokat, gótika, barokk, art deco, és a városod múzeummá válik"
     ]
+   },
+   "sr": {
+    "titre": "2. crtanje starih zgrada",
+    "paragraphes": [
+     "Sedi ispred jedne stare zgrade sa malom sveskom i nacrtaj samo prozore. pa potraži kada je sagrađena.",
+     "Počneš da primećuješ stilove svuda, gotiku, barok, art deko, i grad postane muzej"
+    ]
    }
   },
   {
@@ -390,6 +409,13 @@
     "paragraphes": [
      "A Sophia minden nap ad egy leckét, valódi professzorok írják. történelem, filozófia, tudomány, a végén egy kis kvízzel.",
      "Tíz perc az ágyban, és valami új gondolattal ébredek"
+    ]
+   },
+   "sr": {
+    "titre": "3. jedna lekcija pred spavanje",
+    "paragraphes": [
+     "Sophia mi daje jednu lekciju dnevno, koju pišu pravi profesori. istorija, filozofija, nauka, i mali kviz posle.",
+     "Deset minuta u krevetu, i budim se sa nečim novim za razmišljanje"
     ]
    }
   },
@@ -488,6 +514,13 @@
      "Minden múzeumban vedd meg annak a festménynek a képeslapját, ami a legjobban tetszett. a hátuljára írj egy dolgot, amit megtudtál róla.",
      "Egy év után saját kis múzeumod lesz, a hátulján az összes történettel"
     ]
+   },
+   "sr": {
+    "titre": "4. razglednica iz svakog muzeja",
+    "paragraphes": [
+     "U svakom muzeju kupi razglednicu slike koja ti se najviše svidela. na poleđini zapiši jednu stvar koju si saznala o njoj.",
+     "Posle godinu dana imaš svoj mali muzej, sa svim pričama na poleđini"
+    ]
    }
   },
   {
@@ -585,6 +618,13 @@
      "Valahányszor virágot veszel, tanuld meg a nevüket, és hogy honnan származnak. a tulipán az oszmán birodalomból jutott hollandiába.",
      "Minden csokorhoz jár egy történet, és minden kert melletti sétához is"
     ]
+   },
+   "sr": {
+    "titre": "5. imena cveća",
+    "paragraphes": [
+     "Svaki put kad kupiš cveće, nauči kako se zove i odakle potiče. lale su u holandiju stigle iz osmanskog carstva.",
+     "Svaki buket dolazi sa pričom, a i svaka šetnja pored bašte"
+    ]
    }
   },
   {
@@ -654,6 +694,12 @@
     "lignes": [
      "köszönöm, hogy megnézted",
      "mentsd el & kövess"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "hvala što si pogledala",
+     "sačuvaj i zaprati"
     ]
    }
   }

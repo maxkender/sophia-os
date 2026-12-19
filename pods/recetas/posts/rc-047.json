@@ -1,0 +1,393 @@
+{
+ "id": "rc-047",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7630508223522426133",
+  "vues": 137000,
+  "publie_le": "2026-04-12",
+  "accroche": "asıl şimdi o diyeti yapmak zorundasın çünkü"
+ },
+ "titre": {
+  "es": "empieza a cuidarte hoy",
+  "en": "start taking care of yourself today",
+  "hu": "kezdj el ma vigyázni magadra",
+  "sr": "počni danas da brineš o sebi",
+  "it": "inizia oggi a prenderti cura di te",
+  "ro": "începe de azi să ai grijă de tine",
+  "pt-BR": "comece a se cuidar hoje"
+ },
+ "legendes": {
+  "es": "tu yo del futuro te lo va a agradecer 🤍\n\n#dieta #comidasaludable #bajardepeso #recetassanas #habitossaludables",
+  "en": "future you will thank you 🤍\n\n#healthyeating #weightloss #mealideas #healthyhabits #healthyswaps",
+  "hu": "a jövőbeli éned hálás lesz 🤍\n\n#dieta #egeszseges #fogyas #etelotletek #egeszsegeseletmod",
+  "sr": "buduća ti će ti biti zahvalna 🤍\n\n#dijeta #zdravahrana #mrsavljenje #idejezaobrok #zdravenavike",
+  "it": "la te del futuro ti ringrazierà 🤍\n\n#dieta #mangiaresano #dimagrire #ideepasti #abitudinisane",
+  "ro": "tu cea din viitor îți va mulțumi 🤍\n\n#dieta #mancaresanatoasa #slabire #ideidemancare #obiceiurisanatoase",
+  "pt-BR": "a você do futuro vai agradecer 🤍\n\n#dieta #comidasaudavel #emagrecimento #ideiasderefeicao #habitossaudaveis"
+ },
+ "musique": {
+  "titre": "orijinal ses",
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7630508223522426133"
+ },
+ "notes": "Remake de son post à 137 k vues (@diyetteyz, 12/04/2026, 2 collages de quatre photos : desserts et plats riches, puis ses repas sains), SANS IA : ses photos au pixel près, ses phrases en étiquettes blanches de TikTok qui couvrent chacune de ses lignes. « asıl şimdi o diyeti yapmak zorundasın çünkü » / « Seneler sonra keşke 3 ay dayanıp gençliğimde istediğim kiloya ulaşsaydım dememelisin... » (un poids à atteindre) réécrites sans chiffre ni poids : « empieza a cuidarte hoy, porque » / « dentro de unos años no querrás pensar «ojalá hubiera empezado antes»... ». Aucune marque lisible. Slide Calyra AJOUTÉE à la fin (viande, œuf et avocat sur une planche, de la banque, la vraie capture, libellés traduits). Musique : pas relevée, le lien du post en tient lieu. (Slides prises dans le cache.)",
+ "images": {
+  "images/source/7630508223522426133/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7630508223522426133",
+   "slide": 1
+  },
+  "images/source/7630508223522426133/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7630508223522426133",
+   "slide": 2
+  },
+  "images/banque/carne-huevo-palta-tabla.jpg": {
+   "source": "banque",
+   "banque": "2c30253f-dd40-4afc-bf67-df6e191ed61e"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7630508223522426133/1.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      192,
+      894,
+      695,
+      70
+     ],
+     "taille": 34
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      192,
+      962,
+      695,
+      70
+     ],
+     "taille": 34
+    }
+   ],
+   "es": {
+    "t1": "empieza a cuidarte",
+    "t2": "hoy, porque"
+   },
+   "en": {
+    "t1": "start taking care",
+    "t2": "of yourself today, because"
+   },
+   "hu": {
+    "t1": "kezdj el ma",
+    "t2": "vigyázni magadra, mert"
+   },
+   "sr": {
+    "t1": "počni danas",
+    "t2": "da brineš o sebi, jer"
+   },
+   "it": {
+    "t1": "inizia oggi",
+    "t2": "a prenderti cura di te, perché"
+   },
+   "ro": {
+    "t1": "începe de azi",
+    "t2": "să ai grijă de tine, pentru că"
+   },
+   "pt-BR": {
+    "t1": "comece a se cuidar",
+    "t2": "hoje, porque"
+   }
+  },
+  {
+   "image": "images/source/7630508223522426133/2.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      151,
+      873,
+      777,
+      66
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      151,
+      927,
+      777,
+      66
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      151,
+      979,
+      777,
+      66
+     ],
+     "taille": 32
+    }
+   ],
+   "es": {
+    "t1": "dentro de unos años no querrás pensar",
+    "t2": "«ojalá hubiera empezado",
+    "t3": "antes»..."
+   },
+   "en": {
+    "t1": "in a few years you won't want to think",
+    "t2": "“i wish i had started",
+    "t3": "sooner”..."
+   },
+   "hu": {
+    "t1": "pár év múlva nem akarod azt gondolni:",
+    "t2": "„bárcsak hamarabb",
+    "t3": "elkezdtem volna”..."
+   },
+   "sr": {
+    "t1": "za nekoliko godina nećeš želeti da misliš",
+    "t2": "„da sam bar počela",
+    "t3": "ranije”..."
+   },
+   "it": {
+    "t1": "tra qualche anno non vorrai pensare",
+    "t2": "«se solo avessi iniziato",
+    "t3": "prima»..."
+   },
+   "ro": {
+    "t1": "peste câțiva ani n-o să vrei să te gândești",
+    "t2": "„de-aș fi început",
+    "t3": "mai devreme”..."
+   },
+   "pt-BR": {
+    "t1": "daqui a uns anos você não vai querer pensar",
+    "t2": "“queria ter começado",
+    "t3": "antes”..."
+   }
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1918
+   ],
+   "zones": [
+    {
+     "id": "fond",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1918
+     ],
+     "src": "images/banque/carne-huevo-palta-tabla.jpg"
+    },
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      80,
+      140,
+      920,
+      200
+     ],
+     "taille": 50
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      560,
+      420,
+      460,
+      950
+     ],
+     "rotation": 5
+    },
+    {
+     "id": "s",
+     "type": "etiquette",
+     "box": [
+      70,
+      1480,
+      940,
+      300
+     ],
+     "taille": 46
+    }
+   ],
+   "es": {
+    "j": "mi primer paso: saber qué hay en mi plato",
+    "s": "la app Calyra estima las calorías y los macros con una sola foto del plato",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "j": "my first step: knowing what's on my plate",
+    "s": "the Calyra app estimates the calories and macros from one photo of the plate",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "j": "az első lépésem: tudni, mi van a tányéromon",
+    "s": "a Calyra alkalmazás egyetlen fotóból megbecsüli a tányér kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "j": "moj prvi korak: da znam šta mi je u tanjiru",
+    "s": "aplikacija Calyra procenjuje kalorije i makroe iz jedne slike tanjira",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "j": "il mio primo passo: sapere cosa c'è nel piatto",
+    "s": "l’app Calyra stima calorie e macro da una sola foto del piatto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "j": "primul meu pas: să știu ce am în farfurie",
+    "s": "aplicația Calyra estimează caloriile și macronutrienții dintr-o singură poză a farfuriei",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "j": "meu primeiro passo: saber o que tem no meu prato",
+    "s": "o app Calyra estima as calorias e os macros com uma só foto do prato",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

@@ -98,6 +98,8 @@ const APPLI_CALYRA: Record<string, RegExp> = {
   "es-419": /\bla app calyra\b/i, "pt-BR": /\bo app calyra\b/i, el: /εφαρμογή calyra/i, hu: /\bcalyra alkalmazás/i,
   sr: /\baplikacij\p{L}* calyra\b/iu, bg: /приложението calyra/i, ro: /\baplicați\p{L}* calyra\b/iu, tr: /\bcalyra uygulama/i,
   lv: /\blietotn\p{L}* calyra\b/iu, cs: /\baplikac\p{L}* calyra\b/iu,
+  sk: /\baplikáci\p{L}* calyra\b/iu, es: /\bla app calyra\b/i, hr: /\baplikacij\p{L}* calyra\b/iu, fi: /\bcalyra-sovellu/i,
+  nl: /\bde calyra[- ]app\b/i, pl: /\baplikacj\p{L}* calyra\b/iu, lt: /\b(programėl\p{L}* calyra|calyra programėl\p{L}*)/iu,
 };
 const sansAppli = langues.filter((l) => !(APPLI_CALYRA[l] ?? /$^/).test(textesSlide(post.slides[slideDe.calyra!], l)));
 if (sansAppli.length) throw new Error(`${id} : la slide Calyra la nomme avec le mot « appli » de la langue (« the calyra app », « l'appli calyra »…) : ${sansAppli.join(", ")}`);

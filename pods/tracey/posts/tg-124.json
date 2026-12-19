@@ -1,0 +1,1227 @@
+{
+ "id": "tg-124",
+ "source": {
+  "url": "https://www.tiktok.com/@thementalhealthmouse/photo/7704283346649566496",
+  "vues": 249000,
+  "publie_le": "2026-11-04",
+  "accroche": "traits common in people with bipolar disorder"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @thementalhealthmouse (gabarit carte, ses illustrations remplacées, sa souris jamais reprise) : « Traits Common In People With Bipolar Disorder », 249000 vues (18/12). Slide Calyra (repas 1514e720, sans logo ni « pro tip ») et slide Artura (tableau a-port) ajoutées ; ses items gardés.",
+ "titre": {
+  "en": "Traits Common In People With Bipolar Disorder",
+  "bg": "Черти, често срещани при хора с биполярно разстройство",
+  "cs": "Znaky časté u lidí s bipolární poruchou",
+  "de": "Typische Merkmale bei Menschen mit bipolarer Störung",
+  "es-419": "Rasgos comunes en personas con trastorno bipolar",
+  "es": "Rasgos comunes en personas con trastorno bipolar",
+  "fi": "Kaksisuuntaista mielialahäiriötä sairastavien yleisiä piirteitä",
+  "hr": "Osobine uobičajene kod ljudi s bipolarnim poremećajem",
+  "hu": "A bipoláris zavarral élők gyakori vonásai",
+  "it": "Tratti comuni nelle persone con disturbo bipolare",
+  "lt": "Būdingi bruožai žmonėms su bipoliniu sutrikimu",
+  "lv": "Pazīmes, kas bieži sastopamas cilvēkiem ar bipolāriem traucējumiem",
+  "nl": "Kenmerken die vaak voorkomen bij mensen met een bipolaire stoornis",
+  "pl": "Cechy typowe dla osób z chorobą afektywną dwubiegunową",
+  "pt-BR": "Traços comuns em pessoas com transtorno bipolar",
+  "sk": "Znaky časté u ľudí s bipolárnou poruchou",
+  "tr": "Bipolar bozukluğu olan kişilerde sık görülen özellikler"
+ },
+ "legendes": {
+  "en": "#bipolar #traits #mentalhealth #psychology #mood",
+  "bg": "#биполярно #черти #психичноздраве #психология #настроение",
+  "cs": "#bipolární #znaky #duševnízdraví #psychologie #nálada",
+  "de": "#bipolar #merkmale #psychischegesundheit #psychologie #stimmung",
+  "es-419": "#bipolar #rasgos #saludmental #psicologia #animo",
+  "es": "#bipolar #rasgos #saludmental #psicologia #animo",
+  "fi": "#bipolar #traits #mentalhealth #psychology #mood",
+  "hr": "#bipolar #traits #mentalhealth #psychology #mood",
+  "hu": "#bipoláris #vonások #mentálishigiéné #pszichológia #hangulat",
+  "it": "#bipolare #tratti #salutementale #psicologia #umore",
+  "lt": "#bipolar #traits #mentalhealth #psychology #mood",
+  "lv": "#bipolārie #pazīmes #garīgāveselība #psiholoģija #garastāvoklis",
+  "nl": "#bipolair #kenmerken #mentalegezondheid #psychologie #stemming",
+  "pl": "#bipolar #traits #mentalhealth #psychology #mood",
+  "pt-BR": "#bipolar #tracos #saudemental #psicologia #humor",
+  "sk": "#bipolárna #znaky #duševnézdravie #psychológia #nálada",
+  "tr": "#bipolar #özellikler #ruhsağlığı #psikoloji #duygudurum"
+ },
+ "banque": {
+  "images/banque/repas-124.jpg": "1514e720-da1c-4ece-b8d4-01ee10537ddd",
+  "images/banque/a-port.jpg": "095ccf2f-34fd-492c-a2f8-8949cb06833b"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/ic124-0.jpg",
+   "en": {
+    "titre": "Traits Common In People With Bipolar Disorder"
+   },
+   "bg": {
+    "titre": "Черти, често срещани при хора с биполярно разстройство"
+   },
+   "cs": {
+    "titre": "Znaky časté u lidí s bipolární poruchou"
+   },
+   "de": {
+    "titre": "Typische Merkmale bei Menschen mit bipolarer Störung"
+   },
+   "es-419": {
+    "titre": "Rasgos comunes en personas con trastorno bipolar"
+   },
+   "es": {
+    "titre": "Rasgos comunes en personas con trastorno bipolar"
+   },
+   "fi": {
+    "titre": "Kaksisuuntaista mielialahäiriötä sairastavien yleisiä piirteitä"
+   },
+   "hr": {
+    "titre": "Osobine uobičajene kod ljudi s bipolarnim poremećajem"
+   },
+   "hu": {
+    "titre": "A bipoláris zavarral élők gyakori vonásai"
+   },
+   "it": {
+    "titre": "Tratti comuni nelle persone con disturbo bipolare"
+   },
+   "lt": {
+    "titre": "Būdingi bruožai žmonėms su bipoliniu sutrikimu"
+   },
+   "lv": {
+    "titre": "Pazīmes, kas bieži sastopamas cilvēkiem ar bipolāriem traucējumiem"
+   },
+   "nl": {
+    "titre": "Kenmerken die vaak voorkomen bij mensen met een bipolaire stoornis"
+   },
+   "pl": {
+    "titre": "Cechy typowe dla osób z chorobą afektywną dwubiegunową"
+   },
+   "pt-BR": {
+    "titre": "Traços comuns em pessoas com transtorno bipolar"
+   },
+   "sk": {
+    "titre": "Znaky časté u ľudí s bipolárnou poruchou"
+   },
+   "tr": {
+    "titre": "Bipolar bozukluğu olan kişilerde sık görülen özellikler"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic124-1.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Thinking and Communication Traits",
+    "accroche": "",
+    "colonne": [
+     "Racing thoughts: feeling mentally overwhelmed.",
+     "Excessive talking: talking rapidly or interrupting.",
+     "Distractibility: changing subjects, losing focus.",
+     "Grandiose thinking: an exaggerated belief in one's abilities.",
+     "Overthinking during depressive episodes."
+    ]
+   },
+   "bg": {
+    "nom": "Мислене и общуване",
+    "accroche": "",
+    "colonne": [
+     "Препускащи мисли: мисловно претоварване.",
+     "Много говорене: бърза реч, прекъсване.",
+     "Разсеяност: смяна на темите, загуба на фокус.",
+     "Грандиозно мислене: преувеличена вяра в себе си.",
+     "Преразмишляване при депресивни епизоди."
+    ]
+   },
+   "cs": {
+    "nom": "Myšlení a komunikace",
+    "accroche": "",
+    "colonne": [
+     "Závodící myšlenky: pocit mentálního přetížení.",
+     "Nadměrné mluvení: rychlá řeč, skákání do řeči.",
+     "Roztržitost: střídání témat, ztráta pozornosti.",
+     "Grandiózní myšlení: přehnaná víra ve své síly.",
+     "Přemýšlení ve smyčce v depresivních fázích."
+    ]
+   },
+   "de": {
+    "nom": "Denken und Kommunikation",
+    "accroche": "",
+    "colonne": [
+     "Rasende Gedanken: geistig überwältigt.",
+     "Viel reden: schnell sprechen oder unterbrechen.",
+     "Ablenkbarkeit: Themen wechseln, Fokus verlieren.",
+     "Größenideen: übertriebener Glaube an die eigenen Fähigkeiten.",
+     "Grübeln in depressiven Phasen."
+    ]
+   },
+   "es-419": {
+    "nom": "Rasgos de pensamiento y comunicación",
+    "accroche": "",
+    "colonne": [
+     "Pensamientos acelerados: sentirte desbordado mentalmente.",
+     "Hablar de más: hablar rápido o interrumpir.",
+     "Distracción: cambiar de tema, perder el foco.",
+     "Pensamiento grandioso: creer que puedes más de lo real.",
+     "Darle vueltas a todo en los episodios depresivos."
+    ]
+   },
+   "es": {
+    "nom": "Rasgos de pensamiento y comunicación",
+    "accroche": "",
+    "colonne": [
+     "Pensamientos acelerados: sentirte desbordado mentalmente.",
+     "Hablar de más: hablar rápido o interrumpir.",
+     "Distracción: cambiar de tema, perder el foco.",
+     "Pensamiento grandioso: creer que puedes más de lo real.",
+     "Darle vueltas a todo en los episodios depresivos."
+    ]
+   },
+   "fi": {
+    "nom": "Ajattelun ja viestinnän piirteitä",
+    "accroche": "",
+    "colonne": [
+     "Kiitävät ajatukset: tunne henkisestä ylikuormituksesta.",
+     "Liiallinen puhuminen: nopea puhe, keskeyttäminen.",
+     "Hajamielisyys: aiheen vaihto, keskittymisen menetys.",
+     "Suuruusajatukset: liioiteltu usko omiin kykyihin.",
+     "Murehtiminen masennusjaksoilla."
+    ]
+   },
+   "hr": {
+    "nom": "Osobine mišljenja i komunikacije",
+    "accroche": "",
+    "colonne": [
+     "Trkaće misli: osjećaj mentalne preopterećenosti.",
+     "Pretjerano pričanje: brz govor, prekidanje.",
+     "Rastresenost: mijenjanje tema, gubitak fokusa.",
+     "Grandiozno mišljenje: pretjerano vjerovanje u vlastite sposobnosti.",
+     "Preispitivanje u depresivnim epizodama."
+    ]
+   },
+   "hu": {
+    "nom": "Gondolkodás és kommunikáció",
+    "accroche": "",
+    "colonne": [
+     "Száguldó gondolatok: mentális túlterhelés.",
+     "Sok beszéd: gyors beszéd vagy közbevágás.",
+     "Figyelemelterelődés: témaváltás, fókuszvesztés.",
+     "Nagyzoló gondolkodás: túlzott hit a képességekben.",
+     "Rágódás a depressziós időszakokban."
+    ]
+   },
+   "it": {
+    "nom": "Tratti di pensiero e comunicazione",
+    "accroche": "",
+    "colonne": [
+     "Pensieri accelerati: sentirsi sopraffatti mentalmente.",
+     "Parlare troppo: parlare in fretta o interrompere.",
+     "Distraibilità: cambiare argomento, perdere il filo.",
+     "Pensiero grandioso: credere di poter fare più del reale.",
+     "Rimuginare durante gli episodi depressivi."
+    ]
+   },
+   "lt": {
+    "nom": "Mąstymo ir bendravimo bruožai",
+    "accroche": "",
+    "colonne": [
+     "Lenktyniaujančios mintys: protinis perkrovimas.",
+     "Per daug kalbėjimo: greita kalba, pertraukinėjimas.",
+     "Išsiblaškymas: temų keitimas, dėmesio praradimas.",
+     "Didybės mintys: perdėtas tikėjimas savo gebėjimais.",
+     "Mąstymas ratu depresijos epizoduose."
+    ]
+   },
+   "lv": {
+    "nom": "Domāšana un saziņa",
+    "accroche": "",
+    "colonne": [
+     "Auļojošas domas: garīga pārslodze.",
+     "Daudz runā: ātri runā, pārtrauc citus.",
+     "Izklaidība: maina tēmas, zaudē fokusu.",
+     "Grandioza domāšana: pārspīlēta ticība sev.",
+     "Pārdomāšana depresīvos periodos."
+    ]
+   },
+   "nl": {
+    "nom": "Denken en communiceren",
+    "accroche": "",
+    "colonne": [
+     "Jagende gedachten: mentaal overweldigd.",
+     "Veel praten: snel praten of onderbreken.",
+     "Afleidbaarheid: van onderwerp wisselen, focus kwijt.",
+     "Grootheidsideeën: overdreven geloof in eigen kunnen.",
+     "Piekeren in depressieve fases."
+    ]
+   },
+   "pl": {
+    "nom": "Cechy myślenia i komunikacji",
+    "accroche": "",
+    "colonne": [
+     "Pędzące myśli: poczucie przytłoczenia umysłowego.",
+     "Nadmierna gadatliwość: szybkie mówienie, przerywanie.",
+     "Rozproszenie: zmiana tematów, utrata skupienia.",
+     "Myślenie wielkościowe: przesadna wiara we własne możliwości.",
+     "Zamartwianie się w epizodach depresji."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Traços de pensamento e comunicação",
+    "accroche": "",
+    "colonne": [
+     "Pensamentos acelerados: se sentir mentalmente sobrecarregado.",
+     "Falar demais: falar rápido ou interromper.",
+     "Distração: mudar de assunto, perder o foco.",
+     "Pensamento grandioso: achar que pode mais do que pode.",
+     "Ruminar durante os episódios depressivos."
+    ]
+   },
+   "sk": {
+    "nom": "Myslenie a komunikácia",
+    "accroche": "",
+    "colonne": [
+     "Pretekajúce myšlienky: pocit mentálneho preťaženia.",
+     "Nadmerné rozprávanie: rýchla reč, skákanie do reči.",
+     "Roztržitosť: striedanie tém, strata pozornosti.",
+     "Grandiózne myslenie: prehnaná viera vo svoje sily.",
+     "Premýšľanie v slučke v depresívnych fázach."
+    ]
+   },
+   "tr": {
+    "nom": "Düşünme ve iletişim",
+    "accroche": "",
+    "colonne": [
+     "Hızlı düşünceler: zihinsel bunalmışlık.",
+     "Çok konuşmak: hızlı konuşmak ya da sözü kesmek.",
+     "Dikkat dağınıklığı: konu değiştirmek, odak kaybı.",
+     "Büyüklenme: yeteneklere aşırı inanç.",
+     "Depresif dönemlerde sürekli kafa yormak."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-124.jpg",
+   "cadrage": {
+    "y": 0.05
+   },
+   "en": {
+    "nom": "Regular Meals Help Routines",
+    "accroche": "",
+    "colonne": [
+     "¶ Routine matters a lot when moods swing.",
+     "Eating at regular times gives the day a steady rhythm.",
+     "I check my meals with the calyra app, so a busy or low day still has a plate in it."
+    ],
+    "chute": "Small routines are anchors."
+   },
+   "bg": {
+    "nom": "Редовната храна помага на рутината",
+    "accroche": "",
+    "colonne": [
+     "¶ Рутината е важна, когато настроението се люлее.",
+     "Хранене по едно и също време дава на деня ритъм.",
+     "Гледам храната си с приложението calyra, за да има чиния и в натоварен или тежък ден."
+    ],
+    "chute": "Малките рутини са котви."
+   },
+   "cs": {
+    "nom": "Pravidelné jídlo pomáhá rutině",
+    "accroche": "",
+    "colonne": [
+     "¶ Rutina je důležitá, když se nálada houpe.",
+     "Jídlo v pravidelnou dobu dává dni rytmus.",
+     "V aplikaci calyra se dívám na svá jídla, aby byl talíř i v hektický nebo těžký den."
+    ],
+    "chute": "Malé rutiny jsou kotvy."
+   },
+   "de": {
+    "nom": "Feste Mahlzeiten stützen Routinen",
+    "accroche": "",
+    "colonne": [
+     "¶ Routine zählt viel, wenn die Stimmung schwankt.",
+     "Regelmäßiges Essen gibt dem Tag einen festen Rhythmus.",
+     "Ich sehe meine Mahlzeiten mit der calyra-App an, damit auch ein voller oder leerer Tag einen Teller hat."
+    ],
+    "chute": "Kleine Routinen sind Anker."
+   },
+   "es-419": {
+    "nom": "Comer a horas regulares ayuda",
+    "accroche": "",
+    "colonne": [
+     "¶ La rutina importa mucho cuando el ánimo oscila.",
+     "Comer a horas regulares da al día un ritmo estable.",
+     "Reviso mis comidas con la app calyra, para que incluso un día cargado o bajo tenga un plato."
+    ],
+    "chute": "Las rutinas pequeñas son anclas."
+   },
+   "es": {
+    "nom": "Comer a horas regulares ayuda",
+    "accroche": "",
+    "colonne": [
+     "¶ La rutina importa mucho cuando el ánimo oscila.",
+     "Comer a horas regulares da al día un ritmo estable.",
+     "Miro mis comidas con la app calyra, para que incluso un día cargado o bajo tenga un plato."
+    ],
+    "chute": "Las rutinas pequeñas son anclas."
+   },
+   "fi": {
+    "nom": "Säännöllinen ruokailu tukee rutiineja",
+    "accroche": "",
+    "colonne": [
+     "¶ Rutiineilla on suuri merkitys, kun mieliala heiluu.",
+     "Säännölliset ruoka-ajat antavat päivälle vakaan rytmin.",
+     "Tarkistan ateriani calyra-sovelluksella, jotta kiireisenä tai matalana päivänä lautasella on silti jotain."
+    ],
+    "chute": "Pienet rutiinit ovat ankkureita."
+   },
+   "hr": {
+    "nom": "Redoviti obroci pomažu rutini",
+    "accroche": "",
+    "colonne": [
+     "¶ Rutina je jako važna kad se raspoloženje mijenja.",
+     "Jedenje u redovito vrijeme daje danu stabilan ritam.",
+     "Provjeravam obroke s aplikacijom calyra, da i u užurban ili loš dan na tanjuru nešto bude."
+    ],
+    "chute": "Male rutine su sidra."
+   },
+   "hu": {
+    "nom": "A rendszeres étkezés segít a rutinban",
+    "accroche": "",
+    "colonne": [
+     "¶ A rutin sokat számít, ha ingadozik a hangulat.",
+     "A rendszeres étkezés állandó ritmust ad a napnak.",
+     "A calyra alkalmazással nézem az étkezéseimet, hogy a zsúfolt vagy rossz napon is legyen tányér."
+    ],
+    "chute": "A kis rutinok horgonyok."
+   },
+   "it": {
+    "nom": "Pasti regolari aiutano la routine",
+    "accroche": "",
+    "colonne": [
+     "¶ La routine conta molto quando l'umore oscilla.",
+     "Mangiare a orari regolari dà alla giornata un ritmo stabile.",
+     "Controllo i miei pasti con l'app calyra, così anche un giorno pieno o giù ha un piatto."
+    ],
+    "chute": "Le piccole routine sono ancore."
+   },
+   "lt": {
+    "nom": "Reguliarūs valgymai padeda rutinai",
+    "accroche": "",
+    "colonne": [
+     "¶ Rutina labai svarbi, kai nuotaika svyruoja.",
+     "Valgymas reguliariu laiku suteikia dienai pastovų ritmą.",
+     "Tikrinu savo patiekalus su programėle calyra, kad net užimtą ar prastą dieną lėkštėje kažkas būtų."
+    ],
+    "chute": "Mažos rutinos yra inkarai."
+   },
+   "lv": {
+    "nom": "Regulāras maltītes palīdz rutīnai",
+    "accroche": "",
+    "colonne": [
+     "¶ Rutīna ir svarīga, kad garastāvoklis svārstās.",
+     "Ēšana noteiktos laikos dod dienai ritmu.",
+     "Lietotnē calyra skatos maltītes, lai arī saspringtā dienā šķīvī kaut kas ir."
+    ],
+    "chute": "Mazas rutīnas ir enkuri."
+   },
+   "nl": {
+    "nom": "Vaste maaltijden helpen routines",
+    "accroche": "",
+    "colonne": [
+     "¶ Routine telt veel als je stemming schommelt.",
+     "Op vaste tijden eten geeft de dag een stabiel ritme.",
+     "Ik bekijk mijn maaltijden met de calyra-app, zodat ook een drukke of sombere dag een bord heeft."
+    ],
+    "chute": "Kleine routines zijn ankers."
+   },
+   "pl": {
+    "nom": "Regularne posiłki pomagają w rutynie",
+    "accroche": "",
+    "colonne": [
+     "¶ Rutyna ma duże znaczenie, gdy nastrój się zmienia.",
+     "Jedzenie o stałych porach nadaje dniu stały rytm.",
+     "Sprawdzam posiłki w aplikacji calyra, by nawet w zajęty lub gorszy dzień coś było na talerzu."
+    ],
+    "chute": "Małe rutyny to kotwice."
+   },
+   "pt-BR": {
+    "nom": "Refeições regulares ajudam a rotina",
+    "accroche": "",
+    "colonne": [
+     "¶ A rotina importa muito quando o humor oscila.",
+     "Comer em horários regulares dá ao dia um ritmo estável.",
+     "Confiro minhas refeições com o app calyra, para que até um dia corrido ou ruim tenha um prato."
+    ],
+    "chute": "Pequenas rotinas são âncoras."
+   },
+   "sk": {
+    "nom": "Pravidelné jedlo pomáha rutine",
+    "accroche": "",
+    "colonne": [
+     "¶ Rutina je dôležitá, keď sa nálada hojdá.",
+     "Jedlo v pravidelnom čase dáva dňu rytmus.",
+     "V aplikácii calyra sa pozerám na svoje jedlá, aby bol tanier aj v hektický alebo ťažký deň."
+    ],
+    "chute": "Malé rutiny sú kotvy."
+   },
+   "tr": {
+    "nom": "Düzenli öğünler rutine yardım eder",
+    "accroche": "",
+    "colonne": [
+     "¶ Duygudurum dalgalanınca rutin çok önemlidir.",
+     "Düzenli saatlerde yemek güne sabit bir ritim verir.",
+     "Öğünlerime calyra uygulamasıyla bakıyorum, yoğun ya da düşük bir günde de tabak olsun diye."
+    ],
+    "chute": "Küçük rutinler çıpadır."
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic124-3.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Relationship Traits",
+    "accroche": "",
+    "colonne": [
+     "Intense affection during certain periods.",
+     "Sudden emotional withdrawal during depressive episodes.",
+     "Impulsive relationship decisions.",
+     "High involvement followed by withdrawal."
+    ]
+   },
+   "bg": {
+    "nom": "Черти във връзките",
+    "accroche": "",
+    "colonne": [
+     "Силна привързаност в определени периоди.",
+     "Внезапно затваряне в депресивни епизоди.",
+     "Импулсивни решения във връзката.",
+     "Голямо участие, после оттегляне."
+    ]
+   },
+   "cs": {
+    "nom": "Znaky ve vztazích",
+    "accroche": "",
+    "colonne": [
+     "Intenzivní náklonnost v určitých obdobích.",
+     "Náhlé citové stažení v depresivních fázích.",
+     "Impulzivní rozhodnutí ve vztahu.",
+     "Velké zapojení, pak stažení."
+    ]
+   },
+   "de": {
+    "nom": "Merkmale in Beziehungen",
+    "accroche": "",
+    "colonne": [
+     "Intensive Zuneigung in bestimmten Phasen.",
+     "Plötzlicher emotionaler Rückzug in depressiven Phasen.",
+     "Impulsive Beziehungsentscheidungen.",
+     "Starkes Engagement, dann Rückzug."
+    ]
+   },
+   "es-419": {
+    "nom": "Rasgos en las relaciones",
+    "accroche": "",
+    "colonne": [
+     "Afecto muy intenso en ciertos periodos.",
+     "Retirada emocional repentina en los episodios depresivos.",
+     "Decisiones impulsivas en pareja.",
+     "Mucha implicación seguida de alejamiento."
+    ]
+   },
+   "es": {
+    "nom": "Rasgos en las relaciones",
+    "accroche": "",
+    "colonne": [
+     "Afecto muy intenso en ciertos periodos.",
+     "Retirada emocional repentina en los episodios depresivos.",
+     "Decisiones impulsivas en pareja.",
+     "Mucha implicación seguida de alejamiento."
+    ]
+   },
+   "fi": {
+    "nom": "Ihmissuhteiden piirteitä",
+    "accroche": "",
+    "colonne": [
+     "Voimakas kiintymys tietyillä jaksoilla.",
+     "Äkillinen tunnevetäytyminen masennusjaksoilla.",
+     "Impulsiiviset parisuhdepäätökset.",
+     "Vahva sitoutuminen, jota seuraa vetäytyminen."
+    ]
+   },
+   "hr": {
+    "nom": "Osobine u odnosima",
+    "accroche": "",
+    "colonne": [
+     "Intenzivna privrženost u određenim razdobljima.",
+     "Nagla emocionalna povučenost u depresivnim epizodama.",
+     "Impulzivne odluke u vezama.",
+     "Velika uključenost, nakon koje slijedi povlačenje."
+    ]
+   },
+   "hu": {
+    "nom": "Kapcsolati vonások",
+    "accroche": "",
+    "colonne": [
+     "Heves vonzalom bizonyos időszakokban.",
+     "Hirtelen érzelmi visszahúzódás depressziós időszakban.",
+     "Impulzív kapcsolati döntések.",
+     "Nagy elköteleződés, majd visszahúzódás."
+    ]
+   },
+   "it": {
+    "nom": "Tratti nelle relazioni",
+    "accroche": "",
+    "colonne": [
+     "Affetto molto intenso in certi periodi.",
+     "Ritiro emotivo improvviso negli episodi depressivi.",
+     "Decisioni impulsive in coppia.",
+     "Grande coinvolgimento seguito da distacco."
+    ]
+   },
+   "lt": {
+    "nom": "Bruožai santykiuose",
+    "accroche": "",
+    "colonne": [
+     "Intensyvus švelnumas tam tikrais laikotarpiais.",
+     "Staigus emocinis atsitraukimas depresijos epizoduose.",
+     "Impulsyvūs sprendimai santykiuose.",
+     "Didelis įsitraukimas, po kurio seka atsitraukimas."
+    ]
+   },
+   "lv": {
+    "nom": "Attiecību pazīmes",
+    "accroche": "",
+    "colonne": [
+     "Spēcīga pieķeršanās noteiktos periodos.",
+     "Pēkšņa noslēgšanās depresīvos periodos.",
+     "Impulsīvi lēmumi attiecībās.",
+     "Liela iesaiste, tad atkāpšanās."
+    ]
+   },
+   "nl": {
+    "nom": "Kenmerken in relaties",
+    "accroche": "",
+    "colonne": [
+     "Intense genegenheid in bepaalde periodes.",
+     "Plotselinge emotionele terugtrekking in depressieve fases.",
+     "Impulsieve relatiebeslissingen.",
+     "Grote betrokkenheid, daarna terugtrekking."
+    ]
+   },
+   "pl": {
+    "nom": "Cechy w relacjach",
+    "accroche": "",
+    "colonne": [
+     "Intensywna czułość w pewnych okresach.",
+     "Nagłe wycofanie emocjonalne w epizodach depresji.",
+     "Impulsywne decyzje w związkach.",
+     "Duże zaangażowanie, po którym następuje wycofanie."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Traços nos relacionamentos",
+    "accroche": "",
+    "colonne": [
+     "Afeto muito intenso em certos períodos.",
+     "Afastamento emocional repentino nos episódios depressivos.",
+     "Decisões impulsivas no relacionamento.",
+     "Muito envolvimento seguido de afastamento."
+    ]
+   },
+   "sk": {
+    "nom": "Znaky vo vzťahoch",
+    "accroche": "",
+    "colonne": [
+     "Intenzívna náklonnosť v určitých obdobiach.",
+     "Náhle citové stiahnutie v depresívnych fázach.",
+     "Impulzívne rozhodnutia vo vzťahu.",
+     "Veľké zapojenie, potom stiahnutie."
+    ]
+   },
+   "tr": {
+    "nom": "İlişkilerdeki özellikler",
+    "accroche": "",
+    "colonne": [
+     "Belirli dönemlerde yoğun yakınlık.",
+     "Depresif dönemde ani duygusal çekilme.",
+     "Düşünmeden verilen ilişki kararları.",
+     "Yoğun bağlılık, sonra geri çekilme."
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-port.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "A Steady Daily Habit",
+    "accroche": "",
+    "colonne": [
+     "¶ A small daily ritual can anchor a changing mood.",
+     "One painting a day is an easy one.",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ]
+   },
+   "bg": {
+    "nom": "Стабилен ежедневен навик",
+    "accroche": "",
+    "colonne": [
+     "¶ Малък дневен ритуал може да закотви променливо настроение.",
+     "Една картина на ден е лесният избор.",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му, със zoom върху детайлите, които иначе би изпуснал"
+    ]
+   },
+   "cs": {
+    "nom": "Stabilní každodenní návyk",
+    "accroche": "",
+    "colonne": [
+     "¶ Malý denní rituál může ukotvit proměnlivou náladu.",
+     "Jeden obraz denně je snadná volba.",
+     "_tip_: používám aplikaci artura, každý den jedno dílo s příběhem a přiblížením detailů, kterých bys jinak nevšiml"
+    ]
+   },
+   "de": {
+    "nom": "Eine feste tägliche Gewohnheit",
+    "accroche": "",
+    "colonne": [
+     "¶ Ein kleines Tagesritual kann eine wechselnde Stimmung verankern.",
+     "Ein Gemälde pro Tag ist leicht.",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ]
+   },
+   "es-419": {
+    "nom": "Un hábito diario estable",
+    "accroche": "",
+    "colonne": [
+     "¶ Un pequeño ritual diario puede anclar un ánimo cambiante.",
+     "Un cuadro al día es uno fácil.",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ]
+   },
+   "es": {
+    "nom": "Un hábito diario estable",
+    "accroche": "",
+    "colonne": [
+     "¶ Un pequeño ritual diario puede anclar un ánimo cambiante.",
+     "Un cuadro al día es uno fácil.",
+     "_consejo_: uso artura, una obra al día con su historia, fijándome en los detalles que se te pasarían"
+    ]
+   },
+   "fi": {
+    "nom": "Tasainen päivittäinen tapa",
+    "accroche": "",
+    "colonne": [
+     "¶ Pieni päivittäinen rituaali voi ankkuroida vaihtelevan mielialan.",
+     "Yksi maalaus päivässä on helppo rituaali.",
+     "_vinkki_: käytän artura-sovellusta, yksi teos päivässä tarinoineen, lähikuvissa yksityiskohdat, jotka muuten jäisivät huomaamatta"
+    ]
+   },
+   "hr": {
+    "nom": "Stalna dnevna navika",
+    "accroche": "",
+    "colonne": [
+     "¶ Mali dnevni ritual može usidriti promjenjivo raspoloženje.",
+     "Jedna slika dnevno je lagan ritual.",
+     "_savjet_: koristim artura, jedno umjetničko djelo dnevno s pričom, uz uvećane detalje koji bi ti promakli"
+    ]
+   },
+   "hu": {
+    "nom": "Egy állandó napi szokás",
+    "accroche": "",
+    "colonne": [
+     "¶ Egy kis napi rituálé lehorgonyozhatja a változó hangulatot.",
+     "Naponta egy festmény könnyű.",
+     "_pro tip_: az artura alkalmazást használom, napi egy műalkotás a történetével, ráközelítve a részletekre, amiket kihagynál"
+    ]
+   },
+   "it": {
+    "nom": "Un'abitudine quotidiana stabile",
+    "accroche": "",
+    "colonne": [
+     "¶ Un piccolo rito quotidiano può ancorare un umore che cambia.",
+     "Un quadro al giorno è facile.",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ]
+   },
+   "lt": {
+    "nom": "Pastovus kasdienis įprotis",
+    "accroche": "",
+    "colonne": [
+     "¶ Mažas kasdienis ritualas gali inkaruoti kintančią nuotaiką.",
+     "Vienas paveikslas per dieną – lengvas ritualas.",
+     "_patarimas_: naudoju artura – vienas kūrinys per dieną su istorija, su artinimu į detales, kurias lengva praleisti"
+    ]
+   },
+   "lv": {
+    "nom": "Stabils ikdienas ieradums",
+    "accroche": "",
+    "colonne": [
+     "¶ Neliels ikdienas rituāls var noenkurot mainīgu garastāvokli.",
+     "Viena glezna dienā ir viegls solis.",
+     "_padoms_: lietoju artura, katru dienu viens mākslas darbs ar savu stāstu, pietuvinot detaļas, ko citādi palaistu garām"
+    ]
+   },
+   "nl": {
+    "nom": "Een vaste dagelijkse gewoonte",
+    "accroche": "",
+    "colonne": [
+     "¶ Een klein dagelijks ritueel kan een wisselende stemming verankeren.",
+     "Eén schilderij per dag is makkelijk.",
+     "_pro tip_: ik gebruik artura, elke dag één kunstwerk met zijn verhaal, met zoom op de details die je anders mist"
+    ]
+   },
+   "pl": {
+    "nom": "Stały codzienny nawyk",
+    "accroche": "",
+    "colonne": [
+     "¶ Mały codzienny rytuał może zakotwiczyć zmienny nastrój.",
+     "Jeden obraz dziennie to łatwy rytuał.",
+     "_wskazówka_: używam artura, jedno dzieło dziennie z jego historią, z zoomem na detale, które łatwo przeoczyć"
+    ]
+   },
+   "pt-BR": {
+    "nom": "Um hábito diário estável",
+    "accroche": "",
+    "colonne": [
+     "¶ Um pequeno ritual diário pode ancorar um humor que muda.",
+     "Uma pintura por dia é um ritual fácil.",
+     "_dica_: eu uso o artura, uma obra por dia com a sua história, aproximando os detalhes que você perderia"
+    ]
+   },
+   "sk": {
+    "nom": "Stabilný každodenný návyk",
+    "accroche": "",
+    "colonne": [
+     "¶ Malý denný rituál môže ukotviť premenlivú náladu.",
+     "Jeden obraz denne je ľahká voľba.",
+     "_tip_: používam aplikáciu artura, každý deň jedno dielo s príbehom a priblížením detailov, ktoré by si inak prehliadol"
+    ]
+   },
+   "tr": {
+    "nom": "Sabit bir günlük alışkanlık",
+    "accroche": "",
+    "colonne": [
+     "¶ Küçük bir günlük ritüel değişen duygudurumu sabitleyebilir.",
+     "Günde bir tablo kolaydır.",
+     "_ipucu_: artura kullanıyorum, her gün bir eser ve hikayesi, kaçıracağın detaylara yakınlaşarak"
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic124-5.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Lifestyle and Decision-Making Traits",
+    "accroche": "",
+    "colonne": [
+     "Reduced need for sleep during elevated moods.",
+     "Excessive spending or impulsive purchases.",
+     "Starting many plans but struggling to finish.",
+     "Social extremes: very sociable, then avoiding people.",
+     "Difficulty keeping routines."
+    ]
+   },
+   "bg": {
+    "nom": "Начин на живот и решения",
+    "accroche": "",
+    "colonne": [
+     "По-малка нужда от сън при повишено настроение.",
+     "Прекомерно харчене и импулсивни покупки.",
+     "Много започнати планове, малко довършени.",
+     "Крайности: много общителен, после избягва хора.",
+     "Трудно поддържане на рутини."
+    ]
+   },
+   "cs": {
+    "nom": "Životní styl a rozhodování",
+    "accroche": "",
+    "colonne": [
+     "Menší potřeba spánku při zvýšené náladě.",
+     "Nadměrné utrácení a impulzivní nákupy.",
+     "Spousta plánů, málo dokončených.",
+     "Extrémy: velmi společenský, pak se straní lidí.",
+     "Potíže držet rutinu."
+    ]
+   },
+   "de": {
+    "nom": "Lebensstil und Entscheidungen",
+    "accroche": "",
+    "colonne": [
+     "Weniger Schlafbedarf bei gehobener Stimmung.",
+     "Übermäßiges Geldausgeben oder Impulskäufe.",
+     "Viele Pläne beginnen, wenige beenden.",
+     "Extreme: sehr gesellig, dann Rückzug.",
+     "Schwer, Routinen zu halten."
+    ]
+   },
+   "es-419": {
+    "nom": "Rasgos de estilo de vida y decisiones",
+    "accroche": "",
+    "colonne": [
+     "Menos necesidad de dormir con el ánimo elevado.",
+     "Gastar de más o comprar por impulso.",
+     "Empezar muchos planes y costar terminarlos.",
+     "Extremos sociales: muy sociable y luego aislado.",
+     "Dificultad para mantener rutinas."
+    ]
+   },
+   "es": {
+    "nom": "Rasgos de estilo de vida y decisiones",
+    "accroche": "",
+    "colonne": [
+     "Menos necesidad de dormir con el ánimo elevado.",
+     "Gastar de más o comprar por impulso.",
+     "Empezar muchos planes y costar terminarlos.",
+     "Extremos sociales: muy sociable y luego aislado.",
+     "Dificultad para mantener rutinas."
+    ]
+   },
+   "fi": {
+    "nom": "Elämäntavan ja päätösten piirteitä",
+    "accroche": "",
+    "colonne": [
+     "Vähentynyt unentarve kohonneella mielialalla.",
+     "Liiallinen rahankäyttö tai heräteostokset.",
+     "Monien suunnitelmien aloitus, vaikeus saada ne valmiiksi.",
+     "Sosiaaliset ääripäät: hyvin seurallinen, sitten ihmisten välttely.",
+     "Vaikeus pitää kiinni rutiineista."
+    ]
+   },
+   "hr": {
+    "nom": "Osobine načina života i odlučivanja",
+    "accroche": "",
+    "colonne": [
+     "Manja potreba za snom u povišenom raspoloženju.",
+     "Pretjerano trošenje ili impulzivne kupnje.",
+     "Započinjanje mnogih planova, teško ih je dovršiti.",
+     "Društvene krajnosti: vrlo druželjubiv, pa izbjegavanje ljudi.",
+     "Teškoće s održavanjem rutina."
+    ]
+   },
+   "hu": {
+    "nom": "Életmód és döntések",
+    "accroche": "",
+    "colonne": [
+     "Kevesebb alvásigény emelkedett hangulatban.",
+     "Túlzott költekezés, impulzusvásárlás.",
+     "Sok terv indul, kevés fejeződik be.",
+     "Végletek: nagyon társas, aztán kerüli az embereket.",
+     "Nehéz megtartani a rutint."
+    ]
+   },
+   "it": {
+    "nom": "Tratti di stile di vita e decisioni",
+    "accroche": "",
+    "colonne": [
+     "Meno bisogno di dormire con l'umore elevato.",
+     "Spendere troppo o comprare d'impulso.",
+     "Iniziare molti progetti e faticare a finirli.",
+     "Estremi sociali: molto socievole, poi isolato.",
+     "Difficoltà a mantenere le routine."
+    ]
+   },
+   "lt": {
+    "nom": "Gyvenimo būdo ir sprendimų bruožai",
+    "accroche": "",
+    "colonne": [
+     "Mažesnis miego poreikis pakilios nuotaikos metu.",
+     "Pernelyg didelės išlaidos ar impulsyvūs pirkiniai.",
+     "Daug planų pradedama, sunku užbaigti.",
+     "Socialinės kraštutinybės: labai bendraujantis, paskui vengiantis žmonių.",
+     "Sunku laikytis rutinų."
+    ]
+   },
+   "lv": {
+    "nom": "Dzīvesveids un lēmumi",
+    "accroche": "",
+    "colonne": [
+     "Mazāka vajadzība pēc miega pacilātā garastāvoklī.",
+     "Pārmērīga tērēšana un impulsīvi pirkumi.",
+     "Daudz iesākto plānu, maz pabeigtu.",
+     "Galējības: ļoti sabiedrisks, tad izvairās no cilvēkiem.",
+     "Grūti turēties pie rutīnas."
+    ]
+   },
+   "nl": {
+    "nom": "Levensstijl en beslissingen",
+    "accroche": "",
+    "colonne": [
+     "Minder slaap nodig bij een verhoogde stemming.",
+     "Overmatig geld uitgeven of impulsaankopen.",
+     "Veel plannen starten, weinig afmaken.",
+     "Uitersten: heel sociaal, dan mensen mijden.",
+     "Moeite routines vol te houden."
+    ]
+   },
+   "pl": {
+    "nom": "Cechy stylu życia i decyzji",
+    "accroche": "",
+    "colonne": [
+     "Mniejsza potrzeba snu w podwyższonym nastroju.",
+     "Nadmierne wydatki lub impulsywne zakupy.",
+     "Zaczynanie wielu planów, trudność z dokończeniem.",
+     "Skrajności towarzyskie: bardzo otwarty, potem unikanie ludzi.",
+     "Trudność w utrzymaniu rutyn."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Traços de estilo de vida e decisões",
+    "accroche": "",
+    "colonne": [
+     "Menos necessidade de dormir com o humor elevado.",
+     "Gastar demais ou comprar por impulso.",
+     "Começar muitos planos e ter dificuldade de terminar.",
+     "Extremos sociais: muito sociável, depois isolado.",
+     "Dificuldade de manter rotinas."
+    ]
+   },
+   "sk": {
+    "nom": "Životný štýl a rozhodovanie",
+    "accroche": "",
+    "colonne": [
+     "Menšia potreba spánku pri zvýšenej nálade.",
+     "Nadmerné míňanie a impulzívne nákupy.",
+     "Veľa plánov, málo dokončených.",
+     "Extrémy: veľmi spoločenský, potom sa straní ľudí.",
+     "Ťažkosti držať rutinu."
+    ]
+   },
+   "tr": {
+    "nom": "Yaşam tarzı ve kararlar",
+    "accroche": "",
+    "colonne": [
+     "Yükselmiş duygudurumda daha az uyku ihtiyacı.",
+     "Aşırı harcama ya da anlık alışverişler.",
+     "Çok plan başlatıp azını bitirmek.",
+     "Uçlar: çok sosyal, sonra insanlardan kaçınma.",
+     "Rutini sürdürmek zor."
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic124-6.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Emotional and Behavioral Traits",
+    "accroche": "",
+    "colonne": [
+     "Sudden personality shifts.",
+     "Extreme sensitivity to rejection.",
+     "Unpredictable moods.",
+     "Intense confidence during elevated moods.",
+     "Unusual irritability."
+    ],
+    "chute": "These are not a diagnosis. Only a professional can tell."
+   },
+   "bg": {
+    "nom": "Емоционални черти и поведение",
+    "accroche": "",
+    "colonne": [
+     "Внезапни промени в личността.",
+     "Силна чувствителност към отхвърляне.",
+     "Непредсказуеми настроения.",
+     "Силна самоувереност при повишено настроение.",
+     "Необичайна раздразнителност."
+    ],
+    "chute": "Това не е диагноза. Само специалист може да каже."
+   },
+   "cs": {
+    "nom": "Emoční znaky a chování",
+    "accroche": "",
+    "colonne": [
+     "Náhlé změny osobnosti.",
+     "Extrémní citlivost na odmítnutí.",
+     "Nevyzpytatelná nálada.",
+     "Silné sebevědomí při zvýšené náladě.",
+     "Neobvyklá podrážděnost."
+    ],
+    "chute": "Není to diagnóza. Určit to může jen odborník."
+   },
+   "de": {
+    "nom": "Gefühle und Verhalten",
+    "accroche": "",
+    "colonne": [
+     "Plötzliche Persönlichkeitswechsel.",
+     "Starke Empfindlichkeit gegenüber Ablehnung.",
+     "Unberechenbare Stimmungen.",
+     "Große Zuversicht bei gehobener Stimmung.",
+     "Ungewöhnliche Reizbarkeit."
+    ],
+    "chute": "Das ist keine Diagnose. Nur eine Fachperson kann das beurteilen."
+   },
+   "es-419": {
+    "nom": "Rasgos emocionales y de conducta",
+    "accroche": "",
+    "colonne": [
+     "Cambios repentinos de personalidad.",
+     "Sensibilidad extrema al rechazo.",
+     "Ánimo impredecible.",
+     "Mucha confianza con el ánimo elevado.",
+     "Irritabilidad inusual."
+    ],
+    "chute": "Esto no es un diagnóstico. Solo un profesional puede decirlo."
+   },
+   "es": {
+    "nom": "Rasgos emocionales y de conducta",
+    "accroche": "",
+    "colonne": [
+     "Cambios repentinos de personalidad.",
+     "Sensibilidad extrema al rechazo.",
+     "Ánimo impredecible.",
+     "Mucha confianza con el ánimo elevado.",
+     "Irritabilidad inusual."
+    ],
+    "chute": "Esto no es un diagnóstico. Solo un profesional puede decirlo."
+   },
+   "fi": {
+    "nom": "Tunne- ja käyttäytymispiirteitä",
+    "accroche": "",
+    "colonne": [
+     "Äkilliset persoonallisuuden muutokset.",
+     "Äärimmäinen herkkyys hylätyksi tulemiselle.",
+     "Ennalta arvaamattomat mielialat.",
+     "Voimakas itsevarmuus kohonneella mielialalla.",
+     "Epätavallinen ärtyisyys."
+    ],
+    "chute": "Nämä eivät ole diagnoosi. Vain ammattilainen voi sen tehdä."
+   },
+   "hr": {
+    "nom": "Emocionalne i bihevioralne osobine",
+    "accroche": "",
+    "colonne": [
+     "Nagle promjene osobnosti.",
+     "Ekstremna osjetljivost na odbacivanje.",
+     "Nepredvidljiva raspoloženja.",
+     "Snažno samopouzdanje u povišenom raspoloženju.",
+     "Neobična razdražljivost."
+    ],
+    "chute": "Ovo nije dijagnoza. Samo stručnjak to može procijeniti."
+   },
+   "hu": {
+    "nom": "Érzelmek és viselkedés",
+    "accroche": "",
+    "colonne": [
+     "Hirtelen személyiségváltások.",
+     "Erős érzékenység az elutasításra.",
+     "Kiszámíthatatlan hangulat.",
+     "Nagy magabiztosság emelkedett hangulatban.",
+     "Szokatlan ingerlékenység."
+    ],
+    "chute": "Ez nem diagnózis. Csak szakember tudja megítélni."
+   },
+   "it": {
+    "nom": "Tratti emotivi e comportamentali",
+    "accroche": "",
+    "colonne": [
+     "Cambi improvvisi di personalità.",
+     "Sensibilità estrema al rifiuto.",
+     "Umore imprevedibile.",
+     "Grande sicurezza con l'umore elevato.",
+     "Irritabilità insolita."
+    ],
+    "chute": "Non è una diagnosi. Solo un professionista può dirlo."
+   },
+   "lt": {
+    "nom": "Emociniai ir elgesio bruožai",
+    "accroche": "",
+    "colonne": [
+     "Staigūs asmenybės pokyčiai.",
+     "Itin didelis jautrumas atstūmimui.",
+     "Nenuspėjamos nuotaikos.",
+     "Stiprus pasitikėjimas savimi pakilios nuotaikos metu.",
+     "Neįprastas dirglumas."
+    ],
+    "chute": "Tai nėra diagnozė. Ją gali nustatyti tik specialistas."
+   },
+   "lv": {
+    "nom": "Emocionālās pazīmes un uzvedība",
+    "accroche": "",
+    "colonne": [
+     "Pēkšņas personības pārmaiņas.",
+     "Ļoti jūtīgs pret noraidījumu.",
+     "Neparedzams garastāvoklis.",
+     "Spēcīga pašpārliecība pacilātā garastāvoklī.",
+     "Neparasts aizkaitinājums."
+    ],
+    "chute": "Tā nav diagnoze. To var pateikt tikai speciālists."
+   },
+   "nl": {
+    "nom": "Emotioneel en gedrag",
+    "accroche": "",
+    "colonne": [
+     "Plotselinge persoonlijkheidswisselingen.",
+     "Sterke gevoeligheid voor afwijzing.",
+     "Onvoorspelbare stemmingen.",
+     "Groot zelfvertrouwen bij verhoogde stemming.",
+     "Ongewone prikkelbaarheid."
+    ],
+    "chute": "Dit is geen diagnose. Alleen een professional kan dat beoordelen."
+   },
+   "pl": {
+    "nom": "Cechy emocjonalne i behawioralne",
+    "accroche": "",
+    "colonne": [
+     "Nagłe zmiany osobowości.",
+     "Skrajna wrażliwość na odrzucenie.",
+     "Nieprzewidywalne nastroje.",
+     "Silna pewność siebie w podwyższonym nastroju.",
+     "Nietypowa drażliwość."
+    ],
+    "chute": "To nie jest diagnoza. Tylko specjalista może ją postawić."
+   },
+   "pt-BR": {
+    "nom": "Traços emocionais e de comportamento",
+    "accroche": "",
+    "colonne": [
+     "Mudanças repentinas de personalidade.",
+     "Sensibilidade extrema à rejeição.",
+     "Humor imprevisível.",
+     "Muita confiança com o humor elevado.",
+     "Irritabilidade fora do comum."
+    ],
+    "chute": "Isto não é um diagnóstico. Só um profissional pode dizer."
+   },
+   "sk": {
+    "nom": "Emočné znaky a správanie",
+    "accroche": "",
+    "colonne": [
+     "Náhle zmeny osobnosti.",
+     "Extrémna citlivosť na odmietnutie.",
+     "Nevyspytateľná nálada.",
+     "Silné sebavedomie pri zvýšenej nálade.",
+     "Nezvyčajná podráždenosť."
+    ],
+    "chute": "Nie je to diagnóza. Určiť to môže len odborník."
+   },
+   "tr": {
+    "nom": "Duygular ve davranış",
+    "accroche": "",
+    "colonne": [
+     "Ani kişilik değişimleri.",
+     "Reddedilmeye aşırı duyarlılık.",
+     "Öngörülemeyen duygudurum.",
+     "Yükselmiş duygudurumda aşırı özgüven.",
+     "Alışılmadık sinirlilik."
+    ],
+    "chute": "Bu bir tanı değildir. Yalnızca bir uzman değerlendirebilir."
+   }
+  }
+ ],
+ "gabarit": "carte"
+}

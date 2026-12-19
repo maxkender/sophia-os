@@ -21,12 +21,12 @@ def C(top, n, x1, largeur, gras=False, x=108, zh=None):
     return dict(k="C", top=top, n=n, x=x, x1=x1, largeur=largeur, gras=gras, zh=zh)
 
 
-def couverture(top, x0, x1, image_haut, cx=None):
+def couverture(top, x0, x1, image_haut, cx=None, n=2):
     """Sa couverture : deux lignes centrées au-dessus de son image."""
     cx = cx if cx is not None else round((x0 + x1) / 2, 1)
     return dict(id="titre", taille=58, pas=61, espacement=-0.05, couleur=ENCRE, cx=cx, largeur=860,
                 base=round(top + 39.5, 1), min=top - 60, max=image_haut - 8,
-                zone=[x0 - 14, top - 11, x1 - x0 + 28, 61 + 72])
+                zone=[x0 - 14, top - 11, x1 - x0 + 28, (n - 1) * 61 + 72])
 
 
 def _inter(a, b):

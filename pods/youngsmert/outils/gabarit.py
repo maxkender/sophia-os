@@ -43,6 +43,16 @@ def mesurer(chemin):
             xs = np.where(sombre[s:y].any(0))[0]
             lignes.append((s, y, int(xs.min()), int(xs.max())))
             dedans = False
+    # Une photo aux bords clairs (salle, ring blanc) trompe les colonnes du
+    # bord : le bandeau s'arrête aussi à la première ligne, sous son texte,
+    # dont moins de la moitié des pixels sont de son fond.
+    if lignes:
+        part = (np.abs(a - fond).sum(2) < 30).mean(1)
+        y = lignes[-1][1]
+        while y < bas and part[y] > 0.5:
+            y += 1
+        bas = min(bas, y)
+        lignes = [l for l in lignes if l[0] < bas]
     hexa = "#%02X%02X%02X" % tuple(int(v) for v in fond)
     return hexa, bas, lignes
 
@@ -82,3 +92,31 @@ def blocs(chemin, specs, cx=720, marge_largeur=24):
         out.append(b)
         precedent = (id_, bases[-1])
     return fond, bas, out
+
+
+def equilibre(texte, police, taille, larg):
+    """Coupe chaque phrase trop large pour `larg` à `taille` en autant de lignes qu'il faut (2 ou 3),
+    de largeurs proches, de préférence après une ponctuation (« Learn how to speak so you / can learn
+    how to think. »), jamais un mot seul."""
+    import itertools
+    out = []
+    for p in texte.split("\n"):
+        mots = p.split(" ")
+        if largeur(police, p, taille) <= larg or len(mots) < 4:
+            out.append(p)
+            continue
+        meilleur = None
+        for k in (2, 3):
+            for coupes in itertools.combinations(range(2, len(mots) - 1), k - 1):
+                bornes = (0,) + coupes + (len(mots),)
+                if any(b - a < 2 for a, b in zip(bornes, bornes[1:])):
+                    continue
+                lignes = [" ".join(mots[a:b]) for a, b in zip(bornes, bornes[1:])]
+                w = max(largeur(police, l, taille) for l in lignes)
+                cout = w * (0.85 ** sum(mots[c - 1][-1] in ".,;:" for c in coupes))
+                if w <= larg and (meilleur is None or cout < meilleur[0]):
+                    meilleur = (cout, lignes)
+            if meilleur:
+                break
+        out += meilleur[1] if meilleur else [p]
+    return "\n".join(out)

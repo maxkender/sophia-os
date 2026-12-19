@@ -12,7 +12,8 @@
   "de": "hobbys für diesen winter, die dich interessanter machen",
   "sk": "koníčky na túto zimu, vďaka ktorým budeš zaujímavejšia",
   "sv": "hobbys att börja med i vinter som gör dig mer intressant",
-  "hu": "hobbik erre a télre, amik érdekesebbé tesznek"
+  "hu": "hobbik erre a télre, amik érdekesebbé tesznek",
+  "sr": "hobiji za ovu zimu zbog kojih si zanimljivija"
  },
  "legendes": {
   "en": "winter is long, make it the season you learned something. pick one <3 #girlblogger #winterhobbies #learning #selfimprovement #booktok",
@@ -26,7 +27,8 @@
   "de": "der winter ist lang, mach ihn zu der jahreszeit, in der du etwas gelernt hast. such dir eins aus <3 #girlblogger #winterhobbys #lernen #selbstverbesserung #booktokdeutschland",
   "sk": "zima je dlhá, nech je to obdobie, keď si sa niečo naučila. vyber si jeden <3 #girlblogger #zimnekonicky #ucenie #osobnyrozvoj #booktok",
   "sv": "vintern är lång, gör den till årstiden då du lärde dig något. välj en <3 #girlblogger #vinterhobbys #lärande #självutveckling #booktoksverige",
-  "hu": "hosszú a tél, legyen ez az évszak, amikor tanultál valamit. válassz egyet <3 #girlblogger #télihobbik #tanulás #önfejlesztés #booktok"
+  "hu": "hosszú a tél, legyen ez az évszak, amikor tanultál valamit. válassz egyet <3 #girlblogger #télihobbik #tanulás #önfejlesztés #booktok",
+  "sr": "zima je duga, neka bude sezona kad si nešto naučila. izaberi jedan <3 #girlblogger #zimskihobiji #ucenje #licnirazvoj #booktok"
  },
  "musique": {
   "titre": "life is moving",
@@ -104,6 +106,9 @@
    },
    "hu": {
     "titre": "hobbik erre a\ntélre, amik\nérdekesebbé\ntesznek"
+   },
+   "sr": {
+    "titre": "hobiji za ovu\nzimu zbog kojih\nsi zanimljivija"
    }
   },
   {
@@ -200,6 +205,13 @@
     "paragraphes": [
      "Egy toll, egy füzet és esténként tíz perc. írj le a legszebb kézírásoddal egy rövid verset, és nézz utána, ki írta.",
      "A kézírásod gyönyörű lesz, és a tél végére egy füzetnyi versed lesz"
+    ]
+   },
+   "sr": {
+    "titre": "1. kaligrafija",
+    "paragraphes": [
+     "Olovka, sveska i deset minuta svake večeri. prepiši jednu kratku pesmu najlepšim rukopisom i potraži ko ju je napisao.",
+     "Rukopis ti postane prelep, a zimu završiš sa sveskom punom pesama"
     ]
    }
   },
@@ -298,6 +310,13 @@
      "Tanuld meg azoknak a madaraknak a nevét, amiket minden nap látsz. kezdd hárommal, és figyeld meg, melyik marad itt egész télen.",
      "Minden séta egy kis kereső játék lesz, és mindenhol hallani kezded őket"
     ]
+   },
+   "sr": {
+    "titre": "2. ptice ispred prozora",
+    "paragraphes": [
+     "Nauči imena ptica koje viđaš svaki dan. počni od tri i primeti koje ostaju cele zime.",
+     "Svaka šetnja postane mala igra prepoznavanja, i počneš da ih čuješ svuda"
+    ]
    }
   },
   {
@@ -390,6 +409,13 @@
     "paragraphes": [
      "Minden nap egy lecke a Sophia appban, például hogy miért álmodunk, a végén egy kis kvízzel. ez az én kis téli rituálém a takaró alatt.",
      "Tíz perc, és a hosszú, sötét esték hirtelen hasznosnak tűnnek"
+    ]
+   },
+   "sr": {
+    "titre": "3. jedna lekcija svake večeri",
+    "paragraphes": [
+     "Jedna lekcija dnevno na Sophiji, na primer zašto sanjamo, sa malim kvizom posle. to je moj mali zimski ritual ispod ćebeta.",
+     "Deset minuta, i duge mračne večeri odjednom imaju smisla"
     ]
    }
   },
@@ -488,6 +514,13 @@
      "Tanulj meg gozni, ez egy több ezer éve kínában született táblajáték. fekete és fehér kövek, nagyon egyszerű szabályok, végtelen stratégia.",
      "Türelemre tanít, és ez a legszebb tábla, amin valaha játszani fogsz"
     ]
+   },
+   "sr": {
+    "titre": "4. igra go",
+    "paragraphes": [
+     "Nauči go, društvenu igru nastalu u kini pre više hiljada godina. crni i beli kamenčići, vrlo prosta pravila, beskrajna strategija.",
+     "Uči te strpljenju, i to je najlepša tabla na kojoj ćeš ikad igrati"
+    ]
    }
   },
   {
@@ -585,6 +618,13 @@
      "Menj el havonta egy botanikus kertbe, és tanuld meg öt növény nevét. tavasszal gyere vissza, és nézd meg, hogyan változtak.",
      "Soha többé nem nézel ugyanúgy egy parkra"
     ]
+   },
+   "sr": {
+    "titre": "5. botanička bašta svakog meseca",
+    "paragraphes": [
+     "Jednom mesečno idi u botaničku baštu i nauči imena pet biljaka. vrati se na proleće da vidiš kako su se promenile.",
+     "Nikad više nećeš isto gledati na park"
+    ]
    }
   },
   {
@@ -654,6 +694,12 @@
     "lignes": [
      "köszönöm, hogy megnézted",
      "mentsd el & kövess"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "hvala što si pogledala",
+     "sačuvaj i zaprati"
     ]
    }
   }

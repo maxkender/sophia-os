@@ -1,0 +1,252 @@
+{
+ "id": "mv-009",
+ "source": {
+  "tid": "7709391243670785310",
+  "vues": 47400,
+  "publie_le": "2026-11-18",
+  "accroche": "say it better with these 3 words"
+ },
+ "titre": {
+  "en": "say it better with these 3 words",
+  "tr": "Bu 3 kelimeyle daha iyi ifade et",
+  "hu": "Mondd jobban ezzel a 3 szóval",
+  "pt-BR": "Diga melhor com estas 3 palavras",
+  "sr": "Reci to bolje uz ove 3 reči",
+  "it": "Dillo meglio con queste 3 parole",
+  "pl": "Powiedz to lepiej tymi 3 słowami"
+ },
+ "legendes": {
+  "en": "say it better with these 3 words #vocabulary #writing #englishvocabulary #booktok #vocab",
+  "tr": "Bu 3 kelimeyle daha iyi ifade et #vocabulary #writing #englishvocabulary #booktok #vocab",
+  "hu": "Mondd jobban ezzel a 3 szóval #vocabulary #writing #englishvocabulary #booktok #vocab",
+  "pt-BR": "Diga melhor com estas 3 palavras #vocabulary #writing #englishvocabulary #booktok #vocab",
+  "sr": "Reci to bolje uz ove 3 reči #vocabulary #writing #englishvocabulary #booktok #vocab",
+  "it": "Dillo meglio con queste 3 parole #vocabulary #writing #englishvocabulary #booktok #vocab",
+  "pl": "Powiedz to lepiej tymi 3 słowami #vocabulary #writing #englishvocabulary #booktok #vocab"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7613943435544365846"
+ },
+ "notes": "Remake de son 47 k (« Words that make you sound INTELLIGENT », format « Instead of saying… », carte verte, gabarit « vert » d'atelier/cli-dire.ts). En anglais, ses slides 1 à 4 telles quelles ; ailleurs, un mot soutenu DE la langue par carte. Sa slide 5 (pub MyVocab) devient LA slide Bovary : son texte exact, 03_word-detail dans son téléphone, sa carte App Store refaite.",
+ "couverture": {
+  "quadrillage": true,
+  "couleurMot": "#07a13e"
+ },
+ "couleurs": {
+  "carte": "#93cb95",
+  "essai": "#114b2d",
+  "prononciation": "#193a1a"
+ },
+ "telephone": [
+  77,
+  354,
+  408,
+  881
+ ],
+ "carte": [
+  540,
+  526,
+  385,
+  148
+ ],
+ "ecran": "03_word-detail.jpg",
+ "textes": {
+  "en": {
+   "couverture": "Words that make\nyou sound",
+   "mot": "INTELLIGENT",
+   "titre": "Instead of saying...",
+   "essai": "TRY THIS",
+   "paires": [
+    {
+     "banale": "“You think you can decide for everyone?”",
+     "soutenue": "“That’s rather presumptuous.”",
+     "prononciation": "prih-ZUMP-choo-us",
+     "definition": "Acting like you have the right to do something."
+    },
+    {
+     "banale": "“You’re not taking this seriously.”",
+     "soutenue": "“Don’t be facetious.”",
+     "prononciation": "fuh-SEE-shus",
+     "definition": "Joking about something serious."
+    },
+    {
+     "banale": "“That explanation is obviously biased.”",
+     "soutenue": "“That’s a tendentious explanation.”",
+     "prononciation": "ten-DEN-shus",
+     "definition": "Showing only one side of an argument."
+    }
+   ],
+   "pub": "Search “Bovary: Learn New Words”\non the App Store for more!"
+  },
+  "tr": {
+   "couverture": "Seni daha\nzeki gösteren",
+   "mot": "KELİMELER",
+   "titre": "Bunu söylemek yerine...",
+   "essai": "ŞUNU DENE",
+   "paires": [
+    {
+     "banale": "“Herkes adına karar verebileceğini mi sanıyorsun?”",
+     "soutenue": "“Bu oldukça küstahça.”",
+     "prononciation": "küs-tah-ÇA",
+     "definition": "Bir şeyi yapmaya hakkı varmış gibi davranmak."
+    },
+    {
+     "banale": "“Bunu ciddiye almıyorsun.”",
+     "soutenue": "“Bu kadar laubali olma.”",
+     "prononciation": "la-u-ba-Lİ",
+     "definition": "Ciddi bir şeyle şakalaşmak."
+    },
+    {
+     "banale": "“Bu açıklama açıkça taraflı.”",
+     "soutenue": "“Bu, maksatlı bir açıklama.”",
+     "prononciation": "mak-sat-LI",
+     "definition": "Bir tartışmanın yalnızca bir yanını gösteren."
+    }
+   ],
+   "pub": "Daha fazlası için App Store’da\n“Bovary: Learn New Words” diye arat!"
+  },
+  "hu": {
+   "couverture": "Szavak, amelyektől\núgy hangzol, mint egy",
+   "mot": "ZSENI",
+   "titre": "Ne azt mondd...",
+   "essai": "MONDD INKÁBB",
+   "paires": [
+    {
+     "banale": "„Azt hiszed, mindenki helyett dönthetsz?”",
+     "soutenue": "„Ez meglehetősen önhitt.”",
+     "prononciation": "ÖN-hitt",
+     "definition": "Úgy viselkedik, mintha joga volna valamihez."
+    },
+    {
+     "banale": "„Nem veszed ezt komolyan.”",
+     "soutenue": "„Ne légy ilyen léha.”",
+     "prononciation": "LÉ-ha",
+     "definition": "Tréfálkozik valami komoly dolgon."
+    },
+    {
+     "banale": "„Ez a magyarázat nyilvánvalóan elfogult.”",
+     "soutenue": "„Ez egy tendenciózus magyarázat.”",
+     "prononciation": "TEN-den-ci-ó-zus",
+     "definition": "Egy vitának csak az egyik oldalát mutatja."
+    }
+   ],
+   "pub": "Keresd a „Bovary: Learn New Words”\nappot az App Store-ban még többért!"
+  },
+  "pt-BR": {
+   "couverture": "Palavras que fazem\nvocê parecer",
+   "mot": "INTELIGENTE",
+   "titre": "Em vez de dizer...",
+   "essai": "TENTE ISTO",
+   "paires": [
+    {
+     "banale": "“Você acha que pode decidir por todo mundo?”",
+     "soutenue": "“Isso é bastante presunçoso.”",
+     "prononciation": "pre-sun-ÇO-so",
+     "definition": "Agir como se tivesse o direito de fazer algo."
+    },
+    {
+     "banale": "“Você não está levando isso a sério.”",
+     "soutenue": "“Não seja jocoso.”",
+     "prononciation": "jo-CO-so",
+     "definition": "Brincar com algo sério."
+    },
+    {
+     "banale": "“Essa explicação é obviamente parcial.”",
+     "soutenue": "“Essa é uma explicação tendenciosa.”",
+     "prononciation": "ten-den-ci-O-sa",
+     "definition": "Que mostra só um lado de uma questão."
+    }
+   ],
+   "pub": "Pesquise “Bovary: Learn New Words”\nna App Store para ver mais!"
+  },
+  "sr": {
+   "couverture": "Reči zbog kojih\nzvučiš",
+   "mot": "PAMETNO",
+   "titre": "Umesto da kažeš...",
+   "essai": "PROBAJ OVO",
+   "paires": [
+    {
+     "banale": "„Misliš da možeš da odlučuješ za sve?“",
+     "soutenue": "„To je prilično drsko.“",
+     "prononciation": "DRS-ko",
+     "definition": "Ponašati se kao da imaš pravo na nešto."
+    },
+    {
+     "banale": "„Ne shvataš ovo ozbiljno.“",
+     "soutenue": "„Ne budi lakomislen.“",
+     "prononciation": "la-KO-mi-slen",
+     "definition": "Olako shvatati nešto ozbiljno."
+    },
+    {
+     "banale": "„To objašnjenje je očigledno pristrasno.“",
+     "soutenue": "„To je tendenciozno objašnjenje.“",
+     "prononciation": "ten-den-ci-OZ-no",
+     "definition": "Pokazuje samo jednu stranu nekog pitanja."
+    }
+   ],
+   "pub": "Potraži „Bovary: Learn New Words“\nna App Store-u za još više!"
+  },
+  "it": {
+   "couverture": "Parole che ti fanno\nsembrare",
+   "mot": "INTELLIGENTE",
+   "titre": "Invece di dire...",
+   "essai": "PROVA QUESTO",
+   "paires": [
+    {
+     "banale": "«Pensi di poter decidere per tutti?»",
+     "soutenue": "«È piuttosto presuntuoso.»",
+     "prononciation": "pre-sun-tu-O-so",
+     "definition": "Comportarsi come se si avesse il diritto di fare qualcosa."
+    },
+    {
+     "banale": "«Non lo stai prendendo sul serio.»",
+     "soutenue": "«Non fare il faceto.»",
+     "prononciation": "fa-CE-to",
+     "definition": "Scherzare su qualcosa di serio."
+    },
+    {
+     "banale": "«Quella spiegazione è chiaramente di parte.»",
+     "soutenue": "«È una spiegazione tendenziosa.»",
+     "prononciation": "ten-den-ZIO-sa",
+     "definition": "Che mostra un solo lato di una questione."
+    }
+   ],
+   "pub": "Cerca «Bovary: Learn New Words»\nsull’App Store per scoprirne di più!"
+  },
+  "pl": {
+   "couverture": "Słowa, dzięki którym\nbrzmisz",
+   "mot": "INTELIGENTNIE",
+   "titre": "Zamiast mówić...",
+   "essai": "SPRÓBUJ TEGO",
+   "paires": [
+    {
+     "banale": "„Myślisz, że możesz decydować za wszystkich?”",
+     "soutenue": "„To dość zuchwałe.”",
+     "prononciation": "zu-CHWA-łe",
+     "definition": "Zachowywać się, jakby miało się do czegoś prawo."
+    },
+    {
+     "banale": "„Nie traktujesz tego poważnie.”",
+     "soutenue": "„Nie bądź frywolny.”",
+     "prononciation": "fry-WOL-ny",
+     "definition": "Żartować z czegoś poważnego."
+    },
+    {
+     "banale": "„To wyjaśnienie jest wyraźnie stronnicze.”",
+     "soutenue": "„To tendencyjne wyjaśnienie.”",
+     "prononciation": "ten-den-CYJ-ne",
+     "definition": "Pokazujące tylko jedną stronę sporu."
+    }
+   ],
+   "pub": "Wyszukaj „Bovary: Learn New Words”\nw App Store, by poznać więcej!"
+  }
+ },
+ "gabarit": "vert",
+ "pub": {
+  "taille": 55.3,
+  "base": 184,
+  "pas": 65,
+  "couleur": "#312921"
+ }
+}

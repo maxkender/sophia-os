@@ -1,0 +1,345 @@
+{
+ "post_id": "7708091771107970326",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 200,
+      "l": 936,
+      "taille": 62,
+      "texte": "10/10 Gewohnheiten für Leute, die Schule hassen",
+      "interligne": 1.18
+     },
+     {
+      "t": "image",
+      "x": 273,
+      "y": 484,
+      "l": 532,
+      "h": 620,
+      "source": "sources/7708091771107970326_1.jpg",
+      "boite": [
+       273,
+       484,
+       532,
+       620
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 300,
+      "y": 1124,
+      "l": 480,
+      "taille": 26,
+      "texte": "(Nischen-Edition)",
+      "align": "centre"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "mach's in der Pause"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 936,
+      "taille": 30,
+      "texte": "Hausaufgaben, die du hasst, dauern in der Pause [[10 Minuten.]] zu Hause den ganzen Abend, weil du sie vor dir herschiebst.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 294,
+      "y": 525,
+      "l": 491,
+      "h": 775,
+      "source": "sources/7708091771107970326_2.jpg",
+      "boite": [
+       294,
+       525,
+       491,
+       775
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "frag nach den Top 3"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 520,
+      "taille": 30,
+      "texte": "„was sind die [[3 wichtigsten Dinge]] in diesem Kapitel?“ lern die zuerst. der Rest ist Bonus.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 632,
+      "y": 375,
+      "l": 247,
+      "h": 336,
+      "source": "sources/7708091771107970326_3.jpg",
+      "boite": [
+       632,
+       375,
+       247,
+       336
+      ]
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "zähl die Tage bis zu den Ferien"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 936,
+      "taille": 30,
+      "texte": "schreib auf, wie viele Schultage noch übrig sind. [[42 Tage]] fühlen sich viel kürzer an als „ewig“.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 270,
+      "y": 571,
+      "l": 539,
+      "h": 729,
+      "source": "sources/7708091771107970326_4.jpg",
+      "boite": [
+       270,
+       571,
+       539,
+       729
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "Handy danach, nicht davor"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 520,
+      "taille": 30,
+      "texte": "kein Handy, bis [[eine Aufgabe]] erledigt ist. dann 10 Minuten, ohne schlechtes Gewissen.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 632,
+      "y": 375,
+      "l": 247,
+      "h": 346,
+      "source": "sources/7708091771107970326_5.jpg",
+      "boite": [
+       632,
+       375,
+       247,
+       346
+      ]
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "werd gut in einem Fach"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 936,
+      "taille": 30,
+      "texte": "du musst Schule nicht lieben. [[die Beste in einem Fach]] zu sein macht den ganzen Tag besser.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 494,
+      "l": 470,
+      "taille": 30,
+      "texte": "bei mir wurde es Geschichte: 5 Minuten am Tag in [[der Sophia-App.]] heute: wie der Urknall ablief",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 590,
+      "y": 494,
+      "l": 420,
+      "h": 506,
+      "source": "assets/sophia/de/lecon.jpg",
+      "boite": [
+       0,
+       150,
+       924,
+       1113
+      ]
+     },
+     {
+      "t": "image",
+      "x": 72,
+      "y": 874,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "pack deine Tasche am Abend"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 520,
+      "taille": 30,
+      "texte": "[[2 Minuten]] am Abend heißt: morgens kein Rumrennen und Suchen.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 632,
+      "y": 375,
+      "l": 247,
+      "h": 331,
+      "source": "sources/7708091771107970326_7.jpg",
+      "boite": [
+       632,
+       375,
+       247,
+       331
+      ]
+     }
+    ]
+   }
+  },
+  "8": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "frag, wofür du das brauchst"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 936,
+      "taille": 30,
+      "texte": "„wann brauchen wir das jemals?“ ist eine echte Frage. frag nett, und die meisten Lehrkräfte haben [[eine gute Antwort.]]",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 270,
+      "y": 614,
+      "l": 539,
+      "h": 686,
+      "source": "sources/7708091771107970326_8.jpg",
+      "boite": [
+       270,
+       614,
+       539,
+       686
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

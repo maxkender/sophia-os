@@ -18,7 +18,8 @@
   "tr": "İnsanların Seninle Konuşmayı Sevmesini Nasıl Sağlarsın",
   "hu": "Hogyan szeressenek veled az emberek beszélgetni",
   "sr": "Kako učiniti da ljudi vole da razgovaraju s tobom",
-  "el": "Πώς να κάνεις τους ανθρώπους να λατρεύουν να μιλούν μαζί σου"
+  "el": "Πώς να κάνεις τους ανθρώπους να λατρεύουν να μιλούν μαζί σου",
+  "sk": "Ako docieliť, aby sa ľudia radi rozprávali s tebou"
  },
  "legendes": {
   "en": "People don't remember what you said. They remember how it felt to talk to you.\n\n#psychology #charisma #socialskills #communication #conversation",
@@ -32,7 +33,8 @@
   "tr": "İnsanlar ne söylediğini hatırlamaz. Seninle konuşmanın nasıl hissettirdiğini hatırlar.\n\n#psikoloji #karizma #sosyalbecerilar #iletisim #sohbet",
   "hu": "Az emberek nem emlékeznek, mit mondtál. Arra emlékeznek, milyen érzés volt veled beszélni.\n\n#pszichologia #karizma #tarsasagikeszsegek #kommunikacio #beszelgetes",
   "sr": "Ljudi ne pamte šta si rekao. Pamte kako je bilo razgovarati s tobom.\n\n#psihologija #harizma #socijalnevestine #komunikacija #razgovor",
-  "el": "Οι άνθρωποι δεν θυμούνται τι είπες. Θυμούνται πώς ήταν να μιλούν μαζί σου.\n\n#ψυχολογία #χάρισμα #κοινωνικεςδεξιοτητες #επικοινωνία #συζήτηση"
+  "el": "Οι άνθρωποι δεν θυμούνται τι είπες. Θυμούνται πώς ήταν να μιλούν μαζί σου.\n\n#ψυχολογία #χάρισμα #κοινωνικεςδεξιοτητες #επικοινωνία #συζήτηση",
+  "sk": "Ľudia si nepamätajú, čo si povedal. Pamätajú si, aké to bolo rozprávať sa s tebou.\n\n#psychologia #charizma #socialnezrucnosti #komunikacia #rozhovor"
  },
  "musique": {
   "titre": "son original - Trendformusic",
@@ -108,6 +110,9 @@
    },
    "el": {
     "titre": "Πώς να κάνεις τους ανθρώπους να {λατρεύουν να μιλούν μαζί σου}"
+   },
+   "sk": {
+    "titre": "Ako docieliť, aby sa ľudia {radi rozprávali} s tebou"
    }
   },
   {
@@ -233,6 +238,16 @@
      "Τέσσερις μικρές συνήθειες κάνουν το μεγαλύτερο μέρος της δουλειάς.",
      "Καμία δεν απαιτεί να μιλάς περισσότερο."
     ]
+   },
+   "sk": {
+    "surtitre": "UPOZORNENIE",
+    "titre": "PREČÍTAJ SI TO, KÝM TO POUŽIJEŠ",
+    "avant": [
+     "Ľudia si len zriedka pamätajú, čo si povedal. Pamätajú si, ako sa cítili, keď hovorili.",
+     "Najlepší rozprávači, akých poznáš, nie sú tí najvtipnejší. Sú to tí, vďaka ktorým sa cítiš [zaujímavo.]",
+     "Štyri malé návyky urobia väčšinu práce.",
+     "Žiadny z nich nevyžaduje, aby si povedal viac."
+    ]
    }
   },
   {
@@ -356,6 +371,16 @@
     ],
     "apres": [
      "{Μια παύση λέει: πραγματικά το άκουσα αυτό.}"
+    ]
+   },
+   "sk": {
+    "titre": "POČKAJ {DVE SEKUNDY}",
+    "avant": [
+     "Keď dohovoria, neskáč im do reči. V duchu napočítaj do dvoch.",
+     "Väčšina ľudí odpovie v tej sekunde, keď druhý prestane. Dáva to najavo, že si len čakal na rad."
+    ],
+    "apres": [
+     "{Pauza hovorí: naozaj som to vnímal.}"
     ]
    }
   },
@@ -493,6 +518,17 @@
     "apres": [
      "{Οι άνθρωποι δεν χρειάζονται έξυπνη απάντηση. Χρειάζονται απόδειξη ότι τους άκουσες.}"
     ]
+   },
+   "sk": {
+    "titre": "POUŽI {ICH SLOVÁ}",
+    "avant": [
+     "Povedia: „bola to totálna nočná mora.“ Nehovor: „to znie ťažko.“",
+     "Povedz: „nočná mora? čo sa stalo?“ Zopakuj presne ich slovo.",
+     "Ukazuje to, že si počúval, čo povedali ONI, nie to, čo si chcel povedať ďalej."
+    ],
+    "apres": [
+     "{Ľudia nepotrebujú vtipnú odpoveď. Potrebujú dôkaz, že si ich počul.}"
+    ]
    }
   },
   {
@@ -627,6 +663,17 @@
     "apres": [
      "Μαθαίνω κάθε μέρα ένα σύντομο μάθημα στο {Sophia,} ώστε να έχω πάντα ένα έτοιμο.",
      "{Οι περίεργοι άνθρωποι κάνουν καλύτερες ερωτήσεις.}"
+    ]
+   },
+   "sk": {
+    "titre": "{MAJ ČO PRIDAŤ}",
+    "avant": [
+     "Počúvať je jednoduchšie, keď ťa zaujíma všetko.",
+     "Čím viac vieš, tým prirodzenejšie prichádzajú otázky."
+    ],
+    "apres": [
+     "Každý deň sa naučím jednu krátku lekciu na {Sophia,} takže mám vždy jednu poruke.",
+     "{Zvedaví ľudia kladú lepšie otázky.}"
     ]
    }
   },
@@ -764,6 +811,17 @@
     "apres": [
      "{Τα γεγονότα γεμίζουν μια συζήτηση. Τα συναισθήματα την κάνουν αξέχαστη.}"
     ]
+   },
+   "sk": {
+    "titre": "OPÝTAJ SA NA {POCIT}",
+    "avant": [
+     "Fakty sú jednoduché. Kde. Kedy. Ako dlho.",
+     "Pocity sú to, čo prišli povedať. „Aké to bolo?“ „Čo ti prebehlo hlavou?“",
+     "Jedna otázka na pocit je lepšia ako päť otázok na fakty."
+    ],
+    "apres": [
+     "{Fakty vypĺňajú rozhovor. Pocity ho robia nezabudnuteľným.}"
+    ]
    }
   },
   {
@@ -888,6 +946,16 @@
     "apres": [
      "{Κανείς δεν ξεχνά αυτόν που θυμήθηκε.}"
     ]
+   },
+   "sk": {
+    "titre": "VRÁŤ SA K TOMU {NESKÔR}",
+    "avant": [
+     "Keď sa nabudúce stretnete: „počkaj, ako to nakoniec dopadlo s tvojou sestrou?“",
+     "Zapamätať si jeden malý detail im hovorí, že stáli za zapamätanie."
+    ],
+    "apres": [
+     "{Nikto nezabudne na toho, kto si pamätal.}"
+    ]
    }
   },
   {
@@ -1011,6 +1079,16 @@
     ],
     "apres": [
      "{Οι σπουδαίοι συνομιλητές δεν μιλούν περισσότερο. Κάνουν τον άλλον να νιώθει περισσότερο.}"
+    ]
+   },
+   "sk": {
+    "titre": "PRAVIDLO {POD POVRCHOM} (ULOŽ SI TO)",
+    "avant": [
+     "Počkaj dve sekundy. Použi ich slová. Opýtaj sa na pocit. Vráť sa k tomu neskôr.",
+     "Vyskúšaj v ďalšom rozhovore len jedno z nich."
+    ],
+    "apres": [
+     "{Skvelí rozprávači nehovoria viac. Spôsobia, že druhý cíti viac.}"
     ]
    }
   }

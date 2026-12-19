@@ -78,6 +78,8 @@ for (const l of langues) {
     if (malL.length) throw new Error(`${id} (${l}) : les points des listes sont numérotés de 1 à ${nums.length} (à revoir : ${malL.join(" | ")})`);
     continue;
   }
+  // Ses « menus » (19/12) : des niveaux, pas de numéros.
+  if (post.slides.some((s) => s.type === "menu")) continue;
   // Ses « resets » (18/12) : « 1. … », « 2. … » sur les points ; la slide Sophia n'est pas numérotée.
   if (post.slides.some((s) => s.type === "reset")) {
     const tr = post.slides.filter((s) => s.type === "reset").map((s) => (s[l] as { titre?: string } | undefined)?.titre ?? "");

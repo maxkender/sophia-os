@@ -1,0 +1,591 @@
+{
+  "id": "kt-046",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@kittyglows.skin/photo/7695247452164590878",
+    "vues": 8396,
+    "publie_le": "2026-10-11",
+    "accroche": "4 common things quietly fueling your acne (as a girly with acne since 15)"
+  },
+  "titre": {
+    "en": "4 everyday things that make breakouts worse",
+    "hu": "4 hétköznapi dolog, ami rontja a pattanásokat",
+    "sr": "4 svakodnevne stvari koje pogoršavaju bubuljice",
+    "it": "4 cose di tutti i giorni che peggiorano i brufoli",
+    "ro": "4 lucruri de zi cu zi care înrăutățesc coșurile",
+    "pt-BR": "4 coisas do dia a dia que pioram as espinhas",
+    "tr": "sivilceleri kötüleştiren 4 gündelik şey"
+  },
+  "legendes": {
+    "en": "4 things i learned the hard way ✨\n\n#skincare #skintok #skincaretips #glowup #selfcare",
+    "hu": "4 dolog, amit a saját bőrömön tanultam meg ✨\n\n#bőrápolás #skincare #szépség #glowup #tippek",
+    "sr": "4 stvari koje sam naučila na teži način ✨\n\n#negakoze #skincare #lepota #glowup #saveti",
+    "it": "4 cose che ho imparato a mie spese ✨\n\n#skincare #skincaretips #bellezza #glowup #consigli",
+    "ro": "4 lucruri pe care le-am învățat pe pielea mea ✨\n\n#ingrijireapielii #skincare #frumusete #glowup #sfaturi",
+    "pt-BR": "4 coisas que aprendi do jeito difícil ✨\n\n#skincare #cuidadoscomapele #beleza #glowup #dicas",
+    "tr": "zor yoldan öğrendiğim 4 şey ✨\n\n#ciltbakımı #skincare #güzellik #glowup #tavsiye"
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7684512078501808904"
+  },
+  "notes": "Remake de son post à 8,4 k (11/10, « 4 common things quietly fueling your acne », sous-titre « as a girly with acne since 15 », 6 slides), en tête de « Posts prouvés à refaire ». Elle ne cite aucune étude : des gestes de bon sens (ne pas percer, se démaquiller, crème solaire, mains), réécrits sans chiffre ni promesse ; l'avis contre le perçage est celui des dermatologues (AAD), le soleil qui fonce les taches est la revue Fatima et al. 2020 déjà vérifiée. SANS IA : ses slides au pixel près. Slide 4 (sa slide Acnera, au milieu) devenue la slide Calyra : son conseil gardé, « personally, i use the Calyra app to track my food… », rien sur la peau ; carte et logo ; une crème solaire de marque et un visage → une tartine œuf et avocat, un yaourt aux fraises et granola. Couverture : son ventre et sa célébrité gardés, son sous-titre réécrit comme kt-025 (« from a girl / with acne since 15 »). Gardés : son aplat orange (slide 2), ses célébrités (slide 5), son chaton. Remplacés : slide 2 (un demi-visage avec l'œil) → un lit froissé ; slide 3 (deux inconnues au visage visible) → deux lits. Son @ effacé, « follow for more! ».",
+  "images": {
+    "images/source/7695247452164590878/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7695247452164590878",
+      "slide": 1
+    },
+    "images/source/7695247452164590878/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7695247452164590878",
+      "slide": 2
+    },
+    "images/source/7695247452164590878/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7695247452164590878",
+      "slide": 3
+    },
+    "images/source/7695247452164590878/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7695247452164590878",
+      "slide": 4
+    },
+    "images/source/7695247452164590878/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7695247452164590878",
+      "slide": 5
+    },
+    "images/source/7695247452164590878/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7695247452164590878",
+      "slide": 6
+    },
+    "images/banque/lit-gris-froisse.jpg": {
+      "source": "banque",
+      "banque": "0392cbc5-19dd-49fe-a342-8977e309f27b"
+    },
+    "images/banque/lit-draps-plis.jpg": {
+      "source": "banque",
+      "banque": "15f596f3-965f-48cf-ac06-ce0322f50efb"
+    },
+    "images/banque/lit-oreiller-ombre.jpg": {
+      "source": "banque",
+      "banque": "01681f8e-6557-4596-b458-e90658143a9e"
+    },
+    "images/banque/tartine-oeuf-avocat.jpg": {
+      "source": "banque",
+      "banque": "2dcd90d4-447e-496e-bd14-4a32e6f78476"
+    },
+    "images/banque/yaourt-fraises-granola.jpg": {
+      "source": "banque",
+      "banque": "416653e0-1de4-4823-8560-1fe4a475d5a3"
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7695247452164590878/1.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "couverture",
+          "box": [
+            60,
+            560,
+            960,
+            210
+          ],
+          "taille": 59,
+          "pas": 1.5
+        },
+        {
+          "id": "arobase",
+          "type": "efface",
+          "box": [
+            395,
+            794,
+            290,
+            58
+          ]
+        },
+        {
+          "id": "g",
+          "type": "petit",
+          "box": [
+            30,
+            1369,
+            380,
+            70
+          ],
+          "taille": 44
+        },
+        {
+          "id": "d",
+          "type": "petit",
+          "box": [
+            560,
+            1369,
+            480,
+            70
+          ],
+          "taille": 44
+        }
+      ],
+      "en": {
+        "t": "4 everyday things that\nmake breakouts worse:",
+        "g": "from a girl",
+        "d": "with acne since 15"
+      },
+      "hu": {
+        "t": "4 hétköznapi dolog, ami\nrontja a pattanásokat:",
+        "g": "egy lánytól, aki",
+        "d": "15 éves kora óta aknés"
+      },
+      "sr": {
+        "t": "4 svakodnevne stvari koje\npogoršavaju bubuljice:",
+        "g": "od devojke koja",
+        "d": "ima akne od 15. godine"
+      },
+      "it": {
+        "t": "4 cose di tutti i giorni\nche peggiorano i brufoli:",
+        "g": "da una ragazza",
+        "d": "con l'acne dai 15 anni"
+      },
+      "ro": {
+        "t": "4 lucruri de zi cu zi care\nînrăutățesc coșurile:",
+        "g": "de la o fată",
+        "d": "cu acnee de la 15 ani"
+      },
+      "pt-BR": {
+        "t": "4 coisas do dia a dia\nque pioram as espinhas:",
+        "g": "de uma garota",
+        "d": "com acne desde os 15"
+      },
+      "tr": {
+        "t": "sivilceleri kötüleştiren\n4 gündelik şey:",
+        "g": "15 yaşından beri",
+        "d": "akneli bir kızdan"
+      }
+    },
+    {
+      "image": "images/source/7695247452164590878/2.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            471,
+            226,
+            445,
+            170
+          ],
+          "taille": 56,
+          "pas": 1.2
+        },
+        {
+          "id": "g",
+          "type": "image",
+          "box": [
+            64,
+            435,
+            485,
+            408
+          ],
+          "src": "images/banque/lit-gris-froisse.jpg",
+          "cadre": [
+            0,
+            382,
+            756,
+            635
+          ]
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            885,
+            857,
+            420
+          ]
+        }
+      ],
+      "en": {
+        "t": "you squeeze every spot",
+        "c": "squeezing pushes what's inside deeper and irritates the skin around it, which is how a small spot turns into a mark.\n\n**dermatologists advise leaving them alone.**"
+      },
+      "hu": {
+        "t": "minden pattanást kinyomsz",
+        "c": "a nyomkodás mélyebbre nyomja, ami benne van, és irritálja a körülötte lévő bőrt, így lesz egy kis pattanásból folt.\n\n**a bőrgyógyászok azt tanácsolják, hogy hagyd békén.**"
+      },
+      "sr": {
+        "t": "istiskuješ svaku bubuljicu",
+        "c": "ceđenje gura sadržaj dublje i iritira kožu oko nje, i tako mala bubuljica postane fleka.\n\n**dermatolozi savetuju da ih ostaviš na miru.**"
+      },
+      "it": {
+        "t": "schiacci ogni brufolo",
+        "c": "schiacciare spinge più in fondo quello che c'è dentro e irrita la pelle intorno, ed è così che un brufoletto diventa una macchia.\n\n**i dermatologi consigliano di lasciarli stare.**"
+      },
+      "ro": {
+        "t": "storci fiecare coș",
+        "c": "stoarsul împinge conținutul mai adânc și irită pielea din jur, și așa un coș mic devine o pată.\n\n**dermatologii recomandă să-i lași în pace.**"
+      },
+      "pt-BR": {
+        "t": "você espreme toda espinha",
+        "c": "espremer empurra o que está dentro mais fundo e irrita a pele em volta, e é assim que uma espinha pequena vira mancha.\n\n**dermatologistas recomendam deixar quieta.**"
+      },
+      "tr": {
+        "t": "her sivilceyi sıkıyorsun",
+        "c": "sıkmak içindekini daha derine iter ve etrafındaki cildi tahriş eder; küçük bir sivilce böyle lekeye dönüşür.\n\n**dermatologlar onlara dokunmamanı öneriyor.**"
+      }
+    },
+    {
+      "image": "images/source/7695247452164590878/3.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            471,
+            226,
+            445,
+            170
+          ],
+          "taille": 56,
+          "pas": 1.2
+        },
+        {
+          "id": "g",
+          "type": "image",
+          "box": [
+            64,
+            435,
+            449,
+            408
+          ],
+          "src": "images/banque/lit-draps-plis.jpg",
+          "cadre": [
+            0,
+            356,
+            756,
+            686
+          ]
+        },
+        {
+          "id": "d",
+          "type": "image",
+          "box": [
+            531,
+            435,
+            486,
+            408
+          ],
+          "src": "images/banque/lit-oreiller-ombre.jpg",
+          "cadre": [
+            0,
+            382,
+            756,
+            634
+          ]
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            885,
+            857,
+            420
+          ]
+        }
+      ],
+      "en": {
+        "t": "you go to bed with makeup on",
+        "c": "a full day of makeup, oil and sunscreen stays pressed against your skin and pillow all night.\n\n**a two-minute cleanse before bed is enough to start.**"
+      },
+      "hu": {
+        "t": "sminkben fekszel le",
+        "c": "egy egész napnyi smink, faggyú és fényvédő egész éjjel a bőrödhöz és a párnádhoz nyomódik.\n\n**egy kétperces arcmosás lefekvés előtt már elég kezdetnek.**"
+      },
+      "sr": {
+        "t": "ležeš sa šminkom",
+        "c": "šminka, sebum i krema za sunčanje od celog dana ostaju pritisnuti uz kožu i jastuk cele noći.\n\n**dvominutno umivanje pred spavanje je dovoljno za početak.**"
+      },
+      "it": {
+        "t": "vai a letto truccata",
+        "c": "un giorno intero di trucco, sebo e protezione solare resta schiacciato su pelle e cuscino tutta la notte.\n\n**due minuti di detersione prima di dormire bastano per iniziare.**"
+      },
+      "ro": {
+        "t": "te culci machiată",
+        "c": "o zi întreagă de machiaj, sebum și protecție solară stă lipită de piele și de pernă toată noaptea.\n\n**o curățare de două minute înainte de culcare e de ajuns ca început.**"
+      },
+      "pt-BR": {
+        "t": "você dorme maquiada",
+        "c": "um dia inteiro de maquiagem, oleosidade e protetor solar fica grudado na pele e no travesseiro a noite toda.\n\n**uma limpeza de dois minutos antes de dormir já é um começo.**"
+      },
+      "tr": {
+        "t": "makyajla yatıyorsun",
+        "c": "bütün günün makyajı, yağı ve güneş kremi bütün gece cildine ve yastığına bastırılmış kalır.\n\n**yatmadan önce iki dakikalık bir temizlik başlangıç için yeter.**"
+      }
+    },
+    {
+      "image": "images/source/7695247452164590878/4.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            66,
+            322,
+            850,
+            128
+          ],
+          "taille": 55,
+          "pas": 1.23
+        },
+        {
+          "id": "g",
+          "type": "image",
+          "box": [
+            63,
+            453,
+            487,
+            408
+          ],
+          "src": "images/banque/tartine-oeuf-avocat.jpg",
+          "cadre": [
+            0,
+            551,
+            756,
+            633
+          ]
+        },
+        {
+          "id": "d",
+          "type": "image",
+          "box": [
+            567,
+            453,
+            348,
+            408
+          ],
+          "src": "images/banque/yaourt-fraises-granola.jpg",
+          "cadre": [
+            0,
+            89,
+            1041,
+            1220
+          ]
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            905,
+            860,
+            375
+          ]
+        },
+        {
+          "id": "e2",
+          "type": "efface",
+          "box": [
+            60,
+            1262,
+            960,
+            22
+          ]
+        },
+        {
+          "id": "app",
+          "type": "calyra",
+          "box": [
+            60,
+            1284,
+            960,
+            270
+          ]
+        }
+      ],
+      "en": {
+        "t": "you save sunscreen for summer",
+        "c": "the sun can make the marks old spots leave behind darker and slower to fade, even on cloudy days. a light, non-greasy formula is easy to wear daily.\n\n**personally, i use the Calyra app to track my food: one photo of my plate and it estimates the calories and macros.**",
+        "carte": {
+          "calories": "Calories",
+          "proteines": "Protein",
+          "lipides": "Fat",
+          "glucides": "Carbs"
+        }
+      },
+      "hu": {
+        "t": "a fényvédőt csak nyáron használod",
+        "c": "a nap sötétebbé teheti a régi pattanások után maradt foltokat, és lassíthatja a halványulásukat, borús napokon is. egy könnyű, nem zsíros formula könnyen hordható minden nap.\n\n**én a Calyra alkalmazással követem, mit eszem: egy fotó a tányéromról, és megbecsüli a kalóriát és a makrókat.**",
+        "carte": {
+          "calories": "Kalória",
+          "proteines": "Fehérje",
+          "lipides": "Zsír",
+          "glucides": "Szénhidrát"
+        }
+      },
+      "sr": {
+        "t": "kremu za sunčanje koristiš samo leti",
+        "c": "sunce može da potamni fleke koje ostanu posle starih bubuljica i da uspori njihovo bleđenje, čak i kad je oblačno. laka formula koja ne masti lako se nosi svaki dan.\n\n**ja koristim aplikaciju Calyra da pratim šta jedem: jedna fotografija tanjira i ona proceni kalorije i makroe.**",
+        "carte": {
+          "calories": "Kalorije",
+          "proteines": "Proteini",
+          "lipides": "Masti",
+          "glucides": "Ugljeni hidrati"
+        }
+      },
+      "it": {
+        "t": "usi la protezione solare solo d'estate",
+        "c": "il sole può scurire le macchie lasciate dai vecchi brufoli e rallentarne lo sbiadimento, anche quando è nuvoloso. una formula leggera e non grassa si porta facilmente ogni giorno.\n\n**io uso l'app Calyra per tenere traccia di quello che mangio: una foto del piatto e stima le calorie e i macro.**",
+        "carte": {
+          "calories": "Calorie",
+          "proteines": "Proteine",
+          "lipides": "Grassi",
+          "glucides": "Carboidrati"
+        }
+      },
+      "ro": {
+        "t": "folosești protecție solară doar vara",
+        "c": "soarele poate închide la culoare petele lăsate de coșurile vechi și le poate încetini estomparea, chiar și când e înnorat. o formulă ușoară, care nu lasă luciu, se poartă ușor zilnic.\n\n**eu folosesc aplicația Calyra ca să urmăresc ce mănânc: o poză cu farfuria și îmi estimează caloriile și macro-urile.**",
+        "carte": {
+          "calories": "Calorii",
+          "proteines": "Proteine",
+          "lipides": "Grăsimi",
+          "glucides": "Carbohidrați"
+        }
+      },
+      "pt-BR": {
+        "t": "você só usa protetor solar no verão",
+        "c": "o sol pode escurecer as manchas que as espinhas antigas deixam e deixar o clareamento mais lento, mesmo em dia nublado. uma fórmula leve e sem oleosidade é fácil de usar todo dia.\n\n**eu uso o app Calyra pra acompanhar o que eu como: uma foto do prato e ele estima as calorias e os macros.**",
+        "carte": {
+          "calories": "Calorias",
+          "proteines": "Proteínas",
+          "lipides": "Gorduras",
+          "glucides": "Carboidratos"
+        }
+      },
+      "tr": {
+        "t": "güneş kremini sadece yazın kullanıyorsun",
+        "c": "güneş, eski sivilcelerin bıraktığı lekeleri koyulaştırıp solmalarını yavaşlatabilir; bulutlu günlerde bile. hafif, yağsız bir formül her gün kolayca kullanılır.\n\n**ben ne yediğimi Calyra uygulamasıyla takip ediyorum: tabağımın bir fotoğrafı yeterli, kalorileri ve makroları tahmin ediyor.**",
+        "carte": {
+          "calories": "Kalori",
+          "proteines": "Protein",
+          "lipides": "Yağ",
+          "glucides": "Karbonhidrat"
+        }
+      }
+    },
+    {
+      "image": "images/source/7695247452164590878/5.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            66,
+            322,
+            850,
+            128
+          ],
+          "taille": 55,
+          "pas": 1.23
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            905,
+            857,
+            420
+          ]
+        }
+      ],
+      "en": {
+        "t": "your hands keep resting on your face",
+        "c": "your hands touch your phone, door handles and keyboard all day, and then they rest on your chin and cheeks.\n\n**most people don't notice they do it until they start watching.**"
+      },
+      "hu": {
+        "t": "folyton az arcodon pihen a kezed",
+        "c": "a kezed egész nap telefont, kilincset és billentyűzetet érint, aztán az álladon és az arcodon pihen.\n\n**a legtöbben észre sem veszik, amíg nem kezdenek figyelni rá.**"
+      },
+      "sr": {
+        "t": "ruke ti stalno odmaraju na licu",
+        "c": "ruke ti ceo dan diraju telefon, kvake i tastaturu, a onda se odmaraju na bradi i obrazima.\n\n**većina to ne primeti dok ne počne da obraća pažnju.**"
+      },
+      "it": {
+        "t": "tieni sempre le mani sul viso",
+        "c": "le mani toccano telefono, maniglie e tastiera tutto il giorno, e poi si appoggiano su mento e guance.\n\n**quasi nessuno se ne accorge finché non inizia a farci caso.**"
+      },
+      "ro": {
+        "t": "îți ții mereu mâinile pe față",
+        "c": "mâinile tale ating toată ziua telefonul, clanțele și tastatura, apoi se odihnesc pe bărbie și pe obraji.\n\n**cei mai mulți nu observă până nu încep să fie atenți.**"
+      },
+      "pt-BR": {
+        "t": "você vive com a mão no rosto",
+        "c": "suas mãos tocam no celular, em maçanetas e no teclado o dia todo, e depois descansam no queixo e nas bochechas.\n\n**a maioria nem percebe até começar a prestar atenção.**"
+      },
+      "tr": {
+        "t": "ellerin hep yüzünde duruyor",
+        "c": "ellerin bütün gün telefona, kapı kollarına ve klavyeye dokunur, sonra da çenende ve yanaklarında dinlenir.\n\n**çoğu insan dikkat etmeye başlayana kadar bunu fark etmez.**"
+      }
+    },
+    {
+      "image": "images/source/7695247452164590878/6.jpg",
+      "zones": [
+        {
+          "id": "merci",
+          "type": "italique",
+          "box": [
+            100,
+            1026,
+            880,
+            90
+          ]
+        },
+        {
+          "id": "suis",
+          "type": "italique",
+          "box": [
+            132,
+            1178,
+            900,
+            90
+          ]
+        }
+      ],
+      "en": {
+        "merci": "thanks for reading.",
+        "suis": "follow for more!"
+      },
+      "hu": {
+        "merci": "köszi, hogy elolvastad.",
+        "suis": "kövess még többért!"
+      },
+      "sr": {
+        "merci": "hvala na čitanju.",
+        "suis": "zaprati za još!"
+      },
+      "it": {
+        "merci": "grazie per aver letto.",
+        "suis": "seguimi per altri consigli!"
+      },
+      "ro": {
+        "merci": "mersi că ai citit.",
+        "suis": "urmărește-mă pentru mai multe!"
+      },
+      "pt-BR": {
+        "merci": "obrigada por ler.",
+        "suis": "me segue pra mais!"
+      },
+      "tr": {
+        "merci": "okuduğun için teşekkürler.",
+        "suis": "daha fazlası için takip et!"
+      }
+    }
+  ]
+}

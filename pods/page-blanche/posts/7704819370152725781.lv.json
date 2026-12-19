@@ -1,0 +1,237 @@
+{
+ "post_id": "7704819370152725781",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits of people",
+      "everyone wants at the party"
+     ],
+     "texte": "10/10 ieradumi cilvēkiem, kurus visi grib redzēt ballītē"
+    },
+    "T2": {
+     "en": [
+      "(niche edition)"
+     ],
+     "texte": "(nišas versija)"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "2": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "1. remember",
+      "everyone’s name"
+     ],
+     "texte": "1. atceries visu vārdus"
+    },
+    "T1b": {
+     "en": [
+      "say it back straight away"
+     ],
+     "texte": "atkārto to uzreiz"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "2. leave while it’s still fun"
+     ],
+     "texte": "2. aizej, kamēr vēl ir jautri"
+    },
+    "T2": {
+     "en": [
+      "always leave them wanting more"
+     ],
+     "texte": "vienmēr atstāj viņus gribam vēl"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "3. ask one more question"
+     ],
+     "texte": "3. uzdod vēl vienu jautājumu"
+    },
+    "T1b": {
+     "en": [
+      "people love being asked “then what?”"
+     ],
+     "texte": "visi dievina „un tad?”"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 1
+   }
+  },
+  "5": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "4. say the",
+      "compliment out loud"
+     ],
+     "texte": "4. pasaki komplimentu skaļi"
+    },
+    "T1b": {
+     "en": [
+      "it lands better than you think"
+     ],
+     "texte": "tas nostrādā labāk, nekā domā"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "6": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "5. tell stories, not facts"
+     ],
+     "texte": "5. stāsti stāstus, nevis faktus"
+    },
+    "T1b": {
+     "en": [
+      "start at the moment it went wrong"
+     ],
+     "texte": "sāc no brīža, kad viss nogāja greizi"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 1
+   }
+  },
+  "7": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "6. be the one who",
+      "makes the plan"
+     ],
+     "texte": "6. esi tas, kurš izdomā plānu"
+    },
+    "T1b": {
+     "en": [
+      "“meet at 8” beats “what’s",
+      "everyone doing?”"
+     ],
+     "texte": "„astoņos tur” uzvar „ko visi dara?”"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "8": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "7. laugh first"
+     ],
+     "texte": "7. smejies pirmais"
+    },
+    "T1b": {
+     "en": [
+      "it gives everyone permission"
+     ],
+     "texte": "tas visiem dod atļauju"
+    },
+    "T2": {
+     "en": [
+      "send this to who’s coming tonight"
+     ],
+     "texte": "nosūti šo tiem, kas nāk šovakar"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 1
+   }
+  },
+  "9": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 70,
+      "l": 960,
+      "taille": 56,
+      "texte": "esi tas, kuram ir stāsti.",
+      "align": "centre"
+     },
+     {
+      "t": "image",
+      "x": 290,
+      "y": 250,
+      "l": 500,
+      "h": 603,
+      "source": "assets/sophia/en/lecon.jpg",
+      "boite": [
+       0,
+       150,
+       924,
+       1113
+      ]
+     },
+     {
+      "t": "image",
+      "x": 330,
+      "y": 890,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     },
+     {
+      "t": "texte",
+      "x": 90,
+      "y": 1100,
+      "l": 900,
+      "taille": 34,
+      "texte": "viena jauna lieta dienā: 5 minūtes [[Sophia lietotnē.]] šodien: kāpēc renesanse sākās itālijā",
+      "align": "centre"
+     }
+    ]
+   }
+  }
+ }
+}

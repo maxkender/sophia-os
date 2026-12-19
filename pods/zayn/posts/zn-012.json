@@ -16,7 +16,9 @@
   "pt-BR": "Exercícios para um corpo equilibrado: pernas, core, rosto, costas",
   "tr": "Dengeli bir vücut için egzersizler: bacak, core, yüz, sırt",
   "fr": "Exercices pour un corps équilibré : jambes, abdos, visage, dos",
-  "sk": "Cviky pre vyvážené telo: nohy, brucho, tvár, chrbát"
+  "sk": "Cviky pre vyvážené telo: nohy, brucho, tvár, chrbát",
+  "cs": "Cviky pro vyvážené tělo: nohy, střed těla, obličej, záda",
+  "de": "Übungen für einen ausgeglichenen Körper: Beine, Rumpf, Gesicht, Rücken"
  },
  "legendes": {
   "en": "Train both sides the same way. Save this routine 💪 #calisthenics #posture #mobility #stretching #workout",
@@ -27,7 +29,9 @@
   "pt-BR": "Treina os dois lados do mesmo jeito. Salva essa rotina 💪 #calistenia #postura #mobilidade #alongamento #treino",
   "tr": "İki tarafı da aynı şekilde çalıştır. Bu rutini kaydet 💪 #kalistenik #duruş #mobilite #esneme #antrenman",
   "fr": "Travaille les deux côtés de la même façon. Garde cette routine 💪 #calisthenics #posture #mobilite #etirements #entrainement",
-  "sk": "Trénuj obe strany rovnako. Ulož si túto rutinu 💪 #kalistenika #drzanietela #mobilita #strecing #trening"
+  "sk": "Trénuj obe strany rovnako. Ulož si túto rutinu 💪 #kalistenika #drzanietela #mobilita #strecing #trening",
+  "cs": "Trénuj obě strany stejně. Ulož si tuhle rutinu 💪 #kalistenika #drzenitela #mobilita #protahovani #trenink",
+  "de": "Trainiere beide Seiten gleich. Speicher dir diese Routine 💪 #calisthenics #haltung #mobilität #dehnen #workout"
  },
  "musique": {
   "titre": "الصوت الأصلي",
@@ -450,6 +454,32 @@
     "pt": "Sklon\npanvy",
     "hh": "Rozdielna\nvýška\nbokov",
     "ll": "Rozdielna\ndĺžka\nnôh"
+   },
+   "cs": {
+    "l1": "Cviky pro",
+    "l2": "vyvážené tělo",
+    "h1": "Asymetrické",
+    "h2": "Symetrické",
+    "fa": "Asymetrie\nobličeje",
+    "us": "Nerovná\nramena",
+    "sc": "Zakřivení\npáteře",
+    "ua": "Nerovné\nbřicho",
+    "pt": "Sklon\npánve",
+    "hh": "Rozdílná\nvýška\nboků",
+    "ll": "Rozdílná\ndélka\nnohou"
+   },
+   "de": {
+    "l1": "Übungen für einen",
+    "l2": "ausgeglichenen Körper",
+    "h1": "Asymmetrisch",
+    "h2": "Symmetrisch",
+    "fa": "Gesichts-\nasymmetrie",
+    "us": "Ungleiche\nSchultern",
+    "sc": "Wirbelsäulen-\nkrümmung",
+    "ua": "Ungleiche\nBauchmuskeln",
+    "pt": "Becken-\nkippung",
+    "hh": "Unterschied\nder\nHüfthöhe",
+    "ll": "Unterschied\nder\nBeinlänge"
    }
   },
   {
@@ -632,6 +662,20 @@
     "e2": "Strečing zadných stehien",
     "e3": "Strečing štvorhlavého svalu",
     "e4": "Strečing priťahovačov"
+   },
+   "cs": {
+    "t": "Nohy",
+    "e1": "Protažení flexorů kyčle",
+    "e2": "Protažení zadních stehen",
+    "e3": "Protažení čtyřhlavého svalu",
+    "e4": "Protažení přitahovačů"
+   },
+   "de": {
+    "t": "Beine",
+    "e1": "Hüftbeuger-Dehnung",
+    "e2": "Beinbeuger-Dehnung",
+    "e3": "Quadrizeps-Dehnung",
+    "e4": "Adduktoren-Dehnung"
    }
   },
   {
@@ -814,6 +858,20 @@
     "e2": "Zdvíhanie nôh",
     "e3": "Bicyklové skracovačky",
     "e4": "Ruský twist"
+   },
+   "cs": {
+    "t": "Střed těla",
+    "e1": "Plank",
+    "e2": "Zvedání nohou",
+    "e3": "Bicyklové zkracovačky",
+    "e4": "Ruský twist"
+   },
+   "de": {
+    "t": "Rumpf",
+    "e1": "Plank",
+    "e2": "Beinheben",
+    "e3": "Fahrrad-Crunches",
+    "e4": "Russian Twist"
    }
   },
   {
@@ -1253,6 +1311,62 @@
      "voir_tout": "Všetko",
      "calcium": "Vápnik"
     }
+   },
+   "cs": {
+    "t1": "SLEDUJ",
+    "t2": "SVÉ JÍDLO",
+    "nom": "CALYRA",
+    "avec": "S APLIKACÍ CALYRA",
+    "i1": "VYFOŤ SI\nTALÍŘ",
+    "i2": "KALORIE\nA MAKRA",
+    "i3": "DENÍK\nJÍDEL",
+    "carte": {
+     "mois": "únor 2026",
+     "jours": [
+      "PO",
+      "ÚT",
+      "ST",
+      "ČT",
+      "PÁ",
+      "SO",
+      "NE"
+     ],
+     "calories": "Kalorie",
+     "proteines": "Bílkoviny",
+     "lipides": "Tuky",
+     "glucides": "Sacharidy",
+     "micronutriments": "Mikroživiny",
+     "voir_tout": "Vše",
+     "calcium": "Vápník"
+    }
+   },
+   "de": {
+    "t1": "TRACKE",
+    "t2": "DEINE MAHLZEITEN",
+    "nom": "CALYRA",
+    "avec": "MIT DER CALYRA-APP",
+    "i1": "FOTOGRAFIERE\nDEINEN TELLER",
+    "i2": "KALORIEN\n& MAKROS",
+    "i3": "ESSENS-\nTAGEBUCH",
+    "carte": {
+     "mois": "Februar 2026",
+     "jours": [
+      "MO",
+      "DI",
+      "MI",
+      "DO",
+      "FR",
+      "SA",
+      "SO"
+     ],
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate",
+     "micronutriments": "Mikronährstoffe",
+     "voir_tout": "Alle",
+     "calcium": "Calcium"
+    }
    }
   },
   {
@@ -1435,6 +1549,20 @@
     "e2": "Otáčanie krku\n(do strán)",
     "e3": "Strečing líc\n(nafúknuť a držať)",
     "e4": "Strečing čeľuste\n(otvoriť a držať)"
+   },
+   "cs": {
+    "t": "Obličej",
+    "e1": "Protažení krku\n(nahoru)",
+    "e2": "Otáčení krku\n(do stran)",
+    "e3": "Protažení tváří\n(nafouknout a držet)",
+    "e4": "Protažení čelisti\n(otevřít a držet)"
+   },
+   "de": {
+    "t": "Gesicht",
+    "e1": "Nackendehnung\n(nach oben)",
+    "e2": "Nackendrehung\n(zur Seite)",
+    "e3": "Wangendehnung\n(aufblasen & halten)",
+    "e4": "Kieferdehnung\n(öffnen & halten)"
    }
   },
   {
@@ -1617,6 +1745,20 @@
     "e2": "Mačka-krava\n(mobilita chrbtice)",
     "e3": "Hrudná rotácia\n(horný chrbát)",
     "e4": "Krížový strečing\nchrbtového svalu"
+   },
+   "cs": {
+    "t": "Záda",
+    "e1": "Pozice dítěte\n(široký zádový sval)",
+    "e2": "Kočka-kráva\n(mobilita páteře)",
+    "e3": "Hrudní rotace\n(horní část zad)",
+    "e4": "Křížové protažení\nzádového svalu"
+   },
+   "de": {
+    "t": "Rücken",
+    "e1": "Kindhaltung\n(Latissimus-Dehnung)",
+    "e2": "Katze-Kuh\n(Wirbelsäulen-Mobilität)",
+    "e3": "Brustwirbel-Rotation\n(oberer Rücken)",
+    "e4": "Latissimus-Dehnung\nüber Kreuz"
    }
   }
  ]

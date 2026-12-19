@@ -23,7 +23,9 @@
   "lv": "10/10 prasmes, lai tev būtu atbilde uz visu",
   "bg": "Умения 10/10, за да имаш отговор на всичко",
   "fi": "10/10 taidot, joilla sinulla on vastaus kaikkeen",
-  "lt": "10/10 įgūdžiai, kad turėtum atsakymą į viską"
+  "lt": "10/10 įgūdžiai, kad turėtum atsakymą į viską",
+  "da": "10/10-færdigheder til at have svar på alt",
+  "nl": "10/10-vaardigheden om overal een antwoord op te hebben"
  },
  "legendes": {
   "fr": "Compétences 10/10 de ceux qui savent tout #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -46,7 +48,9 @@
   "lv": "10/10 prasmes, lai tev būtu atbilde uz visu #mācītiestiktokā #pašattīstība #prasmes",
   "bg": "Умения 10/10, за да имаш отговор на всичко #учисвтикток #саморазвитие #умения",
   "fi": "10/10 taidot, joilla sinulla on vastaus kaikkeen #opitiktokissa #itsensäkehittäminen #taidot",
-  "lt": "10/10 įgūdžiai, kad turėtum atsakymą į viską #mokykistiktoke #saviugda #įgūdžiai"
+  "lt": "10/10 įgūdžiai, kad turėtum atsakymą į viską #mokykistiktoke #saviugda #įgūdžiai",
+  "da": "10/10-færdigheder til at have svar på alt #lærpåtiktok #selvudvikling #færdigheder",
+  "nl": "10/10-vaardigheden om overal een antwoord op te hebben #leerioptiktok #persoonlijkegroei #vaardigheden"
  },
  "musique": {
   "titre": "original sound - クリスティーナ",
@@ -514,6 +518,50 @@
      },
      {
       "t": "Į VISKĄ",
+      "cap": 190
+     }
+    ]
+   },
+   "da": {
+    "lignes": [
+     {
+      "t": "FÆRDIGHEDER",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "TIL AT HAVE",
+      "cap": 150
+     },
+     {
+      "t": "SVAR",
+      "couleur": "brun",
+      "cap": 230
+     },
+     {
+      "t": "PÅ ALT",
+      "cap": 190
+     }
+    ]
+   },
+   "nl": {
+    "lignes": [
+     {
+      "t": "VAARDIGHEDEN",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "OM OVERAL",
+      "cap": 150
+     },
+     {
+      "t": "EEN ANTWOORD",
+      "couleur": "brun",
+      "cap": 230
+     },
+     {
+      "t": "OP TE HEBBEN",
       "cap": 190
      }
     ]
@@ -1003,6 +1051,52 @@
     "sous": [
      "1 val. mokymosi"
     ]
+   },
+   "da": {
+    "titre": [
+     "FORSTÅ",
+     [
+      {
+       "t": "DEN KOLDE KRIG",
+       "couleur": "#2f5d9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5b9bCJAFzn8",
+     "titre": "HISTORIEN BAG DEN KOLDE KRIG",
+     "chaine": "Maria Jarjis",
+     "vues": "100 t. visninger",
+     "date": "9 år siden",
+     "duree": "6:52",
+     "avatar": "https://yt3.ggpht.com/6MGCiaalM7cUx_lSzg2EHxFPinyuXH0jWCq8BIs31knIuzC6D8Vz-8inY0m1-rti9KbCNMoQ4Ns=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 time at lære"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "BEGRIJP",
+     [
+      {
+       "t": "DE KOUDE OORLOG",
+       "couleur": "#2f5d9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "TjGy9fKNF1M",
+     "titre": "De Koude Oorlog: van begin tot eind!  - In 8 minuten! -",
+     "chaine": "WieWatWanneer?",
+     "vues": "228K weergaven",
+     "date": "7 jaar geleden",
+     "duree": "7:47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mZSNhKu-t3cMiotA-fO9QaOGV_heg7GDf64JYez-AnPmg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 uur om te leren"
+    ]
    }
   },
   {
@@ -1488,6 +1582,52 @@
     },
     "sous": [
      "30 min mokymosi"
+    ]
+   },
+   "da": {
+    "titre": [
+     "FORKLAR",
+     [
+      {
+       "t": "EVOLUTIONEN",
+       "couleur": "#3d8b5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "N7l4er6ppvc",
+     "titre": "Evolution - Charles Darwin | Biotech Academy",
+     "chaine": "Biotech Academy",
+     "vues": "11 t. visninger",
+     "date": "4 år siden",
+     "duree": "4:21",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mic2QHFDIABUC_28Eu2VfTjZ_bHOPppwiMS4mIZUTGOXE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min at lære"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "LEG",
+     [
+      {
+       "t": "EVOLUTIE UIT",
+       "couleur": "#3d8b5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1wdXY4o8I1I",
+     "titre": "Wat is evolutie?",
+     "chaine": "Clipphanger",
+     "vues": "34K weergaven",
+     "date": "4 jaar geleden",
+     "duree": "1:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kxxIwZDguWdNA0eOuAKrxr9WaAPS2CdDh77Sm868TP9A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min om te leren"
     ]
    }
   },
@@ -1975,6 +2115,52 @@
     "sous": [
      "30 min mokymosi"
     ]
+   },
+   "da": {
+    "titre": [
+     "KEND",
+     [
+      {
+       "t": "SOLSYSTEMET",
+       "couleur": "#e39a1c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "yagxBa6K7jk",
+     "titre": "Solen - Rummet og vores solsystem - Natur og teknologi på hovedet - NTPH",
+     "chaine": "Natur og teknologi på hovedet",
+     "vues": "51 t. visninger",
+     "date": "7 år siden",
+     "duree": "5:50",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lBR_Ry2Zm_Y2Va78pr51nooep8XEsoy9fooVBt7_dXNg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min at lære"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "KEN",
+     [
+      {
+       "t": "HET ZONNESTELSEL",
+       "couleur": "#e39a1c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vjaZCzuRJ8E",
+     "titre": "Zonnestelsel",
+     "chaine": "Tim Waardenburg, van",
+     "vues": "47K weergaven",
+     "date": "5 jaar geleden",
+     "duree": "9:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m84EROVNTzrhcjxcGPjozt19GpWthfd44VmKA7F2T5Cdk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min om te leren"
+    ]
    }
   },
   {
@@ -2419,6 +2605,48 @@
     },
     "sous": [
      "5 min per dieną"
+    ]
+   },
+   "da": {
+    "titre": [
+     "STOP ALDRIG",
+     [
+      {
+       "t": "MED AT LÆRE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "det, jeg åbner",
+      "i stedet for at scrolle."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "BLIJF ALTIJD",
+     [
+      {
+       "t": "LEREN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "wat ik open",
+      "in plaats van te scrollen."
+     ]
+    },
+    "sous": [
+     "5 min per dag"
     ]
    }
   },
@@ -2906,6 +3134,52 @@
     "sous": [
      "30 min mokymosi"
     ]
+   },
+   "da": {
+    "titre": [
+     "FORSTÅ",
+     [
+      {
+       "t": "PLADETEKTONIK",
+       "couleur": "#b4422e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dbcwyzbDZc0",
+     "titre": "Pladetektonik",
+     "chaine": "Naturteknologi.dk",
+     "vues": "13 t. visninger",
+     "date": "3 år siden",
+     "duree": "5:19",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mVDoSzU63o6sgU1kKWqwUyx-ap18twh5gwDxgTiisJwQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min at lære"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "BEGRIJP",
+     [
+      {
+       "t": "PLATENTEKTONIEK",
+       "couleur": "#b4422e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "zH3IGXWO1GA",
+     "titre": "Introductie in plaattektoniek",
+     "chaine": "Aardrijkskunde Bijles",
+     "vues": "129K weergaven",
+     "date": "7 jaar geleden",
+     "duree": "2:39",
+     "avatar": "https://yt3.ggpht.com/C253cOr8OJlPZviYTWTE3UjlF6ae921oWH2yBnfAW5QfrEA1RTr1lnxvwcpbYAfF4iFQD2OMC4U=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min om te leren"
+    ]
    }
   },
   {
@@ -3391,6 +3665,52 @@
     },
     "sous": [
      "30 min mokymosi"
+    ]
+   },
+   "da": {
+    "titre": [
+     "FORKLAR",
+     [
+      {
+       "t": "DRIVHUSEFFEKTEN",
+       "couleur": "#7a4fb0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NPXVKb-k2nU",
+     "titre": "Drivhuseffekten",
+     "chaine": "energimuseet",
+     "vues": "460 t. visninger",
+     "date": "15 år siden",
+     "duree": "1:40",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nHbh24NFZnPxphCxyivqy8ipiOnpWm2ZMYg3XoYxI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min at lære"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "LEG HET",
+     [
+      {
+       "t": "BROEIKASEFFECT UIT",
+       "couleur": "#7a4fb0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "4pO_8E01lj0",
+     "titre": "Wat is het broeikaseffect?",
+     "chaine": "Meester Tom legt uit",
+     "vues": "36K weergaven",
+     "date": "9 jaar geleden",
+     "duree": "1:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mLTpvGyqEEJLxz-c90aiV6xKL7hgdh8o0YgrlXOgLKX7k=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min om te leren"
     ]
    }
   }

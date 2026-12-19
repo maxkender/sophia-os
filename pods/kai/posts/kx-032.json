@@ -1,0 +1,858 @@
+{
+ "id": "kx-032",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@toji.gym1/photo/7650899138934000927",
+  "vues": 80900,
+  "publie_le": "2026-06-13",
+  "accroche": "HABITS KILLING YOUR GAINS PART 4"
+ },
+ "titre": {
+  "en": "Habits killing your gains, part 4",
+  "sr": "Navike koje koče tvoj rast, deo 4",
+  "hu": "Rossz szokások az izmod ellen, 4. rész",
+  "it": "Errori che frenano i tuoi gains, parte 4",
+  "ro": "Greșeli care îți blochează forma, partea 4",
+  "de": "Fehler, die deine Gains killen, Teil 4",
+  "tr": "Bu yanlışlar kaslarını bitirir, bölüm 4"
+ },
+ "legendes": {
+  "en": "Habits killing your gains 💪 #gym #gymtok #selfimprovement #discipline #fitness",
+  "sr": "Navike koje koče tvoj rast 💪 #teretana #trening #samorazvoj #disciplina #fitnes",
+  "hu": "Rossz szokások az izmod ellen 💪 #edzes #konditerem #onfejlesztes #fegyelem #fitnesz",
+  "it": "Errori che frenano i tuoi gains 💪 #palestra #allenamento #crescitapersonale #disciplina #fitness",
+  "ro": "Greșeli care îți blochează forma 💪 #sala #antrenament #dezvoltarepersonala #disciplina #fitness",
+  "de": "Fehler, die deine Gains killen 💪 #gym #training #selbstverbesserung #disziplin #fitness",
+  "tr": "Bu yanlışlar kaslarını bitirir 💪 #spor #antrenman #kişiselgelişim #disiplin #fitness"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7618258466330708766"
+ },
+ "notes": "Remake du post « HABITS KILLING YOUR GAINS PART 4 » de @toji.gym1 (13/06, 80,9 k vues, 1er de « Posts prouvés à refaire » le 19/12), gabarit de kx-028 ; sa couverture en quatre lignes, chacune avec sa propre boîte (son dessin à droite), et « PART 4 ». Une slide Calyra ajoutée au milieu (3e point, « Not eating enough protein », sur son fond gris uni), la carte de l'appli, libellés traduits, et son logo ; le point suivant renuméroté. Textes traduits à la main dans les 7 langues (19/12).",
+ "images": {
+  "images/source/7650899138934000927/1.jpg": {
+   "source": "sa slide 1 (@toji.gym1), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@toji.gym1/photo/7650899138934000927",
+   "slide": 1
+  },
+  "images/source/7650899138934000927/2.jpg": {
+   "source": "sa slide 2 (@toji.gym1), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@toji.gym1/photo/7650899138934000927",
+   "slide": 2
+  },
+  "images/source/7650899138934000927/3.jpg": {
+   "source": "sa slide 3 (@toji.gym1), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@toji.gym1/photo/7650899138934000927",
+   "slide": 3
+  },
+  "images/source/7650899138934000927/fond-calyra.jpg": {
+   "source": "son fond gris uni (216), pour la slide Calyra ajoutée",
+   "url": "https://www.tiktok.com/@toji.gym1/photo/7650899138934000927"
+  },
+  "images/source/7650899138934000927/4.jpg": {
+   "source": "sa slide 4 (@toji.gym1), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@toji.gym1/photo/7650899138934000927",
+   "slide": 4
+  },
+  "images/source/7650899138934000927/5.jpg": {
+   "source": "sa slide 5 (@toji.gym1), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@toji.gym1/photo/7650899138934000927",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7650899138934000927/1.jpg",
+   "uni": 216,
+   "zones": [
+    {
+     "id": "l0",
+     "type": "texte",
+     "box": [
+      90,
+      98,
+      1250,
+      170
+     ],
+     "taille": 184,
+     "police": "archivo",
+     "couleur": "#545454",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1,
+     "espace": 3
+    },
+    {
+     "id": "l1",
+     "type": "texte",
+     "box": [
+      90,
+      304,
+      1250,
+      170
+     ],
+     "taille": 184,
+     "police": "archivo",
+     "couleur": "#545454",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1,
+     "espace": 3
+    },
+    {
+     "id": "l2",
+     "type": "texte",
+     "box": [
+      90,
+      508,
+      1000,
+      170
+     ],
+     "taille": 184,
+     "police": "archivo",
+     "couleur": "#545454",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1,
+     "espace": 3
+    },
+    {
+     "id": "l3",
+     "type": "texte",
+     "box": [
+      90,
+      713,
+      610,
+      170
+     ],
+     "taille": 184,
+     "police": "archivo",
+     "couleur": "#545454",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1,
+     "espace": 3
+    },
+    {
+     "id": "pt",
+     "type": "texte",
+     "box": [
+      105,
+      968,
+      575,
+      105
+     ],
+     "taille": 119,
+     "police": "archivo",
+     "couleur": "#545454",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1,
+     "espace": 2
+    }
+   ],
+   "en": {
+    "l0": "HABITS",
+    "l1": "KILLING",
+    "l2": "YOUR",
+    "l3": "GAINS",
+    "pt": "PART 4"
+   },
+   "sr": {
+    "l0": "NAVIKE",
+    "l1": "KOJE KOČE",
+    "l2": "TVOJ",
+    "l3": "RAST",
+    "pt": "DEO 4"
+   },
+   "hu": {
+    "l0": "ROSSZ",
+    "l1": "SZOKÁSOK",
+    "l2": "AZ IZMOD",
+    "l3": "ELLEN",
+    "pt": "4. RÉSZ"
+   },
+   "it": {
+    "l0": "ERRORI",
+    "l1": "CHE FRENANO",
+    "l2": "I TUOI",
+    "l3": "GAINS",
+    "pt": "PARTE 4"
+   },
+   "ro": {
+    "l0": "GREȘELI",
+    "l1": "CARE ÎȚI",
+    "l2": "BLOCHEAZĂ",
+    "l3": "FORMA",
+    "pt": "PARTEA 4"
+   },
+   "de": {
+    "l0": "FEHLER",
+    "l1": "DIE DEINE",
+    "l2": "GAINS",
+    "l3": "KILLEN",
+    "pt": "TEIL 4"
+   },
+   "tr": {
+    "l0": "BU",
+    "l1": "YANLIŞLAR",
+    "l2": "KASLARINI",
+    "l3": "BİTİRİR",
+    "pt": "BÖLÜM 4"
+   }
+  },
+  {
+   "image": "images/source/7650899138934000927/2.jpg",
+   "uni": 216,
+   "zones": [
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      128,
+      157,
+      82,
+      100
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      208,
+      157,
+      860,
+      218
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 2,
+     "pleine": true,
+     "interligne": 1.436
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "box": [
+      243,
+      436,
+      797,
+      330
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 4,
+     "pleine": true,
+     "interligne": 1.36
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "box": [
+      243,
+      791,
+      697,
+      650
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 7,
+     "pleine": true,
+     "interligne": 1.36
+    },
+    {
+     "id": "z",
+     "type": "efface",
+     "box": [
+      240,
+      1450,
+      230,
+      70
+     ]
+    }
+   ],
+   "en": {
+    "n": "1.",
+    "t": "Sitting *all day* outside the gym",
+    "p1": "One hour at the gym doesn't automatically make up for spending the rest of the day *sitting*.",
+    "p2": "*Light movement* throughout the day helps circulation and recovery. Even simple things like *walking* more can support better muscle growth."
+   },
+   "sr": {
+    "n": "1.",
+    "t": "Sedenje *ceo dan* van teretane",
+    "p1": "Sat vremena u teretani ne nadoknađuje automatski ostatak dana proveden u *sedenju*.",
+    "p2": "*Lagano kretanje* tokom dana pomaže cirkulaciji i oporavku. Čak i više *hodanja* može da podrži bolji rast mišića."
+   },
+   "hu": {
+    "n": "1.",
+    "t": "Egész nap *ülsz* az edzésen kívül",
+    "p1": "Egy óra edzés nem teszi jóvá automatikusan, ha a nap többi részét *üléssel* töltöd.",
+    "p2": "A napközbeni *könnyű mozgás* segíti a keringést és a regenerálódást. Már a több *séta* is támogathatja az izomnövekedést."
+   },
+   "it": {
+    "n": "1.",
+    "t": "Stare *seduto tutto il giorno* fuori dalla palestra",
+    "p1": "Un'ora in palestra non compensa automaticamente il resto della giornata passato *seduto*.",
+    "p2": "Il *movimento leggero* durante il giorno aiuta circolazione e recupero. Anche solo *camminare* di più può favorire la crescita muscolare."
+   },
+   "ro": {
+    "n": "1.",
+    "t": "Stai jos *toată ziua* în afara sălii",
+    "p1": "O oră la sală nu compensează automat restul zilei petrecut *stând jos*.",
+    "p2": "*Mișcarea ușoară* de-a lungul zilei ajută circulația și refacerea. Chiar și mai mult *mers pe jos* poate susține creșterea musculară."
+   },
+   "de": {
+    "n": "1.",
+    "t": "Außerhalb vom Gym *den ganzen Tag* sitzen",
+    "p1": "Eine Stunde im Gym gleicht den Rest des Tages im *Sitzen* nicht automatisch aus.",
+    "p2": "*Leichte Bewegung* über den Tag hilft Kreislauf und Erholung. Schon mehr *Gehen* kann dein Muskelwachstum unterstützen."
+   },
+   "tr": {
+    "n": "1.",
+    "t": "Spor dışında *bütün gün* oturmak",
+    "p1": "Spor salonunda bir saat, günün geri kalanını *oturarak* geçirmeyi otomatik olarak telafi etmez.",
+    "p2": "Gün içinde *hafif hareket* dolaşıma ve toparlanmaya yardım eder. Daha çok *yürümek* bile kas gelişimini destekleyebilir."
+   }
+  },
+  {
+   "image": "images/source/7650899138934000927/3.jpg",
+   "uni": 216,
+   "zones": [
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      128,
+      157,
+      82,
+      100
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      208,
+      157,
+      1150,
+      140
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1,
+     "pleine": true,
+     "interligne": 1.436
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "box": [
+      243,
+      313,
+      877,
+      415
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 5,
+     "pleine": true,
+     "interligne": 1.36
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "box": [
+      243,
+      778,
+      625,
+      415
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 5,
+     "pleine": true,
+     "interligne": 1.36
+    },
+    {
+     "id": "x",
+     "type": "efface",
+     "box": [
+      240,
+      1193,
+      560,
+      62
+     ]
+    },
+    {
+     "id": "y",
+     "type": "efface",
+     "box": [
+      866,
+      935,
+      50,
+      70
+     ]
+    }
+   ],
+   "en": {
+    "n": "2.",
+    "t": "Skipping *leg day*",
+    "p1": "Neglecting your lower body doesn't just create an unbalanced physique, it can also *limit* your overall strength and athletic performance.",
+    "p2": "Training your legs builds a strong base and helps you build *more muscle* all over."
+   },
+   "sr": {
+    "n": "2.",
+    "t": "Preskakanje *dana za noge*",
+    "p1": "Zanemarivanje donjeg dela tela ne pravi samo neuravnoteženu figuru, već može i da *ograniči* tvoju snagu i sportske rezultate.",
+    "p2": "Trening nogu gradi čvrst temelj i pomaže ti da razviješ *više mišića* u celom telu."
+   },
+   "hu": {
+    "n": "2.",
+    "t": "Kihagyod a *lábnapot*",
+    "p1": "Ha elhanyagolod az alsótestet, nemcsak aránytalan lesz a fizikumod, hanem az erődet és a teljesítményedet is *korlátozhatja*.",
+    "p2": "A lábedzés erős alapot ad, és segít *több izmot* építeni az egész testeden."
+   },
+   "it": {
+    "n": "2.",
+    "t": "Saltare il *leg day*",
+    "p1": "Trascurare la parte inferiore non crea solo un fisico sbilanciato: può anche *limitare* la tua forza e le prestazioni atletiche.",
+    "p2": "Allenare le gambe crea basi solide e ti aiuta a sviluppare *più muscoli* in tutto il corpo."
+   },
+   "ro": {
+    "n": "2.",
+    "t": "Sari peste *ziua de picioare*",
+    "p1": "Dacă neglijezi partea de jos a corpului, nu ai doar un fizic dezechilibrat: îți poate *limita* și forța și performanța.",
+    "p2": "Antrenamentul picioarelor îți dă o bază solidă și te ajută să pui *mai mult mușchi*."
+   },
+   "de": {
+    "n": "2.",
+    "t": "Den *Leg Day* skippen",
+    "p1": "Wer den Unterkörper vernachlässigt, wirkt nicht nur unausgewogen, sondern *begrenzt* auch Kraft und Athletik.",
+    "p2": "Beintraining schafft ein starkes Fundament und hilft dir, im ganzen Körper *mehr Muskeln* aufzubauen."
+   },
+   "tr": {
+    "n": "2.",
+    "t": "*Bacak gününü* atlamak",
+    "p1": "Alt vücudu ihmal etmek sadece dengesiz bir fizik yaratmaz; genel gücünü ve atletik performansını da *sınırlayabilir*.",
+    "p2": "Bacak antrenmanı güçlü bir temel kurar ve *daha fazla kas* yapmana yardım eder."
+   }
+  },
+  {
+   "image": "images/source/7650899138934000927/fond-calyra.jpg",
+   "uni": 216,
+   "zones": [
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      128,
+      157,
+      82,
+      100
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      208,
+      157,
+      860,
+      218
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 2,
+     "pleine": true,
+     "interligne": 1.436
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "box": [
+      214,
+      414,
+      1016,
+      330
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 4,
+     "pleine": true,
+     "interligne": 1.36
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "box": [
+      214,
+      760,
+      1016,
+      250
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 3,
+     "pleine": true,
+     "interligne": 1.36
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      180,
+      1080,
+      1080,
+      640
+     ]
+    },
+    {
+     "id": "b1",
+     "type": "texte",
+     "box": [
+      158,
+      414,
+      60,
+      90
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1
+    },
+    {
+     "id": "b2",
+     "type": "texte",
+     "box": [
+      158,
+      760,
+      60,
+      90
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1
+    }
+   ],
+   "en": {
+    "n": "3.",
+    "t": "Not eating enough *protein*",
+    "p1": "Your muscles can't grow without enough *protein* to rebuild after training.",
+    "p2": "I check the protein on my plate with the *Calyra app*.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    },
+    "b1": "•",
+    "b2": "•"
+   },
+   "sr": {
+    "n": "3.",
+    "t": "Premalo *proteina*",
+    "p1": "Mišići ne mogu da rastu bez dovoljno *proteina* za oporavak posle treninga.",
+    "p2": "Proteine u tanjiru proveravam *aplikacijom Calyra*.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    },
+    "b1": "•",
+    "b2": "•"
+   },
+   "hu": {
+    "n": "3.",
+    "t": "Túl kevés *fehérje*",
+    "p1": "Az izmaid nem nőnek elég *fehérje* nélkül, ami edzés után újraépíti őket.",
+    "p2": "A tányérom fehérjetartalmát a *Calyra alkalmazással* nézem meg.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    },
+    "b1": "•",
+    "b2": "•"
+   },
+   "it": {
+    "n": "3.",
+    "t": "Troppe poche *proteine*",
+    "p1": "I muscoli non crescono senza abbastanza *proteine* per ricostruirsi dopo l'allenamento.",
+    "p2": "Controllo le proteine nel piatto con *l'app Calyra*.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    },
+    "b1": "•",
+    "b2": "•"
+   },
+   "ro": {
+    "n": "3.",
+    "t": "Prea puține *proteine*",
+    "p1": "Mușchii nu cresc fără destule *proteine* ca să se refacă după antrenament.",
+    "p2": "Verific proteinele din farfurie cu *aplicația Calyra*.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    },
+    "b1": "•",
+    "b2": "•"
+   },
+   "de": {
+    "n": "3.",
+    "t": "Zu wenig *Protein*",
+    "p1": "Ohne genug *Protein* können sich deine Muskeln nach dem Training nicht aufbauen.",
+    "p2": "Das Protein auf meinem Teller checke ich mit der *Calyra-App*.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    },
+    "b1": "•",
+    "b2": "•"
+   },
+   "tr": {
+    "n": "3.",
+    "t": "Yetersiz *protein*",
+    "p1": "Yeterli *protein* olmadan kasların antrenmandan sonra onarılıp büyüyemez.",
+    "p2": "Tabağımdaki proteini *Calyra uygulamasıyla* kontrol ediyorum.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    },
+    "b1": "•",
+    "b2": "•"
+   }
+  },
+  {
+   "image": "images/source/7650899138934000927/4.jpg",
+   "uni": 216,
+   "zones": [
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      128,
+      157,
+      82,
+      100
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      208,
+      157,
+      900,
+      218
+     ],
+     "taille": 78,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 2,
+     "pleine": true,
+     "interligne": 1.436
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "box": [
+      240,
+      409,
+      860,
+      415
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 5,
+     "pleine": true,
+     "interligne": 1.36
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "box": [
+      240,
+      860,
+      690,
+      560
+     ],
+     "taille": 61,
+     "police": "dm",
+     "align": "gauche",
+     "ancre": "haut",
+     "marge": 9,
+     "lignes": 7,
+     "pleine": true,
+     "interligne": 1.36
+    }
+   ],
+   "en": {
+    "n": "4.",
+    "t": "Treating *soreness* as a goal",
+    "p1": "Muscle soreness is *not* a reliable sign of an *effective* workout. Some of the best sessions leave you with little soreness at all.",
+    "p2": "Chasing soreness makes people switch exercises constantly and *overdo* their workouts instead of focusing on long-term progress."
+   },
+   "sr": {
+    "n": "4.",
+    "t": "*Upala mišića* kao cilj",
+    "p1": "Upala mišića *nije* pouzdan znak *dobrog* treninga. Neki od najboljih treninga jedva da ostave upalu.",
+    "p2": "Jurenje upale tera ljude da stalno menjaju vežbe i *preteruju* umesto da gledaju dugoročni napredak."
+   },
+   "hu": {
+    "n": "4.",
+    "t": "Az *izomláz* mint cél",
+    "p1": "Az izomláz *nem* megbízható jele egy *hatékony* edzésnek. A legjobb edzések után néha alig van izomláz.",
+    "p2": "Az izomláz hajszolása miatt sokan folyton gyakorlatot váltanak és *túlzásba viszik* az edzést a hosszú távú fejlődés helyett."
+   },
+   "it": {
+    "n": "4.",
+    "t": "L'*indolenzimento* come obiettivo",
+    "p1": "L'indolenzimento *non* è un segnale affidabile di un allenamento *efficace*. Alcune delle sessioni migliori lasciano pochissimo dolore.",
+    "p2": "Inseguire l'indolenzimento porta a cambiare continuamente esercizi e a *esagerare* invece di puntare al progresso a lungo termine."
+   },
+   "ro": {
+    "n": "4.",
+    "t": "*Febra musculară* ca obiectiv",
+    "p1": "Febra musculară *nu* e un semn sigur al unui antrenament *eficient*. Unele dintre cele mai bune antrenamente lasă foarte puțină febră.",
+    "p2": "Cine fuge după febră schimbă mereu exercițiile și *exagerează* în loc să se concentreze pe progresul pe termen lung."
+   },
+   "de": {
+    "n": "4.",
+    "t": "*Muskelkater* als Ziel",
+    "p1": "Muskelkater ist *kein* verlässliches Zeichen für ein *effektives* Training. Manche der besten Einheiten hinterlassen kaum Muskelkater.",
+    "p2": "Wer Muskelkater jagt, wechselt ständig die Übungen und *übertreibt*, statt auf langfristigen Fortschritt zu setzen."
+   },
+   "tr": {
+    "n": "4.",
+    "t": "*Kas ağrısını* hedef sanmak",
+    "p1": "Kas ağrısı *etkili* bir antrenmanın güvenilir bir işareti *değildir*. En iyi antrenmanların bazıları neredeyse hiç ağrı bırakmaz.",
+    "p2": "Ağrının peşinden koşmak insanların sürekli egzersiz değiştirmesine ve uzun vadeli gelişim yerine *aşırıya kaçmasına* yol açar."
+   }
+  },
+  {
+   "image": "images/source/7650899138934000927/5.jpg",
+   "uni": 216,
+   "zones": [
+    {
+     "id": "f",
+     "type": "texte",
+     "box": [
+      150,
+      234,
+      1140,
+      522
+     ],
+     "taille": 184,
+     "police": "archivo",
+     "couleur": "#545454",
+     "align": "centre",
+     "ancre": "haut",
+     "marge": 0,
+     "lignes": 3,
+     "pleine": true,
+     "interligne": 0.99,
+     "espace": 3
+    }
+   ],
+   "en": {
+    "f": "FOLLOW\nFOR\nMORE"
+   },
+   "sr": {
+    "f": "ZAPRATI\nZA\nVIŠE"
+   },
+   "hu": {
+    "f": "KÖVESS\nTOVÁBBI\nTIPPEKÉRT"
+   },
+   "it": {
+    "f": "SEGUI\nPER\nALTRO"
+   },
+   "ro": {
+    "f": "URMĂREȘTE\nPENTRU\nMAI MULT"
+   },
+   "de": {
+    "f": "FOLGE\nFÜR\nMEHR"
+   },
+   "tr": {
+    "f": "DAHA FAZLASI\nİÇİN\nTAKİP ET"
+   }
+  }
+ ]
+}

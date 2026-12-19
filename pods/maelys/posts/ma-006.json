@@ -14,7 +14,12 @@
     "sr": "laži koje ti priča tvoja anksioznost",
     "it": "le bugie che ti racconta la tua ansia",
     "pt-BR": "as mentiras que a sua ansiedade te conta",
-    "ro": "minciunile pe care ți le spune anxietatea"
+    "ro": "minciunile pe care ți le spune anxietatea",
+    "cs": "lži, které ti namlouvá tvoje úzkost",
+    "de": "die lügen, die dir deine angst erzählt",
+    "el": "τα ψέματα που σου λέει το άγχος σου",
+    "es-419": "las mentiras que te cuenta tu ansiedad",
+    "tr": "kaygının sana söylediği yalanlar"
   },
   "legendes": {
     "fr": "courage <3\n\n#santementale #anxiete #pourtoi",
@@ -23,7 +28,12 @@
     "sr": "drži se <3\n\n#mentalnozdravlje #anksioznost #fyp",
     "it": "forza <3\n\n#salutementale #ansia #perte",
     "pt-BR": "força <3\n\n#saudemental #ansiedade #fyp",
-    "ro": "curaj <3\n\n#sanatatemintala #anxietate #fyp"
+    "ro": "curaj <3\n\n#sanatatemintala #anxietate #fyp",
+    "cs": "drž se <3\n\n#dusevnizdravi #uzkost #fyp",
+    "de": "kopf hoch <3\n\n#mentalegesundheit #angst #fyp",
+    "el": "κουράγιο <3\n\n#ψυχικήυγεία #άγχος #fyp",
+    "es-419": "ánimo <3\n\n#saludmental #ansiedad #parati",
+    "tr": "güçlü kal <3\n\n#ruhsağlığı #kaygı #keşfet"
   },
   "musique": {
     "titre": "original sound",
@@ -128,6 +138,26 @@
       "ro": {
         "t": "minciunile pe care ți le spune anxietatea",
         "s": "de la o fată care\na crezut tot"
+      },
+      "cs": {
+        "t": "lži, které ti namlouvá\ntvoje úzkost",
+        "s": "od holky, která\nvšemu věřila"
+      },
+      "de": {
+        "t": "die lügen, die dir deine angst erzählt",
+        "s": "von einem\nmädchen, das\nalles geglaubt hat"
+      },
+      "el": {
+        "t": "τα ψέματα που σου λέει το άγχος σου",
+        "s": "από ένα κορίτσι που\nτα πίστεψε όλα"
+      },
+      "es-419": {
+        "t": "las mentiras que te cuenta tu ansiedad",
+        "s": "de una chica que se\nlo creyó todo"
+      },
+      "tr": {
+        "t": "kaygının sana\nsöylediği yalanlar",
+        "s": "her şeye inanmış\nbir kızdan"
       }
     },
     {
@@ -172,6 +202,26 @@
       "ro": {
         "t": "1.„toată lumea mă judecă”",
         "c": "de fapt, fiecare e ocupat cu viața lui. _nimeni nu te analizează_ cum crezi."
+      },
+      "cs": {
+        "t": "1.„všichni mě soudí“",
+        "c": "ve skutečnosti má každý dost svého života. _nikdo tě nerozebírá_ tak, jak si myslíš."
+      },
+      "de": {
+        "t": "1.„alle verurteilen mich“",
+        "c": "in wahrheit ist jeder mit seinem eigenen leben beschäftigt. _niemand analysiert dich_ so, wie\ndu denkst."
+      },
+      "el": {
+        "t": "1.«όλοι με κρίνουν»",
+        "c": "στην πραγματικότητα όλοι ασχολούνται με τη ζωή τους. _κανείς δεν σε αναλύει_ όπως νομίζεις."
+      },
+      "es-419": {
+        "t": "1.“todo el mundo me juzga”",
+        "c": "la verdad, cada quien está ocupado con su vida. _nadie te analiza_ como crees."
+      },
+      "tr": {
+        "t": "1.“herkes beni yargılıyor”",
+        "c": "aslında herkes kendi hayatıyla meşgul. _kimse seni sandığın gibi_ analiz etmiyor."
       }
     },
     {
@@ -216,6 +266,26 @@
       "ro": {
         "t": "2.„dacă nu mă mai gândesc, o să se întâmple ceva”",
         "c": "să-ți imaginezi ce e mai rău nu te-a protejat niciodată de nimic.\n\n_doar te neliniștește, atât_."
+      },
+      "cs": {
+        "t": "2.„když na to přestanu myslet, něco se stane“",
+        "c": "představovat si to nejhorší tě nikdy před\nničím neochránilo.\n\n_jen tě to stresuje_."
+      },
+      "de": {
+        "t": "2.„wenn ich aufhöre, dran zu denken, passiert was“",
+        "c": "dir das schlimmste vorzustellen, hat dich noch nie vor irgendwas beschützt.\n\n_es macht dir nur angst_."
+      },
+      "el": {
+        "t": "2.«αν σταματήσω να το σκέφτομαι, θα συμβεί κάτι»",
+        "c": "το να φαντάζεσαι το χειρότερο δεν σε προστάτεψε ποτέ από τίποτα.\n\n_απλώς σε αγχώνει_."
+      },
+      "es-419": {
+        "t": "2.“si dejo de pensarlo, va a pasar algo”",
+        "c": "imaginar lo peor nunca te ha protegido de nada.\n\n_solo te angustia_."
+      },
+      "tr": {
+        "t": "2.“düşünmeyi bırakırsam bir şey olacak”",
+        "c": "en kötüsünü hayal etmek seni hiçbir\nşeyden korumadı.\n\n_sadece kaygılandırıyor_."
       }
     },
     {
@@ -260,6 +330,26 @@
       "ro": {
         "t": "3.„dacă spun nu, o\nsă dezamăgesc”",
         "c": "să spui nu înseamnă să te respecți. _oamenii potriviți rămân_."
+      },
+      "cs": {
+        "t": "3.„když řeknu ne, zklamu je“",
+        "c": "říct ne znamená respektovat sebe. _ti správní_\n_lidé zůstanou_."
+      },
+      "de": {
+        "t": "3.„wenn ich nein sage, enttäusche ich sie“",
+        "c": "nein zu sagen heißt, dich selbst zu respektieren. _die richtigen menschen bleiben_."
+      },
+      "el": {
+        "t": "3.«αν πω όχι, θα\nτους απογοητεύσω»",
+        "c": "το να λες όχι σημαίνει ότι σέβεσαι τον εαυτό σου. _οι σωστοί άνθρωποι μένουν_."
+      },
+      "es-419": {
+        "t": "3.“si digo que no, voy\na decepcionar”",
+        "c": "decir que no es respetarte. _las personas correctas se quedan_."
+      },
+      "tr": {
+        "t": "3.“hayır dersem hayal kırıklığı yaratırım”",
+        "c": "hayır demek kendine saygı duymaktır. _doğru insanlar kalır_."
       }
     },
     {
@@ -310,6 +400,26 @@
       "ro": {
         "t": "4.„dacă rumeg, o să\nmă ajute”",
         "c": "să rumegi nu rezolvă nimic, te neliniștește și\nmai tare.\n\neu, ca să ies din capul meu, folosesc _aplicația Artura_: a fost creată ca să reducă anxietatea prin învățarea artei, câte un tablou pe rând. și la mine a funcționat."
+      },
+      "cs": {
+        "t": "4.„přemítání mi pomůže“",
+        "c": "přemítání nic nevyřeší, jen tě to rozruší ještě víc.\n\nabych se dostala z hlavy, používám _aplikaci Artura_: vznikla, aby snižovala úzkost díky poznávání umění, jeden obraz po druhém. a u mě to fungovalo."
+      },
+      "de": {
+        "t": "4.„grübeln hilft mir“",
+        "c": "grübeln löst nichts, es macht dir nur noch\nmehr angst.\n\nich nutze, um aus meinem kopf rauszukommen, _die app Artura_: sie wurde entwickelt, um angst durch das kennenlernen von kunst zu reduzieren, ein gemälde nach dem anderen. und bei mir hat’s funktioniert."
+      },
+      "el": {
+        "t": "4.«το να το σκέφτομαι ξανά και ξανά θα με βοηθήσει»",
+        "c": "η μηρυκαστική σκέψη δεν λύνει τίποτα, σε αγχώνει ακόμα περισσότερο.\n\nεγώ, για να βγω από το μυαλό μου, χρησιμοποιώ _την εφαρμογή Artura_: δημιουργήθηκε για να μειώνει το άγχος μαθαίνοντας για την τέχνη, έναν πίνακα τη φορά. και σε μένα έπιασε."
+      },
+      "es-419": {
+        "t": "4.“darle vueltas me va\na ayudar”",
+        "c": "darle vueltas no resuelve nada, te angustia todavía más.\n\nyo, para salir de mi cabeza, uso _la app Artura_: fue creada para reducir la ansiedad aprendiendo sobre arte, una pintura a la vez. y a mí\nme funcionó."
+      },
+      "tr": {
+        "t": "4.“kafamda evirip çevirmek işe yarar”",
+        "c": "evirip çevirmek hiçbir şeyi çözmez, seni daha\nda kaygılandırır.\n\nben kafamdan çıkmak için _Artura uygulamasını_ kullanıyorum: sanatı öğrenerek kaygıyı azaltmak için yaratıldı, her seferinde bir tablo. ve bende\nişe yaradı."
       }
     },
     {
@@ -354,6 +464,26 @@
       "ro": {
         "t": "5.„nu mi-a răspuns, e supărat pe mine”",
         "c": "persoana e sigur doar ocupată.\n_o tăcere nu e un reproș_."
+      },
+      "cs": {
+        "t": "5.„neodepsali mi, zlobí se\nna mě“",
+        "c": "ten člověk má asi jen hodně práce. _ticho_\n_není výčitka_."
+      },
+      "de": {
+        "t": "5.„keine antwort, die person ist sauer auf mich“",
+        "c": "sie ist bestimmt einfach beschäftigt. _schweigen ist kein vorwurf_."
+      },
+      "el": {
+        "t": "5.«δεν μου απάντησαν, μου είναι θυμωμένοι»",
+        "c": "μάλλον είναι απλώς απασχολημένοι. _η σιωπή δεν είναι κατηγορία_."
+      },
+      "es-419": {
+        "t": "5.“no me contestaron, están enojados conmigo”",
+        "c": "seguro la persona solo está ocupada. _un silencio no es un reproche_."
+      },
+      "tr": {
+        "t": "5.“cevap vermediler,\nbana kızgınlar”",
+        "c": "muhtemelen sadece meşguller. _sessizlik bir sitem değildir_."
       }
     },
     {
@@ -398,6 +528,26 @@
       "ro": {
         "t": "6.„trebuie să rezolv\ntotul acum”",
         "c": "poate aștepta până mâine. _urgența e inventată de anxietatea ta_."
+      },
+      "cs": {
+        "t": "6.„musím všechno\nvyřešit hned“",
+        "c": "může to počkat do zítřka. _naléhavost si vymýšlí tvoje úzkost_."
+      },
+      "de": {
+        "t": "6.„ich muss alles\nsofort klären“",
+        "c": "das kann bis morgen warten. _die dringlichkeit erfindet deine angst_."
+      },
+      "el": {
+        "t": "6.«πρέπει να τα λύσω\nόλα τώρα»",
+        "c": "μπορεί να περιμένει μέχρι αύριο. _τη βιασύνη την εφευρίσκει το άγχος σου_."
+      },
+      "es-419": {
+        "t": "6.“tengo que resolver\ntodo ahorita”",
+        "c": "puede esperar a mañana. _la urgencia la inventa tu ansiedad_."
+      },
+      "tr": {
+        "t": "6.“her şeyi\nhemen çözmeliyim”",
+        "c": "yarına kadar bekleyebilir. _aciliyeti_\n_kaygın uyduruyor_."
       }
     },
     {
@@ -442,6 +592,26 @@
       "ro": {
         "t": "7.„inima îmi bate prea tare, mi se întâmplă ceva”",
         "c": "e doar corpul tău care o ia razna din cauza stresului. _o să treacă_."
+      },
+      "cs": {
+        "t": "7.„srdce mi buší, něco se\nmi děje“",
+        "c": "to jen tvoje tělo se rozjelo kvůli stresu. _zase se_\n_to zklidní_."
+      },
+      "de": {
+        "t": "7.„mein herz rast, mit mir stimmt was nicht“",
+        "c": "das ist nur dein körper, der wegen des stresses hochfährt. _es geht wieder runter_."
+      },
+      "el": {
+        "t": "7.«η καρδιά μου χτυπάει γρήγορα, κάτι\nμου συμβαίνει»",
+        "c": "είναι απλώς το σώμα σου που φορτώνει από το στρες. _θα πέσει ξανά_."
+      },
+      "es-419": {
+        "t": "7.“mi corazón late muy rápido, algo me pasa”",
+        "c": "es solo tu cuerpo acelerado por el estrés. _ya va_\n_a bajar_."
+      },
+      "tr": {
+        "t": "7.“kalbim çok hızlı atıyor, bana bir şey oluyor”",
+        "c": "sadece stres yüzünden hızlanan vücudun.\n_yine sakinleşecek_."
       }
     },
     {
@@ -486,6 +656,21 @@
       },
       "ro": {
         "c": "ține minte asta <3\nsalvează și dă follow"
+      },
+      "cs": {
+        "c": "pamatuj si to <3\nulož si to a sleduj mě"
+      },
+      "de": {
+        "c": "denk dran <3\nspeichern und folgen"
+      },
+      "el": {
+        "c": "θυμήσου το <3\nαποθήκευσέ το και κάνε follow"
+      },
+      "es-419": {
+        "c": "recuerda esto <3\nguárdalo y sígueme"
+      },
+      "tr": {
+        "c": "bunu unutma <3\nkaydet ve takip et"
       }
     }
   ]

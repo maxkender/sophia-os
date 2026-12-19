@@ -96,6 +96,7 @@ export function placementParDefaut(langue: string): string {
     lv: "Gribi katru dienu uzzināt ko jaunu? Lietotne Sophia dažās minūtēs iemācīs tev traki labu vispārējo erudīciju. Izmēģini 👀",
     ja: "毎日なにか新しいことを学びたい？Sophiaアプリなら数分ですごい教養が身につくよ。試してみて 👀",
     ko: "매일 새로운 걸 배우고 싶어? Sophia 앱이면 몇 분 만에 엄청난 교양이 생겨. 한번 써 봐 👀",
+    "zh-TW": "想每天學一點新東西嗎？用 Sophia App，幾分鐘就能累積超強的知識量。試試看 👀",
   };
   return par[langue] ?? par.en;
 }

@@ -69,6 +69,7 @@ export const LANGUES_CIBLES = [
   "lv",
   "ja",
   "ko",
+  "zh-TW",
 ] as const;
 
 /**
@@ -118,6 +119,7 @@ const NOM_LANGUE: Record<string, string> = {
   lv: "Letton",
   ja: "Japonais",
   ko: "Coréen",
+  "zh-TW": "Chinois traditionnel (Taïwan)",
 };
 
 /** Drapeau emoji d'une langue cible (aligné Documents : en → 🇬🇧). */
@@ -154,6 +156,7 @@ const DRAPEAU_LANGUE: Record<string, string> = {
   lv: "🇱🇻",
   ja: "🇯🇵",
   ko: "🇰🇷",
+  "zh-TW": "🇹🇼",
 };
 
 /** Nom lisible d'une langue, dans la langue de l'interface (FR/EN). */
@@ -209,6 +212,7 @@ const NOM_PAYS: Record<string, string> = {
   lv: "Lettonie",
   ja: "Japon",
   ko: "Corée du Sud",
+  "zh-TW": "Taïwan",
 };
 
 export function nomPays(code: string): string {

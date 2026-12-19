@@ -41,7 +41,8 @@
     "fr": "Comment flirter sans être lourd.",
     "fi": "Näin flirttailet olematta tyrkky.",
     "bg": "Как да флиртуваш, без да си назойлив.",
-    "sv": "Så flirtar du utan att vara påträngande."
+    "sv": "Så flirtar du utan att vara påträngande.",
+    "ro": "Cum să flirtezi fără să fii neplăcut."
   },
   "legendes": {
     "en": "#flirtingtips #datingadvice #tipsformen ",
@@ -62,7 +63,8 @@
     "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
     "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
     "bg": "#срещи #съветизамъже #връзки ",
-    "sv": "#dejtingtips #tipsförkillar #relationer "
+    "sv": "#dejtingtips #tipsförkillar #relationer ",
+    "ro": "#sfaturipentrubarbati #relatii #intalniri "
   },
   "slides": [
     {
@@ -123,6 +125,9 @@
       },
       "sv": {
         "titre": "SÅ FLIRTAR DU\nUTAN ATT VARA\nPÅTRÄNGANDE."
+      },
+      "ro": {
+        "titre": "CUM SĂ FLIRTEZI\nFĂRĂ SĂ FII\nNEPLĂCUT."
       }
     },
     {
@@ -239,6 +244,12 @@
         "titre": "Beröm val, inte kroppar.",
         "paragraphes": [
           "”Du har en bra musiksmak”\nslår varje kommentar om hennes utseende."
+        ]
+      },
+      "ro": {
+        "titre": "Complimentează alegeri, nu corpuri.",
+        "paragraphes": [
+          "„Ai gusturi muzicale grozave”\nbate orice comentariu despre înfățișarea ei."
         ]
       }
     },
@@ -376,6 +387,13 @@
           "Korta svar, mobilen framme,\nkroppen bortvänd:\nhon är inte intresserad.",
           "Le, säg hejdå och gå vidare."
         ]
+      },
+      "ro": {
+        "titre": "Citește situația.",
+        "paragraphes": [
+          "Răspunsuri scurte, telefon în mână,\ncorp întors în altă parte:\nnu e interesată.",
+          "Zâmbește, spune la revedere, mergi mai departe."
+        ]
       }
     },
     {
@@ -511,6 +529,13 @@
         "paragraphes": [
           "Flirt är en lek, inte ett säljsnack.",
           "Om det känns tungt, pressar du."
+        ]
+      },
+      "ro": {
+        "titre": "Păstrează lejeritatea.",
+        "paragraphes": [
+          "Flirtul e un joc, nu o prezentare.",
+          "Dacă e greu, împingi prea tare."
         ]
       }
     },
@@ -687,6 +712,15 @@
         "apres": [
           "Jag visste ingenting om konst. Artura fixade det, en målning om dagen."
         ]
+      },
+      "ro": {
+        "titre": "Vorbește despre artă, nu despre ea.",
+        "avant": [
+          "Cântărețul la lăută al lui Vermeer privește pe fereastră. Întreab-o: „Pe cine așteaptă?”"
+        ],
+        "apres": [
+          "Nu știam nimic despre artă. Artura a rezolvat asta, câte un tablou pe zi."
+        ]
       }
     },
     {
@@ -822,6 +856,13 @@
         "paragraphes": [
           "Stäng inte avståndet själv.\nFå henne att vilja det.",
           "Intresset växer när det finns utrymme."
+        ]
+      },
+      "ro": {
+        "titre": "Las-o să se apropie.",
+        "paragraphes": [
+          "Nu reduce tu distanța.\nFă-o să-și dorească.",
+          "Interesul crește când e spațiu."
         ]
       }
     },
@@ -959,6 +1000,13 @@
           "Flirt är att få henne att må bra,\ninte att få henne att känna sig bevakad.",
           "**En pojke pressar.**\n**En man bjuder in.**"
         ]
+      },
+      "ro": {
+        "titre": "Regula din spatele tuturor",
+        "paragraphes": [
+          "Flirtul înseamnă să o faci să se simtă bine,\nnu să se simtă urmărită.",
+          "**Un băiat împinge.**\n**Un bărbat invită.**"
+        ]
       }
     },
     {
@@ -1056,6 +1104,11 @@
         "gras": "Följ mig",
         "milieu": " så att du inte missar",
         "suite": "vad som kommer härnäst."
+      },
+      "ro": {
+        "gras": "Urmărește-mă",
+        "milieu": " ca să nu ratezi",
+        "suite": "ce urmează."
       }
     }
   ]

@@ -199,13 +199,121 @@ Avec les langues partagées, 156 des 208 couples (patate, langue) que la tribu p
 
 **Allumée le 14/12 vers 16 h** (go d'Adrien) : `tribus.actif = true`, `langues_a_part = true`. Le plan du 15/12, réservé à 14 h avec la règle simple (193 créneaux), a été refait à la main avant minuit : chaque créneau a repris son contenu, sa valeur et sa catégorie d'origine (sa relâche, perdue, est vide), puis la réservation paliers + tribus a tourné : 205 créneaux, 135 du label et 70 de la tribu (alpha 49, girly 12, female_gym 4, male_gym 3, psycologie 2), 33,1 posts à 25 k attendus contre 8 pour les créneaux pris. Les 193 réservations annulées sont gardées dans `bleo_runs.resume.reservation_refaite`. Garde-fous vérifiés sur le plan réel : aucun compte à deux patates d'un autre label, aucun label au-delà de 25 %, rien vers un label 100 % podz, aucun livré en tribu, aucune langue déjà servie.
 
-## 4. Dans quel ordre
+### 3.6 Les livrés A dans leur tribu et l'agent des tribus (étape E du plan patate chaude : 1139, 1140, allumée le 18/12)
+
+**Décision d'Adrien (18/12).** Un livré A part aussi chez les autres labels de sa tribu, podz compris, sans attendre la porte des livrés. Un agent dédié fabrique les langues qui lui manquent entre 14 h 35 et 22 h. Ses règles :
+- palier A seulement : les livrés B et C ont fait 0 post à 25 k sur 20 mûrs ; s'y ajoute le palier A15 de 1140 (plus bas) ;
+- toujours dans la tribu ;
+- au plus 20 commandes par jour pour l'agent ;
+- un deck part tel quel sur un compte d'une autre appli, avec la slide d'appli de son podz d'origine (« pas grave »).
+
+Pourquoi : 21 livrés ont passé 25 000 vues en 14 jours, environ 1,5 par jour, et c'est leur label qui les bloque, pas leurs decks. Par exemple :
+- victoire_sophia (4 comptes) publie ses patates dans 3 langues pour 7 decks prêts ;
+- kai_calyra (1 compte) dans 1,5 langue pour 7 decks ;
+- built-run (2 comptes) dans 1 langue pour 10 decks.
+
+Les posts de pagine_sophia sur ses patates font 26 % de 25 k (28 sur 106).
+
+**La passe 3 (cercle 3), dans `bleo_chauds_reserver_paliers`.** Elle tourne après les passes du label et de la tribu, sur ce qu'elles ont laissé. Elle prend :
+- les livrés d'un palier du réglage (`paliers`, A) d'un label qui envoie ;
+- les créneaux de file valeur d'un autre label de la même tribu. `recoit` vide vaut oui pour cette passe, labels 100 % podz compris ; `recoit = false` ferme toujours. Les créneaux « juger » d'un podz restent à son podz.
+
+Elle garde les plafonds et garde-fous des passes 1 et 2 :
+- 25 % des créneaux du label receveur, toutes passes comprises ;
+- une patate d'un autre label par compte et par jour, passe 2 comprise ;
+- un créneau par langue et par patate ;
+- les langues du palier, à part (A : 10) ;
+- jamais une langue déjà servie ;
+- pas la même accroche ;
+- jamais un contenu déjà passé sur le compte ;
+- les sens fermés.
+
+L'appli du compte n'entre pas en compte ; l'UGC, oui.
+
+Le calcul est celui de la passe 2 : chance = taux du palier × `facteur` (0,5) × facteur de la langue, prise si elle dépasse le barème du créneau de la marge.
+
+Pour chaque (livré, compte, langue), `bleo_livre_tribu_deck` répond l'une de ces trois valeurs :
+- **pret** : un deck existe dans la langue (le deck d'origine, ou celui de l'appli du compte) ;
+- **a_fabriquer** : pas de deck, mais l'atelier du podz d'origine produit la langue (`pods.langues_pretes`, via `bleo_livre_langue_atelier`) ;
+- **rien** : ni l'un ni l'autre ; le couple est compté (`couples_sans_deck_ni_atelier`) et laissé.
+
+L'ordre est celui du gain seul (chance moins barème du créneau), comme aux passes 1 et 2 : depuis 1140, un deck prêt ne passe plus avant une commande (décision d'Adrien du 18/12 : « classer uniquement par gain »). Seule exception : un vrai A passe toujours avant un A15. Au-delà de `max_commandes_jour`, une commande n'est pas prise (`commandes_au_max`). Chaque place est notée dans `bleo_chauds_places` avec `cercle = 3`. Le bilan (`bleo_chauds_bilan_paliers`) la range déjà par cercle et par paire.
+
+**Le palier A15, pour les podz seulement (1140).** Décision d'Adrien du 18/12 : un podz perce plus difficilement qu'un label classique, mais un livré qui perce rapporte beaucoup plus. Dans cette passe seulement (les livrés sont tous des podz), un livré de palier B frais (2 jours au plus) entre 15 000 et 25 000 vues part aussi dans sa tribu :
+- son taux est de 0,10, environ quatre fois plus bas que celui d'un vrai A (0,39), comme dans la mesure du 18/12 : sur les reposts dans les 7 jours, 3,9 % de 25 k pour un livré entre 15 et 25 k (5 sur 129), contre 15,5 % au-dessus de 25 k (28 sur 181), et 1,9 % en moyenne ;
+- 5 langues au plus ;
+- il ne prend donc que les créneaux qui rapportent le moins, la moitié la plus faible du barème ;
+- un vrai A gagne toujours une place disputée ;
+- sa place est notée `palier = 'A15'`, qui a sa ligne à part dans le bilan.
+
+Au bout de 7 jours (vers le 26/12), on mesure son vrai taux et on l'ajuste, ou on remonte le seuil à 25 k (`a15.actif = false`).
+
+**Les commandes (`bleo_commandes_tribu`).** Une ligne par créneau à fabriquer, avec :
+- le podz d'origine ;
+- la langue de son atelier, et celle du compte receveur ;
+- les labels d'origine et receveur, et la tribu ;
+- l'échéance : 22 h (`echeance`), la veille du jour du plan.
+
+Les statuts : `a_faire`, `livree`, `ratee` et `annulee`. `bleo_commandes_tribu_maj` passe une commande à `livree` dès que le deck sert dans la langue (`bleo_deck_sert`). Le cron `bleo-commandes-tribu` passe à `ratee`, à 23 h 50, celles qui n'ont pas été livrées.
+
+**L'agent des tribus** (`pods/tribus/AGENT.md`). Il se réveille à 14 h 35, 16 h 35, 18 h 35 et 20 h 35. À chaque passage :
+- il lit sa boîte (`node pods/tribus/boite.mjs`, action `boite_tribus`, `bleo_commandes_tribu_boite`), qui donne par livré le podz, le dossier de l'atelier, l'id du post, les langues et l'échéance ;
+- dans l'atelier du podz d'origine, il traduit les langues commandées de `posts/<id>.json` à la main, selon les règles de ce podz ;
+- il livre en complément (`npm run livrer -- <id> --langues … --complement`). La validation automatique (1 h) rend le deck prêt avant minuit.
+
+Son accès est un jeton à part, dont l'empreinte est dans `reglages.agent_tribus.jeton_hash`, posée à l'allumage. Au guichet `pods` (`pods/agent_tribus.ts`), il ne peut que :
+- lire les langues d'un podz, sans rien déclarer ;
+- lire sa boîte ;
+- déposer un complément d'un post validé, dans les seules langues d'une commande ouverte de ce podz pour ce contenu.
+
+Tout le reste lui répond 401 ou 403.
+
+**Minuit.** Pour un créneau du plan placé au cercle 3, un deck prêt dans la langue part. Ce peut être celui de l'appli du compte, ou à défaut le deck d'origine (`decksAssignation.sophia`), tel quel. Le passage garde l'appli du créneau (`assignation_contenu.ts`, `LignePlanBleo.livreTribu`). Sans deck, le créneau va au remplaçant, comme une promesse non tenue (3.4).
+
+**À blanc le 18/12** (plan du 18/12, run 5e2b33f2, 1139 appliquée et éteinte). Avec le réglage éteint, les passes 1 et 2 sortent exactement les mêmes chiffres qu'avant 1139 : 133 places pour le label (+21,5) et 61 pour la tribu (+5,8), avec les mêmes paires.
+
+Pour tester la passe 3, sept podz ont été rangés dans des tribus provisoires, dans une transaction annulée :
+- pagine et victoire dans girly ;
+- mentalmaxxing dans psycologie ;
+- highlevel dans alpha ;
+- kai et built-run dans male_gym ;
+- inkform dans female_gym.
+
+Résultat :
+
+| | Places | Livrés | 25 k attendus | Créneaux pris | Gain |
+|---|---|---|---|---|---|
+| Passe 3 (livrés A de la tribu) | +18 | 5 | +2,8 | 0,6 | +2,2 |
+
+Sur ces 18 places, 17 ont déjà un deck dans la langue et 1 seule devient une commande. Les paires :
+- victoire_sophia vers smart_girl (8), vers beau_smart_girl (2) et vers pagine_sophia (1) ;
+- built-run vers male_fit (5) et vers looksmaxxing_man (1) ;
+- highlevel_art vers weird_alpha (1, la commande).
+
+Ce qui limite :
+- les langues : 69 couples (livré, langue) au-dessus de la marge n'ont ni deck ni atelier qui produise la langue, contre 24 qui en ont un ;
+- les plafonds, peu : un compte a déjà reçu sa patate d'un autre label, un label receveur est à 25 %.
+
+Appliquée dans la même transaction annulée, la réservation écrit ses commandes : 2 lignes, un livré dans la boîte (highlevel hl-065, ro et tr, 2 comptes), avec l'id du post retrouvé. La fermeture tourne sans erreur.
+
+**Réglage** `flux_tendu.reservation.tribus.livres`, **éteint** :
+```json
+{ "actif": false, "paliers": ["A"], "facteur": 0.5, "max_commandes_jour": 20, "echeance": "22:00" }
+```
+
+`bleo_chauds_reserver_paliers(run, false, true)` force à blanc les passes 2 et 3. Pour allumer, il faut :
+1. qu'Adrien range les podz dans les tribus (page Tribus). Aujourd'hui, seul dorian est dans une tribu (white_bg) ;
+2. poser l'empreinte du jeton de l'agent ;
+3. ouvrir la session de l'agent avec son jeton, et ses quatre réveils ;
+4. passer `livres.actif = true`, effet au tirage suivant.
+
 ## 4. Dans quel ordre
 
 1. **Le repérage et la réservation (3.1). Construits le 9/12 (1046)** : base seulement, le tirage n'est pas touché. Allumés le 9/12 au soir (`reservation.actif = true`), sur go d'Adrien ; premier plan servi : le 10/12. Gain attendu : environ 166 créneaux le premier jour (les chauds des 10 derniers jours d'un coup), puis sans doute 100 à 150 par jour. Chacun passe d'environ 1,3 % de 25 k (le créneau pris) à 16 à 19 % (une langue neuve d'un chaud) : de l'ordre de +20 posts à 25 k par jour, si le taux des langues neuves tient quand on les sert plus tôt et en plus grand nombre, sur des comptes que la loterie n'aurait pas choisis. La mesure dira le vrai chiffre. La réservation teste aussi les livrés dans les langues où leur deck existe déjà, à plus grande échelle que les 89 posts d'aujourd'hui.
 1 bis. **La réservation par paliers (3.1 bis). Construite et allumée le 14/12 (1103)**, sur go d'Adrien (`reservation.regle = "paliers"`) ; premier plan servi : le 15/12, dont la réservation a été refaite le 14/12 vers 16 h (3.5). Mesurée le 14/12 : les patates réservées font 13,3 % de 25 k, mais 39 % pour une A et 0 % sous 10 k ; à blanc sur le plan du 15/12, environ +9 posts à 25 k par jour attendus de plus que la règle simple, avec 58 créneaux de moins.
 2. **Les promesses et l'agent des commandes (3.2, 3.3).** Ils servent à fabriquer, dans l'après-midi, les langues qu'un livré chaud n'a pas encore. Ça ne vaut le coup que si un livré chaud rapporte vraiment dans une langue neuve. Le test : après l'étape 1, sur au moins 100 posts de livrés chauds dans une langue neuve, il faut au moins deux fois plus de 25 k que la moyenne de la langue (aujourd'hui 5,6 % sur 89 posts, à peine au-dessus). Sinon on n'y investit pas.
 3. **Les tribus (3.5). Construites et allumées le 14/12 (1104, 1105)**, sur go d'Adrien, avec des langues à part pour la tribu ; six tribus actives, faites par Adrien. Premier plan servi : le 15/12 (réservation refaite le 14/12 vers 16 h) : +70 créneaux, environ +4 posts à 25 k par jour attendus.
+4. **Les livrés A dans leur tribu et l'agent des tribus (3.6). Construits le 18/12 (1139), classés par gain avec le palier A15 (1140), allumés le 18/12 au soir** sur go d'Adrien, une fois les podz rangés dans leurs tribus (pages, dark et yt_videos activées le 18/12). Décision d'Adrien du 18/12, à la place des promesses (2) pour les livrés A. À blanc sur le plan du 19/12 : 4 places (2 A de victoire_sophia chez pagine_sophia, 2 A15 de noah_sophia chez Dorian et thinkuke_art), decks prêts, aucune commande. Premier plan servi : le 19/12, dont la réservation a été refaite le 18/12 vers 16 h 30 sur go d'Adrien (191 places : les 187 d'avant, plus ces 4 ; trace dans `bleo_runs.resume.reservation_refaite`). Gain attendu : environ 10 créneaux par jour et +1 à +3 posts à 25 k, à mesurer par paire.
 
 ## 5. Réglages
 
@@ -240,6 +348,10 @@ Ajouté par 1104 dans `reservation`, éteint :
 ```
 
 1105 y ajoute `"langues_a_part": false`. `tribus.actif = true` allume la passe de la tribu (3.5), effet au tirage suivant ; `langues_a_part = true` lui donne son propre plafond de langues. Les deux allumés le 14/12 vers 16 h (go d'Adrien).
+
+1139 y ajoute `"livres": { "actif": false, "paliers": ["A"], "facteur": 0.5, "max_commandes_jour": 20, "echeance": "22:00" }` dans `tribus`, éteint (3.6). `reglages.agent_tribus.jeton_hash` (l'empreinte du jeton de l'agent) se pose à l'allumage.
+
+1140 y ajoute `"a15": { "actif": true, "vues_min": 15000, "taux": 0.10, "langues": 5 }` dans `livres` (3.6). Le 18/12 au soir, sur go d'Adrien : empreinte du jeton posée, session de l'agent ouverte avec ses 4 passages, puis `livres.actif = true`.
 
 Plus tard : `promesses` (étape 2 : `actif`, `podz`, `max_jour` 20, `max_par_contenu` 6, `echeance` « 22:00 »).
 

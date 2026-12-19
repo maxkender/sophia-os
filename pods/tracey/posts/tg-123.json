@@ -12,10 +12,42 @@
  },
  "notes": "Remake d'un post prouvé de @thementalhealthmouse (gabarit carte, ses illustrations remplacées, sa souris jamais reprise) : « 5 Examples of Abnormal Behaviour (Part 2) », 188000 vues (18/12). Slide Calyra (repas 0273b7ce, sans logo ni « pro tip ») et slide Artura (tableau a-sommet) ajoutées ; ses items gardés.",
  "titre": {
-  "en": "5 Examples of Abnormal Behaviour (Part 2)"
+  "en": "5 Examples of Abnormal Behaviour (Part 2)",
+  "bg": "5 примера за ненормално поведение (част 2)",
+  "cs": "5 příkladů abnormálního chování (část 2)",
+  "de": "5 Beispiele für auffälliges Verhalten (Teil 2)",
+  "es-419": "5 ejemplos de comportamiento anormal (parte 2)",
+  "es": "5 ejemplos de comportamiento anormal (parte 2)",
+  "fi": "5 esimerkkiä epätavallisesta käytöksestä (osa 2)",
+  "hr": "5 primjera neuobičajenog ponašanja (2. dio)",
+  "hu": "5 példa a szokatlan viselkedésre (2. rész)",
+  "it": "5 esempi di comportamento anomalo (parte 2)",
+  "lt": "5 neįprasto elgesio pavyzdžiai (2 dalis)",
+  "lv": "5 neparastas uzvedības piemēri (2. daļa)",
+  "nl": "5 voorbeelden van afwijkend gedrag (deel 2)",
+  "pl": "5 przykładów nietypowych zachowań (część 2)",
+  "pt-BR": "5 exemplos de comportamento anormal (parte 2)",
+  "sk": "5 príkladov abnormálneho správania (časť 2)",
+  "tr": "Olağandışı davranışlara 5 örnek (2. bölüm)"
  },
  "legendes": {
-  "en": "#psychology #behaviour #mentalhealth #ocd #pica"
+  "en": "#psychology #behaviour #mentalhealth #ocd #pica",
+  "bg": "#психология #поведение #психичноздраве #окр #пика",
+  "cs": "#psychologie #chování #duševnízdraví #ocd #pika",
+  "de": "#psychologie #verhalten #psychischegesundheit #ocd #pica",
+  "es-419": "#psicologia #conducta #saludmental #toc #pica",
+  "es": "#psicologia #conducta #saludmental #toc #pica",
+  "fi": "#psychology #behaviour #mentalhealth #ocd #pica",
+  "hr": "#psychology #behaviour #mentalhealth #ocd #pica",
+  "hu": "#pszichológia #viselkedés #mentálishigiéné #ocd #pica",
+  "it": "#psicologia #comportamento #salutementale #doc #pica",
+  "lt": "#psychology #behaviour #mentalhealth #ocd #pica",
+  "lv": "#psiholoģija #uzvedība #garīgāveselība #okt #pika",
+  "nl": "#psychologie #gedrag #mentalegezondheid #ocd #pica",
+  "pl": "#psychology #behaviour #mentalhealth #ocd #pica",
+  "pt-BR": "#psicologia #comportamento #saudemental #toc #pica",
+  "sk": "#psychológia #správanie #duševnézdravie #ocd #pika",
+  "tr": "#psikoloji #davranış #ruhsağlığı #ocd #pika"
  },
  "banque": {
   "images/banque/repas-123.jpg": "0273b7ce-1fd2-475a-9917-f6fb07c81dd7",
@@ -27,6 +59,54 @@
    "photo": "images/photos/ic123-0.jpg",
    "en": {
     "titre": "5 Examples of Abnormal Behaviour (Part 2)"
+   },
+   "bg": {
+    "titre": "5 примера за ненормално поведение (част 2)"
+   },
+   "cs": {
+    "titre": "5 příkladů abnormálního chování (část 2)"
+   },
+   "de": {
+    "titre": "5 Beispiele für auffälliges Verhalten (Teil 2)"
+   },
+   "es-419": {
+    "titre": "5 ejemplos de comportamiento anormal (parte 2)"
+   },
+   "es": {
+    "titre": "5 ejemplos de comportamiento anormal (parte 2)"
+   },
+   "fi": {
+    "titre": "5 esimerkkiä epätavallisesta käytöksestä (osa 2)"
+   },
+   "hr": {
+    "titre": "5 primjera neuobičajenog ponašanja (2. dio)"
+   },
+   "hu": {
+    "titre": "5 példa a szokatlan viselkedésre (2. rész)"
+   },
+   "it": {
+    "titre": "5 esempi di comportamento anomalo (parte 2)"
+   },
+   "lt": {
+    "titre": "5 neįprasto elgesio pavyzdžiai (2 dalis)"
+   },
+   "lv": {
+    "titre": "5 neparastas uzvedības piemēri (2. daļa)"
+   },
+   "nl": {
+    "titre": "5 voorbeelden van afwijkend gedrag (deel 2)"
+   },
+   "pl": {
+    "titre": "5 przykładów nietypowych zachowań (część 2)"
+   },
+   "pt-BR": {
+    "titre": "5 exemplos de comportamento anormal (parte 2)"
+   },
+   "sk": {
+    "titre": "5 príkladov abnormálneho správania (časť 2)"
+   },
+   "tr": {
+    "titre": "Olağandışı davranışlara 5 örnek (2. bölüm)"
    }
   },
   {
@@ -41,6 +121,134 @@
     "colonne": [
      "¶ Repeatedly eating things that aren't food, like soil, chalk or paper.",
      "¶ It differs from normal eating because of a persistent urge to consume things with no nutritional value. It's known as pica."
+    ]
+   },
+   "bg": {
+    "nom": "Ядене на неядливи предмети",
+    "accroche": "",
+    "colonne": [
+     "¶ Многократно ядене на неща, които не са храна: пръст, тебешир, хартия.",
+     "¶ Различава се от нормалното ядене с постоянен порив към неща без хранителна стойност. Нарича се пика."
+    ]
+   },
+   "cs": {
+    "nom": "Jedení nepotravinových předmětů",
+    "accroche": "",
+    "colonne": [
+     "¶ Opakované jedení věcí, které nejsou jídlo: hlína, křída, papír.",
+     "¶ Liší se od běžného jedení trvalou touhou jíst věci bez výživné hodnoty. Říká se tomu pika."
+    ]
+   },
+   "de": {
+    "nom": "Nicht essbare Dinge essen",
+    "accroche": "",
+    "colonne": [
+     "¶ Immer wieder Dinge essen, die kein Essen sind, wie Erde, Kreide oder Papier.",
+     "¶ Anders als normales Essen: ein anhaltender Drang nach Dingen ohne Nährwert. Das nennt man Pica."
+    ]
+   },
+   "es-419": {
+    "nom": "Comer cosas que no son comida",
+    "accroche": "",
+    "colonne": [
+     "¶ Comer una y otra vez cosas que no son comida, como tierra, tiza o papel.",
+     "¶ Se distingue del comer normal por el impulso persistente de ingerir cosas sin valor nutritivo. Se llama pica."
+    ]
+   },
+   "es": {
+    "nom": "Comer cosas que no son comida",
+    "accroche": "",
+    "colonne": [
+     "¶ Comer una y otra vez cosas que no son comida, como tierra, tiza o papel.",
+     "¶ Se distingue del comer normal por el impulso persistente de ingerir cosas sin valor nutritivo. Se llama pica."
+    ]
+   },
+   "fi": {
+    "nom": "Ei-ruoan syöminen",
+    "accroche": "",
+    "colonne": [
+     "¶ Toistuva sellaisten asioiden syöminen, jotka eivät ole ruokaa, kuten multa, liitu tai paperi.",
+     "¶ Se eroaa tavallisesta syömisestä sinnikkään halun vuoksi syödä asioita ilman ravintoarvoa. Ilmiötä kutsutaan picaksi."
+    ]
+   },
+   "hr": {
+    "nom": "Jedenje stvari koje nisu hrana",
+    "accroche": "",
+    "colonne": [
+     "¶ Ponavljano jedenje stvari koje nisu hrana, poput zemlje, krede ili papira.",
+     "¶ Razlikuje se od običnog jedenja zbog upornog nagona za unosom stvari bez hranjive vrijednosti. Zove se pica."
+    ]
+   },
+   "hu": {
+    "nom": "Nem ehető tárgyak evése",
+    "accroche": "",
+    "colonne": [
+     "¶ Újra és újra olyasmit enni, ami nem étel: föld, kréta, papír.",
+     "¶ A normális étkezéstől eltér: tartós vágy tápértéktelen dolgok iránt. Ezt nevezik pica-nak."
+    ]
+   },
+   "it": {
+    "nom": "Mangiare oggetti non commestibili",
+    "accroche": "",
+    "colonne": [
+     "¶ Mangiare ripetutamente cose che non sono cibo, come terra, gesso o carta.",
+     "¶ Si distingue dal mangiare normale per l'impulso persistente a ingerire cose senza valore nutritivo. Si chiama pica."
+    ]
+   },
+   "lt": {
+    "nom": "Nevalgomų daiktų valgymas",
+    "accroche": "",
+    "colonne": [
+     "¶ Nuolat valgomi dalykai, kurie nėra maistas: žemė, kreida ar popierius.",
+     "¶ Skiriasi nuo įprasto valgymo atkaklu potraukiu vartoti dalykus be maistinės vertės. Tai vadinama pika."
+    ]
+   },
+   "lv": {
+    "nom": "Neēdamu priekšmetu ēšana",
+    "accroche": "",
+    "colonne": [
+     "¶ Atkārtota tādu lietu ēšana, kas nav ēdiens: zeme, krīts, papīrs.",
+     "¶ Atšķiras no parastas ēšanas ar pastāvīgu tieksmi ēst to, kas nebarojot. To sauc par piku."
+    ]
+   },
+   "nl": {
+    "nom": "Niet-eetbare dingen eten",
+    "accroche": "",
+    "colonne": [
+     "¶ Steeds dingen eten die geen voedsel zijn, zoals aarde, krijt of papier.",
+     "¶ Anders dan normaal eten: een aanhoudende drang naar dingen zonder voedingswaarde. Dit heet pica."
+    ]
+   },
+   "pl": {
+    "nom": "Jedzenie rzeczy niejadalnych",
+    "accroche": "",
+    "colonne": [
+     "¶ Wielokrotne jedzenie rzeczy, które nie są jedzeniem, np. ziemi, kredy czy papieru.",
+     "¶ Różni się od zwykłego jedzenia uporczywą potrzebą spożywania rzeczy bez wartości odżywczej. Nazywa się to pika."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Comer objetos que não são comida",
+    "accroche": "",
+    "colonne": [
+     "¶ Comer repetidamente coisas que não são comida, como terra, giz ou papel.",
+     "¶ Difere do comer normal por um impulso persistente de ingerir coisas sem valor nutritivo. Chama-se pica."
+    ]
+   },
+   "sk": {
+    "nom": "Jedenie nepotravinových predmetov",
+    "accroche": "",
+    "colonne": [
+     "¶ Opakované jedenie vecí, ktoré nie sú jedlo: hlina, krieda, papier.",
+     "¶ Líši sa od bežného jedenia trvalou túžbou jesť veci bez výživovej hodnoty. Volá sa to pika."
+    ]
+   },
+   "tr": {
+    "nom": "Yenmeyen şeyleri yemek",
+    "accroche": "",
+    "colonne": [
+     "¶ Toprak, tebeşir ya da kağıt gibi yiyecek olmayan şeyleri tekrar tekrar yemek.",
+     "¶ Normal yemekten farkı: besin değeri olmayan şeylere sürekli bir istek. Buna pika denir."
     ]
    }
   },
@@ -59,6 +267,166 @@
      "I look at my meals with the calyra app, to see the pattern without judging it."
     ],
     "chute": "Curiosity beats judgement."
+   },
+   "bg": {
+    "nom": "Да забележиш какво ядеш",
+    "accroche": "",
+    "colonne": [
+     "¶ Вниманието към чинията показва закономерности.",
+     "Нормалното хранене е разнообразно и гъвкаво.",
+     "Гледам храната си с приложението calyra, за да видя модела без присъда."
+    ],
+    "chute": "Любопитството бие осъждането."
+   },
+   "cs": {
+    "nom": "Všímat si, co jíš",
+    "accroche": "",
+    "colonne": [
+     "¶ Pozornost k talíři pomáhá všimnout si vzorců.",
+     "Běžné jedení je pestré a pružné.",
+     "V aplikaci calyra se dívám na svá jídla, abych viděl vzorec bez souzení."
+    ],
+    "chute": "Zvědavost je lepší než soud."
+   },
+   "de": {
+    "nom": "Achtsam essen",
+    "accroche": "",
+    "colonne": [
+     "¶ Wer auf den Teller schaut, erkennt Muster.",
+     "Normales Essen ist abwechslungsreich und flexibel.",
+     "Ich sehe mir meine Mahlzeiten mit der calyra-App an, um Muster ohne Wertung zu erkennen."
+    ],
+    "chute": "Neugier schlägt Urteil."
+   },
+   "es-419": {
+    "nom": "Fijarte en lo que comes",
+    "accroche": "",
+    "colonne": [
+     "¶ Prestar atención a tu plato te ayuda a notar patrones.",
+     "Comer de forma normal es variado y flexible.",
+     "Miro mis comidas con la app calyra, para ver el patrón sin juzgarlo."
+    ],
+    "chute": "La curiosidad gana al juicio."
+   },
+   "es": {
+    "nom": "Fijarte en lo que comes",
+    "accroche": "",
+    "colonne": [
+     "¶ Prestar atención a tu plato te ayuda a notar patrones.",
+     "Comer de forma normal es variado y flexible.",
+     "Miro mis comidas con la app calyra, para ver el patrón sin juzgarlo."
+    ],
+    "chute": "La curiosidad gana al juicio."
+   },
+   "fi": {
+    "nom": "Huomaa, mitä syöt",
+    "accroche": "",
+    "colonne": [
+     "¶ Lautaseen kiinnitetty huomio auttaa näkemään kaavoja.",
+     "Tavallinen syöminen on monipuolista ja joustavaa.",
+     "Katson aterioitani calyra-sovelluksella nähdäkseni kaavan ilman arvostelua."
+    ],
+    "chute": "Uteliaisuus voittaa tuomitsemisen."
+   },
+   "hr": {
+    "nom": "Primijeti što jedeš",
+    "accroche": "",
+    "colonne": [
+     "¶ Pažnja na tanjur pomaže uočiti obrasce.",
+     "Normalno jedenje je raznoliko i fleksibilno.",
+     "Gledam svoje obroke s aplikacijom calyra, da vidim obrazac bez osuđivanja."
+    ],
+    "chute": "Znatiželja pobjeđuje osudu."
+   },
+   "hu": {
+    "nom": "Figyeld, mit eszel",
+    "accroche": "",
+    "colonne": [
+     "¶ A tányérra nézve mintákat veszel észre.",
+     "A normális étkezés változatos és rugalmas.",
+     "A calyra alkalmazással nézem az étkezéseimet, hogy ítélkezés nélkül lássam a mintát."
+    ],
+    "chute": "A kíváncsiság erősebb az ítélkezésnél."
+   },
+   "it": {
+    "nom": "Accorgersi di cosa mangi",
+    "accroche": "",
+    "colonne": [
+     "¶ Fare attenzione al piatto aiuta a notare gli schemi.",
+     "Mangiare in modo normale è vario e flessibile.",
+     "Guardo i miei pasti con l'app calyra, per vedere lo schema senza giudicarlo."
+    ],
+    "chute": "La curiosità batte il giudizio."
+   },
+   "lt": {
+    "nom": "Pastebėk, ką valgai",
+    "accroche": "",
+    "colonne": [
+     "¶ Dėmesys lėkštei padeda pastebėti dėsningumus.",
+     "Įprastas valgymas yra įvairus ir lankstus.",
+     "Žiūriu į savo patiekalus su programėle calyra, kad pamatyčiau dėsningumą be vertinimo."
+    ],
+    "chute": "Smalsumas nugali vertinimą."
+   },
+   "lv": {
+    "nom": "Pamani, ko ēd",
+    "accroche": "",
+    "colonne": [
+     "¶ Uzmanība šķīvim palīdz pamanīt likumsakarības.",
+     "Parasta ēšana ir daudzveidīga un elastīga.",
+     "Lietotnē calyra skatos savas maltītes, lai redzētu ainu bez sprieduma."
+    ],
+    "chute": "Ziņkāre ir labāka par vērtēšanu."
+   },
+   "nl": {
+    "nom": "Opletten wat je eet",
+    "accroche": "",
+    "colonne": [
+     "¶ Naar je bord kijken helpt patronen zien.",
+     "Normaal eten is gevarieerd en flexibel.",
+     "Ik bekijk mijn maaltijden met de calyra-app om patronen te zien zonder oordeel."
+    ],
+    "chute": "Nieuwsgierigheid wint van oordelen."
+   },
+   "pl": {
+    "nom": "Zauważaj, co jesz",
+    "accroche": "",
+    "colonne": [
+     "¶ Uwaga na talerz pomaga dostrzec wzorce.",
+     "Zwykłe jedzenie jest różnorodne i elastyczne.",
+     "Patrzę na posiłki z aplikacją calyra, by zobaczyć wzorzec bez oceniania."
+    ],
+    "chute": "Ciekawość wygrywa z oceną."
+   },
+   "pt-BR": {
+    "nom": "Reparar no que você come",
+    "accroche": "",
+    "colonne": [
+     "¶ Prestar atenção no prato ajuda a notar padrões.",
+     "Comer de forma normal é variado e flexível.",
+     "Olho minhas refeições com o app calyra, para ver o padrão sem julgar."
+    ],
+    "chute": "Curiosidade vence julgamento."
+   },
+   "sk": {
+    "nom": "Všímať si, čo jete",
+    "accroche": "",
+    "colonne": [
+     "¶ Pozornosť k tanieru pomáha všimnúť si vzorce.",
+     "Bežné jedenie je pestré a pružné.",
+     "V aplikácii calyra sa pozerám na svoje jedlá, aby som videl vzorec bez súdenia."
+    ],
+    "chute": "Zvedavosť je lepšia než súd."
+   },
+   "tr": {
+    "nom": "Ne yediğine dikkat et",
+    "accroche": "",
+    "colonne": [
+     "¶ Tabağa bakmak örüntüleri fark ettirir.",
+     "Normal beslenme çeşitli ve esnektir.",
+     "Öğünlerime calyra uygulamasıyla bakıyorum, örüntüyü yargılamadan görmek için."
+    ],
+    "chute": "Merak, yargıdan güçlüdür."
    }
   },
   {
@@ -74,6 +442,134 @@
      "¶ Washing hands again and again because of an overwhelming fear of germs.",
      "¶ It differs from normal hygiene because the person feels forced to wash even when already clean, and it can interfere with daily life."
     ]
+   },
+   "bg": {
+    "nom": "Натрапливо миене на ръце",
+    "accroche": "",
+    "colonne": [
+     "¶ Миене на ръце отново и отново от огромен страх от микроби.",
+     "¶ Различава се от хигиената, защото човек се чувства принуден да мие дори чисти ръце и това пречи на живота."
+    ]
+   },
+   "cs": {
+    "nom": "Obsedantní mytí rukou",
+    "accroche": "",
+    "colonne": [
+     "¶ Mytí rukou pořád dokola kvůli ohromnému strachu z bakterií.",
+     "¶ Liší se od běžné hygieny tím, že se člověk cítí nucen mýt i čisté ruce, a to ruší každodenní život."
+    ]
+   },
+   "de": {
+    "nom": "Zwanghaftes Händewaschen",
+    "accroche": "",
+    "colonne": [
+     "¶ Immer wieder die Hände waschen, aus überwältigender Angst vor Keimen.",
+     "¶ Anders als normale Hygiene: Man fühlt sich zum Waschen gezwungen, auch wenn die Hände sauber sind, und der Alltag leidet."
+    ]
+   },
+   "es-419": {
+    "nom": "Lavado de manos obsesivo",
+    "accroche": "",
+    "colonne": [
+     "¶ Lavarte las manos una y otra vez por un miedo enorme a los gérmenes.",
+     "¶ Se distingue de la higiene normal porque la persona se siente obligada a lavarse aunque ya estén limpias, y puede afectar su día a día."
+    ]
+   },
+   "es": {
+    "nom": "Lavado de manos obsesivo",
+    "accroche": "",
+    "colonne": [
+     "¶ Lavarte las manos una y otra vez por un miedo enorme a los gérmenes.",
+     "¶ Se distingue de la higiene normal porque la persona se siente obligada a lavarse aunque ya estén limpias, y puede afectar su día a día."
+    ]
+   },
+   "fi": {
+    "nom": "Pakonomainen käsienpesu",
+    "accroche": "",
+    "colonne": [
+     "¶ Käsien pesu yhä uudelleen valtavan bakteeripelon takia.",
+     "¶ Se eroaa tavallisesta hygieniasta, koska pesemään tuntuu pakottavan, vaikka kädet olisivat puhtaat, ja se voi haitata arkea."
+    ]
+   },
+   "hr": {
+    "nom": "Opsesivno pranje ruku",
+    "accroche": "",
+    "colonne": [
+     "¶ Pranje ruku iznova zbog ogromnog straha od klica.",
+     "¶ Razlikuje se od uobičajene higijene jer se osoba osjeća prisiljenom prati i čiste ruke, što može ometati svakodnevicu."
+    ]
+   },
+   "hu": {
+    "nom": "Kényszeres kézmosás",
+    "accroche": "",
+    "colonne": [
+     "¶ Újra és újra kezet mosni a baktériumoktól való elsöprő félelem miatt.",
+     "¶ A normál higiéniától eltér: kényszert érez, hogy mosson akkor is, ha tiszta a keze, és ez zavarja a mindennapokat."
+    ]
+   },
+   "it": {
+    "nom": "Lavarsi le mani in modo ossessivo",
+    "accroche": "",
+    "colonne": [
+     "¶ Lavarsi le mani più e più volte per un'enorme paura dei germi.",
+     "¶ Si distingue dalla normale igiene perché ci si sente costretti a lavarle anche se sono già pulite, e può interferire con la vita quotidiana."
+    ]
+   },
+   "lt": {
+    "nom": "Obsesinis rankų plovimas",
+    "accroche": "",
+    "colonne": [
+     "¶ Rankų plovimas vėl ir vėl dėl didžiulės baimės dėl bakterijų.",
+     "¶ Skiriasi nuo įprastos higienos tuo, kad žmogus jaučiasi priverstas plauti net švarias rankas, o tai gali trukdyti kasdienybei."
+    ]
+   },
+   "lv": {
+    "nom": "Apsēsta roku mazgāšana",
+    "accroche": "",
+    "colonne": [
+     "¶ Rokas tiek mazgātas atkal un atkal milzīgas baiļu no mikrobiem dēļ.",
+     "¶ Atšķiras no higiēnas ar to, ka cilvēks jūtas spiests mazgāt arī tīras rokas, un tas traucē ikdienu."
+    ]
+   },
+   "nl": {
+    "nom": "Dwangmatig handen wassen",
+    "accroche": "",
+    "colonne": [
+     "¶ Steeds opnieuw de handen wassen uit overweldigende angst voor bacteriën.",
+     "¶ Anders dan gewone hygiëne: je voelt je gedwongen te wassen, ook als je handen schoon zijn, en het stoort het dagelijks leven."
+    ]
+   },
+   "pl": {
+    "nom": "Obsesyjne mycie rąk",
+    "accroche": "",
+    "colonne": [
+     "¶ Mycie rąk w kółko z powodu przytłaczającego lęku przed zarazkami.",
+     "¶ Różni się od zwykłej higieny, bo osoba czuje przymus mycia, nawet gdy ręce są czyste, co utrudnia codzienne życie."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Lavar as mãos de forma obsessiva",
+    "accroche": "",
+    "colonne": [
+     "¶ Lavar as mãos várias vezes por um medo enorme de germes.",
+     "¶ Difere da higiene normal porque a pessoa se sente obrigada a lavar mesmo com as mãos limpas, e isso pode atrapalhar o dia a dia."
+    ]
+   },
+   "sk": {
+    "nom": "Obsedantné umývanie rúk",
+    "accroche": "",
+    "colonne": [
+     "¶ Umývanie rúk stále dokola kvôli obrovskému strachu z baktérií.",
+     "¶ Líši sa od bežnej hygieny tým, že sa človek cíti nútený umývať aj čisté ruky, a to ruší každodenný život."
+    ]
+   },
+   "tr": {
+    "nom": "Takıntılı el yıkama",
+    "accroche": "",
+    "colonne": [
+     "¶ Mikroplardan aşırı korktuğu için elleri tekrar tekrar yıkamak.",
+     "¶ Normal hijyenden farkı: eller temizken bile yıkamaya zorlanır ve günlük yaşam aksar."
+    ]
    }
   },
   {
@@ -88,6 +584,134 @@
     "colonne": [
      "¶ Constantly believing others are watching, following or plotting against you without enough evidence.",
      "¶ It differs from normal caution because it persists even when presented with evidence."
+    ]
+   },
+   "bg": {
+    "nom": "Крайна подозрителност",
+    "accroche": "",
+    "colonne": [
+     "¶ Постоянна вяра, че други те следят или кроят нещо срещу теб, без достатъчно доказателства.",
+     "¶ Различава се от предпазливостта, защото остава и пред доказателства."
+    ]
+   },
+   "cs": {
+    "nom": "Extrémní podezíravost",
+    "accroche": "",
+    "colonne": [
+     "¶ Neustálá víra, že tě druzí sledují nebo proti tobě spikli, bez dostatku důkazů.",
+     "¶ Liší se od opatrnosti tím, že přetrvává i při důkazech."
+    ]
+   },
+   "de": {
+    "nom": "Extremes Misstrauen gegenüber anderen",
+    "accroche": "",
+    "colonne": [
+     "¶ Ständig glauben, andere beobachten, verfolgen oder hintergehen dich, ohne ausreichende Beweise.",
+     "¶ Anders als normale Vorsicht: Es bleibt bestehen, auch wenn Beweise dagegen sprechen."
+    ]
+   },
+   "es-419": {
+    "nom": "Sospecha extrema de los demás",
+    "accroche": "",
+    "colonne": [
+     "¶ Creer siempre que otros te vigilan, te siguen o conspiran contra ti sin pruebas suficientes.",
+     "¶ Se distingue de la precaución normal porque persiste aunque haya pruebas en contra."
+    ]
+   },
+   "es": {
+    "nom": "Sospecha extrema de los demás",
+    "accroche": "",
+    "colonne": [
+     "¶ Creer siempre que otros te vigilan, te siguen o conspiran contra ti sin pruebas suficientes.",
+     "¶ Se distingue de la precaución normal porque persiste aunque haya pruebas en contra."
+    ]
+   },
+   "fi": {
+    "nom": "Äärimmäinen epäluuloisuus muita kohtaan",
+    "accroche": "",
+    "colonne": [
+     "¶ Jatkuva usko, että muut tarkkailevat, seuraavat tai juonittelevat ilman riittävää näyttöä.",
+     "¶ Se eroaa tavallisesta varovaisuudesta, koska se jatkuu todisteistakin huolimatta."
+    ]
+   },
+   "hr": {
+    "nom": "Ekstremna sumnjičavost prema drugima",
+    "accroche": "",
+    "colonne": [
+     "¶ Stalno uvjerenje da te drugi promatraju, prate ili kuju zavjeru bez dovoljno dokaza.",
+     "¶ Razlikuje se od uobičajenog opreza jer traje i kad se pokažu dokazi."
+    ]
+   },
+   "hu": {
+    "nom": "Szélsőséges gyanakvás másokkal szemben",
+    "accroche": "",
+    "colonne": [
+     "¶ Folyton hinni, hogy mások figyelnek, követnek vagy összeesküsznek, elég bizonyíték nélkül.",
+     "¶ A normális óvatosságtól eltér: bizonyítékok mellett is megmarad."
+    ]
+   },
+   "it": {
+    "nom": "Sospetto estremo verso gli altri",
+    "accroche": "",
+    "colonne": [
+     "¶ Credere sempre che gli altri ti osservino, ti seguano o complottino contro di te senza prove sufficienti.",
+     "¶ Si distingue dalla normale prudenza perché resiste anche davanti alle prove."
+    ]
+   },
+   "lt": {
+    "nom": "Ypatingas įtarumas kitiems",
+    "accroche": "",
+    "colonne": [
+     "¶ Nuolatinis įsitikinimas, kad kiti stebi, seka ar rezga prieš tave be pakankamų įrodymų.",
+     "¶ Skiriasi nuo įprasto atsargumo tuo, kad tęsiasi net pateikus įrodymų."
+    ]
+   },
+   "lv": {
+    "nom": "Ārkārtīga aizdomība",
+    "accroche": "",
+    "colonne": [
+     "¶ Pastāvīgs ticējums, ka citi vēro vai vēršas pret tevi, bez pietiekamiem pierādījumiem.",
+     "¶ Atšķiras no piesardzības ar to, ka saglabājas arī pēc pierādījumiem."
+    ]
+   },
+   "nl": {
+    "nom": "Extreem wantrouwen tegenover anderen",
+    "accroche": "",
+    "colonne": [
+     "¶ Steeds geloven dat anderen je bespieden, volgen of beramen tegen je, zonder genoeg bewijs.",
+     "¶ Anders dan gewone voorzichtigheid: het blijft, ook als er bewijs tegenover staat."
+    ]
+   },
+   "pl": {
+    "nom": "Skrajna podejrzliwość wobec innych",
+    "accroche": "",
+    "colonne": [
+     "¶ Ciągłe przekonanie, że inni obserwują, śledzą lub knują, bez wystarczających dowodów.",
+     "¶ Różni się od zwykłej ostrożności, bo trwa nawet wobec dowodów."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Desconfiança extrema dos outros",
+    "accroche": "",
+    "colonne": [
+     "¶ Acreditar sempre que os outros estão vigiando, seguindo ou tramando contra você sem provas suficientes.",
+     "¶ Difere da cautela normal porque persiste mesmo diante de provas."
+    ]
+   },
+   "sk": {
+    "nom": "Extrémna podozrievavosť",
+    "accroche": "",
+    "colonne": [
+     "¶ Neustála viera, že ťa druhí sledujú alebo sa proti tebe sprisahali, bez dostatku dôkazov.",
+     "¶ Líši sa od opatrnosti tým, že pretrváva aj pri dôkazoch."
+    ]
+   },
+   "tr": {
+    "nom": "Başkalarından aşırı şüphe",
+    "accroche": "",
+    "colonne": [
+     "¶ Yeterli kanıt olmadan başkalarının izlediğine, takip ettiğine ya da komplo kurduğuna sürekli inanmak.",
+     "¶ Normal temkinden farkı: kanıt gösterilse bile sürer."
     ]
    }
   },
@@ -105,6 +729,150 @@
      "Notice what's really there, one detail at a time.",
      "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
     ]
+   },
+   "bg": {
+    "nom": "Довери се на очите си",
+    "accroche": "",
+    "colonne": [
+     "¶ Вглеждането в картина може да успокои претоварения, подозрителен ум.",
+     "Виж какво наистина има, детайл по детайл.",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за броени минути"
+    ]
+   },
+   "cs": {
+    "nom": "Věř svým očím",
+    "accroche": "",
+    "colonne": [
+     "¶ Pozorné prohlížení obrazu může uklidnit zaneprázdněnou, podezíravou mysl.",
+     "Všimni si, co tam opravdu je, detail po detailu.",
+     "_tip_: artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ]
+   },
+   "de": {
+    "nom": "Den eigenen Augen trauen",
+    "accroche": "",
+    "colonne": [
+     "¶ Genaues Hinsehen auf ein Gemälde kann einen unruhigen, misstrauischen Kopf beruhigen.",
+     "Erkenne, was wirklich da ist, Detail für Detail.",
+     "_pro tipp_: artura gibt mir jeden tag ein gemälde und die geschichte dahinter, in wenigen minuten"
+    ]
+   },
+   "es-419": {
+    "nom": "Confiar en tus ojos",
+    "accroche": "",
+    "colonne": [
+     "¶ Mirar un cuadro con atención puede calmar una mente agitada y desconfiada.",
+     "Fíjate en lo que realmente hay, un detalle a la vez.",
+     "_tip extra_: artura me da un cuadro al día y la historia detrás, en pocos minutos"
+    ]
+   },
+   "es": {
+    "nom": "Confiar en tus ojos",
+    "accroche": "",
+    "colonne": [
+     "¶ Mirar un cuadro con atención puede calmar una mente agitada y desconfiada.",
+     "Fíjate en lo que realmente hay, un detalle a la vez.",
+     "_consejo_: artura me da un cuadro al día y la historia detrás, en pocos minutos"
+    ]
+   },
+   "fi": {
+    "nom": "Luota silmiisi",
+    "accroche": "",
+    "colonne": [
+     "¶ Maalauksen tarkka katsominen voi rauhoittaa kiireistä, epäluuloista mieltä.",
+     "Huomaa, mitä siellä oikeasti on, yksi yksityiskohta kerrallaan.",
+     "_vinkki_: artura-sovellus antaa minulle yhden maalauksen päivässä ja sen tarinan, muutamassa minuutissa"
+    ]
+   },
+   "hr": {
+    "nom": "Vjeruj svojim očima",
+    "accroche": "",
+    "colonne": [
+     "¶ Pažljivo gledanje slike može smiriti zauzet, sumnjičav um.",
+     "Primijeti što je stvarno tamo, jedan detalj po jedan.",
+     "_savjet_: artura mi daje jednu sliku dnevno i priču iza nje, za nekoliko minuta"
+    ]
+   },
+   "hu": {
+    "nom": "Bízz a szemedben",
+    "accroche": "",
+    "colonne": [
+     "¶ Egy festmény alapos nézése megnyugtathatja a zaklatott, gyanakvó elmét.",
+     "Lásd, ami valóban ott van, részlet részletre.",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte álló történetet, pár perc alatt"
+    ]
+   },
+   "it": {
+    "nom": "Fidarsi dei propri occhi",
+    "accroche": "",
+    "colonne": [
+     "¶ Guardare con attenzione un quadro può calmare una mente agitata e diffidente.",
+     "Nota ciò che c'è davvero, un dettaglio alla volta.",
+     "_piccolo consiglio_: artura mi dà un quadro al giorno e la storia dietro, in pochi minuti"
+    ]
+   },
+   "lt": {
+    "nom": "Pasitikėk savo akimis",
+    "accroche": "",
+    "colonne": [
+     "¶ Atidus žvilgsnis į paveikslą gali nuraminti užimtą, įtarų protą.",
+     "Pastebėk, kas ten iš tikrųjų yra, po vieną detalę.",
+     "_patarimas_: artura kiekvieną dieną man duoda po vieną paveikslą ir jo istoriją per kelias minutes"
+    ]
+   },
+   "lv": {
+    "nom": "Uzticies savām acīm",
+    "accroche": "",
+    "colonne": [
+     "¶ Rūpīga glezniņas skatīšanās var nomierināt aizņemtu, aizdomīgu prātu.",
+     "Pamani, kas tur patiesībā ir, detaļu pa detaļai.",
+     "_padoms_: artura katru dienu dod man vienu gleznu un stāstu aiz tās, dažās minūtēs"
+    ]
+   },
+   "nl": {
+    "nom": "Je eigen ogen vertrouwen",
+    "accroche": "",
+    "colonne": [
+     "¶ Goed naar een schilderij kijken kan een drukke, wantrouwige geest kalmeren.",
+     "Zie wat er echt is, detail na detail.",
+     "_pro tip_: artura geeft me elke dag één schilderij en het verhaal erachter, in een paar minuten"
+    ]
+   },
+   "pl": {
+    "nom": "Zaufaj swoim oczom",
+    "accroche": "",
+    "colonne": [
+     "¶ Uważne patrzenie na obraz może uspokoić zaabsorbowany, podejrzliwy umysł.",
+     "Zauważ, co naprawdę tam jest, jeden szczegół naraz.",
+     "_wskazówka_: artura daje mi jeden obraz dziennie i jego historię, w kilka minut"
+    ]
+   },
+   "pt-BR": {
+    "nom": "Confiar nos seus olhos",
+    "accroche": "",
+    "colonne": [
+     "¶ Olhar uma pintura com atenção pode acalmar uma mente agitada e desconfiada.",
+     "Veja o que realmente está ali, um detalhe de cada vez.",
+     "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
+    ]
+   },
+   "sk": {
+    "nom": "Dôveruj svojim očiam",
+    "accroche": "",
+    "colonne": [
+     "¶ Pozorné skúmanie obrazu môže upokojiť zaneprázdnenú, podozrievavú myseľ.",
+     "Všimni si, čo tam naozaj je, detail po detaile.",
+     "_tip_: artura mi dá každý deň jeden obraz a príbeh za ním, za pár minút"
+    ]
+   },
+   "tr": {
+    "nom": "Gözlerine güven",
+    "accroche": "",
+    "colonne": [
+     "¶ Bir tabloya dikkatle bakmak, yorgun ve şüpheli zihni sakinleştirebilir.",
+     "Gerçekten orada olanı gör, ayrıntı ayrıntı.",
+     "_ipucu_: artura bana her gün bir tablo ve arkasındaki hikayeyi, birkaç dakikada veriyor"
+    ]
    }
   },
   {
@@ -121,6 +889,150 @@
      "¶ It differs from ordinary habits when it is persistent, hard to control or interferes with normal activities."
     ],
     "chute": "Only a professional can tell what's behind a behaviour."
+   },
+   "bg": {
+    "nom": "Прекомерни повтарящи се движения",
+    "accroche": "",
+    "colonne": [
+     "¶ Постоянно люлеене, обикаляне или движение на ръцете без видима цел.",
+     "¶ Различава се от навиците, когато е упорито, трудно за контрол и пречи на живота."
+    ],
+    "chute": "Само специалист може да каже какво стои зад поведението."
+   },
+   "cs": {
+    "nom": "Nadměrné opakované pohyby",
+    "accroche": "",
+    "colonne": [
+     "¶ Opakované pohupování, chození sem a tam nebo pohyby rukou bez zjevného účelu.",
+     "¶ Liší se od zvyků tím, že jsou trvalé, těžko ovladatelné a ruší běžné činnosti."
+    ],
+    "chute": "Co za chováním stojí, pozná jen odborník."
+   },
+   "de": {
+    "nom": "Übermäßig wiederholte Bewegungen",
+    "accroche": "",
+    "colonne": [
+     "¶ Immer wieder schaukeln, auf und ab gehen oder die Hände bewegen, ohne erkennbaren Zweck.",
+     "¶ Anders als gewöhnliche Gewohnheiten: Es hält an, ist schwer zu steuern oder stört normale Abläufe."
+    ],
+    "chute": "Nur eine Fachperson kann sagen, was hinter einem Verhalten steckt."
+   },
+   "es-419": {
+    "nom": "Movimientos repetitivos excesivos",
+    "accroche": "",
+    "colonne": [
+     "¶ Mecerte, caminar de un lado a otro o mover las manos sin un propósito claro.",
+     "¶ Se distingue de los hábitos comunes cuando es persistente, difícil de controlar o interfiere con las actividades normales."
+    ],
+    "chute": "Solo un profesional puede saber qué hay detrás de una conducta."
+   },
+   "es": {
+    "nom": "Movimientos repetitivos excesivos",
+    "accroche": "",
+    "colonne": [
+     "¶ Mecerte, caminar de un lado a otro o mover las manos sin un propósito claro.",
+     "¶ Se distingue de los hábitos comunes cuando es persistente, difícil de controlar o interfiere con las actividades normales."
+    ],
+    "chute": "Solo un profesional puede saber qué hay detrás de una conducta."
+   },
+   "fi": {
+    "nom": "Liialliset toistuvat liikkeet",
+    "accroche": "",
+    "colonne": [
+     "¶ Toistuva keinuminen, edestakaisin kävely tai käsien liikuttelu ilman selvää tarkoitusta.",
+     "¶ Se eroaa tavallisista tavoista, kun se on pitkäkestoista, vaikeasti hallittavaa tai haittaa tavallista toimintaa."
+    ],
+    "chute": "Vain ammattilainen voi sanoa, mistä käytös johtuu."
+   },
+   "hr": {
+    "nom": "Prekomjerni ponavljajući pokreti",
+    "accroche": "",
+    "colonne": [
+     "¶ Ponavljano ljuljanje, hodanje amo-tamo ili micanje ruku bez jasne svrhe.",
+     "¶ Razlikuje se od običnih navika kad je uporno, teško za kontrolirati ili ometa uobičajene aktivnosti."
+    ],
+    "chute": "Samo stručnjak može reći što stoji iza ponašanja."
+   },
+   "hu": {
+    "nom": "Túlzottan ismétlődő mozgások",
+    "accroche": "",
+    "colonne": [
+     "¶ Újra és újra ringatózni, fel-alá járni vagy mozgatni a kezeket látható cél nélkül.",
+     "¶ A hétköznapi szokásoktól eltér: tartós, nehezen irányítható, vagy zavarja a mindennapi tevékenységeket."
+    ],
+    "chute": "Csak szakember mondhatja meg, mi áll egy viselkedés mögött."
+   },
+   "it": {
+    "nom": "Movimenti ripetitivi eccessivi",
+    "accroche": "",
+    "colonne": [
+     "¶ Dondolarsi, camminare avanti e indietro o muovere le mani senza uno scopo evidente.",
+     "¶ Si distingue dalle abitudini comuni quando è persistente, difficile da controllare o interferisce con le normali attività."
+    ],
+    "chute": "Solo un professionista può capire cosa c'è dietro un comportamento."
+   },
+   "lt": {
+    "nom": "Pernelyg dažni pasikartojantys judesiai",
+    "accroche": "",
+    "colonne": [
+     "¶ Nuolat siūbavimas, vaikščiojimas pirmyn atgal ar rankų judinimas be aiškaus tikslo.",
+     "¶ Skiriasi nuo įprastų įpročių, kai tęsiasi, sunkiai valdomas arba trukdo kasdienei veiklai."
+    ],
+    "chute": "Tik specialistas gali pasakyti, kas už to slypi."
+   },
+   "lv": {
+    "nom": "Pārmērīgas atkārtotas kustības",
+    "accroche": "",
+    "colonne": [
+     "¶ Pastāvīga šūpošanās, soļošana vai roku kustināšana bez redzama mērķa.",
+     "¶ Atšķiras no ieradumiem, kad tas ir noturīgi, grūti kontrolējams un traucē ikdienai."
+    ],
+    "chute": "Tikai speciālists var pateikt, kas slēpjas aiz uzvedības."
+   },
+   "nl": {
+    "nom": "Overmatig herhaalde bewegingen",
+    "accroche": "",
+    "colonne": [
+     "¶ Steeds schommelen, ijsberen of de handen bewegen zonder duidelijk doel.",
+     "¶ Anders dan gewone gewoontes: het houdt aan, is moeilijk te beheersen of verstoort normale activiteiten."
+    ],
+    "chute": "Alleen een professional kan zeggen wat achter gedrag zit."
+   },
+   "pl": {
+    "nom": "Nadmierne powtarzalne ruchy",
+    "accroche": "",
+    "colonne": [
+     "¶ Kołysanie się, chodzenie tam i z powrotem lub ruszanie rękami bez wyraźnego celu.",
+     "¶ Różni się od zwykłych nawyków, gdy jest uporczywe, trudne do kontrolowania lub przeszkadza w codziennych czynnościach."
+    ],
+    "chute": "Tylko specjalista może powiedzieć, co za tym stoi."
+   },
+   "pt-BR": {
+    "nom": "Movimentos repetitivos excessivos",
+    "accroche": "",
+    "colonne": [
+     "¶ Balançar o corpo, andar de um lado para o outro ou mexer as mãos sem um propósito claro.",
+     "¶ Difere dos hábitos comuns quando é persistente, difícil de controlar ou atrapalha as atividades normais."
+    ],
+    "chute": "Só um profissional pode dizer o que há por trás de um comportamento."
+   },
+   "sk": {
+    "nom": "Nadmerné opakované pohyby",
+    "accroche": "",
+    "colonne": [
+     "¶ Opakované hojdanie, chodenie sem a tam alebo pohyby rúk bez zjavného účelu.",
+     "¶ Líši sa od zvykov tým, že sú trvalé, ťažko ovládateľné a rušia bežné činnosti."
+    ],
+    "chute": "Čo stojí za správaním, pozná len odborník."
+   },
+   "tr": {
+    "nom": "Aşırı tekrarlayan hareketler",
+    "accroche": "",
+    "colonne": [
+     "¶ Belirgin bir amaç olmadan tekrar tekrar sallanmak, volta atmak ya da elleri oynatmak.",
+     "¶ Sıradan alışkanlıklardan farkı: sürekli olur, kontrolü zordur ya da günlük işleri bozar."
+    ],
+    "chute": "Bir davranışın ardında ne olduğunu yalnızca bir uzman söyleyebilir."
    }
   }
  ],

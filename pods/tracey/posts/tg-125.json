@@ -12,10 +12,42 @@
  },
  "notes": "Remake d'un post prouvé de @thementalhealthmouse (gabarit carte, ses illustrations remplacées, sa souris jamais reprise) : « 5 Mental Health Disorders Involving Anhedonia », 39800 vues (18/12). Slide Calyra (repas 4dd5f74d, sans logo ni « pro tip ») et slide Artura (tableau a-riviere) ajoutées ; ses items gardés.",
  "titre": {
-  "en": "5 Mental Health Disorders Involving Anhedonia"
+  "en": "5 Mental Health Disorders Involving Anhedonia",
+  "bg": "5 психични разстройства с ангедония",
+  "cs": "5 duševních poruch spojených s anhedonií",
+  "de": "5 psychische Störungen mit Anhedonie",
+  "es-419": "5 trastornos mentales que implican anhedonia",
+  "es": "5 trastornos mentales que implican anhedonia",
+  "fi": "5 mielenterveyden häiriötä, joihin liittyy anhedonia",
+  "hr": "5 mentalnih poremećaja povezanih s anhedonijom",
+  "hu": "5 mentális zavar, amelyben megjelenik az anhedónia",
+  "it": "5 disturbi mentali legati all'anedonia",
+  "lt": "5 psichikos sutrikimai, susiję su anhedonija",
+  "lv": "5 garīgās veselības traucējumi ar anhedoniju",
+  "nl": "5 psychische aandoeningen met anhedonie",
+  "pl": "5 zaburzeń psychicznych związanych z anhedonią",
+  "pt-BR": "5 transtornos mentais que envolvem anedonia",
+  "sk": "5 duševných porúch spojených s anhedóniou",
+  "tr": "Anhedoniyle ilgili 5 ruh sağlığı bozukluğu"
  },
  "legendes": {
-  "en": "#anhedonia #depression #mentalhealth #psychology #brain"
+  "en": "#anhedonia #depression #mentalhealth #psychology #brain",
+  "bg": "#ангедония #депресия #психичноздраве #психология #мозък",
+  "cs": "#anhedonie #deprese #duševnízdraví #psychologie #mozek",
+  "de": "#anhedonie #depression #psychischegesundheit #psychologie #gehirn",
+  "es-419": "#anhedonia #depresion #saludmental #psicologia #cerebro",
+  "es": "#anhedonia #depresion #saludmental #psicologia #cerebro",
+  "fi": "#anhedonia #depression #mentalhealth #psychology #brain",
+  "hr": "#anhedonia #depression #mentalhealth #psychology #brain",
+  "hu": "#anhedónia #depresszió #mentálishigiéné #pszichológia #agy",
+  "it": "#anedonia #depressione #salutementale #psicologia #cervello",
+  "lt": "#anhedonia #depression #mentalhealth #psychology #brain",
+  "lv": "#anhedonija #depresija #garīgāveselība #psiholoģija #smadzenes",
+  "nl": "#anhedonie #depressie #mentalegezondheid #psychologie #brein",
+  "pl": "#anhedonia #depression #mentalhealth #psychology #brain",
+  "pt-BR": "#anedonia #depressao #saudemental #psicologia #cerebro",
+  "sk": "#anhedónia #depresia #duševnézdravie #psychológia #mozog",
+  "tr": "#anhedoni #depresyon #ruhsağlığı #psikoloji #beyin"
  },
  "banque": {
   "images/banque/repas-125.jpg": "4dd5f74d-6507-427e-a4f3-90a4307e879b",
@@ -27,6 +59,54 @@
    "photo": "images/photos/ic125-0.jpg",
    "en": {
     "titre": "5 Mental Health Disorders Involving Anhedonia"
+   },
+   "bg": {
+    "titre": "5 психични разстройства с ангедония"
+   },
+   "cs": {
+    "titre": "5 duševních poruch spojených s anhedonií"
+   },
+   "de": {
+    "titre": "5 psychische Störungen mit Anhedonie"
+   },
+   "es-419": {
+    "titre": "5 trastornos mentales que implican anhedonia"
+   },
+   "es": {
+    "titre": "5 trastornos mentales que implican anhedonia"
+   },
+   "fi": {
+    "titre": "5 mielenterveyden häiriötä, joihin liittyy anhedonia"
+   },
+   "hr": {
+    "titre": "5 mentalnih poremećaja povezanih s anhedonijom"
+   },
+   "hu": {
+    "titre": "5 mentális zavar, amelyben megjelenik az anhedónia"
+   },
+   "it": {
+    "titre": "5 disturbi mentali legati all'anedonia"
+   },
+   "lt": {
+    "titre": "5 psichikos sutrikimai, susiję su anhedonija"
+   },
+   "lv": {
+    "titre": "5 garīgās veselības traucējumi ar anhedoniju"
+   },
+   "nl": {
+    "titre": "5 psychische aandoeningen met anhedonie"
+   },
+   "pl": {
+    "titre": "5 zaburzeń psychicznych związanych z anhedonią"
+   },
+   "pt-BR": {
+    "titre": "5 transtornos mentais que envolvem anedonia"
+   },
+   "sk": {
+    "titre": "5 duševných porúch spojených s anhedóniou"
+   },
+   "tr": {
+    "titre": "Anhedoniyle ilgili 5 ruh sağlığı bozukluğu"
    }
   },
   {
@@ -42,6 +122,150 @@
      "¶ Anhedonia is a reduced ability to feel pleasure or interest in things you'd normally enjoy.",
      "It's one of the negative symptoms of schizophrenia.",
      "Everyday pleasures can be hard to feel."
+    ]
+   },
+   "bg": {
+    "nom": "Шизофрения",
+    "accroche": "",
+    "colonne": [
+     "¶ Ангедонията е намалена способност да изпитваш удоволствие или интерес.",
+     "Един от негативните симптоми на шизофренията.",
+     "Ежедневните радости трудно се усещат."
+    ]
+   },
+   "cs": {
+    "nom": "Schizofrenie",
+    "accroche": "",
+    "colonne": [
+     "¶ Anhedonie je snížená schopnost cítit radost nebo zájem.",
+     "Jeden z negativních příznaků schizofrenie.",
+     "Každodenní radosti se cítí těžko."
+    ]
+   },
+   "de": {
+    "nom": "Schizophrenie",
+    "accroche": "",
+    "colonne": [
+     "¶ Anhedonie ist die verminderte Fähigkeit, Freude oder Interesse zu spüren.",
+     "Ein Negativsymptom der Schizophrenie.",
+     "Alltägliche Freuden sind schwer zu spüren."
+    ]
+   },
+   "es-419": {
+    "nom": "Esquizofrenia",
+    "accroche": "",
+    "colonne": [
+     "¶ La anhedonia es una menor capacidad de sentir placer o interés por lo que antes disfrutabas.",
+     "Es uno de los síntomas negativos de la esquizofrenia.",
+     "Los placeres cotidianos pueden costar de sentir."
+    ]
+   },
+   "es": {
+    "nom": "Esquizofrenia",
+    "accroche": "",
+    "colonne": [
+     "¶ La anhedonia es una menor capacidad de sentir placer o interés por lo que antes disfrutabas.",
+     "Es uno de los síntomas negativos de la esquizofrenia.",
+     "Los placeres cotidianos pueden costar de sentir."
+    ]
+   },
+   "fi": {
+    "nom": "Skitsofrenia",
+    "accroche": "",
+    "colonne": [
+     "¶ Anhedonia on heikentynyt kyky tuntea mielihyvää tai kiinnostusta asioihin, joista yleensä pidät.",
+     "Se on yksi skitsofrenian negatiivisista oireista.",
+     "Arjen ilot voivat olla vaikeita tuntea."
+    ]
+   },
+   "hr": {
+    "nom": "Shizofrenija",
+    "accroche": "",
+    "colonne": [
+     "¶ Anhedonija je smanjena sposobnost osjećanja užitka ili zanimanja za ono što bi inače veselilo.",
+     "To je jedan od negativnih simptoma shizofrenije.",
+     "Svakodnevne užitke može biti teško osjetiti."
+    ]
+   },
+   "hu": {
+    "nom": "Skizofrénia",
+    "accroche": "",
+    "colonne": [
+     "¶ Az anhedónia csökkent képesség az örömre és az érdeklődésre.",
+     "A skizofrénia egyik negatív tünete.",
+     "A hétköznapi örömöket nehéz átélni."
+    ]
+   },
+   "it": {
+    "nom": "Schizofrenia",
+    "accroche": "",
+    "colonne": [
+     "¶ L'anedonia è una ridotta capacità di provare piacere o interesse per ciò che di solito ti piace.",
+     "È uno dei sintomi negativi della schizofrenia.",
+     "I piaceri di ogni giorno possono essere difficili da sentire."
+    ]
+   },
+   "lt": {
+    "nom": "Šizofrenija",
+    "accroche": "",
+    "colonne": [
+     "¶ Anhedonija – sumažėjęs gebėjimas jausti malonumą ar susidomėjimą tuo, kas paprastai džiugina.",
+     "Tai vienas iš neigiamų šizofrenijos simptomų.",
+     "Kasdienius malonumus gali būti sunku pajusti."
+    ]
+   },
+   "lv": {
+    "nom": "Šizofrēnija",
+    "accroche": "",
+    "colonne": [
+     "¶ Anhedonija ir mazināta spēja izjust prieku vai interesi.",
+     "Viens no šizofrēnijas negatīvajiem simptomiem.",
+     "Ikdienas priekus ir grūti sajust."
+    ]
+   },
+   "nl": {
+    "nom": "Schizofrenie",
+    "accroche": "",
+    "colonne": [
+     "¶ Anhedonie is het verminderde vermogen om plezier of interesse te voelen.",
+     "Een negatief symptoom van schizofrenie.",
+     "Alledaags plezier is moeilijk te voelen."
+    ]
+   },
+   "pl": {
+    "nom": "Schizofrenia",
+    "accroche": "",
+    "colonne": [
+     "¶ Anhedonia to zmniejszona zdolność odczuwania przyjemności lub zainteresowania tym, co zwykle cieszy.",
+     "To jeden z objawów negatywnych schizofrenii.",
+     "Codzienne przyjemności mogą być trudne do odczucia."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Esquizofrenia",
+    "accroche": "",
+    "colonne": [
+     "¶ Anedonia é a capacidade reduzida de sentir prazer ou interesse no que você normalmente curtiria.",
+     "É um dos sintomas negativos da esquizofrenia.",
+     "Os prazeres do dia a dia podem ser difíceis de sentir."
+    ]
+   },
+   "sk": {
+    "nom": "Schizofrénia",
+    "accroche": "",
+    "colonne": [
+     "¶ Anhedónia je znížená schopnosť cítiť radosť alebo záujem.",
+     "Jeden z negatívnych príznakov schizofrénie.",
+     "Každodenné radosti sa cítia ťažko."
+    ]
+   },
+   "tr": {
+    "nom": "Şizofreni",
+    "accroche": "",
+    "colonne": [
+     "¶ Anhedoni, zevk ya da ilgi duyma yetisinin azalmasıdır.",
+     "Şizofreninin negatif belirtilerinden biri.",
+     "Günlük zevkleri hissetmek zor olabilir."
     ]
    }
   },
@@ -60,6 +284,166 @@
      "I look at my meals with the calyra app, and add a little colour or crunch."
     ],
     "chute": "Small flavours can help."
+   },
+   "bg": {
+    "nom": "И храната губи вкус",
+    "accroche": "",
+    "colonne": [
+     "¶ Когато удоволствието избледнее, ястията стават безвкусни.",
+     "Редовното хранене пак е важно.",
+     "Гледам храната си с приложението calyra и добавям малко цвят или хрупкавост."
+    ],
+    "chute": "Малките вкусове помагат."
+   },
+   "cs": {
+    "nom": "I jídlo ztrácí chuť",
+    "accroche": "",
+    "colonne": [
+     "¶ Když radost bledne, jídla připadají fádní.",
+     "Pravidelné jídlo je pořád důležité.",
+     "V aplikaci calyra se dívám na jídla a přidám trochu barvy nebo křupavosti."
+    ],
+    "chute": "Malé chutě mohou pomoct."
+   },
+   "de": {
+    "nom": "Auch Essen kann fade werden",
+    "accroche": "",
+    "colonne": [
+     "¶ Wenn Freude schwindet, schmeckt Essen flach.",
+     "Regelmäßig zu essen bleibt wichtig.",
+     "Ich sehe meine Mahlzeiten mit der calyra-App an und füge etwas Farbe oder Crunch hinzu."
+    ],
+    "chute": "Kleine Aromen können helfen."
+   },
+   "es-419": {
+    "nom": "La comida también pierde sabor",
+    "accroche": "",
+    "colonne": [
+     "¶ Cuando el placer se apaga, las comidas saben planas.",
+     "Comer con regularidad sigue importando.",
+     "Miro mis comidas con la app calyra, y añado un poco de color o textura."
+    ],
+    "chute": "Los pequeños sabores ayudan."
+   },
+   "es": {
+    "nom": "La comida también pierde sabor",
+    "accroche": "",
+    "colonne": [
+     "¶ Cuando el placer se apaga, las comidas saben planas.",
+     "Comer con regularidad sigue importando.",
+     "Miro mis comidas con la app calyra, y añado un poco de color o textura."
+    ],
+    "chute": "Los pequeños sabores ayudan."
+   },
+   "fi": {
+    "nom": "Ruokakin voi menettää makunsa",
+    "accroche": "",
+    "colonne": [
+     "¶ Kun mielihyvä hiipuu, ateriat voivat tuntua latteilta.",
+     "Säännöllinen syöminen on silti tärkeää.",
+     "Katson aterioitani calyra-sovelluksella ja lisään vähän väriä tai rapeutta."
+    ],
+    "chute": "Pienet maut voivat auttaa."
+   },
+   "hr": {
+    "nom": "I hrana može izgubiti okus",
+    "accroche": "",
+    "colonne": [
+     "¶ Kad užitak slabi, obroci mogu djelovati bezvoljno.",
+     "Redovito jedenje i dalje je važno.",
+     "Gledam svoje obroke s aplikacijom calyra i dodajem malo boje ili hrskavosti."
+    ],
+    "chute": "Mali okusi mogu pomoći."
+   },
+   "hu": {
+    "nom": "Az étel íze is elhalványulhat",
+    "accroche": "",
+    "colonne": [
+     "¶ Ha az öröm elhalványul, az étkezés lapos.",
+     "A rendszeres evés így is számít.",
+     "A calyra alkalmazással nézem az étkezéseimet, és teszek hozzá egy kis színt vagy ropogást."
+    ],
+    "chute": "A kis ízek segíthetnek."
+   },
+   "it": {
+    "nom": "Anche il cibo perde sapore",
+    "accroche": "",
+    "colonne": [
+     "¶ Quando il piacere si spegne, i pasti sembrano piatti.",
+     "Mangiare con regolarità conta comunque.",
+     "Guardo i miei pasti con l'app calyra, e aggiungo un po' di colore o croccantezza."
+    ],
+    "chute": "Piccoli sapori possono aiutare."
+   },
+   "lt": {
+    "nom": "Maistas irgi gali prarasti skonį",
+    "accroche": "",
+    "colonne": [
+     "¶ Kai malonumas blėsta, patiekalai gali atrodyti plokšti.",
+     "Reguliarus valgymas vis tiek svarbus.",
+     "Žiūriu į savo patiekalus su programėle calyra ir pridedu šiek tiek spalvos ar traškumo."
+    ],
+    "chute": "Maži skoniai gali padėti."
+   },
+   "lv": {
+    "nom": "Arī ēdiens zaudē garšu",
+    "accroche": "",
+    "colonne": [
+     "¶ Kad prieks izgaist, maltītes šķiet blāvas.",
+     "Regulāra ēšana joprojām ir svarīga.",
+     "Lietotnē calyra skatos maltītes un pieliku nedaudz krāsas vai kraukšķīguma."
+    ],
+    "chute": "Mazas garšas var palīdzēt."
+   },
+   "nl": {
+    "nom": "Ook eten kan smaakloos worden",
+    "accroche": "",
+    "colonne": [
+     "¶ Als plezier vervaagt, voelt eten plat.",
+     "Regelmatig eten blijft belangrijk.",
+     "Ik bekijk mijn maaltijden met de calyra-app en voeg wat kleur of krokantheid toe."
+    ],
+    "chute": "Kleine smaken kunnen helpen."
+   },
+   "pl": {
+    "nom": "Jedzenie też traci smak",
+    "accroche": "",
+    "colonne": [
+     "¶ Gdy przyjemność gaśnie, posiłki mogą wydawać się płaskie.",
+     "Regularne jedzenie nadal się liczy.",
+     "Patrzę na posiłki z aplikacją calyra i dodaję odrobinę koloru lub chrupkości."
+    ],
+    "chute": "Małe smaki mogą pomóc."
+   },
+   "pt-BR": {
+    "nom": "A comida também perde o sabor",
+    "accroche": "",
+    "colonne": [
+     "¶ Quando o prazer some, as refeições parecem sem graça.",
+     "Comer com regularidade continua importando.",
+     "Olho minhas refeições com o app calyra, e acrescento um pouco de cor ou crocância."
+    ],
+    "chute": "Pequenos sabores ajudam."
+   },
+   "sk": {
+    "nom": "Aj jedlo stráca chuť",
+    "accroche": "",
+    "colonne": [
+     "¶ Keď radosť bledne, jedlá pripadajú fádne.",
+     "Pravidelné jedlo je stále dôležité.",
+     "V aplikácii calyra sa pozerám na jedlá a pridám trochu farby alebo chrumkavosti."
+    ],
+    "chute": "Malé chute môžu pomôcť."
+   },
+   "tr": {
+    "nom": "Yemeğin tadı da kaçabilir",
+    "accroche": "",
+    "colonne": [
+     "¶ Zevk azalınca öğünler yavan gelir.",
+     "Düzenli yemek yine de önemlidir.",
+     "Öğünlerime calyra uygulamasıyla bakıyor, biraz renk ya da çıtırlık ekliyorum."
+    ],
+    "chute": "Küçük tatlar yardımcı olabilir."
    }
   },
   {
@@ -75,6 +459,134 @@
      "It can occur during depressive episodes.",
      "Loss of interest, motivation and enjoyment, with sadness or emptiness."
     ]
+   },
+   "bg": {
+    "nom": "Биполярно разстройство",
+    "accroche": "",
+    "colonne": [
+     "Може да се появи в депресивните епизоди.",
+     "Загуба на интерес, мотивация и радост, с тъга или празнота."
+    ]
+   },
+   "cs": {
+    "nom": "Bipolární porucha",
+    "accroche": "",
+    "colonne": [
+     "Může se objevit v depresivních fázích.",
+     "Ztráta zájmu, motivace a radosti, se smutkem nebo prázdnotou."
+    ]
+   },
+   "de": {
+    "nom": "Bipolare Störung",
+    "accroche": "",
+    "colonne": [
+     "Sie kann in depressiven Phasen auftreten.",
+     "Verlust von Interesse, Antrieb und Freude, mit Traurigkeit oder Leere."
+    ]
+   },
+   "es-419": {
+    "nom": "Trastorno bipolar",
+    "accroche": "",
+    "colonne": [
+     "Puede aparecer en los episodios depresivos.",
+     "Pérdida de interés, motivación y disfrute, con tristeza o vacío."
+    ]
+   },
+   "es": {
+    "nom": "Trastorno bipolar",
+    "accroche": "",
+    "colonne": [
+     "Puede aparecer en los episodios depresivos.",
+     "Pérdida de interés, motivación y disfrute, con tristeza o vacío."
+    ]
+   },
+   "fi": {
+    "nom": "Kaksisuuntainen mielialahäiriö",
+    "accroche": "",
+    "colonne": [
+     "Voi esiintyä masennusjaksoilla.",
+     "Kiinnostuksen, motivaation ja ilon menetys, surun tai tyhjyyden kera."
+    ]
+   },
+   "hr": {
+    "nom": "Bipolarni poremećaj",
+    "accroche": "",
+    "colonne": [
+     "Može se javiti u depresivnim epizodama.",
+     "Gubitak zanimanja, motivacije i užitka, uz tugu ili prazninu."
+    ]
+   },
+   "hu": {
+    "nom": "Bipoláris zavar",
+    "accroche": "",
+    "colonne": [
+     "Előfordulhat depressziós időszakban.",
+     "Az érdeklődés, a motiváció és az öröm elvesztése, szomorúsággal vagy ürességgel."
+    ]
+   },
+   "it": {
+    "nom": "Disturbo bipolare",
+    "accroche": "",
+    "colonne": [
+     "Può comparire durante gli episodi depressivi.",
+     "Perdita di interesse, motivazione e piacere, con tristezza o vuoto."
+    ]
+   },
+   "lt": {
+    "nom": "Bipolinis sutrikimas",
+    "accroche": "",
+    "colonne": [
+     "Gali pasireikšti depresijos epizoduose.",
+     "Susidomėjimo, motyvacijos ir džiaugsmo praradimas, kartu su liūdesiu ar tuštuma."
+    ]
+   },
+   "lv": {
+    "nom": "Bipolārie traucējumi",
+    "accroche": "",
+    "colonne": [
+     "Var parādīties depresīvos periodos.",
+     "Intereses, motivācijas un prieka zudums ar skumjām vai tukšumu."
+    ]
+   },
+   "nl": {
+    "nom": "Bipolaire stoornis",
+    "accroche": "",
+    "colonne": [
+     "Kan voorkomen in depressieve fases.",
+     "Verlies van interesse, motivatie en plezier, met verdriet of leegte."
+    ]
+   },
+   "pl": {
+    "nom": "Choroba afektywna dwubiegunowa",
+    "accroche": "",
+    "colonne": [
+     "Może wystąpić w epizodach depresji.",
+     "Utrata zainteresowania, motywacji i radości, ze smutkiem lub pustką."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Transtorno bipolar",
+    "accroche": "",
+    "colonne": [
+     "Pode ocorrer durante os episódios depressivos.",
+     "Perda de interesse, motivação e prazer, com tristeza ou vazio."
+    ]
+   },
+   "sk": {
+    "nom": "Bipolárna porucha",
+    "accroche": "",
+    "colonne": [
+     "Môže sa objaviť v depresívnych fázach.",
+     "Strata záujmu, motivácie a radosti, so smútkom alebo prázdnotou."
+    ]
+   },
+   "tr": {
+    "nom": "Bipolar bozukluk",
+    "accroche": "",
+    "colonne": [
+     "Depresif dönemlerde görülebilir.",
+     "İlgi, motivasyon ve keyif kaybı; üzüntü ya da boşluk hissi."
+    ]
    }
   },
   {
@@ -89,6 +601,134 @@
     "colonne": [
      "One of the two core symptoms of major depression.",
      "Losing interest or pleasure in things once enjoyed, and emotional emptiness."
+    ]
+   },
+   "bg": {
+    "nom": "Голямо депресивно разстройство",
+    "accroche": "",
+    "colonne": [
+     "Един от двата основни симптома на голямата депресия.",
+     "Загуба на интерес и удоволствие и емоционална празнота."
+    ]
+   },
+   "cs": {
+    "nom": "Velká depresivní porucha",
+    "accroche": "",
+    "colonne": [
+     "Jeden ze dvou hlavních příznaků těžké deprese.",
+     "Ztráta zájmu a potěšení a citová prázdnota."
+    ]
+   },
+   "de": {
+    "nom": "Schwere Depression (MDD)",
+    "accroche": "",
+    "colonne": [
+     "Eines der zwei Kernsymptome der Depression.",
+     "Interesse und Freude an früher Geliebtem verlieren, innere Leere."
+    ]
+   },
+   "es-419": {
+    "nom": "Trastorno depresivo mayor (TDM)",
+    "accroche": "",
+    "colonne": [
+     "Uno de los dos síntomas centrales de la depresión mayor.",
+     "Perder el interés o el placer en lo que antes se disfrutaba, y sentir vacío."
+    ]
+   },
+   "es": {
+    "nom": "Trastorno depresivo mayor (TDM)",
+    "accroche": "",
+    "colonne": [
+     "Uno de los dos síntomas centrales de la depresión mayor.",
+     "Perder el interés o el placer en lo que antes se disfrutaba, y sentir vacío."
+    ]
+   },
+   "fi": {
+    "nom": "Vakava masennus (MDD)",
+    "accroche": "",
+    "colonne": [
+     "Yksi vakavan masennuksen kahdesta ydinoireesta.",
+     "Kiinnostuksen tai ilon menetys ennen rakastetuista asioista ja tunnetyhjyys."
+    ]
+   },
+   "hr": {
+    "nom": "Veliki depresivni poremećaj (MDD)",
+    "accroche": "",
+    "colonne": [
+     "Jedan od dva ključna simptoma velike depresije.",
+     "Gubitak zanimanja ili užitka u onome što se prije voljelo i emocionalna praznina."
+    ]
+   },
+   "hu": {
+    "nom": "Major depresszió (MDD)",
+    "accroche": "",
+    "colonne": [
+     "A depresszió két fő tünetének egyike.",
+     "Elveszik az érdeklődés a korábban szeretett dolgok iránt, érzelmi üresség."
+    ]
+   },
+   "it": {
+    "nom": "Disturbo depressivo maggiore (DDM)",
+    "accroche": "",
+    "colonne": [
+     "Uno dei due sintomi centrali della depressione maggiore.",
+     "Perdere interesse o piacere per ciò che prima piaceva, e sentire vuoto."
+    ]
+   },
+   "lt": {
+    "nom": "Didžioji depresija (MDD)",
+    "accroche": "",
+    "colonne": [
+     "Vienas iš dviejų pagrindinių didžiosios depresijos simptomų.",
+     "Susidomėjimo ar malonumo praradimas dėl to, kas anksčiau patiko, ir emocinė tuštuma."
+    ]
+   },
+   "lv": {
+    "nom": "Smagi depresijas traucējumi",
+    "accroche": "",
+    "colonne": [
+     "Viens no diviem galvenajiem smagas depresijas simptomiem.",
+     "Intereses un baudas zudums un emocionāls tukšums."
+    ]
+   },
+   "nl": {
+    "nom": "Ernstige depressie (MDD)",
+    "accroche": "",
+    "colonne": [
+     "Een van de twee kernsymptomen van depressie.",
+     "Interesse of plezier verliezen in wat je vroeger leuk vond, en emotionele leegte."
+    ]
+   },
+   "pl": {
+    "nom": "Duże zaburzenie depresyjne (MDD)",
+    "accroche": "",
+    "colonne": [
+     "Jeden z dwóch głównych objawów dużej depresji.",
+     "Utrata zainteresowania lub przyjemności z dawnych rzeczy i pustka emocjonalna."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Transtorno depressivo maior (TDM)",
+    "accroche": "",
+    "colonne": [
+     "Um dos dois sintomas centrais da depressão maior.",
+     "Perder o interesse ou o prazer no que antes curtia, e sentir vazio."
+    ]
+   },
+   "sk": {
+    "nom": "Veľká depresívna porucha",
+    "accroche": "",
+    "colonne": [
+     "Jeden z dvoch hlavných príznakov ťažkej depresie.",
+     "Strata záujmu a potešenia a citová prázdnota."
+    ]
+   },
+   "tr": {
+    "nom": "Majör depresif bozukluk (MDB)",
+    "accroche": "",
+    "colonne": [
+     "Depresyonun iki temel belirtisinden biri.",
+     "Eskiden sevilen şeylere ilgi ya da zevk kaybı, duygusal boşluk."
     ]
    }
   },
@@ -106,6 +746,150 @@
      "A painting a day is a gentle place to start.",
      "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
     ]
+   },
+   "bg": {
+    "nom": "Бавно към удоволствието",
+    "accroche": "",
+    "colonne": [
+     "¶ Удоволствието често се връща на малки стъпки.",
+     "Една картина на ден е нежно начало.",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за броени минути"
+    ]
+   },
+   "cs": {
+    "nom": "Pomalu zpět k radosti",
+    "accroche": "",
+    "colonne": [
+     "¶ Radost se často vrací po malých krocích.",
+     "Jeden obraz denně je jemný začátek.",
+     "_tip_: artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ]
+   },
+   "de": {
+    "nom": "Freude wiederfinden, langsam",
+    "accroche": "",
+    "colonne": [
+     "¶ Freude kommt oft in kleinen Mengen zurück.",
+     "Ein Gemälde pro Tag ist ein sanfter Anfang.",
+     "_pro tipp_: artura gibt mir jeden tag ein gemälde und die geschichte dahinter, in wenigen minuten"
+    ]
+   },
+   "es-419": {
+    "nom": "Volver a disfrutar, poco a poco",
+    "accroche": "",
+    "colonne": [
+     "¶ El placer suele volver en pequeñas cantidades.",
+     "Un cuadro al día es un lugar suave para empezar.",
+     "_tip extra_: artura me da un cuadro al día y la historia detrás, en pocos minutos"
+    ]
+   },
+   "es": {
+    "nom": "Volver a disfrutar, poco a poco",
+    "accroche": "",
+    "colonne": [
+     "¶ El placer suele volver en pequeñas cantidades.",
+     "Un cuadro al día es un lugar suave para empezar.",
+     "_consejo_: artura me da un cuadro al día y la historia detrás, en pocos minutos"
+    ]
+   },
+   "fi": {
+    "nom": "Ilo palaa hitaasti",
+    "accroche": "",
+    "colonne": [
+     "¶ Mielihyvä palaa usein vähitellen.",
+     "Yksi maalaus päivässä on lempeä alku.",
+     "_vinkki_: artura-sovellus antaa minulle yhden maalauksen päivässä ja sen tarinan, muutamassa minuutissa"
+    ]
+   },
+   "hr": {
+    "nom": "Užitak se vraća polako",
+    "accroche": "",
+    "colonne": [
+     "¶ Užitak se često vraća u malim koracima.",
+     "Jedna slika dnevno je nježan početak.",
+     "_savjet_: artura mi daje jednu sliku dnevno i priču iza nje, za nekoliko minuta"
+    ]
+   },
+   "hu": {
+    "nom": "Az öröm lassú visszatérése",
+    "accroche": "",
+    "colonne": [
+     "¶ Az öröm gyakran kis adagokban tér vissza.",
+     "Napi egy festmény szelíd kezdet.",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte álló történetet, pár perc alatt"
+    ]
+   },
+   "it": {
+    "nom": "Ritrovare il piacere, piano piano",
+    "accroche": "",
+    "colonne": [
+     "¶ Il piacere spesso torna in piccole quantità.",
+     "Un quadro al giorno è un punto di partenza gentile.",
+     "_piccolo consiglio_: artura mi dà un quadro al giorno e la storia dietro, in pochi minuti"
+    ]
+   },
+   "lt": {
+    "nom": "Malonumas grįžta lėtai",
+    "accroche": "",
+    "colonne": [
+     "¶ Malonumas dažnai grįžta po truputį.",
+     "Vienas paveikslas per dieną – švelni pradžia.",
+     "_patarimas_: artura kiekvieną dieną man duoda po vieną paveikslą ir jo istoriją per kelias minutes"
+    ]
+   },
+   "lv": {
+    "nom": "Lēni atpakaļ pie prieka",
+    "accroche": "",
+    "colonne": [
+     "¶ Prieks bieži atgriežas mazos soļos.",
+     "Viena glezna dienā ir maigs sākums.",
+     "_padoms_: artura katru dienu dod man vienu gleznu un stāstu aiz tās, dažās minūtēs"
+    ]
+   },
+   "nl": {
+    "nom": "Langzaam plezier terugvinden",
+    "accroche": "",
+    "colonne": [
+     "¶ Plezier komt vaak in kleine beetjes terug.",
+     "Een schilderij per dag is een zachte start.",
+     "_pro tip_: artura geeft me elke dag één schilderij en het verhaal erachter, in een paar minuten"
+    ]
+   },
+   "pl": {
+    "nom": "Powolny powrót przyjemności",
+    "accroche": "",
+    "colonne": [
+     "¶ Przyjemność często wraca po trochu.",
+     "Jeden obraz dziennie to łagodny początek.",
+     "_wskazówka_: artura daje mi jeden obraz dziennie i jego historię, w kilka minut"
+    ]
+   },
+   "pt-BR": {
+    "nom": "Reencontrar o prazer, devagar",
+    "accroche": "",
+    "colonne": [
+     "¶ O prazer costuma voltar aos poucos.",
+     "Uma pintura por dia é um começo gentil.",
+     "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
+    ]
+   },
+   "sk": {
+    "nom": "Pomaly späť k radosti",
+    "accroche": "",
+    "colonne": [
+     "¶ Radosť sa často vracia po malých krokoch.",
+     "Jeden obraz denne je jemný začiatok.",
+     "_tip_: artura mi dá každý deň jeden obraz a príbeh za ním, za pár minút"
+    ]
+   },
+   "tr": {
+    "nom": "Zevki yavaşça yeniden bulmak",
+    "accroche": "",
+    "colonne": [
+     "¶ Zevk çoğu zaman küçük küçük geri gelir.",
+     "Günde bir tablo nazik bir başlangıçtır.",
+     "_ipucu_: artura bana her gün bir tablo ve arkasındaki hikayeyi, birkaç dakikada veriyor"
+    ]
    }
   },
   {
@@ -120,6 +904,134 @@
     "colonne": [
      "People may feel emotionally numb and disconnected.",
      "Unable to enjoy activities they once found pleasurable."
+    ]
+   },
+   "bg": {
+    "nom": "Посттравматично стресово разстройство",
+    "accroche": "",
+    "colonne": [
+     "Хората може да са емоционално вцепенени.",
+     "Не могат да се радват на неща, които са обичали."
+    ]
+   },
+   "cs": {
+    "nom": "Posttraumatická stresová porucha",
+    "accroche": "",
+    "colonne": [
+     "Lidé se mohou cítit citově otupělí.",
+     "Neumí se radovat z toho, co dřív bavilo."
+    ]
+   },
+   "de": {
+    "nom": "Posttraumatische Belastungsstörung (PTBS)",
+    "accroche": "",
+    "colonne": [
+     "Man kann sich emotional taub und abgekoppelt fühlen.",
+     "Früher Geliebtes macht keine Freude mehr."
+    ]
+   },
+   "es-419": {
+    "nom": "Trastorno de estrés postraumático (TEPT)",
+    "accroche": "",
+    "colonne": [
+     "Se puede sentir entumecimiento y desconexión emocional.",
+     "No poder disfrutar de actividades que antes daban placer."
+    ]
+   },
+   "es": {
+    "nom": "Trastorno de estrés postraumático (TEPT)",
+    "accroche": "",
+    "colonne": [
+     "Se puede sentir entumecimiento y desconexión emocional.",
+     "No poder disfrutar de actividades que antes daban placer."
+    ]
+   },
+   "fi": {
+    "nom": "Traumaperäinen stressihäiriö (PTSD)",
+    "accroche": "",
+    "colonne": [
+     "Ihminen voi tuntea itsensä tunnottomaksi ja irralliseksi.",
+     "Ei kykene nauttimaan asioista, jotka ennen olivat mukavia."
+    ]
+   },
+   "hr": {
+    "nom": "Posttraumatski stresni poremećaj (PTSP)",
+    "accroche": "",
+    "colonne": [
+     "Ljudi se mogu osjećati emocionalno ukočeno i odvojeno.",
+     "Ne mogu uživati u onome što su prije voljeli."
+    ]
+   },
+   "hu": {
+    "nom": "Poszttraumás stresszzavar (PTSD)",
+    "accroche": "",
+    "colonne": [
+     "Érzelmileg érzéketlennek és eltávolodottnak érezheted magad.",
+     "Már nem élvezed, amit korábban szerettél."
+    ]
+   },
+   "it": {
+    "nom": "Disturbo da stress post-traumatico (PTSD)",
+    "accroche": "",
+    "colonne": [
+     "Ci si può sentire emotivamente intorpiditi e distaccati.",
+     "Non riuscire a godere di attività che prima davano piacere."
+    ]
+   },
+   "lt": {
+    "nom": "Potrauminio streso sutrikimas (PTSD)",
+    "accroche": "",
+    "colonne": [
+     "Žmonės gali jaustis emociškai nutirpę ir atsiskyrę.",
+     "Nebegali džiaugtis veikla, kuri anksčiau teikė malonumą."
+    ]
+   },
+   "lv": {
+    "nom": "Posttraumatiskā stresa traucējumi",
+    "accroche": "",
+    "colonne": [
+     "Cilvēki var justies emocionāli notrulināti.",
+     "Nespēj priecāties par to, kas agrāk patika."
+    ]
+   },
+   "nl": {
+    "nom": "Posttraumatische stressstoornis (PTSS)",
+    "accroche": "",
+    "colonne": [
+     "Je kunt je emotioneel verdoofd en afgesloten voelen.",
+     "Je geniet niet meer van wat je vroeger prettig vond."
+    ]
+   },
+   "pl": {
+    "nom": "Zaburzenie stresu pourazowego (PTSD)",
+    "accroche": "",
+    "colonne": [
+     "Ludzie mogą czuć się odrętwiali i oderwani.",
+     "Nie potrafią cieszyć się tym, co kiedyś sprawiało im przyjemność."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Transtorno de estresse pós-traumático (TEPT)",
+    "accroche": "",
+    "colonne": [
+     "É possível se sentir anestesiado e desconectado.",
+     "Não conseguir curtir atividades que antes davam prazer."
+    ]
+   },
+   "sk": {
+    "nom": "Posttraumatická stresová porucha",
+    "accroche": "",
+    "colonne": [
+     "Ľudia sa môžu cítiť citovo otupení.",
+     "Nevedia sa tešiť z toho, čo ich predtým bavilo."
+    ]
+   },
+   "tr": {
+    "nom": "Travma sonrası stres bozukluğu (TSSB)",
+    "accroche": "",
+    "colonne": [
+     "Duygusal olarak uyuşmuş ve kopuk hissedebilirsin.",
+     "Eskiden keyif aldıkların artık zevk vermeyebilir."
     ]
    }
   },
@@ -137,6 +1049,150 @@
      "Persistent lack of enjoyment, low motivation and reduced interest."
     ],
     "chute": "If this sounds like you, talk to a professional."
+   },
+   "bg": {
+    "nom": "Персистиращо депресивно разстройство",
+    "accroche": "",
+    "colonne": [
+     "Дългосрочна форма на депресия.",
+     "Трайна липса на радост, ниска мотивация и интерес."
+    ],
+    "chute": "Ако се разпознаваш, поговори със специалист."
+   },
+   "cs": {
+    "nom": "Přetrvávající depresivní porucha",
+    "accroche": "",
+    "colonne": [
+     "Dlouhodobá forma deprese.",
+     "Trvalý nedostatek radosti, nízká motivace a zájem."
+    ],
+    "chute": "Pokud to zní povědomě, promluv si s odborníkem."
+   },
+   "de": {
+    "nom": "Anhaltende depressive Störung (Dysthymie)",
+    "accroche": "",
+    "colonne": [
+     "Eine langfristige Form der Depression.",
+     "Anhaltend wenig Freude, wenig Antrieb, vermindertes Interesse."
+    ],
+    "chute": "Wenn dir das bekannt vorkommt, sprich mit einer Fachperson."
+   },
+   "es-419": {
+    "nom": "Trastorno depresivo persistente (distimia)",
+    "accroche": "",
+    "colonne": [
+     "Una forma de depresión de larga duración.",
+     "Falta persistente de disfrute, poca motivación y menos interés."
+    ],
+    "chute": "Si te suena, habla con un profesional."
+   },
+   "es": {
+    "nom": "Trastorno depresivo persistente (distimia)",
+    "accroche": "",
+    "colonne": [
+     "Una forma de depresión de larga duración.",
+     "Falta persistente de disfrute, poca motivación y menos interés."
+    ],
+    "chute": "Si te suena, habla con un profesional."
+   },
+   "fi": {
+    "nom": "Pitkäaikainen masennus (dystymia)",
+    "accroche": "",
+    "colonne": [
+     "Masennuksen pitkäkestoinen muoto.",
+     "Jatkuva ilon puute, heikko motivaatio ja vähäinen kiinnostus."
+    ],
+    "chute": "Jos tämä kuulostaa tutulta, puhu ammattilaisen kanssa."
+   },
+   "hr": {
+    "nom": "Trajni depresivni poremećaj (distimija)",
+    "accroche": "",
+    "colonne": [
+     "Dugotrajan oblik depresije.",
+     "Stalan nedostatak užitka, niska motivacija i slabije zanimanje."
+    ],
+    "chute": "Ako ti ovo zvuči poznato, razgovaraj sa stručnjakom."
+   },
+   "hu": {
+    "nom": "Tartós depressziós zavar (disztímia)",
+    "accroche": "",
+    "colonne": [
+     "A depresszió hosszú távú formája.",
+     "Tartósan kevés öröm, alacsony motiváció és csökkent érdeklődés."
+    ],
+    "chute": "Ha ez ismerős, beszélj szakemberrel."
+   },
+   "it": {
+    "nom": "Disturbo depressivo persistente (distimia)",
+    "accroche": "",
+    "colonne": [
+     "Una forma di depressione di lunga durata.",
+     "Mancanza persistente di piacere, poca motivazione e meno interesse."
+    ],
+    "chute": "Se ti suona familiare, parla con un professionista."
+   },
+   "lt": {
+    "nom": "Nuolatinis depresinis sutrikimas (distimija)",
+    "accroche": "",
+    "colonne": [
+     "Ilgalaikė depresijos forma.",
+     "Nuolatinis džiaugsmo trūkumas, žema motyvacija ir sumažėjęs susidomėjimas."
+    ],
+    "chute": "Jei tai skamba pažįstamai, pasikalbėk su specialistu."
+   },
+   "lv": {
+    "nom": "Pastāvīgie depresīvie traucējumi",
+    "accroche": "",
+    "colonne": [
+     "Ilgstoša depresijas forma.",
+     "Pastāvīgs prieka trūkums, zema motivācija un interese."
+    ],
+    "chute": "Ja tas izklausās pazīstami, aprunājies ar speciālistu."
+   },
+   "nl": {
+    "nom": "Persisterende depressieve stoornis (dysthymie)",
+    "accroche": "",
+    "colonne": [
+     "Een langdurige vorm van depressie.",
+     "Aanhoudend weinig plezier, weinig motivatie en minder interesse."
+    ],
+    "chute": "Als dit bekend klinkt, praat met een professional."
+   },
+   "pl": {
+    "nom": "Uporczywe zaburzenie depresyjne (dystymia)",
+    "accroche": "",
+    "colonne": [
+     "Długotrwała forma depresji.",
+     "Stały brak radości, niska motywacja i mniejsze zainteresowanie."
+    ],
+    "chute": "Jeśli to brzmi znajomo, porozmawiaj ze specjalistą."
+   },
+   "pt-BR": {
+    "nom": "Transtorno depressivo persistente (distimia)",
+    "accroche": "",
+    "colonne": [
+     "Uma forma de depressão de longa duração.",
+     "Falta persistente de prazer, pouca motivação e menos interesse."
+    ],
+    "chute": "Se isso soa familiar, converse com um profissional."
+   },
+   "sk": {
+    "nom": "Pretrvávajúca depresívna porucha",
+    "accroche": "",
+    "colonne": [
+     "Dlhodobá forma depresie.",
+     "Trvalý nedostatok radosti, nízka motivácia a záujem."
+    ],
+    "chute": "Ak to znie povedome, porozprávaj sa s odborníkom."
+   },
+   "tr": {
+    "nom": "Kalıcı depresif bozukluk (distimi)",
+    "accroche": "",
+    "colonne": [
+     "Depresyonun uzun süreli bir biçimi.",
+     "Sürekli keyifsizlik, düşük motivasyon ve azalmış ilgi."
+    ],
+    "chute": "Bu sana tanıdık geliyorsa bir uzmanla konuş."
    }
   }
  ],

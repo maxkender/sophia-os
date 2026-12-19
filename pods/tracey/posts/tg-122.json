@@ -12,10 +12,42 @@
  },
  "notes": "Remake d'un post prouvé de @thementalhealthmouse (gabarit carte, ses illustrations remplacées, sa souris jamais reprise) : « 5 Disorders That Can Convince You You're A Bad Person », 216000 vues (18/12). Slide Calyra (repas 49d47fe7, sans logo ni « pro tip ») et slide Artura (tableau a-nuit-etoilee) ajoutées ; ses items gardés.",
  "titre": {
-  "en": "5 Disorders That Can Convince You You're A Bad Person"
+  "en": "5 Disorders That Can Convince You You're A Bad Person",
+  "bg": "5 разстройства, които могат да те убедят, че си лош човек",
+  "cs": "5 poruch, které tě mohou přesvědčit, že jsi špatný člověk",
+  "de": "5 Störungen, die dir einreden können, ein schlechter Mensch zu sein",
+  "es-419": "5 trastornos que pueden convencerte de que eres mala persona",
+  "es": "5 trastornos que pueden convencerte de que eres mala persona",
+  "fi": "5 häiriötä, jotka voivat saada sinut uskomaan olevasi paha ihminen",
+  "hr": "5 poremećaja koji te mogu uvjeriti da si loša osoba",
+  "hu": "5 zavar, ami elhitetheti veled, hogy rossz ember vagy",
+  "it": "5 disturbi che possono convincerti di essere una persona cattiva",
+  "lt": "5 sutrikimai, kurie gali įtikinti, kad esi blogas žmogus",
+  "lv": "5 traucējumi, kas var pārliecināt, ka esi slikts cilvēks",
+  "nl": "5 stoornissen die je kunnen doen geloven dat je een slecht mens bent",
+  "pl": "5 zaburzeń, które mogą przekonać cię, że jesteś złym człowiekiem",
+  "pt-BR": "5 transtornos que podem te convencer de que você é uma pessoa ruim",
+  "sk": "5 porúch, ktoré ťa môžu presvedčiť, že si zlý človek",
+  "tr": "Sana kötü biri olduğunu düşündürebilen 5 bozukluk"
  },
  "legendes": {
-  "en": "#ocd #depression #cptsd #socialanxiety #bpd"
+  "en": "#ocd #depression #cptsd #socialanxiety #bpd",
+  "bg": "#окр #депресия #кпстр #социалнатревожност #гпр",
+  "cs": "#ocd #deprese #kptsd #sociálníúzkost #bpd",
+  "de": "#ocd #depression #kptbs #sozialeangst #bpd",
+  "es-419": "#toc #depresion #tept #ansiedadsocial #tlp",
+  "es": "#toc #depresion #tept #ansiedadsocial #tlp",
+  "fi": "#ocd #depression #cptsd #socialanxiety #bpd",
+  "hr": "#ocd #depression #cptsd #socialanxiety #bpd",
+  "hu": "#ocd #depresszió #kptsd #szociálisszorongás #bpd",
+  "it": "#doc #depressione #ptsd #ansiasociale #bpd",
+  "lt": "#ocd #depression #cptsd #socialanxiety #bpd",
+  "lv": "#okt #depresija #ksptt #sociālāsatraukums #rpt",
+  "nl": "#ocd #depressie #cptss #socialeangst #bpd",
+  "pl": "#ocd #depression #cptsd #socialanxiety #bpd",
+  "pt-BR": "#toc #depressao #tept #ansiedadesocial #borderline",
+  "sk": "#ocd #depresia #kptsd #sociálnaúzkosť #bpd",
+  "tr": "#ocd #depresyon #kptsb #sosyalanksiyete #bpd"
  },
  "banque": {
   "images/banque/repas-122.jpg": "49d47fe7-5ebd-4200-91be-83a805687a39",
@@ -27,6 +59,54 @@
    "photo": "images/photos/ic122-0.jpg",
    "en": {
     "titre": "5 Disorders That Can Convince You You're A Bad Person"
+   },
+   "bg": {
+    "titre": "5 разстройства, които могат да те убедят, че си лош човек"
+   },
+   "cs": {
+    "titre": "5 poruch, které tě mohou přesvědčit, že jsi špatný člověk"
+   },
+   "de": {
+    "titre": "5 Störungen, die dir einreden können, ein schlechter Mensch zu sein"
+   },
+   "es-419": {
+    "titre": "5 trastornos que pueden convencerte de que eres mala persona"
+   },
+   "es": {
+    "titre": "5 trastornos que pueden convencerte de que eres mala persona"
+   },
+   "fi": {
+    "titre": "5 häiriötä, jotka voivat saada sinut uskomaan olevasi paha ihminen"
+   },
+   "hr": {
+    "titre": "5 poremećaja koji te mogu uvjeriti da si loša osoba"
+   },
+   "hu": {
+    "titre": "5 zavar, ami elhitetheti veled, hogy rossz ember vagy"
+   },
+   "it": {
+    "titre": "5 disturbi che possono convincerti di essere una persona cattiva"
+   },
+   "lt": {
+    "titre": "5 sutrikimai, kurie gali įtikinti, kad esi blogas žmogus"
+   },
+   "lv": {
+    "titre": "5 traucējumi, kas var pārliecināt, ka esi slikts cilvēks"
+   },
+   "nl": {
+    "titre": "5 stoornissen die je kunnen doen geloven dat je een slecht mens bent"
+   },
+   "pl": {
+    "titre": "5 zaburzeń, które mogą przekonać cię, że jesteś złym człowiekiem"
+   },
+   "pt-BR": {
+    "titre": "5 transtornos que podem te convencer de que você é uma pessoa ruim"
+   },
+   "sk": {
+    "titre": "5 porúch, ktoré ťa môžu presvedčiť, že si zlý človek"
+   },
+   "tr": {
+    "titre": "Sana kötü biri olduğunu düşündürebilen 5 bozukluk"
    }
   },
   {
@@ -42,6 +122,150 @@
      "Constantly questioning whether you're a good person.",
      "Feeling guilty about unwanted thoughts.",
      "Replaying conversations, looking for proof you did something wrong."
+    ]
+   },
+   "bg": {
+    "nom": "Обсесивно-компулсивно разстройство",
+    "accroche": "",
+    "colonne": [
+     "Непрекъснато се питаш добър човек ли си.",
+     "Чувстваш вина за нежелани мисли.",
+     "Преповтаряш разговори в търсене на вина."
+    ]
+   },
+   "cs": {
+    "nom": "Obsedantně-kompulzivní porucha",
+    "accroche": "",
+    "colonne": [
+     "Neustále se ptáš, jestli jsi dobrý člověk.",
+     "Vina kvůli nechtěným myšlenkám.",
+     "Přehráváš rozhovory a hledáš svou chybu."
+    ]
+   },
+   "de": {
+    "nom": "Zwangsstörung (OCD)",
+    "accroche": "",
+    "colonne": [
+     "Ständig fragen, ob du ein guter Mensch bist.",
+     "Schuldgefühle wegen unerwünschter Gedanken.",
+     "Gespräche durchgehen und nach Beweisen für Fehler suchen."
+    ]
+   },
+   "es-419": {
+    "nom": "Trastorno obsesivo-compulsivo (TOC)",
+    "accroche": "",
+    "colonne": [
+     "Preguntarte todo el tiempo si eres buena persona.",
+     "Sentir culpa por pensamientos no deseados.",
+     "Repasar conversaciones buscando pruebas de que fallaste."
+    ]
+   },
+   "es": {
+    "nom": "Trastorno obsesivo-compulsivo (TOC)",
+    "accroche": "",
+    "colonne": [
+     "Preguntarte todo el tiempo si eres buena persona.",
+     "Sentir culpa por pensamientos no deseados.",
+     "Repasar conversaciones buscando pruebas de que fallaste."
+    ]
+   },
+   "fi": {
+    "nom": "Pakko-oireinen häiriö (OCD)",
+    "accroche": "",
+    "colonne": [
+     "Jatkuva pohdinta siitä, oletko hyvä ihminen.",
+     "Syyllisyys ei-toivotuista ajatuksista.",
+     "Keskustelujen toistaminen todisteiden etsimiseksi."
+    ]
+   },
+   "hr": {
+    "nom": "Opsativno-kompulzivni poremećaj (OKP)",
+    "accroche": "",
+    "colonne": [
+     "Stalno preispituješ jesi li dobra osoba.",
+     "Krivnja zbog neželjenih misli.",
+     "Ponavljanje razgovora u potrazi za dokazom da je nešto pošlo krivo."
+    ]
+   },
+   "hu": {
+    "nom": "Kényszerbetegség (OCD)",
+    "accroche": "",
+    "colonne": [
+     "Folyton azon töprengsz, jó ember vagy-e.",
+     "Bűntudat a nem kívánt gondolatok miatt.",
+     "Beszélgetések újrajátszása, bizonyítékot keresve a hibára."
+    ]
+   },
+   "it": {
+    "nom": "Disturbo ossessivo-compulsivo (DOC)",
+    "accroche": "",
+    "colonne": [
+     "Chiederti di continuo se sei una brava persona.",
+     "Sentirti in colpa per pensieri indesiderati.",
+     "Rivivere le conversazioni cercando prove di aver sbagliato."
+    ]
+   },
+   "lt": {
+    "nom": "Obsesinis kompulsinis sutrikimas (OKS)",
+    "accroche": "",
+    "colonne": [
+     "Nuolat klausi savęs, ar esi geras žmogus.",
+     "Kaltė dėl nepageidaujamų minčių.",
+     "Pokalbių kartojimas ieškant įrodymų, kad kažkas nutiko ne taip."
+    ]
+   },
+   "lv": {
+    "nom": "Obsesīvi kompulsīvie traucējumi",
+    "accroche": "",
+    "colonne": [
+     "Nemitīgi jautā sev, vai esi labs cilvēks.",
+     "Vaina par nevēlamām domām.",
+     "Pārcilā sarunas, meklējot savu vainu."
+    ]
+   },
+   "nl": {
+    "nom": "Dwangstoornis (OCD)",
+    "accroche": "",
+    "colonne": [
+     "Je steeds afvragen of je een goed mens bent.",
+     "Je schuldig voelen over ongewenste gedachten.",
+     "Gesprekken herhalen en bewijs zoeken dat je iets fout deed."
+    ]
+   },
+   "pl": {
+    "nom": "Zaburzenie obsesyjno-kompulsyjne (OCD)",
+    "accroche": "",
+    "colonne": [
+     "Ciągłe pytanie, czy jesteś dobrym człowiekiem.",
+     "Poczucie winy z powodu niechcianych myśli.",
+     "Odtwarzanie rozmów w poszukiwaniu dowodu, że coś poszło źle."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Transtorno obsessivo-compulsivo (TOC)",
+    "accroche": "",
+    "colonne": [
+     "Se perguntar o tempo todo se é uma boa pessoa.",
+     "Sentir culpa por pensamentos indesejados.",
+     "Reviver conversas procurando provas de que errou."
+    ]
+   },
+   "sk": {
+    "nom": "Obsedantno-kompulzívna porucha",
+    "accroche": "",
+    "colonne": [
+     "Neustále sa pýtaš, či si dobrý človek.",
+     "Vina kvôli nechceným myšlienkam.",
+     "Prehrávaš rozhovory a hľadáš svoju chybu."
+    ]
+   },
+   "tr": {
+    "nom": "Obsesif kompulsif bozukluk (OKB)",
+    "accroche": "",
+    "colonne": [
+     "Sürekli iyi biri olup olmadığını sorgulamak.",
+     "İstenmeyen düşünceler için suçluluk duymak.",
+     "Konuşmaları tekrar tekrar yaşayıp hata kanıtı aramak."
     ]
    }
   },
@@ -60,6 +284,166 @@
      "I look at my plate with the calyra app as a neutral number, not a verdict."
     ],
     "chute": "Kindness works better than punishment."
+   },
+   "bg": {
+    "nom": "Вина заради храната",
+    "accroche": "",
+    "colonne": [
+     "¶ Вината идва и до масата.",
+     "Храната не е добра или лоша, а информация.",
+     "Гледам чинията си с приложението calyra като неутрално число, не като присъда."
+    ],
+    "chute": "Добротата работи по-добре от наказанието."
+   },
+   "cs": {
+    "nom": "Vina kvůli jídlu",
+    "accroche": "",
+    "colonne": [
+     "¶ Vina si sedne i ke stolu.",
+     "Jídlo není dobré ani špatné, je to informace.",
+     "V aplikaci calyra se dívám na talíř jako na neutrální číslo, ne na verdikt."
+    ],
+    "chute": "Laskavost funguje líp než trest."
+   },
+   "de": {
+    "nom": "Schuldgefühle beim Essen",
+    "accroche": "",
+    "colonne": [
+     "¶ Schuld sitzt manchmal auch am Tisch.",
+     "Essen ist nicht gut oder schlecht, es ist Information.",
+     "Ich sehe mir meinen Teller mit der calyra-App an, als neutrale Zahl, nicht als Urteil."
+    ],
+    "chute": "Freundlichkeit wirkt besser als Strafe."
+   },
+   "es-419": {
+    "nom": "Culpa por la comida",
+    "accroche": "",
+    "colonne": [
+     "¶ La culpa también puede llegar a la mesa.",
+     "La comida no es buena ni mala, es información.",
+     "Miro mi plato con la app calyra como un dato neutro, no un veredicto."
+    ],
+    "chute": "La amabilidad funciona mejor que el castigo."
+   },
+   "es": {
+    "nom": "Culpa por la comida",
+    "accroche": "",
+    "colonne": [
+     "¶ La culpa también puede llegar a la mesa.",
+     "La comida no es buena ni mala, es información.",
+     "Miro mi plato con la app calyra como un dato neutro, no un veredicto."
+    ],
+    "chute": "La amabilidad funciona mejor que el castigo."
+   },
+   "fi": {
+    "nom": "Syyllisyys ruoasta",
+    "accroche": "",
+    "colonne": [
+     "¶ Syyllisyys voi istua mukana ruokapöydässäkin.",
+     "Ruoka ei ole hyvää tai huonoa, se on tietoa.",
+     "Katson lautastani calyra-sovelluksella neutraalina lukuna, en tuomiona."
+    ],
+    "chute": "Ystävällisyys toimii paremmin kuin rangaistus."
+   },
+   "hr": {
+    "nom": "Krivnja zbog hrane",
+    "accroche": "",
+    "colonne": [
+     "¶ Krivnja nas može pratiti i za stolom.",
+     "Hrana nije dobra ni loša, ona je informacija.",
+     "Gledam svoj tanjur s aplikacijom calyra kao neutralan broj, a ne kao presudu."
+    ],
+    "chute": "Ljubaznost djeluje bolje od kažnjavanja."
+   },
+   "hu": {
+    "nom": "Bűntudat az evés miatt",
+    "accroche": "",
+    "colonne": [
+     "¶ A bűntudat az asztalhoz is leülhet.",
+     "Az étel nem jó vagy rossz, hanem információ.",
+     "A calyra alkalmazással nézem a tányéromat, semleges számként, nem ítéletként."
+    ],
+    "chute": "A kedvesség jobban működik, mint a büntetés."
+   },
+   "it": {
+    "nom": "Il senso di colpa a tavola",
+    "accroche": "",
+    "colonne": [
+     "¶ Il senso di colpa può arrivare anche a tavola.",
+     "Il cibo non è buono o cattivo, è un'informazione.",
+     "Guardo il mio piatto con l'app calyra come un numero neutro, non un verdetto."
+    ],
+    "chute": "La gentilezza funziona meglio della punizione."
+   },
+   "lt": {
+    "nom": "Kaltė dėl maisto",
+    "accroche": "",
+    "colonne": [
+     "¶ Kaltė gali sėsti prie stalo kartu su mumis.",
+     "Maistas nėra nei geras, nei blogas – tai informacija.",
+     "Žiūriu į lėkštę su programėle calyra kaip į neutralų skaičių, o ne nuosprendį."
+    ],
+    "chute": "Švelnumas veikia geriau nei bausmė."
+   },
+   "lv": {
+    "nom": "Vaina par ēdienu",
+    "accroche": "",
+    "colonne": [
+     "¶ Vaina nāk līdz galdam.",
+     "Ēdiens nav labs vai slikts, tā ir informācija.",
+     "Lietotnē calyra skatos šķīvi kā neitrālu skaitli, nevis spriedumu."
+    ],
+    "chute": "Laipnība strādā labāk nekā sods."
+   },
+   "nl": {
+    "nom": "Schuldgevoel over eten",
+    "accroche": "",
+    "colonne": [
+     "¶ Schuld kan ook mee aan tafel zitten.",
+     "Eten is niet goed of slecht, het is informatie.",
+     "Ik bekijk mijn bord met de calyra-app als neutraal getal, niet als oordeel."
+    ],
+    "chute": "Vriendelijkheid werkt beter dan straf."
+   },
+   "pl": {
+    "nom": "Poczucie winy wobec jedzenia",
+    "accroche": "",
+    "colonne": [
+     "¶ Wina potrafi siedzieć z nami także przy stole.",
+     "Jedzenie nie jest dobre ani złe, to informacja.",
+     "Patrzę na swój talerz z aplikacją calyra jak na neutralną liczbę, nie wyrok."
+    ],
+    "chute": "Życzliwość działa lepiej niż kara."
+   },
+   "pt-BR": {
+    "nom": "Culpa pela comida",
+    "accroche": "",
+    "colonne": [
+     "¶ A culpa também pode chegar à mesa.",
+     "Comida não é boa nem ruim, é informação.",
+     "Olho meu prato com o app calyra como um número neutro, não um veredito."
+    ],
+    "chute": "Gentileza funciona melhor que castigo."
+   },
+   "sk": {
+    "nom": "Vina kvôli jedlu",
+    "accroche": "",
+    "colonne": [
+     "¶ Vina si sadne aj k stolu.",
+     "Jedlo nie je dobré ani zlé, je to informácia.",
+     "V aplikácii calyra sa pozerám na tanier ako na neutrálne číslo, nie verdikt."
+    ],
+    "chute": "Láskavosť funguje lepšie než trest."
+   },
+   "tr": {
+    "nom": "Yemek konusunda suçluluk",
+    "accroche": "",
+    "colonne": [
+     "¶ Suçluluk bazen sofraya da oturur.",
+     "Yemek iyi ya da kötü değil, bilgidir.",
+     "Tabağıma calyra uygulamasıyla bakıyorum, hüküm olarak değil, nötr bir sayı olarak."
+    ],
+    "chute": "Nezaket, cezadan daha iyi işler."
    }
   },
   {
@@ -75,6 +459,150 @@
      "Believing you're a burden to everyone.",
      "Feeling undeserving of love or happiness.",
      "Seeing every mistake as proof that you're worthless."
+    ]
+   },
+   "bg": {
+    "nom": "Депресия",
+    "accroche": "",
+    "colonne": [
+     "Вярваш, че си тежест за всички.",
+     "Мислиш, че не заслужаваш любов и щастие.",
+     "Всяка грешка ти е доказателство, че си нищожен."
+    ]
+   },
+   "cs": {
+    "nom": "Deprese",
+    "accroche": "",
+    "colonne": [
+     "Věříš, že jsi pro všechny přítěž.",
+     "Máš pocit, že si lásku ani štěstí nezasloužíš.",
+     "Každá chyba je důkaz, že za nic nestojíš."
+    ]
+   },
+   "de": {
+    "nom": "Depression",
+    "accroche": "",
+    "colonne": [
+     "Glauben, allen eine Last zu sein.",
+     "Das Gefühl, Liebe oder Glück nicht zu verdienen.",
+     "Jeden Fehler als Beweis für Wertlosigkeit sehen."
+    ]
+   },
+   "es-419": {
+    "nom": "Depresión",
+    "accroche": "",
+    "colonne": [
+     "Creer que eres una carga para todos.",
+     "Sentir que no mereces amor ni felicidad.",
+     "Ver cada error como prueba de que no vales."
+    ]
+   },
+   "es": {
+    "nom": "Depresión",
+    "accroche": "",
+    "colonne": [
+     "Creer que eres una carga para todos.",
+     "Sentir que no mereces amor ni felicidad.",
+     "Ver cada error como prueba de que no vales."
+    ]
+   },
+   "fi": {
+    "nom": "Masennus",
+    "accroche": "",
+    "colonne": [
+     "Usko, että olet taakka kaikille.",
+     "Tunne, ettet ansaitse rakkautta tai onnea.",
+     "Jokainen virhe tuntuu todisteelta arvottomuudesta."
+    ]
+   },
+   "hr": {
+    "nom": "Depresija",
+    "accroche": "",
+    "colonne": [
+     "Vjerovanje da si teret svima.",
+     "Osjećaj da ne zaslužuješ ljubav ni sreću.",
+     "Svaka pogreška izgleda kao dokaz da ne vrijediš."
+    ]
+   },
+   "hu": {
+    "nom": "Depresszió",
+    "accroche": "",
+    "colonne": [
+     "Elhiszed, hogy tehertétel vagy mindenkinek.",
+     "Úgy érzed, nem érdemled a szeretetet vagy a boldogságot.",
+     "Minden hibát az értéktelenséged bizonyítékának látsz."
+    ]
+   },
+   "it": {
+    "nom": "Depressione",
+    "accroche": "",
+    "colonne": [
+     "Credere di essere un peso per tutti.",
+     "Sentirti indegno d'amore o di felicità.",
+     "Vedere ogni errore come prova che non vali."
+    ]
+   },
+   "lt": {
+    "nom": "Depresija",
+    "accroche": "",
+    "colonne": [
+     "Įsitikinimas, kad esi našta visiems.",
+     "Jausmas, kad nenusipelnei meilės ar laimės.",
+     "Kiekviena klaida atrodo kaip įrodymas, kad nieko nevertas."
+    ]
+   },
+   "lv": {
+    "nom": "Depresija",
+    "accroche": "",
+    "colonne": [
+     "Tici, ka esi nasta visiem.",
+     "Šķiet, ka neesi mīlestības vai laimes vērts.",
+     "Katra kļūda ir pierādījums, ka esi nevērtīgs."
+    ]
+   },
+   "nl": {
+    "nom": "Depressie",
+    "accroche": "",
+    "colonne": [
+     "Geloven dat je een last bent voor iedereen.",
+     "Het gevoel dat je liefde of geluk niet verdient.",
+     "Elke fout zien als bewijs dat je waardeloos bent."
+    ]
+   },
+   "pl": {
+    "nom": "Depresja",
+    "accroche": "",
+    "colonne": [
+     "Przekonanie, że jesteś ciężarem dla wszystkich.",
+     "Poczucie, że nie zasługujesz na miłość ani szczęście.",
+     "Każdy błąd wygląda jak dowód, że nic nie znaczysz."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Depressão",
+    "accroche": "",
+    "colonne": [
+     "Acreditar que é um peso para todo mundo.",
+     "Sentir que não merece amor nem felicidade.",
+     "Ver cada erro como prova de que não vale nada."
+    ]
+   },
+   "sk": {
+    "nom": "Depresia",
+    "accroche": "",
+    "colonne": [
+     "Veríš, že si pre všetkých príťaž.",
+     "Máš pocit, že si lásku ani šťastie nezaslúžiš.",
+     "Každá chyba je dôkaz, že za nič nestojíš."
+    ]
+   },
+   "tr": {
+    "nom": "Depresyon",
+    "accroche": "",
+    "colonne": [
+     "Herkese yük olduğuna inanmak.",
+     "Sevgiyi ya da mutluluğu hak etmediğini hissetmek.",
+     "Her hatayı değersizliğin kanıtı saymak."
     ]
    }
   },
@@ -92,6 +620,150 @@
      "Blaming yourself for other people's behaviour.",
      "Believing you're difficult to love because of past experiences."
     ]
+   },
+   "bg": {
+    "nom": "Комплексен ПТСР (К-ПТСР)",
+    "accroche": "",
+    "colonne": [
+     "Чувстваш вина, че имаш нужди и граници.",
+     "Обвиняваш себе си за чуждото поведение.",
+     "Вярваш, че е трудно да те обичат заради миналото."
+    ]
+   },
+   "cs": {
+    "nom": "Komplexní PTSD (C-PTSD)",
+    "accroche": "",
+    "colonne": [
+     "Vina za to, že máš potřeby a hranice.",
+     "Obviňuješ se za chování druhých.",
+     "Věříš, že tě kvůli minulosti nejde milovat."
+    ]
+   },
+   "de": {
+    "nom": "Komplexe PTBS (K-PTBS)",
+    "accroche": "",
+    "colonne": [
+     "Schuldgefühle, weil du Bedürfnisse oder Grenzen hast.",
+     "Dich für das Verhalten anderer verantwortlich machen.",
+     "Glauben, schwer zu lieben zu sein."
+    ]
+   },
+   "es-419": {
+    "nom": "TEPT complejo (TEPT-C)",
+    "accroche": "",
+    "colonne": [
+     "Sentir culpa por tener necesidades o poner límites.",
+     "Culparte por el comportamiento de otros.",
+     "Creer que es difícil quererte por lo vivido."
+    ]
+   },
+   "es": {
+    "nom": "TEPT complejo (TEPT-C)",
+    "accroche": "",
+    "colonne": [
+     "Sentir culpa por tener necesidades o poner límites.",
+     "Culparte por el comportamiento de otros.",
+     "Creer que es difícil quererte por lo vivido."
+    ]
+   },
+   "fi": {
+    "nom": "Kompleksinen PTSD (C-PTSD)",
+    "accroche": "",
+    "colonne": [
+     "Syyllisyys omista tarpeista ja rajoista.",
+     "Itsensä syyttäminen muiden käytöksestä.",
+     "Usko, että olet vaikea rakastaa menneisyyden takia."
+    ]
+   },
+   "hr": {
+    "nom": "Kompleksni PTSP (K-PTSP)",
+    "accroche": "",
+    "colonne": [
+     "Krivnja zbog vlastitih potreba i granica.",
+     "Okrivljavanje sebe za tuđe ponašanje.",
+     "Vjerovanje da te je teško voljeti zbog prošlosti."
+    ]
+   },
+   "hu": {
+    "nom": "Komplex PTSD (K-PTSD)",
+    "accroche": "",
+    "colonne": [
+     "Bűntudat, mert szükségleteid vannak, vagy határt húzol.",
+     "Magadat hibáztatod mások viselkedéséért.",
+     "Elhiszed, hogy nehéz szeretni téged."
+    ]
+   },
+   "it": {
+    "nom": "PTSD complesso (C-PTSD)",
+    "accroche": "",
+    "colonne": [
+     "Sentirti in colpa per avere bisogni o per porre limiti.",
+     "Dare a te stesso la colpa dei comportamenti altrui.",
+     "Credere di essere difficile da amare per il passato."
+    ]
+   },
+   "lt": {
+    "nom": "Kompleksinis PTSD (C-PTSD)",
+    "accroche": "",
+    "colonne": [
+     "Kaltė dėl savo poreikių ar ribų.",
+     "Savęs kaltinimas dėl kitų elgesio.",
+     "Įsitikinimas, kad dėl praeities tave sunku mylėti."
+    ]
+   },
+   "lv": {
+    "nom": "Kompleksais PTSS (K-PTSS)",
+    "accroche": "",
+    "colonne": [
+     "Vaina par vajadzībām un robežām.",
+     "Vaino sevi par citu uzvedību.",
+     "Tici, ka tevi grūti mīlēt pagātnes dēļ."
+    ]
+   },
+   "nl": {
+    "nom": "Complexe PTSS (C-PTSS)",
+    "accroche": "",
+    "colonne": [
+     "Je schuldig voelen over je behoeften of grenzen.",
+     "Jezelf de schuld geven van het gedrag van anderen.",
+     "Geloven dat je moeilijk lief te hebben bent."
+    ]
+   },
+   "pl": {
+    "nom": "Złożony PTSD (C-PTSD)",
+    "accroche": "",
+    "colonne": [
+     "Wina za własne potrzeby i granice.",
+     "Obwinianie siebie za cudze zachowanie.",
+     "Przekonanie, że trudno cię kochać przez przeszłość."
+    ]
+   },
+   "pt-BR": {
+    "nom": "TEPT complexo (TEPT-C)",
+    "accroche": "",
+    "colonne": [
+     "Sentir culpa por ter necessidades ou impor limites.",
+     "Se culpar pelo comportamento dos outros.",
+     "Acreditar que é difícil de amar por causa do passado."
+    ]
+   },
+   "sk": {
+    "nom": "Komplexná PTSD (C-PTSD)",
+    "accroche": "",
+    "colonne": [
+     "Vina za to, že máš potreby a hranice.",
+     "Obviňuješ sa za správanie druhých.",
+     "Veríš, že ťa kvôli minulosti nejde milovať."
+    ]
+   },
+   "tr": {
+    "nom": "Karmaşık TSSB (K-TSSB)",
+    "accroche": "",
+    "colonne": [
+     "İhtiyaçların ya da sınırların için suçluluk duymak.",
+     "Başkalarının davranışı için kendini suçlamak.",
+     "Sevilmesi zor biri olduğuna inanmak."
+    ]
    }
   },
   {
@@ -108,6 +780,150 @@
      "A painting doesn't get graded, and neither do you.",
      "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
     ]
+   },
+   "bg": {
+    "nom": "По-мек вътрешен глас",
+    "accroche": "",
+    "colonne": [
+     "¶ Гледането на изкуство е тренировка да виждаш без да съдиш.",
+     "Картината не се оценява, нито ти.",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му, със zoom върху детайлите, които иначе би изпуснал"
+    ]
+   },
+   "cs": {
+    "nom": "Laskavější vnitřní hlas",
+    "accroche": "",
+    "colonne": [
+     "¶ Dívat se na umění je trénink vidět bez soudu.",
+     "Obraz nikdo nehodnotí, tebe také ne.",
+     "_tip_: používám aplikaci artura, každý den jedno dílo s příběhem a přiblížením detailů, kterých bys jinak nevšiml"
+    ]
+   },
+   "de": {
+    "nom": "Eine freundlichere Stimme",
+    "accroche": "",
+    "colonne": [
+     "¶ Kunst anzusehen übt, ohne zu urteilen zu schauen.",
+     "Ein Gemälde bekommt keine Note, du auch nicht.",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ]
+   },
+   "es-419": {
+    "nom": "Una voz más amable",
+    "accroche": "",
+    "colonne": [
+     "¶ Mirar arte es practicar mirar sin juzgar.",
+     "A un cuadro nadie le pone nota, y a ti tampoco.",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ]
+   },
+   "es": {
+    "nom": "Una voz más amable",
+    "accroche": "",
+    "colonne": [
+     "¶ Mirar arte es practicar mirar sin juzgar.",
+     "A un cuadro nadie le pone nota, y a ti tampoco.",
+     "_consejo_: uso artura, una obra al día con su historia, fijándome en los detalles que se te pasarían"
+    ]
+   },
+   "fi": {
+    "nom": "Lempeämpi ääni",
+    "accroche": "",
+    "colonne": [
+     "¶ Taiteen katsominen harjoittaa katsomista ilman tuomitsemista.",
+     "Maalausta ei arvostella, eikä sinuakaan.",
+     "_vinkki_: käytän artura-sovellusta, yksi teos päivässä tarinoineen, lähikuvissa yksityiskohdat, jotka muuten jäisivät huomaamatta"
+    ]
+   },
+   "hr": {
+    "nom": "Ljubazniji glas",
+    "accroche": "",
+    "colonne": [
+     "¶ Gledanje umjetnosti je vježba gledanja bez osuđivanja.",
+     "Slika se ne ocjenjuje, a ni ti.",
+     "_savjet_: koristim artura, jedno umjetničko djelo dnevno s pričom, uz uvećane detalje koji bi ti promakli"
+    ]
+   },
+   "hu": {
+    "nom": "Egy kedvesebb hang",
+    "accroche": "",
+    "colonne": [
+     "¶ A művészet nézése gyakorlás: nézni ítélkezés nélkül.",
+     "Egy festményt nem osztályoznak, téged sem.",
+     "_pro tip_: az artura alkalmazást használom, napi egy műalkotás a történetével, ráközelítve a részletekre, amiket kihagynál"
+    ]
+   },
+   "it": {
+    "nom": "Una voce più gentile",
+    "accroche": "",
+    "colonne": [
+     "¶ Guardare l'arte è un esercizio per osservare senza giudicare.",
+     "Un quadro non prende voti, e nemmeno tu.",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ]
+   },
+   "lt": {
+    "nom": "Švelnesnis balsas",
+    "accroche": "",
+    "colonne": [
+     "¶ Žiūrėti į meną – tai pratimas žiūrėti nesmerkiant.",
+     "Paveikslas nevertinamas pažymiu, ir tu taip pat.",
+     "_patarimas_: naudoju artura – vienas kūrinys per dieną su istorija, su artinimu į detales, kurias lengva praleisti"
+    ]
+   },
+   "lv": {
+    "nom": "Laipnāka iekšējā balss",
+    "accroche": "",
+    "colonne": [
+     "¶ Mākslas skatīšana ir vingrinājums redzēt bez sprieduma.",
+     "Glezna netiek vērtēta, un tu arī ne.",
+     "_padoms_: lietoju artura, katru dienu viens mākslas darbs ar savu stāstu, pietuvinot detaļas, ko citādi palaistu garām"
+    ]
+   },
+   "nl": {
+    "nom": "Een vriendelijkere stem",
+    "accroche": "",
+    "colonne": [
+     "¶ Naar kunst kijken oefent kijken zonder te oordelen.",
+     "Een schilderij krijgt geen cijfer, jij ook niet.",
+     "_pro tip_: ik gebruik artura, elke dag één kunstwerk met zijn verhaal, met zoom op de details die je anders mist"
+    ]
+   },
+   "pl": {
+    "nom": "Łagodniejszy głos",
+    "accroche": "",
+    "colonne": [
+     "¶ Patrzenie na sztukę ćwiczy patrzenie bez oceniania.",
+     "Obraz nie dostaje ocen, ty też nie.",
+     "_wskazówka_: używam artura, jedno dzieło dziennie z jego historią, z zoomem na detale, które łatwo przeoczyć"
+    ]
+   },
+   "pt-BR": {
+    "nom": "Uma voz mais gentil",
+    "accroche": "",
+    "colonne": [
+     "¶ Olhar arte é treinar o olhar sem julgar.",
+     "Uma pintura não recebe nota, e você também não.",
+     "_dica_: eu uso o artura, uma obra por dia com a sua história, aproximando os detalhes que você perderia"
+    ]
+   },
+   "sk": {
+    "nom": "Láskavejší vnútorný hlas",
+    "accroche": "",
+    "colonne": [
+     "¶ Pozerať sa na umenie je tréning vidieť bez súdu.",
+     "Obraz nikto nehodnotí, teba tiež nie.",
+     "_tip_: používam aplikáciu artura, každý deň jedno dielo s príbehom a priblížením detailov, ktoré by si inak prehliadol"
+    ]
+   },
+   "tr": {
+    "nom": "Daha nazik bir ses",
+    "accroche": "",
+    "colonne": [
+     "¶ Sanata bakmak, yargılamadan bakmayı öğretir.",
+     "Bir tabloya not verilmez, sana da verilmez.",
+     "_ipucu_: artura kullanıyorum, her gün bir eser ve hikayesi, kaçıracağın detaylara yakınlaşarak"
+    ]
    }
   },
   {
@@ -123,6 +939,150 @@
      "Constantly worrying that people secretly dislike you.",
      "Replaying conversations and criticising everything you said.",
      "Feeling like you're annoying, awkward or unwanted."
+    ]
+   },
+   "bg": {
+    "nom": "Социално тревожно разстройство",
+    "accroche": "",
+    "colonne": [
+     "Тревожиш се, че хората тайно те недолюбват.",
+     "Преповтаряш разговори и критикуваш всичко казано.",
+     "Чувстваш се досаден, неловък или нежелан."
+    ]
+   },
+   "cs": {
+    "nom": "Sociální úzkostná porucha",
+    "accroche": "",
+    "colonne": [
+     "Pořád se bojíš, že tě lidé tajně nemají rádi.",
+     "Přehráváš rozhovory a kritizuješ vše, co jsi řekl.",
+     "Připadáš si otravný, trapný nebo nechtěný."
+    ]
+   },
+   "de": {
+    "nom": "Soziale Angststörung",
+    "accroche": "",
+    "colonne": [
+     "Ständig sorgen, dass andere dich heimlich nicht mögen.",
+     "Gespräche durchgehen und alles Gesagte kritisieren.",
+     "Dich nervig, unbeholfen oder unerwünscht fühlen."
+    ]
+   },
+   "es-419": {
+    "nom": "Trastorno de ansiedad social",
+    "accroche": "",
+    "colonne": [
+     "Preocuparte siempre de que caes mal en secreto.",
+     "Repasar conversaciones y criticar todo lo que dijiste.",
+     "Sentir que molestas, que eres torpe o que sobras."
+    ]
+   },
+   "es": {
+    "nom": "Trastorno de ansiedad social",
+    "accroche": "",
+    "colonne": [
+     "Preocuparte siempre de que caes mal en secreto.",
+     "Repasar conversaciones y criticar todo lo que dijiste.",
+     "Sentir que molestas, que eres torpe o que sobras."
+    ]
+   },
+   "fi": {
+    "nom": "Sosiaalisten tilanteiden pelko",
+    "accroche": "",
+    "colonne": [
+     "Jatkuva huoli siitä, ettei kukaan pidä sinusta.",
+     "Keskustelujen toistaminen ja jokaisen sanan arvostelu.",
+     "Tunne, että olet ärsyttävä, kömpelö tai ei-toivottu."
+    ]
+   },
+   "hr": {
+    "nom": "Socijalni anksiozni poremećaj",
+    "accroche": "",
+    "colonne": [
+     "Stalna briga da te ljudi potajno ne vole.",
+     "Ponavljanje razgovora i kritiziranje svake riječi.",
+     "Osjećaj da smetaš, da si nespretan ili nepoželjan."
+    ]
+   },
+   "hu": {
+    "nom": "Szociális szorongás",
+    "accroche": "",
+    "colonne": [
+     "Folyton aggódsz, hogy titokban nem kedvelnek.",
+     "Beszélgetések újrajátszása, minden szavad kritizálása.",
+     "Úgy érzed, idegesítő, esetlen vagy nemkívánatos vagy."
+    ]
+   },
+   "it": {
+    "nom": "Disturbo d'ansia sociale",
+    "accroche": "",
+    "colonne": [
+     "Preoccuparti sempre che gli altri ti trovino antipatico.",
+     "Rivivere le conversazioni criticando tutto ciò che hai detto.",
+     "Sentirti fastidioso, goffo o non voluto."
+    ]
+   },
+   "lt": {
+    "nom": "Socialinio nerimo sutrikimas",
+    "accroche": "",
+    "colonne": [
+     "Nuolatinis rūpestis, kad žmonės slapčia nemėgsta tavęs.",
+     "Pokalbių kartojimas ir kiekvieno žodžio kritikavimas.",
+     "Jausmas, kad esi erzinantis, nepatogus ar nepageidaujamas."
+    ]
+   },
+   "lv": {
+    "nom": "Sociālās trauksmes traucējumi",
+    "accroche": "",
+    "colonne": [
+     "Uztraucies, ka cilvēki slepus nemīl tevi.",
+     "Pārcilā sarunas un kritizē visu pateikto.",
+     "Jūties uzbāzīgs, neveikls vai nevēlams."
+    ]
+   },
+   "nl": {
+    "nom": "Sociale angststoornis",
+    "accroche": "",
+    "colonne": [
+     "Je steeds zorgen maken dat mensen je stiekem niet mogen.",
+     "Gesprekken herhalen en alles wat je zei bekritiseren.",
+     "Je irritant, onhandig of ongewenst voelen."
+    ]
+   },
+   "pl": {
+    "nom": "Zaburzenie lękowe społeczne",
+    "accroche": "",
+    "colonne": [
+     "Ciągły lęk, że ludzie cię potajemnie nie lubią.",
+     "Odtwarzanie rozmów i krytykowanie każdego słowa.",
+     "Poczucie, że przeszkadzasz, jesteś niezręczny lub niechciany."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Transtorno de ansiedade social",
+    "accroche": "",
+    "colonne": [
+     "Se preocupar sempre que as pessoas não gostam de você.",
+     "Reviver conversas criticando tudo o que disse.",
+     "Sentir que é chato, estranho ou indesejado."
+    ]
+   },
+   "sk": {
+    "nom": "Sociálna úzkostná porucha",
+    "accroche": "",
+    "colonne": [
+     "Stále sa bojíš, že ťa ľudia tajne nemajú radi.",
+     "Prehrávaš rozhovory a kritizuješ všetko, čo si povedal.",
+     "Pripadáš si otravný, trápny alebo nechcený."
+    ]
+   },
+   "tr": {
+    "nom": "Sosyal anksiyete bozukluğu",
+    "accroche": "",
+    "colonne": [
+     "İnsanların seni gizlice sevmediğinden sürekli endişelenmek.",
+     "Konuşmaları tekrar yaşayıp söylediğin her şeyi eleştirmek.",
+     "Sinir bozucu, hantal ya da istenmeyen biri gibi hissetmek."
     ]
    }
   },
@@ -141,6 +1101,166 @@
      "Struggling to maintain a stable sense of self-worth."
     ],
     "chute": "A disorder can convince you you're a bad person. It doesn't make it true. A professional can help."
+   },
+   "bg": {
+    "nom": "Гранично личностово разстройство (ГЛР)",
+    "accroche": "",
+    "colonne": [
+     "Огромен срам след емоционални реакции.",
+     "Вярваш, че си токсичен след спорове.",
+     "Трудно пазиш стабилно усещане за стойност."
+    ],
+    "chute": "Едно разстройство може да те убеди, че си лош. Не е вярно. Специалист може да помогне."
+   },
+   "cs": {
+    "nom": "Hraniční porucha osobnosti (BPD)",
+    "accroche": "",
+    "colonne": [
+     "Ohromný stud po emočních reakcích.",
+     "Věříš, že jsi po hádkách toxický.",
+     "Těžko udržíš stabilní pocit vlastní ceny."
+    ],
+    "chute": "Porucha tě může přesvědčit, že jsi špatný. Není to pravda. Odborník může pomoct."
+   },
+   "de": {
+    "nom": "Borderline-Persönlichkeitsstörung (BPD)",
+    "accroche": "",
+    "colonne": [
+     "Überwältigende Scham nach Gefühlsausbrüchen.",
+     "Nach Streit glauben, toxisch oder nicht liebenswert zu sein.",
+     "Schwer, einen stabilen Selbstwert zu halten."
+    ],
+    "chute": "Eine Störung kann dir einreden, ein schlechter Mensch zu sein. Es wird dadurch nicht wahr. Fachleute können helfen."
+   },
+   "es-419": {
+    "nom": "Trastorno límite de la personalidad (TLP)",
+    "accroche": "",
+    "colonne": [
+     "Sentir una vergüenza enorme tras reaccionar con emoción.",
+     "Creer que eres tóxica o imposible de querer tras discutir.",
+     "Costar mantener un valor propio estable."
+    ],
+    "chute": "Un trastorno puede convencerte de que eres mala persona. Eso no lo hace cierto. Un profesional puede ayudar."
+   },
+   "es": {
+    "nom": "Trastorno límite de la personalidad (TLP)",
+    "accroche": "",
+    "colonne": [
+     "Sentir una vergüenza enorme tras reaccionar con emoción.",
+     "Creer que eres tóxica o imposible de querer tras discutir.",
+     "Costar mantener un valor propio estable."
+    ],
+    "chute": "Un trastorno puede convencerte de que eres mala persona. Eso no lo hace cierto. Un profesional puede ayudar."
+   },
+   "fi": {
+    "nom": "Epävakaa persoonallisuushäiriö (BPD)",
+    "accroche": "",
+    "colonne": [
+     "Valtava häpeä tunnereaktioiden jälkeen.",
+     "Usko, että olet vaikea rakastaa riidan jälkeen.",
+     "Vaikeus ylläpitää vakaata arvontunnetta."
+    ],
+    "chute": "Häiriö voi saada uskomaan, että olet paha ihminen. Se ei tee siitä totta. Ammattilainen voi auttaa."
+   },
+   "hr": {
+    "nom": "Granični poremećaj osobnosti",
+    "accroche": "",
+    "colonne": [
+     "Preplavljujući sram nakon emocionalnih reakcija.",
+     "Uvjerenje da te je teško voljeti nakon svađa.",
+     "Teško održavanje stabilnog osjećaja vlastite vrijednosti."
+    ],
+    "chute": "Poremećaj te može uvjeriti da si loša osoba. To ne znači da je istina. Stručnjak može pomoći."
+   },
+   "hu": {
+    "nom": "Borderline személyiségzavar (BPD)",
+    "accroche": "",
+    "colonne": [
+     "Elsöprő szégyen az érzelmi reakciók után.",
+     "Vita után azt hiszed, mérgező vagy szerethetetlen vagy.",
+     "Nehéz stabil önértékelést megtartani."
+    ],
+    "chute": "Egy zavar elhitetheti veled, hogy rossz ember vagy. Ettől nem lesz igaz. Szakember segíthet."
+   },
+   "it": {
+    "nom": "Disturbo borderline di personalità (DBP)",
+    "accroche": "",
+    "colonne": [
+     "Provare una vergogna enorme dopo una reazione emotiva.",
+     "Credere di essere tossico o impossibile da amare dopo un litigio.",
+     "Faticare a mantenere un'autostima stabile."
+    ],
+    "chute": "Un disturbo può convincerti di essere una persona cattiva. Non lo rende vero. Un professionista può aiutare."
+   },
+   "lt": {
+    "nom": "Ribinis asmenybės sutrikimas (RAS)",
+    "accroche": "",
+    "colonne": [
+     "Slegianti gėda po emocinių reakcijų.",
+     "Po ginčų įsitikinimas, kad tave sunku mylėti.",
+     "Sunku išlaikyti stabilų savęs vertės jausmą."
+    ],
+    "chute": "Sutrikimas gali įtikinti, kad esi blogas žmogus. Tai nereiškia, kad tiesa. Specialistas gali padėti."
+   },
+   "lv": {
+    "nom": "Robežstāvokļa personības traucējumi",
+    "accroche": "",
+    "colonne": [
+     "Milzīgs kauns pēc emocionālām reakcijām.",
+     "Tici, ka esi toksisks pēc strīdiem.",
+     "Grūti noturēt stabilu pašvērtību."
+    ],
+    "chute": "Traucējums var pārliecināt, ka esi slikts. Tā nav taisnība. Speciālists var palīdzēt."
+   },
+   "nl": {
+    "nom": "Borderline persoonlijkheidsstoornis (BPS)",
+    "accroche": "",
+    "colonne": [
+     "Overweldigende schaamte na emotionele reacties.",
+     "Na ruzie geloven dat je giftig of niet lief te hebben bent.",
+     "Moeite met een stabiel gevoel van eigenwaarde."
+    ],
+    "chute": "Een stoornis kan je doen geloven dat je een slecht mens bent. Het maakt het niet waar. Een professional kan helpen."
+   },
+   "pl": {
+    "nom": "Zaburzenie osobowości borderline (BPD)",
+    "accroche": "",
+    "colonne": [
+     "Przytłaczający wstyd po emocjonalnych reakcjach.",
+     "Po kłótni przekonanie, że trudno cię kochać.",
+     "Trudność w utrzymaniu stabilnego poczucia własnej wartości."
+    ],
+    "chute": "Zaburzenie może przekonać cię, że jesteś złym człowiekiem. To nie czyni tego prawdą. Specjalista może pomóc."
+   },
+   "pt-BR": {
+    "nom": "Transtorno de personalidade borderline (TPB)",
+    "accroche": "",
+    "colonne": [
+     "Sentir uma vergonha enorme depois de reagir com emoção.",
+     "Achar que é tóxico ou impossível de amar depois de brigar.",
+     "Ter dificuldade de manter um valor próprio estável."
+    ],
+    "chute": "Um transtorno pode te convencer de que você é uma pessoa ruim. Isso não o torna verdade. Um profissional pode ajudar."
+   },
+   "sk": {
+    "nom": "Hraničná porucha osobnosti (BPD)",
+    "accroche": "",
+    "colonne": [
+     "Obrovská hanba po emočných reakciách.",
+     "Veríš, že si po hádkach toxický.",
+     "Ťažko udržíš stabilný pocit vlastnej ceny."
+    ],
+    "chute": "Porucha ťa môže presvedčiť, že si zlý. Nie je to pravda. Odborník môže pomôcť."
+   },
+   "tr": {
+    "nom": "Borderline kişilik bozukluğu (BKB)",
+    "accroche": "",
+    "colonne": [
+     "Duygusal tepkilerden sonra aşırı utanç.",
+     "Tartışmadan sonra zehirli ya da sevilmez olduğuna inanmak.",
+     "Kararlı bir öz değer duygusunu korumakta zorlanmak."
+    ],
+    "chute": "Bir bozukluk sana kötü biri olduğunu düşündürebilir. Bu onu doğru yapmaz. Bir uzman yardımcı olabilir."
    }
   }
  ],

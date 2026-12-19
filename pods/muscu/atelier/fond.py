@@ -50,6 +50,18 @@ def masque_de(s):
                     sel |= (g > 140) & (g - r > 60) & (g - b > 40)
                 elif c == "blanc":
                     sel |= (r > 225) & (g > 225) & (b > 225)
+                elif c == "disque":
+                    # son logo rond : le disque noir et tout ce qu'il contient (ses lettres), rien autour
+                    noir = ((r + g + b) < 150).astype(np.uint8)
+                    n, lab, st, _ = cv2.connectedComponentsWithStats(noir)
+                    if n > 1:
+                        k = 1 + int(np.argmax(st[1:, 4]))
+                        disque = (lab == k).astype(np.uint8)
+                        cs, _ = cv2.findContours(disque, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+                        plein = np.zeros_like(disque)
+                        # son enveloppe convexe : ses lettres coupent le bord du disque
+                        cv2.fillConvexPoly(plein, cv2.convexHull(np.vstack(cs)), 1)
+                        sel |= plein > 0
                 elif c == "marine":
                     # son bleu marine et ses bords fondus dans le crème, sans le noir de ses traits
                     # (gris : b ≈ r) ni le violet de ses personnages (r bien au-dessus de g)

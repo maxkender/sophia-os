@@ -1,0 +1,480 @@
+{
+  "id": "gj-001",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@growthwithjohn2/photo/7711425848951213326",
+    "vues": 480200,
+    "publie_le": "2026-11-23",
+    "accroche": "5 niche things that make people instantly comfortable around you"
+  },
+  "titre": {
+    "en": "5 niche things that make people instantly comfortable around you",
+    "tr": "insanların yanında anında rahat hissetmesini sağlayan 5 niş şey",
+    "hu": "5 apróság, amitől az emberek azonnal jól érzik magukat melletted",
+    "pt-BR": "5 coisas de nicho que deixam qualquer um à vontade com você na hora",
+    "sr": "5 sitnica zbog kojih se ljudi odmah osećaju opušteno pored tebe",
+    "it": "5 cose di nicchia che mettono subito a proprio agio le persone con te",
+    "pl": "5 drobiazgów, przy których ludzie od razu czują się przy tobie swobodnie"
+  },
+  "legendes": {
+    "en": "#socialskills #confidence #selfimprovement",
+    "tr": "#sosyalbeceriler #özgüven #kişiselgelişim",
+    "hu": "#szociáliskészségek #magabiztosság #önfejlesztés",
+    "pt-BR": "#habilidadessociais #confiança #autodesenvolvimento",
+    "sr": "#socijalneveštine #samopouzdanje #samorazvoj",
+    "it": "#abilitàsociali #autostima #crescitapersonale",
+    "pl": "#umiejętnościspołeczne #pewnośćsiebie #samorozwój"
+  },
+  "musique": {
+    "titre": "original sound · b",
+    "url": "https://www.tiktok.com/music/original-sound-7614740312052878093"
+  },
+  "notes": "Son tube (480 k). Ses 6 slides et ses photos gardées, ses textes dans les 7 langues ; sa slide de pub (« 4.hide your phone at dinner », son app blocker brainmaxx et sa capture) devient la slide Bovary « 4.say what you mean », dans sa voix, avec l'écran d'un mot de Bovary dans la langue dans le cadre de sa capture.",
+  "images": {
+    "images/source/7711425848951213326/1.jpg": {
+      "source": "@growthwithjohn2",
+      "url": "https://www.tiktok.com/@growthwithjohn2/photo/7711425848951213326",
+      "slide": 1
+    },
+    "images/source/7711425848951213326/2.jpg": {
+      "source": "@growthwithjohn2",
+      "url": "https://www.tiktok.com/@growthwithjohn2/photo/7711425848951213326",
+      "slide": 2
+    },
+    "images/source/7711425848951213326/3.jpg": {
+      "source": "@growthwithjohn2",
+      "url": "https://www.tiktok.com/@growthwithjohn2/photo/7711425848951213326",
+      "slide": 3
+    },
+    "images/source/7711425848951213326/4.jpg": {
+      "source": "@growthwithjohn2",
+      "url": "https://www.tiktok.com/@growthwithjohn2/photo/7711425848951213326",
+      "slide": 4
+    },
+    "images/source/7711425848951213326/5.jpg": {
+      "source": "@growthwithjohn2",
+      "url": "https://www.tiktok.com/@growthwithjohn2/photo/7711425848951213326",
+      "slide": 5
+    },
+    "images/source/7711425848951213326/6.jpg": {
+      "source": "@growthwithjohn2",
+      "url": "https://www.tiktok.com/@growthwithjohn2/photo/7711425848951213326",
+      "slide": 6
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7711425848951213326/1.jpg",
+      "garder": [
+        [
+          492,
+          633,
+          480,
+          358
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "taille": 82,
+          "pas": 89,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 614,
+          "max": 640,
+          "ancre": "bas",
+          "lignesMax": 4
+        },
+        {
+          "id": "sous",
+          "taille": 48.6,
+          "pas": 53,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 0,
+          "suit": "titre",
+          "ecart": 65,
+          "autour": true,
+          "marge": 18,
+          "max": 1250
+        }
+      ],
+      "en": {
+        "titre": "5 niche things that make people instantly comfortable around you",
+        "sous": "(as someone who used to make every conversation feel awkward)"
+      },
+      "tr": {
+        "titre": "insanların yanında anında rahat hissetmesini sağlayan 5 niş şey",
+        "sous": "(her sohbeti tuhaflaştıran biri olarak)"
+      },
+      "hu": {
+        "titre": "5 apróság, amitől az emberek azonnal jól érzik magukat melletted",
+        "sous": "(valakiként, aki régen minden beszélgetést kínossá tett)"
+      },
+      "pt-BR": {
+        "titre": "5 coisas de nicho que deixam qualquer um à vontade com você na hora",
+        "sous": "(de alguém que deixava toda conversa constrangedora)"
+      },
+      "sr": {
+        "titre": "5 sitnica zbog kojih se ljudi odmah osećaju opušteno pored tebe",
+        "sous": "(kao neko ko je svaki razgovor činio neprijatnim)"
+      },
+      "it": {
+        "titre": "5 cose di nicchia che mettono subito a proprio agio le persone con te",
+        "sous": "(da uno che rendeva imbarazzante ogni conversazione)"
+      },
+      "pl": {
+        "titre": "5 drobiazgów, przy których ludzie od razu czują się przy tobie swobodnie",
+        "sous": "(jako ktoś, kto każdą rozmowę robił niezręczną)"
+      }
+    },
+    {
+      "image": "images/source/7711425848951213326/2.jpg",
+      "garder": [
+        [
+          528,
+          511,
+          444,
+          330
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "taille": 82,
+          "pas": 89,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 491,
+          "max": 515,
+          "ancre": "bas",
+          "lignesMax": 2
+        },
+        {
+          "id": "texte",
+          "taille": 48.6,
+          "pas": 53,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 0,
+          "suit": "titre",
+          "ecart": 66,
+          "autour": true,
+          "marge": 18,
+          "max": 1250
+        }
+      ],
+      "en": {
+        "titre": "1.smile before you say hello",
+        "texte": "not a big grin, just a warm face. i used to walk up looking so serious that people thought i was annoyed. a small smile tells someone you're _safe_ before you've said a word."
+      },
+      "tr": {
+        "titre": "1.merhaba demeden önce gülümse",
+        "texte": "kocaman bir sırıtış değil, sadece sıcak bir yüz. eskiden insanlara o kadar ciddi bir yüzle yaklaşırdım ki kızgın olduğumu sanırlardı. küçük bir gülümseme, daha tek kelime etmeden _güvende_ olduklarını söyler."
+      },
+      "hu": {
+        "titre": "1.mosolyogj, mielőtt köszönsz",
+        "texte": "nem nagy vigyor, csak egy meleg arc. régen olyan komoly arccal mentem oda az emberekhez, hogy azt hitték, mérges vagyok. egy kis mosoly már egy szó előtt elárulja, hogy _biztonságban_ vannak."
+      },
+      "pt-BR": {
+        "titre": "1.sorria antes de dizer oi",
+        "texte": "não um sorrisão, só um rosto acolhedor. eu chegava nas pessoas tão sério que elas achavam que eu estava irritado. um sorriso pequeno diz que a pessoa está _segura_ antes de você falar qualquer coisa."
+      },
+      "sr": {
+        "titre": "1.nasmeši se pre nego što kažeš zdravo",
+        "texte": "ne veliki osmeh, samo topao izraz lica. prilazio sam ljudima toliko ozbiljan da su mislili da sam iznerviran. mali osmeh govori nekome da je _siguran_ pre nego što si rekao ijednu reč."
+      },
+      "it": {
+        "titre": "1.sorridi prima di dire ciao",
+        "texte": "non un sorrisone, solo un viso caldo. mi avvicinavo alla gente così serio che pensavano fossi infastidito. un piccolo sorriso dice a qualcuno che è al _sicuro_ prima ancora che tu parli."
+      },
+      "pl": {
+        "titre": "1.uśmiechnij się, zanim powiesz cześć",
+        "texte": "nie wielki uśmiech, tylko ciepła twarz. podchodziłem do ludzi tak poważny, że myśleli, że jestem zirytowany. mały uśmiech mówi komuś, że jest _bezpieczny_, zanim powiesz choć słowo."
+      }
+    },
+    {
+      "image": "images/source/7711425848951213326/3.jpg",
+      "garder": [
+        [
+          107,
+          511,
+          445,
+          330
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "taille": 82,
+          "pas": 89,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 491,
+          "max": 515,
+          "ancre": "bas",
+          "lignesMax": 2
+        },
+        {
+          "id": "texte",
+          "taille": 48.6,
+          "pas": 53,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 0,
+          "suit": "titre",
+          "ecart": 66,
+          "autour": true,
+          "marge": 18,
+          "max": 1250
+        }
+      ],
+      "en": {
+        "titre": "2.laugh at yourself",
+        "texte": "spill the coffee, say the wrong name, own it. i used to go red and get defensive over every tiny mistake. laughing it off shows people they don't have to be _perfect_ around you either."
+      },
+      "tr": {
+        "titre": "2.kendine gül",
+        "texte": "kahveyi dök, yanlış ismi söyle, sahiplen. eskiden her küçük hatada kızarır, savunmaya geçerdim. gülüp geçmek, insanlara senin yanında da _mükemmel_ olmak zorunda olmadıklarını gösterir."
+      },
+      "hu": {
+        "titre": "2.nevess magadon",
+        "texte": "kiöntöd a kávét, rossz nevet mondasz, vállald. régen minden apró hibánál elvörösödtem és védekezni kezdtem. ha nevetsz rajta, az embereknek is megmutatod, hogy melletted nem kell _tökéletesnek_ lenniük."
+      },
+      "pt-BR": {
+        "titre": "2.ria de si mesmo",
+        "texte": "derrubou o café, errou o nome, assuma. eu ficava vermelho e na defensiva a cada errinho. rir disso mostra às pessoas que elas também não precisam ser _perfeitas_ perto de você."
+      },
+      "sr": {
+        "titre": "2.smej se sebi",
+        "texte": "prosuo si kafu, rekao pogrešno ime, priznaj. crveneo sam i branio se zbog svake sitne greške. kad se tome nasmeješ, pokazuješ ljudima da ni oni ne moraju da budu _savršeni_ pored tebe."
+      },
+      "it": {
+        "titre": "2.ridi di te stesso",
+        "texte": "rovesci il caffè, sbagli nome, ammettilo. diventavo rosso e mi mettevo sulla difensiva per ogni minimo errore. riderci su mostra alle persone che nemmeno loro devono essere _perfette_ con te."
+      },
+      "pl": {
+        "titre": "2.śmiej się z siebie",
+        "texte": "wylejesz kawę, pomylisz imię, przyznaj się. czerwieniłem się i broniłem przy każdym drobnym błędzie. śmiech pokazuje ludziom, że przy tobie też nie muszą być _idealni_."
+      }
+    },
+    {
+      "image": "images/source/7711425848951213326/4.jpg",
+      "garder": [
+        [
+          532,
+          456,
+          440,
+          443
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "taille": 82,
+          "pas": 89,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 439,
+          "max": 460,
+          "ancre": "bas",
+          "lignesMax": 2
+        },
+        {
+          "id": "texte",
+          "taille": 48.6,
+          "pas": 53,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 0,
+          "suit": "titre",
+          "ecart": 66,
+          "autour": true,
+          "marge": 18,
+          "max": 1250
+        }
+      ],
+      "en": {
+        "titre": "3.go first with something real",
+        "texte": "admit you're tired, or nervous, or a bit lost this year. i used to keep everything polished and nobody ever opened up to me. a little honesty from you gives people _permission_ to be honest back."
+      },
+      "tr": {
+        "titre": "3.gerçek bir şeyle ilk sen başla",
+        "texte": "yorgun, gergin ya da bu yıl biraz kaybolmuş olduğunu itiraf et. eskiden her şeyi kusursuz gösterirdim ve kimse bana açılmazdı. senden gelen biraz dürüstlük, insanlara dürüst olmak için _izin_ verir."
+      },
+      "hu": {
+        "titre": "3.te nyiss először valami igazival",
+        "texte": "valld be, hogy fáradt vagy, ideges, vagy idén kicsit elveszett. régen mindent tökéletesnek mutattam, és senki sem nyílt meg nekem. egy kis őszinteség tőled _engedélyt_ ad másoknak, hogy ők is őszinték legyenek."
+      },
+      "pt-BR": {
+        "titre": "3.abra algo verdadeiro primeiro",
+        "texte": "admita que está cansado, nervoso ou meio perdido este ano. eu deixava tudo impecável e ninguém nunca se abria comigo. um pouco de sinceridade sua dá _permissão_ para as pessoas serem sinceras de volta."
+      },
+      "sr": {
+        "titre": "3.prvi podeli nešto iskreno",
+        "texte": "priznaj da si umoran, nervozan ili malo izgubljen ove godine. sve sam držao uglancano i niko mi se nikad nije otvorio. malo iskrenosti od tebe daje ljudima _dozvolu_ da i oni budu iskreni."
+      },
+      "it": {
+        "titre": "3.apriti per primo con qualcosa di vero",
+        "texte": "ammetti che sei stanco, nervoso o un po' perso quest'anno. tenevo tutto impeccabile e nessuno si apriva mai con me. un po' di sincerità da parte tua dà alle persone il _permesso_ di essere sincere a loro volta."
+      },
+      "pl": {
+        "titre": "3.zacznij od czegoś prawdziwego",
+        "texte": "przyznaj, że jesteś zmęczony, zdenerwowany albo trochę zagubiony w tym roku. wszystko u mnie było wypolerowane i nikt nigdy mi się nie otwierał. odrobina szczerości z twojej strony daje ludziom _pozwolenie_, by też byli szczerzy."
+      }
+    },
+    {
+      "image": "images/source/7711425848951213326/5.jpg",
+      "garder": [],
+      "blocs": [
+        {
+          "id": "titre",
+          "taille": 82,
+          "pas": 89,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 359,
+          "max": 385,
+          "ancre": "bas",
+          "lignesMax": 2
+        },
+        {
+          "id": "texte",
+          "taille": 48.6,
+          "pas": 53,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 0,
+          "suit": "titre",
+          "ecart": 66,
+          "autour": true,
+          "marge": 18,
+          "max": 1250
+        }
+      ],
+      "app": true,
+      "capture": {
+        "ecran": "03_word-detail.jpg",
+        "cadre": [
+          536,
+          378,
+          437,
+          582
+        ],
+        "recadrage": [
+          68,
+          446,
+          508,
+          676
+        ],
+        "rayon": 30,
+        "bord": "#E6E0DA"
+      },
+      "en": {
+        "titre": "4.say what you mean",
+        "texte": "vague answers make people guess, and guessing makes them tense. i used to say \"it's fine\" and \"whatever\" because i never had the right _words_ ready.\n\ni started learning one new word a day with bovary and now i can say exactly how i feel without making it _weird_."
+      },
+      "tr": {
+        "titre": "4.tam olarak ne demek istediğini söyle",
+        "texte": "belirsiz cevaplar insanları tahmin etmeye zorlar, tahmin etmek de onları gerer. eskiden hiç doğru _kelimeler_ hazır olmadığı için \"sorun yok\" ve \"fark etmez\" derdim.\n\nbovary ile her gün yeni bir kelime öğrenmeye başladım ve artık ne hissettiğimi ortamı _tuhaflaştırmadan_ tam olarak söyleyebiliyorum."
+      },
+      "hu": {
+        "titre": "4.mondd ki pontosan, amit gondolsz",
+        "texte": "a homályos válaszok találgatásra kényszerítik az embereket, a találgatás pedig feszültté teszi őket. régen azt mondtam, „semmi baj” meg „mindegy”, mert sosem voltak kéznél a megfelelő _szavak_.\n\nelkezdtem minden nap egy új szót tanulni a bovaryval, és most pontosan ki tudom mondani, mit érzek, anélkül, hogy _kínos_ lenne."
+      },
+      "pt-BR": {
+        "titre": "4.diga exatamente o que você quer dizer",
+        "texte": "respostas vagas fazem as pessoas adivinharem, e adivinhar as deixa tensas. eu dizia \"tá tudo bem\" e \"tanto faz\" porque nunca tinha as _palavras_ certas prontas.\n\ncomecei a aprender uma palavra nova por dia com o bovary e agora consigo dizer exatamente o que sinto sem deixar o clima _estranho_."
+      },
+      "sr": {
+        "titre": "4.reci tačno ono što misliš",
+        "texte": "nejasni odgovori teraju ljude da pogađaju, a pogađanje ih čini napetim. govorio sam „sve je okej“ i „svejedno“ jer nikad nisam imao prave _reči_ spremne.\n\npočeo sam da učim jednu novu reč dnevno uz bovary i sad mogu tačno da kažem šta osećam, a da ne bude _čudno_."
+      },
+      "it": {
+        "titre": "4.di' esattamente quello che intendi",
+        "texte": "le risposte vaghe costringono le persone a indovinare, e indovinare le rende tese. dicevo \"va bene\" e \"fa lo stesso\" perché non avevo mai le _parole_ giuste pronte.\n\nho iniziato a imparare una parola nuova al giorno con bovary e ora riesco a dire esattamente come mi sento senza rendere tutto _strano_."
+      },
+      "pl": {
+        "titre": "4.mów dokładnie to, co masz na myśli",
+        "texte": "mgliste odpowiedzi każą ludziom zgadywać, a zgadywanie ich spina. mówiłem „jest okej” i „wszystko jedno”, bo nigdy nie miałem pod ręką właściwych _słów_.\n\nzacząłem uczyć się jednego nowego słowa dziennie z bovary i teraz potrafię powiedzieć dokładnie, co czuję, bez _dziwnej_ atmosfery."
+      }
+    },
+    {
+      "image": "images/source/7711425848951213326/6.jpg",
+      "garder": [
+        [
+          108,
+          552,
+          444,
+          336
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "taille": 82,
+          "pas": 89,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 537,
+          "max": 560,
+          "ancre": "bas",
+          "lignesMax": 3
+        },
+        {
+          "id": "texte",
+          "taille": 48.6,
+          "pas": 53,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 0,
+          "suit": "titre",
+          "ecart": 65,
+          "autour": true,
+          "marge": 18,
+          "max": 1250
+        }
+      ],
+      "en": {
+        "titre": "5.talk slower than you think you should",
+        "texte": "rushing tells people you're nervous, and nerves are contagious. i used to talk so fast i'd run out of breath. a slower voice makes everyone around you _settle_, you included."
+      },
+      "tr": {
+        "titre": "5.düşündüğünden daha yavaş konuş",
+        "texte": "acele etmek insanlara gergin olduğunu söyler, gerginlik de bulaşıcıdır. eskiden o kadar hızlı konuşurdum ki nefesim kesilirdi. daha yavaş bir ses, sen de dahil herkesi _sakinleştirir_."
+      },
+      "hu": {
+        "titre": "5.beszélj lassabban, mint gondolnád",
+        "texte": "a sietség elárulja, hogy ideges vagy, és az idegesség ragályos. régen olyan gyorsan beszéltem, hogy kifogytam a levegőből. egy lassabb hang mindenkit _megnyugtat_ körülötted, téged is."
+      },
+      "pt-BR": {
+        "titre": "5.fale mais devagar do que acha que deveria",
+        "texte": "a pressa mostra que você está nervoso, e nervosismo é contagioso. eu falava tão rápido que ficava sem ar. uma voz mais calma faz todo mundo ao redor _relaxar_, inclusive você."
+      },
+      "sr": {
+        "titre": "5.pričaj sporije nego što misliš da treba",
+        "texte": "žurba govori ljudima da si nervozan, a nervoza je zarazna. pričao sam toliko brzo da bi mi ponestalo daha. sporiji glas _smiruje_ sve oko tebe, pa i tebe."
+      },
+      "it": {
+        "titre": "5.parla più piano di quanto pensi",
+        "texte": "la fretta dice alle persone che sei nervoso, e il nervosismo è contagioso. parlavo così veloce da restare senza fiato. una voce più lenta fa _rilassare_ tutti intorno a te, te compreso."
+      },
+      "pl": {
+        "titre": "5.mów wolniej, niż ci się wydaje",
+        "texte": "pośpiech mówi ludziom, że się denerwujesz, a nerwy są zaraźliwe. mówiłem tak szybko, że brakowało mi tchu. wolniejszy głos sprawia, że wszyscy wokół się _uspokajają_, ty też."
+      }
+    }
+  ]
+}

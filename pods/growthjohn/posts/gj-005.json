@@ -1,0 +1,480 @@
+{
+  "id": "gj-005",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@growthwithjohn2/photo/7717270521494244621",
+    "vues": 75400,
+    "publie_le": "2026-12-09",
+    "accroche": "5 niche things that make you scarily good at talking to strangers"
+  },
+  "titre": {
+    "en": "5 niche things that make you scarily good at talking to strangers",
+    "tr": "seni yabancılarla konuşmakta korkutucu derecede iyi yapan 5 niş şey",
+    "hu": "5 apróság, amitől ijesztően jó leszel az idegenekkel való beszélgetésben",
+    "pt-BR": "5 coisas de nicho que te deixam assustadoramente bom em falar com estranhos",
+    "sr": "5 sitnica zbog kojih si zastrašujuće dobar u razgovoru sa strancima",
+    "it": "5 cose di nicchia che ti rendono bravissimo a parlare con gli sconosciuti",
+    "pl": "5 drobiazgów, dzięki którym jesteś przerażająco dobry w rozmowach z obcymi"
+  },
+  "legendes": {
+    "en": "#socialskills #socialanxiety #confidence",
+    "tr": "#sosyalbeceriler #sosyalkaygı #özgüven",
+    "hu": "#szociáliskészségek #szociálisszorongás #magabiztosság",
+    "pt-BR": "#habilidadessociais #ansiedadesocial #confiança",
+    "sr": "#socijalneveštine #socijalnaanksioznost #samopouzdanje",
+    "it": "#abilitàsociali #ansiasociale #autostima",
+    "pl": "#umiejętnościspołeczne #lękspołeczny #pewnośćsiebie"
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7677187939658418952"
+  },
+  "notes": "Son 75,4 k. Ses 6 slides et ses photos gardées, ses textes dans les 7 langues ; sa slide de pub (« 4.look up on your commute », son app blocker et sa capture) devient la slide Bovary « 4.have a first line ready », dans sa voix, avec l'écran d'un mot de Bovary dans la langue dans le cadre de sa capture.",
+  "images": {
+    "images/source/7717270521494244621/1.jpg": {
+      "source": "@growthwithjohn2",
+      "url": "https://www.tiktok.com/@growthwithjohn2/photo/7717270521494244621",
+      "slide": 1
+    },
+    "images/source/7717270521494244621/2.jpg": {
+      "source": "@growthwithjohn2",
+      "url": "https://www.tiktok.com/@growthwithjohn2/photo/7717270521494244621",
+      "slide": 2
+    },
+    "images/source/7717270521494244621/3.jpg": {
+      "source": "@growthwithjohn2",
+      "url": "https://www.tiktok.com/@growthwithjohn2/photo/7717270521494244621",
+      "slide": 3
+    },
+    "images/source/7717270521494244621/4.jpg": {
+      "source": "@growthwithjohn2",
+      "url": "https://www.tiktok.com/@growthwithjohn2/photo/7717270521494244621",
+      "slide": 4
+    },
+    "images/source/7717270521494244621/5.jpg": {
+      "source": "@growthwithjohn2",
+      "url": "https://www.tiktok.com/@growthwithjohn2/photo/7717270521494244621",
+      "slide": 5
+    },
+    "images/source/7717270521494244621/6.jpg": {
+      "source": "@growthwithjohn2",
+      "url": "https://www.tiktok.com/@growthwithjohn2/photo/7717270521494244621",
+      "slide": 6
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7717270521494244621/1.jpg",
+      "garder": [
+        [
+          108,
+          633,
+          480,
+          358
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "taille": 82,
+          "pas": 89,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 614,
+          "max": 637,
+          "ancre": "bas",
+          "lignesMax": 4
+        },
+        {
+          "id": "sous",
+          "taille": 48.6,
+          "pas": 53,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 0,
+          "suit": "titre",
+          "ecart": 65,
+          "autour": true,
+          "marge": 18,
+          "max": 1250
+        }
+      ],
+      "en": {
+        "titre": "5 niche things that make you scarily good at talking to strangers",
+        "sous": "(as someone who used to wear headphones with nothing playing)"
+      },
+      "tr": {
+        "titre": "seni yabancılarla konuşmakta korkutucu derecede iyi yapan 5 niş şey",
+        "sous": "(hiçbir şey çalmayan kulaklıklar takan biri olarak)"
+      },
+      "hu": {
+        "titre": "5 apróság, amitől ijesztően jó leszel az idegenekkel való beszélgetésben",
+        "sous": "(valakiként, aki régen fejhallgatót hordott, amin nem szólt semmi)"
+      },
+      "pt-BR": {
+        "titre": "5 coisas de nicho que te deixam assustadoramente bom em falar com estranhos",
+        "sous": "(de alguém que usava fone sem nada tocando)"
+      },
+      "sr": {
+        "titre": "5 sitnica zbog kojih si zastrašujuće dobar u razgovoru sa strancima",
+        "sous": "(kao neko ko je nosio slušalice iz kojih ništa nije sviralo)"
+      },
+      "it": {
+        "titre": "5 cose di nicchia che ti rendono bravissimo a parlare con gli sconosciuti",
+        "sous": "(da uno che portava le cuffie senza niente in riproduzione)"
+      },
+      "pl": {
+        "titre": "5 drobiazgów, dzięki którym jesteś przerażająco dobry w rozmowach z obcymi",
+        "sous": "(jako ktoś, kto nosił słuchawki, w których nic nie grało)"
+      }
+    },
+    {
+      "image": "images/source/7717270521494244621/2.jpg",
+      "garder": [
+        [
+          108,
+          485,
+          440,
+          331
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "taille": 82,
+          "pas": 89,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 465,
+          "max": 489,
+          "ancre": "bas",
+          "lignesMax": 2
+        },
+        {
+          "id": "texte",
+          "taille": 48.6,
+          "pas": 53,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 0,
+          "suit": "titre",
+          "ecart": 66,
+          "autour": true,
+          "marge": 18,
+          "max": 1250
+        }
+      ],
+      "en": {
+        "titre": "1.notice what they carry",
+        "texte": "a book, a dog, a band t shirt. people carry their conversation starters around with them. i used to panic about what to say when the answer was _right in front of me_. \"is that any good?\" is all it takes."
+      },
+      "tr": {
+        "titre": "1.ne taşıdıklarına bak",
+        "texte": "bir kitap, bir köpek, bir grup tişörtü. insanlar sohbet başlatıcılarını yanlarında taşır. eskiden ne diyeceğim diye panik yapardım, oysa cevap _tam önümdeydi_. \"güzel mi?\" demek yeter."
+      },
+      "hu": {
+        "titre": "1.figyeld, mi van náluk",
+        "texte": "egy könyv, egy kutya, egy zenekaros póló. az emberek magukkal hordják a beszélgetésindítóikat. régen pánikoltam, hogy mit mondjak, pedig a válasz _ott volt az orrom előtt_. egy „jó?” elég."
+      },
+      "pt-BR": {
+        "titre": "1.repare no que elas carregam",
+        "texte": "um livro, um cachorro, uma camiseta de banda. as pessoas carregam seus assuntos com elas. eu entrava em pânico sem saber o que dizer quando a resposta estava _bem na minha frente_. \"é bom?\" já basta."
+      },
+      "sr": {
+        "titre": "1.primeti šta nose",
+        "texte": "knjiga, pas, majica benda. ljudi sa sobom nose teme za razgovor. paničio sam oko toga šta da kažem, a odgovor mi je bio _pred nosom_. „je l' dobro?” je sve što treba."
+      },
+      "it": {
+        "titre": "1.nota cosa si portano dietro",
+        "texte": "un libro, un cane, una maglietta di una band. le persone si portano dietro i loro spunti di conversazione. andavo in panico su cosa dire quando la risposta era _proprio davanti a me_. \"è bello?\" basta e avanza."
+      },
+      "pl": {
+        "titre": "1.zauważ, co mają przy sobie",
+        "texte": "książka, pies, koszulka zespołu. ludzie noszą ze sobą tematy do rozmowy. panikowałem, co powiedzieć, a odpowiedź była _tuż przede mną_. „dobre to?” wystarczy."
+      }
+    },
+    {
+      "image": "images/source/7717270521494244621/3.jpg",
+      "garder": [
+        [
+          532,
+          485,
+          440,
+          331
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "taille": 82,
+          "pas": 89,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 465,
+          "max": 489,
+          "ancre": "bas",
+          "lignesMax": 2
+        },
+        {
+          "id": "texte",
+          "taille": 48.6,
+          "pas": 53,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 0,
+          "suit": "titre",
+          "ecart": 66,
+          "autour": true,
+          "marge": 18,
+          "max": 1250
+        }
+      ],
+      "en": {
+        "titre": "2.chat to the barista",
+        "texte": "ask how their morning's going and actually wait for the answer. i used to treat everyone behind a counter like a machine. they're the easiest strangers to practise on, and most are _glad_ someone asked."
+      },
+      "tr": {
+        "titre": "2.baristayla sohbet et",
+        "texte": "sabahının nasıl geçtiğini sor ve cevabı gerçekten bekle. eskiden tezgâhın arkasındaki herkese makine gibi davranırdım. üzerinde pratik yapabileceğin en kolay yabancılar onlar ve çoğu birinin sormasına _seviniyor_."
+      },
+      "hu": {
+        "titre": "2.beszélgess a baristával",
+        "texte": "kérdezd meg, hogy telik a reggele, és tényleg várd meg a választ. régen mindenkit a pult mögött gépnek tekintettem. velük a legkönnyebb gyakorolni, és a legtöbbjük _örül_, hogy valaki megkérdezte."
+      },
+      "pt-BR": {
+        "titre": "2.converse com o barista",
+        "texte": "pergunte como está a manhã dele e espere mesmo a resposta. eu tratava todo mundo atrás de um balcão como uma máquina. são os estranhos mais fáceis pra treinar, e a maioria fica _feliz_ que alguém perguntou."
+      },
+      "sr": {
+        "titre": "2.popričaj sa baristom",
+        "texte": "pitaj kako mu prolazi jutro i stvarno sačekaj odgovor. svakoga iza pulta sam tretirao kao mašinu. na njima je najlakše vežbati, a većina se _obraduje_ što je neko pitao."
+      },
+      "it": {
+        "titre": "2.chiacchiera col barista",
+        "texte": "chiedigli come va la mattinata e aspetta davvero la risposta. trattavo chiunque dietro un bancone come una macchina. sono gli sconosciuti più facili con cui esercitarsi, e quasi tutti sono _contenti_ che qualcuno l'abbia chiesto."
+      },
+      "pl": {
+        "titre": "2.pogadaj z baristą",
+        "texte": "zapytaj, jak mija mu poranek, i naprawdę poczekaj na odpowiedź. każdego za ladą traktowałem jak maszynę. to najłatwiejsi obcy do ćwiczeń, a większość _cieszy się_, że ktoś zapytał."
+      }
+    },
+    {
+      "image": "images/source/7717270521494244621/4.jpg",
+      "garder": [
+        [
+          532,
+          480,
+          441,
+          336
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "taille": 82,
+          "pas": 89,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 465,
+          "max": 484,
+          "ancre": "bas",
+          "lignesMax": 2
+        },
+        {
+          "id": "texte",
+          "taille": 48.6,
+          "pas": 53,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 0,
+          "suit": "titre",
+          "ecart": 66,
+          "autour": true,
+          "marge": 18,
+          "max": 1250
+        }
+      ],
+      "en": {
+        "titre": "3.assume they'll like you",
+        "texte": "most strangers are just waiting for someone else to go first. i used to assume i'd be bothering people. walking up like they'll be _pleased_ to talk to you changes your whole face, and usually they are."
+      },
+      "tr": {
+        "titre": "3.seni seveceklerini varsay",
+        "texte": "çoğu yabancı sadece başkasının ilk adımı atmasını bekliyor. eskiden insanları rahatsız edeceğimi varsayardım. seninle konuşmaktan _memnun_ olacaklarmış gibi yaklaşmak bütün yüz ifadeni değiştirir ve genelde gerçekten memnun olurlar."
+      },
+      "hu": {
+        "titre": "3.feltételezd, hogy kedvelni fognak",
+        "texte": "a legtöbb idegen csak arra vár, hogy valaki más kezdjen. régen azt hittem, zavarom az embereket. ha úgy lépsz oda, mintha _örülnének_ neked, az egész arcod megváltozik, és általában tényleg örülnek."
+      },
+      "pt-BR": {
+        "titre": "3.ache que vão gostar de você",
+        "texte": "a maioria dos estranhos só está esperando alguém dar o primeiro passo. eu achava que ia incomodar as pessoas. chegar como se elas fossem ficar _felizes_ em falar com você muda seu rosto inteiro, e geralmente elas ficam."
+      },
+      "sr": {
+        "titre": "3.pretpostavi da će im se svideti",
+        "texte": "većina stranaca samo čeka da neko drugi krene prvi. mislio sam da ću ljudima smetati. kad priđeš kao da će im biti _drago_ da pričaju s tobom, menja ti se celo lice, a obično im i jeste."
+      },
+      "it": {
+        "titre": "3.dai per scontato che gli piacerai",
+        "texte": "quasi tutti gli sconosciuti aspettano solo che qualcun altro faccia il primo passo. davo per scontato di disturbare. avvicinarti come se fossero _felici_ di parlarti ti cambia tutta la faccia, e di solito lo sono."
+      },
+      "pl": {
+        "titre": "3.zakładaj, że cię polubią",
+        "texte": "większość obcych tylko czeka, aż ktoś zacznie pierwszy. zakładałem, że będę przeszkadzał. kiedy podchodzisz, jakby mieli się _ucieszyć_ z rozmowy, zmienia ci się cała twarz, i zwykle się cieszą."
+      }
+    },
+    {
+      "image": "images/source/7717270521494244621/5.jpg",
+      "garder": [],
+      "blocs": [
+        {
+          "id": "titre",
+          "taille": 82,
+          "pas": 89,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 306,
+          "max": 329,
+          "ancre": "bas",
+          "lignesMax": 2
+        },
+        {
+          "id": "texte",
+          "taille": 48.6,
+          "pas": 53,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 0,
+          "suit": "titre",
+          "ecart": 66,
+          "autour": true,
+          "marge": 18,
+          "max": 1250
+        }
+      ],
+      "app": true,
+      "capture": {
+        "ecran": "03_word-detail.jpg",
+        "cadre": [
+          537,
+          325,
+          435,
+          581
+        ],
+        "recadrage": [
+          68,
+          446,
+          508,
+          679
+        ],
+        "rayon": 30,
+        "bord": "#E6E0DA"
+      },
+      "en": {
+        "titre": "4.have a first line ready",
+        "texte": "a train full of people and everyone's staring at a screen. i used to sit through every journey and never spoke to _a single person_, because i never had a first line.\n\ni started learning one new word a day with bovary and now i always have something easy to say. i finally know the name of the guy who sits opposite me."
+      },
+      "tr": {
+        "titre": "4.hazır bir ilk cümlen olsun",
+        "texte": "insanlarla dolu bir tren ve herkes bir ekrana bakıyor. eskiden her yolculukta oturur, _tek bir kişiyle_ bile konuşmazdım, çünkü hiç ilk cümlem yoktu.\n\nbovary ile her gün yeni bir kelime öğrenmeye başladım ve artık hep söyleyecek kolay bir şeyim var. sonunda karşımda oturan adamın adını biliyorum."
+      },
+      "hu": {
+        "titre": "4.legyen kész egy első mondatod",
+        "texte": "egy vonat tele emberekkel, és mindenki egy képernyőt bámul. régen végigültem minden utat, és _egyetlen emberrel_ sem beszéltem, mert sosem volt első mondatom.\n\nelkezdtem minden nap egy új szót tanulni a bovaryval, és most mindig van valami könnyű mondanivalóm. végre tudom a velem szemben ülő srác nevét."
+      },
+      "pt-BR": {
+        "titre": "4.tenha uma primeira frase pronta",
+        "texte": "um trem cheio de gente e todo mundo olhando pra uma tela. eu passava todas as viagens sem falar com _uma única pessoa_, porque nunca tinha uma primeira frase.\n\ncomecei a aprender uma palavra nova por dia com o bovary e agora sempre tenho algo fácil pra dizer. finalmente sei o nome do cara que senta na minha frente."
+      },
+      "sr": {
+        "titre": "4.imaj spremnu prvu rečenicu",
+        "texte": "voz pun ljudi i svi gledaju u ekran. presedeo sam svaku vožnju i nisam progovorio ni sa _jednom osobom_, jer nikad nisam imao prvu rečenicu.\n\npočeo sam da učim jednu novu reč dnevno uz bovary i sad uvek imam nešto lako da kažem. konačno znam ime lika koji sedi preko puta mene."
+      },
+      "it": {
+        "titre": "4.tieni pronta una prima frase",
+        "texte": "un treno pieno di gente e tutti fissano uno schermo. passavo ogni viaggio senza parlare con _una sola persona_, perché non avevo mai una prima frase.\n\nho iniziato a imparare una parola nuova al giorno con bovary e ora ho sempre qualcosa di facile da dire. finalmente so il nome del tizio che si siede di fronte a me."
+      },
+      "pl": {
+        "titre": "4.miej gotowe pierwsze zdanie",
+        "texte": "pociąg pełen ludzi i każdy gapi się w ekran. przesiadywałem każdą podróż i nie odezwałem się do _ani jednej osoby_, bo nigdy nie miałem pierwszego zdania.\n\nzacząłem uczyć się jednego nowego słowa dziennie z bovary i teraz zawsze mam coś łatwego do powiedzenia. wreszcie znam imię gościa, który siedzi naprzeciwko."
+      }
+    },
+    {
+      "image": "images/source/7717270521494244621/6.jpg",
+      "garder": [
+        [
+          528,
+          485,
+          445,
+          331
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "taille": 82,
+          "pas": 89,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 465,
+          "max": 489,
+          "ancre": "bas",
+          "lignesMax": 2
+        },
+        {
+          "id": "texte",
+          "taille": 48.6,
+          "pas": 53,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 0,
+          "suit": "titre",
+          "ecart": 66,
+          "autour": true,
+          "marge": 18,
+          "max": 1250
+        }
+      ],
+      "en": {
+        "titre": "5.plan your exit first",
+        "texte": "the scary part of talking to strangers is getting stuck. i used to never start anything because i didn't know how to end it. one nice comment, a laugh, \"have a good one\". knowing you can leave makes starting _so much easier_."
+      },
+      "tr": {
+        "titre": "5.önce çıkışını planla",
+        "texte": "yabancılarla konuşmanın korkutucu kısmı takılıp kalmaktır. eskiden nasıl bitireceğimi bilmediğim için hiçbir şeye başlamazdım. güzel bir yorum, bir gülüş, \"iyi günler\". gidebileceğini bilmek başlamayı _çok daha kolay_ yapar."
+      },
+      "hu": {
+        "titre": "5.előbb tervezd meg, hogyan lépsz le",
+        "texte": "az idegenekkel való beszélgetésben az a félelmetes, hogy beleragadsz. régen bele sem kezdtem, mert nem tudtam, hogyan fejezzem be. egy kedves megjegyzés, egy nevetés, egy „szép napot”. ha tudod, hogy elmehetsz, _sokkal könnyebb_ elkezdeni."
+      },
+      "pt-BR": {
+        "titre": "5.planeje sua saída primeiro",
+        "texte": "a parte assustadora de falar com estranhos é ficar preso na conversa. eu nunca começava nada porque não sabia como terminar. um comentário legal, uma risada, \"tenha um bom dia\". saber que pode sair deixa começar _muito mais fácil_."
+      },
+      "sr": {
+        "titre": "5.prvo isplaniraj izlaz",
+        "texte": "najstrašniji deo razgovora sa strancima je da se zaglaviš. nikad ništa nisam započinjao jer nisam znao kako da završim. jedan lep komentar, osmeh, „prijatno”. kad znaš da možeš da odeš, mnogo je _lakše da počneš_."
+      },
+      "it": {
+        "titre": "5.pianifica prima l'uscita",
+        "texte": "la parte che fa paura del parlare con gli sconosciuti è restare incastrati. non iniziavo mai niente perché non sapevo come finire. un commento carino, una risata, \"buona giornata\". sapere che puoi andartene rende iniziare _molto più facile_."
+      },
+      "pl": {
+        "titre": "5.najpierw zaplanuj wyjście",
+        "texte": "najstraszniejsze w rozmowie z obcymi jest to, że utkniesz. nigdy niczego nie zaczynałem, bo nie wiedziałem, jak skończyć. miły komentarz, śmiech, „miłego dnia”. świadomość, że możesz odejść, sprawia, że zacząć jest _o wiele łatwiej_."
+      }
+    }
+  ]
+}

@@ -1,0 +1,480 @@
+{
+  "id": "gj-006",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@growthwithjohn2/photo/7702036651509337357",
+    "vues": 358300,
+    "publie_le": "2026-10-29",
+    "accroche": "how to become obsessed with your own life again (part 2)"
+  },
+  "titre": {
+    "en": "how to become obsessed with your own life again (part 2)",
+    "tr": "kendi hayatına yeniden nasıl bayılırsın (2. bölüm)",
+    "hu": "hogyan szeress bele újra a saját életedbe (2. rész)",
+    "pt-BR": "como ficar obcecado pela sua própria vida de novo (parte 2)",
+    "sr": "kako da ponovo postaneš opsednut svojim životom (2. deo)",
+    "it": "come tornare a essere ossessionato dalla tua vita (parte 2)",
+    "pl": "jak znowu mieć obsesję na punkcie własnego życia (część 2)"
+  },
+  "legendes": {
+    "en": "#offline #selfimprovement #mindfulness",
+    "tr": "#çevrimdışı #kişiselgelişim #farkındalık",
+    "hu": "#offline #önfejlesztés #tudatosság",
+    "pt-BR": "#offline #autodesenvolvimento #mindfulness",
+    "sr": "#oflajn #samorazvoj #svesnost",
+    "it": "#offline #crescitapersonale #mindfulness",
+    "pl": "#offline #samorozwój #uważność"
+  },
+  "musique": {
+    "titre": "âm thanh gốc - 𝓶𝓪𝓲𝓲✮⋆˙♡",
+    "url": "https://www.tiktok.com/music/a-m-thanh-go-c-7667230693751032583"
+  },
+  "notes": "Son 358 k (son 2e tube). Ses 6 slides et ses photos gardées, ses textes dans les 7 langues ; sa slide de pub (« 4.stop comparing your life », son app blocker et sa capture) devient la slide Bovary, même titre, dans sa voix (les mots pour dire une bonne journée), avec le widget de Bovary (le mot du jour) dans la langue dans le cadre de sa capture.",
+  "images": {
+    "images/source/7702036651509337357/1.jpg": {
+      "source": "@growthwithjohn2",
+      "url": "https://www.tiktok.com/@growthwithjohn2/photo/7702036651509337357",
+      "slide": 1
+    },
+    "images/source/7702036651509337357/2.jpg": {
+      "source": "@growthwithjohn2",
+      "url": "https://www.tiktok.com/@growthwithjohn2/photo/7702036651509337357",
+      "slide": 2
+    },
+    "images/source/7702036651509337357/3.jpg": {
+      "source": "@growthwithjohn2",
+      "url": "https://www.tiktok.com/@growthwithjohn2/photo/7702036651509337357",
+      "slide": 3
+    },
+    "images/source/7702036651509337357/4.jpg": {
+      "source": "@growthwithjohn2",
+      "url": "https://www.tiktok.com/@growthwithjohn2/photo/7702036651509337357",
+      "slide": 4
+    },
+    "images/source/7702036651509337357/5.jpg": {
+      "source": "@growthwithjohn2",
+      "url": "https://www.tiktok.com/@growthwithjohn2/photo/7702036651509337357",
+      "slide": 5
+    },
+    "images/source/7702036651509337357/6.jpg": {
+      "source": "@growthwithjohn2",
+      "url": "https://www.tiktok.com/@growthwithjohn2/photo/7702036651509337357",
+      "slide": 6
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7702036651509337357/1.jpg",
+      "garder": [
+        [
+          492,
+          632,
+          481,
+          360
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "taille": 82,
+          "pas": 89,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 613,
+          "max": 636,
+          "ancre": "bas",
+          "lignesMax": 4
+        },
+        {
+          "id": "sous",
+          "taille": 48.6,
+          "pas": 53,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 0,
+          "suit": "titre",
+          "ecart": 66,
+          "autour": true,
+          "marge": 18,
+          "max": 1250
+        }
+      ],
+      "en": {
+        "titre": "how to become obsessed with your own life again (part 2)",
+        "sous": "(as someone who used to live for the weekend)"
+      },
+      "tr": {
+        "titre": "kendi hayatına yeniden nasıl bayılırsın (2. bölüm)",
+        "sous": "(sadece hafta sonu için yaşayan biri olarak)"
+      },
+      "hu": {
+        "titre": "hogyan szeress bele újra a saját életedbe (2. rész)",
+        "sous": "(valakiként, aki régen csak a hétvégéért élt)"
+      },
+      "pt-BR": {
+        "titre": "como ficar obcecado pela sua própria vida de novo (parte 2)",
+        "sous": "(de alguém que vivia só pro fim de semana)"
+      },
+      "sr": {
+        "titre": "kako da ponovo postaneš opsednut svojim životom (2. deo)",
+        "sous": "(kao neko ko je živeo samo za vikend)"
+      },
+      "it": {
+        "titre": "come tornare a essere ossessionato dalla tua vita (parte 2)",
+        "sous": "(da uno che viveva solo per il weekend)"
+      },
+      "pl": {
+        "titre": "jak znowu mieć obsesję na punkcie własnego życia (część 2)",
+        "sous": "(jako ktoś, kto żył tylko dla weekendów)"
+      }
+    },
+    {
+      "image": "images/source/7702036651509337357/2.jpg",
+      "garder": [
+        [
+          108,
+          485,
+          444,
+          440
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "taille": 82,
+          "pas": 89,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 465,
+          "max": 489,
+          "ancre": "bas",
+          "lignesMax": 2
+        },
+        {
+          "id": "texte",
+          "taille": 48.6,
+          "pas": 53,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 0,
+          "suit": "titre",
+          "ecart": 66,
+          "autour": true,
+          "marge": 18,
+          "max": 1250
+        }
+      ],
+      "en": {
+        "titre": "1.make weekdays worth it",
+        "texte": "a good breakfast on a tuesday, a walk after work, dinner with a friend midweek. i used to save every good thing for saturday and _survived_ the rest. your week is most of your life."
+      },
+      "tr": {
+        "titre": "1.hafta içini değerli kıl",
+        "texte": "salı günü güzel bir kahvaltı, iş çıkışı bir yürüyüş, hafta ortası bir arkadaşla akşam yemeği. eskiden her güzel şeyi cumartesiye saklar, geri kalanını _idare ederdim_. haftan, hayatının büyük kısmı."
+      },
+      "hu": {
+        "titre": "1.legyenek jók a hétköznapok",
+        "texte": "egy jó reggeli kedden, egy séta munka után, vacsora egy baráttal a hét közepén. régen minden jót szombatra tartogattam, a többit csak _túléltem_. a heted az életed nagy része."
+      },
+      "pt-BR": {
+        "titre": "1.faça os dias úteis valerem a pena",
+        "texte": "um café da manhã gostoso na terça, uma caminhada depois do trabalho, um jantar com um amigo no meio da semana. eu guardava tudo de bom pro sábado e só _sobrevivia_ ao resto. a semana é a maior parte da sua vida."
+      },
+      "sr": {
+        "titre": "1.neka radni dani vrede",
+        "texte": "dobar doručak u utorak, šetnja posle posla, večera sa drugom usred nedelje. sve lepo sam čuvao za subotu, a ostatak sam samo _preživljavao_. tvoja nedelja je veći deo tvog života."
+      },
+      "it": {
+        "titre": "1.rendi speciali i giorni feriali",
+        "texte": "una bella colazione di martedì, una passeggiata dopo il lavoro, una cena con un amico a metà settimana. tenevo ogni cosa bella per il sabato e al resto _sopravvivevo_ e basta. la settimana è quasi tutta la tua vita."
+      },
+      "pl": {
+        "titre": "1.niech dni robocze będą coś warte",
+        "texte": "dobre śniadanie we wtorek, spacer po pracy, kolacja z przyjacielem w środku tygodnia. wszystko, co dobre, odkładałem na sobotę, a resztę tylko _przetrwałem_. tydzień to większość twojego życia."
+      }
+    },
+    {
+      "image": "images/source/7702036651509337357/3.jpg",
+      "garder": [
+        [
+          528,
+          538,
+          444,
+          329
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "taille": 82,
+          "pas": 89,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 518,
+          "max": 542,
+          "ancre": "bas",
+          "lignesMax": 2
+        },
+        {
+          "id": "texte",
+          "taille": 48.6,
+          "pas": 53,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 0,
+          "suit": "titre",
+          "ecart": 66,
+          "autour": true,
+          "marge": 18,
+          "max": 1250
+        }
+      ],
+      "en": {
+        "titre": "2.fix something yourself",
+        "texte": "a bike, a shelf, an old car. i used to pay someone or ignore it. there's a quiet pride in doing it _yourself_ that no screen ever gives you."
+      },
+      "tr": {
+        "titre": "2.bir şeyi kendin tamir et",
+        "texte": "bir bisiklet, bir raf, eski bir araba. eskiden birine para verir ya da görmezden gelirdim. bir şeyi _kendin_ yapmanın, hiçbir ekranın vermediği sessiz bir gururu var."
+      },
+      "hu": {
+        "titre": "2.javíts meg valamit magad",
+        "texte": "egy bicikli, egy polc, egy régi autó. régen fizettem valakinek, vagy nem foglalkoztam vele. abban, hogy _magad_ csinálod meg, van egy csendes büszkeség, amit semmilyen képernyő nem ad meg."
+      },
+      "pt-BR": {
+        "titre": "2.conserte algo você mesmo",
+        "texte": "uma bike, uma prateleira, um carro velho. eu pagava alguém ou ignorava. existe um orgulho silencioso em fazer _você mesmo_ que nenhuma tela te dá."
+      },
+      "sr": {
+        "titre": "2.popravi nešto sam",
+        "texte": "bicikl, polica, stari auto. plaćao sam nekoga ili ignorisao. postoji tihi ponos kad nešto uradiš _sam_, koji ti nijedan ekran ne daje."
+      },
+      "it": {
+        "titre": "2.aggiusta qualcosa da solo",
+        "texte": "una bici, una mensola, una vecchia macchina. pagavo qualcuno o lasciavo perdere. c'è un orgoglio silenzioso nel farlo _da solo_ che nessuno schermo ti dà."
+      },
+      "pl": {
+        "titre": "2.napraw coś sam",
+        "texte": "rower, półka, stare auto. płaciłem komuś albo to ignorowałem. jest cicha duma w zrobieniu czegoś _samemu_, której nie da ci żaden ekran."
+      }
+    },
+    {
+      "image": "images/source/7702036651509337357/4.jpg",
+      "garder": [
+        [
+          528,
+          511,
+          444,
+          329
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "taille": 82,
+          "pas": 89,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 491,
+          "max": 515,
+          "ancre": "bas",
+          "lignesMax": 2
+        },
+        {
+          "id": "texte",
+          "taille": 48.6,
+          "pas": 53,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 0,
+          "suit": "titre",
+          "ecart": 66,
+          "autour": true,
+          "marge": 18,
+          "max": 1250
+        }
+      ],
+      "en": {
+        "titre": "3.say yes to the random plan",
+        "texte": "the last minute trip, the swim at the beach, the drive with no plan. i used to say no because i was tired and then spent the night _on my phone_ anyway."
+      },
+      "tr": {
+        "titre": "3.rastgele plana evet de",
+        "texte": "son dakika gezisi, sahilde yüzmek, plansız bir araba turu. eskiden yorgunum diye hayır der, sonra geceyi yine de _telefonda_ geçirirdim."
+      },
+      "hu": {
+        "titre": "3.mondj igent a hirtelen tervre",
+        "texte": "az utolsó pillanatos út, a fürdés a tengerparton, a cél nélküli autózás. régen nemet mondtam, mert fáradt voltam, aztán az estét úgyis _a telefonomon_ töltöttem."
+      },
+      "pt-BR": {
+        "titre": "3.diga sim pro plano aleatório",
+        "texte": "a viagem de última hora, o mergulho na praia, o rolê de carro sem rumo. eu dizia não porque estava cansado e depois passava a noite _no celular_ do mesmo jeito."
+      },
+      "sr": {
+        "titre": "3.reci da spontanom planu",
+        "texte": "put u poslednjem trenutku, kupanje na plaži, vožnja bez plana. govorio sam ne jer sam bio umoran, a onda sam ionako proveo noć _na telefonu_."
+      },
+      "it": {
+        "titre": "3.di' di sì al piano improvvisato",
+        "texte": "la gita all'ultimo minuto, il bagno al mare, il giro in macchina senza meta. dicevo di no perché ero stanco e poi passavo comunque la serata _sul telefono_."
+      },
+      "pl": {
+        "titre": "3.mów tak spontanicznym planom",
+        "texte": "wyjazd na ostatnią chwilę, kąpiel na plaży, jazda bez celu. odmawiałem, bo byłem zmęczony, a potem i tak spędzałem wieczór _w telefonie_."
+      }
+    },
+    {
+      "image": "images/source/7702036651509337357/5.jpg",
+      "garder": [],
+      "blocs": [
+        {
+          "id": "titre",
+          "taille": 82,
+          "pas": 89,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 385,
+          "max": 431,
+          "ancre": "bas",
+          "lignesMax": 2
+        },
+        {
+          "id": "texte",
+          "taille": 48.6,
+          "pas": 53,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 0,
+          "suit": "titre",
+          "ecart": 66,
+          "autour": true,
+          "marge": 18,
+          "max": 1250
+        }
+      ],
+      "app": true,
+      "capture": {
+        "ecran": "05_widget.jpg",
+        "cadre": [
+          96,
+          427,
+          439,
+          582
+        ],
+        "recadrage": [
+          68,
+          446,
+          508,
+          673
+        ],
+        "rayon": 30,
+        "bord": "#E6E0DA"
+      },
+      "en": {
+        "titre": "4.stop comparing your life",
+        "texte": "everyone posts the best ten seconds of their week. i used to hold my whole life up against them and felt like mine was _boring_. it never was, i just didn't have the words for it.\n\npro tip: learn one new word a day with bovary. finding the right word for a good day makes you actually _notice_ it."
+      },
+      "tr": {
+        "titre": "4.hayatını kıyaslamayı bırak",
+        "texte": "herkes haftasının en iyi on saniyesini paylaşıyor. eskiden bütün hayatımı onlarla kıyaslar, benimkinin _sıkıcı_ olduğunu düşünürdüm. hiç değildi, sadece onu anlatacak kelimelerim yoktu.\n\nküçük bir tavsiye: bovary ile her gün yeni bir kelime öğren. güzel bir gün için doğru kelimeyi bulmak, onu gerçekten _fark etmeni_ sağlar."
+      },
+      "hu": {
+        "titre": "4.ne hasonlítsd az életed másokéhoz",
+        "texte": "mindenki a hete legjobb tíz másodpercét posztolja. régen az egész életemet hozzájuk mértem, és _unalmasnak_ éreztem. sosem volt az, csak nem voltak rá szavaim.\n\ntipp: tanulj minden nap egy új szót a bovaryval. ha megtalálod a jó szót egy jó napra, tényleg _észreveszed_."
+      },
+      "pt-BR": {
+        "titre": "4.pare de comparar sua vida",
+        "texte": "todo mundo posta os melhores dez segundos da semana. eu comparava minha vida inteira com aquilo e achava a minha _chata_. nunca foi, eu só não tinha as palavras pra ela.\n\ndica: aprenda uma palavra nova por dia com o bovary. achar a palavra certa pra um dia bom faz você _perceber_ ele de verdade."
+      },
+      "sr": {
+        "titre": "4.prestani da porediš svoj život",
+        "texte": "svi objavljuju najboljih deset sekundi svoje nedelje. ceo svoj život sam merio njima i mislio da je moj _dosadan_. nikad nije bio, samo nisam imao reči za njega.\n\nsavet: uči jednu novu reč dnevno uz bovary. kad nađeš pravu reč za lep dan, stvarno ga _primetiš_."
+      },
+      "it": {
+        "titre": "4.smetti di confrontare la tua vita",
+        "texte": "tutti postano i dieci secondi migliori della loro settimana. confrontavo tutta la mia vita con quelli e la trovavo _noiosa_. non lo è mai stata, mi mancavano solo le parole.\n\nconsiglio: impara una parola nuova al giorno con bovary. trovare la parola giusta per una bella giornata te la fa _notare_ davvero."
+      },
+      "pl": {
+        "titre": "4.przestań porównywać swoje życie",
+        "texte": "każdy wrzuca najlepsze dziesięć sekund swojego tygodnia. przykładałem do nich całe swoje życie i wydawało mi się _nudne_. nigdy nie było, po prostu brakowało mi słów.\n\nrada: ucz się jednego nowego słowa dziennie z bovary. kiedy znajdziesz właściwe słowo na dobry dzień, naprawdę go _zauważasz_."
+      }
+    },
+    {
+      "image": "images/source/7702036651509337357/6.jpg",
+      "garder": [
+        [
+          108,
+          511,
+          440,
+          329
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "taille": 82,
+          "pas": 89,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 492,
+          "max": 515,
+          "ancre": "bas",
+          "lignesMax": 2
+        },
+        {
+          "id": "texte",
+          "taille": 48.6,
+          "pas": 53,
+          "couleur": "#000000",
+          "x": 110,
+          "largeur": 862,
+          "base": 0,
+          "suit": "titre",
+          "ecart": 65,
+          "autour": true,
+          "marge": 18,
+          "max": 1250
+        }
+      ],
+      "en": {
+        "titre": "5.write down the good days",
+        "texte": "one line before bed about something you liked. i used to think nothing happened to me. reading it back a month later shows you how much of your life you _actually enjoy_."
+      },
+      "tr": {
+        "titre": "5.güzel günleri yaz",
+        "texte": "yatmadan önce sevdiğin bir şey hakkında tek bir satır. eskiden bana hiçbir şey olmadığını düşünürdüm. bir ay sonra tekrar okumak, hayatının ne kadarından _gerçekten keyif aldığını_ gösterir."
+      },
+      "hu": {
+        "titre": "5.írd le a jó napokat",
+        "texte": "egy sor lefekvés előtt valamiről, ami tetszett. régen azt hittem, velem semmi sem történik. ha egy hónap múlva visszaolvasod, látod, az életed mekkora részét _élvezed igazán_."
+      },
+      "pt-BR": {
+        "titre": "5.anote os dias bons",
+        "texte": "uma linha antes de dormir sobre algo que você curtiu. eu achava que nada acontecia comigo. reler um mês depois mostra o quanto da sua vida você _realmente curte_."
+      },
+      "sr": {
+        "titre": "5.zapisuj dobre dane",
+        "texte": "jedan red pred spavanje o nečemu što ti se svidelo. mislio sam da mi se ništa ne dešava. kad to pročitaš mesec dana kasnije, vidiš koliko svog života _stvarno uživaš_."
+      },
+      "it": {
+        "titre": "5.scrivi le giornate belle",
+        "texte": "una riga prima di dormire su qualcosa che ti è piaciuto. pensavo che non mi succedesse mai niente. rileggerla un mese dopo ti mostra quanto della tua vita _ti godi davvero_."
+      },
+      "pl": {
+        "titre": "5.zapisuj dobre dni",
+        "texte": "jedno zdanie przed snem o czymś, co ci się podobało. myślałem, że nic mi się nie przydarza. kiedy przeczytasz to miesiąc później, widzisz, jak bardzo _naprawdę cieszysz się_ swoim życiem."
+      }
+    }
+  ]
+}

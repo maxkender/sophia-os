@@ -53,6 +53,13 @@
 //   la `nature` devient SA consigne au-dessus du mot (« Au lieu de « … »,
 //   dis : », Montserrat Bold 38 px, 130 px au-dessus de la ligne du mot), la
 //   définition (son exemple, passages sur bandeau) 115 px sous le mot ;
+// - `traduction` (son « Le langage TikTok traduit en français de Molière »,
+//   ajouté le 19/12) : SON étiquette rouge (#FB2C58, `haut`), la phrase
+//   TikTok en Montserrat ExtraBold avec son effet TikTok (`tiktok`), une
+//   flèche, SON étiquette bleue (#2462E6, `bas`), la phrase classique en
+//   Cormorant Garamond sur son bloc bleu foncé (`moliere`), sa note (`note`) ;
+//   le tout centré sur 673, sur le tableau assombri ; `etiquettes` (comme la
+//   couverture) pour ses légendes de mème (« ICARE ») ;
 // - `mise: "dispo"` sur la slide `app` : SA pub de ce format (« Swann est
 //   disponible / Télécharge l'app pour apprendre un nouveau mot chaque
 //   jour », ses badges), sans bouton : `bouton` n'est pas demandé.
@@ -73,7 +80,12 @@ import { METRIQUES, POLICE, type Police } from "./polices.ts";
 export const RACINE = join(import.meta.dirname, "..");
 export const L = 1080;
 /** Ses slides en 4:5 (1080 × 1350). */
-export const H = 1350;
+export let H = 1350;
+/** Ses posts en 3:4 (1080 × 1440 : ses cartes inclinées « MOT N° x ») : `hauteur: 1440` dans le post. */
+export function regleHauteur(h: number) {
+  if (h !== 1350 && h !== 1440) throw new Error(`hauteur ${h} : 1350 (4:5) ou 1440 (3:4)`);
+  H = h;
+}
 /** Son bleu (bandeaux, texte du bouton). */
 export const BLEU = "#002B6B";
 const BLANC = "#FCFCFA";
@@ -84,14 +96,18 @@ export type TexteCouverture = { titre: string };
 export type TexteMot = { mot: string; nature: string; def: string; cit: string };
 export type TexteApp = { titre: string; bouton: string; corps: string };
 export type TextePique = { texte: string; note?: string };
+export type TexteTraduction = { haut: string; tiktok: string; bas: string; moliere: string; note: string };
 export type Slide = {
-  type: "couverture" | "mot" | "carte" | "pique" | "app";
+  type: "couverture" | "mot" | "carte" | "pique" | "traduction" | "app";
   /** Couverture : le fond en couleur adoucie (format « carte ») ou en couleur pleine (format « pique »). */
   traitement?: "clair" | "couleur" | "sombre";
   /** Couverture : le titre en haut (sa variante « manager »). */
   haut?: boolean;
   /** Couverture : ses étiquettes de mème (le centre de chacune ; leurs textes dans la langue). */
   etiquettes?: { x: number; y: number }[];
+  /** Slide `carte` de ses posts en 3:4 : l'inclinaison de la carte (degrés, + = sens horaire) et son numéro (« MOT N° 5 »). */
+  inclinaison?: number;
+  numero?: number;
   /** Slide `mot` : sa consigne (« Au lieu de …, dis : ») au-dessus du mot, à la place de la nature. */
   consigne?: boolean;
   /** Slide `pique` : avec sa note dessous (champ `note`). */
@@ -122,6 +138,8 @@ export type Post = {
   slides: Slide[];
   type_bleo?: "full_test" | "declinaison";
   parent_contenu_id?: string;
+  /** 1440 pour ses posts en 3:4 (sinon 1350, son 4:5). */
+  hauteur?: number;
   /** Un remake d'un post prouvé (pods/ROUTINE.md §4.4) : son lien. */
   remake_de?: string;
 };
@@ -137,10 +155,12 @@ export const BADGE: Record<string, { haut: string; bas: string }> = {
   pl: { haut: "Pobierz z", bas: "App Store" },
 };
 
-const CHAMPS = { couverture: ["titre"], mot: ["mot", "nature", "def", "cit"], carte: ["mot", "nature", "def", "cit"], pique: ["texte"], app: ["titre", "bouton", "corps"] } as const;
+const CHAMPS = { couverture: ["titre"], mot: ["mot", "nature", "def", "cit"], carte: ["mot", "nature", "def", "cit"], pique: ["texte"], traduction: ["haut", "tiktok", "bas", "moliere", "note"], app: ["titre", "bouton", "corps"] } as const;
 
 export function lirePost(id: string): Post {
-  return JSON.parse(readFileSync(join(RACINE, "posts", `${id}.json`), "utf8")) as Post;
+  const post = JSON.parse(readFileSync(join(RACINE, "posts", `${id}.json`), "utf8")) as Post;
+  regleHauteur(post.hauteur ?? 1350);
+  return post;
 }
 export const estSlideApp = (s: Slide) => s.type === "app";
 /** Les champs d'une slide (la pub « dispo » n'a pas de bouton). */
@@ -490,10 +510,115 @@ function pique(ctx: SKRSContext2D, t: TextePique, y: number, quoi: string, avecN
 /** Le bandeau bleu du mot rare dans sa pique (mesuré sur sa variante « manager »). */
 const BANDEAU_PIQUE: Bandeau = { haut: 0.95, bas: 0.29, cote: 0.12 };
 
+// ——— Son format « traduction » ———
+
+/** Une étiquette : bandeau aux coins de 10, 70 px de haut dès `haut`, Montserrat ExtraBold 44 px blanc, 31 px de part et d'autre. */
+function etiquetteCouleur(ctx: SKRSContext2D, texte: string, haut: number, fond: string, quoi: string) {
+  let k = 1;
+  const s = (): Style => ({ police: "extra", taille: 44 * k, espacement: 0.02 });
+  while (mesure(ctx, texte, s()) > 940 && k > 0.7) k -= 0.02;
+  if (mesure(ctx, texte, s()) > 940) throw new Error(`${quoi} : étiquette « ${texte} » trop longue`);
+  const w = mesure(ctx, texte, s()) + 62;
+  rectArrondi(ctx, 540 - w / 2, haut, w, 70, 10);
+  ctx.fillStyle = fond;
+  ctx.fill();
+  regler(ctx, s());
+  ctx.fillStyle = BLANC;
+  ctx.textAlign = "center";
+  ctx.fillText(texte, 540, haut + 50);
+  ctx.letterSpacing = "0px";
+  ctx.textAlign = "left";
+}
+/**
+ * Sa slide de traduction (mesurée sur ses slides, 1080 × 1350) : étiquette
+ * rouge (70 px) ; la phrase TikTok 81 px sous son haut (Montserrat ExtraBold
+ * 56 px, pas de 58, avec son ombre cyan et rouge) ; la flèche ; l'étiquette
+ * bleue 115 px sous la phrase ; le bloc bleu foncé 28 px dessous (Cormorant
+ * Garamond 500, 82 px, pas de 80, 62 px de part et d'autre) ; la note 62 px
+ * sous le bloc (Montserrat Bold 35 px, pas de 46). Le groupe est centré sur 673.
+ */
+function traduction(ctx: SKRSContext2D, t: TexteTraduction, quoi: string) {
+  const sT: Style = { police: "extra", taille: 56 };
+  const sM: Style = { police: "titre", taille: 82 };
+  const sN: Style = { police: "gras", taille: 35 };
+  const ti = ajuster(ctx, t.tiktok, sT, 900, 2, `${quoi} (TikTok)`);
+  const mo = ajuster(ctx, t.moliere, sM, 820, 2, `${quoi} (classique)`);
+  const no = ajuster(ctx, t.note, sN, 900, 4, `${quoi} (note)`);
+  const pT = 58 * ti.k, pM = 80 * mo.k, pN = 46 * no.k;
+  // Les hauteurs, depuis le haut de l'étiquette rouge (0).
+  const bT = 151 - 70 + 70;
+  const finT = bT + (ti.lignes.length - 1) * pT;
+  const fleche = finT + 52;
+  const hautBleu = finT + 115;
+  const hautBloc = hautBleu + 98;
+  const hBloc = 117 + (mo.lignes.length - 1) * pM;
+  const bN = hautBloc + hBloc + 62;
+  const fin = bN + (no.lignes.length - 1) * pN + METRIQUES.gras.desc * sN.taille;
+  const y0 = Math.round(673 - fin / 2);
+  if (y0 < 170 || y0 + fin > H - 60) throw new Error(`${quoi} : trop de texte pour sa slide`);
+  etiquetteCouleur(ctx, t.haut, y0, "#FB2C58", `${quoi} (étiquette rouge)`);
+  ti.lignes.forEach((l, i) => {
+    const st = { ...sT, taille: sT.taille * ti.k };
+    const b = y0 + bT + i * pT;
+    ecrireLigne(ctx, l, st, 537, b - 2, "#25F4EE");
+    ecrireLigne(ctx, l, st, 543, b + 2, "#FE2C55");
+    ecrireLigne(ctx, l, st, 540, b, BLANC);
+  });
+  // La flèche.
+  ctx.save();
+  ctx.strokeStyle = BLANC;
+  ctx.fillStyle = BLANC;
+  ctx.lineWidth = 4;
+  ctx.beginPath();
+  ctx.moveTo(540, y0 + fleche - 12);
+  ctx.lineTo(540, y0 + fleche + 6);
+  ctx.stroke();
+  ctx.beginPath();
+  ctx.moveTo(530, y0 + fleche + 2);
+  ctx.lineTo(550, y0 + fleche + 2);
+  ctx.lineTo(540, y0 + fleche + 13);
+  ctx.closePath();
+  ctx.fill();
+  ctx.restore();
+  etiquetteCouleur(ctx, t.bas, y0 + hautBleu, "#2462E6", `${quoi} (étiquette bleue)`);
+  const stM = { ...sM, taille: sM.taille * mo.k };
+  const wM = Math.max(...mo.lignes.map((l) => mesure(ctx, chaine(l), stM))) + 124;
+  ctx.fillStyle = BLEU;
+  ctx.fillRect(Math.round(540 - wM / 2), y0 + hautBloc, Math.round(wM), Math.round(hBloc));
+  mo.lignes.forEach((l, i) => ecrireLigne(ctx, l, stM, 540, y0 + hautBloc + 80 + i * pM, "#FBF8F3"));
+  ctx.save();
+  ctx.shadowColor = "rgba(0,0,0,0.5)";
+  ctx.shadowBlur = 10;
+  no.lignes.forEach((l, i) => ecrireLigne(ctx, l, { ...sN, taille: sN.taille * no.k }, 540, y0 + bN + i * pN, BLANC));
+  ctx.restore();
+}
+
 // ——— Son format « carte » ———
 
 /** Son label « MOT » en haut de la carte, dans la langue. */
 export const ETIQUETTE: Record<string, string> = { en: "WORD", tr: "KELİME", hu: "SZÓ", "pt-BR": "PALAVRA", sr: "REČ", it: "PAROLA", pl: "SŁOWO", fr: "MOT" };
+/** Son étiquette « MOT N° x » au-dessus de ses cartes en 3:4, dans la langue. */
+export const NUMERO: Record<string, (n: number) => string> = {
+  en: (n) => `WORD NO. ${n}`, tr: (n) => `KELİME NO. ${n}`, hu: (n) => `${n}. SZÓ`, "pt-BR": (n) => `PALAVRA Nº ${n}`,
+  sr: (n) => `REČ BR. ${n}`, it: (n) => `PAROLA N. ${n}`, pl: (n) => `SŁOWO NR ${n}`, fr: (n) => `MOT N° ${n}`,
+};
+/** Son étiquette : bandeau bleu aux coins de 10, 72 px de haut en 35, Montserrat ExtraBold 46 px blanc, centrée. */
+function numeroCarte(ctx: SKRSContext2D, texte: string) {
+  const s: Style = { police: "extra", taille: 46, espacement: 0.02 };
+  const w = mesure(ctx, texte, s) + 62;
+  ctx.save();
+  ctx.shadowColor = "rgba(0,0,0,0.3)";
+  ctx.shadowBlur = 10;
+  rectArrondi(ctx, 540 - w / 2, 35, w, 72, 10);
+  ctx.fillStyle = BLEU;
+  ctx.fill();
+  ctx.restore();
+  regler(ctx, s);
+  ctx.fillStyle = BLANC;
+  ctx.textAlign = "center";
+  ctx.fillText(texte, 540, 88);
+  ctx.letterSpacing = "0px";
+}
 /** Les couleurs des lettres de son mot (relevées lettre à lettre sur ses cartes), dans l'ordre. */
 const LETTRES = ["#1A2E6B", "#6E9BC8", "#D2823E", "#7E5DA6", "#4F8A55", "#D2823E", "#C8606A", "#4F8A55"];
 /** Écrit une ligne dont les passages entre crochets prennent un autre style ; `x` = début (gauche) ou centre. */
@@ -762,7 +887,21 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, qualite 
       couverture(ctx, t as TexteCouverture, quoi, s.bandeau === "corail" ? CORAIL : BLEU, !!s.haut, s.y ?? 1188);
       if (s.etiquettes) etiquettes(ctx, ((t as { etiquettes?: string[] }).etiquettes ?? []), s.etiquettes, quoi);
     } else if (s.type === "pique") pique(ctx, t as TextePique, s.y ?? 1035, quoi, !!s.avecNote);
-    else if (s.type === "carte") carte(ctx, t as TexteMot, langue, quoi);
+    else if (s.type === "traduction") {
+      traduction(ctx, t as unknown as TexteTraduction, quoi);
+      if (s.etiquettes) etiquettes(ctx, ((t as { etiquettes?: string[] }).etiquettes ?? []), s.etiquettes, quoi);
+    }
+    else if (s.type === "carte" && H === 1440) {
+      // Sa carte en 3:4 : la même carte, agrandie (780 px de large), centrée sur 827, inclinée ; son numéro au-dessus.
+      ctx.save();
+      ctx.translate(540, 827);
+      ctx.rotate(((s.inclinaison ?? 0) * Math.PI) / 180);
+      ctx.scale(1.13, 1.13);
+      ctx.translate(-540, -803);
+      carte(ctx, t as TexteMot, langue, quoi);
+      ctx.restore();
+      if (s.numero) numeroCarte(ctx, NUMERO[langue](s.numero));
+    } else if (s.type === "carte") carte(ctx, t as TexteMot, langue, quoi);
     else mot(ctx, t as TexteMot, langue, quoi, !!s.consigne);
   }
   return retirerMetadonnees(c.toBuffer("image/jpeg", qualite));

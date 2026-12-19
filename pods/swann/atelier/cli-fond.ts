@@ -1,4 +1,4 @@
-// Usage : npm run fond -- <objet du Met> [--recadrage x,y,l,h] [--voir]
+// Usage : npm run fond -- <objet du Met> [--recadrage x,y,l,h] [--voir] [--3x4]
 //
 // Prend une œuvre du DOMAINE PUBLIC au Metropolitan Museum of Art (Open
 // Access, CC0 ; l'API publique collectionapi.metmuseum.org, sans clé) et en
@@ -20,9 +20,13 @@ import { createCanvas, loadImage } from "@napi-rs/canvas";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { retirerMetadonnees } from "./metadonnees.ts";
-import { H, L, RACINE } from "./slides.ts";
+import { L, RACINE, regleHauteur } from "./slides.ts";
+import * as slides from "./slides.ts";
 
 const args = process.argv.slice(2);
+// --3x4 : un fond 1080 × 1440 (ses posts en 3:4) au lieu de son 4:5.
+regleHauteur(args.includes("--3x4") ? 1440 : 1350);
+const H = slides.H;
 const objet = Number(args[0]);
 if (!Number.isInteger(objet) || objet <= 0) throw new Error("usage : npm run fond -- <objet du Met> [--recadrage x,y,l,h] [--voir]");
 const opt = (n: string) => (args.includes(n) ? args[args.indexOf(n) + 1] : undefined);

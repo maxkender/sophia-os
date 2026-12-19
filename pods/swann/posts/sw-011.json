@@ -1,0 +1,419 @@
+{
+ "id": "sw-011",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@swannapp/photo/7714239411298241825",
+  "vues": 20600,
+  "publie_le": "2026-12-01",
+  "accroche": "Le langage TikTok traduit en français de Molière"
+ },
+ "titre": {
+  "en": "TikTok slang translated into Shakespeare’s English.",
+  "tr": "TikTok dili edebi Türkçeye çevrildi.",
+  "hu": "A TikTok-nyelv Petőfi nyelvére fordítva.",
+  "pt-BR": "O tiktoquês traduzido para o português de Camões.",
+  "sr": "TikTok jezik preveden na jezik Njegoša.",
+  "it": "Il linguaggio TikTok tradotto nell’italiano di Dante.",
+  "pl": "Język TikToka przetłumaczony na polszczyznę Mickiewicza."
+ },
+ "legendes": {
+  "en": "Which one are you adopting? Public domain artworks (The Met). #vocabulary #englishwords #tiktokslang #booktok",
+  "tr": "Hangisini benimsiyorsun? Kamu malı eserler (The Met). #kelime #türkçe #tiktokdili #edebiyat",
+  "hu": "Melyiket veszed át? Közkincs műalkotások (The Met). #szókincs #magyarnyelv #szleng #szavak",
+  "pt-BR": "Qual você vai adotar? Obras em domínio público (The Met). #vocabulário #portugues #girias #palavras",
+  "sr": "Koji ćeš usvojiti? Dela u javnom domenu (The Met). #rečnik #srpskijezik #sleng #reči",
+  "it": "Quale adotti? Opere di pubblico dominio (The Met). #vocabolario #linguaitaliana #slang #parole",
+  "pl": "Który przejmujesz? Dzieła z domeny publicznej (The Met). #słownictwo #językpolski #slang #słowa"
+ },
+ "musique": {
+  "titre": "The Final Act of a Divided Mind · edivieira",
+  "url": "https://www.tiktok.com/music/The-Final-Act-of-a-Divided-Mind-7604943082875996177"
+ },
+ "notes": "Son post du 01/12 (21 k) « Le langage TikTok traduit en français de Molière », à son gabarit « traduction » (ajouté au moteur le 19/12 : étiquette rouge, phrase TikTok, flèche, étiquette bleue, phrase classique en Cormorant sur bloc bleu, note) sur des portraits peints du Met assombris. Dans chaque langue, l'argot TikTok DE la langue et le mot classique DE la langue, sous la figure tutélaire de la langue (Shakespeare, Petőfi, Camões, Njegoš, Dante, Mickiewicz ; « édebi Türkçe » en turc). Sa pub (« Tu veux d'autres traductions comme celles-là ? ») devient la slide Bovary, son texte exact. Musique : celle de ses deux meilleurs posts.",
+ "images": {
+  "images/fonds/met-437869.jpg": {
+   "source": "met",
+   "objet": 437869,
+   "titre": "Juan de Pareja (ca. 1608–1670)",
+   "artiste": "Velázquez (Diego Rodríguez de Silva y Velázquez)",
+   "date": "1650",
+   "url": "https://www.metmuseum.org/art/collection/search/437869"
+  },
+  "images/fonds/met-436625.jpg": {
+   "source": "met",
+   "objet": 436625,
+   "titre": "The Smoker",
+   "artiste": "Frans Hals",
+   "date": "ca. 1623–25",
+   "url": "https://www.metmuseum.org/art/collection/search/436625"
+  },
+  "images/fonds/met-436582.jpg": {
+   "source": "met",
+   "objet": 436582,
+   "titre": "Head of a Young Woman",
+   "artiste": "Jean-Baptiste Greuze",
+   "date": "possibly 1780s",
+   "url": "https://www.metmuseum.org/art/collection/search/436582"
+  },
+  "images/fonds/met-436588.jpg": {
+   "source": "met",
+   "objet": 436588,
+   "titre": "Head of a Young Boy",
+   "artiste": "Jean-Baptiste Greuze",
+   "date": "1763",
+   "url": "https://www.metmuseum.org/art/collection/search/436588"
+  },
+  "images/fonds/met-436583.jpg": {
+   "source": "met",
+   "objet": 436583,
+   "titre": "Study of a Woman’s Head",
+   "artiste": "Jean-Baptiste Greuze",
+   "date": "ca. 1780",
+   "url": "https://www.metmuseum.org/art/collection/search/436583"
+  },
+  "images/fonds/met-436622.jpg": {
+   "source": "met",
+   "objet": 436622,
+   "titre": "Merrymakers at Shrovetide",
+   "artiste": "Frans Hals",
+   "date": "ca. 1616–17",
+   "url": "https://www.metmuseum.org/art/collection/search/436622"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "traitement": "sombre",
+   "fond": "images/fonds/met-437869.jpg",
+   "en": {
+    "titre": "TikTok slang\ntranslated into\n[Shakespeare’s]\n[English]"
+   },
+   "tr": {
+    "titre": "TikTok dili\n[edebi]\n[Türkçeye]\nçevrildi"
+   },
+   "hu": {
+    "titre": "A TikTok-nyelv\nlefordítva\n[Petőfi]\n[nyelvére]"
+   },
+   "pt-BR": {
+    "titre": "O tiktoquês\ntraduzido para o\n[português]\n[de Camões]"
+   },
+   "sr": {
+    "titre": "TikTok jezik\npreveden na\n[jezik]\n[Njegoša]"
+   },
+   "it": {
+    "titre": "Il linguaggio\nTikTok tradotto\n[nell’italiano]\n[di Dante]"
+   },
+   "pl": {
+    "titre": "Język TikToka\nprzetłumaczony na\n[polszczyznę]\n[Mickiewicza]"
+   }
+  },
+  {
+   "type": "traduction",
+   "traitement": "sombre",
+   "fond": "images/fonds/met-436625.jpg",
+   "en": {
+    "haut": "IN TIKTOK SPEAK",
+    "tiktok": "“He’s flexing”",
+    "bas": "IN SHAKESPEARE’S ENGLISH",
+    "moliere": "“He’s preening”",
+    "note": "Preen: to show off, as a bird smooths its feathers, so as to be noticed."
+   },
+   "tr": {
+    "haut": "TİKTOK DİLİYLE",
+    "tiktok": "“Flex yapıyor”",
+    "bas": "EDEBİ TÜRKÇEYLE",
+    "moliere": "“Caka satıyor”",
+    "note": "Caka satmak: fark edilmek için gösteriş yapmak."
+   },
+   "hu": {
+    "haut": "TIKTOKUL",
+    "tiktok": "„Flexel”",
+    "bas": "PETŐFI NYELVÉN",
+    "moliere": "„Pöffeszkedik”",
+    "note": "Pöffeszkedik: felfuvalkodottan viselkedik, hogy felfigyeljenek rá."
+   },
+   "pt-BR": {
+    "haut": "EM TIKTOQUÊS",
+    "tiktok": "“Ele tá flexando”",
+    "bas": "NO PORTUGUÊS DE CAMÕES",
+    "moliere": "“Ele está se pavoneando”",
+    "note": "Pavonear-se: exibir-se com vaidade, como um pavão, para ser notado."
+   },
+   "sr": {
+    "haut": "NA TIKTOK JEZIKU",
+    "tiktok": "„Fleksuje se”",
+    "bas": "NA JEZIKU NJEGOŠA",
+    "moliere": "„Šepuri se”",
+    "note": "Šepuriti se: praviti se važan da bi te svi primetili."
+   },
+   "it": {
+    "haut": "IN LINGUA TIKTOK",
+    "tiktok": "«Sta flexando»",
+    "bas": "NELL’ITALIANO DI DANTE",
+    "moliere": "«Si pavoneggia»",
+    "note": "Pavoneggiarsi: mettersi in mostra come un pavone, per farsi notare."
+   },
+   "pl": {
+    "haut": "PO TIKTOKOWEMU",
+    "tiktok": "„Flexuje się”",
+    "bas": "POLSZCZYZNĄ MICKIEWICZA",
+    "moliere": "„Puszy się”",
+    "note": "Puszyć się: pysznić się, żeby wszyscy go zauważyli."
+   }
+  },
+  {
+   "type": "traduction",
+   "traitement": "sombre",
+   "fond": "images/fonds/met-436582.jpg",
+   "en": {
+    "haut": "IN TIKTOK SPEAK",
+    "tiktok": "“She left me on read”",
+    "bas": "IN SHAKESPEARE’S ENGLISH",
+    "moliere": "“She rebuffed me”",
+    "note": "Rebuff: to turn away, more or less politely, someone who asks for something. A suitor, for instance."
+   },
+   "tr": {
+    "haut": "TİKTOK DİLİYLE",
+    "tiktok": "“Beni ghostladı”",
+    "bas": "EDEBİ TÜRKÇEYLE",
+    "moliere": "“Bana istiğna gösterdi”",
+    "note": "İstiğna: naz edip yüz vermemek, isteyeni geri çevirmek. Mesela bir âşığı."
+   },
+   "hu": {
+    "haut": "TIKTOKUL",
+    "tiktok": "„Ghostolt”",
+    "bas": "PETŐFI NYELVÉN",
+    "moliere": "„Kikosarazott”",
+    "note": "Kikosaraz: visszautasítja azt, aki kér valamit. Például egy udvarlót."
+   },
+   "pt-BR": {
+    "haut": "EM TIKTOQUÊS",
+    "tiktok": "“Ela me deu ghosting”",
+    "bas": "NO PORTUGUÊS DE CAMÕES",
+    "moliere": "“Ela me rechaçou”",
+    "note": "Rechaçar: repelir, com mais ou menos polidez, quem pede algo. Um pretendente, por exemplo."
+   },
+   "sr": {
+    "haut": "NA TIKTOK JEZIKU",
+    "tiktok": "„Ghostovala me je”",
+    "bas": "NA JEZIKU NJEGOŠA",
+    "moliere": "„Dala mi je korpu”",
+    "note": "Dati korpu: odbiti onoga ko nešto traži. Udvarača, na primer."
+   },
+   "it": {
+    "haut": "IN LINGUA TIKTOK",
+    "tiktok": "«Mi ha ghostato»",
+    "bas": "NELL’ITALIANO DI DANTE",
+    "moliere": "«Mi ha respinto»",
+    "note": "Respingere: rifiutare, più o meno gentilmente, chi chiede qualcosa. Un corteggiatore, per esempio."
+   },
+   "pl": {
+    "haut": "PO TIKTOKOWEMU",
+    "tiktok": "„Zghostowała mnie”",
+    "bas": "POLSZCZYZNĄ MICKIEWICZA",
+    "moliere": "„Dała mi kosza”",
+    "note": "Dać kosza: odprawić kogoś, kto o coś prosi. Na przykład zalotnika."
+   }
+  },
+  {
+   "type": "traduction",
+   "traitement": "sombre",
+   "fond": "images/fonds/met-436588.jpg",
+   "en": {
+    "haut": "IN TIKTOK SPEAK",
+    "tiktok": "“−1,000 aura”",
+    "bas": "IN SHAKESPEARE’S ENGLISH",
+    "moliere": "“What ignominy!”",
+    "note": "Ignominy: public shame and disgrace. Literally, the loss of one’s good name."
+   },
+   "tr": {
+    "haut": "TİKTOK DİLİYLE",
+    "tiktok": "“−1000 aura”",
+    "bas": "EDEBİ TÜRKÇEYLE",
+    "moliere": "“Ne tezyif!”",
+    "note": "Tezyif: birini küçük düşürüp alaya alma, rezil etme."
+   },
+   "hu": {
+    "haut": "TIKTOKUL",
+    "tiktok": "„−1000 aura”",
+    "bas": "PETŐFI NYELVÉN",
+    "moliere": "„Micsoda blamázs!”",
+    "note": "Blamázs: kínos felsülés, megszégyenülés mások előtt."
+   },
+   "pt-BR": {
+    "haut": "EM TIKTOQUÊS",
+    "tiktok": "“−1000 de aura”",
+    "bas": "NO PORTUGUÊS DE CAMÕES",
+    "moliere": "“Que afronta!”",
+    "note": "Afronta: ofensa humilhante, feita às claras, diante de todos."
+   },
+   "sr": {
+    "haut": "NA TIKTOK JEZIKU",
+    "tiktok": "„−1000 aure”",
+    "bas": "NA JEZIKU NJEGOŠA",
+    "moliere": "„Kakva bruka!”",
+    "note": "Bruka: sramota i poniženje pred svima."
+   },
+   "it": {
+    "haut": "IN LINGUA TIKTOK",
+    "tiktok": "«−1000 di aura»",
+    "bas": "NELL’ITALIANO DI DANTE",
+    "moliere": "«Che smacco!»",
+    "note": "Smacco: umiliazione cocente, sconfitta che brucia davanti a tutti."
+   },
+   "pl": {
+    "haut": "PO TIKTOKOWEMU",
+    "tiktok": "„−1000 aury”",
+    "bas": "POLSZCZYZNĄ MICKIEWICZA",
+    "moliere": "„Cóż za blamaż!”",
+    "note": "Blamaż: kompromitacja, upokarzająca wpadka przy ludziach."
+   }
+  },
+  {
+   "type": "traduction",
+   "traitement": "sombre",
+   "fond": "images/fonds/met-436583.jpg",
+   "en": {
+    "haut": "IN TIKTOK SPEAK",
+    "tiktok": "“I can’t be bothered”",
+    "bas": "IN SHAKESPEARE’S ENGLISH",
+    "moliere": "“I am in the throes of acedia”",
+    "note": "Acedia: a torpor of the soul that makes you give up on acting. The vice monks feared most."
+   },
+   "tr": {
+    "haut": "TİKTOK DİLİYLE",
+    "tiktok": "“Çok üşeniyorum”",
+    "bas": "EDEBİ TÜRKÇEYLE",
+    "moliere": "“Üzerime rehavet çöktü”",
+    "note": "Rehavet: insanı hareketsiz bırakan gevşeklik, ruhun uyuşukluğu."
+   },
+   "hu": {
+    "haut": "TIKTOKUL",
+    "tiktok": "„Full lusta vagyok”",
+    "bas": "PETŐFI NYELVÉN",
+    "moliere": "„Erőt vett rajtam a tunyaság”",
+    "note": "Tunyaság: lomha tétlenség, amely elveszi a cselekvés kedvét."
+   },
+   "pt-BR": {
+    "haut": "EM TIKTOQUÊS",
+    "tiktok": "“Tô com muita preguiça”",
+    "bas": "NO PORTUGUÊS DE CAMÕES",
+    "moliere": "“Estou em plena acídia”",
+    "note": "Acídia: torpor da alma que faz desistir de agir. O mal que os monges temiam."
+   },
+   "sr": {
+    "haut": "NA TIKTOK JEZIKU",
+    "tiktok": "„Mrzi me sve”",
+    "bas": "NA JEZIKU NJEGOŠA",
+    "moliere": "„Obuzela me je mlitavost”",
+    "note": "Mlitavost: tromost duha koja oduzima volju za delanjem."
+   },
+   "it": {
+    "haut": "IN LINGUA TIKTOK",
+    "tiktok": "«Ho troppa sbatti»",
+    "bas": "NELL’ITALIANO DI DANTE",
+    "moliere": "«Sono in preda all’accidia»",
+    "note": "Accidia: torpore dell’anima che fa rinunciare ad agire. Il vizio che i monaci temevano."
+   },
+   "pl": {
+    "haut": "PO TIKTOKOWEMU",
+    "tiktok": "„Mam totalnego lenia”",
+    "bas": "POLSZCZYZNĄ MICKIEWICZA",
+    "moliere": "„Ogarnęła mnie acedia”",
+    "note": "Acedia: odrętwienie duszy, które odbiera chęć działania. Grzech, którego bali się mnisi."
+   }
+  },
+  {
+   "type": "traduction",
+   "traitement": "sombre",
+   "fond": "images/fonds/met-436622.jpg",
+   "en": {
+    "haut": "IN TIKTOK SPEAK",
+    "tiktok": "“He’s been yapping for an hour”",
+    "bas": "IN SHAKESPEARE’S ENGLISH",
+    "moliere": "“He has been perorating for an hour”",
+    "note": "Perorate: to speak at great length and with grandiloquence."
+   },
+   "tr": {
+    "haut": "TİKTOK DİLİYLE",
+    "tiktok": "“Bir saattir boş yapıyor”",
+    "bas": "EDEBİ TÜRKÇEYLE",
+    "moliere": "“Bir saattir nutuk atıyor”",
+    "note": "Nutuk atmak: uzun uzun ve tumturaklı konuşmak."
+   },
+   "hu": {
+    "haut": "TIKTOKUL",
+    "tiktok": "„Egy órája yappel”",
+    "bas": "PETŐFI NYELVÉN",
+    "moliere": "„Egy órája szónokol”",
+    "note": "Szónokol: hosszan, nagy hévvel és dagályosan beszél."
+   },
+   "pt-BR": {
+    "haut": "EM TIKTOQUÊS",
+    "tiktok": "“Ele tá falando sem parar há uma hora”",
+    "bas": "NO PORTUGUÊS DE CAMÕES",
+    "moliere": "“Ele está perorando há uma hora”",
+    "note": "Perorar: discursar longamente e com ênfase."
+   },
+   "sr": {
+    "haut": "NA TIKTOK JEZIKU",
+    "tiktok": "„Jape već sat vremena”",
+    "bas": "NA JEZIKU NJEGOŠA",
+    "moliere": "„Drži slovo već sat vremena”",
+    "note": "Držati slovo: dugo i nadmeno govoriti, kao da propoveda."
+   },
+   "it": {
+    "haut": "IN LINGUA TIKTOK",
+    "tiktok": "«Sta yappando da un’ora»",
+    "bas": "NELL’ITALIANO DI DANTE",
+    "moliere": "«Sta concionando da un’ora»",
+    "note": "Concionare: parlare a lungo e con enfasi, come da un pulpito."
+   },
+   "pl": {
+    "haut": "PO TIKTOKOWEMU",
+    "tiktok": "„Japie od godziny”",
+    "bas": "POLSZCZYZNĄ MICKIEWICZA",
+    "moliere": "„Peroruje od godziny”",
+    "note": "Perorować: przemawiać długo i z emfazą."
+   }
+  },
+  {
+   "type": "app",
+   "en": {
+    "titre": "Want more translations like these?",
+    "bouton": "Download Bovary",
+    "corps": "Bovary is the app that teaches you words and quotes as cards to collect."
+   },
+   "tr": {
+    "titre": "Bunlar gibi başka çeviriler ister misin?",
+    "bouton": "Bovary'yi indir",
+    "corps": "Bovary, sana kelimeleri ve alıntıları koleksiyon kartları hâlinde öğreten uygulama."
+   },
+   "hu": {
+    "titre": "Szeretnél még ilyen fordításokat?",
+    "bouton": "Töltsd le a Bovaryt",
+    "corps": "A Bovary az app, amely gyűjthető kártyákon tanít szavakat és idézeteket."
+   },
+   "pt-BR": {
+    "titre": "Quer outras traduções como essas?",
+    "bouton": "Baixe o Bovary",
+    "corps": "O Bovary é o app que te ensina palavras e citações em forma de cartas colecionáveis."
+   },
+   "sr": {
+    "titre": "Želiš još ovakvih prevoda?",
+    "bouton": "Preuzmi Bovary",
+    "corps": "Bovary je aplikacija koja te uči rečima i citatima u obliku kartica za sakupljanje."
+   },
+   "it": {
+    "titre": "Vuoi altre traduzioni come queste?",
+    "bouton": "Scarica Bovary",
+    "corps": "Bovary è l'app che ti insegna parole e citazioni sotto forma di carte da collezionare."
+   },
+   "pl": {
+    "titre": "Chcesz więcej takich tłumaczeń?",
+    "bouton": "Pobierz Bovary",
+    "corps": "Bovary to aplikacja, która uczy słów i cytatów w formie kart do kolekcjonowania."
+   }
+  }
+ ]
+}

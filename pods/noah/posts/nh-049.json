@@ -1,0 +1,563 @@
+{
+ "id": "nh-049",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@jeniiii0214/photo/7717976789200473358",
+  "vues": 6700,
+  "publie_le": "2026-12-11",
+  "accroche": "5 odd things that are quietly giving you brain fog (neuroscience backed)"
+ },
+ "titre": {
+  "en": "5 odd things that are quietly giving you brain fog (neuroscience backed)",
+  "hu": "5 furcsa dolog, ami csendben ködössé teszi az agyad (idegtudomány alapján)",
+  "sr": "5 čudnih stvari koje ti tiho stvaraju maglu u glavi (potvrđeno neuronaukom)",
+  "it": "5 cose strane che ti stanno dando la nebbia mentale (basato sulle neuroscienze)",
+  "ro": "5 lucruri ciudate care îți dau încet ceață pe creier (susținut de neuroștiință)",
+  "pt-BR": "5 coisas estranhas que estão te dando névoa mental (com base na neurociência)",
+  "tr": "sana sessizce zihin bulanıklığı veren 5 tuhaf şey (nörobilim destekli)"
+ },
+ "legendes": {
+  "en": "the fog is usually fixable. save this.\n\n#selfimprovement #screentime #dopamine #discipline #lockedin",
+  "hu": "az agyköd általában javítható. mentsd el.\n\n#önfejlesztés #képernyőidő #dopamin #fegyelem #fókusz",
+  "sr": "magla u glavi se obično može popraviti. sačuvaj ovo.\n\n#samorazvoj #vremeekrana #dopamin #disciplina #fokus",
+  "it": "la nebbia mentale di solito si sistema. salvalo.\n\n#crescitapersonale #tempodischermo #dopamina #disciplina #focus",
+  "ro": "ceața pe creier se poate repara de obicei. salvează asta.\n\n#dezvoltarepersonala #timpecran #dopamina #disciplina #focus",
+  "pt-BR": "a névoa mental geralmente tem conserto. salva isso.\n\n#autodesenvolvimento #tempodetela #dopamina #disciplina #foco",
+  "tr": "zihin bulanıklığı genelde düzelir. bunu kaydet.\n\n#kişiselgelişim #ekransüresi #dopamin #disiplin #odak"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7622786181734042391"
+ },
+ "images": {
+  "images/source/7717976789200473358/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7717976789200473358",
+   "slide": 1
+  },
+  "images/source/7717976789200473358/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7717976789200473358",
+   "slide": 2
+  },
+  "images/source/7717976789200473358/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7717976789200473358",
+   "slide": 3
+  },
+  "images/source/7717976789200473358/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7717976789200473358",
+   "slide": 4
+  },
+  "images/source/7717976789200473358/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7717976789200473358",
+   "slide": 5
+  },
+  "images/source/7717976789200473358/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7717976789200473358",
+   "slide": 6
+  },
+  "images/banque/homme-ombre-tel.jpg": {
+   "source": "banque",
+   "banque": "26aa8a1c-6140-4d7e-a5f0-a50b9c9a40d1"
+  },
+  "images/banque/homme-lit.jpg": {
+   "source": "banque",
+   "banque": "04352c26-c571-40f1-b03a-671d62ee7d86"
+  },
+  "images/banque/homme-lit-tel.jpg": {
+   "source": "banque",
+   "banque": "2082c0d0-7102-41cc-bb7a-e061744fec26"
+  },
+  "images/banque/homme-cafe-contrejour.jpg": {
+   "source": "banque",
+   "banque": "90fb2acb-110e-4f81-a5c2-2649f706583f"
+  }
+ },
+ "notes": "Remake d'un post prouvé de la liste : @jeniiii0214, « 5 odd things that are quietly giving you brain fog » (6,7 k vues, 11/12). SANS IA : ses 6 slides au pixel près, ses textes réécrits (titres à gauche, mots soulignés gardés) dans les 7 langues. Label genre homme : ses photos de femmes remplacées par la banque, recadrées : couverture (un homme et son téléphone dans l'ombre), slide 2 (un homme au lit), slide 4 (un homme au lit sur son téléphone), slide 6 (un homme et son café à contre-jour, à la place de ses mains et de son assiette) ; son homme qui boit son café (slide 3) gardé. Sa slide 5 (Brainmaxx, capture et nom) devient la slide Sophia : logo et nom, phrase vraie (une leçon courte, écrite par des profs, un quiz après chaque leçon, 10 minutes par jour).",
+ "slides": [
+  {
+   "image": "images/source/7717976789200473358/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      70,
+      236,
+      960,
+      180
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      92,
+      422,
+      746,
+      530
+     ],
+     "src": "images/banque/homme-ombre-tel.jpg"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "taille": 38,
+     "box": [
+      340,
+      972,
+      500,
+      72
+     ]
+    }
+   ],
+   "en": {
+    "t": "5 odd things that are\nquietly giving you _brain fog_",
+    "p": "(neuroscience backed)"
+   },
+   "hu": {
+    "t": "5 furcsa dolog, ami csendben\n_ködössé teszi az agyad_",
+    "p": "(idegtudomány alapján)"
+   },
+   "sr": {
+    "t": "5 čudnih stvari koje ti tiho\nstvaraju _maglu u glavi_",
+    "p": "(potvrđeno neuronaukom)"
+   },
+   "it": {
+    "t": "5 cose strane che ti stanno\ndando _la nebbia mentale_",
+    "p": "(basato sulle neuroscienze)"
+   },
+   "ro": {
+    "t": "5 lucruri ciudate care îți dau\nîncet _ceață pe creier_",
+    "p": "(susținut de neuroștiință)"
+   },
+   "pt-BR": {
+    "t": "5 coisas estranhas que estão\nte dando _névoa mental_",
+    "p": "(com base na neurociência)"
+   },
+   "tr": {
+    "t": "sana sessizce\n_zihin bulanıklığı_ veren 5 tuhaf şey",
+    "p": "(nörobilim destekli)"
+   }
+  },
+  {
+   "image": "images/source/7717976789200473358/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      170
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      536,
+      560,
+      300
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      602,
+      536,
+      434,
+      626
+     ],
+     "src": "images/banque/homme-lit.jpg"
+    }
+   ],
+   "en": {
+    "t": "1. _dark mornings_ in bed",
+    "s": "you wake up and stay in a dim room with the blinds down until noon. your brain never gets the signal that _the day started_",
+    "c": "open the curtains the second you wake up"
+   },
+   "hu": {
+    "t": "1. _sötét reggelek_ az ágyban",
+    "s": "felébredsz, és délig lehúzott redőnyös, félhomályos szobában maradsz. az agyad sosem kapja meg a jelet, hogy _elkezdődött a nap_",
+    "c": "húzd el a függönyt, amint felébredsz"
+   },
+   "sr": {
+    "t": "1. _mračna jutra_ u krevetu",
+    "s": "probudiš se i do podneva ostaneš u mračnoj sobi sa spuštenim roletnama. mozak nikad ne dobije signal da je _dan počeo_",
+    "c": "razmakni zavese čim se probudiš"
+   },
+   "it": {
+    "t": "1. _mattine al buio_ a letto",
+    "s": "ti svegli e resti in una stanza in penombra con le tapparelle giù fino a mezzogiorno. il cervello non riceve mai il segnale che _la giornata è iniziata_",
+    "c": "apri le tende appena ti svegli"
+   },
+   "ro": {
+    "t": "1. _dimineți întunecate_ în pat",
+    "s": "te trezești și stai până la prânz într-o cameră întunecată cu jaluzelele trase. creierul nu primește niciodată semnalul că _a început ziua_",
+    "c": "trage draperiile imediat ce te trezești"
+   },
+   "pt-BR": {
+    "t": "1. _manhãs escuras_ na cama",
+    "s": "você acorda e fica num quarto escuro com a persiana fechada até o meio-dia. seu cérebro nunca recebe o sinal de que _o dia começou_",
+    "c": "abra a cortina assim que acordar"
+   },
+   "tr": {
+    "t": "1. yatakta _karanlık sabahlar_",
+    "s": "uyanıyorsun ve öğlene kadar perdeleri kapalı loş bir odada kalıyorsun. beynin _günün başladığı_ sinyalini hiç almıyor",
+    "c": "uyanır uyanmaz perdeleri aç"
+   }
+  },
+  {
+   "image": "images/source/7717976789200473358/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      170
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      620,
+      536,
+      420,
+      300
+     ]
+    }
+   ],
+   "en": {
+    "t": "2. coffee before _water_",
+    "s": "you wake up dehydrated and the first thing you drink is coffee. even a little dehydration makes your brain feel _slow and heavy_",
+    "c": "a full glass of water before the first sip"
+   },
+   "hu": {
+    "t": "2. kávé _víz_ előtt",
+    "s": "kiszáradva ébredsz, és az első, amit megiszol, a kávé. már egy kis kiszáradástól is _lassúnak és nehéznek_ érzed az agyad",
+    "c": "egy teli pohár víz az első korty előtt"
+   },
+   "sr": {
+    "t": "2. kafa pre _vode_",
+    "s": "budiš se dehidriran i prvo što popiješ je kafa. čak i malo dehidracije čini da ti je mozak _spor i težak_",
+    "c": "puna čaša vode pre prvog gutljaja"
+   },
+   "it": {
+    "t": "2. caffè prima dell'_acqua_",
+    "s": "ti svegli disidratato e la prima cosa che bevi è il caffè. anche una leggera disidratazione rende il cervello _lento e pesante_",
+    "c": "un bicchiere d'acqua pieno prima del primo sorso"
+   },
+   "ro": {
+    "t": "2. cafea înainte de _apă_",
+    "s": "te trezești deshidratat și primul lucru pe care-l bei e cafeaua. chiar și o deshidratare mică îți face creierul _lent și greu_",
+    "c": "un pahar plin cu apă înainte de prima înghițitură"
+   },
+   "pt-BR": {
+    "t": "2. café antes da _água_",
+    "s": "você acorda desidratado e a primeira coisa que bebe é café. até uma desidratação leve deixa seu cérebro _lento e pesado_",
+    "c": "um copo cheio de água antes do primeiro gole"
+   },
+   "tr": {
+    "t": "2. _sudan_ önce kahve",
+    "s": "susuz uyanıyorsun ve içtiğin ilk şey kahve. biraz susuzluk bile beynini _yavaş ve ağır_ hissettirir",
+    "c": "ilk yudumdan önce dolu bir bardak su"
+   }
+  },
+  {
+   "image": "images/source/7717976789200473358/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      140
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      496,
+      436,
+      300
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      470,
+      488,
+      566,
+      602
+     ],
+     "src": "images/banque/homme-lit-tel.jpg"
+    }
+   ],
+   "en": {
+    "t": "3. staying up late _on weekends_",
+    "s": "two late nights and your body clock thinks you flew somewhere. monday feels like _jet lag_ because it is",
+    "c": "same alarm every day"
+   },
+   "hu": {
+    "t": "3. hétvégi _virrasztás_",
+    "s": "két késői éjszaka, és a belső órád azt hiszi, elrepültél valahová. a hétfő olyan, mint _egy jetlag_, mert az is",
+    "c": "minden nap ugyanaz az ébresztő"
+   },
+   "sr": {
+    "t": "3. kasno leganje _vikendom_",
+    "s": "dve kasne noći i tvoj unutrašnji sat misli da si negde odleteo. ponedeljak deluje kao _džet leg_ jer to i jeste",
+    "c": "isti alarm svaki dan"
+   },
+   "it": {
+    "t": "3. fare tardi _nel weekend_",
+    "s": "due notti tardi e il tuo orologio interno pensa che tu abbia preso un volo. il lunedì sembra _jet lag_ perché lo è",
+    "c": "stessa sveglia ogni giorno"
+   },
+   "ro": {
+    "t": "3. stai treaz până târziu _în weekend_",
+    "s": "două nopți târzii și ceasul tău intern crede că ai zburat undeva. lunea pare _jet lag_ pentru că chiar este",
+    "c": "aceeași alarmă în fiecare zi"
+   },
+   "pt-BR": {
+    "t": "3. ficar acordado até tarde _no fim de semana_",
+    "s": "duas noites tarde e seu relógio biológico acha que você viajou de avião. a segunda parece _jet lag_ porque é",
+    "c": "mesmo despertador todo dia"
+   },
+   "tr": {
+    "t": "3. _hafta sonları_ geç yatmak",
+    "s": "iki geç gece ve vücut saatin bir yere uçtuğunu sanıyor. pazartesi _jet lag_ gibi geliyor çünkü öyle",
+    "c": "her gün aynı alarm"
+   }
+  },
+  {
+   "image": "images/source/7717976789200473358/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      170
+     ]
+    },
+    {
+     "id": "s2",
+     "type": "sophia",
+     "box": [
+      38,
+      536,
+      476,
+      626
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      520,
+      536,
+      520,
+      620
+     ]
+    }
+   ],
+   "en": {
+    "t": "4. scrolling _in bed_",
+    "s": "the last hour before sleep and the first one after waking both go to your phone. your brain never gets a quiet gap to _clear itself out_",
+    "c": "foggy by lunch, every single day. now the scroll in bed is one short lesson a day on the Sophia app: written by teachers, with a quiz after each one\n\nten minutes, and the fog _finally lifted_"
+   },
+   "hu": {
+    "t": "4. görgetés _az ágyban_",
+    "s": "az elalvás előtti utolsó és az ébredés utáni első óra is a telefonodé. az agyad sosem kap egy csendes szünetet, hogy _kitisztuljon_",
+    "c": "délre mindig ködös voltam. most az ágyban görgetés helyett napi egy rövid lecke van a Sophia alkalmazásban: tanárok írják, mindegyik után egy kvíz\n\ntíz perc, és _végre felszállt a köd_"
+   },
+   "sr": {
+    "t": "4. skrolovanje _u krevetu_",
+    "s": "poslednji sat pre spavanja i prvi posle buđenja idu telefonu. mozak nikad ne dobije tihu pauzu da _se raščisti_",
+    "c": "do ručka sam bio u magli, svaki dan. sad umesto skrolovanja u krevetu radim jednu kratku lekciju dnevno u aplikaciji Sophia: pišu ih profesori, sa kvizom posle svake\n\ndeset minuta, i magla se _konačno podigla_"
+   },
+   "it": {
+    "t": "4. scrollare _a letto_",
+    "s": "l'ultima ora prima di dormire e la prima dopo il risveglio vanno entrambe al telefono. il cervello non ha mai una pausa tranquilla per _ripulirsi_",
+    "c": "annebbiato entro pranzo, ogni giorno. ora al posto dello scroll a letto c'è una lezione breve al giorno sull'app Sophia: scritte da professori, con un quiz dopo ognuna\n\ndieci minuti, e la nebbia _si è finalmente alzata_"
+   },
+   "ro": {
+    "t": "4. scroll _în pat_",
+    "s": "ultima oră înainte de somn și prima după trezire merg amândouă la telefon. creierul nu primește niciodată o pauză liniștită ca _să se limpezească_",
+    "c": "ceață până la prânz, în fiecare zi. acum în loc de scroll în pat fac o lecție scurtă pe zi în aplicația Sophia: scrise de profesori, cu un quiz după fiecare\n\nzece minute, și ceața _s-a ridicat în sfârșit_"
+   },
+   "pt-BR": {
+    "t": "4. rolar o feed _na cama_",
+    "s": "a última hora antes de dormir e a primeira depois de acordar vão pro celular. seu cérebro nunca tem uma pausa quieta pra _se limpar_",
+    "c": "nublado até o almoço, todo santo dia. agora, no lugar do scroll na cama, faço uma lição curta por dia no app Sophia: escritas por professores, com um quiz depois de cada uma\n\ndez minutos, e a névoa _finalmente passou_"
+   },
+   "tr": {
+    "t": "4. _yatakta_ kaydırmak",
+    "s": "uyumadan önceki son saat de uyandıktan sonraki ilk saat de telefona gidiyor. beynin _kendini temizlemek_ için hiç sessiz bir ara bulamıyor",
+    "c": "her gün öğleye kadar bulanıktım. şimdi yatakta kaydırmak yerine Sophia uygulamasında günde bir kısa ders yapıyorum: öğretmenlerin yazdığı dersler, her birinin ardından bir test\n\non dakika ve sis _sonunda dağıldı_"
+   }
+  },
+  {
+   "image": "images/source/7717976789200473358/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      140
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      496,
+      500,
+      300
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      536,
+      488,
+      500,
+      626
+     ],
+     "src": "images/banque/homme-cafe-contrejour.jpg"
+    }
+   ],
+   "en": {
+    "t": "5. _sugar_ for breakfast",
+    "s": "a pastry and a sweet latte. the crash an hour later feels exactly like brain fog _because it is_",
+    "c": "eat some protein first"
+   },
+   "hu": {
+    "t": "5. _cukor_ reggelire",
+    "s": "egy péksütemény és egy édes latte. az egy órával későbbi zuhanás pont olyan, mint az agyköd, _mert az is_",
+    "c": "egyél először egy kis fehérjét"
+   },
+   "sr": {
+    "t": "5. _šećer_ za doručak",
+    "s": "pecivo i sladak late. pad sat vremena kasnije deluje baš kao magla u glavi _jer to i jeste_",
+    "c": "prvo pojedi malo proteina"
+   },
+   "it": {
+    "t": "5. _zucchero_ a colazione",
+    "s": "un dolce e un latte zuccherato. il crollo un'ora dopo sembra proprio nebbia mentale _perché lo è_",
+    "c": "mangia prima un po' di proteine"
+   },
+   "ro": {
+    "t": "5. _zahăr_ la micul dejun",
+    "s": "un patiseu și un latte dulce. prăbușirea de peste o oră seamănă exact cu ceața pe creier _pentru că asta e_",
+    "c": "mănâncă întâi niște proteine"
+   },
+   "pt-BR": {
+    "t": "5. _açúcar_ no café da manhã",
+    "s": "um doce e um latte adoçado. a queda uma hora depois parece névoa mental _porque é_",
+    "c": "coma um pouco de proteína primeiro"
+   },
+   "tr": {
+    "t": "5. kahvaltıda _şeker_",
+    "s": "bir hamur işi ve şekerli bir latte. bir saat sonraki çöküş tam bir zihin bulanıklığı gibi gelir _çünkü öyle_",
+    "c": "önce biraz protein ye"
+   }
+  }
+ ]
+}

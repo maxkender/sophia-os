@@ -22,7 +22,12 @@
     "pl": "jak przestać być nieśmiałym (według nauki)",
     "sr": "kako da prestaneš da budeš stidljiv (prema nauci)",
     "el": "πώς να σταματήσεις να είσαι ντροπαλος (σύμφωνα με την επιστήμη)",
-    "tr": "utangaçlığı nasıl yenersi̇n (bilime göre)"
+    "tr": "utangaçlığı nasıl yenersi̇n (bilime göre)",
+    "hr": "kako prestati biti stidljiv (prema znanosti)",
+    "sk": "ako prestať byť stydlivý (podľa vedy)",
+    "fi": "miten lakata olemasta ujo (tieteen mukaan)",
+    "lt": "kaip nustoti būti drovus (pagal mokslą)",
+    "lv": "kā pārstāt būt kautrīgam (pēc zinātnes domām)"
   },
   "legendes": {
     "es": "#timido #timidez #confianza #conversacion #habitos",
@@ -38,7 +43,12 @@
     "pl": "#niesmialosc #pewnoscsiebie #rozmowa #nawyki #odwaga",
     "sr": "#stidljivost #samopouzdanje #razgovor #navike #hrabrost",
     "el": "#ντροπαλότητα #αυτοπεποίθηση #συζήτηση #συνήθειες #θάρρος",
-    "tr": "#utangaclik #cekingenlik #ozguven #sohbet #aliskanlik"
+    "tr": "#utangaclik #cekingenlik #ozguven #sohbet #aliskanlik",
+    "hr": "#stidljivost #samopouzdanje #razgovor #navike #hrabrost",
+    "sk": "#stydlivost #sebavedomie #rozhovor #navyky #odvaha",
+    "fi": "#ujous #itseluottamus #keskustelu #tavat #rohkeus",
+    "lt": "#drovumas #pasitikejimas #pokalbis #iprociai #drasa",
+    "lv": "#kautriba #pasapzina #saruna #ieradumi #drosme"
   },
   "musique": {
     "titre": "sonido original",
@@ -137,6 +147,31 @@
         "haut": "utangaçlığı nasıl",
         "mot": "YENERSİN",
         "note": "(bilime göre)"
+      },
+      "hr": {
+        "haut": "kako prestati biti",
+        "mot": "STIDLJIV",
+        "note": "(prema znanosti)"
+      },
+      "sk": {
+        "haut": "ako prestať byť",
+        "mot": "STYDLIVÝ",
+        "note": "(podľa vedy)"
+      },
+      "fi": {
+        "haut": "miten lakata olemasta",
+        "mot": "UJO",
+        "note": "(tieteen mukaan)"
+      },
+      "lt": {
+        "haut": "kaip nustoti būti",
+        "mot": "DROVUS",
+        "note": "(pagal mokslą)"
+      },
+      "lv": {
+        "haut": "kā pārstāt būt",
+        "mot": "KAUTRĪGAM",
+        "note": "(pēc zinātnes domām)"
       }
     },
     {
@@ -261,6 +296,46 @@
           "cornell'de insanlar tanımadıkları birine iltifat etmek zorundaydı. karşıdakinin buna **ne kadar sevineceğini çok hafife aldılar**.",
           "ve karşıdaki, beklediklerinden **çok daha az rahatsız** hissetti."
         ]
+      },
+      "hr": {
+        "titre": "reci nešto lijepo.",
+        "paragraphes": [
+          "kompliment zadržavaš za sebe jer misliš da će **zvučati čudno**.",
+          "na cornellu su ljudi morali dati kompliment nepoznatoj osobi. **jako su podcijenili** koliko će to godit drugome.",
+          "a drugome je bilo **puno manje neugodno** nego što su očekivali."
+        ]
+      },
+      "sk": {
+        "titre": "povedz niečo pekné.",
+        "paragraphes": [
+          "kompliment si necháš pre seba, lebo si myslíš, že **bude znieť čudne**.",
+          "na cornelli mali ľudia povedať kompliment cudzej osobe. **veľmi podcenili**, ako dobre to druhému padne.",
+          "a druhý sa cítil **oveľa menej nepríjemne**, než čakali."
+        ]
+      },
+      "fi": {
+        "titre": "sano jotain kivaa.",
+        "paragraphes": [
+          "pidät kohteliaisuuden itselläsi, koska luulet sen **kuulostavan oudolta**.",
+          "cornellissa ihmisten piti antaa kohteliaisuus tuntemattomalle. he **aliarvioivat paljon**, kuinka hyvältä se toisesta tuntuisi.",
+          "ja toinen tunsi olonsa **paljon vähemmän kiusaantuneeksi**, kuin he odottivat."
+        ]
+      },
+      "lt": {
+        "titre": "pasakyk kažką gero.",
+        "paragraphes": [
+          "komplimentą pasilieki sau, nes manai, kad jis **nuskambės keistai**.",
+          "cornelle žmonės turėjo pasakyti komplimentą nepažįstamajam. jie **labai nuvertino**, kaip gera bus kitam.",
+          "o kitam buvo **daug mažiau nepatogu**, nei jie tikėjosi."
+        ]
+      },
+      "lv": {
+        "titre": "pasaki ko labu.",
+        "paragraphes": [
+          "kompliments paliek pie tevis, jo domā, ka tas **skanēs dīvaini**.",
+          "kornelā cilvēkiem bija jāsaka kompliments svešiniekam. viņi **ļoti nenovērtēja**, cik labi tas otram patiks.",
+          "un otram bija **daudz mazāk neērti**, nekā viņi gaidīja."
+        ]
       }
     },
     {
@@ -384,6 +459,46 @@
           "en mutlu olanlarda **daha az havadan sudan sohbet**, **daha çok gerçek konuşma** vardı.",
           "hava durumundan konuşmana gerek yok: **önemsediğin bir şey sor**."
         ]
+      },
+      "hr": {
+        "titre": "manje prazne priče",
+        "paragraphes": [
+          "u arizoni su istraživači snimali dijelove svakodnevnog života volontera.",
+          "oni najsretniji imali su **manje brbljanja** i **više pravih razgovora**.",
+          "ne moraš pričati o vremenu: **pitaj nešto do čega ti je stalo**."
+        ]
+      },
+      "sk": {
+        "titre": "menej prázdnych rečí",
+        "paragraphes": [
+          "v arizone výskumníci nahrávali úryvky z každodenného života dobrovoľníkov.",
+          "tí najšťastnejší mali **menej táraní** a **viac skutočných rozhovorov**.",
+          "nemusíš hovoriť o počasí: **opýtaj sa na niečo, na čom ti záleží**."
+        ]
+      },
+      "fi": {
+        "titre": "vähemmän tyhjää puhetta",
+        "paragraphes": [
+          "arizonassa tutkijat nauhoittivat pätkiä vapaaehtoisten arjesta.",
+          "onnellisimmilla oli **vähemmän turhaa jutustelua** ja **enemmän oikeita keskusteluja**.",
+          "säästä ei tarvitse puhua: **kysy jotain, mikä sinua kiinnostaa**."
+        ]
+      },
+      "lt": {
+        "titre": "mažiau tuščio plepėjimo",
+        "paragraphes": [
+          "arizonoje tyrėjai įrašinėjo savanorių kasdienio gyvenimo fragmentus.",
+          "laimingiausi turėjo **mažiau tuščio plepėjimo** ir **daugiau tikrų pokalbių**.",
+          "nereikia kalbėti apie orą: **paklausk ko nors, kas tau rūpi**."
+        ]
+      },
+      "lv": {
+        "titre": "mazāk tukšas runas",
+        "paragraphes": [
+          "arizonā pētnieki ierakstīja fragmentus no brīvprātīgo ikdienas.",
+          "laimīgākajiem bija **mazāk tukšu pļāpāšanu** un **vairāk īstu sarunu**.",
+          "nav jārunā par laiku: **pajautā ko, kas tev rūp**."
+        ]
       }
     },
     {
@@ -503,6 +618,46 @@
           "utangaçlık, **anlatacak bir şeyin olmadığında** büyür.",
           "ben günün ilk kaydırmasını **Sophia uygulamasında kısa bir derse** çevirdim: 10 dakika ve sonunda bir test.",
           "evden çıkmadan **konuşacak bir şeyim** oluyor."
+        ]
+      },
+      "hr": {
+        "titre": "započni dan drukčije",
+        "paragraphes": [
+          "stidljivost raste kad **nemaš što ispričati**.",
+          "ja sam prvo skrolanje dana zamijenio **kratkom lekcijom u aplikaciji Sophia**: 10 minuta i kviz na kraju.",
+          "i već imam **o čemu pričati** prije nego izađem iz kuće."
+        ]
+      },
+      "sk": {
+        "titre": "začni deň inak",
+        "paragraphes": [
+          "stydlivosť rastie, keď **nemáš čo rozprávať**.",
+          "prvé scrollovanie dňa som vymenil za **krátku lekciu v aplikácii Sophia**: 10 minút a na konci kvíz.",
+          "a už mám **o čom hovoriť**, skôr než vyjdem z domu."
+        ]
+      },
+      "fi": {
+        "titre": "aloita päivä toisin",
+        "paragraphes": [
+          "ujous kasvaa, kun **sinulla ei ole mitään kerrottavaa**.",
+          "vaihdoin päivän ensimmäisen selailun **lyhyeen oppituntiin Sophia-sovelluksessa**: 10 minuuttia ja lopussa tietovisa.",
+          "ja minulla on jo **jotain puhuttavaa**, ennen kuin lähden kotoa."
+        ]
+      },
+      "lt": {
+        "titre": "pradėk dieną kitaip",
+        "paragraphes": [
+          "drovumas auga, kai **neturi ką papasakoti**.",
+          "pirmą dienos slinkimą pakeičiau **trumpa pamoka Sophia programėlėje**: 10 minučių ir viktorina pabaigoje.",
+          "ir jau turiu **apie ką kalbėti**, dar neišėjęs iš namų."
+        ]
+      },
+      "lv": {
+        "titre": "sāc dienu citādi",
+        "paragraphes": [
+          "kautrība aug, kad **tev nav ko pastāstīt**.",
+          "dienas pirmo ritināšanu nomainīju pret **īsu nodarbību Sophia lietotnē**: 10 minūtes un viktorīna beigās.",
+          "un man jau ir **par ko runāt**, pirms izeju no mājām."
         ]
       }
     },
@@ -627,6 +782,46 @@
           "purdue'da yabancılar başkalarıyla karşılaştı: bazıları onlara **yokmuş gibi**, bazıları **gözlerinin içine bakıp gülümseyerek** baktı.",
           "basit bir bakış insanları **daha bağlı** hissettirdi.",
           "sohbete gerek yok: karşılaştığın kişiye **bak ve gülümse**."
+        ]
+      },
+      "hr": {
+        "titre": "gledaj, smiješi se.",
+        "paragraphes": [
+          "na purdueu su se nepoznati mimoilazili s drugima: jedni su ih gledali **kao da ne postoje**, drugi **u oči i uz osmijeh**.",
+          "običan pogled činio je da se ljudi osjećaju **povezanije**.",
+          "ne treba ti razgovor: **pogledaj i nasmiješi se** onome koga sretneš."
+        ]
+      },
+      "sk": {
+        "titre": "pozri sa a usmej sa.",
+        "paragraphes": [
+          "na purdue sa cudzí ľudia míňali s inými: jedni sa na nich pozerali **akoby neexistovali**, druhí **do očí a s úsmevom**.",
+          "obyčajný pohľad spôsobil, že sa ľudia cítili **viac prepojení**.",
+          "nepotrebuješ rozhovor: **pozri sa a usmej sa** na toho, koho stretneš."
+        ]
+      },
+      "fi": {
+        "titre": "katso ja hymyile.",
+        "paragraphes": [
+          "purduessa tuntemattomat kulkivat toisten ohi: jotkut katsoivat heitä **kuin heitä ei olisi**, toiset **silmiin ja hymyillen**.",
+          "pelkkä katse sai ihmiset tuntemaan olonsa **yhteydessä oleviksi**.",
+          "keskustelua ei tarvita: **katso ja hymyile** sille, jonka ohi kuljet."
+        ]
+      },
+      "lt": {
+        "titre": "žiūrėk, šypsokis.",
+        "paragraphes": [
+          "purdue nepažįstami žmonės praeidavo pro kitus: vieni į juos žiūrėdavo **tarsi jų nebūtų**, kiti **į akis ir su šypsena**.",
+          "paprastas žvilgsnis darė, kad žmonės jaustųsi **labiau susiję**.",
+          "nereikia pokalbio: **pažiūrėk ir nusišypsok** tam, ką sutinki."
+        ]
+      },
+      "lv": {
+        "titre": "skaties, smaidi.",
+        "paragraphes": [
+          "pērdjū svešinieki mijās ar citiem: daži uz viņiem skatījās **kā uz neesošiem**, citi **acīs un ar smaidu**.",
+          "vienkāršs skatiens lika cilvēkiem justies **vairāk saistītiem**.",
+          "sarunas nevajag: **paskaties un pasmaidi** tam, ko satiec."
         ]
       }
     },
@@ -761,6 +956,51 @@
           "hoş bir şey söyle, **gerçekten sor** ve gözlerin içine bak.",
           "hangisini önce deneyeceksin? yorumlara numarasını yaz.",
           "kaydet ve **bugün bir iltifat et**."
+        ]
+      },
+      "hr": {
+        "titre": "stidljivost se trenira.",
+        "paragraphes": [
+          "ne nestaje čekanjem: **nestaje u sitnicama**.",
+          "reci nešto lijepo, **pitaj iskreno** i gledaj u oči.",
+          "koju ćeš prvu isprobati? napiši broj u komentaru.",
+          "spremi i **uputi danas jedan kompliment**."
+        ]
+      },
+      "sk": {
+        "titre": "stydlivosť sa trénuje.",
+        "paragraphes": [
+          "nezmizne čakaním: **zmizne v malých veciach**.",
+          "povedz niečo pekné, **pýtaj sa úprimne** a pozeraj do očí.",
+          "ktorú vyskúšaš ako prvú? napíš číslo do komentára.",
+          "ulož si to a **urob dnes kompliment**."
+        ]
+      },
+      "fi": {
+        "titre": "ujoutta voi harjoitella.",
+        "paragraphes": [
+          "se ei mene pois odottamalla: **se menee pienissä asioissa**.",
+          "sano jotain kivaa, **kysy aidosti** ja katso silmiin.",
+          "minkä kokeilet ensin? kommentoi numero.",
+          "tallenna ja **anna tänään kohteliaisuus**."
+        ]
+      },
+      "lt": {
+        "titre": "drovumas treniruojamas.",
+        "paragraphes": [
+          "jis nedingsta laukiant: **jis dingsta mažuose dalykuose**.",
+          "pasakyk ką nors gražaus, **klausk nuoširdžiai** ir žiūrėk į akis.",
+          "kurį išbandysi pirmą? parašyk numerį komentaruose.",
+          "išsaugok ir **pasakyk šiandien komplimentą**."
+        ]
+      },
+      "lv": {
+        "titre": "kautrību var trenēt.",
+        "paragraphes": [
+          "tā nepāriet no gaidīšanas: **tā pāriet mazās lietās**.",
+          "pasaki ko labu, **jautā patiesi** un skaties acīs.",
+          "kuru izmēģināsi pirmo? uzraksti numuru komentāros.",
+          "saglabā un **izsaki šodien komplimentu**."
         ]
       }
     }

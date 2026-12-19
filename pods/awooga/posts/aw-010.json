@@ -1,0 +1,1517 @@
+{
+ "id": "aw-010",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@awoogaworld/photo/7469541334509178134",
+  "vues": 8100000,
+  "publie_le": "2025-02-09",
+  "accroche": "how to have a glow up"
+ },
+ "titre": {
+  "en": "How to have a glow up",
+  "tr": "Nasıl glow up olunur",
+  "hu": "Hogyan legyen glow upod",
+  "pt-BR": "Como ter um glow up",
+  "sr": "Kako da imaš glow up",
+  "it": "Come fare glow up",
+  "pl": "Jak zrobić glow up"
+ },
+ "legendes": {
+  "en": "How to have a glow up #glowup #glowuptipsformen #selfimprovementmen #menshair #selfimprovement #jawline #mewing",
+  "tr": "Nasıl glow up olunur #glowup #glowuptipsformen #selfimprovementmen #menshair #selfimprovement #jawline #mewing",
+  "hu": "Hogyan legyen glow upod #glowup #glowuptipsformen #selfimprovementmen #menshair #selfimprovement #jawline #mewing",
+  "pt-BR": "Como ter um glow up #glowup #glowuptipsformen #selfimprovementmen #menshair #selfimprovement #jawline #mewing",
+  "sr": "Kako da imaš glow up #glowup #glowuptipsformen #selfimprovementmen #menshair #selfimprovement #jawline #mewing",
+  "it": "Come fare glow up #glowup #glowuptipsformen #selfimprovementmen #menshair #selfimprovement #jawline #mewing",
+  "pl": "Jak zrobić glow up #glowup #glowuptipsformen #selfimprovementmen #menshair #selfimprovement #jawline #mewing"
+ },
+ "musique": {
+  "titre": "son original",
+  "url": "https://www.tiktok.com/music/suara-asli-7367297996243520261"
+ },
+ "notes": "Remake du 19/12 (chantier du 17/12, deux fois repoussé). « how to have a glow up » (8,1 M) : ses tableaux « RECOMMENDED / EFFECTIVENESS » gardés, ses étoiles gardées ; ses titres et ses en-têtes effacés sur son blanc et réécrits ; ses étiquettes blanches cerclées de noir effacées sur leur case blanche et réécrites en TikTok Sans. Ses marques floutées (Nivea, Vaseline, American Crew, Set Wet, Based, Fortnite, Dior, YSL, Azzaro) et leurs noms remplacés par le produit (« Lip Balm », « Petroleum Jelly », « Sea Salt Spray », « Quitting video games », « Fresh / Woody / Spicy Scent »). Pas de pub chez lui : une slide Calyra ajoutée au milieu (après HAIR), dans son style de titre (« NUTRITION ») : une vraie photo de repas de la banque, sa légende cerclée, la vraie carte de l’appli. Son émoji retiré. cta C.",
+ "images": {
+  "images/source/7469541334509178134/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7469541334509178134",
+   "slide": 1
+  },
+  "images/source/7469541334509178134/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7469541334509178134",
+   "slide": 2
+  },
+  "images/source/7469541334509178134/3-net.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7469541334509178134",
+   "slide": 3
+  },
+  "images/source/7469541334509178134/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7469541334509178134",
+   "slide": 4
+  },
+  "images/source/7469541334509178134/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7469541334509178134",
+   "slide": 5
+  },
+  "images/source/7469541334509178134/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7469541334509178134",
+   "slide": 6
+  },
+  "images/banque/poulet-concombre-riz-bol.jpg": {
+   "source": "banque",
+   "banque": "3f785ee8-7f76-41bd-bd83-4cfaefb64cd3"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7469541334509178134/1.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 101.9,
+     "pas": 100,
+     "couleur": "#000000",
+     "cx": 540,
+     "largeur": 900,
+     "base": 190,
+     "ancre": "bas",
+     "min": 60,
+     "max": 262,
+     "zone": [
+      60,
+      95,
+      960,
+      125
+     ]
+    },
+    {
+     "id": "rec",
+     "taille": 60.4,
+     "pas": 60,
+     "couleur": "#000000",
+     "cx": 268,
+     "largeur": 495,
+     "base": 370,
+     "ancre": "bas",
+     "min": 296,
+     "max": 404,
+     "zone": [
+      14,
+      300,
+      512,
+      96
+     ]
+    },
+    {
+     "id": "eff",
+     "taille": 60.4,
+     "pas": 60,
+     "couleur": "#000000",
+     "cx": 800,
+     "largeur": 505,
+     "base": 370,
+     "ancre": "bas",
+     "min": 296,
+     "max": 404,
+     "zone": [
+      550,
+      300,
+      515,
+      96
+     ]
+    },
+    {
+     "id": "e0",
+     "taille": 48.2,
+     "pas": 56,
+     "couleur": "#FFFFFF",
+     "cx": 379,
+     "largeur": 280,
+     "base": 608,
+     "ancre": "milieu",
+     "min": 451,
+     "max": 724,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    },
+    {
+     "id": "e1",
+     "taille": 48.2,
+     "pas": 56,
+     "couleur": "#FFFFFF",
+     "cx": 396,
+     "largeur": 246,
+     "base": 936,
+     "ancre": "milieu",
+     "min": 781,
+     "max": 1059,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    },
+    {
+     "id": "e2",
+     "taille": 48.2,
+     "pas": 56,
+     "couleur": "#FFFFFF",
+     "cx": 398,
+     "largeur": 242,
+     "base": 1267,
+     "ancre": "milieu",
+     "min": 1116,
+     "max": 1386,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    }
+   ],
+   "effacer": [
+    [
+     232,
+     445,
+     294,
+     285
+    ],
+    [
+     266,
+     775,
+     260,
+     290
+    ],
+    [
+     270,
+     1110,
+     256,
+     282
+    ]
+   ],
+   "flou": [
+    [
+     12,
+     441,
+     216,
+     293,
+     10
+    ],
+    [
+     12,
+     771,
+     250,
+     298,
+     10
+    ],
+    [
+     12,
+     1106,
+     254,
+     290,
+     10
+    ]
+   ],
+   "en": {
+    "titre": "LIPS",
+    "rec": "RECOMMENDED",
+    "eff": "EFFECTIVENESS",
+    "e0": "Lip Balm",
+    "e1": "Petroleum\nJelly",
+    "e2": "Tinted\nLip Balm"
+   },
+   "tr": {
+    "titre": "DUDAKLAR",
+    "rec": "ÖNERİLEN",
+    "eff": "ETKİSİ",
+    "e0": "Dudak\nbalsamı",
+    "e1": "Vazelin",
+    "e2": "Renkli dudak\nbalsamı"
+   },
+   "hu": {
+    "titre": "AJKAK",
+    "rec": "AJÁNLOTT",
+    "eff": "HATÉKONYSÁG",
+    "e0": "Ajakbalzsam",
+    "e1": "Vazelin",
+    "e2": "Színezett\najakbalzsam"
+   },
+   "pt-BR": {
+    "titre": "LÁBIOS",
+    "rec": "RECOMENDADO",
+    "eff": "EFICÁCIA",
+    "e0": "Hidratante\nlabial",
+    "e1": "Vaselina",
+    "e2": "Hidratante\ncom cor"
+   },
+   "sr": {
+    "titre": "USNE",
+    "rec": "PREPORUKA",
+    "eff": "EFIKASNOST",
+    "e0": "Balzam\nza usne",
+    "e1": "Vazelin",
+    "e2": "Balzam\nu boji"
+   },
+   "it": {
+    "titre": "LABBRA",
+    "rec": "CONSIGLIATO",
+    "eff": "EFFICACIA",
+    "e0": "Burrocacao",
+    "e1": "Vaselina",
+    "e2": "Burrocacao\ncolorato"
+   },
+   "pl": {
+    "titre": "USTA",
+    "rec": "POLECANE",
+    "eff": "SKUTECZNOŚĆ",
+    "e0": "Pomadka\nochronna",
+    "e1": "Wazelina",
+    "e2": "Koloryzująca\npomadka"
+   }
+  },
+  {
+   "image": "images/source/7469541334509178134/2.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 101.9,
+     "pas": 100,
+     "couleur": "#000000",
+     "cx": 540,
+     "largeur": 900,
+     "base": 190,
+     "ancre": "bas",
+     "min": 60,
+     "max": 262,
+     "zone": [
+      60,
+      95,
+      960,
+      125
+     ]
+    },
+    {
+     "id": "rec",
+     "taille": 60.4,
+     "pas": 60,
+     "couleur": "#000000",
+     "cx": 268,
+     "largeur": 495,
+     "base": 370,
+     "ancre": "bas",
+     "min": 296,
+     "max": 404,
+     "zone": [
+      14,
+      300,
+      512,
+      96
+     ]
+    },
+    {
+     "id": "eff",
+     "taille": 60.4,
+     "pas": 60,
+     "couleur": "#000000",
+     "cx": 800,
+     "largeur": 505,
+     "base": 370,
+     "ancre": "bas",
+     "min": 296,
+     "max": 404,
+     "zone": [
+      550,
+      300,
+      515,
+      96
+     ]
+    },
+    {
+     "id": "e0",
+     "taille": 48.2,
+     "pas": 56,
+     "couleur": "#FFFFFF",
+     "cx": 385,
+     "largeur": 268,
+     "base": 608,
+     "ancre": "milieu",
+     "min": 451,
+     "max": 724,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    },
+    {
+     "id": "e1",
+     "taille": 48.2,
+     "pas": 56,
+     "couleur": "#FFFFFF",
+     "cx": 411,
+     "largeur": 216,
+     "base": 936,
+     "ancre": "milieu",
+     "min": 781,
+     "max": 1059,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    },
+    {
+     "id": "e2",
+     "taille": 48.2,
+     "pas": 56,
+     "couleur": "#FFFFFF",
+     "cx": 390,
+     "largeur": 258,
+     "base": 1267,
+     "ancre": "milieu",
+     "min": 1116,
+     "max": 1386,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    }
+   ],
+   "effacer": [
+    [
+     244,
+     445,
+     282,
+     285
+    ],
+    [
+     296,
+     775,
+     230,
+     290
+    ],
+    [
+     254,
+     1110,
+     272,
+     282
+    ]
+   ],
+   "en": {
+    "titre": "JAWLINE",
+    "rec": "RECOMMENDED",
+    "eff": "EFFECTIVENESS",
+    "e0": "Gua Sha",
+    "e1": "Towel\nMethod",
+    "e2": "Mewing"
+   },
+   "tr": {
+    "titre": "ÇENE HATTI",
+    "rec": "ÖNERİLEN",
+    "eff": "ETKİSİ",
+    "e0": "Gua Sha",
+    "e1": "Havlu\nyöntemi",
+    "e2": "Mewing"
+   },
+   "hu": {
+    "titre": "ÁLLKAPOCS",
+    "rec": "AJÁNLOTT",
+    "eff": "HATÉKONYSÁG",
+    "e0": "Gua Sha",
+    "e1": "Törölközős\nmódszer",
+    "e2": "Mewing"
+   },
+   "pt-BR": {
+    "titre": "MANDÍBULA",
+    "rec": "RECOMENDADO",
+    "eff": "EFICÁCIA",
+    "e0": "Gua Sha",
+    "e1": "Método\nda toalha",
+    "e2": "Mewing"
+   },
+   "sr": {
+    "titre": "VILICA",
+    "rec": "PREPORUKA",
+    "eff": "EFIKASNOST",
+    "e0": "Gua Sha",
+    "e1": "Metoda\npeškira",
+    "e2": "Mewing"
+   },
+   "it": {
+    "titre": "MASCELLA",
+    "rec": "CONSIGLIATO",
+    "eff": "EFFICACIA",
+    "e0": "Gua Sha",
+    "e1": "Metodo\ndel panno",
+    "e2": "Mewing"
+   },
+   "pl": {
+    "titre": "ŻUCHWA",
+    "rec": "POLECANE",
+    "eff": "SKUTECZNOŚĆ",
+    "e0": "Gua Sha",
+    "e1": "Metoda\nręcznika",
+    "e2": "Mewing"
+   }
+  },
+  {
+   "image": "images/source/7469541334509178134/3-net.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 101.9,
+     "pas": 100,
+     "couleur": "#000000",
+     "cx": 540,
+     "largeur": 900,
+     "base": 190,
+     "ancre": "bas",
+     "min": 60,
+     "max": 262,
+     "zone": [
+      60,
+      95,
+      960,
+      125
+     ]
+    },
+    {
+     "id": "rec",
+     "taille": 60.4,
+     "pas": 60,
+     "couleur": "#000000",
+     "cx": 268,
+     "largeur": 495,
+     "base": 370,
+     "ancre": "bas",
+     "min": 296,
+     "max": 404,
+     "zone": [
+      14,
+      300,
+      512,
+      96
+     ]
+    },
+    {
+     "id": "eff",
+     "taille": 60.4,
+     "pas": 60,
+     "couleur": "#000000",
+     "cx": 800,
+     "largeur": 505,
+     "base": 370,
+     "ancre": "bas",
+     "min": 296,
+     "max": 404,
+     "zone": [
+      550,
+      300,
+      515,
+      96
+     ]
+    },
+    {
+     "id": "e0",
+     "taille": 48.2,
+     "pas": 56,
+     "couleur": "#FFFFFF",
+     "cx": 349,
+     "largeur": 340,
+     "base": 608,
+     "ancre": "milieu",
+     "min": 451,
+     "max": 724,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    },
+    {
+     "id": "e1",
+     "taille": 48.2,
+     "pas": 56,
+     "couleur": "#FFFFFF",
+     "cx": 352,
+     "largeur": 334,
+     "base": 936,
+     "ancre": "milieu",
+     "min": 781,
+     "max": 1059,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    },
+    {
+     "id": "e2",
+     "taille": 48.2,
+     "pas": 56,
+     "couleur": "#FFFFFF",
+     "cx": 383,
+     "largeur": 272,
+     "base": 1267,
+     "ancre": "milieu",
+     "min": 1116,
+     "max": 1386,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    }
+   ],
+   "effacer": [
+    [
+     172,
+     445,
+     354,
+     285
+    ],
+    [
+     178,
+     775,
+     348,
+     290
+    ],
+    [
+     240,
+     1110,
+     286,
+     282
+    ]
+   ],
+   "flou": [
+    [
+     12,
+     441,
+     156,
+     293,
+     10
+    ],
+    [
+     12,
+     771,
+     162,
+     298,
+     10
+    ],
+    [
+     12,
+     1106,
+     224,
+     290,
+     10
+    ]
+   ],
+   "en": {
+    "titre": "HAIR",
+    "rec": "RECOMMENDED",
+    "eff": "EFFECTIVENESS",
+    "e0": "3-in-1\nProducts",
+    "e1": "Hair gel",
+    "e2": "Sea Salt\nSpray"
+   },
+   "tr": {
+    "titre": "SAÇ",
+    "rec": "ÖNERİLEN",
+    "eff": "ETKİSİ",
+    "e0": "3’ü 1 arada\nürünler",
+    "e1": "Saç jölesi",
+    "e2": "Deniz tuzu\nspreyi"
+   },
+   "hu": {
+    "titre": "HAJ",
+    "rec": "AJÁNLOTT",
+    "eff": "HATÉKONYSÁG",
+    "e0": "3 az 1-ben\ntermékek",
+    "e1": "Hajzselé",
+    "e2": "Tengeri só\nspray"
+   },
+   "pt-BR": {
+    "titre": "CABELO",
+    "rec": "RECOMENDADO",
+    "eff": "EFICÁCIA",
+    "e0": "Produtos\n3 em 1",
+    "e1": "Gel de\ncabelo",
+    "e2": "Spray de sal\nmarinho"
+   },
+   "sr": {
+    "titre": "KOSA",
+    "rec": "PREPORUKA",
+    "eff": "EFIKASNOST",
+    "e0": "Proizvodi\n3 u 1",
+    "e1": "Gel za\nkosu",
+    "e2": "Sprej sa\nmorskom solju"
+   },
+   "it": {
+    "titre": "CAPELLI",
+    "rec": "CONSIGLIATO",
+    "eff": "EFFICACIA",
+    "e0": "Prodotti\n3 in 1",
+    "e1": "Gel per\ncapelli",
+    "e2": "Spray al\nsale marino"
+   },
+   "pl": {
+    "titre": "WŁOSY",
+    "rec": "POLECANE",
+    "eff": "SKUTECZNOŚĆ",
+    "e0": "Produkty\n3 w 1",
+    "e1": "Żel do\nwłosów",
+    "e2": "Spray z solą\nmorską"
+   }
+  },
+  {
+   "image": "blanc",
+   "fond": "#FFFFFF",
+   "app": true,
+   "photos": [
+    {
+     "src": "images/banque/poulet-concombre-riz-bol.jpg",
+     "cadre": [
+      190,
+      380,
+      700,
+      520
+     ],
+     "recadrage": [
+      0,
+      40,
+      756,
+      562
+     ],
+     "rayon": 28
+    }
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 101.9,
+     "pas": 100,
+     "couleur": "#000000",
+     "cx": 540,
+     "largeur": 980,
+     "base": 190,
+     "ancre": "bas",
+     "min": 60,
+     "max": 262,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "app",
+     "taille": 44,
+     "pas": 56,
+     "couleur": "#FFFFFF",
+     "cx": 540,
+     "largeur": 960,
+     "base": 285,
+     "ancre": "haut",
+     "min": 240,
+     "max": 370,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    }
+   ],
+   "calyra": {
+    "x": 240,
+    "y": 985,
+    "largeur": 600,
+    "colonne": "proteines",
+    "carte": {
+     "tr": {
+      "calories": "Kalori",
+      "proteines": "Protein",
+      "lipides": "Yağ",
+      "glucides": "Karbonhidrat"
+     },
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pl": {
+      "calories": "Kalorie",
+      "proteines": "Białko",
+      "lipides": "Tłuszcze",
+      "glucides": "Węglowodany"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     }
+    }
+   },
+   "en": {
+    "titre": "NUTRITION",
+    "app": "the Calyra app: snap your plate,\nit estimates calories & macros"
+   },
+   "tr": {
+    "titre": "BESLENME",
+    "app": "Calyra uygulaması: tabağını çek,\nkalori ve makroları tahmin eder"
+   },
+   "hu": {
+    "titre": "TÁPLÁLKOZÁS",
+    "app": "a Calyra alkalmazás: fotózd le a tányérod,\nmegbecsüli a kalóriát és a makrókat"
+   },
+   "pt-BR": {
+    "titre": "ALIMENTAÇÃO",
+    "app": "o app Calyra: tire foto do prato,\nele estima calorias e macros"
+   },
+   "sr": {
+    "titre": "ISHRANA",
+    "app": "aplikacija Calyra: slikaj tanjir,\nprocenjuje kalorije i makroe"
+   },
+   "it": {
+    "titre": "ALIMENTAZIONE",
+    "app": "l’app Calyra: fotografa il piatto,\nstima calorie e macro"
+   },
+   "pl": {
+    "titre": "ODŻYWIANIE",
+    "app": "aplikacja Calyra: zrób zdjęcie talerza,\nszacuje kalorie i makro"
+   }
+  },
+  {
+   "image": "images/source/7469541334509178134/4.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 101.9,
+     "pas": 100,
+     "couleur": "#000000",
+     "cx": 540,
+     "largeur": 900,
+     "base": 190,
+     "ancre": "bas",
+     "min": 60,
+     "max": 262,
+     "zone": [
+      60,
+      95,
+      960,
+      125
+     ]
+    },
+    {
+     "id": "rec",
+     "taille": 60.4,
+     "pas": 60,
+     "couleur": "#000000",
+     "cx": 268,
+     "largeur": 495,
+     "base": 370,
+     "ancre": "bas",
+     "min": 296,
+     "max": 404,
+     "zone": [
+      14,
+      300,
+      512,
+      96
+     ]
+    },
+    {
+     "id": "eff",
+     "taille": 60.4,
+     "pas": 60,
+     "couleur": "#000000",
+     "cx": 800,
+     "largeur": 505,
+     "base": 370,
+     "ancre": "bas",
+     "min": 296,
+     "max": 404,
+     "zone": [
+      550,
+      300,
+      515,
+      96
+     ]
+    },
+    {
+     "id": "e0",
+     "taille": 48.2,
+     "pas": 56,
+     "couleur": "#FFFFFF",
+     "cx": 376,
+     "largeur": 286,
+     "base": 608,
+     "ancre": "milieu",
+     "min": 451,
+     "max": 724,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    },
+    {
+     "id": "e1",
+     "taille": 48.2,
+     "pas": 56,
+     "couleur": "#FFFFFF",
+     "cx": 393,
+     "largeur": 252,
+     "base": 936,
+     "ancre": "milieu",
+     "min": 781,
+     "max": 1059,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    },
+    {
+     "id": "e2",
+     "taille": 48.2,
+     "pas": 56,
+     "couleur": "#FFFFFF",
+     "cx": 402,
+     "largeur": 234,
+     "base": 1267,
+     "ancre": "milieu",
+     "min": 1116,
+     "max": 1386,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    }
+   ],
+   "effacer": [
+    [
+     226,
+     445,
+     300,
+     285
+    ],
+    [
+     260,
+     775,
+     266,
+     290
+    ],
+    [
+     278,
+     1110,
+     248,
+     282
+    ]
+   ],
+   "flou": [
+    [
+     12,
+     1106,
+     262,
+     290,
+     10
+    ]
+   ],
+   "en": {
+    "titre": "HYGIENE",
+    "rec": "RECOMMENDED",
+    "eff": "EFFECTIVENESS",
+    "e0": "Deodorant",
+    "e1": "Shower\n7x a week",
+    "e2": "Quitting\ngaming"
+   },
+   "tr": {
+    "titre": "HİJYEN",
+    "rec": "ÖNERİLEN",
+    "eff": "ETKİSİ",
+    "e0": "Deodorant",
+    "e1": "Haftada\n7 duş",
+    "e2": "Oyunları\nbırakmak"
+   },
+   "hu": {
+    "titre": "HIGIÉNIA",
+    "rec": "AJÁNLOTT",
+    "eff": "HATÉKONYSÁG",
+    "e0": "Dezodor",
+    "e1": "Heti 7\nzuhany",
+    "e2": "Leszokni\na játékokról"
+   },
+   "pt-BR": {
+    "titre": "HIGIENE",
+    "rec": "RECOMENDADO",
+    "eff": "EFICÁCIA",
+    "e0": "Desodorante",
+    "e1": "7 banhos\npor semana",
+    "e2": "Largar os\nvideogames"
+   },
+   "sr": {
+    "titre": "HIGIJENA",
+    "rec": "PREPORUKA",
+    "eff": "EFIKASNOST",
+    "e0": "Dezodorans",
+    "e1": "Tuširanje\n7x nedeljno",
+    "e2": "Prestati\nsa igricama"
+   },
+   "it": {
+    "titre": "IGIENE",
+    "rec": "CONSIGLIATO",
+    "eff": "EFFICACIA",
+    "e0": "Deodorante",
+    "e1": "7 docce\na settimana",
+    "e2": "Basta\nvideogiochi"
+   },
+   "pl": {
+    "titre": "HIGIENA",
+    "rec": "POLECANE",
+    "eff": "SKUTECZNOŚĆ",
+    "e0": "Dezodorant",
+    "e1": "Prysznic\n7x/tydzień",
+    "e2": "Rzucenie\ngier"
+   }
+  },
+  {
+   "image": "images/source/7469541334509178134/5.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 101.9,
+     "pas": 100,
+     "couleur": "#000000",
+     "cx": 540,
+     "largeur": 900,
+     "base": 190,
+     "ancre": "bas",
+     "min": 60,
+     "max": 262,
+     "zone": [
+      60,
+      95,
+      960,
+      125
+     ]
+    },
+    {
+     "id": "rec",
+     "taille": 60.4,
+     "pas": 60,
+     "couleur": "#000000",
+     "cx": 268,
+     "largeur": 495,
+     "base": 370,
+     "ancre": "bas",
+     "min": 296,
+     "max": 404,
+     "zone": [
+      14,
+      300,
+      512,
+      96
+     ]
+    },
+    {
+     "id": "eff",
+     "taille": 60.4,
+     "pas": 60,
+     "couleur": "#000000",
+     "cx": 800,
+     "largeur": 505,
+     "base": 370,
+     "ancre": "bas",
+     "min": 296,
+     "max": 404,
+     "zone": [
+      550,
+      300,
+      515,
+      96
+     ]
+    },
+    {
+     "id": "e0",
+     "taille": 48.2,
+     "pas": 56,
+     "couleur": "#FFFFFF",
+     "cx": 361,
+     "largeur": 316,
+     "base": 608,
+     "ancre": "milieu",
+     "min": 451,
+     "max": 724,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    },
+    {
+     "id": "e1",
+     "taille": 48.2,
+     "pas": 56,
+     "couleur": "#FFFFFF",
+     "cx": 360,
+     "largeur": 318,
+     "base": 936,
+     "ancre": "milieu",
+     "min": 781,
+     "max": 1059,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    },
+    {
+     "id": "e2",
+     "taille": 48.2,
+     "pas": 56,
+     "couleur": "#FFFFFF",
+     "cx": 365,
+     "largeur": 307,
+     "base": 1267,
+     "ancre": "milieu",
+     "min": 1116,
+     "max": 1386,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    }
+   ],
+   "effacer": [
+    [
+     196,
+     445,
+     330,
+     285
+    ],
+    [
+     194,
+     775,
+     332,
+     290
+    ],
+    [
+     205,
+     1110,
+     321,
+     282
+    ]
+   ],
+   "flou": [
+    [
+     12,
+     441,
+     180,
+     293,
+     10
+    ],
+    [
+     12,
+     771,
+     178,
+     298,
+     10
+    ],
+    [
+     12,
+     1106,
+     189,
+     290,
+     10
+    ]
+   ],
+   "en": {
+    "titre": "FRAGRANCE",
+    "rec": "RECOMMENDED",
+    "eff": "EFFECTIVENESS",
+    "e0": "Fresh\nScent",
+    "e1": "Woody\nScent",
+    "e2": "Spicy\nScent"
+   },
+   "tr": {
+    "titre": "PARFÜM",
+    "rec": "ÖNERİLEN",
+    "eff": "ETKİSİ",
+    "e0": "Ferah\nkoku",
+    "e1": "Odunsu\nkoku",
+    "e2": "Baharatlı\nkoku"
+   },
+   "hu": {
+    "titre": "ILLAT",
+    "rec": "AJÁNLOTT",
+    "eff": "HATÉKONYSÁG",
+    "e0": "Friss\nillat",
+    "e1": "Fás\nillat",
+    "e2": "Fűszeres\nillat"
+   },
+   "pt-BR": {
+    "titre": "PERFUME",
+    "rec": "RECOMENDADO",
+    "eff": "EFICÁCIA",
+    "e0": "Perfume\nfresco",
+    "e1": "Perfume\namadeirado",
+    "e2": "Perfume\nespeciado"
+   },
+   "sr": {
+    "titre": "PARFEM",
+    "rec": "PREPORUKA",
+    "eff": "EFIKASNOST",
+    "e0": "Svež\nmiris",
+    "e1": "Drvenast\nmiris",
+    "e2": "Začinski\nmiris"
+   },
+   "it": {
+    "titre": "PROFUMO",
+    "rec": "CONSIGLIATO",
+    "eff": "EFFICACIA",
+    "e0": "Profumo\nfresco",
+    "e1": "Profumo\nlegnoso",
+    "e2": "Profumo\nspeziato"
+   },
+   "pl": {
+    "titre": "PERFUMY",
+    "rec": "POLECANE",
+    "eff": "SKUTECZNOŚĆ",
+    "e0": "Świeży\nzapach",
+    "e1": "Drzewny\nzapach",
+    "e2": "Korzenny\nzapach"
+   }
+  },
+  {
+   "image": "images/source/7469541334509178134/6.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 101.9,
+     "pas": 100,
+     "couleur": "#000000",
+     "cx": 540,
+     "largeur": 900,
+     "base": 190,
+     "ancre": "bas",
+     "min": 60,
+     "max": 262,
+     "zone": [
+      60,
+      95,
+      960,
+      125
+     ]
+    },
+    {
+     "id": "rec",
+     "taille": 60.4,
+     "pas": 60,
+     "couleur": "#000000",
+     "cx": 268,
+     "largeur": 495,
+     "base": 370,
+     "ancre": "bas",
+     "min": 296,
+     "max": 404,
+     "zone": [
+      14,
+      300,
+      512,
+      96
+     ]
+    },
+    {
+     "id": "eff",
+     "taille": 60.4,
+     "pas": 60,
+     "couleur": "#000000",
+     "cx": 800,
+     "largeur": 505,
+     "base": 370,
+     "ancre": "bas",
+     "min": 296,
+     "max": 404,
+     "zone": [
+      550,
+      300,
+      515,
+      96
+     ]
+    },
+    {
+     "id": "e0",
+     "taille": 48.2,
+     "pas": 56,
+     "couleur": "#FFFFFF",
+     "cx": 270,
+     "largeur": 498,
+     "base": 608,
+     "ancre": "milieu",
+     "min": 451,
+     "max": 724,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    },
+    {
+     "id": "e1",
+     "taille": 48.2,
+     "pas": 56,
+     "couleur": "#FFFFFF",
+     "cx": 270,
+     "largeur": 498,
+     "base": 936,
+     "ancre": "milieu",
+     "min": 781,
+     "max": 1059,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    },
+    {
+     "id": "e2",
+     "taille": 48.2,
+     "pas": 56,
+     "couleur": "#FFFFFF",
+     "cx": 270,
+     "largeur": 498,
+     "base": 1267,
+     "ancre": "milieu",
+     "min": 1116,
+     "max": 1386,
+     "zone": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "police": "tiktok",
+     "contour": [
+      "#000000",
+      3
+     ]
+    }
+   ],
+   "effacer": [
+    [
+     14,
+     445,
+     512,
+     285
+    ],
+    [
+     14,
+     775,
+     512,
+     290
+    ],
+    [
+     14,
+     1110,
+     512,
+     282
+    ]
+   ],
+   "en": {
+    "titre": "GLOW UP",
+    "rec": "RECOMMENDED",
+    "eff": "EFFECTIVENESS",
+    "e0": "Scrolling past",
+    "e1": "Doing nothing",
+    "e2": "Following to get\ndaily glow up tips"
+   },
+   "tr": {
+    "titre": "GLOW UP",
+    "rec": "ÖNERİLEN",
+    "eff": "ETKİSİ",
+    "e0": "Geçip gitmek",
+    "e1": "Hiçbir şey yapmamak",
+    "e2": "Günlük glow up\ntüyoları için takip"
+   },
+   "hu": {
+    "titre": "GLOW UP",
+    "rec": "AJÁNLOTT",
+    "eff": "HATÉKONYSÁG",
+    "e0": "Továbbgörgetni",
+    "e1": "Semmit sem tenni",
+    "e2": "Követni a napi\nglow up tippekért"
+   },
+   "pt-BR": {
+    "titre": "GLOW UP",
+    "rec": "RECOMENDADO",
+    "eff": "EFICÁCIA",
+    "e0": "Passar reto",
+    "e1": "Não fazer nada",
+    "e2": "Seguir pra ter dicas\nde glow up todo dia"
+   },
+   "sr": {
+    "titre": "GLOW UP",
+    "rec": "PREPORUKA",
+    "eff": "EFIKASNOST",
+    "e0": "Skrolovati dalje",
+    "e1": "Ne raditi ništa",
+    "e2": "Zapratiti za dnevne\nglow up savete"
+   },
+   "it": {
+    "titre": "GLOW UP",
+    "rec": "CONSIGLIATO",
+    "eff": "EFFICACIA",
+    "e0": "Scorrere oltre",
+    "e1": "Non fare niente",
+    "e2": "Seguire per consigli\nglow up ogni giorno"
+   },
+   "pl": {
+    "titre": "GLOW UP",
+    "rec": "POLECANE",
+    "eff": "SKUTECZNOŚĆ",
+    "e0": "Przewinąć dalej",
+    "e1": "Nic nie robić",
+    "e2": "Obserwować dla\ncodziennych porad"
+   }
+  }
+ ]
+}

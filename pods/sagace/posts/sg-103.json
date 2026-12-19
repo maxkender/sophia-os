@@ -1,0 +1,411 @@
+{
+ "id": "sg-103",
+ "source": {
+  "url": "https://www.tiktok.com/@s_tier_escapes/photo/7711692770355825953",
+  "vues": 13000,
+  "publie_le": "2026-11-24",
+  "accroche": "S-Tier YouTube Videos You Should Watch (Instead Of Doomscrolling)"
+ },
+ "titre": {
+  "fr": "10/10 vidéos YouTube S-tier à regarder ce soir (au lieu de scroller)",
+  "en": "10/10 S-tier YouTube videos to watch tonight (instead of scrolling)"
+ },
+ "legendes": {
+  "fr": "10/10 vidéos YouTube S-tier à regarder ce soir (au lieu de scroller) #apprendresurtiktok #learnontiktok #developpementpersonnel",
+  "en": "10/10 S-tier YouTube videos to watch tonight (instead of scrolling) #learnontiktok #selfimprovement #skills"
+ },
+ "musique": {
+  "titre": "still love you - GLM-RST",
+  "url": "https://www.tiktok.com/music/still-love-you-7673789150877779985"
+ },
+ "notes": "Remake @s_tier_escapes, son post du 24/11 (13,0 k vues, « S-Tier YouTube Videos You Should Watch (Instead Of Doomscrolling) », part 76), reporté. Couverture 4 lignes (brun 2 et 4), ses sujets dans son ordre (le destin de Charles Oliveira, l'hyperfocus, un discours de motivation, 20th Century Boys, une chanson qu'on n'oublie pas, la course au pôle Nord), d'autres vidéos que les siennes, un petit avis sous chaque carte, l'étape Sophia au milieu (cta A, « DEVENIR / INCOLLABLE »). Livré en fr et en.",
+ "slides": [
+  {
+   "type": "couverture",
+   "fr": {
+    "lignes": [
+     {
+      "t": "VIDÉOS",
+      "cap": 111
+     },
+     {
+      "t": "À REGARDER",
+      "cap": 139,
+      "couleur": "brun"
+     },
+     {
+      "t": "CE SOIR",
+      "cap": 118
+     },
+     {
+      "t": "AU LIEU DE SCROLLER",
+      "cap": 152,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "en": {
+    "lignes": [
+     {
+      "t": "VIDEOS",
+      "cap": 111
+     },
+     {
+      "t": "TO WATCH",
+      "cap": 139,
+      "couleur": "brun"
+     },
+     {
+      "t": "TONIGHT",
+      "cap": 118
+     },
+     {
+      "t": "INSTEAD OF SCROLLING",
+      "cap": 152,
+      "couleur": "brun"
+     }
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "UN DESTIN",
+     [
+      {
+       "t": "ILLUMINÉ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Xb7Og9qW45s",
+     "titre": "Charles Oliveira - Un destin illuminé | Documentaire",
+     "chaine": "Le Parcours",
+     "vues": "13 k vues",
+     "date": "il y a 3 ans",
+     "duree": "26:06",
+     "avatar": "https://yt3.ggpht.com/0oZzWqOrrsLGUuqjSe9AB0uLXSzRd5HgVSAXBjJxs0bmgU4YHFtd50Tl9mfINZE6kKMtaga_kw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "De la favela au titre mondial."
+    ]
+   },
+   "en": {
+    "titre": [
+     "FAITH CAN",
+     [
+      {
+       "t": "MOVE MOUNTAINS",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "RssaTsUQo_I",
+     "titre": "UFC Chronicles: Faith Can Move Mountains",
+     "chaine": "UFC FIGHT PASS",
+     "vues": "123K views",
+     "date": "2 years ago",
+     "duree": "24:31",
+     "avatar": "https://yt3.ggpht.com/cJ4-tw1HJjjJGtzuk07cDCw_alPJCn2tOPUemkYLs5v6cAzwikjPqFp92l3aCXWRTPCs1wcfTQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "From the favela to world champion."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "ENTRER EN",
+     [
+      {
+       "t": "HYPERFOCUS",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "S1jB-bnqpEA",
+     "titre": "Comment entrer en HYPERFOCUS et tout DÉGOMMER (méthode en 6 étapes)",
+     "chaine": "Change Ta Vie",
+     "vues": "1,1 k vues",
+     "date": "il y a 1 an",
+     "duree": "3:20",
+     "avatar": "https://yt3.ggpht.com/KP_uDLNqayt5vhnK_YOc65JPHF3hBg9PLaey85vu_F2cS1MIxWaOzUzssqsP7DB-hzerJ2wFFuc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Ma méthode pour tout boucler."
+    ]
+   },
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "HYPERFOCUS",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "lb4_v9cdhxE",
+     "titre": "How To Trigger ADHD Hyperfocus Instantly",
+     "chaine": "ADHDVision",
+     "vues": "59K views",
+     "date": "10 months ago",
+     "duree": "14:36",
+     "avatar": "https://yt3.ggpht.com/wHy0Eu8ATZYkYW4ChUx-JyjOQ8zcd1_7FIJZuExB0GzDzPsb__8HSnqIgrPEd7kMRrV_atHK6S8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "My go-to method to get things done."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "6 MINUTES",
+     [
+      {
+       "t": "POUR TOUT CHANGER",
+       "couleur": "#d0632a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "RzakMIZJ0YI",
+     "titre": "Les 6 minutes qui vont transformer votre vie ! Video Motivation en Francais--H5 Motivation #01",
+     "chaine": "H5 Motivation",
+     "vues": "3,5 M de vues",
+     "date": "il y a 9 ans",
+     "duree": "6:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k52sEsqTXunoe8ri4RvNjhKE9_xOrnLgeKljdqz6DFew=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "À écouter chaque matin."
+    ]
+   },
+   "en": {
+    "titre": [
+     "10 MINUTES FOR",
+     [
+      {
+       "t": "THE NEXT 10 YEARS",
+       "couleur": "#d0632a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "u8OySa4uZmU",
+     "titre": "10 Minutes for the next 10 Years - Matthew McConaughey Motivational Speech",
+     "chaine": "Motivation2Study",
+     "vues": "2M views",
+     "date": "3 years ago",
+     "duree": "9:48",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m8DuO0qNak58a-KpeERBOx8IuZvbZn6cjL33JUi6Te0p4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Listen to it every morning."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "fr": {
+    "titre": [
+     "CULTIVER",
+     [
+      {
+       "t": "TON ESPRIT",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "des cours courts écrits",
+      "par de vrais profs."
+     ]
+    },
+    "sous": [
+     "5 min par jour"
+    ]
+   },
+   "en": {
+    "titre": [
+     "FEED",
+     [
+      {
+       "t": "YOUR MIND",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "short lessons written",
+      "by real teachers."
+     ]
+    },
+    "sous": [
+     "5 min a day"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "LES MENSONGES",
+     [
+      {
+       "t": "DE 20TH CENTURY BOYS",
+       "couleur": "#6a4fc4"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1kZj_pCKagQ",
+     "titre": "20CB : Les mensonges de 1970 et 1971",
+     "chaine": "SeaGee",
+     "vues": "70 k vues",
+     "date": "il y a 5 ans",
+     "duree": "8:39",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lv6WiY5jHkD3aRyLGVuIz9vSA70DttNRu1PPFBdoZa-w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Le manga qui te manipule."
+    ]
+   },
+   "en": {
+    "titre": [
+     "THE MANGA DESIGNED",
+     [
+      {
+       "t": "TO TRICK YOU",
+       "couleur": "#6a4fc4"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Q30rGGu3CCk",
+     "titre": "20th Century Boys is Designed to Trick You",
+     "chaine": "jingo",
+     "vues": "16K views",
+     "date": "1 year ago",
+     "duree": "31:12",
+     "avatar": "https://yt3.ggpht.com/f78fBam21EROKkd59OvUyPPegd7_isLIHVszaAqykn9-52dno3vP3mTSaieBJ-9WTdyYbfdv=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20th Century Boys is a masterpiece."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "UNE CHANSON",
+     [
+      {
+       "t": "INOUBLIABLE",
+       "couleur": "#7a3fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "fVfnEyLOkrM",
+     "titre": "Charles Aznavour - La bohème (Official Lyrics Video)",
+     "chaine": "Charles Aznavour",
+     "vues": "92 M de vues",
+     "date": "il y a 8 ans",
+     "duree": "4:05",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_niJWsxuRQ4SrlAsgrQGhJkeFHfdBZ6KnKV_Foqx4vzyw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Aznavour, La bohème. Rien à ajouter."
+    ]
+   },
+   "en": {
+    "titre": [
+     "SONGS FOR FEELING",
+     [
+      {
+       "t": "NOSTALGIC",
+       "couleur": "#7a3fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "SkWjJL-kH5I",
+     "titre": "Songs for feeling nostalgic at 2am",
+     "chaine": "kuromi",
+     "vues": "842K views",
+     "date": "1 year ago",
+     "duree": "17:12",
+     "avatar": "https://yt3.ggpht.com/SrK9LXkYgLw07CE--3G4grk7g3tIF1R6OEO9F33EUUwU2022fHntth1U_BUxa3JCM7M3Ff9fpKM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "For 2am, when you can't sleep."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "QUI A ATTEINT",
+     [
+      {
+       "t": "LE PÔLE NORD ?",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Mhdtb8ZPKNI",
+     "titre": "L'affaire Cook, Peary, Henson : qui a découvert le pôle Nord ? Les Odyssées",
+     "chaine": "France Inter",
+     "vues": "8,5 k vues",
+     "date": "il y a 3 ans",
+     "duree": "14:36",
+     "avatar": "https://yt3.ggpht.com/8D1_RWzsCThfRq3rYqC6UnoQoI0iYHEDbpqmC0YPNI6XxuHFN5SoEGOx-X_obBuIsGu96dB7-w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Une enquête fascinante."
+    ]
+   },
+   "en": {
+    "titre": [
+     "WHO REALLY REACHED",
+     [
+      {
+       "t": "THE NORTH POLE?",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "b9iZ5-JIkyA",
+     "titre": "Who Really Got to the North Pole First?",
+     "chaine": "Johnny Harris",
+     "vues": "2.5M views",
+     "date": "3 years ago",
+     "duree": "25:33",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kswBDn49WW5IneVE-5RlKyud5GvdzyQQ5SJQyVvJ4S3pk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "A fascinating investigation."
+    ]
+   }
+  }
+ ]
+}

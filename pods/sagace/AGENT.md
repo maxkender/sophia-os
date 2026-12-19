@@ -108,6 +108,14 @@ rejette est validée toute seule 5 h après son dépôt.
 - **18/12, rattrapages** : sg-060 → da, nl ; sg-001 → fi ; sg-082 → da (EF Language Abroad pour l'anglais, Fortuna Kurser pour la gestion du temps).
   - **19/12, en premier** : sg-086 (cs, hr, sr…) et sg-056 da. Les sujets de sg-086 n'ont que des vidéos douteuses ; sg-056 n'a pas de « palais de mémoire » en danois.
   - sg-001 lt attend : pas de vidéo native en lituanien sur l'argent.
+- **19/12, remakes** : les 2 @s_tier_escapes reportés du 18/12 sont faits en premier, en fr et en.
+  - sg-102 refait le post à 43,4 k (cta C).
+  - sg-103 refait le post à 13 k (cta A). Ce post n'était pas dans la veille du 16/12 : relancé avec `npm run veille -- --comptes s_tier_escapes --top 40`, sortie/veille/2026-12-19. Sa carte « The Darkest Depiction of Humanity » d'imdanjo parle du manga 20th Century Boys.
+  - **Prochain cta : B.**
+  - **20/12, en premier** : les @s_tier_escapes suivants de la boîte (16,7 k, image 20 de sortie/veille/2026-12-19, puis la suite).
+  - La chaîne Kurzgesagt en français (« Tout Simplement ») est un doublage : jamais.
+- **19/12, rattrapages** : sg-086 → sr (Uvrnuti Sotovi, Srdjan Mitic, Viktor Parfem, Dr Đorđe Nedeljković) ; sg-066 → da, nl. Paxi de l'ESA (toutes langues) et Science ABC (da) sont des doublages.
+  - Bloqués, faute de toute vidéo native (pas faute de temps) : sg-056 da (palais de mémoire), sg-007 da (« capter l'attention »), sg-001 lt (l'argent), sg-086 cs, hr, ro, hu, nl.
 - **Chaînes à titres traduits (17/12)** : All Day Fresh (pl), Wiem (pl), Read2Succeed (pl), Mad Over Marketing (fr), Praxis et psyché (fr). Jamais aucune de ces chaînes.
 - **Chaînes à titres traduits (16/12)** : Novos Clássicos (pt-BR), The School of Life en français, Kirsche (tiramisu, toutes langues), Into the Ether (fr). MundosOlvidados, IL LATO POSITIVO, OLUMLU BAK, JASNA STRONA et Orbinéa / Modysee sont des doublages. Jamais aucune de ces chaînes.
 - **Chaînes à titres traduits ou doublées (15/12)** : Noisulli Fécond, Madame Intentionnelle, Estranha História, JouwWeb (nl), Sprouts (toutes langues), Philosophy Origins, Sadhguru Français. Le réseau Histoire et Mythologie (La Minute d'Histoire et Mythologie, Storia e Mitologia, Geschichte und Mythologie) est doublé. Jamais aucune de ces chaînes.

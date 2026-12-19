@@ -1,0 +1,1660 @@
+{
+ "id": "ym-043",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@theyesmethod/photo/7689401005250858262",
+  "vues": 17400,
+  "publie_le": "2026-09-25",
+  "accroche": "A day of eating for weight loss"
+ },
+ "titre": {
+  "en": "A day of eating for weight loss",
+  "hu": "Egy napi étkezés fogyáshoz",
+  "sr": "Jedan dan ishrane za mršavljenje",
+  "it": "Una giornata di pasti per dimagrire",
+  "ro": "O zi de mâncat pentru slăbit",
+  "pt-BR": "Um dia de alimentação para emagrecer",
+  "tr": "Kilo vermek için bir günlük beslenme"
+ },
+ "legendes": {
+  "en": "a full day of eating, plates + snacks 🍽️\n\n#whatieatinaday #caloriedeficit #weightloss #mealideas #healthyhabits",
+  "hu": "egy teljes nap étkezése 🍽️\n\n#mitmeszemegynap #kaloriadeficit #fogyas #receptek #egeszsegesszokasok",
+  "sr": "ceo dan ishrane 🍽️\n\n#stajedemudanu #kalorijskideficit #mrsavljenje #recepti #zdravenavike",
+  "it": "una giornata intera di pasti 🍽️\n\n#cosamangioinungiorno #deficitcalorico #dimagrire #ricette #abitudinisane",
+  "ro": "o zi întreagă de mâncare 🍽️\n\n#cemanancintrozi #deficitcaloric #slabire #retete #obiceiurisanatoase",
+  "pt-BR": "um dia inteiro de refeições 🍽️\n\n#oqueeucomoemumdia #deficitcalorico #emagrecimento #receitas #habitossaudaveis",
+  "tr": "bir günlük beslenme 🍽️\n\n#birgündeneyiyorum #kaloriaçığı #zayıflama #tarifler #sağlıklıyaşam"
+ },
+ "musique": {
+  "titre": "Stop The Wedding!",
+  "url": "https://www.tiktok.com/music/stop-the-wedding-7670069535470848017"
+ },
+ "notes": "Post prouvé (règle du 9/12 : tous les posts, marques comprises) : « A day of eating for weight loss on The Yes Method » (17,4 k, 25/09/2026), ses 4 journées (1500 à 1800 kcal), le gabarit de ym-021 et ym-038 (mêmes en-cas, mêmes places). Remake SANS IA : ses photos gardées, les paquets de marque floutés (barre, chips, pot de glace), ses textes effacés (`encre`) et réécrits dans chaque langue, sans sa méthode (« on The Yes Method » retiré), ses calories gardées. Sa 5e slide (sa méthode : « No calorie counting… YES breakfast ») devient la slide Calyra, en 3e (images/source/7588124463682604310/3.jpg).",
+ "images": {
+  "images/source/7689401005250858262/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7689401005250858262",
+   "slide": 1
+  },
+  "images/source/7689401005250858262/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7689401005250858262",
+   "slide": 2
+  },
+  "images/source/7689401005250858262/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7689401005250858262",
+   "slide": 3
+  },
+  "images/source/7689401005250858262/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7689401005250858262",
+   "slide": 4
+  },
+  "images/source/7588124463682604310/3.jpg": {
+   "source": "sa slide (fond rose uni, sous la slide Calyra)",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7588124463682604310",
+   "slide": 3
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7689401005250858262/1.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      80,
+      975,
+      235,
+      255
+     ]
+    },
+    {
+     "id": "f0b",
+     "type": "flou",
+     "box": [
+      80,
+      975,
+      235,
+      255
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      585,
+      950,
+      165,
+      265
+     ]
+    },
+    {
+     "id": "f1b",
+     "type": "flou",
+     "box": [
+      585,
+      950,
+      165,
+      265
+     ]
+    },
+    {
+     "id": "eti",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      30,
+      30,
+      1020,
+      172
+     ]
+    },
+    {
+     "id": "ti",
+     "type": "pastille",
+     "sansFond": true,
+     "box": [
+      30,
+      30,
+      1020,
+      172
+     ],
+     "taille": 71,
+     "pas": 1.18,
+     "largeur": 1020,
+     "bloc": true
+    },
+    {
+     "id": "etg",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      405,
+      245,
+      650,
+      100
+     ]
+    },
+    {
+     "id": "tg",
+     "type": "pastille",
+     "sansFond": true,
+     "box": [
+      405,
+      245,
+      650,
+      100
+     ],
+     "taille": 82,
+     "pas": 1.2,
+     "largeur": 700,
+     "bloc": true
+    },
+    {
+     "id": "ep1",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      50,
+      655,
+      300,
+      110
+     ]
+    },
+    {
+     "id": "p1",
+     "type": "pastille",
+     "sansFond": true,
+     "box": [
+      50,
+      655,
+      300,
+      110
+     ],
+     "taille": 35,
+     "pas": 1.14,
+     "largeur": 330,
+     "bloc": true
+    },
+    {
+     "id": "ep2",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      368,
+      655,
+      300,
+      140
+     ]
+    },
+    {
+     "id": "p2",
+     "type": "pastille",
+     "sansFond": true,
+     "box": [
+      368,
+      655,
+      300,
+      140
+     ],
+     "taille": 35,
+     "pas": 1.14,
+     "largeur": 330,
+     "bloc": true
+    },
+    {
+     "id": "ep3",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      680,
+      655,
+      350,
+      140
+     ]
+    },
+    {
+     "id": "p3",
+     "type": "pastille",
+     "sansFond": true,
+     "box": [
+      680,
+      655,
+      350,
+      140
+     ],
+     "taille": 35,
+     "pas": 1.14,
+     "largeur": 460,
+     "bloc": true
+    },
+    {
+     "id": "ea",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      130,
+      1228,
+      150,
+      90
+     ]
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      130,
+      1228,
+      150,
+      90
+     ],
+     "taille": 39,
+     "pas": 1.18,
+     "largeur": 270
+    },
+    {
+     "id": "eb",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      370,
+      1228,
+      150,
+      90
+     ]
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      370,
+      1228,
+      150,
+      90
+     ],
+     "taille": 39,
+     "pas": 1.18,
+     "largeur": 270
+    },
+    {
+     "id": "ec",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      580,
+      1212,
+      170,
+      92
+     ]
+    },
+    {
+     "id": "c",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      580,
+      1212,
+      170,
+      92
+     ],
+     "taille": 39,
+     "pas": 1.18,
+     "largeur": 270
+    },
+    {
+     "id": "ed",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      780,
+      1212,
+      260,
+      92
+     ]
+    },
+    {
+     "id": "d",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      780,
+      1212,
+      260,
+      92
+     ],
+     "taille": 39,
+     "pas": 1.18,
+     "largeur": 300
+    }
+   ],
+   "en": {
+    "ti": "A day of eating\nfor weight loss",
+    "tg": "Target: 1500 kcal",
+    "p1": "Peanut butter\nbanana split",
+    "p2": "Open tuna\nsushi bowl",
+    "p3": "Chicken pie,\nroasties + veg",
+    "a": "1 bar\n98 kcal",
+    "b": "1 apple\n95 kcal",
+    "c": "1 packet\n82 kcal",
+    "d": "2 white coffee\n30 kcal"
+   },
+   "hu": {
+    "ti": "Egy napi étkezés fogyáshoz",
+    "tg": "Cél: 1500 kcal",
+    "p1": "Mogyoróvajas\nbanánkehely",
+    "p2": "Nyitott tonhalas\nsushi tál",
+    "p3": "Csirkés pite,\nsült krumpli\n+ zöldség",
+    "a": "1 szelet\n98 kcal",
+    "b": "1 alma\n95 kcal",
+    "c": "1 zacskó\n82 kcal",
+    "d": "2 tejeskávé\n30 kcal"
+   },
+   "sr": {
+    "ti": "Jedan dan ishrane za mršavljenje",
+    "tg": "Cilj: 1500 kcal",
+    "p1": "Banana split s\nputerom od kikirikija",
+    "p2": "Činija suši\ns tunjevinom",
+    "p3": "Pita s piletinom,\npečeni krompir\n+ povrće",
+    "a": "1 pločica\n98 kcal",
+    "b": "1 jabuka\n95 kcal",
+    "c": "1 kesica\n82 kcal",
+    "d": "2 bele kafe\n30 kcal"
+   },
+   "it": {
+    "ti": "Una giornata di pasti per dimagrire",
+    "tg": "Target: 1500 kcal",
+    "p1": "Banana split al\nburro d’arachidi",
+    "p2": "Sushi bowl\naperta al tonno",
+    "p3": "Torta salata di pollo,\npatate arrosto\n+ verdure",
+    "a": "1 barretta\n98 kcal",
+    "b": "1 mela\n95 kcal",
+    "c": "1 busta\n82 kcal",
+    "d": "2 caffè con latte\n30 kcal"
+   },
+   "ro": {
+    "ti": "O zi de mâncat pentru slăbit",
+    "tg": "Țintă: 1500 kcal",
+    "p1": "Banana split cu\nunt de arahide",
+    "p2": "Bol de sushi\ndeschis cu ton",
+    "p3": "Plăcintă cu pui,\ncartofi la cuptor\n+ legume",
+    "a": "1 baton\n98 kcal",
+    "b": "1 măr\n95 kcal",
+    "c": "1 pachet\n82 kcal",
+    "d": "2 cafele cu lapte\n30 kcal"
+   },
+   "pt-BR": {
+    "ti": "Um dia de alimentação para emagrecer",
+    "tg": "Meta: 1500 kcal",
+    "p1": "Banana split com\npasta de amendoim",
+    "p2": "Sushi bowl\naberto de atum",
+    "p3": "Torta de frango,\nbatata assada\n+ legumes",
+    "a": "1 barra\n98 kcal",
+    "b": "1 maçã\n95 kcal",
+    "c": "1 pacote\n82 kcal",
+    "d": "2 cafés com leite\n30 kcal"
+   },
+   "tr": {
+    "ti": "Kilo vermek için bir günlük beslenme",
+    "tg": "Hedef: 1500 kcal",
+    "p1": "Fıstık ezmeli\nbanana split",
+    "p2": "Açık ton balıklı\nsuşi kasesi",
+    "p3": "Tavuklu turta,\nfırın patates\n+ sebze",
+    "a": "1 çikolata\n98 kcal",
+    "b": "1 elma\n95 kcal",
+    "c": "1 paket\n82 kcal",
+    "d": "2 sütlü kahve\n30 kcal"
+   }
+  },
+  {
+   "image": "images/source/7689401005250858262/2.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      55,
+      970,
+      210,
+      250
+     ]
+    },
+    {
+     "id": "f0b",
+     "type": "flou",
+     "box": [
+      55,
+      970,
+      210,
+      250
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      570,
+      965,
+      160,
+      255
+     ]
+    },
+    {
+     "id": "f1b",
+     "type": "flou",
+     "box": [
+      570,
+      965,
+      160,
+      255
+     ]
+    },
+    {
+     "id": "eti",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      30,
+      30,
+      1020,
+      172
+     ]
+    },
+    {
+     "id": "ti",
+     "type": "pastille",
+     "sansFond": true,
+     "box": [
+      30,
+      30,
+      1020,
+      172
+     ],
+     "taille": 71,
+     "pas": 1.18,
+     "largeur": 1020,
+     "bloc": true
+    },
+    {
+     "id": "etg",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      405,
+      245,
+      650,
+      100
+     ]
+    },
+    {
+     "id": "tg",
+     "type": "pastille",
+     "sansFond": true,
+     "box": [
+      405,
+      245,
+      650,
+      100
+     ],
+     "taille": 82,
+     "pas": 1.2,
+     "largeur": 700,
+     "bloc": true
+    },
+    {
+     "id": "ep1",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      50,
+      655,
+      300,
+      110
+     ]
+    },
+    {
+     "id": "p1",
+     "type": "pastille",
+     "sansFond": true,
+     "box": [
+      50,
+      655,
+      300,
+      110
+     ],
+     "taille": 35,
+     "pas": 1.14,
+     "largeur": 330,
+     "bloc": true
+    },
+    {
+     "id": "ep2",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      368,
+      655,
+      300,
+      140
+     ]
+    },
+    {
+     "id": "p2",
+     "type": "pastille",
+     "sansFond": true,
+     "box": [
+      368,
+      655,
+      300,
+      140
+     ],
+     "taille": 35,
+     "pas": 1.14,
+     "largeur": 330,
+     "bloc": true
+    },
+    {
+     "id": "ep3",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      680,
+      655,
+      350,
+      140
+     ]
+    },
+    {
+     "id": "p3",
+     "type": "pastille",
+     "sansFond": true,
+     "box": [
+      680,
+      655,
+      350,
+      140
+     ],
+     "taille": 35,
+     "pas": 1.14,
+     "largeur": 460,
+     "bloc": true
+    },
+    {
+     "id": "ea",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      75,
+      1228,
+      180,
+      90
+     ]
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      75,
+      1228,
+      180,
+      90
+     ],
+     "taille": 39,
+     "pas": 1.18,
+     "largeur": 270
+    },
+    {
+     "id": "eb",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      340,
+      1228,
+      160,
+      90
+     ]
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      340,
+      1228,
+      160,
+      90
+     ],
+     "taille": 39,
+     "pas": 1.18,
+     "largeur": 270
+    },
+    {
+     "id": "ec",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      555,
+      1212,
+      170,
+      92
+     ]
+    },
+    {
+     "id": "c",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      555,
+      1212,
+      170,
+      92
+     ],
+     "taille": 39,
+     "pas": 1.18,
+     "largeur": 270
+    },
+    {
+     "id": "ed",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      775,
+      1212,
+      260,
+      92
+     ]
+    },
+    {
+     "id": "d",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      775,
+      1212,
+      260,
+      92
+     ],
+     "taille": 39,
+     "pas": 1.18,
+     "largeur": 300
+    }
+   ],
+   "en": {
+    "ti": "A day of eating\nfor weight loss",
+    "tg": "Target: 1600 kcal",
+    "p1": "Peanut butter\nbanana split",
+    "p2": "Open tuna\nsushi bowl",
+    "p3": "Chicken pie,\nroasties + veg",
+    "a": "½ of this\n180 kcal",
+    "b": "1 apple\n95 kcal",
+    "c": "1 packet\n82 kcal",
+    "d": "2 white coffee\n30 kcal"
+   },
+   "hu": {
+    "ti": "Egy napi étkezés fogyáshoz",
+    "tg": "Cél: 1600 kcal",
+    "p1": "Mogyoróvajas\nbanánkehely",
+    "p2": "Nyitott tonhalas\nsushi tál",
+    "p3": "Csirkés pite,\nsült krumpli\n+ zöldség",
+    "a": "ennek a fele\n180 kcal",
+    "b": "1 alma\n95 kcal",
+    "c": "1 zacskó\n82 kcal",
+    "d": "2 tejeskávé\n30 kcal"
+   },
+   "sr": {
+    "ti": "Jedan dan ishrane za mršavljenje",
+    "tg": "Cilj: 1600 kcal",
+    "p1": "Banana split s\nputerom od kikirikija",
+    "p2": "Činija suši\ns tunjevinom",
+    "p3": "Pita s piletinom,\npečeni krompir\n+ povrće",
+    "a": "pola ovoga\n180 kcal",
+    "b": "1 jabuka\n95 kcal",
+    "c": "1 kesica\n82 kcal",
+    "d": "2 bele kafe\n30 kcal"
+   },
+   "it": {
+    "ti": "Una giornata di pasti per dimagrire",
+    "tg": "Target: 1600 kcal",
+    "p1": "Banana split al\nburro d’arachidi",
+    "p2": "Sushi bowl\naperta al tonno",
+    "p3": "Torta salata di pollo,\npatate arrosto\n+ verdure",
+    "a": "metà di questo\n180 kcal",
+    "b": "1 mela\n95 kcal",
+    "c": "1 busta\n82 kcal",
+    "d": "2 caffè con latte\n30 kcal"
+   },
+   "ro": {
+    "ti": "O zi de mâncat pentru slăbit",
+    "tg": "Țintă: 1600 kcal",
+    "p1": "Banana split cu\nunt de arahide",
+    "p2": "Bol de sushi\ndeschis cu ton",
+    "p3": "Plăcintă cu pui,\ncartofi la cuptor\n+ legume",
+    "a": "jumătate din asta\n180 kcal",
+    "b": "1 măr\n95 kcal",
+    "c": "1 pachet\n82 kcal",
+    "d": "2 cafele cu lapte\n30 kcal"
+   },
+   "pt-BR": {
+    "ti": "Um dia de alimentação para emagrecer",
+    "tg": "Meta: 1600 kcal",
+    "p1": "Banana split com\npasta de amendoim",
+    "p2": "Sushi bowl\naberto de atum",
+    "p3": "Torta de frango,\nbatata assada\n+ legumes",
+    "a": "metade disso\n180 kcal",
+    "b": "1 maçã\n95 kcal",
+    "c": "1 pacote\n82 kcal",
+    "d": "2 cafés com leite\n30 kcal"
+   },
+   "tr": {
+    "ti": "Kilo vermek için bir günlük beslenme",
+    "tg": "Hedef: 1600 kcal",
+    "p1": "Fıstık ezmeli\nbanana split",
+    "p2": "Açık ton balıklı\nsuşi kasesi",
+    "p3": "Tavuklu turta,\nfırın patates\n+ sebze",
+    "a": "bunun yarısı\n180 kcal",
+    "b": "1 elma\n95 kcal",
+    "c": "1 paket\n82 kcal",
+    "d": "2 sütlü kahve\n30 kcal"
+   }
+  },
+  {
+   "image": "images/source/7588124463682604310/3.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      16,
+      330,
+      1048,
+      700
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      120,
+      1048,
+      240
+     ],
+     "taille": 82,
+     "pas": 1.2,
+     "largeur": 1040
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      90,
+      420,
+      900,
+      390
+     ]
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      16,
+      880,
+      1048,
+      250
+     ],
+     "taille": 58,
+     "pas": 1.36,
+     "largeur": 1000
+    }
+   ],
+   "en": {
+    "t": "How I check my day:\nmy plates",
+    "b": "I snap my plate in the Calyra app: it estimates the calories, protein, carbs and fat for me.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "hu": {
+    "t": "Így ellenőrzöm a napom: a tányéraimmal",
+    "b": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "sr": {
+    "t": "Ovako proveravam svoj dan: tanjirima",
+    "b": "Slikam tanjir u aplikaciji Calyra: ona mi proceni kalorije, proteine, ugljene hidrate i masti.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "it": {
+    "t": "Così controllo la mia giornata: i miei piatti",
+    "b": "Fotografo il piatto con l'app Calyra: stima per me calorie, proteine, carboidrati e grassi.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "Așa îmi verific ziua: farfuriile mele",
+    "b": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile, proteinele, carbohidrații și grăsimile.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "pt-BR": {
+    "t": "Assim eu confiro meu dia: meus pratos",
+    "b": "Tiro foto do prato no app Calyra: ele estima as calorias, proteínas, carboidratos e gorduras pra mim.",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos"
+    }
+   },
+   "tr": {
+    "t": "Günümü böyle kontrol ediyorum: tabaklarım",
+    "b": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kaloriyi, proteini, karbonhidratı ve yağı benim için tahmin ediyor.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7689401005250858262/3.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      35,
+      965,
+      210,
+      250
+     ]
+    },
+    {
+     "id": "f0b",
+     "type": "flou",
+     "box": [
+      35,
+      965,
+      210,
+      250
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      420,
+      1105,
+      150,
+      235
+     ]
+    },
+    {
+     "id": "f1b",
+     "type": "flou",
+     "box": [
+      420,
+      1105,
+      150,
+      235
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      855,
+      1045,
+      200,
+      235
+     ]
+    },
+    {
+     "id": "f2b",
+     "type": "flou",
+     "box": [
+      855,
+      1045,
+      200,
+      235
+     ]
+    },
+    {
+     "id": "eti",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      30,
+      30,
+      1020,
+      172
+     ]
+    },
+    {
+     "id": "ti",
+     "type": "pastille",
+     "sansFond": true,
+     "box": [
+      30,
+      30,
+      1020,
+      172
+     ],
+     "taille": 71,
+     "pas": 1.18,
+     "largeur": 1020,
+     "bloc": true
+    },
+    {
+     "id": "etg",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      405,
+      245,
+      650,
+      100
+     ]
+    },
+    {
+     "id": "tg",
+     "type": "pastille",
+     "sansFond": true,
+     "box": [
+      405,
+      245,
+      650,
+      100
+     ],
+     "taille": 82,
+     "pas": 1.2,
+     "largeur": 700,
+     "bloc": true
+    },
+    {
+     "id": "ep1",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      50,
+      655,
+      300,
+      110
+     ]
+    },
+    {
+     "id": "p1",
+     "type": "pastille",
+     "sansFond": true,
+     "box": [
+      50,
+      655,
+      300,
+      110
+     ],
+     "taille": 35,
+     "pas": 1.14,
+     "largeur": 330,
+     "bloc": true
+    },
+    {
+     "id": "ep2",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      368,
+      655,
+      300,
+      140
+     ]
+    },
+    {
+     "id": "p2",
+     "type": "pastille",
+     "sansFond": true,
+     "box": [
+      368,
+      655,
+      300,
+      140
+     ],
+     "taille": 35,
+     "pas": 1.14,
+     "largeur": 330,
+     "bloc": true
+    },
+    {
+     "id": "ep3",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      680,
+      655,
+      350,
+      140
+     ]
+    },
+    {
+     "id": "p3",
+     "type": "pastille",
+     "sansFond": true,
+     "box": [
+      680,
+      655,
+      350,
+      140
+     ],
+     "taille": 35,
+     "pas": 1.14,
+     "largeur": 460,
+     "bloc": true
+    },
+    {
+     "id": "ea",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      60,
+      1215,
+      160,
+      95
+     ]
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      60,
+      1215,
+      160,
+      95
+     ],
+     "taille": 39,
+     "pas": 1.18,
+     "largeur": 270
+    },
+    {
+     "id": "eb",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      400,
+      925,
+      145,
+      95
+     ]
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      400,
+      925,
+      145,
+      95
+     ],
+     "taille": 39,
+     "pas": 1.18,
+     "largeur": 270
+    },
+    {
+     "id": "ec",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      270,
+      1195,
+      160,
+      95
+     ]
+    },
+    {
+     "id": "c",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      270,
+      1195,
+      160,
+      95
+     ],
+     "taille": 39,
+     "pas": 1.18,
+     "largeur": 270
+    },
+    {
+     "id": "ed",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      585,
+      1175,
+      250,
+      85
+     ]
+    },
+    {
+     "id": "d",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      585,
+      1175,
+      250,
+      85
+     ],
+     "taille": 39,
+     "pas": 1.18,
+     "largeur": 290
+    },
+    {
+     "id": "ee",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      850,
+      935,
+      140,
+      95
+     ]
+    },
+    {
+     "id": "e",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      850,
+      935,
+      140,
+      95
+     ],
+     "taille": 39,
+     "pas": 1.18,
+     "largeur": 270
+    }
+   ],
+   "en": {
+    "ti": "A day of eating\nfor weight loss",
+    "tg": "Target: 1700 kcal",
+    "p1": "Peanut butter\nbanana split",
+    "p2": "Open tuna\nsushi bowl",
+    "p3": "Chicken pie,\nroasties + veg",
+    "a": "½ of this\n180 kcal",
+    "b": "1 apple\n95 kcal",
+    "c": "1 packet\n82 kcal",
+    "d": "2 white coffee\n30 kcal",
+    "e": "1 bar\n98 kcal"
+   },
+   "hu": {
+    "ti": "Egy napi étkezés fogyáshoz",
+    "tg": "Cél: 1700 kcal",
+    "p1": "Mogyoróvajas\nbanánkehely",
+    "p2": "Nyitott tonhalas\nsushi tál",
+    "p3": "Csirkés pite,\nsült krumpli\n+ zöldség",
+    "a": "ennek a fele\n180 kcal",
+    "b": "1 alma\n95 kcal",
+    "c": "1 zacskó\n82 kcal",
+    "d": "2 tejeskávé\n30 kcal",
+    "e": "1 szelet\n98 kcal"
+   },
+   "sr": {
+    "ti": "Jedan dan ishrane za mršavljenje",
+    "tg": "Cilj: 1700 kcal",
+    "p1": "Banana split s\nputerom od kikirikija",
+    "p2": "Činija suši\ns tunjevinom",
+    "p3": "Pita s piletinom,\npečeni krompir\n+ povrće",
+    "a": "pola ovoga\n180 kcal",
+    "b": "1 jabuka\n95 kcal",
+    "c": "1 kesica\n82 kcal",
+    "d": "2 bele kafe\n30 kcal",
+    "e": "1 pločica\n98 kcal"
+   },
+   "it": {
+    "ti": "Una giornata di pasti per dimagrire",
+    "tg": "Target: 1700 kcal",
+    "p1": "Banana split al\nburro d’arachidi",
+    "p2": "Sushi bowl\naperta al tonno",
+    "p3": "Torta salata di pollo,\npatate arrosto\n+ verdure",
+    "a": "metà di questo\n180 kcal",
+    "b": "1 mela\n95 kcal",
+    "c": "1 busta\n82 kcal",
+    "d": "2 caffè con latte\n30 kcal",
+    "e": "1 barretta\n98 kcal"
+   },
+   "ro": {
+    "ti": "O zi de mâncat pentru slăbit",
+    "tg": "Țintă: 1700 kcal",
+    "p1": "Banana split cu\nunt de arahide",
+    "p2": "Bol de sushi\ndeschis cu ton",
+    "p3": "Plăcintă cu pui,\ncartofi la cuptor\n+ legume",
+    "a": "jumătate din asta\n180 kcal",
+    "b": "1 măr\n95 kcal",
+    "c": "1 pachet\n82 kcal",
+    "d": "2 cafele cu lapte\n30 kcal",
+    "e": "1 baton\n98 kcal"
+   },
+   "pt-BR": {
+    "ti": "Um dia de alimentação para emagrecer",
+    "tg": "Meta: 1700 kcal",
+    "p1": "Banana split com\npasta de amendoim",
+    "p2": "Sushi bowl\naberto de atum",
+    "p3": "Torta de frango,\nbatata assada\n+ legumes",
+    "a": "metade disso\n180 kcal",
+    "b": "1 maçã\n95 kcal",
+    "c": "1 pacote\n82 kcal",
+    "d": "2 cafés com leite\n30 kcal",
+    "e": "1 barra\n98 kcal"
+   },
+   "tr": {
+    "ti": "Kilo vermek için bir günlük beslenme",
+    "tg": "Hedef: 1700 kcal",
+    "p1": "Fıstık ezmeli\nbanana split",
+    "p2": "Açık ton balıklı\nsuşi kasesi",
+    "p3": "Tavuklu turta,\nfırın patates\n+ sebze",
+    "a": "bunun yarısı\n180 kcal",
+    "b": "1 elma\n95 kcal",
+    "c": "1 paket\n82 kcal",
+    "d": "2 sütlü kahve\n30 kcal",
+    "e": "1 çikolata\n98 kcal"
+   }
+  },
+  {
+   "image": "images/source/7689401005250858262/4.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      55,
+      985,
+      210,
+      235
+     ]
+    },
+    {
+     "id": "f0b",
+     "type": "flou",
+     "box": [
+      55,
+      985,
+      210,
+      235
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      545,
+      965,
+      145,
+      205
+     ]
+    },
+    {
+     "id": "f1b",
+     "type": "flou",
+     "box": [
+      545,
+      965,
+      145,
+      205
+     ]
+    },
+    {
+     "id": "eti",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      30,
+      30,
+      1020,
+      172
+     ]
+    },
+    {
+     "id": "ti",
+     "type": "pastille",
+     "sansFond": true,
+     "box": [
+      30,
+      30,
+      1020,
+      172
+     ],
+     "taille": 71,
+     "pas": 1.18,
+     "largeur": 1020,
+     "bloc": true
+    },
+    {
+     "id": "etg",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      405,
+      245,
+      650,
+      100
+     ]
+    },
+    {
+     "id": "tg",
+     "type": "pastille",
+     "sansFond": true,
+     "box": [
+      405,
+      245,
+      650,
+      100
+     ],
+     "taille": 82,
+     "pas": 1.2,
+     "largeur": 700,
+     "bloc": true
+    },
+    {
+     "id": "ep1",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      50,
+      655,
+      300,
+      110
+     ]
+    },
+    {
+     "id": "p1",
+     "type": "pastille",
+     "sansFond": true,
+     "box": [
+      50,
+      655,
+      300,
+      110
+     ],
+     "taille": 35,
+     "pas": 1.14,
+     "largeur": 330,
+     "bloc": true
+    },
+    {
+     "id": "ep2",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      368,
+      655,
+      300,
+      140
+     ]
+    },
+    {
+     "id": "p2",
+     "type": "pastille",
+     "sansFond": true,
+     "box": [
+      368,
+      655,
+      300,
+      140
+     ],
+     "taille": 35,
+     "pas": 1.14,
+     "largeur": 330,
+     "bloc": true
+    },
+    {
+     "id": "ep3",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      680,
+      655,
+      350,
+      140
+     ]
+    },
+    {
+     "id": "p3",
+     "type": "pastille",
+     "sansFond": true,
+     "box": [
+      680,
+      655,
+      350,
+      140
+     ],
+     "taille": 35,
+     "pas": 1.14,
+     "largeur": 460,
+     "bloc": true
+    },
+    {
+     "id": "ea",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      70,
+      1228,
+      180,
+      90
+     ]
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      70,
+      1228,
+      180,
+      90
+     ],
+     "taille": 39,
+     "pas": 1.18,
+     "largeur": 270
+    },
+    {
+     "id": "eb",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      315,
+      1235,
+      170,
+      90
+     ]
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      315,
+      1235,
+      170,
+      90
+     ],
+     "taille": 39,
+     "pas": 1.18,
+     "largeur": 270
+    },
+    {
+     "id": "ec",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      545,
+      1212,
+      165,
+      90
+     ]
+    },
+    {
+     "id": "c",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      545,
+      1212,
+      165,
+      90
+     ],
+     "taille": 39,
+     "pas": 1.18,
+     "largeur": 270
+    },
+    {
+     "id": "ed",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      735,
+      1212,
+      270,
+      90
+     ]
+    },
+    {
+     "id": "d",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      735,
+      1212,
+      270,
+      90
+     ],
+     "taille": 39,
+     "pas": 1.18,
+     "largeur": 310
+    }
+   ],
+   "en": {
+    "ti": "A day of eating\nfor weight loss",
+    "tg": "Target: 1800 kcal",
+    "p1": "Peanut butter\nbanana split",
+    "p2": "Open tuna\nsushi bowl",
+    "p3": "Chicken pie,\nroasties + veg",
+    "a": "all of this\n360 kcal",
+    "b": "1 banana\n105 kcal",
+    "c": "1 packet\n82 kcal",
+    "d": "2 white coffee\n30 kcal"
+   },
+   "hu": {
+    "ti": "Egy napi étkezés fogyáshoz",
+    "tg": "Cél: 1800 kcal",
+    "p1": "Mogyoróvajas\nbanánkehely",
+    "p2": "Nyitott tonhalas\nsushi tál",
+    "p3": "Csirkés pite,\nsült krumpli\n+ zöldség",
+    "a": "ez egészben\n360 kcal",
+    "b": "1 banán\n105 kcal",
+    "c": "1 zacskó\n82 kcal",
+    "d": "2 tejeskávé\n30 kcal"
+   },
+   "sr": {
+    "ti": "Jedan dan ishrane za mršavljenje",
+    "tg": "Cilj: 1800 kcal",
+    "p1": "Banana split s\nputerom od kikirikija",
+    "p2": "Činija suši\ns tunjevinom",
+    "p3": "Pita s piletinom,\npečeni krompir\n+ povrće",
+    "a": "sve ovo\n360 kcal",
+    "b": "1 banana\n105 kcal",
+    "c": "1 kesica\n82 kcal",
+    "d": "2 bele kafe\n30 kcal"
+   },
+   "it": {
+    "ti": "Una giornata di pasti per dimagrire",
+    "tg": "Target: 1800 kcal",
+    "p1": "Banana split al\nburro d’arachidi",
+    "p2": "Sushi bowl\naperta al tonno",
+    "p3": "Torta salata di pollo,\npatate arrosto\n+ verdure",
+    "a": "tutto questo\n360 kcal",
+    "b": "1 banana\n105 kcal",
+    "c": "1 busta\n82 kcal",
+    "d": "2 caffè con latte\n30 kcal"
+   },
+   "ro": {
+    "ti": "O zi de mâncat pentru slăbit",
+    "tg": "Țintă: 1800 kcal",
+    "p1": "Banana split cu\nunt de arahide",
+    "p2": "Bol de sushi\ndeschis cu ton",
+    "p3": "Plăcintă cu pui,\ncartofi la cuptor\n+ legume",
+    "a": "tot ăsta\n360 kcal",
+    "b": "1 banană\n105 kcal",
+    "c": "1 pachet\n82 kcal",
+    "d": "2 cafele cu lapte\n30 kcal"
+   },
+   "pt-BR": {
+    "ti": "Um dia de alimentação para emagrecer",
+    "tg": "Meta: 1800 kcal",
+    "p1": "Banana split com\npasta de amendoim",
+    "p2": "Sushi bowl\naberto de atum",
+    "p3": "Torta de frango,\nbatata assada\n+ legumes",
+    "a": "tudo isso\n360 kcal",
+    "b": "1 banana\n105 kcal",
+    "c": "1 pacote\n82 kcal",
+    "d": "2 cafés com leite\n30 kcal"
+   },
+   "tr": {
+    "ti": "Kilo vermek için bir günlük beslenme",
+    "tg": "Hedef: 1800 kcal",
+    "p1": "Fıstık ezmeli\nbanana split",
+    "p2": "Açık ton balıklı\nsuşi kasesi",
+    "p3": "Tavuklu turta,\nfırın patates\n+ sebze",
+    "a": "bunun hepsi\n360 kcal",
+    "b": "1 muz\n105 kcal",
+    "c": "1 paket\n82 kcal",
+    "d": "2 sütlü kahve\n30 kcal"
+   }
+  }
+ ]
+}

@@ -5,10 +5,28 @@
   "vues": 795700
  },
  "titre": {
-  "en": "10/10 Skills To Learn Before You Are 25!"
+  "en": "10/10 Skills To Learn Before You Are 25!",
+  "de": "10/10 Skills, die du vor 25 lernen solltest",
+  "es-419": "10/10 habilidades que aprender antes de los 25",
+  "et": "10/10 oskust, mida õppida enne 25. eluaastat",
+  "nl": "10/10 skills om te leren voor je 25e",
+  "no": "10/10 ferdigheter å lære før du fyller 25",
+  "pl": "10/10 umiejętności do nauczenia się przed 25. rokiem życia",
+  "pt-BR": "10/10 habilidades para aprender antes dos 25",
+  "sl": "10/10 veščin, ki se jih naučiš pred 25. letom",
+  "tr": "25 yaşından önce öğrenmen gereken 10/10 beceri"
  },
  "legendes": {
-  "en": "10/10 Skills To Learn Before You Are 25! #learnontiktok #learning #goviral"
+  "en": "10/10 Skills To Learn Before You Are 25! #learnontiktok #learning #goviral",
+  "de": "10/10 Skills, die du vor 25 lernen solltest #learnontiktok #learning #goviral",
+  "es-419": "10/10 habilidades que aprender antes de los 25 #learnontiktok #learning #goviral",
+  "et": "10/10 oskust, mida õppida enne 25. eluaastat #learnontiktok #learning #goviral",
+  "nl": "10/10 skills om te leren voor je 25e #learnontiktok #learning #goviral",
+  "no": "10/10 ferdigheter å lære før du fyller 25 #learnontiktok #learning #goviral",
+  "pl": "10/10 umiejętności do nauczenia się przed 25. rokiem życia #learnontiktok #learning #goviral",
+  "pt-BR": "10/10 habilidades para aprender antes dos 25 #learnontiktok #learning #goviral",
+  "sl": "10/10 veščin, ki se jih naučiš pred 25. letom #learnontiktok #learning #goviral",
+  "tr": "25 yaşından önce öğrenmen gereken 10/10 beceri #learnontiktok #learning #goviral"
  },
  "musique": {
   "titre": "original sound",
@@ -36,6 +54,159 @@
       }
      ]
     ]
+   },
+   "de": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "SKILLS, DIE DU VOR 25",
+     [
+      {
+       "t": "LERNEN SOLLTEST",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "HABILIDADES",
+     "QUE APRENDER",
+     [
+      {
+       "t": "ANTES DE LOS 25",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "et": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "OSKUST, MIDA",
+     "ÕPPIDA ENNE",
+     [
+      {
+       "t": "25. ELUAASTAT",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "nl": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "SKILLS OM",
+     "TE LEREN",
+     [
+      {
+       "t": "VOOR JE 25E",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "no": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "FERDIGHETER Å LÆRE",
+     [
+      {
+       "t": "FØR DU FYLLER 25",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "pl": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "UMIEJĘTNOŚCI DO NAUCZENIA",
+     [
+      {
+       "t": "PRZED 25. ROKIEM ŻYCIA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "HABILIDADES",
+     "PARA APRENDER",
+     [
+      {
+       "t": "ANTES DOS 25",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "sl": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "VEŠČIN, KI SE JIH",
+     "NAUČIŠ PRED",
+     [
+      {
+       "t": "25. LETOM",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "tr": {
+    "lignes": [
+     "25 YAŞINDAN ÖNCE",
+     "ÖĞRENMEN GEREKEN",
+     [
+      {
+       "t": "10/10 BECERİ",
+       "bronze": true
+      }
+     ]
+    ]
    }
   },
   {
@@ -53,6 +224,141 @@
      "date": "1 year ago",
      "duree": "12:25",
      "avatar": "https://yt3.ggpht.com/PVwMkne1VXtCkmz8p-yHAxfLWi1TPu9lXeInYatfa6sr_nN5Q4gnIQSteRjMn4VrrSMalZcF=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "de": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "kppRmNjaZ-g",
+     "titre": "Manipulationstechniken – Wie Sie sich erfolgreich dagegen wehren",
+     "chaine": "Dr. Wlodarek Life Coaching",
+     "vues": "509.330 Aufrufe",
+     "date": "vor 8 Jahren",
+     "duree": "13:10",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kb8Og70NnHbaowWKGQ6nijdAWk-rfSfQ3-edqYEaWiras=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "2F88EQYYtYw",
+     "titre": "Todas Las Técnicas De Manipulación Explicadas En 19 Minutos",
+     "chaine": "Adrià Solà Pastor",
+     "vues": "383 k vistas",
+     "date": "hace 1 año",
+     "duree": "19:28",
+     "avatar": "https://yt3.ggpht.com/teuevM7HuT6ap1FW50v80NmmwmuNJhyKiWhznSEmFleIqPES39v7MksSKi4sLDPTn2C0u87D_g=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "wbkvBLyIAzo",
+     "titre": "Every Manipulation Technique & How To Combat It Explained",
+     "chaine": "EverythingProfessor",
+     "vues": "3M views",
+     "date": "1 year ago",
+     "duree": "12:25",
+     "avatar": "https://yt3.ggpht.com/PVwMkne1VXtCkmz8p-yHAxfLWi1TPu9lXeInYatfa6sr_nN5Q4gnIQSteRjMn4VrrSMalZcF=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "wbkvBLyIAzo",
+     "titre": "Every Manipulation Technique & How To Combat It Explained",
+     "chaine": "EverythingProfessor",
+     "vues": "3M views",
+     "date": "1 year ago",
+     "duree": "12:25",
+     "avatar": "https://yt3.ggpht.com/PVwMkne1VXtCkmz8p-yHAxfLWi1TPu9lXeInYatfa6sr_nN5Q4gnIQSteRjMn4VrrSMalZcF=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "wbkvBLyIAzo",
+     "titre": "Every Manipulation Technique & How To Combat It Explained",
+     "chaine": "EverythingProfessor",
+     "vues": "3M views",
+     "date": "1 year ago",
+     "duree": "12:25",
+     "avatar": "https://yt3.ggpht.com/PVwMkne1VXtCkmz8p-yHAxfLWi1TPu9lXeInYatfa6sr_nN5Q4gnIQSteRjMn4VrrSMalZcF=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "qa823vvAosI",
+     "titre": "Wszystkie Techniki Manipulacji Wyjaśnione w 7 minut",
+     "chaine": "Krótko i zwięźle",
+     "vues": "157 tys. wyświetleń",
+     "date": "2 lata temu",
+     "duree": "7:11",
+     "avatar": "https://yt3.ggpht.com/UEQ8F3LarI-Z9aeDWUljvN0PJlSaQLQR99fDuNQpHI829CuvgwpSHxRHhNNIPLl3pHM3fEFX=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt-BR": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "XUkYW03Gg1A",
+     "titre": "Todas as Técnicas de MANIPULAÇÃO (e como não cair nelas)",
+     "chaine": "Duo",
+     "vues": "890 mil visualizações",
+     "date": "há 8 meses",
+     "duree": "9:35",
+     "avatar": "https://yt3.ggpht.com/AslfWRZCzEx4-Ate0tSoXgtCbXqtYiTPdRkmTnjx03urkW5GKQEn2ci0GYjAtHms0T9QBPBoEl4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "wbkvBLyIAzo",
+     "titre": "Every Manipulation Technique & How To Combat It Explained",
+     "chaine": "EverythingProfessor",
+     "vues": "3M views",
+     "date": "1 year ago",
+     "duree": "12:25",
+     "avatar": "https://yt3.ggpht.com/PVwMkne1VXtCkmz8p-yHAxfLWi1TPu9lXeInYatfa6sr_nN5Q4gnIQSteRjMn4VrrSMalZcF=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "xBdeYd5lDoQ",
+     "titre": "ACABA KONTROL SENDE Mİ? / EN SIK KULLANILAN 11 MANİPÜLASYON TEKNİĞİ",
+     "chaine": "İnce İşler",
+     "vues": "283 B görüntüleme",
+     "date": "5 yıl önce",
+     "duree": "14:15",
+     "avatar": "https://yt3.ggpht.com/VJUgW6OENH09AZX1PY856WJYrmJHjz0-fRMs0DFxpZejBaukHlxPlAWdQZq354WTDOG1WnftOg=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -72,6 +378,141 @@
      "duree": "6:24",
      "avatar": "https://yt3.ggpht.com/l0SNWpZ7GrcYxJ0GvFNLfb9j87qptjqhUXoq_gP5JKQBrfL1BJSvEQTV1pDLBEEy79P_1JfiueM=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "de": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "Uze4Y6_Pjc0",
+     "titre": "How To Read People Using Science",
+     "chaine": "Zoomology",
+     "vues": "2.1M views",
+     "date": "1 year ago",
+     "duree": "6:24",
+     "avatar": "https://yt3.ggpht.com/l0SNWpZ7GrcYxJ0GvFNLfb9j87qptjqhUXoq_gP5JKQBrfL1BJSvEQTV1pDLBEEy79P_1JfiueM=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "3-A2i8a9ugw",
+     "titre": "Cómo LEER a Cualquier PERSONA RÁPIDAMENTE",
+     "chaine": "La Píldora Mágica",
+     "vues": "722 k vistas",
+     "date": "hace 5 años",
+     "duree": "15:22",
+     "avatar": "https://yt3.ggpht.com/mbvY1PpASlEGdtBb6rCSXf5WnBQ4DOUG-vdyEKKVvB6zyNbvY0Br9NNpcdbTe0Z9aS0Rx9hg1Q=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "Uze4Y6_Pjc0",
+     "titre": "How To Read People Using Science",
+     "chaine": "Zoomology",
+     "vues": "2.1M views",
+     "date": "1 year ago",
+     "duree": "6:24",
+     "avatar": "https://yt3.ggpht.com/l0SNWpZ7GrcYxJ0GvFNLfb9j87qptjqhUXoq_gP5JKQBrfL1BJSvEQTV1pDLBEEy79P_1JfiueM=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "Uze4Y6_Pjc0",
+     "titre": "How To Read People Using Science",
+     "chaine": "Zoomology",
+     "vues": "2.1M views",
+     "date": "1 year ago",
+     "duree": "6:24",
+     "avatar": "https://yt3.ggpht.com/l0SNWpZ7GrcYxJ0GvFNLfb9j87qptjqhUXoq_gP5JKQBrfL1BJSvEQTV1pDLBEEy79P_1JfiueM=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "Uze4Y6_Pjc0",
+     "titre": "How To Read People Using Science",
+     "chaine": "Zoomology",
+     "vues": "2.1M views",
+     "date": "1 year ago",
+     "duree": "6:24",
+     "avatar": "https://yt3.ggpht.com/l0SNWpZ7GrcYxJ0GvFNLfb9j87qptjqhUXoq_gP5JKQBrfL1BJSvEQTV1pDLBEEy79P_1JfiueM=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "Uze4Y6_Pjc0",
+     "titre": "How To Read People Using Science",
+     "chaine": "Zoomology",
+     "vues": "2.1M views",
+     "date": "1 year ago",
+     "duree": "6:24",
+     "avatar": "https://yt3.ggpht.com/l0SNWpZ7GrcYxJ0GvFNLfb9j87qptjqhUXoq_gP5JKQBrfL1BJSvEQTV1pDLBEEy79P_1JfiueM=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt-BR": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "XhsTRiChouc",
+     "titre": "Como LER as PESSOAS? (em 5 minutos)",
+     "chaine": "Duo",
+     "vues": "332 mil visualizações",
+     "date": "há 5 meses",
+     "duree": "5:33",
+     "avatar": "https://yt3.ggpht.com/AslfWRZCzEx4-Ate0tSoXgtCbXqtYiTPdRkmTnjx03urkW5GKQEn2ci0GYjAtHms0T9QBPBoEl4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "Uze4Y6_Pjc0",
+     "titre": "How To Read People Using Science",
+     "chaine": "Zoomology",
+     "vues": "2.1M views",
+     "date": "1 year ago",
+     "duree": "6:24",
+     "avatar": "https://yt3.ggpht.com/l0SNWpZ7GrcYxJ0GvFNLfb9j87qptjqhUXoq_gP5JKQBrfL1BJSvEQTV1pDLBEEy79P_1JfiueM=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "cCCudpFtuN8",
+     "titre": "Sadece 10 Saniye: İnsanları Okumayı Öğren!",
+     "chaine": "Baykalem",
+     "vues": "827 B görüntüleme",
+     "date": "1 yıl önce",
+     "duree": "17:19",
+     "avatar": "https://yt3.ggpht.com/2xRa0im7K8eeDn3cokqG5HraZ75gTKmacx4brb9JXMpqLAtIeg3rsVoYNPNYq4D9Rhd9YsGI=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -87,6 +528,123 @@
      "texte": [
       "what I open",
       "instead of scrolling."
+     ]
+    }
+   },
+   "de": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "was ich öffne,",
+      "statt zu scrollen."
+     ]
+    }
+   },
+   "es-419": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lo que abro",
+      "en lugar de scrollear."
+     ]
+    }
+   },
+   "et": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "mida ma avan",
+      "kerimise asemel."
+     ]
+    }
+   },
+   "nl": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "wat ik open",
+      "in plaats van te scrollen."
+     ]
+    }
+   },
+   "no": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "det jeg åpner",
+      "i stedet for å scrolle."
+     ]
+    }
+   },
+   "pl": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "co otwieram",
+      "zamiast scrollowania."
+     ]
+    }
+   },
+   "pt-BR": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "o que eu abro",
+      "em vez de rolar o feed."
+     ]
+    }
+   },
+   "sl": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kar odprem",
+      "namesto skrolanja."
+     ]
+    }
+   },
+   "tr": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kaydırmak yerine",
+      "açtığım şey."
      ]
     }
    }
@@ -107,6 +665,141 @@
      "duree": "12:55",
      "avatar": "https://yt3.ggpht.com/WGSuLikxFMe3DsJ6z4n1-V0Md5q6RWJDP-QYWjoxHOAzT7Xxv_rGxNzUKimI8Ff_Lc9Q2bTjpQ=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "de": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "LaBpD011UDE",
+     "titre": "Online Marketing Grundlagen für Anfänger",
+     "chaine": "Moritz Ceglarek",
+     "vues": "145.076 Aufrufe",
+     "date": "vor 5 Jahren",
+     "duree": "11:35",
+     "avatar": "https://yt3.ggpht.com/6dM-Uf8vxan0IqSA-SeHGAixNMOaMpe7Jc_iEkQKfIf7feDV4uSWdQ1l6pxiK9g-Cu0nAa5QQXA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "Tdm5tMY2-7I",
+     "titre": "Cómo aprendería Marketing Digital (Si pudiera empezar de nuevo)",
+     "chaine": "Felipe Vergara",
+     "vues": "250 k vistas",
+     "date": "hace 1 año",
+     "duree": "29:02",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l9PI1SvPJxQXAv7vcUn6ponxXr38G1jrjoUfsII5_5pck=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "e8wJBq6vOAI",
+     "titre": "How I Would Learn Digital Marketing (If I Could Start Over)",
+     "chaine": "Ahrefs",
+     "vues": "1.1M views",
+     "date": "3 years ago",
+     "duree": "12:55",
+     "avatar": "https://yt3.ggpht.com/WGSuLikxFMe3DsJ6z4n1-V0Md5q6RWJDP-QYWjoxHOAzT7Xxv_rGxNzUKimI8Ff_Lc9Q2bTjpQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "e8wJBq6vOAI",
+     "titre": "How I Would Learn Digital Marketing (If I Could Start Over)",
+     "chaine": "Ahrefs",
+     "vues": "1.1M views",
+     "date": "3 years ago",
+     "duree": "12:55",
+     "avatar": "https://yt3.ggpht.com/WGSuLikxFMe3DsJ6z4n1-V0Md5q6RWJDP-QYWjoxHOAzT7Xxv_rGxNzUKimI8Ff_Lc9Q2bTjpQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "e8wJBq6vOAI",
+     "titre": "How I Would Learn Digital Marketing (If I Could Start Over)",
+     "chaine": "Ahrefs",
+     "vues": "1.1M views",
+     "date": "3 years ago",
+     "duree": "12:55",
+     "avatar": "https://yt3.ggpht.com/WGSuLikxFMe3DsJ6z4n1-V0Md5q6RWJDP-QYWjoxHOAzT7Xxv_rGxNzUKimI8Ff_Lc9Q2bTjpQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "2a8Kg4QYVCI",
+     "titre": "Marketing internetowy Co To Jest i Jak Zacząć? Rodzaje Marketingu Internetowego",
+     "chaine": "NetGonet",
+     "vues": "14 tys. wyświetleń",
+     "date": "3 lata temu",
+     "duree": "20:45",
+     "avatar": "https://yt3.ggpht.com/Ibl1KqUKY1HFiMjZSWRBNudk-1AgjPCqEazUh30Sc_eakJe0pVOlGLnEl9dVlCWcDOvQPUJGHw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt-BR": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "jtg00hZ7CSw",
+     "titre": "Como Começar no Marketing Digital do Zero em 2025",
+     "chaine": "Tiago Tessmann",
+     "vues": "203 mil visualizações",
+     "date": "há 1 ano",
+     "duree": "11:55",
+     "avatar": "https://yt3.ggpht.com/Y4kFnl_EgJc_xHh5goZY4sWW6QX5KrlPpQ9vjKOewVVyYiO12YxNhMOetafdzLWuiyES_5wTsw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "e8wJBq6vOAI",
+     "titre": "How I Would Learn Digital Marketing (If I Could Start Over)",
+     "chaine": "Ahrefs",
+     "vues": "1.1M views",
+     "date": "3 years ago",
+     "duree": "12:55",
+     "avatar": "https://yt3.ggpht.com/WGSuLikxFMe3DsJ6z4n1-V0Md5q6RWJDP-QYWjoxHOAzT7Xxv_rGxNzUKimI8Ff_Lc9Q2bTjpQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "1rDrRsT1qPc",
+     "titre": "2025'te Sıfırdan Başlasam Ne Yapardım? - Dijital Pazarlama - Marka Danışmanlığı",
+     "chaine": "Ozan Tarık Çepni",
+     "vues": "172 B görüntüleme",
+     "date": "4 yıl önce",
+     "duree": "12:56",
+     "avatar": "https://yt3.ggpht.com/ZVgaWXas-SyihXpk5KiYX5U45WRIEEQcYQJrc-27w4vwdpVrksWbyjPPWJ7raiX9Mx_7WSd7=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -125,11 +818,281 @@
      "duree": "13:07",
      "avatar": "https://yt3.ggpht.com/1gDPO-4YPWFErfn3yQBnv0yxpkmiud1m5CrorApkOqUYdNd9FrZQ9xB9C9VmDt4EsgArnlwqAQc=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "de": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "8yBfAeadqjI",
+     "titre": "Overcoming Rejection, When People Hurt You & Life Isn't Fair | Darryll Stinson | TEDxWileyCollege",
+     "chaine": "TEDx Talks",
+     "vues": "2.3M views",
+     "date": "7 years ago",
+     "duree": "13:07",
+     "avatar": "https://yt3.ggpht.com/1gDPO-4YPWFErfn3yQBnv0yxpkmiud1m5CrorApkOqUYdNd9FrZQ9xB9C9VmDt4EsgArnlwqAQc=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "8yBfAeadqjI",
+     "titre": "Overcoming Rejection, When People Hurt You & Life Isn't Fair | Darryll Stinson | TEDxWileyCollege",
+     "chaine": "TEDx Talks",
+     "vues": "2.3M views",
+     "date": "7 years ago",
+     "duree": "13:07",
+     "avatar": "https://yt3.ggpht.com/1gDPO-4YPWFErfn3yQBnv0yxpkmiud1m5CrorApkOqUYdNd9FrZQ9xB9C9VmDt4EsgArnlwqAQc=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "8yBfAeadqjI",
+     "titre": "Overcoming Rejection, When People Hurt You & Life Isn't Fair | Darryll Stinson | TEDxWileyCollege",
+     "chaine": "TEDx Talks",
+     "vues": "2.3M views",
+     "date": "7 years ago",
+     "duree": "13:07",
+     "avatar": "https://yt3.ggpht.com/1gDPO-4YPWFErfn3yQBnv0yxpkmiud1m5CrorApkOqUYdNd9FrZQ9xB9C9VmDt4EsgArnlwqAQc=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "8yBfAeadqjI",
+     "titre": "Overcoming Rejection, When People Hurt You & Life Isn't Fair | Darryll Stinson | TEDxWileyCollege",
+     "chaine": "TEDx Talks",
+     "vues": "2.3M views",
+     "date": "7 years ago",
+     "duree": "13:07",
+     "avatar": "https://yt3.ggpht.com/1gDPO-4YPWFErfn3yQBnv0yxpkmiud1m5CrorApkOqUYdNd9FrZQ9xB9C9VmDt4EsgArnlwqAQc=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "8yBfAeadqjI",
+     "titre": "Overcoming Rejection, When People Hurt You & Life Isn't Fair | Darryll Stinson | TEDxWileyCollege",
+     "chaine": "TEDx Talks",
+     "vues": "2.3M views",
+     "date": "7 years ago",
+     "duree": "13:07",
+     "avatar": "https://yt3.ggpht.com/1gDPO-4YPWFErfn3yQBnv0yxpkmiud1m5CrorApkOqUYdNd9FrZQ9xB9C9VmDt4EsgArnlwqAQc=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "EYOeYoVbBOM",
+     "titre": "Jak sobie radzić z odrzuceniem? #31",
+     "chaine": "jaroslawgibas.com",
+     "vues": "255 tys. wyświetleń",
+     "date": "9 lat temu",
+     "duree": "14:21",
+     "avatar": "https://yt3.ggpht.com/v1mAyXTJ8CmS7-cKFWxQX_Ho_5VFv4T3LqMeWXtj06hqZrvk306XXzFrnIUCa6fU68HxVZHHPc0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt-BR": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "lHgks6eAs18",
+     "titre": "Como lidar com a rejeição | Fred Elboni",
+     "chaine": "Fred Elboni",
+     "vues": "72 mil visualizações",
+     "date": "há 2 anos",
+     "duree": "14:12",
+     "avatar": "https://yt3.ggpht.com/CqLGuhKldT8HgJ_wAdJRhg7leesU9j4F_lJRARn9gDwYcxP-O7YXhPsRaJFNTQVS6kMbcvlLAg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "8yBfAeadqjI",
+     "titre": "Overcoming Rejection, When People Hurt You & Life Isn't Fair | Darryll Stinson | TEDxWileyCollege",
+     "chaine": "TEDx Talks",
+     "vues": "2.3M views",
+     "date": "7 years ago",
+     "duree": "13:07",
+     "avatar": "https://yt3.ggpht.com/1gDPO-4YPWFErfn3yQBnv0yxpkmiud1m5CrorApkOqUYdNd9FrZQ9xB9C9VmDt4EsgArnlwqAQc=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "GrmWdPSKkp0",
+     "titre": "İstemekten Korkmak ve Reddedilme Korkusu",
+     "chaine": "Beyhan Budak",
+     "vues": "85 B görüntüleme",
+     "date": "9 yıl önce",
+     "duree": "3:48",
+     "avatar": "https://yt3.ggpht.com/CuslZcad93sGBkQlQOcPs7W_2UKO6aB9290uMqQRQWik4WOeSbo7OJojA6suqIsihiFoPY5VLOg=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
    "type": "etape",
    "en": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "40tsymgNXbc",
+     "titre": "My Favourite 10 DIY Tips & Tricks",
+     "chaine": "Proper DIY",
+     "vues": "1.6M views",
+     "date": "3 years ago",
+     "duree": "17:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kMsqurLKMIcliltSmdjjrc30g48BG_auNop9E8tfW8Rw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "de": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "40tsymgNXbc",
+     "titre": "My Favourite 10 DIY Tips & Tricks",
+     "chaine": "Proper DIY",
+     "vues": "1.6M views",
+     "date": "3 years ago",
+     "duree": "17:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kMsqurLKMIcliltSmdjjrc30g48BG_auNop9E8tfW8Rw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "40tsymgNXbc",
+     "titre": "My Favourite 10 DIY Tips & Tricks",
+     "chaine": "Proper DIY",
+     "vues": "1.6M views",
+     "date": "3 years ago",
+     "duree": "17:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kMsqurLKMIcliltSmdjjrc30g48BG_auNop9E8tfW8Rw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "40tsymgNXbc",
+     "titre": "My Favourite 10 DIY Tips & Tricks",
+     "chaine": "Proper DIY",
+     "vues": "1.6M views",
+     "date": "3 years ago",
+     "duree": "17:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kMsqurLKMIcliltSmdjjrc30g48BG_auNop9E8tfW8Rw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "40tsymgNXbc",
+     "titre": "My Favourite 10 DIY Tips & Tricks",
+     "chaine": "Proper DIY",
+     "vues": "1.6M views",
+     "date": "3 years ago",
+     "duree": "17:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kMsqurLKMIcliltSmdjjrc30g48BG_auNop9E8tfW8Rw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "8M0kM2C5pi4",
+     "titre": "8 Snekkerhacks du må vite!",
+     "chaine": "Rune Strandenes",
+     "vues": "80k avspillinger",
+     "date": "for 8 md. siden",
+     "duree": "8:21",
+     "avatar": "https://yt3.ggpht.com/uFpQTnzCpdGUSDw_xPuOkelI5rTRmB4yygbkHHEN8HEBE1o0emlQD1__aQsAls0DIyEmUzUFiw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "kz96-IfNUHA",
+     "titre": "10 prostych, eko stolarskich tricków",
+     "chaine": "Rob in Wood",
+     "vues": "57 tys. wyświetleń",
+     "date": "4 lata temu",
+     "duree": "8:58",
+     "avatar": "https://yt3.ggpht.com/y2Om_fWImZfcgcpP7FAvUHjlekATRomJQBucn_FMCiebiYTlHNA8KDIdtehlDpUjEzzJKpAD=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt-BR": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "40tsymgNXbc",
+     "titre": "My Favourite 10 DIY Tips & Tricks",
+     "chaine": "Proper DIY",
+     "vues": "1.6M views",
+     "date": "3 years ago",
+     "duree": "17:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kMsqurLKMIcliltSmdjjrc30g48BG_auNop9E8tfW8Rw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     ""
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "40tsymgNXbc",
+     "titre": "My Favourite 10 DIY Tips & Tricks",
+     "chaine": "Proper DIY",
+     "vues": "1.6M views",
+     "date": "3 years ago",
+     "duree": "17:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kMsqurLKMIcliltSmdjjrc30g48BG_auNop9E8tfW8Rw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
     "titre": [
      ""
     ],

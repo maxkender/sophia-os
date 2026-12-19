@@ -1505,6 +1505,8 @@ async function lirePercesRecents(
         .not("contenu_id", "is", null)
         .gte("vues", reglages.rappelVues)
         .lt("rappel_rang", reglages.rappelMax)
+        // 1138 : un post dont le rappel a été rechargé ou révoqué n'est plus rappelé.
+        .is("rappel_refuse_le", null)
         .gte("date_publication_prevue", depuis)
         .order("id", { ascending: true })
         .limit(taille);
@@ -1514,6 +1516,41 @@ async function lirePercesRecents(
     },
     { ancre: (p) => p.id },
   );
+}
+
+/**
+ * Note qu'un rappel J+7 a été refusé (1138, 18/12) : rechargé par le posteur,
+ * révoqué par un admin ou par le support. `passageSourceId` est le post rejoué
+ * (`rappel_source_id` du rappel).
+ *
+ * Sans cette note, « un seul rappel par source » se lisait sur les rappels
+ * EXISTANTS : le rappel supprimé par la recharge, sa source redevenait candidate
+ * et minuit la reprogrammait au premier jour libre, souvent le jour même. Du 1er
+ * au 18/12, 62 rappels sont revenus au moins deux fois, dix de 4 à 9 fois sans
+ * jamais être publiés, et chaque retour prenait la place d'un contenu du plan.
+ *
+ * Jamais bloquant : rend `false` et logue si l'écriture échoue (la recharge
+ * elle-même ne doit pas en dépendre).
+ */
+export async function noterRappelRefuse(
+  supabase: Supabase,
+  passageSourceId: string,
+): Promise<boolean> {
+  try {
+    const { error } = await supabase
+      .from("passages")
+      .update({ rappel_refuse_le: new Date().toISOString() })
+      .eq("id", passageSourceId)
+      .is("rappel_refuse_le", null);
+    if (error) {
+      console.error(`[rappels] refus non noté sur ${passageSourceId} — ${error.message}`);
+      return false;
+    }
+    return true;
+  } catch (e) {
+    console.error(`[rappels] refus non noté sur ${passageSourceId} — ${e instanceof Error ? e.message : String(e)}`);
+    return false;
+  }
 }
 
 /**

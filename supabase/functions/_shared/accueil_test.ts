@@ -16,6 +16,7 @@ import {
   loginDejaDonne,
   messageAccueil,
   normaliserNom,
+  LANGUE_DU_PAYS,
   paysDansTexte,
   paysDeReponse,
   planAccueil,
@@ -258,4 +259,14 @@ Deno.test("règle : le même nom chez un posteur Ruul n'est jamais relié (rien 
   assertEquals(p.poster_id, undefined);
   assertEquals(p.raison, "même nom et même pays qu'un posteur Ruul : rien créé ni envoyé");
   assertEquals(planAccueil(d, annonce(), null, [posteur()], api({ freelance_pays: "PT", hm_id: "hm1" })).poster_id, "p1");
+});
+
+Deno.test("18/12 : Taïwan, quelle que soit la façon de l'écrire, et sa langue (zh-TW)", () => {
+  for (const r of ["Taiwan", "TW", "台灣", "臺灣", "我在台灣", "ROC", "R.O.C.", "Republic of China", "Taiwan (ROC)", "Taiwan, Republic of China"]) {
+    assertEquals(codePays(r), "TW", r);
+  }
+  for (const r of ["Taipei, Taiwan", "I'm based in Taiwan!", "Taiwan R.O.C"]) assertEquals(paysDansTexte(r), "TW", r);
+  assertEquals(codePays("China"), "CN");
+  assertEquals(paysDeReponse([{ de: "freelance", texte: "台灣" }, { de: "nous", texte: "Which country are you currently based in?" }]), "TW");
+  assertEquals(LANGUE_DU_PAYS.TW, "zh-TW");
 });

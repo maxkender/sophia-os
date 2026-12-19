@@ -11,7 +11,8 @@
   "lt": "vakaro įpročiai, kurie nulemia tavo rytą, surikiuota #vakarorutina #mentalmaxxing #tierlist #savitobulejimas",
   "fi": "iltatavat, jotka ratkaisevat aamusi, järjestyksessä #iltarutiini #mentalmaxxing #tierlist #itsensakehittaminen",
   "el": "οι βραδινές συνήθειες που κρίνουν το πρωινό σου, σε κατάταξη #βραδινήρουτίνα #mentalmaxxing #tierlist #αυτοβελτίωση",
-  "nl": "de avondgewoontes die je ochtend bepalen, gerankt #avondroutine #mentalmaxxing #tierlist #zelfontwikkeling"
+  "nl": "de avondgewoontes die je ochtend bepalen, gerankt #avondroutine #mentalmaxxing #tierlist #zelfontwikkeling",
+  "sk": "večerné návyky, ktoré rozhodnú o tvojom ráne, zoradené #vecernarutina #mentalmaxxing #tierlist #sebarozvoj"
  },
  "couverture": {
   "mise": "collage",
@@ -33,7 +34,8 @@
    "lt": "vakaro įpročiai,",
    "fi": "iltatavat, jotka",
    "el": "βραδινές συνήθειες",
-   "nl": "avondgewoontes"
+   "nl": "avondgewoontes",
+   "sk": "večerné návyky,"
   },
   "gros": {
    "en": "that decide",
@@ -44,7 +46,8 @@
    "lt": "kurie nulemia",
    "fi": "ratkaisevat",
    "el": "που κρίνουν",
-   "nl": "die bepalen"
+   "nl": "die bepalen",
+   "sk": "ktoré rozhodnú"
   },
   "bas": {
    "en": "your morning",
@@ -55,7 +58,8 @@
    "lt": "tavo rytą",
    "fi": "aamusi",
    "el": "το πρωινό σου",
-   "nl": "hoe je ochtend gaat"
+   "nl": "hoe je ochtend gaat",
+   "sk": "o tvojom ráne"
   },
   "edition": {
    "en": "morning-after edition",
@@ -66,7 +70,8 @@
    "lt": "kito ryto leidimas",
    "fi": "seuraavan aamun versio",
    "el": "έκδοση επόμενου πρωινού",
-   "nl": "ochtend-erna-editie"
+   "nl": "ochtend-erna-editie",
+   "sk": "edícia rána potom"
   },
   "par_langue": {
    "pt-BR": {
@@ -164,6 +169,18 @@
      ]
     },
     "mise": "classique"
+   },
+   "sk": {
+    "image": {
+     "src": "7701153376846826760/1",
+     "boite": [
+      320,
+      345,
+      455,
+      545
+     ]
+    },
+    "mise": "collage"
    }
   }
  },
@@ -176,7 +193,8 @@
   "lt": "įvertink mano vakarą",
   "fi": "arvioi iltani",
   "el": "βαθμολόγησε το βράδυ μου",
-  "nl": "beoordeel mijn avond"
+  "nl": "beoordeel mijn avond",
+  "sk": "ohodnoť môj večer"
  },
  "pied": {
   "en": "how was your morning?",
@@ -187,7 +205,8 @@
   "lt": "koks buvo tavo rytas?",
   "fi": "millainen aamusi oli?",
   "el": "πώς ήταν το πρωινό σου;",
-  "nl": "hoe was jouw ochtend?"
+  "nl": "hoe was jouw ochtend?",
+  "sk": "aké bolo tvoje ráno?"
  },
  "rangs": [
   {
@@ -203,7 +222,8 @@
     "lt": "saugo rytojų",
     "fi": "suojaa huomista",
     "el": "προστατεύει το αύριο",
-    "nl": "beschermt morgen"
+    "nl": "beschermt morgen",
+    "sk": "chráni zajtrajšok"
    },
    "cases": [
     {
@@ -223,7 +243,8 @@
       "lt": "rytojaus|tikslas",
       "fi": "huomisen|tavoite",
       "el": "ο στόχος|του αύριο",
-      "nl": "doel voor|morgen"
+      "nl": "doel voor|morgen",
+      "sk": "cieľ|na zajtra"
      }
     },
     {
@@ -243,7 +264,8 @@
       "lt": "telefonas|už kambario",
       "fi": "puhelin pois|huoneesta",
       "el": "κινητό έξω|από το δωμάτιο",
-      "nl": "telefoon de|kamer uit"
+      "nl": "telefoon de|kamer uit",
+      "sk": "mobil|mimo izby"
      }
     },
     {
@@ -266,7 +288,8 @@
       "lt": "skaitymas|prieš miegą",
       "fi": "lukeminen|ennen nukkumaan",
       "el": "διάβασμα|πριν τον ύπνο",
-      "nl": "lezen voor|het slapen"
+      "nl": "lezen voor|het slapen",
+      "sk": "čítanie|pred spaním"
      }
     }
    ]
@@ -284,7 +307,8 @@
     "lt": "stipru",
     "fi": "vahva",
     "el": "δυνατό",
-    "nl": "sterk"
+    "nl": "sterk",
+    "sk": "silné"
    },
    "cases": [
     {
@@ -304,7 +328,8 @@
       "lt": "meditacija",
       "fi": "meditaatio",
       "el": "διαλογισμός",
-      "nl": "meditatie"
+      "nl": "meditatie",
+      "sk": "meditácia"
      }
     },
     {
@@ -324,7 +349,8 @@
       "lt": "vakarinis|pasivaikščiojimas",
       "fi": "iltakävely",
       "el": "βραδινή|βόλτα",
-      "nl": "avond-|wandeling"
+      "nl": "avond-|wandeling",
+      "sk": "večerná|prechádzka"
      }
     },
     {
@@ -344,7 +370,8 @@
       "lt": "šiltas dušas",
       "fi": "lämmin suihku",
       "el": "ζεστό ντους",
-      "nl": "warme douche"
+      "nl": "warme douche",
+      "sk": "teplá sprcha"
      }
     },
     {
@@ -364,7 +391,8 @@
       "lt": "žolelių|arbata",
       "fi": "yrttitee",
       "el": "τσάι|του βουνού",
-      "nl": "kruidenthee"
+      "nl": "kruidenthee",
+      "sk": "bylinkový|čaj"
      }
     }
    ]
@@ -382,7 +410,8 @@
     "lt": "solidu",
     "fi": "hyvä",
     "el": "σταθερό",
-    "nl": "solide"
+    "nl": "solide",
+    "sk": "solídne"
    },
    "cases": [
     {
@@ -402,7 +431,8 @@
       "lt": "vakarienės|gaminimas",
       "fi": "illallisen|kokkaus",
       "el": "μαγείρεμα|βραδινού",
-      "nl": "avondeten|koken"
+      "nl": "avondeten|koken",
+      "sk": "varenie|večere"
      }
     },
     {
@@ -422,7 +452,8 @@
       "lt": "visas albumas",
       "fi": "koko albumi",
       "el": "ολόκληρο|άλμπουμ",
-      "nl": "een heel album"
+      "nl": "een heel album",
+      "sk": "celý album"
      }
     },
     {
@@ -442,7 +473,8 @@
       "lt": "laikas|su augintiniu",
       "fi": "aikaa|lemmikin kanssa",
       "el": "χρόνος|με κατοικίδιο",
-      "nl": "tijd met|je huisdier"
+      "nl": "tijd met|je huisdier",
+      "sk": "čas|s miláčikom"
      }
     },
     {
@@ -462,7 +494,8 @@
       "lt": "šachmatų|partija",
       "fi": "shakki-|peli",
       "el": "μια παρτίδα|σκάκι",
-      "nl": "een potje|schaak"
+      "nl": "een potje|schaak",
+      "sk": "partia|šachu"
      }
     }
    ]
@@ -480,7 +513,8 @@
     "lt": "priklauso",
     "fi": "riippuu",
     "el": "εξαρτάται",
-    "nl": "hangt ervan af"
+    "nl": "hangt ervan af",
+    "sk": "záleží"
    },
    "cases": [
     {
@@ -500,7 +534,8 @@
       "lt": "seni grojaraščiai",
       "fi": "vanhat soittolistat",
       "el": "παλιές playlist",
-      "nl": "oude playlists"
+      "nl": "oude playlists",
+      "sk": "staré playlisty"
      }
     },
     {
@@ -520,7 +555,8 @@
       "lt": "vėlyvas|užkandis",
       "fi": "iltapala|myöhään",
       "el": "βραδινό|σνακ",
-      "nl": "late|snack"
+      "nl": "late|snack",
+      "sk": "neskorá|desiata"
      }
     },
     {
@@ -540,7 +576,8 @@
       "lt": "vienas filmas",
       "fi": "yksi elokuva",
       "el": "μία ταινία",
-      "nl": "één film"
+      "nl": "één film",
+      "sk": "jeden film"
      }
     },
     {
@@ -560,7 +597,8 @@
       "lt": "vakarinis|pogulis",
       "fi": "illan|päiväunet",
       "el": "βραδινός|υπνάκος",
-      "nl": "avond-|dutje"
+      "nl": "avond-|dutje",
+      "sk": "večerný|šlofík"
      }
     }
    ]
@@ -578,7 +616,8 @@
     "lt": "kainuoja",
     "fi": "maksaa",
     "el": "σου κοστίζει",
-    "nl": "kost je"
+    "nl": "kost je",
+    "sk": "stojí ťa to"
    },
    "cases": [
     {
@@ -598,7 +637,8 @@
       "lt": "greitas|maistas",
       "fi": "roskaruoka",
       "el": "πρόχειρο|φαγητό",
-      "nl": "junkfood"
+      "nl": "junkfood",
+      "sk": "nezdravé|jedlo"
      }
     },
     {
@@ -618,7 +658,8 @@
       "lt": "kava|po 17 val.",
       "fi": "kahvi|klo 17 jälkeen",
       "el": "καφές|μετά τις 5",
-      "nl": "koffie|na 17 uur"
+      "nl": "koffie|na 17 uur",
+      "sk": "káva|po 17:00"
      }
     },
     {
@@ -638,7 +679,8 @@
       "lt": "youtube|lovoje",
       "fi": "youtube|sängyssä",
       "el": "youtube|στο κρεβάτι",
-      "nl": "youtube|in bed"
+      "nl": "youtube|in bed",
+      "sk": "youtube|v posteli"
      }
     },
     {
@@ -658,7 +700,8 @@
       "lt": "žaidimai|iki 2 nakties",
       "fi": "pelaaminen|klo 2 asti",
       "el": "gaming|μέχρι τις 2",
-      "nl": "gamen|tot 2 uur"
+      "nl": "gamen|tot 2 uur",
+      "sk": "hranie|do 2:00"
      }
     }
    ]
@@ -677,7 +720,8 @@
    "lt": "sugadina rytojų",
    "fi": "pilaa huomisen",
    "el": "χαλάει το αύριο",
-   "nl": "verpest morgen"
+   "nl": "verpest morgen",
+   "sk": "zničí zajtrajšok"
   },
   "cases": [
    {
@@ -697,7 +741,8 @@
      "lt": "reels lovoje",
      "fi": "reelsit sängyssä",
      "el": "reels στο κρεβάτι",
-     "nl": "reels in bed"
+     "nl": "reels in bed",
+     "sk": "reels v posteli"
     }
    },
    {
@@ -717,7 +762,8 @@
      "lt": "doomscrolling",
      "fi": "doomscrollaus",
      "el": "doomscrolling",
-     "nl": "doomscrollen"
+     "nl": "doomscrollen",
+     "sk": "doomscrolling"
     }
    },
    {
@@ -737,7 +783,8 @@
      "lt": "lažybų|programėlės",
      "fi": "vedonlyönti-|sovellukset",
      "el": "εφαρμογές|στοιχημάτων",
-     "nl": "gok-|apps"
+     "nl": "gok-|apps",
+     "sk": "stávkové|aplikácie"
     }
    },
    {
@@ -757,7 +804,8 @@
      "lt": "tavo variantas|(komentaras)",
      "fi": "sinun valintasi|(kommentoi)",
      "el": "η επιλογή σου|(σχόλιο)",
-     "nl": "jouw optie|(comment)"
+     "nl": "jouw optie|(comment)",
+     "sk": "tvoja voľba|(komentár)"
     }
    }
   ]

@@ -1,0 +1,668 @@
+{
+ "id": "rn-047",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@whychloex/photo/7718889250036469006",
+  "vues": 32100,
+  "publie_le": "2026-12-13",
+  "accroche": "clean meals inspo"
+ },
+ "titre": {
+  "en": "clean meals inspo",
+  "hu": "tiszta étkezés inspó",
+  "sr": "inspiracija za čiste obroke",
+  "it": "idee pasti sani",
+  "ro": "idei de mese curate",
+  "pt-BR": "inspiração de refeições limpas",
+  "tr": "temiz beslenme ilhamı"
+ },
+ "legendes": {
+  "en": "clean meals inspo 🍋‍🟩 #mealinspo #cleaneating #healthyrecipe",
+  "hu": "tiszta étkezés inspó 🍋‍🟩 #ételinspiráció #tisztaétkezés #egészségesrecept",
+  "sr": "inspiracija za čiste obroke 🍋‍🟩 #inspiracijazaobroke #čistaishrana #zdravrecept",
+  "it": "idee pasti sani 🍋‍🟩 #ideepasti #mangiaresano #ricettasana",
+  "ro": "idei de mese curate 🍋‍🟩 #ideimese #mancatcurat #retetasanatoasa",
+  "pt-BR": "inspiração de refeições limpas 🍋‍🟩 #inspiracaoderefeicoes #alimentacaolimpa #receitasaudavel",
+  "tr": "temiz beslenme ilhamı 🍋‍🟩 #yemekilhamı #temizbeslenme #sağlıklıtarif"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/@whychloex/photo/7718889250036469006"
+ },
+ "notes": "Remake du post « clean meals inspo » de @whychloex (32,1 k vues, 13/12, posts prouvés de l'OS) : une couverture en trois photos (elle en yoga deux fois, des pâtes au pesto), puis quatre plats avec leurs calories, leurs protéines et leurs ingrédients. SANS IA : ses slides au pixel près ; ses deux photos d'elle remplacées par des photos de la banque de l'OS (un yoga devant une baie, la mer la nuit) ; ses textes effacés par retouche et réécrits en Figtree / TikTok Sans dans les 7 langues ; les marques des emballages (nouilles, raviolis, viande, sauce tomate, parmesan, poulet) sous un flou doux. Sa 6e slide (la pub d'une autre appli) n'est PAS reprise : la page Calyra la remplace, à la fin.",
+ "images": {
+  "images/source/7718889250036469006/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@whychloex/photo/7718889250036469006",
+   "slide": 1
+  },
+  "images/source/7718889250036469006/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@whychloex/photo/7718889250036469006",
+   "slide": 2
+  },
+  "images/source/7718889250036469006/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@whychloex/photo/7718889250036469006",
+   "slide": 3
+  },
+  "images/source/7718889250036469006/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@whychloex/photo/7718889250036469006",
+   "slide": 4
+  },
+  "images/source/7718889250036469006/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@whychloex/photo/7718889250036469006",
+   "slide": 5
+  },
+  "images/banque/yoga-baie-arbres.jpg": {
+   "source": "banque",
+   "banque": "29e67734-bbf1-40d1-a653-64eb88f3e153"
+  },
+  "images/banque/vagues-sombres.jpg": {
+   "source": "banque",
+   "banque": "301cde7b-f70e-4ec9-9d84-fe85e0afe6e7"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7718889250036469006/1.jpg",
+   "zones": [
+    {
+     "id": "photo1",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      640
+     ],
+     "src": "images/banque/yoga-baie-arbres.jpg"
+    },
+    {
+     "id": "photo2",
+     "type": "image",
+     "box": [
+      0,
+      640,
+      1080,
+      640
+     ],
+     "src": "images/banque/vagues-sombres.jpg"
+    },
+    {
+     "id": "couv",
+     "type": "couverture",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      190,
+      891,
+      700,
+      220
+     ],
+     "align": "centre",
+     "taille": 39,
+     "pas": 1.4,
+     "trait": 0.02
+    }
+   ],
+   "en": {
+    "couv": "clean\nmeals\ninspo"
+   },
+   "hu": {
+    "couv": "tiszta\nétkezés\ninspó"
+   },
+   "sr": {
+    "couv": "inspiracija\nza čiste\nobroke"
+   },
+   "it": {
+    "couv": "idee\npasti\nsani"
+   },
+   "ro": {
+    "couv": "idei de\nmese\ncurate"
+   },
+   "pt-BR": {
+    "couv": "inspiração\nde refeições\nlimpas"
+   },
+   "tr": {
+    "couv": "temiz\nbeslenme\nilhamı"
+   }
+  },
+  {
+   "image": "images/source/7718889250036469006/2.jpg",
+   "zones": [
+    {
+     "id": "fd1",
+     "type": "flou",
+     "box": [
+      92,
+      1352,
+      196,
+      92
+     ],
+     "doux": 10
+    },
+    {
+     "id": "fd2",
+     "type": "flou",
+     "box": [
+      212,
+      1440,
+      76,
+      80
+     ],
+     "doux": 6
+    },
+    {
+     "id": "fd3",
+     "type": "flou",
+     "box": [
+      300,
+      1352,
+      168,
+      95
+     ],
+     "doux": 10
+    },
+    {
+     "id": "fd4",
+     "type": "flou",
+     "box": [
+      305,
+      1528,
+      160,
+      48
+     ],
+     "doux": 6
+    },
+    {
+     "id": "fd5",
+     "type": "flou",
+     "box": [
+      866,
+      1448,
+      48,
+      64
+     ],
+     "doux": 6
+    },
+    {
+     "id": "s",
+     "type": "phrase",
+     "box": [
+      246,
+      1030,
+      586,
+      167
+     ],
+     "ecrire": [
+      139,
+      1041,
+      800,
+      164
+     ],
+     "taille": 44.3,
+     "pas": 1.19,
+     "graisse": 500,
+     "trait": 0.03,
+     "efface": "plein",
+     "lignes": 3
+    }
+   ],
+   "en": {
+    "s": "udon, dumplings, soft-boiled\neggs + spring onion\n620 kcal · 28 g protein"
+   },
+   "hu": {
+    "s": "udon, gyóza, lágy tojás\n+ újhagyma\n620 kcal · 28 g fehérje"
+   },
+   "sr": {
+    "s": "udon, knedle, meko kuvana\njaja + mladi luk\n620 kcal · 28 g proteina"
+   },
+   "it": {
+    "s": "udon, ravioli al vapore, uova\nbarzotte + cipollotto\n620 kcal · 28 g di proteine"
+   },
+   "ro": {
+    "s": "udon, colțunași, ouă fierte\nmoi + ceapă verde\n620 kcal · 28 g proteine"
+   },
+   "pt-BR": {
+    "s": "udon, guioza, ovos cozidos\nmoles + cebolinha\n620 kcal · 28 g de proteína"
+   },
+   "tr": {
+    "s": "udon, mantı, rafadan\nyumurta + taze soğan\n620 kcal · 28 g protein"
+   }
+  },
+  {
+   "image": "images/source/7718889250036469006/3.jpg",
+   "zones": [
+    {
+     "id": "fd1",
+     "type": "flou",
+     "box": [
+      114,
+      1442,
+      88,
+      116
+     ],
+     "doux": 8
+    },
+    {
+     "id": "s",
+     "type": "phrase",
+     "box": [
+      300,
+      1166,
+      476,
+      167
+     ],
+     "ecrire": [
+      138,
+      1177,
+      800,
+      164
+     ],
+     "taille": 44.3,
+     "pas": 1.19,
+     "graisse": 500,
+     "trait": 0.03,
+     "efface": "plein",
+     "lignes": 3
+    }
+   ],
+   "en": {
+    "s": "teriyaki beef, fried egg,\nrice + broccoli\n580 kcal · 48 g protein"
+   },
+   "hu": {
+    "s": "teriyaki marha, tükörtojás,\nrizs + brokkoli\n580 kcal · 48 g fehérje"
+   },
+   "sr": {
+    "s": "teriyaki junetina, jaje na oko,\npirinač + brokoli\n580 kcal · 48 g proteina"
+   },
+   "it": {
+    "s": "manzo teriyaki, uovo fritto,\nriso + broccoli\n580 kcal · 48 g di proteine"
+   },
+   "ro": {
+    "s": "vită teriyaki, ou ochi,\norez + broccoli\n580 kcal · 48 g proteine"
+   },
+   "pt-BR": {
+    "s": "carne teriyaki, ovo frito,\narroz + brócolis\n580 kcal · 48 g de proteína"
+   },
+   "tr": {
+    "s": "teriyaki dana, yumurta,\npirinç + brokoli\n580 kcal · 48 g protein"
+   }
+  },
+  {
+   "image": "images/source/7718889250036469006/4.jpg",
+   "zones": [
+    {
+     "id": "fd1",
+     "type": "flou",
+     "box": [
+      576,
+      1336,
+      158,
+      210
+     ],
+     "doux": 12
+    },
+    {
+     "id": "fd2",
+     "type": "flou",
+     "box": [
+      762,
+      1240,
+      198,
+      138
+     ],
+     "doux": 12
+    },
+    {
+     "id": "s",
+     "type": "phrase",
+     "box": [
+      309,
+      1042,
+      459,
+      164
+     ],
+     "ecrire": [
+      138,
+      1053,
+      800,
+      164
+     ],
+     "taille": 44.3,
+     "pas": 1.19,
+     "graisse": 500,
+     "trait": 0.03,
+     "efface": "plein",
+     "lignes": 3
+    }
+   ],
+   "en": {
+    "s": "creamy tomato\npasta + parmesan\n530 kcal · 20 g protein"
+   },
+   "hu": {
+    "s": "krémes paradicsomos\ntészta + parmezán\n530 kcal · 20 g fehérje"
+   },
+   "sr": {
+    "s": "kremasta paradajz\npasta + parmezan\n530 kcal · 20 g proteina"
+   },
+   "it": {
+    "s": "pasta cremosa al pomodoro\n+ parmigiano\n530 kcal · 20 g di proteine"
+   },
+   "ro": {
+    "s": "paste cremoase cu roșii\n+ parmezan\n530 kcal · 20 g proteine"
+   },
+   "pt-BR": {
+    "s": "macarrão cremoso de tomate\n+ parmesão\n530 kcal · 20 g de proteína"
+   },
+   "tr": {
+    "s": "kremalı domatesli\nmakarna + parmesan\n530 kcal · 20 g protein"
+   }
+  },
+  {
+   "image": "images/source/7718889250036469006/5.jpg",
+   "zones": [
+    {
+     "id": "fd1",
+     "type": "flou",
+     "box": [
+      106,
+      1418,
+      84,
+      106
+     ],
+     "doux": 9
+    },
+    {
+     "id": "fd2",
+     "type": "flou",
+     "box": [
+      92,
+      1552,
+      206,
+      28
+     ],
+     "doux": 6
+    },
+    {
+     "id": "s",
+     "type": "phrase",
+     "box": [
+      309,
+      1154,
+      459,
+      167
+     ],
+     "ecrire": [
+      138,
+      1165,
+      800,
+      164
+     ],
+     "taille": 44.3,
+     "pas": 1.19,
+     "graisse": 500,
+     "trait": 0.03,
+     "efface": "plein",
+     "lignes": 3
+    }
+   ],
+   "en": {
+    "s": "chicken, rice,\nbroccoli + lemon\n450 kcal · 47 g protein"
+   },
+   "hu": {
+    "s": "csirke, rizs,\nbrokkoli + citrom\n450 kcal · 47 g fehérje"
+   },
+   "sr": {
+    "s": "piletina, pirinač,\nbrokoli + limun\n450 kcal · 47 g proteina"
+   },
+   "it": {
+    "s": "pollo, riso,\nbroccoli + limone\n450 kcal · 47 g di proteine"
+   },
+   "ro": {
+    "s": "pui, orez,\nbroccoli + lămâie\n450 kcal · 47 g proteine"
+   },
+   "pt-BR": {
+    "s": "frango, arroz,\nbrócolis + limão\n450 kcal · 47 g de proteína"
+   },
+   "tr": {
+    "s": "tavuk, pirinç,\nbrokoli + limon\n450 kcal · 47 g protein"
+   }
+  },
+  {
+   "image": "page",
+   "zones": [
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      245,
+      36,
+      590,
+      1020
+     ],
+     "rotation": -4
+    },
+    {
+     "id": "c_t",
+     "type": "titre",
+     "box": [
+      60,
+      1112,
+      960,
+      140
+     ],
+     "taille": 108
+    },
+    {
+     "id": "c_p",
+     "type": "phrase",
+     "box": [
+      100,
+      1234,
+      880,
+      250
+     ],
+     "taille": 50,
+     "pas": 1.12
+    },
+    {
+     "id": "logo",
+     "type": "logo",
+     "box": [
+      462,
+      1560,
+      156,
+      156
+     ]
+    },
+    {
+     "id": "c_n",
+     "type": "etiquette",
+     "box": [
+      290,
+      1760,
+      500,
+      80
+     ],
+     "taille": 38
+    }
+   ],
+   "en": {
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    },
+    "c_t": "How I track it",
+    "c_p": "I snap my plate in the Calyra app: it estimates the calories and macros for me.",
+    "c_n": "Calyra"
+   },
+   "hu": {
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    },
+    "c_t": "Így követem",
+    "c_p": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli helyettem a kalóriákat és a makrókat.",
+    "c_n": "Calyra"
+   },
+   "sr": {
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    },
+    "c_t": "Kako to pratim",
+    "c_p": "Slikam tanjir u aplikaciji Calyra: ona umesto mene proceni kalorije i makroe.",
+    "c_n": "Calyra"
+   },
+   "it": {
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    },
+    "c_t": "Come tengo il conto",
+    "c_p": "Fotografo il piatto nell’app Calyra: stima per me calorie e macro.",
+    "c_n": "Calyra"
+   },
+   "ro": {
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    },
+    "c_t": "Cum țin evidența",
+    "c_p": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile și macronutrienții.",
+    "c_n": "Calyra"
+   },
+   "pt-BR": {
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    },
+    "c_t": "Como eu acompanho",
+    "c_p": "Tiro uma foto do meu prato no app Calyra: ele estima as calorias e os macros pra mim.",
+    "c_n": "Calyra"
+   },
+   "tr": {
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    },
+    "c_t": "Nasıl takip ediyorum",
+    "c_p": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kalorileri ve makroları benim için tahmin ediyor.",
+    "c_n": "Calyra"
+   }
+  }
+ ]
+}

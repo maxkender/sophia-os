@@ -1,0 +1,579 @@
+{
+  "id": "pe-031",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@petalsofemily/photo/7656211442676403469",
+    "vues": 411700,
+    "publie_le": "2026-06-27",
+    "accroche": "rules of clean detachment for people who love too deeply"
+  },
+  "titre": {
+    "en": "rules of clean detachment for people who love too deeply",
+    "hu": "a tiszta elengedés szabályai",
+    "sr": "pravila čistog odvajanja",
+    "it": "regole di distacco pulito",
+    "pt-BR": "regras de desapego limpo",
+    "ro": "reguli de detașare curată",
+    "el": "κανόνες καθαρής απόστασης"
+  },
+  "legendes": {
+    "en": "#rules #detachment #tips",
+    "hu": "#szabályok #elengedés #tippek",
+    "sr": "#pravila #odvajanje #saveti",
+    "it": "#regole #distacco #consigli",
+    "pt-BR": "#regras #desapego #dicas",
+    "ro": "#reguli #detașare #sfaturi",
+    "el": "#κανόνες #απόσταση #συμβουλές"
+  },
+  "musique": {
+    "titre": "Principles Of Lust: Sadeness / Find Love / Sadeness (Reprise)",
+    "url": "https://www.tiktok.com/music/principles-of-lust-sadeness-find-love-sadeness-reprise-6928826713834588162"
+  },
+  "notes": "@petalsofemily, illustrations pleine page, texte « Classique » de TikTok blanc, effacé par retouche par exemples",
+  "images": {
+    "images/source/7656211442676403469/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7656211442676403469",
+      "slide": 1
+    },
+    "images/source/7656211442676403469/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7656211442676403469",
+      "slide": 2
+    },
+    "images/source/7656211442676403469/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7656211442676403469",
+      "slide": 3
+    },
+    "images/source/7656211442676403469/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7656211442676403469",
+      "slide": 4
+    },
+    "images/source/7656211442676403469/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7656211442676403469",
+      "slide": 5
+    },
+    "images/source/7656211442676403469/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7656211442676403469",
+      "slide": 6
+    },
+    "images/source/7656211442676403469/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7656211442676403469",
+      "slide": 7
+    }
+  },
+  "oeuvres": {
+    "images/oeuvres/corot-riviere.jpg": {
+      "musee": "The Met",
+      "id": "435983",
+      "titre": "River with a Distant Tower",
+      "artiste": "Camille Corot",
+      "date": "1865",
+      "url": "https://www.metmuseum.org/art/collection/search/435983"
+    }
+  },
+  "slides": [
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 38,
+          "base": 339.4,
+          "taille": 52.6,
+          "pas": 74.8,
+          "largeur": 780,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 38,
+          "apres": "t",
+          "ecart": 98,
+          "taille": 34.9,
+          "pas": 51,
+          "largeur": 780,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "seuilBlanc": 215,
+      "effaceBlanc": [
+        [
+          25,
+          288,
+          800,
+          300
+        ]
+      ],
+      "image": "images/source/7656211442676403469/1.jpg",
+      "en": {
+        "t": "rules of clean detachment for people who love too deeply",
+        "c": "(the principles that helped me stop holding onto what was already gone)"
+      },
+      "hu": {
+        "t": "a tiszta elengedés szabályai azoknak, akik túl mélyen szeretnek",
+        "c": "(az elvek, amelyek segítettek abbahagyni, hogy ahhoz ragaszkodjak, ami már elment)"
+      },
+      "sr": {
+        "t": "pravila čistog odvajanja za one koje vole preduboko",
+        "c": "(principi koji su mi pomogli da prestanem da se držim onoga što je već otišlo)"
+      },
+      "it": {
+        "t": "regole di distacco pulito per chi ama troppo a fondo",
+        "c": "(i principi che mi hanno aiutata a smettere di aggrapparmi a ciò che era già andato)"
+      },
+      "pt-BR": {
+        "t": "regras de desapego limpo para quem ama fundo demais",
+        "c": "(os princípios que me ajudaram a parar de me agarrar ao que já tinha ido)"
+      },
+      "ro": {
+        "t": "reguli de detașare curată pentru cele care iubesc prea profund",
+        "c": "(principiile care m-au ajutat să nu mă mai agăț de ce plecase deja)"
+      },
+      "el": {
+        "t": "κανόνες καθαρής απόστασης για όσες αγαπούν πολύ βαθιά",
+        "c": "(οι αρχές που με βοήθησαν να σταματήσω να κρατιέμαι από ό,τι είχε ήδη φύγει)"
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 32,
+          "base": 120.0,
+          "taille": 52.0,
+          "pas": 74.8,
+          "largeur": 630,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 32,
+          "apres": "t",
+          "ecart": 99.25,
+          "taille": 35.0,
+          "pas": 50.5,
+          "largeur": 630,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "seuilBlanc": 215,
+      "effaceBlanc": [
+        [
+          18,
+          70,
+          680,
+          1025
+        ]
+      ],
+      "image": "images/source/7656211442676403469/2.jpg",
+      "en": {
+        "t": "rule 1: detaching is not erasing, it is letting things be what they are",
+        "c": "you think detachment means building a wall and pretending you never cared. you delete the photos, block the numbers, and force yourself into cold indifference. but total avoidance is just another form of obsession. true detachment is looking at something that broke your heart and acknowledging its place in your story without letting it dictate your next chapter. you don't have to hate them or wipe your memory to move forward. the tree doesn't curse the leaf that falls; it just prepares for the winter."
+      },
+      "hu": {
+        "t": "1. szabály: elengedni nem azt jelenti, hogy kitörlöd, hanem hogy hagyod, hogy a dolgok olyanok legyenek, amilyenek",
+        "c": "azt hiszed, az elengedés azt jelenti, hogy falat építesz, és úgy teszel, mintha sosem érdekelt volna. törlöd a képeket, letiltod a számokat, és hideg közönyre kényszeríted magad. de a teljes elkerülés csak a megszállottság egy másik formája. az igazi elengedés az, hogy ránézel arra, ami összetörte a szíved, elismered a helyét a történetedben, de nem hagyod, hogy ez írja a következő fejezetedet. nem kell gyűlölnöd őt vagy kitörölnöd az emlékeidet ahhoz, hogy továbblépj. a fa sem átkozza a lehulló levelet; egyszerűen felkészül a télre."
+      },
+      "sr": {
+        "t": "pravilo 1: odvajanje nije brisanje, to je puštanje da stvari budu ono što jesu",
+        "c": "misliš da odvajanje znači podići zid i praviti se da ti nikad nije bilo stalo. brišeš slike, blokiraš brojeve i teraš sebe u hladnu ravnodušnost. ali potpuno izbegavanje je samo još jedan oblik opsesije. pravo odvajanje je da pogledaš ono što ti je slomilo srce i priznaš mu mesto u svojoj priči, a da ne pustiš da diktira tvoje sledeće poglavlje. ne moraš da ih mrziš ili da brišeš sećanja da bi krenula dalje. drvo ne proklinje list koji pada; samo se sprema za zimu."
+      },
+      "it": {
+        "t": "regola 1: staccarsi non è cancellare, è lasciare che le cose siano quello che sono",
+        "c": "pensi che il distacco significhi costruire un muro e fingere che non ti sia mai importato. cancelli le foto, blocchi i numeri e ti costringi a una fredda indifferenza. ma evitare tutto è solo un'altra forma di ossessione. il vero distacco è guardare ciò che ti ha spezzato il cuore e riconoscerne il posto nella tua storia senza lasciare che detti il tuo prossimo capitolo. non devi odiarlo né cancellare i ricordi per andare avanti. l'albero non maledice la foglia che cade; si prepara solo all'inverno."
+      },
+      "pt-BR": {
+        "t": "regra 1: desapegar não é apagar, é deixar as coisas serem o que são",
+        "c": "você acha que desapego é construir um muro e fingir que nunca se importou. você apaga as fotos, bloqueia os números e se força a uma indiferença fria. mas evitar tudo é só outra forma de obsessão. o desapego de verdade é olhar para o que partiu seu coração e reconhecer o lugar disso na sua história sem deixar que dite o seu próximo capítulo. você não precisa odiar a pessoa nem apagar a memória para seguir em frente. a árvore não amaldiçoa a folha que cai; ela só se prepara para o inverno."
+      },
+      "ro": {
+        "t": "regula 1: detașarea nu e ștergere, e să lași lucrurile să fie ce sunt",
+        "c": "crezi că detașarea înseamnă să ridici un zid și să te prefaci că nu ți-a păsat niciodată. ștergi pozele, blochezi numerele și te forțezi într-o indiferență rece. dar evitarea totală e doar o altă formă de obsesie. detașarea adevărată e să privești ce ți-a frânt inima și să-i recunoști locul în povestea ta, fără să-l lași să-ți dicteze următorul capitol. nu trebuie să-l urăști sau să-ți ștergi amintirile ca să mergi mai departe. copacul nu blestemă frunza care cade; doar se pregătește de iarnă."
+      },
+      "el": {
+        "t": "κανόνας 1: απόσταση δεν σημαίνει σβήσιμο, σημαίνει να αφήνεις τα πράγματα να είναι αυτό που είναι",
+        "c": "νομίζεις ότι απόσταση σημαίνει να χτίσεις έναν τοίχο και να κάνεις πως δεν σε ένοιαξε ποτέ. σβήνεις τις φωτογραφίες, μπλοκάρεις τα νούμερα και αναγκάζεις τον εαυτό σου σε ψυχρή αδιαφορία. όμως η πλήρης αποφυγή είναι απλώς μια άλλη μορφή εμμονής. η αληθινή απόσταση είναι να κοιτάς αυτό που σου ράγισε την καρδιά και να αναγνωρίζεις τη θέση του στην ιστορία σου χωρίς να το αφήνεις να γράψει το επόμενο κεφάλαιο. δεν χρειάζεται να τον μισήσεις ή να σβήσεις τη μνήμη σου για να προχωρήσεις. το δέντρο δεν καταριέται το φύλλο που πέφτει· απλώς ετοιμάζεται για τον χειμώνα."
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 35,
+          "base": 120.0,
+          "taille": 52.0,
+          "pas": 74.8,
+          "largeur": 630,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 35,
+          "apres": "t",
+          "ecart": 99.25,
+          "taille": 35.0,
+          "pas": 50.5,
+          "largeur": 630,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "seuilBlanc": 215,
+      "effaceBlanc": [
+        [
+          20,
+          70,
+          675,
+          975
+        ]
+      ],
+      "image": "images/source/7656211442676403469/3.jpg",
+      "en": {
+        "t": "rule 2: your grip cannot fix what belongs to the past",
+        "c": "you hold onto people, jobs, and old versions of yourself because the space they leave behind feels too terrifying to face. you convince yourself that if you just try harder, explain better, or love deeper, you can force the pieces to fit again. but forcing a connection is like holding a handful of sand—the tighter you squeeze, the faster it slips through your fingers. you are not keeping things safe by gripping them so tightly. you are just exhausting your own hands."
+      },
+      "hu": {
+        "t": "2. szabály: a szorításod nem javíthatja meg azt, ami a múlté",
+        "c": "ragaszkodsz emberekhez, munkákhoz és önmagad régi változataihoz, mert az űr, amit maguk után hagynak, túl ijesztő. elhiteted magaddal, hogy ha jobban igyekszel, jobban elmagyarázod vagy mélyebben szeretsz, újra összeillesztheted a darabokat. de egy kapcsolatot erőltetni olyan, mint egy marék homokot tartani: minél jobban szorítod, annál gyorsabban pereg ki az ujjaid közül. nem véded meg a dolgokat azzal, hogy ennyire szorítod őket. csak a saját kezedet fárasztod ki."
+      },
+      "sr": {
+        "t": "pravilo 2: tvoj stisak ne može da popravi ono što pripada prošlosti",
+        "c": "držiš se ljudi, poslova i starih verzija sebe jer je praznina koju ostavljaju previše strašna. ubeđuješ sebe da ćeš, ako se samo više potrudiš, bolje objasniš ili jače voliš, moći ponovo da složiš delove. ali forsirati vezu je kao držati šaku peska: što jače stežeš, brže ti klizi kroz prste. ne čuvaš stvari tako što ih toliko stežeš. samo iscrpljuješ sopstvene ruke."
+      },
+      "it": {
+        "t": "regola 2: la tua presa non può aggiustare ciò che appartiene al passato",
+        "c": "ti aggrappi a persone, lavori e vecchie versioni di te perché il vuoto che lasciano fa troppa paura. ti convinci che se ti sforzi di più, spieghi meglio o ami più a fondo, puoi far combaciare di nuovo i pezzi. ma forzare un legame è come tenere in mano una manciata di sabbia: più stringi, più in fretta scivola tra le dita. non stai proteggendo niente stringendo così forte. stai solo sfinendo le tue mani."
+      },
+      "pt-BR": {
+        "t": "regra 2: o seu aperto não conserta o que pertence ao passado",
+        "c": "você se agarra a pessoas, empregos e versões antigas de si mesma porque o espaço que deixam parece assustador demais. você se convence de que, se tentar mais, explicar melhor ou amar mais fundo, consegue encaixar as peças de novo. mas forçar uma conexão é como segurar um punhado de areia: quanto mais você aperta, mais rápido ela escorre entre os dedos. você não está protegendo nada apertando tanto. só está cansando as próprias mãos."
+      },
+      "ro": {
+        "t": "regula 2: strânsoarea ta nu poate repara ce aparține trecutului",
+        "c": "te agăți de oameni, joburi și versiuni vechi ale tale pentru că golul pe care îl lasă pare prea înfricoșător. te convingi că, dacă încerci mai mult, explici mai bine sau iubești mai profund, poți potrivi din nou piesele. dar să forțezi o legătură e ca și cum ai ține un pumn de nisip: cu cât strângi mai tare, cu atât îți alunecă mai repede printre degete. nu protejezi nimic strângând atât de tare. doar îți obosești propriile mâini."
+      },
+      "el": {
+        "t": "κανόνας 2: το σφίξιμό σου δεν διορθώνει ό,τι ανήκει στο παρελθόν",
+        "c": "κρατιέσαι από ανθρώπους, δουλειές και παλιές εκδοχές του εαυτού σου γιατί το κενό που αφήνουν μοιάζει πολύ τρομακτικό. πείθεις τον εαυτό σου ότι αν προσπαθήσεις περισσότερο, εξηγήσεις καλύτερα ή αγαπήσεις πιο βαθιά, θα ταιριάξουν ξανά τα κομμάτια. όμως το να πιέζεις μια σύνδεση είναι σαν να κρατάς μια χούφτα άμμο: όσο πιο σφιχτά την κρατάς, τόσο πιο γρήγορα γλιστρά από τα δάχτυλά σου. δεν προστατεύεις τίποτα σφίγγοντας τόσο. απλώς εξαντλείς τα χέρια σου."
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 32,
+          "base": 120.0,
+          "taille": 52.0,
+          "pas": 74.8,
+          "largeur": 590,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 32,
+          "apres": "t",
+          "ecart": 99.25,
+          "taille": 35.0,
+          "pas": 50.5,
+          "largeur": 590,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "seuilBlanc": 215,
+      "effaceBlanc": [
+        [
+          18,
+          70,
+          630,
+          1030
+        ]
+      ],
+      "image": "images/source/7656211442676403469/4.jpg",
+      "en": {
+        "t": "rule 3: an ending is data, not a personal verdict",
+        "c": "when something doesn't work out, your mind immediately builds a case against your worth. you take their inability to choose you and turn it into evidence that you are unlovable. but people leave because of their own internal weather, not your lack of value. detachment means separating your identity from your outcomes. an ending is simply information about alignment, not a definitive judgment on who you are. you are the sky, not the storm that passed through it."
+      },
+      "hu": {
+        "t": "3. szabály: egy vég adat, nem személyes ítélet",
+        "c": "amikor valami nem jön össze, az elméd azonnal vádat épít az értéked ellen. abból, hogy ő nem tudott téged választani, bizonyítékot csinálsz arra, hogy szerethetetlen vagy. de az emberek a saját belső időjárásuk miatt mennek el, nem azért, mert te keveset érsz. az elengedés azt jelenti, hogy különválasztod az identitásodat a kimenetelektől. egy vég csupán információ az összeillésről, nem végleges ítélet arról, ki vagy. te vagy az ég, nem a vihar, ami átvonult rajta."
+      },
+      "sr": {
+        "t": "pravilo 3: kraj je podatak, a ne lična presuda",
+        "c": "kad nešto ne uspe, tvoj um odmah gradi optužnicu protiv tvoje vrednosti. njihovu nesposobnost da izaberu tebe pretvaraš u dokaz da te niko ne može voleti. ali ljudi odlaze zbog sopstvenog unutrašnjeg vremena, ne zbog tvog manjka vrednosti. odvajanje znači odvojiti svoj identitet od ishoda. kraj je samo informacija o usklađenosti, a ne konačna presuda o tome ko si. ti si nebo, a ne oluja koja je prošla kroz njega."
+      },
+      "it": {
+        "t": "regola 3: una fine è un dato, non un verdetto personale",
+        "c": "quando qualcosa non funziona, la tua mente costruisce subito un processo contro il tuo valore. prendi la loro incapacità di sceglierti e la trasformi nella prova che non sei amabile. ma le persone se ne vanno per il loro meteo interiore, non per una tua mancanza di valore. il distacco significa separare la tua identità dai risultati. una fine è solo un'informazione sulla compatibilità, non un giudizio definitivo su chi sei. tu sei il cielo, non la tempesta che l'ha attraversato."
+      },
+      "pt-BR": {
+        "t": "regra 3: um fim é um dado, não um veredito pessoal",
+        "c": "quando algo não dá certo, sua mente logo monta um processo contra o seu valor. você pega a incapacidade da pessoa de te escolher e transforma em prova de que você não é amável. mas as pessoas vão embora por causa do clima interno delas, não por falta de valor seu. desapego é separar a sua identidade dos resultados. um fim é só uma informação sobre alinhamento, não um julgamento definitivo sobre quem você é. você é o céu, não a tempestade que passou por ele."
+      },
+      "ro": {
+        "t": "regula 3: un final e o informație, nu un verdict personal",
+        "c": "când ceva nu merge, mintea ta construiește imediat un dosar împotriva valorii tale. iei incapacitatea lor de a te alege și o transformi în dovada că nu meriți iubire. dar oamenii pleacă din cauza vremii lor interioare, nu din lipsa ta de valoare. detașarea înseamnă să-ți separi identitatea de rezultate. un final e doar o informație despre potrivire, nu o judecată definitivă despre cine ești. tu ești cerul, nu furtuna care a trecut prin el."
+      },
+      "el": {
+        "t": "κανόνας 3: ένα τέλος είναι δεδομένο, όχι προσωπική ετυμηγορία",
+        "c": "όταν κάτι δεν πετυχαίνει, το μυαλό σου στήνει αμέσως κατηγορητήριο κατά της αξίας σου. παίρνεις την αδυναμία τους να σε διαλέξουν και την κάνεις απόδειξη ότι δεν αξίζεις αγάπη. όμως οι άνθρωποι φεύγουν λόγω του δικού τους εσωτερικού καιρού, όχι επειδή σου λείπει αξία. απόσταση σημαίνει να χωρίζεις την ταυτότητά σου από τα αποτελέσματα. ένα τέλος είναι απλώς πληροφορία για το ταίριασμα, όχι οριστική κρίση για το ποια είσαι. εσύ είσαι ο ουρανός, όχι η καταιγίδα που πέρασε."
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 44,
+          "base": 120.0,
+          "taille": 52.0,
+          "pas": 74.8,
+          "largeur": 600,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 44,
+          "apres": "t",
+          "ecart": 99.25,
+          "taille": 35.0,
+          "pas": 50.5,
+          "largeur": 600,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "seuilBlanc": 215,
+      "effaceBlanc": [
+        [
+          28,
+          70,
+          640,
+          1005
+        ]
+      ],
+      "image": "images/source/7656211442676403469/5.jpg",
+      "en": {
+        "t": "rule 4: you can love someone completely without needing to control them",
+        "c": "you mistake anxiety for intimacy. you want to know their every thought, fix their every problem, and manage their emotions just to keep the relationship stable. but that isn't closeness; it is a hostage situation born of fear. real connection requires the bravery to let people have their own separate internal lives. you stand next to them, you share the warmth, but you do not carry their weight. you are a partner, not a savior."
+      },
+      "hu": {
+        "t": "4. szabály: szerethetsz valakit teljes szívből anélkül, hogy irányítani akarnád",
+        "c": "összekevered a szorongást az intimitással. tudni akarod minden gondolatát, megoldani minden problémáját, és kezelni az érzelmeit, csak hogy a kapcsolat stabil maradjon. de ez nem közelség, hanem a félelemből született túszhelyzet. az igazi kapcsolathoz bátorság kell, hogy hagyd, hogy a másiknak saját belső élete legyen. ott állsz mellette, megosztod a meleget, de nem cipeled a terheit. társ vagy, nem megmentő."
+      },
+      "sr": {
+        "t": "pravilo 4: možeš nekoga potpuno da voliš bez potrebe da ga kontrolišeš",
+        "c": "mešaš anksioznost sa bliskošću. želiš da znaš svaku njegovu misao, da rešiš svaki problem i upravljaš njegovim emocijama samo da bi veza ostala stabilna. ali to nije bliskost; to je talačka situacija rođena iz straha. prava povezanost traži hrabrost da pustiš ljude da imaju sopstveni unutrašnji život. stojiš pored njih, deliš toplinu, ali ne nosiš njihov teret. ti si partnerka, a ne spasiteljka."
+      },
+      "it": {
+        "t": "regola 4: puoi amare qualcuno completamente senza bisogno di controllarlo",
+        "c": "scambi l'ansia per intimità. vuoi conoscere ogni suo pensiero, risolvere ogni suo problema e gestire le sue emozioni solo per tenere stabile la relazione. ma quella non è vicinanza; è una situazione da ostaggi nata dalla paura. una vera connessione richiede il coraggio di lasciare che le persone abbiano la loro vita interiore. stai accanto a loro, condividi il calore, ma non porti il loro peso. sei una compagna, non una salvatrice."
+      },
+      "pt-BR": {
+        "t": "regra 4: você pode amar alguém por inteiro sem precisar controlar",
+        "c": "você confunde ansiedade com intimidade. quer saber cada pensamento, resolver cada problema e administrar as emoções do outro só para manter a relação estável. mas isso não é proximidade; é uma situação de refém nascida do medo. conexão de verdade exige coragem para deixar as pessoas terem a própria vida interior. você fica ao lado, divide o calor, mas não carrega o peso delas. você é parceira, não salvadora."
+      },
+      "ro": {
+        "t": "regula 4: poți iubi pe cineva complet fără să ai nevoie să-l controlezi",
+        "c": "confunzi anxietatea cu intimitatea. vrei să-i știi fiecare gând, să-i rezolvi fiecare problemă și să-i gestionezi emoțiile doar ca relația să rămână stabilă. dar asta nu e apropiere; e o situație de ostatic născută din frică. legătura adevărată cere curajul de a-i lăsa pe ceilalți să aibă propria viață interioară. stai lângă ei, împarți căldura, dar nu le cari greutatea. ești parteneră, nu salvatoare."
+      },
+      "el": {
+        "t": "κανόνας 4: μπορείς να αγαπάς κάποιον ολοκληρωτικά χωρίς να χρειάζεται να τον ελέγχεις",
+        "c": "μπερδεύεις το άγχος με την οικειότητα. θες να ξέρεις κάθε σκέψη του, να λύνεις κάθε πρόβλημά του και να διαχειρίζεσαι τα συναισθήματά του μόνο για να μείνει σταθερή η σχέση. όμως αυτό δεν είναι εγγύτητα· είναι ομηρία που γεννήθηκε από φόβο. η αληθινή σύνδεση θέλει θάρρος για να αφήσεις τους άλλους να έχουν τη δική τους εσωτερική ζωή. στέκεσαι δίπλα τους, μοιράζεσαι τη ζεστασιά, αλλά δεν κουβαλάς το βάρος τους. είσαι σύντροφος, όχι σωτήρας."
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 34,
+          "base": 120.0,
+          "taille": 52.0,
+          "pas": 74.8,
+          "largeur": 690,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 34,
+          "apres": "t",
+          "ecart": 99.25,
+          "taille": 35.0,
+          "pas": 50.5,
+          "largeur": 690,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "seuilBlanc": 215,
+      "app": true,
+      "oeuvre": {
+        "de": "images/oeuvres/corot-riviere.jpg",
+        "a": [
+          0,
+          0,
+          1080,
+          1440
+        ],
+        "cadrage": [
+          0.45,
+          0.5
+        ],
+        "rogne": 0.01
+      },
+      "image": "images/source/7656211442676403469/6.jpg",
+      "en": {
+        "t": "rule 5: clarity comes when you get the loop out of your head",
+        "c": "the hardest part of detaching is the mental looping. you replay the final words, the what-ifs, the moments it all went wrong, trying to find a different conclusion. you can't think your way out of an attachment while you are still drowning in it. the weight only shifts when you put it somewhere outside of your own skull. i started opening the Artura app whenever the urge to over-analyze hit, and learning one painting at a time. it gives my mind something beautiful to hold instead of the old stories, and slowly i'm becoming an expert in something that's only mine. it gives the feelings a place to rest so they stop living in you."
+      },
+      "hu": {
+        "t": "5. szabály: a tisztánlátás akkor jön, amikor kiveszed a fejedből a hurkot",
+        "c": "az elengedés legnehezebb része a gondolati hurok. visszajátszod az utolsó szavakat, a mi lett volnákat, a pillanatokat, amikor minden elromlott, és más befejezést keresel. nem tudsz kigondolkodni egy kötődésből, amíg még fuldokolsz benne. a súly csak akkor mozdul, ha a saját koponyádon kívülre teszed. elkezdtem megnyitni az Artura appot, valahányszor rám tört a túlelemzés, és egyszerre egy festményt tanultam meg. valami szépet ad az elmémnek a régi történetek helyett, és lassan szakértője leszek valaminek, ami csak az enyém. az érzéseknek helyet ad, ahol megpihenhetnek, így nem benned élnek tovább."
+      },
+      "sr": {
+        "t": "pravilo 5: jasnoća dolazi kad izbaciš petlju iz glave",
+        "c": "najteži deo odvajanja je mentalna petlja. vrtiš poslednje reči, ono šta da je, trenutke kad je sve krenulo naopako, tražeći drugačiji kraj. ne možeš da se izmisliš iz vezanosti dok se još daviš u njoj. težina se pomeri tek kad je staviš negde van sopstvene glave. počela sam da otvaram aplikaciju Artura kad god me uhvati potreba da preteram s analizom, i da učim jednu po jednu sliku. umu daje nešto lepo da drži umesto starih priča, i polako postajem stručnjakinja za nešto što je samo moje. osećanjima daje mesto da se odmore, pa prestanu da žive u tebi."
+      },
+      "it": {
+        "t": "regola 5: la chiarezza arriva quando togli il loop dalla testa",
+        "c": "la parte più difficile del distacco è il loop mentale. riascolti le ultime parole, i e se, i momenti in cui tutto è andato storto, cercando un finale diverso. non puoi uscire con il pensiero da un attaccamento mentre ci stai ancora annegando dentro. il peso si sposta solo quando lo metti da qualche parte fuori dalla tua testa. ho iniziato ad aprire l'app Artura ogni volta che arrivava la voglia di analizzare troppo, imparando un dipinto alla volta. dà alla mente qualcosa di bello da tenere al posto delle vecchie storie, e piano piano divento esperta di qualcosa che è solo mio. dà alle emozioni un posto dove riposare, così smettono di vivere in te."
+      },
+      "pt-BR": {
+        "t": "regra 5: a clareza vem quando você tira o loop da cabeça",
+        "c": "a parte mais difícil do desapego é o loop mental. você repassa as últimas palavras, os e se, os momentos em que tudo deu errado, tentando achar outro final. você não consegue sair pensando de um apego enquanto ainda está se afogando nele. o peso só muda quando você coloca isso em algum lugar fora da sua cabeça. comecei a abrir o app Artura sempre que vinha a vontade de analisar demais, aprendendo uma pintura de cada vez. dá à mente algo bonito para segurar no lugar das velhas histórias, e aos poucos estou virando especialista em algo que é só meu. dá aos sentimentos um lugar para descansar, e eles param de morar em você."
+      },
+      "ro": {
+        "t": "regula 5: claritatea vine când scoți bucla din cap",
+        "c": "cea mai grea parte a detașării e bucla mentală. reiei ultimele cuvinte, toate „și dacă”, momentele în care totul a mers prost, căutând un alt final. nu poți ieși gândind dintr-un atașament cât încă te îneci în el. greutatea se mută doar când o pui undeva în afara minții tale. am început să deschid aplicația Artura ori de câte ori venea pofta de supraanaliză, învățând câte un tablou. îi dă minții ceva frumos de ținut în locul poveștilor vechi, și încet devin expertă în ceva ce e doar al meu. le dă sentimentelor un loc unde să se odihnească, ca să nu mai trăiască în tine."
+      },
+      "el": {
+        "t": "κανόνας 5: η διαύγεια έρχεται όταν βγάλεις τον βρόχο από το κεφάλι σου",
+        "c": "το πιο δύσκολο κομμάτι της απόστασης είναι ο νοητικός βρόχος. ξαναπαίζεις τα τελευταία λόγια, τα «κι αν», τις στιγμές που όλα χάλασαν, ψάχνοντας ένα άλλο τέλος. δεν μπορείς να βγεις με τη σκέψη από μια προσκόλληση ενώ ακόμα πνίγεσαι μέσα της. το βάρος μετακινείται μόνο όταν το βάλεις κάπου έξω από το κεφάλι σου. άρχισα να ανοίγω την εφαρμογή Artura όποτε ερχόταν η ανάγκη να τα αναλύσω όλα, μαθαίνοντας έναν πίνακα τη φορά. δίνει στο μυαλό μου κάτι όμορφο να κρατά αντί για τις παλιές ιστορίες, και σιγά σιγά γίνομαι ειδική σε κάτι μόνο δικό μου. δίνει στα συναισθήματα ένα μέρος να ξεκουραστούν, ώστε να μη ζουν πια μέσα σου."
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 32,
+          "base": 120.0,
+          "taille": 52.0,
+          "pas": 74.8,
+          "largeur": 580,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 32,
+          "apres": "t",
+          "ecart": 99.25,
+          "taille": 35.0,
+          "pas": 50.5,
+          "largeur": 580,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "seuilBlanc": 215,
+      "effaceBlanc": [
+        [
+          18,
+          70,
+          630,
+          1005
+        ]
+      ],
+      "image": "images/source/7656211442676403469/7.jpg",
+      "en": {
+        "t": "rule 6: peace means allowing the next space to be empty for a while",
+        "c": "you rush to fill the void left by whatever you detached from. you look for a new distraction, a new goal, a new person to numb the quiet. but the transition is where the actual healing happens. you need to let the silence sit. let the grief land, let it do its work, and let it leave without instantly rushing to replace it. a blank page isn't a failure; it is the only place where something truly new can begin."
+      },
+      "hu": {
+        "t": "6. szabály: a béke azt jelenti, hogy hagyod egy darabig üresen a következő helyet",
+        "c": "sietve betöltenéd az űrt, amit az hagyott, amitől elszakadtál. új figyelemelterelést keresel, új célt, új embert, hogy elzsibbaszd a csendet. de az átmenetben történik az igazi gyógyulás. hagyd, hogy a csend ott üljön. hagyd, hogy a gyász megérkezzen, hagyd, hogy elvégezze a dolgát, és hagyd elmenni anélkül, hogy azonnal pótolni rohannál. egy üres lap nem kudarc; az az egyetlen hely, ahol valami igazán új kezdődhet."
+      },
+      "sr": {
+        "t": "pravilo 6: mir znači pustiti da sledeći prostor neko vreme bude prazan",
+        "c": "žuriš da popuniš prazninu koju je ostavilo ono od čega si se odvojila. tražiš novu razonodu, novi cilj, novu osobu da otupi tišinu. ali u prelazu se dešava pravo isceljenje. pusti da tišina sedi. pusti da tuga sleti, da odradi svoj posao, i pusti je da ode, a da ne juriš odmah da je zameniš. prazna stranica nije neuspeh; to je jedino mesto gde nešto zaista novo može da počne."
+      },
+      "it": {
+        "t": "regola 6: pace significa lasciare che il prossimo spazio resti vuoto per un po'",
+        "c": "corri a riempire il vuoto lasciato da ciò da cui ti sei staccata. cerchi una nuova distrazione, un nuovo obiettivo, una nuova persona per anestetizzare il silenzio. ma è nella transizione che avviene la vera guarigione. lascia che il silenzio resti. lascia che il dolore arrivi, che faccia il suo lavoro, e lascialo andare senza correre subito a sostituirlo. una pagina bianca non è un fallimento; è l'unico posto dove può iniziare qualcosa di davvero nuovo."
+      },
+      "pt-BR": {
+        "t": "regra 6: paz é deixar o próximo espaço vazio por um tempo",
+        "c": "você corre para preencher o vazio deixado por aquilo de que se desapegou. procura uma nova distração, um novo objetivo, uma nova pessoa para anestesiar o silêncio. mas é na transição que a cura de verdade acontece. deixe o silêncio ficar. deixe o luto chegar, deixe ele fazer o trabalho dele e deixe ir sem correr para substituir na mesma hora. uma página em branco não é um fracasso; é o único lugar onde algo realmente novo pode começar."
+      },
+      "ro": {
+        "t": "regula 6: liniștea înseamnă să lași următorul spațiu gol o vreme",
+        "c": "te grăbești să umpli golul lăsat de ce te-ai detașat. cauți o nouă distragere, un nou scop, o nouă persoană care să amorțească liniștea. dar în tranziție are loc vindecarea adevărată. lasă tăcerea să stea. lasă durerea să aterizeze, las-o să-și facă treaba și las-o să plece fără să te grăbești s-o înlocuiești. o pagină goală nu e un eșec; e singurul loc unde ceva cu adevărat nou poate începe."
+      },
+      "el": {
+        "t": "κανόνας 6: γαλήνη σημαίνει να αφήνεις τον επόμενο χώρο άδειο για λίγο",
+        "c": "βιάζεσαι να γεμίσεις το κενό που άφησε αυτό από το οποίο απομακρύνθηκες. ψάχνεις νέο περισπασμό, νέο στόχο, νέο άνθρωπο για να μουδιάσεις την ησυχία. όμως στη μετάβαση γίνεται η αληθινή θεραπεία. άφησε τη σιωπή να μείνει. άφησε τη θλίψη να προσγειωθεί, να κάνει τη δουλειά της, και άφησέ τη να φύγει χωρίς να τρέξεις αμέσως να την αντικαταστήσεις. μια λευκή σελίδα δεν είναι αποτυχία· είναι το μόνο μέρος όπου μπορεί να ξεκινήσει κάτι πραγματικά καινούργιο."
+      }
+    }
+  ]
+}

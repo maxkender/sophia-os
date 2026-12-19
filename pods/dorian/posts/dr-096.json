@@ -5,13 +5,29 @@
   "en": "5 philosophy ideas that will mess with your head for days",
   "de": "5 philosophie-ideen, die dich tagelang verfolgen",
   "nl": "5 filosofische ideeën die je dagen bijblijven",
-  "sr": "5 filozofskih ideja koje ti danima ne izlaze iz glave"
+  "sr": "5 filozofskih ideja koje ti danima ne izlaze iz glave",
+  "es-419": "5 ideas filosóficas que te van a dejar pensando por días",
+  "hr": "5 filozofskih ideja koje će ti danima vrtjeti po glavi",
+  "hu": "5 filozófiai gondolat, ami napokig nem hagy nyugodni",
+  "it": "5 idee filosofiche che ti faranno impazzire per giorni",
+  "lt": "5 filosofijos idėjos, kurios kelias dienas neduos ramybės",
+  "lv": "5 filozofijas idejas, kas dienām nedos mieru",
+  "pt-BR": "5 ideias filosóficas que vão mexer com você por dias",
+  "tr": "seni günlerce düşündürecek 5 felsefi fikir"
  },
  "legendes": {
   "en": "#philosophy #thoughtexperiment #mindblown #smarttok",
   "de": "#philosophie #gedankenexperiment #wissen #fakten",
   "nl": "#filosofie #denkexperiment #weetjes #kennis",
-  "sr": "#filozofija #misaonieksperiment #zanimljivosti #znanje"
+  "sr": "#filozofija #misaonieksperiment #zanimljivosti #znanje",
+  "es-419": "#filosofía #experimentomental #mindblown #smarttok",
+  "hr": "#filozofija #misaonieksperiment #mindblown #smarttok",
+  "hu": "#filozófia #gondolatkísérlet #mindblown #smarttok",
+  "it": "#filosofia #esperimentomentale #mindblown #smarttok",
+  "lt": "#filosofija #minčiųeksperimentas #mindblown #smarttok",
+  "lv": "#filozofija #domueksperiments #mindblown #smarttok",
+  "pt-BR": "#filosofia #experimentomental #mindblown #smarttok",
+  "tr": "#felsefe #düşüncedeneyi #mindblown #smarttok"
  },
  "musique": {
   "titre": "original sound - ale",
@@ -40,6 +56,46 @@
     "titre": "5 filozofskih ideja koje ti danima ne izlaze iz glave",
     "image": "images/cerveau-41.jpg",
     "legende": "(upozoren si)"
+   },
+   "es-419": {
+    "titre": "5 ideas filosóficas que te van a dejar pensando por días",
+    "image": "images/cerveau-37.jpg",
+    "legende": "(estás advertido)"
+   },
+   "hr": {
+    "titre": "5 filozofskih ideja koje će ti danima vrtjeti po glavi",
+    "image": "images/cerveau-38.jpg",
+    "legende": "(upozoren si)"
+   },
+   "hu": {
+    "titre": "5 filozófiai gondolat, ami napokig nem hagy nyugodni",
+    "image": "images/cerveau-39.jpg",
+    "legende": "(szóltam)"
+   },
+   "it": {
+    "titre": "5 idee filosofiche che ti faranno impazzire per giorni",
+    "image": "images/cerveau-40.jpg",
+    "legende": "(sei avvisato)"
+   },
+   "lt": {
+    "titre": "5 filosofijos idėjos, kurios kelias dienas neduos ramybės",
+    "image": "images/cerveau-41.jpg",
+    "legende": "(tave perspėjo)"
+   },
+   "lv": {
+    "titre": "5 filozofijas idejas, kas dienām nedos mieru",
+    "image": "images/cerveau-42.jpg",
+    "legende": "(tu esi brīdināts)"
+   },
+   "pt-BR": {
+    "titre": "5 ideias filosóficas que vão mexer com você por dias",
+    "image": "images/cerveau-43.jpg",
+    "legende": "(foi avisado)"
+   },
+   "tr": {
+    "titre": "seni günlerce düşündürecek 5 felsefi fikir",
+    "image": "images/cerveau-44.jpg",
+    "legende": "(uyarıldın)"
    }
   },
   {
@@ -63,6 +119,46 @@
     "titre": "Kineska soba",
     "texte": "džon serl, 1980: čovek koji ne zna kineski odgovara na poruke na kineskom prateći knjigu pravila. spolja izgleda kao da razume. da li razume? a kompjuter?",
     "image": "images/chambre-fente.jpg"
+   },
+   "es-419": {
+    "titre": "La habitación china",
+    "texte": "john searle, 1980: un hombre que no habla chino responde notas en chino siguiendo un manual. desde afuera parece que entiende. ¿entiende? ¿y una computadora?",
+    "image": "images/chambre-fente.jpg"
+   },
+   "hr": {
+    "titre": "Kineska soba",
+    "texte": "john searle, 1980: čovjek koji ne zna kineski odgovara na poruke na kineskom prateći priručnik. izvana izgleda kao da razumije. razumije li? a računalo?",
+    "image": "images/chambre-fente.jpg"
+   },
+   "hu": {
+    "titre": "A kínai szoba",
+    "texte": "john searle, 1980: egy férfi, aki nem tud kínaiul, egy szabálykönyv alapján kínai üzenetekre válaszol. kívülről úgy tűnik, érti. érti? és egy számítógép?",
+    "image": "images/chambre-fente.jpg"
+   },
+   "it": {
+    "titre": "La stanza cinese",
+    "texte": "john searle, 1980: un uomo che non parla cinese risponde a biglietti in cinese seguendo un manuale. da fuori sembra che capisca. capisce? e un computer?",
+    "image": "images/chambre-fente.jpg"
+   },
+   "lt": {
+    "titre": "Kinų kambarys",
+    "texte": "johnas searle'as, 1980: žmogus, nemokantis kinų kalbos, atsakinėja į raštelius kiniškai pagal taisyklių knygą. iš išorės atrodo, kad jis supranta. ar supranta? o kompiuteris?",
+    "image": "images/chambre-fente.jpg"
+   },
+   "lv": {
+    "titre": "Ķīniešu istaba",
+    "texte": "džons sērls, 1980: cilvēks, kurš nerunā ķīniski, atbild uz zīmītēm ķīniešu valodā pēc noteikumu grāmatas. no malas šķiet, ka viņš saprot. vai saprot? un dators?",
+    "image": "images/chambre-fente.jpg"
+   },
+   "pt-BR": {
+    "titre": "O quarto chinês",
+    "texte": "john searle, 1980: um homem que não fala chinês responde bilhetes em chinês seguindo um manual. de fora, parece que ele entende. entende mesmo? e um computador?",
+    "image": "images/chambre-fente.jpg"
+   },
+   "tr": {
+    "titre": "Çin odası",
+    "texte": "john searle, 1980: çince bilmeyen bir adam bir kural kitabına bakarak çince notlara cevap verir. dışarıdan anlıyor gibi görünür. anlıyor mu? peki bir bilgisayar?",
+    "image": "images/chambre-fente.jpg"
    }
   },
   {
@@ -85,6 +181,46 @@
    "sr": {
     "titre": "Paradoks gomile",
     "texte": "skini jedno zrno s gomile peska: i dalje je gomila. nastavi. kod kog zrna prestaje da bude gomila? o tome se raspravlja već 2.400 godina",
+    "image": "images/tas-sable.jpg"
+   },
+   "es-419": {
+    "titre": "La paradoja sorites",
+    "texte": "quita un grano a un montón de arena: sigue siendo un montón. sigue quitando. ¿en qué grano deja de ser montón? los filósofos griegos lo discuten desde hace 2.400 años",
+    "image": "images/tas-sable.jpg"
+   },
+   "hr": {
+    "titre": "Paradoks gomile",
+    "texte": "makni jedno zrno s gomile pijeska: i dalje je gomila. nastavi. kod kojeg zrna prestaje biti gomila? grčki filozofi o tome se prepiru 2400 godina",
+    "image": "images/tas-sable.jpg"
+   },
+   "hu": {
+    "titre": "A kupacparadoxon",
+    "texte": "vegyél el egy szemet egy homokkupacból: még mindig kupac. folytasd. melyik szemnél szűnik meg kupacnak lenni? a görög filozófusok 2400 éve vitatkoznak rajta",
+    "image": "images/tas-sable.jpg"
+   },
+   "it": {
+    "titre": "Il paradosso del sorite",
+    "texte": "togli un granello a un mucchio di sabbia: è ancora un mucchio. continua. a quale granello smette di essere un mucchio? i filosofi greci ne discutono da 2.400 anni",
+    "image": "images/tas-sable.jpg"
+   },
+   "lt": {
+    "titre": "Krūvos paradoksas",
+    "texte": "atimk vieną smiltelę iš smėlio krūvos: vis dar krūva. tęsk. ties kuria smiltele ji nustoja būti krūva? graikų filosofai apie tai ginčijasi jau 2400 metų",
+    "image": "images/tas-sable.jpg"
+   },
+   "lv": {
+    "titre": "Kaudzes paradokss",
+    "texte": "paņem vienu graudu no smilšu kaudzes: joprojām kaudze. turpini. pie kura grauda tā vairs nav kaudze? grieķu filozofi par to strīdas jau 2400 gadus",
+    "image": "images/tas-sable.jpg"
+   },
+   "pt-BR": {
+    "titre": "O paradoxo sorites",
+    "texte": "tire um grão de um monte de areia: ainda é um monte. continue. em que grão ele deixa de ser um monte? filósofos gregos discutem isso há 2.400 anos",
+    "image": "images/tas-sable.jpg"
+   },
+   "tr": {
+    "titre": "Yığın paradoksu",
+    "texte": "bir kum yığınından bir tane al: hâlâ yığın. devam et. hangi tanede yığın olmaktan çıkar? yunan filozoflar bunu 2.400 yıldır tartışıyor",
     "image": "images/tas-sable.jpg"
    }
   },
@@ -110,6 +246,46 @@
     "titre": "Jedna lekcija dnevno na Sophiji",
     "texte": "ako želiš da znaš više ovakvih stvari, preporučujem aplikaciju sophia: kratki kursevi koje su napisali pravi univerzitetski profesori",
     "telephone": "quiz"
+   },
+   "es-419": {
+    "titre": "Una lección al día en Sophia",
+    "texte": "si quieres saber más cosas así, te recomiendo la app sophia: cursos cortos escritos por profesores universitarios de verdad",
+    "telephone": "quiz"
+   },
+   "hr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "ako želiš znati više ovakvih stvari, preporučujem aplikaciju sophia: kratki tečajevi koje pišu pravi sveučilišni profesori",
+    "telephone": "quiz"
+   },
+   "hu": {
+    "titre": "Napi egy lecke a Sophián",
+    "texte": "ha több ilyet szeretnél tudni, a sophia appot ajánlom: rövid kurzusok, valódi egyetemi tanárok írják",
+    "telephone": "quiz"
+   },
+   "it": {
+    "titre": "Una lezione al giorno su Sophia",
+    "texte": "se vuoi sapere altre cose così, ti consiglio l'app sophia: corsi brevi scritti da veri professori universitari",
+    "telephone": "quiz"
+   },
+   "lt": {
+    "titre": "Viena pamoka per dieną su Sophia",
+    "texte": "jei nori žinoti daugiau tokių dalykų, rekomenduoju programėlę sophia: trumpi kursai, kuriuos rašo tikri universiteto profesoriai",
+    "telephone": "quiz"
+   },
+   "lv": {
+    "titre": "Viena nodarbība dienā ar Sophia",
+    "texte": "ja gribi zināt vairāk šādu lietu, iesaku lietotni sophia: īsi kursi, ko raksta īsti universitātes profesori",
+    "telephone": "quiz"
+   },
+   "pt-BR": {
+    "titre": "Uma lição por dia no Sophia",
+    "texte": "se você quer saber mais coisas assim, recomendo o app sophia: cursos curtos escritos por professores universitários de verdade",
+    "telephone": "quiz"
+   },
+   "tr": {
+    "titre": "Sophia'da günde bir ders",
+    "texte": "böyle daha çok şey öğrenmek istersen sophia uygulamasını öneririm: gerçek üniversite profesörlerinin yazdığı kısa kurslar",
+    "telephone": "quiz"
    }
   },
   {
@@ -133,6 +309,46 @@
     "titre": "Kategorički imperativ",
     "texte": "kantov test za svaki postupak: šta ako bi svi to radili? ako laž funkcioniše samo zato što većina govori istinu, laganje ne može biti pravilo za sve",
     "image": "images/promenade-aube.jpg"
+   },
+   "es-419": {
+    "titre": "El imperativo categórico",
+    "texte": "la prueba de kant para cualquier acción: ¿y si todos lo hicieran? si una mentira solo funciona porque casi todos dicen la verdad, no puedes hacer de mentir una regla para todos",
+    "image": "images/promenade-aube.jpg"
+   },
+   "hr": {
+    "titre": "Kategorički imperativ",
+    "texte": "kantov test za svaki postupak: što ako bi to svi radili? ako laž djeluje samo zato što većina govori istinu, laganje ne možeš pretvoriti u pravilo za sve",
+    "image": "images/promenade-aube.jpg"
+   },
+   "hu": {
+    "titre": "A kategorikus imperatívusz",
+    "texte": "kant próbája minden tettre: mi lenne, ha mindenki így tenne? ha egy hazugság csak azért működik, mert a legtöbben igazat mondanak, a hazugság nem lehet mindenkire érvényes szabály",
+    "image": "images/promenade-aube.jpg"
+   },
+   "it": {
+    "titre": "L'imperativo categorico",
+    "texte": "il test di kant per ogni azione: e se lo facessero tutti? se una bugia funziona solo perché quasi tutti dicono la verità, non puoi fare del mentire una regola per tutti",
+    "image": "images/promenade-aube.jpg"
+   },
+   "lt": {
+    "titre": "Kategorinis imperatyvas",
+    "texte": "kanto testas bet kokiam veiksmui: o jei taip darytų visi? jei melas veikia tik todėl, kad dauguma sako tiesą, melavimo negali paversti taisykle visiems",
+    "image": "images/promenade-aube.jpg"
+   },
+   "lv": {
+    "titre": "Kategoriskais imperatīvs",
+    "texte": "kanta tests jebkurai rīcībai: ja nu tā darītu visi? ja meli strādā tikai tāpēc, ka vairums runā patiesību, melošanu nevar padarīt par likumu visiem",
+    "image": "images/promenade-aube.jpg"
+   },
+   "pt-BR": {
+    "titre": "O imperativo categórico",
+    "texte": "o teste de kant pra qualquer ação: e se todo mundo fizesse isso? se uma mentira só funciona porque a maioria fala a verdade, você não pode fazer da mentira uma regra pra todos",
+    "image": "images/promenade-aube.jpg"
+   },
+   "tr": {
+    "titre": "Kategorik buyruk",
+    "texte": "kant'ın her eylem için testi: ya herkes bunu yapsaydı? bir yalan sadece çoğu insan doğruyu söylediği için işe yarıyorsa, yalanı herkes için bir kural yapamazsın",
+    "image": "images/promenade-aube.jpg"
    }
   },
   {
@@ -155,6 +371,46 @@
    "sr": {
     "titre": "Znati da ne znaš",
     "texte": "u platonovoj odbrani sokrat kaže da je mudriji od drugih iz jednog razloga: zna da ne zna, a oni misle da znaju",
+    "image": "images/buste-sage.jpg"
+   },
+   "es-419": {
+    "titre": "Saber que no sabes",
+    "texte": "en la apología de platón, sócrates dice que es más sabio que otros por una sola razón: sabe que no sabe, mientras ellos creen que sí",
+    "image": "images/buste-sage.jpg"
+   },
+   "hr": {
+    "titre": "Znati da ne znaš",
+    "texte": "u platonovoj obrani sokrat kaže da je mudriji od drugih iz jednog razloga: zna da ne zna, a oni misle da znaju",
+    "image": "images/buste-sage.jpg"
+   },
+   "hu": {
+    "titre": "Tudni, hogy nem tudsz",
+    "texte": "platón szókratész védőbeszédében szókratész azt mondja, egyetlen okból bölcsebb másoknál: tudja, hogy nem tud, ők pedig azt hiszik, tudnak",
+    "image": "images/buste-sage.jpg"
+   },
+   "it": {
+    "titre": "Sapere di non sapere",
+    "texte": "nell'apologia di platone, socrate dice di essere più saggio degli altri per un solo motivo: sa di non sapere, mentre loro credono di sapere",
+    "image": "images/buste-sage.jpg"
+   },
+   "lt": {
+    "titre": "Žinoti, kad nežinai",
+    "texte": "platono „sokrato apologijoje“ sokratas sako esąs išmintingesnis už kitus dėl vienos priežasties: jis žino, kad nežino, o jie mano, kad žino",
+    "image": "images/buste-sage.jpg"
+   },
+   "lv": {
+    "titre": "Zināt, ka nezini",
+    "texte": "platona „sokrata aizstāvības runā“ sokrats saka, ka ir gudrāks par citiem viena iemesla dēļ: viņš zina, ka nezina, bet viņi domā, ka zina",
+    "image": "images/buste-sage.jpg"
+   },
+   "pt-BR": {
+    "titre": "Saber que não sabe",
+    "texte": "na apologia de platão, sócrates diz que é mais sábio que os outros por um único motivo: ele sabe que não sabe, enquanto eles acham que sabem",
+    "image": "images/buste-sage.jpg"
+   },
+   "tr": {
+    "titre": "Bilmediğini bilmek",
+    "texte": "platon'un sokrates'in savunması'nda sokrates başkalarından tek bir nedenle daha bilge olduğunu söyler: o bilmediğini bilir, onlar ise bildiklerini sanır",
     "image": "images/buste-sage.jpg"
    }
   }

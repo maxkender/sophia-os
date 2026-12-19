@@ -1,0 +1,812 @@
+{
+ "id": "fl-008",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@fluencytok/photo/7717773331189091606",
+  "vues": 146000,
+  "publie_le": "2026-12-10",
+  "accroche": "The hardest lines spoken in history, ranked"
+ },
+ "titre": {
+  "en": "The hardest lines spoken in history, ranked",
+  "tr": "Tarihin en sert sözleri, sıralı",
+  "hu": "A történelem legkeményebb mondatai, rangsorolva",
+  "pt-BR": "As frases mais duras da história, ranqueadas",
+  "sr": "Najoštrije rečenice u istoriji, rangirane",
+  "it": "Le frasi più dure della storia, in classifica",
+  "pl": "Najostrzejsze zdania w historii – ranking"
+ },
+ "legendes": {
+  "en": "The hardest lines spoken in history, ranked #intelligence #presenting #speeches #persuasion #socialskills",
+  "tr": "Tarihin en sert sözleri, sıralı #intelligence #presenting #speeches #persuasion #socialskills",
+  "hu": "A történelem legkeményebb mondatai, rangsorolva #intelligence #presenting #speeches #persuasion #socialskills",
+  "pt-BR": "As frases mais duras da história, ranqueadas #intelligence #presenting #speeches #persuasion #socialskills",
+  "sr": "Najoštrije rečenice u istoriji, rangirane #intelligence #presenting #speeches #persuasion #socialskills",
+  "it": "Le frasi più dure della storia, in classifica #intelligence #presenting #speeches #persuasion #socialskills",
+  "pl": "Najostrzejsze zdania w historii – ranking #intelligence #presenting #speeches #persuasion #socialskills"
+ },
+ "musique": {
+  "titre": "son original",
+  "url": "https://www.tiktok.com/music/son-original-7203432977001368326"
+ },
+ "notes": "Remake de son post du 10/12 (146 k). Ses 7 slides gardées, ses textes réécrits ; sa slide 5 (pub Rhetoric) devient LA slide Bovary : son texte exact (« with Bovary »), une capture de Bovary (« games », l'écran seul, dans la langue), sa carte App Store refaite.",
+ "images": {
+  "images/source/7717773331189091606/1.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717773331189091606",
+   "slide": 1
+  },
+  "images/source/7717773331189091606/2.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717773331189091606",
+   "slide": 2
+  },
+  "images/source/7717773331189091606/3.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717773331189091606",
+   "slide": 3
+  },
+  "images/source/7717773331189091606/4.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717773331189091606",
+   "slide": 4
+  },
+  "images/source/7717773331189091606/5.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717773331189091606",
+   "slide": 5
+  },
+  "images/source/7717773331189091606/6.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717773331189091606",
+   "slide": 6
+  },
+  "images/source/7717773331189091606/7.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7717773331189091606",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7717773331189091606/1.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58,
+     "pas": 61,
+     "espacement": -0.05,
+     "couleur": "#1f1f1f",
+     "cx": 538.5,
+     "largeur": 860,
+     "base": 375.5,
+     "min": 276,
+     "max": 508,
+     "zone": [
+      212,
+      325,
+      653,
+      133
+     ]
+    }
+   ],
+   "evite": [
+    [
+     229,
+     516,
+     622,
+     676
+    ]
+   ],
+   "en": {
+    "titre": "The hardest lines spoken in\nhistory, ranked"
+   },
+   "tr": {
+    "titre": "Tarihin en sert sözleri, sıralı"
+   },
+   "hu": {
+    "titre": "A történelem legkeményebb mondatai, rangsorolva"
+   },
+   "pt-BR": {
+    "titre": "As frases mais duras da história, ranqueadas"
+   },
+   "sr": {
+    "titre": "Najoštrije rečenice u istoriji, rangirane"
+   },
+   "it": {
+    "titre": "Le frasi più dure della storia, in classifica"
+   },
+   "pl": {
+    "titre": "Najostrzejsze zdania w historii – ranking"
+   }
+  },
+  {
+   "image": "images/source/7717773331189091606/2.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 323.8,
+     "min": 214,
+     "max": 1265,
+     "zone": [
+      98,
+      273,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 640,
+     "base": 412.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      378,
+      649,
+      194
+     ],
+     "suit": "titre",
+     "ecart": 88.3
+    },
+    {
+     "id": "b2",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 640,
+     "base": 647.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      613,
+      566,
+      55
+     ],
+     "gras": true,
+     "suit": "b1",
+     "ecart": 93.1
+    }
+   ],
+   "evite": [
+    [
+     540,
+     678,
+     432,
+     564
+    ]
+   ],
+   "effacer": [
+    [
+     98,
+     660,
+     315,
+     46
+    ]
+   ],
+   "en": {
+    "titre": "5 - Julius Caesar",
+    "b1": "Whilst passing through an insignificant mountain village, Caesar's companions joked about whether people competed for power even there. Caesar replied:",
+    "b2": "“I would rather be first here than second at Rome.”"
+   },
+   "tr": {
+    "titre": "5 - Jül Sezar",
+    "b1": "Önemsiz bir dağ köyünden geçerken Sezar’ın arkadaşları, orada bile iktidar kavgası olup olmadığıyla şakalaştı. Sezar şöyle dedi:",
+    "b2": "“Roma’da ikinci olmaktansa burada birinci olurum.”"
+   },
+   "hu": {
+    "titre": "5 - Julius Caesar",
+    "b1": "Egy jelentéktelen hegyi falun átkelve Caesar társai azon tréfálkoztak, hogy itt is harcolnak-e a hatalomért. Caesar így felelt:",
+    "b2": "„Inkább lennék itt az első, mint Rómában a második.”"
+   },
+   "pt-BR": {
+    "titre": "5 - Júlio César",
+    "b1": "Ao passar por uma aldeia insignificante, os companheiros de César brincaram se até ali disputavam o poder. César respondeu:",
+    "b2": "“Prefiro ser o primeiro aqui a ser o segundo em Roma.”"
+   },
+   "sr": {
+    "titre": "5 - Julije Cezar",
+    "b1": "Prolazeći kroz beznačajno planinsko selo, Cezarovi pratioci su se šalili da li se i tu bore za vlast. Cezar je odgovorio:",
+    "b2": "„Radije bih bio prvi ovde nego drugi u Rimu.“"
+   },
+   "it": {
+    "titre": "5 - Giulio Cesare",
+    "b1": "Attraversando un piccolo villaggio di montagna, i compagni di Cesare scherzavano: anche lì si lotta per il potere? Cesare rispose:",
+    "b2": "“Preferirei essere il primo qui che il secondo a Roma.”"
+   },
+   "pl": {
+    "titre": "5 - Juliusz Cezar",
+    "b1": "Przejeżdżając przez małą górską wioskę, towarzysze Cezara żartowali, czy i tam walczy się o władzę. Cezar odpowiedział:",
+    "b2": "„Wolałbym być tu pierwszym niż w Rzymie drugim.”"
+   }
+  },
+  {
+   "image": "images/source/7717773331189091606/3.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 339.8,
+     "min": 230,
+     "max": 1265,
+     "zone": [
+      98,
+      289,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 600,
+     "base": 413.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      379,
+      594,
+      194
+     ],
+     "suit": "titre",
+     "ecart": 73.3
+    },
+    {
+     "id": "b2",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 600,
+     "base": 648.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      614,
+      574,
+      100
+     ],
+     "gras": true,
+     "suit": "b1",
+     "ecart": 93.1
+    }
+   ],
+   "evite": [
+    [
+     297,
+     758,
+     675,
+     484
+    ]
+   ],
+   "en": {
+    "titre": "4 - Pyrrhus of Epirus",
+    "b1": "When his sons asked which of them would inherit his kingdom, the legendary Greek commander reportedly responded:",
+    "b2": "“To that one of you who keeps his sword sharper.”"
+   },
+   "tr": {
+    "titre": "4 - Epirli Pirus",
+    "b1": "Oğulları krallığını hangisinin miras alacağını sorduğunda, efsanevi Yunan komutanın şöyle cevap verdiği anlatılır:",
+    "b2": "“Kılıcını en keskin tutanınıza.”"
+   },
+   "hu": {
+    "titre": "4 - Pürrhosz, Épeirosz királya",
+    "b1": "Amikor fiai megkérdezték, melyikük örökli a királyságát, a legendás görög hadvezér állítólag így felelt:",
+    "b2": "„Annak közületek, aki élesebben tartja a kardját.”"
+   },
+   "pt-BR": {
+    "titre": "4 - Pirro de Épiro",
+    "b1": "Quando seus filhos perguntaram qual deles herdaria o reino, o lendário comandante grego teria respondido:",
+    "b2": "“Àquele de vocês que mantiver a espada mais afiada.”"
+   },
+   "sr": {
+    "titre": "4 - Pir Epirski",
+    "b1": "Kada su ga sinovi pitali koji će od njih naslediti kraljevstvo, legendarni grčki vojskovođa je navodno odgovorio:",
+    "b2": "„Onome od vas koji drži oštriji mač.“"
+   },
+   "it": {
+    "titre": "4 - Pirro dell’Epiro",
+    "b1": "Quando i figli gli chiesero chi di loro avrebbe ereditato il regno, il leggendario condottiero greco avrebbe risposto:",
+    "b2": "“A quello di voi che terrà la spada più affilata.”"
+   },
+   "pl": {
+    "titre": "4 - Pyrrus z Epiru",
+    "b1": "Gdy synowie zapytali, który z nich odziedziczy królestwo, legendarny grecki wódz miał odpowiedzieć:",
+    "b2": "„Temu z was, który będzie miał ostrzejszy miecz.”"
+   }
+  },
+  {
+   "image": "images/source/7717773331189091606/4.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 366.8,
+     "min": 257,
+     "max": 1265,
+     "zone": [
+      98,
+      316,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 500,
+     "base": 450.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      416,
+      495,
+      194
+     ],
+     "suit": "titre",
+     "ecart": 83.3
+    },
+    {
+     "id": "b2",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 500,
+     "base": 685.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      651,
+      469,
+      100
+     ],
+     "gras": true,
+     "suit": "b1",
+     "ecart": 93.1
+    }
+   ],
+   "evite": [
+    [
+     344,
+     780,
+     628,
+     462
+    ]
+   ],
+   "en": {
+    "titre": "3 - Diogenes",
+    "b1": "When his friends offered to purchase his freedom from captivity, Diogenes compared himself to a lion.",
+    "b2": "“Lions are not the slaves of those who feed them.”"
+   },
+   "tr": {
+    "titre": "3 - Diyojen",
+    "b1": "Dostları onu esaretten satın alıp özgürlüğüne kavuşturmayı teklif ettiğinde Diyojen kendini bir aslana benzetti.",
+    "b2": "“Aslanlar, onları besleyenlerin kölesi değildir.”"
+   },
+   "hu": {
+    "titre": "3 - Diogenész",
+    "b1": "Amikor barátai felajánlották, hogy kiváltják a fogságból, Diogenész egy oroszlánhoz hasonlította magát.",
+    "b2": "„Az oroszlánok nem rabszolgái azoknak, akik etetik őket.”"
+   },
+   "pt-BR": {
+    "titre": "3 - Diógenes",
+    "b1": "Quando os amigos se ofereceram para comprar sua liberdade, Diógenes se comparou a um leão.",
+    "b2": "“Leões não são escravos de quem os alimenta.”"
+   },
+   "sr": {
+    "titre": "3 - Diogen",
+    "b1": "Kada su prijatelji ponudili da ga otkupe iz ropstva, Diogen se uporedio sa lavom.",
+    "b2": "„Lavovi nisu robovi onih koji ih hrane.“"
+   },
+   "it": {
+    "titre": "3 - Diogene",
+    "b1": "Quando gli amici si offrirono di riscattarlo dalla prigionia, Diogene si paragonò a un leone.",
+    "b2": "“I leoni non sono schiavi di chi li nutre.”"
+   },
+   "pl": {
+    "titre": "3 - Diogenes",
+    "b1": "Gdy przyjaciele zaproponowali, że wykupią go z niewoli, Diogenes porównał się do lwa.",
+    "b2": "„Lwy nie są niewolnikami tych, którzy je karmią.”"
+   }
+  },
+  {
+   "image": "images/source/7717773331189091606/5.jpg",
+   "app": true,
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 319.8,
+     "min": 210,
+     "max": 396,
+     "zone": [
+      98,
+      269,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 542,
+     "largeur": 420,
+     "base": 433.1,
+     "min": 150,
+     "max": 589,
+     "zone": [
+      532,
+      399,
+      425,
+      147
+     ]
+    }
+   ],
+   "evite": [
+    [
+     108,
+     399,
+     385,
+     774
+    ],
+    [
+     540,
+     599,
+     462,
+     169
+    ]
+   ],
+   "effacer": [
+    [
+     100,
+     391,
+     401,
+     790
+    ],
+    [
+     559,
+     614,
+     144,
+     144
+    ],
+    [
+     710,
+     616,
+     282,
+     62
+    ]
+   ],
+   "capture": {
+    "ecran": "04_games.jpg",
+    "cadre": [
+     108,
+     399,
+     385,
+     713
+    ],
+    "recadrage": [
+     67,
+     452,
+     510,
+     944
+    ]
+   },
+   "magasin": {
+    "icone": [
+     563.5,
+     617.8,
+     135.2,
+     135.2
+    ],
+    "x": 718.4,
+    "baseNom": 641.7,
+    "baseSous": 667.5,
+    "tailleNom": 24.9,
+    "tailleSous": 16.9,
+    "largeur": 266.6,
+    "basMax": 713.5
+   },
+   "en": {
+    "titre": "Get better at speaking in 30 days",
+    "b1": "Practise speaking, improvisation and persuasion with Bovary."
+   },
+   "tr": {
+    "titre": "30 günde daha iyi konuş",
+    "b1": "Konuşmayı, doğaçlamayı ve ikna etmeyi Bovary ile çalış."
+   },
+   "hu": {
+    "titre": "Beszélj jobban 30 nap alatt",
+    "b1": "Gyakorold a beszédet, az improvizációt és a meggyőzést a Bovaryval."
+   },
+   "pt-BR": {
+    "titre": "Fale melhor em 30 dias",
+    "b1": "Pratique fala, improvisação e persuasão com o Bovary."
+   },
+   "sr": {
+    "titre": "Govori bolje za 30 dana",
+    "b1": "Vežbaj govor, improvizaciju i ubeđivanje uz Bovary."
+   },
+   "it": {
+    "titre": "Parla meglio in 30 giorni",
+    "b1": "Esercitati a parlare, improvvisare e persuadere con Bovary."
+   },
+   "pl": {
+    "titre": "Mów lepiej w 30 dni",
+    "b1": "Ćwicz mówienie, improwizację i perswazję z Bovary."
+   }
+  },
+  {
+   "image": "images/source/7717773331189091606/6.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 319.8,
+     "min": 210,
+     "max": 1265,
+     "zone": [
+      98,
+      269,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 445,
+     "base": 412.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      378,
+      456,
+      288
+     ],
+     "suit": "titre",
+     "ecart": 92.3
+    },
+    {
+     "id": "b2",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 466,
+     "base": 741.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      707,
+      482,
+      194
+     ],
+     "gras": true,
+     "suit": "b1",
+     "ecart": 92.5
+    }
+   ],
+   "evite": [
+    [
+     588,
+     634,
+     384,
+     608
+    ]
+   ],
+   "en": {
+    "titre": "2 - Harold Godwinson",
+    "b1": "According to a medieval Norse saga, Harold was asked how much English land he would give the invading Viking king Harald Hardrada. His response?",
+    "b2": "“Seven feet of English ground, or as much more as he may be taller than other men.”"
+   },
+   "tr": {
+    "titre": "2 - Harold Godwinson",
+    "b1": "Ortaçağ İskandinav destanına göre Harold’a, istilacı Viking kralı Harald Hardrada’ya ne kadar İngiliz toprağı vereceği soruldu. Cevabı?",
+    "b2": "“Yedi ayak İngiliz toprağı ya da diğer insanlardan ne kadar uzunsa o kadar fazlası.”"
+   },
+   "hu": {
+    "titre": "2 - Harold Godwinson",
+    "b1": "Egy középkori skandináv saga szerint megkérdezték Haroldot, mennyi angol földet adna a betörő viking királynak, Harald Hardrádénak. A válasza?",
+    "b2": "„Hét lábnyi angol földet, vagy annyival többet, amennyivel magasabb más embereknél.”"
+   },
+   "pt-BR": {
+    "titre": "2 - Haroldo Godwinson",
+    "b1": "Segundo uma saga nórdica medieval, perguntaram a Haroldo quanta terra inglesa ele daria ao rei viking invasor Haroldo Hardrada. A resposta?",
+    "b2": "“Sete pés de terra inglesa, ou tanto mais quanto ele for mais alto que os outros homens.”"
+   },
+   "sr": {
+    "titre": "2 - Harold Godvinson",
+    "b1": "Prema srednjovekovnoj nordijskoj sagi, Harolda su pitali koliko engleske zemlje bi dao vikinškom kralju osvajaču Haraldu Hardradi. Njegov odgovor?",
+    "b2": "„Sedam stopa engleske zemlje, ili onoliko više koliko je viši od drugih ljudi.“"
+   },
+   "it": {
+    "titre": "2 - Aroldo Godwinson",
+    "b1": "Secondo una saga norrena medievale, ad Aroldo fu chiesto quanta terra inglese avrebbe dato all’invasore vichingo, il re Harald Hardrada. La risposta?",
+    "b2": "“Sette piedi di terra inglese, o tanto di più quanto è più alto degli altri uomini.”"
+   },
+   "pl": {
+    "titre": "2 - Harold Godwinson",
+    "b1": "Według średniowiecznej sagi nordyckiej Harolda zapytano, ile angielskiej ziemi odda najeźdźcy, królowi wikingów Haraldowi Hardradzie. Jego odpowiedź?",
+    "b2": "„Siedem stóp angielskiej ziemi, albo tyle więcej, o ile jest wyższy od innych ludzi.”"
+   }
+  },
+  {
+   "image": "images/source/7717773331189091606/7.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 291.8,
+     "min": 182,
+     "max": 1265,
+     "zone": [
+      98,
+      241,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 790,
+     "base": 385.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      351,
+      783,
+      147
+     ],
+     "suit": "titre",
+     "ecart": 93.3
+    },
+    {
+     "id": "b2",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 790,
+     "base": 573.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      539,
+      466,
+      53
+     ],
+     "gras": true,
+     "suit": "b1",
+     "ecart": 93.4
+    }
+   ],
+   "evite": [
+    [
+     191,
+     793,
+     781,
+     449
+    ]
+   ],
+   "en": {
+    "titre": "1 - Alexander the Great",
+    "b1": "Before facing the Persian army at Gaugamela, Alexander was advised to take advantage of the darkness. He reportedly refused.",
+    "b2": "“I do not steal my victory.”"
+   },
+   "tr": {
+    "titre": "1 - Büyük İskender",
+    "b1": "Gaugamela’da Pers ordusuyla karşılaşmadan önce İskender’e karanlıktan yararlanması tavsiye edildi. Bunu reddettiği anlatılır.",
+    "b2": "“Ben zaferimi çalmam.”"
+   },
+   "hu": {
+    "titre": "1 - Nagy Sándor",
+    "b1": "Mielőtt Gaugamelánál szembeszállt a perzsa sereggel, azt tanácsolták Sándornak, hogy használja ki a sötétséget. Állítólag visszautasította.",
+    "b2": "„Én nem lopom el a győzelmemet.”"
+   },
+   "pt-BR": {
+    "titre": "1 - Alexandre, o Grande",
+    "b1": "Antes de enfrentar o exército persa em Gaugamela, Alexandre foi aconselhado a aproveitar a escuridão. Ele teria recusado.",
+    "b2": "“Eu não roubo a minha vitória.”"
+   },
+   "sr": {
+    "titre": "1 - Aleksandar Veliki",
+    "b1": "Pre nego što se suočio sa persijskom vojskom kod Gaugamele, Aleksandru su savetovali da iskoristi mrak. Navodno je odbio.",
+    "b2": "„Ja ne kradem svoju pobedu.“"
+   },
+   "it": {
+    "titre": "1 - Alessandro Magno",
+    "b1": "Prima di affrontare l’esercito persiano a Gaugamela, ad Alessandro fu consigliato di approfittare dell’oscurità. Si dice che rifiutò.",
+    "b2": "“Io non rubo la mia vittoria.”"
+   },
+   "pl": {
+    "titre": "1 - Aleksander Wielki",
+    "b1": "Przed starciem z armią perską pod Gaugamelą doradzano Aleksandrowi, by wykorzystał ciemność. Podobno odmówił.",
+    "b2": "„Nie kradnę swojego zwycięstwa.”"
+   }
+  }
+ ]
+}

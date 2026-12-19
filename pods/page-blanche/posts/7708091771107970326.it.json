@@ -1,0 +1,345 @@
+{
+ "post_id": "7708091771107970326",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 200,
+      "l": 936,
+      "taille": 62,
+      "texte": "10/10 abitudini per chi odia la scuola",
+      "interligne": 1.18
+     },
+     {
+      "t": "image",
+      "x": 273,
+      "y": 484,
+      "l": 532,
+      "h": 620,
+      "source": "sources/7708091771107970326_1.jpg",
+      "boite": [
+       273,
+       484,
+       532,
+       620
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 300,
+      "y": 1124,
+      "l": 480,
+      "taille": 26,
+      "texte": "(edizione di nicchia)",
+      "align": "centre"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "fallo nell'intervallo"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 936,
+      "taille": 30,
+      "texte": "i compiti che odi richiedono [[10 minuti]] nell'intervallo. a casa tutta la sera perché continui a rimandarli.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 294,
+      "y": 525,
+      "l": 491,
+      "h": 775,
+      "source": "sources/7708091771107970326_2.jpg",
+      "boite": [
+       294,
+       525,
+       491,
+       775
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "chiedi la top 3"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 520,
+      "taille": 30,
+      "texte": "\"quali sono le [[3 cose più importanti]] di questo capitolo?\" studia prima quelle. il resto è un bonus.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 632,
+      "y": 375,
+      "l": 247,
+      "h": 336,
+      "source": "sources/7708091771107970326_3.jpg",
+      "boite": [
+       632,
+       375,
+       247,
+       336
+      ]
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "fai il conto alla rovescia per le vacanze"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 430,
+      "l": 936,
+      "taille": 30,
+      "texte": "scrivi quanti giorni di scuola mancano. [[42 giorni]] sembrano molto meno di \"un'eternità\".",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 270,
+      "y": 571,
+      "l": 539,
+      "h": 729,
+      "source": "sources/7708091771107970326_4.jpg",
+      "boite": [
+       270,
+       571,
+       539,
+       729
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "il telefono dopo, non prima"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 520,
+      "taille": 30,
+      "texte": "niente telefono finché non hai finito [[un compito.]] poi 10 minuti, senza sensi di colpa.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 632,
+      "y": 375,
+      "l": 247,
+      "h": 346,
+      "source": "sources/7708091771107970326_5.jpg",
+      "boite": [
+       632,
+       375,
+       247,
+       346
+      ]
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "diventa bravo in una materia"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 936,
+      "taille": 30,
+      "texte": "non devi amare la scuola. essere [[il migliore in una materia]] rende tutta la giornata migliore.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 494,
+      "l": 470,
+      "taille": 30,
+      "texte": "la mia è diventata storia: 5 minuti al giorno sull'[[app Sophia.]] oggi: perché la porpora era il colore dei re",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 590,
+      "y": 494,
+      "l": 420,
+      "h": 506,
+      "source": "assets/sophia/it/accueil.jpg",
+      "boite": [
+       0,
+       120,
+       739,
+       890
+      ]
+     },
+     {
+      "t": "image",
+      "x": 72,
+      "y": 874,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "prepara lo zaino la sera"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 520,
+      "taille": 30,
+      "texte": "[[2 minuti]] la sera e niente corse la mattina a cercare le tue cose.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 632,
+      "y": 375,
+      "l": 247,
+      "h": 331,
+      "source": "sources/7708091771107970326_7.jpg",
+      "boite": [
+       632,
+       375,
+       247,
+       331
+      ]
+     }
+    ]
+   }
+  },
+  "8": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "chiedi a cosa serve"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 936,
+      "taille": 30,
+      "texte": "\"quando lo useremo mai?\" è una domanda vera. falla con gentilezza e quasi tutti i prof hanno [[una buona risposta.]]",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 270,
+      "y": 614,
+      "l": 539,
+      "h": 686,
+      "source": "sources/7708091771107970326_8.jpg",
+      "boite": [
+       270,
+       614,
+       539,
+       686
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

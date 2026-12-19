@@ -54,7 +54,7 @@ export type Retouche =
 /** Une de SES images reprise d'une de ses slides (`de`, provenance dans `images` du post), posée en `a`. */
 export type Colle = { de: string; box: Box; a: [number, number]; echelle?: number };
 /** Un tableau du domaine public (images/oeuvres/<nom>.jpg, fiche dans `oeuvres` du post), recadré pour remplir `a`. `cadrage` : 0 à 1, où garder le tableau quand on le recadre (0,5 : le centre). */
-export type Oeuvre = { de: string; a: Box; cadrage?: [number, number]; rogne?: number };
+export type Oeuvre = { de: string; a: Box; cadrage?: [number, number]; rogne?: number; voile?: number };
 export type Bloc = {
   /** L'id du texte dans les langues de la slide (`t`, `c`…). */
   id: string;
@@ -353,6 +353,11 @@ async function poserOeuvre(ctx: Ctx, o: Oeuvre) {
   const sh = h / k;
   const [cx, cy] = o.cadrage ?? [0.5, 0.5];
   ctx.drawImage(im, im.width * r + (iw - sl) * cx, im.height * r + (ih - sh) * cy, sl, sh, x, y, l, h);
+  // `voile` : le voile noir de ses photos pleine page sous son texte blanc (0 à 1), posé sur le tableau comme sur ses photos.
+  if (o.voile) {
+    ctx.fillStyle = `rgba(0,0,0,${o.voile})`;
+    ctx.fillRect(x, y, l, h);
+  }
 }
 
 // ---------------------------------------------------------------------------

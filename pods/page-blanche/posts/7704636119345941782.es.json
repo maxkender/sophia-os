@@ -1,0 +1,305 @@
+{
+ "post_id": "7704636119345941782",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 200,
+      "l": 936,
+      "taille": 62,
+      "texte": "6 hábitos de nicho que hacen que los profes te quieran en secreto",
+      "interligne": 1.18
+     },
+     {
+      "t": "image",
+      "x": 167,
+      "y": 504,
+      "l": 744,
+      "h": 640,
+      "source": "sources/7704636119345941782_1.jpg",
+      "boite": [
+       167,
+       504,
+       744,
+       640
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 300,
+      "y": 1164,
+      "l": 480,
+      "taille": 26,
+      "texte": "(guárdalo)",
+      "align": "centre"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "siéntate delante o en el medio"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 936,
+      "taille": 30,
+      "texte": "los profes hablan sobre todo a quien pueden ver. y te concentras muchísimo más cuando no tienes a nadie delante a quien mirar.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 488,
+      "y": 602,
+      "l": 519,
+      "h": 668,
+      "source": "sources/7704636119345941782_2.jpg",
+      "boite": [
+       488,
+       602,
+       519,
+       668
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "haz una pregunta de verdad por clase"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 430,
+      "l": 936,
+      "taille": 30,
+      "texte": "no para impresionar. una pregunta de verdad demuestra que estás pensando, y la respuesta se te queda mucho mejor.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 564,
+      "l": 470,
+      "taille": 30,
+      "texte": "mis preguntas suelen salir de 5 min en [[la app Sophia]] la noche antes. hoy: por qué el cielo es azul",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 590,
+      "y": 564,
+      "l": 420,
+      "h": 506,
+      "source": "assets/sophia/es/accueil.jpg",
+      "boite": [
+       0,
+       120,
+       739,
+       890
+      ]
+     },
+     {
+      "t": "image",
+      "x": 72,
+      "y": 944,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "saluda en el pasillo"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 520,
+      "taille": 30,
+      "texte": "los profes también son personas. un simple \"hola\" fuera de clase ayuda mucho cuando tu nota está justo en el límite.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 586,
+      "y": 590,
+      "l": 421,
+      "h": 750,
+      "source": "sources/7704636119345941782_4.jpg",
+      "boite": [
+       586,
+       590,
+       421,
+       750
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "entrega las cosas un día antes"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 520,
+      "taille": 30,
+      "texte": "aunque sea un día. dice \"esto me importa\" más alto que cualquier punto extra.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 632,
+      "y": 395,
+      "l": 375,
+      "h": 524,
+      "source": "sources/7704636119345941782_5.jpg",
+      "boite": [
+       632,
+       395,
+       375,
+       524
+      ]
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "pregunta cómo sería la respuesta perfecta"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 430,
+      "l": 520,
+      "taille": 30,
+      "texte": "\"¿qué querría ver en una respuesta de 10?\" a los profes les encanta explicar su forma de corregir. ahora sabes exactamente qué escribir.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 631,
+      "y": 670,
+      "l": 376,
+      "h": 670,
+      "source": "sources/7704636119345941782_6.jpg",
+      "boite": [
+       631,
+       670,
+       376,
+       670
+      ]
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "da las gracias después de una buena clase"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 430,
+      "l": 520,
+      "taille": 30,
+      "texte": "casi nadie lo hace. son 5 segundos y se acordarán de ti todo el año.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 632,
+      "y": 420,
+      "l": 372,
+      "h": 489,
+      "source": "sources/7704636119345941782_7.jpg",
+      "boite": [
+       632,
+       395,
+       372,
+       489
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,548 @@
+{
+ "id": "nh-048",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@jeniiii0214/photo/7717410274248084749",
+  "vues": 9800,
+  "publie_le": "2026-12-09",
+  "accroche": "5 hidden things that are quietly killing your drive (neuroscience backed)"
+ },
+ "titre": {
+  "en": "5 hidden things that are quietly killing your drive (neuroscience backed)",
+  "hu": "5 rejtett dolog, ami csendben megöli a motivációd (idegtudomány alapján)",
+  "sr": "5 skrivenih stvari koje ti tiho ubijaju motivaciju (potvrđeno neuronaukom)",
+  "it": "5 cose nascoste che stanno uccidendo la tua grinta (basato sulle neuroscienze)",
+  "ro": "5 lucruri ascunse care îți omoară încet motivația (susținut de neuroștiință)",
+  "pt-BR": "5 coisas escondidas que estão matando seu ânimo (com base na neurociência)",
+  "tr": "motivasyonunu sessizce öldüren 5 gizli şey (nörobilim destekli)"
+ },
+ "legendes": {
+  "en": "get your drive back. save this.\n\n#selfimprovement #screentime #dopamine #discipline #lockedin",
+  "hu": "szerezd vissza a lendületed. mentsd el.\n\n#önfejlesztés #képernyőidő #dopamin #fegyelem #fókusz",
+  "sr": "vrati motivaciju. sačuvaj ovo.\n\n#samorazvoj #vremeekrana #dopamin #disciplina #fokus",
+  "it": "riprenditi la grinta. salvalo.\n\n#crescitapersonale #tempodischermo #dopamina #disciplina #focus",
+  "ro": "ia-ți motivația înapoi. salvează asta.\n\n#dezvoltarepersonala #timpecran #dopamina #disciplina #focus",
+  "pt-BR": "recupere seu ânimo. salva isso.\n\n#autodesenvolvimento #tempodetela #dopamina #disciplina #foco",
+  "tr": "motivasyonunu geri al. bunu kaydet.\n\n#kişiselgelişim #ekransüresi #dopamin #disiplin #odak"
+ },
+ "musique": {
+  "titre": "original sound - yas",
+  "url": "https://www.tiktok.com/music/original-sound-yas-7484262926535215877"
+ },
+ "images": {
+  "images/source/7717410274248084749/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7717410274248084749",
+   "slide": 1
+  },
+  "images/source/7717410274248084749/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7717410274248084749",
+   "slide": 2
+  },
+  "images/source/7717410274248084749/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7717410274248084749",
+   "slide": 3
+  },
+  "images/source/7717410274248084749/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7717410274248084749",
+   "slide": 4
+  },
+  "images/source/7717410274248084749/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7717410274248084749",
+   "slide": 5
+  },
+  "images/source/7717410274248084749/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7717410274248084749",
+   "slide": 6
+  },
+  "images/banque/homme-front-bureau.jpg": {
+   "source": "banque",
+   "banque": "73ae038a-cce2-4d1d-9e42-3c51cd729120"
+  },
+  "images/banque/homme-boit-dehors.jpg": {
+   "source": "banque",
+   "banque": "3a293ecd-8d58-4d74-a06a-6719498445cc"
+  },
+  "images/banque/main-ecrit-carnet.jpg": {
+   "source": "banque",
+   "banque": "045f1f7b-5048-46a6-acea-687e59742792"
+  }
+ },
+ "notes": "Remake d'un post prouvé de la liste : @jeniiii0214, « 5 hidden things that are quietly killing your drive » (9,8 k vues, 09/12). SANS IA : ses 6 slides au pixel près, ses textes réécrits (titres à gauche, mots soulignés gardés) dans les 7 langues. Label genre homme : ses photos de femmes remplacées par la banque, recadrées : couverture (un homme épuisé à son bureau), slide 3 (un homme qui boit dehors, à la place de ses mains et de son assiette), slide 4 (une main qui écrit) ; son écran d'ordinateur (slide 2, sans logo) et ses deux cyclistes au loin (slide 6) gardés. Sa slide 5 (Brainmaxx, capture et nom) devient la slide Sophia : logo et nom, phrase vraie (une leçon courte, écrite par des profs, un quiz après chaque leçon, 10 minutes par jour).",
+ "slides": [
+  {
+   "image": "images/source/7717410274248084749/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      70,
+      236,
+      960,
+      180
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      92,
+      422,
+      746,
+      572
+     ],
+     "src": "images/banque/homme-front-bureau.jpg"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "taille": 38,
+     "box": [
+      340,
+      1016,
+      500,
+      72
+     ]
+    }
+   ],
+   "en": {
+    "t": "5 hidden things that are\nquietly _killing your drive_",
+    "p": "(neuroscience backed)"
+   },
+   "hu": {
+    "t": "5 rejtett dolog, ami csendben\n_megöli a motivációd_",
+    "p": "(idegtudomány alapján)"
+   },
+   "sr": {
+    "t": "5 skrivenih stvari koje ti tiho\n_ubijaju motivaciju_",
+    "p": "(potvrđeno neuronaukom)"
+   },
+   "it": {
+    "t": "5 cose nascoste che stanno\n_uccidendo la tua grinta_",
+    "p": "(basato sulle neuroscienze)"
+   },
+   "ro": {
+    "t": "5 lucruri ascunse care îți\n_omoară încet motivația_",
+    "p": "(susținut de neuroștiință)"
+   },
+   "pt-BR": {
+    "t": "5 coisas escondidas que estão\n_matando seu ânimo_",
+    "p": "(com base na neurociência)"
+   },
+   "tr": {
+    "t": "_motivasyonunu_ sessizce\nöldüren 5 gizli şey",
+    "p": "(nörobilim destekli)"
+   }
+  },
+  {
+   "image": "images/source/7717410274248084749/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      170
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      536,
+      520,
+      300
+     ]
+    }
+   ],
+   "en": {
+    "t": "1. _easy wins_ all morning",
+    "s": "emptying your inbox, sorting your notes, making a new plan. you feel productive without ever _touching the hard thing_",
+    "c": "hard thing first, easy stuff after"
+   },
+   "hu": {
+    "t": "1. _könnyű győzelmek_ egész délelőtt",
+    "s": "kiüríted a postafiókod, rendezed a jegyzeteid, új tervet készítesz. produktívnak érzed magad anélkül, hogy _a nehéz dologhoz hozzányúlnál_",
+    "c": "előbb a nehéz, utána a könnyű"
+   },
+   "sr": {
+    "t": "1. _laki uspesi_ celo jutro",
+    "s": "prazniš mejl, sređuješ beleške, praviš novi plan. osećaš se produktivno, a nikad _ne dotakneš ono teško_",
+    "c": "prvo ono teško, posle ono lako"
+   },
+   "it": {
+    "t": "1. _vittorie facili_ tutta la mattina",
+    "s": "svuoti la casella email, sistemi gli appunti, fai un nuovo piano. ti senti produttivo senza mai _toccare la cosa difficile_",
+    "c": "prima la cosa difficile, poi quelle facili"
+   },
+   "ro": {
+    "t": "1. _victorii ușoare_ toată dimineața",
+    "s": "golești inboxul, îți ordonezi notițele, faci un plan nou. te simți productiv fără să _atingi lucrul greu_",
+    "c": "întâi lucrul greu, apoi cele ușoare"
+   },
+   "pt-BR": {
+    "t": "1. _vitórias fáceis_ a manhã toda",
+    "s": "esvaziar a caixa de entrada, organizar as anotações, fazer um plano novo. você se sente produtivo sem nunca _encostar na coisa difícil_",
+    "c": "primeiro o difícil, depois o fácil"
+   },
+   "tr": {
+    "t": "1. bütün sabah _kolay kazanımlar_",
+    "s": "gelen kutunu boşaltmak, notlarını düzenlemek, yeni bir plan yapmak. _zor olana hiç dokunmadan_ üretken hissedersin",
+    "c": "önce zor iş, sonra kolay olanlar"
+   }
+  },
+  {
+   "image": "images/source/7717410274248084749/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      170
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      38,
+      536,
+      506,
+      626
+     ],
+     "src": "images/banque/homme-boit-dehors.jpg"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      558,
+      536,
+      480,
+      300
+     ]
+    }
+   ],
+   "en": {
+    "t": "2. _comfort_ everywhere",
+    "s": "food on delivery, a show on demand, the perfect temperature. when nothing is hard, your brain stops _wanting anything_",
+    "c": "do one uncomfortable thing a day"
+   },
+   "hu": {
+    "t": "2. _kényelem_ mindenhol",
+    "s": "házhoz rendelt étel, sorozat bármikor, tökéletes hőmérséklet. ha semmi sem nehéz, az agyad _nem akar semmit_",
+    "c": "csinálj naponta egy kényelmetlen dolgot"
+   },
+   "sr": {
+    "t": "2. _udobnost_ svuda",
+    "s": "hrana na dostavu, serija kad hoćeš, savršena temperatura. kad ništa nije teško, mozak prestane _da želi bilo šta_",
+    "c": "uradi jednu neprijatnu stvar dnevno"
+   },
+   "it": {
+    "t": "2. _comodità_ ovunque",
+    "s": "cibo a domicilio, serie on demand, la temperatura perfetta. quando niente è difficile, il cervello smette di _desiderare qualcosa_",
+    "c": "fai una cosa scomoda al giorno"
+   },
+   "ro": {
+    "t": "2. _confort_ peste tot",
+    "s": "mâncare la domiciliu, seriale la cerere, temperatura perfectă. când nimic nu e greu, creierul nu mai _vrea nimic_",
+    "c": "fă un lucru incomod pe zi"
+   },
+   "pt-BR": {
+    "t": "2. _conforto_ em tudo",
+    "s": "comida por delivery, série sob demanda, a temperatura perfeita. quando nada é difícil, seu cérebro para de _querer qualquer coisa_",
+    "c": "faça uma coisa desconfortável por dia"
+   },
+   "tr": {
+    "t": "2. her yerde _konfor_",
+    "s": "kapıya gelen yemek, istediğin an dizi, mükemmel sıcaklık. hiçbir şey zor olmayınca beynin _bir şey istemeyi_ bırakır",
+    "c": "günde bir rahatsız edici şey yap"
+   }
+  },
+  {
+   "image": "images/source/7717410274248084749/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      140
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      496,
+      436,
+      300
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      470,
+      488,
+      572,
+      470
+     ],
+     "src": "images/banque/main-ecrit-carnet.jpg"
+    }
+   ],
+   "en": {
+    "t": "3. goals with _no date_",
+    "s": "\"someday\" i'll start the business, \"one day\" i'll get fit. your brain doesn't move for anything _without a deadline_",
+    "c": "give it a date and tell someone"
+   },
+   "hu": {
+    "t": "3. célok _határidő nélkül_",
+    "s": "„egyszer” majd elindítom a vállalkozást, „egy nap” majd formába jövök. az agyad semmiért nem mozdul, aminek _nincs határideje_",
+    "c": "adj neki dátumot, és mondd el valakinek"
+   },
+   "sr": {
+    "t": "3. ciljevi _bez datuma_",
+    "s": "„jednom” ću pokrenuti posao, „jednog dana” ću biti u formi. mozak se ne pomera ni za šta _bez roka_",
+    "c": "daj mu datum i reci nekome"
+   },
+   "it": {
+    "t": "3. obiettivi _senza data_",
+    "s": "«prima o poi» avvierò l'attività, «un giorno» mi rimetterò in forma. il cervello non si muove per niente che sia _senza scadenza_",
+    "c": "dagli una data e dillo a qualcuno"
+   },
+   "ro": {
+    "t": "3. obiective _fără dată_",
+    "s": "„cândva” o să-mi pornesc afacerea, „într-o zi” o să mă pun în formă. creierul nu se mișcă pentru nimic _fără termen_",
+    "c": "pune-i o dată și spune cuiva"
+   },
+   "pt-BR": {
+    "t": "3. metas _sem data_",
+    "s": "\"algum dia\" eu abro o negócio, \"um dia\" eu entro em forma. seu cérebro não se mexe por nada _sem prazo_",
+    "c": "dê uma data e conte pra alguém"
+   },
+   "tr": {
+    "t": "3. _tarihsiz_ hedefler",
+    "s": "\"bir gün\" işimi kuracağım, \"günün birinde\" forma gireceğim. beynin _son tarihi olmayan_ hiçbir şey için kıpırdamaz",
+    "c": "ona bir tarih ver ve birine söyle"
+   }
+  },
+  {
+   "image": "images/source/7717410274248084749/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      170
+     ]
+    },
+    {
+     "id": "s2",
+     "type": "sophia",
+     "box": [
+      38,
+      536,
+      476,
+      626
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      520,
+      536,
+      520,
+      620
+     ]
+    }
+   ],
+   "en": {
+    "t": "4. _instant answers_ to everything",
+    "s": "any question, any craving, any boredom, gone in 5 seconds on your phone. your brain stops chasing things because it _never has to wait_",
+    "c": "i swapped part of my scroll for one short lesson a day on the Sophia app: written by teachers, with a quiz after each one\n\nten minutes of actual effort, and things _feel worth working for_ again"
+   },
+   "hu": {
+    "t": "4. _azonnali válasz_ mindenre",
+    "s": "bármilyen kérdés, vágy vagy unalom 5 másodperc alatt eltűnik a telefonodon. az agyad nem hajt semmiért, mert _sosem kell várnia_",
+    "c": "a görgetésem egy részét lecseréltem napi egy rövid leckére a Sophia alkalmazásban: tanárok írják, mindegyik után egy kvíz\n\ntíz perc valódi erőfeszítés, és a dolgok újra _megérik a munkát_"
+   },
+   "sr": {
+    "t": "4. _instant odgovori_ na sve",
+    "s": "svako pitanje, svaka želja, svaka dosada nestane za 5 sekundi na telefonu. mozak prestane da juri stvari jer _nikad ne mora da čeka_",
+    "c": "deo skrolovanja zamenio sam jednom kratkom lekcijom dnevno u aplikaciji Sophia: pišu ih profesori, sa kvizom posle svake\n\ndeset minuta pravog truda, i stvari opet _vrede rada_"
+   },
+   "it": {
+    "t": "4. _risposte immediate_ a tutto",
+    "s": "ogni domanda, ogni voglia, ogni noia sparisce in 5 secondi sul telefono. il cervello smette di inseguire le cose perché _non deve mai aspettare_",
+    "c": "ho sostituito un po' di scroll con una lezione breve al giorno sull'app Sophia: scritte da professori, con un quiz dopo ognuna\n\ndieci minuti di vero sforzo, e le cose tornano a _valere la fatica_"
+   },
+   "ro": {
+    "t": "4. _răspunsuri instant_ la orice",
+    "s": "orice întrebare, orice poftă, orice plictiseală dispare în 5 secunde pe telefon. creierul nu mai aleargă după nimic pentru că _nu trebuie să aștepte niciodată_",
+    "c": "am înlocuit o parte din scroll cu o lecție scurtă pe zi în aplicația Sophia: scrise de profesori, cu un quiz după fiecare\n\nzece minute de efort real, și lucrurile iar _merită muncite_"
+   },
+   "pt-BR": {
+    "t": "4. _respostas instantâneas_ pra tudo",
+    "s": "qualquer pergunta, qualquer vontade, qualquer tédio some em 5 segundos no celular. seu cérebro para de correr atrás das coisas porque _nunca precisa esperar_",
+    "c": "troquei parte do meu scroll por uma lição curta por dia no app Sophia: escritas por professores, com um quiz depois de cada uma\n\ndez minutos de esforço de verdade, e as coisas voltam a _valer o esforço_"
+   },
+   "tr": {
+    "t": "4. her şeye _anında cevap_",
+    "s": "her soru, her istek, her can sıkıntısı telefonunda 5 saniyede geçer. beynin peşinden koşmayı bırakır çünkü _hiç beklemesi gerekmez_",
+    "c": "kaydırmamın bir kısmını Sophia uygulamasında günde bir kısa dersle değiştirdim: öğretmenlerin yazdığı dersler, her birinin ardından bir test\n\non dakikalık gerçek çaba ve her şey yeniden _emeğe değer_ geliyor"
+   }
+  },
+  {
+   "image": "images/source/7717410274248084749/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      436,
+      300
+     ]
+    }
+   ],
+   "en": {
+    "t": "5. doing it _all alone_",
+    "s": "no one to keep up with, no one who notices. your brain works harder when _someone's next to you_",
+    "c": "find one person on the same path"
+   },
+   "hu": {
+    "t": "5. _teljesen egyedül_ csinálod",
+    "s": "nincs kivel lépést tartani, nincs, aki észrevenné. az agyad jobban dolgozik, ha _valaki melletted van_",
+    "c": "keress egy embert, aki ugyanazon az úton jár"
+   },
+   "sr": {
+    "t": "5. radiš sve _potpuno sam_",
+    "s": "nema s kim da se držiš korak, nema ko da primeti. mozak radi jače kad _je neko pored tebe_",
+    "c": "nađi jednu osobu na istom putu"
+   },
+   "it": {
+    "t": "5. fare tutto _da solo_",
+    "s": "nessuno con cui tenere il passo, nessuno che se ne accorga. il cervello lavora di più quando _c'è qualcuno accanto_",
+    "c": "trova una persona sulla tua stessa strada"
+   },
+   "ro": {
+    "t": "5. faci totul _complet singur_",
+    "s": "nimeni cu care să ții pasul, nimeni care să observe. creierul muncește mai mult când _e cineva lângă tine_",
+    "c": "găsește o persoană pe același drum"
+   },
+   "pt-BR": {
+    "t": "5. fazer tudo _sozinho_",
+    "s": "ninguém pra acompanhar, ninguém que perceba. seu cérebro trabalha mais quando _tem alguém do seu lado_",
+    "c": "encontre uma pessoa no mesmo caminho"
+   },
+   "tr": {
+    "t": "5. her şeyi _tek başına_ yapmak",
+    "s": "ayak uyduracak kimse yok, fark eden kimse yok. beynin _yanında biri olduğunda_ daha çok çalışır",
+    "c": "aynı yolda yürüyen bir kişi bul"
+   }
+  }
+ ]
+}

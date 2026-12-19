@@ -20,7 +20,12 @@
 //   couverture (« INTELLIGENT ») en 72, graisse 600 ;
 // - Young Serif (Bastien Sozeau, SIL OFL 1.1, polices/OFL-YoungSerif.txt) : les
 //   lignes noires de sa couverture « Words that make / you sound » (son « a »
-//   à une panse, son « k » bouclé).
+//   à une panse, son « k » bouclé) ;
+// - DM Sans (Colophon Foundry, SIL OFL 1.1, polices/OFL-DMSans.txt), taille
+//   optique 14 : sa troisième variante « Instead of saying… » (18/12) : son
+//   titre en 700 (−0,03 em), ses phrases banales et ses définitions en 400,
+//   ses « INSTEAD » / « TRY THIS » en 600 (+0,08 em), sa pub en 500 ; la phrase
+//   soutenue y est en Cormorant Garamond 500, en vert.
 // Instances statiques des polices variables (fontTools). Elles couvrent le
 // latin étendu des 7 langues (en, tr, hu, pt-BR, sr latin, it, pl).
 // Enregistrées sous des noms à nous.
@@ -44,6 +49,12 @@ export const POLICE = {
   /** Sa couverture : ses lignes noires (Young Serif), son mot en couleur (Fraunces 72, 600). */
   couverture: "MV Young Serif",
   couvertureMot: "MV Fraunces 72 600",
+  /** Sa troisième variante (DM Sans). */
+  sansTitre: "MV DM Sans 700",
+  sans: "MV DM Sans 400",
+  sansEtiquette: "MV DM Sans 600",
+  sansPub: "MV DM Sans 500",
+  soutenueSans: "MV Cormorant 500 vert",
   carte: "Carte",
   carteGras: "CarteGras",
 } as const;
@@ -62,6 +73,11 @@ export const METRIQUES: Record<Police, { asc: number; desc: number }> = {
   essai: { asc: 0.92, desc: 0.27 },
   couverture: { asc: 0.98, desc: 0.27 },
   couvertureMot: { asc: 0.92, desc: 0.27 },
+  sansTitre: { asc: 0.95, desc: 0.27 },
+  sans: { asc: 0.95, desc: 0.27 },
+  sansEtiquette: { asc: 0.95, desc: 0.27 },
+  sansPub: { asc: 0.95, desc: 0.27 },
+  soutenueSans: { asc: 0.86, desc: 0.3 },
   carte: { asc: 0.95, desc: 0.25 },
   carteGras: { asc: 0.95, desc: 0.25 },
 };
@@ -77,5 +93,10 @@ GlobalFonts.registerFromPath(join(DOSSIER, "Fraunces-9-600.ttf"), POLICE.soutenu
 GlobalFonts.registerFromPath(join(DOSSIER, "Fraunces-9-700.ttf"), POLICE.essai);
 GlobalFonts.registerFromPath(join(DOSSIER, "YoungSerif-Regular.ttf"), POLICE.couverture);
 GlobalFonts.registerFromPath(join(DOSSIER, "Fraunces-72-600.ttf"), POLICE.couvertureMot);
+GlobalFonts.registerFromPath(join(DOSSIER, "DMSans-14-700.ttf"), POLICE.sansTitre);
+GlobalFonts.registerFromPath(join(DOSSIER, "DMSans-14-400.ttf"), POLICE.sans);
+GlobalFonts.registerFromPath(join(DOSSIER, "DMSans-14-600.ttf"), POLICE.sansEtiquette);
+GlobalFonts.registerFromPath(join(DOSSIER, "DMSans-14-500.ttf"), POLICE.sansPub);
+GlobalFonts.registerFromPath(join(DOSSIER, "CormorantGaramond-500.ttf"), POLICE.soutenueSans);
 GlobalFonts.registerFromPath(join(DOSSIER, "Inter-400.ttf"), POLICE.carte);
 GlobalFonts.registerFromPath(join(DOSSIER, "Inter-600.ttf"), POLICE.carteGras);

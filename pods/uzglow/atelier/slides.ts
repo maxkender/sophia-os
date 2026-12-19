@@ -27,7 +27,7 @@
 // Aucune image générée : ses slides, les photos de la banque de l'OS et la vraie capture de Calyra.
 
 import { createCanvas, GlobalFonts, loadImage, type SKRSContext2D } from "@napi-rs/canvas";
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { retirerMetadonnees } from "./metadonnees.ts";
 
@@ -79,7 +79,10 @@ GlobalFonts.registerFromPath(P("Arimo-Bold.ttf"), "UzArimoGras");
 GlobalFonts.registerFromPath(P("Inter-500.ttf"), "Carte");
 GlobalFonts.registerFromPath(P("Inter-700.ttf"), "CarteGras");
 const FAMILLES = { titre: "UzTitre", gras: "UzGras", affiche: "UzAffiche", serif: "UzSerif", etiquette: "UzEtiquette", serifgras: "UzSerifGras", tiktok: "UzTiktok", spartan: "UzSpartan", tiktokgras: "UzTiktokGras", tiktokbold: "UzTiktokBold", figtree: "UzFigtree", poppins5: "UzPoppins5", poppins4: "UzPoppins4", dejavugras: "UzDejavuGras", garamond: "UzGaramond", garamondgras: "UzGaramondGras", didone: "UzDidone", italiana: "UzItaliana, UzLexend3", montserrat: "UzMontserrat", figtree8: "UzFigtree8", figtree5: "UzFigtree5", figtree4: "UzFigtree4", lexend3: "UzLexend3", garamond4: "UzGaramond4", lora6: "UzLora6", timesgras: "UzTimesGras", barlow8: "UzBarlow8", source7: "UzSource7", arimo: "UzArimo", intergras: "UzInterGras", times: "UzTimes", arimogras: "UzArimoGras", sansita: "UzSansita", robotogras: "UzRobotoGras", mono: "UzMono", barlow6: "UzBarlow6", poppins7: "UzPoppins7" } as const;
-const police = (p: keyof typeof FAMILLES, taille: number) => `${taille}px ${FAMILLES[p]}`;
+// Ses emoji (🫠 🧿 💜) : la police couleur du système, en secours derrière chacune des nôtres.
+const EMOJI = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf";
+const EMOJI_OK = existsSync(EMOJI) && !!GlobalFonts.registerFromPath(EMOJI, "UzEmoji");
+const police = (p: keyof typeof FAMILLES, taille: number) => `${taille}px ${FAMILLES[p]}${EMOJI_OK ? ", UzEmoji" : ""}`;
 
 const NOIR = "#0A0A0A";
 const CORAIL = "#F06C5E";

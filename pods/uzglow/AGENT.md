@@ -215,8 +215,17 @@ sortie affichée.
    Barlow 600 ; sa couverture en Sansita 800 italique ; son infographie en
    Poppins (`petit` pour son « (ortalama) »). Une case noire sur une photo :
    `fond` a le mode `"tout"`, mais le résultat est flou ; mieux vaut retirer
-   la slide. Restent dans l'ordre : 589 k (7443428361780710663 : 20 slides, au-delà des
-   12 de `livrer` : décision du chef) ; 709 k (7323205513666235653 : sa page
+   la slide. **uz-012** (le 589 k, « bakım rutini », 20 slides) déposé le
+   19/12 en 12 slides : sa couverture et 10 de ses slides de routine (douche,
+   séchage, visage, bougie). Ses légendes TikTok sont réécrites avec le
+   réglage de uz-010 (TikTok Sans Bold, liseré 3 px, espacement −2) ; la
+   taille, le centre et les lignes de base sont mesurés sur ses lignes
+   blanches. Ses emoji sont gardés grâce à la police couleur du système
+   (UzEmoji, en secours de chaque famille). SES emoji ne sont pas blancs :
+   chacun doit avoir sa zone `"tout"`, sinon il reste visible dans les
+   autres langues. Si l'un d'eux couvrait un de ses pois noirs, le pois est
+   redessiné par `"disque"`. `npm run fond -- uz-NNN --slide N` ne refait
+   qu'une slide. Chaque marque lisible est floutée. Restent dans l'ordre : 709 k (7323205513666235653 : sa page
    de régime dense, les logos 3x15FITNESS et BuseÇapraz à retirer). Les planches des 15 posts
    restants sont dans `sortie/veille/2026-12-14/` (`npm run veille -- --urls …`).
    Jamais deux fois le même post. Seuls ses diaporamas comptent.

@@ -16,7 +16,9 @@
   "pt-BR": "Como ter domínio do corpo",
   "tr": "Vücut hakimiyeti nasıl kazanılır",
   "sk": "Ako získať kontrolu nad telom",
-  "fr": "Comment maîtriser son corps"
+  "fr": "Comment maîtriser son corps",
+  "cs": "Jak získat kontrolu nad tělem",
+  "de": "So meisterst du deinen Körper"
  },
  "legendes": {
   "en": "Tension, balance, flexibility, tendons: save this for your next session 🤸 #calisthenics #handstand #mobility #flexibility #bodyweight",
@@ -27,7 +29,9 @@
   "pt-BR": "Tensão, equilíbrio, flexibilidade, tendões: salva pro próximo treino 🤸 #calistenia #paradademao #mobilidade #flexibilidade #pesocorporal",
   "tr": "Gerginlik, denge, esneklik, tendonlar: sonraki antrenman için kaydet 🤸 #kalistenik #amuda #mobilite #esneklik #vucutagirligi",
   "sk": "Napätie, rovnováha, flexibilita, šľachy: ulož si to na ďalší tréning 🤸 #kalistenika #stojnarukach #mobilita #flexibilita #vlastnavaha",
-  "fr": "Gainage, équilibre, souplesse, tendons : garde ça pour ta prochaine séance 🤸 #calisthenics #equilibre #mobilite #souplesse #poidsducorps"
+  "fr": "Gainage, équilibre, souplesse, tendons : garde ça pour ta prochaine séance 🤸 #calisthenics #equilibre #mobilite #souplesse #poidsducorps",
+  "cs": "Napětí, rovnováha, flexibilita, šlachy: ulož si to na další trénink 🤸 #kalistenika #stojnarukou #mobilita #flexibilita #vlastnivaha",
+  "de": "Spannung, Balance, Beweglichkeit, Sehnen: speicher dir das für dein nächstes Training 🤸 #calisthenics #handstand #mobilität #beweglichkeit #bodyweight"
  },
  "musique": {
   "titre": "som original - Gym Infinity",
@@ -163,6 +167,14 @@
    "fr": {
     "t1": "Comment maîtriser",
     "t2": "son corps"
+   },
+   "cs": {
+    "t1": "Jak získat",
+    "t2": "kontrolu nad tělem"
+   },
+   "de": {
+    "t1": "So meisterst du",
+    "t2": "deinen Körper"
    }
   },
   {
@@ -474,6 +486,28 @@
     "s3": "3×10–30 s",
     "n4": "Planche",
     "s4": "3×30–60 s"
+   },
+   "cs": {
+    "t": "Napětí těla",
+    "n1": "Hollow body výdrž",
+    "s1": "3×20–40 s",
+    "n2": "Arch body výdrž",
+    "s2": "3×20–40 s",
+    "n3": "L-sed výdrž",
+    "s3": "3×10–30 s",
+    "n4": "Plank",
+    "s4": "3×30–60 s"
+   },
+   "de": {
+    "t": "Körperspannung",
+    "n1": "Hollow Body Hold",
+    "s1": "3×20–40 s",
+    "n2": "Arch Body Hold",
+    "s2": "3×20–40 s",
+    "n3": "L-Sitz halten",
+    "s3": "3×10–30 s",
+    "n4": "Plank",
+    "s4": "3×30–60 s"
    }
   },
   {
@@ -784,6 +818,28 @@
     "n3": "Squat pistol",
     "s3": "3×5–8 rép. / jambe",
     "n4": "Équilibre sur les mains",
+    "s4": "3×20–60 s"
+   },
+   "cs": {
+    "t": "Rovnováha",
+    "n1": "Předklon na jedné noze",
+    "s1": "3×10–15 s / noha",
+    "n2": "Vrána výdrž",
+    "s2": "3×15–30 s",
+    "n3": "Pistolový dřep",
+    "s3": "3×5–8 opak. / noha",
+    "n4": "Stoj na rukou",
+    "s4": "3×20–60 s"
+   },
+   "de": {
+    "t": "Balance",
+    "n1": "Einbeinige Hüftbeuge",
+    "s1": "3×10–15 s / Bein",
+    "n2": "Krähe halten",
+    "s2": "3×15–30 s",
+    "n3": "Pistol Squat",
+    "s3": "3×5–8 Wdh. / Bein",
+    "n4": "Handstand halten",
     "s4": "3×20–60 s"
    }
   },
@@ -1220,6 +1276,62 @@
      "voir_tout": "Tout voir",
      "calcium": "Calcium"
     }
+   },
+   "cs": {
+    "t1": "SLEDUJ",
+    "t2": "SVÉ JÍDLO",
+    "nom": "CALYRA",
+    "avec": "S APLIKACÍ CALYRA",
+    "i1": "VYFOŤ SI\nTALÍŘ",
+    "i2": "KALORIE\nA MAKRA",
+    "i3": "DENÍK\nJÍDEL",
+    "carte": {
+     "mois": "únor 2026",
+     "jours": [
+      "PO",
+      "ÚT",
+      "ST",
+      "ČT",
+      "PÁ",
+      "SO",
+      "NE"
+     ],
+     "calories": "Kalorie",
+     "proteines": "Bílkoviny",
+     "lipides": "Tuky",
+     "glucides": "Sacharidy",
+     "micronutriments": "Mikroživiny",
+     "voir_tout": "Vše",
+     "calcium": "Vápník"
+    }
+   },
+   "de": {
+    "t1": "TRACKE",
+    "t2": "DEINE MAHLZEITEN",
+    "nom": "CALYRA",
+    "avec": "MIT DER CALYRA-APP",
+    "i1": "FOTOGRAFIERE\nDEINEN TELLER",
+    "i2": "KALORIEN\n& MAKROS",
+    "i3": "ESSENS-\nTAGEBUCH",
+    "carte": {
+     "mois": "Februar 2026",
+     "jours": [
+      "MO",
+      "DI",
+      "MI",
+      "DO",
+      "FR",
+      "SA",
+      "SO"
+     ],
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate",
+     "micronutriments": "Mikronährstoffe",
+     "voir_tout": "Alle",
+     "calcium": "Calcium"
+    }
    }
   },
   {
@@ -1541,6 +1653,28 @@
     "n3": "Étirement du cobra",
     "s3": "3×30–60 s",
     "n4": "Étirement des ischios",
+    "s4": "3×30–60 s"
+   },
+   "cs": {
+    "t": "Flexibilita",
+    "n1": "Protažení flexorů kyčle",
+    "s1": "3×30–60 s / strana",
+    "n2": "Protažení v roznožení",
+    "s2": "3×30–60 s",
+    "n3": "Kobra",
+    "s3": "3×30–60 s",
+    "n4": "Protažení zadních stehen",
+    "s4": "3×30–60 s"
+   },
+   "de": {
+    "t": "Beweglichkeit",
+    "n1": "Hüftbeuger-Dehnung",
+    "s1": "3×30–60 s / Seite",
+    "n2": "Grätsch-Dehnung",
+    "s2": "3×30–60 s",
+    "n3": "Kobra-Dehnung",
+    "s3": "3×30–60 s",
+    "n4": "Beinbeuger-Dehnung",
     "s4": "3×30–60 s"
    }
   },
@@ -1885,6 +2019,30 @@
     "n4": "Montée sur pointes tenue",
     "s4": "3×20–40 s",
     "u": "Des exercices isométriques pour tes tendons"
+   },
+   "cs": {
+    "t": "Síla šlach",
+    "n1": "Sed u zdi",
+    "s1": "3×30–60 s",
+    "n2": "Plank výdrž",
+    "s2": "3×30–60 s",
+    "n3": "Hluboký dřep výdrž",
+    "s3": "3×30–60 s",
+    "n4": "Výdrž na špičkách",
+    "s4": "3×20–40 s",
+    "u": "Izometrické výdrže pro tvoje šlachy"
+   },
+   "de": {
+    "t": "Sehnen",
+    "n1": "Wandsitzen",
+    "s1": "3×30–60 s",
+    "n2": "Plank halten",
+    "s2": "3×30–60 s",
+    "n3": "Tiefe Hocke halten",
+    "s3": "3×30–60 s",
+    "n4": "Zehenstand halten",
+    "s4": "3×20–40 s",
+    "u": "Isometrisches Halten für deine Sehnen"
    }
   }
  ]

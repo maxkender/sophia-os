@@ -1,0 +1,692 @@
+{
+ "id": "ym-046",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@theyesmethod/photo/7460205578170764577",
+  "vues": 150400,
+  "publie_le": "2025-01-15",
+  "accroche": "The ingredients vs the meal: £1.15 per serving"
+ },
+ "titre": {
+  "en": "Spaghetti carbonara for £1.15 per serving",
+  "hu": "Carbonara spagetti £1.15-ért adagonként",
+  "sr": "Špagete karbonara za £1.15 po porciji",
+  "it": "Spaghetti alla carbonara a £1.15 a porzione",
+  "ro": "Spaghete carbonara cu £1.15 porția",
+  "pt-BR": "Espaguete à carbonara por £1.15 a porção",
+  "tr": "Porsiyonu £1.15 karbonara spagetti"
+ },
+ "legendes": {
+  "en": "lose pounds, not £s 🍝\n\n#budgetmeals #caloriedeficit #weightloss #familymeals #carbonara",
+  "hu": "fogyj kilókat, ne fontokat 🍝\n\n#olcsoetelek #kaloriadeficit #fogyas #csaladiebed #carbonara",
+  "sr": "gubi kilograme, ne novac 🍝\n\n#jeftinijela #kalorijskideficit #mrsavljenje #porodicnirucak #karbonara",
+  "it": "perdi chili, non sterline 🍝\n\n#ricetteeconomiche #deficitcalorico #dimagrire #cenainfamiglia #carbonara",
+  "ro": "pierzi kilograme, nu bani 🍝\n\n#mesieftine #deficitcaloric #slabire #masadefamilie #carbonara",
+  "pt-BR": "perca quilos, não dinheiro 🍝\n\n#receitasbaratas #deficitcalorico #emagrecimento #comidadefamilia #carbonara",
+  "tr": "kilo ver, para değil 🍝\n\n#ekonomikyemek #kaloriaçığı #zayıflama #aileyemeği #karbonara"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7285537787997080352"
+ },
+ "notes": "Post prouvé (règle du 9/12 : tous les posts, marques comprises) : « The ingredients / The meal, £1.15 per serving, feeds 4 » (150,4 k, 15/01/2025). Ses slides sont carrées : `npm run source` les pose désormais entières au centre d'un 4:5 bordé de son rose. Remake SANS IA : ses slides gardées, les paquets à marque floutés, le logo de l'enseigne retiré (« feeds 4 from Tesco » devient « feeds 4 »), « Dinner Pleasure Plate » (sa méthode) retiré, ses prix gardés, ses textes repeints et traduits. Sa 2e slide (sa méthode : « How it works… Top Up Calories ») est repeinte à son rose et devient sa conclusion (« Weight loss doesn't have to be expensive », d'après sa légende) ; la slide Calyra entre les deux (images/source/7588124463682604310/3.jpg, comme ym-021).",
+ "images": {
+  "images/source/7460205578170764577/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7460205578170764577",
+   "slide": 1
+  },
+  "images/source/7460205578170764577/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7460205578170764577",
+   "slide": 2
+  },
+  "images/source/7588124463682604310/3.jpg": {
+   "source": "sa slide (fond rose uni, sous la slide Calyra)",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7588124463682604310",
+   "slide": 3
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7460205578170764577/1.jpg",
+   "zones": [
+    {
+     "id": "fa0",
+     "type": "flou",
+     "box": [
+      40,
+      270,
+      280,
+      95
+     ]
+    },
+    {
+     "id": "fa1",
+     "type": "flou",
+     "box": [
+      40,
+      270,
+      280,
+      95
+     ]
+    },
+    {
+     "id": "fa2",
+     "type": "flou",
+     "box": [
+      40,
+      270,
+      280,
+      95
+     ]
+    },
+    {
+     "id": "fb0",
+     "type": "flou",
+     "box": [
+      95,
+      395,
+      135,
+      235
+     ]
+    },
+    {
+     "id": "fb1",
+     "type": "flou",
+     "box": [
+      95,
+      395,
+      135,
+      235
+     ]
+    },
+    {
+     "id": "fb2",
+     "type": "flou",
+     "box": [
+      95,
+      395,
+      135,
+      235
+     ]
+    },
+    {
+     "id": "fc0",
+     "type": "flou",
+     "box": [
+      330,
+      620,
+      125,
+      210
+     ]
+    },
+    {
+     "id": "fc1",
+     "type": "flou",
+     "box": [
+      330,
+      620,
+      125,
+      210
+     ]
+    },
+    {
+     "id": "fc2",
+     "type": "flou",
+     "box": [
+      330,
+      620,
+      125,
+      210
+     ]
+    },
+    {
+     "id": "eti",
+     "type": "efface",
+     "couleur": "#FEB3C7",
+     "box": [
+      20,
+      155,
+      430,
+      70
+     ]
+    },
+    {
+     "id": "esp",
+     "type": "efface",
+     "couleur": "#FEB3C7",
+     "box": [
+      285,
+      280,
+      170,
+      85
+     ]
+    },
+    {
+     "id": "eeg",
+     "type": "efface",
+     "couleur": "#FEB3C7",
+     "box": [
+      330,
+      530,
+      160,
+      85
+     ]
+    },
+    {
+     "id": "epc",
+     "type": "efface",
+     "couleur": "#FEB3C7",
+     "box": [
+      50,
+      640,
+      240,
+      85
+     ]
+    },
+    {
+     "id": "ega",
+     "type": "efface",
+     "couleur": "#FEB3C7",
+     "box": [
+      50,
+      810,
+      240,
+      85
+     ]
+    },
+    {
+     "id": "epa",
+     "type": "efface",
+     "couleur": "#FEB3C7",
+     "box": [
+      280,
+      825,
+      235,
+      85
+     ]
+    },
+    {
+     "id": "epe",
+     "type": "efface",
+     "couleur": "#FEB3C7",
+     "box": [
+      20,
+      930,
+      490,
+      80
+     ]
+    },
+    {
+     "id": "efe",
+     "type": "efface",
+     "couleur": "#FEB3C7",
+     "box": [
+      60,
+      1035,
+      380,
+      165
+     ]
+    },
+    {
+     "id": "eme",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      530,
+      155,
+      260,
+      70
+     ]
+    },
+    {
+     "id": "eca",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      615,
+      1085,
+      450,
+      110
+     ]
+    },
+    {
+     "id": "ti",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      25,
+      160,
+      420,
+      60
+     ],
+     "taille": 46,
+     "pas": 1.0,
+     "largeur": 480,
+     "aligne": "gauche",
+     "retrait": 0
+    },
+    {
+     "id": "sp",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      290,
+      285,
+      160,
+      75
+     ],
+     "taille": 28,
+     "pas": 1.15,
+     "largeur": 200
+    },
+    {
+     "id": "eg",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      335,
+      535,
+      150,
+      75
+     ],
+     "taille": 28,
+     "pas": 1.15,
+     "largeur": 200
+    },
+    {
+     "id": "pc",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      55,
+      645,
+      230,
+      75
+     ],
+     "taille": 28,
+     "pas": 1.15,
+     "largeur": 260
+    },
+    {
+     "id": "ga",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      55,
+      815,
+      230,
+      75
+     ],
+     "taille": 28,
+     "pas": 1.15,
+     "largeur": 260
+    },
+    {
+     "id": "pa",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      285,
+      830,
+      225,
+      75
+     ],
+     "taille": 28,
+     "pas": 1.15,
+     "largeur": 260
+    },
+    {
+     "id": "pe",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      25,
+      935,
+      480,
+      70
+     ],
+     "taille": 58,
+     "pas": 1.0,
+     "largeur": 500,
+     "aligne": "gauche",
+     "retrait": 0
+    },
+    {
+     "id": "fe",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      60,
+      1040,
+      380,
+      60
+     ],
+     "taille": 40,
+     "pas": 1.0,
+     "largeur": 420
+    },
+    {
+     "id": "me",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      530,
+      160,
+      300,
+      60
+     ],
+     "taille": 46,
+     "pas": 1.0,
+     "largeur": 320,
+     "aligne": "gauche",
+     "retrait": 0
+    },
+    {
+     "id": "ca",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      610,
+      1090,
+      450,
+      100
+     ],
+     "taille": 46,
+     "pas": 1.0,
+     "largeur": 460
+    }
+   ],
+   "en": {
+    "ti": "The Ingredients",
+    "sp": "spaghetti\n28p",
+    "eg": "2 eggs\n54p",
+    "pc": "diced pancetta\n£2.05",
+    "ga": "2 garlic cloves\n15p",
+    "pa": "grated padano\n£1.59",
+    "pe": "£1.15 per serving",
+    "fe": "feeds 4",
+    "me": "The Meal",
+    "ca": "Spaghetti carbonara"
+   },
+   "hu": {
+    "ti": "A hozzávalók",
+    "sp": "spagetti\n28p",
+    "eg": "2 tojás\n54p",
+    "pc": "kockázott pancetta\n£2.05",
+    "ga": "2 gerezd fokhagyma\n15p",
+    "pa": "reszelt padano\n£1.59",
+    "pe": "£1.15 adagonként",
+    "fe": "4 főre",
+    "me": "Az étel",
+    "ca": "Carbonara spagetti"
+   },
+   "sr": {
+    "ti": "Sastojci",
+    "sp": "špagete\n28p",
+    "eg": "2 jajeta\n54p",
+    "pc": "seckana panceta\n£2.05",
+    "ga": "2 čena belog luka\n15p",
+    "pa": "rendani padano\n£1.59",
+    "pe": "£1.15 po porciji",
+    "fe": "za 4 osobe",
+    "me": "Obrok",
+    "ca": "Špagete karbonara"
+   },
+   "it": {
+    "ti": "Gli ingredienti",
+    "sp": "spaghetti\n28p",
+    "eg": "2 uova\n54p",
+    "pc": "pancetta a cubetti\n£2.05",
+    "ga": "2 spicchi d’aglio\n15p",
+    "pa": "grana grattugiato\n£1.59",
+    "pe": "£1.15 a porzione",
+    "fe": "per 4 persone",
+    "me": "Il piatto",
+    "ca": "Spaghetti alla carbonara"
+   },
+   "ro": {
+    "ti": "Ingredientele",
+    "sp": "spaghete\n28p",
+    "eg": "2 ouă\n54p",
+    "pc": "pancetta cubulețe\n£2.05",
+    "ga": "2 căței de usturoi\n15p",
+    "pa": "padano ras\n£1.59",
+    "pe": "£1.15 porția",
+    "fe": "pentru 4 persoane",
+    "me": "Masa",
+    "ca": "Spaghete carbonara"
+   },
+   "pt-BR": {
+    "ti": "Os ingredientes",
+    "sp": "espaguete\n28p",
+    "eg": "2 ovos\n54p",
+    "pc": "pancetta em cubos\n£2.05",
+    "ga": "2 dentes de alho\n15p",
+    "pa": "padano ralado\n£1.59",
+    "pe": "£1.15 por porção",
+    "fe": "serve 4",
+    "me": "O prato",
+    "ca": "Espaguete à carbonara"
+   },
+   "tr": {
+    "ti": "Malzemeler",
+    "sp": "spagetti\n28p",
+    "eg": "2 yumurta\n54p",
+    "pc": "doğranmış pancetta\n£2.05",
+    "ga": "2 diş sarımsak\n15p",
+    "pa": "rendelenmiş padano\n£1.59",
+    "pe": "Porsiyonu £1.15",
+    "fe": "4 kişilik",
+    "me": "Yemek",
+    "ca": "Karbonara spagetti"
+   }
+  },
+  {
+   "image": "images/source/7588124463682604310/3.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      16,
+      330,
+      1048,
+      700
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      120,
+      1048,
+      240
+     ],
+     "taille": 82,
+     "pas": 1.2,
+     "largeur": 1040
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      90,
+      420,
+      900,
+      390
+     ]
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      16,
+      880,
+      1048,
+      250
+     ],
+     "taille": 58,
+     "pas": 1.36,
+     "largeur": 1000
+    }
+   ],
+   "en": {
+    "t": "How I check my day:\nmy plates",
+    "b": "I snap my plate in the Calyra app: it estimates the calories, protein, carbs and fat for me.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "hu": {
+    "t": "Így ellenőrzöm a napom: a tányéraimmal",
+    "b": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "sr": {
+    "t": "Ovako proveravam svoj dan: tanjirima",
+    "b": "Slikam tanjir u aplikaciji Calyra: ona mi proceni kalorije, proteine, ugljene hidrate i masti.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "it": {
+    "t": "Così controllo la mia giornata: i miei piatti",
+    "b": "Fotografo il piatto con l'app Calyra: stima per me calorie, proteine, carboidrati e grassi.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "Așa îmi verific ziua: farfuriile mele",
+    "b": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile, proteinele, carbohidrații și grăsimile.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "pt-BR": {
+    "t": "Assim eu confiro meu dia: meus pratos",
+    "b": "Tiro foto do prato no app Calyra: ele estima as calorias, proteínas, carboidratos e gorduras pra mim.",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos"
+    }
+   },
+   "tr": {
+    "t": "Günümü böyle kontrol ediyorum: tabaklarım",
+    "b": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kaloriyi, proteini, karbonhidratı ve yağı benim için tahmin ediyor.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7460205578170764577/2.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "couleur": "#FEB3C7",
+     "box": [
+      0,
+      130,
+      1080,
+      1090
+     ]
+    },
+    {
+     "id": "c1",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      60,
+      430,
+      960,
+      260
+     ],
+     "taille": 82,
+     "pas": 1.15,
+     "largeur": 960
+    },
+    {
+     "id": "c2",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      60,
+      760,
+      960,
+      120
+     ],
+     "taille": 56,
+     "pas": 1.1,
+     "largeur": 960
+    }
+   ],
+   "en": {
+    "c1": "Weight loss doesn’t have to be expensive.",
+    "c2": "£1.15 per serving, feeds 4."
+   },
+   "hu": {
+    "c1": "A fogyásnak nem kell drágának lennie.",
+    "c2": "£1.15 adagonként, 4 főre."
+   },
+   "sr": {
+    "c1": "Mršavljenje ne mora da bude skupo.",
+    "c2": "£1.15 po porciji, za 4 osobe."
+   },
+   "it": {
+    "c1": "Dimagrire non deve per forza costare tanto.",
+    "c2": "£1.15 a porzione, per 4 persone."
+   },
+   "ro": {
+    "c1": "Slăbitul nu trebuie să fie scump.",
+    "c2": "£1.15 porția, pentru 4 persoane."
+   },
+   "pt-BR": {
+    "c1": "Emagrecer não precisa ser caro.",
+    "c2": "£1.15 por porção, serve 4."
+   },
+   "tr": {
+    "c1": "Kilo vermek pahalı olmak zorunda değil.",
+    "c2": "Porsiyonu £1.15, 4 kişilik."
+   }
+  }
+ ]
+}

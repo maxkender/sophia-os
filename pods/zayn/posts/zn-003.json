@@ -16,7 +16,9 @@
   "pt-BR": "Errado ou certo: o exercício para cada músculo",
   "tr": "Yanlış mı doğru mu: her kas için egzersiz",
   "sk": "Zle alebo správne: cvik na každý sval",
-  "fr": "Mauvais ou bon : l'exercice pour chaque muscle"
+  "fr": "Mauvais ou bon : l'exercice pour chaque muscle",
+  "cs": "Špatně vs správně: cvik na každý sval",
+  "de": "Falsch vs. richtig: die Übung für jeden Muskel"
  },
  "legendes": {
   "en": "Train smarter, not longer 💪 save this for your next workout #homeworkout #fullbody #calisthenics #abs #training",
@@ -27,7 +29,9 @@
   "pt-BR": "Treine melhor, não mais 💪 salva pro próximo treino #treinoemcasa #corpointeiro #calistenia #abdomen #treino",
   "tr": "Daha uzun değil, daha akıllı çalış 💪 sonraki antrenman için kaydet #evdeantrenman #tümvücut #kalistenik #karın #antrenman",
   "sk": "Trénuj múdrejšie, nie dlhšie 💪 ulož si to na ďalší tréning #domacitrening #celetelo #kalistenika #brucho #trening",
-  "fr": "Entraîne-toi mieux, pas plus longtemps 💪 garde ça pour ta prochaine séance #muscumaison #fullbody #calisthenics #abdos #entrainement"
+  "fr": "Entraîne-toi mieux, pas plus longtemps 💪 garde ça pour ta prochaine séance #muscumaison #fullbody #calisthenics #abdos #entrainement",
+  "cs": "Trénuj chytřeji, ne déle 💪 ulož si to na další trénink #domacitrenink #celetelo #kalistenika #bricho #trenink",
+  "de": "Trainiere klüger, nicht länger 💪 speicher dir das fürs nächste Workout #homeworkout #ganzkörper #calisthenics #bauch #training"
  },
  "musique": {
   "titre": "FUNK INFERNAL",
@@ -448,6 +452,20 @@
     "w1": "Bon",
     "n0": "Crunchs",
     "n1": "Relevés de jambes"
+   },
+   "cs": {
+    "t": "Břicho",
+    "w0": "Špatně",
+    "w1": "Správně",
+    "n0": "Sedy-lehy",
+    "n1": "Zvedání nohou"
+   },
+   "de": {
+    "t": "Sixpack",
+    "w0": "Falsch",
+    "w1": "Richtig",
+    "n0": "Sit-ups",
+    "n1": "Beinheben"
    }
   },
   {
@@ -655,6 +673,20 @@
     "w1": "Bon",
     "n0": "Pompes",
     "n1": "Dips sur chaise"
+   },
+   "cs": {
+    "t": "Paže",
+    "w0": "Špatně",
+    "w1": "Správně",
+    "n0": "Kliky",
+    "n1": "Dipy na židli"
+   },
+   "de": {
+    "t": "Arme",
+    "w0": "Falsch",
+    "w1": "Richtig",
+    "n0": "Liegestütze",
+    "n1": "Stuhl-Dips"
    }
   },
   {
@@ -862,6 +894,20 @@
     "w1": "Bon",
     "n0": "Gainage latéral",
     "n1": "Russian twist"
+   },
+   "cs": {
+    "t": "Šikmé svaly",
+    "w0": "Špatně",
+    "w1": "Správně",
+    "n0": "Boční plank",
+    "n1": "Ruský twist"
+   },
+   "de": {
+    "t": "Flanken",
+    "w0": "Falsch",
+    "w1": "Richtig",
+    "n0": "Seitstütz",
+    "n1": "Russian Twist"
    }
   },
   {
@@ -1297,6 +1343,62 @@
      "voir_tout": "Tout voir",
      "calcium": "Calcium"
     }
+   },
+   "cs": {
+    "t1": "SLEDUJ",
+    "t2": "SVÉ JÍDLO",
+    "nom": "CALYRA",
+    "avec": "S APLIKACÍ CALYRA",
+    "i1": "VYFOŤ SI\nTALÍŘ",
+    "i2": "KALORIE\nA MAKRA",
+    "i3": "DENÍK\nJÍDEL",
+    "carte": {
+     "mois": "únor 2026",
+     "jours": [
+      "PO",
+      "ÚT",
+      "ST",
+      "ČT",
+      "PÁ",
+      "SO",
+      "NE"
+     ],
+     "calories": "Kalorie",
+     "proteines": "Bílkoviny",
+     "lipides": "Tuky",
+     "glucides": "Sacharidy",
+     "micronutriments": "Mikroživiny",
+     "voir_tout": "Vše",
+     "calcium": "Vápník"
+    }
+   },
+   "de": {
+    "t1": "TRACKE",
+    "t2": "DEINE MAHLZEITEN",
+    "nom": "CALYRA",
+    "avec": "MIT DER CALYRA-APP",
+    "i1": "FOTOGRAFIERE\nDEINEN TELLER",
+    "i2": "KALORIEN\n& MAKROS",
+    "i3": "ESSENS-\nTAGEBUCH",
+    "carte": {
+     "mois": "Februar 2026",
+     "jours": [
+      "MO",
+      "DI",
+      "MI",
+      "DO",
+      "FR",
+      "SA",
+      "SO"
+     ],
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate",
+     "micronutriments": "Mikronährstoffe",
+     "voir_tout": "Alle",
+     "calcium": "Calcium"
+    }
    }
   },
   {
@@ -1482,6 +1584,20 @@
     "w1": "Bon",
     "n0": "Superman",
     "n1": "Tirage serviette"
+   },
+   "cs": {
+    "t": "Záda",
+    "w0": "Špatně",
+    "w1": "Správně",
+    "n0": "Superman",
+    "n1": "Přitahování ručníku"
+   },
+   "de": {
+    "t": "Rücken",
+    "w0": "Falsch",
+    "w1": "Richtig",
+    "n0": "Superman",
+    "n1": "Handtuchzug"
    }
   },
   {
@@ -1700,6 +1816,20 @@
     "w1": "Bon",
     "n0": "Squats",
     "n1": "Fentes"
+   },
+   "cs": {
+    "t": "Nohy",
+    "w0": "Špatně",
+    "w1": "Správně",
+    "n0": "Dřepy",
+    "n1": "Výpady"
+   },
+   "de": {
+    "t": "Beine",
+    "w0": "Falsch",
+    "w1": "Richtig",
+    "n0": "Kniebeugen",
+    "n1": "Ausfallschritte"
    }
   }
  ]

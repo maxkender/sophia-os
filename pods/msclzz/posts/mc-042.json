@@ -18,7 +18,8 @@
   "tr": "Herkesin Fikrini Değiştirmesini Nasıl Sağlarsın",
   "hu": "Hogyan változtassa meg bárki a véleményét",
   "sr": "Kako učiniti da bilo ko promeni mišljenje",
-  "el": "Πώς να κάνεις οποιονδήποτε να αλλάξει γνώμη"
+  "el": "Πώς να κάνεις οποιονδήποτε να αλλάξει γνώμη",
+  "sk": "Ako docieliť, aby ktokoľvek zmenil názor"
  },
  "legendes": {
   "en": "People rarely change their mind in the middle of a conversation.\n\n#psychology #communication #socialskills #persuasion #humanbehavior",
@@ -32,7 +33,8 @@
   "tr": "İnsanlar fikirlerini nadiren bir sohbetin ortasında değiştirir.\n\n#psikoloji #iletisim #sosyalbecerilar #ikna #insandavranisi",
   "hu": "Az emberek ritkán változtatnak véleményt egy beszélgetés közepén.\n\n#pszichologia #kommunikacio #tarsasagikeszsegek #meggyozes #emberiviselkedes",
   "sr": "Ljudi retko menjaju mišljenje usred razgovora.\n\n#psihologija #komunikacija #socijalnevestine #ubedjivanje #ljudskoponasanje",
-  "el": "Οι άνθρωποι σπάνια αλλάζουν γνώμη στη μέση μιας συζήτησης.\n\n#ψυχολογία #επικοινωνία #κοινωνικεςδεξιοτητες #πειθώ #ανθρώπινηςυμπεριφορά"
+  "el": "Οι άνθρωποι σπάνια αλλάζουν γνώμη στη μέση μιας συζήτησης.\n\n#ψυχολογία #επικοινωνία #κοινωνικεςδεξιοτητες #πειθώ #ανθρώπινηςυμπεριφορά",
+  "sk": "Ľudia len zriedka zmenia názor uprostred rozhovoru.\n\n#psychologia #komunikacia #socialnezrucnosti #presviedcanie #ludskespravanie"
  },
  "musique": {
   "titre": "оригинальный звук - he1zx",
@@ -104,6 +106,9 @@
    },
    "el": {
     "titre": "Πώς να κάνεις οποιονδήποτε να {αλλάξει γνώμη}"
+   },
+   "sk": {
+    "titre": "Ako docieliť, aby ktokoľvek {zmenil názor}"
    }
   },
   {
@@ -229,6 +234,16 @@
      "Άρα ο στόχος δεν είναι να κερδίσεις τη στιγμή.",
      "Είναι να κάνεις την αλλαγή γνώμης να φαίνεται ασφαλής."
     ]
+   },
+   "sk": {
+    "surtitre": "UPOZORNENIE",
+    "titre": "PREČÍTAJ SI TO, KÝM TO POUŽIJEŠ",
+    "avant": [
+     "Ľudia len zriedka zmenia názor uprostred rozhovoru.",
+     "Zmenia ho neskôr, sami, keď ich nikto [nesleduje.]",
+     "Cieľom teda nie je vyhrať tú chvíľu.",
+     "Je to docieliť, aby sa zmena názoru cítila bezpečne."
+    ]
    }
   },
   {
@@ -353,6 +368,16 @@
     "apres": [
      "{Οι άνθρωποι χαλαρώνουν όταν δεν χρειάζεται πια να φυλάγονται.}"
     ]
+   },
+   "sk": {
+    "titre": "ZAČNI TÝM, {ČO JE PRAVDA}",
+    "avant": [
+     "Nájdi tú časť ich pohľadu, ktorá naozaj drží. „Máš pravdu, cena naozaj vyskočila.“",
+     "Keď cítia, že ich niekto počúva, prestanú brániť celú vec."
+    ],
+    "apres": [
+     "{Ľudia sa uvoľnia, keď sa už nemusia strážiť.}"
+    ]
    }
   },
   {
@@ -476,6 +501,16 @@
     ],
     "apres": [
      "{Μια γνώμη που αλλάζει στα κρυφά δεν κοστίζει περηφάνια.}"
+    ]
+   },
+   "sk": {
+    "titre": "POVEDZ TO RAZ A {DAJ MU ČAS}",
+    "avant": [
+     "Povedz svoje raz. Potom to nechaj. „Každopádne, popremýšľaj o tom, bez tlaku.“",
+     "Tlak núti ľudí zaryť sa. Priestor im dovolí premyslieť si to sami."
+    ],
+    "apres": [
+     "{Názor zmenený v súkromí ich nestojí hrdosť.}"
     ]
    }
   },
@@ -612,6 +647,17 @@
      "Μαθαίνω κάθε μέρα ένα σύντομο μάθημα στο {Sophia,} ώστε να έχω πάντα ένα έτοιμο.",
      "{Το να κάνεις λάθος είναι πιο εύκολο όταν έχεις συνηθίσει να μαθαίνεις.}"
     ]
+   },
+   "sk": {
+    "titre": "{ZOSTAŇ OTVORENÝ} AJ TY",
+    "avant": [
+     "Zmena cudzieho názoru začína ochotou zmeniť ten svoj.",
+     "Zvedaví ľudia to robia stále, takže to nikdy nepôsobí ako prehra."
+    ],
+    "apres": [
+     "Každý deň sa naučím jednu krátku lekciu na {Sophia,} takže mám vždy jednu poruke.",
+     "{Mýliť sa je jednoduchšie, keď si zvyknutý učiť sa.}"
+    ]
    }
   },
   {
@@ -736,6 +782,16 @@
     "apres": [
      "{Κανείς δεν ακολουθεί κάποιον που δεν έκανε ποτέ λάθος.}"
     ]
+   },
+   "sk": {
+    "titre": "POVEDZ {SVOJ VLASTNÝ ÚKROK STRANOU}",
+    "avant": [
+     "„Kedysi som si myslel presne to isté. Potom som čítal niečo, čo to obrátilo.“",
+     "Príbeh o tom, ako si sa zmenil ty, im dovolí zmeniť sa tiež."
+    ],
+    "apres": [
+     "{Nikto nenasleduje človeka, ktorý sa nikdy nemýlil.}"
+    ]
    }
   },
   {
@@ -859,6 +915,16 @@
     ],
     "apres": [
      "{Την επόμενη φορά παράλειψε τον καβγά και άφησέ του χώρο να το ξανασκεφτεί.}"
+    ]
+   },
+   "sk": {
+    "titre": "{ULOŽ SI TO} NA NESKÔR",
+    "avant": [
+     "Začni tým, čo je pravda. Povedz to raz. Daj tomu čas. Povedz svoj vlastný úkrok stranou.",
+     "Spomeň si na jedného človeka, s ktorým sa vždy skončíš hádať."
+    ],
+    "apres": [
+     "{Nabudúce preskoč boj a nechaj im priestor to premyslieť.}"
     ]
    }
   }

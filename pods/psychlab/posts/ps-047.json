@@ -1,0 +1,539 @@
+{
+ "id": "ps-047",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@helidoe/photo/7559307808043175190",
+  "vues": 18000,
+  "publie_le": "2025-10-09",
+  "accroche": "convincing you to read my favorite books based on one quote"
+ },
+ "titre": {
+  "en": "convincing you to read my favourite books with one quote",
+  "hu": "egyetlen idézettel győzlek meg, hogy olvasd el a kedvenc könyveimet",
+  "sr": "jednim citatom te ubeđujem da pročitaš moje omiljene knjige",
+  "it": "ti convinco a leggere i miei libri preferiti con una sola citazione",
+  "ro": "te conving să citești cărțile mele preferate cu un singur citat",
+  "pt-BR": "te convencendo a ler meus livros favoritos com uma só citação",
+  "tr": "tek bir alıntıyla en sevdiğim kitapları okumaya ikna ediyorum"
+ },
+ "legendes": {
+  "en": "which quote got you?\n\n#booktok #bookquotes #reading",
+  "hu": "melyik idézet fogott meg?\n\n#booktok #idézetek #olvasás",
+  "sr": "koji citat te je osvojio?\n\n#booktok #citati #čitanje",
+  "it": "quale citazione ti ha convinta?\n\n#booktok #citazioni #lettura",
+  "ro": "care citat te-a convins?\n\n#booktok #citate #lectura",
+  "pt-BR": "qual citação te pegou?\n\n#booktok #citacoes #leitura",
+  "tr": "hangi alıntı seni yakaladı?\n\n#booktok #alıntılar #okuma"
+ },
+ "musique": {
+  "titre": "original sound (sa musique)",
+  "url": "https://www.tiktok.com/music/original-sound-7464375809751468822"
+ },
+ "images": {
+  "images/source/7560793699752348950/1.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 1
+  },
+  "images/fond/couverture-psych.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 1
+  },
+  "images/source/7556716656752397590/2.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 2
+  },
+  "images/fond/livres.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 2
+  },
+  "images/source/7558113111946038551/3.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 3
+  },
+  "images/fond/baroque.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  },
+  "images/source/7560793699752348950/2.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 2
+  },
+  "images/source/7556716656752397590/4.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 4
+  },
+  "images/source/7558113111946038551/4.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 4
+  },
+  "images/source/7560793699752348950/3.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 3
+  }
+ },
+ "notes": "Remake de son post du 9/10/2025 (18 k vues, « convincing you to read my favorite books based on one quote »), de la liste des posts prouvés. Ses couvertures ne sont pas reprises : chaque livre est cité en texte, son titre original et son auteur (en anglais dans toutes les langues), et sa citation traduite à la main. Sa citation de Kafka n'est pas tirée du Procès mais de ses aphorismes : elle est attribuée à Kafka seul. The Silent Patient (un thriller sur la folie) est remplacé par un classique, Jane Eyre. Slide Sophia au milieu (5e sur 7). SANS IA : sa couverture du 13/10, ses vieux livres du 2/10 et du 13/10, son salon baroque.",
+ "slides": [
+  {
+   "image": "images/source/7560793699752348950/1.jpg",
+   "fond": "images/fond/couverture-psych.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      150,
+      860,
+      790,
+      190
+     ]
+    },
+    {
+     "id": "marque",
+     "type": "flou",
+     "box": [
+      1012,
+      118,
+      68,
+      92
+     ]
+    }
+   ],
+   "en": {
+    "c": "convincing you to read\nmy favourite books\nwith one quote"
+   },
+   "hu": {
+    "c": "egyetlen idézettel győzlek meg,\nhogy olvasd el\na kedvenc könyveimet"
+   },
+   "sr": {
+    "c": "jednim citatom te ubeđujem\nda pročitaš\nmoje omiljene knjige"
+   },
+   "it": {
+    "c": "ti convinco a leggere\ni miei libri preferiti\ncon una sola citazione"
+   },
+   "ro": {
+    "c": "te conving să citești\ncărțile mele preferate\ncu un singur citat"
+   },
+   "pt-BR": {
+    "c": "te convencendo a ler\nmeus livros favoritos\ncom uma só citação"
+   },
+   "tr": {
+    "c": "tek bir alıntıyla\nen sevdiğim kitapları\nokumaya ikna ediyorum"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/2.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      705,
+      880,
+      140
+     ],
+     "taille": 54
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      865,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "We Have Always Lived in the Castle · Shirley Jackson",
+    "d": "“I was pretending that I did not speak their language; on the moon we spoke a soft, liquid tongue, and sang in the starlight, looking down on the dead dried world.”"
+   },
+   "hu": {
+    "t": "We Have Always Lived in the Castle · Shirley Jackson",
+    "d": "„Úgy tettem, mintha nem beszélném a nyelvüket; a Holdon lágy, folyékony nyelven beszéltünk, és a csillagfényben énekeltünk, lenézve a halott, kiszáradt világra.”"
+   },
+   "sr": {
+    "t": "We Have Always Lived in the Castle · Shirley Jackson",
+    "d": "„Pretvarala sam se da ne govorim njihov jezik; na Mesecu smo govorili mekim, tečnim jezikom i pevali pod zvezdama, gledajući odozgo na mrtvi, isušeni svet.”"
+   },
+   "it": {
+    "t": "We Have Always Lived in the Castle · Shirley Jackson",
+    "d": "«Facevo finta di non parlare la loro lingua; sulla luna parlavamo una lingua morbida e fluida, e cantavamo alla luce delle stelle, guardando giù il mondo morto e arido.»"
+   },
+   "ro": {
+    "t": "We Have Always Lived in the Castle · Shirley Jackson",
+    "d": "„Mă prefăceam că nu le vorbesc limba; pe lună vorbeam o limbă moale, curgătoare, și cântam în lumina stelelor, privind de sus lumea moartă și uscată.”"
+   },
+   "pt-BR": {
+    "t": "We Have Always Lived in the Castle · Shirley Jackson",
+    "d": "“Eu fingia não falar a língua deles; na lua, falávamos uma língua suave e fluida, e cantávamos à luz das estrelas, olhando lá de cima o mundo morto e seco.”"
+   },
+   "tr": {
+    "t": "We Have Always Lived in the Castle · Shirley Jackson",
+    "d": "“Onların dilini konuşmuyormuş gibi yapıyordum; ayda yumuşak, akıcı bir dil konuşur, yıldız ışığında şarkı söyler, aşağıdaki ölü, kurumuş dünyaya bakardık.”"
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/3.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      705,
+      880,
+      140
+     ],
+     "taille": 54
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      865,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "If We Were Villains · M. L. Rio",
+    "d": "“You can justify anything if you do it poetically enough.”"
+   },
+   "hu": {
+    "t": "If We Were Villains · M. L. Rio",
+    "d": "„Bármit igazolhatsz, ha elég költőien teszed.”"
+   },
+   "sr": {
+    "t": "If We Were Villains · M. L. Rio",
+    "d": "„Sve možeš da opravdaš ako to uradiš dovoljno poetično.”"
+   },
+   "it": {
+    "t": "If We Were Villains · M. L. Rio",
+    "d": "«Puoi giustificare qualsiasi cosa, se lo fai in modo abbastanza poetico.»"
+   },
+   "ro": {
+    "t": "If We Were Villains · M. L. Rio",
+    "d": "„Poți justifica orice, dacă o faci destul de poetic.”"
+   },
+   "pt-BR": {
+    "t": "If We Were Villains · M. L. Rio",
+    "d": "“Você pode justificar qualquer coisa se fizer isso de um jeito poético o bastante.”"
+   },
+   "tr": {
+    "t": "If We Were Villains · M. L. Rio",
+    "d": "“Yeterince şiirsel yaparsan her şeyi haklı çıkarabilirsin.”"
+   }
+  },
+  {
+   "image": "images/source/7560793699752348950/2.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      520,
+      880,
+      720
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      540,
+      880,
+      140
+     ],
+     "taille": 54
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      700,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "Divine Rivals · Rebecca Ross",
+    "d": "“I love the words I write until I soon realize how much I hate them, as if I am destined to always be at war within myself.”"
+   },
+   "hu": {
+    "t": "Divine Rivals · Rebecca Ross",
+    "d": "„Szeretem a szavakat, amiket leírok, amíg rá nem jövök, mennyire gyűlölöm őket, mintha arra lennék ítélve, hogy mindig háborúban álljak önmagammal.”"
+   },
+   "sr": {
+    "t": "Divine Rivals · Rebecca Ross",
+    "d": "„Volim reči koje pišem dok ubrzo ne shvatim koliko ih mrzim, kao da mi je suđeno da uvek ratujem sama sa sobom.”"
+   },
+   "it": {
+    "t": "Divine Rivals · Rebecca Ross",
+    "d": "«Amo le parole che scrivo finché non mi accorgo di quanto le odio, come se fossi destinata a essere sempre in guerra con me stessa.»"
+   },
+   "ro": {
+    "t": "Divine Rivals · Rebecca Ross",
+    "d": "„Iubesc cuvintele pe care le scriu până îmi dau seama cât de mult le urăsc, ca și cum aș fi sortită să fiu mereu în război cu mine însămi.”"
+   },
+   "pt-BR": {
+    "t": "Divine Rivals · Rebecca Ross",
+    "d": "“Eu amo as palavras que escrevo até perceber o quanto as odeio, como se eu estivesse destinada a viver sempre em guerra comigo mesma.”"
+   },
+   "tr": {
+    "t": "Divine Rivals · Rebecca Ross",
+    "d": "“Yazdığım kelimeleri, onlardan ne kadar nefret ettiğimi fark edene kadar severim; sanki hep kendimle savaşmaya mahkûmmuşum gibi.”"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/4.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      455,
+      525,
+      170,
+      170
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "the stories behind the books you love",
+    "d": "With the Sophia app: short lessons written by teachers (history, philosophy, literature), with a quiz after each one. Ten minutes a day."
+   },
+   "hu": {
+    "t": "a szeretett könyveid mögötti történetek",
+    "d": "A Sophia alkalmazással: tanárok által írt rövid leckék (történelem, filozófia, irodalom), mindegyik után egy kvízzel. Napi tíz perc."
+   },
+   "sr": {
+    "t": "priče iza knjiga koje voliš",
+    "d": "Uz aplikaciju Sophia: kratke lekcije koje su napisali nastavnici (istorija, filozofija, književnost), sa kvizom posle svake. Deset minuta dnevno."
+   },
+   "it": {
+    "t": "le storie dietro i libri che ami",
+    "d": "Con l'app Sophia: brevi lezioni scritte da insegnanti (storia, filosofia, letteratura), con un quiz dopo ognuna. Dieci minuti al giorno."
+   },
+   "ro": {
+    "t": "poveștile din spatele cărților pe care le iubești",
+    "d": "Cu aplicația Sophia: lecții scurte scrise de profesori (istorie, filozofie, literatură), cu un test scurt după fiecare. Zece minute pe zi."
+   },
+   "pt-BR": {
+    "t": "as histórias por trás dos livros que você ama",
+    "d": "Com o app Sophia: aulas curtas escritas por professores (história, filosofia, literatura), com um quiz depois de cada uma. Dez minutos por dia."
+   },
+   "tr": {
+    "t": "sevdiğin kitapların arkasındaki hikâyeler",
+    "d": "Sophia uygulamasıyla: öğretmenlerin yazdığı kısa dersler (tarih, felsefe, edebiyat) ve her birinin ardından kısa bir test. Günde on dakika."
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/4.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      705,
+      880,
+      140
+     ],
+     "taille": 54
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      865,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "Franz Kafka",
+    "d": "“From a certain point onward there is no longer any turning back. That is the point that must be reached.”"
+   },
+   "hu": {
+    "t": "Franz Kafka",
+    "d": "„Egy bizonyos ponttól nincs többé visszaút. Ezt a pontot kell elérni.”"
+   },
+   "sr": {
+    "t": "Franz Kafka",
+    "d": "„Od određene tačke više nema povratka. To je tačka koju treba dostići.”"
+   },
+   "it": {
+    "t": "Franz Kafka",
+    "d": "«Da un certo punto in poi non c'è più ritorno. È quello il punto da raggiungere.»"
+   },
+   "ro": {
+    "t": "Franz Kafka",
+    "d": "„De la un anumit punct încolo nu mai există cale de întoarcere. Acesta e punctul care trebuie atins.”"
+   },
+   "pt-BR": {
+    "t": "Franz Kafka",
+    "d": "“A partir de certo ponto não há mais volta. Esse é o ponto que precisa ser alcançado.”"
+   },
+   "tr": {
+    "t": "Franz Kafka",
+    "d": "“Belli bir noktadan sonra artık geri dönüş yoktur. Varılması gereken nokta işte odur.”"
+   }
+  },
+  {
+   "image": "images/source/7560793699752348950/3.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      520,
+      880,
+      720
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      540,
+      880,
+      140
+     ],
+     "taille": 54
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      700,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "Jane Eyre · Charlotte Brontë",
+    "d": "“I would always rather be happy than dignified.”"
+   },
+   "hu": {
+    "t": "Jane Eyre · Charlotte Brontë",
+    "d": "„Mindig inkább lennék boldog, mint méltóságteljes.”"
+   },
+   "sr": {
+    "t": "Jane Eyre · Charlotte Brontë",
+    "d": "„Uvek bih radije bila srećna nego dostojanstvena.”"
+   },
+   "it": {
+    "t": "Jane Eyre · Charlotte Brontë",
+    "d": "«Preferirei sempre essere felice piuttosto che dignitosa.»"
+   },
+   "ro": {
+    "t": "Jane Eyre · Charlotte Brontë",
+    "d": "„Aș prefera mereu să fiu fericită decât demnă.”"
+   },
+   "pt-BR": {
+    "t": "Jane Eyre · Charlotte Brontë",
+    "d": "“Eu sempre preferiria ser feliz a ser digna.”"
+   },
+   "tr": {
+    "t": "Jane Eyre · Charlotte Brontë",
+    "d": "“Her zaman onurlu olmaktansa mutlu olmayı yeğlerim.”"
+   }
+  }
+ ]
+}

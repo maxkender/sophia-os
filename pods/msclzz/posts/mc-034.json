@@ -14,7 +14,12 @@
   "pt-BR": "Como saber o que alguém realmente pensa de você sem perguntar",
   "es-419": "Cómo saber lo que alguien realmente piensa de ti sin preguntar",
   "pl": "Jak poznać, co ktoś naprawdę o tobie myśli, bez pytania",
-  "cs": "Jak poznat, co si o tobě někdo doopravdy myslí, aniž by ses ptal"
+  "cs": "Jak poznat, co si o tobě někdo doopravdy myslí, aniž by ses ptal",
+  "sk": "Ako zistiť, čo si o tebe niekto naozaj myslí, bez toho, aby si sa pýtal",
+  "tr": "Birinin Senin Hakkında Gerçekte Ne Düşündüğünü Sormadan Nasıl Anlarsın",
+  "hu": "Hogyan tudd meg, mit gondol rólad valaki valójában, anélkül, hogy megkérdeznéd",
+  "sr": "Kako saznati šta neko stvarno misli o tebi, a da ne pitaš",
+  "el": "Πώς να καταλάβεις τι πραγματικά σκέφτεται κάποιος για σένα χωρίς να ρωτήσεις"
  },
  "legendes": {
   "en": "Watch who they look at when they laugh.\n\n#psychology #relationships #bodylanguage #socialskills #friendship",
@@ -24,7 +29,12 @@
   "pt-BR": "Repara pra quem eles olham quando riem.\n\n#psicologia #relacionamentos #linguagemcorporal #habilidadessociais #amizade",
   "es-419": "Fíjate a quién miran cuando se ríen.\n\n#psicologia #relaciones #lenguajecorporal #habilidadessociales #amistad",
   "pl": "Patrz, na kogo patrzą, kiedy się śmieją.\n\n#psychologia #relacje #mowaciala #umiejetnoscispoleczne #przyjazn",
-  "cs": "Sleduj, na koho se dívají, když se smějí.\n\n#psychologie #vztahy #recitela #socialniskills #pratelstvi"
+  "cs": "Sleduj, na koho se dívají, když se smějí.\n\n#psychologie #vztahy #recitela #socialniskills #pratelstvi",
+  "sk": "Sleduj, na koho sa pozrú, keď sa smejú.\n\n#psychologia #vztahy #bodylanguage #socialnezrucnosti #priatelstvo",
+  "tr": "Güldüklerinde kime baktıklarına dikkat et.\n\n#psikoloji #iliskiler #bodylanguage #sosyalbecerler #arkadaslik",
+  "hu": "Figyeld, kire néznek, amikor nevetnek.\n\n#pszichologia #kapcsolatok #testbeszed #tarsasagikeszsegek #baratsag",
+  "sr": "Gledaj u koga pogledaju kad se smeju.\n\n#psihologija #odnosi #govortela #drustvenevestine #prijateljstvo",
+  "el": "Δες σε ποιον κοιτάζουν όταν γελάνε.\n\n#psychology #relationships #bodylanguage #socialskills #friendship"
  },
  "musique": {
   "titre": "son original - Trendformusic",
@@ -96,6 +106,21 @@
    },
    "cs": {
     "titre": "Jak poznat, co si o tobě někdo {doopravdy myslí,} aniž by ses ptal"
+   },
+   "sk": {
+    "titre": "Ako zistiť, čo si o tebe niekto {naozaj myslí,} bez toho, aby si sa pýtal"
+   },
+   "tr": {
+    "titre": "Birinin Senin Hakkında {Gerçekte Ne Düşündüğünü} Sormadan Nasıl Anlarsın"
+   },
+   "hu": {
+    "titre": "Hogyan tudd meg, mit gondol rólad valaki {valójában,} anélkül, hogy megkérdeznéd"
+   },
+   "sr": {
+    "titre": "Kako saznati šta neko {stvarno misli} o tebi, a da ne pitaš"
+   },
+   "el": {
+    "titre": "Πώς να καταλάβεις τι {πραγματικά σκέφτεται} κάποιος για σένα χωρίς να ρωτήσεις"
    }
   },
   {
@@ -180,6 +205,56 @@
      "Jsou 3 věci, které nikdo nedokáže předstírat. Tvůj nejlepší kamarád ne. Tvůj crush ne. Tvůj šéf ne.",
      "Jakmile je jednou uvidíš... už je nepřestaneš vidět.",
      "[Někdo zjistí, že ho nikdy nikdo neměl rád. Přečti si to i tak.]"
+    ]
+   },
+   "sk": {
+    "surtitre": "UPOZORNENIE",
+    "titre": "PREČÍTAJ SI TO, KÝM TO POUŽIJEŠ",
+    "avant": [
+     "Slová klamú. Ľudia povedia „si môj obľúbenec“ a nemyslia TO NIČ. Povedia „omg si taký otravný“ a myslia TO VŠETKO.",
+     "Sú 3 veci, ktoré nikto nevie zahrať. Tvoj najlepší kamarát nie. Tvoja láska nie. Tvoj šéf nie.",
+     "Keď ich raz uvidíš... už ich nevidieť nevieš.",
+     "[Niektorí ľudia zistia, že sa nikdy nepáčili. Prečítaj si to aj tak.]"
+    ]
+   },
+   "tr": {
+    "surtitre": "UYARI",
+    "titre": "KULLANMADAN ÖNCE BUNU OKU",
+    "avant": [
+     "Kelimeler yalan söyler. İnsanlar “sen benim favorimsin” der ve HİÇBİR ŞEY kastetmez. “aman tanrım çok sinir bozucusun” der ve HER ŞEYİ kastetir.",
+     "Kimsenin taklit edemeyeceği 3 şey var. En iyi arkadaşın edemez. Platonik aşkın edemez. Patronun edemez.",
+     "Bir kere gördün mü... bir daha görmemezlikten gelemezsin.",
+     "[Bazıları hiç sevilmediğini öğrenir. Yine de oku.]"
+    ]
+   },
+   "hu": {
+    "surtitre": "FIGYELEM",
+    "titre": "OLVASD EL, MIELŐTT HASZNÁLNOD",
+    "avant": [
+     "A szavak hazudnak. Az emberek azt mondják: „te vagy a kedvencem”, és SEMMIT sem gondolnak. Azt mondják: „jaj de idegesítő vagy”, és MINDENT gondolnak.",
+     "3 dolgot senki sem tud megjátszani. A legjobb barátod nem. A szerelmed nem. A főnököd nem.",
+     "Ha egyszer meglátod őket... nem tudod nem látni.",
+     "[Néhányan megtudják, hogy sosem kedvelték őket. Olvasd el így is.]"
+    ]
+   },
+   "sr": {
+    "surtitre": "UPOZORENJE",
+    "titre": "PROČITAJ OVO PRE NEGO ŠTO PRIMENIŠ",
+    "avant": [
+     "Reči lažu. Ljudi kažu „ti si mi omiljeni“ i ne misle NIŠTA. Kažu „jao, tako si naporan“ i misle SVE.",
+     "Postoje 3 stvari koje niko ne može da odglumi. Tvoj najbolji drug ne može. Tvoja simpatija ne može. Tvoj šef ne može.",
+     "Kad ih jednom vidiš... ne možeš da ih ne vidiš.",
+     "[Neki saznaju da ih nikad nisu voleli. Pročitaj svejedno.]"
+    ]
+   },
+   "el": {
+    "surtitre": "ΠΡΟΕΙΔΟΠΟΙΗΣΗ",
+    "titre": "ΔΙΑΒΑΣΕ ΤΟ ΠΡΙΝ ΤΟ ΧΡΗΣΙΜΟΠΟΙΗΣΕΙΣ",
+    "avant": [
+     "Τα λόγια λένε ψέματα. Οι άνθρωποι λένε «είσαι ο αγαπημένος μου» και δεν εννοούν ΤΙΠΟΤΑ. Λένε «ωχ είσαι τόσο ενοχλητικός» και εννοούν ΤΑ ΠΑΝΤΑ.",
+     "Υπάρχουν 3 πράγματα που κανείς δεν μπορεί να προσποιηθεί. Ο καλύτερός σου φίλος δεν μπορεί. Ο έρωτάς σου δεν μπορεί. Ο προϊστάμενός σου δεν μπορεί.",
+     "Μόλις τα δεις... δεν μπορείς να μην τα βλέπεις.",
+     "[Κάποιοι ανακαλύπτουν ότι δεν τους συμπάθησαν ποτέ. Διάβασέ το ούτως ή άλλως.]"
     ]
    }
   },
@@ -282,6 +357,66 @@
      "{Ptaní ti dá odpověď, kterou ti chtějí dát. Pozorování ti dá PRAVDU.}",
      "Tady je, co sledovat..."
     ]
+   },
+   "sk": {
+    "titre": "PREČO NIKDY NEVIEŠ, {NA ČOM SI}",
+    "avant": [
+     "Spýtaš sa. „sme v pohode?“ „máš ma vôbec rád lol“",
+     "Povedia, čo chceš počuť.",
+     "{Potom tri hodiny rozoberáš jednu správu.}"
+    ],
+    "apres": [
+     "{Pýtaním dostaneš odpoveď, akú ti chcú dať. Pozorovaním dostaneš PRAVDU.}",
+     "Tu je, čo sledovať..."
+    ]
+   },
+   "tr": {
+    "titre": "NEDEN HİÇ {NEREDE DURDUĞUNU} BİLMEZSİN",
+    "avant": [
+     "Sorarsın. “aramız iyi mi?” “beni hiç sever misin lol”",
+     "Duymak istediğini söylerler.",
+     "{Sonra tek bir mesajı üç saat boyunca kafanda döndürürsün.}"
+    ],
+    "apres": [
+     "{Sormak sana istedikleri cevabı verir. İzlemek sana GERÇEĞİ verir.}",
+     "İşte neye bakacağın..."
+    ]
+   },
+   "hu": {
+    "titre": "MIÉRT NEM TUDOD SOHA, {HOL ÁLLSZ}",
+    "avant": [
+     "Rákérdezel. „jóban vagyunk?” „egyáltalán kedvelsz lol”",
+     "Azt mondják, amit hallani akarsz.",
+     "{Aztán három órán át agyalsz egyetlen üzeneten.}"
+    ],
+    "apres": [
+     "{A kérdezéssel azt a választ kapod, amit adni akarnak. A figyeléssel az IGAZSÁGOT.}",
+     "Íme, mire figyelj..."
+    ]
+   },
+   "sr": {
+    "titre": "ZAŠTO NIKAD NE ZNAŠ {GDE STOJIŠ}",
+    "avant": [
+     "Pitaš. „jesmo li dobro?“ „da li me uopšte voliš lol“",
+     "Kažu ti ono što želiš da čuješ.",
+     "{Onda tri sata analiziraš jednu poruku.}"
+    ],
+    "apres": [
+     "{Pitanjem dobiješ odgovor koji žele da imaš. Posmatranjem dobiješ ISTINU.}",
+     "Evo šta da posmatraš..."
+    ]
+   },
+   "el": {
+    "titre": "ΓΙΑΤΙ ΔΕΝ ΞΕΡΕΙΣ ΠΟΤΕ {ΠΟΥ ΣΤΕΚΕΣΑΙ}",
+    "avant": [
+     "Ρωτάς. «είμαστε εντάξει;» «με συμπαθείς καν lol»",
+     "Σου λένε αυτό που θες να ακούσεις.",
+     "{Μετά αναλύεις ένα μήνυμα για τρεις ώρες.}"
+    ],
+    "apres": [
+     "{Αν ρωτήσεις, παίρνεις την απάντηση που θέλουν να έχεις. Αν παρατηρήσεις, παίρνεις την ΑΛΗΘΕΙΑ.}",
+     "Να τι πρέπει να παρατηρείς..."
+    ]
    }
   },
   {
@@ -382,6 +517,66 @@
     "apres": [
      "Když se to nestane nikdy, ani když vtip řekl TY... i to je tvoje odpověď.",
      "{Smějeme se vtipu. Díváme se na ty, na kterých nám záleží.}"
+    ]
+   },
+   "sk": {
+    "titre": "TEST 1: {SMIECH}",
+    "avant": [
+     "Keď sa nabudúce zasmeje celá skupina, nesmej sa prvý. {Sleduj ich OČI.}",
+     "V okamihu, keď sa ľudia smejú, pozrú na toho, kto je im najbližší. Trvá to menej než sekundu a nikto to neovláda.",
+     "{Ak im oči padnú na teba... si ich človek.}"
+    ],
+    "apres": [
+     "Ak sa nepozrú nikdy, ani keď si vtip povedal TY... aj to je tvoja odpoveď.",
+     "{Ľudia sa smejú vtipu. Pozerajú na toho, na kom im záleží.}"
+    ]
+   },
+   "tr": {
+    "titre": "TEST 1: {GÜLÜŞ}",
+    "avant": [
+     "Bir dahaki sefere bütün grup güldüğünde ilk sen gülme. {GÖZLERİNE bak.}",
+     "İnsanlar güldüğü an, kendilerine en yakın hissettikleri kişiye bakar. Bir saniyeden kısa sürer ve kimse kontrol edemez.",
+     "{Gözleri sana düşerse... senin kişileri sensin.}"
+    ],
+    "apres": [
+     "Hiç bakmıyorlarsa, şakayı SEN yapsan bile... cevabın bu da.",
+     "{İnsanlar şakaya güler. Önemsedikleri kişiye bakarlar.}"
+    ]
+   },
+   "hu": {
+    "titre": "1. TESZT: {A NEVETÉS}",
+    "avant": [
+     "Legközelebb, amikor az egész társaság nevet, ne te nevess először. {Nézd a SZEMÜKET.}",
+     "Abban a pillanatban, ahogy az emberek nevetnek, arra néznek, akihez a legközelebb érzik magukat. Egy másodpercnél kevesebb, és senki sem tudja irányítani.",
+     "{Ha a szemük rád esik... te vagy az emberük.}"
+    ],
+    "apres": [
+     "Ha sosem néznek, még akkor sem, ha TE mondtad a viccet... az is válasz.",
+     "{Az emberek a viccen nevetnek. Arra néznek, akivel törődnek.}"
+    ]
+   },
+   "sr": {
+    "titre": "TEST 1: {SMEH}",
+    "avant": [
+     "Kad se sledeći put cela grupa nasmeje, ne smej se prvi. {Gledaj im OČI.}",
+     "U trenutku kad se ljudi smeju, pogledaju onoga ko im je najbliži. Traje manje od sekunde i niko to ne kontroliše.",
+     "{Ako im oči padnu na tebe... ti si njihova osoba.}"
+    ],
+    "apres": [
+     "Ako nikad ne pogledaju, čak i kad si ŠALU ispričao TI... i to je odgovor.",
+     "{Ljudi se smeju šali. Gledaju onoga do koga im je stalo.}"
+    ]
+   },
+   "el": {
+    "titre": "ΤΕΣΤ 1: {ΤΟ ΓΕΛΙΟ}",
+    "avant": [
+     "Την επόμενη φορά που θα γελάσει όλη η παρέα, μην γελάσεις πρώτος. {Κοίτα τα ΜΑΤΙΑ τους.}",
+     "Τη στιγμή που γελούν, κοιτούν αυτόν που νιώθουν πιο κοντινό. Παίρνει λιγότερο από ένα δευτερόλεπτο και κανείς δεν το ελέγχει.",
+     "{Αν τα μάτια τους πέσουν πάνω σου... είσαι ο άνθρωπός τους.}"
+    ],
+    "apres": [
+     "Αν δεν κοιτάξουν ποτέ, ακόμα κι όταν το αστείο το είπες ΕΣΥ... αυτή είναι η απάντησή σου.",
+     "{Οι άνθρωποι γελούν με το αστείο. Κοιτούν αυτόν που τους νοιάζει.}"
     ]
    }
   },
@@ -484,6 +679,66 @@
      "„jo, pěkný“ a změna tématu... SROVNÁVAJÍ se s tebou.",
      "{První 2 sekundy jsou upřímné. Všechno potom je slušnost.}"
     ]
+   },
+   "sk": {
+    "titre": "TEST 2: {PRVÉ 2 SEKUNDY}",
+    "avant": [
+     "Povedz im niečo malé a dobré. „ok dnes som konečne dal nový osobný rekord.“",
+     "Sleduj prvé 2 sekundy, kým stihnú rozmýšľať.",
+     "{Úprimný úsmev, zdvihnuté obočie, otázka späť... TEŠIA sa s tebou.}"
+    ],
+    "apres": [
+     "„oh fajn“ a zmena témy... SO SEBOU sa s tebou POROVNÁVAJÚ.",
+     "{Prvé 2 sekundy sú úprimné. Všetko po nich sú spôsoby.}"
+    ]
+   },
+   "tr": {
+    "titre": "TEST 2: {İLK 2 SANİYE}",
+    "avant": [
+     "Onlara küçük, güzel bir şey söyle. “sonunda bugün yeni bir rekor kırdım.”",
+     "Düşünmeye fırsat bulmadan önceki ilk 2 saniyeyi izle.",
+     "{Gerçek bir gülümseme, kalkmış kaşlar, karşılık soru... senin adına MUTLULAR.}"
+    ],
+    "apres": [
+     "“oo güzel” ve konu değişimi... kendilerini seninle KIYASLIYORLAR.",
+     "{İlk 2 saniye dürüsttür. Sonrası nezakettir.}"
+    ]
+   },
+   "hu": {
+    "titre": "2. TESZT: {AZ ELSŐ 2 MÁSODPERC}",
+    "avant": [
+     "Mondj nekik valami kicsi, jót. „na, végre új egyéni rekordot döntöttem ma.”",
+     "Figyeld az első 2 másodpercet, mielőtt gondolkodhatnának.",
+     "{Igaz mosoly, felszaladó szemöldök, visszakérdezés... ŐSZINTÉN örülnek neked.}"
+    ],
+    "apres": [
+     "„jaj, szép” és témaváltás... ÖSSZEHASONLÍTJÁK magukat veled.",
+     "{Az első 2 másodperc őszinte. Minden utána jön, az már illem.}"
+    ]
+   },
+   "sr": {
+    "titre": "TEST 2: {PRVE 2 SEKUNDE}",
+    "avant": [
+     "Reci im nešto malo i lepo. „ok konačno sam danas oborio lični rekord.“",
+     "Gledaj prve 2 sekunde, pre nego što stignu da razmisle.",
+     "{Pravi osmeh, podignute obrve, pitanje nazad... ISKRENO se raduju zbog tebe.}"
+    ],
+    "apres": [
+     "„ooo dobro“ i promena teme... UPOREĐUJU se s tobom.",
+     "{Prve 2 sekunde su iskrene. Sve posle su lepe manire.}"
+    ]
+   },
+   "el": {
+    "titre": "ΤΕΣΤ 2: {ΤΑ ΠΡΩΤΑ 2 ΔΕΥΤΕΡΟΛΕΠΤΑ}",
+    "avant": [
+     "Πες τους κάτι μικρό και καλό. «ok επιτέλους έσπασα νέο ρεκόρ σήμερα.»",
+     "Παρατήρησε τα πρώτα 2 δευτερόλεπτα, πριν προλάβουν να σκεφτούν.",
+     "{Αληθινό χαμόγελο, φρύδια πάνω, ερώτηση πίσω... χαίρονται ΕΙΛΙΚΡΙΝΑ για σένα.}"
+    ],
+    "apres": [
+     "«α ωραία» και αλλαγή θέματος... ΣΥΓΚΡΙΝΟΝΤΑΙ μαζί σου.",
+     "{Τα πρώτα 2 δευτερόλεπτα είναι ειλικρινή. Ό,τι ακολουθεί είναι ευγένεια.}"
+    ]
    }
   },
   {
@@ -585,6 +840,66 @@
      "Když to zapomněli, jsi kulisa.",
      "{Zapomínáme, na čem nám nezáleží. O tom je celý test.}"
     ]
+   },
+   "sk": {
+    "titre": "TEST 3: {DETAIL}",
+    "avant": [
+     "Spomeň niečo drobné RAZ. Sestrinu skúšku. Pesničku, ktorú nevieš prestať púšťať.",
+     "{Potom sa k tomu už nevracaj.}",
+     "O týždne sa spýtajú „počkaj, ako dopadla sestrina skúška?“... žiješ im v hlave."
+    ],
+    "apres": [
+     "Ak je to preč, si len kulisa.",
+     "{Ľudia zabúdajú, čo pre nich nemá význam. To je celý test.}"
+    ]
+   },
+   "tr": {
+    "titre": "TEST 3: {AYRINTI}",
+    "avant": [
+     "Küçük bir şeyi BİR KEZ an. Kız kardeşinin sınavı. Durmadan çaldığın bir şarkı.",
+     "{Sonra bir daha asla açma.}",
+     "Haftalar sonra “dur, kız kardeşinin sınavı nasıl geçti?” derlerse... kafalarında yaşıyorsun."
+    ],
+    "apres": [
+     "Gittiyse, arka plansın.",
+     "{İnsanlar önemli olmayanı unutur. Bütün test bu.}"
+    ]
+   },
+   "hu": {
+    "titre": "3. TESZT: {A RÉSZLET}",
+    "avant": [
+     "Említs meg valami aprót EGYSZER. A húgod vizsgáját. Egy dalt, amit nem tudsz abbahagyni.",
+     "{Aztán soha többé ne hozd fel.}",
+     "Hetekkel később azt mondják: „várj, hogy sikerült a húgod vizsgája?”... a fejükben élsz."
+    ],
+    "apres": [
+     "Ha elveszett, csak háttér vagy.",
+     "{Az emberek elfelejtik, ami nem fontos nekik. Ez az egész teszt.}"
+    ]
+   },
+   "sr": {
+    "titre": "TEST 3: {DETALJ}",
+    "avant": [
+     "Pomeni nešto sitno JEDNOM. Sestrin ispit. Pesmu koju ne možeš da prestaneš da slušaš.",
+     "{Pa to više nikad ne pominji.}",
+     "Nedeljama kasnije kažu „čekaj, kako je prošao sestrin ispit?“... živiš im u glavi."
+    ],
+    "apres": [
+     "Ako je nestalo, ti si pozadina.",
+     "{Ljudi zaboravljaju ono što im nije važno. To je ceo test.}"
+    ]
+   },
+   "el": {
+    "titre": "ΤΕΣΤ 3: {Η ΛΕΠΤΟΜΕΡΕΙΑ}",
+    "avant": [
+     "Ανέφερε κάτι μικροσκοπικό ΜΙΑ φορά. Τις εξετάσεις της αδερφής σου. Ένα τραγούδι που δεν σταματάς να παίζεις.",
+     "{Και μετά μην το ξαναπείς ποτέ.}",
+     "Εβδομάδες αργότερα λένε «στάσου, πώς πήγαν οι εξετάσεις της αδερφής σου;»... ζεις στο μυαλό τους."
+    ],
+    "apres": [
+     "Αν έχει χαθεί, είσαι φόντο.",
+     "{Οι άνθρωποι ξεχνούν ό,τι δεν έχει σημασία γι' αυτούς. Αυτό είναι όλο το τεστ.}"
+    ]
    }
   },
   {
@@ -677,6 +992,61 @@
     ],
     "apres": [
      "{Jedna chvíle nic neznamená. Vzorec znamená všechno.}"
+    ]
+   },
+   "sk": {
+    "titre": "{DEKODÉR}",
+    "avant": [
+     "Napíšu ti, keď sa niečo stane IM → si prvý, na koho myslia. Napíšu ti len keď sa nudia → si výplň.",
+     "Doberajú si ťa osamote a bránia ťa na verejnosti → rešpektujú ťa. Sú milí osamote a chladní na verejnosti → hanbia sa za teba.",
+     "Presunú plány kvôli tebe → si PRIORITA. „Vtesnajú ťa“ → si MOŽNOSŤ."
+    ],
+    "apres": [
+     "{Jeden okamih neznamená nič. Vzorec znamená všetko.}"
+    ]
+   },
+   "tr": {
+    "titre": "{ŞİFRE ÇÖZÜCÜ}",
+    "avant": [
+     "Onlara bir şey olduğunda sana yazarlar → akıllarına gelen ilk kişisin. Sadece canları sıkılınca yazarlar → dolgusun.",
+     "Yalnızken seninle dalga geçip herkesin içinde seni savunurlar → sana saygı duyarlar. Yalnızken tatlı, herkesin içinde soğukturlar → senden utanıyorlardır.",
+     "Senin için planları kaydırırlar → ÖNCELİKSİN. Seni “sıkıştırırlar” → SEÇENEKSİN."
+    ],
+    "apres": [
+     "{Tek bir an hiçbir şey ifade etmez. Örüntü her şeyi ifade eder.}"
+    ]
+   },
+   "hu": {
+    "titre": "{A DEKÓDER}",
+    "avant": [
+     "Akkor írnak, amikor VELÜK történik valami → te vagy az első, akire gondolnak. Csak akkor írnak, ha unatkoznak → töltelék vagy.",
+     "Kettesben cukkolnak, nyilvánosan megvédenek → tisztelnek. Kettesben édesek, nyilvánosan hidegek → szégyellnek.",
+     "Miattad átrendezik a terveket → PRIORITÁS vagy. „Beleszuszkolnak” → LEHETŐSÉG vagy."
+    ],
+    "apres": [
+     "{Egy pillanat semmit sem jelent. A minta mindent.}"
+    ]
+   },
+   "sr": {
+    "titre": "{DEKODER}",
+    "avant": [
+     "Pišu ti kad se NJIMA nešto desi → ti si prvi na koga pomisle. Pišu samo kad im je dosadno → ti si popuna.",
+     "Zadirkuju te nasamo, a brane te pred drugima → poštuju te. Slatki su nasamo, a hladni pred drugima → stide se tebe.",
+     "Pomeraju planove zbog tebe → ti si PRIORITET. „Ubace“ te → ti si OPCIJA."
+    ],
+    "apres": [
+     "{Jedan trenutak ne znači ništa. Obrazac znači sve.}"
+    ]
+   },
+   "el": {
+    "titre": "{Ο ΑΠΟΚΩΔΙΚΟΠΟΙΗΤΗΣ}",
+    "avant": [
+     "Σου γράφουν όταν συμβαίνει κάτι ΣΕ ΑΥΤΟΥΣ → είσαι ο πρώτος που σκέφτονται. Σου γράφουν μόνο όταν βαριούνται → είσαι γέμισμα.",
+     "Σε πειράζουν κατ' ιδίαν και σε υπερασπίζονται δημόσια → σε σέβονται. Είναι γλυκοί κατ' ιδίαν και ψυχροί δημόσια → ντρέπονται για σένα.",
+     "Μετακινούν σχέδια για σένα → είσαι ΠΡΟΤΕΡΑΙΟΤΗΤΑ. Σε «χωράνε» κάπου → είσαι ΕΠΙΛΟΓΗ."
+    ],
+    "apres": [
+     "{Μία στιγμή δεν σημαίνει τίποτα. Το μοτίβο σημαίνει τα πάντα.}"
     ]
    }
   },
@@ -779,6 +1149,66 @@
      "{Ví, co si o něm myslíš. Ví to už nějakou dobu.}",
      "[Schovat to znamená ovládat svoje první 2 sekundy... a to skoro nikdo neumí.]"
     ]
+   },
+   "sk": {
+    "titre": "ČASŤ, KTORÁ BY ŤA MALA [VYSTRAŠIŤ]",
+    "avant": [
+     "Všetko v tomto zozname funguje oboma smermi.",
+     "Človek, ktorého si sa tváril, že ti na ňom nezáleží... na tebe tieto testy už urobil.",
+     "Videl, na koho si sa pozrel, keď si sa smial. Videl tvoje prvé 2 sekundy."
+    ],
+    "apres": [
+     "{Vedia, čo si o nich myslíš. Vedia to už dlho.}",
+     "[Skryť to znamená ovládať svoje prvé 2 sekundy... a to nevie takmer nikto.]"
+    ]
+   },
+   "tr": {
+    "titre": "SENİ [KORKUTMASI] GEREKEN KISIM",
+    "avant": [
+     "Bu listedeki her şey iki yönlü işler.",
+     "Umursamıyormuş gibi davrandığın kişi... bu testleri çoktan sana uyguladı.",
+     "Güldüğünde kime baktığını gördü. İlk 2 saniyeni gördü."
+    ],
+    "apres": [
+     "{Onlar hakkında ne düşündüğünü biliyorlar. Bir süredir biliyorlar.}",
+     "[Bunu gizlemek ilk 2 saniyeni kontrol etmek demek... ve bunu neredeyse kimse yapamaz.]"
+    ]
+   },
+   "hu": {
+    "titre": "AMI [MEGRÉMÍTHET]",
+    "avant": [
+     "Ezen a listán minden kétirányú.",
+     "Az az ember, akiről úgy tettél, mintha nem érdekelne... ezeket a teszteket már lefuttatta rajtad.",
+     "Látta, kire néztél, amikor nevettél. Látta az első 2 másodpercedet."
+    ],
+    "apres": [
+     "{Tudják, mit gondolsz róluk. Már régóta tudják.}",
+     "[Elrejteni azt jelenti, hogy uralod az első 2 másodpercedet... és ezt szinte senki sem tudja.]"
+    ]
+   },
+   "sr": {
+    "titre": "DEO KOJI BI TREBALO DA TE [UPLAŠI]",
+    "avant": [
+     "Sve na ovoj listi radi u oba smera.",
+     "Osoba kojoj si glumio da ti nije stalo... već je na tebi uradila ove testove.",
+     "Videla je u koga si pogledao kad si se smejao. Videla je tvojih prvih 2 sekunde."
+    ],
+    "apres": [
+     "{Znaju šta misliš o njima. Znaju već neko vreme.}",
+     "[Sakriti to znači kontrolisati svojih prvih 2 sekunde... a to skoro niko ne ume.]"
+    ]
+   },
+   "el": {
+    "titre": "ΤΟ ΜΕΡΟΣ ΠΟΥ ΘΑ ΕΠΡΕΠΕ ΝΑ ΣΕ [ΤΡΟΜΑΖΕΙ]",
+    "avant": [
+     "Ό,τι υπάρχει σε αυτή τη λίστα δουλεύει και προς τις δύο κατευθύνσεις.",
+     "Ο άνθρωπος που προσποιούσουν ότι δεν σε νοιάζει... έχει ήδη κάνει αυτά τα τεστ πάνω σου.",
+     "Είδε σε ποιον κοίταξες όταν γέλασες. Είδε τα πρώτα σου 2 δευτερόλεπτα."
+    ],
+    "apres": [
+     "{Ξέρουν τι νομίζεις γι' αυτούς. Το ξέρουν εδώ και καιρό.}",
+     "[Να το κρύψεις σημαίνει να ελέγχεις τα πρώτα σου 2 δευτερόλεπτα... και σχεδόν κανείς δεν μπορεί.]"
+    ]
    }
   },
   {
@@ -869,6 +1299,61 @@
     "apres": [
      "Deset minut na {Sophia} každé ráno a nikdy mi nedojdou témata k hovoru.",
      "{Vzorce se snadno vidí, když víš, co hledat.}"
+    ]
+   },
+   "sk": {
+    "titre": "{ČÍTAJ ĽUDÍ} LEPŠIE",
+    "avant": [
+     "Čítať ľudí je zručnosť ako každá iná.",
+     "Čím lepšie chápeš, ako myseľ funguje, tým rýchlejšie vidíš vzorce."
+    ],
+    "apres": [
+     "Desať minút na {Sophia} každé ráno a nikdy mi nedôjdu témy na rozhovor.",
+     "{Vzorce sú ľahko viditeľné, keď vieš, čo hľadať.}"
+    ]
+   },
+   "tr": {
+    "titre": "{İNSANLARI} DAHA İYİ OKU",
+    "avant": [
+     "İnsanları okumak her beceri gibi bir beceridir.",
+     "Zihnin nasıl çalıştığını ne kadar iyi anlarsan, örüntüleri o kadar hızlı fark edersin."
+    ],
+    "apres": [
+     "Her sabah {Sophia} üzerinde on dakika geçiriyorum ve konuşacak şeyim asla bitmiyor.",
+     "{Neye bakacağını bilince örüntüler kolayca görünür.}"
+    ]
+   },
+   "hu": {
+    "titre": "{OLVASS} JOBBAN AZ EMBEREKBEN",
+    "avant": [
+     "Az emberek olvasása is készség, mint bármelyik másik.",
+     "Minél jobban érted, hogyan működik az elme, annál gyorsabban veszed észre a mintákat."
+    ],
+    "apres": [
+     "Minden reggel tíz percet töltök a {Sophia} appon, és sosem fogy ki a beszédtéma.",
+     "{A mintákat könnyű észrevenni, ha tudod, mit keress.}"
+    ]
+   },
+   "sr": {
+    "titre": "{ČITAJ LJUDE} BOLJE",
+    "avant": [
+     "Čitanje ljudi je veština kao i svaka druga.",
+     "Što bolje razumeš kako um radi, to brže uočavaš obrasce."
+    ],
+    "apres": [
+     "Deset minuta svako jutro na {Sophia} i nikad mi ne ponestane tema za razgovor.",
+     "{Obrasce je lako videti kad znaš šta da tražiš.}"
+    ]
+   },
+   "el": {
+    "titre": "{ΔΙΑΒΑΖΕ ΤΟΥΣ ΑΝΘΡΩΠΟΥΣ} ΚΑΛΥΤΕΡΑ",
+    "avant": [
+     "Το να διαβάζεις ανθρώπους είναι δεξιότητα όπως όλες.",
+     "Όσο καλύτερα καταλαβαίνεις πώς δουλεύει το μυαλό, τόσο πιο γρήγορα βλέπεις τα μοτίβα."
+    ],
+    "apres": [
+     "Δέκα λεπτά στο {Sophia} κάθε πρωί και δεν μου τελειώνουν ποτέ τα θέματα για κουβέντα.",
+     "{Τα μοτίβα φαίνονται εύκολα όταν ξέρεις τι να ψάξεις.}"
     ]
    }
   },
@@ -970,6 +1455,66 @@
     ],
     "apres": [
      "{Vzpomeň si na toho jednoho člověka, u kterého si nikdy nejsi jistý... do neděle to budeš vědět.}"
+    ]
+   },
+   "sk": {
+    "titre": "{ULOŽ SI TO}",
+    "avant": [
+     "Smiech → na koho sa pozrú.",
+     "Prvé 2 sekundy → čo urobí ich tvár skôr, než stihnú rozmýšľať.",
+     "Detail → čo sa vráti o týždne.",
+     "Vyskúšaj všetky tri na jednom človeku tento týždeň."
+    ],
+    "apres": [
+     "{Mysli na jedného človeka, o ktorom si nikdy nie si istý... v nedeľu to budeš vedieť.}"
+    ]
+   },
+   "tr": {
+    "titre": "{BUNU KAYDET}",
+    "avant": [
+     "Gülüş → kime bakıyorlar.",
+     "İlk 2 saniye → düşünmeden önce yüzleri ne yapıyor.",
+     "Ayrıntı → haftalar sonra ne geri geliyor.",
+     "Bu hafta üçünü de tek bir kişi üzerinde dene."
+    ],
+    "apres": [
+     "{Hakkında hiç emin olamadığın o kişiyi düşün... pazara kadar öğrenirsin.}"
+    ]
+   },
+   "hu": {
+    "titre": "{MENTSD EL}",
+    "avant": [
+     "A nevetés → kire néznek.",
+     "Az első 2 másodperc → mit csinál az arcuk, mielőtt gondolkodnak.",
+     "A részlet → mi tér vissza hetek múlva.",
+     "Futtasd le mindhármat egy emberen ezen a héten."
+    ],
+    "apres": [
+     "{Gondolj arra az egy emberre, akiről sosem vagy biztos... vasárnapra tudni fogod.}"
+    ]
+   },
+   "sr": {
+    "titre": "{SAČUVAJ OVO}",
+    "avant": [
+     "Smeh → koga gledaju.",
+     "Prve 2 sekunde → šta lice uradi pre nego što razmisle.",
+     "Detalj → šta se vrati nedeljama kasnije.",
+     "Isprobaj sva tri na jednoj osobi ove nedelje."
+    ],
+    "apres": [
+     "{Misli na osobu u koju nikad nisi siguran... do nedelje ćeš znati.}"
+    ]
+   },
+   "el": {
+    "titre": "{ΚΡΑΤΑ ΤΟ}",
+    "avant": [
+     "Το γέλιο → σε ποιον κοιτούν.",
+     "Τα πρώτα 2 δευτερόλεπτα → τι κάνει το πρόσωπό τους πριν σκεφτούν.",
+     "Η λεπτομέρεια → τι επιστρέφει εβδομάδες αργότερα.",
+     "Δοκίμασε και τα τρία σε έναν άνθρωπο αυτή την εβδομάδα."
+    ],
+    "apres": [
+     "{Σκέψου τον ένα άνθρωπο για τον οποίο δεν είσαι ποτέ σίγουρος... την Κυριακή θα ξέρεις.}"
     ]
    }
   }

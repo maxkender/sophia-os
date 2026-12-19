@@ -1,0 +1,111 @@
+{
+  "id": "rt-078",
+  "format": "neuro",
+  "fond": "#4B0082",
+  "encre": "#FFFFFF",
+  "source": {
+    "url": "https://www.tiktok.com/@bdnf.milly/photo/7704965679266532638",
+    "vues": 31400,
+    "publie_le": "2026-11-22",
+    "accroche": "The secret to relentless productivity"
+  },
+  "titre": {
+    "en": "the secret to relentless productivity"
+  },
+  "legendes": {
+    "en": "productivity isn't about doing more at once. here's what the brain needs to keep going.\n\nsave this and try one of these this week.\n\n#productivity #focus #habits #neuroscience #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {},
+  "notes": "Remake du post prouvé de @bdnf.milly (31,4 k vues, 22/11, « high iq post » : « The secret to relentless productivity », fond violet) : même accroche, mêmes trois pages dans le même ordre (Biological Foundation, Managing Neural Load, Sustainable Output), réécrites ; deux pages ajoutées et la slide Sophia (4, cta A, LOGO). Format neuro. Aucun conseil médical.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/source/v2-tete.jpg"
+        }
+      ],
+      "en": {
+        "lignes": [
+          "The secret",
+          "to",
+          "relentless",
+          "productivity"
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Biological Foundation",
+        "intro": "Steady productivity depends on executive function, run by the prefrontal cortex. It switches between tasks and keeps goals in mind, and it relies on dopamine signaling to hold motivation when there's no quick reward.",
+        "suite": "Work in deep blocks and cut task switching. Fewer interruptions mean less load on these systems, so effort lasts longer than short, tiring bursts."
+      },
+      "photos": [
+        {
+          "image": "images/source/v2-cerveau.jpg"
+        },
+        {
+          "image": "images/source/v2-synapse.jpg"
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Managing Neural Load",
+        "intro": "Working memory is small. It holds active information while filtering out distractions, and constant multitasking forces the brain to keep reconfiguring itself, so less gets done per hour.",
+        "suite": "Do one demanding task at a time. Finishing one thing before starting the next saves energy and protects the quality of ur work over long sessions."
+      },
+      "photos": [
+        {
+          "image": "images/source/v2-voie.jpg"
+        },
+        {
+          "image": "images/source/v2-courbe.jpg"
+        }
+      ]
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "One Lesson a Night",
+        "intro": "I don't research all of this from scratch. Every night I do one short lesson on Sophia: history, philosophy, science, geopolitics, literature, economics.",
+        "suite": "They're written by actual professors, with a little quiz after. It is ten minutes of focus I look forward to."
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Sustainable Output",
+        "intro": "The brain works in cycles: periods of intense effort followed by rest. Rest isn't wasted time, it lets the brain recover so the next block is just as sharp.",
+        "suite": "Schedule breaks like meetings. Short pauses in the day and enough sleep keep ur focus from sliding into mistakes after a few days."
+      },
+      "photos": [
+        {
+          "image": "images/source/w3-irm.jpg"
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Protecting Deep Work",
+        "intro": "Pick the hours when u think best and guard them. A phone on the desk, even face down, quietly pulls on attention.",
+        "suite": "Put the phone in another room for one block a day, and notice how much easier it is to stay with the task."
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Ending the Day Well",
+        "intro": "Writing down tomorrow's top task before u stop lets the mind let go of work. It also makes starting the next morning far easier.",
+        "suite": "Spend two minutes listing three priorities, then close the laptop. Real rest makes the next day's effort possible."
+      }
+    }
+  ]
+}

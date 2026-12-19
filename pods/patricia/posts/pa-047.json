@@ -1,0 +1,1231 @@
+{
+ "id": "pa-047",
+ "format": "remake",
+ "qualite": 70,
+ "source": {
+  "url": "https://www.tiktok.com/@gymbratzzzz/photo/7705580210950917390",
+  "vues": 12400,
+  "publie_le": "2026-11-07",
+  "accroche": "6 mistakes that were holding back my glute progress"
+ },
+ "titre": {
+  "fr": "6 erreurs qui freinaient les progrès de mes fessiers",
+  "en": "6 mistakes that were holding back my glute progress",
+  "hu": "6 hiba, ami visszafogta a fenekem fejlődését",
+  "sr": "6 grešaka koje su kočile napredak mog gluteusa",
+  "it": "6 errori che frenavano i progressi dei miei glutei",
+  "ro": "6 greșeli care îmi frânau progresul la fesieri",
+  "pt-BR": "6 erros que atrasavam a evolução do meu glúteo"
+ },
+ "legendes": {
+  "fr": "enregistre pour ne plus les faire 🍑\n\n#fessiers #muscu #salledesport #gymgirl #pourtoi",
+  "en": "save this so you don’t make them 🍑\n\n#gymgirl #girlswholift #glutegrowth #glutesworkout #gymtok",
+  "hu": "mentsd el, hogy ne kövesd el őket 🍑\n\n#fenékedzés #edzőterem #gymgirl #fitness #fyp",
+  "sr": "sačuvaj da ih ne ponoviš 🍑\n\n#gluteus #teretana #trening #fitnes #fyp",
+  "it": "salvalo per non farli più 🍑\n\n#glutei #palestra #allenamento #gymgirl #perte",
+  "ro": "salvează-l ca să nu le mai faci 🍑\n\n#fesieri #sala #antrenament #gymgirl #pentrutine",
+  "pt-BR": "salva pra não cometer esses erros 🍑\n\n#gluteo #academia #treino #gymgirl #fyp"
+ },
+ "musique": {
+  "titre": "original sound - _chiefedits",
+  "url": "https://www.tiktok.com/music/original-sound-_chiefedits-7650701044116228894"
+ },
+ "notes": "Remake de @gymbratzzzz (compte modèle) : « 6 mistakes that were holding back my glute progress » (12 k vues, 07/11/2026). SANS IA : ses slides 1 à 7 et 9 au pixel près, ses textes retirés par retouche FSR (npm run fond) ou effacés sur sa carte blanche (`uni`), réécrits dans les 7 langues ; ses pastilles bleues gardées. Sa 8e slide (son erreur 5, la pub d’une autre appli) n’est pas reprise, ni sa phrase qui nomme cette appli sur l’erreur 2 : l’erreur devient la page Calyra, AJOUTÉE au milieu (erreur 3, sur fond sombre, sa pastille bleue) : ne pas savoir ce que je mangeais, et l’appli Calyra estime les calories et les macros d’une photo de l’assiette ; ses erreurs 3 et 4 renumérotées 4 et 5. Marques floutées (chaussette, disque, machines).",
+ "images": {
+  "images/source/7705580210950917390/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7705580210950917390",
+   "slide": 1
+  },
+  "images/source/7705580210950917390/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7705580210950917390",
+   "slide": 2
+  },
+  "images/source/7705580210950917390/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7705580210950917390",
+   "slide": 3
+  },
+  "images/source/7705580210950917390/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7705580210950917390",
+   "slide": 4
+  },
+  "images/source/7705580210950917390/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7705580210950917390",
+   "slide": 5
+  },
+  "images/source/7705580210950917390/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7705580210950917390",
+   "slide": 6
+  },
+  "images/source/7705580210950917390/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7705580210950917390",
+   "slide": 7
+  },
+  "images/source/7705580210950917390/9.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7705580210950917390",
+   "slide": 9
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7705580210950917390/1.jpg",
+   "retouche": "images/retouche/7705580210950917390/1.jpg",
+   "effacer": [
+    {
+     "zone": [
+      290,
+      790,
+      500,
+      330
+     ],
+     "seuil": 210,
+     "dilate": 6
+    }
+   ],
+   "zones": [
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      110,
+      786,
+      860,
+      336
+     ],
+     "taille": 64,
+     "pas": 1.3
+    }
+   ],
+   "fr": {
+    "q": "6 erreurs qui\nfreinaient les progrès\nde mes fessiers"
+   },
+   "en": {
+    "q": "6 mistakes that\nwere holding\nback my glute\nprogress"
+   },
+   "hu": {
+    "q": "6 hiba, ami\nvisszafogta a fenekem\nfejlődését"
+   },
+   "sr": {
+    "q": "6 grešaka koje su\nkočile napredak\nmog gluteusa"
+   },
+   "it": {
+    "q": "6 errori che\nfrenavano i progressi\ndei miei glutei"
+   },
+   "ro": {
+    "q": "6 greșeli care\nîmi frânau progresul\nla fesieri"
+   },
+   "pt-BR": {
+    "q": "6 erros que\natrasavam a evolução\ndo meu glúteo"
+   }
+  },
+  {
+   "image": "images/source/7705580210950917390/2.jpg",
+   "retouche": "images/retouche/7705580210950917390/2.jpg",
+   "effacer": [
+    {
+     "zone": [
+      300,
+      1272,
+      480,
+      178
+     ],
+     "seuil": 210,
+     "dilate": 6
+    }
+   ],
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      190,
+      670,
+      95,
+      70
+     ]
+    },
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      150,
+      1270,
+      780,
+      186
+     ],
+     "taille": 50,
+     "pas": 1.26
+    }
+   ],
+   "fr": {
+    "q": "Croire que plus\nd’exercices voulait dire\nde meilleurs résultats"
+   },
+   "en": {
+    "q": "Thinking that more\nexercises meant\nbetter results"
+   },
+   "hu": {
+    "q": "Azt hinni, hogy több\ngyakorlat jobb\neredményt jelent"
+   },
+   "sr": {
+    "q": "Misliti da više\nvežbi znači\nbolje rezultate"
+   },
+   "it": {
+    "q": "Pensare che più\nesercizi volessero dire\nrisultati migliori"
+   },
+   "ro": {
+    "q": "Să cred că mai multe\nexerciții înseamnă\nrezultate mai bune"
+   },
+   "pt-BR": {
+    "q": "Achar que mais\nexercícios significavam\nresultados melhores"
+   }
+  },
+  {
+   "image": "images/source/7705580210950917390/3.jpg",
+   "retouche": "images/retouche/7705580210950917390/3.jpg",
+   "effacer": [
+    {
+     "zone": [
+      104,
+      728,
+      370,
+      62
+     ],
+     "seuil": 210,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      536,
+      1050,
+      460,
+      242
+     ],
+     "seuil": 210,
+     "dilate": 6
+    }
+   ],
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      700,
+      860,
+      320,
+      110
+     ]
+    },
+    {
+     "id": "r",
+     "type": "couverture",
+     "box": [
+      104,
+      724,
+      560,
+      64
+     ],
+     "taille": 44,
+     "pas": 1.2,
+     "align": "gauche"
+    },
+    {
+     "id": "g",
+     "type": "texte",
+     "box": [
+      108,
+      812,
+      390,
+      46
+     ],
+     "taille": 38,
+     "police": "albert",
+     "espace": 0,
+     "couleur": "#111111",
+     "align": "gauche",
+     "efface": "uni"
+    },
+    {
+     "id": "i0",
+     "type": "texte",
+     "box": [
+      166,
+      882,
+      332,
+      38
+     ],
+     "taille": 26,
+     "police": "inter_demi",
+     "espace": 0,
+     "couleur": "#111111",
+     "align": "gauche",
+     "efface": "uni"
+    },
+    {
+     "id": "i1",
+     "type": "texte",
+     "box": [
+      166,
+      936,
+      332,
+      38
+     ],
+     "taille": 26,
+     "police": "inter_demi",
+     "espace": 0,
+     "couleur": "#111111",
+     "align": "gauche",
+     "efface": "uni"
+    },
+    {
+     "id": "i2",
+     "type": "texte",
+     "box": [
+      166,
+      991,
+      332,
+      38
+     ],
+     "taille": 26,
+     "police": "inter_demi",
+     "espace": 0,
+     "couleur": "#111111",
+     "align": "gauche",
+     "efface": "uni"
+    },
+    {
+     "id": "i3",
+     "type": "texte",
+     "box": [
+      166,
+      1045,
+      332,
+      38
+     ],
+     "taille": 26,
+     "police": "inter_demi",
+     "espace": 0,
+     "couleur": "#111111",
+     "align": "gauche",
+     "efface": "uni"
+    },
+    {
+     "id": "i4",
+     "type": "texte",
+     "box": [
+      166,
+      1101,
+      332,
+      38
+     ],
+     "taille": 26,
+     "police": "inter_demi",
+     "espace": 0,
+     "couleur": "#111111",
+     "align": "gauche",
+     "efface": "uni"
+    },
+    {
+     "id": "w",
+     "type": "couverture",
+     "box": [
+      520,
+      1046,
+      500,
+      250
+     ],
+     "taille": 48,
+     "pas": 1.25
+    }
+   ],
+   "fr": {
+    "r": "ma routine actuelle :",
+    "g": "Routine fessiers",
+    "w": "Maintenant, je mise\nsur quelques exercices\net je progresse\ndessus",
+    "i0": "Abducteurs",
+    "i1": "Hip thrust",
+    "i2": "RDL",
+    "i3": "Kickback poulie",
+    "i4": "Extension du dos"
+   },
+   "en": {
+    "r": "current routine:",
+    "g": "Glute routine",
+    "w": "What I do now is\nprioritize a few\nexercises and\nprogress with them",
+    "i0": "Abductor",
+    "i1": "Hip thrust",
+    "i2": "RDLs",
+    "i3": "Cable kickback",
+    "i4": "Back extension"
+   },
+   "hu": {
+    "r": "a mostani rutinom:",
+    "g": "Fenékedzés",
+    "w": "Most néhány\ngyakorlatra koncentrálok,\nés azokban\nfejlődöm",
+    "i0": "Abduktor gép",
+    "i1": "Hip thrust",
+    "i2": "Román felhúzás",
+    "i3": "Kábeles hátrarúgás",
+    "i4": "Hátnyújtás"
+   },
+   "sr": {
+    "r": "moja trenutna rutina:",
+    "g": "Rutina za gluteus",
+    "w": "Sada dajem prednost\nnekolicini vežbi\ni u njima\nnapredujem",
+    "i0": "Abduktor",
+    "i1": "Hip thrust",
+    "i2": "Rumunsko mrtvo",
+    "i3": "Kickback na sajli",
+    "i4": "Ekstenzija leđa"
+   },
+   "it": {
+    "r": "la mia routine attuale:",
+    "g": "Routine glutei",
+    "w": "Adesso do la priorità\na pochi esercizi\ne progredisco\ncon quelli",
+    "i0": "Abduttori",
+    "i1": "Hip thrust",
+    "i2": "Stacco rumeno",
+    "i3": "Kickback al cavo",
+    "i4": "Iperestensioni"
+   },
+   "ro": {
+    "r": "rutina mea de acum:",
+    "g": "Rutină fesieri",
+    "w": "Acum mă concentrez\npe câteva exerciții\nși progresez\ncu ele",
+    "i0": "Abductor",
+    "i1": "Hip thrust",
+    "i2": "Îndreptări românești",
+    "i3": "Kickback la cablu",
+    "i4": "Extensii de spate"
+   },
+   "pt-BR": {
+    "r": "minha rotina atual:",
+    "g": "Rotina de glúteo",
+    "w": "Hoje eu priorizo\npoucos exercícios\ne evoluo\nneles",
+    "i0": "Abdutora",
+    "i1": "Elevação pélvica",
+    "i2": "Stiff",
+    "i3": "Coice na polia",
+    "i4": "Extensão lombar"
+   }
+  },
+  {
+   "image": "images/source/7705580210950917390/4.jpg",
+   "retouche": "images/retouche/7705580210950917390/4.jpg",
+   "effacer": [
+    {
+     "zone": [
+      148,
+      124,
+      222,
+      46
+     ],
+     "seuil": 210,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      684,
+      382,
+      232,
+      54
+     ],
+     "seuil": 210,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      202,
+      955,
+      122,
+      44
+     ],
+     "seuil": 210,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      662,
+      952,
+      350,
+      46
+     ],
+     "seuil": 210,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      366,
+      1505,
+      342,
+      46
+     ],
+     "seuil": 210,
+     "dilate": 6
+    }
+   ],
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      110,
+      315,
+      90,
+      45
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      665,
+      535,
+      140,
+      55
+     ]
+    },
+    {
+     "id": "a",
+     "type": "couverture",
+     "box": [
+      60,
+      118,
+      400,
+      56
+     ],
+     "taille": 46,
+     "pas": 1.27
+    },
+    {
+     "id": "b",
+     "type": "couverture",
+     "box": [
+      560,
+      376,
+      500,
+      62
+     ],
+     "taille": 46,
+     "pas": 1.27
+    },
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      40,
+      950,
+      440,
+      52
+     ],
+     "taille": 46,
+     "pas": 1.27
+    },
+    {
+     "id": "d",
+     "type": "couverture",
+     "box": [
+      560,
+      946,
+      510,
+      52
+     ],
+     "taille": 46,
+     "pas": 1.27
+    },
+    {
+     "id": "e",
+     "type": "couverture",
+     "box": [
+      200,
+      1500,
+      680,
+      56
+     ],
+     "taille": 46,
+     "pas": 1.27
+    }
+   ],
+   "fr": {
+    "a": "Adducteurs",
+    "b": "Hip thrust",
+    "c": "RDL",
+    "d": "Kickback poulie",
+    "e": "Extension du dos"
+   },
+   "en": {
+    "a": "Adductor",
+    "b": "Hip thrust",
+    "c": "RDLs",
+    "d": "Cable kickback",
+    "e": "Back extension"
+   },
+   "hu": {
+    "a": "Adduktor",
+    "b": "Hip thrust",
+    "c": "Román felhúzás",
+    "d": "Kábeles hátrarúgás",
+    "e": "Hátnyújtás"
+   },
+   "sr": {
+    "a": "Adduktor",
+    "b": "Hip thrust",
+    "c": "Rumunsko mrtvo",
+    "d": "Kickback na sajli",
+    "e": "Ekstenzija leđa"
+   },
+   "it": {
+    "a": "Adduttori",
+    "b": "Hip thrust",
+    "c": "Stacco rumeno",
+    "d": "Kickback al cavo",
+    "e": "Iperestensioni"
+   },
+   "ro": {
+    "a": "Adductor",
+    "b": "Hip thrust",
+    "c": "Îndreptări românești",
+    "d": "Kickback la cablu",
+    "e": "Extensii de spate"
+   },
+   "pt-BR": {
+    "a": "Adutora",
+    "b": "Elevação pélvica",
+    "c": "Stiff",
+    "d": "Coice na polia",
+    "e": "Extensão lombar"
+   }
+  },
+  {
+   "image": "images/source/7705580210950917390/5.jpg",
+   "retouche": "images/retouche/7705580210950917390/5.jpg",
+   "effacer": [
+    {
+     "zone": [
+      98,
+      714,
+      600,
+      148
+     ],
+     "seuil": 210,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      394,
+      1200,
+      520,
+      212
+     ],
+     "seuil": 210,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      404,
+      1474,
+      494,
+      128
+     ],
+     "seuil": 200,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      410,
+      1588,
+      92,
+      52
+     ],
+     "seuil": 0,
+     "dilate": 0
+    }
+   ],
+   "zones": [
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      60,
+      708,
+      700,
+      156
+     ],
+     "taille": 56,
+     "pas": 1.38
+    },
+    {
+     "id": "p",
+     "type": "couverture",
+     "box": [
+      360,
+      1196,
+      600,
+      220
+     ],
+     "taille": 30,
+     "pas": 1.36
+    }
+   ],
+   "fr": {
+    "t": "Toujours m’entraîner\navec le même poids",
+    "p": "Avant : je reprenais les mêmes charges\nsemaine après semaine\n\nMaintenant : je note mes séances et\nje cherche à ajouter des reps ou du poids"
+   },
+   "en": {
+    "t": "Always train\nwith the same weight",
+    "p": "Before: I used to repeat the same\nweights week after week\n\nNow: I log my workouts and try to\nimprove my reps or weight"
+   },
+   "hu": {
+    "t": "Mindig ugyanazzal\na súllyal edzeni",
+    "p": "Előtte: hétről hétre ugyanazokat\na súlyokat ismételtem\n\nMost: felírom az edzéseimet, és\ntöbb ismétlésre vagy súlyra törekszem"
+   },
+   "sr": {
+    "t": "Uvek trenirati\nsa istom težinom",
+    "p": "Pre: ponavljala sam iste težine\nnedelju za nedeljom\n\nSada: beležim treninge i trudim se\nda poboljšam ponavljanja ili težinu"
+   },
+   "it": {
+    "t": "Allenarmi sempre\ncon lo stesso peso",
+    "p": "Prima: ripetevo gli stessi pesi\nsettimana dopo settimana\n\nAdesso: annoto gli allenamenti e provo\na migliorare ripetizioni o peso"
+   },
+   "ro": {
+    "t": "Să mă antrenez mereu\ncu aceeași greutate",
+    "p": "Înainte: repetam aceleași greutăți\nsăptămână de săptămână\n\nAcum: îmi notez antrenamentele și\nîncerc să cresc repetările sau greutatea"
+   },
+   "pt-BR": {
+    "t": "Treinar sempre\ncom o mesmo peso",
+    "p": "Antes: eu repetia os mesmos pesos\nsemana após semana\n\nAgora: anoto meus treinos e tento\nmelhorar as repetições ou o peso"
+   }
+  },
+  {
+   "fond": "#0E0E0E",
+   "zones": [
+    {
+     "id": "n",
+     "type": "titre",
+     "box": [
+      340,
+      150,
+      400,
+      84
+     ],
+     "taille": 52,
+     "police": "gras",
+     "espace": 0,
+     "couleur": "#FFFFFF",
+     "pastille": "#182D70",
+     "pastille_marge": [
+      22,
+      16
+     ],
+     "pastille_rayon": 12
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      250,
+      960,
+      150
+     ],
+     "taille": 70,
+     "couleur": "#FFFFFF"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      110,
+      410,
+      860,
+      230
+     ],
+     "taille": 44,
+     "couleur": "#FFFFFF"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      260,
+      690,
+      560,
+      1090
+     ]
+    }
+   ],
+   "fr": {
+    "n": "3-",
+    "t": "Ne pas savoir ce que je mangeais",
+    "c": "maintenant je prends mon assiette en photo dans l’appli Calyra, elle estime les calories et les macros",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Voir tout",
+     "calcium": "Calcium"
+    }
+   },
+   "en": {
+    "n": "3-",
+    "t": "Not knowing what I was eating",
+    "c": "now I snap my plate in the Calyra app and it estimates the calories and macros",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "n": "3-",
+    "t": "Nem tudni, mit eszem",
+    "c": "most lefotózom a tányéromat a Calyra alkalmazásban, és megbecsüli a kalóriákat és a makrókat",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "n": "3-",
+    "t": "Ne znati šta jedem",
+    "c": "sada slikam tanjir u aplikaciji Calyra i ona proceni kalorije i makroe",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "n": "3-",
+    "t": "Non sapere cosa mangiavo",
+    "c": "adesso fotografo il piatto con l’app Calyra e lei stima calorie e macro",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "n": "3-",
+    "t": "Să nu știu ce mănânc",
+    "c": "acum îmi fotografiez farfuria în aplicația Calyra și ea estimează caloriile și macro-urile",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "n": "3-",
+    "t": "Não saber o que eu comia",
+    "c": "agora tiro foto do prato no app Calyra e ele estima as calorias e os macros",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  },
+  {
+   "image": "images/source/7705580210950917390/6.jpg",
+   "retouche": "images/retouche/7705580210950917390/6.jpg",
+   "effacer": [
+    {
+     "zone": [
+      402,
+      312,
+      500,
+      132
+     ],
+     "seuil": 210,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      244,
+      826,
+      596,
+      122
+     ],
+     "seuil": 210,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      332,
+      962,
+      418,
+      34
+     ],
+     "seuil": 210,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      268,
+      306,
+      90,
+      66
+     ],
+     "seuil": 200,
+     "dilate": 4
+    }
+   ],
+   "zones": [
+    {
+     "id": "m",
+     "type": "masque",
+     "box": [
+      270,
+      309,
+      86,
+      62
+     ],
+     "efface": "uni"
+    },
+    {
+     "id": "n",
+     "type": "titre",
+     "box": [
+      261,
+      300,
+      105,
+      78
+     ],
+     "taille": 48,
+     "police": "gras",
+     "espace": 0,
+     "couleur": "#FFFFFF",
+     "efface": "aucun"
+    },
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      380,
+      306,
+      540,
+      138
+     ],
+     "taille": 60,
+     "pas": 1.22
+    },
+    {
+     "id": "p",
+     "type": "couverture",
+     "box": [
+      150,
+      822,
+      780,
+      128
+     ],
+     "taille": 31,
+     "pas": 1.3
+    },
+    {
+     "id": "k",
+     "type": "couverture",
+     "box": [
+      200,
+      958,
+      680,
+      44
+     ],
+     "taille": 31,
+     "pas": 1.27
+    }
+   ],
+   "fr": {
+    "n": "4-",
+    "t": "Ne pas contrôler\nla descente",
+    "p": "Contrôle le mouvement et travaille avec\nune amplitude que tu peux garder\ncorrectement.",
+    "k": "Connexion esprit-muscle"
+   },
+   "en": {
+    "n": "4-",
+    "t": "Not controlling the\nlowering phase",
+    "p": "You should control the movement\nand work with a range of motion that\nyou can maintain properly.",
+    "k": "Mind-muscle connection"
+   },
+   "hu": {
+    "n": "4-",
+    "t": "Nem kontrollálni\na leengedést",
+    "p": "Kontrolláld a mozdulatot, és olyan\nmozgástartománnyal dolgozz, amit\nhelyesen meg tudsz tartani.",
+    "k": "Izom-agy kapcsolat"
+   },
+   "sr": {
+    "n": "4-",
+    "t": "Ne kontrolisati\nspuštanje",
+    "p": "Kontroliši pokret i radi sa\nopsegom pokreta koji možeš\npravilno da održiš.",
+    "k": "Veza uma i mišića"
+   },
+   "it": {
+    "n": "4-",
+    "t": "Non controllare\nla fase di discesa",
+    "p": "Controlla il movimento e lavora\ncon un’escursione che riesci\na mantenere bene.",
+    "k": "Connessione mente-muscolo"
+   },
+   "ro": {
+    "n": "4-",
+    "t": "Să nu controlez\nfaza de coborâre",
+    "p": "Controlează mișcarea și lucrează\ncu o amplitudine pe care o poți\nmenține corect.",
+    "k": "Conexiune minte-mușchi"
+   },
+   "pt-BR": {
+    "n": "4-",
+    "t": "Não controlar\na descida",
+    "p": "Controle o movimento e trabalhe\ncom uma amplitude que você\nconsiga manter direito.",
+    "k": "Conexão mente-músculo"
+   }
+  },
+  {
+   "image": "images/source/7705580210950917390/7.jpg",
+   "retouche": "images/retouche/7705580210950917390/7.jpg",
+   "effacer": [
+    {
+     "zone": [
+      318,
+      1208,
+      574,
+      128
+     ],
+     "seuil": 210,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      158,
+      1184,
+      130,
+      96
+     ],
+     "seuil": 200,
+     "dilate": 4
+    }
+   ],
+   "zones": [
+    {
+     "id": "m",
+     "type": "masque",
+     "box": [
+      160,
+      1186,
+      128,
+      92
+     ],
+     "efface": "uni"
+    },
+    {
+     "id": "n",
+     "type": "titre",
+     "box": [
+      148,
+      1174,
+      151,
+      116
+     ],
+     "taille": 62,
+     "police": "gras",
+     "espace": 0,
+     "couleur": "#FFFFFF",
+     "efface": "aucun"
+    },
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      316,
+      1204,
+      700,
+      136
+     ],
+     "taille": 56,
+     "pas": 1.2,
+     "align": "gauche"
+    }
+   ],
+   "fr": {
+    "n": "5-",
+    "t": "croire que je devais entraîner\nmes fessiers tous les jours"
+   },
+   "en": {
+    "n": "5-",
+    "t": "thinking I had to train\nmy glutes every day"
+   },
+   "hu": {
+    "n": "5-",
+    "t": "azt hinni, hogy minden nap\nedzenem kell a fenekemet"
+   },
+   "sr": {
+    "n": "5-",
+    "t": "misliti da moram da treniram\ngluteus svaki dan"
+   },
+   "it": {
+    "n": "5-",
+    "t": "pensare di dover allenare\ni glutei ogni giorno"
+   },
+   "ro": {
+    "n": "5-",
+    "t": "să cred că trebuie să-mi antrenez\nfesierii în fiecare zi"
+   },
+   "pt-BR": {
+    "n": "5-",
+    "t": "achar que eu tinha que treinar\nglúteo todo dia"
+   }
+  },
+  {
+   "image": "images/source/7705580210950917390/9.jpg",
+   "retouche": "images/retouche/7705580210950917390/9.jpg",
+   "effacer": [
+    {
+     "zone": [
+      184,
+      584,
+      684,
+      266
+     ],
+     "seuil": 210,
+     "dilate": 6
+    }
+   ],
+   "zones": [
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      110,
+      580,
+      860,
+      274
+     ],
+     "taille": 44,
+     "pas": 1.25
+    }
+   ],
+   "fr": {
+    "t": "ne pas donner assez d’importance\nà l’alimentation :\navant, je misais tout sur l’entraînement\net très peu sur l’alimentation et\nle repos, et les deux sont essentiels"
+   },
+   "en": {
+    "t": "not giving enough importance\nto nutrition,\nbefore I focused a lot on training\nand very little on nutrition and\nrest, and both are essential"
+   },
+   "hu": {
+    "t": "nem tulajdonítani elég fontosságot\naz étkezésnek:\nkorábban főleg az edzésre figyeltem,\nés alig az étkezésre és a pihenésre,\npedig mindkettő elengedhetetlen"
+   },
+   "sr": {
+    "t": "ne pridavati dovoljno značaja\nishrani:\nranije sam se fokusirala na trening,\na vrlo malo na ishranu i odmor,\na oboje je ključno"
+   },
+   "it": {
+    "t": "non dare abbastanza importanza\nall’alimentazione:\nprima pensavo molto all’allenamento\ne pochissimo ad alimentazione e\nriposo, e sono entrambi essenziali"
+   },
+   "ro": {
+    "t": "să nu dau destulă importanță\nalimentației:\nînainte mă concentram pe antrenament\nși foarte puțin pe alimentație și\nodihnă, iar ambele sunt esențiale"
+   },
+   "pt-BR": {
+    "t": "não dar importância suficiente\nà alimentação:\nantes eu focava muito no treino\ne muito pouco na alimentação e\nno descanso, e os dois são essenciais"
+   }
+  }
+ ]
+}

@@ -1,0 +1,568 @@
+{
+ "id": "ri-012",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ririlvrx/photo/7513433913151294742",
+  "vues": 189900,
+  "publie_le": "2025-06-08",
+  "accroche": "Want white teeth but you are broke? I got you!"
+ },
+ "titre": {
+  "en": "Want white teeth but you are broke? I got you!",
+  "hu": "Fehér fogat akarsz, de le vagy égve? Segítek!",
+  "tr": "Beyaz dişler istiyorsun ama paran yok mu? Al sana!",
+  "sr": "Želiš bele zube, a nemaš para? Tu sam!",
+  "it": "Vuoi denti bianchi ma sei al verde? Ci penso io!",
+  "pt-BR": "Quer dentes brancos mas tá sem grana? Deixa comigo!",
+  "pl": "Chcesz białe zęby, ale nie masz kasy? Mam coś dla ciebie!"
+ },
+ "legendes": {
+  "en": "white teeth on a budget 🦷✨ #whiteteeth #glowup #glowuptips #selfcare #fyp",
+  "hu": "fehér fogak kis pénzből 🦷✨ #fehérfogak #glowup #tippek #selfcare #fyp",
+  "tr": "uygun fiyatlı beyaz dişler 🦷✨ #beyazdişler #glowup #ipuçları #özbakım #keşfet",
+  "sr": "beli zubi za malo novca 🦷✨ #belizubi #glowup #saveti #selfcare #fyp",
+  "it": "denti bianchi low cost 🦷✨ #dentibianchi #glowup #consigli #selfcare #perte",
+  "pt-BR": "dentes brancos gastando pouco 🦷✨ #dentesbrancos #glowup #dicas #autocuidado #fyp",
+  "pl": "białe zęby za małe pieniądze 🦷✨ #białezęby #glowup #porady #selfcare #dlaciebie"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7432572643414510366"
+ },
+ "notes": "Routine du 19/12. Son « Want white teeth but you are broke? I got you! » (190 k) : sa couverture (sa photo gardée, son titre réécrit), sa checklist iOS (traduite), ses quatre slides de conseils (huile de coco, bicarbonate, fruits, charbon : ses produits gardés au pixel près, ses textes traduits au plus près), LA slide Calyra au milieu (angle du label), sa checklist (dents cochées). Ses slides 7 (innerspiritglow.in) et 8 (infographie d'un autre site) retirées. Son pseudo effacé.",
+ "images": {
+  "images/source/7513433913151294742/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7513433913151294742",
+   "slide": 1
+  },
+  "images/source/7513433913151294742/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7513433913151294742",
+   "slide": 2
+  },
+  "images/source/7513433913151294742/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7513433913151294742",
+   "slide": 3
+  },
+  "images/source/7513433913151294742/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7513433913151294742",
+   "slide": 4
+  },
+  "images/source/7513433913151294742/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7513433913151294742",
+   "slide": 5
+  },
+  "images/source/7513433913151294742/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7513433913151294742",
+   "slide": 6
+  },
+  "images/source/7513433913151294742/9.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7513433913151294742",
+   "slide": 9
+  },
+  "images/banque/tartines-oeufs.jpg": {
+   "source": "banque de l'OS (photo réelle, tartines aux œufs et avocat)",
+   "banque": "04e435d5-063b-40f4-99a3-810193af5087"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7513433913151294742/1.jpg",
+   "effacer": [
+    [
+     360,
+     826,
+     360,
+     46
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 70,
+     "pas": 78,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 980,
+     "base": 1094,
+     "ancre": "bas",
+     "min": 600,
+     "max": 1128,
+     "zone": [
+      60,
+      876,
+      960,
+      245
+     ]
+    }
+   ],
+   "en": {
+    "titre": "Want white teeth but\nyou are broke?\nI got you!"
+   },
+   "hu": {
+    "titre": "Fehér fogat akarsz,\nde le vagy égve?\nSegítek!"
+   },
+   "tr": {
+    "titre": "Beyaz dişler istiyorsun\nama paran yok mu?\nAl sana!"
+   },
+   "sr": {
+    "titre": "Želiš bele zube,\na nemaš para?\nTu sam!"
+   },
+   "it": {
+    "titre": "Vuoi denti bianchi\nma sei al verde?\nCi penso io!"
+   },
+   "pt-BR": {
+    "titre": "Quer dentes brancos\nmas tá sem grana?\nDeixa comigo!"
+   },
+   "pl": {
+    "titre": "Chcesz białe zęby,\nale nie masz kasy?\nMam coś dla ciebie!"
+   }
+  },
+  {
+   "image": "images/source/7513433913151294742/2.jpg",
+   "sans_pseudo": true,
+   "blocs": [
+    {
+     "id": "liste",
+     "taille": 45,
+     "pas": 93.73,
+     "couleur": "#ebebeb",
+     "cx": 168,
+     "largeur": 600,
+     "base": 461,
+     "ancre": "haut",
+     "min": 406,
+     "max": 1519,
+     "zone": [
+      160,
+      411,
+      640,
+      1103
+     ],
+     "police": "inter",
+     "aligne": "gauche"
+    }
+   ],
+   "en": {
+    "liste": "Hair\nBody\nSkincare\nSelf care\nNails\nMakeup\nLips\nTeeth\nFashion\nJewellery\nPosture\nSmell"
+   },
+   "hu": {
+    "liste": "Haj\nTest\nBőrápolás\nÉnidő\nKörmök\nSmink\nAjkak\nFogak\nDivat\nÉkszerek\nTesttartás\nIllat"
+   },
+   "tr": {
+    "liste": "Saç\nVücut\nCilt bakımı\nÖz bakım\nTırnaklar\nMakyaj\nDudaklar\nDişler\nModa\nTakılar\nDuruş\nKoku"
+   },
+   "sr": {
+    "liste": "Kosa\nTelo\nNega kože\nBriga o sebi\nNokti\nŠminka\nUsne\nZubi\nModa\nNakit\nDržanje\nMiris"
+   },
+   "it": {
+    "liste": "Capelli\nCorpo\nSkincare\nSelf care\nUnghie\nTrucco\nLabbra\nDenti\nModa\nGioielli\nPostura\nProfumo"
+   },
+   "pt-BR": {
+    "liste": "Cabelo\nCorpo\nSkincare\nAutocuidado\nUnhas\nMaquiagem\nLábios\nDentes\nModa\nJoias\nPostura\nCheiro"
+   },
+   "pl": {
+    "liste": "Włosy\nCiało\nPielęgnacja skóry\nDbanie o siebie\nPaznokcie\nMakijaż\nUsta\nZęby\nModa\nBiżuteria\nPostawa\nZapach"
+   }
+  },
+  {
+   "image": "images/source/7513433913151294742/3.jpg",
+   "effacer": [
+    [
+     360,
+     144,
+     360,
+     48
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "texte",
+     "taille": 55,
+     "pas": 62.9,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 640,
+     "base": 1066,
+     "ancre": "haut",
+     "min": 920,
+     "max": 1860,
+     "zone": [
+      150,
+      1010,
+      780,
+      640
+     ]
+    }
+   ],
+   "en": {
+    "texte": "Coconut oil is good for\nyour teeth because of\nits antibacterial and\nanti-inflammatory\nproperties. It can\nhelp reduce plaque\nand tartar, combat\nbad breath, and even\nreduce mild tooth\ndiscoloration."
+   },
+   "hu": {
+    "texte": "A kókuszolaj jót tesz a fogaknak antibakteriális és gyulladáscsökkentő tulajdonságai miatt. Segíthet csökkenteni a lepedéket és a fogkövet, a rossz leheletet, és enyhíti a fogak elszíneződését."
+   },
+   "tr": {
+    "texte": "Hindistan cevizi yağı, antibakteriyel ve iltihap önleyici özellikleri sayesinde dişlere iyi gelir. Plak ve diş taşını azaltmaya, ağız kokusuyla mücadeleye ve hafif diş renk değişimini azaltmaya yardımcı olabilir."
+   },
+   "sr": {
+    "texte": "Kokosovo ulje je dobro za zube zbog svojih antibakterijskih i antiinflamatornih svojstava. Može da pomogne da se smanje plak i kamenac, da se suzbije loš zadah i čak ublaži blaga promena boje zuba."
+   },
+   "it": {
+    "texte": "L’olio di cocco fa bene ai denti grazie alle sue proprietà antibatteriche e antinfiammatorie. Può aiutare a ridurre placca e tartaro, combattere l’alito cattivo e persino attenuare le lievi macchie dei denti."
+   },
+   "pt-BR": {
+    "texte": "O óleo de coco faz bem para os dentes por suas propriedades antibacterianas e anti-inflamatórias. Pode ajudar a reduzir a placa e o tártaro, combater o mau hálito e até diminuir manchas leves nos dentes."
+   },
+   "pl": {
+    "texte": "Olej kokosowy jest dobry dla zębów dzięki właściwościom antybakteryjnym i przeciwzapalnym. Może pomóc zmniejszyć płytkę i kamień, walczyć z nieświeżym oddechem, a nawet rozjaśnić lekkie przebarwienia."
+   }
+  },
+  {
+   "image": "images/source/7513433913151294742/4.jpg",
+   "effacer": [
+    [
+     360,
+     144,
+     360,
+     48
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "texte",
+     "taille": 64,
+     "pas": 70.6,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 650,
+     "base": 1088,
+     "ancre": "haut",
+     "min": 860,
+     "max": 1840,
+     "zone": [
+      150,
+      1030,
+      780,
+      440
+     ]
+    }
+   ],
+   "en": {
+    "texte": "The fine particles can\nhelp remove stains,\nbut should not be\nused too frequently\nas they can wear\naway tooth enamel."
+   },
+   "hu": {
+    "texte": "A finom részecskék segíthetnek eltávolítani az elszíneződéseket, de ne használd túl gyakran, mert koptathatják a fogzománcot."
+   },
+   "tr": {
+    "texte": "İnce parçacıklar lekeleri çıkarmaya yardımcı olabilir ama diş minesini aşındırabilir, o yüzden çok sık kullanma."
+   },
+   "sr": {
+    "texte": "Sitne čestice mogu da pomognu da se uklone mrlje, ali ih ne treba koristiti prečesto jer mogu da istroše zubnu gleđ."
+   },
+   "it": {
+    "texte": "Le particelle fini possono aiutare a togliere le macchie, ma non vanno usate troppo spesso perché possono consumare lo smalto dei denti."
+   },
+   "pt-BR": {
+    "texte": "As partículas finas ajudam a tirar manchas, mas não devem ser usadas com muita frequência porque podem desgastar o esmalte dos dentes."
+   },
+   "pl": {
+    "texte": "Drobne cząsteczki mogą pomóc usunąć przebarwienia, ale nie używaj ich zbyt często, bo mogą ścierać szkliwo."
+   }
+  },
+  {
+   "image": "blanc",
+   "app": true,
+   "photos": [
+    {
+     "src": "images/banque/tartines-oeufs.jpg",
+     "cadre": [
+      290,
+      420,
+      500,
+      560
+     ],
+     "recadrage": [
+      0,
+      300,
+      791,
+      886
+     ],
+     "rayon": 34
+    }
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 80,
+     "pas": 87,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 940,
+     "base": 260,
+     "ancre": "haut",
+     "min": 150,
+     "max": 400,
+     "zone": [
+      60,
+      190,
+      960,
+      10
+     ]
+    },
+    {
+     "id": "phrase",
+     "taille": 62,
+     "pas": 74,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 900,
+     "base": 1470,
+     "ancre": "haut",
+     "min": 1400,
+     "max": 1840,
+     "zone": [
+      60,
+      1410,
+      960,
+      10
+     ]
+    }
+   ],
+   "calyra": {
+    "x": 210,
+    "y": 905,
+    "largeur": 660,
+    "colonne": "proteines",
+    "carte": {
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "tr": {
+      "calories": "Kalori",
+      "proteines": "Protein",
+      "lipides": "Yağ",
+      "glucides": "Karbonhidrat"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     },
+     "pl": {
+      "calories": "Kalorie",
+      "proteines": "Białko",
+      "lipides": "Tłuszcze",
+      "glucides": "Węglowodany"
+     }
+    }
+   },
+   "en": {
+    "titre": "Glow up from\nthe inside",
+    "phrase": "i track my protein with the Calyra app: i take a photo of my plate and it estimates the calories and macros"
+   },
+   "hu": {
+    "titre": "Glow up\nbelülről",
+    "phrase": "a Calyra alkalmazással követem a fehérjét: lefotózom a tányérom, és megbecsüli a kalóriát és a makrókat"
+   },
+   "tr": {
+    "titre": "İçeriden\nglow up",
+    "phrase": "proteinimi Calyra uygulamasıyla takip ediyorum: tabağımın fotoğrafını çekiyorum, kaloriyi ve makroları tahmin ediyor"
+   },
+   "sr": {
+    "titre": "Glow up\niznutra",
+    "phrase": "pratim proteine uz aplikaciju Calyra: slikam tanjir, a ona proceni kalorije i makroe"
+   },
+   "it": {
+    "titre": "Il glow up parte\nda dentro",
+    "phrase": "tengo d’occhio le proteine con l’app Calyra: fotografo il piatto e lei stima calorie e macro"
+   },
+   "pt-BR": {
+    "titre": "Glow up de\ndentro pra fora",
+    "phrase": "eu acompanho minha proteína com o app Calyra: tiro uma foto do prato e ele estima as calorias e os macros"
+   },
+   "pl": {
+    "titre": "Glow up\nod środka",
+    "phrase": "śledzę białko w aplikacji Calyra: robię zdjęcie talerza, a ona szacuje kalorie i makro"
+   }
+  },
+  {
+   "image": "images/source/7513433913151294742/5.jpg",
+   "effacer": [
+    [
+     360,
+     144,
+     360,
+     48
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "texte",
+     "taille": 73,
+     "pas": 79.7,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 640,
+     "base": 972,
+     "ancre": "haut",
+     "min": 720,
+     "max": 1860,
+     "zone": [
+      150,
+      905,
+      780,
+      560
+     ]
+    }
+   ],
+   "en": {
+    "texte": "The acid in these\nfruits can help\nremove stains, but\nshould not be used\ntoo often to avoid\ndamaging tooth\nenamel."
+   },
+   "hu": {
+    "texte": "Ezekben a gyümölcsökben lévő sav segíthet eltávolítani az elszíneződéseket, de ne használd túl gyakran, hogy ne károsítsa a fogzománcot."
+   },
+   "tr": {
+    "texte": "Bu meyvelerdeki asit lekeleri çıkarmaya yardımcı olabilir ama diş minesine zarar vermemek için sık kullanma."
+   },
+   "sr": {
+    "texte": "Kiselina u ovom voću može da pomogne da se uklone mrlje, ali je ne treba koristiti prečesto da ne bi oštetila zubnu gleđ."
+   },
+   "it": {
+    "texte": "L’acido di questa frutta può aiutare a togliere le macchie, ma non va usato troppo spesso per non danneggiare lo smalto."
+   },
+   "pt-BR": {
+    "texte": "O ácido dessas frutas pode ajudar a tirar manchas, mas não deve ser usado com muita frequência para não danificar o esmalte."
+   },
+   "pl": {
+    "texte": "Kwas w tych owocach może pomóc usunąć przebarwienia, ale nie stosuj go zbyt często, żeby nie uszkodzić szkliwa zębów."
+   }
+  },
+  {
+   "image": "images/source/7513433913151294742/6.jpg",
+   "effacer": [
+    [
+     360,
+     144,
+     360,
+     48
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "texte",
+     "taille": 63,
+     "pas": 72.75,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 640,
+     "base": 1237,
+     "ancre": "haut",
+     "min": 940,
+     "max": 1860,
+     "zone": [
+      150,
+      1180,
+      780,
+      375
+     ]
+    }
+   ],
+   "en": {
+    "texte": "Some toothpastes\ncontain activated\ncharcoal, which can\nbind bacteria and\npollutants."
+   },
+   "hu": {
+    "texte": "Egyes fogkrémek aktív szenet tartalmaznak, amely megköti a baktériumokat és a szennyeződéseket."
+   },
+   "tr": {
+    "texte": "Bazı diş macunları bakterileri ve kirleticileri bağlayabilen aktif kömür içerir."
+   },
+   "sr": {
+    "texte": "Neke paste za zube sadrže aktivni ugalj, koji može da veže bakterije i nečistoće."
+   },
+   "it": {
+    "texte": "Alcuni dentifrici contengono carbone attivo, che può legare batteri e impurità."
+   },
+   "pt-BR": {
+    "texte": "Alguns cremes dentais têm carvão ativado, que pode reter bactérias e impurezas."
+   },
+   "pl": {
+    "texte": "Niektóre pasty do zębów zawierają węgiel aktywny, który wiąże bakterie i zanieczyszczenia."
+   }
+  },
+  {
+   "image": "images/source/7513433913151294742/9.jpg",
+   "sans_pseudo": true,
+   "blocs": [
+    {
+     "id": "liste",
+     "taille": 45,
+     "pas": 93.73,
+     "couleur": "#ebebeb",
+     "cx": 168,
+     "largeur": 600,
+     "base": 476,
+     "ancre": "haut",
+     "min": 421,
+     "max": 1534,
+     "zone": [
+      160,
+      426,
+      640,
+      1103
+     ],
+     "police": "inter",
+     "aligne": "gauche"
+    }
+   ],
+   "en": {
+    "liste": "Hair\nBody\nSkincare\nSelf care\nNails\nMakeup\nLips\nTeeth\nFashion\nJewellery\nPosture\nSmell"
+   },
+   "hu": {
+    "liste": "Haj\nTest\nBőrápolás\nÉnidő\nKörmök\nSmink\nAjkak\nFogak\nDivat\nÉkszerek\nTesttartás\nIllat"
+   },
+   "tr": {
+    "liste": "Saç\nVücut\nCilt bakımı\nÖz bakım\nTırnaklar\nMakyaj\nDudaklar\nDişler\nModa\nTakılar\nDuruş\nKoku"
+   },
+   "sr": {
+    "liste": "Kosa\nTelo\nNega kože\nBriga o sebi\nNokti\nŠminka\nUsne\nZubi\nModa\nNakit\nDržanje\nMiris"
+   },
+   "it": {
+    "liste": "Capelli\nCorpo\nSkincare\nSelf care\nUnghie\nTrucco\nLabbra\nDenti\nModa\nGioielli\nPostura\nProfumo"
+   },
+   "pt-BR": {
+    "liste": "Cabelo\nCorpo\nSkincare\nAutocuidado\nUnhas\nMaquiagem\nLábios\nDentes\nModa\nJoias\nPostura\nCheiro"
+   },
+   "pl": {
+    "liste": "Włosy\nCiało\nPielęgnacja skóry\nDbanie o siebie\nPaznokcie\nMakijaż\nUsta\nZęby\nModa\nBiżuteria\nPostawa\nZapach"
+   }
+  }
+ ]
+}

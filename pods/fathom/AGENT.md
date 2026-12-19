@@ -173,3 +173,11 @@ Le pilote `posts/fa-001.json` est l'exemple complet. Les ids : `fa-001`, `fa-002
 		- titres orange avec la légende en capitales (fa-179, « Skills You Can Learn Based On Your Screen Time »).
 	- Miniature écartée : « NO BULLSH**!! » (8axologic), remplacée par Jacobs Vocal Academy.
 	- fa-168 (9 langues, titres « 7 HOURS. ») attend encore son rattrapage. fa-012, fa-015, fa-022 et fa-001 (cartes UnSwipe) ne sont toujours pas livrés.
+- **19/12.** 4 remakes de @fathom0g (fa-180 à fa-183) et le rattrapage de fa-177 dans 9 langues (de, es-419, et, nl, no, pl, pt-BR, sl, tr). Le seul autre rattrapage livrable de la liste est fa-168, que je n'ai pas fait. Tous les autres (fa-012, fa-015, fa-022, fa-010, fa-001) portent la carte UnSwipe.
+	- **Chantier : « 10/10 Apps To Cure Boredom »** (https://www.tiktok.com/@fathom0g/photo/7669846331774618902, 611,8 k vues, 1er de la liste), à faire **en premier le 20/12**.
+		- Format : une carte d'appli par étape. Le nom de l'appli en couleur, son icône App Store, une phrase dessous (TED, Yousician, Fathomly, Kiwix, Peak).
+		- L'atelier ne sait dessiner que les cartes de nos applis (`APPLIS` dans `slides.ts`). Il faut une carte d'appli tierce : icône dans `assets/applis/`, nom et couleur dans le post.
+		- Leur carte Fathomly devient la carte Sophia. Peak (jeux de cerveau) est à surveiller : concurrent ou non.
+		- Je l'ai sauté aujourd'hui et j'ai livré le suivant de la liste (fa-183), comme le demande ROUTINE.md.
+	- fa-177 : étapes sans titre, donc seules la couverture et la carte Sophia se traduisent. Une couverture traduite dont une ligne est courte (« FØR DU ») grossit et écrase la statue : 3 lignes de longueur égale.
+	- Miniatures écartées : enfants (Peter Beer, de), torses d'inconnus (Glow Mode), « Sh*t » (Dan Martell, encore). Biden et Xi (ViewPoint Geopolitics, fa-181) sont gardés : ce sont des célébrités présentes dans les slides du modèle.

@@ -1,0 +1,358 @@
+{
+ "id": "bd-005",
+ "format": "remake",
+ "gabarit": "caballero",
+ "source": {
+  "url": "https://www.tiktok.com/@biendicho.app/photo/7707409516723178759",
+  "vues": 18600,
+  "publie_le": "2026-11-12",
+  "accroche": "no digas «tengo hambre» · mejor di «Mi estómago clama por sustento con desesperación.» (son jeune gentilhomme à perruque)"
+ },
+ "titre": {
+  "es": "No digas «tengo hambre»",
+  "en": "Don't say “I'm hungry”",
+  "tr": "“Acıktım” deme",
+  "hu": "Ne mondd: „éhes vagyok”",
+  "pt-BR": "Não diga “tô com fome”",
+  "sr": "Ne reci „gladan sam“",
+  "it": "Non dire «ho fame»"
+ },
+ "legendes": {
+  "es": "¿Cuál usarías hoy? 🎩\nRetrato: Jean-Baptiste Greuze, hacia 1765 (The Met, dominio público).\n#español #vocabulario #hablarbien #palabrasbonitas",
+  "en": "Which one would you use today? 🎩\nPortrait: Jean-Baptiste Greuze, ca. 1765 (The Met, public domain).\n#vocabulary #english #wordsmatter #speakwell",
+  "tr": "Bugün hangisini kullanırdın? 🎩\nPortre: Jean-Baptiste Greuze, 1765 civarı (The Met, kamu malı).\n#türkçe #kelime #kelimedağarcığı #güzelkonuşmak",
+  "hu": "Ma melyiket használnád? 🎩\nPortré: Jean-Baptiste Greuze, 1765 körül (The Met, közkincs).\n#magyar #szókincs #magyarnyelv #szavak",
+  "pt-BR": "Qual você usaria hoje? 🎩\nRetrato: Jean-Baptiste Greuze, c. 1765 (The Met, domínio público).\n#português #vocabulário #falarbem #palavras",
+  "sr": "Koju bi danas iskoristio? 🎩\nPortret: Jean-Baptiste Greuze, oko 1765. (The Met, javno dobro).\n#srpski #rečnik #lepreči #jezik",
+  "it": "Quale useresti oggi? 🎩\nRitratto: Jean-Baptiste Greuze, 1765 circa (The Met, pubblico dominio).\n#italiano #vocabolario #parlarebene #parole"
+ },
+ "musique": {
+  "titre": "Roman Empire",
+  "url": "https://www.tiktok.com/music/roman-empire-7412710539639506945"
+ },
+ "notes": "Son « caballero » du 12/11 (19 k) : six paires « no digas… / mejor di… » sur le même portrait (un jeune gentilhomme à perruque, l'air peint par une IA), puis « envíaselo a esa persona / que merece un trato distinguido ». Refait sur un vrai portrait du domaine public (Greuze, Jean Jacques Caffiéri, vers 1765, The Met ; recadré dans l'ovale), le parler du quotidien et la tournure solennelle DE chaque langue, et la slide Bovary AJOUTÉE à la fin avec le badge App Store. L'espagnol garde ses textes mot pour mot.",
+ "images": {
+  "images/fonds/met-436587.jpg": {
+   "source": "met",
+   "objet": 436587,
+   "titre": "Jean Jacques Caffiéri (1725–1792)",
+   "artiste": "Jean-Baptiste Greuze",
+   "date": "ca. 1765",
+   "url": "https://www.metmuseum.org/art/collection/search/436587"
+  }
+ },
+ "slides": [
+  {
+   "type": "retrato",
+   "fond": "images/fonds/met-436587.jpg",
+   "es": {
+    "haut": "no digas «tengo hambre»",
+    "di": "mejor di",
+    "frase": "«Mi estómago clama por sustento con desesperación.»"
+   },
+   "en": {
+    "haut": "don't say “I'm hungry”",
+    "di": "say instead",
+    "frase": "“My stomach cries out desperately for sustenance.”"
+   },
+   "tr": {
+    "haut": "“acıktım” deme",
+    "di": "şöyle de",
+    "frase": "“Midem çaresizce rızık için feryat ediyor.”"
+   },
+   "hu": {
+    "haut": "ne mondd: „éhes vagyok”",
+    "di": "inkább mondd",
+    "frase": "„Gyomrom kétségbeesetten táplálékért kiált.”"
+   },
+   "pt-BR": {
+    "haut": "não diga “tô com fome”",
+    "di": "diga melhor",
+    "frase": "“Meu estômago clama desesperadamente por sustento.”"
+   },
+   "sr": {
+    "haut": "ne reci „gladan sam“",
+    "di": "bolje reci",
+    "frase": "„Moj želudac očajnički vapi za okrepom.“"
+   },
+   "it": {
+    "haut": "non dire «ho fame»",
+    "di": "di' piuttosto",
+    "frase": "«Il mio stomaco reclama disperatamente sostentamento.»"
+   }
+  },
+  {
+   "type": "retrato",
+   "fond": "images/fonds/met-436587.jpg",
+   "es": {
+    "haut": "no digas «tengo sueño»",
+    "di": "mejor di",
+    "frase": "«Morfeo me reclama con insistencia en sus brazos.»"
+   },
+   "en": {
+    "haut": "don't say “I'm sleepy”",
+    "di": "say instead",
+    "frase": "“Morpheus insistently summons me into his arms.”"
+   },
+   "tr": {
+    "haut": "“uykum var” deme",
+    "di": "şöyle de",
+    "frase": "“Morpheus ısrarla beni kollarına çağırıyor.”"
+   },
+   "hu": {
+    "haut": "ne mondd: „álmos vagyok”",
+    "di": "inkább mondd",
+    "frase": "„Morpheusz kitartóan hív a karjaiba.”"
+   },
+   "pt-BR": {
+    "haut": "não diga “tô com sono”",
+    "di": "diga melhor",
+    "frase": "“Morfeu me reclama com insistência em seus braços.”"
+   },
+   "sr": {
+    "haut": "ne reci „pospan sam“",
+    "di": "bolje reci",
+    "frase": "„Morfej me uporno doziva u svoj zagrljaj.“"
+   },
+   "it": {
+    "haut": "non dire «ho sonno»",
+    "di": "di' piuttosto",
+    "frase": "«Morfeo mi reclama con insistenza tra le sue braccia.»"
+   }
+  },
+  {
+   "type": "retrato",
+   "fond": "images/fonds/met-436587.jpg",
+   "es": {
+    "haut": "no digas «qué flojera»",
+    "di": "mejor di",
+    "frase": "«Me invade una pereza de proporciones épicas.»"
+   },
+   "en": {
+    "haut": "don't say “ugh, I'm so lazy”",
+    "di": "say instead",
+    "frase": "“I am overcome by a laziness of epic proportions.”"
+   },
+   "tr": {
+    "haut": "“üşendim” deme",
+    "di": "şöyle de",
+    "frase": "“Destansı boyutlarda bir tembellik beni esir aldı.”"
+   },
+   "hu": {
+    "haut": "ne mondd: „de lusta vagyok”",
+    "di": "inkább mondd",
+    "frase": "„Epikus méretű lustaság kerített hatalmába.”"
+   },
+   "pt-BR": {
+    "haut": "não diga “que preguiça”",
+    "di": "diga melhor",
+    "frase": "“Sou invadido por uma preguiça de proporções épicas.”"
+   },
+   "sr": {
+    "haut": "ne reci „mrzi me“",
+    "di": "bolje reci",
+    "frase": "„Obuzela me je lenjost epskih razmera.“"
+   },
+   "it": {
+    "haut": "non dire «che pigrizia»",
+    "di": "di' piuttosto",
+    "frase": "«Mi pervade una pigrizia di proporzioni epiche.»"
+   }
+  },
+  {
+   "type": "retrato",
+   "fond": "images/fonds/met-436587.jpg",
+   "es": {
+    "haut": "no digas «me caes bien»",
+    "di": "mejor di",
+    "frase": "«Su sola presencia alegra esta humilde existencia.»"
+   },
+   "en": {
+    "haut": "don't say “you're cool”",
+    "di": "say instead",
+    "frase": "“Your mere presence brightens this humble existence.”"
+   },
+   "tr": {
+    "haut": "“kafa adamsın” deme",
+    "di": "şöyle de",
+    "frase": "“Sadece varlığınız bile bu mütevazı hayatı neşelendiriyor.”"
+   },
+   "hu": {
+    "haut": "ne mondd: „bírlak”",
+    "di": "inkább mondd",
+    "frase": "„Puszta jelenléte felvidítja e szerény létet.”"
+   },
+   "pt-BR": {
+    "haut": "não diga “curto você”",
+    "di": "diga melhor",
+    "frase": "“Sua mera presença alegra esta humilde existência.”"
+   },
+   "sr": {
+    "haut": "ne reci „gotivim te“",
+    "di": "bolje reci",
+    "frase": "„Već samo Vaše prisustvo razvedrava ovo skromno postojanje.“"
+   },
+   "it": {
+    "haut": "non dire «mi stai simpatico»",
+    "di": "di' piuttosto",
+    "frase": "«La sua sola presenza allieta questa umile esistenza.»"
+   }
+  },
+  {
+   "type": "retrato",
+   "fond": "images/fonds/met-436587.jpg",
+   "es": {
+    "haut": "no digas «estoy enojado»",
+    "di": "mejor di",
+    "frase": "«La ira se ha apoderado de mi noble espíritu.»"
+   },
+   "en": {
+    "haut": "don't say “I'm mad”",
+    "di": "say instead",
+    "frase": "“Wrath has taken hold of my noble spirit.”"
+   },
+   "tr": {
+    "haut": "“sinirliyim” deme",
+    "di": "şöyle de",
+    "frase": "“Öfke, asil ruhumu ele geçirdi.”"
+   },
+   "hu": {
+    "haut": "ne mondd: „ideges vagyok”",
+    "di": "inkább mondd",
+    "frase": "„A harag hatalmába kerítette nemes lelkemet.”"
+   },
+   "pt-BR": {
+    "haut": "não diga “tô bravo”",
+    "di": "diga melhor",
+    "frase": "“A ira se apoderou de meu nobre espírito.”"
+   },
+   "sr": {
+    "haut": "ne reci „ljut sam“",
+    "di": "bolje reci",
+    "frase": "„Gnev je obuzeo moj plemeniti duh.“"
+   },
+   "it": {
+    "haut": "non dire «sono arrabbiato»",
+    "di": "di' piuttosto",
+    "frase": "«L'ira si è impadronita del mio nobile spirito.»"
+   }
+  },
+  {
+   "type": "retrato",
+   "fond": "images/fonds/met-436587.jpg",
+   "es": {
+    "haut": "no digas «ya me voy»",
+    "di": "mejor di",
+    "frase": "«Con su venia, emprendo la honrosa retirada.»"
+   },
+   "en": {
+    "haut": "don't say “I'm out”",
+    "di": "say instead",
+    "frase": "“By your leave, I shall make my honorable retreat.”"
+   },
+   "tr": {
+    "haut": "“ben kaçar” deme",
+    "di": "şöyle de",
+    "frase": "“İzninizle, şerefli geri çekilişime başlıyorum.”"
+   },
+   "hu": {
+    "haut": "ne mondd: „léptem”",
+    "di": "inkább mondd",
+    "frase": "„Engedelmével megkezdem tisztes visszavonulásomat.”"
+   },
+   "pt-BR": {
+    "haut": "não diga “fui”",
+    "di": "diga melhor",
+    "frase": "“Com sua licença, empreendo minha honrosa retirada.”"
+   },
+   "sr": {
+    "haut": "ne reci „idem ja“",
+    "di": "bolje reci",
+    "frase": "„Uz Vaše dopuštenje, započinjem časno povlačenje.“"
+   },
+   "it": {
+    "haut": "non dire «io vado»",
+    "di": "di' piuttosto",
+    "frase": "«Con il suo permesso, intraprendo un'onorevole ritirata.»"
+   }
+  },
+  {
+   "type": "retrato",
+   "fond": "images/fonds/met-436587.jpg",
+   "es": {
+    "haut": "envíaselo a esa persona",
+    "di": "",
+    "frase": "que merece un trato distinguido"
+   },
+   "en": {
+    "haut": "send this to that person",
+    "di": "",
+    "frase": "who deserves distinguished treatment"
+   },
+   "tr": {
+    "haut": "bunu o kişiye gönder",
+    "di": "",
+    "frase": "seçkin bir muameleyi hak eden"
+   },
+   "hu": {
+    "haut": "küldd el annak,",
+    "di": "",
+    "frase": "aki előkelő bánásmódot érdemel"
+   },
+   "pt-BR": {
+    "haut": "manda pra essa pessoa",
+    "di": "",
+    "frase": "que merece um tratamento distinto"
+   },
+   "sr": {
+    "haut": "pošalji ovo toj osobi",
+    "di": "",
+    "frase": "koja zaslužuje otmen tretman"
+   },
+   "it": {
+    "haut": "giralo a quella persona",
+    "di": "",
+    "frase": "che merita un trattamento distinto"
+   }
+  },
+  {
+   "type": "retrato_app",
+   "fond": "images/fonds/met-436587.jpg",
+   "es": {
+    "haut": "no digas «no tengo palabras»",
+    "di": "mejor di",
+    "frase": "«Cada día aprendo una palabra nueva con Bovary.»"
+   },
+   "en": {
+    "haut": "don't say “I have no words”",
+    "di": "say instead",
+    "frase": "“Each day I learn a new word with Bovary.”"
+   },
+   "tr": {
+    "haut": "“söz bitti” deme",
+    "di": "şöyle de",
+    "frase": "“Bovary ile her gün yeni bir kelime öğreniyorum.”"
+   },
+   "hu": {
+    "haut": "ne mondd: „nincsenek szavaim”",
+    "di": "inkább mondd",
+    "frase": "„Bovaryval minden nap megtanulok egy új szót.”"
+   },
+   "pt-BR": {
+    "haut": "não diga “tô sem palavras”",
+    "di": "diga melhor",
+    "frase": "“Aprendo uma palavra nova por dia com o Bovary.”"
+   },
+   "sr": {
+    "haut": "ne reci „nemam reči“",
+    "di": "bolje reci",
+    "frase": "„Uz Bovary svaki dan naučim po jednu novu reč.“"
+   },
+   "it": {
+    "haut": "non dire «non ho parole»",
+    "di": "di' piuttosto",
+    "frase": "«Ogni giorno imparo una parola nuova con Bovary.»"
+   }
+  }
+ ]
+}

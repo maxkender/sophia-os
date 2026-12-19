@@ -1,0 +1,305 @@
+{
+ "post_id": "7704636119345941782",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 200,
+      "l": 936,
+      "taille": 62,
+      "texte": "6 niche habits that make teachers secretly love you",
+      "interligne": 1.18
+     },
+     {
+      "t": "image",
+      "x": 167,
+      "y": 504,
+      "l": 744,
+      "h": 640,
+      "source": "sources/7704636119345941782_1.jpg",
+      "boite": [
+       167,
+       504,
+       744,
+       640
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 300,
+      "y": 1164,
+      "l": 480,
+      "taille": 26,
+      "texte": "(save this)",
+      "align": "centre"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "sit front or middle"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 936,
+      "taille": 30,
+      "texte": "teachers mostly talk to whoever they can see. and you'll actually focus way more when there's nobody in front of you to watch.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 488,
+      "y": 602,
+      "l": 519,
+      "h": 668,
+      "source": "sources/7704636119345941782_2.jpg",
+      "boite": [
+       488,
+       602,
+       519,
+       668
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "ask one real question per class"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 936,
+      "taille": 30,
+      "texte": "not to impress anyone. one real question shows you're actually thinking, and the answer sticks way better for you too.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 494,
+      "l": 470,
+      "taille": 30,
+      "texte": "my questions usually come from 5 min on [[the Sophia app]] the night before. today: why the renaissance started in italy",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 590,
+      "y": 494,
+      "l": 420,
+      "h": 506,
+      "source": "assets/sophia/en/lecon.jpg",
+      "boite": [
+       0,
+       150,
+       924,
+       1113
+      ]
+     },
+     {
+      "t": "image",
+      "x": 72,
+      "y": 874,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "say hi in the hallway"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 520,
+      "taille": 30,
+      "texte": "teachers are humans too. a simple \"hi\" outside of class goes a long way when your grade is sitting right on the edge.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 586,
+      "y": 590,
+      "l": 421,
+      "h": 750,
+      "source": "sources/7704636119345941782_4.jpg",
+      "boite": [
+       586,
+       590,
+       421,
+       750
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "hand stuff in a day early"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 520,
+      "taille": 30,
+      "texte": "even just one day. it says \"i care about this\" louder than any extra credit ever could.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 632,
+      "y": 395,
+      "l": 375,
+      "h": 524,
+      "source": "sources/7704636119345941782_5.jpg",
+      "boite": [
+       632,
+       395,
+       375,
+       524
+      ]
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "ask what a perfect answer looks like"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 430,
+      "l": 520,
+      "taille": 30,
+      "texte": "\"what would you want to see in a full-mark answer?\" teachers love explaining their own grading. now you know exactly what to write.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 631,
+      "y": 670,
+      "l": 376,
+      "h": 670,
+      "source": "sources/7704636119345941782_6.jpg",
+      "boite": [
+       631,
+       670,
+       376,
+       670
+      ]
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "say thanks after a good lesson"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 520,
+      "taille": 30,
+      "texte": "almost nobody does it. it takes 5 seconds and they'll remember you for the rest of the year.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 632,
+      "y": 395,
+      "l": 372,
+      "h": 489,
+      "source": "sources/7704636119345941782_7.jpg",
+      "boite": [
+       632,
+       395,
+       372,
+       489
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

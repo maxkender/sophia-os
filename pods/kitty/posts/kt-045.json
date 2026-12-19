@@ -1,0 +1,527 @@
+{
+  "id": "kt-045",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@kittyglows.skin/photo/7700450484028509470",
+    "vues": 5918,
+    "publie_le": "2026-10-25",
+    "accroche": "top 4 reasons your skin looks gross up close: (backed by actual research & studies)"
+  },
+  "titre": {
+    "en": "4 habits your skin could do without",
+    "hu": "4 szokás, ami nélkül a bőröd jobban járna",
+    "sr": "4 navike bez kojih bi ti koža bila bolje",
+    "it": "4 abitudini di cui la tua pelle farebbe a meno",
+    "ro": "4 obiceiuri fără de care pielea ta ar fi mai bine",
+    "pt-BR": "4 hábitos que sua pele dispensaria numa boa",
+    "tr": "cildinin onlarsız daha iyi olacağı 4 alışkanlık"
+  },
+  "legendes": {
+    "en": "what your skin could skip, with the studies ✨\n\n#skincare #skintok #skincaretips #glowup #selfcare",
+    "hu": "amit a bőröd kihagyna, tanulmányokkal ✨\n\n#bőrápolás #skincare #szépség #glowup #tippek",
+    "sr": "šta bi koža preskočila, sa studijama ✨\n\n#negakoze #skincare #lepota #glowup #saveti",
+    "it": "quello che la pelle salterebbe, con gli studi ✨\n\n#skincare #skincaretips #bellezza #glowup #consigli",
+    "ro": "ce ar sări pielea ta, cu studii ✨\n\n#ingrijireapielii #skincare #frumusete #glowup #sfaturi",
+    "pt-BR": "o que sua pele pularia, com os estudos ✨\n\n#skincare #cuidadoscomapele #beleza #glowup #dicas",
+    "tr": "cildinin atlayacakları, çalışmalarıyla ✨\n\n#ciltbakımı #skincare #güzellik #glowup #tavsiye"
+  },
+  "musique": {
+    "titre": "Moi...",
+    "url": "https://www.tiktok.com/music/moi-7674214738565352210"
+  },
+  "notes": "Remake de son post à 5,9 k (25/10, « top 4 reasons your skin looks gross up close: (backed by actual research & studies) », 6 slides), « Posts prouvés à refaire ». Le même contenu que son post du 21/10 refait en kt-043 : ici d'autres textes, une autre couverture et d'autres photos. SANS IA : ses slides au pixel près. Textes neufs, écrits pour ce remake, rien de ses phrases. Ses études, déjà vérifiées : Plewig 1980 (mélanine), Mills & Kligman 1983 (seuls l'acide salicylique et la trétinoïne ont réduit les microcomédons), Pagnoni, Kligman & Stoudemayer 1999 (les patchs retirent une partie des bouchons ; son « ça se remplit aussitôt » n'est pas dans l'étude, écrit à la place : seulement ce qui est là ce jour-là), Roh et al. 2006 (le sébum, facteur le plus lié à la taille des pores). Slide 3 (sa slide Acnera, au milieu, avec une pile de produits de marque) devenue la slide Calyra, phrase sur l'assiette seulement, rien sur la peau ; carte et logo ; → un bol poulet et laitue. Gardés : son ventre et sa célébrité (couverture), son gros plan du nez et la robe sans visage (slide 2), l'huile et la joue (slide 5), son chaton. Remplacé : slide 4 (une inconnue au visage visible avec un patch) → un lit froissé dans la lumière. Son @ effacé, « follow for more! ».",
+  "images": {
+    "images/source/7700450484028509470/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7700450484028509470",
+      "slide": 1
+    },
+    "images/source/7700450484028509470/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7700450484028509470",
+      "slide": 2
+    },
+    "images/source/7700450484028509470/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7700450484028509470",
+      "slide": 3
+    },
+    "images/source/7700450484028509470/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7700450484028509470",
+      "slide": 4
+    },
+    "images/source/7700450484028509470/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7700450484028509470",
+      "slide": 5
+    },
+    "images/source/7700450484028509470/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7700450484028509470",
+      "slide": 6
+    },
+    "images/banque/poulet-laitue-bol.jpg": {
+      "source": "banque",
+      "banque": "258fa4d8-5fc8-4b7f-957e-6ea09d831eb6"
+    },
+    "images/banque/lit-froisse-lumiere.jpg": {
+      "source": "banque",
+      "banque": "1d7fed0d-97a1-4570-af20-35decf62afd7"
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7700450484028509470/1.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "couverture",
+          "box": [
+            60,
+            562,
+            960,
+            206
+          ],
+          "taille": 59,
+          "pas": 1.5
+        },
+        {
+          "id": "arobase",
+          "type": "efface",
+          "box": [
+            395,
+            798,
+            290,
+            52
+          ]
+        },
+        {
+          "id": "s",
+          "type": "petit",
+          "box": [
+            60,
+            1372,
+            960,
+            62
+          ],
+          "taille": 42
+        }
+      ],
+      "en": {
+        "t": "4 habits your skin\ncould do without:",
+        "s": "(backed by actual research & studies)"
+      },
+      "hu": {
+        "t": "4 szokás, ami nélkül\na bőröd jobban járna:",
+        "s": "(valódi kutatások és tanulmányok alapján)"
+      },
+      "sr": {
+        "t": "4 navike bez kojih bi\nti koža bila bolje:",
+        "s": "(potkrepljeno pravim istraživanjima i studijama)"
+      },
+      "it": {
+        "t": "4 abitudini di cui\nla tua pelle farebbe a meno:",
+        "s": "(basato su vere ricerche e studi)"
+      },
+      "ro": {
+        "t": "4 obiceiuri fără de care\npielea ta ar fi mai bine:",
+        "s": "(susținut de cercetări și studii reale)"
+      },
+      "pt-BR": {
+        "t": "4 hábitos que sua pele\ndispensaria numa boa:",
+        "s": "(com base em pesquisas e estudos de verdade)"
+      },
+      "tr": {
+        "t": "cildinin onlarsız daha iyi\nolacağı 4 alışkanlık:",
+        "s": "(gerçek araştırmalara ve çalışmalara dayalı)"
+      }
+    },
+    {
+      "image": "images/source/7700450484028509470/2.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            471,
+            226,
+            445,
+            330
+          ],
+          "taille": 56,
+          "pas": 1.2
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            1035,
+            857,
+            520
+          ]
+        }
+      ],
+      "en": {
+        "t": "you scrub at blackheads like they're stains",
+        "c": "it's tempting to scrub the dots off your nose. but researchers who studied blackheads found **the black is melanin, a pigment, not grime**.\n\n**a pigment doesn't wash out, so go gentle.**\n\n[[(Plewig, 1980, Acta Dermato-Venereologica)]]"
+      },
+      "hu": {
+        "t": "úgy dörzsölöd a mitesszereket, mintha foltok lennének",
+        "c": "csábító ledörzsölni a pöttyöket az orrodról. de a mitesszereket vizsgáló kutatók szerint **a fekete melanin, egy pigment, nem kosz**.\n\n**a pigment nem mosható ki, úgyhogy légy gyengéd.**\n\n[[(Plewig, 1980, Acta Dermato-Venereologica)]]"
+      },
+      "sr": {
+        "t": "ribaš mitisere kao da su fleke",
+        "c": "primamljivo je izribati tačkice sa nosa. ali istraživači koji su proučavali mitisere otkrili su da je **crno melanin, pigment, a ne prljavština**.\n\n**pigment se ne spira, zato budi nežna.**\n\n[[(Plewig, 1980, Acta Dermato-Venereologica)]]"
+      },
+      "it": {
+        "t": "strofini i punti neri come fossero macchie",
+        "c": "viene voglia di strofinare via i puntini dal naso. ma i ricercatori che hanno studiato i punti neri hanno scoperto che **il nero è melanina, un pigmento, non sporco**.\n\n**un pigmento non va via con l'acqua, quindi vai piano.**\n\n[[(Plewig, 1980, Acta Dermato-Venereologica)]]"
+      },
+      "ro": {
+        "t": "freci punctele negre ca pe niște pete",
+        "c": "e tentant să freci punctele de pe nas. dar cercetătorii care au studiat punctele negre au descoperit că **negrul e melanină, un pigment, nu murdărie**.\n\n**un pigment nu se spală, așa că fii blândă.**\n\n[[(Plewig, 1980, Acta Dermato-Venereologica)]]"
+      },
+      "pt-BR": {
+        "t": "você esfrega cravos como se fossem manchas",
+        "c": "dá vontade de esfregar os pontinhos do nariz. mas pesquisadores que estudaram cravos descobriram que **o preto é melanina, um pigmento, não sujeira**.\n\n**pigmento não sai na lavagem, então vai com calma.**\n\n[[(Plewig, 1980, Acta Dermato-Venereologica)]]"
+      },
+      "tr": {
+        "t": "siyah noktaları leke gibi ovuyorsun",
+        "c": "burnundaki noktaları ovup çıkarmak cazip gelir. ama siyah noktaları inceleyen araştırmacılar **siyahın kir değil, bir pigment olan melanin olduğunu** buldu.\n\n**pigment yıkanıp gitmez, o yüzden nazik ol.**\n\n[[(Plewig, 1980, Acta Dermato-Venereologica)]]"
+      }
+    },
+    {
+      "image": "images/source/7700450484028509470/3.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            471,
+            226,
+            445,
+            240
+          ],
+          "taille": 50,
+          "pas": 1.2
+        },
+        {
+          "id": "d",
+          "type": "image",
+          "box": [
+            531,
+            513,
+            486,
+            402
+          ],
+          "src": "images/banque/poulet-laitue-bol.jpg",
+          "cadre": [
+            0,
+            387,
+            756,
+            625
+          ]
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            960,
+            860,
+            452
+          ]
+        },
+        {
+          "id": "e2",
+          "type": "efface",
+          "box": [
+            60,
+            1352,
+            960,
+            64
+          ]
+        },
+        {
+          "id": "app",
+          "type": "calyra",
+          "box": [
+            60,
+            1414,
+            960,
+            270
+          ]
+        },
+        {
+          "id": "src",
+          "type": "texte",
+          "box": [
+            62,
+            1700,
+            856,
+            90
+          ]
+        }
+      ],
+      "en": {
+        "t": "you buy products for the promise on the box",
+        "c": "\"unclogs pores\" on a box isn't a result. in a test of 7 common acne treatments, **salicylic acid and tretinoin were the only 2 that reduced the tiny clogs**.\n\n**personally, i use the Calyra app to track my food: one photo of my plate and it estimates the calories and macros.**",
+        "src": "[[(Mills & Kligman, 1983, Acta Dermato-Venereologica)]]",
+        "carte": {
+          "calories": "Calories",
+          "proteines": "Protein",
+          "lipides": "Fat",
+          "glucides": "Carbs"
+        }
+      },
+      "hu": {
+        "t": "a dobozon lévő ígéretért veszel termékeket",
+        "c": "a „pórustisztító” felirat a dobozon nem eredmény. 7 gyakori akne elleni szer tesztjében **a szalicilsav és a tretinoin volt az egyetlen kettő, ami csökkentette az apró eltömődéseket**.\n\n**én a Calyra alkalmazással követem, mit eszem: egy fotó a tányéromról, és megbecsüli a kalóriát és a makrókat.**",
+        "src": "[[(Mills & Kligman, 1983, Acta Dermato-Venereologica)]]",
+        "carte": {
+          "calories": "Kalória",
+          "proteines": "Fehérje",
+          "lipides": "Zsír",
+          "glucides": "Szénhidrát"
+        }
+      },
+      "sr": {
+        "t": "kupuješ proizvode zbog obećanja na kutiji",
+        "c": "„otčepljuje pore” na kutiji nije rezultat. u testu 7 čestih preparata protiv akni, **salicilna kiselina i tretinoin bili su jedina 2 koja su smanjila sitna začepljenja**.\n\n**ja koristim aplikaciju Calyra da pratim šta jedem: jedna fotografija tanjira i ona proceni kalorije i makroe.**",
+        "src": "[[(Mills & Kligman, 1983, Acta Dermato-Venereologica)]]",
+        "carte": {
+          "calories": "Kalorije",
+          "proteines": "Proteini",
+          "lipides": "Masti",
+          "glucides": "Ugljeni hidrati"
+        }
+      },
+      "it": {
+        "t": "compri i prodotti per la promessa sulla scatola",
+        "c": "\"libera i pori\" sulla scatola non è un risultato. in un test su 7 trattamenti comuni per l'acne, **acido salicilico e tretinoina sono stati gli unici 2 a ridurre le piccole ostruzioni**.\n\n**io uso l'app Calyra per tenere traccia di quello che mangio: una foto del piatto e stima le calorie e i macro.**",
+        "src": "[[(Mills & Kligman, 1983, Acta Dermato-Venereologica)]]",
+        "carte": {
+          "calories": "Calorie",
+          "proteines": "Proteine",
+          "lipides": "Grassi",
+          "glucides": "Carboidrati"
+        }
+      },
+      "ro": {
+        "t": "cumperi produse pentru promisiunea de pe cutie",
+        "c": "„desfundă porii” pe cutie nu e un rezultat. într-un test cu 7 tratamente obișnuite pentru acnee, **acidul salicilic și tretinoina au fost singurele 2 care au redus înfundările mici**.\n\n**eu folosesc aplicația Calyra ca să urmăresc ce mănânc: o poză cu farfuria și îmi estimează caloriile și macro-urile.**",
+        "src": "[[(Mills & Kligman, 1983, Acta Dermato-Venereologica)]]",
+        "carte": {
+          "calories": "Calorii",
+          "proteines": "Proteine",
+          "lipides": "Grăsimi",
+          "glucides": "Carbohidrați"
+        }
+      },
+      "pt-BR": {
+        "t": "você compra produto pela promessa da caixa",
+        "c": "\"desentope os poros\" na caixa não é resultado. num teste com 7 tratamentos comuns para acne, **o ácido salicílico e a tretinoína foram os únicos 2 que diminuíram os entupimentos minúsculos**.\n\n**eu uso o app Calyra pra acompanhar o que eu como: uma foto do prato e ele estima as calorias e os macros.**",
+        "src": "[[(Mills & Kligman, 1983, Acta Dermato-Venereologica)]]",
+        "carte": {
+          "calories": "Calorias",
+          "proteines": "Proteínas",
+          "lipides": "Gorduras",
+          "glucides": "Carboidratos"
+        }
+      },
+      "tr": {
+        "t": "ürünleri kutudaki vaat için alıyorsun",
+        "c": "kutudaki \"gözenekleri açar\" yazısı bir sonuç değil. yaygın 7 akne tedavisinin test edildiği bir çalışmada **küçük tıkanıklıkları azaltan yalnızca salisilik asit ve tretinoin oldu**.\n\n**ben ne yediğimi Calyra uygulamasıyla takip ediyorum: tabağımın bir fotoğrafı yeterli, kalorileri ve makroları tahmin ediyor.**",
+        "src": "[[(Mills & Kligman, 1983, Acta Dermato-Venereologica)]]",
+        "carte": {
+          "calories": "Kalori",
+          "proteines": "Protein",
+          "lipides": "Yağ",
+          "glucides": "Karbonhidrat"
+        }
+      }
+    },
+    {
+      "image": "images/source/7700450484028509470/4.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            66,
+            322,
+            850,
+            128
+          ],
+          "taille": 55,
+          "pas": 1.23
+        },
+        {
+          "id": "g",
+          "type": "image",
+          "box": [
+            63,
+            453,
+            487,
+            408
+          ],
+          "src": "images/banque/lit-froisse-lumiere.jpg",
+          "cadre": [
+            0,
+            383,
+            756,
+            633
+          ]
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            905,
+            857,
+            620
+          ]
+        }
+      ],
+      "en": {
+        "t": "nose strips are part of your weekly routine",
+        "c": "researchers who tested pore strips found they **pull out some of the plugs, but only those present that day**.\n\n**once in a while is fine. it just isn't a fix.**\n\n[[(Pagnoni, Kligman & Stoudemayer, 1999, Journal of Dermatological Treatment)]]"
+      },
+      "hu": {
+        "t": "az orrtapasz a heti rutinod része",
+        "c": "az orrtapaszokat tesztelő kutatók szerint **kihúzzák a dugók egy részét, de csak azokat, amik aznap ott vannak**.\n\n**néha belefér. csak nem megoldás.**\n\n[[(Pagnoni, Kligman & Stoudemayer, 1999, Journal of Dermatological Treatment)]]"
+      },
+      "sr": {
+        "t": "trake za nos su deo tvoje nedeljne rutine",
+        "c": "istraživači koji su testirali trake za pore otkrili su da **izvuku deo čepova, ali samo one koji su tog dana tu**.\n\n**s vremena na vreme je u redu. samo nije rešenje.**\n\n[[(Pagnoni, Kligman & Stoudemayer, 1999, Journal of Dermatological Treatment)]]"
+      },
+      "it": {
+        "t": "i cerotti per il naso fanno parte della tua routine settimanale",
+        "c": "i ricercatori che hanno testato i cerotti per i pori hanno scoperto che **tolgono una parte dei tappi, ma solo quelli presenti quel giorno**.\n\n**ogni tanto va bene. solo che non è una soluzione.**\n\n[[(Pagnoni, Kligman & Stoudemayer, 1999, Journal of Dermatological Treatment)]]"
+      },
+      "ro": {
+        "t": "plasturii pentru nas fac parte din rutina ta săptămânală",
+        "c": "cercetătorii care au testat plasturii pentru pori au descoperit că **scot o parte din dopuri, dar doar pe cele prezente în ziua aceea**.\n\n**din când în când e în regulă. doar că nu e o soluție.**\n\n[[(Pagnoni, Kligman & Stoudemayer, 1999, Journal of Dermatological Treatment)]]"
+      },
+      "pt-BR": {
+        "t": "adesivo de nariz faz parte da sua rotina semanal",
+        "c": "pesquisadores que testaram adesivos de poros viram que **eles tiram parte dos tampões, mas só os que estão ali naquele dia**.\n\n**de vez em quando tudo bem. só não é solução.**\n\n[[(Pagnoni, Kligman & Stoudemayer, 1999, Journal of Dermatological Treatment)]]"
+      },
+      "tr": {
+        "t": "burun bantları haftalık rutininin parçası",
+        "c": "gözenek bantlarını test eden araştırmacılar, **tıkaçların bir kısmını ama sadece o gün orada olanları çıkardıklarını** buldu.\n\n**arada bir sorun değil. sadece bir çözüm değil.**\n\n[[(Pagnoni, Kligman & Stoudemayer, 1999, Journal of Dermatological Treatment)]]"
+      }
+    },
+    {
+      "image": "images/source/7700450484028509470/5.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            66,
+            322,
+            850,
+            128
+          ],
+          "taille": 55,
+          "pas": 1.23
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            905,
+            857,
+            620
+          ]
+        }
+      ],
+      "en": {
+        "t": "you fight shine all day long",
+        "c": "in a study of facial skin, **oil production was the factor most linked to how big pores looked**.\n\n**that midday shine and your pores are connected.**\n\n[[(Roh et al., 2006, British Journal of Dermatology)]]"
+      },
+      "hu": {
+        "t": "egész nap a fényes bőröddel harcolsz",
+        "c": "egy arcbőrről szóló vizsgálatban **a faggyútermelés függött össze leginkább azzal, mekkorának látszottak a pórusok**.\n\n**a déli fényesség és a pórusaid összefüggnek.**\n\n[[(Roh et al., 2006, British Journal of Dermatology)]]"
+      },
+      "sr": {
+        "t": "ceo dan se boriš sa sjajem",
+        "c": "u studiji o koži lica, **lučenje sebuma bilo je faktor najviše povezan sa tim koliko pore izgledaju velike**.\n\n**podnevni sjaj i tvoje pore su povezani.**\n\n[[(Roh et al., 2006, British Journal of Dermatology)]]"
+      },
+      "it": {
+        "t": "combatti la lucidità tutto il giorno",
+        "c": "in uno studio sulla pelle del viso, **la produzione di sebo era il fattore più legato a quanto sembravano grandi i pori**.\n\n**la lucidità di mezzogiorno e i tuoi pori sono collegati.**\n\n[[(Roh et al., 2006, British Journal of Dermatology)]]"
+      },
+      "ro": {
+        "t": "te lupți cu luciul toată ziua",
+        "c": "într-un studiu despre pielea feței, **producția de sebum a fost factorul cel mai legat de cât de mari păreau porii**.\n\n**luciul de la prânz și porii tăi sunt legați.**\n\n[[(Roh et al., 2006, British Journal of Dermatology)]]"
+      },
+      "pt-BR": {
+        "t": "você briga com o brilho o dia todo",
+        "c": "num estudo sobre a pele do rosto, **a produção de oleosidade foi o fator mais ligado a quão grandes os poros pareciam**.\n\n**o brilho do meio-dia e seus poros estão ligados.**\n\n[[(Roh et al., 2006, British Journal of Dermatology)]]"
+      },
+      "tr": {
+        "t": "bütün gün parlamayla savaşıyorsun",
+        "c": "yüz cildi üzerine bir çalışmada, **gözeneklerin ne kadar büyük göründüğüyle en çok bağlantılı etken yağ üretimiydi**.\n\n**öğle parlaması ve gözeneklerin birbirine bağlı.**\n\n[[(Roh et al., 2006, British Journal of Dermatology)]]"
+      }
+    },
+    {
+      "image": "images/source/7700450484028509470/6.jpg",
+      "zones": [
+        {
+          "id": "merci",
+          "type": "italique",
+          "box": [
+            100,
+            1026,
+            880,
+            90
+          ]
+        },
+        {
+          "id": "suis",
+          "type": "italique",
+          "box": [
+            132,
+            1178,
+            900,
+            90
+          ]
+        }
+      ],
+      "en": {
+        "merci": "thanks for reading.",
+        "suis": "follow for more!"
+      },
+      "hu": {
+        "merci": "köszi, hogy elolvastad.",
+        "suis": "kövess még többért!"
+      },
+      "sr": {
+        "merci": "hvala na čitanju.",
+        "suis": "zaprati za još!"
+      },
+      "it": {
+        "merci": "grazie per aver letto.",
+        "suis": "seguimi per altri consigli!"
+      },
+      "ro": {
+        "merci": "mersi că ai citit.",
+        "suis": "urmărește-mă pentru mai multe!"
+      },
+      "pt-BR": {
+        "merci": "obrigada por ler.",
+        "suis": "me segue pra mais!"
+      },
+      "tr": {
+        "merci": "okuduğun için teşekkürler.",
+        "suis": "daha fazlası için takip et!"
+      }
+    }
+  ]
+}

@@ -16,8 +16,14 @@ export const POLICE = {
   texte: "AW Poppins",
   carte: "Carte",
   carteGras: "CarteGras",
+  /** Ses légendes TikTok (« glow up tips », « go from this ») : TikTok Sans SemiBold (SIL OFL 1.1, polices/OFL-TikTokSans.txt). */
+  tiktok: "AW TikTok",
+  /** Le secours des signes absents de nos polices (le « ∞ » de sa couverture) : DejaVu Sans Bold (licence libre, polices/LICENCE-DejaVu.txt). */
+  secours: "AW DejaVu",
 } as const;
 
 GlobalFonts.registerFromPath(join(DOSSIER, "Poppins-Bold.ttf"), POLICE.texte);
 GlobalFonts.registerFromPath(join(DOSSIER, "Inter-500.ttf"), POLICE.carte);
 GlobalFonts.registerFromPath(join(DOSSIER, "Inter-700.ttf"), POLICE.carteGras);
+GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-SemiBold.ttf"), POLICE.tiktok);
+GlobalFonts.registerFromPath(join(DOSSIER, "DejaVuSans-Bold.ttf"), POLICE.secours);

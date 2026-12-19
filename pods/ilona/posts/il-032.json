@@ -1,0 +1,535 @@
+{
+ "id": "il-032",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ilona.pdt/photo/7694627093841251616",
+  "vues": 3027,
+  "publie_le": "2026-10-09",
+  "accroche": "cómo conseguí un glow up en 16 días:"
+ },
+ "titre": {
+  "es": "cómo conseguí un glow up en 16 días:",
+  "en": "how i got a glow up in 16 days:",
+  "hu": "így lett glow upom 16 nap alatt:",
+  "sr": "kako sam dobila glow up za 16 dana:",
+  "it": "come ho ottenuto un glow up in 16 giorni:",
+  "pt-BR": "como eu consegui um glow up em 16 dias:",
+  "ro": "cum mi-am făcut glow up-ul în 16 zile:"
+ },
+ "legendes": {
+  "es": "#glowup #skincare #habitos #rutina",
+  "en": "#glowup #skincare #habits #routine",
+  "hu": "#glowup #skincare #szokások #rutin",
+  "sr": "#glowup #negakože #navike #rutina",
+  "it": "#glowup #skincare #abitudini #routine",
+  "pt-BR": "#glowup #skincare #habitos #rotina",
+  "ro": "#glowup #skincare #obiceiuri #rutina"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7681915466561948446"
+ },
+ "notes": "Remake de son post à 3 k vues (09/10). Sa couverture (son selfie au miroir) remplacée par une photo de la banque (une fille de dos au soleil) ; sa slide 3 (une capture de son appli de skincare) retirée et sa liste renumérotée ; l'étiquette du sachet de thé et sa liseuse floutées (slide 6) ; la slide Calyra ajoutée à la fin : une assiette de fruits exotiques de la banque, la vraie carte de l'appli.",
+ "images": {
+  "images/source/7694627093841251616/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7694627093841251616",
+   "slide": 1
+  },
+  "images/banque/fille-cheveux-soleil.jpg": {
+   "source": "banque",
+   "banque": "1245daf9-6575-474e-a4ac-bf36f725908c"
+  },
+  "images/source/7694627093841251616/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7694627093841251616",
+   "slide": 2
+  },
+  "images/source/7694627093841251616/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7694627093841251616",
+   "slide": 4
+  },
+  "images/source/7694627093841251616/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7694627093841251616",
+   "slide": 5
+  },
+  "images/source/7694627093841251616/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7694627093841251616",
+   "slide": 6
+  },
+  "images/banque/fruits-exotiques.jpg": {
+   "source": "banque",
+   "banque": "a5eaf5e4-07d0-4bb6-8ef7-f0641f4787c5"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7694627093841251616/1.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/fille-cheveux-soleil.jpg"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      160,
+      882,
+      760,
+      149
+     ],
+     "ecrire": [
+      126,
+      898,
+      828,
+      377
+     ],
+     "taille": 56.6,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "cómo conseguí un glow up en 16 días:"
+   },
+   "en": {
+    "t": "how i got a glow up in 16 days:"
+   },
+   "hu": {
+    "t": "így lett glow upom 16 nap alatt:"
+   },
+   "sr": {
+    "t": "kako sam dobila glow up za 16 dana:"
+   },
+   "it": {
+    "t": "come ho ottenuto un glow up in 16 giorni:"
+   },
+   "pt-BR": {
+    "t": "como eu consegui um glow up em 16 dias:"
+   },
+   "ro": {
+    "t": "cum mi-am făcut glow up-ul în 16 zile:"
+   }
+  },
+  {
+   "image": "images/source/7694627093841251616/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      208,
+      880,
+      663,
+      161
+     ],
+     "ecrire": [
+      174,
+      896,
+      730,
+      389
+     ],
+     "taille": 57.4,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "1. corrector de postura (20 min/día)"
+   },
+   "en": {
+    "t": "1. posture corrector (20 min/day)"
+   },
+   "hu": {
+    "t": "1. testtartásjavító (napi 20 perc)"
+   },
+   "sr": {
+    "t": "1. korektor držanja (20 min/dan)"
+   },
+   "it": {
+    "t": "1. correttore di postura (20 min/giorno)"
+   },
+   "pt-BR": {
+    "t": "1. corretor de postura (20 min/dia)"
+   },
+   "ro": {
+    "t": "1. corector de postură (20 min/zi)"
+   }
+  },
+  {
+   "image": "images/source/7694627093841251616/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      247,
+      887,
+      586,
+      140
+     ],
+     "ecrire": [
+      213,
+      903,
+      654,
+      368
+     ],
+     "taille": 51.5,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "2. comer 100% sano y antiinflamatorio"
+   },
+   "en": {
+    "t": "2. eating 100% healthy and anti-inflammatory"
+   },
+   "hu": {
+    "t": "2. 100%-ban egészséges, gyulladáscsökkentő étkezés"
+   },
+   "sr": {
+    "t": "2. jesti 100% zdravo i antiinflamatorno"
+   },
+   "it": {
+    "t": "2. mangiare sano al 100% e antinfiammatorio"
+   },
+   "pt-BR": {
+    "t": "2. comer 100% saudável e anti-inflamatório"
+   },
+   "ro": {
+    "t": "2. să mănânci 100% sănătos și antiinflamator"
+   }
+  },
+  {
+   "image": "images/source/7694627093841251616/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      193,
+      915,
+      692,
+      96
+     ],
+     "ecrire": [
+      159,
+      931,
+      760,
+      324
+     ],
+     "taille": 62.7,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "3. mínimo 3 L de agua"
+   },
+   "en": {
+    "t": "3. at least 3 L of water"
+   },
+   "hu": {
+    "t": "3. legalább 3 liter víz"
+   },
+   "sr": {
+    "t": "3. najmanje 3 l vode"
+   },
+   "it": {
+    "t": "3. minimo 3 litri d'acqua"
+   },
+   "pt-BR": {
+    "t": "3. no mínimo 3 L de água"
+   },
+   "ro": {
+    "t": "3. minimum 3 litri de apă"
+   }
+  },
+  {
+   "image": "images/source/7694627093841251616/6.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      60,
+      1220,
+      140,
+      130
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      580,
+      1080,
+      420,
+      500
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      169,
+      872,
+      741,
+      168
+     ],
+     "ecrire": [
+      135,
+      888,
+      808,
+      396
+     ],
+     "taille": 65.4,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "4. té verde en lugar de café"
+   },
+   "en": {
+    "t": "4. green tea instead of coffee"
+   },
+   "hu": {
+    "t": "4. zöld tea kávé helyett"
+   },
+   "sr": {
+    "t": "4. zeleni čaj umesto kafe"
+   },
+   "it": {
+    "t": "4. tè verde invece del caffè"
+   },
+   "pt-BR": {
+    "t": "4. chá verde no lugar do café"
+   },
+   "ro": {
+    "t": "4. ceai verde în loc de cafea"
+   }
+  },
+  {
+   "image": "images/banque/fruits-exotiques.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      150,
+      180,
+      780,
+      300
+     ],
+     "taille": 44,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      180,
+      400,
+      720,
+      140
+     ],
+     "taille": 32,
+     "pas": 1.3
+    },
+    {
+     "id": "carte",
+     "type": "calyra",
+     "box": [
+      600,
+      1060,
+      420,
+      820
+     ],
+     "rotation": 6
+    }
+   ],
+   "es": {
+    "t": "come tu skincare: ahora sigo mis macros con la app Calyra",
+    "s": "lo que comes también se ve en tu piel",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "t": "eat your skincare: now i track my macros with the Calyra app",
+    "s": "what you eat shows on your skin too",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "edd meg a skincare-ed: most a Calyra alkalmazással követem a makróimat",
+    "s": "amit eszel, az a bőrödön is látszik",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "jedi svoj skincare: sada pratim makroe uz aplikaciju Calyra",
+    "s": "ono što jedeš vidi se i na tvojoj koži",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "mangia la tua skincare: ora traccio i miei macro con l'app Calyra",
+    "s": "quello che mangi si vede anche sulla pelle",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "coma seu skincare: agora acompanho meus macros com o app Calyra",
+    "s": "o que você come também aparece na sua pele",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "ro": {
+    "t": "mănâncă-ți skincare-ul: acum îmi urmăresc macro-urile cu aplicația Calyra",
+    "s": "ce mănânci se vede și pe pielea ta",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   }
+  }
+ ]
+}

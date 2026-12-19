@@ -12,7 +12,7 @@ export const RAISON_PAYS_FERME = "pays fermé";
 export const LANGUE_DU_PAYS: Readonly<Record<string, string>> = {
   FR: "fr", BE: "fr", DE: "de", AT: "de", CH: "de", IT: "it", ES: "es", PT: "pt", BR: "pt-BR", CZ: "cs", NL: "nl", GR: "el",
   HU: "hu", PL: "pl", RO: "ro", SE: "sv", TR: "tr", DK: "da", NO: "no", HR: "hr", SI: "sl", SK: "sk", RS: "sr", ME: "sr", BA: "sr", IL: "he",
-  FI: "fi", EE: "et", BG: "bg", LT: "lt", LV: "lv", JP: "ja", KR: "ko",
+  FI: "fi", EE: "et", BG: "bg", LT: "lt", LV: "lv", JP: "ja", KR: "ko", TW: "zh-TW",
 };
 
 /** 12/11 : la question à poser pour un contrat à relier. */

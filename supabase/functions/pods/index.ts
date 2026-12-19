@@ -180,6 +180,7 @@ import { effetDeclaration } from "../_shared/podz_langues.ts";
 import { passagesPourTier, tierImport } from "../_shared/tierlist.ts";
 import { relevesModeles } from "./releves_modeles.ts";
 import { deposerImageFinApp, etatFinApp } from "./fin_app.ts";
+import { estJetonAgentTribus, refusDepotAgent } from "./agent_tribus.ts";
 
 const BUCKET = "medias";
 
@@ -221,6 +222,7 @@ Deno.serve(async (request) => {
     if (body?.action === "etat") return await etat(request, supabase, String(body.pod ?? ""));
     if (body?.action === "boite") return await boite(request, supabase, body);
     if (body?.action === "langues") return await languesDuPod(request, supabase, body);
+    if (body?.action === "boite_tribus") return await boiteTribus(request, supabase);
     if (body?.action === "label") return await contenusDuLabel(request, supabase, body);
     if (body?.action === "images") return await imagesDuLabel(request, supabase, String(body.pod ?? ""));
     if (body?.action === "ajouter_image") return await ajouterImageBanque(request, supabase, body);
@@ -254,7 +256,7 @@ Deno.serve(async (request) => {
         ? await valider(supabase, String(body.id ?? ""), userId, tierForce)
         : await rejeter(supabase, String(body.id ?? ""), userId, body.motif ? String(body.motif) : null);
     }
-    return json({ ok: false, error: "action inconnue (deposer | etat | boite | label | images | ajouter_image | photos | top_posts | upload_url | persona | comptes | valider | rejeter | auto_valider | ouvrir_applications_originaux | valider_persona | rejeter_persona | releves_modeles)" }, 400);
+    return json({ ok: false, error: "action inconnue (deposer | etat | boite | boite_tribus | label | images | ajouter_image | photos | top_posts | upload_url | persona | comptes | valider | rejeter | auto_valider | ouvrir_applications_originaux | valider_persona | rejeter_persona | releves_modeles)" }, 400);
   } catch (e) {
     return json({ ok: false, error: messageErreur(e) }, 500);
   }
@@ -347,8 +349,11 @@ async function deposer(request: Request, supabase: Supabase, body: Record<string
   const slug = String(body.pod ?? "");
   const jeton = request.headers.get("x-pod-jeton") ?? "";
   const { data: pod } = await supabase.from("pods").select("slug, label_id, actif, jeton_hash").eq("slug", slug).maybeSingle();
+  // 1139 : l'agent des tribus dépose avec son propre jeton, dans l'atelier du podz d'origine.
+  let parAgent = false;
   if (!pod || !jeton || !pod.jeton_hash || (await sha256Hex(jeton)) !== pod.jeton_hash) {
-    return json({ ok: false, error: "unauthorized" }, 401);
+    parAgent = Boolean(pod) && (await estJetonAgentTribus(supabase, jeton));
+    if (!pod || !parAgent) return json({ ok: false, error: "unauthorized" }, 401);
   }
   if (!pod.actif) return json({ ok: false, error: "pod en pause" }, 409);
 
@@ -396,6 +401,11 @@ async function deposer(request: Request, supabase: Supabase, body: Record<string
     return json({ ok: false, error: `livraison déjà ${existante.statut}` }, 409);
   }
   const complement = existante?.statut === "validee";
+  if (parAgent) {
+    // L'agent ne livre que les langues de ses commandes ouvertes, en complément d'un post validé.
+    const refus = await refusDepotAgent(supabase, slug, existante, Object.keys(decks));
+    if (refus) return json({ ok: false, code: "agent_tribus", error: refus }, 403);
+  }
   // Complément d'un post en ligne : un dépôt peut n'apporter QUE des decks d'application.
   const appsSeules = complement && avecApps && Object.keys(decks).length === 0;
   const erreurs = appsSeules
@@ -1803,12 +1813,38 @@ async function declarerLangues(supabase: Supabase, slug: string, brut: unknown):
  */
 async function languesDuPod(request: Request, supabase: Supabase, body: Record<string, unknown>) {
   const pod = await podDuJeton(request, supabase, String(body.pod ?? ""));
-  if (!pod) return json({ ok: false, error: "unauthorized" }, 401);
+  if (!pod) {
+    // 1139 : l'agent des tribus lit les langues d'un podz, sans rien déclarer.
+    const slug = String(body.pod ?? "");
+    const { data: duSlug } = await supabase.from("pods").select("slug").eq("slug", slug).maybeSingle();
+    if (!duSlug || !(await estJetonAgentTribus(supabase, request.headers.get("x-pod-jeton") ?? ""))) {
+      return json({ ok: false, error: "unauthorized" }, 401);
+    }
+    const { data, error } = await supabase.rpc("pod_langues", { p_pod: slug });
+    if (error) throw new Error(`pod_langues : ${messageErreur(error)}`);
+    return json({ ok: true, pod: slug, ...(data as Record<string, unknown>) });
+  }
   const declaration = await declarerLangues(supabase, pod.slug, body.langues);
   if (declaration) return json({ ok: false, code: "langues_invalides", error: declaration }, 400);
   const { data, error } = await supabase.rpc("pod_langues", { p_pod: pod.slug });
   if (error) throw new Error(`pod_langues : ${messageErreur(error)}`);
   return json({ ok: true, pod: pod.slug, ...(data as Record<string, unknown>) });
+}
+
+/**
+ * 1139 : la boîte de l'agent des tribus, les commandes à faire avant leur
+ * échéance, par contenu (podz d'origine, langues de son atelier, échéance).
+ * Jeton de l'agent, ou admin.
+ */
+async function boiteTribus(request: Request, supabase: Supabase) {
+  if (!(await estJetonAgentTribus(supabase, request.headers.get("x-pod-jeton") ?? ""))) {
+    const acces = await assertRole(request, ["admin"]);
+    if (acces instanceof Response) return acces;
+  }
+  const { data, error } = await supabase.rpc("bleo_commandes_tribu_boite");
+  if (error) throw new Error(`bleo_commandes_tribu_boite : ${messageErreur(error)}`);
+  const commandes = (data ?? []) as unknown[];
+  return json({ ok: true, commandes, total: commandes.length });
 }
 
 /**

@@ -1,0 +1,187 @@
+{
+  "id": "ak-031",
+  "format": "remake",
+  "cadre": "16:9",
+  "source": {
+    "url": "https://www.tiktok.com/@futureunreleased/photo/7713670766230768935",
+    "vues": 36500,
+    "publie_le": "2026-11-29",
+    "accroche": "I can do this"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@futureunreleased/photo/7713670766230768935",
+  "titre": {
+    "en": "I can do this",
+    "sr": "mogu ja to",
+    "hu": "meg tudom csinálni",
+    "it": "posso farcela",
+    "pt-BR": "eu consigo",
+    "ro": "pot să fac asta",
+    "el": "μπορώ να το κάνω"
+  },
+  "legendes": {
+    "en": "#niche #targetaudience #moodboard #paris #lifestyle",
+    "sr": "#niche #targetaudience #moodboard #paris #lifestyle",
+    "hu": "#niche #targetaudience #moodboard #paris #lifestyle",
+    "it": "#niche #targetaudience #moodboard #paris #lifestyle",
+    "pt-BR": "#niche #targetaudience #moodboard #paris #lifestyle",
+    "ro": "#niche #targetaudience #moodboard #paris #lifestyle",
+    "el": "#niche #targetaudience #moodboard #paris #lifestyle"
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7227170599414598427"
+  },
+  "images": {
+    "images/source/7713670766230768935/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@futureunreleased/photo/7713670766230768935",
+      "slide": 1
+    },
+    "images/source/7713670766230768935/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@futureunreleased/photo/7713670766230768935",
+      "slide": 2
+    },
+    "images/source/7713670766230768935/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@futureunreleased/photo/7713670766230768935",
+      "slide": 3
+    },
+    "images/source/7713670766230768935/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@futureunreleased/photo/7713670766230768935",
+      "slide": 4
+    },
+    "images/source/7713670766230768935/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@futureunreleased/photo/7713670766230768935",
+      "slide": 5
+    },
+    "images/tableaux/pissarro-boulevard-montmartre.jpg": {
+      "source": "The Boulevard Montmartre on a Winter Morning, Camille Pissarro (1897), The Met, domaine public",
+      "met": "https://www.metmuseum.org/art/collection/search/437310"
+    }
+  },
+  "notes": "Remake du post de @futureunreleased à 36,5 k vues (29/11), ses 5 slides au pixel près, en paysage 16:9. Son sous-titre de Succession (slide 1, célébrité permise) retiré sans IA et réécrit. Sa slide 3 (un hôtel parisien) devient la slide Artura : « The Boulevard Montmartre on a Winter Morning » de Pissarro (le Met, domaine public) avec « Paris, but in 1897: today's painting on Artura. ». La plaque (slide 4) floutée.",
+  "slides": [
+    {
+      "image": "images/source/7713670766230768935/1.jpg",
+      "effacer": {
+        "zone": [
+          740,
+          895,
+          460,
+          95
+        ],
+        "seuil": 110,
+        "dilate": 8
+      },
+      "texte": {
+        "style": "sous-titre",
+        "taille": 50,
+        "y": 960,
+        "x": 964,
+        "textes": {
+          "en": "I can do this.",
+          "sr": "Mogu ja to.",
+          "hu": "Meg tudom csinálni.",
+          "it": "Posso farcela.",
+          "pt-BR": "Eu consigo.",
+          "ro": "Pot să fac asta.",
+          "el": "Μπορώ να το κάνω."
+        }
+      },
+      "fond": "images/fond/7713670766230768935/1.jpg"
+    },
+    {
+      "image": "images/source/7713670766230768935/2.jpg"
+    },
+    {
+      "image": "images/source/7713670766230768935/3.jpg",
+      "artura": true,
+      "tableau": {
+        "src": "images/tableaux/pissarro-boulevard-montmartre.jpg",
+        "cadre": [
+          0.5,
+          0.6,
+          0.95
+        ]
+      },
+      "texte": {
+        "style": "sous-titre",
+        "textes": {
+          "en": "Paris, but in 1897: today's painting on Artura.",
+          "sr": "Pariz, ali 1897: današnja slika na Arturi.",
+          "hu": "Párizs, de 1897-ben: a mai festmény az Arturán.",
+          "it": "Parigi, ma nel 1897: il quadro di oggi su Artura.",
+          "pt-BR": "Paris, mas em 1897: a pintura de hoje no Artura.",
+          "ro": "Paris, dar în 1897: tabloul de azi pe Artura.",
+          "el": "Παρίσι, αλλά το 1897: ο σημερινός πίνακας στο Artura."
+        }
+      }
+    },
+    {
+      "image": "images/source/7713670766230768935/4.jpg",
+      "flous": [
+        [
+          1500,
+          445,
+          300,
+          85
+        ],
+        [
+          1500,
+          445,
+          300,
+          85
+        ],
+        [
+          1500,
+          445,
+          300,
+          85
+        ],
+        [
+          1540,
+          325,
+          250,
+          45
+        ],
+        [
+          1540,
+          325,
+          250,
+          45
+        ],
+        [
+          1540,
+          325,
+          250,
+          45
+        ],
+        [
+          1470,
+          435,
+          360,
+          105
+        ],
+        [
+          1470,
+          435,
+          360,
+          105
+        ],
+        [
+          1470,
+          435,
+          360,
+          105
+        ]
+      ]
+    },
+    {
+      "image": "images/source/7713670766230768935/5.jpg"
+    }
+  ]
+}

@@ -1,0 +1,345 @@
+{
+ "post_id": "7708091771107970326",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 200,
+      "l": 936,
+      "taille": 62,
+      "texte": "10/10 habits for people who hate school",
+      "interligne": 1.18
+     },
+     {
+      "t": "image",
+      "x": 273,
+      "y": 484,
+      "l": 532,
+      "h": 620,
+      "source": "sources/7708091771107970326_1.jpg",
+      "boite": [
+       273,
+       484,
+       532,
+       620
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 300,
+      "y": 1124,
+      "l": 480,
+      "taille": 26,
+      "texte": "(niche edition)",
+      "align": "centre"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "do it in the break"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 936,
+      "taille": 30,
+      "texte": "homework you hate takes [[10 minutes]] in the break. at home it takes all evening because you keep pushing it.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 294,
+      "y": 525,
+      "l": 491,
+      "h": 775,
+      "source": "sources/7708091771107970326_2.jpg",
+      "boite": [
+       294,
+       525,
+       491,
+       775
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "ask for the top 3"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 520,
+      "taille": 30,
+      "texte": "\"what are the [[3 most important things]] in this chapter?\" study those first. the rest is bonus.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 632,
+      "y": 375,
+      "l": 247,
+      "h": 336,
+      "source": "sources/7708091771107970326_3.jpg",
+      "boite": [
+       632,
+       375,
+       247,
+       336
+      ]
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "count down to the holidays"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 936,
+      "taille": 30,
+      "texte": "write down how many school days are left. [[42 days]] feels a lot shorter than \"forever\".",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 270,
+      "y": 571,
+      "l": 539,
+      "h": 729,
+      "source": "sources/7708091771107970326_4.jpg",
+      "boite": [
+       270,
+       571,
+       539,
+       729
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "phone after, not before"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 520,
+      "taille": 30,
+      "texte": "no phone until [[one task]] is done. then 10 minutes, no guilt.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 632,
+      "y": 375,
+      "l": 247,
+      "h": 346,
+      "source": "sources/7708091771107970326_5.jpg",
+      "boite": [
+       632,
+       375,
+       247,
+       346
+      ]
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "get good at one subject"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 936,
+      "taille": 30,
+      "texte": "you don't have to love school. being [[the best in one subject]] makes the whole day feel better.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 494,
+      "l": 470,
+      "taille": 30,
+      "texte": "mine became history: 5 min a day on [[the Sophia app.]] today: why the renaissance started in italy",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 590,
+      "y": 494,
+      "l": 420,
+      "h": 506,
+      "source": "assets/sophia/en/lecon.jpg",
+      "boite": [
+       0,
+       150,
+       924,
+       1113
+      ]
+     },
+     {
+      "t": "image",
+      "x": 72,
+      "y": 874,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "pack your bag at night"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 520,
+      "taille": 30,
+      "texte": "[[2 minutes]] at night means no running around in the morning looking for your stuff.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 632,
+      "y": 375,
+      "l": 247,
+      "h": 331,
+      "source": "sources/7708091771107970326_7.jpg",
+      "boite": [
+       632,
+       375,
+       247,
+       331
+      ]
+     }
+    ]
+   }
+  },
+  "8": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "ask why you need it"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 936,
+      "taille": 30,
+      "texte": "\"when will we ever use this?\" is a real question. ask it nicely and most teachers have [[a good answer.]]",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 270,
+      "y": 614,
+      "l": 539,
+      "h": 686,
+      "source": "sources/7708091771107970326_8.jpg",
+      "boite": [
+       270,
+       614,
+       539,
+       686
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

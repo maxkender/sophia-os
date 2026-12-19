@@ -145,3 +145,10 @@ Deno.test("rendu : pied traduit, langue de la page, phrase Help non répétée q
   assert(en.texte.includes("The Vik Studios team"));
   assert(en.texte.includes("I do not wish to continue: https://x/?arreter=1"));
 });
+
+Deno.test("18/12 : le chinois traditionnel (Taïwan) est traduit, le simplifié non", () => {
+  for (const l of ["zh-TW", "zh_tw", "zh-HK", "zh-Hant"]) assertEquals(normaliserLangue(l), "zh-TW", l);
+  assert(langueTraduite("zh-TW"));
+  assertEquals(normaliserLangue("zh-CN"), "zh");
+  assert(!langueTraduite("zh-CN"));
+});

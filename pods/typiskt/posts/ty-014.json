@@ -1,0 +1,522 @@
+{
+ "id": "ty-014",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@typisktadhd/photo/7516471251846614294",
+  "vues": 78500,
+  "publie_le": "2025-06-16",
+  "accroche": "5 saker alla med ADHD gör"
+ },
+ "titre": {
+  "sv": "5 saker alla med ADHD gör",
+  "en": "5 things everyone with ADHD does",
+  "hu": "5 dolog, amit ADHD mellett teszel",
+  "tr": "5 şey: her DEHB olan bunu yapar",
+  "sr": "5 stvari koje svi sa ADHD rade",
+  "it": "5 cose che chi ha ADHD fa",
+  "pt-BR": "5 coisas que quem tem TDAH faz"
+ },
+ "legendes": {
+  "sv": "Någon mer som alltid gör dessa grejer? 😅🤔 #adhd #adhdawareness #adhdcheck #fyp",
+  "en": "Anyone else always do these things? 😅🤔 #adhd #adhdawareness #adhdcheck #fyp",
+  "hu": "Valaki más is mindig ezeket csinálja? 😅🤔 #adhd #adhdcheck #fyp #magyar",
+  "tr": "Hep bunları yapan başka biri var mı? 😅🤔 #dehb #adhd #keşfet #fyp",
+  "sr": "Da li još neko uvek radi ove stvari? 😅🤔 #adhd #adhdcheck #fyp #srbija",
+  "it": "Qualcun altro fa sempre queste cose? 😅🤔 #adhd #adhdcheck #perte #fyp",
+  "pt-BR": "Mais alguém sempre faz essas coisas? 😅🤔 #tdah #adhd #fyp #paravoce"
+ },
+ "musique": {
+  "titre": "Little Things",
+  "url": "https://www.tiktok.com/music/little-things-6981828410792216577"
+ },
+ "notes": "Son post du 16/06/2025 (79 k) : couverture en trois blocs (comme ty-004 ; son « ADHD » manuscrit gardé sauf tr « DEHB », pt-BR « TDAH » ; « gör » dessous), 5 points, son « @Typisktadhd » en haut à droite effacé. Sa dernière slide vend son e-book : elle devient la slide Artura sur sa slide bleue du pilote (7490121166485589270, slide 7), rien de son e-book ne reste.",
+ "images": {
+  "images/source/7516471251846614294/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7516471251846614294",
+   "slide": 1
+  },
+  "images/source/7516471251846614294/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7516471251846614294",
+   "slide": 2
+  },
+  "images/source/7516471251846614294/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7516471251846614294",
+   "slide": 3
+  },
+  "images/source/7516471251846614294/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7516471251846614294",
+   "slide": 4
+  },
+  "images/source/7516471251846614294/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7516471251846614294",
+   "slide": 5
+  },
+  "images/source/7516471251846614294/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7516471251846614294",
+   "slide": 6
+  },
+  "images/source/7490121166485589270/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7490121166485589270",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7516471251846614294/1.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 106.8,
+     "pas": 150,
+     "couleur": "#020307",
+     "cx": 539,
+     "largeur": 1000,
+     "base": 195,
+     "ancre": "bas",
+     "min": 40,
+     "max": 240,
+     "zone": [
+      100,
+      105,
+      880,
+      105
+     ]
+    },
+    {
+     "id": "m",
+     "taille": 160,
+     "pas": 160,
+     "couleur": "#000001",
+     "cx": 544,
+     "largeur": 980,
+     "base": 429,
+     "ancre": "haut",
+     "min": 270,
+     "max": 470,
+     "zone": [
+      335,
+      279,
+      420,
+      165
+     ],
+     "police": "main",
+     "garder": "ADHD"
+    },
+    {
+     "id": "b",
+     "taille": 108,
+     "pas": 150,
+     "couleur": "#010205",
+     "cx": 544,
+     "largeur": 660,
+     "base": 596,
+     "ancre": "haut",
+     "min": 500,
+     "max": 640,
+     "zone": [
+      430,
+      505,
+      240,
+      125
+     ]
+    }
+   ],
+   "sv": {
+    "t": "5 saker alla med",
+    "m": "ADHD",
+    "b": "gör"
+   },
+   "en": {
+    "t": "5 things everyone with",
+    "m": "ADHD",
+    "b": "does"
+   },
+   "hu": {
+    "t": "5 dolog, amit",
+    "m": "ADHD",
+    "b": "mellett teszel"
+   },
+   "tr": {
+    "t": "5 şey: her",
+    "m": "DEHB",
+    "b": "olan bunu yapar"
+   },
+   "sr": {
+    "t": "5 stvari koje svi sa",
+    "m": "ADHD",
+    "b": "rade"
+   },
+   "it": {
+    "t": "5 cose che chi ha",
+    "m": "ADHD",
+    "b": "fa"
+   },
+   "pt-BR": {
+    "t": "5 coisas que quem tem",
+    "m": "TDAH",
+    "b": "faz"
+   }
+  },
+  {
+   "image": "images/source/7516471251846614294/2.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 102,
+     "couleur": "#fdfcf6",
+     "cx": 540,
+     "largeur": 920,
+     "base": 316,
+     "ancre": "haut",
+     "min": 150,
+     "max": 592,
+     "zone": [
+      40,
+      250,
+      1000,
+      300
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Börjar prata men tappar direkt bort vad man skulle säga."
+   },
+   "en": {
+    "t": "Starting to talk but instantly forgetting what you were going to say."
+   },
+   "hu": {
+    "t": "Belekezdesz valamibe, de rögtön elfelejted, mit akartál mondani."
+   },
+   "tr": {
+    "t": "Konuşmaya başlayıp ne diyeceğini hemen unutmak."
+   },
+   "sr": {
+    "t": "Počneš da pričaš, ali odmah zaboraviš šta je trebalo da kažeš."
+   },
+   "it": {
+    "t": "Iniziare a parlare e dimenticare subito cosa volevi dire."
+   },
+   "pt-BR": {
+    "t": "Começar a falar e esquecer na hora o que ia dizer."
+   },
+   "effacer": [
+    [
+     830,
+     55,
+     245,
+     50
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7516471251846614294/3.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 102,
+     "couleur": "#fdfcf6",
+     "cx": 540,
+     "largeur": 940,
+     "base": 278,
+     "ancre": "haut",
+     "min": 150,
+     "max": 514,
+     "zone": [
+      40,
+      212,
+      1000,
+      197
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Kollar på mobilen och inser att det gått en timme."
+   },
+   "en": {
+    "t": "Checking your phone and realizing an hour has gone by."
+   },
+   "hu": {
+    "t": "Ránézel a telefonodra, és rájössz, hogy eltelt egy óra."
+   },
+   "tr": {
+    "t": "Telefona bakıp bir saatin geçtiğini fark etmek."
+   },
+   "sr": {
+    "t": "Pogledaš telefon i shvatiš da je prošao sat vremena."
+   },
+   "it": {
+    "t": "Guardare il telefono e accorgersi che è passata un'ora."
+   },
+   "pt-BR": {
+    "t": "Olhar o celular e perceber que já passou uma hora."
+   },
+   "effacer": [
+    [
+     830,
+     55,
+     245,
+     50
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7516471251846614294/4.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 102,
+     "couleur": "#fdfcf6",
+     "cx": 540,
+     "largeur": 980,
+     "base": 311,
+     "ancre": "haut",
+     "min": 150,
+     "max": 527,
+     "zone": [
+      40,
+      245,
+      1000,
+      182
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Går in i ett rum och glömmer helt bort varför."
+   },
+   "en": {
+    "t": "Walking into a room and completely forgetting why."
+   },
+   "hu": {
+    "t": "Bemész egy szobába, és teljesen elfelejted, miért."
+   },
+   "tr": {
+    "t": "Bir odaya girip neden girdiğini tamamen unutmak."
+   },
+   "sr": {
+    "t": "Uđeš u sobu i potpuno zaboraviš zašto."
+   },
+   "it": {
+    "t": "Entrare in una stanza e dimenticare del tutto perché."
+   },
+   "pt-BR": {
+    "t": "Entrar num cômodo e esquecer completamente por quê."
+   },
+   "effacer": [
+    [
+     830,
+     55,
+     245,
+     50
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7516471251846614294/5.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 103,
+     "couleur": "#fdfcf6",
+     "cx": 540,
+     "largeur": 960,
+     "base": 290,
+     "ancre": "haut",
+     "min": 150,
+     "max": 591,
+     "zone": [
+      40,
+      224,
+      1000,
+      300
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Lägger något på ett smart ställe – och hittar det aldrig igen."
+   },
+   "en": {
+    "t": "Putting something in a smart place – and never finding it again."
+   },
+   "hu": {
+    "t": "Okos helyre teszel valamit – és soha többé nem találod meg."
+   },
+   "tr": {
+    "t": "Bir şeyi akıllıca bir yere koymak – ve bir daha asla bulamamak."
+   },
+   "sr": {
+    "t": "Staviš nešto na pametno mesto – i nikad ga više ne nađeš."
+   },
+   "it": {
+    "t": "Mettere qualcosa in un posto intelligente – e non ritrovarlo mai più."
+   },
+   "pt-BR": {
+    "t": "Guardar algo num lugar esperto – e nunca mais achar."
+   },
+   "effacer": [
+    [
+     830,
+     55,
+     245,
+     50
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7516471251846614294/6.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 103,
+     "couleur": "#fdfcf6",
+     "cx": 540,
+     "largeur": 990,
+     "base": 329,
+     "ancre": "haut",
+     "min": 150,
+     "max": 577,
+     "zone": [
+      30,
+      263,
+      1020,
+      300
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Har en podd på i bakgrunden och märker att man inte lyssnat alls."
+   },
+   "en": {
+    "t": "Having a podcast on in the background and realizing you haven't listened at all."
+   },
+   "hu": {
+    "t": "Megy a háttérben egy podcast, és rájössz, hogy egyáltalán nem figyeltél."
+   },
+   "tr": {
+    "t": "Arka planda bir podcast açıp hiç dinlemediğini fark etmek."
+   },
+   "sr": {
+    "t": "Pustiš podkast u pozadini i shvatiš da ti je sve prošlo pored ušiju."
+   },
+   "it": {
+    "t": "Avere un podcast in sottofondo e accorgersi di non averlo ascoltato per niente."
+   },
+   "pt-BR": {
+    "t": "Deixar um podcast tocando e perceber que não ouviu nada."
+   },
+   "effacer": [
+    [
+     830,
+     55,
+     245,
+     50
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7490121166485589270/7.jpg",
+   "app": true,
+   "effacer": [
+    [
+     300,
+     676,
+     540,
+     84
+    ],
+    [
+     118,
+     798,
+     190,
+     84
+    ]
+   ],
+   "logo": {
+    "x": 96,
+    "y": 880,
+    "taille": 210
+   },
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 109,
+     "pas": 130,
+     "couleur": "#f8fdfe",
+     "cx": 555,
+     "largeur": 1000,
+     "base": 263,
+     "ancre": "haut",
+     "min": 100,
+     "max": 330,
+     "souligne": [
+      4,
+      10
+     ],
+     "zone": [
+      50,
+      168,
+      1010,
+      118
+     ]
+    },
+    {
+     "id": "x",
+     "taille": 76,
+     "pas": 105,
+     "couleur": "#f8fdfe",
+     "accent": "#3db3fe",
+     "cx": 551,
+     "largeur": 940,
+     "base": 412,
+     "ancre": "haut",
+     "min": 330,
+     "max": 800,
+     "zone": [
+      60,
+      340,
+      980,
+      300
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Det som hjälpte mig",
+    "x": "Att lära mig om *konst* hjälpte\nmig att minska min *ångest*.\nJag använder appen *Artura*:\nvarje dag en målning\noch dess historia."
+   },
+   "en": {
+    "t": "What helped me",
+    "x": "Learning about *art* helped me reduce my *anxiety*. I use the *Artura* app: one painting and its story a day."
+   },
+   "hu": {
+    "t": "Ami nekem segített",
+    "x": "A *művészetről* tanulni segített\ncsökkenteni a *szorongásomat*.\nAz *Artura* appot használom:\nminden nap egy festmény\nés a története."
+   },
+   "tr": {
+    "t": "Bana iyi gelen şey",
+    "x": "*Sanat* hakkında öğrenmek *kaygımı* azaltmama yardımcı oldu. *Artura* uygulamasını kullanıyorum: her gün bir tablo ve hikâyesi."
+   },
+   "sr": {
+    "t": "Šta mi je pomoglo",
+    "x": "Učenje o *umetnosti* mi je pomoglo da smanjim *anksioznost*. Koristim aplikaciju *Artura*: jedna slika i njena priča svaki dan."
+   },
+   "it": {
+    "t": "Cosa mi ha aiutato",
+    "x": "Imparare a conoscere l'*arte*\nmi ha aiutato a ridurre\nla mia *ansia*. Uso l'app *Artura*:\nogni giorno un dipinto\ne la sua storia."
+   },
+   "pt-BR": {
+    "t": "O que me ajudou",
+    "x": "Aprender sobre *arte* me ajudou a diminuir minha *ansiedade*. Uso o app *Artura*: uma pintura e a história dela por dia."
+   }
+  }
+ ]
+}

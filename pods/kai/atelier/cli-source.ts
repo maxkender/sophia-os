@@ -35,6 +35,18 @@ for (const f of fichiers.sort((a, b) => Number(a.match(/_(\d+)(\.\w+)?$/)?.[1]) 
     console.log(`images/source/${id}/${n}.jpg (réduite de ${img.width} × ${img.height})`);
     continue;
   }
+  if (img.width * 4 === img.height * 3) {
+    // @toji.gym1 (compte modèle ajouté le 9/12) publie en 3:4 (960 × 1280) : la même slide,
+    // mise à l'échelle sur 1440 de large (1440 × 1920), le repère de nos zones (aucune retouche).
+    const h3 = (SW * 4) / 3;
+    const c = createCanvas(SW, h3);
+    const ctx = c.getContext("2d");
+    ctx.imageSmoothingQuality = "high";
+    ctx.drawImage(img, 0, 0, SW, h3);
+    writeFileSync(join(dossier, `${n}.jpg`), c.toBuffer("image/jpeg", 95));
+    console.log(`images/source/${id}/${n}.jpg (3:4, mise à l'échelle de ${img.width} × ${img.height})`);
+    continue;
+  }
   if (img.width !== SW || img.height !== SH) {
     console.warn(`slide ${n} : ${img.width} × ${img.height}, pas son format ${SW} × ${SH} : ignorée`);
     continue;

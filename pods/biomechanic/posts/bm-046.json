@@ -1,0 +1,603 @@
+{
+ "id": "bm-046",
+ "source": {
+  "url": "https://www.tiktok.com/@evofaceprime/photo/7701752821112261908",
+  "vues": 127500,
+  "publie_le": "2026-10-28",
+  "accroche": "Become the guy who mogs"
+ },
+ "titre": {
+  "en": "mogging tierlist for optimal health",
+  "it": "tierlist mogging per la salute",
+  "hu": "mogging tierlist az egészségért",
+  "sr": "mogging tierlista za zdravlje",
+  "ro": "tierlist mogging pentru sănătate",
+  "de": "mogging tierlist für deine gesundheit",
+  "tr": "sağlık için mogging tier listesi"
+ },
+ "legendes": {
+  "en": "become the guy who mogs 🗿 #glowup #looksmaxxing #selfimprovement #health #mindset",
+  "it": "diventa il ragazzo che mogga 🗿 #glowup #looksmaxxing #crescitapersonale #salute #mindset",
+  "hu": "légy az, aki mindenkit lemogol 🗿 #glowup #looksmaxxing #önfejlesztés #egészség #mindset",
+  "sr": "postani tip koji moguje 🗿 #glowup #looksmaxxing #samorazvoj #zdravlje #mindset",
+  "ro": "devino tipul care îi moghează pe toți 🗿 #glowup #looksmaxxing #dezvoltarepersonala #sănătate #mindset",
+  "de": "werd der typ, der alle moggt 🗿 #glowup #looksmaxxing #selbstverbesserung #gesundheit #mindset",
+  "tr": "herkesi mogglayan adam ol 🗿 #glowup #looksmaxxing #kişiselgelişim #sağlık #mindset"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "notes": "Remake du 19/12 (pods/ROUTINE.md, précisions du 14/12 : la boîte dans l'ordre) du post prouvé de @evofaceprime 7701752821112261908 (127,5 k vues, 28/10, « Become the guy who mogs »), 1er de la boîte. Son collage (eau de coco, 8 h de sommeil, style, alimentation, force, 3-4 L d'eau, nature, musique, soleil, « no more corn ») est refait au gabarit exact de @thebiomechanic, en tier list F→S de ses éléments, chacun noté selon ce que disent les études. Sources : F supprimer le maïs — aucune étude ne l'appuie ; épi ~90 kcal (USDA FoodData Central) ; D eau de coco — Kalman et al., J Int Soc Sports Nutr 2012 (réhydratation pas meilleure que l'eau) ; C 4 L d'eau — Palma et al., Clin Cosmet Investig Dermatol 2015 (+2 L/j pendant 30 jours : hydratation cutanée un peu meilleure, surtout chez les petits buveurs) ; B musique — Thoma et al., PLoS One 2013 (récupération plus rapide après un stress) ; B style — Kraus & Mendes, J Exp Psychol Gen 2014 (costume contre survêtement, meilleurs accords) ; A 2 h de nature par semaine — White et al., Sci Rep 2019 (19 806 personnes) ; A Calyra suivre ce qu'on mange — Burke, Wang & Sevick, J Am Diet Assoc 2011 (22 études sur l'auto-surveillance), calories estimées par l'app ; S 8 h de sommeil — Sundelin et al., R Soc Open Sci 2017 (deux nuits courtes, visages jugés moins attirants, moins d'envie de les fréquenter).",
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/loisirs.jpg",
+   "en": {
+    "lignes": [
+     "Mogging Tierlist",
+     "For *Optimal* Health"
+    ],
+    "note": "(Science based)"
+   },
+   "it": {
+    "lignes": [
+     "Tierlist Mogging",
+     "Salute *Ottimale*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "Mogging Tierlist",
+     "*Optimális* Egészség"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "Mogging Tierlista",
+     "*Optimalno* Zdravlje"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Mogging",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Mogging Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Mogging Tierlist",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/mg-mais.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Cutting Out Corn",
+    "paragraphes": [
+     "No study shows corn hurts your looks: it's a whole grain with fiber, and a cob has around 90 calories.",
+     "Cut sugary drinks instead; that's where the real calories hide."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Eliminare il Mais",
+    "paragraphes": [
+     "Nessuno studio mostra che il mais rovini il tuo aspetto: è un cereale integrale con fibre, e una pannocchia ha circa 90 calorie.",
+     "Taglia piuttosto le bibite zuccherate; le vere calorie si nascondono lì."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Lemondani a Kukoricáról",
+    "paragraphes": [
+     "Egyetlen vizsgálat sem mutatja, hogy a kukorica rontana a külsődön: teljes értékű gabona rosttal, egy csövön kb. 90 kalória van.",
+     "Inkább az édes italokat hagyd el, ott bújnak meg az igazi kalóriák."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Izbacivanje Kukuruza",
+    "paragraphes": [
+     "Nijedna studija ne pokazuje da kukuruz šteti tvom izgledu: to je integralna žitarica sa vlaknima, a jedan klip ima oko 90 kalorija.",
+     "Radije izbaci zaslađena pića; tu se kriju prave kalorije."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Să Renunți la Porumb",
+    "paragraphes": [
+     "Niciun studiu nu arată că porumbul îți strică aspectul: e o cereală integrală cu fibre, iar un știulete are cam 90 de calorii.",
+     "Renunță mai bine la băuturile dulci; acolo se ascund caloriile adevărate."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Mais Streichen",
+    "paragraphes": [
+     "Keine Studie zeigt, dass Mais deinem Aussehen schadet: Er ist ein Vollkorn mit Ballaststoffen, ein Kolben hat rund 90 Kalorien.",
+     "Streich lieber süße Getränke; dort stecken die echten Kalorien."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Mısırı Bırakmak",
+    "paragraphes": [
+     "Hiçbir çalışma mısırın görünüşüne zarar verdiğini göstermiyor: lifli bir tam tahıl ve bir koçanda yaklaşık 90 kalori var.",
+     "Asıl kaloriler şekerli içeceklerde, onları bırak."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/mg-coco.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Coconut Water",
+    "paragraphes": [
+     "In a study after exercise, coconut water hydrated people no better than plain water, and it adds sugar.",
+     "Nice taste, not a secret weapon."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Acqua di Cocco",
+    "paragraphes": [
+     "In uno studio dopo l'allenamento, l'acqua di cocco non ha idratato meglio dell'acqua normale, e aggiunge zucchero.",
+     "Buon sapore, non un'arma segreta."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Kókuszvíz",
+    "paragraphes": [
+     "Egy edzés utáni vizsgálatban a kókuszvíz semmivel sem hidratált jobban a sima víznél, ráadásul cukrot is ad.",
+     "Finom, de nem titkos fegyver."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Kokosova Voda",
+    "paragraphes": [
+     "U jednoj studiji posle vežbanja, kokosova voda nije hidrirala ništa bolje od obične vode, a dodaje šećer.",
+     "Dobar ukus, ne tajno oružje."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Apă de Cocos",
+    "paragraphes": [
+     "Într-un studiu după efort, apa de cocos nu a hidratat mai bine decât apa simplă, și adaugă zahăr.",
+     "Gust bun, nu o armă secretă."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Kokoswasser",
+    "paragraphes": [
+     "In einer Studie nach dem Sport hydrierte Kokoswasser nicht besser als normales Wasser, bringt aber Zucker mit.",
+     "Schmeckt gut, ist aber keine Geheimwaffe."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Hindistan Cevizi Suyu",
+    "paragraphes": [
+     "Egzersiz sonrası yapılan bir çalışmada hindistan cevizi suyu düz sudan daha iyi sıvı kazandırmadı, üstelik şeker ekliyor.",
+     "Tadı güzel ama gizli silah değil."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/mg-eau.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "C",
+    "nom": "4 L Of Water A Day",
+    "paragraphes": [
+     "In a 30-day study, drinking 2 extra liters a day improved skin hydration only a little, mostly in people who drank little before.",
+     "Drink to thirst and check that your urine is pale."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "4 Litri d'Acqua al Giorno",
+    "paragraphes": [
+     "In uno studio di 30 giorni, bere 2 litri in più al giorno ha migliorato l'idratazione della pelle solo un po', soprattutto in chi beveva poco prima.",
+     "Bevi quando hai sete e controlla che l'urina sia chiara."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Napi 4 Liter Víz",
+    "paragraphes": [
+     "Egy 30 napos vizsgálatban a napi plusz 2 liter víz csak kicsit javította a bőr hidratáltságát, főleg azoknál, akik előtte keveset ittak.",
+     "Igyál, ha szomjas vagy, és figyeld, hogy világos-e a vizeleted."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "4 Litra Vode Dnevno",
+    "paragraphes": [
+     "U studiji od 30 dana, 2 litra vode više dnevno samo su malo poboljšala hidrataciju kože, uglavnom kod onih koji su ranije pili malo.",
+     "Pij kad si žedan i proveri da ti je urin svetao."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "4 Litri de Apă pe Zi",
+    "paragraphes": [
+     "Într-un studiu de 30 de zile, 2 litri în plus pe zi au îmbunătățit doar puțin hidratarea pielii, mai ales la cei care beau puțin înainte.",
+     "Bea când ți-e sete și verifică să ai urina deschisă la culoare."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "4 Liter Wasser am Tag",
+    "paragraphes": [
+     "In einer 30-tägigen Studie verbesserten 2 Liter mehr am Tag die Hautfeuchtigkeit nur leicht, vor allem bei denen, die vorher wenig tranken.",
+     "Trink nach Durst und achte darauf, dass dein Urin hell ist."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Günde 4 Litre Su",
+    "paragraphes": [
+     "30 günlük bir çalışmada günde 2 litre fazla su içmek cilt nemini sadece biraz artırdı, özellikle önceden az içenlerde.",
+     "Susadıkça iç ve idrarının açık renkli olduğuna bak."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/mg-casque.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Music Every Day",
+    "paragraphes": [
+     "In a study, people who listened to relaxing music before a stressful task recovered faster afterwards.",
+     "Your playlist is a cheap reset button."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Musica Ogni Giorno",
+    "paragraphes": [
+     "In uno studio, chi ascoltava musica rilassante prima di un compito stressante si riprendeva più in fretta dopo.",
+     "La tua playlist è un tasto reset economico."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Napi Zene",
+    "paragraphes": [
+     "Egy vizsgálatban akik egy stresszes feladat előtt nyugtató zenét hallgattak, utána gyorsabban helyreálltak.",
+     "A lejátszási listád egy olcsó újraindító gomb."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Muzika Svaki Dan",
+    "paragraphes": [
+     "U jednoj studiji, ljudi koji su pre stresnog zadatka slušali opuštajuću muziku posle su se brže oporavili.",
+     "Tvoja plejlista je jeftino dugme za reset."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Muzică în Fiecare Zi",
+    "paragraphes": [
+     "Într-un studiu, cei care au ascultat muzică relaxantă înaintea unei sarcini stresante și-au revenit mai repede după.",
+     "Playlistul tău e un buton de resetare ieftin."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Jeden Tag Musik",
+    "paragraphes": [
+     "In einer Studie erholten sich Menschen, die vor einer stressigen Aufgabe entspannende Musik hörten, danach schneller.",
+     "Deine Playlist ist ein günstiger Reset-Knopf."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Her Gün Müzik",
+    "paragraphes": [
+     "Bir çalışmada stresli bir görevden önce rahatlatıcı müzik dinleyenler sonrasında daha hızlı toparlandı.",
+     "Çalma listen ucuz bir sıfırlama tuşu."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/mg-garderobe.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Good Style",
+    "paragraphes": [
+     "In a study, men negotiating in a suit got better deals than the same men in sweatpants, and their partners gave in more.",
+     "Clothes that fit change how people treat you."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Stile Curato",
+    "paragraphes": [
+     "In uno studio, uomini che trattavano in giacca e cravatta ottenevano accordi migliori degli stessi uomini in tuta, e la controparte cedeva di più.",
+     "Vestiti della tua taglia cambiano come ti trattano gli altri."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Jó Stílus",
+    "paragraphes": [
+     "Egy vizsgálatban az öltönyben tárgyaló férfiak jobb üzletet kötöttek, mint ugyanők melegítőben, és a partnereik többet engedtek.",
+     "A jól álló ruha megváltoztatja, hogyan bánnak veled."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Dobar Stil",
+    "paragraphes": [
+     "U jednoj studiji, muškarci koji su pregovarali u odelu dobijali su bolje dogovore nego isti muškarci u trenerci, a druga strana je više popuštala.",
+     "Odeća koja ti stoji menja kako se ljudi odnose prema tebi."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Stil Bun",
+    "paragraphes": [
+     "Într-un studiu, bărbații care negociau la costum au obținut înțelegeri mai bune decât aceiași bărbați în trening, iar partenerii au cedat mai mult.",
+     "Hainele care îți vin bine schimbă felul în care te tratează oamenii."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Guter Stil",
+    "paragraphes": [
+     "In einer Studie erzielten Männer im Anzug bessere Verhandlungsergebnisse als dieselben Männer in Jogginghose, und ihr Gegenüber gab mehr nach.",
+     "Kleidung, die passt, verändert, wie Menschen dich behandeln."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "İyi Tarz",
+    "paragraphes": [
+     "Bir çalışmada takım elbiseyle pazarlık yapan erkekler, eşofmanlı hallerine göre daha iyi anlaşmalar yaptı ve karşı taraf daha çok taviz verdi.",
+     "Üstüne oturan kıyafetler insanların sana davranışını değiştirir."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/mg-parc.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "en": {
+    "tier": "A",
+    "nom": "2 Hours In Nature A Week",
+    "paragraphes": [
+     "In a study of nearly 20,000 people, those who spent at least 2 hours a week in nature reported much better health and wellbeing.",
+     "Parks count. Split it however you like."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "2 Ore nella Natura a Settimana",
+    "paragraphes": [
+     "In uno studio su quasi 20.000 persone, chi passava almeno 2 ore a settimana nella natura dichiarava salute e benessere molto migliori.",
+     "Anche i parchi contano. Dividile come vuoi."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Heti 2 Óra a Természetben",
+    "paragraphes": [
+     "Egy közel 20 000 fős vizsgálatban akik hetente legalább 2 órát töltöttek a természetben, sokkal jobb egészségről és közérzetről számoltak be.",
+     "A park is számít. Oszd be, ahogy akarod."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "2 Sata u Prirodi Nedeljno",
+    "paragraphes": [
+     "U studiji sa skoro 20.000 ljudi, oni koji su provodili bar 2 sata nedeljno u prirodi prijavljivali su mnogo bolje zdravlje i raspoloženje.",
+     "I parkovi se računaju. Podeli ih kako hoćeš."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "2 Ore în Natură pe Săptămână",
+    "paragraphes": [
+     "Într-un studiu pe aproape 20.000 de oameni, cei care petreceau cel puțin 2 ore pe săptămână în natură au raportat o sănătate și o stare mult mai bune.",
+     "Și parcurile contează. Împarte-le cum vrei."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "2 Stunden Natur pro Woche",
+    "paragraphes": [
+     "In einer Studie mit fast 20.000 Menschen berichteten jene, die mindestens 2 Stunden pro Woche in der Natur verbrachten, von deutlich besserer Gesundheit und Wohlbefinden.",
+     "Parks zählen auch. Teil es dir ein, wie du willst."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Haftada 2 Saat Doğa",
+    "paragraphes": [
+     "Yaklaşık 20.000 kişiyle yapılan bir çalışmada haftada en az 2 saat doğada geçirenler çok daha iyi sağlık ve iyi oluş bildirdi.",
+     "Parklar da sayılır. İstediğin gibi böl."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/mg-repas.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "format": "carre",
+   "en": {
+    "tier": "A",
+    "nom": "A Diet You Actually Track",
+    "paragraphes": [
+     "A review of 22 studies found that people who kept track of what they ate were consistently more successful at changing their weight.",
+     "I snap my plates with the Calyra app: it estimates around 650 calories for my steak dinner, so I see where my day stands."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Una Dieta che Tieni d'Occhio",
+    "paragraphes": [
+     "Una revisione di 22 studi ha visto che chi teneva traccia di ciò che mangiava riusciva sempre meglio a cambiare il proprio peso.",
+     "Fotografo i miei piatti con l'app Calyra: stima circa 650 calorie per la mia cena con bistecca, così vedo a che punto è la mia giornata."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Követett Étrend",
+    "paragraphes": [
+     "22 vizsgálat áttekintése szerint akik követték, mit esznek, rendre sikeresebben változtattak a testsúlyukon.",
+     "A tányéraimat a Calyra alkalmazással fotózom le: a steakes vacsorámra kb. 650 kalóriát becsül, így látom, hol tart a napom."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Ishrana Koju Pratiš",
+    "paragraphes": [
+     "Pregled 22 studije pokazao je da su ljudi koji su pratili šta jedu redovno bili uspešniji u promeni težine.",
+     "Slikam tanjire aplikacijom Calyra: za moju večeru sa biftekom proceni oko 650 kalorija, pa vidim gde mi je dan."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "O Dietă Pe Care O Urmărești",
+    "paragraphes": [
+     "O analiză a 22 de studii a arătat că oamenii care țineau evidența a ce mănâncă reușeau constant mai bine să-și schimbe greutatea.",
+     "Îmi fotografiez farfuriile cu aplicația Calyra: estimează cam 650 de calorii pentru cina mea cu friptură, așa văd unde se află ziua mea."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Eine Ernährung, die du trackst",
+    "paragraphes": [
+     "Eine Auswertung von 22 Studien zeigte: Wer festhielt, was er aß, veränderte sein Gewicht durchweg erfolgreicher.",
+     "Ich fotografiere meine Teller mit der Calyra-App: Sie schätzt etwa 650 Kalorien für mein Steak-Abendessen, so sehe ich, wo mein Tag steht."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Takip Ettiğin Bir Beslenme",
+    "paragraphes": [
+     "22 çalışmayı inceleyen bir derleme, ne yediğini takip edenlerin kilosunu değiştirmede sürekli daha başarılı olduğunu buldu.",
+     "Tabaklarımı Calyra uygulamasıyla fotoğraflarım: biftekli akşam yemeğim için yaklaşık 650 kalori tahmin eder, böylece günümün nerede olduğunu görürüm."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/mg-sommeil.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "tier": "S",
+    "nom": "8 Hours Of Sleep",
+    "paragraphes": [
+     "After just two short nights, people's photos were rated less attractive, and strangers were less willing to spend time with them.",
+     "The easiest glow up there is."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "8 Ore di Sonno",
+    "paragraphes": [
+     "Dopo appena due notti corte, le foto delle persone venivano giudicate meno attraenti, e gli sconosciuti avevano meno voglia di passare del tempo con loro.",
+     "Il glow up più facile che ci sia."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "8 Óra Alvás",
+    "paragraphes": [
+     "Már két rövid éjszaka után kevésbé vonzónak ítélték az emberek fotóit, és az idegenek kevésbé akartak időt tölteni velük.",
+     "A legkönnyebb glow up."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "8 Sati Sna",
+    "paragraphes": [
+     "Posle samo dve kratke noći, fotografije ljudi ocenjene su kao manje privlačne, a stranci su bili manje voljni da provode vreme sa njima.",
+     "Najlakši glow up koji postoji."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "8 Ore de Somn",
+    "paragraphes": [
+     "După doar două nopți scurte, fotografiile oamenilor au fost considerate mai puțin atrăgătoare, iar străinii voiau mai puțin să petreacă timp cu ei.",
+     "Cel mai ușor glow up."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "8 Stunden Schlaf",
+    "paragraphes": [
+     "Schon nach zwei kurzen Nächten wurden Fotos von Menschen als weniger attraktiv bewertet, und Fremde wollten weniger Zeit mit ihnen verbringen.",
+     "Der einfachste Glow-up überhaupt."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "8 Saat Uyku",
+    "paragraphes": [
+     "Sadece iki kısa geceden sonra insanların fotoğrafları daha az çekici bulundu ve yabancılar onlarla daha az vakit geçirmek istedi.",
+     "Var olan en kolay glow up."
+    ]
+   }
+  }
+ ],
+ "banque": {
+  "images/banque/mg-mais.jpg": "417165b5-a1d9-436f-a628-b04126d2eb45",
+  "images/banque/mg-coco.jpg": "22c9e599-905c-4e83-9e97-67ce67646772",
+  "images/banque/mg-eau.jpg": "2599520d-cc61-4a67-97f3-2a1b98a7fbc2",
+  "images/banque/mg-casque.jpg": "39d939ba-646e-4d28-848f-a68d6a7cf97f",
+  "images/banque/mg-garderobe.jpg": "fa50ff3f-ebd7-44f3-a485-c659733459e1",
+  "images/banque/mg-parc.jpg": "08a2703e-f78b-4887-9bf5-d09347089b10",
+  "images/banque/mg-repas.jpg": "c244034b-9a80-41e1-a91a-0308f235e5cf",
+  "images/banque/mg-sommeil.jpg": "6712488e-aec6-403f-8f10-c79611a476e8"
+ }
+}

@@ -1,0 +1,464 @@
+{
+ "id": "ri-008",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ririlvrx/photo/7513854195619941654",
+  "vues": 287600,
+  "publie_le": "2025-06-09",
+  "accroche": "Want to glow up?"
+ },
+ "titre": {
+  "en": "Want to glow up?",
+  "hu": "Glow upra vágysz?",
+  "tr": "Glow up olmak mı istiyorsun?",
+  "sr": "Želiš glow up?",
+  "it": "Vuoi fare glow up?",
+  "pt-BR": "Quer dar um glow up?",
+  "pl": "Chcesz glow up?"
+ },
+ "legendes": {
+  "en": "another one: hair glow up for every hair type 💇‍♀️ #glowup #glowuptips #haircare #hairproducts #fyp",
+  "hu": "még egy: haj glow up minden hajtípusra 💇‍♀️ #glowup #hajápolás #tippek #haj #fyp",
+  "tr": "bir tane daha: her saç tipine glow up 💇‍♀️ #glowup #saçbakımı #ipuçları #saç #keşfet",
+  "sr": "još jedan: glow up za svaki tip kose 💇‍♀️ #glowup #negakose #saveti #kosa #fyp",
+  "it": "un altro: glow up per ogni tipo di capelli 💇‍♀️ #glowup #capelli #haircare #consigli #perte",
+  "pt-BR": "mais um: glow up pra cada tipo de cabelo 💇‍♀️ #glowup #cabelo #cuidadoscomocabelo #dicas #fyp",
+  "pl": "jeszcze jeden: glow up dla każdego typu włosów 💇‍♀️ #glowup #pielęgnacjawłosów #włosy #porady #dlaciebie"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7479534915378301718"
+ },
+ "notes": "Routine du 18/12. Son « Another one » « Want to glow up? » (288 k, cheveux) : sa couverture, ses quatre collages par type de cheveux (ses produits et ses photos gardés au pixel près, seuls ses titres réécrits entre ses produits), LA slide Calyra au milieu (angle du label). Son pseudo effacé.",
+ "images": {
+  "images/source/7513854195619941654/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7513854195619941654",
+   "slide": 1
+  },
+  "images/source/7513854195619941654/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7513854195619941654",
+   "slide": 2
+  },
+  "images/source/7513854195619941654/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7513854195619941654",
+   "slide": 3
+  },
+  "images/source/7513854195619941654/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7513854195619941654",
+   "slide": 4
+  },
+  "images/source/7513854195619941654/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7513854195619941654",
+   "slide": 5
+  },
+  "images/banque/poulet-curry-riz.jpg": {
+   "source": "banque de l'OS (photo réelle, poulet au curry et riz)",
+   "banque": "0aada4d9-9632-4e03-be20-6419b14f5509"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7513854195619941654/1.jpg",
+   "effacer": [
+    [
+     365,
+     772,
+     350,
+     44
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 77,
+     "pas": 85,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 980,
+     "base": 891,
+     "ancre": "bas",
+     "min": 600,
+     "max": 1300,
+     "zone": [
+      60,
+      826,
+      960,
+      98
+     ]
+    }
+   ],
+   "en": {
+    "titre": "Want to glow up?"
+   },
+   "hu": {
+    "titre": "Glow upra vágysz?"
+   },
+   "tr": {
+    "titre": "Glow up olmak\nmı istiyorsun?"
+   },
+   "sr": {
+    "titre": "Želiš glow up?"
+   },
+   "it": {
+    "titre": "Vuoi fare glow up?"
+   },
+   "pt-BR": {
+    "titre": "Quer dar um\nglow up?"
+   },
+   "pl": {
+    "titre": "Chcesz glow up?"
+   }
+  },
+  {
+   "image": "images/source/7513854195619941654/2.jpg",
+   "effacer": [
+    [
+     370,
+     146,
+     340,
+     44
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 68,
+     "pas": 73,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 470,
+     "base": 757,
+     "ancre": "haut",
+     "min": 686,
+     "max": 790,
+     "zone": [
+      300,
+      690,
+      490,
+      95
+     ]
+    }
+   ],
+   "en": {
+    "titre": "Straight hair"
+   },
+   "hu": {
+    "titre": "Egyenes haj"
+   },
+   "tr": {
+    "titre": "Düz saç"
+   },
+   "sr": {
+    "titre": "Ravna kosa"
+   },
+   "it": {
+    "titre": "Capelli lisci"
+   },
+   "pt-BR": {
+    "titre": "Cabelo liso"
+   },
+   "pl": {
+    "titre": "Proste włosy"
+   }
+  },
+  {
+   "image": "images/source/7513854195619941654/3.jpg",
+   "effacer": [
+    [
+     370,
+     146,
+     340,
+     44
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 68,
+     "pas": 73,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 400,
+     "base": 757,
+     "ancre": "haut",
+     "min": 686,
+     "max": 790,
+     "zone": [
+      330,
+      690,
+      420,
+      95
+     ]
+    }
+   ],
+   "en": {
+    "titre": "Wavy hair"
+   },
+   "hu": {
+    "titre": "Hullámos haj"
+   },
+   "tr": {
+    "titre": "Dalgalı saç"
+   },
+   "sr": {
+    "titre": "Talasasta"
+   },
+   "it": {
+    "titre": "Capelli mossi"
+   },
+   "pt-BR": {
+    "titre": "Ondulado"
+   },
+   "pl": {
+    "titre": "Falowane"
+   }
+  },
+  {
+   "image": "blanc",
+   "app": true,
+   "photos": [
+    {
+     "src": "images/banque/poulet-curry-riz.jpg",
+     "cadre": [
+      290,
+      420,
+      500,
+      560
+     ],
+     "recadrage": [
+      0,
+      330,
+      756,
+      847
+     ],
+     "rayon": 34
+    }
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 80,
+     "pas": 87,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 940,
+     "base": 260,
+     "ancre": "haut",
+     "min": 150,
+     "max": 400,
+     "zone": [
+      60,
+      190,
+      960,
+      10
+     ]
+    },
+    {
+     "id": "phrase",
+     "taille": 62,
+     "pas": 74,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 900,
+     "base": 1470,
+     "ancre": "haut",
+     "min": 1400,
+     "max": 1840,
+     "zone": [
+      60,
+      1410,
+      960,
+      10
+     ]
+    }
+   ],
+   "calyra": {
+    "x": 210,
+    "y": 905,
+    "largeur": 660,
+    "colonne": "proteines",
+    "carte": {
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "tr": {
+      "calories": "Kalori",
+      "proteines": "Protein",
+      "lipides": "Yağ",
+      "glucides": "Karbonhidrat"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     },
+     "pl": {
+      "calories": "Kalorie",
+      "proteines": "Białko",
+      "lipides": "Tłuszcze",
+      "glucides": "Węglowodany"
+     }
+    }
+   },
+   "en": {
+    "titre": "Glow up from\nthe inside",
+    "phrase": "i track my protein with the Calyra app: i take a photo of my plate and it estimates the calories and macros"
+   },
+   "hu": {
+    "titre": "Glow up\nbelülről",
+    "phrase": "a Calyra alkalmazással követem a fehérjét: lefotózom a tányérom, és megbecsüli a kalóriát és a makrókat"
+   },
+   "tr": {
+    "titre": "İçeriden\nglow up",
+    "phrase": "proteinimi Calyra uygulamasıyla takip ediyorum: tabağımın fotoğrafını çekiyorum, kaloriyi ve makroları tahmin ediyor"
+   },
+   "sr": {
+    "titre": "Glow up\niznutra",
+    "phrase": "pratim proteine uz aplikaciju Calyra: slikam tanjir, a ona proceni kalorije i makroe"
+   },
+   "it": {
+    "titre": "Il glow up parte\nda dentro",
+    "phrase": "tengo d’occhio le proteine con l’app Calyra: fotografo il piatto e lei stima calorie e macro"
+   },
+   "pt-BR": {
+    "titre": "Glow up de\ndentro pra fora",
+    "phrase": "eu acompanho minha proteína com o app Calyra: tiro uma foto do prato e ele estima as calorias e os macros"
+   },
+   "pl": {
+    "titre": "Glow up\nod środka",
+    "phrase": "śledzę białko w aplikacji Calyra: robię zdjęcie talerza, a ona szacuje kalorie i makro"
+   }
+  },
+  {
+   "image": "images/source/7513854195619941654/4.jpg",
+   "effacer": [
+    [
+     370,
+     146,
+     340,
+     44
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 68,
+     "pas": 73,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 380,
+     "base": 776,
+     "ancre": "haut",
+     "min": 702,
+     "max": 808,
+     "zone": [
+      330,
+      705,
+      390,
+      100
+     ]
+    }
+   ],
+   "en": {
+    "titre": "Curly hair"
+   },
+   "hu": {
+    "titre": "Göndör haj"
+   },
+   "tr": {
+    "titre": "Kıvırcık saç"
+   },
+   "sr": {
+    "titre": "Kovrdžava"
+   },
+   "it": {
+    "titre": "Capelli ricci"
+   },
+   "pt-BR": {
+    "titre": "Cacheado"
+   },
+   "pl": {
+    "titre": "Kręcone"
+   }
+  },
+  {
+   "image": "images/source/7513854195619941654/5.jpg",
+   "effacer": [
+    [
+     350,
+     146,
+     380,
+     48
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 79,
+     "pas": 85,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 440,
+     "base": 791,
+     "ancre": "haut",
+     "min": 712,
+     "max": 808,
+     "zone": [
+      300,
+      715,
+      480,
+      90
+     ]
+    }
+   ],
+   "en": {
+    "titre": "4a-c hair"
+   },
+   "hu": {
+    "titre": "4a-c haj"
+   },
+   "tr": {
+    "titre": "4a-c saç"
+   },
+   "sr": {
+    "titre": "4a-c kosa"
+   },
+   "it": {
+    "titre": "Capelli 4a-c"
+   },
+   "pt-BR": {
+    "titre": "Cabelo 4a-c"
+   },
+   "pl": {
+    "titre": "Włosy 4a-c"
+   }
+  }
+ ]
+}

@@ -1,0 +1,638 @@
+{
+ "id": "mv-010",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@myvocab/photo/7699758213033397534",
+  "vues": 93100,
+  "publie_le": "2026-10-23",
+  "accroche": "beautiful words you rarely hear"
+ },
+ "titre": {
+  "en": "beautiful words you rarely hear",
+  "tr": "Nadiren duyduğun güzel kelimeler",
+  "hu": "Gyönyörű szavak, amelyeket ritkán hallasz",
+  "pt-BR": "Palavras bonitas que você raramente ouve",
+  "sr": "Lepe reči koje retko čuješ",
+  "it": "Parole bellissime che senti raramente",
+  "pl": "Piękne słowa, które rzadko słyszysz"
+ },
+ "legendes": {
+  "en": "beautiful words you rarely hear #booktok #vocabulary #writing #learnontiktok #bookworm",
+  "tr": "Nadiren duyduğun güzel kelimeler #booktok #vocabulary #writing #learnontiktok #bookworm",
+  "hu": "Gyönyörű szavak, amelyeket ritkán hallasz #booktok #vocabulary #writing #learnontiktok #bookworm",
+  "pt-BR": "Palavras bonitas que você raramente ouve #booktok #vocabulary #writing #learnontiktok #bookworm",
+  "sr": "Lepe reči koje retko čuješ #booktok #vocabulary #writing #learnontiktok #bookworm",
+  "it": "Parole bellissime che senti raramente #booktok #vocabulary #writing #learnontiktok #bookworm",
+  "pl": "Piękne słowa, które rzadko słyszysz #booktok #vocabulary #writing #learnontiktok #bookworm"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7651355907242117918"
+ },
+ "notes": "Remake de son 93 k (« 3 words that deserve to be used more often », ses mots rares sur vieux papier, couverture sur un tableau de Van Gogh). Ses 5 slides gardées ; en anglais, ses slides 1 à 4 telles quelles ; ailleurs, ses textes effacés en repeignant SON papier, reconstitué de ses trois slides de mots (atelier/papier.mjs, images/papier/), et réécrits en Newsreader et Arimo, avec trois beaux mots rares DE la langue. Sa slide 5 (pub MyVocab sur papier) devient LA slide Bovary : son texte exact (comme mv-001), son papier reconstitué sous le texte, 03_word-detail dans son téléphone, sa carte App Store refaite.",
+ "images": {
+  "images/source/7699758213033397534/1.jpg": {
+   "source": "@myvocab",
+   "url": "https://www.tiktok.com/@myvocab/photo/7699758213033397534",
+   "slide": 1
+  },
+  "images/source/7699758213033397534/2.jpg": {
+   "source": "@myvocab",
+   "url": "https://www.tiktok.com/@myvocab/photo/7699758213033397534",
+   "slide": 2
+  },
+  "images/source/7699758213033397534/3.jpg": {
+   "source": "@myvocab",
+   "url": "https://www.tiktok.com/@myvocab/photo/7699758213033397534",
+   "slide": 3
+  },
+  "images/source/7699758213033397534/4.jpg": {
+   "source": "@myvocab",
+   "url": "https://www.tiktok.com/@myvocab/photo/7699758213033397534",
+   "slide": 4
+  },
+  "images/source/7699758213033397534/5.jpg": {
+   "source": "@myvocab",
+   "url": "https://www.tiktok.com/@myvocab/photo/7699758213033397534",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7699758213033397534/1.jpg",
+   "garder": [
+    "en"
+   ],
+   "centrer": true,
+   "blocs": [
+    {
+     "id": "lignes",
+     "police": "papier",
+     "lignesSiennes": 3,
+     "taille": 70,
+     "pas": 84,
+     "couleur": "#322920",
+     "cx": 539,
+     "largeur": 560,
+     "base": 616,
+     "min": 400,
+     "max": 950,
+     "zone": [
+      232,
+      540,
+      616,
+      270
+     ]
+    }
+   ],
+   "en": {
+    "lignes": "3 words that\ndeserve to be\nused more often"
+   },
+   "tr": {
+    "lignes": "Daha sık kullanılmayı hak eden 3 kelime"
+   },
+   "hu": {
+    "lignes": "3 szó, amit gyakrabban kellene használni"
+   },
+   "pt-BR": {
+    "lignes": "3 palavras que merecem ser mais usadas"
+   },
+   "sr": {
+    "lignes": "3 reči koje zaslužuju da se češće koriste"
+   },
+   "it": {
+    "lignes": "3 parole che meritano di essere usate più spesso"
+   },
+   "pl": {
+    "lignes": "3 słowa, które zasługują, by używać ich częściej"
+   }
+  },
+  {
+   "image": "images/source/7699758213033397534/2.jpg",
+   "garder": [
+    "en"
+   ],
+   "centrer": true,
+   "recopier": [
+    {
+     "zone": [
+      30,
+      370,
+      1020,
+      740
+     ],
+     "dy": 0,
+     "depuis": "images/papier/7699758213033397534.jpg"
+    }
+   ],
+   "evite": [
+    [
+     330,
+     1112,
+     420,
+     130
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "mot",
+     "police": "papierMot",
+     "lignesSiennes": 1,
+     "taille": 119,
+     "pas": 125,
+     "couleur": "#31271e",
+     "x": 136,
+     "largeur": 880,
+     "base": 520,
+     "min": 250,
+     "max": 1100
+    },
+    {
+     "id": "prononciation",
+     "police": "papierProno",
+     "lignesSiennes": 1,
+     "taille": 35.7,
+     "pas": 42,
+     "couleur": "#8e7359",
+     "x": 138,
+     "largeur": 860,
+     "suit": "mot",
+     "ecart": 101,
+     "base": 0,
+     "min": 250,
+     "max": 1100
+    },
+    {
+     "id": "definition",
+     "police": "papier",
+     "lignesSiennes": 2,
+     "taille": 55.6,
+     "pas": 71,
+     "couleur": "#35291e",
+     "x": 138,
+     "largeur": 800,
+     "suit": "prononciation",
+     "ecart": 99,
+     "base": 0,
+     "min": 250,
+     "max": 1100
+    },
+    {
+     "id": "exemple",
+     "police": "papierExemple",
+     "lignesSiennes": 2,
+     "taille": 43.4,
+     "pas": 51,
+     "couleur": "#72614f",
+     "x": 136,
+     "largeur": 820,
+     "suit": "definition",
+     "ecart": 93,
+     "base": 0,
+     "min": 250,
+     "max": 1100
+    }
+   ],
+   "en": {
+    "mot": "Apricity",
+    "prononciation": "uh-PRIS-ih-tee",
+    "definition": "(n.) the warmth of the sun on a cold winter day.",
+    "exemple": "“She stood by the window, enjoying the apricity.”"
+   },
+   "tr": {
+    "mot": "Gurup",
+    "prononciation": "gu-RUP",
+    "definition": "(i.) güneşin batışı ve gökyüzünü saran kızıllık.",
+    "exemple": "“Pencerenin önünde durup gurubu seyretti.”"
+   },
+   "hu": {
+    "mot": "Alkonypír",
+    "prononciation": "AL-kony-pír",
+    "definition": "(fn.) a lenyugvó nap vöröses fénye az égen.",
+    "exemple": "„Az ablakból nézte az alkonypírt.”"
+   },
+   "pt-BR": {
+    "mot": "Arrebol",
+    "prononciation": "ar-re-BOL",
+    "definition": "(s.m.) o vermelho do céu ao nascer ou ao pôr do sol.",
+    "exemple": "“Da janela, ela admirava o arrebol.”"
+   },
+   "sr": {
+    "mot": "Smiraj",
+    "prononciation": "SMI-raj",
+    "definition": "(im.) zalazak sunca, tiho smirivanje dana.",
+    "exemple": "„Sa prozora je posmatrala smiraj dana.“"
+   },
+   "it": {
+    "mot": "Tepore",
+    "prononciation": "te-PO-re",
+    "definition": "(s.m.) calore lieve e piacevole, come il sole d’inverno.",
+    "exemple": "«Alla finestra, si godeva il tepore del sole.»"
+   },
+   "pl": {
+    "mot": "Zorza",
+    "prononciation": "ZO-rza",
+    "definition": "(rz.) blask nieba o świcie lub o zmierzchu.",
+    "exemple": "„Z okna podziwiała wieczorną zorzę.”"
+   }
+  },
+  {
+   "image": "images/source/7699758213033397534/3.jpg",
+   "garder": [
+    "en"
+   ],
+   "centrer": true,
+   "recopier": [
+    {
+     "zone": [
+      30,
+      370,
+      1020,
+      740
+     ],
+     "dy": 0,
+     "depuis": "images/papier/7699758213033397534.jpg"
+    }
+   ],
+   "evite": [
+    [
+     330,
+     1112,
+     420,
+     130
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "mot",
+     "police": "papierMot",
+     "lignesSiennes": 1,
+     "taille": 119,
+     "pas": 125,
+     "couleur": "#31271e",
+     "x": 136,
+     "largeur": 880,
+     "base": 520,
+     "min": 250,
+     "max": 1100
+    },
+    {
+     "id": "prononciation",
+     "police": "papierProno",
+     "lignesSiennes": 1,
+     "taille": 35.7,
+     "pas": 42,
+     "couleur": "#8e7359",
+     "x": 138,
+     "largeur": 860,
+     "suit": "mot",
+     "ecart": 101,
+     "base": 0,
+     "min": 250,
+     "max": 1100
+    },
+    {
+     "id": "definition",
+     "police": "papier",
+     "lignesSiennes": 2,
+     "taille": 55.6,
+     "pas": 71,
+     "couleur": "#35291e",
+     "x": 138,
+     "largeur": 800,
+     "suit": "prononciation",
+     "ecart": 99,
+     "base": 0,
+     "min": 250,
+     "max": 1100
+    },
+    {
+     "id": "exemple",
+     "police": "papierExemple",
+     "lignesSiennes": 2,
+     "taille": 43.4,
+     "pas": 51,
+     "couleur": "#72614f",
+     "x": 136,
+     "largeur": 820,
+     "suit": "definition",
+     "ecart": 93,
+     "base": 0,
+     "min": 250,
+     "max": 1100
+    }
+   ],
+   "en": {
+    "mot": "Serein",
+    "prononciation": "suh-RAN",
+    "definition": "(n.) fine rain that falls from a clear sky, often after sunset.",
+    "exemple": "“A gentle serein fell over the garden as evening approached.”"
+   },
+   "tr": {
+    "mot": "Çisenti",
+    "prononciation": "çi-sen-Tİ",
+    "definition": "(i.) ince ince, belli belirsiz yağan yağmur.",
+    "exemple": "“Akşam yaklaşırken bahçeye hafif bir çisenti düştü.”"
+   },
+   "hu": {
+    "mot": "Szemerkélés",
+    "prononciation": "SZE-mer-ké-lés",
+    "definition": "(fn.) finom, apró cseppekben hulló eső.",
+    "exemple": "„Estefelé csendes szemerkélés hullott a kertre.”"
+   },
+   "pt-BR": {
+    "mot": "Sereno",
+    "prononciation": "se-RE-no",
+    "definition": "(s.m.) umidade fina que cai do céu ao anoitecer.",
+    "exemple": "“Um sereno leve caiu sobre o jardim ao entardecer.”"
+   },
+   "sr": {
+    "mot": "Rominjanje",
+    "prononciation": "RO-mi-nja-nje",
+    "definition": "(im.) sitna, tiha kiša koja jedva pada.",
+    "exemple": "„Predveče je na baštu palo tiho rominjanje.“"
+   },
+   "it": {
+    "mot": "Pioviggine",
+    "prononciation": "pio-VIG-gi-ne",
+    "definition": "(s.f.) pioggia fine e leggera, che cade piano.",
+    "exemple": "«Verso sera, una pioviggine leggera cadde sul giardino.»"
+   },
+   "pl": {
+    "mot": "Mżawka",
+    "prononciation": "MŻAW-ka",
+    "definition": "(rz.) drobny, delikatny deszcz, który ledwo pada.",
+    "exemple": "„Pod wieczór na ogród spadła lekka mżawka.”"
+   }
+  },
+  {
+   "image": "images/source/7699758213033397534/4.jpg",
+   "garder": [
+    "en"
+   ],
+   "centrer": true,
+   "recopier": [
+    {
+     "zone": [
+      30,
+      370,
+      1020,
+      740
+     ],
+     "dy": 0,
+     "depuis": "images/papier/7699758213033397534.jpg"
+    }
+   ],
+   "evite": [
+    [
+     330,
+     1112,
+     420,
+     130
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "mot",
+     "police": "papierMot",
+     "lignesSiennes": 1,
+     "taille": 119,
+     "pas": 125,
+     "couleur": "#31271e",
+     "x": 136,
+     "largeur": 880,
+     "base": 520,
+     "min": 250,
+     "max": 1100
+    },
+    {
+     "id": "prononciation",
+     "police": "papierProno",
+     "lignesSiennes": 1,
+     "taille": 35.7,
+     "pas": 42,
+     "couleur": "#8e7359",
+     "x": 138,
+     "largeur": 860,
+     "suit": "mot",
+     "ecart": 101,
+     "base": 0,
+     "min": 250,
+     "max": 1100
+    },
+    {
+     "id": "definition",
+     "police": "papier",
+     "lignesSiennes": 2,
+     "taille": 55.6,
+     "pas": 71,
+     "couleur": "#35291e",
+     "x": 138,
+     "largeur": 800,
+     "suit": "prononciation",
+     "ecart": 99,
+     "base": 0,
+     "min": 250,
+     "max": 1100
+    },
+    {
+     "id": "exemple",
+     "police": "papierExemple",
+     "lignesSiennes": 2,
+     "taille": 43.4,
+     "pas": 51,
+     "couleur": "#72614f",
+     "x": 136,
+     "largeur": 820,
+     "suit": "definition",
+     "ecart": 93,
+     "base": 0,
+     "min": 250,
+     "max": 1100
+    }
+   ],
+   "en": {
+    "mot": "Psithurism",
+    "prononciation": "SITH-yuh-riz-um",
+    "definition": "(n.) the soft rustling sound of wind moving through leaves.",
+    "exemple": "“The psithurism of the trees was the only sound in the garden.”"
+   },
+   "tr": {
+    "mot": "Hışırtı",
+    "prononciation": "hı-şır-TI",
+    "definition": "(i.) rüzgârın yapraklar arasında çıkardığı hafif ses.",
+    "exemple": "“Bahçedeki tek ses, ağaçların hışırtısıydı.”"
+   },
+   "hu": {
+    "mot": "Susogás",
+    "prononciation": "SU-so-gás",
+    "definition": "(fn.) a levelek között járó szél halk hangja.",
+    "exemple": "„A kertben csak a fák susogása hallatszott.”"
+   },
+   "pt-BR": {
+    "mot": "Farfalhar",
+    "prononciation": "far-fa-LHAR",
+    "definition": "(s.m.) o ruído leve das folhas agitadas pelo vento.",
+    "exemple": "“O farfalhar das árvores era o único som do jardim.”"
+   },
+   "sr": {
+    "mot": "Šuštanje",
+    "prononciation": "ŠUŠ-ta-nje",
+    "definition": "(im.) tih zvuk lišća koje pomera vetar.",
+    "exemple": "„U bašti se čulo samo šuštanje drveća.“"
+   },
+   "it": {
+    "mot": "Fruscio",
+    "prononciation": "fru-SCI-o",
+    "definition": "(s.m.) il suono leggero del vento tra le foglie.",
+    "exemple": "«Il fruscio degli alberi era l’unico suono del giardino.»"
+   },
+   "pl": {
+    "mot": "Szelest",
+    "prononciation": "SZE-lest",
+    "definition": "(rz.) cichy dźwięk liści poruszanych wiatrem.",
+    "exemple": "„Szelest drzew był jedynym dźwiękiem w ogrodzie.”"
+   }
+  },
+  {
+   "image": "images/source/7699758213033397534/5.jpg",
+   "app": true,
+   "recopier": [
+    {
+     "zone": [
+      60,
+      280,
+      470,
+      415
+     ],
+     "dy": 0,
+     "depuis": "images/papier/7699758213033397534-pub.jpg"
+    }
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "police": "papier",
+     "taille": 59,
+     "pas": 61,
+     "couleur": "#34281f",
+     "x": 86,
+     "largeur": 410,
+     "base": 350,
+     "min": 200,
+     "max": 700
+    },
+    {
+     "id": "suite",
+     "police": "papierItalique",
+     "taille": 53.3,
+     "pas": 51,
+     "couleur": "#6c5c4d",
+     "x": 86,
+     "largeur": 420,
+     "suit": "titre",
+     "ecart": 127,
+     "base": 0,
+     "min": 300,
+     "max": 736
+    }
+   ],
+   "effacer": [
+    [
+     96,
+     756,
+     128,
+     130
+    ],
+    [
+     230,
+     764,
+     236,
+     76
+    ]
+   ],
+   "evite": [
+    [
+     557,
+     231,
+     414,
+     889
+    ],
+    [
+     85,
+     750,
+     385,
+     148
+    ]
+   ],
+   "capture": {
+    "ecran": "03_word-detail.jpg",
+    "cadre": [
+     559,
+     233,
+     410,
+     886
+    ],
+    "recadrage": [
+     69,
+     382,
+     506,
+     1016
+    ],
+    "rayon": 56,
+    "fond": "#FFF8F5"
+   },
+   "magasin": {
+    "icone": [
+     102,
+     762,
+     117,
+     117
+    ],
+    "x": 236,
+    "baseNom": 784.5,
+    "pasNom": 26,
+    "tailleNom": 20.5,
+    "largeurNom": 185,
+    "couleurNom": "#040404",
+    "lignesNom": [
+     2,
+     1
+    ],
+    "baseSous": 806.5,
+    "tailleSous": 14.2,
+    "couleurSous": "#767676",
+    "largeur": 226,
+    "basMax": 846
+   },
+   "en": {
+    "titre": "expand your\nvocabulary\nwith Bovary",
+    "suite": "and learn more\nwords like these"
+   },
+   "tr": {
+    "titre": "Bovary ile kelime hazineni genişlet",
+    "suite": "ve bunlar gibi daha fazla kelime öğren"
+   },
+   "hu": {
+    "titre": "bővítsd\na szókincsed\na Bovaryval",
+    "suite": "és tanulj még több ilyen szót"
+   },
+   "pt-BR": {
+    "titre": "amplie seu vocabulário com o Bovary",
+    "suite": "e aprenda mais palavras como estas"
+   },
+   "sr": {
+    "titre": "proširi svoj rečnik uz Bovary",
+    "suite": "i nauči još ovakvih reči"
+   },
+   "it": {
+    "titre": "amplia il tuo vocabolario con Bovary",
+    "suite": "e impara altre parole come queste"
+   },
+   "pl": {
+    "titre": "poszerz swoje słownictwo z Bovary",
+    "suite": "i poznaj więcej takich słów"
+   }
+  }
+ ]
+}

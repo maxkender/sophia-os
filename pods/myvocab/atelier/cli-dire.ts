@@ -64,7 +64,9 @@ type Spec = {
   /** Ses mises en page mesurées : « vert » (ses posts du 15 au 17/11) ou « lavande » (fin novembre, début décembre). */
   gabarit: keyof typeof GABARITS | "sans";
   /** Sa pub : ses lignes (taille, base de la première, pas, encre) ; `centrer` : une ligne de moins que chez elle descend d'un demi-pas. */
-  pub: { taille: number; base: number; pas: number; couleur: string; lignesSiennes?: number };
+  pub: { taille: number; base: number; pas: number; couleur: string; lignesSiennes?: number; x?: number; largeur?: number };
+  /** Ses posts verts sans prononciation (44 k, 19/12) : la définition 223 px sous la phrase soutenue, la carte finit 109 px sous elle. */
+  sansPrononciation?: boolean;
   /** Ses pubs à deux téléphones : l'écran du second [x, y, l, h] (son bas peut sortir de la slide), le rayon de ses coins, l'écran de Bovary qu'il reçoit. */
   telephone2?: { cadre: Box; rayon: number; ecran: string };
   textes: Record<string, Textes>;
@@ -179,18 +181,25 @@ const blocsDire: Bloc[] = [
   { id: "prononciation", police: "prononciation", taille: G.prononciation.taille, pas: 34, espacement: 0.03, couleur: spec.couleurs.prononciation, x: 127, largeur: 830, suit: "soutenue", ecart: G.prononciation.ecart, base: 0, min: 600, max: 1300 },
   { id: "definition", police: "banale", taille: G.definition.taille, pas: G.definition.pas, espacement: -0.02, couleur: G.definition.couleur, x: 90, largeur: G.definition.largeur, suit: "prononciation", ecart: G.definition.ecart, base: 0, min: 900, max: 1290 },
 ];
+const blocsDireSansProno: Bloc[] = blocsDire
+  .filter((b) => b.id !== "prononciation")
+  .map((b) => (b.id === "definition" ? { ...b, suit: "soutenue", ecart: G.prononciation.ecart + G.definition.ecart } : b));
 const dire = (n: number): Slide => ({
   image: `${dossier}/${n}.jpg`,
   garder: ["en"],
   effacer: [[40, 170, 1000, 1000]],
   cartes: [
     { x: 86, l: 908, rayon: 22, couleur: "#fffefa", haut: 396, bas: { bloc: "banale", ecart: G.blancheBas } },
-    { x: 87, l: 906, rayon: 22, couleur: spec.couleurs.carte, haut: { bloc: "banale", ecart: G.carteHaut }, bas: { bloc: "prononciation", ecart: G.carteBas } },
+    spec.sansPrononciation
+      ? { x: 87, l: 906, rayon: 22, couleur: spec.couleurs.carte, haut: { bloc: "banale", ecart: G.carteHaut }, bas: { bloc: "soutenue", ecart: G.prononciation.ecart + G.carteBas } }
+      : { x: 87, l: 906, rayon: 22, couleur: spec.couleurs.carte, haut: { bloc: "banale", ecart: G.carteHaut }, bas: { bloc: "prononciation", ecart: G.carteBas } },
   ],
-  blocs: blocsDire,
-  ...parLangue((t) => {
+  blocs: spec.sansPrononciation ? blocsDireSansProno : blocsDire,
+  ...parLangue((t): Record<string, string> => {
     const p = t.paires[n - 2];
-    return { titre: t.titre, banale: p.banale, essai: t.essai, soutenue: p.soutenue, prononciation: p.prononciation, definition: p.definition };
+    return spec.sansPrononciation
+      ? { titre: t.titre, banale: p.banale, essai: t.essai, soutenue: p.soutenue, definition: p.definition }
+      : { titre: t.titre, banale: p.banale, essai: t.essai, soutenue: p.soutenue, prononciation: p.prononciation, definition: p.definition };
   }),
 });
 
@@ -204,6 +213,8 @@ const pub: Slide = {
   blocs: [
     SANS
       ? { id: "pub", police: "sansPub", taille: spec.pub.taille, pas: spec.pub.pas, couleur: spec.pub.couleur, x: 78, largeur: 930, base: spec.pub.base, min: 80, max: ty - 12, zone: [60, 100, 960, ty - 110] }
+      : spec.pub.x !== undefined
+      ? { id: "pub", police: "fraunces", taille: spec.pub.taille, pas: spec.pub.pas, couleur: spec.pub.couleur, x: spec.pub.x, largeur: spec.pub.largeur ?? 940, base: spec.pub.base, min: 80, max: ty - 12, zone: [60, 100, 990, 175] }
       : { id: "pub", police: "fraunces", taille: spec.pub.taille, pas: spec.pub.pas, couleur: spec.pub.couleur, cx: 540, largeur: 940, base: spec.pub.base, min: 80, max: ty - 12, zone: [60, 100, 960, 175], ...(spec.pub.lignesSiennes ? { lignesSiennes: spec.pub.lignesSiennes } : {}) },
   ],
   ...(spec.pub.lignesSiennes ? { centrer: true } : {}),

@@ -1,0 +1,810 @@
+{
+  "id": "mv-013",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@myvocab/photo/7709762303649991967",
+    "vues": 46800,
+    "publie_le": "2026-11-19",
+    "accroche": "3 smarter ways to say what you really mean"
+  },
+  "titre": {
+    "en": "3 smarter ways to say what you really mean",
+    "tr": "Gerçekten demek istediğini söylemenin 3 akıllıca yolu",
+    "hu": "3 okosabb mód arra, hogy kimondd, amit gondolsz",
+    "pt-BR": "3 jeitos mais inteligentes de dizer o que você quer dizer",
+    "sr": "3 pametnija načina da kažeš ono što zaista misliš",
+    "it": "3 modi più intelligenti per dire ciò che intendi davvero",
+    "pl": "3 mądrzejsze sposoby, by powiedzieć, co naprawdę masz na myśli"
+  },
+  "legendes": {
+    "en": "3 smarter ways to say what you really mean #vocabulary #writing #booktok #advancedvocabulary #learnontiktok",
+    "tr": "Gerçekten demek istediğini söylemenin 3 akıllıca yolu #vocabulary #writing #booktok #advancedvocabulary #learnontiktok",
+    "hu": "3 okosabb mód arra, hogy kimondd, amit gondolsz #vocabulary #writing #booktok #advancedvocabulary #learnontiktok",
+    "pt-BR": "3 jeitos mais inteligentes de dizer o que você quer dizer #vocabulary #writing #booktok #advancedvocabulary #learnontiktok",
+    "sr": "3 pametnija načina da kažeš ono što zaista misliš #vocabulary #writing #booktok #advancedvocabulary #learnontiktok",
+    "it": "3 modi più intelligenti per dire ciò che intendi davvero #vocabulary #writing #booktok #advancedvocabulary #learnontiktok",
+    "pl": "3 mądrzejsze sposoby, by powiedzieć, co naprawdę masz na myśli #vocabulary #writing #booktok #advancedvocabulary #learnontiktok"
+  },
+  "musique": {
+    "titre": "Open",
+    "url": "https://www.tiktok.com/music/open-7657677538592294928"
+  },
+  "notes": "Remake de son 47 k (« Words that make you sound INTELLIGENT », format « Instead of saying… », carte verte, gabarit « vert » d'atelier/cli-dire.ts). En anglais, ses slides 1 à 4 telles quelles ; ailleurs, un mot soutenu DE la langue par carte. Sa slide 5 (pub MyVocab) devient LA slide Bovary : son texte exact, 03_word-detail dans son téléphone, sa carte App Store refaite.",
+  "images": {
+    "images/source/7709762303649991967/1.jpg": {
+      "source": "@myvocab",
+      "url": "https://www.tiktok.com/@myvocab/photo/7709762303649991967",
+      "slide": 1
+    },
+    "images/source/7709762303649991967/2.jpg": {
+      "source": "@myvocab",
+      "url": "https://www.tiktok.com/@myvocab/photo/7709762303649991967",
+      "slide": 2
+    },
+    "images/source/7709762303649991967/3.jpg": {
+      "source": "@myvocab",
+      "url": "https://www.tiktok.com/@myvocab/photo/7709762303649991967",
+      "slide": 3
+    },
+    "images/source/7709762303649991967/4.jpg": {
+      "source": "@myvocab",
+      "url": "https://www.tiktok.com/@myvocab/photo/7709762303649991967",
+      "slide": 4
+    },
+    "images/source/7709762303649991967/5.jpg": {
+      "source": "@myvocab",
+      "url": "https://www.tiktok.com/@myvocab/photo/7709762303649991967",
+      "slide": 5
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7709762303649991967/1.jpg",
+      "garder": [
+        "en"
+      ],
+      "blocs": [
+        {
+          "id": "lignes",
+          "police": "couverture",
+          "taille": 77,
+          "pas": 116,
+          "couleur": "#050505",
+          "cx": 540,
+          "largeur": 900,
+          "base": 660,
+          "ancre": "bas",
+          "min": 300,
+          "max": 700
+        },
+        {
+          "id": "mot",
+          "police": "couvertureMot",
+          "taille": 99,
+          "pas": 110,
+          "couleur": "#07a13e",
+          "cx": 541,
+          "largeur": 960,
+          "base": 854,
+          "min": 720,
+          "max": 900
+        }
+      ],
+      "recopier": [
+        {
+          "zone": [
+            0,
+            470,
+            1080,
+            410
+          ],
+          "dy": -428
+        }
+      ],
+      "en": {
+        "lignes": "Words that make\nyou sound",
+        "mot": "INTELLIGENT"
+      },
+      "tr": {
+        "lignes": "Seni daha\nzeki gösteren",
+        "mot": "KELİMELER"
+      },
+      "hu": {
+        "lignes": "Szavak, amelyektől\núgy hangzol, mint egy",
+        "mot": "ZSENI"
+      },
+      "pt-BR": {
+        "lignes": "Palavras que fazem\nvocê parecer",
+        "mot": "INTELIGENTE"
+      },
+      "sr": {
+        "lignes": "Reči zbog kojih\nzvučiš",
+        "mot": "PAMETNO"
+      },
+      "it": {
+        "lignes": "Parole che ti fanno\nsembrare",
+        "mot": "INTELLIGENTE"
+      },
+      "pl": {
+        "lignes": "Słowa, dzięki którym\nbrzmisz",
+        "mot": "INTELIGENTNIE"
+      }
+    },
+    {
+      "image": "images/source/7709762303649991967/2.jpg",
+      "garder": [
+        "en"
+      ],
+      "effacer": [
+        [
+          40,
+          170,
+          1000,
+          1000
+        ]
+      ],
+      "cartes": [
+        {
+          "x": 86,
+          "l": 908,
+          "rayon": 22,
+          "couleur": "#fffefa",
+          "haut": 396,
+          "bas": {
+            "bloc": "banale",
+            "ecart": 79
+          }
+        },
+        {
+          "x": 87,
+          "l": 906,
+          "rayon": 22,
+          "couleur": "#93cb95",
+          "haut": {
+            "bloc": "banale",
+            "ecart": 125
+          },
+          "bas": {
+            "bloc": "prononciation",
+            "ecart": 36
+          }
+        }
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "police": "fraunces",
+          "taille": 80.5,
+          "pas": 92,
+          "couleur": "#060504",
+          "x": 87,
+          "largeur": 900,
+          "base": 275,
+          "min": 160,
+          "max": 345
+        },
+        {
+          "id": "banale",
+          "police": "banale",
+          "taille": 49.6,
+          "pas": 60,
+          "espacement": -0.02,
+          "couleur": "#232723",
+          "x": 125,
+          "largeur": 830,
+          "base": 515,
+          "min": 420,
+          "max": 650
+        },
+        {
+          "id": "essai",
+          "police": "essai",
+          "taille": 20,
+          "pas": 24,
+          "espacement": 0.06,
+          "couleur": "#114b2d",
+          "x": 127,
+          "largeur": 830,
+          "suit": "banale",
+          "ecart": 190,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "soutenue",
+          "police": "soutenue",
+          "taille": 56.6,
+          "pas": 82,
+          "espacement": -0.02,
+          "couleur": "#030403",
+          "x": 126,
+          "largeur": 810,
+          "suit": "essai",
+          "ecart": 108,
+          "remonte": 18,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "prononciation",
+          "police": "prononciation",
+          "taille": 27.2,
+          "pas": 34,
+          "espacement": 0.03,
+          "couleur": "#193a1a",
+          "x": 127,
+          "largeur": 830,
+          "suit": "soutenue",
+          "ecart": 73,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "definition",
+          "police": "banale",
+          "taille": 34.5,
+          "pas": 40,
+          "espacement": -0.02,
+          "couleur": "#282823",
+          "x": 90,
+          "largeur": 880,
+          "suit": "prononciation",
+          "ecart": 150,
+          "base": 0,
+          "min": 900,
+          "max": 1290
+        }
+      ],
+      "en": {
+        "titre": "Instead of saying...",
+        "banale": "“You’re pretending you don’t know.”",
+        "essai": "TRY THIS",
+        "soutenue": "“That’s disingenuous.”",
+        "prononciation": "dis-in-JEN-yoo-us",
+        "definition": "Not sincere or honest about your intentions."
+      },
+      "tr": {
+        "titre": "Bunu söylemek yerine...",
+        "banale": "“Bilmiyormuş gibi yapıyorsun.”",
+        "essai": "ŞUNU DENE",
+        "soutenue": "“Bu, samimiyetsizlik.”",
+        "prononciation": "sa-mi-mi-yet-siz-LİK",
+        "definition": "Niyetleri konusunda içten ve dürüst olmamak."
+      },
+      "hu": {
+        "titre": "Ne azt mondd...",
+        "banale": "„Úgy teszel, mintha nem tudnád.”",
+        "essai": "MONDD INKÁBB",
+        "soutenue": "„Ez képmutató.”",
+        "prononciation": "KÉP-mu-ta-tó",
+        "definition": "Nem őszinte a szándékait illetően."
+      },
+      "pt-BR": {
+        "titre": "Em vez de dizer...",
+        "banale": "“Você está fingindo que não sabe.”",
+        "essai": "TENTE ISTO",
+        "soutenue": "“Isso é dissimulado.”",
+        "prononciation": "dis-si-mu-LA-do",
+        "definition": "Que não é sincero sobre as próprias intenções."
+      },
+      "sr": {
+        "titre": "Umesto da kažeš...",
+        "banale": "„Praviš se da ne znaš.“",
+        "essai": "PROBAJ OVO",
+        "soutenue": "„To je neiskreno.“",
+        "prononciation": "NE-is-kre-no",
+        "definition": "Nije iskreno ni pošteno u pogledu namera."
+      },
+      "it": {
+        "titre": "Invece di dire...",
+        "banale": "«Fai finta di non sapere.»",
+        "essai": "PROVA QUESTO",
+        "soutenue": "«È ipocrita.»",
+        "prononciation": "i-PO-cri-ta",
+        "definition": "Non sincero riguardo alle proprie intenzioni."
+      },
+      "pl": {
+        "titre": "Zamiast mówić...",
+        "banale": "„Udajesz, że nie wiesz.”",
+        "essai": "SPRÓBUJ TEGO",
+        "soutenue": "„To nieszczere.”",
+        "prononciation": "nie-SZCZE-re",
+        "definition": "Nieuczciwy co do własnych intencji."
+      }
+    },
+    {
+      "image": "images/source/7709762303649991967/3.jpg",
+      "garder": [
+        "en"
+      ],
+      "effacer": [
+        [
+          40,
+          170,
+          1000,
+          1000
+        ]
+      ],
+      "cartes": [
+        {
+          "x": 86,
+          "l": 908,
+          "rayon": 22,
+          "couleur": "#fffefa",
+          "haut": 396,
+          "bas": {
+            "bloc": "banale",
+            "ecart": 79
+          }
+        },
+        {
+          "x": 87,
+          "l": 906,
+          "rayon": 22,
+          "couleur": "#93cb95",
+          "haut": {
+            "bloc": "banale",
+            "ecart": 125
+          },
+          "bas": {
+            "bloc": "prononciation",
+            "ecart": 36
+          }
+        }
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "police": "fraunces",
+          "taille": 80.5,
+          "pas": 92,
+          "couleur": "#060504",
+          "x": 87,
+          "largeur": 900,
+          "base": 275,
+          "min": 160,
+          "max": 345
+        },
+        {
+          "id": "banale",
+          "police": "banale",
+          "taille": 49.6,
+          "pas": 60,
+          "espacement": -0.02,
+          "couleur": "#232723",
+          "x": 125,
+          "largeur": 830,
+          "base": 515,
+          "min": 420,
+          "max": 650
+        },
+        {
+          "id": "essai",
+          "police": "essai",
+          "taille": 20,
+          "pas": 24,
+          "espacement": 0.06,
+          "couleur": "#114b2d",
+          "x": 127,
+          "largeur": 830,
+          "suit": "banale",
+          "ecart": 190,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "soutenue",
+          "police": "soutenue",
+          "taille": 56.6,
+          "pas": 82,
+          "espacement": -0.02,
+          "couleur": "#030403",
+          "x": 126,
+          "largeur": 810,
+          "suit": "essai",
+          "ecart": 108,
+          "remonte": 18,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "prononciation",
+          "police": "prononciation",
+          "taille": 27.2,
+          "pas": 34,
+          "espacement": 0.03,
+          "couleur": "#193a1a",
+          "x": 127,
+          "largeur": 830,
+          "suit": "soutenue",
+          "ecart": 73,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "definition",
+          "police": "banale",
+          "taille": 34.5,
+          "pas": 40,
+          "espacement": -0.02,
+          "couleur": "#282823",
+          "x": 90,
+          "largeur": 880,
+          "suit": "prononciation",
+          "ecart": 150,
+          "base": 0,
+          "min": 900,
+          "max": 1290
+        }
+      ],
+      "en": {
+        "titre": "Instead of saying...",
+        "banale": "“You’re making it sound too simple.”",
+        "essai": "TRY THIS",
+        "soutenue": "“That’s a reductive take.”",
+        "prononciation": "rih-DUK-tiv",
+        "definition": "Making something seem simpler than it really is."
+      },
+      "tr": {
+        "titre": "Bunu söylemek yerine...",
+        "banale": "“Bunu fazla basit gösteriyorsun.”",
+        "essai": "ŞUNU DENE",
+        "soutenue": "“Bu, indirgemeci bir bakış.”",
+        "prononciation": "in-dir-ge-me-Cİ",
+        "definition": "Bir şeyi olduğundan daha basit göstermek."
+      },
+      "hu": {
+        "titre": "Ne azt mondd...",
+        "banale": "„Túl egyszerűnek állítod be.”",
+        "essai": "MONDD INKÁBB",
+        "soutenue": "„Ez leegyszerűsítő megközelítés.”",
+        "prononciation": "LE-egy-sze-rű-sí-tő",
+        "definition": "Valamit egyszerűbbnek mutat, mint amilyen."
+      },
+      "pt-BR": {
+        "titre": "Em vez de dizer...",
+        "banale": "“Você está simplificando demais.”",
+        "essai": "TENTE ISTO",
+        "soutenue": "“Essa é uma visão reducionista.”",
+        "prononciation": "re-du-cio-NIS-ta",
+        "definition": "Que faz algo parecer mais simples do que é."
+      },
+      "sr": {
+        "titre": "Umesto da kažeš...",
+        "banale": "„Previše to pojednostavljuješ.“",
+        "essai": "PROBAJ OVO",
+        "soutenue": "„To je pojednostavljeno viđenje.“",
+        "prononciation": "po-jed-NO-stav-lje-no",
+        "definition": "Prikazuje nešto jednostavnijim nego što jeste."
+      },
+      "it": {
+        "titre": "Invece di dire...",
+        "banale": "«La fai troppo semplice.»",
+        "essai": "PROVA QUESTO",
+        "soutenue": "«È una visione riduttiva.»",
+        "prononciation": "ri-dut-TI-va",
+        "definition": "Che fa sembrare qualcosa più semplice di com’è."
+      },
+      "pl": {
+        "titre": "Zamiast mówić...",
+        "banale": "„Za bardzo to upraszczasz.”",
+        "essai": "SPRÓBUJ TEGO",
+        "soutenue": "„To redukcjonistyczne ujęcie.”",
+        "prononciation": "re-duk-cjo-ni-STYCZ-ne",
+        "definition": "Przedstawiające coś jako prostsze, niż jest."
+      }
+    },
+    {
+      "image": "images/source/7709762303649991967/4.jpg",
+      "garder": [
+        "en"
+      ],
+      "effacer": [
+        [
+          40,
+          170,
+          1000,
+          1000
+        ]
+      ],
+      "cartes": [
+        {
+          "x": 86,
+          "l": 908,
+          "rayon": 22,
+          "couleur": "#fffefa",
+          "haut": 396,
+          "bas": {
+            "bloc": "banale",
+            "ecart": 79
+          }
+        },
+        {
+          "x": 87,
+          "l": 906,
+          "rayon": 22,
+          "couleur": "#93cb95",
+          "haut": {
+            "bloc": "banale",
+            "ecart": 125
+          },
+          "bas": {
+            "bloc": "prononciation",
+            "ecart": 36
+          }
+        }
+      ],
+      "blocs": [
+        {
+          "id": "titre",
+          "police": "fraunces",
+          "taille": 80.5,
+          "pas": 92,
+          "couleur": "#060504",
+          "x": 87,
+          "largeur": 900,
+          "base": 275,
+          "min": 160,
+          "max": 345
+        },
+        {
+          "id": "banale",
+          "police": "banale",
+          "taille": 49.6,
+          "pas": 60,
+          "espacement": -0.02,
+          "couleur": "#232723",
+          "x": 125,
+          "largeur": 830,
+          "base": 515,
+          "min": 420,
+          "max": 650
+        },
+        {
+          "id": "essai",
+          "police": "essai",
+          "taille": 20,
+          "pas": 24,
+          "espacement": 0.06,
+          "couleur": "#114b2d",
+          "x": 127,
+          "largeur": 830,
+          "suit": "banale",
+          "ecart": 190,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "soutenue",
+          "police": "soutenue",
+          "taille": 56.6,
+          "pas": 82,
+          "espacement": -0.02,
+          "couleur": "#030403",
+          "x": 126,
+          "largeur": 810,
+          "suit": "essai",
+          "ecart": 108,
+          "remonte": 18,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "prononciation",
+          "police": "prononciation",
+          "taille": 27.2,
+          "pas": 34,
+          "espacement": 0.03,
+          "couleur": "#193a1a",
+          "x": 127,
+          "largeur": 830,
+          "suit": "soutenue",
+          "ecart": 73,
+          "base": 0,
+          "min": 600,
+          "max": 1300
+        },
+        {
+          "id": "definition",
+          "police": "banale",
+          "taille": 34.5,
+          "pas": 40,
+          "espacement": -0.02,
+          "couleur": "#282823",
+          "x": 90,
+          "largeur": 880,
+          "suit": "prononciation",
+          "ecart": 150,
+          "base": 0,
+          "min": 900,
+          "max": 1290
+        }
+      ],
+      "en": {
+        "titre": "Instead of saying...",
+        "banale": "“You’re talking down to me.”",
+        "essai": "TRY THIS",
+        "soutenue": "“That sounds condescending.”",
+        "prononciation": "kon-dih-SEN-ding",
+        "definition": "Acting as though you are better or smarter than others."
+      },
+      "tr": {
+        "titre": "Bunu söylemek yerine...",
+        "banale": "“Benimle tepeden konuşuyorsun.”",
+        "essai": "ŞUNU DENE",
+        "soutenue": "“Bu, küçümseyici geliyor.”",
+        "prononciation": "kü-çüm-se-yi-Cİ",
+        "definition": "Kendini başkalarından üstün ya da zeki sayan."
+      },
+      "hu": {
+        "titre": "Ne azt mondd...",
+        "banale": "„Lenézően beszélsz velem.”",
+        "essai": "MONDD INKÁBB",
+        "soutenue": "„Ez leereszkedően hangzik.”",
+        "prononciation": "LE-e-resz-ke-dő-en",
+        "definition": "Úgy viselkedik, mintha jobb vagy okosabb volna másoknál."
+      },
+      "pt-BR": {
+        "titre": "Em vez de dizer...",
+        "banale": "“Você está falando comigo de cima.”",
+        "essai": "TENTE ISTO",
+        "soutenue": "“Isso soa condescendente.”",
+        "prononciation": "con-des-cen-DEN-te",
+        "definition": "Agir como se fosse melhor ou mais esperto que os outros."
+      },
+      "sr": {
+        "titre": "Umesto da kažeš...",
+        "banale": "„Pričaš sa mnom s visine.“",
+        "essai": "PROBAJ OVO",
+        "soutenue": "„To zvuči snishodljivo.“",
+        "prononciation": "SNIS-hod-lji-vo",
+        "definition": "Ponašati se kao da si bolji ili pametniji od drugih."
+      },
+      "it": {
+        "titre": "Invece di dire...",
+        "banale": "«Mi parli dall’alto in basso.»",
+        "essai": "PROVA QUESTO",
+        "soutenue": "«Suona condiscendente.»",
+        "prononciation": "con-di-scen-DEN-te",
+        "definition": "Comportarsi come se si fosse migliori o più intelligenti degli altri."
+      },
+      "pl": {
+        "titre": "Zamiast mówić...",
+        "banale": "„Mówisz do mnie z góry.”",
+        "essai": "SPRÓBUJ TEGO",
+        "soutenue": "„To brzmi protekcjonalnie.”",
+        "prononciation": "pro-tek-cjo-NAL-nie",
+        "definition": "Zachowywać się, jakby było się lepszym lub mądrzejszym od innych."
+      }
+    },
+    {
+      "image": "images/source/7709762303649991967/5.jpg",
+      "app": true,
+      "blocs": [
+        {
+          "id": "pub",
+          "police": "fraunces",
+          "taille": 55.3,
+          "pas": 65,
+          "couleur": "#312921",
+          "cx": 540,
+          "largeur": 940,
+          "base": 184,
+          "min": 80,
+          "max": 342,
+          "zone": [
+            60,
+            100,
+            960,
+            175
+          ]
+        }
+      ],
+      "effacer": [
+        [
+          73,
+          350,
+          416,
+          889
+        ],
+        [
+          551,
+          532,
+          128,
+          130
+        ],
+        [
+          685,
+          540,
+          236,
+          76
+        ]
+      ],
+      "evite": [
+        [
+          77,
+          354,
+          408,
+          881
+        ],
+        [
+          540,
+          526,
+          385,
+          148
+        ]
+      ],
+      "capture": [
+        {
+          "ecran": "03_word-detail.jpg",
+          "cadre": [
+            77,
+            354,
+            408,
+            881
+          ],
+          "recadrage": [
+            69,
+            382,
+            506,
+            1016
+          ],
+          "rayon": 50,
+          "fond": "#FFF8F5"
+        }
+      ],
+      "magasin": {
+        "icone": [
+          557,
+          538,
+          117,
+          117
+        ],
+        "x": 691,
+        "baseNom": 560.5,
+        "pasNom": 26,
+        "tailleNom": 20.5,
+        "largeurNom": 185,
+        "couleurNom": "#040404",
+        "lignesNom": [
+          2,
+          1
+        ],
+        "baseSous": 582.5,
+        "tailleSous": 14.2,
+        "couleurSous": "#767676",
+        "largeur": 226,
+        "basMax": 622
+      },
+      "en": {
+        "pub": "Search “Bovary: Learn New Words”\non the App Store for more!"
+      },
+      "tr": {
+        "pub": "Daha fazlası için App Store’da\n“Bovary: Learn New Words” diye arat!"
+      },
+      "hu": {
+        "pub": "Keresd a „Bovary: Learn New Words”\nappot az App Store-ban még többért!"
+      },
+      "pt-BR": {
+        "pub": "Pesquise “Bovary: Learn New Words”\nna App Store para ver mais!"
+      },
+      "sr": {
+        "pub": "Potraži „Bovary: Learn New Words“\nna App Store-u za još više!"
+      },
+      "it": {
+        "pub": "Cerca «Bovary: Learn New Words»\nsull’App Store per scoprirne di più!"
+      },
+      "pl": {
+        "pub": "Wyszukaj „Bovary: Learn New Words”\nw App Store, by poznać więcej!"
+      }
+    }
+  ]
+}

@@ -25,7 +25,13 @@
 //   optique 14 : sa troisième variante « Instead of saying… » (18/12) : son
 //   titre en 700 (−0,03 em), ses phrases banales et ses définitions en 400,
 //   ses « INSTEAD » / « TRY THIS » en 600 (+0,08 em), sa pub en 500 ; la phrase
-//   soutenue y est en Cormorant Garamond 500, en vert.
+//   soutenue y est en Cormorant Garamond 500, en vert ;
+// - Newsreader (Production Type, SIL OFL 1.1, polices/OFL-Newsreader.txt),
+//   taille optique 24 : ses listes de mots sur vieux papier (19/12) : le mot en
+//   600, sa définition, sa couverture et le titre de sa pub en 400 ; ses
+//   exemples en italique (taille optique 16), la suite de sa pub en italique
+//   (24) ; leur prononciation en Arimo gras (Steve Matteson, SIL OFL 1.1,
+//   polices/OFL-Arimo.txt), le dessin d'Arial.
 // Instances statiques des polices variables (fontTools). Elles couvrent le
 // latin étendu des 7 langues (en, tr, hu, pt-BR, sr latin, it, pl).
 // Enregistrées sous des noms à nous.
@@ -55,6 +61,12 @@ export const POLICE = {
   sansEtiquette: "MV DM Sans 600",
   sansPub: "MV DM Sans 500",
   soutenueSans: "MV Cormorant 500 vert",
+  /** Ses listes sur vieux papier (Newsreader, Arimo). */
+  papierMot: "MV Newsreader 600",
+  papier: "MV Newsreader 400",
+  papierExemple: "MV Newsreader Italique 16",
+  papierItalique: "MV Newsreader Italique 24",
+  papierProno: "MV Arimo 700",
   carte: "Carte",
   carteGras: "CarteGras",
 } as const;
@@ -78,6 +90,11 @@ export const METRIQUES: Record<Police, { asc: number; desc: number }> = {
   sansEtiquette: { asc: 0.95, desc: 0.27 },
   sansPub: { asc: 0.95, desc: 0.27 },
   soutenueSans: { asc: 0.86, desc: 0.3 },
+  papierMot: { asc: 0.9, desc: 0.28 },
+  papier: { asc: 0.9, desc: 0.28 },
+  papierExemple: { asc: 0.9, desc: 0.28 },
+  papierItalique: { asc: 0.9, desc: 0.28 },
+  papierProno: { asc: 0.92, desc: 0.22 },
   carte: { asc: 0.95, desc: 0.25 },
   carteGras: { asc: 0.95, desc: 0.25 },
 };
@@ -98,5 +115,10 @@ GlobalFonts.registerFromPath(join(DOSSIER, "DMSans-14-400.ttf"), POLICE.sans);
 GlobalFonts.registerFromPath(join(DOSSIER, "DMSans-14-600.ttf"), POLICE.sansEtiquette);
 GlobalFonts.registerFromPath(join(DOSSIER, "DMSans-14-500.ttf"), POLICE.sansPub);
 GlobalFonts.registerFromPath(join(DOSSIER, "CormorantGaramond-500.ttf"), POLICE.soutenueSans);
+GlobalFonts.registerFromPath(join(DOSSIER, "Newsreader-24-600.ttf"), POLICE.papierMot);
+GlobalFonts.registerFromPath(join(DOSSIER, "Newsreader-24-400.ttf"), POLICE.papier);
+GlobalFonts.registerFromPath(join(DOSSIER, "Newsreader-Italic-16-400.ttf"), POLICE.papierExemple);
+GlobalFonts.registerFromPath(join(DOSSIER, "Newsreader-Italic-24-400.ttf"), POLICE.papierItalique);
+GlobalFonts.registerFromPath(join(DOSSIER, "Arimo-700.ttf"), POLICE.papierProno);
 GlobalFonts.registerFromPath(join(DOSSIER, "Inter-400.ttf"), POLICE.carte);
 GlobalFonts.registerFromPath(join(DOSSIER, "Inter-600.ttf"), POLICE.carteGras);

@@ -213,16 +213,25 @@ plus long, avant de livrer.
    boite`. Le 18/12 : **mv-007** (41 k, lavande), **mv-008** (90 k,
    `7707579281190309150`, sa TROISIÈME variante en DM Sans : gabarit « sans »,
    carte « INSTEAD », carte vert pâle, Cormorant vert, 6 slides), **mv-009**
-   (47 k, vert). **En chantier** : ses listes de mots sur VIEUX PAPIER
-   (93 k `7699758213033397534`, 12 k `7717483085985500446`, couverture sur
-   un tableau de Van Gogh avec un encadré crème, slides de mots sur papier
-   texturé, pub sur papier). Son papier a du grain : un aplat se verrait.
-   Ses slides de mots d'un même post partagent exactement le même papier :
-   `node atelier/papier.mjs` le reconstitue, mais un fantôme de son mot reste
-   (comblement à corriger en luminosité). Ils passent en PREMIER le 19/12.
-   Après eux, le 55 k `7705331753178778911` (« Stop using the same words over
-   and over », cartes « Instead of “very happy” → Elated », encore un autre
-   format).
+   (47 k, vert). Le 19/12 : **mv-010** (93 k, `7699758213033397534`) et
+   **mv-011** (12 k, `7717483085985500446`), ses listes de mots sur VIEUX
+   PAPIER (couverture Van Gogh à encadré crème, Newsreader et Arimo) : son
+   papier a du grain, un aplat se verrait ; ses slides de mots d'un même post
+   partagent exactement le même papier, `node atelier/papier.mjs` en
+   reconstitue un papier vierge (images/papier/), posé sous nos textes par
+   `recopier` avec `depuis` ; sa pub sur papier se nettoie de même (`--boite`,
+   avec `--dy` ou `--depuis`). Puis **mv-012** (44 k, vert SANS prononciation :
+   `sansPrononciation`, pub en Fraunces à gauche : `pub.x`) et **mv-013**
+   (47 k, vert).
+   **En chantier, à faire en PREMIER le 20/12** : le 55 k `7705331753178778911`
+   (« Stop using the same words over and over », « Say it better », cartes
+   blanches « Instead of “very happy” → Elated » en grotesque, police pas
+   encore identifiée : Inter ou Instrument Sans, à superposer), puis le 22,9 k
+   `7713710038044527902` (« Words that make you sound incredibly WELL-READ » :
+   mot, filet rose, définition, exemple dans une carte rose : encore un
+   gabarit).
+   Hongrois : « a Bovaryval » (harmonie vocalique, comme mv-001) ; mv-005 à
+   mv-008 portent par erreur « a Bovaryvel ».
 
    **Son format « Instead of saying… » se fait avec `node atelier/cli-dire.ts
    mv-NNN`** : tu écris `posts/mv-NNN.textes.json` (comme mv-002 à mv-006 :

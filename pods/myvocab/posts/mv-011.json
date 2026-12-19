@@ -1,0 +1,644 @@
+{
+ "id": "mv-011",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@myvocab/photo/7717483085985500446",
+  "vues": 12500,
+  "publie_le": "2026-12-10",
+  "accroche": "add these to your everyday vocabulary."
+ },
+ "titre": {
+  "en": "add these to your everyday vocabulary.",
+  "tr": "Bunları günlük kelime dağarcığına ekle.",
+  "hu": "Add hozzá ezeket a mindennapi szókincsedhez.",
+  "pt-BR": "Adicione estas ao seu vocabulário do dia a dia.",
+  "sr": "Dodaj ove reči u svoj svakodnevni rečnik.",
+  "it": "Aggiungi queste al tuo vocabolario di tutti i giorni.",
+  "pl": "Dodaj je do swojego codziennego słownictwa."
+ },
+ "legendes": {
+  "en": "add these to your everyday vocabulary. #vocabulary #englishvocabulary #wordoftheday #learnenglish #selfimprovement",
+  "tr": "Bunları günlük kelime dağarcığına ekle. #vocabulary #englishvocabulary #wordoftheday #learnenglish #selfimprovement",
+  "hu": "Add hozzá ezeket a mindennapi szókincsedhez. #vocabulary #englishvocabulary #wordoftheday #learnenglish #selfimprovement",
+  "pt-BR": "Adicione estas ao seu vocabulário do dia a dia. #vocabulary #englishvocabulary #wordoftheday #learnenglish #selfimprovement",
+  "sr": "Dodaj ove reči u svoj svakodnevni rečnik. #vocabulary #englishvocabulary #wordoftheday #learnenglish #selfimprovement",
+  "it": "Aggiungi queste al tuo vocabolario di tutti i giorni. #vocabulary #englishvocabulary #wordoftheday #learnenglish #selfimprovement",
+  "pl": "Dodaj je do swojego codziennego słownictwa. #vocabulary #englishvocabulary #wordoftheday #learnenglish #selfimprovement"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695524885280049933"
+ },
+ "notes": "Remake de son 12 k (« 3 words that deserve to be used more often », même format que mv-010 : vieux papier, couverture Van Gogh). Ses 5 slides gardées ; en anglais, ses slides 1 à 4 telles quelles ; ailleurs, ses textes effacés en repeignant SON papier, reconstitué de ses trois slides de mots (atelier/papier.mjs, images/papier/), et réécrits en Newsreader et Arimo, avec trois mots soutenus DE la langue. Sa slide 5 (pub « Discover more words with MyVocab. Link in bio! ») devient LA slide Bovary : son texte exact sans « Link in bio! », son papier refait sous le texte (grain de son papier de mots), 03_word-detail et 05_widget dans ses deux téléphones, sa carte App Store refaite.",
+ "images": {
+  "images/source/7717483085985500446/1.jpg": {
+   "source": "@myvocab",
+   "url": "https://www.tiktok.com/@myvocab/photo/7717483085985500446",
+   "slide": 1
+  },
+  "images/source/7717483085985500446/2.jpg": {
+   "source": "@myvocab",
+   "url": "https://www.tiktok.com/@myvocab/photo/7717483085985500446",
+   "slide": 2
+  },
+  "images/source/7717483085985500446/3.jpg": {
+   "source": "@myvocab",
+   "url": "https://www.tiktok.com/@myvocab/photo/7717483085985500446",
+   "slide": 3
+  },
+  "images/source/7717483085985500446/4.jpg": {
+   "source": "@myvocab",
+   "url": "https://www.tiktok.com/@myvocab/photo/7717483085985500446",
+   "slide": 4
+  },
+  "images/source/7717483085985500446/5.jpg": {
+   "source": "@myvocab",
+   "url": "https://www.tiktok.com/@myvocab/photo/7717483085985500446",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7717483085985500446/1.jpg",
+   "garder": [
+    "en"
+   ],
+   "centrer": true,
+   "blocs": [
+    {
+     "id": "lignes",
+     "police": "papier",
+     "lignesSiennes": 3,
+     "taille": 68,
+     "pas": 82,
+     "couleur": "#322920",
+     "cx": 539,
+     "largeur": 560,
+     "base": 617,
+     "min": 400,
+     "max": 950,
+     "zone": [
+      232,
+      540,
+      616,
+      270
+     ]
+    }
+   ],
+   "en": {
+    "lignes": "3 words that\ndeserve to be\nused more often"
+   },
+   "tr": {
+    "lignes": "Daha sık kullanılmayı hak eden 3 kelime"
+   },
+   "hu": {
+    "lignes": "3 szó, amit gyakrabban kellene használni"
+   },
+   "pt-BR": {
+    "lignes": "3 palavras que merecem ser mais usadas"
+   },
+   "sr": {
+    "lignes": "3 reči koje zaslužuju da se češće koriste"
+   },
+   "it": {
+    "lignes": "3 parole che meritano di essere usate più spesso"
+   },
+   "pl": {
+    "lignes": "3 słowa, które zasługują, by używać ich częściej"
+   }
+  },
+  {
+   "image": "images/source/7717483085985500446/2.jpg",
+   "garder": [
+    "en"
+   ],
+   "centrer": true,
+   "recopier": [
+    {
+     "zone": [
+      30,
+      370,
+      1020,
+      740
+     ],
+     "dy": 0,
+     "depuis": "images/papier/7717483085985500446.jpg"
+    }
+   ],
+   "evite": [
+    [
+     330,
+     1112,
+     420,
+     130
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "mot",
+     "police": "papierMot",
+     "lignesSiennes": 1,
+     "taille": 104,
+     "pas": 110,
+     "couleur": "#312820",
+     "x": 70,
+     "largeur": 930,
+     "base": 525,
+     "min": 250,
+     "max": 1100
+    },
+    {
+     "id": "prononciation",
+     "police": "papierProno",
+     "lignesSiennes": 1,
+     "taille": 36.8,
+     "pas": 42,
+     "couleur": "#907459",
+     "x": 72,
+     "largeur": 930,
+     "suit": "mot",
+     "ecart": 67,
+     "base": 0,
+     "min": 250,
+     "max": 1100
+    },
+    {
+     "id": "definition",
+     "police": "papier",
+     "lignesSiennes": 2,
+     "taille": 49.5,
+     "pas": 67,
+     "couleur": "#332a21",
+     "x": 72,
+     "largeur": 840,
+     "suit": "prononciation",
+     "ecart": 109,
+     "base": 0,
+     "min": 250,
+     "max": 1100
+    },
+    {
+     "id": "exemple",
+     "police": "papierExemple",
+     "lignesSiennes": 2,
+     "taille": 39.7,
+     "pas": 51,
+     "couleur": "#716252",
+     "x": 70,
+     "largeur": 790,
+     "suit": "definition",
+     "ecart": 106,
+     "base": 0,
+     "min": 250,
+     "max": 1100
+    }
+   ],
+   "en": {
+    "mot": "Serendipity",
+    "prononciation": "ser-un-DIP-ih-tee",
+    "definition": "(n.) Finding something good by chance.",
+    "exemple": "“Meeting my best friend was pure serendipity.”"
+   },
+   "tr": {
+    "mot": "Kısmet",
+    "prononciation": "kıs-MET",
+    "definition": "(i.) Beklenmedik, güzel bir rastlantı; nasip.",
+    "exemple": "“En yakın arkadaşımla tanışmam tam bir kısmetti.”"
+   },
+   "hu": {
+    "mot": "Szerencsés véletlen",
+    "prononciation": "SZE-ren-csés VÉ-let-len",
+    "definition": "(fn.) Amikor véletlenül valami jóra bukkanunk.",
+    "exemple": "„A legjobb barátommal egy szerencsés véletlen hozott össze.”"
+   },
+   "pt-BR": {
+    "mot": "Serendipidade",
+    "prononciation": "se-ren-di-pi-DA-de",
+    "definition": "(s.f.) Encontrar algo bom por acaso.",
+    "exemple": "“Conhecer minha melhor amiga foi pura serendipidade.”"
+   },
+   "sr": {
+    "mot": "Srećna slučajnost",
+    "prononciation": "SREĆ-na SLU-čaj-nost",
+    "definition": "(im.) Kad slučajno naiđemo na nešto dobro.",
+    "exemple": "„Upoznavanje moje najbolje drugarice bilo je srećna slučajnost.“"
+   },
+   "it": {
+    "mot": "Serendipità",
+    "prononciation": "se-ren-di-pi-TÀ",
+    "definition": "(s.f.) Trovare per caso qualcosa di buono.",
+    "exemple": "«Conoscere la mia migliore amica è stata pura serendipità.»"
+   },
+   "pl": {
+    "mot": "Szczęśliwy traf",
+    "prononciation": "SZCZĘŚ-li-wy TRAF",
+    "definition": "(rz.) Przypadkowe odkrycie czegoś dobrego.",
+    "exemple": "„Poznanie mojej najlepszej przyjaciółki to był szczęśliwy traf.”"
+   }
+  },
+  {
+   "image": "images/source/7717483085985500446/3.jpg",
+   "garder": [
+    "en"
+   ],
+   "centrer": true,
+   "recopier": [
+    {
+     "zone": [
+      30,
+      370,
+      1020,
+      740
+     ],
+     "dy": 0,
+     "depuis": "images/papier/7717483085985500446.jpg"
+    }
+   ],
+   "evite": [
+    [
+     330,
+     1112,
+     420,
+     130
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "mot",
+     "police": "papierMot",
+     "lignesSiennes": 1,
+     "taille": 104,
+     "pas": 110,
+     "couleur": "#312820",
+     "x": 70,
+     "largeur": 930,
+     "base": 525,
+     "min": 250,
+     "max": 1100
+    },
+    {
+     "id": "prononciation",
+     "police": "papierProno",
+     "lignesSiennes": 1,
+     "taille": 36.8,
+     "pas": 42,
+     "couleur": "#907459",
+     "x": 72,
+     "largeur": 930,
+     "suit": "mot",
+     "ecart": 67,
+     "base": 0,
+     "min": 250,
+     "max": 1100
+    },
+    {
+     "id": "definition",
+     "police": "papier",
+     "lignesSiennes": 2,
+     "taille": 49.5,
+     "pas": 67,
+     "couleur": "#332a21",
+     "x": 72,
+     "largeur": 840,
+     "suit": "prononciation",
+     "ecart": 109,
+     "base": 0,
+     "min": 250,
+     "max": 1100
+    },
+    {
+     "id": "exemple",
+     "police": "papierExemple",
+     "lignesSiennes": 2,
+     "taille": 39.7,
+     "pas": 51,
+     "couleur": "#716252",
+     "x": 70,
+     "largeur": 790,
+     "suit": "definition",
+     "ecart": 106,
+     "base": 0,
+     "min": 250,
+     "max": 1100
+    }
+   ],
+   "en": {
+    "mot": "Incisive",
+    "prononciation": "in-SY-siv",
+    "definition": "(adj.) Clear, sharp, and quick to get to the point.",
+    "exemple": "“She asked an incisive question that changed the discussion.”"
+   },
+   "tr": {
+    "mot": "Keskin",
+    "prononciation": "kes-KİN",
+    "definition": "(sıf.) Açık, net ve sözü dolandırmadan konuya giren.",
+    "exemple": "“Tartışmanın seyrini değiştiren keskin bir soru sordu.”"
+   },
+   "hu": {
+    "mot": "Lényegre törő",
+    "prononciation": "LÉ-nyeg-re TÖ-rő",
+    "definition": "(mn.) Világos, éles, és gyorsan a lényegre tér.",
+    "exemple": "„Lényegre törő kérdést tett fel, amely megváltoztatta a vitát.”"
+   },
+   "pt-BR": {
+    "mot": "Incisivo",
+    "prononciation": "in-ci-SI-vo",
+    "definition": "(adj.) Claro, afiado e direto ao ponto.",
+    "exemple": "“Ela fez uma pergunta incisiva que mudou a discussão.”"
+   },
+   "sr": {
+    "mot": "Oštrouman",
+    "prononciation": "OŠ-tro-u-man",
+    "definition": "(prid.) Jasan, oštar i brzo prelazi na stvar.",
+    "exemple": "„Postavila je oštroumno pitanje koje je promenilo raspravu.“"
+   },
+   "it": {
+    "mot": "Incisivo",
+    "prononciation": "in-ci-SI-vo",
+    "definition": "(agg.) Chiaro, tagliente e subito al punto.",
+    "exemple": "«Ha fatto una domanda incisiva che ha cambiato la discussione.»"
+   },
+   "pl": {
+    "mot": "Celny",
+    "prononciation": "CEL-ny",
+    "definition": "(przym.) Jasny, trafny i od razu w sedno.",
+    "exemple": "„Zadała celne pytanie, które zmieniło dyskusję.”"
+   }
+  },
+  {
+   "image": "images/source/7717483085985500446/4.jpg",
+   "garder": [
+    "en"
+   ],
+   "centrer": true,
+   "recopier": [
+    {
+     "zone": [
+      30,
+      370,
+      1020,
+      740
+     ],
+     "dy": 0,
+     "depuis": "images/papier/7717483085985500446.jpg"
+    }
+   ],
+   "evite": [
+    [
+     330,
+     1112,
+     420,
+     130
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "mot",
+     "police": "papierMot",
+     "lignesSiennes": 1,
+     "taille": 104,
+     "pas": 110,
+     "couleur": "#312820",
+     "x": 70,
+     "largeur": 930,
+     "base": 525,
+     "min": 250,
+     "max": 1100
+    },
+    {
+     "id": "prononciation",
+     "police": "papierProno",
+     "lignesSiennes": 1,
+     "taille": 36.8,
+     "pas": 42,
+     "couleur": "#907459",
+     "x": 72,
+     "largeur": 930,
+     "suit": "mot",
+     "ecart": 67,
+     "base": 0,
+     "min": 250,
+     "max": 1100
+    },
+    {
+     "id": "definition",
+     "police": "papier",
+     "lignesSiennes": 2,
+     "taille": 49.5,
+     "pas": 67,
+     "couleur": "#332a21",
+     "x": 72,
+     "largeur": 840,
+     "suit": "prononciation",
+     "ecart": 109,
+     "base": 0,
+     "min": 250,
+     "max": 1100
+    },
+    {
+     "id": "exemple",
+     "police": "papierExemple",
+     "lignesSiennes": 2,
+     "taille": 39.7,
+     "pas": 51,
+     "couleur": "#716252",
+     "x": 70,
+     "largeur": 790,
+     "suit": "definition",
+     "ecart": 106,
+     "base": 0,
+     "min": 250,
+     "max": 1100
+    }
+   ],
+   "en": {
+    "mot": "Circumspect",
+    "prononciation": "SUR-kum-spekt",
+    "definition": "(adj.) Careful to consider risks before acting.",
+    "exemple": "“He became more circumspect about sharing personal details online.”"
+   },
+   "tr": {
+    "mot": "Temkinli",
+    "prononciation": "tem-kin-Lİ",
+    "definition": "(sıf.) Harekete geçmeden önce riskleri tartan.",
+    "exemple": "“Kişisel bilgilerini paylaşırken daha temkinli oldu.”"
+   },
+   "hu": {
+    "mot": "Körültekintő",
+    "prononciation": "KÖ-rül-te-kin-tő",
+    "definition": "(mn.) Cselekvés előtt mérlegeli a kockázatokat.",
+    "exemple": "„Körültekintőbb lett, ha személyes adatokat osztott meg.”"
+   },
+   "pt-BR": {
+    "mot": "Circunspecto",
+    "prononciation": "cir-cuns-PEC-to",
+    "definition": "(adj.) Cauteloso, que pesa os riscos antes de agir.",
+    "exemple": "“Ele ficou mais circunspecto ao compartilhar detalhes pessoais.”"
+   },
+   "sr": {
+    "mot": "Obazriv",
+    "prononciation": "O-baz-riv",
+    "definition": "(prid.) Pažljivo odmerava rizike pre nego što deluje.",
+    "exemple": "„Postao je obazriviji kada deli lične podatke na internetu.“"
+   },
+   "it": {
+    "mot": "Circospetto",
+    "prononciation": "cir-co-SPET-to",
+    "definition": "(agg.) Prudente, che valuta i rischi prima di agire.",
+    "exemple": "«È diventato più circospetto nel condividere dati personali.»"
+   },
+   "pl": {
+    "mot": "Rozważny",
+    "prononciation": "roz-WAŻ-ny",
+    "definition": "(przym.) Zanim zacznie działać, waży ryzyko.",
+    "exemple": "„Stał się rozważniejszy w dzieleniu się danymi w sieci.”"
+   }
+  },
+  {
+   "image": "images/source/7717483085985500446/5.jpg",
+   "app": true,
+   "centrer": true,
+   "recopier": [
+    {
+     "zone": [
+      100,
+      115,
+      880,
+      180
+     ],
+     "dy": 0,
+     "depuis": "images/papier/7717483085985500446-pub.jpg"
+    }
+   ],
+   "blocs": [
+    {
+     "id": "pub",
+     "police": "papier",
+     "lignesSiennes": 2,
+     "taille": 54.1,
+     "pas": 64,
+     "couleur": "#0a0806",
+     "cx": 540,
+     "largeur": 940,
+     "base": 189,
+     "min": 90,
+     "max": 340
+    }
+   ],
+   "effacer": [
+    [
+     73,
+     350,
+     416,
+     889
+    ],
+    [
+     551,
+     532,
+     128,
+     130
+    ],
+    [
+     685,
+     540,
+     236,
+     76
+    ]
+   ],
+   "evite": [
+    [
+     77,
+     354,
+     408,
+     881
+    ],
+    [
+     540,
+     526,
+     385,
+     148
+    ]
+   ],
+   "capture": [
+    {
+     "ecran": "03_word-detail.jpg",
+     "cadre": [
+      77,
+      354,
+      408,
+      881
+     ],
+     "recadrage": [
+      69,
+      382,
+      506,
+      1016
+     ],
+     "rayon": 50,
+     "fond": "#FFF8F5"
+    },
+    {
+     "ecran": "05_widget.jpg",
+     "cadre": [
+      546,
+      712,
+      379,
+      770
+     ],
+     "recadrage": [
+      69,
+      382,
+      506,
+      1016
+     ],
+     "rayon": 40,
+     "fond": "#FFF8F5"
+    }
+   ],
+   "magasin": {
+    "icone": [
+     557,
+     538,
+     117,
+     117
+    ],
+    "x": 691,
+    "baseNom": 560.5,
+    "pasNom": 26,
+    "tailleNom": 20.5,
+    "largeurNom": 185,
+    "couleurNom": "#040404",
+    "lignesNom": [
+     2,
+     1
+    ],
+    "baseSous": 582.5,
+    "tailleSous": 14.2,
+    "couleurSous": "#767676",
+    "largeur": 226,
+    "basMax": 622
+   },
+   "en": {
+    "pub": "Discover more words with Bovary."
+   },
+   "tr": {
+    "pub": "Bovary ile daha fazla kelime keşfet."
+   },
+   "hu": {
+    "pub": "Fedezz fel még több szót a Bovaryval."
+   },
+   "pt-BR": {
+    "pub": "Descubra mais palavras com o Bovary."
+   },
+   "sr": {
+    "pub": "Otkrij još reči uz Bovary."
+   },
+   "it": {
+    "pub": "Scopri altre parole con Bovary."
+   },
+   "pl": {
+    "pub": "Odkryj więcej słów z Bovary."
+   }
+  }
+ ]
+}

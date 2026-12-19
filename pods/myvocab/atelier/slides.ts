@@ -143,7 +143,7 @@ export type Slide = {
   /** Son format « Instead of saying… » : ses cartes, redessinées sous nos textes (voir plus haut). */
   cartes?: Carte[];
   /** Sa couverture quadrillée : zones repeintes de SES pixels pris `dy` px plus loin (avant tout effacement). */
-  recopier?: { zone: Box; dy: number }[];
+  recopier?: { zone: Box; dy: number; depuis?: string }[];
   /** Les langues où SA slide part telle quelle (ses textes sont déjà ceux de la langue). */
   garder?: string[];
   [langue: string]: unknown;
@@ -468,10 +468,19 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, qualite 
     return retirerMetadonnees(c.toBuffer("image/jpeg", qualite));
   }
   // Sa couverture quadrillée : ses propres pixels, pris plus loin sur SON quadrillage.
-  const copies = (s.recopier ?? []).map(({ zone: [x, y, l, h], dy }) => {
+  // `depuis` : son papier vierge, reconstitué de SES slides (atelier/papier.mjs), au lieu de sa slide.
+  const copies = [];
+  for (const { zone: [x, y, l, h], dy, depuis } of s.recopier ?? []) {
     if (y + dy < 0 || y + dy + h > sienne.height) throw new Error(`${post.id} : recopier [${x}, ${y}, ${l}, ${h}] de ${dy} px sort de sa slide`);
-    return { x, y, d: ctx.getImageData(x, y + dy, l, h) };
-  });
+    let src = ctx;
+    if (depuis) {
+      const p = await loadImage(join(RACINE, depuis));
+      const k = createCanvas(L, sienne.height).getContext("2d");
+      k.drawImage(p, 0, 0);
+      src = k;
+    }
+    copies.push({ x, y, d: src.getImageData(x, y + dy, l, h) });
+  }
   for (const k of copies) ctx.putImageData(k.d, k.x, k.y);
   // D'abord tout effacer (sur SA slide intacte), puis poser et écrire.
   const zones = [...(s.effacer ?? []), ...s.blocs.flatMap((b) => (b.zone ? [b.zone] : []))];

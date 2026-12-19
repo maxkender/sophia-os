@@ -40,7 +40,8 @@
     "fr": "Des messages mignons à lui envoyer avant de dormir.",
     "fi": "Söpöjä viestejä hänelle ennen nukkumaanmenoa.",
     "bg": "Мили съобщения, които да изпратиш преди да заспи.",
-    "sv": "Söta sms att skicka henne innan hon sover."
+    "sv": "Söta sms att skicka henne innan hon sover.",
+    "ro": "Texte drăguțe de trimis înainte să doarmă."
   },
   "legendes": {
     "en": "#texting #goodnight #relationshipgoals #adviceformen ",
@@ -61,7 +62,8 @@
     "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
     "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
     "bg": "#срещи #съветизамъже #връзки ",
-    "sv": "#dejtingtips #tipsförkillar #relationer "
+    "sv": "#dejtingtips #tipsförkillar #relationer ",
+    "ro": "#sfaturipentrubarbati #relatii #intalniri "
   },
   "slides": [
     {
@@ -122,6 +124,9 @@
       },
       "sv": {
         "titre": "SÖTA SMS ATT SKICKA\nHENNE INNAN\nHON SOVER."
+      },
+      "ro": {
+        "titre": "TEXTE DRĂGUȚE\nCA S-O TRIMIȚI\nÎNAINTE SĂ DOARMĂ."
       }
     },
     {
@@ -258,6 +263,13 @@
           "Kort. Varmt. Lite lekfullt.",
           "**På natten är mindre mer.**"
         ]
+      },
+      "ro": {
+        "titre": "„Somn ușor, năzbâtie.”",
+        "paragraphes": [
+          "Scurt. Cald. Puțin jucăuș.",
+          "**Mai puțin înseamnă mai mult noaptea.**"
+        ]
       }
     },
     {
@@ -374,6 +386,12 @@
         "titre": "”Idag var bättre med dig.”",
         "paragraphes": [
           "Bara om du träffade henne.\nÄrligt, inte en fras."
+        ]
+      },
+      "ro": {
+        "titre": "„Ziua a fost mai bună cu tine.”",
+        "paragraphes": [
+          "Doar dacă ai văzut-o.\nSincer, nu o replică."
         ]
       }
     },
@@ -510,6 +528,13 @@
         "paragraphes": [
           "Du bryr dig om hennes liv,\ninte bara hennes uppmärksamhet.",
           "**Intresse är attraktivt.**"
+        ]
+      },
+      "ro": {
+        "titre": "„Spune-mi despre mâine.”",
+        "paragraphes": [
+          "Îți pasă de viața ei,\nnu doar de atenția ei.",
+          "**Interesul atrage.**"
         ]
       }
     },
@@ -686,6 +711,15 @@
         "apres": [
           "Jag visste ingenting om konst. Artura fixade det, en målning om dagen."
         ]
+      },
+      "ro": {
+        "titre": "„Am văzut asta și m-am gândit la tine.”",
+        "avant": [
+          "Van Gogh a pictat livezi înflorite\nla Arles, în primăvara lui 1888.\nTrimite-i una."
+        ],
+        "apres": [
+          "Nu știam nimic despre artă. Artura a rezolvat asta, câte un tablou pe zi."
+        ]
       }
     },
     {
@@ -821,6 +855,13 @@
         "paragraphes": [
           "Ingen emojistorm. Ingen uppföljning.\nSkicka och lägg ifrån dig telefonen.",
           "**Lugn är attraktivt.**"
+        ]
+      },
+      "ro": {
+        "titre": "„Noapte bună. Mă gândesc la tine.”",
+        "paragraphes": [
+          "Fără furtună de emoji. Fără mesaj în plus.\nTrimite-l și lasă telefonul jos.",
+          "**Calmul atrage.**"
         ]
       }
     },
@@ -958,6 +999,13 @@
           "Bara efter en stor eller tuff dag.",
           "**Stöd är också attraktivt.**"
         ]
+      },
+      "ro": {
+        "titre": "„Sunt mândru de tine azi.”",
+        "paragraphes": [
+          "Doar după o zi mare sau grea.",
+          "**Sprijinul atrage și el.**"
+        ]
       }
     },
     {
@@ -1094,6 +1142,13 @@
           "Nattsms är inte till för att starta\nsamtal. De är för att avsluta dem bra.",
           "**Det sista sms:et hon läser**\n**är det hon minns.**"
         ]
+      },
+      "ro": {
+        "titre": "Regula din spatele tuturor",
+        "paragraphes": [
+          "Mesajele de seară nu sunt pentru a începe\no conversație. Sunt pentru a o încheia frumos.",
+          "**Ultimul mesaj pe care îl citește**\n**este cel pe care și-l amintește.**"
+        ]
       }
     },
     {
@@ -1191,6 +1246,11 @@
         "gras": "Följ mig",
         "milieu": " så att du inte missar",
         "suite": "vad som kommer härnäst."
+      },
+      "ro": {
+        "gras": "Urmărește-mă",
+        "milieu": " ca să nu ratezi",
+        "suite": "ce urmează."
       }
     }
   ]

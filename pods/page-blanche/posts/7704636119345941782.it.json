@@ -1,0 +1,305 @@
+{
+ "post_id": "7704636119345941782",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 200,
+      "l": 936,
+      "taille": 62,
+      "texte": "6 abitudini di nicchia per cui i prof ti adorano in segreto",
+      "interligne": 1.18
+     },
+     {
+      "t": "image",
+      "x": 167,
+      "y": 504,
+      "l": 744,
+      "h": 640,
+      "source": "sources/7704636119345941782_1.jpg",
+      "boite": [
+       167,
+       504,
+       744,
+       640
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 300,
+      "y": 1164,
+      "l": 480,
+      "taille": 26,
+      "texte": "(salvalo)",
+      "align": "centre"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "siediti davanti o in mezzo"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 936,
+      "taille": 30,
+      "texte": "i prof parlano soprattutto a chi riescono a vedere. e ti concentri molto di più quando non hai nessuno davanti da guardare.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 488,
+      "y": 602,
+      "l": 519,
+      "h": 668,
+      "source": "sources/7704636119345941782_2.jpg",
+      "boite": [
+       488,
+       602,
+       519,
+       668
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "fai una domanda vera a lezione"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 936,
+      "taille": 30,
+      "texte": "non per fare colpo. una domanda vera dimostra che stai pensando, e la risposta ti resta molto meglio in testa.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 494,
+      "l": 470,
+      "taille": 30,
+      "texte": "le mie domande arrivano spesso da 5 minuti sull'[[app Sophia]] la sera prima. oggi: perché la porpora era il colore dei re",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 590,
+      "y": 494,
+      "l": 420,
+      "h": 506,
+      "source": "assets/sophia/it/accueil.jpg",
+      "boite": [
+       0,
+       120,
+       739,
+       890
+      ]
+     },
+     {
+      "t": "image",
+      "x": 72,
+      "y": 874,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "saluta in corridoio"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 520,
+      "taille": 30,
+      "texte": "anche i prof sono persone. un semplice \"ciao\" fuori dalla classe conta tanto quando il tuo voto è proprio al limite.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 586,
+      "y": 590,
+      "l": 421,
+      "h": 750,
+      "source": "sources/7704636119345941782_4.jpg",
+      "boite": [
+       586,
+       590,
+       421,
+       750
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "consegna le cose un giorno prima"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 520,
+      "taille": 30,
+      "texte": "anche solo un giorno. dice \"ci tengo\" più forte di qualsiasi punto extra.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 632,
+      "y": 395,
+      "l": 375,
+      "h": 524,
+      "source": "sources/7704636119345941782_5.jpg",
+      "boite": [
+       632,
+       395,
+       375,
+       524
+      ]
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "chiedi come sarebbe la risposta perfetta"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 430,
+      "l": 520,
+      "taille": 30,
+      "texte": "\"cosa vorrebbe vedere in una risposta da 10?\" i prof adorano spiegare come valutano. ora sai esattamente cosa scrivere.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 631,
+      "y": 670,
+      "l": 376,
+      "h": 670,
+      "source": "sources/7704636119345941782_6.jpg",
+      "boite": [
+       631,
+       670,
+       376,
+       670
+      ]
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "di' grazie dopo una bella lezione"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 520,
+      "taille": 30,
+      "texte": "quasi nessuno lo fa. sono 5 secondi e si ricorderanno di te per tutto l'anno.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 632,
+      "y": 395,
+      "l": 372,
+      "h": 489,
+      "source": "sources/7704636119345941782_7.jpg",
+      "boite": [
+       632,
+       395,
+       372,
+       489
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

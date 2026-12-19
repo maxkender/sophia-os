@@ -14,7 +14,8 @@
   "hu": "amik csendben felpuffasztottak",
   "ro": "lucruri care mă balonau pe ascuns",
   "el": "πράγματα που με φούσκωναν χωρίς να το ξέρω",
-  "pt-BR": "coisas que estavam me deixando estufada sem eu perceber"
+  "pt-BR": "coisas que estavam me deixando estufada sem eu perceber",
+  "sk": "veci, ktoré ma potichu nafukovali"
  },
  "legendes": {
   "en": "when i stopped these, my gut changed 🪷 #wellness #guthealth #debloat #healthyhabits #digestion",
@@ -24,7 +25,8 @@
   "hu": "amikor abbahagytam, megváltozott a hasam 🪷 #wellness #guthealth #debloat #healthyhabits #digestion",
   "ro": "când m-am oprit, burta mea s-a schimbat 🪷 #wellness #guthealth #debloat #healthyhabits #digestion",
   "el": "όταν τα σταμάτησα, η κοιλιά μου άλλαξε 🪷 #wellness #guthealth #debloat #healthyhabits #digestion",
-  "pt-BR": "quando parei com isso, minha barriga mudou 🪷 #wellness #guthealth #debloat #healthyhabits #digestion"
+  "pt-BR": "quando parei com isso, minha barriga mudou 🪷 #wellness #guthealth #debloat #healthyhabits #digestion",
+  "sk": "keď som s nimi prestala, moje bruško sa zmenilo 🪷 #wellness #guthealth #debloat #healthyhabits #digestion"
  },
  "musique": {
   "titre": "save a prayer",
@@ -78,6 +80,10 @@
    "pt-BR": {
     "titre": "coisas que estavam me deixando estufada sem eu perceber",
     "note": "(e o que eu faço agora)"
+   },
+   "sk": {
+    "titre": "veci, ktoré ma potichu nafukovali",
+    "note": "(a čo robím teraz)"
    }
   },
   {
@@ -154,6 +160,15 @@
      "água sem gás _na maior parte do dia_"
     ],
     "chute": "guarde as bolhas _pro jantar_"
+   },
+   "sk": {
+    "titre": "1. _perlivá_ voda",
+    "intro": "celý deň, _každý deň_",
+    "paragraphes": [
+     "bublinky sú plyn a časť z neho _skončí v bruchu_",
+     "väčšinu dňa _neperlivá voda_"
+    ],
+    "chute": "bublinky si nechaj _na večeru_"
    }
   },
   {
@@ -230,6 +245,15 @@
      "assados ou no vapor _caem melhor_"
     ],
     "chute": "cozinhe alguns, _deixe outros crus_"
+   },
+   "sk": {
+    "titre": "2. _kopy surovej_ zeleniny",
+    "intro": "čím väčšia misa, _tým horšie_",
+    "paragraphes": [
+     "niektorá zelenina má veľa fodmap a surová _zaťaží citlivé bruško_",
+     "pečená alebo dusená _padne lepšie_"
+    ],
+    "chute": "niečo uvar, _niečo nechaj surové_"
    }
   },
   {
@@ -306,6 +330,15 @@
      "direto do copo, _devagar_"
     ],
     "chute": "menos ar, _menos inchaço_"
+   },
+   "sk": {
+    "titre": "3. pitie _cez slamku_",
+    "intro": "ľadová káva _celé popoludnie_",
+    "paragraphes": [
+     "pitie cez slamku znamená, že _prehltneš viac vzduchu_",
+     "priamo z pohára, _pomaly_"
+    ],
+    "chute": "menej vzduchu, _menej nafúknutia_"
    }
   },
   {
@@ -446,6 +479,23 @@
      "lipides": "Gordura",
      "glucides": "Carboidratos"
     }
+   },
+   "sk": {
+    "titre": "4. bielkoviny _len z tyčiniek_",
+    "intro": "tyčinky a šejky _celý deň_",
+    "paragraphes": [
+     "niektoré tyčinky majú polyoly, ktoré _kvasia v čreve_; skutočné jedlo mi sadlo lepšie",
+     "môj tip: aplikácia Calyra mi z jednej fotky ukáže _bielkoviny a kalórie_ môjho taniera"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplikácia:",
+    "carte": {
+     "calories": "Kalórie",
+     "proteines": "Bielkoviny",
+     "lipides": "Tuky",
+     "glucides": "Sacharidy"
+    }
    }
   },
   {
@@ -522,6 +572,15 @@
      "aumente _aos poucos_"
     ],
     "chute": "vá devagar, _seu intestino agradece_"
+   },
+   "sk": {
+    "titre": "5. _všetka vláknina_ naraz",
+    "intro": "z nuly _na obrovský šalát_",
+    "paragraphes": [
+     "vláknina je dobrá, ale náhly skok _dá črevu viac plynov_",
+     "pridávaj ju _postupne_"
+    ],
+    "chute": "pomaly, _bruško poďakuje_"
    }
   }
  ]

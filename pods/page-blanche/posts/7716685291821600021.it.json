@@ -1,0 +1,389 @@
+{
+ "post_id": "7716685291821600021",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 156,
+      "y": 118,
+      "l": 257,
+      "h": 257,
+      "source": "sources/7716685291821600021_1.jpg",
+      "boite": [
+       156,
+       118,
+       257,
+       257
+      ]
+     },
+     {
+      "t": "image",
+      "x": 465,
+      "y": 112,
+      "l": 268,
+      "h": 268,
+      "source": "sources/7716685291821600021_1.jpg",
+      "boite": [
+       465,
+       112,
+       268,
+       268
+      ]
+     },
+     {
+      "t": "image",
+      "x": 786,
+      "y": 118,
+      "l": 257,
+      "h": 257,
+      "source": "sources/7716685291821600021_1.jpg",
+      "boite": [
+       786,
+       118,
+       257,
+       257
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 80,
+      "y": 440,
+      "l": 1040,
+      "taille": 72,
+      "texte": "Piccole bugie che ti rovineranno la vita",
+      "align": "centre",
+      "interligne": 1.12
+     },
+     {
+      "t": "texte",
+      "x": 80,
+      "y": 640,
+      "l": 1040,
+      "taille": 32,
+      "texte": "(edizione università)",
+      "align": "centre"
+     },
+     {
+      "t": "image",
+      "x": 330,
+      "y": 740,
+      "l": 540,
+      "h": 800,
+      "source": "sources/os_00fb9dca.jpg"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 1080,
+      "taille": 66,
+      "texte": "NON lo «LEGGERAI DOPO»!",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 350,
+      "l": 1080,
+      "taille": 34,
+      "texte": "Hai salvato quell'articolo, messo tra i preferiti quel thread e preso appunti a lezione. Ora è tutto lì a prendere polvere. Siamo onesti, probabilmente non rileggerai niente. Smetti di accumulare cose che vuoi imparare e trova davvero il tempo per farle.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 553,
+      "y": 1151,
+      "l": 596,
+      "h": 399,
+      "source": "sources/7716685291821600021_2.jpg",
+      "boite": [
+       553,
+       1151,
+       596,
+       399
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 1080,
+      "taille": 66,
+      "texte": "«Comincio quando sono motivato.»",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 350,
+      "l": 1080,
+      "taille": 34,
+      "texte": "Non serve sentirsi ispirati per aprire il libro, scrivere quel compito o esercitarti. A volte devi solo iniziare. Aspettare l'umore perfetto è un modo comodo per passare tre ore a non fare assolutamente niente.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 529,
+      "y": 1135,
+      "l": 620,
+      "h": 415,
+      "source": "sources/7716685291821600021_3.jpg",
+      "boite": [
+       529,
+       1135,
+       620,
+       415
+      ]
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 1080,
+      "taille": 66,
+      "texte": "«Lavoro meglio sotto pressione.»",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 350,
+      "l": 1080,
+      "taille": 34,
+      "texte": "No, ti piace solo l'adrenalina di scampare alle conseguenze all'ultimo. Finire un compito alle 3 di notte non vuol dire che panico, sonno pessimo e lavoro affrettato fossero necessari. Potevi fare lo stesso senza trasformare la tua vita in un'emergenza.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 529,
+      "y": 1135,
+      "l": 620,
+      "h": 415,
+      "source": "sources/7716685291821600021_4.jpg",
+      "boite": [
+       529,
+       1135,
+       620,
+       415
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 1080,
+      "taille": 66,
+      "texte": "«Guardo il telefono solo un [[minuto.»]]",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 430,
+      "l": 560,
+      "taille": 34,
+      "texte": "Una notifica diventa un messaggio, che diventa un video, che in qualche modo diventa un video sul perché i pappagalli non dovrebbero avere la libertà di parola.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 700,
+      "l": 560,
+      "taille": 34,
+      "texte": "Se vuoi scrollare meno, sostituiscilo con 5 minuti al giorno sull'[[app Sophia.]] Oggi: perché la porpora era il colore dei re.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 660,
+      "y": 430,
+      "l": 480,
+      "h": 578,
+      "source": "assets/sophia/it/accueil.jpg",
+      "boite": [
+       0,
+       120,
+       739,
+       890
+      ]
+     },
+     {
+      "t": "image",
+      "x": 60,
+      "y": 1240,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 1080,
+      "taille": 66,
+      "texte": "«Ho [[tutto il tempo.»]]",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 350,
+      "l": 1080,
+      "taille": 34,
+      "texte": "La consegna è tra due settimane, quindi può aspettare. Poi sbatti le palpebre, qualche lezione, un po' di scroll, e all'improvviso la scadenza è domani. Io divido il lavoro in parti facili e difficili e faccio prima quelle difficili.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 546,
+      "y": 1117,
+      "l": 583,
+      "h": 414,
+      "source": "sources/7716685291821600021_6.jpg",
+      "boite": [
+       546,
+       1117,
+       583,
+       414
+      ]
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 1080,
+      "taille": 66,
+      "texte": "«Ho capito. Non [[mi serve esercitarmi.»]]",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 430,
+      "l": 1080,
+      "taille": 34,
+      "texte": "Riconoscere qualcosa nei tuoi appunti non vuol dire saperlo spiegare senza guardare. Segui ogni esempio a lezione e ti senti preparato. Poi la domanda d'esame cambia un po' le parole e sembra di vedere l'argomento per la prima volta.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 546,
+      "y": 1117,
+      "l": 583,
+      "h": 414,
+      "source": "sources/7716685291821600021_7.jpg",
+      "boite": [
+       546,
+       1117,
+       583,
+       414
+      ]
+     }
+    ]
+   }
+  },
+  "8": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 1080,
+      "taille": 66,
+      "texte": "«Recupero [[nel weekend.»]]",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 350,
+      "l": 540,
+      "taille": 34,
+      "texte": "Rimandi tutto per tutta la settimana, come se sabato e domenica avessero spazio infinito per le cose non finite. Poi dormi fino a tardi, vedi gli amici, guardi qualcosa e ti ricordi di essere un essere umano. Arriva lunedì, e tutto ti aspetta ancora.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 640,
+      "y": 685,
+      "l": 493,
+      "h": 734,
+      "source": "sources/7716685291821600021_8.jpg",
+      "boite": [
+       640,
+       685,
+       493,
+       734
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

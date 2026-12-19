@@ -23,7 +23,7 @@ export const H = 1440;
 const ENCRE = "#111111";
 const ICONE_SOPHIA = "assets/sophia/icone.jpg";
 
-export type TypeSlide = "couverture" | "element" | "sophia" | "liste" | "point" | "etude" | "piste" | "reset" | "fin";
+export type TypeSlide = "couverture" | "element" | "sophia" | "liste" | "point" | "etude" | "piste" | "reset" | "menu" | "fin";
 export type Cadrage = { x?: number; y?: number };
 /** Une photo d'élément : `format` paysage (4:3, par défaut), carre, portrait (3:4). */
 export type Photo = { image: string; format?: "paysage" | "carre" | "portrait"; cadrage?: Cadrage };
@@ -37,7 +37,7 @@ export type Slide = {
   titre?: { cx?: number; base?: number };
   /** « liste » : la mise en page des listes de 50 de @growing.diaries (couverture à une photo,
    * slide Sophia centrée sur son logo). Absent : le style @polytay. */
-  mise?: "liste" | "point" | "piste" | "reset";
+  mise?: "liste" | "point" | "piste" | "reset" | "menu";
   /** Une liste : des cases rondes devant chaque point (ses listes « 50 things… instead of scrolling »). */
   cases?: boolean;
   [langue: string]: unknown;
@@ -56,6 +56,9 @@ export type TexteEtude = { titre: string; intro: string; paragraphes: string[]; 
  * « 1. start the gift list _now_ », la photo, une carte « this week » à trois cases (cochées ou non),
  * « why: … » en bas. */
 export type TexteReset = { entete: string; titre: string; etiquette: string; cases: { t: string; fait?: boolean }[]; pourquoi: string; mot_pourquoi: string };
+/** Un niveau de ses « menus » (@growing.diaries, relevé du 19/12) : « zero energy (5 minutes, from bed) »,
+ * une photo en bandeau, quinze cases sur une colonne. */
+export type TexteMenu = { titre: string; items: string[] };
 export type TexteListe = { titre: string; plage: string; points: { t: string; s?: string }[] };
 export type TexteElement = { titre: string; paragraphes: string[] };
 export type TexteFin = { lignes?: [string, string] };
@@ -101,6 +104,7 @@ export function textesSlide(s: Slide, langue: string): string {
     const t = c as TexteListe;
     return [t.titre, ...t.points.map((p) => (p.s ? `${p.t} (${p.s})` : p.t))].join(" — ");
   }
+  if (s.type === "menu") return [(c as TexteMenu).titre, ...(c as TexteMenu).items].join(" — ");
   if (s.type === "reset") {
     const t = c as TexteReset;
     return [t.entete, t.titre, t.etiquette, ...t.cases.map((x) => x.t), `${t.mot_pourquoi} ${t.pourquoi}`].join(" — ").replace(/_/g, "");
@@ -623,6 +627,56 @@ async function couvertureReset(ctx: Ctx, s: Slide, c: TexteCouverture) {
   }
 }
 
+// --- Ses « menus » (@growing.diaries, relevé du 19/12) -----------------------------
+// « zero energy (5 minutes, from bed) » en demi-gras, une photo en bandeau, quinze cases rondes
+// vides sur une colonne. La couverture : le titre sur trois lignes, une photo, une ligne grise.
+
+const MENU = { x: 64, titre: { base: 132, taille: 38 }, photo: { y: 172, l: 954, h: 250 }, items: { base: 498, pas: 55.5, taille: 27, r: 12, largeur: 880 } } as const;
+
+async function menu(ctx: Ctx, s: Slide, c: TexteMenu) {
+  const M = MENU;
+  const photos = (s.photos ?? []) as Photo[];
+  if (photos.length !== 1) throw new Error(`menu « ${c.titre} » : une photo`);
+  if (c.items.length !== 15) throw new Error(`menu « ${c.titre} » : quinze cases`);
+  ctx.textAlign = "left";
+  ctx.fillStyle = ENCRE;
+  ctx.font = `${M.titre.taille}px "${POLICE.gras}"`;
+  if (ctx.measureText(c.titre).width > M.photo.l) throw new Error(`menu « ${c.titre} » : titre trop long`);
+  ctx.fillText(c.titre, M.x, M.titre.base);
+  remplir(ctx, await image(photos[0].image), M.x, M.photo.y, M.photo.l, M.photo.h, photos[0].cadrage);
+  ctx.font = `${M.items.taille}px "${POLICE.texte}"`;
+  for (const [i, t] of c.items.entries()) {
+    const y = M.items.base + i * M.items.pas;
+    ctx.beginPath();
+    ctx.arc(M.x + M.items.r + 2, y - M.items.taille * 0.33, M.items.r, 0, Math.PI * 2);
+    ctx.strokeStyle = "#c4c4c4"; ctx.lineWidth = 2.5; ctx.stroke();
+    ctx.fillStyle = "#333333";
+    if (ctx.measureText(t).width > M.items.largeur) throw new Error(`menu « ${c.titre} » : « ${t} » trop long`);
+    ctx.fillText(t, M.x + 2 * M.items.r + 22, y);
+  }
+}
+
+async function couvertureMenu(ctx: Ctx, s: Slide, c: TexteCouverture) {
+  const photos = (s.photos ?? []) as Photo[];
+  if (photos.length !== 1) throw new Error("couverture (menu) : une photo");
+  const lignes = c.titre.split("\n");
+  if (lignes.length > 4) throw new Error("couverture (menu) : quatre lignes au plus");
+  ctx.textAlign = "left";
+  ctx.fillStyle = ENCRE;
+  ctx.font = `54px "${POLICE.texte}"`;
+  for (const [i, l] of lignes.entries()) {
+    if (ctx.measureText(l).width > 860) throw new Error(`couverture (menu) : « ${l} » déborde`);
+    ctx.fillText(l, 108, 207 + i * 73);
+  }
+  const py = 207 + (lignes.length - 1) * 73 + 70;
+  remplir(ctx, await image(photos[0].image), 108, py, 722, 547, photos[0].cadrage);
+  if (c.sous) {
+    ctx.fillStyle = GRIS;
+    ctx.font = `28px "${POLICE.texte}"`;
+    ctx.fillText(c.sous, 108, py + 547 + 70);
+  }
+}
+
 // --- La couverture et la fin -------------------------------------------------------
 
 /** Ses mesures (« hobbies that make you / impossible to bore ») : la grande photo à
@@ -686,12 +740,13 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
   ctx.textBaseline = "alphabetic";
   const c = contenu<Record<string, unknown>>(s, langue);
   if (!c) throw new Error(`${post.id} : slide ${s.type} sans texte en ${langue}`);
-  if (s.type === "couverture") await (s.mise === "liste" ? couvertureListe(ctx, s, c as TexteCouverture) : s.mise === "point" ? couverturePoint(ctx, s, c as TexteCouverture) : s.mise === "piste" ? couverturePiste(ctx, s, c as TexteCouverture) : s.mise === "reset" ? couvertureReset(ctx, s, c as TexteCouverture) : couverture(ctx, s, c as TexteCouverture));
+  if (s.type === "couverture") await (s.mise === "liste" ? couvertureListe(ctx, s, c as TexteCouverture) : s.mise === "point" ? couverturePoint(ctx, s, c as TexteCouverture) : s.mise === "piste" ? couverturePiste(ctx, s, c as TexteCouverture) : s.mise === "reset" ? couvertureReset(ctx, s, c as TexteCouverture) : s.mise === "menu" ? couvertureMenu(ctx, s, c as TexteCouverture) : couverture(ctx, s, c as TexteCouverture));
   else if (s.type === "element") await element(ctx, s, c as TexteElement, false);
   else if (s.type === "point") await point(ctx, s, c as TextePoint);
   else if (s.type === "etude") await etude(ctx, s, c as TexteEtude);
   else if (s.type === "piste") await piste(ctx, s, c as TexteElement, false);
   else if (s.type === "reset") await reset(ctx, s, c as TexteReset);
+  else if (s.type === "menu") await menu(ctx, s, c as TexteMenu);
   else if (s.type === "sophia" && s.mise === "piste") await piste(ctx, s, c as TexteElement, true);
   else if (s.type === "sophia") await (s.mise === "liste" || s.mise === "point" ? sophiaListe(ctx, s, c as TexteElement) : element(ctx, s, c as TexteElement, true));
   else if (s.type === "liste") await liste(ctx, s, c as TexteListe);

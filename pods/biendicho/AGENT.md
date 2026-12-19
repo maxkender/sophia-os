@@ -131,7 +131,12 @@ Les ids : `bd-001`, `bd-002`…
    **ovales** : garde les quatre coins du cadre DANS l'ovale (sinon le cadre
    peint apparaît). **Un seul portrait par post** (comme chez elle), un
    portrait **différent** d'un post à l'autre. Déjà pris : **437465**
-   (Rigaud, « Portrait of a Man », 1693 ; cadre 775,463,1650,2933, bd-001).
+   (Rigaud, « Portrait of a Man », 1693 ; cadre 775,463,1650,2933, bd-001),
+   **436706** (Ingres, Jacques-Louis Leblanc, 1823 ; cadre 811,90,1569,2790,
+   bd-003 : un cadre plus haut cache le visage sous le texte), **436017**
+   (Courbet, Monsieur Suisse, 1861 ; cadre 480,120,1958,3480, bd-004),
+   **436587** (Greuze, Caffiéri, vers 1765 ; cadre 402,148,760,1352 dans
+   l'ovale, bd-005).
    Repérés : 436587 (Greuze, Jean Jacques Caffiéri : velours vert, jabot de
    dentelle, ovale, 1564 px de large), 437831 (Tocqué, Jean Marc Nattier,
    fond clair).
@@ -217,14 +222,10 @@ plus long, avant de livrer.
    langues « à PRÉPARER », puis ses posts prouvés à refaire, dans l'ordre.
 2. **Ses posts**, tous, dans l'ordre de la boîte (Adrien, 09/12 : on refait
    tout ce que la boîte donne) : fait, **bd-001** (son portrait à 458 k,
-   `7704790649933024519`, 17/12, le pilote). **Ensuite** : sa carte « deja
-   de decir «muy» » (208 k, `7701981850750815495` : le moteur la fait déjà,
-   avec des mots soutenus de chaque langue à la place de « muy + adjectif ») ;
-   ses portraits « Cómo hablar como un caballero (pt.2) » (35 k,
-   `7706755992930897159`, un gentilhomme en haut-de-forme), 24 k
-   (`7710333751762373895`, « envíaselo a tu amigo / que siempre dice
-   «ahorita» ») et 19 k (`7707409516723178759`, « no digas «tengo hambre» /
-   mejor di ») ; puis ses cartes « vs. » (120 k) et « deja de decir «pero» »
+   `7704790649933024519`, 17/12, le pilote), puis le 18/12 **bd-002** (sa
+   carte « deja de decir «muy» », 208 k), **bd-003** (« caballero » pt.2,
+   35 k), **bd-004** (« ahorita », 24 k) et **bd-005** (« no digas «tengo
+   hambre» », 19 k). **Ensuite** : ses cartes « vs. » (120 k) et « deja de decir «pero» »
    (63 k) une fois leur gabarit dans le moteur ; puis la liste de `npm run
    boite`. Jamais deux fois le même post. Seuls ses diaporamas comptent.
 3. **Le lundi et le jeudi**, le relevé des comptes modèles fait entrer ses

@@ -1,0 +1,441 @@
+{
+ "id": "rc-046",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7561912338782227719",
+  "vues": 178900,
+  "publie_le": "2025-10-16",
+  "accroche": "böyle yerken"
+ },
+ "titre": {
+  "es": "cómo comía antes y cómo como ahora",
+  "en": "how i used to eat and how i eat now",
+  "hu": "hogyan ettem régen, és hogyan eszem most",
+  "sr": "kako sam jela pre, a kako jedem sad",
+  "it": "come mangiavo prima e come mangio adesso",
+  "ro": "cum mâncam înainte și cum mănânc acum",
+  "pt-BR": "como eu comia antes e como como agora"
+ },
+ "legendes": {
+  "es": "hoy me siento bien conmigo 🤍\n\n#dieta #comidasaludable #bajardepeso #recetassanas #habitossaludables",
+  "en": "today i feel good in my own skin 🤍\n\n#healthyeating #weightloss #mealideas #healthyhabits #healthyswaps",
+  "hu": "ma jól érzem magam a bőrömben 🤍\n\n#dieta #egeszseges #fogyas #etelotletek #egeszsegeseletmod",
+  "sr": "danas se osećam dobro u svojoj koži 🤍\n\n#dijeta #zdravahrana #mrsavljenje #idejezaobrok #zdravenavike",
+  "it": "oggi sto bene con me stessa 🤍\n\n#dieta #mangiaresano #dimagrire #ideepasti #abitudinisane",
+  "ro": "azi mă simt bine cu mine 🤍\n\n#dieta #mancaresanatoasa #slabire #ideidemancare #obiceiurisanatoase",
+  "pt-BR": "hoje eu me sinto bem comigo 🤍\n\n#dieta #comidasaudavel #emagrecimento #ideiasderefeicao #habitossaudaveis"
+ },
+ "musique": {
+  "titre": "orijinal ses",
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7561912338782227719"
+ },
+ "notes": "Remake de son post à 178,9 k vues (@diyetteyz, 2 collages de quatre photos : ses repas sains, puis ses plats d'avant), SANS IA : ses photos au pixel près, ses phrases en étiquettes blanches de TikTok qui couvrent chacune de ses lignes. Ses phrases (« oğlan diyorki seni her halinle seviyorum çok güzelsin » / « böyle yerken obez diye dalga geçip yüzüme bakmamıştı » : le regard d'un garçon, une moquerie sur le poids) réécrites SANS honte du corps : « hoy como así y me siento bien conmigo » / « antes comía así y siempre estaba cansada ». Marques : sa photo du café « 21 day » (slide 1) et sa photo à la bouteille de Coca-Cola (slide 2) remplacées par des photos de la banque (des œufs, un burger maison). Slide Calyra AJOUTÉE à la fin (des œufs sur une planche de la banque, la vraie capture, libellés traduits). Musique : pas relevée, le lien du post en tient lieu. (Slides prises dans le cache : @diyetteyz ne se relève plus chez Apify.)",
+ "images": {
+  "images/source/7561912338782227719/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7561912338782227719",
+   "slide": 1
+  },
+  "images/source/7561912338782227719/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7561912338782227719",
+   "slide": 2
+  },
+  "images/banque/huevos-tabla.jpg": {
+   "source": "banque",
+   "banque": "eada4b15-c4e7-4c52-a7c6-9b78c6756cd9"
+  },
+  "images/banque/huevos-jamon-yogur.jpg": {
+   "source": "banque",
+   "banque": "72e21f17-a9c2-4d8e-9fcb-0e0be5e95573"
+  },
+  "images/banque/hamburguesa-papas.jpg": {
+   "source": "banque",
+   "banque": "262b7dd7-31f3-416a-8091-a34aa9084823"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7561912338782227719/1.jpg",
+   "zones": [
+    {
+     "id": "p0",
+     "type": "image",
+     "box": [
+      540,
+      0,
+      540,
+      960
+     ],
+     "src": "images/banque/huevos-jamon-yogur.jpg"
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      264,
+      865,
+      551,
+      66
+     ],
+     "taille": 34
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      264,
+      928,
+      551,
+      66
+     ],
+     "taille": 34
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      264,
+      992,
+      551,
+      66
+     ],
+     "taille": 34
+    }
+   ],
+   "es": {
+    "t1": "hoy como así",
+    "t2": "y me siento",
+    "t3": "bien conmigo"
+   },
+   "en": {
+    "t1": "today i eat like this",
+    "t2": "and i feel",
+    "t3": "good in my skin"
+   },
+   "hu": {
+    "t1": "ma így eszem,",
+    "t2": "és jól érzem",
+    "t3": "magam a bőrömben"
+   },
+   "sr": {
+    "t1": "danas jedem ovako",
+    "t2": "i osećam se",
+    "t3": "dobro u svojoj koži"
+   },
+   "it": {
+    "t1": "oggi mangio così",
+    "t2": "e sto",
+    "t3": "bene con me stessa"
+   },
+   "ro": {
+    "t1": "azi mănânc așa",
+    "t2": "și mă simt",
+    "t3": "bine cu mine"
+   },
+   "pt-BR": {
+    "t1": "hoje eu como assim",
+    "t2": "e me sinto",
+    "t3": "bem comigo"
+   }
+  },
+  {
+   "image": "images/source/7561912338782227719/2.jpg",
+   "zones": [
+    {
+     "id": "p1",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      540,
+      960
+     ],
+     "src": "images/banque/hamburguesa-papas.jpg"
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      244,
+      865,
+      591,
+      66
+     ],
+     "taille": 34
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      244,
+      931,
+      591,
+      66
+     ],
+     "taille": 34
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      244,
+      992,
+      591,
+      66
+     ],
+     "taille": 34
+    }
+   ],
+   "es": {
+    "t1": "antes comía así",
+    "t2": "y siempre",
+    "t3": "estaba cansada"
+   },
+   "en": {
+    "t1": "i used to eat like this",
+    "t2": "and i was",
+    "t3": "always tired"
+   },
+   "hu": {
+    "t1": "régen így ettem,",
+    "t2": "és mindig",
+    "t3": "fáradt voltam"
+   },
+   "sr": {
+    "t1": "ranije sam jela ovako",
+    "t2": "i stalno",
+    "t3": "sam bila umorna"
+   },
+   "it": {
+    "t1": "prima mangiavo così",
+    "t2": "ed ero",
+    "t3": "sempre stanca"
+   },
+   "ro": {
+    "t1": "înainte mâncam așa",
+    "t2": "și eram",
+    "t3": "mereu obosită"
+   },
+   "pt-BR": {
+    "t1": "antes eu comia assim",
+    "t2": "e vivia",
+    "t3": "cansada"
+   }
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1918
+   ],
+   "zones": [
+    {
+     "id": "fond",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1918
+     ],
+     "src": "images/banque/huevos-tabla.jpg"
+    },
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      80,
+      140,
+      920,
+      200
+     ],
+     "taille": 50
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      560,
+      420,
+      460,
+      950
+     ],
+     "rotation": 5
+    },
+    {
+     "id": "s",
+     "type": "etiquette",
+     "box": [
+      70,
+      1480,
+      940,
+      300
+     ],
+     "taille": 46
+    }
+   ],
+   "es": {
+    "j": "mi primer paso: saber qué hay en mi plato",
+    "s": "la app Calyra estima las calorías y los macros con una sola foto del plato",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "j": "my first step: knowing what's on my plate",
+    "s": "the Calyra app estimates the calories and macros from one photo of the plate",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "j": "az első lépésem: tudni, mi van a tányéromon",
+    "s": "a Calyra alkalmazás egyetlen fotóból megbecsüli a tányér kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "j": "moj prvi korak: da znam šta mi je u tanjiru",
+    "s": "aplikacija Calyra procenjuje kalorije i makroe iz jedne slike tanjira",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "j": "il mio primo passo: sapere cosa c'è nel piatto",
+    "s": "l’app Calyra stima calorie e macro da una sola foto del piatto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "j": "primul meu pas: să știu ce am în farfurie",
+    "s": "aplicația Calyra estimează caloriile și macronutrienții dintr-o singură poză a farfuriei",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "j": "meu primeiro passo: saber o que tem no meu prato",
+    "s": "o app Calyra estima as calorias e os macros com uma só foto do prato",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

@@ -20,7 +20,9 @@ describe("langues de apps/join", () => {
   });
 
   it("couvre toutes les langues de l'OS", () => {
-    for (const l of LANGUES_CIBLES) expect(connue(deJoin(l)), l).toBe(true);
+    // 18/12 : le chinois traditionnel (zh-TW) n'a pas de Join : les recrues de Taïwan viennent d'Upwork.
+    const horsJoin = new Set(["zh-TW"]);
+    for (const l of LANGUES_CIBLES) if (!horsJoin.has(l)) expect(connue(deJoin(l)), l).toBe(true);
   });
 
   it("envoie chaque pays de l'OS vers une langue que Join connaît", () => {

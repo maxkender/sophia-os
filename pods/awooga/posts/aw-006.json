@@ -1,0 +1,664 @@
+{
+ "id": "aw-006",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@awoogaworld/photo/7452451317273971990",
+  "vues": 23200000,
+  "publie_le": "2024-12-25",
+  "accroche": "glow up tips for men"
+ },
+ "titre": {
+  "en": "Glow up tips for men",
+  "tr": "Erkekler için glow up tüyoları",
+  "hu": "Glow up tippek férfiaknak",
+  "pt-BR": "Dicas de glow up pra homens",
+  "sr": "Glow up saveti za muškarce",
+  "it": "Consigli di glow up per uomini",
+  "pl": "Porady glow up dla facetów"
+ },
+ "legendes": {
+  "en": "Glow up tips for men #glowup #glowuptipsformen #selfimprovement #selfimprovementmen #menshair #acne",
+  "tr": "Erkekler için glow up tüyoları #glowup #glowuptipsformen #selfimprovement #selfimprovementmen #menshair #acne",
+  "hu": "Glow up tippek férfiaknak #glowup #glowuptipsformen #selfimprovement #selfimprovementmen #menshair #acne",
+  "pt-BR": "Dicas de glow up pra homens #glowup #glowuptipsformen #selfimprovement #selfimprovementmen #menshair #acne",
+  "sr": "Glow up saveti za muškarce #glowup #glowuptipsformen #selfimprovement #selfimprovementmen #menshair #acne",
+  "it": "Consigli di glow up per uomini #glowup #glowuptipsformen #selfimprovement #selfimprovementmen #menshair #acne",
+  "pl": "Porady glow up dla facetów #glowup #glowuptipsformen #selfimprovement #selfimprovementmen #menshair #acne"
+ },
+ "musique": {
+  "titre": "On My Own x Darci Remix",
+  "url": "https://www.tiktok.com/music/on-my-own-x-darci-remix-7047051145667463982"
+ },
+ "notes": "Remake du 18/12 (chantier du 17/12). Son post le plus vu (23,2 M), sans légende ni titre : ses colonnes blanc/noir (le problème à gauche, au-dessus du gros personnage ; la solution à droite, au-dessus du personnage musclé), ses fonds effacés en dégradé. Sa slide 4 (« THIN HAIR » / « MINOXIDIL », un médicament : interdit par pods/CALYRA.md) devient la slide Calyra : « JUNK FOOD » et une vraie photo de burger de la banque à gauche, « THE CALYRA APP », « TO TRACK YOUR PROTEIN » et la vraie carte de l’appli à droite, au-dessus de son personnage musclé. Ses marques floutées (le tube Based Bodyworks, « now on amazon » effacé ; ses flacons Emporio Armani « Stronger With You », dont les titres « ABSOLUTELY / INTENSELY » deviennent « SWEET SCENT / WOODY SCENT »). Sa dernière slide (« follow me and I’ll help you glow up ») traduite, son émoji retiré. cta A (protéines, case dans son style).",
+ "images": {
+  "images/source/7452451317273971990/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7452451317273971990",
+   "slide": 1
+  },
+  "images/source/7452451317273971990/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7452451317273971990",
+   "slide": 2
+  },
+  "images/source/7452451317273971990/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7452451317273971990",
+   "slide": 3
+  },
+  "images/source/7452451317273971990/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7452451317273971990",
+   "slide": 4
+  },
+  "images/banque/burger-frites.jpg": {
+   "source": "banque",
+   "banque": "262b7dd7-31f3-416a-8091-a34aa9084823"
+  },
+  "images/source/7452451317273971990/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7452451317273971990",
+   "slide": 5
+  },
+  "images/source/7452451317273971990/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7452451317273971990",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7452451317273971990/1.jpg",
+   "degrade": true,
+   "blocs": [
+    {
+     "id": "g",
+     "taille": 55,
+     "pas": 72,
+     "couleur": "#111111",
+     "cx": 258,
+     "largeur": 470,
+     "base": 162,
+     "ancre": "bas",
+     "min": 40,
+     "max": 214,
+     "zone": [
+      20,
+      110,
+      476,
+      64
+     ]
+    },
+    {
+     "id": "d",
+     "taille": 42,
+     "pas": 59,
+     "couleur": "#FFFFFF",
+     "cx": 810,
+     "largeur": 470,
+     "base": 157,
+     "ancre": "bas",
+     "min": 40,
+     "max": 285,
+     "zone": [
+      560,
+      115,
+      500,
+      54
+     ]
+    }
+   ],
+   "en": {
+    "g": "ACNE",
+    "d": "SILK PILLOWCASES"
+   },
+   "tr": {
+    "g": "AKNE",
+    "d": "İPEK YASTIK KILIFI"
+   },
+   "hu": {
+    "g": "PATTANÁSOK",
+    "d": "SELYEM PÁRNAHUZAT"
+   },
+   "pt-BR": {
+    "g": "ACNE",
+    "d": "FRONHA DE SEDA"
+   },
+   "sr": {
+    "g": "AKNE",
+    "d": "SVILENA JASTUČNICA"
+   },
+   "it": {
+    "g": "ACNE",
+    "d": "FEDERA DI SETA"
+   },
+   "pl": {
+    "g": "TRĄDZIK",
+    "d": "JEDWABNA POSZEWKA"
+   }
+  },
+  {
+   "image": "images/source/7452451317273971990/2.jpg",
+   "degrade": true,
+   "blocs": [
+    {
+     "id": "g",
+     "taille": 49,
+     "pas": 69,
+     "couleur": "#111111",
+     "cx": 258,
+     "largeur": 470,
+     "base": 123,
+     "ancre": "haut",
+     "min": 40,
+     "max": 200,
+     "zone": [
+      20,
+      76,
+      476,
+      128
+     ]
+    },
+    {
+     "id": "f",
+     "taille": 28,
+     "pas": 34,
+     "couleur": "#111111",
+     "cx": 258,
+     "largeur": 470,
+     "base": 711,
+     "ancre": "bas",
+     "min": 668,
+     "max": 735,
+     "zone": [
+      60,
+      678,
+      456,
+      48
+     ]
+    },
+    {
+     "id": "d",
+     "taille": 49,
+     "pas": 71,
+     "couleur": "#FFFFFF",
+     "cx": 810,
+     "largeur": 470,
+     "base": 125,
+     "ancre": "haut",
+     "min": 40,
+     "max": 220,
+     "zone": [
+      560,
+      77,
+      500,
+      130
+     ]
+    }
+   ],
+   "en": {
+    "g": "ASYMMETRICAL\nFACE",
+    "f": "(USE INVERTED FILTER)",
+    "d": "SLEEPING ON\nYOUR BACK"
+   },
+   "tr": {
+    "g": "ASİMETRİK\nYÜZ",
+    "f": "(TERS FİLTREYİ KULLAN)",
+    "d": "SIRT ÜSTÜ\nUYUMAK"
+   },
+   "hu": {
+    "g": "ASZIMMETRIKUS\nARC",
+    "f": "(TÜKRÖZÖTT FILTERREL)",
+    "d": "HANYATT\nALVÁS"
+   },
+   "pt-BR": {
+    "g": "ROSTO\nASSIMÉTRICO",
+    "f": "(USE O FILTRO INVERTIDO)",
+    "d": "DORMIR DE\nBARRIGA PRA CIMA"
+   },
+   "sr": {
+    "g": "ASIMETRIČNO\nLICE",
+    "f": "(KORISTI OBRNUTI FILTER)",
+    "d": "SPAVANJE\nNA LEĐIMA"
+   },
+   "it": {
+    "g": "VISO\nASIMMETRICO",
+    "f": "(USA IL FILTRO INVERTITO)",
+    "d": "DORMIRE\nA PANCIA IN SU"
+   },
+   "pl": {
+    "g": "ASYMETRYCZNA\nTWARZ",
+    "f": "(UŻYJ ODWRÓCONEGO FILTRA)",
+    "d": "SPANIE\nNA PLECACH"
+   }
+  },
+  {
+   "image": "images/source/7452451317273971990/3.jpg",
+   "degrade": true,
+   "blocs": [
+    {
+     "id": "g",
+     "taille": 55,
+     "pas": 72,
+     "couleur": "#111111",
+     "cx": 258,
+     "largeur": 470,
+     "base": 162,
+     "ancre": "bas",
+     "min": 40,
+     "max": 214,
+     "zone": [
+      20,
+      110,
+      476,
+      64
+     ]
+    },
+    {
+     "id": "d",
+     "taille": 42,
+     "pas": 59,
+     "couleur": "#FFFFFF",
+     "cx": 810,
+     "largeur": 470,
+     "base": 128,
+     "ancre": "haut",
+     "min": 40,
+     "max": 222,
+     "zone": [
+      560,
+      86,
+      500,
+      112
+     ]
+    }
+   ],
+   "effacer": [
+    [
+     590,
+     586,
+     430,
+     56
+    ]
+   ],
+   "flou": [
+    [
+     640,
+     228,
+     330,
+     335,
+     22
+    ]
+   ],
+   "en": {
+    "g": "FLAT HAIR",
+    "d": "TEXTURE\nPOWDER"
+   },
+   "tr": {
+    "g": "CANSIZ SAÇ",
+    "d": "HACİM\nPUDRASI"
+   },
+   "hu": {
+    "g": "LAPOS HAJ",
+    "d": "TEXTURÁLÓ\nPÚDER"
+   },
+   "pt-BR": {
+    "g": "CABELO MURCHO",
+    "d": "PÓ PARA\nTEXTURA"
+   },
+   "sr": {
+    "g": "SPLJOŠTENA KOSA",
+    "d": "PUDER ZA\nTEKSTURU"
+   },
+   "it": {
+    "g": "CAPELLI PIATTI",
+    "d": "POLVERE\nTEXTURIZZANTE"
+   },
+   "pl": {
+    "g": "PŁASKIE WŁOSY",
+    "d": "PUDER DO\nTEKSTURY"
+   }
+  },
+  {
+   "image": "images/source/7452451317273971990/4.jpg",
+   "degrade": true,
+   "app": true,
+   "effacer": [
+    [
+     660,
+     172,
+     300,
+     432
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "g",
+     "taille": 55,
+     "pas": 72,
+     "couleur": "#111111",
+     "cx": 258,
+     "largeur": 470,
+     "base": 162,
+     "ancre": "bas",
+     "min": 40,
+     "max": 195,
+     "zone": [
+      20,
+      110,
+      476,
+      64
+     ]
+    },
+    {
+     "id": "app",
+     "taille": 55,
+     "pas": 72,
+     "couleur": "#FFFFFF",
+     "cx": 810,
+     "largeur": 470,
+     "base": 162,
+     "ancre": "bas",
+     "min": 40,
+     "max": 195,
+     "zone": [
+      560,
+      110,
+      500,
+      64
+     ]
+    },
+    {
+     "id": "pour",
+     "taille": 28,
+     "pas": 34,
+     "couleur": "#FFFFFF",
+     "cx": 810,
+     "largeur": 470,
+     "base": 222,
+     "ancre": "haut",
+     "min": 196,
+     "max": 238,
+     "zone": [
+      560,
+      200,
+      500,
+      30
+     ]
+    }
+   ],
+   "photos": [
+    {
+     "src": "images/banque/burger-frites.jpg",
+     "cadre": [
+      41,
+      203,
+      437,
+      471
+     ],
+     "recadrage": [
+      0,
+      230,
+      756,
+      815
+     ]
+    }
+   ],
+   "calyra": {
+    "x": 600,
+    "y": 312,
+    "largeur": 420,
+    "colonne": "proteines",
+    "carte": {
+     "tr": {
+      "calories": "Kalori",
+      "proteines": "Protein",
+      "lipides": "Yağ",
+      "glucides": "Karbonhidrat"
+     },
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pl": {
+      "calories": "Kalorie",
+      "proteines": "Białko",
+      "lipides": "Tłuszcze",
+      "glucides": "Węglowodany"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     }
+    }
+   },
+   "en": {
+    "g": "JUNK FOOD",
+    "app": "THE CALYRA APP",
+    "pour": "TO TRACK YOUR PROTEIN"
+   },
+   "tr": {
+    "g": "ABUR CUBUR",
+    "app": "CALYRA UYGULAMASI",
+    "pour": "PROTEİN TAKİBİ İÇİN"
+   },
+   "hu": {
+    "g": "GYORSKAJA",
+    "app": "A CALYRA ALKALMAZÁS",
+    "pour": "A FEHÉRJE KÖVETÉSÉHEZ"
+   },
+   "pt-BR": {
+    "g": "FAST FOOD",
+    "app": "O APP CALYRA",
+    "pour": "PARA CONTAR PROTEÍNA"
+   },
+   "sr": {
+    "g": "BRZA HRANA",
+    "app": "APLIKACIJA CALYRA",
+    "pour": "ZA PRAĆENJE PROTEINA"
+   },
+   "it": {
+    "g": "CIBO SPAZZATURA",
+    "app": "L’APP CALYRA",
+    "pour": "PER CONTARE LE PROTEINE"
+   },
+   "pl": {
+    "g": "FAST FOOD",
+    "app": "APLIKACJA CALYRA",
+    "pour": "DO LICZENIA BIAŁKA"
+   }
+  },
+  {
+   "image": "images/source/7452451317273971990/5.jpg",
+   "degrade": true,
+   "blocs": [
+    {
+     "id": "g",
+     "taille": 55,
+     "pas": 72,
+     "couleur": "#111111",
+     "cx": 258,
+     "largeur": 470,
+     "base": 162,
+     "ancre": "bas",
+     "min": 40,
+     "max": 180,
+     "zone": [
+      20,
+      110,
+      476,
+      64
+     ]
+    },
+    {
+     "id": "d",
+     "taille": 55,
+     "pas": 72,
+     "couleur": "#FFFFFF",
+     "cx": 810,
+     "largeur": 470,
+     "base": 162,
+     "ancre": "bas",
+     "min": 40,
+     "max": 180,
+     "zone": [
+      560,
+      110,
+      500,
+      64
+     ]
+    }
+   ],
+   "flou": [
+    [
+     183,
+     396,
+     154,
+     114,
+     10
+    ],
+    [
+     186,
+     560,
+     148,
+     40,
+     8
+    ],
+    [
+     733,
+     386,
+     154,
+     108,
+     10
+    ],
+    [
+     736,
+     540,
+     148,
+     38,
+     8
+    ]
+   ],
+   "en": {
+    "g": "SWEET SCENT",
+    "d": "WOODY SCENT"
+   },
+   "tr": {
+    "g": "TATLI KOKU",
+    "d": "ODUNSU KOKU"
+   },
+   "hu": {
+    "g": "ÉDES ILLAT",
+    "d": "FÁS ILLAT"
+   },
+   "pt-BR": {
+    "g": "PERFUME DOCE",
+    "d": "PERFUME\nAMADEIRADO"
+   },
+   "sr": {
+    "g": "SLATKI MIRIS",
+    "d": "DRVENASTI MIRIS"
+   },
+   "it": {
+    "g": "PROFUMO DOLCE",
+    "d": "PROFUMO LEGNOSO"
+   },
+   "pl": {
+    "g": "SŁODKI ZAPACH",
+    "d": "DRZEWNY ZAPACH"
+   }
+  },
+  {
+   "image": "images/source/7452451317273971990/6.jpg",
+   "degrade": true,
+   "blocs": [
+    {
+     "id": "g",
+     "taille": 48,
+     "pas": 67,
+     "couleur": "#111111",
+     "cx": 258,
+     "largeur": 470,
+     "base": 115,
+     "ancre": "haut",
+     "min": 40,
+     "max": 236,
+     "zone": [
+      20,
+      70,
+      476,
+      124
+     ]
+    },
+    {
+     "id": "d",
+     "taille": 39,
+     "pas": 54,
+     "couleur": "#FFFFFF",
+     "cx": 810,
+     "largeur": 470,
+     "base": 118,
+     "ancre": "haut",
+     "min": 40,
+     "max": 250,
+     "zone": [
+      560,
+      80,
+      505,
+      104
+     ]
+    }
+   ],
+   "en": {
+    "g": "“I DON’T LIKE\nHOW I LOOK”",
+    "d": "FOLLOW ME AND I’LL\nHELP YOU GLOW UP"
+   },
+   "tr": {
+    "g": "“GÖRÜNÜŞÜMÜ\nSEVMİYORUM”",
+    "d": "TAKİP ET, GLOW UP\nYAPMANA YARDIM EDEYİM"
+   },
+   "hu": {
+    "g": "„NEM TETSZIK,\nAHOGY KINÉZEK”",
+    "d": "KÖVESS, ÉS SEGÍTEK\nA GLOW UPBAN"
+   },
+   "pt-BR": {
+    "g": "“NÃO GOSTO\nDO MEU VISUAL”",
+    "d": "ME SEGUE QUE EU\nTE AJUDO NO GLOW UP"
+   },
+   "sr": {
+    "g": "„NE SVIĐA MI SE\nKAKO IZGLEDAM”",
+    "d": "ZAPRATI ME I POMOĆI\nĆU TI U GLOW UPU"
+   },
+   "it": {
+    "g": "“NON MI PIACE\nCOME SONO”",
+    "d": "SEGUIMI E TI AIUTO\nA FARE GLOW UP"
+   },
+   "pl": {
+    "g": "„NIE PODOBA MI SIĘ,\nJAK WYGLĄDAM”",
+    "d": "OBSERWUJ MNIE,\nPOMOGĘ CI W GLOW UPIE"
+   }
+  }
+ ]
+}

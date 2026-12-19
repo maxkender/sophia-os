@@ -111,6 +111,7 @@ const LANGUES: Record<string, [string, string]> = {
   lv: ["🇱🇻", "Letton"],
   ja: ["🇯🇵", "Japonais"],
   ko: ["🇰🇷", "Coréen"],
+  "zh-TW": ["🇹🇼", "Chinois traditionnel (Taïwan)"],
 };
 
 export function titreLangue(code: string): string {

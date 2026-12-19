@@ -1,0 +1,1603 @@
+{
+ "id": "mx-023",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@the.modern.man/photo/7704391116669439254",
+  "vues": 31500,
+  "publie_le": "2026-11-04",
+  "accroche": "HOW TO LOOK MORE APPROACHABLE (Your resting face is saying something else)"
+ },
+ "papier": "images/source/7704391116669439254/papier.jpg",
+ "titre": {
+  "en": "How to look more approachable",
+  "hu": "Így hatsz sokkal közvetlenebbnek",
+  "sr": "Kako da deluješ mnogo pristupačnije",
+  "it": "Come sembrare più avvicinabile",
+  "pt-BR": "Como parecer mais acessível",
+  "tr": "Daha cana yakın nasıl görünürsün",
+  "de": "So wirkst du viel nahbarer"
+ },
+ "legendes": {
+  "en": "Your face speaks first 🗿 #bodylanguage #confidence #mensgrooming #glowup #selfimprovement",
+  "hu": "Az arcod beszél először 🗿 #testbeszed #magabiztossag #ferfiapolas #glowup #onfejlesztes",
+  "sr": "Tvoje lice govori prvo 🗿 #govortela #samopouzdanje #muskanega #glowup #samorazvoj",
+  "it": "Il tuo viso parla per primo 🗿 #linguaggiodelcorpo #sicurezza #curauomo #glowup #crescitapersonale",
+  "pt-BR": "Seu rosto fala primeiro 🗿 #linguagemcorporal #confianca #cuidadosmasculinos #glowup #autocuidado",
+  "tr": "Yüzün önce konuşur 🗿 #bedendili #özgüven #erkekbakımı #glowup #kişiselgelişim",
+  "de": "Dein Gesicht spricht zuerst 🗿 #koerpersprache #selbstbewusstsein #maennerpflege #glowup #selbstverbesserung"
+ },
+ "musique": {
+  "titre": "original sound - meeeeks",
+  "url": "https://www.tiktok.com/music/original-sound-meeeeks-7659715531385080593"
+ },
+ "notes": "Son post du 04/11 (31,5 k vues), 5 slides : couverture, BEFORE | AFTER, JUDGED IN 100 MS, HOW TO FIX IT (4 points), fin. Le point Calyra est AJOUTÉ en 5e, sur son papier recomposé, dans le gabarit de sa slide 4 (05 et 06, la vraie capture, SANS logo). Son @ de couverture effacé.",
+ "images": {
+  "images/source/7704391116669439254/1.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7704391116669439254",
+   "slide": 1
+  },
+  "images/source/7704391116669439254/2.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7704391116669439254",
+   "slide": 2
+  },
+  "images/source/7704391116669439254/3.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7704391116669439254",
+   "slide": 3
+  },
+  "images/source/7704391116669439254/4.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7704391116669439254",
+   "slide": 4
+  },
+  "images/source/7704391116669439254/5.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7704391116669439254",
+   "slide": 5
+  },
+  "images/source/7704391116669439254/papier.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7704391116669439254",
+   "slides": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7704391116669439254/1.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      185,
+      240,
+      712,
+      122
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      395,
+      423,
+      292,
+      122
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      122,
+      606,
+      833,
+      122
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      250,
+      755,
+      565,
+      60
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      205,
+      812,
+      650,
+      60
+     ]
+    },
+    {
+     "id": "e_at",
+     "type": "efface",
+     "box": [
+      78,
+      1668,
+      322,
+      40
+     ],
+     "efface": [
+      0,
+      44
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      246,
+      1000,
+      540
+     ],
+     "taille": 157,
+     "espace": 0.05,
+     "pas": 1.166,
+     "lignes": 3,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      60,
+      761,
+      960,
+      120
+     ],
+     "taille": 47,
+     "espace": 0.065,
+     "pas": 1.2,
+     "lignes": 2,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "HOW TO LOOK\nMORE\n*APPROACHABLE*",
+    "s": "(Your resting face is\nsaying something else)",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍGY HATSZ\nSOKKAL\n*KÖZVETLENEBBNEK*",
+    "s": "(A nyugalmi arcod mást\nüzen)",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO DA DELUJEŠ\nMNOGO\n*PRISTUPAČNIJE*",
+    "s": "(Tvoje lice u miru\ngovori nešto drugo)",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME SEMBRARE\nPIÙ\n*AVVICINABILE*",
+    "s": "(La tua faccia a riposo\ndice altro)",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO PARECER\nMAIS\n*ACESSÍVEL*",
+    "s": "(Seu rosto em repouso\ndiz outra coisa)",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "DAHA\n*CANA YAKIN*\nNASIL GÖRÜNÜRSÜN",
+    "s": "(Dinlenen yüzün başka\nbir şey söylüyor)",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SO WIRKST DU\nVIEL\n*NAHBARER*",
+    "s": "(Dein entspanntes Gesicht\nsagt etwas anderes)",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7704391116669439254/2.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      35,
+      380,
+      500,
+      150
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      570,
+      390,
+      400,
+      145
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      280,
+      1532,
+      378,
+      56
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "w",
+     "type": "titre",
+     "box": [
+      40,
+      398,
+      480,
+      135
+     ],
+     "taille": 190,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "rouge"
+    },
+    {
+     "id": "r",
+     "type": "titre",
+     "box": [
+      578,
+      398,
+      480,
+      135
+     ],
+     "taille": 190,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      60,
+      1544,
+      592,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.03,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "droite",
+     "couleur": "grisfonce"
+    }
+   ],
+   "en": {
+    "w": "BEFORE",
+    "r": "AFTER",
+    "f": "SLIDE TO LEARN",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "w": "ELŐTTE",
+    "r": "UTÁNA",
+    "f": "LAPOZZ A MEGOLDÁSÉRT",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "w": "PRE",
+    "r": "POSLE",
+    "f": "PREVUCI DA SAZNAŠ",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "w": "PRIMA",
+    "r": "DOPO",
+    "f": "SCORRI PER SCOPRIRLO",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "w": "ANTES",
+    "r": "DEPOIS",
+    "f": "ARRASTE PARA APRENDER",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "w": "ÖNCE",
+    "r": "SONRA",
+    "f": "ÖĞRENMEK İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "w": "VORHER",
+    "r": "NACHHER",
+    "f": "WISCH WEITER ZUM LERNEN",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7704391116669439254/3.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      100,
+      287,
+      870,
+      110
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      85,
+      1040,
+      910,
+      185
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      35,
+      1298,
+      1000,
+      322
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      130,
+      1640,
+      665,
+      58
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      293,
+      1000,
+      110
+     ],
+     "taille": 140,
+     "espace": 0.05,
+     "lignes": 1,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "p",
+     "type": "sous",
+     "box": [
+      60,
+      1046,
+      960,
+      200
+     ],
+     "taille": 50,
+     "espace": 0.09,
+     "pas": 1.28,
+     "lignes": 3,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "q",
+     "type": "sous",
+     "box": [
+      40,
+      1305,
+      1000,
+      330
+     ],
+     "taille": 50,
+     "espace": 0.09,
+     "pas": 1.28,
+     "lignes": 5,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": true,
+     "accent2": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      110,
+      1646,
+      710,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.025,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "encre"
+    }
+   ],
+   "en": {
+    "t": "JUDGED IN *100 MS*",
+    "p": "People judge a face within a\ntenth of a second, and the\nbrain scans for threat first.",
+    "q": "A tense *brow* and a clenched\n*jaw* signal hostility. Relax them\nand a soft ~eye smile~ signals\nsafety before you speak, so\npeople *approach*.",
+    "f": "SLIDE TO SEE HOW TO FIX IT",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍTÉLET *100 MS* ALATT",
+    "p": "Az emberek egy tized másodperc alatt megítélnek egy arcot, és az agy először a fenyegetést keresi.",
+    "q": "A feszült *szemöldök* és a szorított *állkapocs* ellenséges. Lazítsd el őket: egy lágy ~szemmosoly~ biztonságot jelez, mielőtt megszólalsz, és *odajönnek*.",
+    "f": "LAPOZZ A MEGOLDÁSÉRT",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "PROCENA ZA *100 MS*",
+    "p": "Ljudi procene lice za desetinku sekunde, a mozak prvo traži pretnju.",
+    "q": "Napeta *obrva* i stisnuta *vilica* signaliziraju neprijateljstvo. Opusti ih i blag ~osmeh očima~ signalizira sigurnost pre nego što progovoriš, pa ti ljudi *prilaze*.",
+    "f": "PREVUCI DA VIDIŠ REŠENJE",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "GIUDICATO IN *100 MS*",
+    "p": "Le persone giudicano un volto in un decimo di secondo, e il cervello cerca prima la minaccia.",
+    "q": "Un *sopracciglio* teso e una *mascella* serrata segnalano ostilità. Rilassali e un morbido ~sorriso degli occhi~ segnala sicurezza prima che tu parli, così la gente si *avvicina*.",
+    "f": "SCORRI PER LA SOLUZIONE",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "JULGADO EM *100 MS*",
+    "p": "As pessoas julgam um rosto em um décimo de segundo, e o cérebro procura ameaça primeiro.",
+    "q": "Uma *sobrancelha* tensa e o *maxilar* travado sinalizam hostilidade. Relaxe e um ~sorriso nos olhos~ sinaliza segurança antes de você falar, e as pessoas *se aproximam*.",
+    "f": "DESLIZE PARA A SOLUÇÃO",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "*100 MS*'DE YARGI",
+    "p": "İnsanlar bir yüzü saniyenin onda birinde yargılar ve beyin önce tehdit arar.",
+    "q": "Gergin bir *kaş* ve kenetlenmiş bir *çene* düşmanlık sinyali verir. Onları gevşet; yumuşak bir ~göz gülümsemesi~ sen konuşmadan güven verir ve insanlar *yaklaşır*.",
+    "f": "ÇÖZÜM İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "BEWERTET IN *100 MS*",
+    "p": "Menschen bewerten ein Gesicht in einer Zehntelsekunde, und das Gehirn sucht zuerst nach Gefahr.",
+    "q": "Angespannte *Stirn* und verbissener *Kiefer* wirken feindselig. Lockere sie: ein sanftes ~Augenlächeln~ signalisiert Sicherheit, bevor du sprichst, und Leute *kommen näher*.",
+    "f": "WISCHE FÜR DIE LÖSUNG",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7704391116669439254/4.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      200,
+      272,
+      760,
+      112
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      60,
+      456,
+      715,
+      64
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      60,
+      542,
+      715,
+      170
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      60,
+      786,
+      715,
+      72
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      60,
+      873,
+      715,
+      155
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      60,
+      1116,
+      715,
+      72
+     ]
+    },
+    {
+     "id": "e8",
+     "type": "efface",
+     "box": [
+      60,
+      1203,
+      715,
+      158
+     ]
+    },
+    {
+     "id": "e9",
+     "type": "efface",
+     "box": [
+      60,
+      1446,
+      715,
+      72
+     ]
+    },
+    {
+     "id": "e10",
+     "type": "efface",
+     "box": [
+      60,
+      1534,
+      715,
+      156
+     ]
+    },
+    {
+     "id": "e11",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      280,
+      1000,
+      110
+     ],
+     "taille": 136,
+     "espace": 0.05,
+     "lignes": 1,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      68,
+      468,
+      700,
+      75
+     ],
+     "taille": 52,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      67,
+      548,
+      690,
+      179
+     ],
+     "taille": 44.5,
+     "pas": 1.18,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      68,
+      798,
+      700,
+      75
+     ],
+     "taille": 52,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      67,
+      879,
+      690,
+      179
+     ],
+     "taille": 44.5,
+     "pas": 1.18,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h3",
+     "type": "sous",
+     "box": [
+      68,
+      1128,
+      700,
+      75
+     ],
+     "taille": 52,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b3",
+     "type": "corps",
+     "box": [
+      67,
+      1209,
+      690,
+      179
+     ],
+     "taille": 44.5,
+     "pas": 1.18,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h4",
+     "type": "sous",
+     "box": [
+      68,
+      1458,
+      700,
+      75
+     ],
+     "taille": 52,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b4",
+     "type": "corps",
+     "box": [
+      67,
+      1540,
+      690,
+      179
+     ],
+     "taille": 44.5,
+     "pas": 1.18,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    }
+   ],
+   "en": {
+    "t": "HOW TO *FIX* IT",
+    "h1": "01 / *Release the brow*",
+    "h2": "02 / *Park the jaw*",
+    "h3": "03 / *Eyes smile first*",
+    "h4": "04 / *Tilt your head*",
+    "b1": "Let go of the muscle between your\neyebrows. A tense brow reads as\nanger before you speak.",
+    "b2": "Lips sealed, teeth apart, tongue flat\non the roof of your mouth. No\nclench, no tension.",
+    "b3": "Lift your cheeks slightly so the eyes\ncrease. A real smile engages the\nmuscle around the eye.",
+    "b4": "Chin slightly down, head tilted 10-\n15 degrees. A slight tilt reads as\nopen and relaxed",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍGY *JAVÍTSD*",
+    "h1": "01 / *Lazítsd a homlokod*",
+    "h2": "02 / *Pihentesd az állad*",
+    "h3": "03 / *Előbb a szem mosolyog*",
+    "h4": "04 / *Billentsd a fejed*",
+    "b1": "Engedd el a szemöldököd közti izmot. A feszült szemöldök haragnak hat, mielőtt megszólalnál.",
+    "b2": "Ajkak zárva, fogak szét, nyelv laposan a szájpadláson. Se szorítás, se feszültség.",
+    "b3": "Emeld kicsit az arcod, hogy a szemed ráncolódjon. Az igazi mosoly a szem körüli izmot is mozgatja.",
+    "b4": "Áll kicsit le, fej 10-15 fokban megdöntve. Az enyhe döntés nyitottnak és lazának hat.",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO DA *POPRAVIŠ*",
+    "h1": "01 / *Opusti obrve*",
+    "h2": "02 / *Smiri vilicu*",
+    "h3": "03 / *Prvo se smeju oči*",
+    "h4": "04 / *Nakrivi glavu*",
+    "b1": "Opusti mišić između obrva. Napeta obrva deluje kao bes pre nego što progovoriš.",
+    "b2": "Usne zatvorene, zubi razmaknuti, jezik ravno na nepcu. Bez stiskanja, bez napetosti.",
+    "b3": "Blago podigni obraze da se oči naboraju. Pravi osmeh pokreće mišić oko oka.",
+    "b4": "Brada blago dole, glava nagnuta 10-15 stepeni. Blagi nagib deluje otvoreno i opušteno.",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME *SISTEMARLO*",
+    "h1": "01 / *Rilassa la fronte*",
+    "h2": "02 / *Mascella a riposo*",
+    "h3": "03 / *Occhi che sorridono*",
+    "h4": "04 / *Inclina la testa*",
+    "b1": "Lascia andare il muscolo tra le sopracciglia. Una fronte tesa sembra rabbia prima che tu parli.",
+    "b2": "Labbra chiuse, denti separati, lingua piatta sul palato. Niente morsa, niente tensione.",
+    "b3": "Alza un po' le guance così gli occhi si increspano. Un sorriso vero attiva il muscolo intorno all'occhio.",
+    "b4": "Mento un po' giù, testa inclinata di 10-15 gradi. Una leggera inclinazione sembra aperta e rilassata.",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO *RESOLVER*",
+    "h1": "01 / *Solte a testa*",
+    "h2": "02 / *Maxilar em repouso*",
+    "h3": "03 / *Os olhos sorriem antes*",
+    "h4": "04 / *Incline a cabeça*",
+    "b1": "Solte o músculo entre as sobrancelhas. Testa tensa parece raiva antes de você falar.",
+    "b2": "Lábios fechados, dentes separados, língua apoiada no céu da boca. Sem travar, sem tensão.",
+    "b3": "Levante um pouco as bochechas para os olhos enrugarem. Um sorriso real ativa o músculo ao redor do olho.",
+    "b4": "Queixo um pouco para baixo, cabeça inclinada 10-15 graus. Uma leve inclinação parece aberta e relaxada.",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "NASIL *DÜZELTİLİR*",
+    "h1": "01 / *Kaşını gevşet*",
+    "h2": "02 / *Çeneyi dinlendir*",
+    "h3": "03 / *Önce gözler gülsün*",
+    "h4": "04 / *Başını eğ*",
+    "b1": "Kaşlarının arasındaki kası bırak. Gergin kaş, sen konuşmadan öfke gibi görünür.",
+    "b2": "Dudaklar kapalı, dişler ayrık, dil damakta düz. Sıkma yok, gerginlik yok.",
+    "b3": "Gözler kırışsın diye yanaklarını hafifçe kaldır. Gerçek gülümseme göz çevresindeki kası çalıştırır.",
+    "b4": "Çene hafif aşağı, baş 10-15 derece eğik. Hafif eğim açık ve rahat görünür.",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SO *PACKST* DU ES AN",
+    "h1": "01 / *Stirn lösen*",
+    "h2": "02 / *Kiefer parken*",
+    "h3": "03 / *Erst lächeln die Augen*",
+    "h4": "04 / *Kopf neigen*",
+    "b1": "Lass den Muskel zwischen den Brauen los. Eine angespannte Stirn wirkt wütend, bevor du sprichst.",
+    "b2": "Lippen zu, Zähne auseinander, Zunge flach am Gaumen. Kein Pressen, keine Spannung.",
+    "b3": "Heb die Wangen leicht, sodass sich die Augen kräuseln. Ein echtes Lächeln nutzt den Muskel ums Auge.",
+    "b4": "Kinn leicht runter, Kopf 10-15 Grad geneigt. Eine leichte Neigung wirkt offen und entspannt.",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "ajoutee": true,
+   "fond": "images/source/7704391116669439254/papier.jpg",
+   "zones": [
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      280,
+      1000,
+      110
+     ],
+     "taille": 136,
+     "espace": 0.05,
+     "lignes": 1,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      68,
+      468,
+      590,
+      75
+     ],
+     "taille": 52,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      67,
+      548,
+      580,
+      237
+     ],
+     "taille": 44.5,
+     "pas": 1.18,
+     "lignes": 4,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      68,
+      848,
+      590,
+      75
+     ],
+     "taille": 52,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      67,
+      929,
+      580,
+      410
+     ],
+     "taille": 44.5,
+     "pas": 1.18,
+     "lignes": 7,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      660,
+      480,
+      420,
+      1040
+     ],
+     "rotation": -3
+    }
+   ],
+   "en": {
+    "t": "YOUR *PLATE*",
+    "h1": "05 / *Steady energy*",
+    "b1": "Skipped meals show up as a tired, tense face. Eat regularly, protein at every meal.",
+    "h2": "06 / *Know your plate*",
+    "b2": "I snap my meals in the Calyra app: it estimates the calories, protein, carbs and fat from the photo.",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "A *TÁNYÉROD*",
+    "h1": "05 / *Egyenletes energia*",
+    "b1": "A kihagyott étkezés fáradt, feszült arcként látszik. Egyél rendszeresen, minden étkezéshez fehérjét.",
+    "h2": "06 / *Tudd, mit eszel*",
+    "b2": "Lefotózom az ételeimet a Calyra alkalmazásban: a fotóból megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "TVOJ *TANJIR*",
+    "h1": "05 / *Stabilna energija*",
+    "b1": "Preskočeni obroci vide se kao umorno, napeto lice. Jedi redovno, protein uz svaki obrok.",
+    "h2": "06 / *Znaj šta jedeš*",
+    "b2": "Slikam obroke u aplikaciji Calyra: sa fotografije procenjuje kalorije, proteine, ugljene hidrate i masti.",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "IL TUO *PIATTO*",
+    "h1": "05 / *Energia costante*",
+    "b1": "I pasti saltati si vedono in un viso stanco e teso. Mangia regolare, proteine a ogni pasto.",
+    "h2": "06 / *Sappi cosa mangi*",
+    "b2": "Fotografo i miei pasti con l'app Calyra: dalla foto stima calorie, proteine, carboidrati e grassi.",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "SEU *PRATO*",
+    "h1": "05 / *Energia estável*",
+    "b1": "Pular refeições aparece como um rosto cansado e tenso. Coma com regularidade, proteína em toda refeição.",
+    "h2": "06 / *Saiba o que come*",
+    "b2": "Fotografo minhas refeições no app Calyra: pela foto, ele estima as calorias, proteínas, carboidratos e gorduras.",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "t": "SENİN *TABAĞIN*",
+    "h1": "05 / *Sabit enerji*",
+    "b1": "Atlanan öğünler yorgun, gergin bir yüz olarak görünür. Düzenli ye, her öğünde protein.",
+    "h2": "06 / *Tabağını bil*",
+    "b2": "Öğünlerimi Calyra uygulamasıyla fotoğraflıyorum: fotoğraftan kaloriyi, proteini, karbonhidratı ve yağı tahmin ediyor.",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   },
+   "de": {
+    "t": "DEIN *TELLER*",
+    "h1": "05 / *Stabile Energie*",
+    "b1": "Ausgelassene Mahlzeiten zeigen sich als müdes, angespanntes Gesicht. Iss regelmäßig, Eiweiß zu jeder Mahlzeit.",
+    "h2": "06 / *Dein Teller*",
+    "b2": "Ich fotografiere meine Mahlzeiten mit der Calyra-App: Sie schätzt anhand des Fotos Kalorien, Protein, Kohlenhydrate und Fett.",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER",
+    "carte": {
+     "mois": "Februar 2026",
+     "jours": [
+      "MO",
+      "DI",
+      "MI",
+      "DO",
+      "FR",
+      "SA",
+      "SO"
+     ],
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate",
+     "micronutriments": "Mikronährstoffe",
+     "voir_tout": "Alle",
+     "calcium": "Calcium"
+    }
+   }
+  },
+  {
+   "image": "images/source/7704391116669439254/5.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      130,
+      620,
+      812,
+      108
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      222,
+      779,
+      634,
+      108
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      268,
+      938,
+      535,
+      108
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      135,
+      1190,
+      805,
+      125
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      130,
+      1421,
+      818,
+      250
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      626,
+      1000,
+      480
+     ],
+     "taille": 136,
+     "espace": 0.01,
+     "pas": 1.17,
+     "lignes": 3,
+     "valign": "haut"
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      80,
+      1196,
+      920,
+      130
+     ],
+     "taille": 40,
+     "espace": 0.08,
+     "pas": 1.75,
+     "lignes": 2,
+     "couleur": "rouge",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "fo",
+     "type": "sous",
+     "box": [
+      100,
+      1475,
+      880,
+      200
+     ],
+     "taille": 56,
+     "espace": 0.07,
+     "pas": 1.7,
+     "lignes": 2,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "YOUR FACE SPEAKS\nFIRST. MAKE IT\nWELCOMING.",
+    "r": "(SEND THIS TO THE FRIEND WHO\nALWAYS LOOKS ANGRY)",
+    "fo": "FOLLOW\n*FOR MORE*",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "AZ ARCOD BESZÉL\nELŐSZÖR. LEGYEN\nBARÁTSÁGOS.",
+    "r": "(KÜLDD EL A BARÁTODNAK, AKI\nMINDIG DÜHÖSNEK TŰNIK)",
+    "fo": "KÖVESS\n*TÖBBÉRT*",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "TVOJE LICE GOVORI\nPRVO. NEKA BUDE\nPRIJATELJSKO.",
+    "r": "(POŠALJI OVO DRUGU KOJI\nUVEK IZGLEDA LJUTO)",
+    "fo": "ZAPRATI\n*ZA JOŠ*",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "IL TUO VISO PARLA\nPER PRIMO. RENDILO\nACCOGLIENTE.",
+    "r": "(MANDALO ALL'AMICO CHE\nSEMBRA SEMPRE ARRABBIATO)",
+    "fo": "SEGUI\n*PER ALTRO*",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "SEU ROSTO FALA\nPRIMEIRO. DEIXE-O\nACOLHEDOR.",
+    "r": "(MANDE PARA O AMIGO QUE\nSEMPRE PARECE BRAVO)",
+    "fo": "SIGA\n*PARA MAIS*",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "YÜZÜN ÖNCE\nKONUŞUR. ONU\nSICAK YAP.",
+    "r": "(HEP KIZGIN GÖRÜNEN\nARKADAŞINA GÖNDER)",
+    "fo": "DAHA FAZLASI İÇİN\n*TAKİP ET*",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "DEIN GESICHT SPRICHT\nZUERST. MACH ES\nEINLADEND.",
+    "r": "(SCHICK DAS DEM FREUND, DER\nIMMER WÜTEND AUSSIEHT)",
+    "fo": "FOLG MIR\n*FÜR MEHR*",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  }
+ ]
+}

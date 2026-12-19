@@ -20,7 +20,12 @@
     "pl": "co niszczy twój mózg (szybko)",
     "sr": "šta uništava tvoj mozak (brzo)",
     "el": "τι καταστρέφει τον εγκεφαλο (γρήγορα)",
-    "tr": "beynini yok eden şey (hızla)"
+    "tr": "beynini yok eden şey (hızla)",
+    "hr": "što uništava tvoj mozak (brzo)",
+    "sk": "čo ničí tvoj mozog (rýchlo)",
+    "fi": "mikä tuhoaa aivosi (nopeasti)",
+    "lt": "kas naikina tavo smegenis (greitai)",
+    "lv": "kas iznīcina tavas smadzenes (ātri)"
   },
   "legendes": {
     "es": "#cerebro #productividad #detox #phoneaddiction #focus",
@@ -36,7 +41,12 @@
     "pl": "#mozg #produktywnosc #detoks #phoneaddiction #skupienie",
     "sr": "#mozak #produktivnost #detoks #phoneaddiction #fokus",
     "el": "#εγκέφαλος #παραγωγικότητα #detox #phoneaddiction #συγκέντρωση",
-    "tr": "#beyin #verimlilik #detoks #phoneaddiction #odak"
+    "tr": "#beyin #verimlilik #detoks #phoneaddiction #odak",
+    "hr": "#mozak #produktivnost #detoks #phoneaddiction #fokus",
+    "sk": "#mozog #produktivita #detox #phoneaddiction #sustredenie",
+    "fi": "#aivot #tuottavuus #detox #phoneaddiction #keskittyminen",
+    "lt": "#smegenys #produktyvumas #detoksas #phoneaddiction #susikaupimas",
+    "lv": "#smadzenes #produktivitate #detokss #phoneaddiction #fokuss"
   },
   "musique": {
     "titre": "Restless (Instrumental)",
@@ -135,6 +145,31 @@
         "haut": "beynini",
         "mot": "YOK EDEN ŞEY",
         "note": "(hızla)"
+      },
+      "hr": {
+        "haut": "što uništava tvoj",
+        "mot": "MOZAK",
+        "note": "(brzo)"
+      },
+      "sk": {
+        "haut": "čo ničí tvoj",
+        "mot": "MOZOG",
+        "note": "(rýchlo)"
+      },
+      "fi": {
+        "haut": "mikä tuhoaa",
+        "mot": "AIVOSI",
+        "note": "(nopeasti)"
+      },
+      "lt": {
+        "haut": "kas naikina tavo",
+        "mot": "SMEGENIS",
+        "note": "(greitai)"
+      },
+      "lv": {
+        "haut": "kas iznīcina tavas",
+        "mot": "SMADZENES",
+        "note": "(ātri)"
       }
     },
     {
@@ -259,6 +294,46 @@
           "2017'deki bir çalışmada soruları cevaplamak için interneti kullananlar, **zaten bildikleri** kolay soruları bile **yeniden aradı**.",
           "her şeyi aramak gerekmez: **bazen düşünmek gerekir**."
         ]
+      },
+      "hr": {
+        "titre": "guglati sve.",
+        "paragraphes": [
+          "javi ti se pitanje i **za dvije sekunde imaš odgovor**.",
+          "u studiji iz 2017. ljudi koji su internetom odgovarali na pitanja **ponovno su tražili** čak i lake stvari **koje su već znali**.",
+          "ne mora se sve tražiti: **ponekad treba razmisliti**."
+        ]
+      },
+      "sk": {
+        "titre": "všetko si vygoogliť.",
+        "paragraphes": [
+          "napadne ťa otázka a **o dve sekundy máš odpoveď**.",
+          "v štúdii z roku 2017 ľudia, ktorí na otázky odpovedali pomocou internetu, **hľadali znova** aj tie ľahké, **ktoré už poznali**.",
+          "nie všetko treba hľadať: **niekedy to treba premyslieť**."
+        ]
+      },
+      "fi": {
+        "titre": "googlaa kaikki.",
+        "paragraphes": [
+          "mieleesi tulee kysymys ja **kahdessa sekunnissa saat vastauksen**.",
+          "vuoden 2017 tutkimuksessa ihmiset, jotka olivat vastanneet kysymyksiin internetin avulla, **hakivat uudelleen** jopa helpot asiat, **jotka jo tiesivät**.",
+          "kaikkea ei tarvitse hakea: **joskus pitää miettiä**."
+        ]
+      },
+      "lt": {
+        "titre": "viską guglinti.",
+        "paragraphes": [
+          "kyla klausimas ir **per dvi sekundes turi atsakymą**.",
+          "2017 metų tyime žmonės, kurie atsakymams naudojo internetą, **vėl ieškojo** net lengvų dalykų, **kuriuos jau žinojo**.",
+          "ne viską reikia ieškoti: **kartais reikia pagalvoti**."
+        ]
+      },
+      "lv": {
+        "titre": "visu gūglēt.",
+        "paragraphes": [
+          "rodas jautājums un **pēc divām sekundēm ir atbilde**.",
+          "2017. gada pētījumā cilvēki, kas bija atbildējuši uz jautājumiem ar interneta palīdzību, **meklēja vēlreiz** pat vieglas lietas, **ko jau zināja**.",
+          "ne viss jāmeklē: **dažreiz jāpadomā**."
+        ]
       }
     },
     {
@@ -382,6 +457,46 @@
           "ortalama **6 dakikadan az** dikkatleri dağılmadan dayandılar. sosyal medyaya girenler **daha düşük not aldı**.",
           "her bakış **düşündüğünü böler**."
         ]
+      },
+      "hr": {
+        "titre": "učenje s mobitelom",
+        "paragraphes": [
+          "istraživači u kaliforniji pratili su kako studenti uče 15 minuta.",
+          "u prosjeku su izdržali **manje od 6 minuta** bez ometanja. a oni koji su ulazili na mreže **imali su lošije ocjene**.",
+          "svaki pogled **prekida ono o čemu si razmišljao**."
+        ]
+      },
+      "sk": {
+        "titre": "učenie s telefónom",
+        "paragraphes": [
+          "výskumníci v kalifornii sledovali, ako sa študenti 15 minút učia.",
+          "v priemere vydržali **menej ako 6 minút** bez rozptýlenia. a tí, čo išli na siete, **mali horšie známky**.",
+          "každý pohľad **preruší to, na čo si myslel**."
+        ]
+      },
+      "fi": {
+        "titre": "puhelin opiskellessa",
+        "paragraphes": [
+          "kalifornialaiset tutkijat seurasivat, miten opiskelijat opiskelivat 15 minuuttia.",
+          "keskimäärin he kestivät **alle 6 minuuttia** häiriintymättä. ja ne, jotka menivät sosiaaliseen mediaan, **saivat huonompia arvosanoja**.",
+          "jokainen vilkaisu **katkaisee sen, mitä ajattelit**."
+        ]
+      },
+      "lt": {
+        "titre": "mokymasis su telefonu",
+        "paragraphes": [
+          "kalifornijos tyrėjai stebėjo, kaip studentai mokosi 15 minučių.",
+          "vidutiniškai jie ištvėrė **mažiau nei 6 minutes** nesiblaškydami. o tie, kurie užsukdavo į tinklus, **gavo prastesnius pažymius**.",
+          "kiekvienas žvilgsnis **nutraukia tai, apie ką mąstei**."
+        ]
+      },
+      "lv": {
+        "titre": "mācīšanās ar telefonu",
+        "paragraphes": [
+          "kalifornijas pētnieki vēroja, kā studenti mācās 15 minūtes.",
+          "vidēji viņi izturēja **mazāk nekā 6 minūtes** bez novēršanās. un tie, kas iegāja sociālajos tīklos, **saņēma sliktākas atzīmes**.",
+          "katrs skatiens **pārtrauc to, par ko domāji**."
+        ]
       }
     },
     {
@@ -501,6 +616,46 @@
           "beynin **birkaç saniyede bir değiştirmeye** alıştı.",
           "ben günün ilk kaydırmasını **Sophia uygulamasında kısa bir derse** çevirdim: 10 dakika ve sonunda bir test.",
           "**tek bir konu**, baştan sona: dikkat böyle yeniden eğitilir."
+        ]
+      },
+      "hr": {
+        "titre": "jedna stvar dnevno",
+        "paragraphes": [
+          "tvoj mozak se navikao **mijenjati stvar svakih nekoliko sekundi**.",
+          "ja sam prvo skrolanje dana zamijenio **kratkom lekcijom u aplikaciji Sophia**: 10 minuta i kviz na kraju.",
+          "**jedna tema**, od početka do kraja: tako se pažnja ponovno trenira."
+        ]
+      },
+      "sk": {
+        "titre": "jedna vec denne",
+        "paragraphes": [
+          "tvoj mozog si zvykol **prepínať každých pár sekúnd**.",
+          "prvé scrollovanie dňa som vymenil za **krátku lekciu v aplikácii Sophia**: 10 minút a na konci kvíz.",
+          "**jedna téma**, od začiatku do konca: tak sa pozornosť trénuje znova."
+        ]
+      },
+      "fi": {
+        "titre": "yksi asia päivässä",
+        "paragraphes": [
+          "aivosi ovat tottuneet **vaihtamaan asiaa muutaman sekunnin välein**.",
+          "vaihdoin päivän ensimmäisen selailun **lyhyeen oppituntiin Sophia-sovelluksessa**: 10 minuuttia ja lopussa tietovisa.",
+          "**yksi aihe**, alusta loppuun: näin tarkkaavaisuutta harjoitetaan uudelleen."
+        ]
+      },
+      "lt": {
+        "titre": "vienas dalykas per dieną",
+        "paragraphes": [
+          "tavo smegenys priprato **keisti dalyką kas kelias sekundes**.",
+          "pirmą dienos slinkimą pakeičiau **trumpa pamoka Sophia programėlėje**: 10 minučių ir viktorina pabaigoje.",
+          "**viena tema**, nuo pradžios iki galo: taip dėmesys lavinamas iš naujo."
+        ]
+      },
+      "lv": {
+        "titre": "viena lieta dienā",
+        "paragraphes": [
+          "tavas smadzenes ir pieradušas **mainīt lietu ik pēc dažām sekundēm**.",
+          "dienas pirmo ritināšanu nomainīju pret **īsu nodarbību Sophia lietotnē**: 10 minūtes un viktorīna beigās.",
+          "**viena tēma**, no sākuma līdz beigām: tā uzmanību trenē no jauna."
         ]
       }
     },
@@ -625,6 +780,46 @@
           "telefon yanında çalışmak, video izleyerek yemek, **bin açık sekme**.",
           "stanford'da ekrandan ekrana en çok atlayanların **daha dalgın** olduğu ve **daha kötü hatırladığı** görüldü.",
           "bir seferde bir şey, ve **daha erken ve daha iyi bitirirsin**."
+        ]
+      },
+      "hr": {
+        "titre": "sve odjednom.",
+        "paragraphes": [
+          "raditi s mobitelom pokraj sebe, jesti uz snimke, **tisuću otvorenih kartica**.",
+          "na stanfordu su vidjeli da oni koji najviše skaču sa zaslona na zaslon **češće su rastreseni** i **lošije pamte**.",
+          "jedna stvar po jedna i **završiš je prije i bolje**."
+        ]
+      },
+      "sk": {
+        "titre": "všetko naraz.",
+        "paragraphes": [
+          "pracovať s telefónom vedľa seba, jesť pri videách, **tisíc otvorených kariet**.",
+          "na stanforde zistili, že tí, čo najviac skáču z obrazovky na obrazovku, sú **roztržitejší** a **horšie si pamätajú**.",
+          "jedna vec po druhej a **dokončíš ju skôr a lepšie**."
+        ]
+      },
+      "fi": {
+        "titre": "kaikki kerralla.",
+        "paragraphes": [
+          "työskentely puhelin vieressä, syöminen videoita katsoen, **tuhat välilehteä auki**.",
+          "stanfordissa nähtiin, että ne, jotka hyppivät eniten näytöltä toiselle, ovat **hajamielisempiä** ja **muistavat huonommin**.",
+          "yksi asia kerrallaan, ja **saat sen valmiiksi nopeammin ja paremmin**."
+        ]
+      },
+      "lt": {
+        "titre": "viskas iš karto.",
+        "paragraphes": [
+          "dirbti su telefonu šalia, valgyti žiūrint vaizdo įrašus, **tūkstantis atvertų skirtukų**.",
+          "stanforde pastebėjo, kad tie, kurie dažniausiai šokinėja iš ekrano į ekraną, yra **išsiblaškę labiau** ir **blogiau prisimena**.",
+          "vienas dalykas po kito, ir **užbaigi greičiau ir geriau**."
+        ]
+      },
+      "lv": {
+        "titre": "viss uzreiz.",
+        "paragraphes": [
+          "strādāt ar telefonu blakus, ēst skatoties video, **tūkstoš atvērtu cilņu**.",
+          "stenfordā redzēja, ka tie, kas visvairāk lec no ekrāna uz ekrānu, ir **izklaidīgāki** un **sliktāk atceras**.",
+          "viena lieta pēc otras, un **tu to pabeidz ātrāk un labāk**."
         ]
       }
     },
@@ -759,6 +954,51 @@
           "aramadan önce düşün, **telefonsuz çalış** ve bir seferde bir şey yap.",
           "hangisini önce deneyeceksin? yorumlara numarasını yaz.",
           "kaydet ve **bugün o sekmeleri kapat**."
+        ]
+      },
+      "hr": {
+        "titre": "mozak se oporavlja.",
+        "paragraphes": [
+          "nije pokvaren: **loše je naviknut**.",
+          "razmisli prije nego što tražiš, **uči bez mobitela** i radi jednu stvar po jednu.",
+          "koju ćeš prvu isprobati? napiši broj u komentaru.",
+          "spremi i **zatvori danas te kartice**."
+        ]
+      },
+      "sk": {
+        "titre": "mozog sa zotaví.",
+        "paragraphes": [
+          "nie je pokazený: **je zle zvyknutý**.",
+          "premýšľaj skôr, než hľadáš, **uč sa bez telefónu** a rob jednu vec po druhej.",
+          "ktorú vyskúšaš ako prvú? napíš číslo do komentára.",
+          "ulož si to a **zatvor dnes tie karty**."
+        ]
+      },
+      "fi": {
+        "titre": "aivosi palautuvat.",
+        "paragraphes": [
+          "ne eivät ole rikki: **ne ovat tottuneet huonosti**.",
+          "mieti ennen kuin haet, **opiskele ilman puhelinta** ja tee yksi asia kerrallaan.",
+          "minkä kokeilet ensin? kommentoi numero.",
+          "tallenna ja **sulje ne välilehdet tänään**."
+        ]
+      },
+      "lt": {
+        "titre": "smegenys atsigauna.",
+        "paragraphes": [
+          "jos nesugedusios: **jos blogai pripratusios**.",
+          "pagalvok prieš ieškodamas, **mokykis be telefono** ir daryk vieną dalyką po kito.",
+          "kurį išbandysi pirmą? parašyk numerį komentaruose.",
+          "išsaugok ir **šiandien uždaryk tuos skirtukus**."
+        ]
+      },
+      "lv": {
+        "titre": "smadzenes atkopjas.",
+        "paragraphes": [
+          "tās nav salauztas: **tās ir slikti pieradušas**.",
+          "padomā, pirms meklē, **mācies bez telefona** un dari vienu lietu pēc otras.",
+          "kuru izmēģināsi pirmo? uzraksti numuru komentāros.",
+          "saglabā un **aizver šodien tās cilnes**."
         ]
       }
     }

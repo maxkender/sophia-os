@@ -1,0 +1,659 @@
+{
+ "id": "fl-007",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@fluencytok/photo/7718830158404144406",
+  "vues": 81700,
+  "publie_le": "2026-12-13",
+  "accroche": "How to debate against an idiot"
+ },
+ "titre": {
+  "en": "How to debate against an idiot",
+  "tr": "Bir aptalla nasıl tartışılır",
+  "hu": "Hogyan vitázz egy idiótával",
+  "pt-BR": "Como debater com um idiota",
+  "sr": "Kako da debatuješ sa idiotom",
+  "it": "Come discutere con un idiota",
+  "pl": "Jak dyskutować z idiotą"
+ },
+ "legendes": {
+  "en": "How to debate against an idiot #intelligence #presenting #speeches #persuasion #socialskills",
+  "tr": "Bir aptalla nasıl tartışılır #intelligence #presenting #speeches #persuasion #socialskills",
+  "hu": "Hogyan vitázz egy idiótával #intelligence #presenting #speeches #persuasion #socialskills",
+  "pt-BR": "Como debater com um idiota #intelligence #presenting #speeches #persuasion #socialskills",
+  "sr": "Kako da debatuješ sa idiotom #intelligence #presenting #speeches #persuasion #socialskills",
+  "it": "Come discutere con un idiota #intelligence #presenting #speeches #persuasion #socialskills",
+  "pl": "Jak dyskutować z idiotą #intelligence #presenting #speeches #persuasion #socialskills"
+ },
+ "musique": {
+  "titre": "no the moon",
+  "url": "https://www.tiktok.com/music/no-the-moon-7370901577218951942"
+ },
+ "notes": "Remake de son post du 13/12 (82 k). Ses 7 slides gardées, ses textes réécrits ; sa slide 5 (pub Rhetoric) devient LA slide Bovary : son texte exact, une capture de Bovary (« topics », l'écran seul, dans la langue), sa carte App Store refaite.",
+ "images": {
+  "images/source/7718830158404144406/1.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7718830158404144406",
+   "slide": 1
+  },
+  "images/source/7718830158404144406/2.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7718830158404144406",
+   "slide": 2
+  },
+  "images/source/7718830158404144406/3.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7718830158404144406",
+   "slide": 3
+  },
+  "images/source/7718830158404144406/4.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7718830158404144406",
+   "slide": 4
+  },
+  "images/source/7718830158404144406/5.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7718830158404144406",
+   "slide": 5
+  },
+  "images/source/7718830158404144406/6.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7718830158404144406",
+   "slide": 6
+  },
+  "images/source/7718830158404144406/7.jpg": {
+   "source": "@fluencytok",
+   "url": "https://www.tiktok.com/@fluencytok/photo/7718830158404144406",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7718830158404144406/1.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58,
+     "pas": 61,
+     "espacement": -0.05,
+     "couleur": "#1f1f1f",
+     "cx": 542.0,
+     "largeur": 860,
+     "base": 388.5,
+     "min": 289,
+     "max": 449,
+     "zone": [
+      183,
+      338,
+      718,
+      72
+     ]
+    }
+   ],
+   "evite": [
+    [
+     143,
+     457,
+     794,
+     556
+    ]
+   ],
+   "en": {
+    "titre": "How to debate against an idiot"
+   },
+   "tr": {
+    "titre": "Bir aptalla nasıl tartışılır"
+   },
+   "hu": {
+    "titre": "Hogyan vitázz egy idiótával"
+   },
+   "pt-BR": {
+    "titre": "Como debater com um idiota"
+   },
+   "sr": {
+    "titre": "Kako da debatuješ sa idiotom"
+   },
+   "it": {
+    "titre": "Come discutere con un idiota"
+   },
+   "pl": {
+    "titre": "Jak dyskutować z idiotą"
+   }
+  },
+  {
+   "image": "images/source/7718830158404144406/2.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 301.8,
+     "min": 192,
+     "max": 1265,
+     "zone": [
+      98,
+      251,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 585,
+     "base": 388.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      354,
+      594,
+      288
+     ],
+     "suit": "titre",
+     "ecart": 86.3
+    }
+   ],
+   "evite": [
+    [
+     249,
+     704,
+     725,
+     408
+    ]
+   ],
+   "en": {
+    "titre": "5 - Make them define their position",
+    "b1": "Most people are far more confident in their opinions than they are capable of explaining them. Simply ask: “What exactly do you mean by that?” Let them discover the holes in their own argument."
+   },
+   "tr": {
+    "titre": "5 - Pozisyonlarını tanımlamalarını iste",
+    "b1": "Çoğu insan fikirlerinden, onları açıklayabildiğinden çok daha emindir. Sadece şunu sor: “Bununla tam olarak ne demek istiyorsun?” Argümanlarındaki boşlukları kendileri keşfetsin."
+   },
+   "hu": {
+    "titre": "5 - Mondasd ki velük az álláspontjukat",
+    "b1": "A legtöbben sokkal biztosabbak a véleményükben, mint amennyire meg tudják magyarázni. Csak kérdezd meg: „Pontosan mire gondolsz?” Hadd fedezzék fel maguk az érvelésük hézagait."
+   },
+   "pt-BR": {
+    "titre": "5 - Faça-os definir sua posição",
+    "b1": "A maioria das pessoas tem muito mais certeza das próprias opiniões do que capacidade de explicá-las. Basta perguntar: “O que exatamente você quer dizer com isso?” Deixe que descubram os furos do próprio argumento."
+   },
+   "sr": {
+    "titre": "5 - Neka definišu svoj stav",
+    "b1": "Većina ljudi je mnogo sigurnija u svoje mišljenje nego što ume da ga objasni. Samo pitaj: „Šta tačno time misliš?“ Neka sami otkriju rupe u svom argumentu."
+   },
+   "it": {
+    "titre": "5 - Falli definire la loro posizione",
+    "b1": "La maggior parte delle persone è molto più sicura delle proprie opinioni di quanto sia capace di spiegarle. Chiedi soltanto: “Che cosa intendi esattamente?” Lascia che scoprano da soli i buchi del loro ragionamento."
+   },
+   "pl": {
+    "titre": "5 - Niech określą swoje stanowisko",
+    "b1": "Większość ludzi jest dużo bardziej pewna swoich opinii, niż potrafi je wyjaśnić. Po prostu zapytaj: „Co dokładnie masz na myśli?” Niech sami odkryją dziury we własnym argumencie."
+   }
+  },
+  {
+   "image": "images/source/7718830158404144406/3.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 272.8,
+     "min": 163,
+     "max": 1265,
+     "zone": [
+      98,
+      222,
+      930,
+      133
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 770,
+     "base": 419.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      385,
+      779,
+      194
+     ],
+     "suit": "titre",
+     "ecart": 85.3
+    }
+   ],
+   "evite": [
+    [
+     317,
+     776,
+     655,
+     419
+    ]
+   ],
+   "en": {
+    "titre": "4 - Never defend a position you\ndidn't take",
+    "b1": "“You think university is overrated? So you want everyone to be uneducated?” This is called a straw man fallacy. Respond with: “Would you like to argue against what I actually said?"
+   },
+   "tr": {
+    "titre": "4 - Almadığın bir pozisyonu asla savunma",
+    "b1": "“Üniversitenin abartıldığını mı düşünüyorsun? Yani herkesin eğitimsiz olmasını mı istiyorsun?” Buna saman adam safsatası denir. Şöyle cevap ver: “Gerçekten söylediğim şeye karşı mı tartışmak istersin?”"
+   },
+   "hu": {
+    "titre": "4 - Soha ne védj olyan álláspontot, amit nem foglaltál el",
+    "b1": "„Szerinted túlértékelik az egyetemet? Szóval azt akarod, hogy mindenki tanulatlan legyen?” Ezt szalmabáb-érvelésnek hívják. Így felelj: „Nem azzal vitatkoznál, amit valóban mondtam?”"
+   },
+   "pt-BR": {
+    "titre": "4 - Nunca defenda uma posição que você não assumiu",
+    "b1": "“Você acha que a faculdade é superestimada? Então quer que todo mundo seja ignorante?” Isso se chama falácia do espantalho. Responda: “Que tal discutir o que eu realmente disse?”"
+   },
+   "sr": {
+    "titre": "4 - Nikad ne brani stav koji nisi zauzeo",
+    "b1": "„Misliš da je fakultet precenjen? Znači hoćeš da svi budu neobrazovani?“ To se zove argument slamnatog čoveka. Odgovori: „Da li bi raspravljao o onome što sam zaista rekao?“"
+   },
+   "it": {
+    "titre": "4 - Non difendere mai una posizione che non hai preso",
+    "b1": "“Pensi che l’università sia sopravvalutata? Quindi vuoi che tutti siano ignoranti?” Si chiama fallacia dell’uomo di paglia. Rispondi: “Vuoi discutere di quello che ho detto davvero?”"
+   },
+   "pl": {
+    "titre": "4 - Nie broń stanowiska, którego nie zająłeś",
+    "b1": "„Uważasz, że studia są przereklamowane? Czyli chcesz, żeby wszyscy byli niewykształceni?” To argument chochoła. Odpowiedz: „Może podyskutujesz z tym, co naprawdę powiedziałem?”"
+   }
+  },
+  {
+   "image": "images/source/7718830158404144406/4.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 308.8,
+     "min": 199,
+     "max": 1265,
+     "zone": [
+      98,
+      258,
+      930,
+      133
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 720,
+     "base": 442.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      408,
+      715,
+      194
+     ],
+     "suit": "titre",
+     "ecart": 72.3
+    }
+   ],
+   "evite": [
+    [
+     432,
+     688,
+     540,
+     535
+    ]
+   ],
+   "en": {
+    "titre": "3 - Make them establish a condition\nfor defeat",
+    "b1": "Before presenting your evidence, ask:\n“What would it take to change your mind?”\nIf their answer is nothing, you've just saved yourself 30 minutes."
+   },
+   "tr": {
+    "titre": "3 - Yenilgi koşulunu belirlemelerini iste",
+    "b1": "Kanıtlarını sunmadan önce sor:\n“Fikrini değiştirmek için ne gerekir?”\nCevap “hiçbir şey” ise, kendine 30 dakika kazandırdın."
+   },
+   "hu": {
+    "titre": "3 - Mondasd ki velük, mi győzné meg őket",
+    "b1": "Mielőtt előhozod a bizonyítékaidat, kérdezd meg:\n„Mi kellene ahhoz, hogy meggondold magad?”\nHa a válasz: semmi, megspóroltál 30 percet."
+   },
+   "pt-BR": {
+    "titre": "3 - Faça-os definir o que os faria mudar de ideia",
+    "b1": "Antes de apresentar suas provas, pergunte:\n“O que faria você mudar de ideia?”\nSe a resposta for nada, você acabou de economizar 30 minutos."
+   },
+   "sr": {
+    "titre": "3 - Neka odrede uslov za poraz",
+    "b1": "Pre nego što izneseš dokaze, pitaj:\n„Šta bi moralo da se desi da promeniš mišljenje?“\nAko je odgovor ništa, upravo si uštedeo 30 minuta."
+   },
+   "it": {
+    "titre": "3 - Fagli stabilire una condizione di sconfitta",
+    "b1": "Prima di presentare le tue prove, chiedi:\n“Cosa servirebbe per farti cambiare idea?”\nSe la risposta è niente, ti sei appena risparmiato 30 minuti."
+   },
+   "pl": {
+    "titre": "3 - Niech określą warunek porażki",
+    "b1": "Zanim przedstawisz dowody, zapytaj:\n„Co musiałoby się stać, żebyś zmienił zdanie?”\nJeśli odpowiedź brzmi „nic”, właśnie oszczędziłeś sobie 30 minut."
+   }
+  },
+  {
+   "image": "images/source/7718830158404144406/5.jpg",
+   "app": true,
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 363.8,
+     "min": 254,
+     "max": 405,
+     "zone": [
+      98,
+      313,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 510,
+     "largeur": 440,
+     "base": 442.1,
+     "min": 150,
+     "max": 611,
+     "zone": [
+      500,
+      408,
+      455,
+      147
+     ]
+    }
+   ],
+   "evite": [
+    [
+     108,
+     426,
+     385,
+     777
+    ],
+    [
+     510,
+     621,
+     462,
+     169
+    ]
+   ],
+   "effacer": [
+    [
+     100,
+     418,
+     401,
+     793
+    ],
+    [
+     529,
+     636,
+     144,
+     144
+    ],
+    [
+     680,
+     638,
+     282,
+     62
+    ]
+   ],
+   "capture": {
+    "ecran": "07_topics.jpg",
+    "cadre": [
+     108,
+     426,
+     385,
+     713
+    ],
+    "recadrage": [
+     67,
+     452,
+     510,
+     944
+    ]
+   },
+   "magasin": {
+    "icone": [
+     533.5,
+     639.8,
+     135.2,
+     135.2
+    ],
+    "x": 688.4,
+    "baseNom": 663.7,
+    "baseSous": 689.5,
+    "tailleNom": 24.9,
+    "tailleSous": 16.9,
+    "largeur": 266.6,
+    "basMax": 735.5
+   },
+   "en": {
+    "titre": "Learn to debate like a pro",
+    "b1": "learn how to debate, think on your feet, and persuade people"
+   },
+   "tr": {
+    "titre": "Bir profesyonel gibi tartışmayı öğren",
+    "b1": "tartışmayı, anında düşünmeyi ve insanları ikna etmeyi öğren"
+   },
+   "hu": {
+    "titre": "Tanulj meg profi módon vitázni",
+    "b1": "tanulj meg vitázni, gyorsan gondolkodni és meggyőzni az embereket"
+   },
+   "pt-BR": {
+    "titre": "Aprenda a debater como um pro",
+    "b1": "aprenda a debater, a pensar rápido e a persuadir as pessoas"
+   },
+   "sr": {
+    "titre": "Nauči da debatuješ kao profesionalac",
+    "b1": "nauči da debatuješ, brzo razmišljaš i ubeđuješ ljude"
+   },
+   "it": {
+    "titre": "Impara a dibattere come un pro",
+    "b1": "impara a dibattere, a pensare in fretta e a persuadere le persone"
+   },
+   "pl": {
+    "titre": "Naucz się debatować jak zawodowiec",
+    "b1": "naucz się debatować, myśleć na bieżąco i przekonywać ludzi"
+   }
+  },
+  {
+   "image": "images/source/7718830158404144406/6.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 286.8,
+     "min": 177,
+     "max": 1265,
+     "zone": [
+      98,
+      236,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 715,
+     "base": 365.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      331,
+      728,
+      194
+     ],
+     "suit": "titre",
+     "ecart": 78.3
+    }
+   ],
+   "evite": [
+    [
+     406,
+     630,
+     566,
+     557
+    ]
+   ],
+   "en": {
+    "titre": "2 - Recognise their logical fallacies",
+    "b1": "The moment someone starts attacking your character instead of your argument, they've changed the subject. Learn to recognise these tactics before responding."
+   },
+   "tr": {
+    "titre": "2 - Mantık hatalarını fark et",
+    "b1": "Biri argümanın yerine karakterine saldırmaya başladığı anda konuyu değiştirmiş olur. Cevap vermeden önce bu taktikleri tanımayı öğren."
+   },
+   "hu": {
+    "titre": "2 - Ismerd fel a logikai hibáikat",
+    "b1": "Amint valaki az érvelésed helyett a személyedet kezdi támadni, témát váltott. Tanuld meg felismerni ezeket a trükköket, mielőtt válaszolsz."
+   },
+   "pt-BR": {
+    "titre": "2 - Reconheça as falácias lógicas",
+    "b1": "No momento em que alguém começa a atacar seu caráter em vez do seu argumento, mudou de assunto. Aprenda a reconhecer essas táticas antes de responder."
+   },
+   "sr": {
+    "titre": "2 - Prepoznaj njihove logičke greške",
+    "b1": "Čim neko počne da napada tvoj karakter umesto tvog argumenta, promenio je temu. Nauči da prepoznaš te taktike pre nego što odgovoriš."
+   },
+   "it": {
+    "titre": "2 - Riconosci le loro fallacie logiche",
+    "b1": "Nel momento in cui qualcuno inizia ad attaccare la tua persona invece del tuo argomento, ha cambiato argomento. Impara a riconoscere queste tattiche prima di rispondere."
+   },
+   "pl": {
+    "titre": "2 - Rozpoznawaj ich błędy logiczne",
+    "b1": "Gdy ktoś zaczyna atakować twój charakter zamiast twojego argumentu, zmienił temat. Naucz się rozpoznawać te taktyki, zanim odpowiesz."
+   }
+  },
+  {
+   "image": "images/source/7718830158404144406/7.jpg",
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 58.5,
+     "pas": 61,
+     "espacement": -0.065,
+     "couleur": "#1f1f1f",
+     "x": 108,
+     "largeur": 915,
+     "base": 333.8,
+     "min": 224,
+     "max": 1265,
+     "zone": [
+      98,
+      283,
+      930,
+      72
+     ]
+    },
+    {
+     "id": "b1",
+     "taille": 37.5,
+     "pas": 47.3,
+     "espacement": -0.01,
+     "couleur": "#1f1f1f",
+     "couleurGras": "#1f1f1f",
+     "x": 108,
+     "largeur": 750,
+     "base": 412.1,
+     "min": 150,
+     "max": 1265,
+     "zone": [
+      98,
+      378,
+      746,
+      288
+     ],
+     "suit": "titre",
+     "ecart": 78.3
+    }
+   ],
+   "evite": [
+    [
+     367,
+     675,
+     605,
+     485
+    ]
+   ],
+   "en": {
+    "titre": "1 - Know when to walk away",
+    "b1": "The biggest mistake intelligent people make\nis assuming everyone argues in pursuit of the\ntruth. Some people simply cannot tolerate\nbeing wrong. Never let someone's inability to\nunderstand you become your obligation to\nkeep explaining."
+   },
+   "tr": {
+    "titre": "1 - Ne zaman çekileceğini bil",
+    "b1": "Zeki insanların en büyük hatası, herkesin gerçeği aramak için tartıştığını sanmaktır. Bazı insanlar haksız olmaya katlanamaz. Birinin seni anlayamaması, açıklamaya devam etme zorunluluğun olmasın."
+   },
+   "hu": {
+    "titre": "1 - Tudd, mikor kell kiszállni",
+    "b1": "Az okos emberek legnagyobb hibája, hogy azt hiszik, mindenki az igazságot keresve vitázik. Vannak, akik egyszerűen nem bírják elviselni, ha tévednek. Ne hagyd, hogy valaki értetlensége a te kötelességeddé váljon."
+   },
+   "pt-BR": {
+    "titre": "1 - Saiba quando ir embora",
+    "b1": "O maior erro das pessoas inteligentes é achar que todo mundo discute em busca da verdade. Algumas pessoas não suportam estar erradas. Não deixe que a incapacidade de alguém de entender você vire sua obrigação de seguir explicando."
+   },
+   "sr": {
+    "titre": "1 - Znaj kada da odeš",
+    "b1": "Najveća greška pametnih ljudi je da misle da svi raspravljaju zbog istine. Neki ljudi jednostavno ne podnose da nisu u pravu. Nikad ne dozvoli da tuđa nesposobnost da te razume postane tvoja obaveza da nastaviš da objašnjavaš."
+   },
+   "it": {
+    "titre": "1 - Sappi quando andartene",
+    "b1": "L’errore più grande delle persone intelligenti è pensare che tutti discutano per cercare la verità. Alcune persone semplicemente non sopportano di avere torto. Non lasciare che l’incapacità di qualcuno di capirti diventi il tuo obbligo di continuare a spiegare."
+   },
+   "pl": {
+    "titre": "1 - Wiedz, kiedy odpuścić",
+    "b1": "Największy błąd inteligentnych ludzi to zakładać, że każdy spiera się w poszukiwaniu prawdy. Niektórzy po prostu nie znoszą się mylić. Nie pozwól, by czyjeś niezrozumienie stało się twoim obowiązkiem dalszego tłumaczenia."
+   }
+  }
+ ]
+}

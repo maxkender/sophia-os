@@ -27,6 +27,7 @@ export const POLICE = {
   anton: "ZY Anton",
   // ses noms de morphotypes sous ses trois personnages : Tinos Bold (OFL-Tinos.txt)
   serif: "ZY Tinos Bold",
+  montserrat: "ZY Montserrat ExtraBold",
 } as const;
 
 /**
@@ -38,6 +39,7 @@ export const SECOURS: Partial<Record<string, string>> = {
   "ZY Oswald SemiBold": "ZY Fira Sans Extra Condensed SemiBold",
   "ZY Barlow Bold": "ZY Fira Sans Bold",
   "ZY Anton": "ZY Fira Sans Extra Condensed SemiBold",
+  "ZY Montserrat ExtraBold": "ZY Fira Sans Bold",
 };
 
 GlobalFonts.registerFromPath(join(DOSSIER, "Inter-Bold.otf"), POLICE.inter);
@@ -50,5 +52,7 @@ GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-Medium.ttf"), POLICE.tikt
 GlobalFonts.registerFromPath(join(DOSSIER, "Barlow-Bold.ttf"), POLICE.barlow);
 GlobalFonts.registerFromPath(join(DOSSIER, "Anton-Regular.ttf"), POLICE.anton);
 GlobalFonts.registerFromPath(join(DOSSIER, "Tinos-Bold.ttf"), POLICE.serif);
+// Son titre de couverture blanc (« MESOMORFO? », @guiafitness69) : Montserrat ExtraBold (OFL-Montserrat.txt).
+GlobalFonts.registerFromPath(join(DOSSIER, "Montserrat-ExtraBold.ttf"), POLICE.montserrat);
 GlobalFonts.registerFromPath(join(DOSSIER, "FiraSansExtraCondensed-SemiBold.ttf"), "ZY Fira Sans Extra Condensed SemiBold");
 GlobalFonts.registerFromPath(join(DOSSIER, "FiraSans-Bold.ttf"), "ZY Fira Sans Bold");

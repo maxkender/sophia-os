@@ -1,0 +1,667 @@
+{
+ "id": "zn-024",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@guiafitness69/photo/7718238086907383058",
+  "vues": 109700,
+  "publie_le": "2026-12-12",
+  "accroche": "MESOMORFO?"
+ },
+ "titre": {
+  "en": "Mesomorph? Keep it simple",
+  "hu": "Mezomorf vagy? Maradj az alapoknál",
+  "sr": "Mezomorf si? Drži se osnova",
+  "it": "Mesomorfo? Resta sulle basi",
+  "ro": "Mezomorf? Rămâi la bază",
+  "pt-BR": "Mesomorfo? Fique no básico",
+  "tr": "Mezomorf musun? Temelleri bırakma",
+  "pl": "Mezomorfik? Trzymaj się podstaw",
+  "el": "Μεσόμορφος; Μείνε στα βασικά",
+  "fr": "Mésomorphe ? Reste sur les bases",
+  "sk": "Mezomorf? Drž sa základov",
+  "de": "Mesomorph? Bleib bei den Basics",
+  "cs": "Mezomorf? Drž se základů",
+  "lt": "Mezomorfas? Laikykis pagrindų"
+ },
+ "legendes": {
+  "en": "Mesomorph? Protein and zero sugar 💪 #mesomorph #bodytype #gym #fitness #protein",
+  "hu": "Mezomorf vagy? Fehérje és nulla cukor 💪 #mezomorf #testalkat #edzes #fitness #feherje",
+  "sr": "Mezomorf si? Proteini i nula šećera 💪 #mezomorf #tiptela #teretana #fitnes #proteini",
+  "it": "Mesomorfo? Proteine e zero zucchero 💪 #mesomorfo #somatotipo #palestra #fitness #proteine",
+  "ro": "Mezomorf? Proteine și zero zahăr 💪 #mezomorf #somatotip #sala #fitness #proteine",
+  "pt-BR": "Mesomorfo? Proteína e zero açúcar 💪 #mesomorfo #biotipo #academia #fitness #proteina",
+  "tr": "Mezomorf musun? Protein ve sıfır şeker 💪 #mezomorf #vucuttipi #spor #fitness #protein",
+  "pl": "Mezomorfik? Białko i zero cukru 💪 #mezomorfik #typsylwetki #silownia #fitness #bialko",
+  "el": "Μεσόμορφος; Πρωτεΐνη και μηδέν ζάχαρη 💪 #μεσόμορφος #σωματότυπος #γυμναστήριο #fitness",
+  "fr": "Mésomorphe ? Des protéines et zéro sucre 💪 #mesomorphe #morphotype #muscu #fitness #proteines",
+  "sk": "Mezomorf? Bielkoviny a nula cukru 💪 #mezomorf #typpostavy #posilnovna #fitness #bielkoviny",
+  "de": "Mesomorph? Protein und null Zucker 💪 #mesomorph #körpertyp #gym #fitness #protein",
+  "cs": "Mezomorf? Bílkoviny a nula cukru 💪 #mezomorf #typpostavy #posilovna #fitness #bilkoviny",
+  "lt": "Mezomorfas? Baltymai ir nulis cukraus 💪 #mezomorfas #kunotipas #sporto #fitness #baltymai"
+ },
+ "musique": {
+  "titre": "Originalton",
+  "url": "https://www.tiktok.com/music/originalton-7532188713520335638"
+ },
+ "notes": "Le diaporama « Mesomorfo? » de @guiafitness69 (12/12, 110 k vues), refait SANS IA : ses slides au pixel près, son titre en Montserrat ExtraBold et ses légendes en Inter Bold réécrits. Remplacés par les nôtres, ce qui enfreint pods/CALYRA.md : ses bouteilles de soda (marques lisibles) par des sucres de la banque de l'OS ; sa slide de pub (une autre appli) retirée ; la page Calyra (la vraie capture, la phrase avec le mot appli, le logo) faite sur sa slide 2, 2e sur 4 (son conseil d'eau laissé de côté : une slide ne sert qu'une fois).",
+ "images": {
+  "images/source/7718238086907383058/1.jpg": {
+   "source": "sa slide 1 (@guiafitness69), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@guiafitness69/photo/7718238086907383058",
+   "slide": 1
+  },
+  "images/source/7718238086907383058/2.jpg": {
+   "source": "sa slide 2 (@guiafitness69), textes effacés et réécrits au rendu ; devenue la page Calyra, sa bouteille sous la capture, sa légende remplacée",
+   "url": "https://www.tiktok.com/@guiafitness69/photo/7718238086907383058",
+   "slide": 2
+  },
+  "images/source/7718238086907383058/3.jpg": {
+   "source": "sa slide 3 (@guiafitness69), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@guiafitness69/photo/7718238086907383058",
+   "slide": 3
+  },
+  "images/source/7718238086907383058/4.jpg": {
+   "source": "sa slide 4 (@guiafitness69), textes effacés et réécrits au rendu ; ses sodas remplacés par une photo de la banque",
+   "url": "https://www.tiktok.com/@guiafitness69/photo/7718238086907383058",
+   "slide": 4
+  },
+  "images/banque/sucre.jpg": {
+   "source": "banque",
+   "banque": "6e010927-d1bd-4a95-8b2f-55c8271dfe17"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7718238086907383058/1.jpg",
+   "zones": [
+    {
+     "id": "x_c",
+     "type": "efface",
+     "box": [
+      40,
+      228,
+      1010,
+      156
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "c",
+     "type": "montserrat",
+     "box": [
+      40,
+      248,
+      1000,
+      142
+     ],
+     "taille": 149,
+     "efface": "aucun",
+     "lignes": 1,
+     "hex": "#FFFFFF"
+    }
+   ],
+   "en": {
+    "c": "MESOMORPH?"
+   },
+   "hu": {
+    "c": "MEZOMORF VAGY?"
+   },
+   "sr": {
+    "c": "MEZOMORF?"
+   },
+   "it": {
+    "c": "MESOMORFO?"
+   },
+   "ro": {
+    "c": "MEZOMORF?"
+   },
+   "pt-BR": {
+    "c": "MESOMORFO?"
+   },
+   "tr": {
+    "c": "MEZOMORF MUSUN?"
+   },
+   "pl": {
+    "c": "MEZOMORFIK?"
+   },
+   "el": {
+    "c": "ΜΕΣΟΜΟΡΦΟΣ;"
+   },
+   "fr": {
+    "c": "MÉSOMORPHE ?"
+   },
+   "sk": {
+    "c": "MEZOMORF?"
+   },
+   "de": {
+    "c": "MESOMORPH?"
+   },
+   "cs": {
+    "c": "MEZOMORF?"
+   },
+   "lt": {
+    "c": "MEZOMORFAS?"
+   }
+  },
+  {
+   "image": "images/source/7718238086907383058/2.jpg",
+   "zones": [
+    {
+     "id": "x_c",
+     "type": "efface",
+     "box": [
+      540,
+      646,
+      536,
+      202
+     ],
+     "efface": "gauchegrain"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      669,
+      178,
+      262,
+      488
+     ]
+    },
+    {
+     "id": "ap",
+     "type": "gras",
+     "box": [
+      550,
+      700,
+      500,
+      112
+     ],
+     "taille": 52,
+     "efface": "aucun",
+     "pas": 1.2,
+     "lignes": 2,
+     "hex": "#000000",
+     "epais": 1.6
+    },
+    {
+     "id": "logo",
+     "type": "logo",
+     "box": [
+      755,
+      838,
+      90,
+      90
+     ]
+    }
+   ],
+   "en": {
+    "ap": "I track my meals\nwith the Calyra app",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "ap": "Követem az étkezéseim\na Calyra alkalmazással",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "ap": "Pratim svoje obroke\nuz aplikaciju Calyra",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "ap": "Tengo traccia dei pasti\ncon l'app Calyra",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "ap": "Îmi urmăresc mesele\ncu aplicația Calyra",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "ap": "Acompanho minhas refeições\ncom o app Calyra",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "ap": "Öğünlerimi takip ediyorum\nCalyra uygulamasıyla",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   },
+   "pl": {
+    "ap": "Śledzę swoje posiłki\nw aplikacji Calyra",
+    "carte": {
+     "mois": "luty 2026",
+     "jours": [
+      "PON",
+      "WT",
+      "ŚR",
+      "CZW",
+      "PT",
+      "SOB",
+      "ND"
+     ],
+     "calories": "Kalorie",
+     "proteines": "Białko",
+     "lipides": "Tłuszcz",
+     "glucides": "Węglowodany",
+     "micronutriments": "Mikroelementy",
+     "voir_tout": "Wszystkie",
+     "calcium": "Wapń"
+    }
+   },
+   "el": {
+    "ap": "Καταγράφω τα γεύματά μου\nμε την εφαρμογή Calyra",
+    "carte": {
+     "mois": "Φεβρουάριος 2026",
+     "jours": [
+      "ΔΕΥ",
+      "ΤΡΙ",
+      "ΤΕΤ",
+      "ΠΕΜ",
+      "ΠΑΡ",
+      "ΣΑΒ",
+      "ΚΥΡ"
+     ],
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνη",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες",
+     "micronutriments": "Μικροθρεπτικά",
+     "voir_tout": "Όλα",
+     "calcium": "Ασβέστιο"
+    }
+   },
+   "fr": {
+    "ap": "Je suis mes repas\navec l'appli Calyra",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Tout voir",
+     "calcium": "Calcium"
+    }
+   },
+   "sk": {
+    "ap": "Sledujem svoje jedlá\nv aplikácii Calyra",
+    "carte": {
+     "mois": "február 2026",
+     "jours": [
+      "PO",
+      "UT",
+      "ST",
+      "ŠT",
+      "PI",
+      "SO",
+      "NE"
+     ],
+     "calories": "Kalórie",
+     "proteines": "Bielkoviny",
+     "lipides": "Tuky",
+     "glucides": "Sacharidy",
+     "micronutriments": "Mikroživiny",
+     "voir_tout": "Všetko",
+     "calcium": "Vápnik"
+    }
+   },
+   "de": {
+    "ap": "Ich tracke meine Mahlzeiten\nmit der Calyra-App",
+    "carte": {
+     "mois": "Februar 2026",
+     "jours": [
+      "MO",
+      "DI",
+      "MI",
+      "DO",
+      "FR",
+      "SA",
+      "SO"
+     ],
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate",
+     "micronutriments": "Mikronährstoffe",
+     "voir_tout": "Alle",
+     "calcium": "Calcium"
+    }
+   },
+   "cs": {
+    "ap": "Sleduji své jídlo\nv aplikaci Calyra",
+    "carte": {
+     "mois": "únor 2026",
+     "jours": [
+      "PO",
+      "ÚT",
+      "ST",
+      "ČT",
+      "PÁ",
+      "SO",
+      "NE"
+     ],
+     "calories": "Kalorie",
+     "proteines": "Bílkoviny",
+     "lipides": "Tuky",
+     "glucides": "Sacharidy",
+     "micronutriments": "Mikroživiny",
+     "voir_tout": "Vše",
+     "calcium": "Vápník"
+    }
+   },
+   "lt": {
+    "ap": "Seku savo valgius\nsu programėle Calyra",
+    "carte": {
+     "mois": "2026 m. vasaris",
+     "jours": [
+      "PR",
+      "AN",
+      "TR",
+      "KT",
+      "PN",
+      "ŠT",
+      "SK"
+     ],
+     "calories": "Kalorijos",
+     "proteines": "Baltymai",
+     "lipides": "Riebalai",
+     "glucides": "Angliavandeniai",
+     "micronutriments": "Mikroelementai",
+     "voir_tout": "Visi",
+     "calcium": "Kalcis"
+    }
+   }
+  },
+  {
+   "image": "images/source/7718238086907383058/3.jpg",
+   "zones": [
+    {
+     "id": "x_c",
+     "type": "efface",
+     "box": [
+      506,
+      680,
+      570,
+      188
+     ],
+     "efface": "gauchegrain"
+    },
+    {
+     "id": "p",
+     "type": "gras",
+     "box": [
+      545,
+      691,
+      500,
+      160
+     ],
+     "taille": 78,
+     "efface": "aucun",
+     "pas": 1.1,
+     "lignes": 2,
+     "hex": "#000000",
+     "epais": 2.3
+    }
+   ],
+   "en": {
+    "p": "Eat\nplenty of protein"
+   },
+   "hu": {
+    "p": "Egyél\nsok fehérjét"
+   },
+   "sr": {
+    "p": "Jedi\nmnogo proteina"
+   },
+   "it": {
+    "p": "Mangia\ntante proteine"
+   },
+   "ro": {
+    "p": "Mănâncă\nmultă proteină"
+   },
+   "pt-BR": {
+    "p": "Coma\nmuita proteína"
+   },
+   "tr": {
+    "p": "Bol\nprotein ye"
+   },
+   "pl": {
+    "p": "Jedz\ndużo białka"
+   },
+   "el": {
+    "p": "Φάε\nπολλή πρωτεΐνη"
+   },
+   "fr": {
+    "p": "Beaucoup\nde protéines"
+   },
+   "sk": {
+    "p": "Jedz\nveľa bielkovín"
+   },
+   "de": {
+    "p": "Iss\nviel Protein"
+   },
+   "cs": {
+    "p": "Jez\nhodně bílkovin"
+   },
+   "lt": {
+    "p": "Valgyk\ndaug baltymų"
+   }
+  },
+  {
+   "image": "images/source/7718238086907383058/4.jpg",
+   "zones": [
+    {
+     "id": "x_c",
+     "type": "efface",
+     "box": [
+      540,
+      718,
+      536,
+      218
+     ],
+     "efface": "gauchegrain"
+    },
+    {
+     "id": "ph",
+     "type": "image",
+     "box": [
+      596,
+      262,
+      316,
+      414
+     ],
+     "src": "images/banque/sucre.jpg"
+    },
+    {
+     "id": "z",
+     "type": "gras",
+     "box": [
+      526,
+      728,
+      480,
+      212
+     ],
+     "taille": 110,
+     "efface": "aucun",
+     "pas": 0.98,
+     "lignes": 2,
+     "hex": "#000000",
+     "epais": 3.3,
+     "penche": 0.2
+    }
+   ],
+   "en": {
+    "z": "Zero\nSugar"
+   },
+   "hu": {
+    "z": "Nulla\ncukor"
+   },
+   "sr": {
+    "z": "Nula\nšećera"
+   },
+   "it": {
+    "z": "Zero\nzucchero"
+   },
+   "ro": {
+    "z": "Zero\nzahăr"
+   },
+   "pt-BR": {
+    "z": "Zero\naçúcar"
+   },
+   "tr": {
+    "z": "Sıfır\nşeker"
+   },
+   "pl": {
+    "z": "Zero\ncukru"
+   },
+   "el": {
+    "z": "Μηδέν\nζάχαρη"
+   },
+   "fr": {
+    "z": "Zéro\nsucre"
+   },
+   "sk": {
+    "z": "Nula\ncukru"
+   },
+   "de": {
+    "z": "Null\nZucker"
+   },
+   "cs": {
+    "z": "Nula\ncukru"
+   },
+   "lt": {
+    "z": "Nulis\ncukraus"
+   }
+  }
+ ]
+}

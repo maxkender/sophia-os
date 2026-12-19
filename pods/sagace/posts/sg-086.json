@@ -14,7 +14,8 @@
   "pt-BR": "Dicas 10/10 para arrasar no seu glow up",
   "tr": "Mükemmel bir glow up için 10/10 ipuçları",
   "es": "Consejos 10/10 para tu glow up",
-  "pl": "10/10 rad na udany glow up"
+  "pl": "10/10 rad na udany glow up",
+  "sr": "Saveti 10/10 za uspešan glow up"
  },
  "legendes": {
   "fr": "10/10 conseils pour réussir ton glow up #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -24,7 +25,8 @@
   "pt-BR": "Dicas 10/10 para arrasar no seu glow up #aprendanotiktok #desenvolvimentopessoal #habilidades",
   "tr": "Mükemmel bir glow up için 10/10 ipuçları #tiktoktaöğren #kişiselgelişim #beceriler",
   "es": "Consejos 10/10 para tu glow up #aprendeentiktok #desarrollopersonal #habilidades",
-  "pl": "10/10 rad na udany glow up #uczsięnatiktoku #rozwójosobisty #umiejętności"
+  "pl": "10/10 rad na udany glow up #uczsięnatiktoku #rozwójosobisty #umiejętności",
+  "sr": "Saveti 10/10 za uspešan glow up #učinatiktoku #samorazvoj #veštine"
  },
  "musique": {
   "titre": "оригинальный звук",
@@ -201,6 +203,28 @@
      },
      {
       "t": "TWÓJ",
+      "cap": 118
+     },
+     {
+      "t": "GLOW UP",
+      "cap": 152,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "sr": {
+    "lignes": [
+     {
+      "t": "SAVETI",
+      "cap": 111
+     },
+     {
+      "t": "ZA USPEŠAN",
+      "cap": 139,
+      "couleur": "brun"
+     },
+     {
+      "t": "TVOJ",
       "cap": 118
      },
      {
@@ -396,6 +420,29 @@
     "sous": [
      "15 min nauki"
     ]
+   },
+   "sr": {
+    "titre": [
+     [
+      {
+       "t": "ČISTA KOŽA",
+       "couleur": "#d98a5f"
+      }
+     ],
+     "BEZ BUBULJICA"
+    ],
+    "video": {
+     "id": "WrF-JIaUxmY",
+     "titre": "KAKO SE REŠITI BUBULJICA - SKINCARE RUTINA",
+     "chaine": "Uvrnuti Sotovi",
+     "vues": "46 hilj. pregleda",
+     "date": "pre 8 godina",
+     "duree": "17:34",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_leYcB6kt71V71Mf8twpfa4sJ9hroXBBLNsUtZpJcCa_qQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
    }
   },
   {
@@ -583,6 +630,29 @@
     "sous": [
      "30 min nauki"
     ]
+   },
+   "sr": {
+    "titre": [
+     [
+      {
+       "t": "PORASTI",
+       "couleur": "#2f7fbf"
+      }
+     ],
+     "VIŠI"
+    ],
+    "video": {
+     "id": "5rfyNIzA4BM",
+     "titre": "⬆️ KAKO UTICATI NA RAST⬆️  - sve tajne otkrivene na jednom mestu",
+     "chaine": "Srdjan Mitic",
+     "vues": "108 hilj. pregleda",
+     "date": "pre 7 godina",
+     "duree": "15:13",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lA2_x0gtQC960rsJ0ck8-_p9ExTr8ALjD94DzAkeOk8g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
    }
   },
   {
@@ -754,6 +824,27 @@
     },
     "sous": [
      "5 min dziennie"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "TRENIRAJ",
+     [
+      {
+       "t": "SVOJ UM",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauči nešto novo",
+      "svaki dan."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
     ]
    }
   },
@@ -942,6 +1033,29 @@
     "sous": [
      "10 min nauki"
     ]
+   },
+   "sr": {
+    "titre": [
+     "LEPO MIRIŠI",
+     [
+      {
+       "t": "CEO DAN",
+       "couleur": "#9b59b6"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6Q0uldgJ3TU",
+     "titre": "TOP 3 parfemska trika",
+     "chaine": "Viktor Parfem",
+     "vues": "108 hilj. pregleda",
+     "date": "pre 9 godina",
+     "duree": "5:42",
+     "avatar": "https://yt3.ggpht.com/2J3Y3pGlDVFPV_9_kn8_RiydhDcRShQJJUT44YX1SXJeDzkkGA7AldlTE5Ur5Pn2SmAdrs6-Aw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min za učenje"
+    ]
    }
   },
   {
@@ -1128,6 +1242,29 @@
     },
     "sous": [
      "15 min nauki"
+    ]
+   },
+   "sr": {
+    "titre": [
+     [
+      {
+       "t": "PRAVILNO",
+       "couleur": "#1fa3a3"
+      }
+     ],
+     "SE TUŠIRAJ"
+    ],
+    "video": {
+     "id": "jEkirl-jp7k",
+     "titre": "Da li je Bolje Tuširanje Toplom Ili Hladnom Vodom?",
+     "chaine": "Dr Djordje Nedeljkovic",
+     "vues": "1,1 hilj. pregleda",
+     "date": "pre 2 godine",
+     "duree": "1:14",
+     "avatar": "https://yt3.ggpht.com/fvggLFDkAvDeqwA0V-Dih4z7YSQQQPDHuFLy4OF_C83QjiQ1HeZcPYy1CYdG8LdD-RKj_j6hFXo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
     ]
    }
   }

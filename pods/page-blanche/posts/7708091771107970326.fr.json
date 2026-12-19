@@ -1,0 +1,345 @@
+{
+ "post_id": "7708091771107970326",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 200,
+      "l": 936,
+      "taille": 62,
+      "texte": "10/10 habitudes pour ceux qui détestent l'école",
+      "interligne": 1.18
+     },
+     {
+      "t": "image",
+      "x": 273,
+      "y": 484,
+      "l": 532,
+      "h": 620,
+      "source": "sources/7708091771107970326_1.jpg",
+      "boite": [
+       273,
+       484,
+       532,
+       620
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 300,
+      "y": 1124,
+      "l": 480,
+      "taille": 26,
+      "texte": "(version niche)",
+      "align": "centre"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "fais-le à la récré"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 936,
+      "taille": 30,
+      "texte": "les devoirs que tu détestes prennent [[10 minutes]] à la pause. à la maison, ça prend toute la soirée parce que tu repousses.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 294,
+      "y": 525,
+      "l": 491,
+      "h": 775,
+      "source": "sources/7708091771107970326_2.jpg",
+      "boite": [
+       294,
+       525,
+       491,
+       775
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "demande le top 3"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 520,
+      "taille": 30,
+      "texte": "« quelles sont les [[3 choses les plus importantes]] de ce chapitre ? » révise ça d'abord. le reste, c'est du bonus.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 632,
+      "y": 375,
+      "l": 247,
+      "h": 336,
+      "source": "sources/7708091771107970326_3.jpg",
+      "boite": [
+       632,
+       375,
+       247,
+       336
+      ]
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "fais le compte à rebours des vacances"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 430,
+      "l": 936,
+      "taille": 30,
+      "texte": "note combien de jours d'école il reste. [[42 jours,]] ça paraît bien plus court que « une éternité ».",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 270,
+      "y": 571,
+      "l": 539,
+      "h": 729,
+      "source": "sources/7708091771107970326_4.jpg",
+      "boite": [
+       270,
+       571,
+       539,
+       729
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "le tel après, pas avant"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 520,
+      "taille": 30,
+      "texte": "pas de tel avant d'avoir fini [[une tâche.]] ensuite 10 minutes, sans culpabiliser.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 632,
+      "y": 375,
+      "l": 247,
+      "h": 346,
+      "source": "sources/7708091771107970326_5.jpg",
+      "boite": [
+       632,
+       375,
+       247,
+       346
+      ]
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "deviens bon dans une matière"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 936,
+      "taille": 30,
+      "texte": "pas besoin d'aimer l'école. être [[le meilleur dans une matière]] rend toute la journée plus agréable.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 494,
+      "l": 470,
+      "taille": 30,
+      "texte": "la mienne, c'est devenu l'histoire : 5 min par jour sur [[l'appli Sophia.]] aujourd'hui : pourquoi camus imagine sisyphe heureux",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 590,
+      "y": 494,
+      "l": 420,
+      "h": 506,
+      "source": "assets/sophia/fr/lecon.jpg",
+      "boite": [
+       0,
+       120,
+       739,
+       890
+      ]
+     },
+     {
+      "t": "image",
+      "x": 72,
+      "y": 874,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "prépare ton sac le soir"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 520,
+      "taille": 30,
+      "texte": "[[2 minutes]] le soir, c'est pas de course le matin pour retrouver tes affaires.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 632,
+      "y": 375,
+      "l": 247,
+      "h": 331,
+      "source": "sources/7708091771107970326_7.jpg",
+      "boite": [
+       632,
+       375,
+       247,
+       331
+      ]
+     }
+    ]
+   }
+  },
+  "8": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "demande à quoi ça sert"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 936,
+      "taille": 30,
+      "texte": "« on va s'en servir quand ? » est une vraie question. pose-la gentiment et la plupart des profs ont [[une bonne réponse.]]",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 270,
+      "y": 614,
+      "l": 539,
+      "h": 686,
+      "source": "sources/7708091771107970326_8.jpg",
+      "boite": [
+       270,
+       614,
+       539,
+       686
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

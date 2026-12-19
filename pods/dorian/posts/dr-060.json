@@ -19,7 +19,8 @@
   "lt": "Matematikos nerdo pomėgių ledkalnis",
   "lv": "Matemātikas nerda hobiju aisbergs",
   "sr": "Santa leda hobija matematičkog štrebera",
-  "tr": "Matematik nerdü hobileri buzdağı"
+  "tr": "Matematik nerdü hobileri buzdağı",
+  "pt-BR": "Iceberg de hobbies de nerd de matemática"
  },
  "legendes": {
   "en": "#iceberg #hobbies #math #lockedin #selfimprovement",
@@ -33,7 +34,8 @@
   "lt": "#ledkalnis #pomėgiai #matematika #saviugda",
   "lv": "#aisbergs #hobiji #matemātika #pašattīstība",
   "sr": "#santaleda #hobiji #matematika #samorazvoj",
-  "tr": "#buzdağı #hobiler #matematik #kişiselgelişim"
+  "tr": "#buzdağı #hobiler #matematik #kişiselgelişim",
+  "pt-BR": "#iceberg #hobbies #matemática #autodesenvolvimento"
  },
  "musique": {
   "titre": "QUANTUM - PHNKR & dnvn & Phonk King",
@@ -102,6 +104,11 @@
     "haut": "Matematik nerdü",
     "bas": "hobileri buzdağı",
     "variante": 3
+   },
+   "pt-BR": {
+    "haut": "Iceberg de hobbies",
+    "bas": "de nerd de matemática",
+    "variante": 0
    }
   },
   {
@@ -1054,6 +1061,85 @@
      ]
     ],
     "question": "katılmıyor musun?"
+   },
+   "pt-BR": {
+    "etages": [
+     [
+      {
+       "t": "sudoku",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "xadrez",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "speedcubing",
+       "image": "images/objets/cube.png"
+      },
+      {
+       "t": "enigmas lógicos",
+       "image": "images/objets/puzzle.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia todo dia",
+       "image": "sophia"
+      },
+      {
+       "t": "cálculo mental",
+       "image": "images/objets/crayon-surligneur.png"
+      },
+      {
+       "t": "probabilidade",
+       "image": "images/objets/cartes.png"
+      },
+      {
+       "t": "programar",
+       "image": "images/objets/ordinateur.png"
+      }
+     ],
+     [
+      {
+       "t": "escrever provas",
+       "image": "images/objets/carnet.png"
+      },
+      {
+       "t": "cálculo rápido",
+       "image": "images/objets/sablier.png"
+      },
+      {
+       "t": "órbitas",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "pi de cor",
+       "image": "images/objets/fiches.png"
+      }
+     ],
+     [
+      {
+       "t": "teoria dos números",
+       "image": "images/objets/parchemin.png"
+      },
+      {
+       "t": "geometria antiga",
+       "image": "images/objets/globe-ancien.png"
+      },
+      {
+       "t": "matemática grega",
+       "image": "images/objets/buste-romain.png"
+      }
+     ],
+     [
+      {
+       "t": "problemas abertos",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "discorda?"
    }
   }
  ]

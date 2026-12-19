@@ -27,18 +27,27 @@ for (const f of fichiers.sort((a, b) => num(a) - num(b))) {
   const img = await loadImage(readFileSync(join(cache, f)));
   // Ses slides en 3:4 (2160 × 2880) : recadrées au centre en 4:5, une bande égale en haut et en bas (ses marges vides).
   const troisQuarts = Math.abs(img.width / img.height - 3 / 4) <= 0.01;
-  if (Math.abs(img.width / img.height - L / H) > 0.01 && !troisQuarts) {
-    console.warn(`slide ${n} : ${img.width} × ${img.height}, ni en 4:5 ni en 3:4 : ignorée`);
+  // Ses slides carrées (1:1) : gardées entières, posées au centre d'un 4:5 bordé de la couleur de son coin haut gauche (son rose).
+  const carre = Math.abs(img.width / img.height - 1) <= 0.01;
+  if (Math.abs(img.width / img.height - L / H) > 0.01 && !troisQuarts && !carre) {
+    console.warn(`slide ${n} : ${img.width} × ${img.height}, ni en 4:5, ni en 3:4, ni carrée : ignorée`);
     continue;
   }
   const c = createCanvas(L, H);
   const ctx = c.getContext("2d");
   ctx.imageSmoothingQuality = "high";
-  if (troisQuarts) {
+  if (carre) {
+    const p = createCanvas(1, 1).getContext("2d");
+    p.drawImage(img, 0, 0, 1, 1, 0, 0, 1, 1);
+    const [r, g, b] = p.getImageData(0, 0, 1, 1).data;
+    ctx.fillStyle = `rgb(${r},${g},${b})`;
+    ctx.fillRect(0, 0, L, H);
+    ctx.drawImage(img, 0, (H - L) / 2, L, L);
+  } else if (troisQuarts) {
     const h = (img.width * H) / L;
     ctx.drawImage(img, 0, (img.height - h) / 2, img.width, h, 0, 0, L, H);
   } else ctx.drawImage(img, 0, 0, L, H);
   writeFileSync(join(dossier, `${n}.jpg`), retirerMetadonnees(c.toBuffer("image/jpeg", 95)));
-  console.log(`images/source/${id}/${n}.jpg${img.width !== L ? ` (${img.width} × ${img.height} ramenée à ${L} × ${H}${troisQuarts ? ", recadrée du 3:4" : ""})` : ""}`);
+  console.log(`images/source/${id}/${n}.jpg${img.width !== L ? ` (${img.width} × ${img.height} ramenée à ${L} × ${H}${troisQuarts ? ", recadrée du 3:4" : carre ? ", carrée bordée en 4:5" : ""})` : ""}`);
 }
 console.log(`\nPuis, pour chaque slide : npm run zones -- images/source/${id}/<n>.jpg (et regarde l'aperçu).`);

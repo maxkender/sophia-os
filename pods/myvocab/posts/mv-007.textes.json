@@ -1,0 +1,263 @@
+{
+ "id": "mv-007",
+ "source": {
+  "tid": "7713982396160347405",
+  "vues": 40900,
+  "publie_le": "2026-11-30",
+  "accroche": "3 better ways to express yourself."
+ },
+ "titre": {
+  "en": "3 better ways to express yourself.",
+  "tr": "Kendini ifade etmenin 3 daha iyi yolu.",
+  "hu": "3 jobb mód, hogy kifejezd magad.",
+  "pt-BR": "3 jeitos melhores de se expressar.",
+  "sr": "3 bolja načina da se izraziš.",
+  "it": "3 modi migliori per esprimerti.",
+  "pl": "3 lepsze sposoby, by się wyrazić."
+ },
+ "legendes": {
+  "en": "3 better ways to express yourself. #vocabulary #advancedwords #englishwords #learnenglish",
+  "tr": "Kendini ifade etmenin 3 daha iyi yolu. #vocabulary #advancedwords #englishwords #learnenglish",
+  "hu": "3 jobb mód, hogy kifejezd magad. #vocabulary #advancedwords #englishwords #learnenglish",
+  "pt-BR": "3 jeitos melhores de se expressar. #vocabulary #advancedwords #englishwords #learnenglish",
+  "sr": "3 bolja načina da se izraziš. #vocabulary #advancedwords #englishwords #learnenglish",
+  "it": "3 modi migliori per esprimerti. #vocabulary #advancedwords #englishwords #learnenglish",
+  "pl": "3 lepsze sposoby, by się wyrazić. #vocabulary #advancedwords #englishwords #learnenglish"
+ },
+ "musique": {
+  "titre": "Dawn Of Life",
+  "url": "https://www.tiktok.com/music/dawn-of-life-7603340920911382566"
+ },
+ "notes": "Remake de son 41 k (« Words that make you sound instantly SMARTER », format « Instead of saying… », carte lavande, gabarit « lavande » d'atelier/cli-dire.ts). En anglais, ses slides 1 à 4 telles quelles ; ailleurs, un mot soutenu DE la langue par carte. Sa slide 5 (pub « Expand your vocabulary with MyVocab! Link in bio. ») devient LA slide Bovary : son texte exact sans « Link in bio. », 03_word-detail dans son premier téléphone, 05_widget dans le second, sa carte App Store refaite.",
+ "couverture": {
+  "quadrillage": false,
+  "couleurMot": "#8ea2d2"
+ },
+ "couleurs": {
+  "carte": "#aab8dd",
+  "essai": "#104a3a",
+  "prononciation": "#2b3245"
+ },
+ "telephone": [
+  77,
+  354,
+  408,
+  881
+ ],
+ "carte": [
+  540,
+  526,
+  385,
+  148
+ ],
+ "ecran": "03_word-detail.jpg",
+ "textes": {
+  "en": {
+   "couverture": "Words that make\nyou sound instantly",
+   "mot": "SMARTER",
+   "titre": "Instead of saying...",
+   "essai": "TRY THIS",
+   "paires": [
+    {
+     "banale": "“You took that the wrong way.”",
+     "soutenue": "“You misconstrued what I said.”",
+     "prononciation": "mis-kun-STROO",
+     "definition": "To interpret something incorrectly."
+    },
+    {
+     "banale": "“That doesn’t deserve a reaction.”",
+     "soutenue": "“That doesn’t warrant a reaction.”",
+     "prononciation": "WOR-unt",
+     "definition": "To justify or call for something."
+    },
+    {
+     "banale": "“That’s damaging our trust.”",
+     "soutenue": "“That’s undermining our trust.”",
+     "prononciation": "un-der-MYN",
+     "definition": "To gradually weaken something."
+    }
+   ],
+   "pub": "Expand your vocabulary with Bovary!"
+  },
+  "tr": {
+   "couverture": "Seni anında\ndaha zeki gösteren",
+   "mot": "KELİMELER",
+   "titre": "Bunu söylemek yerine...",
+   "essai": "ŞUNU DENE",
+   "paires": [
+    {
+     "banale": "“Söylediğimi yanlış anladın.”",
+     "soutenue": "“Sözlerimi yanlış tevil ettin.”",
+     "prononciation": "te-VİL",
+     "definition": "Bir sözü asıl anlamından farklı yorumlamak."
+    },
+    {
+     "banale": "“Buna tepki vermeye değmez.”",
+     "soutenue": "“Bu, bir tepkiyi icap ettirmez.”",
+     "prononciation": "i-CAP",
+     "definition": "Bir şeyi gerekli kılmak ya da haklı çıkarmak."
+    },
+    {
+     "banale": "“Bu, güvenimize zarar veriyor.”",
+     "soutenue": "“Bu, güvenimizi zedeliyor.”",
+     "prononciation": "ze-de-Lİ-yor",
+     "definition": "Bir şeyi yavaş yavaş zayıflatmak."
+    }
+   ],
+   "pub": "Bovary ile kelime hazineni genişlet!"
+  },
+  "hu": {
+   "couverture": "Szavak, amelyekkel\nazonnal úgy hangzol,\nmint egy",
+   "mot": "ZSENI",
+   "titre": "Ne azt mondd...",
+   "essai": "MONDD INKÁBB",
+   "paires": [
+    {
+     "banale": "„Rosszul vetted, amit mondtam.”",
+     "soutenue": "„Félreértelmezted, amit mondtam.”",
+     "prononciation": "FÉL-re-ér-tel-mez-ted",
+     "definition": "Valamit helytelenül értelmez."
+    },
+    {
+     "banale": "„Erre kár reagálni.”",
+     "soutenue": "„Ez nem indokol reakciót.”",
+     "prononciation": "IN-do-kol",
+     "definition": "Igazol vagy szükségessé tesz valamit."
+    },
+    {
+     "banale": "„Ez rontja a bizalmunkat.”",
+     "soutenue": "„Ez aláássa a bizalmunkat.”",
+     "prononciation": "A-lá-ás-sa",
+     "definition": "Fokozatosan gyengít valamit."
+    }
+   ],
+   "pub": "Bővítsd a szókincsed a Bovaryvel!"
+  },
+  "pt-BR": {
+   "couverture": "Palavras que te fazem\nparecer na hora",
+   "mot": "INTELIGENTE",
+   "titre": "Em vez de dizer...",
+   "essai": "TENTE ISTO",
+   "paires": [
+    {
+     "banale": "“Você entendeu errado.”",
+     "soutenue": "“Você deturpou o que eu disse.”",
+     "prononciation": "de-tur-POU",
+     "definition": "Interpretar algo de forma errada."
+    },
+    {
+     "banale": "“Isso não merece uma reação.”",
+     "soutenue": "“Isso não enseja uma reação.”",
+     "prononciation": "en-SE-ja",
+     "definition": "Dar motivo a algo ou justificá-lo."
+    },
+    {
+     "banale": "“Isso está estragando nossa confiança.”",
+     "soutenue": "“Isso está minando nossa confiança.”",
+     "prononciation": "mi-NAN-do",
+     "definition": "Enfraquecer algo aos poucos."
+    }
+   ],
+   "pub": "Amplie seu vocabulário com o Bovary!"
+  },
+  "sr": {
+   "couverture": "Reči zbog kojih\nodmah zvučiš",
+   "mot": "PAMETNIJE",
+   "titre": "Umesto da kažeš...",
+   "essai": "PROBAJ OVO",
+   "paires": [
+    {
+     "banale": "„Ne razumeš šta govorim.“",
+     "soutenue": "„Izvrćeš moje reči.“",
+     "prononciation": "IZ-vr-ćeš",
+     "definition": "Pogrešno tumačiti nešto."
+    },
+    {
+     "banale": "„To ne zaslužuje reakciju.“",
+     "soutenue": "„To ne iziskuje reakciju.“",
+     "prononciation": "IZ-is-ku-je",
+     "definition": "Opravdava nešto ili ga čini potrebnim."
+    },
+    {
+     "banale": "„To šteti našem poverenju.“",
+     "soutenue": "„To podriva naše poverenje.“",
+     "prononciation": "PO-dri-va",
+     "definition": "Postepeno slabi nešto."
+    }
+   ],
+   "pub": "Proširi svoj rečnik uz Bovary!"
+  },
+  "it": {
+   "couverture": "Parole che ti fanno\nsembrare subito più",
+   "mot": "INTELLIGENTE",
+   "titre": "Invece di dire...",
+   "essai": "PROVA QUESTO",
+   "paires": [
+    {
+     "banale": "«Hai capito male.»",
+     "soutenue": "«Hai travisato le mie parole.»",
+     "prononciation": "tra-vi-SA-to",
+     "definition": "Interpretare qualcosa in modo errato."
+    },
+    {
+     "banale": "«Non merita una reazione.»",
+     "soutenue": "«Non legittima una reazione.»",
+     "prononciation": "le-GIT-ti-ma",
+     "definition": "Giustificare qualcosa o renderlo necessario."
+    },
+    {
+     "banale": "«Sta rovinando la nostra fiducia.»",
+     "soutenue": "«Sta minando la nostra fiducia.»",
+     "prononciation": "mi-NAN-do",
+     "definition": "Indebolire qualcosa a poco a poco."
+    }
+   ],
+   "pub": "Amplia il tuo vocabolario con Bovary!"
+  },
+  "pl": {
+   "couverture": "Słowa, dzięki którym\nod razu brzmisz",
+   "mot": "MĄDRZEJ",
+   "titre": "Zamiast mówić...",
+   "essai": "SPRÓBUJ TEGO",
+   "paires": [
+    {
+     "banale": "„Źle odczytujesz moje słowa.”",
+     "soutenue": "„Wypaczasz moje słowa.”",
+     "prononciation": "wy-PA-czasz",
+     "definition": "Błędnie interpretować coś."
+    },
+    {
+     "banale": "„To nie zasługuje na reakcję.”",
+     "soutenue": "„To nie uzasadnia reakcji.”",
+     "prononciation": "u-za-SAD-nia",
+     "definition": "Usprawiedliwiać coś lub czynić koniecznym."
+    },
+    {
+     "banale": "„To szkodzi naszemu zaufaniu.”",
+     "soutenue": "„To podkopuje nasze zaufanie.”",
+     "prononciation": "pod-ko-PU-je",
+     "definition": "Stopniowo osłabiać coś."
+    }
+   ],
+   "pub": "Poszerz swoje słownictwo z Bovary!"
+  }
+ },
+ "gabarit": "lavande",
+ "pub": {
+  "taille": 54.7,
+  "base": 186,
+  "pas": 65,
+  "couleur": "#050505",
+  "lignesSiennes": 2
+ },
+ "telephone2": {
+  "cadre": [
+   546,
+   712,
+   379,
+   770
+  ],
+  "rayon": 40,
+  "ecran": "05_widget.jpg"
+ }
+}

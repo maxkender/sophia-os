@@ -14,7 +14,13 @@
     "sr": "čudne navike koje su zapravo depresija",
     "it": "le abitudini strane che in realtà sono depressione",
     "pt-BR": "os hábitos estranhos que na verdade são depressão",
-    "ro": "obiceiurile ciudate care sunt de fapt depresie"
+    "ro": "obiceiurile ciudate care sunt de fapt depresie",
+    "cs": "divné zvyky, které jsou ve skutečnosti deprese",
+    "de": "seltsame gewohnheiten, die eigentlich depression sind",
+    "el": "παράξενες συνήθειες που στην πραγματικότητα είναι κατάθλιψη",
+    "es-419": "hábitos raros que en realidad son depresión",
+    "tr": "aslında depresyon olan garip alışkanlıklar",
+    "sk": "zvláštne zvyky, ktoré sú v skutočnosti depresia"
   },
   "legendes": {
     "fr": "courage <3\n\n#santementale #pourtoi",
@@ -23,7 +29,13 @@
     "sr": "drži se <3\n\n#mentalnozdravlje #fyp",
     "it": "forza <3\n\n#salutementale #perte",
     "pt-BR": "força <3\n\n#saudemental #fyp",
-    "ro": "curaj <3\n\n#sanatatemintala #fyp"
+    "ro": "curaj <3\n\n#sanatatemintala #fyp",
+    "cs": "drž se <3\n\n#dusevnizdravi #fyp",
+    "de": "kopf hoch <3\n\n#mentalegesundheit #fyp",
+    "el": "κουράγιο <3\n\n#ψυχικήυγεία #fyp",
+    "es-419": "ánimo <3\n\n#saludmental #parati",
+    "tr": "güçlü kal <3\n\n#ruhsağlığı #keşfet",
+    "sk": "drž sa <3\n\n#dusevnezdravie #fyp"
   },
   "musique": {
     "titre": "Heart To Heart - Mac DeMarco",
@@ -118,6 +130,24 @@
       },
       "ro": {
         "t": "obiceiurile ciudate care sunt de fapt depresie"
+      },
+      "cs": {
+        "t": "divné zvyky, které jsou ve skutečnosti deprese"
+      },
+      "de": {
+        "t": "seltsame gewohnheiten, die eigentlich depression sind"
+      },
+      "el": {
+        "t": "παράξενες συνήθειες που στην πραγματικότητα\nείναι κατάθλιψη"
+      },
+      "es-419": {
+        "t": "hábitos raros que en realidad son depresión"
+      },
+      "tr": {
+        "t": "aslında depresyon olan garip alışkanlıklar"
+      },
+      "sk": {
+        "t": "zvláštne zvyky, ktoré sú v skutočnosti depresia"
       }
     },
     {
@@ -162,6 +192,30 @@
       "ro": {
         "t": "1.să nu-ți mai deschizi scrisorile și mailurile",
         "c": "scrisorile se adună, notificările la fel. _să le deschizi pe toate pare imposibil_."
+      },
+      "cs": {
+        "t": "1.neotvírat poštu ani maily",
+        "c": "dopisy se hromadí, notifikace taky. _otevřít to všechno se zdá nemožné_."
+      },
+      "de": {
+        "t": "1.post und mails nicht\nmehr öffnen",
+        "c": "die briefe stapeln sich, die benachrichtigungen auch. _alles zu öffnen wirkt unschaffbar_."
+      },
+      "el": {
+        "t": "1.να μην ανοίγεις πια γράμματα και mails",
+        "c": "τα γράμματα στοιβάζονται, οι ειδοποιήσεις επίσης. _το να τα ανοίξεις όλα_\n_μοιάζει ακατόρθωτο_."
+      },
+      "es-419": {
+        "t": "1.ya no abrir tu correo ni\ntus mails",
+        "c": "las cartas se acumulan, las notificaciones también. _abrir todo se siente imposible_."
+      },
+      "tr": {
+        "t": "1.postanı ve maillerini\nartık açmamak",
+        "c": "mektuplar birikiyor, bildirimler de. _hepsini açmak imkânsız görünüyor_."
+      },
+      "sk": {
+        "t": "1.neotvárať poštu ani maily",
+        "c": "listy sa hromadia, notifikácie tiež. _otvoriť to všetko sa zdá nemožné_."
       }
     },
     {
@@ -206,6 +260,30 @@
       "ro": {
         "t": "2.să rămâi în pat deși\nești trează",
         "c": "ești trează de mult, dar _să te ridici pare imposibil_."
+      },
+      "cs": {
+        "t": "2.zůstat v posteli,\ni když jsi vzhůru",
+        "c": "jsi vzhůru už dlouho, ale _vstát se zdá nemožné_."
+      },
+      "de": {
+        "t": "2.im bett bleiben,\nobwohl du wach bist",
+        "c": "du bist schon lange wach, aber _aufzustehen_\n_wirkt unmöglich_."
+      },
+      "el": {
+        "t": "2.να μένεις στο κρεβάτι\nενώ έχεις ξυπνήσει",
+        "c": "είσαι ξύπνια εδώ και ώρα, αλλά _το να σηκωθείς μοιάζει αδύνατο_."
+      },
+      "es-419": {
+        "t": "2.quedarte en la cama\naunque estés despierta",
+        "c": "llevas mucho rato despierta, pero _levantarte se siente imposible_."
+      },
+      "tr": {
+        "t": "2.uyanıkken bile\nyataktan çıkmamak",
+        "c": "çoktandır uyanıksın ama _kalkmak_\n_imkânsız geliyor_."
+      },
+      "sk": {
+        "t": "2.zostať v posteli,\naj keď si hore",
+        "c": "si hore už dlho, ale _vstať sa zdá nemožné_."
       }
     },
     {
@@ -250,6 +328,30 @@
       "ro": {
         "t": "3.să mănânci același lucru în fiecare zi",
         "c": "să alegi ce mănânci te costă prea mult, așa că _nu te mai gândești_."
+      },
+      "cs": {
+        "t": "3.jíst každý den to samé",
+        "c": "vybrat si jídlo tě stojí moc sil, takže\n_už nepřemýšlíš_."
+      },
+      "de": {
+        "t": "3.jeden tag dasselbe essen",
+        "c": "zu entscheiden, was du isst, kostet zu viel kraft, also _denkst du nicht mehr nach_."
+      },
+      "el": {
+        "t": "3.να τρως το ίδιο κάθε μέρα",
+        "c": "το να διαλέξεις τι θα φας σε κουράζει πολύ, οπότε _δεν το σκέφτεσαι πια_."
+      },
+      "es-419": {
+        "t": "3.comer lo mismo todos\nlos días",
+        "c": "elegir qué comer te cuesta demasiado, así que _ya ni lo piensas_."
+      },
+      "tr": {
+        "t": "3.her gün aynı şeyi yemek",
+        "c": "ne yiyeceğini seçmek çok yoruyor, o yüzden _artık düşünmüyorsun bile_."
+      },
+      "sk": {
+        "t": "3.jesť každý deň to isté",
+        "c": "vybrať si jedlo ťa stojí priveľa síl, tak\n_už nepremýšľaš_."
       }
     },
     {
@@ -294,6 +396,30 @@
       "ro": {
         "t": "4.să-ți ceri scuze tot timpul",
         "c": "ai impresia că _deranjezi doar pentru că exiști_."
+      },
+      "cs": {
+        "t": "4.pořád se omlouvat",
+        "c": "máš pocit, že _obtěžuješ jen tím, že existuješ_."
+      },
+      "de": {
+        "t": "4.sich ständig entschuldigen",
+        "c": "du hast das gefühl, _schon durch dein dasein_\n_zu stören_."
+      },
+      "el": {
+        "t": "4.να ζητάς\nσυνέχεια συγγνώμη",
+        "c": "νιώθεις ότι _ενοχλείς απλώς επειδή υπάρχεις_."
+      },
+      "es-419": {
+        "t": "4.pedir perdón todo\nel tiempo",
+        "c": "sientes que _molestas solo por existir_."
+      },
+      "tr": {
+        "t": "4.sürekli özür dilemek",
+        "c": "_sırf var olarak rahatsız ettiğini_ hissediyorsun."
+      },
+      "sk": {
+        "t": "4.stále sa ospravedlňovať",
+        "c": "máš pocit, že _obťažuješ len tým, že existuješ_."
       }
     },
     {
@@ -344,6 +470,30 @@
       "ro": {
         "t": "5.să nu mai simți nimic pentru ce iubeai",
         "c": "chiar și serialele sau muzica ta _te lasă rece_.\n\neu, ca să ies din capul meu, folosesc aplicația Artura: a fost creată ca să reducă anxietatea prin învățarea artei, câte un tablou pe rând. și chiar _mă ajută_."
+      },
+      "cs": {
+        "t": "5.necítit nic u toho, co\njsi milovala",
+        "c": "ani tvoje seriály nebo hudba _tě už_\n_nechávají chladnou_.\n\nabych se dostala z hlavy, používám aplikaci Artura: vznikla, aby snižovala úzkost díky poznávání umění, jeden obraz po druhém. a _pomáhá mi to_."
+      },
+      "de": {
+        "t": "5.nichts mehr fühlen bei dem, was du geliebt hast",
+        "c": "selbst deine serien oder deine musik _lassen_\n_dich kalt_.\n\nich nutze, um aus meinem kopf rauszukommen, die app Artura: sie wurde entwickelt, um angst durch das kennenlernen von kunst zu reduzieren, ein gemälde nach dem anderen. und _sie hilft mir_."
+      },
+      "el": {
+        "t": "5.να μη νιώθεις τίποτα για όσα αγαπούσες",
+        "c": "ακόμα και οι σειρές ή η μουσική σου _σε_\n_αφήνουν αδιάφορη_.\n\nεγώ, για να βγω από το μυαλό μου, χρησιμοποιώ την εφαρμογή Artura: δημιουργήθηκε για να μειώνει το άγχος μαθαίνοντας για την τέχνη, έναν πίνακα τη φορά. και _με βοηθάει_."
+      },
+      "es-419": {
+        "t": "5.ya no sentir nada con lo que amabas",
+        "c": "ni tus series ni tu música _te_\n_mueven ya_.\n\nyo, para salir de mi cabeza, uso la app Artura: fue creada para reducir la ansiedad aprendiendo sobre arte, una pintura a la vez. y _me ayuda_."
+      },
+      "tr": {
+        "t": "5.sevdiğin şeylere artık bir şey hissetmemek",
+        "c": "dizilerin ya da müziğin bile _seni_\n_artık etkilemiyor_.\n\nben kafamdan çıkmak için Artura uygulamasını kullanıyorum: sanatı öğrenerek kaygıyı azaltmak için yaratıldı, her seferinde bir tablo. ve _bana_\n_iyi geliyor_."
+      },
+      "sk": {
+        "t": "5.necítiť nič pri tom, čo\nsi milovala",
+        "c": "ani tvoje seriály či hudba _ťa už_\n_nechávajú chladnou_.\n\nja, aby som sa dostala z hlavy, používam aplikáciu Artura: vznikla na to, aby znižovala úzkosť cez učenie o umení, jeden obraz po druhom. a _pomáha mi to_."
       }
     },
     {
@@ -388,6 +538,30 @@
       "ro": {
         "t": "6.să pierzi noțiunea timpului",
         "c": "zilele se amestecă, _nu mai știi ce zi e_."
+      },
+      "cs": {
+        "t": "6.ztrácet pojem o čase",
+        "c": "dny ti splývají, _nevíš, jaký je den_."
+      },
+      "de": {
+        "t": "6.das zeitgefühl verlieren",
+        "c": "die tage verschwimmen, _du weißt nicht mehr, welcher tag ist_."
+      },
+      "el": {
+        "t": "6.να χάνεις την αίσθηση\nτου χρόνου",
+        "c": "οι μέρες μπερδεύονται, _δεν ξέρεις πια τι_\n_μέρα είναι_."
+      },
+      "es-419": {
+        "t": "6.perder la noción\ndel tiempo",
+        "c": "los días se mezclan, _ya no sabes qué día es_."
+      },
+      "tr": {
+        "t": "6.zaman algını kaybetmek",
+        "c": "günler birbirine karışıyor, _bugün hangi_\n_gün bilmiyorsun_."
+      },
+      "sk": {
+        "t": "6.strácať pojem o čase",
+        "c": "dni sa ti zlievajú, _nevieš, aký je deň_."
       }
     },
     {
@@ -432,6 +606,30 @@
       "ro": {
         "t": "7.să spui „sunt bine”\ndin reflex",
         "c": "pentru că să explici ce simți _ar cere prea_\n_multă energie_."
+      },
+      "cs": {
+        "t": "7.říkat „v pohodě“ ze zvyku",
+        "c": "protože vysvětlovat, co cítíš, _by stálo_\n_moc energie_."
+      },
+      "de": {
+        "t": "7.aus reflex „alles\ngut“ sagen",
+        "c": "weil zu erklären, was du fühlst, _zu viel energie kosten würde_."
+      },
+      "el": {
+        "t": "7.να λες «καλά είμαι»\nαπό συνήθεια",
+        "c": "γιατί το να εξηγήσεις τι νιώθεις _θα ήθελε_\n_πολλή ενέργεια_."
+      },
+      "es-419": {
+        "t": "7.decir “estoy bien”\npor reflejo",
+        "c": "porque explicar lo que sientes _te costaría demasiada energía_."
+      },
+      "tr": {
+        "t": "7.refleks olarak\n“iyiyim” demek",
+        "c": "çünkü ne hissettiğini anlatmak _çok fazla_\n_enerji ister_."
+      },
+      "sk": {
+        "t": "7.hovoriť „v pohode“\nzo zvyku",
+        "c": "lebo vysvetľovať, čo cítiš, _by stálo_\n_priveľa energie_."
       }
     },
     {
@@ -476,6 +674,24 @@
       },
       "ro": {
         "c": "salvează-l pentru zilele grele,\nși dă follow <3"
+      },
+      "cs": {
+        "c": "ulož si to na těžké dny\na sleduj mě <3"
+      },
+      "de": {
+        "c": "speicher es für schwere tage\nund folg mir <3"
+      },
+      "el": {
+        "c": "αποθήκευσέ το για τις δύσκολες\nμέρες και κάνε follow <3"
+      },
+      "es-419": {
+        "c": "guárdalo para los días\ndifíciles y sígueme <3"
+      },
+      "tr": {
+        "c": "zor günler için kaydet\nve takip et <3"
+      },
+      "sk": {
+        "c": "ulož si to na ťažké dni\na sleduj ma <3"
       }
     }
   ],

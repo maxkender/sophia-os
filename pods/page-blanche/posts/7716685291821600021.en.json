@@ -1,0 +1,389 @@
+{
+ "post_id": "7716685291821600021",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 156,
+      "y": 118,
+      "l": 257,
+      "h": 257,
+      "source": "sources/7716685291821600021_1.jpg",
+      "boite": [
+       156,
+       118,
+       257,
+       257
+      ]
+     },
+     {
+      "t": "image",
+      "x": 465,
+      "y": 112,
+      "l": 268,
+      "h": 268,
+      "source": "sources/7716685291821600021_1.jpg",
+      "boite": [
+       465,
+       112,
+       268,
+       268
+      ]
+     },
+     {
+      "t": "image",
+      "x": 786,
+      "y": 118,
+      "l": 257,
+      "h": 257,
+      "source": "sources/7716685291821600021_1.jpg",
+      "boite": [
+       786,
+       118,
+       257,
+       257
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 80,
+      "y": 440,
+      "l": 1040,
+      "taille": 72,
+      "texte": "Small lies that will ruin your life",
+      "align": "centre",
+      "interligne": 1.12
+     },
+     {
+      "t": "texte",
+      "x": 80,
+      "y": 640,
+      "l": 1040,
+      "taille": 32,
+      "texte": "(college edition)",
+      "align": "centre"
+     },
+     {
+      "t": "image",
+      "x": 330,
+      "y": 740,
+      "l": 540,
+      "h": 800,
+      "source": "sources/os_00fb9dca.jpg"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 1080,
+      "taille": 66,
+      "texte": "You will not \"READ IT LATER\"!",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 350,
+      "l": 1080,
+      "taille": 34,
+      "texte": "You saved that article, bookmarked that thread and took notes in class. Now they're all sitting somewhere, collecting dust. Let's be honest, you're probably never reading any of them again. Stop hoarding things you want to learn and actually make time for them.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 553,
+      "y": 1151,
+      "l": 596,
+      "h": 399,
+      "source": "sources/7716685291821600021_2.jpg",
+      "boite": [
+       553,
+       1151,
+       596,
+       399
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 1080,
+      "taille": 66,
+      "texte": "\"I'll start when I feel motivated.\"",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 430,
+      "l": 1080,
+      "taille": 34,
+      "texte": "You don't need to feel inspired to open your textbook, write that assignment or practise a skill. Sometimes you just need to get started. Waiting for the perfect mood is a convenient way to spend three hours doing absolutely nothing.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 529,
+      "y": 1135,
+      "l": 620,
+      "h": 415,
+      "source": "sources/7716685291821600021_3.jpg",
+      "boite": [
+       529,
+       1135,
+       620,
+       415
+      ]
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 1080,
+      "taille": 66,
+      "texte": "\"I work better under pressure.\"",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 350,
+      "l": 1080,
+      "taille": 34,
+      "texte": "No, you just enjoy the adrenaline of narrowly escaping consequences. Finishing an assignment at 3 a.m. doesn't mean the panic, terrible sleep and rushed work were necessary. You could've done the same thing without turning your life into an emergency.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 529,
+      "y": 1135,
+      "l": 620,
+      "h": 415,
+      "source": "sources/7716685291821600021_4.jpg",
+      "boite": [
+       529,
+       1135,
+       620,
+       415
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 1080,
+      "taille": 66,
+      "texte": "\"I'll just check my phone for a [[minute.\"]]",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 430,
+      "l": 560,
+      "taille": 34,
+      "texte": "One notification turns into a message, which turns into a video, which somehow turns into a video on why parrots shouldn't have freedom of speech.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 700,
+      "l": 560,
+      "taille": 34,
+      "texte": "If you want to scroll less, swap it for 5 min a day on [[the Sophia app.]] Today: why the renaissance started in italy.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 660,
+      "y": 430,
+      "l": 480,
+      "h": 578,
+      "source": "assets/sophia/en/lecon.jpg",
+      "boite": [
+       0,
+       150,
+       924,
+       1113
+      ]
+     },
+     {
+      "t": "image",
+      "x": 60,
+      "y": 1240,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 1080,
+      "taille": 66,
+      "texte": "\"I have [[plenty of time.\"]]",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 350,
+      "l": 1080,
+      "taille": 34,
+      "texte": "That assignment is due in two weeks, so naturally it can wait. Then you blink, attend a few lectures, scroll a bit and suddenly the deadline is tomorrow. What I do: split the work into easy and hard parts and do the hard ones first.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 546,
+      "y": 1117,
+      "l": 583,
+      "h": 414,
+      "source": "sources/7716685291821600021_6.jpg",
+      "boite": [
+       546,
+       1117,
+       583,
+       414
+      ]
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 1080,
+      "taille": 66,
+      "texte": "\"I understand it. I [[don't need to practice.\"]]",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 430,
+      "l": 1080,
+      "taille": 34,
+      "texte": "Recognizing something in your notes doesn't mean you can explain it without looking. You follow every example in the lecture and feel like you've mastered it. Then the exam changes the wording slightly and you're meeting the material for the first time.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 546,
+      "y": 1117,
+      "l": 583,
+      "h": 414,
+      "source": "sources/7716685291821600021_7.jpg",
+      "boite": [
+       546,
+       1117,
+       583,
+       414
+      ]
+     }
+    ]
+   }
+  },
+  "8": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 1080,
+      "taille": 66,
+      "texte": "\"I'll [[catch up this weekend.\"]]",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 350,
+      "l": 540,
+      "taille": 34,
+      "texte": "You postpone everything all week because Saturday and Sunday supposedly have unlimited storage for unfinished tasks. Then you sleep in, see friends, watch something and remember you're a human being. Monday comes, and your backlog is still waiting.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 640,
+      "y": 685,
+      "l": 493,
+      "h": 734,
+      "source": "sources/7716685291821600021_8.jpg",
+      "boite": [
+       640,
+       685,
+       493,
+       734
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

@@ -35,6 +35,7 @@ export const LANGUES_CIBLES = [
   "lv",
   "ja",
   "ko",
+  "zh-TW",
 ] as const;
 
 /**

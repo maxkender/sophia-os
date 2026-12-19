@@ -1,0 +1,1864 @@
+{
+ "id": "mx-026",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@the.modern.man/photo/7709200981753466134",
+  "vues": 13900,
+  "publie_le": "2026-11-17",
+  "accroche": "HOW TO ACTUALLY FIX A RED FACE (and it's not your skin)"
+ },
+ "papier": "images/source/7709200981753466134/papier.jpg",
+ "titre": {
+  "en": "How to actually fix a red face",
+  "hu": "Így tűnik el tényleg a vörös arc",
+  "sr": "Kako da stvarno središ crveno lice",
+  "it": "Come sistemare davvero un viso rosso",
+  "pt-BR": "Como resolver de verdade o rosto vermelho",
+  "tr": "Kızarık yüz gerçekten nasıl geçer",
+  "de": "So wirst du ein rotes Gesicht wirklich los"
+ },
+ "legendes": {
+  "en": "Heat, cleanser, sun 🗿 #skincare #mensgrooming #glowup #selfimprovement",
+  "hu": "Hő, lemosó, nap 🗿 #borapolas #ferfiapolas #glowup #onfejlesztes",
+  "sr": "Toplota, umivanje, sunce 🗿 #negakoze #muskanega #glowup #samorazvoj",
+  "it": "Calore, detergente, sole 🗿 #skincare #curauomo #glowup #crescitapersonale",
+  "pt-BR": "Calor, sabonete, sol 🗿 #skincare #cuidadosmasculinos #glowup #autocuidado",
+  "tr": "Sıcaklık, temizleyici, güneş 🗿 #ciltbakımı #erkekbakımı #glowup #kişiselgelişim",
+  "de": "Hitze, Reiniger, Sonne 🗿 #hautpflege #maennerpflege #glowup #selbstverbesserung"
+ },
+ "musique": {
+  "titre": "som original",
+  "url": "https://www.tiktok.com/music/som-original-7634298962501700370"
+ },
+ "notes": "Son post du 17/11 (13,9 k vues), 5 slides : couverture, BEFORE | AFTER, WHY YOUR FACE STAYS RED (4 causes), HOW TO FIX IT (3 points), fin. Son point 02 « Azelaic acid » (actif médical, pods/CALYRA.md) remplacé par « Rebuild the barrier » (une crème hydratante simple) ; ses marques (The Ordinary, La Roche-Posay) et l'étiquette « azelaic » floutées. Le point Calyra est AJOUTÉ en 5e, sur son papier recomposé, dans le gabarit de sa slide 4 (04 et 05, la vraie capture, SANS logo). Son @ de couverture effacé.",
+ "images": {
+  "images/source/7709200981753466134/1.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7709200981753466134",
+   "slide": 1
+  },
+  "images/source/7709200981753466134/2.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7709200981753466134",
+   "slide": 2
+  },
+  "images/source/7709200981753466134/3.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7709200981753466134",
+   "slide": 3
+  },
+  "images/source/7709200981753466134/4.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7709200981753466134",
+   "slide": 4
+  },
+  "images/source/7709200981753466134/5.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7709200981753466134",
+   "slide": 5
+  },
+  "images/source/7709200981753466134/papier.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7709200981753466134",
+   "slides": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7709200981753466134/1.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      330,
+      240,
+      420,
+      124
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      110,
+      423,
+      860,
+      124
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      280,
+      606,
+      520,
+      124
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      200,
+      755,
+      660,
+      62
+     ]
+    },
+    {
+     "id": "e_at",
+     "type": "efface",
+     "box": [
+      376,
+      1803,
+      330,
+      34
+     ],
+     "efface": [
+      0,
+      -40
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      247,
+      1000,
+      560
+     ],
+     "taille": 157,
+     "espace": 0.05,
+     "pas": 1.166,
+     "lignes": 3,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      40,
+      762,
+      1000,
+      60
+     ],
+     "taille": 47,
+     "espace": 0.06,
+     "pas": 1.21,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "HOW TO\nACTUALLY FIX A\n*RED FACE*",
+    "s": "(it's rarely your skin)",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍGY TŰNIK EL\nTÉNYLEG A\n*VÖRÖS ARC*",
+    "s": "(ritkán a bőröd a hibás)",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO DA STVARNO\nSREDIŠ\n*CRVENO LICE*",
+    "s": "(retko je kriva koža)",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME SISTEMARE\nDAVVERO UN\n*VISO ROSSO*",
+    "s": "(raramente è colpa della pelle)",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO RESOLVER\nDE VERDADE O\n*ROSTO VERMELHO*",
+    "s": "(quase nunca é a sua pele)",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "KIZARIK YÜZ\nGERÇEKTEN\n*NASIL GEÇER*",
+    "s": "(sorun nadiren cildindir)",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SO WIRST DU\nEIN *ROTES GESICHT*\nWIRKLICH LOS",
+    "s": "(selten liegt es an der Haut)",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7709200981753466134/2.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      40,
+      390,
+      470,
+      142
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      575,
+      390,
+      390,
+      142
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      290,
+      1530,
+      360,
+      56
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      376,
+      1710,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "w",
+     "type": "titre",
+     "box": [
+      20,
+      396,
+      490,
+      140
+     ],
+     "taille": 186,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "droite",
+     "couleur": "rouge"
+    },
+    {
+     "id": "r",
+     "type": "titre",
+     "box": [
+      574,
+      396,
+      478,
+      140
+     ],
+     "taille": 186,
+     "espace": 0.01,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      60,
+      1538,
+      600,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.025,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "droite",
+     "couleur": "grisfonce"
+    }
+   ],
+   "en": {
+    "w": "BEFORE",
+    "r": "AFTER",
+    "f": "SLIDE TO SEE WHY",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "w": "ELŐTTE",
+    "r": "UTÁNA",
+    "f": "LAPOZZ, MUTATOM, MIÉRT",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "w": "PRE",
+    "r": "POSLE",
+    "f": "PREVUCI DA VIDIŠ ZAŠTO",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "w": "PRIMA",
+    "r": "DOPO",
+    "f": "SCORRI PER IL PERCHÉ",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "w": "ANTES",
+    "r": "DEPOIS",
+    "f": "DESLIZE PARA VER POR QUÊ",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "w": "ÖNCE",
+    "r": "SONRA",
+    "f": "NEDENİ İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "w": "VORHER",
+    "r": "NACHHER",
+    "f": "WISCH WEITER ZUM WARUM",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7709200981753466134/3.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      160,
+      276,
+      760,
+      108
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      280,
+      434,
+      520,
+      108
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      262,
+      644,
+      770,
+      118
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      262,
+      812,
+      770,
+      118
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      262,
+      980,
+      770,
+      118
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      262,
+      1148,
+      770,
+      118
+     ]
+    },
+    {
+     "id": "e8",
+     "type": "efface",
+     "box": [
+      50,
+      1308,
+      980,
+      222
+     ]
+    },
+    {
+     "id": "e9",
+     "type": "efface",
+     "box": [
+      95,
+      1640,
+      715,
+      60
+     ]
+    },
+    {
+     "id": "e10",
+     "type": "efface",
+     "box": [
+      376,
+      1710,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      283,
+      1000,
+      300
+     ],
+     "taille": 137,
+     "espace": 0.05,
+     "pas": 1.153,
+     "lignes": 2,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "h1",
+     "type": "texte",
+     "box": [
+      270,
+      646,
+      760,
+      66
+     ],
+     "taille": 54.5,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "rouge"
+    },
+    {
+     "id": "b1",
+     "type": "texte",
+     "box": [
+      270,
+      718,
+      760,
+      46
+     ],
+     "taille": 34.5,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "texte",
+     "box": [
+      270,
+      814,
+      760,
+      66
+     ],
+     "taille": 54.5,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "rouge"
+    },
+    {
+     "id": "b2",
+     "type": "texte",
+     "box": [
+      270,
+      886,
+      760,
+      46
+     ],
+     "taille": 34.5,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "noir"
+    },
+    {
+     "id": "h3",
+     "type": "texte",
+     "box": [
+      270,
+      982,
+      760,
+      66
+     ],
+     "taille": 54.5,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "rouge"
+    },
+    {
+     "id": "b3",
+     "type": "texte",
+     "box": [
+      270,
+      1054,
+      760,
+      46
+     ],
+     "taille": 34.5,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "noir"
+    },
+    {
+     "id": "h4",
+     "type": "texte",
+     "box": [
+      270,
+      1150,
+      760,
+      66
+     ],
+     "taille": 54.5,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "rouge"
+    },
+    {
+     "id": "b4",
+     "type": "texte",
+     "box": [
+      270,
+      1222,
+      760,
+      46
+     ],
+     "taille": 34.5,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "noir"
+    },
+    {
+     "id": "p",
+     "type": "sous",
+     "box": [
+      60,
+      1323,
+      960,
+      236
+     ],
+     "taille": 45,
+     "espace": 0.06,
+     "pas": 1.22,
+     "lignes": 4,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": true,
+     "accent2": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      110,
+      1648,
+      692,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.025,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "encre"
+    }
+   ],
+   "en": {
+    "t": "WHY YOUR FACE\n*STAYS RED*",
+    "p": "Heat and harsh cleansers *widen*. The rest is your *skin barrier*, and you can ~rebuild it~. Red that never fades? *See a doctor*.",
+    "f": "SLIDE, FIX 2 IS THE KEY",
+    "h1": "1. HOT SHOWERS",
+    "h2": "2. ALCOHOL",
+    "h3": "3. SPICY FOOD",
+    "h4": "4. HARSH SCRUBS",
+    "b1": "Heat holds the small vessels open",
+    "b2": "Widens vessels and sets off the flush",
+    "b3": "Heat-sensing nerves push blood up",
+    "b4": "They strip your barrier raw",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "MIÉRT MARAD\n*VÖRÖS AZ ARCOD*",
+    "p": "A hő és az erős lemosók *tágítanak*. A többi a *bőrbarrier*, és ~újraépítheted~. Soha nem múlik el a pír? *Fordulj orvoshoz*.",
+    "f": "LAPOZZ, A 2. A KULCS",
+    "h1": "1. FORRÓ ZUHANY",
+    "h2": "2. ALKOHOL",
+    "h3": "3. CSÍPŐS ÉTEL",
+    "h4": "4. DURVA RADÍR",
+    "b1": "A hő nyitva tartja a kis ereket",
+    "b2": "Tágítja az ereket, és kipirosít",
+    "b3": "A hőérzékelő idegek vért pumpálnak",
+    "b4": "Felsértik a bőr védőrétegét",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "ZAŠTO TI LICE\n*OSTAJE CRVENO*",
+    "p": "Toplota i jaka sredstva za umivanje *šire* sudove. Ostalo je *barijera kože*, a nju možeš ~obnoviti~. Crvenilo nikad ne prolazi? *Javi se lekaru*.",
+    "f": "PREVUCI, KORAK 2 JE KLJUČ",
+    "h1": "1. VRUĆ TUŠ",
+    "h2": "2. ALKOHOL",
+    "h3": "3. LJUTA HRANA",
+    "h4": "4. GRUBI PILING",
+    "b1": "Toplota drži sitne sudove otvorenim",
+    "b2": "Širi sudove i izaziva crvenilo",
+    "b3": "Nervi za toplotu teraju krv naviše",
+    "b4": "Ogule zaštitnu barijeru kože",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "PERCHÉ IL VISO\n*RESTA ROSSO*",
+    "p": "Calore e detergenti aggressivi *dilatano*. Il resto è la tua *barriera cutanea*, e puoi ~ricostruirla~. Rossore che non passa mai? *Senti un medico*.",
+    "f": "SCORRI, IL 2 È LA CHIAVE",
+    "h1": "1. DOCCE BOLLENTI",
+    "h2": "2. ALCOL",
+    "h3": "3. CIBO PICCANTE",
+    "h4": "4. SCRUB AGGRESSIVI",
+    "b1": "Il calore tiene aperti i piccoli vasi",
+    "b2": "Dilata i vasi e scatena il rossore",
+    "b3": "I nervi del calore spingono su il sangue",
+    "b4": "Ti lasciano la barriera a vivo",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "POR QUE SEU ROSTO\n*FICA VERMELHO*",
+    "p": "Calor e sabonetes fortes *dilatam*. O resto é a sua *barreira da pele*, e dá para ~reconstruir~. Vermelhidão que nunca passa? *Procure um médico*.",
+    "f": "DESLIZE, O 2 É A CHAVE",
+    "h1": "1. BANHO QUENTE",
+    "h2": "2. ÁLCOOL",
+    "h3": "3. COMIDA APIMENTADA",
+    "h4": "4. ESFOLIANTE FORTE",
+    "b1": "O calor mantém os vasinhos abertos",
+    "b2": "Dilata os vasos e dispara o rubor",
+    "b3": "Nervos do calor fazem o sangue subir",
+    "b4": "Deixam sua barreira em carne viva",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "YÜZÜN NEDEN\n*KIRMIZI KALIR*",
+    "p": "Sıcak ve sert temizleyiciler damarları *genişletir*. Gerisi *cilt bariyerin*, ve onu ~yeniden kurabilirsin~. Kızarıklık hiç geçmiyor mu? *Doktora görün*.",
+    "f": "KAYDIR, 2. ADIM ANAHTAR",
+    "h1": "1. SICAK DUŞ",
+    "h2": "2. ALKOL",
+    "h3": "3. ACI YEMEK",
+    "h4": "4. SERT PEELING",
+    "b1": "Sıcak, küçük damarları açık tutar",
+    "b2": "Damarları genişletir, kızarıklık yapar",
+    "b3": "Isı sinirleri kanı yukarı pompalar",
+    "b4": "Cilt bariyerini tahriş eder",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "WARUM DEIN GESICHT\n*ROT BLEIBT*",
+    "p": "Hitze und scharfe Reiniger *weiten*. Der Rest ist deine *Hautbarriere*, und die kannst du ~wieder aufbauen~. Rötung, die nie weggeht? *Geh zum Arzt*.",
+    "f": "FIX 2 IST DER SCHLÜSSEL",
+    "h1": "1. HEISSE DUSCHEN",
+    "h2": "2. ALKOHOL",
+    "h3": "3. SCHARFES ESSEN",
+    "h4": "4. HARTE PEELINGS",
+    "b1": "Hitze hält die kleinen Gefäße offen",
+    "b2": "Weitet Gefäße und löst das Erröten aus",
+    "b3": "Wärmenerven treiben das Blut hoch",
+    "b4": "Sie reiben deine Hautbarriere wund",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7709200981753466134/4.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      200,
+      274,
+      680,
+      108
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      52,
+      490,
+      676,
+      215
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      52,
+      850,
+      676,
+      222
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      52,
+      1210,
+      676,
+      222
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      376,
+      1710,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      281,
+      1000,
+      110
+     ],
+     "taille": 136,
+     "espace": 0.05,
+     "lignes": 1,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      820,
+      932,
+      100,
+      36
+     ]
+    },
+    {
+     "id": "m1b",
+     "type": "masque",
+     "box": [
+      823,
+      977,
+      97,
+      56
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      830,
+      851,
+      50,
+      27
+     ]
+    },
+    {
+     "id": "m3",
+     "type": "masque",
+     "box": [
+      848,
+      1270,
+      64,
+      20
+     ]
+    },
+    {
+     "id": "m4",
+     "type": "masque",
+     "box": [
+      848,
+      1388,
+      64,
+      18
+     ]
+    },
+    {
+     "id": "m5",
+     "type": "masque",
+     "box": [
+      849,
+      1411,
+      62,
+      54
+     ],
+     "teinte": "clair"
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      61,
+      507,
+      700,
+      67
+     ],
+     "taille": 48,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      61,
+      569,
+      650,
+      171
+     ],
+     "taille": 39.5,
+     "pas": 1.266,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      61,
+      867,
+      700,
+      67
+     ],
+     "taille": 48,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      61,
+      929,
+      650,
+      171
+     ],
+     "taille": 39.5,
+     "pas": 1.266,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h3",
+     "type": "sous",
+     "box": [
+      61,
+      1228,
+      700,
+      67
+     ],
+     "taille": 48,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b3",
+     "type": "corps",
+     "box": [
+      61,
+      1289,
+      650,
+      171
+     ],
+     "taille": 39.5,
+     "pas": 1.266,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "e_btn",
+     "type": "efface",
+     "box": [
+      243,
+      1590,
+      594,
+      108
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "btn",
+     "type": "sous",
+     "box": [
+      252,
+      1595,
+      576,
+      98
+     ],
+     "taille": 42,
+     "espace": 0.03,
+     "pas": 1.25,
+     "lignes": 2,
+     "couleur": "blanc",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "centre",
+     "remplir": false,
+     "souligne": true
+    }
+   ],
+   "en": {
+    "t": "HOW TO *FIX* IT",
+    "btn": "SLIDE FOR YOUR PLATE",
+    "h1": "01 / *Cool, then cleanse*",
+    "h2": "02 / *Rebuild the barrier*",
+    "h3": "03 / *Mineral SPF daily*",
+    "b1": "Wash with lukewarm water and a mild cleanser. Hot water keeps the vessels open for hours.",
+    "b2": "A plain, unscented moisturiser morning and night seals the barrier and calms the red.",
+    "b3": "UV weakens vessel walls and sets off flushing. Wear a zinc-based SPF 30+ every morning.",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍGY *JAVÍTSD*",
+    "btn": "LAPOZZ A TÁNYÉRODÉRT",
+    "h1": "01 / *Hűts, aztán moss*",
+    "h2": "02 / *Építsd újra a barriert*",
+    "h3": "03 / *Ásványi SPF naponta*",
+    "b1": "Langyos vízzel és enyhe lemosóval mosd az arcod. A forró víz órákig nyitva tartja az ereket.",
+    "b2": "Egy egyszerű, illatmentes hidratáló reggel és este lezárja a barriert, és csillapítja a pírt.",
+    "b3": "Az UV gyengíti az érfalakat, és kipirulást okoz. Viselj cink alapú SPF 30+ fényvédőt minden reggel.",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO DA *POPRAVIŠ*",
+    "btn": "PREVUCI ZA SVOJ TANJIR",
+    "h1": "01 / *Ohladi, pa umij*",
+    "h2": "02 / *Obnovi barijeru*",
+    "h3": "03 / *Mineralni SPF svaki dan*",
+    "b1": "Umivaj se mlakom vodom i blagim sredstvom. Vruća voda satima drži sudove otvorenim.",
+    "b2": "Obična krema bez mirisa ujutru i uveče zatvara barijeru i smiruje crvenilo.",
+    "b3": "UV slabi zidove sudova i izaziva crvenilo. Svako jutro nanesi SPF 30+ na bazi cinka.",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME *SISTEMARLO*",
+    "btn": "SCORRI PER IL TUO PIATTO",
+    "h1": "01 / *Prima fresco, poi lava*",
+    "h2": "02 / *Ricostruisci la barriera*",
+    "h3": "03 / *SPF minerale ogni giorno*",
+    "b1": "Lavati con acqua tiepida e un detergente delicato. L'acqua calda tiene aperti i vasi per ore.",
+    "b2": "Una crema semplice e senza profumo, mattina e sera, sigilla la barriera e calma il rossore.",
+    "b3": "I raggi UV indeboliscono i vasi e scatenano il rossore. Metti un SPF 30+ allo zinco ogni mattina.",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO *RESOLVER*",
+    "btn": "ARRASTE PARA O SEU PRATO",
+    "h1": "01 / *Esfrie, depois lave*",
+    "h2": "02 / *Reconstrua a barreira*",
+    "h3": "03 / *FPS mineral todo dia*",
+    "b1": "Lave com água morna e um sabonete suave. Água quente mantém os vasos abertos por horas.",
+    "b2": "Um hidratante simples e sem perfume, de manhã e à noite, sela a barreira e acalma o vermelho.",
+    "b3": "O UV enfraquece a parede dos vasos e dispara o rubor. Use FPS 30+ à base de zinco toda manhã.",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "NASIL *DÜZELTİLİR*",
+    "btn": "TABAĞIN İÇİN KAYDIR",
+    "h1": "01 / *Önce serinlet, sonra yıka*",
+    "h2": "02 / *Bariyeri onar*",
+    "h3": "03 / *Her gün mineral SPF*",
+    "b1": "Ilık su ve nazik bir temizleyiciyle yıka. Sıcak su damarları saatlerce açık tutar.",
+    "b2": "Sade, parfümsüz bir nemlendirici sabah ve akşam bariyeri kapatır ve kızarıklığı yatıştırır.",
+    "b3": "UV damar duvarlarını zayıflatır ve kızarıklık yapar. Her sabah çinko bazlı SPF 30+ sür.",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SO *PACKST* DU ES AN",
+    "btn": "WISCH WEITER ZU DEINEM TELLER",
+    "h1": "01 / *Kühl, dann reinigen*",
+    "h2": "02 / *Barriere aufbauen*",
+    "h3": "03 / *Täglich mineralischer LSF*",
+    "b1": "Wasch dich mit lauwarmem Wasser und einem milden Reiniger. Heißes Wasser hält die Gefäße stundenlang offen.",
+    "b2": "Eine schlichte, parfümfreie Creme morgens und abends schließt die Barriere und beruhigt die Rötung.",
+    "b3": "UV schwächt die Gefäßwände und löst Erröten aus. Trag jeden Morgen LSF 30+ auf Zinkbasis.",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "ajoutee": true,
+   "fond": "images/source/7709200981753466134/papier.jpg",
+   "zones": [
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      281,
+      1000,
+      110
+     ],
+     "taille": 136,
+     "espace": 0.05,
+     "lignes": 1,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      61,
+      507,
+      580,
+      67
+     ],
+     "taille": 48,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      61,
+      569,
+      580,
+      226
+     ],
+     "taille": 39.5,
+     "pas": 1.266,
+     "lignes": 4,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      61,
+      867,
+      580,
+      67
+     ],
+     "taille": 48,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      61,
+      929,
+      580,
+      336
+     ],
+     "taille": 39.5,
+     "pas": 1.266,
+     "lignes": 6,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      660,
+      470,
+      420,
+      1040
+     ],
+     "rotation": -3
+    },
+    {
+     "id": "pbtn",
+     "type": "piece",
+     "box": [
+      243,
+      1590,
+      594,
+      109
+     ],
+     "de": "images/source/7709200981753466134/4.jpg"
+    },
+    {
+     "id": "e_btn",
+     "type": "efface",
+     "box": [
+      243,
+      1590,
+      594,
+      108
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "btn",
+     "type": "sous",
+     "box": [
+      252,
+      1595,
+      576,
+      98
+     ],
+     "taille": 42,
+     "espace": 0.03,
+     "pas": 1.25,
+     "lignes": 2,
+     "couleur": "blanc",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "centre",
+     "remplir": false,
+     "souligne": true
+    }
+   ],
+   "en": {
+    "t": "YOUR *PLATE*",
+    "h1": "04 / *Spot your triggers*",
+    "b1": "Alcohol and spicy meals are two of the four triggers. Notice which meals leave you red.",
+    "h2": "05 / *Know your plate*",
+    "b2": "I snap my meals in the Calyra app: it estimates the calories, protein, carbs and fat from the photo.",
+    "btn": "SAVE THIS AND START TODAY",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "A *TÁNYÉROD*",
+    "h1": "04 / *Figyeld a kiváltókat*",
+    "b1": "Az alkohol és a csípős étel kettő a négy kiváltó okból. Figyeld meg, melyik étkezés után pirulsz ki.",
+    "h2": "05 / *Tudd, mit eszel*",
+    "b2": "Lefotózom az ételeimet a Calyra alkalmazásban: a fotóból megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "btn": "MENTSD EL, ÉS KEZDD EL MA",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "TVOJ *TANJIR*",
+    "h1": "04 / *Prepoznaj okidače*",
+    "b1": "Alkohol i ljuta jela su dva od četiri okidača. Primeti posle kojih obroka pocrveniš.",
+    "h2": "05 / *Znaj šta jedeš*",
+    "b2": "Slikam obroke u aplikaciji Calyra: sa fotografije procenjuje kalorije, proteine, ugljene hidrate i masti.",
+    "btn": "SAČUVAJ I POČNI DANAS",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "IL TUO *PIATTO*",
+    "h1": "04 / *Trova i tuoi inneschi*",
+    "b1": "Alcol e piatti piccanti sono due dei quattro inneschi. Nota dopo quali pasti diventi rosso.",
+    "h2": "05 / *Sappi cosa mangi*",
+    "b2": "Fotografo i miei pasti con l'app Calyra: dalla foto stima calorie, proteine, carboidrati e grassi.",
+    "btn": "SALVALO E INIZIA OGGI",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "SEU *PRATO*",
+    "h1": "04 / *Ache seus gatilhos*",
+    "b1": "Álcool e comida apimentada são dois dos quatro gatilhos. Repare depois de quais refeições você fica vermelho.",
+    "h2": "05 / *Saiba o que come*",
+    "b2": "Fotografo minhas refeições no app Calyra: pela foto, ele estima as calorias, proteínas, carboidratos e gorduras.",
+    "btn": "SALVE E COMECE HOJE",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "t": "SENİN *TABAĞIN*",
+    "h1": "04 / *Tetikleyicini bul*",
+    "b1": "Alkol ve acı yemek dört tetikleyiciden ikisi. Hangi öğünlerden sonra kızardığına dikkat et.",
+    "h2": "05 / *Tabağını bil*",
+    "b2": "Öğünlerimi Calyra uygulamasıyla fotoğraflıyorum: fotoğraftan kaloriyi, proteini, karbonhidratı ve yağı tahmin ediyor.",
+    "btn": "KAYDET VE BUGÜN BAŞLA",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   },
+   "de": {
+    "t": "DEIN *TELLER*",
+    "h1": "04 / *Deine Auslöser*",
+    "b1": "Alkohol und scharfes Essen sind zwei der vier Auslöser. Achte darauf, nach welchen Mahlzeiten du rot wirst.",
+    "h2": "05 / *Kenne deinen Teller*",
+    "b2": "Ich fotografiere meine Mahlzeiten mit der Calyra-App: Sie schätzt anhand des Fotos Kalorien, Protein, Kohlenhydrate und Fett.",
+    "btn": "SPEICHERN UND HEUTE STARTEN",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER",
+    "carte": {
+     "mois": "Februar 2026",
+     "jours": [
+      "MO",
+      "DI",
+      "MI",
+      "DO",
+      "FR",
+      "SA",
+      "SO"
+     ],
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate",
+     "micronutriments": "Mikronährstoffe",
+     "voir_tout": "Alle",
+     "calcium": "Calcium"
+    }
+   }
+  },
+  {
+   "image": "images/source/7709200981753466134/5.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      160,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      193,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      100,
+      548,
+      880,
+      108
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      185,
+      707,
+      710,
+      122
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      180,
+      866,
+      720,
+      108
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      245,
+      1025,
+      570,
+      108
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      215,
+      1174,
+      650,
+      56
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      395,
+      1420,
+      310,
+      58
+     ]
+    },
+    {
+     "id": "e8",
+     "type": "efface",
+     "box": [
+      130,
+      1516,
+      820,
+      70
+     ]
+    },
+    {
+     "id": "e9",
+     "type": "efface",
+     "box": [
+      435,
+      1612,
+      215,
+      58
+     ]
+    },
+    {
+     "id": "e10",
+     "type": "efface",
+     "box": [
+      376,
+      1710,
+      330,
+      38
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      166,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      166,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      555,
+      1000,
+      640
+     ],
+     "taille": 136,
+     "espace": 0.01,
+     "pas": 1.17,
+     "lignes": 4,
+     "valign": "haut"
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      80,
+      1181,
+      920,
+      130
+     ],
+     "taille": 40,
+     "espace": 0.08,
+     "pas": 1.75,
+     "lignes": 2,
+     "couleur": "rouge",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "fo",
+     "type": "sous",
+     "box": [
+      100,
+      1475,
+      880,
+      200
+     ],
+     "taille": 56,
+     "espace": 0.07,
+     "pas": 1.7,
+     "lignes": 2,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "IT'S NOT YOUR SKIN.\nIT'S THE HEAT,\nTHE CLEANSER\nAND THE SUN",
+    "r": "(SEND THIS TO A FRIEND)",
+    "fo": "FOLLOW\n*FOR MORE*",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "NEM A BŐRÖD.\nHANEM A HŐ,\nA LEMOSÓ\nÉS A NAP",
+    "r": "(KÜLDD EL EGY BARÁTODNAK)",
+    "fo": "KÖVESS\n*TÖBBÉRT*",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "NIJE U PITANJU KOŽA.\nNEGO TOPLOTA,\nSREDSTVO ZA UMIVANJE\nI SUNCE",
+    "r": "(POŠALJI OVO DRUGU)",
+    "fo": "ZAPRATI\n*ZA JOŠ*",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "NON È LA PELLE.\nÈ IL CALORE,\nIL DETERGENTE\nE IL SOLE",
+    "r": "(MANDALO A UN AMICO)",
+    "fo": "SEGUI\n*PER ALTRO*",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "NÃO É SUA PELE.\nÉ O CALOR,\nO SABONETE\nE O SOL",
+    "r": "(MANDE PARA UM AMIGO)",
+    "fo": "SIGA\n*PARA MAIS*",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "SORUN CİLDİN DEĞİL.\nSICAKLIK,\nTEMİZLEYİCİ\nVE GÜNEŞ",
+    "r": "(BUNU BİR ARKADAŞINA GÖNDER)",
+    "fo": "DAHA FAZLASI İÇİN\n*TAKİP ET*",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "ES IST NICHT DEINE HAUT.\nES SIND HITZE,\nREINIGER\nUND SONNE",
+    "r": "(SCHICK DAS EINEM FREUND)",
+    "fo": "FOLG MIR\n*FÜR MEHR*",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  }
+ ]
+}

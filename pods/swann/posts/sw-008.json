@@ -1,0 +1,428 @@
+{
+ "id": "sw-008",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@swannapp/photo/7713948605358411047",
+  "vues": 34100,
+  "publie_le": "2026-11-30",
+  "accroche": "Arrête de dire « du coup » en public. Dis plutôt :"
+ },
+ "titre": {
+  "en": "Stop saying “so” in public. Say instead:",
+  "tr": "Herkesin önünde “yani” demeyi bırak. Bunun yerine şunu de:",
+  "hu": "Ne mondd nyilvánosan, hogy „szóval”. Mondd inkább:",
+  "pt-BR": "Pare de dizer “então” em público. Diga:",
+  "sr": "Prestani da govoriš „znači” u javnosti. Reci radije:",
+  "it": "Smetti di dire «quindi» in pubblico. Di’ piuttosto:",
+  "pl": "Przestań mówić „czyli” przy ludziach. Mów raczej:"
+ },
+ "legendes": {
+  "en": "Save it for your next presentation. Public domain artworks (The Met). #vocabulary #englishwords #publicspeaking #booktok",
+  "tr": "Bir sonraki sunumun için kaydet. Kamu malı eserler (The Met). #kelime #türkçe #hitabet #edebiyat",
+  "hu": "Mentsd el a következő előadásodra. Közkincs műalkotások (The Met). #szókincs #magyarnyelv #beszédtechnika #szavak",
+  "pt-BR": "Salva para a sua próxima apresentação. Obras em domínio público (The Met). #vocabulário #portugues #oratória #palavras",
+  "sr": "Sačuvaj za sledeću prezentaciju. Dela u javnom domenu (The Met). #rečnik #srpskijezik #govorništvo #reči",
+  "it": "Salvalo per la tua prossima presentazione. Opere di pubblico dominio (The Met). #vocabolario #linguaitaliana #parlareinpubblico #parole",
+  "pl": "Zapisz na następną prezentację. Dzieła z domeny publicznej (The Met). #słownictwo #językpolski #wystąpienia #słowa"
+ },
+ "musique": {
+  "titre": "The Final Act of a Divided Mind · edivieira",
+  "url": "https://www.tiktok.com/music/The-Final-Act-of-a-Divided-Mind-7604943082875996177"
+ },
+ "notes": "Son post du 30/11 (34 k) « Arrête de dire « du coup » en public. Dis plutôt : », sa mise en page « consigne » (ajoutée au moteur le 18/12 : « Au lieu de « … », dis : » au-dessus de la tournure sur bandeau, un exemple, une note) sur des portraits peints du Met assombris ; sa couverture-mème (TOI / TON PUBLIC) sur Le Mariage de Stephen Beckingham de Hogarth. Dans chaque langue, le tic DE la langue (so, yani, szóval, então, znači, quindi, czyli) et des tournures soutenues de la langue. Sa pub (« Tu veux arrêter les « du coup » pour de bon ? ») devient la slide Bovary, son texte exact. Musique : celle de ses deux meilleurs posts.",
+ "images": {
+  "images/fonds/met-436656.jpg": {
+   "source": "met",
+   "objet": 436656,
+   "titre": "The Wedding of Stephen Beckingham and Mary Cox",
+   "artiste": "William Hogarth",
+   "date": "1729",
+   "url": "https://www.metmuseum.org/art/collection/search/436656"
+  },
+  "images/fonds/met-437875.jpg": {
+   "source": "met",
+   "objet": 437875,
+   "titre": "Portrait of a Man",
+   "artiste": "Velázquez",
+   "date": "ca. 1650",
+   "url": "https://www.metmuseum.org/art/collection/search/437875"
+  },
+  "images/fonds/met-437874.jpg": {
+   "source": "met",
+   "objet": 437874,
+   "titre": "Portrait of a Man, Possibly a Self-Portrait",
+   "artiste": "Velázquez (Diego Rodríguez de Silva y Velázquez)",
+   "date": "ca. 1635",
+   "url": "https://www.metmuseum.org/art/collection/search/437874"
+  },
+  "images/fonds/met-436617.jpg": {
+   "source": "met",
+   "objet": 436617,
+   "titre": "Portrait of a Bearded Man with a Ruff",
+   "artiste": "Frans Hals",
+   "date": "1625",
+   "url": "https://www.metmuseum.org/art/collection/search/436617"
+  },
+  "images/fonds/met-436620.jpg": {
+   "source": "met",
+   "objet": 436620,
+   "titre": "Paulus Verschuur (1606–1667)",
+   "artiste": "Frans Hals",
+   "date": "1643",
+   "url": "https://www.metmuseum.org/art/collection/search/436620"
+  },
+  "images/fonds/met-436623.jpg": {
+   "source": "met",
+   "objet": 436623,
+   "titre": "Portrait of a Man",
+   "artiste": "Frans Hals",
+   "date": "early 1650s",
+   "url": "https://www.metmuseum.org/art/collection/search/436623"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "traitement": "sombre",
+   "y": 860,
+   "etiquettes": [
+    {
+     "x": 790,
+     "y": 1010
+    },
+    {
+     "x": 230,
+     "y": 1170
+    }
+   ],
+   "fond": "images/fonds/met-436656.jpg",
+   "en": {
+    "titre": "Stop saying\n[“so”]\nin public.\nSay instead:",
+    "etiquettes": [
+     "YOU",
+     "YOUR AUDIENCE"
+    ]
+   },
+   "tr": {
+    "titre": "Herkesin önünde\n[“yani”]\ndemeyi bırak.\nŞunu de:",
+    "etiquettes": [
+     "SEN",
+     "DİNLEYİCİLERİN"
+    ]
+   },
+   "hu": {
+    "titre": "Ne mondd\nnyilvánosan:\n[„szóval”].\nMondd inkább:",
+    "etiquettes": [
+     "TE",
+     "A KÖZÖNSÉGED"
+    ]
+   },
+   "pt-BR": {
+    "titre": "Pare de dizer\n[“então”]\nem público.\nDiga:",
+    "etiquettes": [
+     "VOCÊ",
+     "SEU PÚBLICO"
+    ]
+   },
+   "sr": {
+    "titre": "Prestani da\ngovoriš\n[„znači”]\nu javnosti.\nReci radije:",
+    "etiquettes": [
+     "TI",
+     "TVOJA PUBLIKA"
+    ]
+   },
+   "it": {
+    "titre": "Smetti di dire\n[«quindi»]\nin pubblico.\nDi’ piuttosto:",
+    "etiquettes": [
+     "TU",
+     "IL TUO PUBBLICO"
+    ]
+   },
+   "pl": {
+    "titre": "Przestań mówić\n[„czyli”]\nprzy ludziach.\nMów raczej:",
+    "etiquettes": [
+     "TY",
+     "TWOJA PUBLICZNOŚĆ"
+    ]
+   }
+  },
+  {
+   "type": "mot",
+   "traitement": "sombre",
+   "consigne": true,
+   "fond": "images/fonds/met-437875.jpg",
+   "en": {
+    "mot": "Consequently",
+    "nature": "Instead of “so”, say:",
+    "def": "“The budget is approved. [Consequently], we can launch the project.”",
+    "cit": "Consequently: as a result, from that point on."
+   },
+   "tr": {
+    "mot": "Binaenaleyh",
+    "nature": "“yani” yerine şunu de:",
+    "def": "“Bütçe onaylandı. [Binaenaleyh] projeye başlayabiliriz.”",
+    "cit": "Binaenaleyh: bundan dolayı, bu sebeple."
+   },
+   "hu": {
+    "mot": "Következésképpen",
+    "nature": "„szóval” helyett mondd:",
+    "def": "„A költségvetést jóváhagyták. [Következésképpen] indulhat a projekt.”",
+    "cit": "Következésképpen: ebből adódóan, ennélfogva."
+   },
+   "pt-BR": {
+    "mot": "Destarte",
+    "nature": "Em vez de “então”, diga:",
+    "def": "“O orçamento foi aprovado. [Destarte], podemos lançar o projeto.”",
+    "cit": "Destarte: desse modo, por conseguinte."
+   },
+   "sr": {
+    "mot": "Shodno tome",
+    "nature": "Umesto „znači”, reci:",
+    "def": "„Budžet je odobren. [Shodno tome], možemo da pokrenemo projekat.”",
+    "cit": "Shodno tome: prema tome, kao posledica toga."
+   },
+   "it": {
+    "mot": "Pertanto",
+    "nature": "Invece di «quindi», di’:",
+    "def": "«Il budget è approvato. [Pertanto] possiamo avviare il progetto.»",
+    "cit": "Pertanto: per questa ragione, di conseguenza."
+   },
+   "pl": {
+    "mot": "Przeto",
+    "nature": "Zamiast „czyli” mów:",
+    "def": "„Budżet zatwierdzony, [przeto] możemy ruszać z projektem.”",
+    "cit": "Przeto: dlatego, wobec tego."
+   }
+  },
+  {
+   "type": "mot",
+   "traitement": "sombre",
+   "consigne": true,
+   "fond": "images/fonds/met-437874.jpg",
+   "en": {
+    "mot": "In essence",
+    "nature": "Instead of “basically”, say:",
+    "def": "“[In essence], we have three priorities.”",
+    "cit": "In essence: at its core, without going into detail."
+   },
+   "tr": {
+    "mot": "Hülasa",
+    "nature": "“kısacası” yerine şunu de:",
+    "def": "“[Hülasa], üç önceliğimiz var.”",
+    "cit": "Hülasa: özetle, ayrıntıya girmeden."
+   },
+   "hu": {
+    "mot": "Lényegében",
+    "nature": "„nagyjából” helyett mondd:",
+    "def": "„[Lényegében] három prioritásunk van.”",
+    "cit": "Lényegében: a lényeget tekintve, részletek nélkül."
+   },
+   "pt-BR": {
+    "mot": "Em suma",
+    "nature": "Em vez de “basicamente”, diga:",
+    "def": "“[Em suma], temos três prioridades.”",
+    "cit": "Em suma: em resumo, sem entrar em detalhes."
+   },
+   "sr": {
+    "mot": "Suštinski",
+    "nature": "Umesto „otprilike”, reci:",
+    "def": "„[Suštinski], imamo tri prioriteta.”",
+    "cit": "Suštinski: u osnovi, bez ulaženja u detalje."
+   },
+   "it": {
+    "mot": "In sostanza",
+    "nature": "Invece di «in pratica», di’:",
+    "def": "«[In sostanza], abbiamo tre priorità.»",
+    "cit": "In sostanza: nell’essenziale, senza entrare nei dettagli."
+   },
+   "pl": {
+    "mot": "W istocie",
+    "nature": "Zamiast „w sumie” mów:",
+    "def": "„[W istocie] mamy trzy priorytety.”",
+    "cit": "W istocie: w gruncie rzeczy, bez wchodzenia w szczegóły."
+   }
+  },
+  {
+   "type": "mot",
+   "traitement": "sombre",
+   "consigne": true,
+   "fond": "images/fonds/met-436617.jpg",
+   "en": {
+    "mot": "The corollary",
+    "nature": "Instead of “which means”, say:",
+    "def": "“We’re hiring two people. [The corollary] is that the training budget doubles.”",
+    "cit": "Corollary: a consequence that follows directly from what was just established."
+   },
+   "tr": {
+    "mot": "Mütevellit",
+    "nature": "“bu demek oluyor ki” yerine şunu de:",
+    "def": "“İki kişi alıyoruz; eğitim bütçesinin ikiye katlanması bundan [mütevellit].”",
+    "cit": "Mütevellit: bir şeyden doğan, doğrudan ondan kaynaklanan."
+   },
+   "hu": {
+    "mot": "A folyomány",
+    "nature": "„ez azt jelenti” helyett mondd:",
+    "def": "„Két embert veszünk fel. Ennek [folyománya], hogy duplázódik a képzési keret.”",
+    "cit": "Folyomány: ami egyenesen következik az imént megállapítottakból."
+   },
+   "pt-BR": {
+    "mot": "O corolário",
+    "nature": "Em vez de “quer dizer que”, diga:",
+    "def": "“Vamos contratar duas pessoas. [O corolário] é que o orçamento de treinamento dobra.”",
+    "cit": "Corolário: consequência que decorre diretamente do que se acabou de afirmar."
+   },
+   "sr": {
+    "mot": "Iz toga proističe",
+    "nature": "Umesto „to znači da”, reci:",
+    "def": "„Zapošljavamo dvoje ljudi. [Iz toga proističe] da se budžet za obuke duplira.”",
+    "cit": "Proisticati: proizlaziti kao neposredna posledica."
+   },
+   "it": {
+    "mot": "Il corollario",
+    "nature": "Invece di «vuol dire che», di’:",
+    "def": "«Assumiamo due persone. [Il corollario] è che il budget per la formazione raddoppia.»",
+    "cit": "Corollario: conseguenza che discende direttamente da ciò che si è appena stabilito."
+   },
+   "pl": {
+    "mot": "Implikacja",
+    "nature": "Zamiast „to znaczy, że” mów:",
+    "def": "„Zatrudniamy dwie osoby. [Implikacją] jest podwojenie budżetu na szkolenia.”",
+    "cit": "Implikacja: następstwo wynikające wprost z tego, co ustalono."
+   }
+  },
+  {
+   "type": "mot",
+   "traitement": "sombre",
+   "consigne": true,
+   "fond": "images/fonds/met-436620.jpg",
+   "en": {
+    "mot": "Forthrightly",
+    "nature": "Instead of “honestly”, say:",
+    "def": "“To answer you [forthrightly]: no.”",
+    "cit": "Forthright: direct and outspoken, without detours."
+   },
+   "tr": {
+    "mot": "Sarahaten",
+    "nature": "“açıkçası” yerine şunu de:",
+    "def": "“Size [sarahaten] söyleyeyim: hayır.”",
+    "cit": "Sarahaten: açıkça, dolambaçsız."
+   },
+   "hu": {
+    "mot": "Kertelés nélkül",
+    "nature": "„őszintén” helyett mondd:",
+    "def": "„[Kertelés nélkül] felelek: nem.”",
+    "cit": "Kertelés: a lényeg kerülgetése. Kertelés nélkül: egyenesen."
+   },
+   "pt-BR": {
+    "mot": "Sem rodeios",
+    "nature": "Em vez de “sinceramente”, diga:",
+    "def": "“Para lhe responder [sem rodeios]: não.”",
+    "cit": "Rodeios: voltas no falar. Sem rodeios: direto ao ponto."
+   },
+   "sr": {
+    "mot": "Bez okolišanja",
+    "nature": "Umesto „iskreno”, reci:",
+    "def": "„Da vam odgovorim [bez okolišanja]: ne.”",
+    "cit": "Okolišanje: govorenje zaobilaznim putem. Bez okolišanja: pravo."
+   },
+   "it": {
+    "mot": "Senza ambagi",
+    "nature": "Invece di «sinceramente», di’:",
+    "def": "«Le rispondo [senza ambagi]: no.»",
+    "cit": "Ambagi: giri di parole. Senza ambagi: senza giri di parole."
+   },
+   "pl": {
+    "mot": "Bez ogródek",
+    "nature": "Zamiast „szczerze” mów:",
+    "def": "„Odpowiem panu [bez ogródek]: nie.”",
+    "cit": "Ogródki: wykręty w mowie. Bez ogródek: wprost."
+   }
+  },
+  {
+   "type": "mot",
+   "traitement": "sombre",
+   "consigne": true,
+   "fond": "images/fonds/met-436623.jpg",
+   "en": {
+    "mot": "A Herculean task",
+    "nature": "Instead of “a ton of work”, say:",
+    "def": "“Rebuild the whole site in a month? That’s a [Herculean task].”",
+    "cit": "Herculean: of a scale worthy of Hercules and his twelve labours."
+   },
+   "tr": {
+    "mot": "Herkülvari bir iş",
+    "nature": "“bir ton iş” yerine şunu de:",
+    "def": "“Bütün siteyi bir ayda yenilemek mi? Bu [Herkülvari bir iş].”",
+    "cit": "Herkülvari: Herkül’ün on iki görevini andıracak kadar büyük."
+   },
+   "hu": {
+    "mot": "Herkulesi munka",
+    "nature": "„rengeteg meló” helyett mondd:",
+    "def": "„Egy hónap alatt az egész oldalt újra? Ez [herkulesi munka].”",
+    "cit": "Herkulesi: Héraklész tizenkét munkájához méltó nagyságú."
+   },
+   "pt-BR": {
+    "mot": "Um trabalho hercúleo",
+    "nature": "Em vez de “um trabalhão”, diga:",
+    "def": "“Refazer o site todo em um mês? É um [trabalho hercúleo].”",
+    "cit": "Hercúleo: de uma dimensão digna dos doze trabalhos de Hércules."
+   },
+   "sr": {
+    "mot": "Herkulovski posao",
+    "nature": "Umesto „brdo posla”, reci:",
+    "def": "„Ceo sajt za mesec dana? To je [herkulovski posao].”",
+    "cit": "Herkulovski: dostojan Herkulovih dvanaest podviga."
+   },
+   "it": {
+    "mot": "Un’impresa titanica",
+    "nature": "Invece di «un sacco di lavoro», di’:",
+    "def": "«Rifare tutto il sito in un mese? È un’[impresa titanica].»",
+    "cit": "Titanico: di una grandezza che ricorda i Titani della mitologia."
+   },
+   "pl": {
+    "mot": "Herkulesowa praca",
+    "nature": "Zamiast „kupa roboty” mów:",
+    "def": "„Cała strona od nowa w miesiąc? To [herkulesowa praca].”",
+    "cit": "Herkulesowy: na miarę dwunastu prac Herkulesa."
+   }
+  },
+  {
+   "type": "app",
+   "en": {
+    "titre": "Want to stop saying “so” for good?",
+    "bouton": "Download Bovary",
+    "corps": "Bovary is the app that teaches you words, expressions and quotes as cards to collect."
+   },
+   "tr": {
+    "titre": "“Yani”leri tamamen bırakmak ister misin?",
+    "bouton": "Bovary'yi indir",
+    "corps": "Bovary, sana kelimeleri, deyimleri ve alıntıları koleksiyon kartları hâlinde öğreten uygulama."
+   },
+   "hu": {
+    "titre": "Szeretnél végleg leszokni a „szóval”-ról?",
+    "bouton": "Töltsd le a Bovaryt",
+    "corps": "A Bovary az app, amely gyűjthető kártyákon tanít szavakat, kifejezéseket és idézeteket."
+   },
+   "pt-BR": {
+    "titre": "Quer largar o “então” de vez?",
+    "bouton": "Baixe o Bovary",
+    "corps": "O Bovary é o app que te ensina palavras, expressões e citações em forma de cartas colecionáveis."
+   },
+   "sr": {
+    "titre": "Želiš zauvek da se otarasiš onog „znači”?",
+    "bouton": "Preuzmi Bovary",
+    "corps": "Bovary je aplikacija koja te uči rečima, izrazima i citatima u obliku kartica za sakupljanje."
+   },
+   "it": {
+    "titre": "Vuoi smettere di dire «quindi» per sempre?",
+    "bouton": "Scarica Bovary",
+    "corps": "Bovary è l’app che ti insegna parole, espressioni e citazioni sotto forma di carte da collezionare."
+   },
+   "pl": {
+    "titre": "Chcesz na dobre rzucić to „czyli”?",
+    "bouton": "Pobierz Bovary",
+    "corps": "Bovary to aplikacja, która uczy słów, wyrażeń i cytatów w formie kart do kolekcjonowania."
+   }
+  }
+ ]
+}

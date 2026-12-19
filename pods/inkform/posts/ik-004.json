@@ -18,7 +18,10 @@
   "pt-BR": "constância: de segunda a sexta, a semana de treino + todas as refeições",
   "tr": "istikrar: pazartesiden cumaya, spor haftası + her öğün",
   "el": "συνέπεια: Δευτέρα ως Παρασκευή, όλη η εβδομάδα στο γυμναστήριο + κάθε γεύμα",
-  "sk": "pravidelnosť: od pondelka do piatku, celý týždeň vo fitku + každé jedlo"
+  "sk": "pravidelnosť: od pondelka do piatku, celý týždeň vo fitku + každé jedlo",
+  "fr": "régularité : du lundi au vendredi, la semaine de salle complète + tous les repas",
+  "de": "Konsequenz: Montag bis Freitag, die ganze Gym-Woche + jede Mahlzeit",
+  "cs": "pravidelnost: od pondělí do pátku, celý týden v posilovně + každé jídlo"
  },
  "legendes": {
   "en": "monday to friday, the full gym week + every meal 💗 save it and follow along\n\n#gymgirl #gymtok #glutes #workoutplan #mealplan",
@@ -29,7 +32,10 @@
   "pt-BR": "de segunda a sexta, a semana de treino + todas as refeições 💗 salva e segue comigo\n\n#fitness #treino #academia #gluteos #alimentacaosaudavel",
   "tr": "pazartesiden cumaya, spor haftası + her öğün 💗 kaydet ve birlikte yapalım\n\n#fitness #antrenman #spor #kalçaegzersizi #beslenme",
   "el": "Δευτέρα ως Παρασκευή, όλη η εβδομάδα στο γυμναστήριο + κάθε γεύμα 💗 αποθήκευσέ το και ακολούθα το\n\n#gymgirl #gymtok #γλουτοί #πρόγραμμαπροπόνησης #διατροφή",
-  "sk": "od pondelka do piatku, celý týždeň vo fitku + každé jedlo 💗 ulož si to a choď podľa toho\n\n#gymgirl #gymtok #zadok #treningovyplan #jedalnicek"
+  "sk": "od pondelka do piatku, celý týždeň vo fitku + každé jedlo 💗 ulož si to a choď podľa toho\n\n#gymgirl #gymtok #zadok #treningovyplan #jedalnicek",
+  "fr": "du lundi au vendredi, la semaine de salle complète + tous les repas 💗 enregistre-le et suis le plan\n\n#gymgirl #gymtok #fessiers #programmesport #planrepas",
+  "de": "Montag bis Freitag, die ganze Gym-Woche + jede Mahlzeit 💗 speicher es und mach mit\n\n#gymgirl #gymtok #po #trainingsplan #essensplan",
+  "cs": "od pondělí do pátku, celý týden v posilovně + každé jídlo 💗 ulož si to a jeď podle toho\n\n#gymgirl #gymtok #zadek #treninkovyplan #jidelnicek"
  },
  "musique": {
   "titre": "One Kiss",
@@ -303,6 +309,27 @@
     "b": "6 mesiacov",
     "c": "1 rok",
     "f": "Pravidelnosť"
+   },
+   "fr": {
+    "t": "Régularité",
+    "a": "1 mois",
+    "b": "6 mois",
+    "c": "1 an",
+    "f": "Régularité"
+   },
+   "de": {
+    "t": "Konsequenz",
+    "a": "1 Monat",
+    "b": "6 Monate",
+    "c": "1 Jahr",
+    "f": "Konsequenz"
+   },
+   "cs": {
+    "t": "Pravidelnost",
+    "a": "1 měsíc",
+    "b": "6 měsíců",
+    "c": "1 rok",
+    "f": "Pravidelnost"
    }
   },
   {
@@ -831,6 +858,60 @@
     "e6p": "45 sekúnd × 3",
     "e7t": "BRUŠÁKY",
     "e7p": "3 × 15"
+   },
+   "fr": {
+    "j": "LUNDI",
+    "s": "Fessiers & Ischios",
+    "e1t": "HIP THRUST",
+    "e1p": "3 × 10, plus lourd à chaque série",
+    "e2t": "SQUAT BULGARE",
+    "e2p": "3 × 10 par jambe, avec une charge que tu maîtrises",
+    "e3t": "SOULEVÉ DE TERRE ROUMAIN",
+    "e3p": "3 × 10, plus lourd à chaque série",
+    "e4t": "KICKBACK POULIE 45°",
+    "e4p": "3 × 15 par jambe, plus lourd à chaque série",
+    "e5t": "LEG CURL",
+    "e5p": "3 × 10 lourd + 10 à mi-charge",
+    "e6t": "PLANCHE",
+    "e6p": "45 secondes × 3",
+    "e7t": "CRUNCHS",
+    "e7p": "3 × 15"
+   },
+   "de": {
+    "j": "MONTAG",
+    "s": "Po & Beinbeuger",
+    "e1t": "HIP THRUST",
+    "e1p": "3 × 10, jeder Satz schwerer",
+    "e2t": "BULGARISCHE KNIEBEUGE",
+    "e2p": "3 × 10 pro Bein, mit einem Gewicht, das du schaffst",
+    "e3t": "RUMÄNISCHES KREUZHEBEN",
+    "e3p": "3 × 10, jeder Satz schwerer",
+    "e4t": "KABEL-KICKBACK 45°",
+    "e4p": "3 × 15 pro Bein, jeder Satz schwerer",
+    "e5t": "BEINBEUGER-MASCHINE",
+    "e5p": "3 × 10 schwer + 10 mit halbem Gewicht",
+    "e6t": "UNTERARMSTÜTZ",
+    "e6p": "45 Sekunden × 3",
+    "e7t": "CRUNCHES",
+    "e7p": "3 × 15"
+   },
+   "cs": {
+    "j": "PONDĚLÍ",
+    "s": "Zadek a zadní stehna",
+    "e1t": "HIP THRUST",
+    "e1p": "3 × 10, v každé sérii těžší",
+    "e2t": "BULHARSKÝ DŘEP",
+    "e2p": "3 × 10 na nohu, s váhou, kterou zvládneš",
+    "e3t": "RUMUNSKÝ MRTVÝ TAH",
+    "e3p": "3 × 10, v každé sérii těžší",
+    "e4t": "ZÁNOŽ NA KLADCE 45°",
+    "e4p": "3 × 15 na nohu, v každé sérii těžší",
+    "e5t": "ZAKOPÁVÁNÍ NA STROJI",
+    "e5p": "3 × 10 těžce + 10 s poloviční váhou",
+    "e6t": "PLANK",
+    "e6p": "45 sekund × 3",
+    "e7t": "SKLAPOVAČKY",
+    "e7p": "3 × 15"
    }
   },
   {
@@ -1200,6 +1281,45 @@
     "m4p": "Mrkvové tyčinky a hrsť vlašských orechov.",
     "m5t": "VEČERA",
     "m5p": "Zeleninová polievka + špenátová omeleta z 1 vajca a bielkov."
+   },
+   "fr": {
+    "j": "LUNDI",
+    "m1t": "PETIT-DÉJEUNER",
+    "m1p": "Porridge au lait végétal, pomme en dés et cannelle.",
+    "m2t": "MI-MATINÉE",
+    "m2p": "Yaourt nature 0 % + 1 c. à s. de graines de chia.",
+    "m3t": "DÉJEUNER",
+    "m3p": "Salade de poulet grillé, verdure, tomate, concombre, huile d’olive et citron.",
+    "m4t": "COLLATION",
+    "m4p": "Bâtonnets de carotte et une poignée de noix.",
+    "m5t": "DÎNER",
+    "m5p": "Soupe de légumes + omelette aux épinards (1 œuf et des blancs)."
+   },
+   "de": {
+    "j": "MONTAG",
+    "m1t": "FRÜHSTÜCK",
+    "m1p": "Haferbrei mit Pflanzenmilch, Apfelwürfeln und Zimt.",
+    "m2t": "VORMITTAG",
+    "m2p": "Fettarmer Naturjoghurt mit 1 EL Chiasamen.",
+    "m3t": "MITTAGESSEN",
+    "m3p": "Salat mit gegrilltem Hähnchen, Blattgrün, Tomate, Gurke, Olivenöl und Zitrone.",
+    "m4t": "SNACK",
+    "m4p": "Karottensticks und eine Handvoll Walnüsse.",
+    "m5t": "ABENDESSEN",
+    "m5p": "Gemüsesuppe + Spinatomelett aus 1 Ei und Eiweiß."
+   },
+   "cs": {
+    "j": "PONDĚLÍ",
+    "m1t": "SNÍDANĚ",
+    "m1p": "Ovesná kaše s rostlinným mlékem, jablkem na kostičky a skořicí.",
+    "m2t": "DOPOLEDNE",
+    "m2p": "Nízkotučný bílý jogurt s 1 lžící chia semínek.",
+    "m3t": "OBĚD",
+    "m3p": "Salát s grilovaným kuřetem, listovou zeleninou, rajčetem, okurkou, olivovým olejem a citronem.",
+    "m4t": "SVAČINA",
+    "m4p": "Mrkvové tyčinky a hrst vlašských ořechů.",
+    "m5t": "VEČEŘE",
+    "m5p": "Zeleninová polévka + špenátová omeleta z 1 vejce a bílků."
    }
   },
   {
@@ -1602,6 +1722,48 @@
     "e4p": "3 × 10 s váhou, ktorú zvládneš",
     "e5t": "KLADIVOVÝ ZDVIH (BICEPS)",
     "e5p": "3 × 10 s váhou, ktorú zvládneš"
+   },
+   "fr": {
+    "j": "MARDI",
+    "s": "Dos & Biceps",
+    "e1t": "TIRAGE VERTICAL",
+    "e1p": "3 × 10 avec une charge que tu maîtrises",
+    "e2t": "ROWING HALTÈRE",
+    "e2p": "3 × 10 avec une charge que tu maîtrises",
+    "e3t": "PULLOVER POULIE",
+    "e3p": "3 × 10 avec une charge que tu maîtrises",
+    "e4t": "ÉLÉVATIONS LATÉRALES ASSISE",
+    "e4p": "3 × 10 avec une charge que tu maîtrises",
+    "e5t": "CURL MARTEAU (BICEPS)",
+    "e5p": "3 × 10 avec une charge que tu maîtrises"
+   },
+   "de": {
+    "j": "DIENSTAG",
+    "s": "Rücken & Bizeps",
+    "e1t": "LATZUG",
+    "e1p": "3 × 10 mit einem Gewicht, das du schaffst",
+    "e2t": "KURZHANTEL-RUDERN",
+    "e2p": "3 × 10 mit einem Gewicht, das du schaffst",
+    "e3t": "KABEL-PULLOVER",
+    "e3p": "3 × 10 mit einem Gewicht, das du schaffst",
+    "e4t": "SEITHEBEN IM SITZEN",
+    "e4p": "3 × 10 mit einem Gewicht, das du schaffst",
+    "e5t": "HAMMERCURLS (BIZEPS)",
+    "e5p": "3 × 10 mit einem Gewicht, das du schaffst"
+   },
+   "cs": {
+    "j": "ÚTERÝ",
+    "s": "Záda a biceps",
+    "e1t": "STAHOVÁNÍ KLADKY",
+    "e1p": "3 × 10 s váhou, kterou zvládneš",
+    "e2t": "PŘÍTAH JEDNORUČKY",
+    "e2p": "3 × 10 s váhou, kterou zvládneš",
+    "e3t": "PULLOVER NA KLADCE",
+    "e3p": "3 × 10 s váhou, kterou zvládneš",
+    "e4t": "UPAŽOVÁNÍ VSEDĚ",
+    "e4p": "3 × 10 s váhou, kterou zvládneš",
+    "e5t": "KLADIVOVÝ ZDVIH (BICEPS)",
+    "e5p": "3 × 10 s váhou, kterou zvládneš"
    }
   },
   {
@@ -1982,6 +2144,45 @@
     "m4p": "Biely jogurt + 1 lyžica ovsených vločiek.",
     "m5t": "VEČERA",
     "m5p": "Pečené rybie filé s cuketou a baklažánom."
+   },
+   "fr": {
+    "j": "MARDI",
+    "m1t": "PETIT-DÉJEUNER",
+    "m1p": "Tartine complète à l’avocat + thé vert.",
+    "m2t": "MI-MATINÉE",
+    "m2p": "1 fruit (poire ou kiwi).",
+    "m3t": "DÉJEUNER",
+    "m3p": "Ragoût de lentilles aux légumes.",
+    "m4t": "COLLATION",
+    "m4p": "Yaourt nature + 1 cuillère de flocons d’avoine.",
+    "m5t": "DÎNER",
+    "m5p": "Filet de poisson au four, courgette et aubergine."
+   },
+   "de": {
+    "j": "DIENSTAG",
+    "m1t": "FRÜHSTÜCK",
+    "m1p": "Vollkorntoast mit Avocado + grüner Tee.",
+    "m2t": "VORMITTAG",
+    "m2p": "1 Stück Obst (Birne oder Kiwi).",
+    "m3t": "MITTAGESSEN",
+    "m3p": "Linseneintopf mit Gemüse.",
+    "m4t": "SNACK",
+    "m4p": "Naturjoghurt + 1 Löffel Haferflocken.",
+    "m5t": "ABENDESSEN",
+    "m5p": "Fischfilet aus dem Ofen mit Zucchini und Aubergine."
+   },
+   "cs": {
+    "j": "ÚTERÝ",
+    "m1t": "SNÍDANĚ",
+    "m1p": "Celozrnný toast s avokádem + zelený čaj.",
+    "m2t": "DOPOLEDNE",
+    "m2p": "1 kus ovoce (hruška nebo kiwi).",
+    "m3t": "OBĚD",
+    "m3p": "Čočka se zeleninou.",
+    "m4t": "SVAČINA",
+    "m4p": "Bílý jogurt + 1 lžíce ovesných vloček.",
+    "m5t": "VEČEŘE",
+    "m5p": "Pečené rybí filé s cuketou a lilkem."
    }
   },
   {
@@ -2450,6 +2651,54 @@
     "e5p": "45 sekúnd × 3",
     "b1": "ULOŽ SI TENTO TÝŽDEŇ",
     "b2": "a vracaj sa k nemu každý deň až do piatku"
+   },
+   "fr": {
+    "j": "MERCREDI",
+    "s": "Quadriceps & Mollets",
+    "e1t": "PRESSE À CUISSES",
+    "e1p": "3 × 10, plus lourd à chaque série",
+    "e2t": "SQUAT À LA BARRE",
+    "e2p": "3 × 10, plus lourd à chaque série",
+    "e3t": "FENTES",
+    "e3p": "3 × 10 par jambe, avec une charge que tu maîtrises",
+    "e4t": "LEG EXTENSION",
+    "e4p": "3 × 10 + 1 série à l’échec",
+    "e5t": "PLANCHE",
+    "e5p": "45 secondes × 3",
+    "b1": "ENREGISTRE CETTE SEMAINE",
+    "b2": "et reviens-y chaque jour jusqu’à vendredi"
+   },
+   "de": {
+    "j": "MITTWOCH",
+    "s": "Oberschenkel & Waden",
+    "e1t": "BEINPRESSE",
+    "e1p": "3 × 10, jeder Satz schwerer",
+    "e2t": "LANGHANTEL-KNIEBEUGE",
+    "e2p": "3 × 10, jeder Satz schwerer",
+    "e3t": "AUSFALLSCHRITTE",
+    "e3p": "3 × 10 pro Bein, mit einem Gewicht, das du schaffst",
+    "e4t": "BEINSTRECKER",
+    "e4p": "3 × 10 + 1 Satz bis zum Muskelversagen",
+    "e5t": "UNTERARMSTÜTZ",
+    "e5p": "45 Sekunden × 3",
+    "b1": "SPEICHER DIESE WOCHE",
+    "b2": "und komm jeden Tag bis Freitag darauf zurück"
+   },
+   "cs": {
+    "j": "STŘEDA",
+    "s": "Stehna a lýtka",
+    "e1t": "LEG PRESS",
+    "e1p": "3 × 10, v každé sérii těžší",
+    "e2t": "DŘEP S ČINKOU",
+    "e2p": "3 × 10, v každé sérii těžší",
+    "e3t": "VÝPADY",
+    "e3p": "3 × 10 na nohu, s váhou, kterou zvládneš",
+    "e4t": "PŘEDKOPÁVÁNÍ",
+    "e4p": "3 × 10 + 1 série do selhání",
+    "e5t": "PLANK",
+    "e5p": "45 sekund × 3",
+    "b1": "ULOŽ SI TENTO TÝDEN",
+    "b2": "a vracej se k němu každý den až do pátku"
    }
   },
   {
@@ -2819,6 +3068,45 @@
     "m4p": "Plátky uhorky + domáci hummus.",
     "m5t": "VEČERA",
     "m5p": "Tuniakový šalát so šalátom, mrkvou a semienkami."
+   },
+   "fr": {
+    "j": "MERCREDI",
+    "m1t": "PETIT-DÉJEUNER",
+    "m1p": "Smoothie banane, épinards et lait végétal.",
+    "m2t": "MI-MATINÉE",
+    "m2p": "1 œuf dur.",
+    "m3t": "DÉJEUNER",
+    "m3p": "Blanc de poulet, quinoa et brocoli vapeur.",
+    "m4t": "COLLATION",
+    "m4p": "Rondelles de concombre + houmous maison.",
+    "m5t": "DÎNER",
+    "m5p": "Salade de thon, laitue, carotte et graines."
+   },
+   "de": {
+    "j": "MITTWOCH",
+    "m1t": "FRÜHSTÜCK",
+    "m1p": "Smoothie aus Banane, Spinat und Pflanzenmilch.",
+    "m2t": "VORMITTAG",
+    "m2p": "1 hartgekochtes Ei.",
+    "m3t": "MITTAGESSEN",
+    "m3p": "Hähnchenbrust mit Quinoa und gedämpftem Brokkoli.",
+    "m4t": "SNACK",
+    "m4p": "Gurkenscheiben + selbstgemachter Hummus.",
+    "m5t": "ABENDESSEN",
+    "m5p": "Thunfischsalat mit Blattsalat, Karotte und Kernen."
+   },
+   "cs": {
+    "j": "STŘEDA",
+    "m1t": "SNÍDANĚ",
+    "m1p": "Smoothie z banánu, špenátu a rostlinného mléka.",
+    "m2t": "DOPOLEDNE",
+    "m2p": "1 vejce natvrdo.",
+    "m3t": "OBĚD",
+    "m3p": "Kuřecí prsa s quinoou a dušenou brokolicí.",
+    "m4t": "SVAČINA",
+    "m4p": "Plátky okurky + domácí hummus.",
+    "m5t": "VEČEŘE",
+    "m5p": "Tuňákový salát s hlávkovým salátem, mrkví a semínky."
    }
   },
   {
@@ -3221,6 +3509,48 @@
     "e4p": "3 × 10 s váhou, ktorú udržíš stabilne",
     "e5t": "TRICEPSOVÉ SŤAHOVANIE",
     "e5p": "3 × 10 s váhou, ktorú udržíš stabilne"
+   },
+   "fr": {
+    "j": "JEUDI",
+    "s": "Épaules, Pecs & Triceps",
+    "e1t": "DÉVELOPPÉ ÉPAULES",
+    "e1p": "3 × 10 avec une charge que tu tiens stable",
+    "e2t": "ÉLÉVATIONS FRONTALES",
+    "e2p": "3 × 10 avec une charge que tu tiens stable",
+    "e3t": "ÉCARTÉS",
+    "e3p": "3 × 10 avec une charge que tu tiens stable",
+    "e4t": "ÉLÉVATIONS LATÉRALES",
+    "e4p": "3 × 10 avec une charge que tu tiens stable",
+    "e5t": "EXTENSION TRICEPS POULIE",
+    "e5p": "3 × 10 avec une charge que tu tiens stable"
+   },
+   "de": {
+    "j": "DONNERSTAG",
+    "s": "Schultern, Brust & Trizeps",
+    "e1t": "SCHULTERDRÜCKEN",
+    "e1p": "3 × 10 mit einem Gewicht, das du ruhig hältst",
+    "e2t": "FRONTHEBEN",
+    "e2p": "3 × 10 mit einem Gewicht, das du ruhig hältst",
+    "e3t": "BRUST-FLYS",
+    "e3p": "3 × 10 mit einem Gewicht, das du ruhig hältst",
+    "e4t": "SEITHEBEN",
+    "e4p": "3 × 10 mit einem Gewicht, das du ruhig hältst",
+    "e5t": "TRIZEPSDRÜCKEN AM KABEL",
+    "e5p": "3 × 10 mit einem Gewicht, das du ruhig hältst"
+   },
+   "cs": {
+    "j": "ČTVRTEK",
+    "s": "Ramena, hrudník a triceps",
+    "e1t": "TLAK NAD HLAVU",
+    "e1p": "3 × 10 s váhou, kterou udržíš stabilně",
+    "e2t": "PŘEDPAŽOVÁNÍ",
+    "e2p": "3 × 10 s váhou, kterou udržíš stabilně",
+    "e3t": "ROZPAŽOVÁNÍ",
+    "e3p": "3 × 10 s váhou, kterou udržíš stabilně",
+    "e4t": "UPAŽOVÁNÍ",
+    "e4p": "3 × 10 s váhou, kterou udržíš stabilně",
+    "e5t": "TRICEPSOVÉ STAHOVÁNÍ",
+    "e5p": "3 × 10 s váhou, kterou udržíš stabilně"
    }
   },
   {
@@ -3590,6 +3920,45 @@
     "m4p": "Hrsť mandlí.",
     "m5t": "VEČERA",
     "m5p": "Tekvicová polievka + 1 plátok celozrnného chleba."
+   },
+   "fr": {
+    "j": "JEUDI",
+    "m1t": "PETIT-DÉJEUNER",
+    "m1p": "Yaourt aux fruits rouges et granola sans sucre.",
+    "m2t": "MI-MATINÉE",
+    "m2p": "1 fruit (orange ou pomme).",
+    "m3t": "DÉJEUNER",
+    "m3p": "Saumon au four, salade d’épinards et riz complet.",
+    "m4t": "COLLATION",
+    "m4p": "Une poignée d’amandes.",
+    "m5t": "DÎNER",
+    "m5p": "Soupe de butternut + 1 tranche de pain complet."
+   },
+   "de": {
+    "j": "DONNERSTAG",
+    "m1t": "FRÜHSTÜCK",
+    "m1p": "Joghurt mit Beeren und zuckerfreiem Granola.",
+    "m2t": "VORMITTAG",
+    "m2p": "1 Stück Obst (Orange oder Apfel).",
+    "m3t": "MITTAGESSEN",
+    "m3p": "Lachs aus dem Ofen mit Spinatsalat und Naturreis.",
+    "m4t": "SNACK",
+    "m4p": "Eine Handvoll Mandeln.",
+    "m5t": "ABENDESSEN",
+    "m5p": "Butternutsuppe + 1 Scheibe Vollkornbrot."
+   },
+   "cs": {
+    "j": "ČTVRTEK",
+    "m1t": "SNÍDANĚ",
+    "m1p": "Jogurt s bobulemi a granolou bez cukru.",
+    "m2t": "DOPOLEDNE",
+    "m2p": "1 kus ovoce (pomeranč nebo jablko).",
+    "m3t": "OBĚD",
+    "m3p": "Pečený losos se špenátovým salátem a hnědou rýží.",
+    "m4t": "SVAČINA",
+    "m4p": "Hrst mandlí.",
+    "m5t": "VEČEŘE",
+    "m5p": "Dýňová polévka + 1 plátek celozrnného chleba."
    }
   },
   {
@@ -4214,6 +4583,105 @@
      "voir_tout": "Zobraziť všetko",
      "calcium": "Vápnik"
     }
+   },
+   "fr": {
+    "h": "ENREGISTRE CETTE SEMAINE",
+    "t1": "DES FESSIERS PLUS RONDS",
+    "t2": "SE CONSTRUISENT DANS L’ASSIETTE",
+    "c1": "Des séries plus lourdes construisent le muscle, mais seulement si tu manges assez pour qu’il grandisse : assez de protéines, chaque jour.",
+    "c2": "C’est pour ça que j’utilise **l’appli Calyra** : une photo de mon assiette affiche les calories, les protéines, les glucides et les lipides.",
+    "nom": "Calyra",
+    "p1": "Une photo par assiette",
+    "p2": "Calories et macros",
+    "p3": "Protéines, glucides et lipides",
+    "p4": "Sans pesée",
+    "fin": "Une photo.\nTes macros.",
+    "bas": "Enregistre cette semaine + suis-moi pour la prochaine",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Tout voir",
+     "calcium": "Calcium"
+    }
+   },
+   "de": {
+    "h": "SPEICHER DIESE WOCHE",
+    "t1": "EIN RUNDERER PO",
+    "t2": "ENTSTEHT AUF DEM TELLER",
+    "c1": "Schwerere Sätze bauen Muskeln auf, aber nur, wenn du genug isst, damit sie wachsen: genug Eiweiß, jeden einzelnen Tag.",
+    "c2": "Deshalb nutze ich **die Calyra-App**: Ein Foto von meinem Teller zeigt Kalorien, Eiweiß, Kohlenhydrate und Fett.",
+    "nom": "Calyra",
+    "p1": "Ein Foto pro Teller",
+    "p2": "Kalorien und Makros",
+    "p3": "Eiweiß, Kohlenhydrate und Fett",
+    "p4": "Ohne Wiegen",
+    "fin": "Ein Foto.\nDeine Makros.",
+    "bas": "Speicher diese Woche + folg mir für die nächste",
+    "carte": {
+     "mois": "Februar 2026",
+     "jours": [
+      "MO",
+      "DI",
+      "MI",
+      "DO",
+      "FR",
+      "SA",
+      "SO"
+     ],
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate",
+     "micronutriments": "Mikronährstoffe",
+     "voir_tout": "Alle anzeigen",
+     "calcium": "Kalzium"
+    }
+   },
+   "cs": {
+    "h": "ULOŽ SI TENTO TÝDEN",
+    "t1": "KULATĚJŠÍ ZADEK",
+    "t2": "SE BUDUJE NA TALÍŘI",
+    "c1": "Těžší série budují svaly, ale jen když jíš dost, aby rostly: dost bílkovin, každý den.",
+    "c2": "Proto používám **aplikaci Calyra**: jedna fotka talíře mi ukáže kalorie, bílkoviny, sacharidy a tuky.",
+    "nom": "Calyra",
+    "p1": "Jedna fotka na talíř",
+    "p2": "Kalorie a makra",
+    "p3": "Bílkoviny, sacharidy a tuky",
+    "p4": "Bez vážení",
+    "fin": "Jedna fotka.\nTvoje makra.",
+    "bas": "Ulož si tento týden + sleduj mě kvůli dalšímu",
+    "carte": {
+     "mois": "únor 2026",
+     "jours": [
+      "PO",
+      "ÚT",
+      "ST",
+      "ČT",
+      "PÁ",
+      "SO",
+      "NE"
+     ],
+     "calories": "Kalorie",
+     "proteines": "Bílkoviny",
+     "lipides": "Tuky",
+     "glucides": "Sacharidy",
+     "micronutriments": "Mikroživiny",
+     "voir_tout": "Zobrazit vše",
+     "calcium": "Vápník"
+    }
    }
   },
   {
@@ -4616,6 +5084,48 @@
     "e4p": "3 × 15 s váhou primeranou pre teba",
     "e5t": "ABDUKTOR NA STROJI",
     "e5p": "3 × 15"
+   },
+   "fr": {
+    "j": "VENDREDI",
+    "s": "Journée jambes",
+    "e1t": "SQUAT À LA BARRE",
+    "e1p": "3 × 10, plus lourd à chaque série",
+    "e2t": "SOULEVÉ DE TERRE",
+    "e2p": "3 × 10, plus lourd à chaque série",
+    "e3t": "HIP THRUST",
+    "e3p": "3 × 15, plus lourd à chaque série",
+    "e4t": "SQUAT SUMO (ADDUCTEURS)",
+    "e4p": "3 × 15 avec la bonne charge pour toi",
+    "e5t": "MACHINE À ABDUCTEURS",
+    "e5p": "3 × 15"
+   },
+   "de": {
+    "j": "FREITAG",
+    "s": "Beintag",
+    "e1t": "LANGHANTEL-KNIEBEUGE",
+    "e1p": "3 × 10, jeder Satz schwerer",
+    "e2t": "KREUZHEBEN",
+    "e2p": "3 × 10, jeder Satz schwerer",
+    "e3t": "HIP THRUST",
+    "e3p": "3 × 15, jeder Satz schwerer",
+    "e4t": "SUMO-KNIEBEUGE (INNENSCHENKEL)",
+    "e4p": "3 × 15 mit dem passenden Gewicht für dich",
+    "e5t": "ABDUKTORENMASCHINE",
+    "e5p": "3 × 15"
+   },
+   "cs": {
+    "j": "PÁTEK",
+    "s": "Den nohou",
+    "e1t": "DŘEP S ČINKOU",
+    "e1p": "3 × 10, v každé sérii těžší",
+    "e2t": "MRTVÝ TAH",
+    "e2p": "3 × 10, v každé sérii těžší",
+    "e3t": "HIP THRUST",
+    "e3p": "3 × 15, v každé sérii těžší",
+    "e4t": "SUMO DŘEP (VNITŘNÍ STEHNA)",
+    "e4p": "3 × 15 s váhou vhodnou pro tebe",
+    "e5t": "ABDUKTOR NA STROJI",
+    "e5p": "3 × 15"
    }
   },
   {
@@ -4985,6 +5495,45 @@
     "m4p": "Zelené smoothie (uhorka, zeler, jablko).",
     "m5t": "VEČERA",
     "m5p": "Hubová omeleta s rukolovým šalátom."
+   },
+   "fr": {
+    "j": "VENDREDI",
+    "m1t": "PETIT-DÉJEUNER",
+    "m1p": "Porridge à la banane et aux noix.",
+    "m2t": "MI-MATINÉE",
+    "m2p": "Yaourt ou fruit.",
+    "m3t": "DÉJEUNER",
+    "m3p": "Tacos en feuilles de laitue, bœuf haché maigre, avocat et tomate.",
+    "m4t": "COLLATION",
+    "m4p": "Smoothie vert (concombre, céleri, pomme).",
+    "m5t": "DÎNER",
+    "m5p": "Omelette aux champignons, salade de roquette."
+   },
+   "de": {
+    "j": "FREITAG",
+    "m1t": "FRÜHSTÜCK",
+    "m1p": "Haferbrei mit Banane und Walnüssen.",
+    "m2t": "VORMITTAG",
+    "m2p": "Joghurt oder Obst.",
+    "m3t": "MITTAGESSEN",
+    "m3p": "Tacos im Salatblatt mit magerem Rinderhack, Avocado und Tomate.",
+    "m4t": "SNACK",
+    "m4p": "Grüner Smoothie (Gurke, Sellerie, Apfel).",
+    "m5t": "ABENDESSEN",
+    "m5p": "Pilzomelett mit Rucolasalat."
+   },
+   "cs": {
+    "j": "PÁTEK",
+    "m1t": "SNÍDANĚ",
+    "m1p": "Ovesná kaše s banánem a vlašskými ořechy.",
+    "m2t": "DOPOLEDNE",
+    "m2p": "Jogurt nebo ovoce.",
+    "m3t": "OBĚD",
+    "m3p": "Tacos v listech salátu s libovým mletým masem, avokádem a rajčetem.",
+    "m4t": "SVAČINA",
+    "m4p": "Zelené smoothie (okurka, celer, jablko).",
+    "m5t": "VEČEŘE",
+    "m5p": "Houbová omeleta s rukolovým salátem."
    }
   }
  ]

@@ -40,7 +40,8 @@
     "fi": "7 piilotettua merkkiä siitä, että olet vetovoimainen.",
     "bg": "7 скрити знака, че хората те намират за привлекателен.",
     "sv": "7 dolda tecken på att folk tycker att du är attraktiv.",
-    "es": "7 señales ocultas de que la gente te encuentra atractivo."
+    "es": "7 señales ocultas de que la gente te encuentra atractivo.",
+    "ro": "7 semne ascunse că oamenii te găsesc atrăgător."
   },
   "legendes": {
     "en": "#datingadvice #attraction #tipsformen ",
@@ -61,7 +62,8 @@
     "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
     "bg": "#срещи #съветизамъже #връзки ",
     "sv": "#dejtingtips #tipsförkillar #relationer ",
-    "es": "#consejosdecitas #consejosparahombres #ligar "
+    "es": "#consejosdecitas #consejosparahombres #ligar ",
+    "ro": "#sfaturipentrubarbati #relatii #intalniri "
   },
   "slides": [
     {
@@ -122,6 +124,9 @@
       },
       "es": {
         "titre": "7 SEÑALES OCULTAS\nDE QUE LA GENTE\nTE ENCUENTRA\nATRACTIVO."
+      },
+      "ro": {
+        "titre": "7 SEMNE ASCUNSE CĂ\nOAMENII TE GĂSESC\nATRĂGĂTOR."
       }
     },
     {
@@ -257,6 +262,13 @@
         "paragraphes": [
           "Se traban al hablar.\nSe ríen un segundo antes.",
           "**La atracción vuelve torpe a la gente.**"
+        ]
+      },
+      "ro": {
+        "titre": "1) Oamenii devin stângaci lângă tine.",
+        "paragraphes": [
+          "Se încurcă în cuvinte.\nRâd o clipă prea devreme.",
+          "**Atracția îi face stângaci pe oameni.**"
         ]
       }
     },
@@ -433,6 +445,15 @@
         "apres": [
           "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
         ]
+      },
+      "ro": {
+        "titre": "2) Contactul vizual durează prea mult.",
+        "avant": [
+          "O jumătate de secundă peste normal\neste mesajul.\nDogele Veneției al lui Tițian încă\nîți ține privirea, după secole."
+        ],
+        "apres": [
+          "Învăț un tablou pe zi pe Artura, așa că am mereu o poveste pregătită."
+        ]
       }
     },
     {
@@ -568,6 +589,13 @@
         "paragraphes": [
           "Algo que mencionaste una vez.\nUn detalle que olvidaste decir.",
           "**La gente guarda lo que le gusta.**"
+        ]
+      },
+      "ro": {
+        "titre": "3) Își amintesc lucruri mici.",
+        "paragraphes": [
+          "Ceva ce ai pomenit o dată.\nUn detaliu pe care l-ai uitat.",
+          "**Oamenii rețin ce le place.**"
         ]
       }
     },
@@ -705,6 +733,13 @@
           "Lo que apenas es gracioso\nrecibe una risa de verdad.",
           "**Reír es una señal.**"
         ]
+      },
+      "ro": {
+        "titre": "4) Glumele tale prind prea bine.",
+        "paragraphes": [
+          "Lucruri doar puțin amuzante\nprimesc un râs adevărat.",
+          "**Râsul e un semnal.**"
+        ]
       }
     },
     {
@@ -841,6 +876,13 @@
           "El roce accidental.\nEl asiento junto al tuyo.",
           "**Los cuerpos se mueven antes que las bocas.**"
         ]
+      },
+      "ro": {
+        "titre": "5) Găsesc motive să fie lângă tine.",
+        "paragraphes": [
+          "Atingerea întâmplătoare.\nLocul de lângă al tău.",
+          "**Corpul se mișcă înaintea cuvintelor.**"
+        ]
       }
     },
     {
@@ -957,6 +999,12 @@
         "titre": "6) Sus amigos saben quién eres.",
         "paragraphes": [
           "Han hablado de ti\ncuando no estabas en la sala."
+        ]
+      },
+      "ro": {
+        "titre": "6) Prietenii lor știu cine ești.",
+        "paragraphes": [
+          "Ai fost discutat\ncând nu erai în cameră."
         ]
       }
     },
@@ -1094,6 +1142,13 @@
           "Antes de decidir.\nAntes de dar una opinión.",
           "**El respeto viaja con la atracción.**"
         ]
+      },
+      "ro": {
+        "titre": "7) Oamenii îți cer părerea.",
+        "paragraphes": [
+          "Înainte să decidă.\nÎnainte să-și facă o opinie.",
+          "**Respectul merge împreună cu atracția.**"
+        ]
       }
     },
     {
@@ -1230,6 +1285,13 @@
           "La atracción es atención\nque no tuviste que pedir.",
           "**Un chico la persigue.**\n**Un hombre se la gana.**"
         ]
+      },
+      "ro": {
+        "titre": "Regula din spatele tuturor",
+        "paragraphes": [
+          "Atracția este atenția\npe care nu a trebuit să o ceri.",
+          "**Un băiat o urmărește.**\n**Un bărbat o merită.**"
+        ]
       }
     },
     {
@@ -1327,6 +1389,11 @@
         "gras": "Sígueme",
         "milieu": " para no perderte",
         "suite": "lo que viene."
+      },
+      "ro": {
+        "gras": "Urmărește-mă",
+        "milieu": " ca să nu ratezi",
+        "suite": "ce urmează."
       }
     }
   ]

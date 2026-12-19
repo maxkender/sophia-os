@@ -1,0 +1,345 @@
+{
+ "post_id": "7708091771107970326",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 200,
+      "l": 936,
+      "taille": 62,
+      "texte": "10/10 hábitos para la gente que odia el instituto",
+      "interligne": 1.18
+     },
+     {
+      "t": "image",
+      "x": 273,
+      "y": 484,
+      "l": 532,
+      "h": 620,
+      "source": "sources/7708091771107970326_1.jpg",
+      "boite": [
+       273,
+       484,
+       532,
+       620
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 300,
+      "y": 1124,
+      "l": 480,
+      "taille": 26,
+      "texte": "(edición nicho)",
+      "align": "centre"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "hazlo en el recreo"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 936,
+      "taille": 30,
+      "texte": "los deberes que odias te llevan [[10 minutos]] en el recreo. en casa, toda la tarde porque los vas aplazando.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 294,
+      "y": 525,
+      "l": 491,
+      "h": 775,
+      "source": "sources/7708091771107970326_2.jpg",
+      "boite": [
+       294,
+       525,
+       491,
+       775
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "pregunta por el top 3"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 520,
+      "taille": 30,
+      "texte": "\"¿cuáles son las [[3 cosas más importantes]] de este tema?\" estudia eso primero. lo demás es extra.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 632,
+      "y": 375,
+      "l": 247,
+      "h": 336,
+      "source": "sources/7708091771107970326_3.jpg",
+      "boite": [
+       632,
+       375,
+       247,
+       336
+      ]
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "haz la cuenta atrás para las vacaciones"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 430,
+      "l": 936,
+      "taille": 30,
+      "texte": "apunta cuántos días de clase quedan. [[42 días]] parecen mucho menos que \"una eternidad\".",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 270,
+      "y": 571,
+      "l": 539,
+      "h": 729,
+      "source": "sources/7708091771107970326_4.jpg",
+      "boite": [
+       270,
+       571,
+       539,
+       729
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "el móvil después, no antes"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 520,
+      "taille": 30,
+      "texte": "nada de móvil hasta terminar [[una tarea.]] luego 10 minutos, sin culpa.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 632,
+      "y": 375,
+      "l": 247,
+      "h": 346,
+      "source": "sources/7708091771107970326_5.jpg",
+      "boite": [
+       632,
+       375,
+       247,
+       346
+      ]
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "hazte bueno en una asignatura"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 936,
+      "taille": 30,
+      "texte": "no tienes que amar el instituto. ser [[el mejor en una asignatura]] hace que todo el día sea mejor.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 494,
+      "l": 470,
+      "taille": 30,
+      "texte": "la mía acabó siendo historia: 5 min al día en [[la app Sophia.]] hoy: por qué el cielo es azul",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 590,
+      "y": 494,
+      "l": 420,
+      "h": 506,
+      "source": "assets/sophia/es/accueil.jpg",
+      "boite": [
+       0,
+       120,
+       739,
+       890
+      ]
+     },
+     {
+      "t": "image",
+      "x": 72,
+      "y": 874,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "prepara la mochila por la noche"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 520,
+      "taille": 30,
+      "texte": "[[2 minutos]] por la noche y nada de correr por la mañana buscando tus cosas.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 632,
+      "y": 375,
+      "l": 247,
+      "h": 331,
+      "source": "sources/7708091771107970326_7.jpg",
+      "boite": [
+       632,
+       375,
+       247,
+       331
+      ]
+     }
+    ]
+   }
+  },
+  "8": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 240,
+      "l": 936,
+      "taille": 56,
+      "texte": "pregunta para qué sirve"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 360,
+      "l": 936,
+      "taille": 30,
+      "texte": "\"¿cuándo vamos a usar esto?\" es una pregunta de verdad. hazla con educación y la mayoría de los profes tiene [[una buena respuesta.]]",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 270,
+      "y": 614,
+      "l": 539,
+      "h": 686,
+      "source": "sources/7708091771107970326_8.jpg",
+      "boite": [
+       270,
+       614,
+       539,
+       686
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

@@ -86,7 +86,8 @@ if (sansCarte.length) throw new Error(`${id} : libellés de la carte Calyra manq
 
 // Chaque slide : SA slide (images/source/<son post>/<n>.jpg), jamais deux fois, avec sa provenance.
 const SON_POST = /^https:\/\/www\.tiktok\.com\/@[\w.]+\/photo\/\d+$/;
-const SA_SLIDE = /^images\/source\/\d+\/\d+\.jpg$/;
+// Sa slide, ou sa slide nettoyée de ses légendes (atelier/nettoyer.py : <n>-net.jpg).
+const SA_SLIDE = /^images\/source\/\d+\/\d+(-net)?\.jpg$/;
 const vues = new Set<string>();
 for (const [i, s] of post.slides.entries()) {
   for (const p of s.photos ?? []) {

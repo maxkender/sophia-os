@@ -966,6 +966,7 @@ export const fr = {
       lv: "Letton",
       ja: "Japonais",
       ko: "Coréen",
+      "zh-TW": "Chinois traditionnel (Taïwan)",
     },
     pays: {
       fr: "France",
@@ -1000,6 +1001,7 @@ export const fr = {
       lv: "Lettonie",
       ja: "Japon",
       ko: "Corée du Sud",
+      "zh-TW": "Taïwan",
     },
     applications: {
       switcher: "Application",
@@ -11272,6 +11274,7 @@ export const fr = {
         lv: "Lettonie",
         ja: "Japon",
         ko: "Corée du Sud",
+        "zh-TW": "Taïwan",
       },
       err: {
         prenom: "Le prénom est obligatoire.",

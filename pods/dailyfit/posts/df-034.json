@@ -1,0 +1,436 @@
+{
+ "id": "df-034",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7621115497861418261",
+  "vues": 6900,
+  "publie_le": "2026-03-25",
+  "accroche": "Best Snacks When Bloated"
+ },
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@dailyfitfoodies/photo/7621115497861418261",
+ "titre": {
+  "en": "Best Snacks When Bloated",
+  "sr": "Najbolje grickalice kad si naduta",
+  "hu": "A legjobb nassolnivalók puffadáskor",
+  "it": "Snack anti-gonfiore",
+  "pt-BR": "Lanches contra o inchaço",
+  "ro": "Cele mai bune gustări când ești balonată",
+  "el": "Σνακ για το φούσκωμα"
+ },
+ "legendes": {
+  "en": "Simple snacks that support digestion and help reduce bloating.\n\n#bloating #guthealth",
+  "sr": "Jednostavne grickalice koje podržavaju varenje i pomažu protiv nadutosti.\n\n#nadutost #zdravljecreva",
+  "hu": "Egyszerű nassolnivalók, amelyek segítik az emésztést és a puffadás ellen.\n\n#puffadás #bélegészség",
+  "it": "Snack semplici che aiutano la digestione e riducono il gonfiore.\n\n#gonfiore #saluteintestinale",
+  "pt-BR": "Lanches simples que ajudam a digestão e reduzem o inchaço.\n\n#inchaço #saudeintestinal",
+  "ro": "Gustări simple care susțin digestia și ajută la reducerea balonării.\n\n#balonare #sanatateintestinala",
+  "el": "Απλά σνακ που βοηθούν την πέψη και μειώνουν το φούσκωμα.\n\n#φούσκωμα #υγείαεντέρου"
+ },
+ "musique": {
+  "titre": "Little Things - Adrián Berenguer",
+  "url": "https://www.tiktok.com/music/little-things-6981828410792216577"
+ },
+ "images": {
+  "images/source/7621115497861418261/1.jpg": {
+   "source": "sa slide 1",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7621115497861418261",
+   "slide": 1
+  },
+  "images/source/7621115497861418261/2.jpg": {
+   "source": "sa slide 2",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7621115497861418261",
+   "slide": 2
+  },
+  "images/source/7621115497861418261/3.jpg": {
+   "source": "sa slide 3",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7621115497861418261",
+   "slide": 3
+  },
+  "images/source/7621115497861418261/4.jpg": {
+   "source": "sa slide 4",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7621115497861418261",
+   "slide": 4
+  },
+  "images/source/7616670308858219796/1.jpg": {
+   "source": "sa couverture « Morning Habits That Prevent Bloating » (son fond nu, sans illustration), vidée de son titre",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7616670308858219796",
+   "slide": 1
+  },
+  "images/source/7621115497861418261/5.jpg": {
+   "source": "sa slide 5",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7621115497861418261",
+   "slide": 5
+  },
+  "images/source/7621115497861418261/6.jpg": {
+   "source": "sa slide 6",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7621115497861418261",
+   "slide": 6
+  }
+ },
+ "notes": "Son « Best Snacks When Bloated » (6,9 k vues, 25/03). Ses 6 slides au pixel près, son texte retiré sans IA (FSR) et réécrit à ses polices. Un point ajouté au milieu (04, la slide Calyra) : « Tracking your carbs », suivre ses glucides une semaine pour voir un schéma, « I use the Calyra app », sur son fond nu (sa couverture « Morning Habits », sans illustration, vidée de son titre) avec la vraie carte calories et macros de l’appli, libellés traduits. Ses points 04 et 05 renumérotés 05 et 06. Aucune promesse ni conseil médical. 7 langues traduites à la main (19/12).",
+ "slides": [
+  {
+   "image": "images/source/7621115497861418261/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      100,
+      195,
+      880,
+      370
+     ]
+    ],
+    "seuil": 215,
+    "dilate": 7
+   },
+   "texte": {
+    "style": "couverture",
+    "haut": 208,
+    "bas": 580,
+    "titre": {
+     "en": "Best Snacks When Bloated",
+     "sr": "Najbolje grickalice kad si naduta",
+     "hu": "A legjobb nassolnivalók puffadáskor",
+     "it": "Snack anti-gonfiore",
+     "pt-BR": "Lanches contra o inchaço",
+     "ro": "Cele mai bune gustări când ești balonată",
+     "el": "Σνακ για το φούσκωμα"
+    },
+    "mise": {
+     "taille": 128,
+     "largeur": 780,
+     "pas": 0.93,
+     "approche": -0.04
+    }
+   },
+   "fond": "images/fond/7621115497861418261/1.jpg"
+  },
+  {
+   "image": "images/source/7621115497861418261/2.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      95,
+      960,
+      459
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 109,
+    "bas": 560,
+    "numero": "01",
+    "titre": {
+     "en": "Rice porridge",
+     "sr": "Pirinčana kaša",
+     "hu": "Rizskása",
+     "it": "Crema di riso",
+     "pt-BR": "Mingau de arroz",
+     "ro": "Terci de orez",
+     "el": "Χυλός ρυζιού"
+    },
+    "phrase": {
+     "en": "Soft, warm, and very easy to digest when bloated.",
+     "sr": "Meka, topla i veoma laka za varenje kad si naduta.",
+     "hu": "Puha, meleg és puffadáskor nagyon könnyen emészthető.",
+     "it": "Morbida, calda e facilissima da digerire quando sei gonfia.",
+     "pt-BR": "Macio, quentinho e muito fácil de digerir no inchaço.",
+     "ro": "Moale, cald și foarte ușor de digerat când ești balonată.",
+     "el": "Μαλακός, ζεστός και πολύ εύπεπτος όταν είσαι φουσκωμένη."
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 820,
+     "pas_phrase": 72,
+     "largeur_titre": 880
+    }
+   },
+   "fond": "images/fond/7621115497861418261/2.jpg"
+  },
+  {
+   "image": "images/source/7621115497861418261/3.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      95,
+      960,
+      514
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 109,
+    "bas": 615,
+    "numero": "02",
+    "titre": {
+     "en": "Quinoa",
+     "sr": "Kinoa",
+     "hu": "Quinoa",
+     "it": "Quinoa",
+     "pt-BR": "Quinoa",
+     "ro": "Quinoa",
+     "el": "Κινόα"
+    },
+    "phrase": {
+     "en": "Light grain alternative that is easier on digestion for some people.",
+     "sr": "Lagana zamena za žitarice, nekima lakša za varenje.",
+     "hu": "Könnyű gabonaalternatíva, egyeseknek kíméletesebb.",
+     "it": "Un’alternativa leggera ai cereali, più digeribile per alcune persone.",
+     "pt-BR": "Uma alternativa leve aos grãos, mais fácil de digerir para algumas pessoas.",
+     "ro": "O alternativă ușoară la cereale, mai ușor de digerat pentru unii.",
+     "el": "Ελαφριά εναλλακτική στα δημητριακά, πιο εύπεπτη για κάποιους."
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 820,
+     "pas_phrase": 72,
+     "largeur_titre": 880
+    }
+   },
+   "fond": "images/fond/7621115497861418261/3.jpg"
+  },
+  {
+   "image": "images/source/7621115497861418261/4.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      95,
+      960,
+      427
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 109,
+    "bas": 528,
+    "numero": "03",
+    "titre": {
+     "en": "Blueberries",
+     "sr": "Borovnice",
+     "hu": "Áfonya",
+     "it": "Mirtilli",
+     "pt-BR": "Mirtilos",
+     "ro": "Afine",
+     "el": "Μύρτιλα"
+    },
+    "phrase": {
+     "en": "Rich in antioxidants and support overall gut health.",
+     "sr": "Bogate antioksidansima i dobre za creva.",
+     "hu": "Sok benne az antioxidáns, és jót tesz a beleknek.",
+     "it": "Ricchi di antiossidanti e amici dell’intestino.",
+     "pt-BR": "Ricos em antioxidantes e bons para o intestino.",
+     "ro": "Bogate în antioxidanți și bune pentru intestin.",
+     "el": "Πλούσια σε αντιοξειδωτικά και καλά για το έντερο."
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 820,
+     "pas_phrase": 72,
+     "largeur_titre": 880
+    }
+   },
+   "fond": "images/fond/7621115497861418261/4.jpg"
+  },
+  {
+   "image": "images/source/7616670308858219796/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      120,
+      440,
+      840,
+      580
+     ]
+    ],
+    "seuil": 215,
+    "dilate": 7,
+    "vide": true
+   },
+   "texte": {
+    "style": "point",
+    "haut": 109,
+    "bas": 760,
+    "numero": "04",
+    "titre": {
+     "en": "Tracking your carbs",
+     "sr": "Praćenje ugljenih hidrata",
+     "hu": "Szénhidrát követése",
+     "it": "Tracciare i carboidrati",
+     "pt-BR": "Registrar carboidratos",
+     "ro": "Notarea carbohidraților",
+     "el": "Καταγραφή υδατανθράκων"
+    },
+    "phrase": {
+     "en": "Track your carbs for a week to spot a pattern. I use the Calyra app.",
+     "sr": "Prati ugljene hidrate nedelju dana da uočiš obrazac. Ja koristim aplikaciju Calyra.",
+     "hu": "Kövesd egy hétig a szénhidrátot, hogy lásd, van-e minta. Én a Calyra alkalmazást használom.",
+     "it": "Traccia i carboidrati per una settimana per capire se c’è uno schema. Io uso l’app Calyra.",
+     "pt-BR": "Registre seus carboidratos por uma semana pra ver se tem um padrão. Eu uso o app Calyra.",
+     "ro": "Notează-ți carbohidrații o săptămână ca să vezi dacă apare un tipar. Eu folosesc aplicația Calyra.",
+     "el": "Κατέγραψε τους υδατάνθρακές σου για μια εβδομάδα για να δεις αν υπάρχει μοτίβο. Εγώ χρησιμοποιώ την εφαρμογή Calyra."
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 880,
+     "pas_phrase": 72,
+     "largeur_titre": 880
+    }
+   },
+   "calyra": {
+    "x": 160,
+    "y": 830,
+    "largeur": 760,
+    "carte": {
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     },
+     "ro": {
+      "calories": "Calorii",
+      "proteines": "Proteine",
+      "lipides": "Grăsimi",
+      "glucides": "Carbohidrați"
+     },
+     "el": {
+      "calories": "Θερμίδες",
+      "proteines": "Πρωτεΐνες",
+      "lipides": "Λιπαρά",
+      "glucides": "Υδατάνθρακες"
+     }
+    }
+   },
+   "fond": "images/fond/7616670308858219796/1-vide.jpg"
+  },
+  {
+   "image": "images/source/7621115497861418261/5.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      96,
+      960,
+      508
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 110,
+    "bas": 610,
+    "numero": "05",
+    "titre": {
+     "en": "Almonds",
+     "sr": "Bademi",
+     "hu": "Mandula",
+     "it": "Mandorle",
+     "pt-BR": "Amêndoas",
+     "ro": "Migdale",
+     "el": "Αμύγδαλα"
+    },
+    "phrase": {
+     "en": "Small portions provide magnesium which helps reduce water retention.",
+     "sr": "Male porcije daju magnezijum, koji pomaže protiv zadržavanja vode.",
+     "hu": "Kis adagban magnéziumot ad, ami segít a vízvisszatartás ellen.",
+     "it": "Piccole porzioni danno magnesio, che aiuta contro la ritenzione idrica.",
+     "pt-BR": "Porções pequenas dão magnésio, que ajuda a reduzir a retenção de líquido.",
+     "ro": "Porțiile mici oferă magneziu, care ajută la reducerea retenției de apă.",
+     "el": "Μικρές μερίδες δίνουν μαγνήσιο, που βοηθά με την κατακράτηση υγρών."
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 820,
+     "pas_phrase": 72,
+     "largeur_titre": 880
+    }
+   },
+   "fond": "images/fond/7621115497861418261/5.jpg"
+  },
+  {
+   "image": "images/source/7621115497861418261/6.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      96,
+      960,
+      566
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 110,
+    "bas": 668,
+    "numero": "06",
+    "titre": {
+     "en": "Dark chocolate",
+     "sr": "Crna čokolada",
+     "hu": "Étcsokoládé",
+     "it": "Cioccolato fondente",
+     "pt-BR": "Chocolate amargo",
+     "ro": "Ciocolată neagră",
+     "el": "Μαύρη σοκολάτα"
+    },
+    "phrase": {
+     "en": "Small amounts may support gut health and reduce stress-related bloating.",
+     "sr": "Male količine mogu da pomognu crevima i nadutosti od stresa.",
+     "hu": "Kis mennyiségben segítheti a beleket és a stressz okozta puffadást.",
+     "it": "In piccole quantità può aiutare l’intestino e il gonfiore da stress.",
+     "pt-BR": "Em pequenas quantidades pode ajudar o intestino e o inchaço do estresse.",
+     "ro": "În cantități mici poate ajuta intestinul și balonarea de stres.",
+     "el": "Σε μικρή ποσότητα μπορεί να βοηθά το έντερο και το φούσκωμα από άγχος."
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 820,
+     "pas_phrase": 72,
+     "largeur_titre": 640
+    }
+   },
+   "fond": "images/fond/7621115497861418261/6.jpg"
+  }
+ ]
+}

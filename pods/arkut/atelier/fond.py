@@ -1,7 +1,7 @@
 """Usage : npm run fond -- <ak-NNN> [--rapide]
 
 Retire SON texte d'une slide, SANS IA : pour chaque slide du post qui a `effacer`
-({ "zone": [x, y, l, h], "seuil": 200, "dilate": 5 } sur 1080 × 1920 ; "sombre": true pour un
+({ "zone": [x, y, l, h], "seuil": 200, "dilate": 5 } sur 1080 × 1920 ; "sombre": true pour un texte foncé, "rouge": true pour des lettres rouges ; pour un
 texte foncé sur fond clair ; "methode": "texture" pour un fond peint, recopié par motifs
 INPAINT_SHIFTMAP au lieu de FSR), un masque des pixels clairs (ou foncés) de son texte dans la zone (sa carte de citation, son sous-titre),
 élargi de `dilate` px, puis la reconstruction FSR d'OpenCV (cv2.xphoto.inpaint,
@@ -37,6 +37,10 @@ for i, s in enumerate(post["slides"], start=1):
         morceau = gris[y : y + h, x : x + l]
         # `sombre` : son texte est foncé sur un fond clair (sa carte manuscrite au feutre noir).
         lettres = morceau <= z.get("seuil", 120) if z.get("sombre") else morceau >= z.get("seuil", 200)
+        if z.get("rouge"):
+            # Ses lettres rouges sur une carte claire (« LIVE YOUR LIFE TO THE FULLEST ») : le masque par la teinte.
+            hsv = cv2.cvtColor(img[y : y + h, x : x + l], cv2.COLOR_BGR2HSV)
+            lettres = ((hsv[..., 0] < 12) | (hsv[..., 0] > 165)) & (hsv[..., 1] > z.get("saturation", 90))
         m = np.zeros(gris.shape, np.uint8)
         m[y : y + h, x : x + l] = lettres.astype(np.uint8) * 255
         d = z.get("dilate", 5)
@@ -55,6 +59,12 @@ for i, s in enumerate(post["slides"], start=1):
         sortie[y0:y1, x0:x1] = cv2.cvtColor(res, cv2.COLOR_Lab2BGR)
     else:
         cv2.xphoto.inpaint(img, 255 - masque, sortie, mode)
+    # `lisser` : sur un fond tout en dégradé (son halo cyan), un flou large sur la zone retouchée efface les traces.
+    k = max([z.get("lisser", 0) for z in zones] + [0])
+    if k:
+        flou = cv2.GaussianBlur(sortie, (0, 0), k)
+        poids = cv2.GaussianBlur((masque > 0).astype(np.float32), (0, 0), k / 2)[..., None]
+        sortie = (sortie * (1 - poids) + flou * poids).astype(np.uint8)
     dossier = os.path.join(racine, "images", "fond", os.path.basename(os.path.dirname(s["image"])))
     os.makedirs(dossier, exist_ok=True)
     nom = os.path.basename(s["image"])

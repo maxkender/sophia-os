@@ -14,7 +14,8 @@
   "hu": "szokások, amiket a mindig tökéletes lányoktól vettem át",
   "ro": "obiceiuri preluate de la fetele mereu perfecte",
   "el": "συνήθειες που πήρα από κορίτσια που δείχνουν πάντα τέλεια",
-  "pt-BR": "hábitos que peguei das meninas que estão sempre impecáveis"
+  "pt-BR": "hábitos que peguei das meninas que estão sempre impecáveis",
+  "sk": "návyky, ktoré som prebrala od báb, čo vždy vyzerajú dokonale"
  },
  "legendes": {
   "en": "save it so you don't forget <3 #wellness #healthyhabits #thatgirl #selfcare #parisiangirl",
@@ -24,7 +25,8 @@
   "hu": "mentsd el, hogy ne felejtsd el <3 #wellness #healthyhabits #thatgirl #selfcare #parisiangirl",
   "ro": "salvează ca să nu uiți <3 #wellness #healthyhabits #thatgirl #selfcare #parisiangirl",
   "el": "κάνε save για να μην το ξεχάσεις <3 #wellness #healthyhabits #thatgirl #selfcare #parisiangirl",
-  "pt-BR": "salva pra não esquecer <3 #wellness #healthyhabits #thatgirl #selfcare #parisiangirl"
+  "pt-BR": "salva pra não esquecer <3 #wellness #healthyhabits #thatgirl #selfcare #parisiangirl",
+  "sk": "ulož si to, nech nezabudneš <3 #wellness #healthyhabits #thatgirl #selfcare #parisiangirl"
  },
  "musique": {
   "titre": "save a prayer",
@@ -78,6 +80,10 @@
    "pt-BR": {
     "titre": "hábitos que peguei das meninas que estão sempre impecáveis",
     "note": "(que funcionam de verdade)"
+   },
+   "sk": {
+    "titre": "návyky, ktoré som prebrala od báb, čo vždy vyzerajú dokonale",
+    "note": "(ktoré naozaj fungujú)"
    }
   },
   {
@@ -154,6 +160,15 @@
      "nem precisam de academia _depois disso_"
     ],
     "chute": "primeiro a pé, _depois o metrô_"
+   },
+   "sk": {
+    "titre": "1. chodia _všade pešo_",
+    "intro": "metro len ak je to _25+ minút_",
+    "paragraphes": [
+     "kroky sa nazbierajú cestou, _ani si to nevšimnú_",
+     "posilňovňa už potom _netreba_"
+    ],
+    "chute": "najprv pešo, _potom metro_"
    }
   },
   {
@@ -230,6 +245,15 @@
      "menos manchas, _tom uniforme_"
     ],
     "chute": "fps, _depois o resto_"
+   },
+   "sk": {
+    "titre": "2. spf, _každé ráno_",
+    "intro": "zima, dážď, _vždy_",
+    "paragraphes": [
+     "v jednej štúdii mali ľudia s denným krémom _menej starnutia pleti_ za 4 roky",
+     "menej škvŕn, _jednotný tón_"
+    ],
+    "chute": "spf, _potom zvyšok_"
    }
   },
   {
@@ -306,6 +330,15 @@
      "e você se sente acordada _o dia inteiro_"
     ],
     "chute": "primeiro a luz, _celular depois_"
+   },
+   "sk": {
+    "titre": "3. denné svetlo _do 30 minút_",
+    "intro": "okno, _alebo cesta do pekárne_",
+    "paragraphes": [
+     "ranné svetlo povie vnútorným hodinám, _že je deň_",
+     "a cítiš sa bdelá _celý deň_"
+    ],
+    "chute": "najprv svetlo, _telefón neskôr_"
    }
   },
   {
@@ -446,6 +479,23 @@
      "lipides": "Gordura",
      "glucides": "Carboidratos"
     }
+   },
+   "sk": {
+    "titre": "4. poznajú _tie dobré miesta_",
+    "intro": "jedlo vonku, _bez hádania_",
+    "paragraphes": [
+     "steak, batát a zelenina ma zasýtia _na celé popoludnie_",
+     "môj tip: jedna fotka v aplikácii Calyra mi ukáže _kalórie a makrá_ môjho taniera"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplikácia:",
+    "carte": {
+     "calories": "Kalórie",
+     "proteines": "Bielkoviny",
+     "lipides": "Tuky",
+     "glucides": "Sacharidy"
+    }
    }
   },
   {
@@ -522,6 +572,15 @@
      "um livro _em vez de tela_"
     ],
     "chute": "domingo lento, _segunda leve_"
+   },
+   "sk": {
+    "titre": "5. _nedeľný kúpeľ_",
+    "intro": "sviečky zapnuté, _telefón vypnutý_",
+    "paragraphes": [
+     "teplý kúpeľ večer je ich spôsob, _ako začať týždeň pokojne_",
+     "kniha _namiesto obrazovky_"
+    ],
+    "chute": "pomalá nedeľa, _ľahký pondelok_"
    }
   }
  ]

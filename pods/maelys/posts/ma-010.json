@@ -14,7 +14,13 @@
     "sr": "tvoje mentalno zdravlje nije dobro, a ti to ni ne vidiš",
     "it": "la tua salute mentale non sta bene e non te ne accorgi nemmeno",
     "pt-BR": "sua saúde mental não tá bem e você nem percebe",
-    "ro": "sănătatea ta mintală nu e bine și nici nu vezi"
+    "ro": "sănătatea ta mintală nu e bine și nici nu vezi",
+    "cs": "tvoje duševní zdraví není v pohodě a ty to ani nevidíš",
+    "de": "deiner psyche geht’s nicht gut und du merkst es nicht mal",
+    "el": "η ψυχική σου υγεία δεν είναι καλά και δεν το βλέπεις καν",
+    "es-419": "tu salud mental no está bien y ni lo notas",
+    "tr": "ruh sağlığın iyi değil ve sen farkında bile değilsin",
+    "sk": "tvoje duševné zdravie nie je v poriadku a ty to ani nevidíš"
   },
   "legendes": {
     "fr": "courage <3\n\n#santementale #anxiete #pourtoi",
@@ -23,7 +29,13 @@
     "sr": "drži se <3\n\n#mentalnozdravlje #anksioznost #fyp",
     "it": "forza <3\n\n#salutementale #ansia #perte",
     "pt-BR": "força <3\n\n#saudemental #ansiedade #fyp",
-    "ro": "curaj <3\n\n#sanatatemintala #anxietate #fyp"
+    "ro": "curaj <3\n\n#sanatatemintala #anxietate #fyp",
+    "cs": "drž se <3\n\n#dusevnizdravi #uzkost #fyp",
+    "de": "kopf hoch <3\n\n#mentalegesundheit #angst #fyp",
+    "el": "κουράγιο <3\n\n#ψυχικήυγεία #άγχος #fyp",
+    "es-419": "ánimo <3\n\n#saludmental #ansiedad #parati",
+    "tr": "güçlü kal <3\n\n#ruhsağlığı #kaygı #keşfet",
+    "sk": "drž sa <3\n\n#dusevnezdravie #uzkost #fyp"
   },
   "musique": {
     "titre": "son original",
@@ -129,6 +141,30 @@
       "ro": {
         "t": "sănătatea ta mintală nu e bine și nici nu vezi",
         "s": "de la o fată care\na trecut prin asta"
+      },
+      "cs": {
+        "t": "tvoje duševní zdraví není v pohodě a ty to ani nevidíš",
+        "s": "od holky, která\ntím prošla"
+      },
+      "de": {
+        "t": "deiner psyche geht’s nicht gut und du merkst es\nnicht mal",
+        "s": "von einem\nmädchen, das es\nerlebt hat"
+      },
+      "el": {
+        "t": "η ψυχική σου υγεία δεν είναι καλά και δεν το βλέπεις καν",
+        "s": "από ένα κορίτσι που\nτο έχει περάσει"
+      },
+      "es-419": {
+        "t": "tu salud mental no está bien y ni lo notas",
+        "s": "de una chica que\npasó por eso"
+      },
+      "tr": {
+        "t": "ruh sağlığın iyi değil ve sen farkında bile değilsin",
+        "s": "bunu yaşamış\nbir kızdan"
+      },
+      "sk": {
+        "t": "tvoje duševné zdravie nie je v poriadku a ty to ani nevidíš",
+        "s": "od dievčaťa, ktoré\nsi tým prešlo"
       }
     },
     {
@@ -173,6 +209,30 @@
       "ro": {
         "t": "1.îți pierzi cheful de ce adorai înainte",
         "c": "lucrurile care te făceau fericită _acum ți se par fără rost_."
+      },
+      "cs": {
+        "t": "1.ztrácíš chuť dělat to, co jsi dřív milovala",
+        "c": "věci, které tě dělaly šťastnou, _ti teď přijdou_\n_na nic_."
+      },
+      "de": {
+        "t": "1.du verlierst die lust auf das, was du früher\ngeliebt hast",
+        "c": "die dinge, die dich glücklich gemacht haben, _wirken jetzt öde_."
+      },
+      "el": {
+        "t": "1.χάνεις τη διάθεση για όσα λάτρευες παλιά",
+        "c": "όσα σε έκαναν χαρούμενη _σου φαίνονται_\n_άχαρα_ τώρα."
+      },
+      "es-419": {
+        "t": "1.pierdes las ganas de hacer lo que antes amabas",
+        "c": "las cosas que te hacían feliz _ahora te_\n_parecen aburridas_."
+      },
+      "tr": {
+        "t": "1.eskiden sevdiğin\nşeyleri yapma\nisteğini kaybediyorsun",
+        "c": "seni mutlu eden şeyler _artık sana boş geliyor_."
+      },
+      "sk": {
+        "t": "1.strácaš chuť robiť to, čo si predtým milovala",
+        "c": "veci, ktoré ťa robili šťastnou, _ti teraz pripadajú_\n_na nič_."
       }
     },
     {
@@ -217,6 +277,30 @@
       "ro": {
         "t": "2.dormi prea mult sau\nprea puțin",
         "c": "și indiferent câte ore dormi, _te trezești epuizată_."
+      },
+      "cs": {
+        "t": "2.spíš moc nebo málo",
+        "c": "a je jedno, kolik hodin spíš, _vstáváš vyčerpaná_."
+      },
+      "de": {
+        "t": "2.du schläfst zu viel oder\nzu wenig",
+        "c": "und egal, wie viele stunden du schläfst, _du wachst erschöpft auf_."
+      },
+      "el": {
+        "t": "2.κοιμάσαι πολύ ή πολύ λίγο",
+        "c": "και όσες ώρες κι αν κοιμηθείς,\n_ξυπνάς εξαντλημένη_."
+      },
+      "es-419": {
+        "t": "2.duermes demasiado o muy poco",
+        "c": "y no importa cuántas horas duermas, _te despiertas agotada_."
+      },
+      "tr": {
+        "t": "2.çok fazla ya da çok\naz uyuyorsun",
+        "c": "ve kaç saat uyursan uyu, _tükenmiş uyanıyorsun_."
+      },
+      "sk": {
+        "t": "2.spíš priveľa alebo primálo",
+        "c": "a je jedno, koľko hodín spíš, _vstávaš vyčerpaná_."
       }
     },
     {
@@ -261,6 +345,30 @@
       "ro": {
         "t": "3.te enervezi din orice",
         "c": "ești atât de la capăt încât totul te enervează, și _apoi te învinovățești_."
+      },
+      "cs": {
+        "t": "3.rozčílíš se kvůli maličkosti",
+        "c": "jsi tak na dně, že tě všechno štve, a _pak si_\n_to vyčítáš_."
+      },
+      "de": {
+        "t": "3.du regst dich über kleinigkeiten auf",
+        "c": "du bist so am ende, dass dich alles nervt, und _danach machst du dir vorwürfe_."
+      },
+      "el": {
+        "t": "3.εκνευρίζεσαι για το τίποτα",
+        "c": "είσαι τόσο στα όριά σου που όλα σε ενοχλούν, και _μετά τα βάζεις με τον εαυτό σου_."
+      },
+      "es-419": {
+        "t": "3.te enojas por\ncualquier cosa",
+        "c": "estás tan al límite que todo te molesta, y _después te culpas_."
+      },
+      "tr": {
+        "t": "3.ufacık\nşeylere sinirleniyorsun",
+        "c": "o kadar tükenmişsin ki her şey sinirini bozuyor, sonra da _kendini suçluyorsun_."
+      },
+      "sk": {
+        "t": "3.rozčúliš sa pre maličkosť",
+        "c": "si taká na dne, že ťa všetko štve, a _potom si_\n_to vyčítaš_."
       }
     },
     {
@@ -305,6 +413,30 @@
       "ro": {
         "t": "4.te simți goală pe dinăuntru",
         "c": "de parcă nimic nu te mai poate _face cu_\n_adevărat fericită_."
+      },
+      "cs": {
+        "t": "4.cítíš se prázdná",
+        "c": "jako by tě už nic nedokázalo _doopravdy potěšit_."
+      },
+      "de": {
+        "t": "4.du fühlst dich leer",
+        "c": "als könnte dich nichts mehr _richtig_\n_glücklich machen_."
+      },
+      "el": {
+        "t": "4.νιώθεις άδεια",
+        "c": "σαν να μη μπορεί τίποτα πια να _σε κάνει πραγματικά χαρούμενη_."
+      },
+      "es-419": {
+        "t": "4.te sientes vacía",
+        "c": "como si ya nada pudiera _hacerte feliz de verdad_."
+      },
+      "tr": {
+        "t": "4.kendini boş hissediyorsun",
+        "c": "sanki artık hiçbir şey _seni gerçekten_\n_mutlu edemiyor_."
+      },
+      "sk": {
+        "t": "4.cítiš sa prázdna",
+        "c": "akoby ťa už nič nedokázalo _naozaj potešiť_."
       }
     },
     {
@@ -355,6 +487,30 @@
       "ro": {
         "t": "5.te gândești prea mult\ntot timpul",
         "c": "mintea ta e plină de gânduri anxioase, îndoieli etc.. și asta te neliniștește.\n\npe mine mă ajută aplicația Artura: a fost creată ca să reducă anxietatea prin învățarea artei, câte un tablou pe rând. și la mine a funcționat."
+      },
+      "cs": {
+        "t": "5.pořád všechno přemýšlíš",
+        "c": "hlavu máš plnou úzkostných myšlenek, pochybností atd.. trápí tě to.\n\nmně pomáhá aplikace Artura: vznikla, aby snižovala úzkost díky poznávání umění, jeden obraz po druhém. a u mě to fungovalo."
+      },
+      "de": {
+        "t": "5.du overthinkst ständig",
+        "c": "dein kopf ist voll mit ängstlichen gedanken, zweifeln usw.. das macht dir angst.\n\nmir hilft die app Artura: sie wurde entwickelt, um angst durch das kennenlernen von kunst zu reduzieren, ein gemälde nach dem anderen. und bei mir hat’s funktioniert."
+      },
+      "el": {
+        "t": "5.υπεραναλύεις συνέχεια",
+        "c": "το μυαλό σου είναι γεμάτο αγχωτικές σκέψεις, αμφιβολίες κλπ.. σε αγχώνει.\n\nεμένα με βοηθάει η εφαρμογή Artura: δημιουργήθηκε για να μειώνει το άγχος μαθαίνοντας για την τέχνη, έναν πίνακα τη φορά. και σε μένα έπιασε."
+      },
+      "es-419": {
+        "t": "5.sobrepiensas todo\nel tiempo",
+        "c": "tu cabeza está llena de pensamientos ansiosos, dudas, etc.. te angustia.\n\na mí me ayuda la app Artura: fue creada para reducir la ansiedad aprendiendo sobre arte, una pintura a la vez. y a mí me funcionó."
+      },
+      "tr": {
+        "t": "5.sürekli her şeyi\nkafana takıyorsun",
+        "c": "kafan kaygılı düşüncelerle, şüphelerle dolu.. bu seni kaygılandırıyor.\n\nbana Artura uygulaması iyi geliyor: sanatı öğrenerek kaygıyı azaltmak için yaratıldı, her seferinde bir tablo. ve bende işe yaradı."
+      },
+      "sk": {
+        "t": "5.stále všetko premýšľaš",
+        "c": "hlavu máš plnú úzkostných myšlienok, pochybností atď.. trápi ťa to.\n\nmne pomáha aplikácia Artura: vznikla na to, aby znižovala úzkosť cez učenie o umení, jeden obraz po druhom. a u mňa to zabralo."
       }
     },
     {
@@ -399,6 +555,30 @@
       "ro": {
         "t": "6.uiți mereu lucruri",
         "c": "chiar și pe cele mai importante, _mintea ta e_\n_prea plină_."
+      },
+      "cs": {
+        "t": "6.pořád něco zapomínáš",
+        "c": "i ty nejdůležitější věci, _hlavu máš moc plnou_."
+      },
+      "de": {
+        "t": "6.du vergisst ständig dinge",
+        "c": "sogar die wichtigsten, _dein kopf ist zu voll_."
+      },
+      "el": {
+        "t": "6.ξεχνάς συνέχεια πράγματα",
+        "c": "ακόμα και τα πιο σημαντικά, _το μυαλό σου είναι πολύ γεμάτο_."
+      },
+      "es-419": {
+        "t": "6.olvidas cosas todo\nel tiempo",
+        "c": "hasta las más importantes, _tu cabeza está demasiado llena_."
+      },
+      "tr": {
+        "t": "6.sürekli bir\nşeyleri unutuyorsun",
+        "c": "en önemlilerini bile, _kafan çok dolu_."
+      },
+      "sk": {
+        "t": "6.stále niečo zabúdaš",
+        "c": "aj tie najdôležitejšie veci, _hlavu máš_\n_priveľmi plnú_."
       }
     },
     {
@@ -443,6 +623,30 @@
       "ro": {
         "t": "7.o parte din tine a rămas blocată în trecut",
         "c": "te tot gândești la ce s-a întâmplat, și _nu mai reușești să te bucuri de moment_."
+      },
+      "cs": {
+        "t": "7.část tebe zůstala zaseknutá v minulosti",
+        "c": "pořád myslíš na to, co se stalo, a _už si nedokážeš užít přítomnost_."
+      },
+      "de": {
+        "t": "7.ein teil von dir ist in\nder vergangenheit\nhängen geblieben",
+        "c": "du denkst ständig an das, was passiert ist, und _kannst den moment nicht mehr genießen_."
+      },
+      "el": {
+        "t": "7.ένα κομμάτι σου έχει κολλήσει στο παρελθόν",
+        "c": "σκέφτεσαι συνέχεια ό,τι έγινε, και _δεν μπορείς πια να χαρείς τη στιγμή_."
+      },
+      "es-419": {
+        "t": "7.una parte de ti se quedó atorada en el pasado",
+        "c": "piensas sin parar en lo que pasó, y _ya no logras disfrutar el momento_."
+      },
+      "tr": {
+        "t": "7.bir parçan geçmişte\ntakılı kalmış",
+        "c": "olanları durmadan düşünüyorsun ve _artık anın tadını çıkaramıyorsun_."
+      },
+      "sk": {
+        "t": "7.časť teba zostala zaseknutá v minulosti",
+        "c": "stále myslíš na to, čo sa stalo, a _už si nevieš_\n_užiť prítomnosť_."
       }
     },
     {
@@ -487,6 +691,24 @@
       },
       "ro": {
         "c": "salvează-l pentru zilele grele,\nși dă follow <3"
+      },
+      "cs": {
+        "c": "ulož si to na těžké dny\na sleduj mě <3"
+      },
+      "de": {
+        "c": "speicher es für schwere tage\nund folg mir <3"
+      },
+      "el": {
+        "c": "αποθήκευσέ το για τις δύσκολες\nμέρες και κάνε follow <3"
+      },
+      "es-419": {
+        "c": "guárdalo para los días\ndifíciles y sígueme <3"
+      },
+      "tr": {
+        "c": "zor günler için kaydet\nve takip et <3"
+      },
+      "sk": {
+        "c": "ulož si to na ťažké dni\na sleduj ma <3"
       }
     }
   ]

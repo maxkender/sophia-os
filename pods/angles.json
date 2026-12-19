@@ -1,6 +1,6 @@
 {
  "_doc": "Angles de placement ACTIFS du label de chaque podz, recopiés de l'OS (table angles_placement) par le chef des podz à chaque point du matin. Un podz absent = pas d'angle. Lus par `node ../angle.mjs`.",
- "maj": "2026-12-18",
+ "maj": "2026-12-19",
  "podz": {
   "originaux_adhd": [
    {
@@ -94,8 +94,8 @@
    {
     "label": "biendicho_bovary",
     "application": "bovary",
-    "maj": "2026-12-17",
-    "texte": "The model's own brand slide (Bien Dicho, the LAST slide of her green \"card\" posts) BECOMES the Bovary slide, at the same place and in her style (her deep green, her serif title, her coral italic line, her cream button): her wording, with her \"Follow me to speak better every day · @biendicho.app\" becoming \"Download Bovary to speak better every day\", the Bovary logo in place of hers, and an App Store badge in the language. Her portrait (\"caballero\") posts have no brand slide: ONE Bovary slide is ADDED at the end, in the same template (the same portrait, \"instead of «…»\" on top, \"say «…Bovary…»\" below) with the App Store badge. Her brand mark at the top (\"bien dicho\", \"@biendicho.app\") becomes the Bovary name or disappears. Name Bovary in the text only on that slide. No other app named, no price, no link."
+    "maj": "2026-12-18",
+    "texte": "WHERE: her brand slide (Bien Dicho, LAST slide of her green card posts) BECOMES the Bovary slide, same place, same length, same look (deep green, serif title, coral italic line, a cream button that just says Bovary). Portrait (caballero) posts: ADD one Bovary slide at the end, same template (same portrait, instead of on top, say below), where the say line carries the recommendation. Her brand mark becomes Bovary or disappears. No store badge.\nTHE BOVARY LINE: never an ad, a personal recommendation in the creator's own voice, two beats: (1) a short truth tied to the post (learning new words is what makes you speak better, sound sure, find the right word); (2) the habit and the app, said like a friend: I use the Bovary app every day, it's where I find words like these, I'm honestly hooked. Ideas, not lines to copy: say it your own way. Warm, casual, a bit enthusiastic. Never download, link, price, best app, or any other app.\nLANGUAGE (key): never translate her Mexican slang. The instead of side is real slang young people of THAT country say; the say side is a natural, elegant, slightly theatrical way to say the same thing there. Each pair means the same."
    }
   ],
   "remakes_filbateman": [
@@ -110,8 +110,8 @@
    {
     "label": "fluency_bovary",
     "application": "bovary",
-    "maj": "2026-12-16",
-    "texte": "The model's own app ad slide (Rhetoric: Speak Better, one slide in the middle of the ranking) BECOMES the Bovary slide, at the same place and in his style: EXACTLY his wording (his title, his paragraph, his underlined \"That's why I use…\"), with Bovary in place of Rhetoric; a real Bovary screenshot (its App Store page, in the language) in place of his Rhetoric screenshot; his black App Store card with the Bovary logo, its store name and subtitle in the language (for example \"Bovary: Learn New Words\", \"Daily vocabulary in 1 minute\"). Name Bovary only there. No other app named, no price, no link."
+    "maj": "2026-12-18",
+    "texte": "WHERE: his app slide (Rhetoric, in the middle of the ranking) BECOMES the Bovary slide, same place, same length, same look (his title, his paragraph, his underlined line). No such slide in the post: ADD one before number 1, same template. A real Bovary screen in the language instead of his screenshot; no store badge.\nTHE BOVARY LINE: never an ad, a personal recommendation in the creator's own voice, two beats: (1) a short truth tied to the post (learning new words is what makes you speak better, sound sure, find the right word); (2) the habit and the app, said like a friend: I use the Bovary app every day, it's where I find words like these, I'm honestly hooked. Ideas, not lines to copy: say it your own way. Warm, casual, a bit enthusiastic. Never download, link, price, best app, or any other app.\nHere the truth is about speeches: the greatest lines hit because of the exact words chosen.\nLANGUAGE: write every language like a native creator, never word for word. Famous lines use the version that country actually quotes (Latin stays Latin), names in local spelling. Never retranslate or invent a quote."
    }
   ],
   "remakes_growthjohn": [
@@ -126,8 +126,8 @@
    {
     "label": "myvocab_bovary",
     "application": "bovary",
-    "maj": "2026-12-16",
-    "texte": "The model's own app ad slide (MyVocab, always the LAST slide) BECOMES the Bovary slide, at the same place and in her style: EXACTLY her wording (\"Search “…” on the App Store for more!\", \"expand your vocabulary with … and learn more words like these\"), with \"Bovary: Learn New Words\" (or Bovary) in place of \"MyVocab – Learn new words\" (or MyVocab); a real Bovary screenshot (its App Store page, in the language) in place of her MyVocab screenshot; her App Store card with the Bovary logo, its store name and subtitle in the language. Name Bovary only there. No other app named, no price, no link."
+    "maj": "2026-12-18",
+    "texte": "WHERE: her app slide (MyVocab, always the LAST slide) BECOMES the Bovary slide, same place, same length, same look. A real Bovary screen in the language instead of her screenshot; no store badge.\nTHE BOVARY LINE: never an ad, a personal recommendation in the creator's own voice, two beats: (1) a short truth tied to the post (learning new words is what makes you speak better, sound sure, find the right word); (2) the habit and the app, said like a friend: I use the Bovary app every day, it's where I find words like these, I'm honestly hooked. Ideas, not lines to copy: say it your own way. Warm, casual, a bit enthusiastic. Never download, link, price, best app, or any other app.\nLANGUAGE (key): a list of words. NEVER translate her English words. In each language pick real words of THAT language, same theme and level, each with its own definition and a natural example written like a native. Part of speech in the local form. Pronunciation line only if that language's creators use one. No invented word, no calque."
    }
   ],
   "remakes_ririlvrx": [
@@ -150,8 +150,8 @@
    {
     "label": "swann_bovary",
     "application": "bovary",
-    "maj": "2026-12-17",
-    "texte": "The model's own app ad slide (Swann, the LAST slide) BECOMES the Bovary slide, at the same place and in her style (her blue gradient, her serif title, her cream button): EXACTLY her wording (\"Want to know more words like these?\", \"Download Bovary\", \"Bovary is the app that teaches you words and quotes as cards to collect\"), with Bovary in place of Swann, the Bovary logo, and an App Store badge in the language (no Google Play). Her brand mark top right of the other slides is the Bovary icon and name (an image, not text). Name Bovary in the text only on that slide. No other app named, no price, no link."
+    "maj": "2026-12-18",
+    "texte": "WHERE: her app slide (Swann, the LAST slide) BECOMES the Bovary slide, same place, same length, same look (blue gradient, serif title, cream button that just says Bovary). Her brand mark top right of the other slides becomes the Bovary icon and name. No store badge.\nTHE BOVARY LINE: never an ad, a personal recommendation in the creator's own voice, two beats: (1) a short truth tied to the post (learning new words is what makes you speak better, sound sure, find the right word); (2) the habit and the app, said like a friend: I use the Bovary app every day, it's where I find words like these, I'm honestly hooked. Ideas, not lines to copy: say it your own way. Warm, casual, a bit enthusiastic. Never download, link, price, best app, or any other app.\nLANGUAGE (key): a list of words. NEVER translate her English words. The title names that language (the most beautiful words in Italian…). Pick real, beautiful words of THAT language, each with its own definition and, when she has one, a real quote or a simple example. No invented word, no invented quote."
    }
   ],
   "remakes_typisktadhd": [

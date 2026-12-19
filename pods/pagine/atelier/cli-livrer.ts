@@ -101,22 +101,30 @@ const VRAIE: Record<string, RegExp[]> = {
   de: [/zehn Minuten am Tag/i, /kurze Lektionen von Lehrkräften/i, /Quiz/i],
   cs: [/deset minut denně/i, /krátké lekce psané učiteli/i, /kvíz/i],
   lt: [/dešimt minučių per dieną/i, /mokytojų parašytos trumpos pamokos/i, /viktorin/i],
+  // Sept langues ouvertes le 19/12.
+  "es-419": [/diez minutos al día/i, /lecciones cortas escritas por profesores/i, /quiz/i],
+  es: [/diez minutos al día/i, /lecciones cortas escritas por profesores/i, /quiz/i],
+  hr: [/deset minuta dnevno/i, /kratke lekcije koje pišu profesori/i, /kviz/i],
+  fi: [/kymmenen minuuttia päivässä/i, /opettajien kirjoittamia lyhyitä oppitunteja/i, /visa/i],
+  nl: [/tien minuten per dag/i, /korte lessen geschreven door docenten/i, /quiz/i],
+  lv: [/desmit minūtes dienā/i, /skolotāju rakstītas īsas nodarbības/i, /viktorīn/i],
+  sv: [/tio minuter om dagen/i, /korta lektioner skrivna av lärare/i, /quiz/i],
 };
 const fausse = langues.filter((l) => !VRAIE[l] || VRAIE[l].some((r) => !r.test(textesSlide(post.slides[app[0]], l).replace(/\s+/g, " "))));
 if (fausse.length) throw new Error(`${id} : sa slide dit la phrase vraie (dix minutes par jour, de courtes leçons écrites par des professeurs, un quiz après chacune) : ${fausse.join(", ")}`);
-if (langues.some((l) => /\b(IA|AI|KI|MI|YZ|VI)\b/.test(textesSlide(post.slides[app[0]], l)) || /intelligen|intelig|zek[aâ]/i.test(textesSlide(post.slides[app[0]], l)))) throw new Error(`${id} : jamais d'IA dans la phrase de Sophia`);
+if (langues.some((l) => /\b(IA|AI|KI|MI|YZ|VI)\b/.test(textesSlide(post.slides[app[0]], l)) || /intelligen|intelig|zek[aâ]|tekoäly|mākslīg|umjetn|\bUI\b/i.test(textesSlide(post.slides[app[0]], l)))) throw new Error(`${id} : jamais d'IA dans la phrase de Sophia`);
 const enLegende =langues.filter((l) => /sophia/i.test(post.legendes[l] ?? "") || /sophia/i.test(post.titre[l] ?? ""));
 if (enLegende.length) throw new Error(`${id} : pas de Sophia dans le titre ni la légende TikTok (${enLegende.join(", ")})`);
 // Jamais son @ ni son nom, ni son appli (#bedout).
 const lui = langues.filter((l) => /@|pagine\.?disciplina|bedout/i.test(tout(l)));
 if (lui.length) throw new Error(`${id} : ni son @, ni son nom, ni son appli (${lui.join(", ")})`);
 // Jamais une formule de pub.
-const PUB = /\bdownload|link in (my )?bio|\bfree\b|free trial|the best app|app store|let[öo]lt|ingyenes|link a bio|preuzmi|besplatn|najbolja aplikacija|scarica|gratis|gratuit|la migliore app|descarc[ăa]|cea mai bun[ăa] aplica|baixe|baixar|grátis|link na bio|melhor app|ücretsiz|\bindir\b|en iyi uygulama|t[ée]l[ée]charge|lien en bio|la meilleure appli|herunterladen|kostenlos|gratis|Link in (der )?Bio|die beste App|pobierz|za darmo|darmow|link w bio|najlepsza aplikacja|st[áa]hni|stiahni|zdarma|zadarmo|najlepšia aplikácia|nejlepší aplikace|κατέβασε|δωρεάν|atsisi[ųu]sk|nemokam|geriausia programėlė/i;
+const PUB = /\bdownload|link in (my )?bio|\bfree\b|free trial|the best app|app store|let[öo]lt|ingyenes|link a bio|preuzmi|besplatn|najbolja aplikacija|scarica|gratis|gratuit|la migliore app|descarc[ăa]|cea mai bun[ăa] aplica|baixe|baixar|grátis|link na bio|melhor app|ücretsiz|\bindir\b|en iyi uygulama|t[ée]l[ée]charge|lien en bio|la meilleure appli|herunterladen|kostenlos|gratis|Link in (der )?Bio|die beste App|pobierz|za darmo|darmow|link w bio|najlepsza aplikacja|st[áa]hni|stiahni|zdarma|zadarmo|najlepšia aplikácia|nejlepší aplikace|κατέβασε|δωρεάν|atsisi[ųu]sk|nemokam|geriausia programėlė|descarg[ao]|link en (la )?bio|la mejor app|\blataa\b|\bilmai(nen|seksi)\b|paras sovellus|linkki biossa|de beste app|lejupielād|bezmaks|labākā lietotne|ladda ner|länk i bio|bästa appen/i;
 const pub = langues.filter((l) => PUB.test(tout(l)));
 if (pub.length) throw new Error(`${id} : formule de pub (download, link in bio, free, the best app, app store…) : ${pub.join(", ")} (« ${tout(pub[0]).match(PUB)?.[0]} »)`);
 
 // Un montant ne se coupe jamais en fin de ligne (« 200 / zł », « 1 / 200 ») ; en français, « : ? ! ; » se collent au mot par une espace insécable (13/12).
-const COUPE = /\d (\d{3}(?!\d)|€|%|zł|Kč|lei|de lei|lira|liralık|dinara|forint|Ft|km)(?=[\s.,;:!?)»”“]|$)|R\$ \d/;
+const COUPE = /\d (\d{3}(?!\d)|€|%|zł|Kč|lei|de lei|lira|liralık|dinara|forint|Ft|km|kr)(?=[\s.,;:!?)»”“]|$)|R\$ \d/;
 const coupes = langues.filter((l) => post.slides.some((s) => COUPE.test(textesSlide(s, l))) || (l === "fr" && post.slides.some((s) => / [:?!;»]|« /.test(textesSlide(s, l)))));
 if (coupes.length) throw new Error(`${id} : espace normale dans un montant ou avant « : ? ! ; » en français (${coupes.join(", ")}) : mets une espace insécable`);
 

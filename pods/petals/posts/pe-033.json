@@ -1,0 +1,499 @@
+{
+  "id": "pe-033",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@petalsofemily/photo/7610127286414626061",
+    "vues": 615000,
+    "publie_le": "2026-02-23",
+    "accroche": "the 5 laws of healing anxious attachment"
+  },
+  "titre": {
+    "en": "the 5 laws of healing anxious attachment",
+    "hu": "a szorongó kötődés gyógyításának 5 törvénye",
+    "sr": "5 zakona isceljenja anksiozne vezanosti",
+    "it": "le 5 leggi per guarire l'attaccamento ansioso",
+    "pt-BR": "as 5 leis para curar o apego ansioso",
+    "ro": "cele 5 legi ale vindecării atașamentului anxios",
+    "el": "οι 5 νόμοι για να γιατρέψεις τον αγχώδη δεσμό"
+  },
+  "legendes": {
+    "en": "#anxiousattachment #emotions #psychology",
+    "hu": "#szorongókötődés #érzelmek #pszichológia",
+    "sr": "#anksioznavezanost #emocije #psihologija",
+    "it": "#attaccamentoansioso #emozioni #psicologia",
+    "pt-BR": "#apegoansioso #emoções #psicologia",
+    "ro": "#atașamentanxios #emoții #psihologie",
+    "el": "#αγχώδηςδεσμός #συναισθήματα #ψυχολογία"
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7242352903993985818"
+  },
+  "notes": "@petalsofemily, photos pleine page sous voile, texte « Classique » de TikTok blanc, effacé par retouche par exemples ; le tableau de la slide Artura sous le même voile",
+  "images": {
+    "images/source/7610127286414626061/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7610127286414626061",
+      "slide": 1
+    },
+    "images/source/7610127286414626061/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7610127286414626061",
+      "slide": 2
+    },
+    "images/source/7610127286414626061/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7610127286414626061",
+      "slide": 3
+    },
+    "images/source/7610127286414626061/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7610127286414626061",
+      "slide": 4
+    },
+    "images/source/7610127286414626061/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7610127286414626061",
+      "slide": 5
+    },
+    "images/source/7610127286414626061/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7610127286414626061",
+      "slide": 6
+    }
+  },
+  "oeuvres": {
+    "images/oeuvres/rousseau-lisiere.jpg": {
+      "musee": "The Met",
+      "id": "437514",
+      "titre": "The Edge of the Woods at Monts-Girard, Fontainebleau Forest",
+      "artiste": "Théodore Rousseau",
+      "date": "1852–54",
+      "url": "https://www.metmuseum.org/art/collection/search/437514"
+    }
+  },
+  "slides": [
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 79,
+          "base": 643.1,
+          "taille": 38.8,
+          "pas": 56.5,
+          "largeur": 590,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 79,
+          "apres": "t",
+          "ecart": 88.6,
+          "taille": 28.9,
+          "pas": 40.8,
+          "largeur": 590,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "effaceBlanc": [
+        [
+          64,
+          598,
+          586,
+          253
+        ]
+      ],
+      "image": "images/source/7610127286414626061/1.jpg",
+      "en": {
+        "t": "the 5 laws of healing anxious attachment",
+        "c": "(the rules your nervous system needs to hear before anything else will work)"
+      },
+      "hu": {
+        "t": "a szorongó kötődés gyógyításának 5 törvénye",
+        "c": "(a szabályok, amelyeket az idegrendszerednek hallania kell, mielőtt bármi más működne)"
+      },
+      "sr": {
+        "t": "5 zakona isceljenja anksiozne vezanosti",
+        "c": "(pravila koja tvoj nervni sistem mora da čuje pre nego što bilo šta drugo upali)"
+      },
+      "it": {
+        "t": "le 5 leggi per guarire l'attaccamento ansioso",
+        "c": "(le regole che il tuo sistema nervoso deve sentire prima che qualsiasi altra cosa funzioni)"
+      },
+      "pt-BR": {
+        "t": "as 5 leis para curar o apego ansioso",
+        "c": "(as regras que o seu sistema nervoso precisa ouvir antes de qualquer outra coisa funcionar)"
+      },
+      "ro": {
+        "t": "cele 5 legi ale vindecării atașamentului anxios",
+        "c": "(regulile pe care sistemul tău nervos trebuie să le audă înainte ca orice altceva să funcționeze)"
+      },
+      "el": {
+        "t": "οι 5 νόμοι για να γιατρέψεις τον αγχώδη δεσμό",
+        "c": "(οι κανόνες που πρέπει να ακούσει το νευρικό σου σύστημα πριν δουλέψει οτιδήποτε άλλο)"
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 45,
+          "base": 357.1,
+          "taille": 38.8,
+          "pas": 56.5,
+          "largeur": 572.2,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 45,
+          "apres": "t",
+          "ecart": 88.6,
+          "taille": 28.9,
+          "pas": 40.8,
+          "largeur": 572.2,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "effaceBlanc": [
+        [
+          29,
+          312,
+          601,
+          824
+        ]
+      ],
+      "image": "images/source/7610127286414626061/2.jpg",
+      "en": {
+        "t": "law 1: the panic is not intuition, it is a pattern",
+        "c": "your body is screaming that something is wrong because they took forty minutes to reply but nothing is wrong. the alarm is not reading the present situation. it is reading a file from fifteen years ago when silence from a caregiver meant danger. the panic feels urgent and real because it is urgent and real to the five-year-old running the operating system. but you are not five anymore and the person who has not texted back is not your parent and the silence is not a death sentence. every time you treat the panic as information about the present instead of residue from the past you hand it power it does not deserve."
+      },
+      "hu": {
+        "t": "1. törvény: a pánik nem megérzés, hanem minta",
+        "c": "a tested azt üvölti, hogy baj van, mert negyven percig tartott, mire válaszolt, pedig nincs semmi baj. a riasztó nem a jelenlegi helyzetet olvassa. egy tizenöt évvel ezelőtti aktát olvas, amikor egy gondozó hallgatása veszélyt jelentett. a pánik sürgetőnek és valósnak érződik, mert sürgető és valós annak az ötévesnek, aki még mindig a rendszert futtatja. de már nem vagy ötéves, aki nem írt vissza, nem a szülőd, és a csend nem halálos ítélet. valahányszor a pánikot a jelenről szóló információként kezeled, nem pedig a múlt maradványaként, olyan hatalmat adsz neki, amit nem érdemel."
+      },
+      "sr": {
+        "t": "zakon 1: panika nije intuicija, to je obrazac",
+        "c": "tvoje telo vrišti da nešto nije u redu jer mu je trebalo četrdeset minuta da odgovori, ali ništa nije pogrešno. alarm ne čita trenutnu situaciju. čita dosije od pre petnaest godina, kad je tišina roditelja značila opasnost. panika deluje hitno i stvarno jer je hitna i stvarna za petogodišnje dete koje još pokreće sistem. ali više nemaš pet godina, osoba koja ti nije odgovorila nije tvoj roditelj, a tišina nije smrtna presuda. svaki put kad paniku tretiraš kao informaciju o sadašnjosti, a ne kao ostatak prošlosti, daješ joj moć koju ne zaslužuje."
+      },
+      "it": {
+        "t": "legge 1: il panico non è intuizione, è uno schema",
+        "c": "il tuo corpo urla che qualcosa non va perché ci ha messo quaranta minuti a rispondere, ma non c'è niente che non va. l'allarme non sta leggendo la situazione presente. sta leggendo un fascicolo di quindici anni fa, quando il silenzio di chi si prendeva cura di te significava pericolo. il panico sembra urgente e reale perché è urgente e reale per la bambina di cinque anni che fa ancora girare il sistema. ma non hai più cinque anni, chi non ti ha risposto non è tuo genitore e il silenzio non è una condanna a morte. ogni volta che tratti il panico come un'informazione sul presente invece che come un residuo del passato, gli dai un potere che non merita."
+      },
+      "pt-BR": {
+        "t": "lei 1: o pânico não é intuição, é um padrão",
+        "c": "seu corpo grita que algo está errado porque ele levou quarenta minutos para responder, mas nada está errado. o alarme não está lendo a situação presente. está lendo um arquivo de quinze anos atrás, quando o silêncio de quem cuidava de você significava perigo. o pânico parece urgente e real porque é urgente e real para a criança de cinco anos que ainda roda o sistema. mas você não tem mais cinco anos, quem não respondeu não é seu pai nem sua mãe, e o silêncio não é uma sentença de morte. toda vez que você trata o pânico como informação sobre o presente em vez de resíduo do passado, você dá a ele um poder que ele não merece."
+      },
+      "ro": {
+        "t": "legea 1: panica nu e intuiție, e un tipar",
+        "c": "corpul tău țipă că ceva e în neregulă pentru că a răspuns după patruzeci de minute, dar nimic nu e în neregulă. alarma nu citește situația prezentă. citește un dosar de acum cincisprezece ani, când tăcerea unui părinte însemna pericol. panica pare urgentă și reală pentru că e urgentă și reală pentru copilul de cinci ani care încă rulează sistemul. dar nu mai ai cinci ani, persoana care nu ți-a răspuns nu e părintele tău, iar tăcerea nu e o condamnare. de fiecare dată când tratezi panica drept informație despre prezent, nu drept rest din trecut, îi dai o putere pe care n-o merită."
+      },
+      "el": {
+        "t": "νόμος 1: ο πανικός δεν είναι διαίσθηση, είναι μοτίβο",
+        "c": "το σώμα σου ουρλιάζει ότι κάτι δεν πάει καλά επειδή άργησε σαράντα λεπτά να απαντήσει, αλλά τίποτα δεν πάει στραβά. ο συναγερμός δεν διαβάζει την τωρινή κατάσταση. διαβάζει έναν φάκελο από πριν δεκαπέντε χρόνια, όταν η σιωπή ενός γονιού σήμαινε κίνδυνο. ο πανικός μοιάζει επείγων και αληθινός γιατί είναι επείγων και αληθινός για το πεντάχρονο παιδί που ακόμα τρέχει το σύστημα. όμως δεν είσαι πια πέντε, όποιος δεν σου απάντησε δεν είναι ο γονιός σου και η σιωπή δεν είναι θανατική καταδίκη. κάθε φορά που αντιμετωπίζεις τον πανικό ως πληροφορία για το παρόν αντί για υπόλειμμα του παρελθόντος, του δίνεις δύναμη που δεν του αξίζει."
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 45,
+          "base": 328.1,
+          "taille": 38.8,
+          "pas": 56.5,
+          "largeur": 573.5,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 45,
+          "apres": "t",
+          "ecart": 88.6,
+          "taille": 28.9,
+          "pas": 40.8,
+          "largeur": 573.5,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "effaceBlanc": [
+        [
+          28,
+          283,
+          603,
+          875
+        ]
+      ],
+      "image": "images/source/7610127286414626061/3.jpg",
+      "en": {
+        "t": "law 2: reassurance from them will never be enough because the deficit is not about them",
+        "c": "they could say i love you twelve times before breakfast and by lunch the doubt would return because the hole the reassurance is trying to fill was not dug by them. it was dug decades ago by someone who was supposed to make you feel secure and did not. you keep sending the invoice to the wrong address. the current person cannot pay a debt they did not create and asking them to try is how you drain the relationship of everything good while the original wound stays untouched. the reassurance you need has to come from inside and the inside is the one place you have never looked."
+      },
+      "hu": {
+        "t": "2. törvény: a tőle kapott megnyugtatás sosem lesz elég, mert a hiány nem róla szól",
+        "c": "mondhatná tizenkétszer reggeli előtt, hogy szeret, és ebédre visszatérne a kétely, mert a lyukat, amit a megnyugtatás be akar tölteni, nem ő ásta. évtizedekkel ezelőtt ásta valaki, akinek biztonságot kellett volna adnia, és nem adott. folyton rossz címre küldöd a számlát. a mostani ember nem fizethet ki egy adósságot, amit nem ő csinált, és ha arra kéred, hogy próbálja meg, azzal kiszívsz a kapcsolatból minden jót, miközben az eredeti seb érintetlen marad. a megnyugtatásnak, amire szükséged van, belülről kell jönnie, és a belső az egyetlen hely, ahová sosem néztél."
+      },
+      "sr": {
+        "t": "zakon 2: njegovo uveravanje nikad neće biti dovoljno jer manjak nije zbog njega",
+        "c": "mogao bi da ti kaže volim te dvanaest puta pre doručka i do ručka bi se sumnja vratila, jer rupu koju uveravanje pokušava da popuni nije iskopao on. iskopao ju je pre više decenija neko ko je trebalo da ti pruži sigurnost, a nije. stalno šalješ račun na pogrešnu adresu. sadašnja osoba ne može da plati dug koji nije napravila, a tražiti od nje da pokuša je način na koji iz veze isisavaš sve dobro dok prvobitna rana ostaje netaknuta. uveravanje koje ti treba mora da dođe iznutra, a unutra je jedino mesto gde nikad nisi pogledala."
+      },
+      "it": {
+        "t": "legge 2: le sue rassicurazioni non basteranno mai perché il vuoto non riguarda lui",
+        "c": "potrebbe dirti ti amo dodici volte prima di colazione e a pranzo il dubbio tornerebbe, perché il buco che la rassicurazione cerca di riempire non l'ha scavato lui. l'ha scavato decenni fa qualcuno che doveva farti sentire al sicuro e non l'ha fatto. continui a mandare la fattura all'indirizzo sbagliato. la persona di adesso non può pagare un debito che non ha creato, e chiederle di provarci è il modo in cui prosciughi la relazione di tutto il buono mentre la ferita originale resta intatta. la rassicurazione di cui hai bisogno deve venire da dentro, e il dentro è l'unico posto dove non hai mai guardato."
+      },
+      "pt-BR": {
+        "t": "lei 2: a garantia que vem dele nunca vai bastar porque a falta não é sobre ele",
+        "c": "ele poderia dizer eu te amo doze vezes antes do café e na hora do almoço a dúvida voltaria, porque o buraco que a garantia tenta preencher não foi cavado por ele. foi cavado décadas atrás por alguém que deveria te fazer sentir segura e não fez. você continua mandando a conta para o endereço errado. a pessoa de agora não pode pagar uma dívida que não criou, e pedir que ela tente é como você drena a relação de tudo de bom enquanto a ferida original continua intocada. a garantia de que você precisa tem que vir de dentro, e o dentro é o único lugar onde você nunca olhou."
+      },
+      "ro": {
+        "t": "legea 2: liniștirea venită de la el nu va fi niciodată de ajuns, pentru că lipsa nu ține de el",
+        "c": "ar putea să-ți spună te iubesc de douăsprezece ori înainte de micul dejun și până la prânz îndoiala s-ar întoarce, pentru că gaura pe care liniștirea încearcă s-o umple n-a fost săpată de el. a fost săpată acum zeci de ani de cineva care trebuia să te facă să te simți în siguranță și n-a făcut-o. tot trimiți factura la adresa greșită. omul de acum nu poate plăti o datorie pe care n-a creat-o, iar să-i ceri să încerce e felul în care golești relația de tot ce e bun, în timp ce rana inițială rămâne neatinsă. liniștirea de care ai nevoie trebuie să vină din interior, iar interiorul e singurul loc în care nu te-ai uitat niciodată."
+      },
+      "el": {
+        "t": "νόμος 2: η καθησύχαση από εκείνον δεν θα είναι ποτέ αρκετή, γιατί το έλλειμμα δεν αφορά εκείνον",
+        "c": "θα μπορούσε να σου πει σ' αγαπώ δώδεκα φορές πριν το πρωινό και ως το μεσημέρι η αμφιβολία θα γύριζε, γιατί την τρύπα που προσπαθεί να γεμίσει η καθησύχαση δεν την έσκαψε εκείνος. την έσκαψε πριν από δεκαετίες κάποιος που έπρεπε να σε κάνει να νιώθεις ασφάλεια και δεν το έκανε. συνεχίζεις να στέλνεις τον λογαριασμό σε λάθος διεύθυνση. ο τωρινός άνθρωπος δεν μπορεί να πληρώσει ένα χρέος που δεν δημιούργησε, και το να του ζητάς να προσπαθήσει είναι ο τρόπος που αδειάζεις τη σχέση από κάθε καλό ενώ η αρχική πληγή μένει ανέγγιχτη. η καθησύχαση που χρειάζεσαι πρέπει να έρθει από μέσα, και το μέσα είναι το μόνο μέρος που δεν έχεις κοιτάξει ποτέ."
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 45,
+          "base": 349.1,
+          "taille": 38.8,
+          "pas": 56.5,
+          "largeur": 572,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 45,
+          "apres": "t",
+          "ecart": 88.6,
+          "taille": 28.9,
+          "pas": 40.8,
+          "largeur": 572,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "effaceBlanc": [
+        [
+          28,
+          304,
+          596,
+          839
+        ]
+      ],
+      "image": "images/source/7610127286414626061/4.jpg",
+      "en": {
+        "t": "law 3: the behaviors you use to prevent abandonment are the ones causing it",
+        "c": "the checking, the testing, the emotional flooding, the monitoring their every micro-expression for evidence of withdrawal. all of it is designed to prevent the thing you fear most and all of it is manufacturing it in real time. the constant need for proof of love does not feel like love to the person receiving it. it feels like surveillance. it feels like a debt they can never fully pay. it feels like being with someone who is always bracing for impact instead of being present. the abandonment you fear is being engineered by the very strategies you built to stop it."
+      },
+      "hu": {
+        "t": "3. törvény: a viselkedés, amivel az elhagyást próbálod megelőzni, éppen azt okozza",
+        "c": "az ellenőrzés, a tesztelés, az érzelmi elárasztás, minden apró arckifejezésének figyelése a távolodás jeleiért. mindez arra szolgál, hogy megelőzze azt, amitől a legjobban félsz, és mindez valós időben gyártja is azt. a szeretet állandó bizonyításának igénye nem szeretetként érződik annak, aki kapja. megfigyelésnek érződik. olyan adósságnak, amit sosem tud teljesen kifizetni. olyannak, mintha valakivel lenne, aki mindig becsapódásra készül ahelyett, hogy jelen lenne. az elhagyást, amitől félsz, éppen azok a stratégiák építik, amelyeket a megállítására találtál ki."
+      },
+      "sr": {
+        "t": "zakon 3: ponašanja kojima pokušavaš da sprečiš napuštanje su ona koja ga izazivaju",
+        "c": "proveravanje, testiranje, emotivno preplavljivanje, praćenje svakog njegovog mikroizraza u potrazi za znakovima povlačenja. sve je to smišljeno da spreči ono čega se najviše plašiš i sve to ga proizvodi u realnom vremenu. stalna potreba za dokazima ljubavi ne deluje kao ljubav onome ko je prima. deluje kao nadzor. kao dug koji nikad ne može do kraja da otplati. kao da je sa nekim ko se uvek sprema za udar umesto da bude prisutan. napuštanje kojeg se plašiš grade baš strategije koje si napravila da ga zaustaviš."
+      },
+      "it": {
+        "t": "legge 3: i comportamenti con cui cerchi di evitare l'abbandono sono quelli che lo provocano",
+        "c": "controllare, mettere alla prova, l'alluvione emotiva, il monitorare ogni sua microespressione in cerca di segni di distacco. tutto questo serve a evitare ciò che temi di più e tutto questo lo fabbrica in tempo reale. il bisogno costante di prove d'amore non sembra amore a chi lo riceve. sembra sorveglianza. sembra un debito che non potrà mai saldare del tutto. sembra stare con qualcuno che si prepara sempre all'impatto invece di essere presente. l'abbandono che temi viene costruito proprio dalle strategie che hai creato per fermarlo."
+      },
+      "pt-BR": {
+        "t": "lei 3: os comportamentos que você usa para evitar o abandono são os que o causam",
+        "c": "checar, testar, inundar de emoção, monitorar cada microexpressão dele atrás de sinais de afastamento. tudo isso foi pensado para evitar o que você mais teme e tudo isso está fabricando esse medo em tempo real. a necessidade constante de prova de amor não parece amor para quem recebe. parece vigilância. parece uma dívida que ele nunca vai conseguir quitar. parece estar com alguém que vive se preparando para o impacto em vez de estar presente. o abandono que você teme está sendo construído pelas próprias estratégias que você criou para impedi-lo."
+      },
+      "ro": {
+        "t": "legea 3: comportamentele prin care încerci să eviți abandonul sunt cele care îl provoacă",
+        "c": "verificatul, testatul, inundarea emoțională, urmărirea fiecărei microexpresii după semne de retragere. toate sunt făcute ca să prevină lucrul de care te temi cel mai mult și toate îl fabrică în timp real. nevoia constantă de dovezi de iubire nu se simte ca iubire pentru cel care o primește. se simte ca supraveghere. ca o datorie pe care n-o poate plăti niciodată pe deplin. ca și cum ar fi cu cineva care mereu se pregătește de impact în loc să fie prezent. abandonul de care te temi e construit chiar de strategiile pe care le-ai ridicat ca să-l oprești."
+      },
+      "el": {
+        "t": "νόμος 3: οι συμπεριφορές με τις οποίες προσπαθείς να αποτρέψεις την εγκατάλειψη είναι αυτές που την προκαλούν",
+        "c": "ο έλεγχος, οι δοκιμασίες, το συναισθηματικό ξέσπασμα, η παρακολούθηση κάθε μικροέκφρασής του για σημάδια απομάκρυνσης. όλα αυτά έχουν σχεδιαστεί για να αποτρέψουν αυτό που φοβάσαι περισσότερο και όλα το κατασκευάζουν σε πραγματικό χρόνο. η συνεχής ανάγκη για αποδείξεις αγάπης δεν μοιάζει με αγάπη σε αυτόν που τη δέχεται. μοιάζει με παρακολούθηση. μοιάζει με χρέος που δεν μπορεί ποτέ να ξεπληρώσει. μοιάζει με το να είσαι με κάποια που πάντα προετοιμάζεται για σύγκρουση αντί να είναι παρούσα. η εγκατάλειψη που φοβάσαι χτίζεται από τις ίδιες τις στρατηγικές που έφτιαξες για να τη σταματήσεις."
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 45,
+          "base": 227.1,
+          "taille": 38.8,
+          "pas": 56.5,
+          "largeur": 573,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 45,
+          "apres": "t",
+          "ecart": 88.6,
+          "taille": 28.9,
+          "pas": 40.8,
+          "largeur": 573,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "app": true,
+      "oeuvre": {
+        "de": "images/oeuvres/rousseau-lisiere.jpg",
+        "a": [
+          0,
+          0,
+          1080,
+          1440
+        ],
+        "cadrage": [
+          0.62,
+          0.5
+        ],
+        "rogne": 0.01,
+        "voile": 0.45
+      },
+      "image": "images/source/7610127286414626061/5.jpg",
+      "en": {
+        "t": "law 4: the healing happens in the moments you choose not to act on the spike",
+        "c": "the anxious spike hits and your body has approximately ninety seconds of pure neurological chaos before the rational brain can intervene. those ninety seconds are where your entire healing lives. not in the therapy session. not in the book you read. not in the affirmation you repeated. in the actual moment where the craving to text, to check, to seek reassurance is at maximum intensity and you choose to sit with it instead. one processed spike rewires more than a hundred conversations about why you are this way. (learning one painting at a time in the Artura app is what helps me here. it gives the spike somewhere beautiful to land while the rational brain comes back online, and slowly i'm becoming an expert in something that's only mine)"
+      },
+      "hu": {
+        "t": "4. törvény: a gyógyulás azokban a pillanatokban történik, amikor úgy döntesz, nem reagálsz a hullámra",
+        "c": "a szorongás hulláma lecsap, és a testednek nagyjából kilencven másodperc tiszta idegrendszeri káosza van, mielőtt a racionális agy közbeléphetne. abban a kilencven másodpercben lakik az egész gyógyulásod. nem a terápiás ülésen. nem a könyvben, amit olvastál. nem a megerősítésben, amit ismételgettél. abban a valódi pillanatban, amikor a késztetés, hogy írj, ellenőrizz, megnyugtatást kérj, a csúcson van, és te mégis úgy döntesz, hogy vele maradsz. egyetlen feldolgozott hullám többet huzaloz át, mint száz beszélgetés arról, miért vagy ilyen. (ebben az segít, hogy egyszerre egy festményt tanulok meg az Artura appban. szép helyet ad a hullámnak, ahol landolhat, amíg a racionális agy visszatér, és lassan szakértője leszek valaminek, ami csak az enyém)"
+      },
+      "sr": {
+        "t": "zakon 4: isceljenje se dešava u trenucima kad izabereš da ne reaguješ na talas",
+        "c": "talas anksioznosti udari i tvoje telo ima otprilike devedeset sekundi čistog neurološkog haosa pre nego što racionalni mozak može da se umeša. u tih devedeset sekundi živi celo tvoje isceljenje. ne na terapiji. ne u knjizi koju si pročitala. ne u afirmaciji koju si ponavljala. u stvarnom trenutku kad je želja da pišeš, da proveriš, da tražiš uveravanje na vrhuncu, a ti izabereš da ostaneš sa njom. jedan obrađen talas preprogramira više od stotinu razgovora o tome zašto si takva. (meni tu pomaže da u aplikaciji Artura učim jednu po jednu sliku. talasu daje lepo mesto da sleti dok se racionalni mozak ne vrati, i polako postajem stručnjakinja za nešto što je samo moje)"
+      },
+      "it": {
+        "t": "legge 4: la guarigione avviene nei momenti in cui scegli di non agire sull'ondata",
+        "c": "l'ondata d'ansia arriva e il tuo corpo ha circa novanta secondi di puro caos neurologico prima che il cervello razionale possa intervenire. in quei novanta secondi vive tutta la tua guarigione. non nella seduta di terapia. non nel libro che hai letto. non nell'affermazione che hai ripetuto. nel momento reale in cui la voglia di scrivere, di controllare, di cercare rassicurazione è al massimo e tu scegli di restarci dentro. un'ondata elaborata ricabla più di cento conversazioni sul perché sei così. (a me qui aiuta imparare un dipinto alla volta nell'app Artura. dà all'ondata un posto bello dove atterrare mentre il cervello razionale torna online, e piano piano divento esperta di qualcosa che è solo mio)"
+      },
+      "pt-BR": {
+        "t": "lei 4: a cura acontece nos momentos em que você escolhe não agir no pico",
+        "c": "o pico de ansiedade bate e seu corpo tem cerca de noventa segundos de puro caos neurológico antes que o cérebro racional possa intervir. nesses noventa segundos mora toda a sua cura. não na sessão de terapia. não no livro que você leu. não na afirmação que você repetiu. no momento real em que a vontade de mandar mensagem, de checar, de buscar garantia está no máximo e você escolhe ficar com ela. um pico processado reprograma mais do que cem conversas sobre por que você é assim. (o que me ajuda aqui é aprender uma pintura de cada vez no app Artura. dá ao pico um lugar bonito para pousar enquanto o cérebro racional volta, e aos poucos estou virando especialista em algo que é só meu)"
+      },
+      "ro": {
+        "t": "legea 4: vindecarea se întâmplă în momentele în care alegi să nu reacționezi la val",
+        "c": "valul de anxietate lovește și corpul tău are cam nouăzeci de secunde de haos neurologic pur înainte ca mintea rațională să poată interveni. în acele nouăzeci de secunde stă toată vindecarea ta. nu în ședința de terapie. nu în cartea pe care ai citit-o. nu în afirmația pe care ai repetat-o. în momentul real în care pofta de a scrie, de a verifica, de a cere liniștire e la maximum și tu alegi să stai cu ea. un singur val procesat rescrie mai mult decât o sută de conversații despre de ce ești așa. (să învăț câte un tablou în aplicația Artura e ce mă ajută aici. îi dă valului un loc frumos unde să aterizeze până revine mintea rațională, și încet devin expertă în ceva ce e doar al meu)"
+      },
+      "el": {
+        "t": "νόμος 4: η θεραπεία γίνεται τις στιγμές που διαλέγεις να μην ενεργήσεις στην έξαρση",
+        "c": "η έξαρση του άγχους χτυπά και το σώμα σου έχει περίπου ενενήντα δευτερόλεπτα καθαρού νευρολογικού χάους πριν μπορέσει να παρέμβει το λογικό μυαλό. σε αυτά τα ενενήντα δευτερόλεπτα ζει όλη σου η θεραπεία. όχι στη συνεδρία. όχι στο βιβλίο που διάβασες. όχι στη φράση που επανέλαβες. στην πραγματική στιγμή που η λαχτάρα να στείλεις μήνυμα, να ελέγξεις, να ζητήσεις καθησύχαση είναι στο μέγιστο και εσύ διαλέγεις να μείνεις μαζί της. μία έξαρση που επεξεργάστηκες ξαναγράφει περισσότερα από εκατό κουβέντες για το γιατί είσαι έτσι. (το να μαθαίνω έναν πίνακα τη φορά στην εφαρμογή Artura είναι αυτό που με βοηθά εδώ. δίνει στην έξαρση ένα όμορφο μέρος να προσγειωθεί μέχρι να επιστρέψει το λογικό μυαλό, και σιγά σιγά γίνομαι ειδική σε κάτι μόνο δικό μου)"
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 45,
+          "base": 308.1,
+          "taille": 38.8,
+          "pas": 56.5,
+          "largeur": 575,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 45,
+          "apres": "t",
+          "ecart": 88.6,
+          "taille": 28.9,
+          "pas": 40.8,
+          "largeur": 575,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "effaceBlanc": [
+        [
+          29,
+          263,
+          599,
+          921
+        ]
+      ],
+      "image": "images/source/7610127286414626061/6.jpg",
+      "en": {
+        "t": "law 5: secure love will feel like nothing at first and that nothing is everything",
+        "c": "your system was calibrated on chaos so the absence of chaos registers as the absence of connection. the partner who is consistent will feel boring. the relationship without drama will feel flat. the stability will trigger a restlessness that whispers this is not real love because real love is supposed to feel like your chest is being cracked open. but that was never love. that was hyperactivation. the nothing you feel in a secure dynamic is actually your nervous system experiencing safety for the first time and not recognizing it. stay in the nothing long enough and it will start to feel like the home you were always searching for in all the wrong places."
+      },
+      "hu": {
+        "t": "5. törvény: a biztonságos szerelem eleinte semminek érződik, és ez a semmi minden",
+        "c": "a rendszered a káoszra lett hangolva, így a káosz hiánya a kapcsolat hiányaként jelenik meg. a kiszámítható társ unalmasnak fog tűnni. a dráma nélküli kapcsolat laposnak. a stabilitás nyugtalanságot vált ki, ami azt suttogja, hogy ez nem igazi szerelem, mert az igazi szerelemnek olyannak kellene lennie, mintha felhasítanák a mellkasodat. de az sosem volt szerelem. az túlpörgés volt. a semmi, amit egy biztonságos kapcsolatban érzel, valójában az idegrendszered, ami először tapasztal biztonságot, és nem ismeri fel. maradj elég sokáig ebben a semmiben, és olyan lesz, mint az otthon, amit mindig rossz helyeken kerestél."
+      },
+      "sr": {
+        "t": "zakon 5: sigurna ljubav će u početku delovati kao ništa, a to ništa je sve",
+        "c": "tvoj sistem je kalibrisan na haos, pa se odsustvo haosa beleži kao odsustvo povezanosti. postojan partner će ti delovati dosadno. veza bez drame delovaće ravno. stabilnost će pokrenuti nemir koji šapuće da ovo nije prava ljubav, jer bi prava ljubav trebalo da se oseća kao da ti neko otvara grudi. ali to nikad nije bila ljubav. to je bila preterana aktivacija. ništa koje osećaš u sigurnoj vezi zapravo je tvoj nervni sistem koji prvi put oseća sigurnost i ne prepoznaje je. ostani u tom ničemu dovoljno dugo i počeće da liči na dom koji si uvek tražila na svim pogrešnim mestima."
+      },
+      "it": {
+        "t": "legge 5: l'amore sicuro all'inizio sembrerà niente, e quel niente è tutto",
+        "c": "il tuo sistema è stato tarato sul caos, quindi l'assenza di caos viene registrata come assenza di connessione. il partner costante ti sembrerà noioso. la relazione senza drammi ti sembrerà piatta. la stabilità farà scattare un'irrequietezza che sussurra che questo non è vero amore, perché il vero amore dovrebbe sembrare come se ti aprissero il petto. ma quello non è mai stato amore. era iperattivazione. il niente che senti in una relazione sicura è in realtà il tuo sistema nervoso che prova sicurezza per la prima volta e non la riconosce. resta in quel niente abbastanza a lungo e inizierà a sembrare la casa che hai sempre cercato in tutti i posti sbagliati."
+      },
+      "pt-BR": {
+        "t": "lei 5: o amor seguro vai parecer nada no começo, e esse nada é tudo",
+        "c": "seu sistema foi calibrado no caos, então a ausência de caos é registrada como ausência de conexão. o parceiro constante vai parecer chato. a relação sem drama vai parecer sem graça. a estabilidade vai disparar uma inquietação que sussurra que isso não é amor de verdade, porque amor de verdade deveria parecer que estão abrindo o seu peito. mas aquilo nunca foi amor. era hiperativação. o nada que você sente numa relação segura é, na verdade, seu sistema nervoso sentindo segurança pela primeira vez e não reconhecendo. fique nesse nada tempo suficiente e ele vai começar a parecer a casa que você sempre procurou em todos os lugares errados."
+      },
+      "ro": {
+        "t": "legea 5: iubirea sigură se va simți ca nimic la început, și acel nimic e totul",
+        "c": "sistemul tău a fost calibrat pe haos, așa că lipsa haosului se înregistrează ca lipsă de conexiune. partenerul constant ți se va părea plictisitor. relația fără dramă ți se va părea plată. stabilitatea va declanșa o neliniște care șoptește că asta nu e iubire adevărată, pentru că iubirea adevărată ar trebui să se simtă ca și cum ți s-ar despica pieptul. dar aia n-a fost niciodată iubire. a fost hiperactivare. nimicul pe care îl simți într-o relație sigură e de fapt sistemul tău nervos care simte siguranța pentru prima dată și n-o recunoaște. rămâi în nimicul ăsta destul de mult și va începe să se simtă ca acasă, casa pe care ai căutat-o mereu în toate locurile greșite."
+      },
+      "el": {
+        "t": "νόμος 5: η ασφαλής αγάπη θα μοιάζει με τίποτα στην αρχή, και αυτό το τίποτα είναι τα πάντα",
+        "c": "το σύστημά σου ρυθμίστηκε πάνω στο χάος, οπότε η απουσία χάους καταγράφεται ως απουσία σύνδεσης. ο σταθερός σύντροφος θα σου φανεί βαρετός. η σχέση χωρίς δράμα θα σου φανεί επίπεδη. η σταθερότητα θα πυροδοτήσει μια ανησυχία που ψιθυρίζει ότι αυτό δεν είναι αληθινή αγάπη, γιατί η αληθινή αγάπη υποτίθεται ότι μοιάζει σαν να σου σκίζουν το στήθος. όμως αυτό δεν ήταν ποτέ αγάπη. ήταν υπερδιέγερση. το τίποτα που νιώθεις σε μια ασφαλή σχέση είναι στην πραγματικότητα το νευρικό σου σύστημα που νιώθει ασφάλεια για πρώτη φορά και δεν την αναγνωρίζει. μείνε σε αυτό το τίποτα αρκετά και θα αρχίσει να μοιάζει με το σπίτι που έψαχνες πάντα σε όλα τα λάθος μέρη."
+      }
+    }
+  ]
+}

@@ -47,7 +47,7 @@ export const LOGO_CALYRA = "assets/calyra/logo.png";
 
 type Style = { police: string; taille: number; espace: number; pas: number; min: number; lignes: number; casse?: "majuscules" };
 /** Leurs réglages, mesurés sur leurs slides (01/12). */
-const STYLE: Record<"gras" | "titre" | "fin" | "serie" | "pilule" | "grand" | "capitales" | "penche" | "barlow" | "anton" | "corps" | "serif", Style> = {
+const STYLE: Record<"gras" | "titre" | "fin" | "serie" | "pilule" | "grand" | "capitales" | "penche" | "barlow" | "anton" | "corps" | "serif" | "montserrat", Style> = {
   gras: { police: POLICE.inter, taille: 100, espace: -0.02, pas: 1.08, min: 0.45, lignes: 3 },
   titre: { police: POLICE.noir, taille: 160, espace: -0.03, pas: 1.05, min: 0.4, lignes: 2 },
   fin: { police: POLICE.texte, taille: 38, espace: 0, pas: 1.15, min: 0.55, lignes: 1 },
@@ -63,6 +63,7 @@ const STYLE: Record<"gras" | "titre" | "fin" | "serie" | "pilule" | "grand" | "c
   anton: { police: POLICE.anton, taille: 120, espace: 0, pas: 0.95, min: 0.4, lignes: 2, casse: "majuscules" },
   serif: { police: POLICE.serif, taille: 50, espace: -0.02, pas: 1.0, min: 0.45, lignes: 1, casse: "majuscules" },
   corps: { police: POLICE.texte, taille: 30, espace: 0, pas: 1.22, min: 0.5, lignes: 4 },
+  montserrat: { police: POLICE.montserrat, taille: 120, espace: 0, pas: 1.05, min: 0.4, lignes: 1, casse: "majuscules" },
   barlow: { police: POLICE.barlow, taille: 72, espace: 0, pas: 1.26, min: 0.45, lignes: 2, casse: "majuscules" },
 };
 /** Ses couleurs (relevées le 02/12). */
@@ -72,10 +73,10 @@ const BLEU = "#1C3FAE";
 const ROUGE = "#D3080A";
 const VERT = "#137F21";
 
-export type Effacement = "masque" | "miroir" | "rangs" | "aucun" | [number, number] | "grain" | "gauche";
+export type Effacement = "masque" | "miroir" | "rangs" | "aucun" | [number, number] | "grain" | "gauche" | "gauchegrain";
 export type Zone = {
   id: string;
-  type: "gras" | "titre" | "fin" | "serie" | "pilule" | "grand" | "capitales" | "penche" | "barlow" | "anton" | "corps" | "serif" | "calyra" | "logo" | "image" | "masque" | "efface" | "flou";
+  type: "gras" | "titre" | "fin" | "serie" | "pilule" | "grand" | "capitales" | "penche" | "barlow" | "anton" | "corps" | "serif" | "montserrat" | "calyra" | "logo" | "image" | "masque" | "efface" | "flou";
   /** x, y, largeur, hauteur, dans sa slide ramenée à 1080 px de large. */
   box: [number, number, number, number];
   /** Taille de départ ; sinon celle du type. */
@@ -154,7 +155,7 @@ export type Post = {
 export function lirePost(id: string): Post {
   return JSON.parse(readFileSync(join(RACINE, "posts", `${id}.json`), "utf8")) as Post;
 }
-const AVEC_TEXTE = new Set(["gras", "titre", "fin", "serie", "pilule", "grand", "capitales", "penche", "barlow", "anton", "corps", "serif"]);
+const AVEC_TEXTE = new Set(["gras", "titre", "fin", "serie", "pilule", "grand", "capitales", "penche", "barlow", "anton", "corps", "serif", "montserrat"]);
 type Textes = Record<string, string> & { carte?: TexteCalyra };
 export const textes = (s: Slide, langue: string) => s[langue] as Textes | undefined;
 const carteComplete = (c?: TexteCalyra) => !!c && c.jours?.length === 7 && [c.mois, c.calories, c.proteines, c.lipides, c.glucides, c.micronutriments, c.voir_tout, c.calcium, ...c.jours].every((v) => typeof v === "string" && v.trim() !== "");
@@ -451,7 +452,7 @@ function retoucher(ctx: Ctx, [x, y, l, h]: Zone["box"], teinte: "clair" | "sombr
  * reçoit l'écart à la moyenne d'une rangée de la bande de 8 px juste au-dessus de la zone
  * (tirée au hasard, décalée au hasard), sans les pixels qui s'écartent de plus de 25 (un trait).
  */
-function grain(ctx: Ctx, box: Zone["box"]) {
+function grain(ctx: Ctx, box: Zone["box"], base: "rangs" | "gauche" = "rangs") {
   const [x, y, l, h] = box;
   const m = Math.min(8, y);
   if (m < 2) return rangs(ctx, box);
@@ -463,7 +464,8 @@ function grain(ctx: Ctx, box: Zone["box"]) {
     const moy = s / l;
     ecarts.push(Array.from({ length: l }, (_, i) => { const k = (j * l + i) * 4; const e = (bande[k] + bande[k + 1] + bande[k + 2]) / 3 - moy; return Math.abs(e) > 25 ? 0 : e; }));
   }
-  rangs(ctx, box);
+  if (base === "gauche") gauche(ctx, box);
+  else rangs(ctx, box);
   const img = ctx.getImageData(x, y, l, h);
   const d = img.data;
   let graine = (x * 7919 + y * 104729) >>> 0;
@@ -834,6 +836,8 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       else if (methode === "rangs") rangs(ctx, z.box);
       else if (methode === "grain") grain(ctx, z.box);
       else if (methode === "gauche") gauche(ctx, z.box);
+      // Sa couleur prise à gauche, puis le grain de son fond (les 8 rangées au-dessus) : sans rectangle visible sur un blanc texturé.
+      else if (methode === "gauchegrain") grain(ctx, z.box, "gauche");
       else rapiecer(ctx, src, z.box, methode, z.contour);
     }
     if (z.type === "masque" || z.type === "efface") continue;

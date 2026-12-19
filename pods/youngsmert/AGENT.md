@@ -154,18 +154,33 @@ plus long, avant de livrer.
 1. **La routine** de `pods/ROUTINE.md` : `npm run boite` donne d'abord les
    langues « à PRÉPARER », puis ses posts prouvés à refaire, dans l'ordre.
 2. **Ses posts**, tous, dans l'ordre de la boîte (Adrien, 09/12 : on refait
-   tout ce que la boîte donne) : fait, **ys-001** « I'll teach you how to be
-   confident in 6 steps » (966 k, `7557424779796417823`, 17/12, le pilote).
-   Suivants en Archivo (prêts pour le moteur) : « How to Be Humble » (210 k,
-   `7558202709455752478`, Golovkin), « This is why you Should Be Delusional
-   in Your Craft » (134 k, `7558942624476826910`, Mayweather), « 5 Reasons
-   Consistency Breeds Success » (`7563074245761223966`, Inoue), « Sometimes…
-   I feel like I have no real friends » (106 k, `7583827973350952223`,
-   Inoue). Puis, une fois sa géométrique ajoutée : « Why You Shouldn't Chase
-   Love in Your Teens » (362 k, `7568267566850837790`), « How to Get Ahead of
-   99% of People » (202 k, `7567113758271753502`), « How to Get Over
-   Depression » (134 k, `7572308665110203662`)… Jamais deux fois le même
-   post. Seuls ses diaporamas comptent.
+   tout ce que la boîte donne) : faits, **ys-001** « I'll teach you how to be
+   confident in 6 steps » (966 k, `7557424779796417823`, 17/12, le pilote),
+   et le 18/12 **ys-002** « How to Be Humble » (210 k, `7558202709455752478`,
+   Golovkin), **ys-003** « This is why you Should Be Delusional in Your
+   Craft » (134 k, `7558942624476826910`, Mayweather), **ys-004** « 5 Reasons
+   Consistency Breeds Success » (40 k, `7563074245761223966`, Inoue),
+   **ys-005** « Sometimes… I feel like I have no real friends » (48 k,
+   `7554495163268107551`, Inoue). Leurs générateurs montrent les cas : post
+   sans numéros (ys-003, ys-005 : la slide Bovary sans titre), titre d'une
+   ligne et condensé (ys-004), marge sous le texte (`fin + 20`), phrases
+   coupées en lignes égales (`gabarit.equilibre`).
+   **À faire en premier (chantier ouvert le 18/12) : sa géométrique.** C'est
+   **Glacial Indifference** (OFL, `polices/GlacialIndifference-400.ttf`, du
+   paquet npm `typeface-glacial-indifference` ; ses glyphes tombent sur les
+   siens), mais elle n'a que le latin de base et le latin-1 : il manque
+   ş ğ ı İ (tr), ő ű (hu), ą ę ł ś ź ż (pl), č ć đ š ž (sr). Construis ces
+   glyphes avec fontTools (composites : caron = circonflexe retourné, point,
+   ogonek, double aigu, barre de ł et đ, ı = i sans son point), regarde
+   chaque lettre, puis ajoute-la à `atelier/polices.ts` et à `POLICES` du
+   gabarit. Ses posts qui l'attendent, dans l'ordre de la boîte : « Why You
+   Shouldn't Chase Love in Your Teens » (362 k, `7568267566850837790`),
+   « How to Get Ahead of 99% of People » (202 k, `7567113758271753502`),
+   « How to Get Over Depression » (134 k, `7572308665110203662`), « Things
+   You Should Master Before Adulthood » (106 k, `7583827973350952223`). Puis
+   « I've always been shy… » (118 k, `7557825890009337119`, Shakur : sa
+   colonne à gauche). Jamais deux fois le même post. Seuls ses diaporamas
+   comptent.
 3. **Le lundi et le jeudi**, le relevé des comptes modèles fait entrer ses
    nouveaux posts dans la liste (`pods/manifestes.mjs`).
 

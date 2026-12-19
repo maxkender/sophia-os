@@ -1,0 +1,389 @@
+{
+ "post_id": "7716685291821600021",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 156,
+      "y": 118,
+      "l": 257,
+      "h": 257,
+      "source": "sources/7716685291821600021_1.jpg",
+      "boite": [
+       156,
+       118,
+       257,
+       257
+      ]
+     },
+     {
+      "t": "image",
+      "x": 465,
+      "y": 112,
+      "l": 268,
+      "h": 268,
+      "source": "sources/7716685291821600021_1.jpg",
+      "boite": [
+       465,
+       112,
+       268,
+       268
+      ]
+     },
+     {
+      "t": "image",
+      "x": 786,
+      "y": 118,
+      "l": 257,
+      "h": 257,
+      "source": "sources/7716685291821600021_1.jpg",
+      "boite": [
+       786,
+       118,
+       257,
+       257
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 80,
+      "y": 440,
+      "l": 1040,
+      "taille": 72,
+      "texte": "Kleine Lügen, die dein Leben ruinieren",
+      "align": "centre",
+      "interligne": 1.12
+     },
+     {
+      "t": "texte",
+      "x": 80,
+      "y": 640,
+      "l": 1040,
+      "taille": 32,
+      "texte": "(Uni-Edition)",
+      "align": "centre"
+     },
+     {
+      "t": "image",
+      "x": 330,
+      "y": 740,
+      "l": 540,
+      "h": 800,
+      "source": "sources/os_00fb9dca.jpg"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 1080,
+      "taille": 66,
+      "texte": "Du wirst es NICHT „SPÄTER LESEN“!",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 430,
+      "l": 1080,
+      "taille": 34,
+      "texte": "Du hast den Artikel gespeichert, den Thread markiert und in der Vorlesung mitgeschrieben. Jetzt liegt alles irgendwo und verstaubt. Seien wir ehrlich: Du liest nichts davon je wieder. Hör auf, Dinge zu horten, die du lernen willst, und nimm dir wirklich Zeit dafür.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 553,
+      "y": 1151,
+      "l": 596,
+      "h": 399,
+      "source": "sources/7716685291821600021_2.jpg",
+      "boite": [
+       553,
+       1151,
+       596,
+       399
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 1080,
+      "taille": 66,
+      "texte": "„Ich fang an, wenn ich motiviert bin.“",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 430,
+      "l": 1080,
+      "taille": 34,
+      "texte": "Du musst nicht inspiriert sein, um dein Lehrbuch aufzuschlagen, die Hausarbeit zu schreiben oder etwas zu üben. Manchmal musst du einfach anfangen. Auf die perfekte Stimmung zu warten ist eine bequeme Art, drei Stunden lang gar nichts zu tun.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 529,
+      "y": 1135,
+      "l": 620,
+      "h": 415,
+      "source": "sources/7716685291821600021_3.jpg",
+      "boite": [
+       529,
+       1135,
+       620,
+       415
+      ]
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 1080,
+      "taille": 66,
+      "texte": "„Ich arbeite besser unter Druck.“",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 430,
+      "l": 1080,
+      "taille": 34,
+      "texte": "Nein, du magst nur das Adrenalin, knapp davonzukommen. Eine Arbeit um 3 Uhr nachts fertigzumachen heißt nicht, dass Panik, schlechter Schlaf und Hektik nötig waren. Du hättest dasselbe schaffen können, ohne dein Leben in einen Notfall zu verwandeln.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 529,
+      "y": 1135,
+      "l": 620,
+      "h": 415,
+      "source": "sources/7716685291821600021_4.jpg",
+      "boite": [
+       529,
+       1135,
+       620,
+       415
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 1080,
+      "taille": 66,
+      "texte": "„Ich schau nur kurz eine [[Minute aufs Handy.“]]",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 430,
+      "l": 560,
+      "taille": 34,
+      "texte": "Eine Benachrichtigung wird zu einer Nachricht, die wird zu einem Video und irgendwie zu einem Video darüber, warum Papageien keine Meinungsfreiheit haben sollten.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 700,
+      "l": 560,
+      "taille": 34,
+      "texte": "Wenn du weniger scrollen willst, ersetz es durch 5 Minuten am Tag in [[der Sophia-App.]] Heute: wie der Urknall ablief.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 660,
+      "y": 430,
+      "l": 480,
+      "h": 578,
+      "source": "assets/sophia/de/lecon.jpg",
+      "boite": [
+       0,
+       150,
+       924,
+       1113
+      ]
+     },
+     {
+      "t": "image",
+      "x": 60,
+      "y": 1240,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 1080,
+      "taille": 66,
+      "texte": "„Ich hab [[noch genug Zeit.“]]",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 350,
+      "l": 1080,
+      "taille": 34,
+      "texte": "Die Abgabe ist in zwei Wochen, also kann es warten. Dann blinzelst du, ein paar Vorlesungen, ein bisschen Scrollen, und plötzlich ist die Deadline morgen. Ich teile die Arbeit in leichte und schwere Teile und mache die schweren zuerst.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 546,
+      "y": 1117,
+      "l": 583,
+      "h": 414,
+      "source": "sources/7716685291821600021_6.jpg",
+      "boite": [
+       546,
+       1117,
+       583,
+       414
+      ]
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 1080,
+      "taille": 66,
+      "texte": "„Ich hab's verstanden. Ich [[muss nicht üben.“]]",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 430,
+      "l": 1080,
+      "taille": 34,
+      "texte": "Etwas in deinen Notizen wiederzuerkennen heißt nicht, dass du es ohne Hinschauen erklären kannst. Du folgst jedem Beispiel in der Vorlesung und fühlst dich sicher. Dann ist die Prüfungsfrage leicht anders formuliert und du siehst den Stoff zum ersten Mal.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 546,
+      "y": 1117,
+      "l": 583,
+      "h": 414,
+      "source": "sources/7716685291821600021_7.jpg",
+      "boite": [
+       546,
+       1117,
+       583,
+       414
+      ]
+     }
+    ]
+   }
+  },
+  "8": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 1080,
+      "taille": 66,
+      "texte": "„Ich hol das [[am Wochenende nach.“]]",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 430,
+      "l": 540,
+      "taille": 34,
+      "texte": "Du schiebst die ganze Woche alles auf, als hätten Samstag und Sonntag unbegrenzten Speicher für Unerledigtes. Dann schläfst du aus, triffst Freunde, schaust was und erinnerst dich, dass du ein Mensch bist. Der Montag kommt, und alles wartet noch.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 640,
+      "y": 685,
+      "l": 493,
+      "h": 734,
+      "source": "sources/7716685291821600021_8.jpg",
+      "boite": [
+       640,
+       685,
+       493,
+       734
+      ]
+     }
+    ]
+   }
+  }
+ }
+}
